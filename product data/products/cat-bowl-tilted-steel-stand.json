@@ -1,0 +1,215 @@
+{
+  "_note": "Started 2026-10-17 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "cat-bowl-tilted-steel-stand",
+  "status": "live",
+  "ebay": {
+    "sku": "CAT-BOWL-TILTED-STEEL-STAND",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960080344477",
+    "offerId": "316115716011",
+    "categoryId": "177784",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403. 177784 Pet Supplies > Cat Supplies > Dishes, Feeders & Fountains: the comp 398355525515's own category (Trading GetItem, 2026-10-17) and 22 of 40 listings in a live search for 'raised cat bowl stainless steel tilted stand' the same day (17 more sat in 177789, the dog leaf of the same name, and 1 in 63116). The card's comp 188874925503 sits in 1284 Other Cat Supplies.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 11,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Raised Cat Bowl Stainless Steel 15 Degree Tilted Elevated Feeder With Stand",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Steel Cat Bowl Held Up Off the Floor on a Tilted Stand</h2><p>The wire stand holds the bowl raised and tipped forward at 15 degrees. The bowl sits loose in the stand's ring, so it lifts straight out to wash.</p><ul><li>In the pack: 1 stainless steel bowl and 1 wire stand</li><li>Bowl about 15 cm (5.9 in) across</li><li>About 11.5 cm (4.5 in) tall on the stand</li><li>Stand base about 11 x 13 cm (4.3 x 5.1 in)</li><li>Colour: silver</li></ul><p>Before you buy: the sizes are the supplier's, which it says may vary by 1 to 2 cm, and it gives no capacity. The white cat figure in one photo is not included.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Raised Bowl"
+      ],
+      "Material": [
+        "Stainless Steel"
+      ],
+      "Number of Bowls": [
+        "1"
+      ],
+      "Color": [
+        "Silver"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Country/Region of Manufacture": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/cat_bowl_tilted_hero.png",
+        "slug": "cat-bowl-tilted-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/nn8AAeSwSA9q09DW/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/cat_bowl_tilted_value.png",
+        "slug": "cat-bowl-tilted-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/-pIAAeSwdylq09DW/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/cat_bowl_tilted_tilt.png",
+        "slug": "cat-bowl-tilted-tilt",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/rncAAeSw0bVq09DX/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/cat_bowl_tilted_lift.png",
+        "slug": "cat-bowl-tilted-lift",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/6hAAAeSwsDBq09DY/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/cat_bowl_tilted_bowl.png",
+        "slug": "cat-bowl-tilted-bowl",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/-28AAeSwxNFq09Da/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/cat_bowl_tilted_stand.png",
+        "slug": "cat-bowl-tilted-stand",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/VUQAAeSwTqJq09Da/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "13.80",
+    "promotedPct": 0.02,
+    "costBeforeTax": 6.61,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "neck",
+      "posture",
+      "digest",
+      "whisker",
+      "spine",
+      "cervical",
+      "orthop",
+      "chin",
+      "acne",
+      "allerg",
+      "food grade",
+      "food-grade",
+      "304",
+      "shatterproof",
+      "unbreakable",
+      "break",
+      "dishwasher",
+      "non-slip",
+      "non slip",
+      "anti-slip",
+      "anti slip",
+      "tip over",
+      "tipping",
+      "push over",
+      "puppy",
+      "puppies",
+      "dog",
+      "healthy",
+      "health",
+      "durable",
+      "built to last",
+      "thickened",
+      "sturdy",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "pawsn",
+      "tails pet hub"
+    ],
+    "required": [
+      "in the pack: 1 stainless steel bowl and 1 wire stand",
+      "the white cat figure in one photo is not included"
+    ],
+    "negated": [],
+    "why": "The supplier's spec gives Brand Name NONE, Material Stainless steel, Shape Rounded, Type cats, Type Single, Origin Mainland China, Choice yes; its package line gives 1 bowl + 1 holder for the option sold (Bowl with Holder), and its photos give the 15 degree tilt and the sizes, which is all the copy claims. Its title and description also claim 304 or food-grade steel, shatterproof, reduced neck strain, better posture and digestion, no whisker fatigue, no chin allergies, a non-slip base and dishwasher safe; none is a spec field, so none is claimed (304 appears only in the title, the description and a stamp in the photos). The comp's title says Orthopaedic and Healthy Eating Posture: never used. The supplier title says puppies; the spec says cats, so the copy says cat only. Two of its frames give different sizes (11 or 11.5 cm tall, base 11 x 13 or 14.5 x 12.5 cm); the copy uses the option photo's own figures with the supplier's 1 to 2 cm caveat. Photos: the option photo (with its own size marks), a crop of the 15 degree frame that keeps the white cat figure's head but cuts its drawn spine and the 'protects the cat's spine' caption (the figure is named as not included), the bowl lifted off the stand with a hand, the bowl alone and the stand alone; every frame with real cats, a mat, a second bowl or a health caption is left out.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "raised cat bowl with stand, stainless steel",
+      "supplierUrl": "https://www.aliexpress.us/item/3256809547827639.html",
+      "option": "Bowl with Holder",
+      "cost": 4.62,
+      "isChoice": true,
+      "note": "PawsN’Tails Pet Hub Store (store 1104976091; item as described 4.7, shipping 4.7, communication 4.7), 4000+ sold, 4.6 stars on 793 reviews. Option Bowl with Holder, sku 12000049984784664, $4.62 (list $4.62), stock 128 (161 on the card, 2026-10-15), no one-per-buyer limit, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 6 to 11 days, read 2026-10-15 and re-read 2026-10-17 before publishing, unchanged. Spec: Brand Name NONE, Material Stainless steel, Shape Rounded, Type cats, Type Single, Origin Mainland China, Choice yes."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $4.62 is under the $10 US free-ship threshold, so the $1.99 Cainiao Fulfillment Standard freight (6 to 11 days) is paid, and the cost counts it. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/4000301132168.mp4"
+    ],
+    "showsWhatShips": false,
+    "note": "Watched 2026-10-17 (compose_video.py sheet, 11.4 s). Every side-by-side second shows two bowls (the pack is one), 0 to 2 s also a yellow mat that does not ship, 8 s a bowl with a cat face in its base (not the bowl in the option photo), and the Chinese captions at 4 to 5 s and 9 s claim the cat cannot push it over and that the tilt protects the cat's neck, neither in this record. No run of seconds is safe for a Reel, so no video."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "e0f733d9",
+    "research": "product data/batch_log.md (2026-10-15, ebay-188874925503)",
+    "summary": "Single product from the daily feedback batch, card e0f733d9 (owner: 'yes 1', 2026-10-17), at a 2% ad. A stainless steel cat bowl on a 15 degree tilted wire stand, category 177784 (22 of 40 live search listings). The supplier's own option photo sells on 188874925503 (3 sold), and 398355525515 sells at $14.30 (3 in 41 days); priced under it at $13.80. Found by scout.py on 2026-10-15; Claude's eye check passed."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "cat-bowl-tilted-steel-stand",
+      "itemId": "960080344477",
+      "title": "Raised Cat Bowl Stainless Steel 15 Degree Tilted Elevated Feeder With Stand",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "13.80",
+          "landed": 7.5,
+          "costBeforeTax": 6.61,
+          "skus": [
+            "CAT-BOWL-TILTED-STEEL-STAND"
+          ],
+          "offers": [
+            "316115716011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-17 (offer 316115716011). Built by products.py from product data/products/cat-bowl-tilted-steel-stand.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card e0f733d9 (owner: 'yes 1', 2026-10-17), at a 2% ad. A stainless steel cat bowl on a 15 degree tilted wire stand, category 177784 (22 of 40 live search listings). The supplier's own option photo sells on 188874925503 (3 sold), and 398355525515 sells at $14.30 (3 in 41 days); priced under it at $13.80. Found by scout.py on 2026-10-15; Claude's eye check passed.)."
+    },
+    "listingsOrder": 70,
+    "fulfillment": {
+      "itemId": "960080344477",
+      "title": "Raised Cat Bowl Stainless Steel 15 Degree Tilted Elevated Feeder With Stand",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $13.80, SKU CAT-BOWL-TILTED-STEEL-STAND (offer 316115716011)",
+          "sku": "CAT-BOWL-TILTED-STEEL-STAND",
+          "components": [
+            {
+              "name": "raised cat bowl with stand, stainless steel",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809547827639.html",
+              "isChoice": true,
+              "variantPick": "Bowl with Holder",
+              "cost": 4.62,
+              "note": "PawsN’Tails Pet Hub Store (store 1104976091; item as described 4.7, shipping 4.7, communication 4.7), 4000+ sold, 4.6 stars on 793 reviews. Option Bowl with Holder, sku 12000049984784664, $4.62 (list $4.62), stock 128 (161 on the card, 2026-10-15), no one-per-buyer limit, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 6 to 11 days, read 2026-10-15 and re-read 2026-10-17 before publishing, unchanged. Spec: Brand Name NONE, Material Stainless steel, Shape Rounded, Type cats, Type Single, Origin Mainland China, Choice yes."
+            }
+          ],
+          "cartRule": "One cart, one item. $4.62 is under the $10 US free-ship threshold, so the $1.99 Cainiao Fulfillment Standard freight (6 to 11 days) is paid, and the cost counts it. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-17 (offer 316115716011). Built by products.py from product data/products/cat-bowl-tilted-steel-stand.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card e0f733d9 (owner: 'yes 1', 2026-10-17), at a 2% ad. A stainless steel cat bowl on a 15 degree tilted wire stand, category 177784 (22 of 40 live search listings). The supplier's own option photo sells on 188874925503 (3 sold), and 398355525515 sells at $14.30 (3 in 41 days); priced under it at $13.80. Found by scout.py on 2026-10-15; Claude's eye check passed.)."
+    },
+    "fulfillmentOrder": 71
+  }
+}
