@@ -1,0 +1,102 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350850#1pc",
+      "offer_sale_price": "18.79",
+      "sku_id": "12000046761999996",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.58",
+      "offer_bulk_sale_price": "18.79",
+      "sku_available_stock": 6,
+      "id": "14:350850#1pc",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb593276b914c45a8b522f5a36da889d4T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sbacde9a66d4e4f04b46caf40f8c6fda95.jpg;https://ae01.alicdn.com/kf/Sb8263c59517e4ad9b5e0b7bdfd8ecf1fr.jpg;https://ae01.alicdn.com/kf/S0fa924ce4ed54479bea9fe3b9a176156c.jpg;https://ae01.alicdn.com/kf/S984f92757ec54449ba2be2fa40fa6957O.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 6,
+    "package_length": 18,
+    "gross_weight": "0.100",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008810663720,
+    "sub_product_id": "{\"US\":3256808624348968}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":null,\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"pls compare before order, thanks\\nShipping quantity: 1PC\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbacde9a66d4e4f04b46caf40f8c6fda95.jpg\",\"style\":{\"width\":820,\"height\":820}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb8263c59517e4ad9b5e0b7bdfd8ecf1fr.jpg\",\"style\":{\"width\":820,\"height\":820}}}]}",
+    "subject": "1Pc for Mercedes Benz 221C200C260E200E260E300ML350 battery positive and negative battery cable sensor plug",
+    "evaluation_count": "2",
+    "sales_count": "31",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200004326,
+    "product_id": 3256808624348968,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"\">\n<div class=\"\">&nbsp;<br>\n<span style=\"font-size:24px;\"><strong>pls compare before order, thanks<br>\n<br>\nShipping quantity: 1PC<br>\n<br>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sbacde9a66d4e4f04b46caf40f8c6fda95.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sb8263c59517e4ad9b5e0b7bdfd8ecf1fr.jpg\"></strong></span><br>\n&nbsp;\n<div style=\"width: 750.0px;height: 2250.0px;overflow: hidden;\">\n<div style=\"width: 750.0px;height: 2250.0px;overflow: hidden;\">&nbsp;</div>\n</div>\n</div>\n</div>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102522355,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Zhanglin-2 Shop Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2154147317922732295334318",
+  "_trace_id_": "2140d36217922732295321607e0cf8"
+ }
+}
