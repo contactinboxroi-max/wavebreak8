@@ -1,0 +1,113 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "76.19",
+      "sku_id": "12000052909631908",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "97.68",
+      "offer_bulk_sale_price": "76.19",
+      "sku_available_stock": 806,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S201272b526034535a62c42167a1a40b8i.jpg;https://ae01.alicdn.com/kf/S9a7f4eea39124bdc8166aaf3a8a3dd19C.jpg;https://ae01.alicdn.com/kf/S37910a0082a5458cbf8b5387199ceb87k.jpg;https://ae01.alicdn.com/kf/S6eecb5e8a0a44ae4a60cfe845f4d6e5dH.jpg;https://ae01.alicdn.com/kf/S533070f118f34eaab4a1b139f363fd91l.jpg;https://ae01.alicdn.com/kf/S2942cceedfec49e681142bc5356c8a5e3.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 15,
+    "package_length": 15,
+    "gross_weight": "0.150",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010588769647,
+    "sub_product_id": "{\"US\":3256810402454895}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"New 3300mAh Replacement Battery for DJI NEO 2 Drone 3300mAh Long-Lasting Replacement Battery 25min for DJI Neo 2 Repair Parts\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Attention: Due to the summer season, if the local temperature is relatively high, the battery is prone to overheating reminders. Buyers should pay attention to the APP interface prompts when using it to avoid the risk of explosion. This situation is less common in winter.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The battery is heavy, it's better to fly without a protective cover. Wearing a protective cover increases weight and airflow obstruction, so it is generally not necessary to add it. The blade itself already has a protective ring. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Warning (Instructions for Use)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. For your first flight, after fully charging, maintain the battery percentage calibration throughout the entire flight, keeping the altitude below 2 meters. The percentage may prematurely drop to 0%. In this case, maintain the throttle until a forced landing. Voltage: 2.6-2.8V.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Due to increased battery weight, please use with caution at high altitudes. Reserve extra charge for landing, or consult us.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Observe the attitude indicator frequently, paying particular attention to the descent phase. This can significantly reduce the risk of crash.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. When not in use, it is recommended to store the battery at 50% charge.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S201272b526034535a62c42167a1a40b8i.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9a7f4eea39124bdc8166aaf3a8a3dd19C.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S37910a0082a5458cbf8b5387199ceb87k.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6eecb5e8a0a44ae4a60cfe845f4d6e5dH.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S533070f118f34eaab4a1b139f363fd91l.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2942cceedfec49e681142bc5356c8a5e3.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9a4cf7bb1be24f189755a303b35ba0cas.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "New 3300mAh Replacement Battery for DJI NEO 2 Drone 3300mAh Long-Lasting Replacement Battery 25min for DJI Neo 2 Repair Parts",
+    "evaluation_count": "20",
+    "sales_count": "49",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200178144,
+    "product_id": 3256810402454895,
+    "detail": "<h1><strong><span style=\"font-size:26px\">New 3300mAh Replacement Battery for DJI NEO 2 Drone 3300mAh Long-Lasting Replacement Battery 25min for DJI Neo 2 Repair Parts</span></strong></h1><p><br/></p><p><strong><span style=\"color:rgb(244, 78, 59);font-size:20px\">Attention: Due to the summer season, if the local temperature is relatively high, the battery is prone to overheating reminders. Buyers should pay attention to the APP interface prompts when using it to avoid the risk of explosion. This situation is less common in winter.</span></strong></p><br/><p><strong><span style=\"color:rgb(244, 78, 59);font-size:20px\">The battery is heavy, it&#x27;s better to fly without a protective cover. Wearing a protective cover increases weight and airflow obstruction, so it is generally not necessary to add it. The blade itself already has a protective ring.\r</span></strong></p><p><strong><span style=\"color:rgb(244, 78, 59);font-size:20px\">\r</span></strong></p><br/><p><br/></p><p><span style=\"font-size:22px\">Warning (Instructions for Use)</span></p><p><br/></p><p><span style=\"font-size:20px\">1. For your first flight, after fully charging, maintain the battery percentage calibration throughout the entire flight, keeping the altitude below 2 meters. The percentage may prematurely drop to 0%. In this case, maintain the throttle until a forced landing. Voltage: 2.6-2.8V.</span></p><p><span style=\"font-size:20px\">2. Due to increased battery weight, please use with caution at high altitudes. Reserve extra charge for landing, or consult us.</span></p><p><br/></p><p><span style=\"font-size:20px\">3. Observe the attitude indicator frequently, paying particular attention to the descent phase. This can significantly reduce the risk of crash.</span></p><p><br/></p><p><span style=\"font-size:20px\">4. When not in use, it is recommended to store the battery at 50% charge.</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S201272b526034535a62c42167a1a40b8i.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9a7f4eea39124bdc8166aaf3a8a3dd19C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S37910a0082a5458cbf8b5387199ceb87k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6eecb5e8a0a44ae4a60cfe845f4d6e5dH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S533070f118f34eaab4a1b139f363fd91l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2942cceedfec49e681142bc5356c8a5e3.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9a4cf7bb1be24f189755a303b35ba0cas.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203543201,
+      "attr_name": "Brand Name",
+      "attr_value": "CACHALOT"
+     },
+     {
+      "attr_name_id": 200257281,
+      "attr_value_id": 201336203,
+      "attr_name": "Compatible Drone Brand",
+      "attr_value": "DJI"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400089204,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electrified",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200368261,
+      "attr_value_id": -1,
+      "attr_name": "Compatible Drone Model",
+      "attr_value": "DJI NEO 2"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "for DJI NEO 2"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101272428,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "CACHALOT CAMERA DRONE ACCESSORIES Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf053b17922731907697258",
+  "_trace_id_": "210152bd17922731907676981e0ffb"
+ }
+}
