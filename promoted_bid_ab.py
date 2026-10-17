@@ -284,6 +284,14 @@ def sync_registry(bid, keys=None):
     if n:
         import registry  # the product files own the rows (2026-10-01); this rebuilds listings.json
         registry.save_listings(d)
+        # The record's money block holds its own copy, which products.py check compares: it was
+        # left at the old bid on all four ads moved 2026-10-15 and 10-17.
+        for k in keys:
+            f = registry.DIR / f"{k}.json"
+            r = registry._read(f) if f.exists() else {}
+            if "promotedPct" in r.get("money", {}):
+                r["money"]["promotedPct"] = frac
+                registry._write(f, r)
     print(f"  listings.json: {n} promotedPct values synced to {bid}%")
 
 
