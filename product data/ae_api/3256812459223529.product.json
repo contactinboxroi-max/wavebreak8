@@ -1,0 +1,148 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "400004010:1981720029#Pack of 1",
+      "offer_sale_price": "25.49",
+      "sku_id": "12000058946432340",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "50.98",
+      "offer_bulk_sale_price": "25.49",
+      "sku_available_stock": 9976,
+      "id": "400004010:1981720029#Pack of 1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Flavor Name1",
+         "sku_image": "https://ae01.alicdn.com/kf/S59ccb6c470da4347bdf2b73b742448a89.jpg",
+         "sku_property_name": "Flavor Name",
+         "property_value_definition_name": "Pack of 1",
+         "property_value_id": 1981720029,
+         "sku_property_id": 400004010
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "400004010:1981734804#Pack of 2",
+      "offer_sale_price": "40.99",
+      "sku_id": "12000058946432341",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "81.99",
+      "offer_bulk_sale_price": "40.99",
+      "sku_available_stock": 9985,
+      "id": "400004010:1981734804#Pack of 2",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Flavor Name2",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf8484f89e832439b8429bffef0876a6ci.jpg",
+         "sku_property_name": "Flavor Name",
+         "property_value_definition_name": "Pack of 2",
+         "property_value_id": 1981734804,
+         "sku_property_id": 400004010
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6c852691a5054b71b34bf880b63db957e.jpg",
+       "ali_member_id": 6004437708,
+       "media_id": 5000534432979,
+       "media_url": "https://video.aliexpress-media.com/play/5000534432979.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sf1399e052003436fa1159b6ae8f25a54Q.jpg;https://ae01.alicdn.com/kf/S54dcee876c3d4dcfb1c4a9e25ee8d33d8.jpg;https://ae01.alicdn.com/kf/S47bac3f976ca41b996639fddd864513eW.png;https://ae01.alicdn.com/kf/S1c99a62c919f49dd9e843ada1edd78dbU.jpg;https://ae01.alicdn.com/kf/S20f4463fdf0447b1913afb85c4ccf120e.jpg;https://ae01.alicdn.com/kf/S271a65dab0e44a5db842fe1b67089d5d5.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 15,
+    "package_length": 10,
+    "gross_weight": "0.250",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012645538281,
+    "sub_product_id": "{\"US\":3256812459223529}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Powerful Joint Support: Advanced Hip & Joint Support chews are designed to help maintain your pet\u2019s joint health and overall mobility, promoting comfort and a better quality of life - especially for aging or active dogs. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Supports Comfort & Mobility: Formulated to help maintain joint flexibility and support comfortable movement in dogs who may experience occasional stiffness due to normal daily activity and aging. Our chews help your pup stay active so they can keep doing what they love.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Joint Support for Small & Medium Breeds: Our chewable supplement delivers the right amount of active ingredients tailored for small and medium-sized dogs, supporting joint function and mobility at every stage of life. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Highly Digestible: Designed to be gentle on the stomach, our joint chews are suitable for pups with sensitive tummies - because the best joint support should also be easy (and tasty) to take.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1399e052003436fa1159b6ae8f25a54Q.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S54dcee876c3d4dcfb1c4a9e25ee8d33d8.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S47bac3f976ca41b996639fddd864513eW.png\",\"style\":{\"width\":1623,\"height\":1623}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1c99a62c919f49dd9e843ada1edd78dbU.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S20f4463fdf0447b1913afb85c4ccf120e.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S271a65dab0e44a5db842fe1b67089d5d5.jpg\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "Advanced Dog Hip and Joint Supplement with Glucosamine, Omega 3 & MSM - 60 Pork Flavored Chews for Small and Medium Dog Breeds",
+    "evaluation_count": "4",
+    "sales_count": "32",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200005116,
+    "product_id": 3256812459223529,
+    "detail": "<p>Powerful Joint Support: Advanced Hip &amp; Joint Support chews are designed to help maintain your pet\u2019s joint health and overall mobility, promoting comfort and a better quality of life - especially for aging or active dogs.</p><p><br/></p><p>Supports Comfort &amp; Mobility: Formulated to help maintain joint flexibility and support comfortable movement in dogs who may experience occasional stiffness due to normal daily activity and aging. Our chews help your pup stay active so they can keep doing what they love.</p><p><br/></p><p>Joint Support for Small &amp; Medium Breeds: Our chewable supplement delivers the right amount of active ingredients tailored for small and medium-sized dogs, supporting joint function and mobility at every stage of life.</p><p><br/></p><p>Highly Digestible: Designed to be gentle on the stomach, our joint chews are suitable for pups with sensitive tummies - because the best joint support should also be easy (and tasty) to take.</p><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1399e052003436fa1159b6ae8f25a54Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S54dcee876c3d4dcfb1c4a9e25ee8d33d8.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S47bac3f976ca41b996639fddd864513eW.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1c99a62c919f49dd9e843ada1edd78dbU.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S20f4463fdf0447b1913afb85c4ccf120e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S271a65dab0e44a5db842fe1b67089d5d5.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 1981187816,
+      "attr_name": "Origin",
+      "attr_value": "Refer to Product Details"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Advanced Hip & Joint Support for Dog"
+     },
+     {
+      "attr_name_id": 653,
+      "attr_value_id": -1,
+      "attr_name": "Shelf Life",
+      "attr_value": "as package"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105635283,
+    "shipping_speed_rating": "5.0",
+    "communication_rating": "5.0",
+    "store_name": "Shop1105634323 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17922722892723415",
+  "_trace_id_": "2151fd3a17922722892705907e0dd6"
+ }
+}

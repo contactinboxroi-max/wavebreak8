@@ -1,0 +1,221 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006155#Lightgray",
+      "offer_sale_price": "27.19",
+      "sku_id": "12000058777923272",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.19",
+      "offer_bulk_sale_price": "27.19",
+      "sku_available_stock": 999,
+      "id": "14:200006155#Lightgray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "DARK GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S9d15f7b85129422ba09e08e63206551eI.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Lightgray",
+         "property_value_id": 200006155,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#White",
+      "offer_sale_price": "27.29",
+      "sku_id": "12000058777923270",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.29",
+      "offer_bulk_sale_price": "27.29",
+      "sku_available_stock": 999,
+      "id": "14:365458#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S2ff1fccbb2af46ce950f7533d0910811S.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#Blue",
+      "offer_sale_price": "27.09",
+      "sku_id": "12000058777923271",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.09",
+      "offer_bulk_sale_price": "27.09",
+      "sku_available_stock": 999,
+      "id": "14:200006151#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S1f8e66813a4c4bd5a3edda3ce7075489k.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004870#Pink",
+      "offer_sale_price": "27.29",
+      "sku_id": "12000058777923268",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.29",
+      "offer_bulk_sale_price": "27.29",
+      "sku_available_stock": 999,
+      "id": "14:200004870#Pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "DEEP BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S4b246113583d4cd48d5a79ec2741b0412.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink",
+         "property_value_id": 200004870,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#Darkgray",
+      "offer_sale_price": "27.19",
+      "sku_id": "12000058777923269",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.19",
+      "offer_bulk_sale_price": "27.19",
+      "sku_available_stock": 999,
+      "id": "14:200003699#Darkgray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/S47f6ba15e21341df9531881b715879e3v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Darkgray",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sebb4395aad7247cb9dcd9943727fe413c.jpg;https://ae01.alicdn.com/kf/Sb076d2452c984f36b18bdf96d1a7a7597.jpg;https://ae01.alicdn.com/kf/S5670d62d05404940a3f08cd170e1911cT.jpg;https://ae01.alicdn.com/kf/S4f734e483ef94b87a9bd76bb25261363D.jpg;https://ae01.alicdn.com/kf/S130a18243f564966a6be2bbe35244491e.jpg;https://ae01.alicdn.com/kf/S7f8d4de3b9cc4226ba49c11b7047ffa32.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 1,
+    "gross_weight": "0.250",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012593675776,
+    "sub_product_id": "{\"US\":3256812407361024}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\\n1. This electric nail clipper features a 2.5x magnifying glass that enlarges every detail for trimming nails, while its LED light allows for precise trimming at night or in low-light conditions. It is not only perfect for seniors to use themselves, but also ideal for trimming children's nails.\\n2. With a simple slide switch, this automatic nail trimmer toggles between two cutter heads: a wide blade for adults and seniors, and a narrow blade specially designed for children's nails.\\n3. Offering three speed settings to accommodate different nail hardness levels, this multifunctional nail clipper features an LCD screen that shows the current level for intuitive operation.\\n4. Combining trimming and polishing functions, this rechargeable nail cutter delivers smooth, rounded nails in one device. The included callus remover head gently eliminates cuticle buildup for comprehensive hand and foot care.\\n5. Equipped with a professional-grade silent DC motor, this mini manicure tool operates at just 40dB\u2014quiet enough not to disturb others, yet powerful enough to trim smoothly without snagging.\\n6. As you trim, nail clippings are automatically drawn into a storage compartment, preventing messy scatter. A simple press releases the compartment for quick, hassle-free cleaning.\\n7. Lightweight and compact, this electric nail scissor fits comfortably in one hand\u2014allowing you to care nails anytime, anywhere.\\nSpecifications:\\nMaterial: ABS\\nSpeed Settings: 3-speed\\nDisplay screen; switchable 1mm and 1.6mm dual blades\\nBattery Capacity: 400mAh\\nRated Voltage: 3.7V\\nCharging Voltage: 5V-0.3A\\nRated Power: 1.5W\\nCharging Time: Approx. 2 hours\\nOperating Time: 90\u00a0minute\\nCharging Port: Type-C\\nImportant Notice: Children under 3 years old must not use this product. For trimming the nails of children aged 3-12 years, operated by guardian. Do not rinse or immerse the product in water for cleaning.\\nPacking List:\\n1Set Electric Nail Clipper\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S74910fd682684e338be0be16d71bcd9by.jpg\",\"style\":{\"width\":790,\"height\":1313,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S227a9f5ee3e54cfd89d7bc516dedf6c5N.jpg\",\"style\":{\"width\":790,\"height\":1281,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0939eddd7084b29bc6b460d6ecf83a1R.jpg\",\"style\":{\"width\":790,\"height\":1500,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S26db9885388546d4b3f2885f2c133c8a8.jpg\",\"style\":{\"width\":790,\"height\":1423,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0118cd822ee462fbd6097cb443346b0u.jpg\",\"style\":{\"width\":790,\"height\":1427,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seb306d10bd34402a9e23eb8ac56d3becc.jpg\",\"style\":{\"width\":790,\"height\":1294,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9e4f7b94fe044183a7986875b3f8bd01i.jpg\",\"style\":{\"width\":790,\"height\":1420,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa118d14553454221be738f946bc1081eG.jpg\",\"style\":{\"width\":790,\"height\":1538,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd5e002d856244cf6b05a2544bee09f67m.jpg\",\"style\":{\"width\":790,\"height\":1411,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9d3956b6e2a4e93bfaad82389709af5w.jpg\",\"style\":{\"width\":790,\"height\":1545,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se3f7a24f84014df08a227f4319373562I.jpg\",\"style\":{\"width\":790,\"height\":1106,\"paddingBottom\":10}}}]}",
+    "subject": "3 Speeds Nail File Rechargeable Tools Electric Nail Clipper with Magnifier LED Light Nail Trimmer Grinder Polisher Dual-Blade",
+    "evaluation_count": "1",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201308201,
+    "product_id": 3256812407361024,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\">Features:<br>\n<br>\n1. This electric nail clipper features a 2.5x magnifying glass that enlarges every detail for trimming nails, while its LED light allows for precise trimming at night or in low-light conditions. It is not only perfect for seniors to use themselves, but also ideal for trimming children's nails.<br>\n<br>\n2. With a simple slide switch, this automatic nail trimmer toggles between two cutter heads: a wide blade for adults and seniors, and a narrow blade specially designed for children's nails.<br>\n<br>\n3. Offering three speed settings to accommodate different nail hardness levels, this multifunctional nail clipper features an LCD screen that shows the current level for intuitive operation.<br>\n<br>\n4. Combining trimming and polishing functions, this rechargeable nail cutter delivers smooth, rounded nails in one device. The included callus remover head gently eliminates cuticle buildup for comprehensive hand and foot care.<br>\n<br>\n5. Equipped with a professional-grade silent DC motor, this mini manicure tool operates at just 40dB\u2014quiet enough not to disturb others, yet powerful enough to trim smoothly without snagging.<br>\n<br>\n6. As you trim, nail clippings are automatically drawn into a storage compartment, preventing messy scatter. A simple press releases the compartment for quick, hassle-free cleaning.<br>\n<br>\n7. Lightweight and compact, this electric nail scissor fits comfortably in one hand\u2014allowing you to care nails anytime, anywhere.<br>\n<br>\n<br>\n<br>\n<br>\n<br>\nSpecifications:<br>\n<br>\nMaterial: ABS<br>\n<br>\nSpeed Settings: 3-speed<br>\n<br>\nDisplay screen; switchable 1mm and 1.6mm dual blades<br>\n<br>\nBattery Capacity: 400mAh<br>\n<br>\nRated Voltage: 3.7V<br>\n<br>\nCharging Voltage: 5V-0.3A<br>\n<br>\nRated Power: 1.5W<br>\n<br>\nCharging Time: Approx. 2 hours<br>\n<br>\nOperating Time: 90&nbsp;minute<br>\n<br>\nCharging Port: Type-C<br>\n<br>\nImportant Notice: Children under 3 years old must not use this product. For trimming the nails of children aged 3-12 years, operated by guardian. Do not rinse or immerse the product in water for cleaning.<br>\n<br>\n<br>\n<br>\n<br>\n<br>\nPacking List:<br>\n<br>\n1Set Electric Nail Clipper</div>\n\n<div style=\"width:790px\"><img cke-id=\"img51\" height=\"1313px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S72578eadbe5c4891a1897dca7e8918e3N.jpg?width=790&height=1313&hash=2103\" style=\"display:block;width:790px;height:1313px\" usemap=\"#_sdmap_3\" width=\"790px\"> <img cke-id=\"img52\" height=\"1281px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8944e364a5d74153a133f7a9d16928f9o.jpg?width=790&height=1281&hash=2071\" style=\"display:block;width:790px;height:1281px\" usemap=\"#_sdmap_4\" width=\"790px\"> <img cke-id=\"img53\" height=\"1500px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se3cafcbacbbd4500ae204974b3ef1882f.jpg?width=790&height=1500&hash=2290\" style=\"display:block;width:790px;height:1500px\" usemap=\"#_sdmap_5\" width=\"790px\"> <img cke-id=\"img54\" height=\"1423px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4e4702ca3cf4c1fb83a4d5fd59dd6c3a.jpg?width=790&height=1423&hash=2213\" style=\"display:block;width:790px;height:1423px\" usemap=\"#_sdmap_6\" width=\"790px\"> <img cke-id=\"img55\" height=\"1427px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S63a1652912b94624ab5867f990854589l.jpg?width=790&height=1427&hash=2217\" style=\"display:block;width:790px;height:1427px\" usemap=\"#_sdmap_7\" width=\"790px\"> <img cke-id=\"img56\" height=\"1294px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S329888e50b284f26ada397ad330bee7ez.jpg?width=790&height=1294&hash=2084\" style=\"display:block;width:790px;height:1294px\" usemap=\"#_sdmap_8\" width=\"790px\"> <img cke-id=\"img57\" height=\"1420px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S64b6c415b3c04695a291ee1c6cfa3293y.jpg?width=790&height=1420&hash=2210\" style=\"display:block;width:790px;height:1420px\" usemap=\"#_sdmap_9\" width=\"790px\"> <img cke-id=\"img58\" height=\"1538px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S33196ab4afc24ec0836b812eb94bd046h.jpg?width=790&height=1538&hash=2328\" style=\"display:block;width:790px;height:1538px\" usemap=\"#_sdmap_10\" width=\"790px\"> <img cke-id=\"img59\" height=\"1411px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9cca680a0cce455680104f55bac28ee3S.jpg?width=790&height=1411&hash=2201\" style=\"display:block;width:790px;height:1411px\" usemap=\"#_sdmap_11\" width=\"790px\"> <img cke-id=\"img60\" height=\"1545px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S122023d6d0654ef385c851cf47fc5b9bp.jpg?width=790&height=1545&hash=2335\" style=\"display:block;width:790px;height:1545px\" usemap=\"#_sdmap_12\" width=\"790px\"> <img cke-id=\"img61\" height=\"1106px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb47fca83ce24e2b9060c54740a4a3f93.jpg?width=790&height=1106&hash=1896\" style=\"display:block;width:790px;height:1106px\" usemap=\"#_sdmap_13\" width=\"790px\"></div>\n\n<p>&nbsp;</p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 8615866688,
+      "attr_name": "Brand Name",
+      "attr_value": "dawndesslo"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 201299344,
+      "attr_name": "Voltage",
+      "attr_value": "220-240V"
+     },
+     {
+      "attr_name_id": 491,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "7*6*6.5cm"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101544266,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Lulu Beautiful Life Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b8deea517922723257421383",
+  "_trace_id_": "2151fca717922723257398066e0d3d"
+ }
+}

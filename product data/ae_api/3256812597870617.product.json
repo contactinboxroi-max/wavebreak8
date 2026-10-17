@@ -1,0 +1,188 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#DW833 RED",
+      "offer_sale_price": "42.34",
+      "sku_id": "12000059328795503",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.34",
+      "offer_bulk_sale_price": "42.34",
+      "sku_available_stock": 6,
+      "id": "14:10#DW833 RED",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd953294631ec4e5db7d6ed4f7eedaf57U.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "DW833 RED",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#DW833 Blue",
+      "offer_sale_price": "42.19",
+      "sku_id": "12000059593662100",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.19",
+      "offer_bulk_sale_price": "42.19",
+      "sku_available_stock": 7,
+      "id": "14:173#DW833 Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S634e7993fd3c4283a0e42e4a1935e789d.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "DW833 Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc43156890b4740d3a784581ba2ff1c32P.jpg",
+       "ali_member_id": 200541915,
+       "media_id": 5000580914565,
+       "media_url": "https://video.aliexpress-media.com/play/5000580914565.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S634e7993fd3c4283a0e42e4a1935e789d.png;https://ae01.alicdn.com/kf/S25967a7e9cb7437c8d6e3c26f0ee6daej.jpg;https://ae01.alicdn.com/kf/Sc5d43755482645608bfaac4ae21682b8Y.jpg;https://ae01.alicdn.com/kf/S380db63e4be14390b4c1bfab32c6d83ap.jpg;https://ae01.alicdn.com/kf/Sf60795b7b8d2451ca51151ebe8eedec4P.jpg;https://ae01.alicdn.com/kf/Sd953294631ec4e5db7d6ed4f7eedaf57U.png"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 6,
+    "package_length": 23,
+    "gross_weight": "0.310",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012784185369,
+    "sub_product_id": "{\"US\":3256812597870617}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1529626ef4c5468b89a99ec5fcfc9b49P.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sea08203d571e42d3bf0f584dbdbd7724T.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc5d43755482645608bfaac4ae21682b8Y.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S25967a7e9cb7437c8d6e3c26f0ee6daej.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S380db63e4be14390b4c1bfab32c6d83ap.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf60795b7b8d2451ca51151ebe8eedec4P.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7f0e72bbe442435692f0efb50b45ae1f3.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd953294631ec4e5db7d6ed4f7eedaf57U.png\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S634e7993fd3c4283a0e42e4a1935e789d.png\",\"style\":{\"width\":1920,\"height\":1920}}}]}",
+    "subject": "DW833 2 IN 1 Automotive Circuit Tester Automotive Relay Tester LED Display Universal 12V /24V Vehicle Electronic Relay Test",
+    "evaluation_count": "0",
+    "sales_count": "8",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200000377,
+    "product_id": 3256812597870617,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1529626ef4c5468b89a99ec5fcfc9b49P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sea08203d571e42d3bf0f584dbdbd7724T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc5d43755482645608bfaac4ae21682b8Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S25967a7e9cb7437c8d6e3c26f0ee6daej.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S380db63e4be14390b4c1bfab32c6d83ap.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf60795b7b8d2451ca51151ebe8eedec4P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f0e72bbe442435692f0efb50b45ae1f3.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd953294631ec4e5db7d6ed4f7eedaf57U.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S634e7993fd3c4283a0e42e4a1935e789d.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400083601,
+      "attr_value_id": 1954480462,
+      "attr_name": "Wireless Support",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2467,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001423,
+      "attr_name": "Item Type",
+      "attr_value": "Battery Testers"
+     },
+     {
+      "attr_name_id": 200000187,
+      "attr_value_id": -1,
+      "attr_name": "Model Name",
+      "attr_value": "DW833"
+     },
+     {
+      "attr_name_id": 390864576,
+      "attr_value_id": -1,
+      "attr_name": "Number of Items",
+      "attr_value": "1"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "0.31"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 201456731,
+      "attr_name": "Electronic",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1100425732,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "MAOZUA SZ Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a745617922722262745250",
+  "_trace_id_": "2102f1cd17922722262735887e0df3"
+ }
+}

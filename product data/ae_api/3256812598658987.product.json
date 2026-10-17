@@ -1,0 +1,106 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:771#Beige",
+      "offer_sale_price": "21.33",
+      "sku_id": "12000059370068804",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "21.33",
+      "offer_bulk_sale_price": "21.33",
+      "sku_available_stock": 100,
+      "id": "14:771#Beige",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Beige",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9ed514dc29fe4df39f523536aeaad9033.jpg;https://ae01.alicdn.com/kf/S68487288eed54d6a91192dc160cf7270b.jpg;https://ae01.alicdn.com/kf/Scb560f984e81497988907d55c63164e2U.jpg;https://ae01.alicdn.com/kf/S88b5364a63774a4d87aff6587ce89f0fe.jpg;https://ae01.alicdn.com/kf/Sd619905e11744802ba266953e50c885es.jpg;https://ae01.alicdn.com/kf/S74611304c9c249e3824d1ee7d22d4b7fY.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 5,
+    "package_length": 8,
+    "gross_weight": "0.010",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012784973739,
+    "sub_product_id": "{\"US\":3256812598658987}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"12\\\"-283mm White Speaker Cover Metal Mesh Grill For Ceiling Speaker Flat\\r\\nMaterial: Metal\\r\\ncolor: White\\r\\nsizes: as shown in the photo above\\r\\nPacking: 1 piece\\r\\nThis is a universal 12\\\" speaker cover not good for all the speakers, please check the sizes to confirm if it can work for your speaker before placing order.\\r\\nWe transport from China to most countries.Most orders will be dispatched within three days.\\r\\nPlease feel free to contact us, if there is any problems\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Flat White Metal Mesh Speaker Grill 12 Inch 283mm for Ceiling Speaker",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 5001,
+    "product_id": 3256812598658987,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>12\"-283mm White Speaker Cover Metal Mesh Grill For Ceiling Speaker Flat</p>\n<p><br>Material: Metal<br>color: White<br>sizes: as shown in the photo above<br>Packing: 1 piece</p>\n<p><br>This is a universal 12\" speaker cover not good for all the speakers, please check the sizes to confirm if it can work for your speaker before placing order.</p>\n<p><br>We transport from China to most countries.Most orders will be dispatched within three days.</p>\n<p><br>Please feel free to contact us, if there is any problems</p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 9219011726,
+      "attr_name": "Brand Name",
+      "attr_value": "XMSJ"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "1"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104755284,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "Shop1104755283 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17922729787942876",
+  "_trace_id_": "2151fca717922729787926254e0eea"
+ }
+}

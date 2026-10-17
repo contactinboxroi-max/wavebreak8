@@ -1,0 +1,170 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1052#Pink",
+      "offer_sale_price": "7.75",
+      "sku_id": "12000058417497009",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.14",
+      "offer_bulk_sale_price": "7.75",
+      "sku_available_stock": 10,
+      "id": "14:1052#Pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S4804370254f6457e95b76d8b34f63163R.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#Green",
+      "offer_sale_price": "7.85",
+      "sku_id": "12000058417497008",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.35",
+      "offer_bulk_sale_price": "7.85",
+      "sku_available_stock": 9,
+      "id": "14:200006152#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/Scdb447865b1a434c9c9c592f636f336c6.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Blue",
+      "offer_sale_price": "8.15",
+      "sku_id": "12000058417497010",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.30",
+      "offer_bulk_sale_price": "8.15",
+      "sku_available_stock": 0,
+      "id": "14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfcfe8e6839344931bc4cde293c1e3235X.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sd873484d080945f1bd6069757e1e0f07A.jpg;https://ae01.alicdn.com/kf/S83c58e4c82cf4962ba262d4fe30d57bbi.jpg;https://ae01.alicdn.com/kf/S1f0ce403f1a449ee95abff882f9902eb3.jpg;https://ae01.alicdn.com/kf/Sc18645db595c4443836a1ee0f6fdd4a5w.jpg;https://ae01.alicdn.com/kf/S07c9a2a497f74ac2b3eb84e47a10085cI.jpg;https://ae01.alicdn.com/kf/Sa79e5922e88647c0a94f799e07b6b7c0I.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 5,
+    "package_length": 32,
+    "gross_weight": "0.284",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012390489912,
+    "sub_product_id": "{\"US\":3256812204175160}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u3010Versatile Design\u3011: Featuring a convenient 360\u00b0 swivel top and smooth hooks, this set of 32 clip hangers is ideal for organizing and drying your laundry. It can be rotated to any angle you need, and has a better windproof design, which can be used to clip pants, skirts, scarves, ties and other various items of clothing to ensure your wardrobe is well organized\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Space Saving\u3011: Designed to save 50% space, these hangers not only save space in your closet but also allow clothes to be hung vertically, minimizing the floor area occupied. This is especially useful for homes with small spaces\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Sturdy and Durable\u3011: The hanger is made of high-quality plastic and durable springs to withstand repeated use. The clip design ensures that the clothes are firmly fixed and will not slip off easily, keeping your clothes tidy\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010MULTIPLE USES\u3011: In addition to being used in your closet at home, these hangers are also great for drying clothes outdoors, such as bedding, blankets, and towels. They can also be used in a variety of settings including studios, garages and offices\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Plenty of Quantity\u3011: A set of 32 clip hangers means you'll have enough storage space to organize and manage your entire clothing collection. No more worrying about not having enough hangers in your closet, keep your clothes neat and organized\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 32*32cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Due to the difference between different monitors, the pictures may not reflect the actual color of the item.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Compare the detail sizes with yours, please allow 1-3cm error, due to manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.Please check our product size carefully and read the product size descriptions before purchasing to avoid possible unpleasant shopping experience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6286305f126f4de4a9d6a3a0ad255d57X.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd8cbc0fbbc53403a89ea62d4c7ac0b79b.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S60872e470da5496ab5ca20b6ea8dcaady.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3ed446503974460d99d6cd0f78960fe6x.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S85c7d0abd00541c5bcc9f60f67fcefe2u.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S34510492bf5d415db88be3d2aee3f8188.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1734e2e5efcb42199ea47fdc734f06c5H.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S189dbb4fc62c413bb6b644c6b8e5679cI.jpg\",\"style\":{\"width\":750,\"height\":1000}}}]}",
+    "subject": "Multi-Functional Windproof Socks Clip Folding Drying Hangers Household Plastic Home Clothing Socks Drying Hangers",
+    "evaluation_count": "1",
+    "sales_count": "39",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200041144,
+    "product_id": 3256812204175160,
+    "detail": "<p><strong><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">\u3010Versatile Design\u3011</span></strong><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">: Featuring a convenient 360\u00b0 swivel top and smooth hooks, this set of 32 clip hangers is ideal for organizing and drying your laundry. It can be rotated to any angle you need, and has a better windproof design, which can be used to clip pants, skirts, scarves, ties and other various items of clothing to ensure your wardrobe is well organized</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><strong><br/></strong></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><strong><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">\u3010Space Saving\u3011</span></strong><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">: Designed to save 50% space, these hangers not only save space in your closet but also allow clothes to be hung vertically, minimizing the floor area occupied. This is especially useful for homes with small spaces</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><strong><br/></strong></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><strong><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">\u3010Sturdy and Durable\u3011</span></strong><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">: The hanger is made of high-quality plastic and durable springs to withstand repeated use. The clip design ensures that </span><strong><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">the clothes are firmly fixed and will not slip off easily, keeping your clothes tidy</span></strong></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><strong><br/></strong></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><strong><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">\u3010MULTIPLE USES\u3011</span></strong><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">: In addition to being used in your closet at home, these hangers are also great for drying clothes outdoors, such as bedding, blankets, and towels. They can also be used in a variety of settings including studios, garages and offices</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><br/></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><strong><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">\u3010Plenty of Quantity\u3011:</span></strong><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\"> A set of 32 clip hangers means you&#x27;ll have enough storage space to organize and manage your entire clothing collection. No more worrying about not having enough hangers in your closet, keep your clothes neat and organized</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><br/></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17);font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Size: 32*32cm</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><br/></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\">Notes:<br/>1. Due to the difference between different monitors, the pictures may not reflect the actual color of the item.<br/>2. Compare the detail sizes with yours, please allow 1-3cm error, due to manual measurement.<br/>3.Please check our product size carefully and read the product size descriptions before purchasing to avoid possible unpleasant shopping experience.</span></p><p><br/><br/></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6286305f126f4de4a9d6a3a0ad255d57X.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd8cbc0fbbc53403a89ea62d4c7ac0b79b.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S60872e470da5496ab5ca20b6ea8dcaady.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3ed446503974460d99d6cd0f78960fe6x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S85c7d0abd00541c5bcc9f60f67fcefe2u.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S34510492bf5d415db88be3d2aee3f8188.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1734e2e5efcb42199ea47fdc734f06c5H.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S189dbb4fc62c413bb6b644c6b8e5679cI.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 232976045,
+      "attr_value_id": 23399582356,
+      "attr_name": "Finish Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 23399620951,
+      "attr_name": "Function",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104268871,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Six Seasons Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2102ece217922718685167879",
+  "_trace_id_": "2151fca717922718685154526e0d3b"
+ }
+}

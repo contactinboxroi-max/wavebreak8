@@ -1,0 +1,209 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#S",
+      "offer_sale_price": "2.45",
+      "sku_id": "12000058904467583",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.45",
+      "offer_bulk_sale_price": "2.45",
+      "sku_available_stock": 4,
+      "id": "14:175#S",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfbdc9a36566946b9bbe580edf4f89de9j.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "S",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#XS",
+      "offer_sale_price": "2.26",
+      "sku_id": "12000058904467582",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.26",
+      "offer_bulk_sale_price": "2.26",
+      "sku_available_stock": 21,
+      "id": "14:193#XS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S0d32eb56a4854aee9bdfacd410cafab2C.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "XS",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#XL",
+      "offer_sale_price": "4.55",
+      "sku_id": "12000058904467586",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.55",
+      "offer_bulk_sale_price": "4.55",
+      "sku_available_stock": 8,
+      "id": "14:173#XL",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Se43c70187111406aa87a031afb75cd42w.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "XL",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:691#L",
+      "offer_sale_price": "3.25",
+      "sku_id": "12000058904467585",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.25",
+      "offer_bulk_sale_price": "3.25",
+      "sku_available_stock": 4,
+      "id": "14:691#L",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S5e73e2e2453e47cfb1a7253f028b654bm.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "L",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#M",
+      "offer_sale_price": "2.99",
+      "sku_id": "12000058904467584",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.99",
+      "offer_bulk_sale_price": "2.99",
+      "sku_available_stock": 4,
+      "id": "14:10#M",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S7b246d15030f4f1bbdf40791591cc36a9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "M",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S18706ab414b34395bcb8a5584e0dd08bw.jpg;https://ae01.alicdn.com/kf/S7facd7708a854075a43186666cb2f9cd6.jpg;https://ae01.alicdn.com/kf/S328c022051824a97b102c61da1821790c.jpg;https://ae01.alicdn.com/kf/Seceaf4d1b32d4f6190abee22b6398591Z.jpg;https://ae01.alicdn.com/kf/Sc1f432b518ca45b2a3bf99443d28ad8e5.jpg;https://ae01.alicdn.com/kf/S5271c7ef4a2e42f3b97e26433f79acf3A.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 10,
+    "package_length": 20,
+    "gross_weight": "0.065",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012639743164,
+    "sub_product_id": "{\"US\":3256812453428412}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description:\\nCylindrical Nylon Filter Bag, High-efficiency Food-safe Filtration Tool for Household & Commercial Liquid Filtration Needs\\nFeatures:\\n1. High-Efficiency Fine Filtration: High-density food-grade nylon mesh effectively captures 0.1mm+ fine residues, impurities and particles without blocking the flow of target liquid, ensuring you get fully filtered, impurity-free liquid results.\\n2. Durable Reinforced Stitching: High-tensile polyester thread stitched on top and bottom edges prevents the filter bag from tearing, fraying or deforming under high filtration pressure, greatly extending the service life of the product.\\n3. Reusable & Easy to Clean: Smooth non-stick nylon surface allows all residues to be rinsed off quickly under running water, and the bag can be reused dozens of times after cleaning, saving your filtration cost and reducing disposable waste.\\n4. Multiple Size Options: Standard sizes including 20*15cm, 30*20cm, 45*30cm, 45*40cm, 55*50cm,  fit most filter buckets and filtration equipment on the market, meeting all your diversified filtration demands.\\n5. Wide Scenario Compatibility: Acid & alkali resistant, temperature-resistant food-grade nylon material is suitable for both hot and cold liquid filtration, you can use it for home beer/wine brewing, juice squeezing, food processing, industrial wastewater filtration, paint filtration and more scenarios.\\nSpecifications:\\nCategory: Liquid Filter Bags / Filtration Supplies\\nMaterial: Nylon \\nSize:As the picture show(1inch = 2.54cm)\\nColor: As the picture shows\\nApplication: Home brewing, fruit juice filtration, food processing, industrial waste filtration, paint filtration, agricultural liquid filtration\\nQuantity : 1 pcs\\nNote:\\n1. Please note that the photo does not show actual size, please refer to Description for size details.\\n2. Please allow differences due to manual measurement, thanks.\\n3. Due to the difference between different monitors, the image may not reflect the actual color of the item.\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seef418cba5e4488190889306933a1cfbM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se946d7492c504153a603d9c97c47b5d9c.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5b24530374c24aa4a09426241ccb06446.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf48100522c948f98c3e457398bbaed2L.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7726759390240c08c7f6f51446b96fep.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9c0158c3b1641048908f7950f4f9ef1H.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se76926bdd10147ea9c9c30d8746470a5P.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27dc6dcf2b0748a799d06ea6b87293516.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se76926bdd10147ea9c9c30d8746470a5P.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3f81eb1ab5d4423c85a9cd3f7daee2a68.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7cbf027a1834ac1af2bb2151227a8dex.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc23c808d25004b2caef150eaddd7fa5eG.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S674a6993f65943068304410d55ff11f21.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7565d11acade4fb8b0ed4db845f8a473V.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Cylindrical Nylon Filter Bags Various Sizes Washable Fine Mesh For Home Brewing Juice Coffee Filter",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003246,
+    "product_id": 3256812453428412,
+    "detail": "<div class=\"detailmodule_dynamic\"><kse:widget data-widget-type=\"relatedProduct\" id=\"1005000003526416\" title=\"\" type=\"relation\"></kse:widget></div>\r\n<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size: 16px; font-family: Verdana;\">Description:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Cylindrical Nylon Filter Bag, High-efficiency Food-safe Filtration Tool for Household &; Commercial Liquid Filtration Needs</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Features:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">1. High-Efficiency Fine Filtration: High-density food-grade nylon mesh effectively captures 0.1mm+ fine residues, impurities and particles without blocking the flow of target liquid, ensuring you get fully filtered, impurity-free liquid results.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">2. Durable Reinforced Stitching: High-tensile polyester thread stitched on top and bottom edges prevents the filter bag from tearing, fraying or deforming under high filtration pressure, greatly extending the service life of the product.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">3. Reusable &; Easy to Clean: Smooth non-stick nylon surface allows all residues to be rinsed off quickly under running water, and the bag can be reused dozens of times after cleaning, saving your filtration cost and reducing disposable waste.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">4. Multiple Size Options: Standard sizes including 20*15cm, 30*20cm, 45*30cm, 45*40cm, 55*50cm, fit most filter buckets and filtration equipment on the market, meeting all your diversified filtration demands.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">5. Wide Scenario Compatibility: Acid &; alkali resistant, temperature-resistant food-grade nylon material is suitable for both hot and cold liquid filtration, you can use it for home beer/wine brewing, juice squeezing, food processing, industrial wastewater filtration, paint filtration and more scenarios.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Specifications:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Category: Liquid Filter Bags / Filtration Supplies</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Material: Nylon </span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Size:As the picture show(1inch = 2.54cm)</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Color: As the picture shows</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Application: Home brewing, fruit juice filtration, food processing, industrial waste filtration, paint filtration, agricultural liquid filtration</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Quantity : 1 pcs</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Note:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">1. Please note that the photo does not show actual size, please refer to Description for size details.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">2. Please allow differences due to manual measurement, thanks.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">3. Due to the difference between different monitors, the image may not reflect the actual color of the item.</span></p></div></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seef418cba5e4488190889306933a1cfbM.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se946d7492c504153a603d9c97c47b5d9c.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5b24530374c24aa4a09426241ccb06446.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf48100522c948f98c3e457398bbaed2L.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7726759390240c08c7f6f51446b96fep.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9c0158c3b1641048908f7950f4f9ef1H.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se76926bdd10147ea9c9c30d8746470a5P.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27dc6dcf2b0748a799d06ea6b87293516.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se76926bdd10147ea9c9c30d8746470a5P.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3f81eb1ab5d4423c85a9cd3f7daee2a68.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7cbf027a1834ac1af2bb2151227a8dex.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc23c808d25004b2caef150eaddd7fa5eG.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S674a6993f65943068304410d55ff11f21.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7565d11acade4fb8b0ed4db845f8a473V.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 20234,
+      "attr_value_id": 206,
+      "attr_name": "Metal Type",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102789183,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Home Shopping Store Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117922719387982366",
+  "_trace_id_": "2151fce817922719387977069e0d7c"
+ }
+}

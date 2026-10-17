@@ -1,0 +1,222 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:691#10PCS",
+      "offer_sale_price": "28.79",
+      "sku_id": "12000056070049824",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "57.55",
+      "offer_bulk_sale_price": "28.79",
+      "sku_available_stock": 200,
+      "id": "14:691#10PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S8bfd90100ac8401495be91fe498ba8c0d.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10PCS",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#2PCS",
+      "offer_sale_price": "5.15",
+      "sku_id": "12000056070049821",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.28",
+      "offer_bulk_sale_price": "5.15",
+      "sku_available_stock": 200,
+      "id": "14:366#2PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S78004c622c744f70b49461e54930ee66q.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366106#1PCS",
+      "offer_sale_price": "3.05",
+      "sku_id": "12000056070049820",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.10",
+      "offer_bulk_sale_price": "3.05",
+      "sku_available_stock": 198,
+      "id": "14:366106#1PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S74b2d4f7df2b4617874b24808d052835a.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PCS",
+         "property_value_id": 366106,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#5PCS",
+      "offer_sale_price": "11.49",
+      "sku_id": "12000056070049823",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.99",
+      "offer_bulk_sale_price": "11.49",
+      "sku_available_stock": 200,
+      "id": "14:193#5PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Seff4e642fc404f55b4ad939141767656D.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5PCS",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:203603266#3PCS",
+      "offer_sale_price": "7.25",
+      "sku_id": "12000056070049822",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.51",
+      "offer_bulk_sale_price": "7.25",
+      "sku_available_stock": 200,
+      "id": "14:203603266#3PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbf202dc8e0974f03b78cd3d0c56756bde.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3PCS",
+         "property_value_id": 203603266,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S7b0ebcb665624070aa819411504e5631S.jpg;https://ae01.alicdn.com/kf/S06e72f2f79e2477bb23cd724df5c9f99M.jpg;https://ae01.alicdn.com/kf/S97bb1abcacb1413e909ddca4b06abdcbc.jpg;https://ae01.alicdn.com/kf/S96a214aa88cc48818deaca09a122f263k.jpg;https://ae01.alicdn.com/kf/S4ff91dd158964f0588382e3443f4bfa9i.jpg;https://ae01.alicdn.com/kf/Sdeb3b3bbc93342edab9efb19b7cca2fd9.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 15,
+    "package_length": 11,
+    "gross_weight": "0.52",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011619181468,
+    "sub_product_id": "{\"US\":3256811432866716}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Car Ceramic Coating Liquid Coatin Nano Crystal Hydrophobic Layer Anti-Scratches Car Wax Coating Car Polishing Coating\",\"style\":{\"fontSize\":24,\"fontWeight\":\"bold\",\"color\":\"#ff0000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Give your vehicle a brilliant, showroom-ready shine and a durable protective layer with our easy-to-use Automotive Coating Spray. This advanced spray-on formula creates a hydrophobic, glossy shield on your car's exterior, designed to protect the paint from environmental contaminants, enhance color depth, and make maintenance washing quicker and easier.\\n\\nHighlights:\\n*Hydrophobic Water-Beading Effect: Creates a protective layer that causes water to bead up and roll off, helping to carry away dirt and dust.\\n*High-Gloss, Deep Shine: Enhances the paint's color and clarity, delivering a rich, \\\"wet look\\\" finish that enhances your car's appearance.\\n*Environmental Protection: Helps shield your vehicle's paint from UV rays, road grime, bird droppings, and tree sap.\\n*Easy & Quick Application: No professional skills or tools needed. Simply spray on and wipe off for fast, effective protection.\\n*Long-Lasting Performance: Provides durable surface protection and shine for several weeks, depending on weather and wash frequency.\\n*Multi-Surface Safe: Suitable for use on car paint, glass windows, chrome trim, and alloy wheels (always perform a spot test first).\\n\\nIdeal For:\\n1\u3001Regular maintenance and protection between detailed wax jobs or ceramic coatings.\\n2\u3001Enhancing gloss and adding protection right after a wash.\\n3\u3001Car owners seeking a user-friendly, spray-on product for long-lasting paint care.\\n4\u3001Providing an extra barrier against everyday environmental pollutants.\\n\\nFeatures:\\n1\u3001Smoother Surface: Leaves the paint feeling slick, which can help reduce the adhesion of dirt and brake dust.\\n2\u3001Easier Cleaning: The hydrophobic layer makes future washing faster as dirt and mud rinse off more easily.\\n3\u3001Scratch Resistance Support: The protective coating may help minimize the appearance of light swirl marks and fine scratches.\\n4\u3001Non-Abrasive Formula: Safe for all factory clear coats and painted surfaces when used as directed.\\n\\nHow to Use (For Optimal Results):\\n1\u3001Preparation: Wash your vehicle thoroughly with car shampoo and rinse completely. Dry the entire surface with a clean microfiber towel. The surface must be clean and dry.\\n2\u3001Application: Shake the can well. In a shaded, cool area, spray a moderate amount onto one panel (e.g., hood, door) or directly onto a clean microfiber applicator pad.\\n3\u3001Spreading: Using a clean microfiber towel, immediately spread the product evenly and thinly over the panel in a crisscross motion.\\n4\u3001Buffing: Before the product fully dries (usually within 1-2 minutes), use a second clean, dry microfiber towel to buff the surface to a high, streak-free shine.\\n5\u3001Repeat: Work on one panel at a time until the entire vehicle is covered. Avoid application in direct sunlight or on hot surfaces.\\n\\nSafety & Precautions:\\n1\u3001WARNING: Flammable. Contents under pressure. Keep away from heat, sparks, open flames, and hot surfaces. Do not puncture or incinerate the container.\\n2\u3001For external automotive use only. Do not use on interior surfaces, untreated leather, or matte paint finishes.\\n3\u3001Use in a well-ventilated area. Avoid breathing spray mist.\\n4\u3001Wear protective gloves if desired. Avoid contact with eyes and skin.\\n5\u3001Keep out of reach of children and pets.\\n6\u3001Always conduct a spot test on an inconspicuous area first to ensure compatibility and desired results.\",\"style\":{\"fontSize\":16}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4ff91dd158964f0588382e3443f4bfa9i.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S06e72f2f79e2477bb23cd724df5c9f99M.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S91b6fff16b5a4b8da9f41072278b58a0a.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S96a214aa88cc48818deaca09a122f263k.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S97bb1abcacb1413e909ddca4b06abdcbc.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scf6ded0c11f64c1683035476511702dbq.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3c6092fb77364e56b1306ac95c05f93c0.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0099fcca1bc94f11b454228eacb40ee0p.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc5d1dc18585d4652beeefa0f3966ec6cY.jpg\",\"style\":{\"width\":1600,\"height\":1598}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf7614895be0c45d292dfde3c2386d547Z.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdeb3b3bbc93342edab9efb19b7cca2fd9.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Ceramic Coating Car Nano Coating Agent Crystal Coating Liquid Hydrophobic Anti-Scratches Car Wax Coating Car Polishing Coating",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201317201,
+    "product_id": 3256811432866716,
+    "detail": "<div class=\"detailmodule_text-image\"><h1 style=\"font-size:24px;font-weight:bold;color:rgb(255, 0, 0)\"><span style=\"color:rgb(244, 78, 59);font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"><strong>Car Ceramic Coating Liquid Coatin Nano Crystal Hydrophobic Layer Anti-Scratches Car Wax Coating Car Polishing Coating</strong></span></h1><p style=\"font-size:16px\">Give your vehicle a brilliant, showroom-ready shine and a durable protective layer with our easy-to-use Automotive Coating Spray. This advanced spray-on formula creates a hydrophobic, glossy shield on your car&#x27;s exterior, designed to protect the paint from environmental contaminants, enhance color depth, and make maintenance washing quicker and easier.<br/><br/>Highlights:<br/>*Hydrophobic Water-Beading Effect: Creates a protective layer that causes water to bead up and roll off, helping to carry away dirt and dust.<br/>*High-Gloss, Deep Shine: Enhances the paint&#x27;s color and clarity, delivering a rich, &quot;wet look&quot; finish that enhances your car&#x27;s appearance.<br/>*Environmental Protection: Helps shield your vehicle&#x27;s paint from UV rays, road grime, bird droppings, and tree sap.<br/>*Easy &amp; Quick Application: No professional skills or tools needed. Simply spray on and wipe off for fast, effective protection.<br/>*Long-Lasting Performance: Provides durable surface protection and shine for several weeks, depending on weather and wash frequency.<br/>*Multi-Surface Safe: Suitable for use on car paint, glass windows, chrome trim, and alloy wheels (always perform a spot test first).<br/><br/>Ideal For:<br/>1\u3001Regular maintenance and protection between detailed wax jobs or ceramic coatings.<br/>2\u3001Enhancing gloss and adding protection right after a wash.<br/>3\u3001Car owners seeking a user-friendly, spray-on product for long-lasting paint care.<br/>4\u3001Providing an extra barrier against everyday environmental pollutants.<br/><br/>Features:<br/>1\u3001Smoother Surface: Leaves the paint feeling slick, which can help reduce the adhesion of dirt and brake dust.<br/>2\u3001Easier Cleaning: The hydrophobic layer makes future washing faster as dirt and mud rinse off more easily.<br/>3\u3001Scratch Resistance Support: The protective coating may help minimize the appearance of light swirl marks and fine scratches.<br/>4\u3001Non-Abrasive Formula: Safe for all factory clear coats and painted surfaces when used as directed.<br/><br/>How to Use (For Optimal Results):<br/>1\u3001Preparation: Wash your vehicle thoroughly with car shampoo and rinse completely. Dry the entire surface with a clean microfiber towel. The surface must be clean and dry.<br/>2\u3001Application: Shake the can well. In a shaded, cool area, spray a moderate amount onto one panel (e.g., hood, door) or directly onto a clean microfiber applicator pad.<br/>3\u3001Spreading: Using a clean microfiber towel, immediately spread the product evenly and thinly over the panel in a crisscross motion.<br/>4\u3001Buffing: Before the product fully dries (usually within 1-2 minutes), use a second clean, dry microfiber towel to buff the surface to a high, streak-free shine.<br/>5\u3001Repeat: Work on one panel at a time until the entire vehicle is covered. Avoid application in direct sunlight or on hot surfaces.<br/><br/>Safety &amp; Precautions:<br/>1\u3001WARNING: Flammable. Contents under pressure. Keep away from heat, sparks, open flames, and hot surfaces. Do not puncture or incinerate the container.<br/>2\u3001For external automotive use only. Do not use on interior surfaces, untreated leather, or matte paint finishes.<br/>3\u3001Use in a well-ventilated area. Avoid breathing spray mist.<br/>4\u3001Wear protective gloves if desired. Avoid contact with eyes and skin.<br/>5\u3001Keep out of reach of children and pets.<br/>6\u3001Always conduct a spot test on an inconspicuous area first to ensure compatibility and desired results.</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S4ff91dd158964f0588382e3443f4bfa9i.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S06e72f2f79e2477bb23cd724df5c9f99M.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S91b6fff16b5a4b8da9f41072278b58a0a.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S96a214aa88cc48818deaca09a122f263k.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S97bb1abcacb1413e909ddca4b06abdcbc.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Scf6ded0c11f64c1683035476511702dbq.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S3c6092fb77364e56b1306ac95c05f93c0.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S0099fcca1bc94f11b454228eacb40ee0p.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sc5d1dc18585d4652beeefa0f3966ec6cY.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sf7614895be0c45d292dfde3c2386d547Z.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sdeb3b3bbc93342edab9efb19b7cca2fd9.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1981160248,
+      "attr_name": "Brand Name",
+      "attr_value": "homonth"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000197,
+      "attr_value_id": -1,
+      "attr_name": "Item Volume",
+      "attr_value": "30ml"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Coating Agent"
+     },
+     {
+      "attr_name_id": 200000191,
+      "attr_value_id": 1212,
+      "attr_name": "External Testing Certification",
+      "attr_value": "CCC"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "Car Ceramic Nano Coating"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104231103,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.5",
+    "store_name": "Car Cleaning Beauty Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.2"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d42a17922730524547526",
+  "_trace_id_": "2101611117922730524524209e0fce"
+ }
+}

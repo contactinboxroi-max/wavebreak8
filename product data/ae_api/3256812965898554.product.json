@@ -1,0 +1,141 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "19.09",
+      "sku_id": "12000060376997029",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "38.18",
+      "offer_bulk_sale_price": "19.09",
+      "sku_available_stock": 10,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S72c72dc14cc64779a2ea44242c97ed26s.png",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfb15beafff764a38b27459bd709c2f8eO.jpg",
+       "ali_member_id": 2673387876,
+       "media_id": 5000617700613,
+       "media_url": "https://video.aliexpress-media.com/play/5000617700613.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sed86ebff693c47149e9c16c46ddc709f8.png;https://ae01.alicdn.com/kf/S1b10cdc341e74ddb834048769ee953b4p.png;https://ae01.alicdn.com/kf/Sa19fc6154ef14ed4b0c3bec8d2744ba5X.png;https://ae01.alicdn.com/kf/Sacce28b1da9a49f088fe5f8bc530089f0.png;https://ae01.alicdn.com/kf/S76490ea1bbb14c119b3bfc85ff5f0e23L.png;https://ae01.alicdn.com/kf/S1283b57af06b479a8e46259d7edb091aV.png"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 7,
+    "package_length": 14,
+    "gross_weight": "0.252",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013152213306,
+    "sub_product_id": "{\"US\":3256812965898554}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4bbfb1e0def3489cb22e3666caaf7420X.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc6a083cde78d4b10842338ab3960a3e5x.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. This electric nail clipper features a 2.5x magnifying glass that enlarges every detail for trimming nails, while its LED light allows for precise trimming at night or in low-light conditions. It is not only perfect for seniors to use themselves, but also ideal for trimming children's nails.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2884eb61bc20452999fdc6d01ccb2948V.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"2. With a simple slide switch, this automatic nail trimmer toggles between two cutter heads: a wide blade for adults and seniors, and a narrow blade specially designed for children's nails.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S97d7f7632eb740f5a5176a045fcea899P.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Offering three speed settings to accommodate different nail hardness levels, this multifunctional nail clipper features an LCD screen that shows the current level for intuitive operation.\\n\\n4. Combining trimming and polishing functions, this rechargeable nail cutter delivers smooth, rounded nails in one device. The included callus remover head gently eliminates cuticle buildup for comprehensive hand and foot care.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S662d94eecbad41e69672329ce2bfb004G.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Equipped with a professional-grade silent DC motor, this mini manicure tool operates at just 40dB\u2014quiet enough not to disturb others, yet powerful enough to trim smoothly without snagging.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saacacde598db40ed8a289ebf37e0ab583.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"6. As you trim, nail clippings are automatically drawn into a storage compartment, preventing messy scatter. A simple press releases the compartment for quick, hassle-free cleaning.\\n\\n7. Lightweight and compact, this electric nail scissor fits comfortably in one hand\u2014allowing you to care nails anytime, anywhere.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7678edcf0b064445b2934ac6328c4ac0A.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4e4b8b0f8f0445f6ba51de1f68260a578.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8a0291d343004638a45cfe8a789bf969J.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S006a7acafb48413795ce281507bae6b7k.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se4ebbec1f36c4c608b0969e4cb1a8df2v.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: White\\nMaterial: ABS\\nSpeed Settings: 3-speed\\nDisplay screen; switchable 0.8mm and 1.6mm dual blades\\nBattery Capacity: 400mAh\\nRated Voltage: 3.7V\\nCharging Voltage: 5V-0.3A\\nRated Power: 1.5W\\nCharging Time: Approx. 1.5 hours\\nOperating Time: 2-3 hours\\nCharging Port: Type-C\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Important Notice:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Children under 3 years old must not use this product. For trimming the nails of children aged 3-12 years, operated by guardian. Do not rinse or immerse the product in water for cleaning. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Electric Nail Clipper\\n1*Dead Skin Remover Head\\n1*Cleaning Brush\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "3 in 1 Electric Nail Trimmer 3 Speed Dual Blade with Magnifier LED Light LCD Display Cuticle Remover Nail File Dust Collector",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001305,
+    "product_id": 3256812965898554,
+    "detail": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4bbfb1e0def3489cb22e3666caaf7420X.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc6a083cde78d4b10842338ab3960a3e5x.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\"><span style=\"font-family:verdana, geneva, sans-serif\">Features:</span></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:verdana, geneva, sans-serif\">1. This electric nail clipper features a 2.5x magnifying glass that enlarges every detail for trimming nails, while its LED light allows for precise trimming at night or in low-light conditions. It is not only perfect for seniors to use themselves, but also ideal for trimming children&#x27;s nails.</span></p><div><span style=\"font-family:verdana, geneva, sans-serif\"></span><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2884eb61bc20452999fdc6d01ccb2948V.jpg\" slate-data-type=\"image\"/><span style=\"font-family:verdana, geneva, sans-serif\"></span></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:verdana, geneva, sans-serif\">2. With a simple slide switch, this automatic nail trimmer toggles between two cutter heads: a wide blade for adults and seniors, and a narrow blade specially designed for children&#x27;s nails.</span></p><div><span style=\"font-family:verdana, geneva, sans-serif\"></span><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S97d7f7632eb740f5a5176a045fcea899P.jpg\" slate-data-type=\"image\"/><span style=\"font-family:verdana, geneva, sans-serif\"></span></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:verdana, geneva, sans-serif\">3. Offering three speed settings to accommodate different nail hardness levels, this multifunctional nail clipper features an LCD screen that shows the current level for intuitive operation.<br/><br/>4. Combining trimming and polishing functions, this rechargeable nail cutter delivers smooth, rounded nails in one device. The included callus remover head gently eliminates cuticle buildup for comprehensive hand and foot care.</span></p><div><span style=\"font-family:verdana, geneva, sans-serif\"></span><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S662d94eecbad41e69672329ce2bfb004G.jpg\" slate-data-type=\"image\"/><span style=\"font-family:verdana, geneva, sans-serif\"></span></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:verdana, geneva, sans-serif\">5. Equipped with a professional-grade silent DC motor, this mini manicure tool operates at just 40dB\u2014quiet enough not to disturb others, yet powerful enough to trim smoothly without snagging.</span></p><div><span style=\"font-family:verdana, geneva, sans-serif\"></span><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saacacde598db40ed8a289ebf37e0ab583.jpg\" slate-data-type=\"image\"/><span style=\"font-family:verdana, geneva, sans-serif\"></span></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:verdana, geneva, sans-serif\">6. As you trim, nail clippings are automatically drawn into a storage compartment, preventing messy scatter. A simple press releases the compartment for quick, hassle-free cleaning.<br/><br/>7. Lightweight and compact, this electric nail scissor fits comfortably in one hand\u2014allowing you to care nails anytime, anywhere.</span></p><div><span style=\"font-family:verdana, geneva, sans-serif\"></span><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7678edcf0b064445b2934ac6328c4ac0A.jpg\" slate-data-type=\"image\"/><span style=\"font-family:verdana, geneva, sans-serif\"></span><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4e4b8b0f8f0445f6ba51de1f68260a578.jpg\" slate-data-type=\"image\"/><span style=\"font-family:verdana, geneva, sans-serif\"></span><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8a0291d343004638a45cfe8a789bf969J.jpg\" slate-data-type=\"image\"/><span style=\"font-family:verdana, geneva, sans-serif\"></span><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S006a7acafb48413795ce281507bae6b7k.jpg\" slate-data-type=\"image\"/><span style=\"font-family:verdana, geneva, sans-serif\"></span><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se4ebbec1f36c4c608b0969e4cb1a8df2v.jpg\" slate-data-type=\"image\"/><span style=\"font-family:verdana, geneva, sans-serif\"></span></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\"><span style=\"font-family:verdana, geneva, sans-serif\">Specifications:</span></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:verdana, geneva, sans-serif\">Color: White<br/>Material: ABS<br/>Speed Settings: 3-speed<br/>Display screen; switchable 0.8mm and 1.6mm dual blades<br/>Battery Capacity: 400mAh<br/>Rated Voltage: 3.7V<br/>Charging Voltage: 5V-0.3A<br/>Rated Power: 1.5W<br/>Charging Time: Approx. 1.5 hours<br/>Operating Time: 2-3 hours<br/>Charging Port: Type-C</span></p></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\"><span style=\"font-family:verdana, geneva, sans-serif\">Important Notice:</span></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:verdana, geneva, sans-serif\">Children under 3 years old must not use this product. For trimming the nails of children aged 3-12 years, operated by guardian. Do not rinse or immerse the product in water for cleaning.</span></p></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\"><span style=\"font-family:verdana, geneva, sans-serif\">Packing List:</span></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:verdana, geneva, sans-serif\">1*Electric Nail Clipper<br/>1*Dead Skin Remover Head<br/>1*Cleaning Brush</span></p></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1969351278,
+      "attr_name": "Brand Name",
+      "attr_value": "AFDEAL"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353026,
+      "attr_name": "Application",
+      "attr_value": "Finger"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002972,
+      "attr_name": "Item Type",
+      "attr_value": "Set & Kit"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102458786,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Hailicare VIP Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d6a517922723288678982",
+  "_trace_id_": "2140f89017922723288657097e0ec0"
+ }
+}

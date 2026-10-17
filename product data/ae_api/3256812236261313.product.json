@@ -1,0 +1,189 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#1 pc",
+      "offer_sale_price": "32.29",
+      "sku_id": "12000058345760797",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "64.58",
+      "offer_bulk_sale_price": "32.29",
+      "sku_available_stock": 100,
+      "id": "14:200006151#1 pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S222a4d1fc3e7421f8c06532a9d9fa384A.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 pc",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#2 pcs",
+      "offer_sale_price": "58.09",
+      "sku_id": "12000058345760798",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "116.18",
+      "offer_bulk_sale_price": "58.09",
+      "sku_available_stock": 100,
+      "id": "14:200006152#2 pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S60ab831d30a94c1f9d02c876b4e3ffbbM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2 pcs",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#4 pcs",
+      "offer_sale_price": "108.39",
+      "sku_id": "12000058345760799",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "216.78",
+      "offer_bulk_sale_price": "108.39",
+      "sku_available_stock": 100,
+      "id": "14:200006153#4 pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S68706f69855245898ce5bc54954c0322f.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "4 pcs",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000521444996.jpg",
+       "ali_member_id": 2674465339,
+       "media_id": 5000521444996,
+       "media_url": "https://video.aliexpress-media.com/play/5000521444996.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S222a4d1fc3e7421f8c06532a9d9fa384A.jpg;https://ae01.alicdn.com/kf/S90d7e45593ed4ef2a4271d792a821222D.jpg;https://ae01.alicdn.com/kf/S86dec42140d142e4875dda1832d8aecfE.jpg;https://ae01.alicdn.com/kf/S2e618660a2094018a4242e01f3f20145c.jpg;https://ae01.alicdn.com/kf/S15ff9a392c3b42c5bb7192c2645826063.jpg;https://ae01.alicdn.com/kf/S32c50700150b4f5f9ef6db6e95b6170bz.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 11,
+    "package_length": 11,
+    "gross_weight": "0.600",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012422576065,
+    "sub_product_id": "{\"US\":3256812236261313}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S222a4d1fc3e7421f8c06532a9d9fa384A.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S90d7e45593ed4ef2a4271d792a821222D.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S86dec42140d142e4875dda1832d8aecfE.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2e618660a2094018a4242e01f3f20145c.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S68706f69855245898ce5bc54954c0322f.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Description:\\nProduct\u00a0name:Cylinder OPC DRUM\\nUsed for\u00a0XEROX 7500 7525 7530 7535 7545 7556 7800 7830 7835 7845 7855 7970 C8030 C8035 C8045 C8055 C8070 EC7836 EC7856\u00a0C2200 C2201 C3300 C4300 C4400 C250 C360 C450 C2270 C2275 C2276 C3370 C3371 C3373 C3374 C3375 C3376 C4470 C4475 C4476 C5570 C5575 C5576 C6675 C6676 C7775 C7776\\nOEM code:013R00647 13R647 013R00662 13R662\\nCondition:NEW\\nHigh quality!Competitive price!Best service!!!\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}}]}",
+    "subject": "Cylinder OPC DRUM for Xerox 7500 7525 7530 7535 7545 7556 7800 7830 7835 7845 7855 7970 C8055 C8070 C8030 C8035 C8045 EC7836",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003341,
+    "product_id": 3256812236261313,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"color:rgb(0, 0, 0);font-family:arial\"><strong><span style=\"background-color:rgb(255, 192, 0)\"><img cke-id=\"img75\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S222a4d1fc3e7421f8c06532a9d9fa384A.jpg\"><img cke-id=\"img76\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S90d7e45593ed4ef2a4271d792a821222D.jpg\"><img cke-id=\"img77\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S86dec42140d142e4875dda1832d8aecfE.jpg\"><img cke-id=\"img78\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2e618660a2094018a4242e01f3f20145c.jpg\"><img cke-id=\"img79\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S68706f69855245898ce5bc54954c0322f.jpg\"><br>\nDescription:</span></strong></span></p>\n\n<ul>\n<li>\n<p align=\"left\" style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><span style=\"font-size:16px\"><span style=\"color:rgb(112, 48, 160)\"><strong>Product&nbsp;name</strong></span></span><span style=\"font-size:16px\"><span style=\"color:rgb(112, 48, 160)\">:Cylinder OPC DRUM</span></span></p>\n</li>\n<li>\n<p align=\"left\" style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><span style=\"color:rgb(112, 48, 160)\"><span style=\"font-size:16px\"><strong>Used for&nbsp;</strong></span></span><span style=\"color:rgb(112, 48, 160)\"><span style=\"font-size:16px\">XEROX 7500 7525 7530 7535 7545 7556 7800 7830 7835 7845 7855 7970 C8030 C8035 C8045 C8055 C8070 EC7836 EC7856&nbsp;C2200 C2201 C3300 C4300 C4400 C250 C360 C450 C2270 C2275 C2276 C3370 C3371 C3373 C3374 C3375 C3376 C4470 C4475 C4476 C5570 C5575 C5576 C6675 C6676 C7775 C7776</span></span></p>\n</li>\n<li>\n<p align=\"left\" style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><span style=\"color:rgb(112, 48, 160)\"><span style=\"font-size:16px\"><span><strong><span style=\"background-color:rgb(255, 255, 0)\">OEM code</span></strong></span></span></span><span style=\"color:rgb(112, 48, 160)\"><span style=\"font-size:16px\"><span><span style=\"background-color:rgb(255, 255, 0)\">:</span></span></span></span><span style=\"font-size:16px\"><span style=\"color:rgb(112, 48, 160)\"><span style=\"background-color:rgb(255, 255, 0)\">013R00647 13R647 013R00662 13R662</span></span></span></p>\n</li>\n<li>\n<p><span style=\"font-size:16px\"><span style=\"color:rgb(112, 48, 160)\"><strong>Condition</strong></span></span><span style=\"font-size:16px\"><span style=\"color:rgb(112, 48, 160)\">:NEW</span></span></p>\n</li>\n<li>\n<p><span style=\"color:rgb(255, 0, 0)\"><strong><span style=\"font-size:16px\">High quality!Competitive price!Best service!!!</span></strong></span></p>\n</li>\n</ul>\n\n<p>&nbsp;</p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": true,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203203810,
+      "attr_name": "Brand Name",
+      "attr_value": "LISM"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400041431,
+      "attr_value_id": 23399582356,
+      "attr_name": "Printer output",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 100016896,
+      "attr_name": "Voltage",
+      "attr_value": "110V"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 100016897,
+      "attr_name": "Voltage",
+      "attr_value": "220V"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "EC7856 013R00647 13R647 013R00662 13R662 C2200 C2201 C3300 C4300 C4400"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102958177,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Energy Supply Chain Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140f54817922730976322049",
+  "_trace_id_": "2140f88817922730976308450e104d"
+ }
+}

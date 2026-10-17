@@ -1,0 +1,215 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "43:201336267",
+      "offer_sale_price": "3.15",
+      "sku_id": "12000057043388745",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.28",
+      "offer_bulk_sale_price": "3.15",
+      "sku_available_stock": 16,
+      "id": "43:201336267",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Leave-In",
+         "sku_image": "https://ae01.alicdn.com/kf/A02091401427b49c89bab9e757aa036dc9.jpg",
+         "sku_property_name": "Function",
+         "property_value_id": 201336267,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336259",
+      "offer_sale_price": "5.15",
+      "sku_id": "12000057043388746",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.29",
+      "offer_bulk_sale_price": "5.15",
+      "sku_available_stock": 17,
+      "id": "43:201336259",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Nourishing",
+         "sku_image": "https://ae01.alicdn.com/kf/A537b6501c7874490a157a5b403d9ae39T.png",
+         "sku_property_name": "Function",
+         "property_value_id": 201336259,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336264",
+      "offer_sale_price": "7.45",
+      "sku_id": "12000057043388747",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.88",
+      "offer_bulk_sale_price": "7.45",
+      "sku_available_stock": 12,
+      "id": "43:201336264",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Smoothing & Straightening",
+         "sku_image": "https://ae01.alicdn.com/kf/A273f732666d0407e8735e400fac1e59eY.png",
+         "sku_property_name": "Function",
+         "property_value_id": 201336264,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S522276490e244ac8a6427e11f370b96bi.jpg",
+       "ali_member_id": 2680585346,
+       "media_id": 5000482010432,
+       "media_url": "https://video.aliexpress-media.com/play/5000482010432.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/A805bf4eb43024ffdbd246c23063dd4edu.jpg;https://ae01.alicdn.com/kf/A5b509418c773438abafd9e26d9f784530.jpg;https://ae01.alicdn.com/kf/A6a4605db9bb141adbd7a39dc02bb7159l.jpg;https://ae01.alicdn.com/kf/A7a1ebaf3cda140338e5499a0be64d6b3v.jpg;https://ae01.alicdn.com/kf/Aa176ce4aacb84d898f4c14ce9b39c227L.jpg;https://ae01.alicdn.com/kf/A02091401427b49c89bab9e757aa036dc9.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 6,
+    "package_length": 15,
+    "gross_weight": "0.054",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011924128344,
+    "sub_product_id": "{\"US\":3256811737813592}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Certified Safe\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Certified by CPNP, this conditioner guarantees safety and effectiveness, free from high-concerned chemicals.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Biotin, Keratin, & Hyaluronic Acid\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Infused with biotin, keratin, and hyaluronic acid, this spray strengthens and repairs hair, promoting healthy growth.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy to Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"With its convenient spray application, this conditioner offers a hassle-free way to nourish and strengthen hair.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Produced by Water Ice Levin\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted by the trusted brand Water Ice Levin, known for their quality hair care products.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Unisex Formula\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Designed for both men and women, this conditioner caters to a broad audience seeking hair health solutions.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A805bf4eb43024ffdbd246c23063dd4edu.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A5b509418c773438abafd9e26d9f784530.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A7a1ebaf3cda140338e5499a0be64d6b3v.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Aa176ce4aacb84d898f4c14ce9b39c227L.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A6a4605db9bb141adbd7a39dc02bb7159l.jpg\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "Hair Boost Spray, Strengthens & Repairs Hair with Biotin, Keratin & Hyaluronic Acid for Healthy Hair",
+    "evaluation_count": "3",
+    "sales_count": "11",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001170,
+    "product_id": 3256811737813592,
+    "detail": "<p><strong>Certified Safe</strong></p><p>Certified by CPNP, this conditioner guarantees safety and effectiveness, free from high-concerned</p><p><strong>Biotin, Keratin, &amp; Hyaluronic Acid</strong></p><p>Infused with biotin, keratin, and hyaluronic acid, this spray strengthens and repairs hair, promoting healthy growth.</p><p><strong>Easy to Use</strong></p><p>With its convenient spray application, this conditioner offers a hassle-free way to nourish and strengthen hair.</p><p><strong>Produced by Water Ice Levin</strong></p><p>Crafted by the trusted brand Water Ice Levin, known for their quality hair care products.</p><p><strong>Unisex Formula</strong></p><p>Designed for both men and women, this conditioner caters to a broad audience seeking hair health solutions.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A805bf4eb43024ffdbd246c23063dd4edu.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A5b509418c773438abafd9e26d9f784530.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A7a1ebaf3cda140338e5499a0be64d6b3v.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Aa176ce4aacb84d898f4c14ce9b39c227L.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A6a4605db9bb141adbd7a39dc02bb7159l.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201564131,
+      "attr_name": "Brand Name",
+      "attr_value": "Water Ice Levin"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400041025,
+      "attr_value_id": 23399582356,
+      "attr_name": "Tabletop thickness",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 200007788,
+      "attr_value_id": 201336270,
+      "attr_name": "Hair Type",
+      "attr_value": "All"
+     },
+     {
+      "attr_name_id": 340865805,
+      "attr_value_id": 21349534918,
+      "attr_name": "Period After Opening",
+      "attr_value": "12 months"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 1982299871,
+      "attr_name": "Certification",
+      "attr_value": "CPNP"
+     },
+     {
+      "attr_name_id": 200000581,
+      "attr_value_id": -1,
+      "attr_name": "NET WT",
+      "attr_value": "30g"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200307299,
+      "attr_name": "Item Type",
+      "attr_value": "Conditioner"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "WA-01-650"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103676143,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Water Ice Levin Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e398317922727822777668",
+  "_trace_id_": "2140f88817922727822753405e0d98"
+ }
+}

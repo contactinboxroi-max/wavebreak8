@@ -1,0 +1,232 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#A0",
+      "offer_sale_price": "17.59",
+      "sku_id": "12000061042368057",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.63",
+      "offer_bulk_sale_price": "17.59",
+      "sku_available_stock": 894,
+      "id": "14:200006151#A0",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S5f9a43e61a404b9d939d41d6dac7fe31i.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A0",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#A2",
+      "offer_sale_price": "17.59",
+      "sku_id": "12000061042368059",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.63",
+      "offer_bulk_sale_price": "17.59",
+      "sku_available_stock": 895,
+      "id": "14:29#A2",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S97187edba6014c8d90b9a7b92e0caf08i.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A2",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#A1",
+      "offer_sale_price": "17.59",
+      "sku_id": "12000061042368058",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.63",
+      "offer_bulk_sale_price": "17.59",
+      "sku_available_stock": 895,
+      "id": "14:200006152#A1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S8b87026f311d448ea297678743b21a2dl.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A1",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:444#A4",
+      "offer_sale_price": "4.33",
+      "sku_id": "12000061042368061",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.43",
+      "offer_bulk_sale_price": "4.33",
+      "sku_available_stock": 895,
+      "id": "14:444#A4",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Copper",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb814aed7aa6d4f81a816450832fe1a64I.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A4",
+         "property_value_id": 444,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006154#A3",
+      "offer_sale_price": "17.59",
+      "sku_id": "12000061042368060",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.63",
+      "offer_bulk_sale_price": "17.59",
+      "sku_available_stock": 895,
+      "id": "14:200006154#A3",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S197773024ab84170ab6fa6a24ed5f57eo.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A3",
+         "property_value_id": 200006154,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S4c68da1215cf46cd929994613f529df05.jpg;https://ae01.alicdn.com/kf/S6027077b66684afca3c23e74179838dai.jpg;https://ae01.alicdn.com/kf/Sfe262db8e4434f43ac38b2113c5a0b333.jpg;https://ae01.alicdn.com/kf/Sfcc336b8ac014df5a9293034048902d9K.jpg;https://ae01.alicdn.com/kf/S8f4ca6e3455b468a8a1c587576aeca3cI.jpg;https://ae01.alicdn.com/kf/S04d2911754444bdca7341e4f8c8932eaN.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 5,
+    "package_length": 45,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013381295764,
+    "sub_product_id": "{\"US\":3256813194981012}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Note:\\n1.Due to different monitor settings and lighting conditions, the actual color of the item may vary slightly from the pictures. Thanks for your understanding!\\n2.Please allow a 1-5\u00a0cm difference in measurements due to manual measuring.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5f6fc6c4e8334e3996190910ccd1c0072.jpg\",\"style\":{\"width\":546,\"height\":549,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff5eb85bde95455795bb28308dfbd2a6h.jpg\",\"style\":{\"width\":525,\"height\":525,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S66549f6dfe6a41779f1b12183d49a9719.jpg\",\"style\":{\"width\":551,\"height\":551,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sef935c8aa571468ca424d55457e7b5f60.jpg\",\"style\":{\"width\":553,\"height\":549,\"paddingBottom\":10}}}]}",
+    "subject": "2026 360\u00b0 Panoramic Pop-Up Rolling Cat Playpen Ball, Outdoor Cat Ball Cage\uff0cFoldable Mesh Cat Playpen",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003723,
+    "product_id": 3256813194981012,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\">Note:<br>\n1.Due to different monitor settings and lighting conditions, the actual color of the item may vary slightly from the pictures. Thanks for your understanding!<br>\n2.Please allow a 1-5&nbsp;cm difference in measurements due to manual measuring.</div>\n\n<div style=\"width: 790.0px;\"><img alt=\"gWmWivOiz9St5JawZAc1YJZwb2wZXN0o7m7O\" cke-id=\"img65\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5f6fc6c4e8334e3996190910ccd1c0072.jpg?width=546&height=549&hash=1095\" style=\"display: block;width: 100.0%;height: auto;\" usemap=\"#_sdmap_0\"> <img cke-id=\"img66\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sff5eb85bde95455795bb28308dfbd2a6h.jpg?width=525&height=525&hash=1050\" style=\"display: block;width: 100.0%;height: auto;\" usemap=\"#_sdmap_1\"> <img cke-id=\"img67\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S66549f6dfe6a41779f1b12183d49a9719.jpg?width=551&height=551&hash=1102\" style=\"display: block;width: 100.0%;height: auto;\" usemap=\"#_sdmap_2\"> <img cke-id=\"img68\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sef935c8aa571468ca424d55457e7b5f60.jpg?width=553&height=549&hash=1102\" style=\"display: block;width: 100.0%;height: auto;\" usemap=\"#_sdmap_3\"></div>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "/"
+     },
+     {
+      "attr_name_id": 340062610,
+      "attr_value_id": 23399582356,
+      "attr_name": "Mounting Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 353,
+      "attr_name": "Shape",
+      "attr_value": "Round"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 246639247,
+      "attr_value_id": 1983470436,
+      "attr_name": "Water Resistance Level",
+      "attr_value": "Water resistant"
+     },
+     {
+      "attr_name_id": 400023601,
+      "attr_value_id": 23399554847,
+      "attr_name": "whether electrical",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105879992,
+    "store_name": "Shop1105882922 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17922723100711237",
+  "_trace_id_": "0b8ded7b17922723100691116e107a"
+ }
+}

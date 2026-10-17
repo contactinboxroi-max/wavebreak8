@@ -1,0 +1,259 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#A style",
+      "offer_sale_price": "29.89",
+      "sku_id": "12000057181434640",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.89",
+      "offer_bulk_sale_price": "29.89",
+      "sku_available_stock": 10003,
+      "id": "14:29#A style",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sabaa028c67e04ba4b7bc0860e143e068M.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A style",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#B style",
+      "offer_sale_price": "14.22",
+      "sku_id": "12000059840978015",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.22",
+      "offer_bulk_sale_price": "14.22",
+      "sku_available_stock": 2000,
+      "id": "14:10#B style",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S16ab61ef979245f3ab1b9b5add621dd0M.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B style",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#C style",
+      "offer_sale_price": "12.85",
+      "sku_id": "12000059840978016",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.85",
+      "offer_bulk_sale_price": "12.85",
+      "sku_available_stock": 1999,
+      "id": "14:193#C style",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf1be44d245a94cb9bece058dcb355a84B.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C style",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfd2216cb44594a1d9e9f672c928cf9e7L.jpg",
+       "ali_member_id": 6002337718,
+       "media_id": 5000471414018,
+       "media_url": "https://video.aliexpress-media.com/play/5000471414018.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sbe02ff903e2b4a3dbfa06df2524563cca.png;https://ae01.alicdn.com/kf/Sba1ca7250eee4298a5412c6d2faec8cfb.jpg;https://ae01.alicdn.com/kf/Sf605f640615345a29d082a4aa34b35184.jpg;https://ae01.alicdn.com/kf/S21b3d8f93610430b952d6f3938b1467bJ.jpg;https://ae01.alicdn.com/kf/S8af04fd6ec7647449b52c345998a8671y.jpg;https://ae01.alicdn.com/kf/Sc5c0a0940b7846d1bf40f002c435c30ef.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 4,
+    "package_length": 14,
+    "gross_weight": "0.245",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011971119672,
+    "sub_product_id": "{\"US\":3256811784804920}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"2-in-1 Electric Nail Clipperwith MagnifierLED LightAutomatic NailTrimmerScissors Dual-Blade Opening3Speeds RechargeableNail CutterPolisher for KidsAdults & Seniors\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. This electric nail clipper features a 2.5x magnifying glass that enlarges every detail for trimming nails, while its LED light allows for precise trimming at night or in low-light conditions. It is not only perfect for seniors to use themselves, but also ideal for trimming children's nails.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. With a simple slide switch, this automatic nail trimmer toggles between two cutter heads: a wide blade for adults and seniors, and a narrow blade specially designed for children's nails.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.Offering three speed settings to accommodate different nail hardness levels, this multifunctional nail clipper features anLCD screen that shows the current level for intuitive operation.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Combining trimming and polishing functions, this rechargeable nail cutter delivers smooth, rounded nails in one device. The included callus remover head gently eliminates cuticle buildup for comprehensive hand and foot care.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Equipped with a professional-grade silent DC motor, this mini manicure tool operates at just 40dB\u2014quiet enough not to disturb others, yet powerful enough to trim smoothly without snagging.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"6. As you trim, nail clippings are automatically drawn into a storage compartment, preventing messy scatter. A simple press releases the compartment for quick, hassle-free cleaning.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"7. Lightweight and compact, this electric nail scissor fits comfortably in one hand\u2014allowing you to care nails anytime, anywhere.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: White\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: ABS\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Speed Settings: 3-speed\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Display screen; switchable 0.8mm and 1.6mm dual blades\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Battery Capacity: 400mAh\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Rated Voltage: 3.7V\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Charging Voltage: 5V-0.3A\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Rated Power: 1.5W\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Charging Time: Approx. 1.5 hours\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Operating Time: 2-3 hours\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Charging Port: Type-C\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Important Notice: Children under 3 years old must not use this product.For trimming the nails of children aged 3-12 years, operated by guardian.Do not rinse or immerse the product in water for cleaning. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Electric Nail Clipper\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Dead Skin RemoverHead\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Cleaning Brush\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Type-C Charging Cable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Warning Card\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Multilingual Instruction Manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9981169c35584e5f887b89690af3424dF.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2539c2aa52bc4ac4be8f63972b32b4fcL.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sba1ca7250eee4298a5412c6d2faec8cfb.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf605f640615345a29d082a4aa34b35184.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S21b3d8f93610430b952d6f3938b1467bJ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8af04fd6ec7647449b52c345998a8671y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd078cce994f42e0b88c833a7ba1a3f1R.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfe31d64abfe04df58ab2b6172cbf0c1dQ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S406fda70a6fd460e8b80a62637b6ddbc7.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S938e6d9bace94c4aa03491b2d7a3fb90O.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9bc13932bf0749a4b282ccb2e9b7c5aaN.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb6cecf43c57d436da74b03f2d62f0b11C.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S33d7d9ae97804d4191a6555e00ffbb65W.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0bb7cf499cd44fcb733303c3a0bce49o.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "2-in-1 Electric Nail Clipper with Magnifier LED Light Automatic Nail Trimmer Scissors Dual-Blade Opening 3 Speeds Rechargeable",
+    "evaluation_count": "2",
+    "sales_count": "19",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001305,
+    "product_id": 3256811784804920,
+    "detail": "<p class=\"MsoNormal\"><span style=\"color:rgba(0,156,224,255);font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"><strong>2-in-1 Electric Nail Clipperwith MagnifierLED LightAutomatic NailTrimmerScissors Dual-Blade Opening3Speeds RechargeableNail CutterPolisher for KidsAdults &amp; Seniors</strong></span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"font-size:18px;font-family:&quot;comic sans ms&quot;, cursive\">Features:</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">1. This electric nail clipper features a 2.5x magnifying glass that enlarges every detail for trimming nails, while its LED light allows for precise trimming at night or in low-light conditions. It is not only perfect for seniors to use themselves, but also ideal for trimming children&#x27;s nails.</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">2. With a simple slide switch, this automatic nail trimmer toggles between two cutter heads: a wide blade for adults and seniors, and a narrow blade specially designed for children&#x27;s nails.</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">3.Offering three speed settings to accommodate different nail hardness levels, this multifunctional nail clipper features anLCD screen that shows the current level for intuitive operation.</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">4. Combining trimming and polishing functions, this rechargeable nail cutter delivers smooth, rounded nails in one device. The included callus remover head gently eliminates cuticle buildup for comprehensive hand and foot care.</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">5. Equipped with a professional-grade silent DC motor, this mini manicure tool operates at just 40dB\u2014quiet enough not to disturb others, yet powerful enough to trim smoothly without snagging.</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">6. As you trim, nail clippings are automatically drawn into a storage compartment, preventing messy scatter. A simple press releases the compartment for quick, hassle-free cleaning.</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">7. Lightweight and compact, this electric nail scissor fits comfortably in one hand\u2014allowing you to care nails anytime, anywhere.</span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"font-size:18px;font-family:&quot;comic sans ms&quot;, cursive\">Specifications:</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Color: White</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Material: ABS</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Speed Settings: 3-speed</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Display screen; switchable 0.8mm and 1.6mm dual blades</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Battery Capacity: 400mAh</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Rated Voltage: 3.7V</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Charging Voltage: 5V-0.3A</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Rated Power: 1.5W</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Charging Time: Approx. 1.5 hours</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Operating Time: 2-3 hours</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Charging Port: Type-C</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">Important Notice: </span><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Children under 3 years old must not use this product.</strong></span><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">For trimming the nails of children aged 3-12 years, operated by guardian.Do not rinse or immerse the product in water for cleaning. </span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"font-size:18px;font-family:&quot;comic sans ms&quot;, cursive\">Packing List:</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">1*Electric Nail Clipper</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">1*Dead Skin RemoverHead</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">1*Cleaning Brush</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">1*Type-C Charging Cable</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">1*Warning Card</span></p><p class=\"MsoNormal\"><span style=\"font-size:16px;font-family:&quot;times new roman&quot;, times, serif\">1*Multilingual Instruction Manual</span></p><p class=\"MsoNormal\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9981169c35584e5f887b89690af3424dF.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2539c2aa52bc4ac4be8f63972b32b4fcL.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sba1ca7250eee4298a5412c6d2faec8cfb.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf605f640615345a29d082a4aa34b35184.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S21b3d8f93610430b952d6f3938b1467bJ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8af04fd6ec7647449b52c345998a8671y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd078cce994f42e0b88c833a7ba1a3f1R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfe31d64abfe04df58ab2b6172cbf0c1dQ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S406fda70a6fd460e8b80a62637b6ddbc7.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S938e6d9bace94c4aa03491b2d7a3fb90O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9bc13932bf0749a4b282ccb2e9b7c5aaN.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb6cecf43c57d436da74b03f2d62f0b11C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S33d7d9ae97804d4191a6555e00ffbb65W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0bb7cf499cd44fcb733303c3a0bce49o.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202206489,
+      "attr_name": "Brand Name",
+      "attr_value": "Ms.Dear"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353026,
+      "attr_name": "Application",
+      "attr_value": "Finger"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353027,
+      "attr_name": "Application",
+      "attr_value": "Toe"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002961,
+      "attr_name": "Item Type",
+      "attr_value": "Clipper & Trimmer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "features 1",
+      "attr_value": "Display screen"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "features 2",
+      "attr_value": "switchable 0.8mm and 1.6mm dual blades"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Speed Settings",
+      "attr_value": "3-speed"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Battery Capacity",
+      "attr_value": "400mAh"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Rated Voltage",
+      "attr_value": "3.7V"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Rated Power",
+      "attr_value": "1.5W"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Charging Time",
+      "attr_value": "Approx. 1.5 hours"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Operating Time",
+      "attr_value": "2-3 hours"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Charging Port",
+      "attr_value": "Type-C"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Important Notice",
+      "attr_value": "Children under 3 years old must not use this product"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104760253,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Ms.Dear Direct Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17922723382512121",
+  "_trace_id_": "0b8ded7b17922723382504569e0f31"
+ }
+}

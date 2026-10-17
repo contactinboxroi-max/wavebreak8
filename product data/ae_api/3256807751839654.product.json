@@ -1,0 +1,168 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006152#No battery Red",
+      "offer_sale_price": "2.99",
+      "sku_id": "12000059493361849",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059020175699,
+      "sku_price": "5.99",
+      "offer_bulk_sale_price": "2.99",
+      "sku_available_stock": 52,
+      "id": "14:200006152#No battery Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb24a71ea141e4d71a6e3e887f63020c6u.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "No battery Red",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#No battery Purple",
+      "offer_sale_price": "3.52",
+      "sku_id": "12000059493361851",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059020175700,
+      "sku_price": "7.05",
+      "offer_bulk_sale_price": "3.52",
+      "sku_available_stock": 8,
+      "id": "14:200006153#No battery Purple",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd156299dcae64f94af2529b173e33337S.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "No battery Purple",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#No battery Green",
+      "offer_sale_price": "4.05",
+      "sku_id": "12000059493361850",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059020175698,
+      "sku_price": "8.09",
+      "offer_bulk_sale_price": "4.05",
+      "sku_available_stock": 1,
+      "id": "14:200006151#No battery Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S9587d9fc94eb4d2b86feacfbe2f14415S.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "No battery Green",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0d99a5510b4c4c38b8b6c41848bbb12ej.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000376510776,
+       "media_url": "https://video.aliexpress-media.com/play/5000376510776.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S572fd779721e41f9a5d4a9423202b09bD.png;https://ae01.alicdn.com/kf/S552c05a1509f4740a65f8905eced55d9P.jpg;https://ae01.alicdn.com/kf/Sffa5bfbc0f184524a6f3d1f556fa6085O.jpg;https://ae01.alicdn.com/kf/Sefcd497cf0bb46b0a08cf7ef3536b49az.jpg;https://ae01.alicdn.com/kf/S48af586e6b774fabbd928438a5dc0d1fF.jpg;https://ae01.alicdn.com/kf/Scf48ba2fedf14f5193fd54acdc9bcb68F.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 1,
+    "package_length": 17,
+    "gross_weight": "0.018",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007938154406,
+    "sub_product_id": "{\"US\":3256807751839654}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Reminder: This link does not provide batteries. Please bring your own 2xAAA batteries (for remote control batteries at home)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Due to power issues, purple and red are much weaker than green. We recommend purchasing green\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S48af586e6b774fabbd928438a5dc0d1fF.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sefcd497cf0bb46b0a08cf7ef3536b49az.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sffa5bfbc0f184524a6f3d1f556fa6085O.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scf48ba2fedf14f5193fd54acdc9bcb68F.jpg\",\"style\":{\"width\":1500,\"height\":1463}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se683f9e8cee7417ca76bf1e5cce8c4804.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scc5d3f342b5f40128d41789c0a24dde8J.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7af3ae1b8cf6470bbfa4933321c87639a.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09ca892c4eb545c590cbc9ee23fed1ecA.jpg\",\"style\":{\"width\":1000,\"height\":990}}}]}",
+    "subject": "(Do not provide batteries)Cat Keychain Fun Green Light Portable Laser pointer LED Training Torch Pet Cat Tickle Toy",
+    "evaluation_count": "3183",
+    "sales_count": "5000+",
+    "sl_related_product_id": 1005012671339401,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 100005574,
+    "product_id": 3256807751839654,
+    "detail": "<p><span style=\"font-size:22px\">Reminder: This link does not provide batteries. Please bring your own 2xAAA batteries (for remote control batteries at home)</span></p><p><br/></p><p><span style=\"font-size:22px\">Due to power issues, purple and red are much weaker than green. We recommend purchasing green</span></p><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S48af586e6b774fabbd928438a5dc0d1fF.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sefcd497cf0bb46b0a08cf7ef3536b49az.jpg\" slate-data-type=\"image\"/><img width=\"1000\" height=\"1000\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sffa5bfbc0f184524a6f3d1f556fa6085O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scf48ba2fedf14f5193fd54acdc9bcb68F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se683f9e8cee7417ca76bf1e5cce8c4804.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scc5d3f342b5f40128d41789c0a24dde8J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7af3ae1b8cf6470bbfa4933321c87639a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S09ca892c4eb545c590cbc9ee23fed1ecA.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 15439484842,
+      "attr_name": "Brand Name",
+      "attr_value": "YTYIN"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2102ece217922730566042922",
+  "_trace_id_": "2141315917922730566034882e0f0d"
+ }
+}

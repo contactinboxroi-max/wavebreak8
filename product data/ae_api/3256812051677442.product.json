@@ -1,0 +1,239 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Pink",
+      "offer_sale_price": "29.29",
+      "sku_id": "12000057821391085",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.29",
+      "offer_bulk_sale_price": "29.29",
+      "sku_available_stock": 99,
+      "id": "14:29#Pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S393c0cf1f1f94d69a129917289901904K.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#Blue",
+      "offer_sale_price": "29.29",
+      "sku_id": "12000057821391084",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.29",
+      "offer_bulk_sale_price": "29.29",
+      "sku_available_stock": 99,
+      "id": "14:10#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S2dd093e0503e48918d146dca4ea911c3v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052#Light Grey",
+      "offer_sale_price": "29.39",
+      "sku_id": "12000057821391087",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.39",
+      "offer_bulk_sale_price": "29.39",
+      "sku_available_stock": 99,
+      "id": "14:1052#Light Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S8848d33036434a31a00fe6fcbb32576bs.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Light Grey",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#White",
+      "offer_sale_price": "29.39",
+      "sku_id": "12000057821391086",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.39",
+      "offer_bulk_sale_price": "29.39",
+      "sku_available_stock": 99,
+      "id": "14:193#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S1601a927346941d88a93d7ee37013bf68.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#Dark Grey",
+      "offer_sale_price": "29.39",
+      "sku_id": "12000057821391088",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.39",
+      "offer_bulk_sale_price": "29.39",
+      "sku_available_stock": 99,
+      "id": "14:200006151#Dark Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd0b18cba2ab144f49da2eac4fdf1c7a4r.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Dark Grey",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S719723ec22eb4ce89f236c2a97027493j.jpg;https://ae01.alicdn.com/kf/Se2a05a213b234013926d14aff0035c32a.jpg;https://ae01.alicdn.com/kf/Sb8bfdfffde9348bc9319a8d8d5bb0c30a.jpg;https://ae01.alicdn.com/kf/S063ce7b1c4464de580c90d0cb1cdc48dt.jpg;https://ae01.alicdn.com/kf/Sf6360c6160c649a4a9c6035252d21d4bY.jpg;https://ae01.alicdn.com/kf/S77378d90bb964d2e9667da1ee637706eH.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.235",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012237992194,
+    "sub_product_id": "{\"US\":3256812051677442}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High Quality and Brand New\\r\\nItem: Electric Nail Clipper with Magnifying Glass and LED Light\\r\\nMaterial: ABS body, alloy blade, nano glass polishing disc\\r\\nSize: 7*6*6.5cm(2.76*2.36*2.56in)\\r\\nColors: Pink,White,Blue,Light Grey,Dark Grey\\n\\nFeatures:\\r\\n1.Dual-Purpose Clipping & Polishing with Magnifier\\r\\n2.3-Speed Adjustment for All Nail Types\\r\\n3.Built-In Nail Dust Collector for Clean, Hassle-Free Trimming\\r\\n4.Low-Noise Operation with Soothing LED Illumination\\r\\n\\r\\nPackage Includes:\\r\\n1PC\\r\\n\\r\\nNote:\\r\\n1.Please allow 1-2cm(0.39-0.79in) error due to manual measurement. pls make sure you do not mind before you bid.\\r\\n2.Due to the difference between different monitors, the picture may not reflect the actual color of the item. Thank you!\\r\\n3.Thanks for your understanding. Have a nice day!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S77378d90bb964d2e9667da1ee637706eH.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5a50a1aa9bb24237999403eaa528ee64x.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scfe8ea6e43e346709f2e1d99ef6267580.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S128d87f8d8764647a2108a50675af6e9s.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S770def2a072948caae2e13033bfcecd0a.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0d2c4bfa63e64c5a9f4c4488c403477ev.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se2a05a213b234013926d14aff0035c32a.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa27062a8774c4cd7b9eae8dd8854b2fff.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8bfdfffde9348bc9319a8d8d5bb0c30a.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S063ce7b1c4464de580c90d0cb1cdc48dt.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf6360c6160c649a4a9c6035252d21d4bY.jpg\",\"style\":{}}}]}",
+    "subject": "Adjustable Electric Nail Clipper Rechargeable 3-Speed Adjustment Automatic Nail Trimmer with LED Light Trimming and Polishing",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001305,
+    "product_id": 3256812051677442,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">High Quality and Brand New<br>Item: Electric Nail Clipper with Magnifying Glass and LED Light<br>Material: ABS body, alloy blade, nano glass polishing disc<br>Size: 7*6*6.5cm(2.76*2.36*2.56in)<br>Colors: Pink,White,Blue,Light Grey,Dark Grey\n\nFeatures:<br>1.Dual-Purpose Clipping & Polishing with Magnifier<br>2.3-Speed Adjustment for All Nail Types<br>3.Built-In Nail Dust Collector for Clean, Hassle-Free Trimming<br>4.Low-Noise Operation with Soothing LED Illumination<br><br>Package Includes:<br>1PC<br><br>Note:<br>1.Please allow 1-2cm(0.39-0.79in) error due to manual measurement. pls make sure you do not mind before you bid.<br>2.Due to the difference between different monitors, the picture may not reflect the actual color of the item. Thank you!<br>3.Thanks for your understanding. Have a nice day!</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S77378d90bb964d2e9667da1ee637706eH.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5a50a1aa9bb24237999403eaa528ee64x.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scfe8ea6e43e346709f2e1d99ef6267580.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S128d87f8d8764647a2108a50675af6e9s.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S770def2a072948caae2e13033bfcecd0a.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0d2c4bfa63e64c5a9f4c4488c403477ev.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se2a05a213b234013926d14aff0035c32a.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa27062a8774c4cd7b9eae8dd8854b2fff.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8bfdfffde9348bc9319a8d8d5bb0c30a.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S063ce7b1c4464de580c90d0cb1cdc48dt.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf6360c6160c649a4a9c6035252d21d4bY.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 491,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "14 Piece/Set"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Manicure & Pedicure Set"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353026,
+      "attr_name": "Application",
+      "attr_value": "Finger"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353027,
+      "attr_name": "Application",
+      "attr_value": "Toe"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105507381,
+    "shipping_speed_rating": "4.1",
+    "communication_rating": "4.4",
+    "store_name": "Shop1105509396 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.2"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117922723316314848",
+  "_trace_id_": "21013cc617922723316292880e0e48"
+ }
+}

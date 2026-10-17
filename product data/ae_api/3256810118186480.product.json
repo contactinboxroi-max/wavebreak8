@@ -1,0 +1,248 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200002130#2pcs",
+      "offer_sale_price": "8.99",
+      "sku_id": "12000051867739901",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.73",
+      "offer_bulk_sale_price": "8.99",
+      "sku_available_stock": 3,
+      "id": "14:200002130#2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Ivory",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa4d0ec6cc2f149858202766292b6035e3.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 200002130,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:771#1pc",
+      "offer_sale_price": "5.59",
+      "sku_id": "12000051867739900",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.64",
+      "offer_bulk_sale_price": "5.59",
+      "sku_available_stock": 6,
+      "id": "14:771#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S121fb3fd120842fe90cc49f8bf39596dA.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#3pcs",
+      "offer_sale_price": "12.29",
+      "sku_id": "12000051867739902",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "25.60",
+      "offer_bulk_sale_price": "12.29",
+      "sku_available_stock": 390,
+      "id": "14:193#3pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S7308cab4cf5f4312b054cb494ca2afd7C.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S44bc3d78bb6e48709b2e017639fa533dC.jpg",
+       "ali_member_id": 6002380973,
+       "media_id": 5000371138741,
+       "media_url": "https://video.aliexpress-media.com/play/5000371138741.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sb11956cd477a42a490a173e6f8cb594dB.jpg;https://ae01.alicdn.com/kf/Scf038b401e744180b3fbf128e9543f0cw.jpg;https://ae01.alicdn.com/kf/S4449b07f81a044d9be30b9b52c71a352s.jpg;https://ae01.alicdn.com/kf/Sf7218da82e454f06a9b6b07e25855658J.jpg;https://ae01.alicdn.com/kf/Sbb86e0be17444ab8bf6992907e08d80cA.jpg;https://ae01.alicdn.com/kf/Sc0a27f1a0dcb4649a4a5db3d0a5dff44E.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 5,
+    "package_length": 20,
+    "gross_weight": "0.265",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010304501232,
+    "sub_product_id": "{\"US\":3256810118186480}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Silver Gray Hair Dye Smoky Ash Grey Permanent Hair Color Cream Vibrant Punk Style for Women Men Long Lasting & Damage Free\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. \u3010Vibrant Ash Gray & Silver Shades\u3011 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Achieve the most trendy ash gray, smoky silver, or cool punk-style hair color with our professional dye! Our specially formulated cream wax delivers intense, even color that stands out, perfect for creating a bold and fashionable statement. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. \u3010Permanent & Long-Lasting Color\u3011 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This permanent hair color formula ensures your stunning gray shade stays vibrant and resists fading for weeks. It provides excellent gray hair coverage, delivering reliable and long-lasting results that you'll love. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. \u3010Creamy Wax Formula - Easy Application\u3011 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The unique creamy wax texture is easy to mix and apply, gliding smoothly onto your hair without dripping. It's beginner-friendly, allowing you to achieve salon-quality results at home with ease. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. \u3010Damage-Free & Enriched with Care\u3011 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Enriched with conditioning ingredients like Argan Oil and Vitamin E, our hair dye not only colors but also nourishes your hair. It helps reduce damage, leaving your hair feeling soft, smooth, and full of shine after coloring. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. \u3010Complete Kit for All\u3011 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Each box comes with everything you need: color cream, developer, gloves, and instructions. Suitable for both women and men, it's your all-in-one solution for a stunning hair transformation.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"DIRECTIONS OF SAFE USE\uff1a \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Test\u00a0Before\u00a0Dyeing\u00a0Hair\u3011 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Before use, be sure to perform a skin sensitivity test. If you experience symptoms such as redness, swelling, itching, or burning, please stop using immediately and wash off any remaining product. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Instructions\u3011 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Ensure hair is dry before use. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Wear protective gear during operation, apply face cream to areas that may come into contact with skin, such as the face, neck, behind the ears, and arms. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Apply the hair dye evenly to the hair, ensuring that each strand is covered, and wait for 30 minutes for the dye to fully penetrate the hair. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Thoroughly rinse the hair with warm water until the water runs clear.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S73deec97bc9b486097775cc7708a9d92f.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scf038b401e744180b3fbf128e9543f0cw.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4449b07f81a044d9be30b9b52c71a352s.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc0a27f1a0dcb4649a4a5db3d0a5dff44E.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf7218da82e454f06a9b6b07e25855658J.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbb86e0be17444ab8bf6992907e08d80cA.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Silver Gray Hair Dye Smoky Ash Grey Permanent Hair Color Cream  Vibrant Punk Style for Women Men Long Lasting & Damage Free",
+    "evaluation_count": "14",
+    "sales_count": "68",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001173,
+    "product_id": 3256810118186480,
+    "detail": "<h1><strong>Silver Gray Hair Dye Smoky Ash Grey Permanent Hair Color Cream  Vibrant Punk Style for Women Men Long Lasting &amp; Damage Free</strong></h1><br/><p>1. \u3010Vibrant Ash Gray &amp; Silver Shades\u3011\r</p><p>\r</p><p>Achieve the most trendy ash gray, smoky silver, or cool punk-style hair color with our professional dye! Our specially formulated cream wax delivers intense, even color that stands out, perfect for creating a bold and fashionable statement.\r</p><p>\r</p><p>2. \u3010Permanent &amp; Long-Lasting Color\u3011\r</p><p>\r</p><p>This permanent hair color formula ensures your stunning gray shade stays vibrant and resists fading for weeks. It provides excellent gray hair coverage, delivering reliable and long-lasting results that you&#x27;ll love.\r</p><p>\r</p><p>3. \u3010Creamy Wax Formula - Easy Application\u3011\r</p><p>\r</p><p>The unique creamy wax texture is easy to mix and apply, gliding smoothly onto your hair without dripping. It&#x27;s beginner-friendly, allowing you to achieve salon-quality results at home with ease.\r</p><p>\r</p><p>4. \u3010Damage-Free &amp; Enriched with Care\u3011\r</p><p>Enriched with conditioning ingredients like Argan Oil and Vitamin E, our hair dye not only colors but also nourishes your hair. It helps reduce damage, leaving your hair feeling soft, smooth, and full of shine after coloring.\r</p><p>\r</p><p>5. \u3010Complete Kit for All\u3011\r</p><p>\r</p><p>Each box comes with everything you need: color cream, developer, gloves, and instructions. Suitable for both women and men, it&#x27;s your all-in-one solution for a stunning hair transformation.</p><br/><p>DIRECTIONS OF SAFE USE\uff1a\r</p><p>\u3010Test\u00a0Before\u00a0Dyeing\u00a0Hair\u3011 \r</p><p>Before use, be sure to perform a skin sensitivity test. If you experience symptoms such as redness, swelling, itching, or burning, please stop using immediately and wash off any remaining product. \r</p><p>\u3010Instructions\u3011\r</p><p>1. Ensure hair is dry before use.\r</p><p>2. Wear protective gear during operation, apply face cream to areas that may come into contact with skin, such as the face, neck, behind the ears, and arms.\r</p><p>3. Apply the hair dye evenly to the hair, ensuring that each strand is covered, and wait for 30 minutes for the dye to fully penetrate the hair.\r</p><p>4. Thoroughly rinse the hair with warm water until the water runs clear.</p><br/><p><img src=\"https://ae01.alicdn.com/kf/S73deec97bc9b486097775cc7708a9d92f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scf038b401e744180b3fbf128e9543f0cw.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4449b07f81a044d9be30b9b52c71a352s.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc0a27f1a0dcb4649a4a5db3d0a5dff44E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf7218da82e454f06a9b6b07e25855658J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sbb86e0be17444ab8bf6992907e08d80cA.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1981181831,
+      "attr_name": "Brand Name",
+      "attr_value": "HOEGOA"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1413,
+      "attr_value_id": -1,
+      "attr_name": "Ingredient",
+      "attr_value": "Natural Plants"
+     },
+     {
+      "attr_name_id": 967,
+      "attr_value_id": -1,
+      "attr_name": "Quantity",
+      "attr_value": "1/2/3pcs"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 221968315,
+      "attr_value_id": -1,
+      "attr_name": "Production License",
+      "attr_value": "20220116"
+     },
+     {
+      "attr_name_id": 200000581,
+      "attr_value_id": -1,
+      "attr_name": "NET WT",
+      "attr_value": "100g"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002906,
+      "attr_name": "Item Type",
+      "attr_value": "Hair color"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 1982299871,
+      "attr_name": "Certification",
+      "attr_value": "CPNP"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 1",
+      "attr_value": "Ash Gray Hair Dye"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 2",
+      "attr_value": "Gray Hair Color"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 3",
+      "attr_value": "Silver Hair Dye"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 4",
+      "attr_value": "Hair Color Wax"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 5",
+      "attr_value": "Punk Hair Color"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 6",
+      "attr_value": "Smoky grey hair color cream"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 7",
+      "attr_value": "Covers white hair gray dye"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104760056,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Glamour Hub Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17922727799551650",
+  "_trace_id_": "2141315917922727799543739e1036"
+ }
+}
