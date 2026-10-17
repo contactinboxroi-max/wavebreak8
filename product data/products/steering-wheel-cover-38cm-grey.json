@@ -86,7 +86,7 @@
   "money": {
     "price": "31.59",
     "promotedPct": 0.12,
-    "costBeforeTax": 10.99,
+    "costBeforeTax": 11.91,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
   },
   "honesty": {
@@ -131,9 +131,9 @@
       "name": "suede steering wheel cover, round, 38 cm, dark grey",
       "supplierUrl": "https://www.aliexpress.us/item/3256806810150425.html",
       "option": "O Shape Black",
-      "cost": 9.0,
+      "cost": 9.92,
       "isChoice": true,
-      "note": "Stone's Store (store 1103576287; item as described 5.0, communication 4.8, shipping speed 4.8); the item is rated 4.9 from 2270 reviews, 5000+ sold. Choice item. Option O Shape Black (a dark grey suede cover with a darker grey stitched mark, checked by eye on the option photo, the colour grid and the supplier's video), sku 12000038988200545, $9.00, stock 21, freight $1.99 from CN 6 to 12 days, read 2026-10-03. Spec: Brand Name NONE, Material Top layer leather, Item Diameter 38, Special Features Breathable, Wear-resistant, Non-slip, Origin Mainland China; title: Cowhide Suede, 37-38cm; description: Product material Suede, a steering wheel cover, not a steering wheel."
+      "note": "Stone's Store (store 1103576287; item as described 5.0, communication 4.8, shipping speed 4.8); the item is rated 4.9 from 2270 reviews, 5000+ sold. Choice item. Option O Shape Black (a dark grey suede cover with a darker grey stitched mark, checked by eye on the option photo, the colour grid and the supplier's video), sku 12000038988200545, $9.00, stock 21, freight $1.99 from CN 6 to 12 days, read 2026-10-03. Spec: Brand Name NONE, Material Top layer leather, Item Diameter 38, Special Features Breathable, Wear-resistant, Non-slip, Origin Mainland China; title: Cowhide Suede, 37-38cm; description: Product material Suede, a steering wheel cover, not a steering wheel. Re-read 2026-10-17 for order 08-15312-74280: $9.92 (list $19.85), stock 24, freight $1.99 CAINIAO_FULFILLMENT_STD 6 to 11 days; cart paid $12.75 with tax."
     }
   ],
   "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
@@ -163,8 +163,8 @@
         {
           "tier": "Single",
           "price": "31.59",
-          "landed": 12.47,
-          "costBeforeTax": 10.99,
+          "landed": 13.52,
+          "costBeforeTax": 11.91,
           "skus": [
             "STEERING-WHEEL-COVER-38CM-GREY"
           ],
@@ -191,8 +191,8 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256806810150425.html",
               "isChoice": true,
               "variantPick": "O Shape Black",
-              "cost": 9.0,
-              "note": "Stone's Store (store 1103576287; item as described 5.0, communication 4.8, shipping speed 4.8); the item is rated 4.9 from 2270 reviews, 5000+ sold. Choice item. Option O Shape Black (a dark grey suede cover with a darker grey stitched mark, checked by eye on the option photo, the colour grid and the supplier's video), sku 12000038988200545, $9.00, stock 21, freight $1.99 from CN 6 to 12 days, read 2026-10-03. Spec: Brand Name NONE, Material Top layer leather, Item Diameter 38, Special Features Breathable, Wear-resistant, Non-slip, Origin Mainland China; title: Cowhide Suede, 37-38cm; description: Product material Suede, a steering wheel cover, not a steering wheel."
+              "cost": 9.92,
+              "note": "Stone's Store (store 1103576287; item as described 5.0, communication 4.8, shipping speed 4.8); the item is rated 4.9 from 2270 reviews, 5000+ sold. Choice item. Option O Shape Black (a dark grey suede cover with a darker grey stitched mark, checked by eye on the option photo, the colour grid and the supplier's video), sku 12000038988200545, $9.00, stock 21, freight $1.99 from CN 6 to 12 days, read 2026-10-03. Spec: Brand Name NONE, Material Top layer leather, Item Diameter 38, Special Features Breathable, Wear-resistant, Non-slip, Origin Mainland China; title: Cowhide Suede, 37-38cm; description: Product material Suede, a steering wheel cover, not a steering wheel. Re-read 2026-10-17 for order 08-15312-74280: $9.92 (list $19.85), stock 24, freight $1.99 CAINIAO_FULFILLMENT_STD 6 to 11 days; cart paid $12.75 with tax."
             }
           ],
           "cartRule": "One Choice cart, one item. $9.00 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."

@@ -645,12 +645,12 @@
   },
   {
    "id": "order-08-15312-74280-followup",
-   "due": "2026-10-18",
-   "what": "Rotem Ramon's order 08-15312-74280 (steering wheel cover): confirm the owner paid AliExpress 1123500714876963, record the cart, then tracking on eBay by 2026-10-22 20:59 UTC",
-   "why": "Sold 2026-10-17 21:31 UTC; the unpaid AliExpress order was created through the API the same evening on card a0dc3c05 (owner 'Yes'): option O Shape Black at $9.92 (recorded $9.00) + $1.99 Cainiao, 6 to 11 days. Goal 1: supplier order paid within 24 hours of the sale (by about 2026-10-18 21:31 UTC). First order ever created through aliexpress.ds.order.create, and this app cannot read an order back (trade.ds.order.get is not permitted), so the owner's view in AliExpress is the only check that it landed unpaid with the right option and address.",
-   "then": "Ask the owner the cart total paid, then python order_prep.py rj1_9973 --cart=<total paid>. python order_guard.py for tracking (aliexpress.ds.order.tracking.get on 1123500714876963); upload tracking to eBay before 2026-10-22 20:59 UTC on the owner's go. Update steering-wheel-cover-38cm-grey's part cost (recorded $9.00, live $9.92 on 2026-10-17). Mark this done.",
+   "due": "2026-10-20",
+   "what": "Rotem Ramon's order 08-15312-74280 (steering wheel cover): tracking from AliExpress 1123500714876963 onto eBay by 2026-10-22 20:59 UTC",
+   "why": "Sold 2026-10-17 21:31 UTC; the unpaid AliExpress order was created through the API the same evening on card a0dc3c05 (owner 'Yes'): option O Shape Black at $9.92 (recorded $9.00) + $1.99 Cainiao, 6 to 11 days. Goal 1: supplier order paid within 24 hours of the sale (by about 2026-10-18 21:31 UTC). First order ever created through aliexpress.ds.order.create, and this app cannot read an order back (trade.ds.order.get is not permitted), so the owner's view in AliExpress is the only check that it landed unpaid with the right option and address. PAID 2026-10-17 by the owner, cart $12.75 with tax (recorded with --cart: nets $9.34 if the sale came from an ad, $13.40 if not). Part cost updated $9.00 -> $9.92 (costBeforeTax $11.91) the same day.",
+   "then": "python order_guard.py: once 1123500714876963 shows tracking (aliexpress.ds.order.tracking.get), show the owner the number and carrier and upload it to eBay on their go, before 2026-10-22 20:59 UTC. If it still reads WAITING on 2026-10-21, tell the owner so they can message the supplier. Mark this done.",
    "repeat_days": null,
-   "last_read": null,
+   "last_read": "2026-10-17",
    "outcome": null,
    "goal": "orders-arrive"
   }
