@@ -10,7 +10,8 @@ a minimum of products checked a day, and a pass rate that, if it stays low for a
 changing where candidates come from (step 2), never the floor. `inbox.py` reports yesterday's
 count against it every morning, so log every product (step 4) or it does not count.
 
-Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`), or by hand.
+Run by the routine `wavebreak8 daily operator` (daily 08:49 UTC, see `docs/environments.md`), or by
+hand.
 
 **`scout.py` runs steps 2 to 4 as code** (built 2026-09-28, owner "build it"; its docstring has
 the method). `python scout.py daily --log` reads a candidate file given with `--candidates` first
@@ -48,18 +49,22 @@ rules; the code is how they are applied.
    it for exactly that).
 1. Read `product data/batch_log.md`. **Never re-check a product already logged** unless its line
    says to re-check after a date that has passed.
-2. Candidates. **SINCE 2026-09-29 (owner yes to Claude's proposal under goal 3's rule) the daily
-   run reads group C's eBay best-seller list first and leaves out groups A and B and AliExpress's
-   top-seller feed.** To that day 14 of 275 checked products passed: the list's rows 3 of 13,
-   AliExpress's best-sellers and the reseller shops 6 of 139 then 0 of 51, group A 0 of 11, and
+2. Candidates. **SINCE 2026-09-29 (owner yes to Claude's proposal under goal 3's rule) the daily run
+   reads group C's eBay best-seller list and leaves out AliExpress's feeds (group A's US-warehouse
+   feed and the top-seller feed); since 2026-10-03 last year's Christmas sellers are read before the
+   list, as group B (below).** To that day 14 of 275 checked products passed: the list's rows 3 of
+   13, AliExpress's best-sellers and the reseller shops 6 of 139 then 0 of 51, group A 0 of 11, and
    eBay bars this account from listing US-warehouse stock without its approval
    (`docs/us-suppliers.md` section 6). The groups below stay as the record of why.
    **SINCE 2026-09-30 THE LIST ORDERS ITSELF BY RESULTS (owner: "set it up for tomorrow's run,
    but in a way that's adaptable so that if home cleaning and closet storage fails, it knows to
    pivot").** `scout.cat_scores()` scores each eBay category (passes + head start) / (checked +
-   10) from its own batch log lines. Home cleaning and closet storage (`scout.FOCUS_CATS`) start
-   with the biggest head start, signs and car parts (`LOW_CATS`) the smallest, so a category that
-   keeps failing sinks below untried ones and one that passes rises. The run takes at most 15
+   10) from its own batch log lines. Home cleaning, closet storage and, since 2026-10-02, the
+   categories that week's passes came from (garden decor, hair care, measuring tools, winter sports,
+   sculptures and figurines) start with the biggest head start (`scout.FOCUS_CATS`); signs, car
+   parts and, since 2026-10-02, holiday decor and party supply (`LOW_CATS`) the smallest, so a
+   category that keeps failing sinks below untried ones and one that passes rises. The run takes at
+   most 15
    rows from a category before the next gets a turn, and prints the order it used. When the list
    is used up, the scout reads the next 20 categories by the same score itself
    (`demand_scan.py --per-cat 50 ...`) and goes on (since 2026-10-04, above).
@@ -69,7 +74,8 @@ rules; the code is how they are applied.
    delivering faster passed 3 of 372 (the slow ones ship from China, so AliExpress has the same
    item at a cost that fits). `scout.demand_items` takes every row with `shipDays` of
    `scout.SLOW_DAYS` (10) or more first, in the category order above, then the rest as before.
-   5 of 74 is a small sample: calendar `slow-sellers-readout` reads it again on 2026-10-08.
+   Read again 2026-10-10 (calendar `slow-sellers-readout`): from 2026-10-02 slow rows passed 20 of
+   283 (7.1%), faster rows 4 of 104 (3.8%); no change.
    (A slow-delivery-rows-only rule ran on 2026-10-02 and ended the same day: `docs/history.md`.)
    **SINCE 2026-10-03 THE LIST READS ONLY SELLERS IN CHINA OR HONG KONG (owner "yes" to Claude's
    proposal under goal 3's rule).** 241 products failed 2026-09-26 to 2026-10-03 because the
@@ -78,9 +84,8 @@ rules; the code is how they are applied.
    Joined to their list rows, eBay sellers in China or Hong Kong passed 2 of 48 (4.2%), US sellers
    delivering in 10 days or more 7 of 165 (4.2%), US sellers delivering faster 6 of 509 (1.2%).
    `demand_scan.py` now adds eBay's `itemLocationCountry` filter for `demand_scan.LOCATIONS`
-   (CN, HK); `--anywhere` reads every country again. **Stop rule:** if the rows read this way do
-   not beat 2.4% (the week to 2026-10-02) after 100 products checked, go back and tell the owner
-   (calendar `china-sellers-readout`). 48 is a small sample.
+   (CN, HK); `--anywhere` reads every country again. Its stop rule was read 2026-10-07 (calendar
+   `china-sellers-readout`): KEEP, 134 checked, 10 passed (7.5%), above the 2.4% bar.
    **SINCE 2026-10-03, LAST YEAR'S CHRISTMAS SELLERS ARE READ FIRST (owner "Yes" to Claude's
    proposal under goal 3's rule).** The list above reads the last 30 days of sales, so it cannot
    see products that sell mainly in November and December. Terapeak keeps up to 3 years of eBay
@@ -99,8 +104,9 @@ rules; the code is how they are applied.
    items fail as before. The speed filter averages an older listing's sales over its whole life, so
    a listing that sold well last December clears it now even if it sells little in October; the
    price that sells is still read from today's listings. **Ends 2026-12-05** with group B's holiday
-   clause: drop `--candidates` then. **Stop rule:** if 100 of these products are checked and the
-   pass rate is not above 2.4%, stop and tell the owner (calendar `christmas-readout`).
+   clause: drop `--candidates` then. Its stop rule was read early, 2026-10-11 (calendar
+   `christmas-readout`): 157 checked, 10 passed (6.4%), above 2.4%, so the source stays until
+   2026-12-05.
    **Expected, to be checked against the two windows' sold counts:** most Christmas buying comes
    after 2026-11-15, so this may help the badge in December (8 positives expire 2026-11-27 to
    2026-12-30) more than the count of 20 sales by 2026-11-15.
@@ -122,7 +128,8 @@ rules; the code is how they are applied.
      time (gifts, decorations, lights), the latter only until 2026-12-05, when a 19-day promise
      stops landing before Christmas.
    - **Group C, next, everything else,** in the old order: the 2026-09-24 near-misses in
-     `docs/lanes.md` that failed 20% but may clear $1 at a 2% ad; winners in
+     `docs/lanes.md` that failed 20% but might clear the floor (judged then against $1 at a 2% ad;
+     the floor is the charter's `new_product_min_net_usd`, $3.00 since 2026-10-13); winners in
      `product data/demand_scan_2026-09-24.json` not yet in the log; new eBay categories not yet
      read (`demand_scan.py`).
    - **Group A, last since 2026-10-02 (owner "yes, all three", `docs/owner-decisions.md`):** a
@@ -180,18 +187,16 @@ rules; the code is how they are applied.
      finding; results in `product data/brand_ab.json`). How it ran: `docs/history.md`.
    - **Delivery:** the supplier's own MAX days for the variant sold, from the freight read. It goes
      in the builder as `SUPPLIER_MAX_DAYS` and decides the shipping (since 2026-09-25, owner "build
-     it"): `shipping_policy_apply.policy_for` picks Expedited, which buyers are shown as up to 17
-     days since 2026-09-29 (`docs/delivery.md`), when max + 2 days to buy + 2 days margin fits (3 until 2026-10-07, owner: "Up to 11 days (2 spare)"), so
-     a supplier of 11 days or fewer (Expedited reads 15 days on 2026-10-07, `docs/delivery.md`), else Standard (up to 32 days). A supplier slower than that
+     it"): `shipping_policy_apply.policy_for` picks Expedited, which buyers are shown as up to 15
+     days (read 2026-10-07, `SHOWN_LATEST`, `docs/delivery.md`), when max + 2 days to buy + 2 days
+     margin fits (3 until 2026-10-07, owner: "Up to 11 days (2 spare)"), so
+     a supplier of 11 days or fewer, else Standard (up to 32 days). A supplier slower than that
      fails. Write the max days in the log line.
-     **SINCE 2026-10-03, 12 DAYS OR FEWER IS FAVOURED (owner chose "12 days or fewer" after
+     **SINCE 2026-10-03, AN OPTION THAT FITS EXPEDITED IS FAVOURED (owner chose "12 days or fewer"
+     after
      Claude's read that eBay shows the listings too rarely: 1,957 showings and 112 views across 43
-     listings in the 14 days to 2026-10-02, 1 sale).** A preference, never a check: when a supplier
-     quotes a freight option that fits Expedited and the option still nets the floor with
-     it, `scout.add_freight` takes it over a cheaper, slower one; `scout.rank` puts an option on
-     Expedited ahead of a slower one after the photo evidence and before profit; and when more
-     than 5 products pass in a day, the ones on Expedited become cards first. A slower supplier
-     still passes if it clears every check.
+     listings in the 14 days to 2026-10-02, 1 sale; since Expedited shrank, that means 11 days or
+     fewer, `docs/delivery.md`).**
      **FROM 2026-11-20, A CHRISTMAS PRODUCT PASSES ONLY ON EXPEDITED (owner, 2026-10-11: "Yes, only
      fast-shipping gifts after November 20").** A product from last year's Christmas sellers (the
      `--candidates` file, whose rows say "Terapeak") needs a supplier that fits Expedited, because
