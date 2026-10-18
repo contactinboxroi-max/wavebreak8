@@ -697,6 +697,18 @@
    "outcome": null,
    "goal": "no-loss",
    "done": false
+  },
+  {
+   "id": "meta-named-buyer-readout",
+   "due": "2026-10-29",
+   "what": "Read the named-buyer post test (product data/brand_ab.json meta-named-buyer-2026-10)",
+   "why": "Owner 'Yes posts test', 2026-10-18: carousels from 2026-10-19 15:00 to 2026-10-25 20:00 UTC alternate a broad opening against one that names one kind of buyer. The last post is 72 hours old after 2026-10-28 20:00 UTC.",
+   "then": "After 20:05 UTC: read each test carousel's Instagram reach (and views, saves, shares, Facebook views) from Meta, apply the win rule and kill condition as written, write results and outcome into the experiment and set it CLOSED. Tell the owner in plain words. If named_buyer leads, propose it as the default opening for one yes; otherwise say the broad opening stays. Rule 7g of docs/marketing/meta.md ends either way. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "meta-clicks",
+   "done": false
   }
  ]
 }

@@ -200,6 +200,19 @@ tracking. Tap the link below."
    the Story with that sticker by hand is PAUSED (owner "no 1 for now", 2026-10-14), so the posting routine's report
    does not ask for it. Posts are judged by eBay visits and sales, not views:
    `analytics_report.py` (the OFFEB column), read on Mondays by the daily operator. `docs/owner-decisions.md`, 2026-10-14.
+7g. **2026-10-19 to 2026-10-25 (owner "Yes posts test", 2026-10-18): carousels alternate a broad opening
+   against one that names one kind of buyer.** Test `meta-named-buyer-2026-10` in `product data/brand_ab.json`
+   holds the full design. Every carousel added for the slots from 2026-10-19 15:00 UTC to 2026-10-25 20:00
+   UTC takes the arm opposite the previous test carousel, the first one named_buyer. Arm broad: as before, the
+   cover names the problem and the caption opens "For anyone who...". Arm named_buyer: the cover title and the
+   caption's first sentence both name one specific kind of buyer the product's record supports ("Renting? No
+   drill needed.", "For renters who cannot drill into the wall: ..."); never a word implying a grade or use the
+   record does not back (professional, salon, nail tech, for men or for women unless the listing says so), never
+   Halloween. Nothing else changes. The post's "tests" field reads "buyer named: <arm> (named_buyer or broad),
+   the opening words name one kind of buyer against 'For anyone who', Instagram reach per post at 72 hours
+   (owner 'Yes posts test', 2026-10-18)". Read on 2026-10-29 (calendar `meta-named-buyer-readout`); this rule
+   ends after the 2026-10-25 20:00 UTC slot, and carousels go back to the broad opening unless the owner
+   approves the named one at the read.
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as
    customer testimonials no order backs (deleted the same day, journal). A testimonial that

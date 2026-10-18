@@ -1299,3 +1299,18 @@ owner said "yes 10". Charter limit `auto_track_record_actions` = 10: Claude may 
 after 10 actions of that kind in a row on the owner's yes, none undone or corrected, none causing a
 buyer complaint or an eBay problem, and only for an action a recorded command can put back exactly.
 Nothing moved that day; listing text is the closest at 9.
+
+## 2026-10-18: a one-week post test, broad opening against one that names the buyer (owner: "Yes posts test")
+The owner shared a branded dropshipping guide (Mark Builds Brands, "Zero to $1000/day w/ branded
+dropshipping in 2026") and asked Claude to weigh its ideas. Claude judged its Shopify and paid
+Facebook ads plan held to 2026-11-15 by goal 3, its price rules ($30 gross and 3 times cost) unfit
+for $17 to $32 items under the $3.00 net floor, its demand and fast testing ideas already in use,
+and its "aim at one narrow buyer group" idea wrong for listings (the kits, built for divers,
+skiers and kayakers, drew 0 clicks on 2,356 impressions in the 30 days to 2026-09-14; all 3 sales
+from 2026-09-24 were general products), but testable in posts. The owner said "Yes posts test".
+Carousels for the slots 2026-10-19 15:00 to 2026-10-25 20:00 UTC alternate the usual "For anyone
+who..." opening against a cover title and first caption sentence naming one kind of buyer the
+product's record supports. Read 2026-10-29 by Instagram reach per post at 72 hours: an arm leads
+only at 1.5 times the other's median with 5 or more posts each. Test `meta-named-buyer-2026-10`
+(`product data/brand_ab.json`), rule 7g of `docs/marketing/meta.md`, calendar
+`meta-named-buyer-readout`; the daily carousels routine's prompt points to rule 7g.

@@ -677,6 +677,33 @@
       ],
       "listing_set_note": "Later offers are added as they are sent.",
       "results": null
+    },
+    {
+      "id": "meta-named-buyer-2026-10",
+      "status": "OPEN",
+      "surface": "facebook and instagram",
+      "registeredOn": "2026-10-18",
+      "readAfter": "2026-10-29",
+      "readRule": "Read on 2026-10-29 after 20:05 UTC, when the last test carousel (the 2026-10-25 20:00 UTC slot) is 72 hours old. Meta reports reach to date, so earlier posts will be older at the read; say so beside the numbers.",
+      "question": "Does a carousel whose opening words name one specific kind of buyer reach more people per post than the usual broad opening ('For anyone who...')?",
+      "why": "Owner, 2026-10-18, 'Yes posts test', after Claude weighed a branded dropshipping guide (Mark Builds Brands, 'Zero to 1k') against the store: its 'purple ocean' idea (aim at one narrow buyer group) was judged wrong for listings, since the kits aimed at narrow groups drew 0 clicks on 2,356 impressions and eBay search already picks the buyer, but testable in posts, where each post is labelled with one test.",
+      "one_variable": "WHO THE OPENING WORDS ADDRESS: the cover slide's title and the caption's first sentence. Arm broad: as now, the cover names the problem ('Where does the broom go?') and the caption opens 'For anyone who...'. Arm named_buyer: the cover title and the caption's first sentence both name one specific kind of buyer the product's record supports ('Renting? No drill needed.', 'For renters who cannot drill into the wall: ...'). Everything else follows carousel.md unchanged: slides 2 onward, photos, price line, last line, slot times.",
+      "assignment": "Every carousel the daily carousels routine adds for the slots from 2026-10-19 15:00 UTC to 2026-10-25 20:00 UTC alternates arms in slot order, the first one named_buyer. Reels in those slots are not in the test. Products are picked as usual (posted longest ago), so the arms hold different products: a win is a lead, not a finding.",
+      "honesty": "The named buyer must follow from what the product's record shows (what it does, its size, who the listing says it is for). Never a word that implies a grade or use the record does not back (professional, salon, nail tech, for men or for women unless the listing says so), never Halloween, and the product's own banned words apply.",
+      "arms": [
+        "broad",
+        "named_buyer"
+      ],
+      "primary_metric": "Instagram reach per post at 72 hours (Meta's per-post 'reach')",
+      "secondary_metrics": [
+        "Instagram views, saves and shares per post",
+        "Facebook views per post",
+        "Instagram bio taps per day, account-wide, read beside the posts made that day (Instagram never ties a bio tap to a post)"
+      ],
+      "win_rule": "An arm leads only if its median reach per post is at least 1.5 times the other's, with at least 5 posts in each arm. Anything less is NO DIFFERENCE and the broad opening stays. If named_buyer leads, Claude proposes it as the carousels' default opening for the owner's yes; nothing changes on the read alone.",
+      "kill_condition": "Fewer than 5 posted carousels in either arm by 2026-10-25 20:00 UTC (routines failing on the usage limit, as both did on 2026-10-18): report NOT ENOUGH POSTS and name no winner.",
+      "power_note": "At about 10 posts per arm and the 6 to 48 reach per post seen so far, only a large difference can be read. That is why the bar is 1.5 times and why a lead is not called a finding.",
+      "results": null
     }
   ],
 
