@@ -628,8 +628,8 @@
    "why": "Owner 'yes 2 all', 2026-10-15: the 8 young singles left at 2% after the 2026-10-13 'go 12%' move to 12%, at most 2 a day. 2 moved 2026-10-15 (meat scraper, gold cross bracelet). The first plan stalled after 2 of 7 because nothing dated was left to show it. MOVED 2026-10-17 to 2026-10-18: day 2 ran a day late, and the owner's yes allows at most 2 a day.",
    "then": "Same steps as 2026-10-15 (commit 'Move the meat scraper and gold cross bracelet ads from 2% to 12%'): run verify.py; for each card, tickets.allowed('PROMO', key, listing=<itemId>, bid=12.0) must allow it; one POST /sell/marketing/v1/ad_campaign/92119803014/bulk_update_ads_bid_by_listing_id with bidPercentage '12.0'; GET-verify each reads 12.0 (promoted_bid_ab.get_ads); tickets.redeem each card; promoted_bid_ab.sync_registry('12.0', keys); verify.py IN SYNC; commit to master. The cards expire after 2026-10-18: a card not used by then needs a new yes.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
+   "last_read": "2026-10-18",
+   "outcome": "Done 2026-10-18 at about 20:10 UTC (owner 'allow ads'): meatball-spoon-maker-steel 960028931158 and steam-hair-brush-3in1-beige 960018570171 moved 2% to 12% in one bulk_update_ads_bid_by_listing_id (both 200), GET-verified 12.0, cards 1d9df83f and 03f14f60 redeemed, listings.json and both product files synced, verify.py IN SYNC.",
    "goal": "feedback-runway"
   },
   {

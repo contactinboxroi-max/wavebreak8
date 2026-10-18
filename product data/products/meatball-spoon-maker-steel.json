@@ -85,7 +85,7 @@
   },
   "money": {
     "price": "16.49",
-    "promotedPct": 0.02,
+    "promotedPct": 0.12,
     "costBeforeTax": 7.84,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
   },
@@ -154,7 +154,7 @@
           ]
         }
       ],
-      "promotedPct": 0.02,
+      "promotedPct": 0.12,
       "_note": "LIVE 2026-10-07 (offer 303049479011). Built by products.py from product data/products/meatball-spoon-maker-steel.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 4d83ceb6 (owner: 'yes 1 to 5'), at a 2% ad. Stainless steel meatball spoon with scoop, look-alike of 178455605851 ($16.99, 3 in 36 days), category 20649 Cooking Utensils. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
     },
     "listingsOrder": 51,
