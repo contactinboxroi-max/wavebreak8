@@ -1,0 +1,199 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006153#4 x 12PCS Boxed",
+      "offer_sale_price": "33.99",
+      "sku_id": "12000060668156975",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "70.81",
+      "offer_bulk_sale_price": "33.99",
+      "sku_available_stock": 17,
+      "id": "14:200006153#4 x 12PCS Boxed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd46c505f6c084084a29281a1c61a3c9bs.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "4 x 12PCS Boxed",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006159#12PCS Boxed",
+      "offer_sale_price": "7.99",
+      "sku_id": "12000060668156974",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.99",
+      "offer_bulk_sale_price": "7.99",
+      "sku_available_stock": 24,
+      "id": "14:200006159#12PCS Boxed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Mixed Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S7548125f24d84306964e7a654e550119e.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12PCS Boxed",
+         "property_value_id": 200006159,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#2 x 12PCS Boxed",
+      "offer_sale_price": "19.45",
+      "sku_id": "12000060668156973",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "40.53",
+      "offer_bulk_sale_price": "19.45",
+      "sku_available_stock": 17,
+      "id": "14:200006151#2 x 12PCS Boxed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S22989e535b324a18bc603582b9de172eE.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2 x 12PCS Boxed",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#3 x 12PCS Boxed",
+      "offer_sale_price": "27.89",
+      "sku_id": "12000060668156976",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.10",
+      "offer_bulk_sale_price": "27.89",
+      "sku_available_stock": 16,
+      "id": "14:200006152#3 x 12PCS Boxed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S5e77909d72a04db3940512d65905747ar.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3 x 12PCS Boxed",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa5116cb3ae36445eadb99fa7381bf6c62.jpg",
+       "ali_member_id": 6003350532,
+       "media_id": 5000626012574,
+       "media_url": "https://video.aliexpress-media.com/play/5000626012574.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S9da6fe58fde34eedbeace94df97ec1215.jpg;https://ae01.alicdn.com/kf/Se609da3e2d824516875f1da8d898585ah.jpg;https://ae01.alicdn.com/kf/S67ffe5101bc8463bb99f5012b63e7a65B.jpg;https://ae01.alicdn.com/kf/S1d3610e2c4904cf2a715509a5f154ae3X.jpg;https://ae01.alicdn.com/kf/Sd7724a186b1d44478fc5b3eb4a9921542.jpg;https://ae01.alicdn.com/kf/Scf35488f962d4d02b14e7746fb3ec8662.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 7,
+    "package_length": 19,
+    "gross_weight": "0.777",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013240049388,
+    "sub_product_id": "{\"US\":3256813053734636}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"AMZ 3D Puffy Popcorn Pen Set Dimensional Popcorn Texture Pattern Enrich Drawn Images Layers Multi\u2011color DIY Art Craft Drawing Pens 1SET Boxed\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udf1eSpecifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Provide you with fast and free shipping\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Condition: 100% brand new and high quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Item Type: Multi\u2011color DIY Art Craft Drawing Pen \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Content: 1SET Boxed\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Shelf life: 3 Years\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udf1eHow to use:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705First shake the pen body and mix the paint evenly. Use this product to paint on the surface of the target material. After that, use a hair dryer to blow hot air for 3-5 minutes at a distance of about 20 cm from the paint. Then quickly approach to about 1 cm and continue heating for a few seconds. This can produce three-dimensional foaming effect, or naturally air dry to form a 3D foam texture.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udf1eNotice:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Please\u00a0store\u00a0in\u00a0a\u00a0cool\u00a0place\u00a0to\u00a0avoid\u00a0high\u00a0temperature\u00a0and\u00a0direct\u00a0sunlight.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Please\u00a0keep\u00a0this\u00a0product\u00a0out\u00a0of\u00a0the\u00a0reach\u00a0of\u00a0children.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Actual color may be slightly different from the image due to different monitor and light effect.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Please allow 1-3cm deviation due to manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1SET Boxed Multi\u2011color DIY Art Craft Drawing Pen \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9da6fe58fde34eedbeace94df97ec1215.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se609da3e2d824516875f1da8d898585ah.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S67ffe5101bc8463bb99f5012b63e7a65B.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1d3610e2c4904cf2a715509a5f154ae3X.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7724a186b1d44478fc5b3eb4a9921542.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scf35488f962d4d02b14e7746fb3ec8662.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1cd733950521499580cfdea3bbe598a3C.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se72d85c32e444645a5854dcbad85b2eaf.png\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S95317392f2ba40718e2c0eb9b0a703842.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0af742a5ddb74c91ac6faca4ac80c8b3R.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S891e09a5ee924c24871f491da6a6cc16K.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "3D Puffy Popcorn Pen Set Dimensional Popcorn Texture Pattern Enrich Drawn Images Layers Multi\u2011color DIY Art Craft Drawing Pens",
+    "evaluation_count": "0",
+    "sales_count": "53",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200379152,
+    "product_id": 3256813053734636,
+    "detail": "<p><br/></p><p><strong><span style=\"font-size:24px\">AMZ 3D Puffy Popcorn Pen Set Dimensional Popcorn Texture Pattern Enrich Drawn Images Layers Multi\u2011color DIY Art Craft Drawing Pens 1SET Boxed</span></strong></p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><br/></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\ud83c\udf1e</span><strong><span style=\"font-size:20px\">Specifications:</span></strong></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\u2705</span><span style=\"font-size:18px\">Provide you with fast and free shipping</span></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\u2705</span><span style=\"font-size:18px\">Condition: 100% brand new and high quality</span></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\u2705</span><span style=\"font-size:18px\">Item Type: Multi\u2011color DIY Art Craft Drawing Pen </span></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\u2705</span><span style=\"font-size:18px\">Content: 1SET Boxed</span></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\u2705</span><span style=\"font-size:18px\">Shelf life: 3 Years</span></p><p><br/></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\ud83c\udf1e</span><strong><span style=\"font-size:20px\">How to use:</span></strong></p><p><span style=\"font-size:18px\">\u2705First shake the pen body and mix the paint evenly. Use this product to paint on the surface of the target material. After that, use a hair dryer to blow hot air for 3-5 minutes at a distance of about 20 cm from the paint. Then quickly approach to about 1 cm and continue heating for a few seconds. This can produce three-dimensional foaming effect, or naturally air dry to form a 3D foam texture.</span></p><p><br/></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\ud83c\udf1e</span><strong><span style=\"font-size:20px\">Notice:</span></strong></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\u2705</span><span style=\"font-size:18px\">Please\u00a0store\u00a0in\u00a0a\u00a0cool\u00a0place\u00a0to\u00a0avoid\u00a0high\u00a0temperature\u00a0and\u00a0direct\u00a0sunlight.</span></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\u2705</span><span style=\"font-size:18px\">Please\u00a0keep\u00a0this\u00a0product\u00a0out\u00a0of\u00a0the\u00a0reach\u00a0of\u00a0children.</span></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\u2705</span><span style=\"font-size:18px\">Actual color may be slightly different from the image due to different monitor and light effect.</span></p><p><span style=\"background-color:rgb(239, 240, 241);color:rgb(31, 35, 41);font-size:16px;font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif\">\u2705</span><span style=\"font-size:18px\">Please allow 1-3cm deviation due to manual measurement.</span></p><div><br/></div><p><strong><span style=\"font-size:18px\">1SET Boxed Multi\u2011color DIY Art Craft Drawing Pen </span></strong></p></div></div></div></div><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9da6fe58fde34eedbeace94df97ec1215.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se609da3e2d824516875f1da8d898585ah.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S67ffe5101bc8463bb99f5012b63e7a65B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1d3610e2c4904cf2a715509a5f154ae3X.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7724a186b1d44478fc5b3eb4a9921542.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scf35488f962d4d02b14e7746fb3ec8662.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1cd733950521499580cfdea3bbe598a3C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se72d85c32e444645a5854dcbad85b2eaf.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S95317392f2ba40718e2c0eb9b0a703842.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0af742a5ddb74c91ac6faca4ac80c8b3R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S891e09a5ee924c24871f491da6a6cc16K.jpg\" slate-data-type=\"image\"/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 100002046,
+      "attr_value_id": 2467,
+      "attr_name": "Set Type",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 225918142,
+      "attr_value_id": 2467,
+      "attr_name": "Type of Wholesale",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105091104,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Shop1105093098 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83c70d17923495673797000",
+  "_trace_id_": "212a7b8d17923495673785513e103b"
+ }
+}

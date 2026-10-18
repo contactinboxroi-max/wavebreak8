@@ -1,0 +1,233 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175",
+      "offer_sale_price": "11.55",
+      "sku_id": "12000060806768412",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "25.67",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "11.55",
+      "sku_available_stock": 10,
+      "id": "14:175",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S248f005e6805471399b01256d88bb1fed.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:691",
+      "offer_sale_price": "11.55",
+      "sku_id": "12000060806768413",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "25.67",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "11.55",
+      "sku_available_stock": 10,
+      "id": "14:691",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S258b915c14b04f7ab27b2ef9ece4ccc0m.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:771",
+      "offer_sale_price": "11.49",
+      "sku_id": "12000060806768414",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "25.53",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "11.49",
+      "sku_available_stock": 10,
+      "id": "14:771",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S7e5f0a9486724e21b7dd760afec6f2c3H.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "11.49",
+      "sku_id": "12000060806768415",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "25.53",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "11.49",
+      "sku_available_stock": 10,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S192256a7239244e2ade5dbf6c02b203bJ.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000631578094.jpg",
+       "ali_member_id": 6000710507,
+       "media_id": 5000631578094,
+       "media_url": "https://video.aliexpress-media.com/play/5000631578094.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sa259cd4f56eb413cb66ee35f8e2670d7b.jpg;https://ae01.alicdn.com/kf/S8421b429567e4de29ec8e5e9e0947242a.jpg;https://ae01.alicdn.com/kf/S0cd94b0fcd6c4c138cf8b9f097ddb414t.jpg;https://ae01.alicdn.com/kf/S4ef9b9baec004aac8c736a1e16f46f1ab.jpg;https://ae01.alicdn.com/kf/S845c3d2b23164d7185574146938af281Y.jpg;https://ae01.alicdn.com/kf/Sd9b8a9b529d14a8aa722cbfe7e229070e.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 18,
+    "package_height": 15,
+    "package_length": 34,
+    "gross_weight": "0.265",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013293557131,
+    "sub_product_id": "{\"US\":3256813107242379}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\" Description:\\nFeatures:\\nThree In One Design: The winter hat combines a warm hat, face-mask, and neck gaiter to cover the head, face, and neck in cold weather.\\nDouble Layer Warmth: The soft fleece-lining and double layer construction help retain warmth and block cold wind during outdoor winter activities.\\nAdjustable Fit: The adjustable one size design provides a comfortable fit for most adults and supports convenient wear for both men and women.\\nOutdoor Use: The integrated winter head cover suits cycling, skiing, hiking, snow shoveling, commuting, and other cold weather activities.\\nSoft Daily-Comfort: The breathable fleece fabric feels soft against the skin and reduces the need for separate winter accessories during everyday wear.\\nSpecifications:\\nMaterial: Breathable Fleece Fabric\\nDesign: Three In One Hat, Face-Mask, and Neck Gaiter\\nFit: Most Adults\\nSuitable For: Men and Women\\nUse: Cycling, Skiing, Hiking, Snow Shoveling, Commuting, and Winter Outdoor Activities\\nInclude:\\n1 * Winter Cycling Hat Face-Mask Neck Gaiter\\nPackage Includes:\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S94bdd1717ecd4657b0ec8bd7c6ea295c7.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\" \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0b075de2a327412b8b745c39790b34e21.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\" \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S845c3d2b23164d7185574146938af281Y.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\" \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S248f005e6805471399b01256d88bb1fed.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\" \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S49b5074c737948fe90b33773da32b5cf3.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\" \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf338cb6e02a423f8d2100c3fa1f9717G.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\" \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2616905f3a0410b9273da0c1f3395e8Y.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\" \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa259cd4f56eb413cb66ee35f8e2670d7b.jpg\",\"style\":{}}}]}",
+    "subject": "Unisex Winter Balaclava Knit Hood - Windproof Mask with Drawstring, Motorcycle Riding Headgea Warm Knitted Cap Cold Weather",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000575,
+    "product_id": 3256813107242379,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"width: 920px; font-size: 12px;\">\n<div><span style=\"font-size:16px;font-weight:bold;\">Description:</span> </div>\n   \n    <p>Features:</p><p>Three In One Design: The winter hat combines a warm hat, face-mask, and neck gaiter to cover the head, face, and neck in cold weather.</p><p>Double Layer Warmth: The soft fleece-lining and double layer construction help retain warmth and block cold wind during outdoor winter activities.</p><p>Adjustable Fit: The adjustable one size design provides a comfortable fit for most adults and supports convenient wear for both men and women.</p><p>Outdoor Use: The integrated winter head cover suits cycling, skiing, hiking, snow shoveling, commuting, and other cold weather activities.</p><p>Soft Daily-Comfort: The breathable fleece fabric feels soft against the skin and reduces the need for separate winter accessories during everyday wear.</p><p></p><p></p><p>Specifications:</p><p>Material: Breathable Fleece Fabric</p><p>Design: Three In One Hat, Face-Mask, and Neck Gaiter</p><p>Fit: Most Adults</p><p>Suitable For: Men and Women</p><p>Use: Cycling, Skiing, Hiking, Snow Shoveling, Commuting, and Winter Outdoor Activities</p><p></p><p>Include:</p><p>1 * Winter Cycling Hat Face-Mask Neck Gaiter</p> <br>\n     <br>\n  </div>\n  <div style=\"font-size:16px;font-weight:bold;\">Package Includes:</div>\n   \n <div>  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S94bdd1717ecd4657b0ec8bd7c6ea295c7.jpg\" alt=\"\" name=\"img01\" >  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0b075de2a327412b8b745c39790b34e21.jpg\" alt=\"\" name=\"img01\" >  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S845c3d2b23164d7185574146938af281Y.jpg\" alt=\"\" name=\"img01\" >  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S248f005e6805471399b01256d88bb1fed.jpg\" alt=\"\" name=\"img01\" >  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S49b5074c737948fe90b33773da32b5cf3.jpg\" alt=\"\" name=\"img01\" >  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf338cb6e02a423f8d2100c3fa1f9717G.jpg\" alt=\"\" name=\"img01\" >  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2616905f3a0410b9273da0c1f3395e8Y.jpg\" alt=\"\" name=\"img01\" >  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa259cd4f56eb413cb66ee35f8e2670d7b.jpg\" alt=\"\" name=\"img01\" >  </div>\n  <div>\n  \t<img <=\"\" div=\"\"></div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 8154131,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 4388665,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Knit"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 362072,
+      "attr_name": "Item Type",
+      "attr_value": "cap"
+     },
+     {
+      "attr_name_id": 200000332,
+      "attr_value_id": 8848,
+      "attr_name": "Sport Type",
+      "attr_value": "cycling"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200001248,
+      "attr_name": "Pattern Type",
+      "attr_value": "Solid"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 1880804183,
+      "attr_name": "Type",
+      "attr_value": "Cycling Caps"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104123026,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Home -Supplies Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117923497027303243",
+  "_trace_id_": "21013cc017923497027285428e0d6f"
+ }
+}

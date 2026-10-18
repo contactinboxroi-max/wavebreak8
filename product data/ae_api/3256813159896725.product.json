@@ -1,0 +1,257 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10",
+      "offer_sale_price": "4.62",
+      "sku_id": "12000060943160986",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.51",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.62",
+      "sku_available_stock": 296,
+      "id": "14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S8a09bb1ee39242bb9ae1f74bc83cae08o.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175",
+      "offer_sale_price": "4.29",
+      "sku_id": "12000060943160985",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.53",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.29",
+      "sku_available_stock": 300,
+      "id": "14:175",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc7c7f0320b3c4f729fdbe6315d357373q.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "4.19",
+      "sku_id": "12000060943160984",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.19",
+      "sku_available_stock": 297,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S3777e88a89414383937bf21edd8f807dn.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "4.25",
+      "sku_id": "12000060943160983",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.66",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.25",
+      "sku_available_stock": 299,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S30c6ab85dcd14b76b0b510bddf62534aX.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S70013605017148a69edd50e4579ce0efS.jpg",
+       "ali_member_id": 6005868110,
+       "media_id": 5000636984512,
+       "media_url": "https://video.aliexpress-media.com/play/5000636984512.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S18c10c01ec70498b92117b6728c6298aH.jpg;https://ae01.alicdn.com/kf/S09bdcedcb54b4e5fb79ade53036af5c9I.jpg;https://ae01.alicdn.com/kf/Sf1fff2f9c6384080b45d2cde298e1940m.jpg;https://ae01.alicdn.com/kf/Sdc23b9afc30d4523b9df5bba8f027de0H.jpg;https://ae01.alicdn.com/kf/Scba81a13782a42a381b2119f405852d8N.jpg;https://ae01.alicdn.com/kf/Sb52bbea3997b43838cf49ed885857d2fY.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 2,
+    "package_length": 19,
+    "gross_weight": "0.044",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013346211477,
+    "sub_product_id": "{\"US\":3256813159896725}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb210b5c34fa64d788e21a9a1112aa821f.jpg\",\"style\":{\"width\":900,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S738f605adb5f43b9b8738e0a8cdd75f6v.jpg\",\"style\":{\"width\":800,\"height\":1066}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1fff2f9c6384080b45d2cde298e1940m.jpg\",\"style\":{\"width\":446,\"height\":471}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc23b9afc30d4523b9df5bba8f027de0H.jpg\",\"style\":{\"width\":458,\"height\":475}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfcd549ffecc847d49c6ed547f508880aa.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scba81a13782a42a381b2119f405852d8N.jpg\",\"style\":{\"width\":461,\"height\":486}}}]}",
+    "subject": "Old Man Ski Mask Novelty Winter Face Cover for Skiing Outdoor Parties Gifts Winter Funny Full Face Realistic with Neck Coverage",
+    "evaluation_count": "0",
+    "sales_count": "9",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000447,
+    "product_id": 3256813159896725,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb210b5c34fa64d788e21a9a1112aa821f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S738f605adb5f43b9b8738e0a8cdd75f6v.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1fff2f9c6384080b45d2cde298e1940m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc23b9afc30d4523b9df5bba8f027de0H.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfcd549ffecc847d49c6ed547f508880aa.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scba81a13782a42a381b2119f405852d8N.jpg\" slate-data-type=\"image\"/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 200002204,
+      "attr_name": "Material",
+      "attr_value": "Cotton Blends"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352505,
+      "attr_name": "Material",
+      "attr_value": "Acrylic"
+     },
+     {
+      "attr_name_id": 200000043,
+      "attr_value_id": 4100,
+      "attr_name": "Department Name",
+      "attr_value": "Adult"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "001"
+     },
+     {
+      "attr_name_id": 200006489,
+      "attr_value_id": 84,
+      "attr_name": "Applicable Scene",
+      "attr_value": "Outdoor"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 973,
+      "attr_value_id": 12208988521,
+      "attr_name": "Feature",
+      "attr_value": "Decorate\u00a0"
+     },
+     {
+      "attr_name_id": 200443303,
+      "attr_value_id": 1887,
+      "attr_name": "Applicable Season",
+      "attr_value": "Winter"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 4388665,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Knit"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001173,
+      "attr_name": "Item Type",
+      "attr_value": "Skullies & Beanies"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105834093,
+    "shipping_speed_rating": "4.3",
+    "communication_rating": "3.7",
+    "store_name": "God Of Wealth Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "3.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf014817923498046914046",
+  "_trace_id_": "2140da8b17923498046891893e0e4e"
+ }
+}
