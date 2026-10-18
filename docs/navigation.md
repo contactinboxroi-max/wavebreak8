@@ -10,13 +10,14 @@ warnings attached to each route. Read the entry for the work at hand, not the wh
   (do this BEFORE, gotchas prevent account damage) + `docs/building-kits.md` (scripts + pattern).
   **SINCE 2026-09-28 A NEW PRODUCT STARTS AS A PRODUCT FILE, AND NO NEW BUILDER SCRIPT IS
   WRITTEN (owner, `docs/owner-decisions.md` ELEVENTH): `python products.py new <key>`, fill it,
-  `python products.py build <key>`; read `product data/products/CONTEXT.md` first.** The rule
-  below is the older one for kits, kept as it was written:
-  **A NEW kit STARTS FROM `_templates/` (added 2026-08-16), never from a copy of the last kit's
-  builder.** `cp _templates/kit_apply.py <kit>_kit_apply.py` + `cp _templates/kit.json "product
-  data/kits/<kit>.json"`; both HARD-EXIT while any `REPLACE-ME` remains. Copying the previous
-  instance is how 21 kit specs ended up behind 16 live kits, and it silently carries that kit's
-  `guard_copy()` bans onto a kit they were never written for. Read `_templates/CONTEXT.md` first.
+  `python products.py build <key>`; read `product data/products/CONTEXT.md` first.** The older kit
+  rule (copy `_templates/kit_apply.py` into a new `<kit>_kit_apply.py` builder) is retired: no new
+  builder script is written, and `_templates/CONTEXT.md` keeps `kit_apply.py` only as the older
+  stamp. Its reason stands for every new product: start from the blank stamp, never from a copy of
+  another product's builder or file, because copying the previous instance is how 21 kit specs ended
+  up behind 16 live kits, and it silently carries that product's `guard_copy()` bans onto one they
+  were never written for. A research record still starts from `cp _templates/kit.json "product
+  data/kits/<key>.json"`. Read `_templates/CONTEXT.md` first.
 - Building/revising a listing video -> READ `docs/video.md`.
 - Strategy / store / promo decision, the Aug-4 conversion read, or "what's parked/done" -> READ
   `docs/strategy.md`.
@@ -54,19 +55,21 @@ warnings attached to each route. Read the entry for the work at hand, not the wh
 - "Should we test this", "was that result real", "what can we actually measure", or "test the
   design / niche / listing / promise" -> READ `docs/brand-testing.md` plus
   `product data/brand_ab.json`, and run `python _read_experiments.py` for what is due.
-  **The short version, and it exists to stop a repeat of the promoted-bid A/B:** only THREE
-  things can happen to a question. It can be TESTED (needs per-item metrics, which today means
-  Pinterest and nothing else), MEASURED (lane and sold data, read not tested), or it is a
-  JUDGMENT call (taste, picked by eye and written down). **eBay listing design is NOT testable
+  **The short version, and it exists to stop a repeat of the promoted-bid A/B:** only THREE things
+  can happen to a question. It can be TESTED (needs per-item metrics: the tests registered in
+  `product data/brand_ab.json` read Meta's per-post statistics and eBay's per-listing impressions;
+  both Pinterest tests closed unread on 2026-09-29, and Pinterest declined Standard access on
+  2026-10-05), MEASURED (lane and sold data, read not tested), or it is a JUDGMENT call (taste,
+  picked by eye and written down). **eBay listing design is NOT testable
   at any sample size, because eBay exposes no per-image metrics** - that is a capability limit,
   not a traffic limit. The arithmetic, and the kill condition every registered test needs, are
   in that doc.
 - "What does the store need today", "what has the agent actually done", or "is this repo's own
   governance sound" -> `python autopilot.py` (ranked candidates with the evidence, dry run by
-  default), `python journal.py --tail 20`, `python selfcheck.py` (exits 10 on a governance
-  failure). Anything about running unattended -> READ `docs/autonomy.md` plus the UNATTENDED
-  OPERATION section above. **It is SUPERVISED, and its activation date is a holding date, not an
-  authorization.**
+  default), `python journal.py --tail 20`, `python selfcheck.py` (exits 10 on a governance failure).
+  Anything about running unattended -> READ `docs/autonomy.md`. What may run without a yes is the
+  charter's dials (`python charter.py`). `autonomy.ACTIVATION` (2026-10-17) has passed; crossing it
+  armed only the open-ended `auto` dials, so the date by itself authorizes nothing.
 - Prices / net / landed per listing -> `listings.json` (never trust prose). Reorder detail ->
   `fulfillment.json`. **"Could we actually ship what we sold" -> `python order_path_audit.py`**
   (every live variation pushed through the real resolver, exit 1 on any problem). `fulfillment.json`
@@ -117,8 +120,9 @@ warnings attached to each route. Read the entry for the work at hand, not the wh
   the free lead-gen channels (lead magnet, content, partner outreach, referral, affiliate) for
   external traffic with free AI. **It is a source of
   HYPOTHESES, never evidence, and it authorizes nothing.** It copies no upstream text, because the
-  playbooks are all-rights-reserved; see `docs/vendor.md` for the decline record. **It is explicitly
-  NOT an exception to the CHANGE NOTHING UNTIL 2026-10-16 freeze**, and it says so itself.
+  playbooks are all-rights-reserved; see `docs/vendor.md` for the decline record. **It is NOT an
+  exception to the kits freeze (charter `kits-frozen`, to 2026-11-15) or to the build stop to
+  2026-11-15 in the root `CLAUDE.md`.**
 - **LEAN ON `route.py` WHERE IT FITS. Owner instruction, 2026-09-22, and it is a standing
   default rather than a one-off.** It was added because on 2026-09-22 Claude used the router
   ZERO times across a long session while reading the file twice, having filed it as plumbing
