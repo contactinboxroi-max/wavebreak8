@@ -665,6 +665,17 @@
    "last_read": null,
    "outcome": null,
    "goal": "orders-arrive"
+  },
+  {
+   "id": "cat-ball-recheck",
+   "due": "2026-11-01",
+   "what": "Recheck the 27 inch mesh cat ball: are there buyer reviews with photos yet, on AliExpress or eBay?",
+   "why": "Owner 'Skip the cat ball, recheck in two weeks' (2026-10-18). Card 3c20df77 (approved 'yes 1 and 2') was voided before publishing: every supplier photo is computer-made, the supplier's only real clip (5000644802406, warehouse, 8.4 s) cannot settle what ships (white hub on top, lower half possibly solid fabric, a white strip at a joint), and no seller had a review: 15 AliExpress listings found by image search, at most 29 sold, 0 reviews; sizes stated 70 or 68 cm on the same pictures. Our supplier was AE 3256813206610977 (Flawless Life Store), Black $10.69 + $5.47 YunExpress 7 to 14 days; eBay comp 147634014566 (ergfadv01) 4 sold from 2026-10-13 at $32.29.",
+   "then": "Read AliExpress review counts on the 15 listings (aliexpress_api.product on 3256813206610977 first; the others are in the 2026-10-18 commit d886f5a's ae_api reads) and the eBay comp seller's feedback for 147634014566 (Trading GetFeedback). If buyer photos show the same ball as the photos and reviews are good, re-run it through scout.py item 147634014566 and propose a new card at that day's price; if not, tell the owner it stays skipped. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "feedback-runway"
   }
  ]
 }
