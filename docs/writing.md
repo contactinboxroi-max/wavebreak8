@@ -26,12 +26,15 @@ the real finding, never simple words about a simpler finding.
 
 **SCOPE FIRST, BECAUSE THE SCOPE IS THE WHOLE POINT.** This governs what Claude WRITES: chat
 replies, buyer messages, listing copy, drafts, commit messages, docs it authors. **It does NOT
-govern this repo's existing evidence files.** `CLAUDE.md`, `docs/strategy.md`,
+govern this repo's existing evidence files.** `docs/strategy.md`,
 `docs/competitor-research.md` and the rest are deliberately dense, dated and repetitive, because
 each repetition is a measured finding and each caveat is a guard against a mistake already made
 once. **Do NOT "simplify" them, do NOT shorten them for readability, and do NOT treat a long
 paragraph as a style violation.** Cutting a caveat to make a sentence shorter deletes evidence,
 which is the opposite of the goal. If a file is hard to read, that is a known cost, not a defect.
+**One exception (owner "yes 3", 2026-10-18): a passage PROVEN no longer true, by the charter, the
+code or a newer dated note, is trimmed or removed rather than kept, leaving a pointer to what
+replaced it and every caveat that is still true. Never shorten for readability alone.**
 **PRECEDENCE: this section is a style rule and it loses to every safety rule above it.** It never
 shortens a dry-run, a `guard_copy()` ban, the honesty bar, a per-action confirm, a verifier, or
 the no-em-dash rule. It never makes a spec claim vaguer or friendlier than the truth. On an
