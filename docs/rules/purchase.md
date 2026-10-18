@@ -14,11 +14,10 @@ Guardrail 2 of the EXPANDED AUTONOMY rule in `every-write.md`:
 
 <!-- docs/rules.md lines 151-155 -->
 From the cloud-capability part of the EXPANDED AUTONOMY rule (`cloud-writes.md`):
-  - **AliExpress purchases/reorders are NOT, and no authorization changes it.** Carting needs a
-    rendered browser and there is none that can reach the network here (chromium is installed but
-    every navigation resets; measured 2026-08-05, details in the cloud-session section). A landed
-    cost or cart total cannot be confirmed from a cloud session at all, which trips guardrail 2's
-    own "if any guardrail cannot be evaluated, STOP and hand off".
+  - **A cloud session still cannot pay, and cannot build an AliExpress cart in a browser** (its
+    chromium reaches AliExpress, but the datacenter IP gets a CAPTCHA wall, `docs/environments.md`),
+    so a cart total is never confirmed from here, which trips guardrail 2's own "if any guardrail
+    cannot be evaluated, STOP and hand off".
   - **CORRECTED 2026-10-01 (owner "yes, build it"):** a cloud session CAN now create the order
     UNPAID through the API (`order_prep.py <buyer> --place`, then `--commit` on an approved
     SUPPLIER_ORDER card; `docs/fulfillment.md`). It still cannot pay, and the landed total is still
