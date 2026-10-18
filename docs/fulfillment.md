@@ -6,9 +6,11 @@ read, no credentials) and `python suppliers.py --live` (re-read every part throu
 AliExpress API). Every DEAD / ALIVE below is a DATED audit record, true on its date and not
 necessarily today. Added 2026-09-23, after this page's "NEITHER HAS A REPLACEMENT SOURCED"
 outlived the replacement by a day.
-- `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress
-  URL + cost + which variant to pick. `Aliexpress suppliers/Sets/<Kit>/` = clickable `.url`
-  shortcuts + `REORDER NOTES.txt`. Append a block per NEW listing.
+- `fulfillment.json` (root) = the reorder file every tool reads: ItemID -> tiers -> components ->
+  AliExpress URL + cost + which variant to pick. It is BUILT from each product file's registry row
+  (`registry.py`, 2026-10-01), so a NEW listing gets its block through its product file (`python
+  products.py new <key>`), never by hand. `Aliexpress suppliers/Sets/<Kit>/` = clickable `.url`
+  shortcuts + `REORDER NOTES.txt`.
 - **Choice-cart ship rule**: a SET = ONE Choice cart. Free ship only when subtotal clears the
   threshold. Threshold is SHIP-COUNTRY dependent: **US = $10** (confirmed live 2026-07-26 cart-tax
   test); IL context reads $12 (irrelevant - real dropship ships to US buyer). Under -> ~$1.99 flat
@@ -19,19 +21,21 @@ outlived the replacement by a day.
   OFFLINE half (identity, duplicate ids, cost drift, shared-part blast radius). It deliberately does
   NOT check liveness: a plain fetch against an AliExpress PDP returns an SPA shell that looks
   identical for a healthy item, a dead item and a redirect, so a fetch-based checker passes exactly
-  the failures that matter. **Liveness needs a RENDERED page, and there is now an automated route:
-  `python supplier_check.py --all --backend local` from the desktop.** The manual fallback is
-  Chrome MCP: navigate to `aliexpress.us/item/<id>.html?shipTo=US`, then compare the FINAL
-  `location.href` id against the requested one and confirm the variant you actually buy still
-  exists. **Sign in first, or the price it reports is the $1.09 new-shopper promo.**
+  the failures that matter. **Liveness is `python suppliers.py`'s answer** (the AliExpress API, read
+  daily; see the section below). A RENDERED page is still needed for what the API cannot see (a
+  redirect to a different product, the signed-in page): `python supplier_check.py --all --backend
+  local` from the desktop. The manual fallback is Chrome MCP: navigate to
+  `aliexpress.us/item/<id>.html?shipTo=US`, then compare the FINAL `location.href` id against the
+  requested one and confirm the variant you actually buy still exists. **Sign in first, or the price
+  it reports is the $1.09 new-shopper promo.**
   **`supplier_check.py` = the LIVE half, and AS OF 2026-09-21 IT IS PROVEN AGAINST REAL PAGES.**
   Modes: **`--checklist` (the manual check sheet with canonical URLs; needs no backend, no
   credential and no desktop, so it still works from the iPad)**, `--backend stub` (fixtures,
   proves the LOGIC only), **`--backend local` (persistent-profile chromium. THIS IS THE WORKING
   PATH: it ran a full 38-product live audit from the desktop on 2026-09-21, and the earlier
   "dead code until a desktop exists" note is obsolete)**, and `--backend browserless` (hosted
-  chromium; **CONSIDERED AND DECLINED 2026-08-16, see the iPad section for the rationale and the
-  revisit trigger**).
+  chromium; **CONSIDERED AND DECLINED 2026-08-16, the decision stands and needs no revisit;
+  rationale in docs/environments.md, BROWSERLESS**).
   **The local backend imports scrape.py rather than reimplementing it** and inherits the warm
   captcha profile, the US ship-to cookies and the webdriver masking that file already solved.
   It also uses `scrape.has_captcha`, so a captcha wall is reported as a FAILED READ instead of
@@ -65,12 +69,6 @@ outlived the replacement by a day.
   the price to that variant's. The `--checklist --top 4` sheet below still works and is still the
   phone-friendly route: confirm Black (pouch), 20ml (anti-fog), the four "Set Mount" colours
   (pro-dive base) and codes G/YY/R/L (kids set).
-  **PRICE AND VARIANT WERE DELIBERATELY NOT CHECKED. The audit was STOPPED here on purpose, not
-  abandoned.** Rationale: identity is the half that makes a kit unfulfillable and it passed, while
-  price drift only affects margin accuracy, and the 2026-08-02 audit already found several
-  components reading CHEAPER than recorded, so the drift is more likely in our favour. Resume with
-  `supplier_check.py --checklist --top 4` and confirm Black (pouch), 20ml (anti-fog), the four
-  "Set Mount" colours (pro-dive base) and codes G/YY/R/L (kids set).
   **The NEW trap that surfaced on the first attempt is worth knowing regardless:** the
   `www.aliexpress.us` links redirected the phone to **`ja.aliexpress.com`** with
   `gatewayAdapt=usa2jpn4itemAdapt`, i.e. the JAPANESE storefront quoting JPY with Japanese
@@ -88,8 +86,8 @@ outlived the replacement by a day.
   now. Found: **RFID wallet 3256806851912377 -> Cruise Essentials Kit 158117343063** ("this item
   is no longer available!") and **IPX8 pouch 3256809762426441 -> Adventure Dry Bag Kit
   158121294734** ("the page you requested can not be found"). Both are recorded in
-  `fulfillment.json`, and **NEITHER HAS A REPLACEMENT SOURCED**; the IPX8 pouch's own note names
-  a backup (TOPK, ~$4.59). `order_path_audit.py` still exits 0, because it checks that an order
+  `fulfillment.json` and were replaced on 2026-09-22 (see the correction below).
+  `order_path_audit.py` still exits 0, because it checks that an order
   RESOLVES, not that the supplier is alive, which is the split that tool's own footer states.
   **THE TWO ARE COMPLEMENTARY HALVES AND BOTH MUST PASS BEFORE AN ORDER IS REAL.**
   **CORRECTED 2026-09-23: "NEITHER HAS A REPLACEMENT SOURCED" STOPPED BEING TRUE ON 2026-09-22.**
@@ -134,8 +132,9 @@ outlived the replacement by a day.
   "Low Volume Diving Mask...") which looks alarming but is fine: identity holds and all 8 Mask
   Mount / Set Mount colour variants are still there. **Biggest concentration risk = floating pouch
   3256806677515929, now in SIX kits**; it was recorded under both id forms and is now normalised to
-  the canonical id. Low stock at audit, reconfirm at cart: RFID passport wallet ("Only 1 left"),
-  snorkel mouthpiece 3256809620554550 ("Only 3 left"). Several parts read CHEAPER than the recorded
+  the canonical id. Low stock at audit, reconfirm at cart: snorkel mouthpiece 3256809620554550
+  ("Only 3 left"). The RFID passport wallet flagged then went DEAD on 2026-09-21 and was replaced
+  (see above). Several parts read CHEAPER than the recorded
   landed (kids set, keeper, mouthpiece), so margins are conservative, not at risk.
 
 ### Order flow - trigger "get x's order ready to ship" (x = buyer username or name)
@@ -150,8 +149,10 @@ outlived the replacement by a day.
    `aliexpress.ds.order.create` and links it to the eBay order. **The owner pays it in AliExpress
    (Orders, Awaiting payment).** Nothing here can pay. It refuses an order already linked, one
    outside the US, a part whose option name matches more than one live option (record its
-   `skuId`), and anything the approved card did not show. Unproven until the first real one:
-   that it lands unpaid, and the reply's shape (read `product data/ae_api/<order>.order_create.json`).
+   `skuId`), and anything the approved card did not show. Proven on real orders: 2026-10-07 (eBay
+   12-15259-30044) and 2026-10-17 (eBay 08-15312-74280) were both created unpaid. Each reply is
+   saved to `product data/ae_api/<order>.order_create.json`, which is gitignored, so it exists only
+   where the order was placed.
    **By hand instead:** Claude drives AliExpress via Chrome MCP from the desktop: open each
    supplierUrl, pick variant, Add to Cart, ship-to = buyer address. **STOP at cart. Do NOT pay.**
 3. **Before the owner pays (since 2026-09-24, owner go):** `python order_prep.py x --cart=<cart
@@ -174,7 +175,8 @@ owner pays.**
 loads.** **WHICH SUPPLIERS ARE DEAD RIGHT NOW is `python suppliers.py`'s answer** (no
 credentials, prints the last recorded read; `store_status.py` carries its one-line summary),
 **A DEAD PART'S REPLACEMENT is `python backups.py`'s answer** (2026-09-28): a backup checked in
-advance per part, re-read with the parts every week, and `backups.py swap <part>` prints the
+advance per part, re-read with the parts every day (the 06:24 UTC supplier check runs `suppliers.py
+--live`), and `backups.py swap <part>` prints the
 exact change (it commits only after the owner's yes). Photos are matched by image file.
 `backups.py auto` makes the swap without a per-swap yes when the charter dial SUPPLIER_SWAP
 allows it: same photos, backup ALIVE, 12% floor (owner, NINTH amendment, from 2026-10-17).
@@ -202,8 +204,9 @@ new-shopper promo.**
    2026-09-23, token expires 2026-10-23, buys nothing, and its callback 404s on purpose):
    **`docs/aliexpress-api.md`**.
 -> AFTER AN ORDER IS BOUGHT: **`python order_guard.py`** (added 2026-09-24). `link` ties the eBay
-   order to its AliExpress order(s), `upload` puts the tracking on eBay (dry run by default; the
-   `--commit` is a per-action go and is UNPROVEN, see its docstring), and the daily check flags
+   order to its AliExpress order(s), `upload` puts the tracking on eBay (dry run by default;
+   `--commit` and the daily `--auto` upload under the charter's FULFILMENT dial, proven since
+   2026-10-01, see its docstring), and the daily check flags
    ship-by risk, stalled parcels, and anything near or past the latest delivery date eBay promised.
    **Commit `product data/order_links.json` to master right after a `link`**, or the daily routine
    cannot see it. The July 2026 order shipped with no tracking; this is the check that stops a repeat.
@@ -219,8 +222,10 @@ new-shopper promo.**
   **The item/group split bites here too.** On a multi-variation listing the variation AXES live
   on the per-SKU inventory item, NOT on the group (the group returns zero variants), so reading
   the group finds nothing and reading a made-up colour tests nothing.
-  **It cannot see whether the supplier page is still alive or still carries the variant.** That
-  is `supplier_check.py --checklist`, and the pair together is the whole fulfilment question.
+  **It cannot see whether the supplier page is still alive or still carries the variant.** Liveness
+  is `python suppliers.py` (the daily API read); the option and the signed-in page are
+  `supplier_check.py` (`--all --backend local` from the desktop, `--checklist` from a phone);
+  together with this audit that is the whole fulfilment question.
   **FOUND BY IT ON 2026-09-17, and it had been broken for weeks: `pick_tier` matched the Package
   Option against a HARDCODED phrase.** It tested for the literal "mask only" in both the option
   and the fulfillment tier label, while the LIVE value of that variation is "Mask + Mount Only",
