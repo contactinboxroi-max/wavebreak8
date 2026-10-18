@@ -654,6 +654,17 @@
    "outcome": "Done 2026-10-18: AliExpress 1123500714876963 shipped (parcel holds 'Color Name: O Shape Black' x1; AliExpress ETA 2026-10-28, inside eBay's 2026-10-29 to 2026-11-02). order_guard.py upload --commit sent GFUS01078806574976, carrier 'AliExpress Selection Standard': CompleteSale Ack Success, and the order re-read shows the tracking. The first real tracking upload from this store. Whether eBay validates that carrier name is still unknown (a Top Rated Seller gate, not the seller level). order_guard.py's daily check watches it to delivery.",
    "goal": "orders-arrive",
    "done": true
+  },
+  {
+   "id": "publish-followups-2026-10-18",
+   "due": "2026-10-18",
+   "what": "Read the delivery dates buyers see on the new laundry clip hanger (and the cat ball once live) and retry their volume discount",
+   "why": "Published 2026-10-18 before 07:00 UTC, when eBay's Browse reads for the day were used up, so the delivery-date check could not run; the volume discount PUT returned 200 but eBay dropped the new id (normal for a fresh listing).",
+   "then": "After 07:00 UTC: python -c \"import shipping_policy_apply as S; S.check_shown('960081943930', 14)\" (must read OK), then python volume_pricing_apply.py and, if it still lists + 960081943930, python volume_pricing_apply.py --commit (dial VOLUME_JOIN auto). Same for the cat ball's item id with 14 days. python products.py check <key> should then read 0 differences. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "orders-arrive"
   }
  ]
 }
