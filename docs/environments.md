@@ -252,7 +252,7 @@ live list is the routines tool's answer (`list_triggers`), never this paragraph.
   duties moved into the operator. The order check moved from 04:10 UTC into the operator's 08:49 UTC
   run, which sits well
   inside eBay's 2-day handling window.
-- ON THE CHEAPER MODEL `claude-haiku-4-5-20251001`: `AliExpress token renewal (weekly)`
+- ON THE CHEAPER MODEL `claude-haiku-5-5` (moved from `claude-haiku-4-5-20251001` on 2026-10-18, owner "12A", so a retired model cannot stop them; a routine's model changes only on the owner's explicit ask): `AliExpress token renewal (weekly)`
   trig_011d3fc4T2CyTJgDVWRyGUtp (run one script, push one vault, report) and `wavebreak8 supplier
   check (daily)` trig_01YHrKMyF6zDsQx4acpGbNxe (its steps are in its bullet below). Times are
   list_triggers' answer.
