@@ -71,9 +71,9 @@
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
   },
   "money": {
-    "price": "18.99",
+    "price": "20.99",
     "promotedPct": 0.02,
-    "costBeforeTax": 12.21,
+    "costBeforeTax": 13.64,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
   },
   "honesty": {
@@ -101,13 +101,13 @@
       "name": "Baseball cap carrier, hard shell, black with air holes",
       "supplierUrl": "https://www.aliexpress.us/item/3256811400991525.html",
       "option": "Color: Black with holes (sku 12000055994544817) (NOT Black rice letters)",
-      "cost": 10.22,
+      "cost": 11.65,
       "isChoice": true,
-      "note": "Stone's Store (store 1103576287), item as described 5.0, shipping 4.8, 700+ sold, 106 reviews at 4.9, read 2026-10-07. Option Black with holes, sku 12000055994544817, $10.22, stock 32, freight $1.99 from CN 8 to 12 days. Spec: Brand Name NONE, Material PA+PE."
+      "note": "Stone's Store (store 1103576287), item as described 5.0, shipping 4.8, 700+ sold, 106 reviews at 4.9, read 2026-10-07. Option Black with holes, sku 12000055994544817, $10.22, stock 32, freight $1.99 from CN 8 to 12 days. Spec: Brand Name NONE, Material PA+PE. Repriced 2026-10-18 to $20.99 (owner 'Yes 20.99', card e6dcfdcf): the API read that day put this option at $11.65, so cost is $11.65 + $1.99 freight = $13.64 before tax; the cart is still the authority."
     }
   ],
   "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
-  "cartRule": "One Choice cart, one item. $10.22 is over the $10 US free-ship threshold, but the freight read for this option on 2026-10-07 was $1.99; the cost uses $12.21. Plus the buyer-state sales tax at checkout.",
+  "cartRule": "One Choice cart, one item. $11.65 (API read 2026-10-18; $10.22 on 2026-10-07) is over the $10 US free-ship threshold, but the freight read for this option on 2026-10-07 was $1.99; the cost uses $13.64. Plus the buyer-state sales tax at checkout.",
   "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
   "supplierVideo": {
     "urls": [
@@ -132,9 +132,9 @@
       "tiers": [
         {
           "tier": "Single",
-          "price": "18.99",
-          "landed": 13.86,
-          "costBeforeTax": 12.21,
+          "price": "20.99",
+          "landed": 15.48,
+          "costBeforeTax": 13.64,
           "skus": [
             "CAP-CARRIER-CASE-BLACK"
           ],
@@ -153,7 +153,7 @@
       "groupKey": "",
       "tiers": [
         {
-          "tier": "Single, $18.99, SKU CAP-CARRIER-CASE-BLACK (offer 303140973011)",
+          "tier": "Single, $20.99, SKU CAP-CARRIER-CASE-BLACK (offer 303140973011)",
           "sku": "CAP-CARRIER-CASE-BLACK",
           "components": [
             {
@@ -161,11 +161,11 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256811400991525.html",
               "isChoice": true,
               "variantPick": "Color: Black with holes (sku 12000055994544817) (NOT Black rice letters)",
-              "cost": 10.22,
-              "note": "Stone's Store (store 1103576287), item as described 5.0, shipping 4.8, 700+ sold, 106 reviews at 4.9, read 2026-10-07. Option Black with holes, sku 12000055994544817, $10.22, stock 32, freight $1.99 from CN 8 to 12 days. Spec: Brand Name NONE, Material PA+PE."
+              "cost": 11.65,
+              "note": "Stone's Store (store 1103576287), item as described 5.0, shipping 4.8, 700+ sold, 106 reviews at 4.9, read 2026-10-07. Option Black with holes, sku 12000055994544817, $10.22, stock 32, freight $1.99 from CN 8 to 12 days. Spec: Brand Name NONE, Material PA+PE. Repriced 2026-10-18 to $20.99 (owner 'Yes 20.99', card e6dcfdcf): the API read that day put this option at $11.65, so cost is $11.65 + $1.99 freight = $13.64 before tax; the cart is still the authority."
             }
           ],
-          "cartRule": "One Choice cart, one item. $10.22 is over the $10 US free-ship threshold, but the freight read for this option on 2026-10-07 was $1.99; the cost uses $12.21. Plus the buyer-state sales tax at checkout."
+          "cartRule": "One Choice cart, one item. $11.65 (API read 2026-10-18; $10.22 on 2026-10-07) is over the $10 US free-ship threshold, but the freight read for this option on 2026-10-07 was $1.99; the cost uses $13.64. Plus the buyer-state sales tax at checkout."
         }
       ],
       "_note": "LIVE 2026-10-07 (offer 303140973011). Built by products.py from product data/products/cap-carrier-case-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card d2e099c2 (replaces 92a79a75, approved 'yes 1 to 5', whose title said EVA; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Hard shell cap carrier, black with air holes, look-alike of 377502047365 ($19.49, 3 in 19 days), category 22656. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 12 days; Expedited needs 11 or fewer since 2026-10-07).)."
