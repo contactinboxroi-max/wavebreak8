@@ -181,6 +181,12 @@
    "plain": "A listing that has sold stays KEEP while it has a sale within this many days. Past that, it goes back to fix steps.",
    "source": "docs/owner-decisions.md TENTH amendment, 2026-09-28",
    "review_on": "2026-11-15"
+  },
+  "auto_track_record_actions": {
+   "value": 10,
+   "plain": "Claude may suggest moving a kind of action from ask to auto only after at least this many actions of that kind in a row went through on the owner's yes, none undone or corrected by the owner afterwards, none causing a buyer complaint or an eBay problem, and only for an action a recorded command can put back exactly (a price, an ad rate, listing text). One that cannot be taken back, such as a buyer message, never qualifies this way. It is only a suggestion: the owner still decides, and the move gets a review date.",
+   "source": "docs/owner-decisions.md 2026-10-18, owner 'yes 10'",
+   "review_on": "2026-11-15"
   }
  },
  "freezes": [

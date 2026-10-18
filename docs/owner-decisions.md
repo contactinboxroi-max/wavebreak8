@@ -1290,3 +1290,12 @@ or video of the item, because nothing then shows what ships (the 27 inch cat bal
 was the case; about 4 of 549 eye-check rejections were of this kind). The owner said "yes 8b".
 Charter: the NEW_LISTING dial's text carries the rule; `docs/feedback-batch.md` step 3 points to it.
 It is an eye check, so no code changed.
+
+## 2026-10-18: what track record lets Claude suggest moving an action to auto (owner: "yes 10")
+System item 10. Until now every move from ask to auto was decided case by case in chat. Claude showed
+the owner each ask kind's record from tickets.jsonl (listing text 9 done on the owner's yes, end or
+republish 7, ad rates 6 with 4 more approved, prices 2, buyer messages 1) and proposed a rule; the
+owner said "yes 10". Charter limit `auto_track_record_actions` = 10: Claude may only SUGGEST the move,
+after 10 actions of that kind in a row on the owner's yes, none undone or corrected, none causing a
+buyer complaint or an eBay problem, and only for an action a recorded command can put back exactly.
+Nothing moved that day; listing text is the closest at 9.
