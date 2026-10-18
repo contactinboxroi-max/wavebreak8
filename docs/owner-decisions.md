@@ -1280,3 +1280,13 @@ report it. Claude showed the owner the listing (item 158137955003, $39.99, 75 da
 `kits-frozen` keys (15 kits stay frozen to 2026-11-15). `end_listing.py --dead-supplier --commit` ended it at
 2026-10-15 08:01 UTC under the LISTING_END_DEAD_SUPPLIER dial (card a9132d6d); GetItem reads Ended, its rows left
 listings.json and fulfillment.json, the volume discount dropped it, and `verify.py` reads IN SYNC after.
+
+## 2026-10-18: no product whose supplier pictures are all computer-made (owner: "yes 8b")
+System item 8 offered two rules for new products. Claude showed the owner that a "no reviews" rule
+would have blocked 2 of the 3 sales from 2026-09-24 (the funny-face balaclava and the heated steering
+wheel cover, both from suppliers with 0 reviews; 15 of 57 live suppliers had 0), and recommended only
+the second: no card for a product whose supplier pictures are all computer-made, with no real photo
+or video of the item, because nothing then shows what ships (the 27 inch cat ball, skipped that day,
+was the case; about 4 of 549 eye-check rejections were of this kind). The owner said "yes 8b".
+Charter: the NEW_LISTING dial's text carries the rule; `docs/feedback-batch.md` step 3 points to it.
+It is an eye check, so no code changed.

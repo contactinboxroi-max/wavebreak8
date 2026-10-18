@@ -167,6 +167,8 @@ rules; the code is how they are applied.
      description counts. A size shown only in a picture counts only if the description or another
      picture agrees and nothing in the record contradicts it. If there is neither, the size cannot
      be checked and the product does not pass.
+   - **At least one real photo or video of the item**: a product whose supplier pictures are all
+     computer-made does not pass (the charter's NEW_LISTING dial, owner "yes 8b", 2026-10-18).
    - **Nothing that is a brand, trademark or licence** (never "Rummikub"), no weapon parts,
      brand-compatible batteries, food, live plants or anything the listing would overclaim.
    - **Cost = item + freight, before sales tax.** The buyer's tax is not known until an order
