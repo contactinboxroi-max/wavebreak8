@@ -35,6 +35,7 @@ from pathlib import Path
 import charter
 import clock
 import goals as G
+import jobs_watch
 import journal
 import tickets
 
@@ -248,10 +249,16 @@ def main():
     view = render_owner if "--owner" in sys.argv[1:] else render
     print(view(today, src, results, open_cards, done_today(today), owner, fresh,
                coming_due(today, full=view is render_owner)))
+    try:
+        jobs = jobs_watch.summary()
+    except Exception as e:   # no git history here: say so, never read it as fine
+        jobs = f"could not read the job marks ({type(e).__name__})"
+    print(f"\nSCHEDULED JOBS\n- {jobs[:1].upper() + jobs[1:]}." if view is render_owner
+          else f"\nJOBS       {jobs}")
     if any(state == G.UNKNOWN for _, state, _ in results):
         return 1
     behind = any(state == G.BEHIND for _, state, _ in results)
-    return 10 if (behind or owner or fresh[0] or open_cards) else 0
+    return 10 if (behind or owner or fresh[0] or open_cards or not jobs.startswith("all")) else 0
 
 
 def selftest():

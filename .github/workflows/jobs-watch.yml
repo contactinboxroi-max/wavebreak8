@@ -1,0 +1,64 @@
+# Store jobs watch: runs on GitHub's scheduler, outside the Claude account, so a usage cap that
+# stops every Claude routine cannot stop it (owner, 2026-10-18). It reads git history only
+# (jobs_watch.py), opens one issue mentioning the owner when a job is overdue (GitHub emails it),
+# and closes it once every job has run again.
+name: Store jobs watch
+
+on:
+  schedule:
+    - cron: "7 13,22 * * *"   # 16:07 and 01:07 Israel time
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Open a test alert so the owner can confirm the email arrives"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 600
+      - id: check
+        run: |
+          set +e
+          python3 jobs_watch.py > report.txt
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+          cat report.txt
+      - uses: actions/github-script@v7
+        env:
+          RC: ${{ steps.check.outputs.rc }}
+          TEST: ${{ inputs.test }}
+        with:
+          script: |
+            const fs = require('fs')
+            const report = fs.readFileSync('report.txt', 'utf8').trim() || 'jobs_watch.py printed nothing.'
+            const { owner, repo } = context.repo
+            const TITLE = 'Store jobs did not run on time'
+            const open = (await github.rest.issues.listForRepo({ owner, repo, state: 'open', per_page: 100 }))
+              .data.filter(i => i.title === TITLE)
+            if (process.env.TEST === 'true') {
+              await github.rest.issues.create({ owner, repo, title: 'Test: store jobs alert',
+                body: `@${owner} This is a test of the alert for missed store jobs. If this reached your email, the alert works. You can close this note.\n\nToday's reading:\n\n${report}` })
+              return
+            }
+            if (process.env.RC !== '0' && !open.length) {
+              await github.rest.issues.create({ owner, repo, title: TITLE,
+                body: `@${owner} One or more store jobs have not run on time:\n\n${report}\n\n` +
+                  'Most likely the Claude account reached its usage limit, or a routine failed. ' +
+                  'Open a Claude session on the store and say "status" to see what is owed. ' +
+                  'If an order came in, its supplier order is due within 24 hours of the sale.\n\n' +
+                  'This note closes itself once every job has run again.' })
+            } else if (process.env.RC === '0') {
+              for (const i of open) {
+                await github.rest.issues.createComment({ owner, repo, issue_number: i.number,
+                  body: `All store jobs ran again:\n\n${report}` })
+                await github.rest.issues.update({ owner, repo, issue_number: i.number, state: 'closed' })
+              }
+            }
