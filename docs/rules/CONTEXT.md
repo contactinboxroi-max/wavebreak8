@@ -21,4 +21,6 @@ time-boxed to about 2026-09-15. What may run without a per-action yes is now the
 about what needs a yes, the charter is the live rule.
 
 Every line came from `docs/rules.md` unchanged; each block is headed by the line range it came
-from, and the ranges cover that file's rules exactly once, in order. Evidence: never shorten it.
+from, and the ranges cover that file's rules exactly once, in order. Since 2026-10-18 (owner "yes
+3") passages proven no longer true are trimmed, keeping every caveat that is still true
+(`docs/writing.md`); never shorten it for readability.
