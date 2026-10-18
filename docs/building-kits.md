@@ -4,29 +4,37 @@ READ THIS before creating a new kit, repricing, or doing an image/title/guarante
 Also READ docs/ebay-api.md (error codes + category validation).
 
 ## Apply-script pattern
-All `*_apply.py` scripts: dry-run default / `--stage` / `--commit`, with built-in GET-verify.
-`--commit` requires an explicit per-action "go" and the rehab velocity rule: one listing at a time.
-**It no longer has to be the owner at a Windows box.** The auto-mode classifier blocked live
-PUT/publish from a cloud session until 2026-08-05, when settings commit 045591b lifted it (proven
-on a promoted-bid round trip; see CLAUDE.md). Only the bid endpoint has actually been exercised,
-so treat the first `--commit` on any other endpoint as unproven and dry-run it first.
+All `*_apply.py` scripts: dry-run default / `--commit`, with built-in GET-verify (`--stage` exists
+only on the remaining builders).
+`--commit` requires an explicit per-action "go" and the velocity rule: one listing at a time.
+**It no longer has to be the owner at a Windows box.** A live `--commit` runs from a cloud session:
+proven on the bid endpoint, a full-replace inventory item PUT, an inventory item group and publishes
+(record: `docs/rules/cloud-writes.md`). Dry-run every `--commit` first, and treat the first one on
+any endpoint not yet exercised as unproven.
 
 ## Key scripts (all in root, inter-import by bare name, run from root)
 - `list.py` (import L) - core eBay API: `mint_access_token()`, `api(method,path,token,body)`.
 - `active_listings.py` (import A) - Trading helper `trading(call, token, xml_inner)` (returns raw
   string, NOT a tuple).
 - `verify.py` - read-only drift check (listings.json vs LIVE), profit table, exit 1 on drift.
-- `order_prep.py <x>` - read-only buyer -> supplier prep plan (`--all`, `--json`).
+- `order_prep.py <x>` - buyer -> supplier prep plan, read-only by default (`--all`, `--json`);
+  `--cart=` records an order's exact profit, `--place` dry-runs an UNPAID AliExpress order and
+  `--place --commit` creates it under the SUPPLIER_ORDER dial (`docs/fulfillment.md`). Paying stays
+  the owner's.
 - `dashboard.py` - local web dashboard (localhost:8000), listings + reorder links.
 - `analytics_report.py --days N` - read-only eBay Analytics getTrafficReport (views/impr/CTR/CVR/
   txn per listing). `analytics_scope_grant.py` = re-consent flow if scope drops.
 - `reprice_apply.py` / `title_apply.py <target>` - one-off live reprice / title (registry-driven,
   one target/run). `seo_enrich_aspects.py` - merge missing item specifics (non-destructive, skips
   variation axes, drops stale 0.0 weight to dodge 25709).
-- Per-kit builders and the one-off guarantee and image edits were DELETED 2026-09-29 (owner: "delete
-  old code"); git history keeps them. A new product starts as a product file (`products.py new`).
+- Per-kit builders (all but three) and the one-off guarantee and image edits (all but
+  `pro_complete_images_apply.py`) were DELETED 2026-09-29 (owner: "delete old code"); git history
+  keeps them. `beach_dry_kit_v4_apply.py`, `ski_snowboard_travel_kit_apply.py` and
+  `fishing_tool_kit_apply.py` stay only because other files name them: do not run them
+  (`docs/map/processes/CONTEXT.md`). A new product starts as a product file (`products.py new`).
 - Compose: `compose_*_images.py` (Pillow hero/value, all-EPS to dodge 25014), `eps_upload.py`
-  (image hosting: `upload_local` raw multipart / `upload_one` EPS-mirror a URL).
+  (`upload_one` EPS-mirrors a URL); a local file uploads with `upload_local` in
+  `pro_complete_images_apply.py`, which `products.py` imports.
 - Sourcing pipeline: `scrape.py` / `pipeline.py` / `dedupe.py` / `score.py`.
 
 ## Landed cost method (CONFIRMED 2026-07-17, ship-to US, checkout-confirm)
@@ -36,10 +44,10 @@ mouthpiece Blue $3.95. Prior fulfillment.json estimates were WRONG (stale list p
 import tax, summed per-item ship). Always confirm under US ship-to (prices HIGHER than ILS/3.7).
 
 ## Pricing
-Promoted uniform 12% (owner-set 2026-07-23, elevated to buy visibility while ranking builds; DIAL
-BACK toward 4% once traffic comes - revisit Aug-4). Beach at 4%. PLS Standard = pay-per-SALE ->
-higher % costs nothing until a sale lands. Per-listing in listings.json `promotedPct` (verify.py
-prints PROMO% + TRUE net). Pro Dive = ONE ItemID / 2 tiers -> one promoted rate covers both; Pro
+Ad rates are per listing in listings.json `promotedPct` (verify.py prints PROMO% + TRUE net); a new
+card's rate follows the charter's `new_product_default_ad` (12% where it still nets the new-product
+floor for a buyer at the highest US tax, else 2%). PLS Standard = pay-per-SALE -> higher % costs
+nothing until a sale lands. Pro Dive = ONE ItemID / 2 tiers -> one promoted rate covers both; Pro
 Mask is the margin floor. Net figures live in listings.json, do NOT copy elsewhere (drift risk).
 
 ## Folder layout
@@ -58,7 +66,7 @@ firebase*/            hosting/functions
 ```
 
 ## Environment
-Windows. Python + Pillow 11.3.0 + ffmpeg. Fonts: arialbd, arial, ariblk, impact, segoeuib,
-calibrib (Arial has NO checkmark glyph - draw checks with lines). eBay env = production. Chrome MCP
-logged into AliExpress as "liron", USD. AliExpress ship-to defaults to IL - force US via
+Which machine does what: `docs/environments.md` (cloud sessions run Linux; the font trap is there,
+and the brand fonts ship in `brand/fonts/`). eBay env = production. Arial has NO checkmark glyph -
+draw checks with lines. AliExpress ship-to defaults to IL - force US via
 `www.aliexpress.us/item/<id>.html?shipTo=US` and verify US context.
