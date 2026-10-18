@@ -59,8 +59,9 @@ Part of the EXPANDED AUTONOMY rule in `every-write.md`:
     active side, resolve a category, compose gallery and video, build the copy and the registry
     entries, dry-run every apply script, AND run the `--commit`. The work no longer has to be
     handed to the Windows box at the write boundary. **What did NOT change is that every commit
-    still needs its per-action confirm and still obeys the velocity cap** (max 2-3 store-wide
-    owner-facing actions/day, shared across publish and the growth sends). Show the specifics,
+    still needs its per-action confirm and still obeys the velocity limits** (one listing at a time;
+    new listings at most the charter's `new_listings_per_day`, 5, published one at a time; the
+    per-class daily caps and the store-wide cap of 18 in `autonomy.py`). Show the specifics,
     wait for the go, then run it. If a `--commit` IS ever denied again, report the exact denial
     text and stop; do not look for another route.
   - **eBay-API actions are therefore reachable from here END TO END** (publish/republish, promoted
@@ -72,9 +73,11 @@ Part of the EXPANDED AUTONOMY rule in `every-write.md`:
     title on the LISTING, ad 4303306508014 unchanged at 25%, campaign still 17, video_audit still
     15/16, verify.py IN SYNC). That second one matters more than the first: it is a full replace,
     the shape that can silently drop fields. **The `video_guard` FIRED on it and injected
-    a7d5864a19f0a62aae31608fffffd82f**, and the video survived. Still UNPROVEN from here: a PUT to
-    an inventory item GROUP, and publish/republish. Treat the first commit on each as unproven and
-    dry-run it.
+    a7d5864a19f0a62aae31608fffffd82f**, and the video survived. Since proven from a cloud session as
+    well: a PUT to an inventory item GROUP and publish (mop-holder-6-colors went live as group
+    158370028128 on 2026-09-30, and `products.py build --commit` has published from cloud sessions
+    since). Republish is still unproven from here. Treat the first commit on it, and on any other
+    endpoint not yet exercised, as unproven and dry-run it.
 
 <!-- docs/rules.md lines 156-157 -->
   Claude states the blocker per action rather than silently falling back to the old owner-runs-it
