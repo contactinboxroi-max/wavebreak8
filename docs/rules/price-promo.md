@@ -6,8 +6,9 @@ Read `every-write.md` first. Most of this is the dated record behind the current
 
 <!-- docs/rules.md lines 193-314 -->
 Continues the PROMOTE rule in `publish.md`: the ads, the closed 12% vs 25% A/B, volume pricing and the unpromoted exception.
-  **THE 12% vs 25% A/B IS CLOSED. ALL 17 ADS ARE BACK AT A UNIFORM 12%. DO NOT RE-RUN IT.** The
-  arm lists below are kept as the historical record, not as live state.
+  **THE 12% vs 25% A/B IS CLOSED. DO NOT RE-RUN IT.** All five test-arm listings are back at 12%;
+  each listing's live ad rate is its `promotedPct` in listings.json (`verify.py`). The arm lists
+  below are kept as the historical record, not as live state.
   **THE CAUSE WAS IDENTIFIED 2026-09-17 AND IT WAS NOT AN OUTSIDE AGENT.** The 2026-09-15 note
   here blamed "a SECOND AGENT (possibly deepseek)" with an undefined date, and said the dive-light
   title "appears in no file and no commit" (`git log -S` finds nothing). Both were wrong, and the
@@ -45,19 +46,16 @@ Continues the PROMOTE rule in `publish.md`: the ads, the closed 12% vs 25% A/B, 
   and `PIL`, which is what made them separable. DROPPED ON PURPOSE: both branches' `CLAUDE.md`
   hunks, branch B's `product data/promoted_bid_ab.json` (master carries the LATER 09-15 closure)
   and branch B's `listings.json` (already byte-identical to master).
-  **STILL OPEN, AND STILL A DECISION THE OWNER HAS NOT MADE: the autonomy stack itself.** About
-  3,600 lines (`autonomy.py`, `autopilot.py`, `selfcheck.py`, `write_gate.py`, `journal.py`,
-  `learn.py`, `metrics.py`, `clock.py`, `cred_health.py`), plus `product data/autonomy/`,
-  `docs/autonomy.md`, five `docs/map/` cards, and `docs/identity.md` and `docs/CONTEXT.md` (both
-  cite `autonomy.NEVER_CLAIM_BY_LISTING` or `selfcheck.py`, so they travel WITH the stack, not
-  alone). Its own commit says it would run the store unattended from **2026-09-19, which is two
-  days after this line was written and past the owner's own autonomy time-box that expired around
-  2026-09-15.** That is a POLICY decision about autonomy, not a code review, so it belongs to the
-  owner and is not a merge that any agent should make on its own.
+  **THE AUTONOMY STACK WAS AN OWNER DECISION, MADE THE SAME DAY (next paragraph).** About 3,600
+  lines (`autonomy.py`, `autopilot.py`, `selfcheck.py`, `write_gate.py`, `journal.py`, `learn.py`,
+  `metrics.py`, `clock.py`, `cred_health.py`), plus `product data/autonomy/` and `docs/autonomy.md`.
+  Taking it was a POLICY decision about autonomy, not a code review, so it belonged to the owner and
+  is not a merge that any agent should make on its own.
   **RESOLVED LATER THE SAME DAY, AND IN THE DEFERRED DIRECTION.** The owner gave the go to take the
-  code in but DEFER the arming, so the stack is now on master with `autonomy.ACTIVATION` moved
-  2026-09-19 -> **2026-10-17** and `mode()` reading SUPERVISED. See the UNATTENDED OPERATION section
-  above, which is now the authority on the status. Two things came out of the take worth keeping:
+  code in but DEFER the arming, so the stack landed on master with `autonomy.ACTIVATION` moved
+  2026-09-19 -> **2026-10-17**, a date that has since passed. What may run without a yes is the
+  charter's dials (`python charter.py`); unattended operation is `docs/autonomy.md`. Two things came
+  out of the take worth keeping:
   the activation date was hardcoded as a literal in the self-tests of three modules, so moving it
   silently turned every AUTONOMOUS-path assertion into a SUPERVISED one and `autopilot.py` failed on
   a cooldown window; they now DERIVE from `autonomy.ACTIVATION`. And the branch's copy of
@@ -71,14 +69,14 @@ Continues the PROMOTE rule in `publish.md`: the ads, the closed 12% vs 25% A/B, 
   DAY.** Even with a clean window the arms swing 50% week to week on counts that small, and the
   whole test arm produced 0 views and 0 sales over six weeks, so there was never anything
   downstream to measure. Weekly arm table in `product data/promoted_bid_ab.json`.
-  TEST arm WAS at **25%**, now 12% like everything else: snorkel-care 158086617150, cruise 158117343063, swim-buoy 158124328784,
-  scuba-mesh-gear-bag 158125441569, surf-changing-mat 158128630249 (which REPLACED adventure-drybag
-  158121294734, PULLED same day, see below). CONTROL arm stays 12%:
-  kayak-deck, dive-light, family-bundle, pool-swim, kids-snorkel. The other 6 are excluded from
-  both arms. **READ THE ARM BEFORE QUOTING ANY MARGIN**: the test arm nets **12.2-16.5%** under
-  the corrected fee model, against 25.2-29.4% at 12%. (Those ranges read 14.3-18.5% and 27-31%
-  before 2026-08-03. The arms were SELECTED on the old numbers, which is exactly why one member
-  had to come out.)
+  TEST arm WAS at **25%** (snorkel-care 158086617150, cruise 158117343063, swim-buoy 158124328784,
+  scuba-mesh-gear-bag 158125441569, surf-changing-mat 158128630249, which REPLACED adventure-drybag
+  158121294734, PULLED same day, see below); all five read 12% in listings.json today. CONTROL arm
+  was and stays 12%: kayak-deck, dive-light, family-bundle, pool-swim, kids-snorkel. The other 6
+  were excluded from both arms. During the test the test arm netted **12.2-16.5%** under the
+  corrected fee model, against 25.2-29.4% at 12%. (Those ranges read 14.3-18.5% and 27-31% before
+  2026-08-03. The arms were SELECTED on the old numbers, which is exactly why one member had to come
+  out.) Quote any margin today only from `verify.py` and listings.json.
   **adventure-drybag-kit 158121294734 WAS PULLED FROM THE TEST ARM 2026-08-03**, hours after the
   test went live: the corrected fee model puts it at 12.2% at a 25% bid, only 2.2 points over
   `promoted_bid_ab.MIN_MARGIN`. **surf-changing-mat-kit 158128630249 WAS SWAPPED IN** (the spare
@@ -102,16 +100,18 @@ Continues the PROMOTE rule in `publish.md`: the ads, the closed 12% vs 25% A/B, 
   Details, baseline, weekly arm impressions and the closure record are in
   `product data/promoted_bid_ab.json`. **The readout was DONE 2026-09-15 (13 days late) and the
   verdict is INCONCLUSIVE**, so there is nothing to revert and nothing to conclude.
-  **`promoted_apply.py` CANNOT change a bid. It is ADD-ONLY** and skips already-advertised
-  listings, so with all 16 enrolled it has nothing left to do for any of them. Bid changes go
-  through `promoted_bid_ab.py` (`bulk_update_ads_bid_by_listing_id`).
+  **`promoted_apply.py` CANNOT change a bid. It is ADD-ONLY** and skips already-advertised listings;
+  `products.py build --commit` calls its `add_ad` to put a new listing's ad on at the card's rate.
+  Bid changes go through `promoted_bid_ab.py` (`bulk_update_ads_bid_by_listing_id`).
   Volume pricing (buy 2=5% / 3+=10%) LIVE via
   volume_pricing_apply.py, promo 1616868090404@EBAY_US. Covered all **16** listings as of
   2026-08-01 (fishing-tool-kit 158144109700 enrolled that day; ski-snowboard-travel-kit
   158137955003 enrolled 2026-07-31; was 14 on 2026-07-28,
   was 7 before that - the script was create-only, so kits built after 2026-07-26 were never
-  enrolled; it now diffs coverage and PUTs the merged set). Re-run the dry-run after EVERY new
-  listing. **NO hand-editing any more (changed 2026-08-02): the target set is now COMPUTED from
+  enrolled; it now diffs coverage and PUTs the merged set). A new listing joins on its own:
+  `listing_events.py sync` (which publishing calls, and the daily operator runs) adds it under the
+  charter's VOLUME_JOIN dial when the volume guard passes it; a PRICING freeze still wins. **NO
+  hand-editing any more (changed 2026-08-02): the target set is now COMPUTED from
   listings.json by `wanted_ids()`, so a kit is picked up the moment it lands in the registry.** The
   old hardcoded LISTING_IDS was a standing trap (an un-appended kit was invisible and the script
   falsely reported full coverage) and is kept only as a comment. Reconciliation is now ADD +
@@ -122,9 +122,6 @@ Continues the PROMOTE rule in `publish.md`: the ads, the closed 12% vs 25% A/B, 
   units can still be more dollars. A naive 6% test refused pro-dive on 2026-08-02 at "5.4%" when a
   3-unit order there nets $9.30 vs $7.15 for a single sale. The guard is now: unit net must stay
   above $0.50 at the deepest tier, AND a deepest-tier order must not net less than one single sale.
-  **ONE deliberate exception: neck fan 156815585795 is LIVE but UNPROMOTED** (ad 3392772440014
-  removed 2026-07-29 via `unpromote.py --commit`, campaign 18 -> 17 ads). Do NOT "fix" that by
-  re-promoting it. It has no working supplier, so promoted placement under COST_PER_SALE costs
-  nothing but exists purely to raise the odds of a sale that cannot be shipped. `unpromote.py`
-  is the reverse of promoted_apply.py; both are reversible. See docs/strategy.md "Living with
-  option B".
+  The neck fan 156815585795, once the one deliberate live-but-unpromoted listing (it had no working
+  supplier), was ended on 2026-10-01 (owner; `docs/owner-decisions.md`). `unpromote.py` is the
+  reverse of promoted_apply.py; both are reversible.
