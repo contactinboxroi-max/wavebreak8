@@ -1,22 +1,14 @@
 <!-- Moved out of the root CLAUDE.md on 2026-09-22 by the ICM restructure, VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All **17** tracked kits are promoted and, as of **2026-09-18, all at a uniform 12%**
-(live-counted 2026-09-15: 17 of 17 ads read 12.0%, every adId identical to the ones recorded
-here; fishing pliers 4402104234014 was created at 12% on 2026-09-18. The kayak seat's ad
-4402179419014 is GONE: that listing ENDED 2026-09-22 and eBay auto-removed its ad, the same
-behaviour the towels showed on 2026-08-02, so do NOT run unpromote.py as part of an end). The non-uniform 25% period ran 2026-08-03 to some unknown date and is over. See the
-PROMOTE rule above for why, and do NOT restore the 25% arm expecting the old reading to still
-apply. Campaign total = **18 ads**, live-counted 2026-09-22 (17 kits + exactly one untracked
-legacy, sunglasses 157162832377 adId 3616755726014; 17 at the 2026-09-15 recount, +2 when the
-kayak seat and fishing pliers were added 2026-09-18, -1 when the kayak seat ENDED 2026-09-22);
-scuba adId 4303306508014.
-It got there by subtraction: the two towels ENDED 2026-08-02 and eBay auto-removed their ads,
-then `unpromote.py 156815585795 --commit` removed the neck fan's re-promoted ad 4312569263014.
-Newest kit ads: fishing pliers 158307060803 = 4402104234014 (2026-09-18), kayak seat
-158306856637 = 4402179419014 (2026-09-18), fishing 158144109700 =
-4312243283014 (2026-08-01), beach v4 158144213253 =
-4312039647014 (2026-08-02), ski 158137955003 = 4309795401014 (2026-07-31).
+All **15** kits are promoted at a uniform 12% and frozen to 2026-11-15 (charter `kits-frozen`);
+every listing's promoted rate is `promotedPct` in `listings.json`, never quoted from prose. Ending a
+listing auto-removes its ad (the towels 2026-08-02, the kayak seat 2026-09-22), so do NOT run
+unpromote.py as part of an end. The non-uniform 25% period ran 2026-08-03 to some unknown date and
+is over; see the PROMOTE rule (`docs/rules/price-promo.md`, the closed 12% vs 25% A/B) for why, and
+do NOT restore the 25% arm expecting the old reading to still apply. Kit ad IDs on record: fishing
+158144109700 = 4312243283014 (2026-08-01), beach v4 158144213253 = 4312039647014 (2026-08-02), scuba
+adId 4303306508014.
 **Count the ads live before quoting a total here.** This line has drifted every time a listing
 ended, because ending removes an ad without any script in this repo running.
 beach-dry-set-v4 158144213253 is fully enrolled as of 2026-08-02: promoted (adId 4312039647014 @
@@ -39,11 +31,12 @@ the pro-dive price-cut readout (moved to 2026-11-15 with the kit freeze, owner 2
 **SINCE 2026-09-24 (owner "yes, switch them") THE GUARD JUDGES A BUYER AT THE HIGHEST US TAX** (charter
 `buyer_tax_ceiling`, from each tier's `costBeforeTax`). It then also refuses **dive-nav-kit** (a 3-unit order
 nets $2.47, less than a single sale at $2.99) and **pool-swim-kit** (a 3-unit order nets $1.25, less than a
-single sale at $1.89), and pro-dive reads -$3.41 a unit at 10% off. All three stay enrolled (the script never un-enrols an active listing, and the 16 kits
-are frozen to 2026-11-15 since the owner's 2026-09-29 extension); their refusal lines are expected. They are for the owner's 2026-11-15 decision on the kits, not a new ask.
-**VIDEO STATE, live-audited 2026-08-02 by `python video_audit.py`: 15 of 16 carry video.** Run that
-script, never trust prose or video_ids.json alone. The only one without is ski-snowboard-travel-kit
-158137955003, nothing built, deliberate (seasonal, parked).
+single sale at $1.89), and pro-dive reads -$3.41 a unit at 10% off. All three stay enrolled (the
+script never un-enrols an active listing, and the 15 kits are frozen to 2026-11-15 since the owner's
+2026-09-29 extension; the ski bag left the freeze and was ended 2026-10-15); their refusal lines are
+expected. They are for the owner's 2026-11-15 decision on the kits, not a new ask.
+**VIDEO STATE: how many listings carry a video is `python video_audit.py`'s answer.** Run that
+script, never trust prose or video_ids.json alone.
 **PROGRAMMATIC ATTACH NOW WORKS. Stop routing attaches through Seller Hub.** The old "no
 programmatic attach path exists" finding was half wrong. Trading ReviseItem does still refuse
 Inventory-API listings, but the Sell Inventory API carries `videoIds` and it is NOT inert on an
@@ -54,8 +47,9 @@ c16e0e8319f0a1c0c162a0f6ffff59fa on the listing. verify.py stayed IN SYNC (video
 no price or offer touched). Flow is now `video_upload.py <job> --stage`, then `video_attach.py <job>`
 dry-run, then owner `--commit`. **Single-SKU listing -> `product.videoIds` on the inventory ITEM.
 Multi-variation listing -> TOP-LEVEL `videoIds` on the inventory item GROUP** (a group has no
-product wrapper; eBay propagates a group change to the live listing). The GROUP path is the proven
-one; the single-SKU path is written and dry-run-clean but has still never sent a PUT. Both are FULL
+product wrapper; eBay propagates a group change to the live listing). Both paths are proven: the
+GROUP path 2026-08-02, the single-SKU `product.videoIds` path 2026-09-16 (200 on all five once
+`drop_bad_weight` handled 25709, below). Both are FULL
 REPLACE, so video_attach.py GETs the live resource, adds one key, PUTs that back, and refuses to
 write if the GET fails. **`videoIds` round-trip on GET is INCONSISTENT and tells you nothing.** The old rule here said it
 round-trips "only if the API set it". **That is WRONG, measured 2026-08-02 across all 16 tracked
@@ -66,8 +60,8 @@ Only Trading GetItem speaks to the LISTING. A 204 is not proof either. Read the 
 **THE RISK THAT FOLLOWS: an echo-the-GET full replace can omit a videoIds the listing really has,
 and a full replace erases anything absent from the body.** GUARDED CENTRALLY as of 2026-08-02 by
 `video_guard.py`, hooked into `list.api()`, which injects the staged videoId from video_ids.json
-into any PUT to an inventory item or group. That covers all 66 scripts routing through `api()` in
-one edit (re-counted 2026-09-22); video_attach.py and aspects_apply.py use requests directly and
+into any PUT to an inventory item or group. That covers every script routing through `api()` in one
+edit; video_attach.py and aspects_apply.py use requests directly and
 already handle it. The
 guard never overwrites a DIFFERENT video already in the body (that is a decision, not a repair), no-ops
 on unknown SKUs so pre-publish creates are untouched, and is wrapped so it can never fail a call.
