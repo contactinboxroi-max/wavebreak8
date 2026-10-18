@@ -1,0 +1,235 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#1 pcs",
+      "offer_sale_price": "8.75",
+      "sku_id": "12000060241685171",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.02",
+      "offer_bulk_sale_price": "8.75",
+      "sku_available_stock": 98,
+      "id": "14:29#1 pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sadfa1f3697d045dc80d1cef2a49af0ba3.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 pcs",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1063#4 pcs",
+      "offer_sale_price": "37.49",
+      "sku_id": "12000060241685174",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "79.77",
+      "offer_bulk_sale_price": "37.49",
+      "sku_available_stock": 100,
+      "id": "14:1063#4 pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Navy Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc87ae0232ae349e0a08dbd6c08246609w.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "4 pcs",
+         "property_value_id": 1063,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#2 pcs",
+      "offer_sale_price": "21.85",
+      "sku_id": "12000060241685172",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "46.49",
+      "offer_bulk_sale_price": "21.85",
+      "sku_available_stock": 99,
+      "id": "14:175#2 pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S62cdeff0b0494a3596a1d4702016e377W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2 pcs",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#3 pcs",
+      "offer_sale_price": "30.09",
+      "sku_id": "12000060241685173",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "64.02",
+      "offer_bulk_sale_price": "30.09",
+      "sku_available_stock": 99,
+      "id": "14:173#3 pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S3257ffa295b247699855d4190d96eac3a.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3 pcs",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S31930d42c9664412a4da0ab050a0f4d5c.jpg",
+       "ali_member_id": 6002383394,
+       "media_id": 5000611138916,
+       "media_url": "https://video.aliexpress-media.com/play/5000611138916.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S022950db039443b18c5ab82cf14da270w.jpg;https://ae01.alicdn.com/kf/S1fb5965ccd544135b52e2494aff344e8V.jpg;https://ae01.alicdn.com/kf/S64d108a95d8b44579f759cec92e23c36g.png;https://ae01.alicdn.com/kf/Sac430735f96549f7bc5858aa7d114489l.jpg;https://ae01.alicdn.com/kf/S5e7d61a37dfd41baa04b317cd59bf47cn.jpg;https://ae01.alicdn.com/kf/S7cb5343b8f184a9dbfb3fe8fb512e721R.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 3,
+    "package_length": 20,
+    "gross_weight": "0.202",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013108832029,
+    "sub_product_id": "{\"US\":3256812922517277}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u2728 Puffy Paint Pen Set | Heat-Activated 3D Art\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udd27 Key Ingredients: Acrylate Thermal Expansion Emulsion (expands with heat), Water-Based Colorants (vibrant shades), Glycerin (smooth flow).\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2728 Benefits: Expands when heated for a fluffy, 3D textured finish. Smooth, bleed-resistant ink adheres well to paper, plastic, and glass.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udccc How to Use: Draw with the pen, then hold a hairdryer about 20cm away and blow hot air for 3\u20135 minutes. Move closer to 1cm and heat for a few more seconds to activate the puff effect.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Heat, expand, and create\u20143D art made easy and fun.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb02f08d823fa4abd9e2a51b3f18c6ecck.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa32c02dce9cc48aa888849d4bf10aeaad.png\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sea3f7241adfa442a9bdb7f68d9175ab4C.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S64d108a95d8b44579f759cec92e23c36g.png\",\"style\":{\"width\":4096,\"height\":4096}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5e7d61a37dfd41baa04b317cd59bf47cn.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7cb5343b8f184a9dbfb3fe8fb512e721R.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sac430735f96549f7bc5858aa7d114489l.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "3D Fluffy Popcorn Bubble Pen Multifunctional Foam Magic Drawing Marker Pens Fun Graffiti Art Supplies Gift for Children Students",
+    "evaluation_count": "1",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 21110711,
+    "product_id": 3256812922517277,
+    "detail": "<p><span style=\"font-size:22px\">\u2728 Puffy Paint Pen Set | Heat-Activated 3D Art</span></p><br/><p><span style=\"font-size:22px\">\ud83d\udd27 Key Ingredients: Acrylate Thermal Expansion Emulsion (expands with heat), Water-Based Colorants (vibrant shades), Glycerin (smooth flow).</span></p><br/><p><span style=\"font-size:22px\">\u2728 Benefits: Expands when heated for a fluffy, 3D textured finish. Smooth, bleed-resistant ink adheres well to paper, plastic, and glass.</span></p><br/><p><span style=\"font-size:22px\">\ud83d\udccc How to Use: Draw with the pen, then hold a hairdryer about 20cm away and blow hot air for 3\u20135 minutes. Move closer to 1cm and heat for a few more seconds to activate the puff effect.</span></p><br/><p><span style=\"font-size:22px\">Heat, expand, and create\u20143D art made easy and fun.</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb02f08d823fa4abd9e2a51b3f18c6ecck.jpg\" slate-data-type=\"image\"/><span style=\"font-size:22px\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa32c02dce9cc48aa888849d4bf10aeaad.png\" slate-data-type=\"image\"/><span style=\"font-size:22px\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sea3f7241adfa442a9bdb7f68d9175ab4C.jpg\" slate-data-type=\"image\"/><span style=\"font-size:22px\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S64d108a95d8b44579f759cec92e23c36g.png\" slate-data-type=\"image\"/><span style=\"font-size:22px\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5e7d61a37dfd41baa04b317cd59bf47cn.jpg\" slate-data-type=\"image\"/><span style=\"font-size:22px\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7cb5343b8f184a9dbfb3fe8fb512e721R.jpg\" slate-data-type=\"image\"/><span style=\"font-size:22px\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sac430735f96549f7bc5858aa7d114489l.jpg\" slate-data-type=\"image\"/><span style=\"font-size:22px\"></span></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200001249,
+      "attr_value_id": 200008633,
+      "attr_name": "Package Quantity",
+      "attr_value": "12 Colors/Box"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441752162,
+      "attr_name": "Origin",
+      "attr_value": "AT(Origin)"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200001257,
+      "attr_value_id": 200008668,
+      "attr_name": "Color Quantity",
+      "attr_value": "12 colors"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007512,
+      "attr_name": "Type",
+      "attr_value": "Art Marker"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 1",
+      "attr_value": "Journal craft"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 2",
+      "attr_value": "Notebook"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 3",
+      "attr_value": "Greeting card"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 4",
+      "attr_value": "Doodle & Graffiti"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 5",
+      "attr_value": "DIY ornament"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104754107,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.4",
+    "store_name": "Tuozerui222 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.2"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a745617923507207923623",
+  "_trace_id_": "2102f1cd17923507207898270e0efb"
+ }
+}

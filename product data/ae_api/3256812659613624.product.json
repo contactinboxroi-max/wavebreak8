@@ -1,0 +1,114 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:-1;200007763:201336106",
+      "offer_sale_price": "102.89",
+      "sku_id": "12000059520048352",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "395.73",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "102.89",
+      "sku_available_stock": 497,
+      "id": "14:-1;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "60inch",
+         "sku_image": "https://ae01.alicdn.com/kf/S823997df923148efbdf6d06313cb65b0K.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": -1,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sa3d53b27d3c24e3abab8aa91f06824c1m.png;https://ae01.alicdn.com/kf/Scc8923922fb64da0b1e48e4f883b309dx.png;https://ae01.alicdn.com/kf/Sf54e3142928c4c07b18e9ae75a922c1fs.jpg;https://ae01.alicdn.com/kf/Sd8cfc3c963234ba69d09168031622a1bC.jpg;https://ae01.alicdn.com/kf/Se0320926cdcd46f2be26c97958d3691cM.jpg;https://ae01.alicdn.com/kf/Sb1fadd06ff7d46589b8e3f983d3a309ae.jpg;https://ae01.alicdn.com/kf/S80a74fcd6f094fe3b267cdb1af2a3edeg.jpg;https://ae01.alicdn.com/kf/S823997df923148efbdf6d06313cb65b0K.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 40,
+    "package_height": 20,
+    "package_length": 180,
+    "gross_weight": "40.0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012845928376,
+    "sub_product_id": "{\"US\":3256812659613624}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scc8923922fb64da0b1e48e4f883b309dx.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf54e3142928c4c07b18e9ae75a922c1fs.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Heavy Duty Storage Solution\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This 5-tier storage shelving unit is designed to help organize garages, warehouses, workshops, kitchens, pantries, basements, and other storage areas. Made of high-quality SPCC carbon steel with a corrosion-resistant powder-coated finish, it provides durable performance for daily storage needs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3000 LBS Total Load Capacity\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The heavy-duty metal shelving unit supports up to 3000 lbs in total, with each shelf holding up to 600 lbs. It is suitable for storing tools, seasonal inventory, bulk supplies, and various household or commercial items.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Adjustable Shelf Heights\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The adjustable shelving system allows you to customize the shelf positions according to different storage requirements. Easily adjust the shelf heights to accommodate items of different sizes, from small tools to larger items.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Flexible Storage Configuration\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The shelving unit can be reconfigured into two separate storage racks for different organization needs. The included 16 rubber foot pads help protect floors from scratches and provide stable placement on different surfaces.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy Assembly Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Featuring a press-to-assemble structure with pre-marked parts and clear instructions, this storage shelving unit can be assembled without complicated tools or technical expertise.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se0320926cdcd46f2be26c97958d3691cM.jpg\",\"style\":{\"width\":1464,\"height\":1464}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S80a74fcd6f094fe3b267cdb1af2a3edeg.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1fadd06ff7d46589b8e3f983d3a309ae.jpg\",\"style\":{\"width\":1436,\"height\":1436}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Information\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Metal (SPCC Carbon Steel)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Mounting Type: Floor Mount\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Number of Shelves: 5 Tiers\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shelf Type: Tiered Shelf\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Load Capacity: 3000 lbs Total (600 lbs per Shelf)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Dimensions: 60.24\\\"D x 24.21\\\"W x 71.38\\\"H\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shape: Rectangular\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Style: Industrial\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Finish Type: Powder Coated\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Black\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Included Accessories: 16 Rubber Foot Pads\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable For: Garage, Kitchen, Pantry, Basement, Warehouse, Workshop, Retail Space\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S823997df923148efbdf6d06313cb65b0K.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Includes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x 5-Tier Storage Shelving Rack\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"16 x Rubber Foot Pads\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Installation Instruction Manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Industrial Heavy Duty Metal Storage Shelves 5 Tier Adjustable Boltless Rack, 60x24x72 Inch Steel Shelving Unit with 3000 LBS Capacity, Garage Storage Organizer for Tools, Supplies, Kitchen Pantry, Basement and Workshop",
+    "evaluation_count": "0",
+    "sales_count": "9",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100007492,
+    "product_id": 3256812659613624,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scc8923922fb64da0b1e48e4f883b309dx.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf54e3142928c4c07b18e9ae75a922c1fs.jpg\" slate-data-type=\"image\"/></p><h3 class=\"PDq2pG_selectionAnchorContainer\"><strong>Product Description</strong></h3><p><strong>Heavy Duty Storage Solution</strong><br/>This 5-tier storage shelving unit is designed to help organize garages, warehouses, workshops, kitchens, pantries, basements, and other storage areas. Made of high-quality SPCC carbon steel with a corrosion-resistant powder-coated finish, it provides durable performance for daily storage needs.</p><p><strong>3000 LBS Total Load Capacity</strong><br/>The heavy-duty metal shelving unit supports up to 3000 lbs in total, with each shelf holding up to 600 lbs. It is suitable for storing tools, seasonal inventory, bulk supplies, and various household or commercial items.</p><p><strong>Adjustable Shelf Heights</strong><br/>The adjustable shelving system allows you to customize the shelf positions according to different storage requirements. Easily adjust the shelf heights to accommodate items of different sizes, from small tools to larger items.</p><p><strong>Flexible Storage Configuration</strong><br/>The shelving unit can be reconfigured into two separate storage racks for different organization needs. The included 16 rubber foot pads help protect floors from scratches and provide stable placement on different surfaces.</p><p><strong>Easy Assembly Design</strong><br/>Featuring a press-to-assemble structure with pre-marked parts and clear instructions, this storage shelving unit can be assembled without complicated tools or technical expertise.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se0320926cdcd46f2be26c97958d3691cM.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S80a74fcd6f094fe3b267cdb1af2a3edeg.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1fadd06ff7d46589b8e3f983d3a309ae.jpg\" slate-data-type=\"image\"/></p><h3><strong>Product Information</strong></h3><ul><li><p>Material: Metal (SPCC Carbon Steel)</p></li><li><p>Mounting Type: Floor Mount</p></li><li><p>Number of Shelves: 5 Tiers</p></li><li><p>Shelf Type: Tiered Shelf</p></li><li><p>Load Capacity: 3000 lbs Total (600 lbs per Shelf)</p></li><li><p>Product Dimensions: 60.24&quot;D x 24.21&quot;W x 71.38&quot;H</p></li><li><p>Shape: Rectangular</p></li><li><p>Style: Industrial</p></li><li><p>Finish Type: Powder Coated</p></li><li><p>Color: Black</p></li><li><p>Included Accessories: 16 Rubber Foot Pads</p></li><li><p>Suitable For: Garage, Kitchen, Pantry, Basement, Warehouse, Workshop, Retail Space</p></li></ul><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S823997df923148efbdf6d06313cb65b0K.jpg\" slate-data-type=\"image\"/></p><p class=\"PDq2pG_selectionAnchorContainer\"><strong>Package Includes:</strong></p><ul><li><p>1 x 5-Tier Storage Shelving Rack</p></li><li><p>16 x Rubber Foot Pads</p></li><li><p>1 x Installation Instruction Manual</p></li></ul><br/><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 1093,
+      "attr_name": "Type",
+      "attr_value": "Cabinet"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105753551,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "ANIXOL Local Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d6a517923510421914899",
+  "_trace_id_": "21013cc017923510421898278e0f9f"
+ }
+}

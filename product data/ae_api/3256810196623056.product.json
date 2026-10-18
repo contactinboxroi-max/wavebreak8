@@ -1,0 +1,118 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1254#Red",
+      "offer_sale_price": "11.25",
+      "sku_id": "12000052246841886",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.43",
+      "offer_bulk_sale_price": "11.25",
+      "sku_available_stock": 5,
+      "id": "14:1254#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S531b452e50c849c8bba20eff296b74c9u.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfa8e3ffb39f14da28d19670a0362a1daM.jpg",
+       "ali_member_id": 2678666203,
+       "media_id": 5000379962974,
+       "media_url": "https://video.aliexpress-media.com/play/5000379962974.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S92257914740747598afd673c4ddc15367.png;https://ae01.alicdn.com/kf/S39e0e1f6e762447e9ca48ab7d879878bG.png;https://ae01.alicdn.com/kf/Scfd1c364e2d649f9b5d9cc84efea762eN.png;https://ae01.alicdn.com/kf/S66b63d697f6245409f3257ab6a696b65r.png;https://ae01.alicdn.com/kf/S0281e1ab5e724ce894d2eec597ee8f31b.png;https://ae01.alicdn.com/kf/S711284d445324038ac71b916811f3a84p.png"
+   },
+   "package_info_dto": {
+    "package_width": 31,
+    "package_height": 3,
+    "package_length": 39,
+    "gross_weight": "0.399",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010382937808,
+    "sub_product_id": "{\"US\":3256810196623056}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"media\",\"data\":{\"mediaId\":5000379972216,\"previewImage\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa8e3ffb39f14da28d19670a0362a1daM.jpg\"}},{\"type\":\"text\",\"data\":{\"content\":\"Germany Threaded Joints: This Mop Handle is Compatible with O-Cedar/Vileda EasyWring 1-Tank system and RinseClean 2-Tank System mop bucket and mop head/base and H2pro Flat Mop. Please note, it is Germany Threaded Joints. Before buying, just confirm that our thread head is consistent with your thread head.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Adjustable Length Mop Handle for O-cedar/Vileda Spin Mop: With an extendable length from 30\\\" to 58\\\", mop handle can be easily adjusted to suit your height and cleaning needs. No need to bend over or squat while cleaning, making cleaning a breeze.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Lightweight Stainless Steel Spin Mop Handle: Spin mop handle replacement is made with Stainless Steel,Compared to normal metal mop handle, the mop stick is more Lightweight and Easy to use. Besides,the surface of the mop handles with Smooth surface to ensure Anti-slip to hold when clean.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy to Assemble Mop Handle for O cedar Spin Mop: Say goodbye to complicated assembly! One-step connection speeds mop assembly and replacement, just screw the threaded part of the connecting rod into the other rod and tighten it. Enjoy a hassle-free cleaning experience with Ocedar 4 Section Spin Mop Handle Replacement!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4-Section Stainless Steel Mop Handle for Ocedar Spin Mop & H2pro Flat Mop: This mop replace handle are made with lightweight stainless steel material, looks premium, durable & long last of use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8d06b0e9e86f4099b8662fe3f8d4eebdl.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1607d9a44e294bb285bc790bc8259052D.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scdde520cdfc444ef8ce744c0bb29fd46H.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sde4534cf1c1b46a79bc0b92fad33f4bfc.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sef4138eea6d44a3d958846ba034f15e3v.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S82af1b776311462cba5ccd9bb728af56D.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0a586d374214659afaba5b7a55a924cb.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0051ea43ef347a1802033e35bf2970cw.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3f2704eec7574a90a28113f64506512fh.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "4 Section 30\" to 58\" Mop Handles for O-Cedar/Vileda Spin Mop & H2pro Flat Mop, Mop Stick Mop Pole Handle for O-cedar/Vileda Mop",
+    "evaluation_count": "15",
+    "sales_count": "16",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201217918,
+    "product_id": 3256810196623056,
+    "detail": "<p><br/><br/></p><p><br/></p><br/><div><div class=\"detailmodule_media\"><div class=\"video-container-5000379972216\"><div class=\"detail-video\" id=\"5000379972216\" data-previewUrl=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa8e3ffb39f14da28d19670a0362a1daM.jpg\"></div></div></div></dada-widget:video></div><br/><p><br/></p><p><br/></p><ul style=\"font-family:&quot;Amazon Ember&quot;, Arial, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 17);background-color:rgb(255, 255, 255);margin:0px 0px 0px 18px;margin-bottom:0px;margin-top:0px;margin-left:18px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"a-unordered-list a-vertical a-spacing-mini\" align=\"start\"><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:var(--__dChNmAmGoMXsw4B,#0f1111)\">Germany Threaded Joints: This Mop Handle is Compatible with O-Cedar/Vileda EasyWring 1-Tank system and RinseClean 2-Tank System mop bucket and mop head/base and H2pro Flat Mop. Please note, it is Germany Threaded Joints. Before buying, just confirm that our thread head is consistent with your thread head.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:var(--__dChNmAmGoMXsw4B,#0f1111)\">Adjustable Length Mop Handle for O-cedar/Vileda Spin Mop: With an extendable length from 30&quot; to 58&quot;, mop handle can be easily adjusted to suit your height and cleaning needs. No need to bend over or squat while cleaning, making cleaning a breeze.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:var(--__dChNmAmGoMXsw4B,#0f1111)\">Lightweight Stainless Steel Spin Mop Handle: Spin mop handle replacement is made with Stainless Steel,Compared to normal metal mop handle, the mop stick is more Lightweight and Easy to use. Besides,the surface of the mop handles with Smooth surface to ensure Anti-slip to hold when clean.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:var(--__dChNmAmGoMXsw4B,#0f1111)\">Easy to Assemble Mop Handle for O cedar Spin Mop: Say goodbye to complicated assembly! One-step connection speeds mop assembly and replacement, just screw the threaded part of the connecting rod into the other rod and tighten it. Enjoy a hassle-free cleaning experience with Ocedar 4 Section Spin Mop Handle Replacement!</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:var(--__dChNmAmGoMXsw4B,#0f1111)\">4-Section Stainless Steel Mop Handle for Ocedar Spin Mop &amp; H2pro Flat Mop: This mop replace handle are made with lightweight stainless steel material, looks premium, durable &amp; long last of use.</span></p></li></ul><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8d06b0e9e86f4099b8662fe3f8d4eebdl.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1607d9a44e294bb285bc790bc8259052D.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scdde520cdfc444ef8ce744c0bb29fd46H.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sde4534cf1c1b46a79bc0b92fad33f4bfc.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sef4138eea6d44a3d958846ba034f15e3v.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S82af1b776311462cba5ccd9bb728af56D.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0a586d374214659afaba5b7a55a924cb.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0051ea43ef347a1802033e35bf2970cw.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3f2704eec7574a90a28113f64506512fh.jpg\" slate-data-type=\"image\"/></p><p><br/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1981175411,
+      "attr_name": "Brand Name",
+      "attr_value": "Home Times"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103507268,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Home Times Life Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17923510477136710",
+  "_trace_id_": "2140d33617923510477118085e0d9b"
+ }
+}
