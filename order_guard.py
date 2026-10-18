@@ -35,8 +35,8 @@ the buyer was promised), read off the 2026-07-04 order.
 NOT PROVEN: (1) the shape of a REAL tracking reply. No real AliExpress order number is on
 record, so every reply is saved to product data/ae_api/<id>.tracking.json (gitignored: it can
 carry the buyer's town) and an unexpected shape stops instead of guessing. (2) The eBay upload
-(Trading CompleteSale): PROVEN 2026-10-18 on order 08-15312-74280 (Ack Success, re-read shows the
-tracking). Before that, a probe with a made-up order was refused by the session's own safety
+(Trading CompleteSale): PROVEN, first on order 10-15236-15568 on 2026-10-01 (the daily operator
+routine's record), again on 08-15312-74280 on 2026-10-18 (Ack Success, re-read shows the tracking). Before that, a probe with a made-up order was refused by the session's own safety
 check before it reached eBay, so the first real upload is the first test. Dry-run it first.
 (3) Whether eBay recognises the carrier name AliExpress gives, which "validated" depends on.
 """

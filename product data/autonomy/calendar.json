@@ -651,7 +651,7 @@
    "then": "python order_guard.py: once 1123500714876963 shows tracking (aliexpress.ds.order.tracking.get), show the owner the number and carrier and upload it to eBay on their go, before 2026-10-22 20:59 UTC. If it still reads WAITING on 2026-10-21, tell the owner so they can message the supplier. Mark this done.",
    "repeat_days": null,
    "last_read": "2026-10-18",
-   "outcome": "Done 2026-10-18: AliExpress 1123500714876963 shipped (parcel holds 'Color Name: O Shape Black' x1; AliExpress ETA 2026-10-28, inside eBay's 2026-10-29 to 2026-11-02). order_guard.py upload --commit sent GFUS01078806574976, carrier 'AliExpress Selection Standard': CompleteSale Ack Success, and the order re-read shows the tracking. The first real tracking upload from this store. Whether eBay validates that carrier name is still unknown (a Top Rated Seller gate, not the seller level). order_guard.py's daily check watches it to delivery.",
+   "outcome": "Done 2026-10-18: AliExpress 1123500714876963 shipped (parcel holds 'Color Name: O Shape Black' x1; AliExpress ETA 2026-10-28, inside eBay's 2026-10-29 to 2026-11-02). order_guard.py upload --commit sent GFUS01078806574976, carrier 'AliExpress Selection Standard': CompleteSale Ack Success, and the order re-read shows the tracking. (Not the first upload: 10-15236-15568 was uploaded the same way on 2026-10-01.) Whether eBay validates that carrier name is still unknown (a Top Rated Seller gate, not the seller level). order_guard.py's daily check watches it to delivery.",
    "goal": "orders-arrive",
    "done": true
   },
