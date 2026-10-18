@@ -76,5 +76,7 @@ A photo is `fit: "cover"` (fills the card) by default; a diagram or size chart i
 
 Three slots a day, 01:00, 15:00 and 20:00 UTC (9pm, 11am and 4pm US Eastern; the routine
 `wavebreak8 Meta posting` runs at 5 past each). Reels where footage is on file, carousels for
-everything else. How a carousel did is read on reach, saves and shares per post (Instagram counts
-bio link taps for the whole account, never per post).
+everything else. How a post did is judged by eBay visits and sales (`analytics_report.py`, the OFFEB
+column, read on Mondays by the daily operator; owner 2026-10-14, `docs/marketing/meta.md` rule 7f),
+with clicks and views for goal 7 (Instagram counts bio link taps for the whole account, never per
+post).
