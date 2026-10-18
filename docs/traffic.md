@@ -18,10 +18,13 @@ The report EXPIRES on eBay after 30 days, so a copy of the first one is committe
 OTHER 15 KITS took 1 click on 2643 (0.04%).** A factor of 50. That is not "PL Standard has a low
 CTR", it is one ad that works and fifteen that do not. dive-nav alone drew 637 ad impressions,
 more than pro-dive, for zero clicks.
-**SO EXPOSURE IS NOT THE BINDING CONSTRAINT AND RAISING THE PROMOTED BID IS THE WRONG LEVER.**
-eBay is already showing these listings about 4400 times a month at zero cost. A higher bid buys
-more of something nobody clicks. Do not re-propose a bid increase off impression counts alone;
-that is what the closed A/B already spent six weeks on.
+**FOR THE KITS, OVER 2026-08-15..09-14, EXPOSURE WAS NOT THE BINDING CONSTRAINT:** eBay showed them
+about 4400 times a month at zero cost and almost nobody clicked, so a higher kit bid would have
+bought more of the same. Do not re-propose a kit bid increase off impression counts alone; that is
+what the closed kit A/B already spent six weeks on. Kit bids are frozen to 2026-11-15 (charter
+`kits-frozen`). This does not apply to the singles: the owner's 2026-10-12 test plan found being
+shown in eBay search is their limit, and since the 2026-10-13 ad read a new single goes out at a 12%
+ad wherever it still nets the floor, else 2% (charter `new_product_default_ad`).
 **THE HYPOTHESIS THAT FITS, and it is a hypothesis, not a finding:** the first gallery image. Every
 kit's position-0 image is a composed banner (coloured header bar with the kit name, small items on
 white, coloured footer band) where the product is roughly 15% of the frame. pro-dive runs the SAME
@@ -41,26 +44,24 @@ separated the listings in that read was image COUNT (pro-dive 14 pictures, dive-
 scuba-mesh 6, against lane medians of 11-12), and placement was checked and ruled out as well.
 `appearance_audit.py` is the reusable half of that work and is now ON MASTER (taken 2026-09-17), so
 the read can be re-run here rather than re-derived.
-**THIS DOES NOT SETTLE IT AND DOES NOT CANCEL THE 09-16 TEST.** It says the banner is one
-hypothesis among at least two, and that image count was never measured store-wide on master. If
-the 10-16 read moves CTR, run `appearance_audit.py` (now on master) before rolling the treatment
-onto the other 14 kits, and treat image count as a competing explanation rather than assuming the
-banner is the answer.
+**THE 09-16 TEST WAS READ 2026-10-17 (calendar `pivot-readout-2026-10-16`) AND DOES NOT SETTLE IT.**
+The banner is one hypothesis among at least two, and image count was never measured store-wide on
+master. Rolling the text-free hero onto the other 14 kits is frozen until the owner's 2026-11-15
+decision (charter `kits-frozen`); if it is proposed then, run `appearance_audit.py` first and treat
+image count as a competing explanation rather than assuming the banner is the answer.
 **APPLIED LIVE 2026-09-16 by `dive_nav_gallery_revise.py --commit`.** The text-free hero
 (`compose_dive_nav_hero_clean.py`, products large, no bars, no text) is now position 0 on
 158112804122. PUT 200, stored gallery read back **AS SENT at 6 images**, GetItem's first
 PictureURL is the new EPS url, video a04f12dc19f0ab8d2df2e61affff7b18 survived the full replace,
 `video_audit.py` still 15/16 and `verify.py` IN SYNC. **NOTHING WAS REMOVED**: the 5 composed
 panels shifted to 1-5, where a buyer who has already clicked still gets the labels.
-**SO THE IMAGE HYPOTHESIS IS NOW UNDER TEST AND HAS NOT YET BEEN MEASURED.** The listing's
-baseline is the one to beat: **637 ad impressions / 0 clicks** over 2026-08-15..09-14, the
-store's largest ad exposure and its worst CTR. Re-pull the PL report around **2026-10-16** for a
-comparable 30-day window and read CLICKS, not impressions. Be strict about what a change would
-prove: only the primary image moved, but the store-wide impression tide fell about 16% over the
-last comparable period, so judge this on CTR rather than raw counts, and remember a single
-listing at 2-7 impressions a day is the same thin base that made the promoted A/B unreadable.
-If CTR moves here, the same treatment is waiting for the other 14 banner-hero kits; if it does
-not, the banner is exonerated and the constraint is somewhere else entirely.
+**THE IMAGE TEST WAS READ 2026-10-17 (calendar `pivot-readout-2026-10-16`, `product
+data/pl_report_20260916_20261016.tsv`).** dive-nav took 11 clicks on 2,863 ad impressions (0.38%)
+over 2026-09-16..10-16, against 0 clicks on 637 over 2026-08-15..09-14 before its text-free first
+photo. The delivery fix and the brand re-skin landed in the same window and ad exposure rose too, so
+the photo is not separated from them: judge on CTR, not raw counts, and remember a single listing is
+a thin base. No kit sold in the window. Rolling the same treatment onto the other 14 banner-hero
+kits waits for the owner's 2026-11-15 decision (charter `kits-frozen`).
 HOW THE PERMISSION GOT CLEARED, kept because the pattern will recur: the 2026-09-15 `--commit`
 was denied by the auto mode classifier, reason **`[Production Deploy]`**, because
 `.claude/settings.json` `autoMode.allow` names allowed scripts one by one and this one was not
