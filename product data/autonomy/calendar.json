@@ -369,7 +369,7 @@
    "repeat_days": null,
    "goal": "feedback-runway",
    "last_read": "2026-10-17",
-   "outcome": "Read 2026-10-17 in the owner's Gmail: no reply on incident 261002-000054 since eBay Developer Support's 2026-10-03 'checking with the business team'. A reminder reply to eBay goes from the owner's Gmail, so it waits for the owner's yes. Next read 2026-10-24."
+   "outcome": "Read 2026-10-17 in the owner's Gmail: no reply on incident 261002-000054 since eBay Developer Support's 2026-10-03 'checking with the business team'. A reminder reply to eBay goes from the owner's Gmail, so it waits for the owner's yes. Next read 2026-10-24. The owner sent the reminder reply on incident 261002-000054 (drafted 2026-10-17 in their Gmail), reported 2026-10-18."
   },
   {
    "id": "video-steering-wheel-cover-38cm-grey",
@@ -650,9 +650,10 @@
    "why": "Sold 2026-10-17 21:31 UTC; the unpaid AliExpress order was created through the API the same evening on card a0dc3c05 (owner 'Yes'): option O Shape Black at $9.92 (recorded $9.00) + $1.99 Cainiao, 6 to 11 days. Goal 1: supplier order paid within 24 hours of the sale (by about 2026-10-18 21:31 UTC). First order ever created through aliexpress.ds.order.create, and this app cannot read an order back (trade.ds.order.get is not permitted), so the owner's view in AliExpress is the only check that it landed unpaid with the right option and address. PAID 2026-10-17 by the owner, cart $12.75 with tax (recorded with --cart: nets $9.34 if the sale came from an ad, $13.40 if not). Part cost updated $9.00 -> $9.92 (costBeforeTax $11.91) the same day.",
    "then": "python order_guard.py: once 1123500714876963 shows tracking (aliexpress.ds.order.tracking.get), show the owner the number and carrier and upload it to eBay on their go, before 2026-10-22 20:59 UTC. If it still reads WAITING on 2026-10-21, tell the owner so they can message the supplier. Mark this done.",
    "repeat_days": null,
-   "last_read": "2026-10-17",
-   "outcome": null,
-   "goal": "orders-arrive"
+   "last_read": "2026-10-18",
+   "outcome": "Done 2026-10-18: AliExpress 1123500714876963 shipped (parcel holds 'Color Name: O Shape Black' x1; AliExpress ETA 2026-10-28, inside eBay's 2026-10-29 to 2026-11-02). order_guard.py upload --commit sent GFUS01078806574976, carrier 'AliExpress Selection Standard': CompleteSale Ack Success, and the order re-read shows the tracking. The first real tracking upload from this store. Whether eBay validates that carrier name is still unknown (a Top Rated Seller gate, not the seller level). order_guard.py's daily check watches it to delivery.",
+   "goal": "orders-arrive",
+   "done": true
   }
  ]
 }

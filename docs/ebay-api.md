@@ -222,6 +222,8 @@ API in the Sell suite either. **This is the one growth action that genuinely can
 browser**, unlike offers-to-watchers (now `watchers_send.py`) which turned out to have a full API.
 
 ## Tracking upload (Trading `CompleteSale`), 2026-09-24: UNPROVEN, and why
+**PROVEN 2026-10-18 on the first real order** (08-15312-74280): `order_guard.py upload --commit`
+answered Ack Success and the order re-read showed the tracking. Carrier validation is still unknown.
 `order_guard.py upload` builds a `CompleteSale` with one `ShipmentTrackingDetails` per parcel.
 A probe with a made-up OrderID (the method that proved the Negotiation send) was **refused by the
 cloud session's own auto-mode safety check** ("Modify Shared Resources") before it reached eBay,
