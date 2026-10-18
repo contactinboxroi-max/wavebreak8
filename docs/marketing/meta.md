@@ -20,7 +20,13 @@ portfolio (still named "Sofia Mercer") with Partial (Basic) access to the Wavebr
 Facebook login. His role: replies to comments and messages, and Stories; any post of his own goes
 through the owner first, so the 3-a-day tests stay readable. Rules passed to him by the owner: only
 what the eBay listing says, only the listed price, no kit posts before 2026-11-15, no boosting,
-order problems go to eBay messages. **Since 2026-10-02 (owner "yes 1 and 2")** he also shares each new Instagram post to a Story with a link sticker to that product's own eBay item (`https://www.ebay.com/itm/<itemId>`, the list the owner forwards to him), within an hour of the post where he can. Story link taps are not in goal 7's count: Meta keeps a Story's numbers for 24 hours only and returns none under 5 viewers, and the owner chose on 2026-10-02 not to count them ("don't count story link taps toward goal 7"). The API key Claude posts with is the owner's and is unchanged. On 2026-09-30 the owner also chose to sign
+order problems go to eBay messages. **Since 2026-10-02 (owner "yes 1 and 2")** he shared each new
+Instagram post to a Story with a link sticker to that product's own eBay item
+(`https://www.ebay.com/itm/<itemId>`); that is PAUSED since 2026-10-14 (owner "no 1 for now", rule
+7f). Story link taps are not in goal 7's count: Meta keeps a Story's numbers for 24 hours only and
+returns none under 5 viewers, and the owner chose on 2026-10-02 not to count them ("don't count
+story link taps toward goal 7"). The API key Claude posts with is the owner's and is unchanged. On
+2026-09-30 the owner also chose to sign
 Guy in to the `wavebreak8` Instagram app on his phone, for native Story editing (Business Suite
 lacks it): the owner types the password, two-factor codes stay on the owner's phone, and Guy does
 not touch the password, bio or bio link, the Professional account type, the linked Facebook Page
@@ -69,9 +75,7 @@ and `me?fields=instagram_business_account{...}`, Graph API v21.0. Nothing was po
 | Scopes | the 11 above, plus `public_profile` (Meta adds it) |
 
 On 2026-12-27 the key stops reading and posting until the owner renews data access in Meta;
-renewing it is the owner's (`CREDENTIAL`). The check was run once from a session, not built as a
-tool, so re-running it means repeating those two calls. Nothing posts before the first weekly
-batch gets its yes.
+renewing it is the owner's (`CREDENTIAL`). `python meta_post.py check` repeats the read.
 
 **The key goes into the environment settings as `META_PAGE_TOKEN`, never into chat.** Creating
 it is the owner's (it accepts Meta's terms); replacing it is `CREDENTIAL`, owner-only. Some Meta
@@ -100,7 +104,8 @@ the daily message must say plainly when a read fails rather than go quiet.
 `python meta_post.py stats` reads, live from Meta: clicks (Facebook link clicks on the posts plus
 Instagram bio link taps; Instagram counts taps for the whole account, never per post) and views
 (each post's own views on both). `goals.g_meta_metrics` counts from the first post: the first 14
-days only measure, then targets once the owner sets them (`meta-day-14-targets`), the 28-day
+days only measured; since 2026-10-13 the targets are 40 clicks and 2,500 views by 2026-11-15 (owner
+"Yes targets", charter goal 7), then the 28-day
 rule, and posts made in the last 7 full days against the batch posts scheduled in them. A
 Facebook post's clicks are lifetime, so they land in the 28-day stretch its post was made in.
 Since 2026-10-02 (owner "mark it as gone"): a post marked removed in `meta_posted.json`
@@ -111,60 +116,62 @@ left out. A dropped batch post does not count as scheduled.
 ## NOT BUILT YET, on purpose
 
 - `inbox.py` running `meta_post.py check`, so the daily message says when the key stops working;
-- `autonomy.CLASSES` entries for `SOCIAL_POST` and `COMMENT_REPLY` (posting runs on the owner's
-  cards, not on autonomy);
+- `autonomy.CLASSES` entries for `SOCIAL_POST` and `COMMENT_REPLY` (posting runs on the charter's
+  SOCIAL_POST dial, auto since 2026-09-29, through `meta_post.py`'s own gates, and comment replies
+  are one yes each; neither runs on autonomy);
 - ~~a tall Reels mode in `compose_video.py`~~ BUILT 2026-09-30 (owner-approved storyboard):
   `python compose_video.py reel <job>` renders 1080x1920 with sound from `REEL_JOBS`, whose beats
   are the storyboard (clip window, step, caption, sound). The supplier clip sits in a drawn brand
   scene with walkthrough captions, the store's mascot (a small wave with eyes, original shapes)
   and pop / swish / pling sounds generated in code, so no licensed audio. First job `mop_grey`.
   Source clips and finished videos are gitignored, so clips are re-fetched per `docs/video.md`
-  (the grey clip: `video.aliexpress-media.com/play/4000234312089.mp4`). Whether `meta_post.py`
-  can post a video is not yet checked.
+  (the grey clip: `video.aliexpress-media.com/play/4000234312089.mp4`). `meta_post.py` posts Reels
+  since 2026-09-30 (a batch post with `video`).
 
 ## How a post is made
 
 1. **Only real footage.** The listing-video rule applies: a Reel shows the real products, ideally
-   in motion, never a slideshow of marketing cards. A product with photos only gets a photo post.
+   in motion, never a slideshow of marketing cards. A product with no such footage gets a carousel
+   (rule 7c, `docs/marketing/carousel.md`).
 2. **Honesty.** Read the product's block in `docs/listings/KITS.md` before writing a caption.
    Supplier footage is used only where it shows exactly what ships. No em or en dashes.
 3. **One test per post.** Label every post with the one thing it tests (the opening seconds,
    in-use against on its own, length, time of day). Register the test the way the pin tests are
    (`docs/brand-testing.md`, `product data/brand_ab.json`) and read it by the same rules.
-4. **The weekly batch.** Claude shows every post (picture or Reel, caption, which account, when);
-   the owner watches the Reels, since Claude checks video as still frames only (the contact sheet
-   `compose_video.py` writes beside every render, `docs/video.md` step 3); one reply
-   approves the batch (`SOCIAL_POST`, batch). Posts go out at least
-   `social_post_min_gap_minutes` apart, at most `social_posts_max_per_day` a day and never past
-   Meta's own daily limit, which is read from Meta and never assumed. The approved number is
-   that week's work target; the daily check counts posts made in the last 7 days against it.
-5. **Kits wait.** `charter.frozen(key, "SOCIAL_POST")` refuses the 16 kits while their freeze runs.
+4. **The weekly batch.** Claude plans every post (picture or Reel, caption, which account, when);
+   the owner watches each new Reel cut first, since Claude checks video as still frames only (the
+   contact sheet `compose_video.py` writes beside every render, `docs/video.md` step 3). The
+   SOCIAL_POST dial reads auto since 2026-09-29, so posts go out without a per-post yes and are
+   reported after. Posts go out at least `social_post_min_gap_minutes` apart, at most
+   `social_posts_max_per_day` a day and never past Meta's own daily limit, which is read from Meta
+   and never assumed. The scheduled number is that week's work target; the daily check counts posts
+   made in the last 7 days against the batch posts scheduled in them (dropped posts left out).
+5. **Kits wait.** `charter.frozen(key, "SOCIAL_POST")` refuses the 15 kits while their freeze runs.
 6. **Comments.** Each reply is one yes (`COMMENT_REPLY`, ask). Never paid boosting, bought
    followers or engagement, or any incentivised review.
-7. **Since 2026-10-02 (owner "Yes to all"): one topic, about 1 a day, our own pictures.** Only
-   the 9 home products are posted (mop holder, closet hanger, pants hanger, magnetic window
-   cleaner, window squeegee, door draft stopper, remote holder, curtain lights, knife sharpener),
-   at 15:00 UTC (11am Eastern, 18:00 Israel). A photo post uses the listing's own explainer card
-   (its `-value` image, the curtain lights' `-modes`), not the supplier's catalog photo:
-   `meta_post.py` accepts any of the listing's own photos. A Reel is the full-screen cut
-   (`compose_video.py reel <job>_full`): the footage fills the screen with the words on it and the
-   mascot only on the end card; the eBay listing videos keep the framed look. Why: Instagram
-   leaves accounts that mostly post other people's content out of recommendations (since
-   2026-04-30, as reported), and an account with one topic gives it one audience to find.
-7b. **Since 2026-10-04 (owner "option 2"): bracelets join from 2026-10-12.** The one-topic rule
-   above is widened to a second topic, gifts: the five bracelets published 2026-10-04 get one
-   post a day, 2026-10-12 to 2026-10-16 at 15:00 UTC (posts 45 to 49), each labelled with the
-   test "a bracelet gift post against the home products, clicks per view". Still 1 a day, our own
-   explainer card as the photo, no Reels (no bracelet supplier has a clip that shows only what
-   ships). The Instagram bio still says "home, car and outdoors": changing it is the owner's
-   (Instagram's API cannot edit a bio), suggested text "Small everyday fixes and gifts for home,
-   car and outdoors. Ships to the US with tracking. Tap the link below."
+7. **Since 2026-10-02 (owner "Yes to all"): one topic at first, our own pictures.** The first topic
+   is the 9 home products (mop holder, closet hanger, pants hanger, magnetic window cleaner, window
+   squeegee, door draft stopper, remote holder, curtain lights, knife sharpener); rules 7b to 7f add
+   the others, and since 2026-10-04 (rule 7c) there are 3 posts a day, as carousels or Reels. Our
+   own pictures, not the supplier's catalog photo: `meta_post.py` accepts any of the listing's own
+   photos. A Reel is the full-screen cut (`compose_video.py reel <job>_full`): the footage fills the
+   screen with the words on it and the mascot only on the end card; the eBay listing videos keep the
+   framed look. Why: Instagram leaves accounts that mostly post other people's content out of
+   recommendations (since 2026-04-30, as reported), and an account with one topic gives it one
+   audience to find.
+7b. **Since 2026-10-04 (owner "option 2"): bracelets are a second topic, gifts.** The five bracelets
+published 2026-10-04 were planned as photo posts 45 to 49 (2026-10-12 to 2026-10-16); those were
+replaced by carousels (rule 7c), and since 2026-10-14 the bracelets are among the in-season products
+of rule 7f. No Reels (no bracelet supplier has a clip that shows only what ships). The Instagram bio
+still says "home, car and outdoors": changing it is the owner's (Instagram's API cannot edit a bio),
+suggested text "Small everyday fixes and gifts for home, car and outdoors. Ships to the US with
+tracking. Tap the link below."
 7c. **Since 2026-10-04 (owner): carousels replace the one-photo posts, from that day, 3 posts a
    day.** A Reel only when a supplier video that shows exactly what ships is on file; every
    other product gets a carousel, with the mascot
    as the brand's face. The design system, the slide types, the honesty checks and how to make
    one: `docs/marketing/carousel.md`. The routine `wavebreak8 daily carousels` fills the next
-   day's three slots (01:00, 15:00, 20:00 UTC).
+   day's slots (01:00, 15:00, 20:00 UTC) left empty after the approved Reels (rule 7f).
 7d. **Since 2026-10-05 (owner "Yes 1 and 2"): the travel underwear bag joins the topics.**
    travel-underwear-bag-yellow may be posted like the home products of rule 7: its full-screen
    Reel (`compose_video.py reel bag_yellow_full`, once the owner has watched it) and carousels.
@@ -178,8 +185,9 @@ left out. A dropped batch post does not count as scheduled.
    carrier (cap-carrier-case-black) joins with carousels only: its clip's usable seconds are a
    still shot and a size drawing, so the Reel cut from them was a photo showcase and the owner
    rejected it the same day, then asked to post it once as a test of photo-showcase Reels (post 61,
-   2026-10-08 20:00 UTC; `product data/brand_ab.json` meta-photo-showcase-reel-2026-10). Until that
-   test is read, no other photo-showcase Reel is made. The car plastic restorer stays out of the topics.
+   2026-10-08 20:00 UTC; `product data/brand_ab.json` meta-photo-showcase-reel-2026-10). That test
+   was read 2026-10-13 and did not pass, so no photo-showcase Reel is made (the 2026-10-01 rule
+   stands). The car plastic restorer stays out of the topics.
    `docs/owner-decisions.md`, 2026-10-07.
 7f. **Since 2026-10-14 (owner "Yes all"): in season, Reels first, and every post leads to its listing.** The funny
    face balaclava (funny-face-balaclava-grin), the hood balaclava (balaclava-hood-black) and the two nail tools published
@@ -211,8 +219,9 @@ home, car and outdoors. Ships to the US with tracking. Tap the link below." Inst
 "Link in bio: all our items on eBay, newest first." and open with a hook line (who it is for, then
 what they get), owner "yes captions" the same day. "Newest" means newest listing, not newest post,
 so an older product sits lower on that page. Instagram product tags were weighed and declined:
-Meta allows them only for products sold on a website the seller owns, never a marketplace. Whether an automatically posted Story can carry the link
-sticker is not established; if it cannot, the owner adds it by hand or the Story goes without.
+Meta allows them only for products sold on a website the seller owns, never a marketplace.
+Instagram's API cannot add a Story link sticker (2026-10-14), and adding it by hand is paused (rule
+7f), so a Story goes without it for now.
 
 ## Marketing skills
 
@@ -222,9 +231,9 @@ for Reels, carousels and captions; its `VENDOR.md` lists what it must not be use
 Reel's opening seconds and its caption hook; its `VENDOR.md` says why no caption may promise a
 message or a link by message. The
 owner's claude.ai account also shows Anthropic's "Marketing", "Customer Support" and "Design"
-plugins, all added about 2026-09-23 (account level, not vendored here). Whether account plugins
-load in these code sessions is not established: none of their skills appeared in the
-2026-09-28 session. Like everything in `docs/vendor.md`, each is a playbook and authorizes
+plugins, all added about 2026-09-23 (account level, not vendored here). Their skills load in these
+code sessions (seen 2026-10-18; none appeared in the 2026-09-28 session). Like everything in
+`docs/vendor.md`, each is a playbook and authorizes
 nothing: the charter dials, the honesty bar and the freezes bind anything made with them. The
 plugins' connectors to services the store does not use (HubSpot, Klaviyo, Intercom, Ahrefs and
 the rest) stay unconnected.
