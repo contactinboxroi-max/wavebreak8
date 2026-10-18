@@ -25,7 +25,8 @@ ONE PRODUCT, START TO END
      lower if its own photo sells for less.
   5. EVERY option of every supplier product read is checked: net at that price at the floor or more for a
      buyer at the charter's highest US tax at the proposed ad (charter.new_product_net), no
-     one-per-buyer promo, 20+ in stock, no brand in the spec, freight read (every survivor's),
+     one-per-buyer promo, 20+ in stock, no brand in the spec, not a supplier product a live listing
+     already uses, freight read (every survivor's),
      delivery that fits a shipping policy (shipping_policy_apply.policy_for), and, when both the
      listing and the option state them, a pack count and a length no smaller than the listing's.
      A check that cannot be read fails.
@@ -80,6 +81,7 @@ import aliexpress_api as A
 import charter
 import competitor_scout as CS
 import list as L
+from supplier_audit import canon
 
 HERE = Path(__file__).parent
 DATA = HERE / "product data"
@@ -473,6 +475,15 @@ def reprice(r, price, evidence, floor):
         r["fails"].append(["length", f"the listing sells {long} m, this option is {mine} m"])
 
 
+@functools.cache
+def live_parts():
+    """Every supplier product a live listing already uses, as canonical ids (suppliers.parts()).
+    Owner "yes 5", 2026-10-18: the eye had turned down 6 of these by hand (the circuit tester in
+    red, 2026-10-17); never list a product already live."""
+    import suppliers
+    return frozenset(suppliers.parts()[0])
+
+
 def judge(prod, price, evidence, anchor_fps, prod_dist):
     """Every option of one supplier product against the price that sells. Returns option rows,
     each with every check it fails ([] = clears them all). Freight is read only for options
@@ -497,6 +508,8 @@ def judge(prod, price, evidence, anchor_fps, prod_dist):
             row["fails"].append(["stock", f"stock {stock}, 20 needed"])
         if prod["brand"]:
             row["fails"].append(["brand", f"the supplier's spec names a brand ({prod['brand']})"])
+        if canon(prod["pid"]) in live_parts():
+            row["fails"].append(["live", "the store already sells this supplier product"])
         if not cost:
             row["fails"].append(["price", "no price on the option"])
         reprice(row, price, evidence, floor)
