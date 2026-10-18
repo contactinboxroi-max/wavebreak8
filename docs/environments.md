@@ -6,42 +6,28 @@
 AliExpress as liron") and routed dozens of instructions through an "owner runs it locally" step.
 On 2026-08-16 the owner confirmed that machine was NOT in use and the answer was iPad plus phone.
 **On 2026-09-17 the owner reported having access to a computer WITH SUPPLIER ACCESS, and that from
-2026-09-18 they will be working from a desktop.** So the desktop-only paths are back on the table,
-and WHICH of them actually work is an OPEN QUESTION rather than a settled no.
-**WHAT IS PROBABLY POSSIBLE NOW. Treat each as PROBABLE, NOT PROVEN, until it has been run once:**
-- `supplier_check.py --backend local`, the LIVE half of the supplier audit. **It has never been
-  proven against a real page**; `--selftest` passes only on the stub. Needs playwright, one HEADED
-  run to solve the captcha, then `--headless` works. Its local backend imports `scrape.py` rather
-  than reimplementing it, so it inherits the warm captcha profile and the US ship-to cookies.
-- **Terapeak SOLD.** This is the half the repo has called missing since 2026-07-31: Browse
-  `item_summary/search` is ACTIVE-side, so it measures COMPETITION and ASKING price and says
-  NOTHING about demand. Every lane conclusion here is half-blind without it, which is exactly why
-  `lane_screen.py` ranks on eBay's `estimatedSoldQuantity` instead and why that is labelled a proxy.
+2026-09-18 they will be working from a desktop.** Two desktop-only paths are PROVEN there since:
+`supplier_check.py --backend local`, the LIVE half of the supplier audit (live selftest and a
+38-product audit, 2026-09-21, below; its local backend imports `scrape.py` rather than
+reimplementing it, so it inherits the warm captcha profile and the US ship-to cookies; one HEADED
+run solves the captcha, then `--headless` works), and **Terapeak SOLD**, read by `sold_scout.py`
+from a signed-in Seller Hub profile (2026-09-18 and 2026-10-03, docs/strategy.md). Browse
+`item_summary/search` is ACTIVE-side, so on its own it measures COMPETITION and ASKING price and
+says NOTHING about demand. Still open:
 - **Cart-confirmed landed costs.** `fulfillment.json` still carries PLANNED-not-cart-verified notes
   for scuba-gear-bag and surf-changing-mat pooling.
-**THE FIRST DESKTOP SESSION, IN THIS ORDER, BECAUSE EACH STEP CAN INVALIDATE THE NEXT:**
-1. ~~Run `supplier_check.py --selftest` against the LIVE site first, from the desktop.~~ **DONE
-   2026-09-21. IT PASSED, after the DEAD case was re-pointed off the stale neck fan, and the
-   live selftest now exits 0 on both backends.** The captcha wall IS probabilistic from a
-   residential IP too: the first, cold-profile run returned UNREADABLE on both cases, and the
-   second read cleanly. One wasted run is expected, not a fault.
-2. ~~Then `supplier_check.py --all`.~~ **DONE 2026-09-21, signed in, 38 products: 2 DEAD, 0
-   UNREADABLE.** It found the RFID wallet and the IPX8 pouch, both recorded in `fulfillment.json`
-   and neither yet replaced. **The variant half is still NOT covered**: `--all` checks liveness
-   and price, while the exact variant to buy needs `--variant <label>`, which confirms the label
-   EXISTS but does not switch the price to that variant's. See the fulfillment section.
-3. **Then Terapeak, from the work list in `docs/strategy.md`** ("WHAT TO TAKE TO TERAPEAK",
-   added 2026-09-17). Seven shortlisted lanes, each with the single question that decides it, plus
-   the instruction to re-run the price gate against the SOLD median rather than the asking median.
-   **This is the step that decides whether the lane pivot is real**, which is why no listing gets
-   spec'd before it runs.
-4. **Cart-confirmed landed costs** for scuba-gear-bag and surf-changing-mat, the two pooling notes
-   still marked PLANNED. Lowest priority of the four: they correct margins on listings that already
-   exist rather than unlock a decision.
-**WHY THIS ORDER: step 1 can fail outright, step 3 can kill lanes, and anything spec'd before
-either is work done against a proxy.** The owner also said on 2026-09-17 that they do not want to
-hunt suppliers or read shipping prices by hand, which this order respects: step 2 is automated and
-step 4 is two carts.
+**DESKTOP WORK FROM THE 2026-09-17 LIST.** Done: the live `supplier_check.py --selftest`
+(2026-09-21, after the DEAD case was re-pointed off the stale neck fan; it exits 0 on both
+backends), `--all` (2026-09-21, signed in, 38 products, 2 DEAD, both replaced 2026-09-22) and
+Terapeak SOLD (2026-09-18, `sold_scout.py`, docs/strategy.md). The captcha wall IS probabilistic
+from a residential IP too: the first, cold-profile run returned UNREADABLE on both cases and the
+second read cleanly, so one wasted run is expected, not a fault. **The variant half is still NOT
+covered by the rendered check**: `--all` checks liveness and price, while the exact variant to buy
+needs `--variant <label>`, which confirms the label EXISTS but does not switch the price to that
+variant's. See the fulfillment section. Still open: the cart-confirmed landed costs above
+(scuba-gear-bag and surf-changing-mat, the two pooling notes still marked PLANNED; they correct
+margins on listings that already exist). The owner said on 2026-09-17 that they do not want to hunt
+suppliers or read shipping prices by hand.
 **WHAT IS STILL TRUE AND MUST NOT BE FORGOTTEN: the CLOUD SESSION cannot do any of the above.** Its
 chromium reaches AliExpress now (the proxy CA was the blocker, and `supplier_check.py` pins it), but
 the datacenter IP gets a CAPTCHA wall, so a rendered read from here returns UNREADABLE. The work
@@ -106,8 +92,9 @@ Generate the lines locally (they are secrets, so they go to the terminal and now
 env var box itself warns "These are visible to anyone using this environment", and that warning is
 correct: the credentials in it are readable, and base64 does not change that by one bit. It is
 accepted here ONLY because the account is single-user, so the blast radius equals the Anthropic
-login. **Rotate the refresh token via `oauth.py` after any change**, and if this environment ever
-gains a second user, the eBay credentials come out of it the same day.
+login. **Rotating the refresh token after any change is the owner's, never Claude's** (charter dial
+CREDENTIAL: never; the tool is `oauth.py`), and if this environment ever gains a second user, the
+eBay credentials come out of it the same day.
 Also note the diagnosis trap: the first "paste the whole file" advice was tested by sourcing the
 file in bash, where a mid-value `#` is NOT a comment, so it looked fine and still failed. Bash is
 not the same parser. Test the parser you are actually using, which here means re-running
@@ -115,8 +102,9 @@ not the same parser. Test the parser you are actually using, which here means re
 session keeps the values it started with).
 CRLF endings are harmless by contrast: `cfg()` strips every value.
 **`.claude/hooks/session-start.sh` rebuilds the toolchain on every web session** (deps from
-`requirements.txt`, ffmpeg, font aliases). It no-ops off `CLAUDE_CODE_REMOTE`, is idempotent, and
-deliberately does NOT provision secrets.
+`requirements.txt`, ffmpeg, font aliases). Off `CLAUDE_CODE_REMOTE` it only lists the desktop queue
+(`desktop_queue.py --hook`, see DESKTOP QUEUE below). It is idempotent and deliberately does NOT
+provision secrets.
 **FONT TRAP: the compose scripts ask Pillow for Windows font files by name** (arialbd.ttf,
 segoeuib.ttf, arial.ttf, impact.ttf). On Linux none resolve and `load_font()` silently falls
 through to `ImageFont.load_default()`, a bitmap face: "wavebreak8" rendered **57px wide instead of
@@ -133,7 +121,7 @@ and `autoMode` blocks to `.claude/settings.json`. Proven by a live 12% -> 13% ->
 round trip on adventure-drybag-kit 158121294734, POST 200 and GET-verified in both directions, then
 confirmed clean by an independent ad GET, `check_pulled()` OK and `verify.py` IN SYNC. Full
 evidence, and the three things it does NOT establish (which settings key did it, other endpoints,
-and that the guardrails still bind), are in the CRITICAL-rules autonomy section above.
+and that the guardrails still bind), are in `docs/rules/cloud-writes.md`.
 **PLUS TWO THINGS THIS SECTION USED TO DENY, MEASURED 2026-08-05:**
 - **LIVE eBay LISTING PAGES ARE READABLE via the WebFetch tool.** Proven on snorkel-care
   158086617150: returned the real title, $23.95, condition New, and the $22.75 / $21.56 volume
@@ -142,22 +130,18 @@ and that the guardrails still bind), are in the CRITICAL-rules autonomy section 
   listing LOOKS like rather than what the API says about it.
 - **LANE SCOUTING ON THE ACTIVE SIDE NEEDS NO BROWSER AT ALL.** Browse `item_summary/search` ran
   live from a cloud session (`snorkel anti fog kit` -> 96 listings, 76 distinct sellers). See the
-  Browse section above, INCLUDING its title-filter warning: the raw median on that scan was $41.62
+  Browse section in `docs/ebay-api.md`, INCLUDING its title-filter warning: the raw median on that
+  scan was $41.62
   over a $8.50-$188.00 range, which is exactly the contaminated number that section says never to
   quote. Terapeak SOLD is still browser-only, so this remains half of a paired search.
-**What it CANNOT do, and authorization does not change it:** anything needing a rendered browser.
-So AliExpress carting, supplier landed-cost and variant confirmation, Terapeak, and the
-seller-standards dashboard stay on the Windows box or the native mobile apps.
-**THE REASON WAS RESTATED 2026-08-05 BECAUSE THE OLD ONE WAS WRONG IN ITS DETAILS.** It said "there
-is no Chrome MCP in a web session" and left the impression no browser exists. **Chromium and
-Playwright ARE installed** (`/opt/pw-browsers/chromium`, `PLAYWRIGHT_BROWSERS_PATH` preset, python
-playwright importable; do NOT run `playwright install`). They are simply unusable: a Playwright
-launch through the egress proxy gets **`ERR_CONNECTION_RESET` on AliExpress AND on example.com**,
-while `curl` to example.com from the same container returns 200. **So it is chromium networking
-that is broken, not AliExpress blocking us**, and no amount of user-agent or cookie work will fix
-it. The 2026-08-04 symptom (proxy logged ZERO CONNECT) and this one differ, so do not expect a
-specific error; expect it not to work. Tried and failed: explicit `proxy=` server, `--no-sandbox`,
-`--ignore-certificate-errors`, `ignore_https_errors`, desktop UA.
+**What it CANNOT do, and authorization does not change it:** anything needing a rendered browser:
+Terapeak, a signed-in AliExpress page or its gallery, cart tax at checkout, and the seller-standards
+dashboard stay on the desktop or the native mobile apps. Supplier reads (product, option stock and
+price, US freight) and the unpaid supplier order itself run through the AliExpress API from any
+session (docs/aliexpress-api.md, `order_prep.py --place`).
+**Chromium and Playwright ARE installed** (`/opt/pw-browsers/chromium`, `PLAYWRIGHT_BROWSERS_PATH`
+preset, python playwright importable; do NOT run `playwright install`). The `ERR_CONNECTION_RESET`
+measured on 2026-08-05 is gone; what replaced it is below.
 **THE CHROMIUM HALF OF THIS IS OBSOLETE AS OF 2026-09-16. CHROMIUM NETWORKING WORKS AND
 ALIEXPRESS IS REACHABLE. THE BLOCKER IS NOW A CAPTCHA, WHICH IS A DIFFERENT PROBLEM.**
 The `ERR_CONNECTION_RESET` above was real when measured and is gone. Today the same launch
@@ -194,16 +178,18 @@ So retries with backoff are worth running, and a single UNREADABLE is not proof 
 because a datacenter IP is what AliExpress anti-bot targets, and that prediction has now been
 confirmed from our own container. A hosted browser has the same IP problem; beating it needs
 residential proxying, which is the more expensive tier the same note already weighed.
-**ALIEXPRESS IS UNREACHABLE BY EVERY NON-BROWSER ROUTE TOO, re-confirmed 2026-08-05 across three:**
-`curl` to the `.us` PDP dies in an infinite cookie-sync redirect loop (50 redirects, ends at
+**THREE NON-BROWSER ROUTES TO ALIEXPRESS PAGES FAIL, confirmed 2026-08-05:** `curl` to the `.us` PDP
+dies in an infinite cookie-sync redirect loop (50 redirects, ends at
 `login.aliexpress.us/sync_cookie_write.htm`); WebFetch on `.us` gets the same 302 into
 `login.aliexpress.com/sync_cookie_read.htm`; WebFetch on `.com` gets a 503. The WebFetch route that
-works fine for eBay does NOT rescue AliExpress. Do not re-attempt these three.
-**SUPPLIER LIVENESS IS STILL BROWSER-ONLY, re-verified 2026-08-04 from the other direction.** An
-HTTP-redirect check does NOT work: the known-DEAD neck-fan supplier 3256811604169448 returns 200,
-the SAME item id, and a near-identical page length. Content parsing does not work either: dead and
-healthy PDPs are indistinguishable in raw HTML (no title, no sku data, same markers) because the
-shell carries nothing without JS. Do not re-attempt a fetch-based liveness checker.
+works fine for eBay does NOT rescue AliExpress pages. Do not re-attempt these three. The working
+non-browser route is the AliExpress API (docs/aliexpress-api.md).
+**A FETCH OF THE PAGE CANNOT TELL LIVENESS, re-verified 2026-08-04.** An HTTP-redirect check does
+NOT work: the known-DEAD neck-fan supplier 3256811604169448 returns 200, the SAME item id, and a
+near-identical page length. Content parsing does not work either: dead and healthy PDPs are
+indistinguishable in raw HTML (no title, no sku data, same markers) because the shell carries
+nothing without JS. Do not re-attempt a fetch-based liveness checker. Liveness comes from the
+AliExpress API (`python suppliers.py`); a rendered page only for what the API cannot see.
 
 ## Environment (essentials; full detail in docs/building-kits.md)
 Windows. Python + Pillow + ffmpeg. eBay env = production. Chrome MCP logged into AliExpress as
@@ -215,19 +201,22 @@ through the AliExpress API from any session; added 2026-09-23 so no doc has to s
 `video_audit.py` (GetItem per tracked listing, the ONLY proof a listing carries a video; re-queries
 any miss because GetItem flaked once and produced a false detach report),
 `video_attach.py` (attach a staged library video to a live listing via Inventory-API videoIds,
-dry-run by default, owner runs --commit; PROVEN 2026-08-02), `dashboard.py` (localhost:8000),
+dry-run by default, `--commit` when the owner's charter allows it, dial MEDIA; PROVEN 2026-08-02),
+`dashboard.py` (localhost:8000),
 **`end_listing.py`** (end ONE TRACKED listing: dry-run by default, re-reads state live and
 refuses a listing that is not Active, then prints the registry cleanup the end requires.
 `end_untracked.py` is its sibling for listings NOT in listings.json and does NOT do that
 cleanup, because its targets have none to do),
-`promoted_apply.py` / `unpromote.py` (add / remove ONE listing's ad
-in campaign 92119803014, both dry-run by default, owner runs --commit). Growth detectors (run locally, read-only themselves):
-`feedback_prep.py` (orders ripe for a feedback request), `watchers_prep.py` (listings ripe for
-Send-Offer-to-watchers). Since 2026-07-28 Claude MAY drive the send for
-these two under the guardrails in CRITICAL rules (6% net-margin floor, per-send chat confirm,
-cadence cap, eligibility check). watchers_prep REWRITTEN 2026-07-28: marks multi-variation
-listings BLOCKED (eBay refuses offers on them) and prints a margin-checked depth instead of the
-bare price cap. Current state: 1 watched listing (pro-dive), 0 sendable.
+`promoted_apply.py` (add ONE listing's ad in campaign 92119803014, dry-run by default, `--commit`
+when the owner's charter allows it, dial PROMO) / `unpromote.py` (remove ONE listing's ad, dry-run
+by default, owner runs --commit). Growth detectors (read-only themselves, run by the daily
+operator): `feedback_prep.py` (orders ripe for a feedback request; eBay has no feedback API and no
+Request feedback button, so the owner sends its paste message by hand, 2026-10-13),
+`watchers_prep.py` (listings ripe for Send-Offer-to-watchers; Claude may drive that send only under
+docs/rules/growth-send.md and the charter's GROWTH dial: 6% net-margin floor, per-send chat confirm,
+cadence cap, eligibility check). watchers_prep REWRITTEN 2026-07-28: marks multi-variation listings
+BLOCKED (eBay refuses offers on them) and prints a margin-checked depth instead of the bare price
+cap. Which listings are ripe today is its answer, not this line.
 **WHO WATCHES THE ROUTINES (2026-10-18, owner):** GitHub Actions `.github/workflows/jobs-watch.yml`,
 outside the Claude account, runs `jobs_watch.py` at 13:07 and 22:07 UTC and opens an issue that
 @mentions the owner when a routine's file has not changed on time; the owner gets it as a GitHub app
@@ -249,8 +238,10 @@ live list is the routines tool's answer (`list_triggers`), never this paragraph.
   in ONE session and ONE message: `inbox.py`, orders (`new_orders.py`, `order_prep.py`,
   `order_guard.py`), buyer mail drafts, `feedback_prep.py`, Sundays `watchers_prep.py`, Mondays
   `scorecard.py`, `cross_links_audit.py`, the new-product batch (`docs/feedback-batch.md`), then
-  `inbox.py --owner` sent unchanged plus what it cannot know. It still stops before any write
-  without the owner's yes, and buys nothing. Since 2026-10-01 it also runs
+  `inbox.py --owner` sent unchanged plus what it cannot know. It runs each live step through the
+  charter (THE ONE RULE, owner 2026-10-01): a step whose dial reads auto runs and is reported, and
+  any other step is shown and waits for the owner's yes. It creates supplier orders unpaid and pays
+  for nothing. Since 2026-10-01 it also runs
   `listing_events.py sync` (the registry, volume discount, social posts and diary follow the
   product files) and `reconcile.py` (one consistency line per listing), and a dead-supplier end
   runs its own follow-ups.
@@ -258,52 +249,23 @@ live list is the routines tool's answer (`list_triggers`), never this paragraph.
   trig_01AMZJBHW1RR2JvPxhU38KyR, `wavebreak8-feedback-request` trig_011vmunzmXPAbe23emMCD3B7,
   `wavebreak8-crosslink-inject` trig_01A5FiuH1cSSB7xJhv5nixnB, `wavebreak8-watchers-offer`
   trig_01PAcznLyPhcu3cUwpqG8W3N, `wavebreak8 weekly scorecard` trig_01AzdcFVpo1VNfWM5H7phA86. Their
-  duties moved into the operator. The order check moved from 04:10 to 09:00 UTC, which sits well
+  duties moved into the operator. The order check moved from 04:10 UTC into the operator's 08:49 UTC
+  run, which sits well
   inside eBay's 2-day handling window.
 - ON THE CHEAPER MODEL `claude-haiku-4-5-20251001`: `AliExpress token renewal (weekly)`
-  trig_011d3fc4T2CyTJgDVWRyGUtp and `wavebreak8 supplier check (daily)` trig_01YHrKMyF6zDsQx4acpGbNxe,
-  both mechanical (run one script, commit one file or push one vault, report). Unchanged times.
-- THE THREE OLD REMINDERS STILL RUN AND ONLY THE OWNER CAN PAUSE THEM. Re-tried 2026-09-24 and
-  refused: "Agents can only update routines they created ... The user can edit it themselves at"
-  a per-routine link, which is a better lead than the note below: claude.ai/code/routines/
-  trig_011axXL1t5F4EcbAfnE9mztu, trig_01M8moiVEjpiKQ6hcV7tgQWp, trig_01LHf9y37adGdDsAxpU2qEea.
-- Sessions a week: 47 before (32 of them on the default model), 24 now, 9 once the three old
-  reminders are paused. The one-off 2026-09-25 curtain check-in is not counted.
+  trig_011d3fc4T2CyTJgDVWRyGUtp (run one script, push one vault, report) and `wavebreak8 supplier
+  check (daily)` trig_01YHrKMyF6zDsQx4acpGbNxe (its steps are in its bullet below). Times are
+  list_triggers' answer.
 - `cross_links_audit.py` now holds any listing the charter freezes, so the operator cannot propose
   a copy change to a frozen kit; the paused cross-link routine had been proposing one daily.
 
-**CCR ROUTINES, rebuilt 2026-08-05. All four now RUN the detectors** in a fresh session with
-push + email, instead of nudging the owner to go to the Windows box. Each stops before any write
-and asks for the per-action confirm, and each reports a missing credential as a missing credential
-rather than as a healthy store.
-- `wavebreak8-unshipped-order-check` trig_01AMZJBHW1RR2JvPxhU38KyR, daily 04:10 UTC.
-  `new_orders.py`, then `order_prep.py` per buyer on exit 10. Stops at the plan (purchase).
-  **Since 2026-09-24 it also runs `order_guard.py`** (bought orders: tracking and delivery) when
-  that file is on master, and reports any ACTION line. It never runs `upload --commit` itself.
-- `wavebreak8 daily listing batch` trig_01FJZmi41amV4ta2hxTvmbpC, daily 09:00 UTC, push + email.
-  Created 2026-09-24 at the owner's request (docs/owner-decisions.md, FIFTH amendment). Follows
-  `docs/feedback-batch.md`: up to 5 new single products at $1.00+ profit per sale, shown as cards
-  in one message; it publishes ONLY the cards the owner approves in that session, one at a time.
-  It commits only `product data/batch_log.md` to master. Skips 2026-09-25 (the curtain/rummy
-  check-in). Same no-repository, no-connector caveat as the scorecard below.
-- `wavebreak8 weekly scorecard` trig_01AzdcFVpo1VNfWM5H7phA86, Monday 07:00 UTC, push + email.
-  Created 2026-09-24 at the owner's request. Runs `scorecard.py` on master (read-only): sales,
-  estimated profit, progress to 20 sales by 2026-11-15, the feedback count and its 100-day decay,
-  and new listings with no sale in 30 days (proposed for ending, never ended by the routine).
-  Created through the tool, so it stores NO repository and NO connectors: if a run reports the
-  repository is not attached, the owner attaches `contactinboxroi-max/wavebreak8` in its settings.
-- `wavebreak8-feedback-request` trig_011vmunzmXPAbe23emMCD3B7, daily 05:10 UTC. `feedback_prep.py`.
-  Ends in a Seller Hub click because there is NO feedback API (settled, see above).
-- `wavebreak8-watchers-offer` trig_01PAcznLyPhcu3cUwpqG8W3N, Sunday 05:10 UTC. `watchers_prep.py`
-  then `watchers_send.py <key>` DRY RUN. Never runs --commit itself.
-- `wavebreak8-crosslink-inject` trig_01A5FiuH1cSSB7xJhv5nixnB, daily 06:10 UTC.
-  `cross_links_audit.py` (live descriptions, not the stale table), then a `cross_links_apply.py`
-  dry run for ONE listing. Never runs --commit itself.
+Before 2026-09-24 the store ran separate routines for the order check, the listing batch, the
+scorecard, feedback, watcher offers and cross-links; the daily operator above replaced them. The
+supplier check below is still live.
 - `wavebreak8 supplier check (daily)` trig_01YHrKMyF6zDsQx4acpGbNxe, every day 06:24 UTC since
   2026-09-30 (owner "Yes": new listings went up to 6 days unread; it was Monday 06:30, half an
-  hour after the AliExpress token renewal, which it depends on). Its phone push is meant for a
-  DEAD part only (the prompt's step 10); the routine's own after-run push is still on and only
-  the owner can switch it off in the app. Created 2026-09-23 at
+  hour after the AliExpress token renewal, which it depends on). It pushes to the phone only for a
+  DEAD part (the prompt's step 9); its own after-run push and email are off. Created 2026-09-23 at
   the owner's request. Runs `suppliers.py --live`, then commits ONLY
   `product data/supplier_status.json` straight to master, so every session's `store_status.py`
   SUPPLIERS line reads a fresh result without a pull request. **That direct push to master is the
@@ -316,16 +278,12 @@ rather than as a healthy store.
   **CHANGED AGAIN 2026-09-28, owner go:** it also runs `lifecycle.py --live` (read-only toward
   eBay) and commits `product data/lifecycle_status.json`, plus `listings.json` when the read
   found a price, title, category or first-photo change nobody recorded as a fix.
-  **CHANGED A THIRD TIME 2026-09-28, owner "yes":** it also runs `products.py check all`, which
-  compares each product file with the registry and live eBay and writes nothing; the report names
-  any product with a difference.
+  
   **CHANGED 2026-10-01 (owner "do all 4"):** `products.py check all` moved to the operator's
   `reconcile.py`. It now commits its AliExpress reads (`product data/ae_api/*.product.json` and
   `read_dates.json`): that is the day's one supplier read, reused by every tool for 20 hours.
-  **CREATED THROUGH THE TOOL, SO IT STORES NO REPOSITORY** (same as the token routine's first two
-  fires): until the owner attaches `contactinboxroi-max/wavebreak8` in the routine's settings on
-  claude.ai, a run can only report "the repository is not attached". It also reports, and stops,
-  if `suppliers.py` is not on master yet. **A run that "succeeded" means the session ended
+  It attaches the repository itself (add_repo) and reports, and stops, if that fails or if
+  `suppliers.py` is not on master. **A run that "succeeded" means the session ended
   cleanly, not that the check ran: read its report.**
   **FIRST RUN 2026-09-23 (owner "Run now", after attaching the repo): WORKED END TO END.** It
   read 37 parts, committed `supplier_status.json` straight to master as 2329d2a (so a push to
@@ -336,19 +294,7 @@ rather than as a healthy store.
   session's stop hook nagged about the raw replies left in `product data/ae_api/`, and the run
   correctly refused to commit them, so the prompt now DISCARDS them after the commit and says
   never to commit them to satisfy a hook.
-**THE THREE OLD REMINDER ROUTINES ARE STILL LIVE AND MUST BE DELETED BY THE OWNER IN THE claude.ai
-ROUTINES UI**: `wavebreak8-feedback-request-reminder` trig_011axXL1t5F4EcbAfnE9mztu,
-`wavebreak8-crosslink-daily-reminder` trig_01M8moiVEjpiKQ6hcV7tgQWp,
-`wavebreak8-watchers-offer-reminder` trig_01LHf9y37adGdDsAxpU2qEea. They were created via the HTTP
-API, and an agent can neither delete nor disable a routine it did not create, so Claude CANNOT
-clean these up. **MOVED THE NEW ONES TO :10 ON 2026-08-05 so the pairs are tellable apart.** The old ones still
-fire on the hour; ours fire ten minutes later, so in each pair the LATER message is the real run.
-The owner tried to delete the old three from the claude.ai routines UI and they did not disappear,
-which suggests http_api-created routines may not be reachable there at all. Do not send the owner
-back to that UI without a better lead. They are HARMLESS regardless: their tool allowlist is
-["Read"] / ["Read","Grep"], no Bash and no network, so the worst they can do is print a stale
-nudge. The crosslink one is the actively misleading one: it reads the stale
-Injected? table that still names the ENDED beach-dry-set-v3. Full script inventory -> docs/building-kits.md.
+Full script inventory -> docs/building-kits.md.
 
 ## DESKTOP QUEUE: checks that fire when a desktop session opens. (2026-09-23)
 `product data/desktop_queue.json` lists supplier checks only the desktop can do (signed-in page,
