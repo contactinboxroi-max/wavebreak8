@@ -9,13 +9,15 @@ Read `every-write.md` first. The margin floor's live value is in the charter (`o
   send-offer-to-watchers (`watchers_prep.py`) and feedback requests (`feedback_prep.py`). These
   guardrails are ADDITIONAL to (not replaced by) the expansion above, and still govern only these
   two actions specifically. Guardrails, ALL required:
-  1. **6% net-margin hard floor** (was 8%, lowered 2026-07-28 so pro-dive could take an 8% offer;
-     6% still blocks the depths that actually destroy a listing - see the pro-dive table in
-     docs/marketing/growth_sop.md). Before any offer, compute post-discount net per variation tier
-     (price*(1-disc)*(1-feePct) - 0.40 - landed, feePct = 13.5% + promotedPct). If ANY tier lands
-     under 8%, DO NOT SEND. Say so and propose a shallower depth. eBay's own suggested discount is
-     NOT trustworthy here: on 2026-07-28 the detector's "max 15%" on pro-dive computed to $0.67 net
-     (1.4%) on the complete tier. Multi-variation listings discount EVERY tier, so check them all.
+  1. **6% net-margin hard floor** (the charter's `offer_min_margin`; was 8%, lowered 2026-07-28 so
+     pro-dive could take an 8% offer; 6% still blocks the depths that actually destroy a listing -
+     see the pro-dive table in docs/marketing/growth_sop.md). Before any offer, compute
+     post-discount net per variation tier with `watchers_prep.py`, which takes the fees from
+     listings.json (`list.net_at_tax`) for a buyer at the charter's highest US tax. If ANY tier
+     lands under the floor, DO NOT SEND. Say so and propose a shallower depth. eBay's own suggested
+     discount is NOT trustworthy here: on 2026-07-28 the detector's "max 15%" on pro-dive computed
+     to $0.67 net (1.4%) on the complete tier. Multi-variation listings discount EVERY tier, so
+     check them all.
   2. **Per-action chat confirm.** Show item, depth, resulting buyer price per tier, and net+margin
      per tier. Wait for an explicit go. This is Claude's own baseline and does NOT generalize: one
      approval covers ONE send, never a standing pre-authorization for later ones.
