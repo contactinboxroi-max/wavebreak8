@@ -7,6 +7,9 @@ name: Store jobs watch
 on:
   schedule:
     - cron: "7 13,22 * * *"   # 16:07 and 01:07 Israel time
+  push:   # changing this file sends a test alert (dispatching by hand is refused to the Claude app)
+    branches: [master]
+    paths: [".github/jobs-watch-test.txt"]
   workflow_dispatch:
     inputs:
       test:
@@ -34,7 +37,7 @@ jobs:
       - uses: actions/github-script@v7
         env:
           RC: ${{ steps.check.outputs.rc }}
-          TEST: ${{ inputs.test }}
+          TEST: ${{ inputs.test || github.event_name == 'push' }}
         with:
           script: |
             const fs = require('fs')
