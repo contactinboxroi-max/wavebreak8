@@ -20,11 +20,8 @@ The owner asked for the store to run without per-action permission, everything e
 purchasing. The obvious reading is "delete the confirmation step". That reading is wrong, and
 understanding why is the whole design.
 
-Go and read the guardrails in `CLAUDE.md`. Almost none of them are permission checks:
-
-> "compute post-discount net per variation tier ... if ANY tier lands under the floor, DO NOT SEND"
-> "max 2-3 store-wide owner-facing actions/day"
-> "never claim anything not already true of the listing"
+Go and read the guardrails in `docs/rules/` (`every-write.md` and each action's file; the root
+`CLAUDE.md` only routes since 2026-09-24). Almost none of them are permission checks:
 
 Those are **arithmetic and honesty checks that happened to be performed during the conversation
 where permission was asked**. The human was not the safety mechanism. The human was the
@@ -47,8 +44,9 @@ So the confirmation step was not deleted. It was decomposed and each piece rehom
 `python autonomy.py` prints the live version of this table. The file is the authority; this is
 the explanation.
 
-**Autonomous.** `PRICING` `PROMO` `COPY` `LISTING` `MEDIA` `FULFILMENT` `MESSAGE` `GROWTH`.
-Each has a daily cap and an undo path.
+**Autonomous in code** (`autonomy.CLASSES`): `PRICING` `PROMO` `COPY` `LISTING` `MEDIA` `FULFILMENT`
+`SUPPLIER_SWAP` `MESSAGE` `GROWTH`. Each has a daily cap and an undo path. Each runs without a yes
+only where its charter dial reads `auto` (`python charter.py`).
 
 **Owner-only, and no setting in the file unlocks them:**
 
@@ -117,11 +115,11 @@ A subprocess gets a **grant**: one class, one key, 15 minutes, expiring on its o
 | Floor | Value | Why not the CLAUDE.md number |
 |---|---|---|
 | net margin, autonomous | **12%** | the 6% offers floor was set for a human making one considered decision with the reasoning written down. Unattended, the failure is not one bad offer, it is a slow drift toward the floor nobody is reading. |
-| net margin, watcher offers | 6% | unchanged, that is `CLAUDE.md`'s floor for this specific action |
+| net margin, watcher offers | 6% | unchanged, the charter's `offer_min_margin` for this specific action |
 | single price step | 10% | move in stages so each step stays measurable |
 | cumulative drift from baseline | 20% | more than that is a strategy change, not a tweak |
 | absolute price | $9.99 | the fixed-fee tier changes underneath it |
-| store-wide proactive actions | 3/day | the rehab velocity rule. `FULFILMENT` and `MESSAGE` are exempt because they are reactive, and throttling a reply to a buyer who already paid is its own defect risk |
+| store-wide proactive actions | 18/day | `autonomy.DAILY_STORE_WIDE_CAP`, raised 3 -> 6 -> 18 on 2026-09-19 to the catalogue size; per-listing idempotency bounds the work. `FULFILMENT` and `MESSAGE` are exempt because they are reactive, and throttling a reply to a buyer who already paid is its own defect risk |
 
 For `PRICING`, `PROMO` and `GROWTH` the margin is **required**, not optional. A caller that omits
 it is refused. An optional check is one a caller can skip by forgetting.
@@ -221,10 +219,10 @@ session. `WAVEBREAK_AUTOPILOT=off` does the same from the environment.
 
 ## What is not wired, stated plainly
 
-- **AliExpress carting and address fill** need a rendered browser. That works on the desktop from
-  2026-09-19 and has never worked from a cloud session (chromium is installed but its networking
-  is broken through the egress proxy, and every non-browser route to AliExpress is dead). Until
-  then `FULFILMENT` produces the plan and stops.
+- **AliExpress ordering** runs through the API from any session since 2026-09-30: `python
+  order_prep.py <buyer> --place` is the dry run and `--place --commit` creates an UNPAID AliExpress
+  order (`aliexpress.ds.order.create`, the charter's SUPPLIER_ORDER dial). The owner pays it in
+  AliExpress; nothing here pays, so `FULFILMENT` still stops before payment.
 - **Title and copy generation** is an `AGENT` work order, not a script. Generating a title from
   lane research is a decision, not a transform. Autopilot emits the diagnosis, the evidence and
   the constraints; the agent writes the copy and commits through the same gate.
@@ -248,22 +246,16 @@ governance means nothing.
 
 <!-- Moved out of the root CLAUDE.md on 2026-09-22 by the ICM restructure, VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
 
-## UNATTENDED OPERATION. Built 2026-08-20, LANDED 2026-09-17, SUPERVISED AND DEFERRED. Read `docs/autonomy.md`.
-**STATUS FIRST, BECAUSE THE REST OF THIS SECTION READS LIKE A LIVE GRANT AND IS NOT ONE.** The
-stack was taken off its unmerged branch on 2026-09-17 so the work would not be lost. Its own commit
-armed it for **2026-09-19**, and the owner DEFERRED that. `autonomy.ACTIVATION` now reads
-**2026-10-17**, the first day after the 2026-10-16 readout. **THAT DATE IS A HOLDING DATE, NOT AN
-AUTHORIZATION.** Arming it is a standing pre-authorization, which the rules above otherwise refuse
-("one approval covers ONE action, never a standing pre-authorization"), so **MOVING THAT LINE IS AN
-OWNER DECISION, not a maintenance edit.** `python autonomy.py --preflight` prints the live mode and
-currently reads `mode SUPERVISED`, 30 days out.
-**THE OWNER CHOSE THE MIDDLE PATH ON 2026-09-19, AND IT IS NOT THE DATE MOVING.** Asked to re-skin
-18 listings without 18 confirms, the owner picked a **scoped grant** over arming the store:
-`autonomy.SCOPED_GRANTS["reskin-2026-09"]` lets **MEDIA** through while everything else stays
-SUPERVISED. **That is deliberately NOT the same as moving ACTIVATION**, which would have armed
-pricing, promos, copy and listings at the same moment to get a media job done. The grant is dated,
-greppable and one line to delete, and it does not skip a single check: margin, honesty, velocity
-and the caps all still run on a granted action, asserted by `_test_scoped_grant.py`.
+## UNATTENDED OPERATION. Built 2026-08-20, LANDED 2026-09-17 (moved from the root CLAUDE.md
+2026-09-22).
+`autonomy.ACTIVATION` reads 2026-10-17, which has passed. Since 2026-09-24 crossing it arms nothing
+by itself: a class runs without a per-action yes only when its charter dial reads `auto` (the STATUS
+note at the top of this file; `python charter.py`), and `python autonomy.py --preflight` prints the
+live mode. **MOVING THAT LINE IS STILL AN OWNER DECISION, not a maintenance edit.**
+The 2026-09-19 MEDIA grant for the re-skin (`SCOPED_GRANTS`) was replaced on 2026-09-24 by the
+charter's MEDIA dial (auto until 2026-11-15); `autonomy.py` above `dial_allows` has the reasoning,
+and `_test_scoped_grant.py` now tests the dial. Like the grant, the dial skips only the human
+confirm: margin, honesty, velocity and the caps still run.
 **WHAT IT REPLACES, AND WHY THAT IS A DECOMPOSITION RATHER THAN A REMOVAL.** Almost none of the
 guardrails above are permission checks. "compute post-discount net per tier and if ANY tier is under
 the floor, DO NOT SEND", "max 2-3 store-wide actions/day", and "never claim anything not already
@@ -300,14 +292,12 @@ has actually done. `python autonomy.py` = the whole policy in human words, plus 
 
 <!-- Moved out of the root CLAUDE.md on 2026-09-24 by the second ICM restructure (docs/goal-driven-design.md, owner go 2026-09-24), VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
 <!-- Note added 2026-09-24: the block below is superseded in part. SCOPED_GRANTS was replaced by the charter's MEDIA dial, and crossing ACTIVATION no longer arms any class whose charter dial is not 'auto' (autonomy.dial_allows, python charter.py). -->
+<!-- 2026-10-18 (owner "yes 3"): its not-armed status and the re-skin grant were trimmed as no
+longer true. -->
 
-## UNATTENDED OPERATION: BUILT, LANDED, AND DELIBERATELY NOT ARMED.
-`autonomy.ACTIVATION` reads **2026-10-17** and `mode()` reads **SUPERVISED**.
-**THAT DATE IS A HOLDING DATE, NOT AN AUTHORIZATION. Moving it is an OWNER decision, not a
-maintenance edit**, because arming it is a standing pre-authorization, which the CRITICAL
-rules otherwise refuse. `python autonomy.py --preflight` prints the live mode.
-ONE scoped exception is open: `SCOPED_GRANTS["reskin-2026-09"]`, **MEDIA only**, expires
-2026-10-16, and it bypasses exactly ONE thing, the human confirm. Every other check still
-runs. Deleting that dict entry closes it.
+## UNATTENDED OPERATION: BUILT AND LANDED; THE CHARTER'S DIALS DECIDE WHAT RUNS.
+`autonomy.ACTIVATION` (2026-10-17) has passed and arms nothing by itself: a class runs without a yes
+only when its charter dial reads `auto` (`python charter.py`; `python autonomy.py --preflight`
+prints the live mode). Moving ACTIVATION is an OWNER decision, not a maintenance edit.
 FOUR OWNER-ONLY CLASSES THAT NO SETTING UNLOCKS: `PURCHASE`, `TERMS`, `CREDENTIAL`, `ACCOUNT`.
 -> How the confirm was decomposed, the gate, the ledger and the tools: **`docs/autonomy.md`**.
