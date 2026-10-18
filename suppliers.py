@@ -42,7 +42,10 @@ WHAT IT CANNOT SEE, stated so nobody upgrades an ALIVE into more than it is:
     check that needs the variant as data first.
   - A PAGE THAT REDIRECTS TO A DIFFERENT PRODUCT. The API reads by id. The rendered check
     (`supplier_check.py --all --backend local`, desktop) still covers that shape.
-  - PRICE. An API price is a candidate cost; the cart is the authority. Not reported here.
+  - PRICE, only as a candidate. The PRICE WATCH (price_rises) compares each live product file's
+    option with the cost on file and names a listing a rise takes below $0 a sale. An API price
+    is a candidate cost; the cart is the authority. The kits' parts (no product file) and a part
+    with no sku number are not compared.
 
 READ-ONLY toward AliExpress and eBay. --live writes only `product data/supplier_status.json`
 and the raw replies aliexpress_api.product() already saves under `product data/ae_api/`.
@@ -121,6 +124,56 @@ def load_state():
     if not STATE.exists():
         return {}
     return json.loads(STATE.read_text(encoding="utf-8")).get("parts", {})
+
+
+def price_rises():
+    """(rises, matched, unmatched) from the last saved read of every live product file's parts.
+
+    PRICE WATCH (owner "yes 4", 2026-10-18). A rise is a part whose option, named by the `sku`
+    number its record carries, reads dearer than the `cost` on file. Each rise is
+    (key, option label, cost, today, net), net being the listing's worst-case net a sale (the
+    highest US tax, list.net_at_tax, the same sum as verify.py's WORST) with every rise in that
+    option added to costBeforeTax. A part with no sku number, or the kits' parts (they have no
+    product file), is unmatched, not a pass. The API price is a candidate cost; the cart is
+    still the authority (docstring, PRICE).
+    """
+    import aliexpress_api as A
+    import charter
+    import list as L
+    from supplier_audit import canon
+    tax = charter.limit("buyer_tax_ceiling")
+    rises, matched, unmatched = [], 0, 0
+    for f in sorted((HERE / "product data" / "products").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if d.get("status") != "live":
+            continue
+        ad = (d.get("money") or {}).get("promotedPct")
+        units = [(d["key"], d.get("money") or {}, d.get("parts") or [])]
+        units += [(f"{d['key']} / {o.get('value')}", o, o.get("parts") or [])
+                  for o in (d.get("variants") or {}).get("options", [])]
+        for label, money, prts in units:
+            up = []
+            for p in prts:
+                m = re.search(r"/item/(\d+)", p.get("supplierUrl") or "")
+                s = re.search(r"sku (\d{10,})", f"{p.get('option', '')} {p.get('note', '')}")
+                raw = HERE / "product data" / "ae_api" / f"{canon(m.group(1)) if m else ''}.product.json"
+                if not (m and s and raw.exists()):
+                    unmatched += 1
+                    continue
+                prod, err = A.parse_product(m.group(1), json.loads(raw.read_text(encoding="utf-8")))
+                now = next((float(k["price"]) for k in (prod or {}).get("skus", [])
+                            if str(k["sku_id"]) == s.group(1) and k["price"]), None)
+                if now is None:   # dead or the option is gone: the liveness check reports that
+                    unmatched += 1
+                    continue
+                matched += 1
+                if now > float(p["cost"]) + 0.005:
+                    up.append((float(p["cost"]), now))
+            if up and money.get("price") and money.get("costBeforeTax") is not None:
+                cost = money["costBeforeTax"] + sum(n - c for c, n in up)
+                net = round(L.net_at_tax(money["price"], cost, tax, ad or 0), 2)
+                rises += [(label, c, n, net) for c, n in up]
+    return rises, matched, unmatched
 
 
 def read_live(ids):
@@ -211,9 +264,22 @@ def report(show_all=False):
         show("ALIVE", fine)
     else:
         print(f"\nALIVE ({len(fine)}) within {STALE_DAYS} days. --all lists them.")
-    print("\nChecks the PRODUCT, not the option we buy, and not price. See the docstring.")
+    print("\nChecks the PRODUCT, not the option we buy. See the docstring.")
     if ended:
         print(f"Skipped {len(ended)} fulfillment.json entr(y/ies) whose listing is not live.")
+
+    try:
+        rises, matched, unmatched = price_rises()
+    except (OSError, ValueError, KeyError) as e:
+        print(f"\nPRICE WATCH could not read the records: {type(e).__name__}: {e}")
+        return 1, f"price watch could not read the records: {type(e).__name__}: {e}"
+    broke = [r for r in rises if r[3] < 0]
+    print(f"\nPRICE WATCH  {matched} option(s) matched to the last read, {unmatched} not matched "
+          f"(no sku number on file, or no read; kit parts are not compared). {len(rises)} dearer than the cost on file, "
+          f"{len(broke)} of them now below $0 a sale at the highest US tax.")
+    for key, cost, now, net in sorted(rises, key=lambda r: r[3]):
+        if show_all or net < 0:
+            print(f"  {key:<44}  ${cost:.2f} on file, ${now:.2f} now, net ${net:.2f} a sale")
 
     if dead:
         line = f"ACTION: {len(dead)} DEAD part(s): " + ", ".join(
@@ -222,7 +288,10 @@ def report(show_all=False):
     if unread or stale or never:
         n = len(unread) + len(stale) + len(never)
         return 10, f"ACTION: {n} part(s) not read ALIVE in {STALE_DAYS} days, run python suppliers.py --live"
-    return 0, f"all {len(want)} parts ALIVE, last read {last}"
+    if broke:
+        return 10, (f"ACTION: supplier price rose under {len(broke)} listing(s), now below $0 a sale: "
+                    + ", ".join(sorted({r[0] for r in broke})) + " (python suppliers.py)")
+    return 0, f"all {len(want)} parts ALIVE, last read {last}; no supplier price puts a listing below $0"
 
 
 def main():
