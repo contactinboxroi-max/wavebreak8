@@ -1,0 +1,130 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#90ml;400079803:21897913863",
+      "offer_sale_price": "7.33",
+      "sku_id": "12000060448374812",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.66",
+      "offer_bulk_sale_price": "7.33",
+      "sku_available_stock": 997,
+      "id": "14:175#90ml;400079803:21897913863",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sde409c621ecf49eab40c2646f9ab5ecex.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "90ml",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "No plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 21897913863,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/play/5000618708274.mp4",
+       "ali_member_id": 6005849137,
+       "media_id": 5000618708274,
+       "media_url": "https://video.aliexpress-media.com/play/5000618708274.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S6f00dce2aac74ece927c2e6029076a374.jpg;https://ae01.alicdn.com/kf/Sa716ec193fa1450184b54cab33abc028R.jpg;https://ae01.alicdn.com/kf/Sf55df631cc464cad86c1a73fdd3df4c8m.jpg;https://ae01.alicdn.com/kf/S74962206f28c44cab99a260e8ef0dd0eu.jpg;https://ae01.alicdn.com/kf/Sfc42114b01604e5abab91f3661d91e4e4.jpg;https://ae01.alicdn.com/kf/S55bf5bd1e4c34ee8b43362023e0e3b79H.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 5,
+    "package_length": 25,
+    "gross_weight": "0.139",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013161299622,
+    "sub_product_id": "{\"US\":3256812974984870}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Color:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Black\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"SPECIFICATION:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Name: Fluffy Shaping Spray\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Net content: 100ml\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shelf life: 3 years\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"HOW TO USE:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shake the bottle thoroughly before application. Hold the container 8 to 10 inches away from your hair and spray evenly onto dry or slightly damp sections, focusing near the roots for optimal volume. Style with your fingers or a comb to create a textured, airy finish.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"ADVANTAGES:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. \u3010LONG-LASTING VOLUMIZING HOLD\u3011 Say goodbye to flat, lifeless hair. This advanced formula provides a strong yet flexible hold that lifts hair from the roots, creating instant texture and natural bounce that stays put throughout busy workdays or nights out.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. \u3010REFRESHING BLUE FRAGRANCE\u3011 Infused with a clean, sophisticated marine scent, this styling spray effectively neutralizes sweat and scalp odors, wrapping your locks in a refreshing fragrance that keeps you feeling confident all day long.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. \u3010NON-GREASY LIGHTWEIGHT FORMULA\u3011 Specially crafted to leave zero white residue or sticky buildup. It absorbs quickly to control excess oil at the roots, keeping your hairstyle looking fresh, airy, and soft to the touch without weighing it down.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. \u3010100ML TRAVEL-FRIENDLY SIZE\u3011 Designed with a practical 100ml net capacity, this compact bottle fits easily into your gym bag, backpack, or carry-on luggage, ensuring you can revive flat hair and maintain a perfect style on the go.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. \u3010PROTECTIVE &amp; RESILIENT \u3011 Formulated to withstand daily humidity and wind, it locks your desired shape in place. It protects your hair structure while maintaining a natural, touchable texture that never feels stiff or crunchy.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comment:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Please allow a slight manual measurement discrepancy of 2g to 5g, and your understanding regarding replacements is highly appreciated.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. The actual shade of the item might vary slightly from what is displayed on different screens. Thank you for your kind understanding!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. The color represented by the SKU refers directly to the shade of the outer product packaging.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Fluffy Shaping Spray (100ml)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sde409c621ecf49eab40c2646f9ab5ecex.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6f00dce2aac74ece927c2e6029076a374.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc63f42475bd7439c9dd035c4be162b2f8.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S07356bcfb99e410890b024fc6337b0f3L.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7997cea1ebfd437881b626963663768co.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa716ec193fa1450184b54cab33abc028R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1c0b8aba56b8426b9499c36e881cf9c7r.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd0411460635f41e2840f839089e21963T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S279adc78fe924f6f9cb555e459bc33906.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf55df631cc464cad86c1a73fdd3df4c8m.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S74962206f28c44cab99a260e8ef0dd0eu.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sca05c8ca539d42e98ec0cbe6181a9765j.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S33ee08b78c9e47eea739b9c21777c420Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfc42114b01604e5abab91f3661d91e4e4.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S55bf5bd1e4c34ee8b43362023e0e3b79H.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "90ml Brand Unisex Hairstyle Spray Blue Fragrance Fluffy Shape Base Spray Lasting Solid Holding Refreshing Fluffy Male Hair Mist",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201218502,
+    "product_id": 3256812974984870,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">Color:<br>Black<br><br>SPECIFICATION:<br>Name: Fluffy Shaping Spray<br>Net content: 100ml<br>Shelf life: 3 years<br><br>HOW TO USE:<br>Shake the bottle thoroughly before application. Hold the container 8 to 10 inches away from your hair and spray evenly onto dry or slightly damp sections, focusing near the roots for optimal volume. Style with your fingers or a comb to create a textured, airy finish.<br><br>ADVANTAGES:<br>1. \u3010LONG-LASTING VOLUMIZING HOLD\u3011 Say goodbye to flat, lifeless hair. This advanced formula provides a strong yet flexible hold that lifts hair from the roots, creating instant texture and natural bounce that stays put throughout busy workdays or nights out.<br>2. \u3010REFRESHING BLUE FRAGRANCE\u3011 Infused with a clean, sophisticated marine scent, this styling spray effectively neutralizes sweat and scalp odors, wrapping your locks in a refreshing fragrance that keeps you feeling confident all day long.<br>3. \u3010NON-GREASY LIGHTWEIGHT FORMULA\u3011 Specially crafted to leave zero white residue or sticky buildup. It absorbs quickly to control excess oil at the roots, keeping your hairstyle looking fresh, airy, and soft to the touch without weighing it down.<br>4. \u3010100ML TRAVEL-FRIENDLY SIZE\u3011 Designed with a practical 100ml net capacity, this compact bottle fits easily into your gym bag, backpack, or carry-on luggage, ensuring you can revive flat hair and maintain a perfect style on the go.<br>5. \u3010PROTECTIVE &amp; RESILIENT \u3011 Formulated to withstand daily humidity and wind, it locks your desired shape in place. It protects your hair structure while maintaining a natural, touchable texture that never feels stiff or crunchy.<br><br>Comment:<br>1. Please allow a slight manual measurement discrepancy of 2g to 5g, and your understanding regarding replacements is highly appreciated.<br>2. The actual shade of the item might vary slightly from what is displayed on different screens. Thank you for your kind understanding!<br>3. The color represented by the SKU refers directly to the shade of the outer product packaging.<br><br>Package list:<br>1 x Fluffy Shaping Spray (100ml)<br></p>\n\t<div><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sde409c621ecf49eab40c2646f9ab5ecex.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6f00dce2aac74ece927c2e6029076a374.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc63f42475bd7439c9dd035c4be162b2f8.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S07356bcfb99e410890b024fc6337b0f3L.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7997cea1ebfd437881b626963663768co.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa716ec193fa1450184b54cab33abc028R.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1c0b8aba56b8426b9499c36e881cf9c7r.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd0411460635f41e2840f839089e21963T.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S279adc78fe924f6f9cb555e459bc33906.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf55df631cc464cad86c1a73fdd3df4c8m.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S74962206f28c44cab99a260e8ef0dd0eu.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sca05c8ca539d42e98ec0cbe6181a9765j.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S33ee08b78c9e47eea739b9c21777c420Z.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfc42114b01604e5abab91f3661d91e4e4.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S55bf5bd1e4c34ee8b43362023e0e3b79H.jpg\"><br></div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\"><br></p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 988,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electric",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105769378,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.3",
+    "store_name": "BRILLIA Beauty Wellness Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "3.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155bd17923520048102838",
+  "_trace_id_": "2140d36217923520048092785e1073"
+ }
+}

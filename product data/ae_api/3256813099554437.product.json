@@ -1,0 +1,231 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "43:201336263#5pcs",
+      "offer_sale_price": "37.99",
+      "sku_id": "12000060733149151",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "94.97",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "37.99",
+      "sku_available_stock": 10,
+      "id": "43:201336263#5pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Moisturizing",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc13b5c8bbb6c4e6b9c5ec89fb228b8e6r.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "5pcs",
+         "property_value_id": 201336263,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336259#3pcs",
+      "offer_sale_price": "25.19",
+      "sku_id": "12000060733149150",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "64.59",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "25.19",
+      "sku_available_stock": 10,
+      "id": "43:201336259#3pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Nourishing",
+         "sku_image": "https://ae01.alicdn.com/kf/S2c537c6cb68f4f88ada3890c2af9de97I.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "3pcs",
+         "property_value_id": 201336259,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336262#2pcs",
+      "offer_sale_price": "12.59",
+      "sku_id": "12000060733149149",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "34.98",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "12.59",
+      "sku_available_stock": 10,
+      "id": "43:201336262#2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Anti-Dandruff",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdd0eb13976ae4bcc9bd94881c2a7a2893.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 201336262,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:5244#1pc",
+      "offer_sale_price": "6.15",
+      "sku_id": "12000060733149148",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.57",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.15",
+      "sku_available_stock": 10,
+      "id": "43:5244#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Anti-Itching",
+         "sku_image": "https://ae01.alicdn.com/kf/S7aabf76f3ad44c0b9055f1bdf19fabe6f.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 5244,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb64a015ce10c48c39773a2513cae4920A.jpg",
+       "ali_member_id": 6003482452,
+       "media_id": 5000630998331,
+       "media_url": "https://video.aliexpress-media.com/play/5000630998331.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sfeb2f44af0c541fb808ac89a1178b66eP.jpg;https://ae01.alicdn.com/kf/Sf763211f055240dc8606869edf3c98b3j.jpg;https://ae01.alicdn.com/kf/Sa19e38fee4c744529f47656473c9dc57b.jpg;https://ae01.alicdn.com/kf/Sd004bb8b136040eb81852643ba00b1a4h.jpg;https://ae01.alicdn.com/kf/S4c768bea888e495bb9bd6373d377bc657.jpg;https://ae01.alicdn.com/kf/S7aabf76f3ad44c0b9055f1bdf19fabe6f.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 5,
+    "package_length": 18,
+    "gross_weight": "1.85",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013285869189,
+    "sub_product_id": "{\"US\":3256813099554437}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Introduction\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This Onion Hydrosol Shampoo is designed to gently cleanse excess oil from the scalp, maintain a comfortable scalp condition and nourish hair strands to improve hair texture. It creates rich foam that rinses off easily. After washing, hair feels fresh and tangle-free. With consistent use, it helps deliver voluminous hair and relieve flat hair look. It supports healthy scalp comfort and helps reduce split ends, scalp itching and dryness.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"How to Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Thoroughly wet your scalp and hair with clean water.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Pour an appropriate amount of shampoo and rub between palms to create foam.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Apply foam to scalp and hair, gently massage for 3-5 minutes.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Rinse completely with clean water.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Warning\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"For external use only. Do not ingest.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Avoid direct contact with eyes. Rinse with plenty of clean water immediately if contact occurs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Stop using right away if scalp redness, itching or irritation appears.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Do not apply on broken, wounded or inflamed scalp.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This product is cosmetic hair care shampoo, not medical treatment.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Keep out of reach of children.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Store in a cool and dry place, avoid direct sunlight and high temperature.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb6b00815ef024c0c9d110bccb708dcfeJ.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3d540260bae240458d1c3dbbf2d96e7cO.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Onion Smoothing Shampoo, Gentle Daily Hair Wash, Silky & Lightweight, Refreshing Volumizing Hair Care Shampoo, Tangle-Free",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001177,
+    "product_id": 3256813099554437,
+    "detail": "<br/><h1><span style=\"font-size:26px\">Product Introduction</span></h1><p><span style=\"font-size:26px\">This Onion Hydrosol Shampoo is designed to gently cleanse excess oil from the scalp, maintain a comfortable scalp condition and nourish hair strands to improve hair texture. It creates rich foam that rinses off easily. After washing, hair feels fresh and tangle-free. With consistent use, it helps deliver voluminous hair and relieve flat hair look. It supports healthy scalp comfort and helps reduce split ends, scalp itching and dryness.</span></p><h1><span style=\"font-size:26px\">How to Use</span></h1><ol><li><p><span style=\"font-size:26px\">Thoroughly wet your scalp and hair with clean water.</span></p></li><li><p><span style=\"font-size:26px\">Pour an appropriate amount of shampoo and rub between palms to create foam.</span></p></li><li><p><span style=\"font-size:26px\">Apply foam to scalp and hair, gently massage for 3-5 minutes.</span></p></li><li><p><span style=\"font-size:26px\">Rinse completely with clean water.</span></p></li></ol><h1><span style=\"font-size:26px\">Warning</span></h1><ol><li><p><span style=\"font-size:26px\">For external use only. Do not ingest.</span></p></li><li><p><span style=\"font-size:26px\">Avoid direct contact with eyes. Rinse with plenty of clean water immediately if contact occurs.</span></p></li><li><p><span style=\"font-size:26px\">Stop using right away if scalp redness, itching or irritation appears.</span></p></li><li><p><span style=\"font-size:26px\">Do not apply on broken, wounded or inflamed scalp.</span></p></li><li><p><span style=\"font-size:26px\">This product is cosmetic hair care shampoo, not medical treatment.</span></p></li><li><p><span style=\"font-size:26px\">Keep out of reach of children.</span></p></li><li><p><span style=\"font-size:26px\">Store in a cool and dry place, avoid direct sunlight and high temperature.</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb6b00815ef024c0c9d110bccb708dcfeJ.jpg\" slate-data-type=\"image\"/><span style=\"font-size:26px\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3d540260bae240458d1c3dbbf2d96e7cO.jpg\" slate-data-type=\"image\"/><span style=\"font-size:26px\"></span></p></li></ol><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 340865805,
+      "attr_value_id": 511250979,
+      "attr_name": "Period After Opening",
+      "attr_value": "36 Months"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 200000581,
+      "attr_value_id": -1,
+      "attr_name": "NET WT",
+      "attr_value": "300ml"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 352558,
+      "attr_name": "Item Type",
+      "attr_value": "shampoo"
+     },
+     {
+      "attr_name_id": 200007788,
+      "attr_value_id": 201336270,
+      "attr_name": "Hair Type",
+      "attr_value": "All"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105141769,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.4",
+    "store_name": "The Best Hair Care Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "d742e9b117923520025717824",
+  "_trace_id_": "2101611117923520025694118e0ec6"
+ }
+}

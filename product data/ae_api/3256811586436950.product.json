@@ -1,0 +1,249 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200661229#blonde;200459276:200003636",
+      "offer_sale_price": "63.89",
+      "sku_id": "12000056511530985",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "127.78",
+      "offer_bulk_sale_price": "63.89",
+      "sku_available_stock": 198,
+      "id": "14:200661229#blonde;200459276:200003636",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "#1",
+         "sku_image": "https://ae01.alicdn.com/kf/S5f647102d9fc492fbd766d75fa9f5a56L.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blonde",
+         "property_value_id": 200661229,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "22inches",
+         "sku_property_name": "Wig Length",
+         "property_value_id": 200003636,
+         "sku_property_id": 200459276
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200661229#blonde;200459276:200003638",
+      "offer_sale_price": "65.39",
+      "sku_id": "12000056511530987",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "130.78",
+      "offer_bulk_sale_price": "65.39",
+      "sku_available_stock": 200,
+      "id": "14:200661229#blonde;200459276:200003638",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "#1",
+         "sku_image": "https://ae01.alicdn.com/kf/S5f647102d9fc492fbd766d75fa9f5a56L.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blonde",
+         "property_value_id": 200661229,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "26inches",
+         "sku_property_name": "Wig Length",
+         "property_value_id": 200003638,
+         "sku_property_id": 200459276
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200661229#blonde;200459276:200003637",
+      "offer_sale_price": "64.59",
+      "sku_id": "12000056511530986",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "129.18",
+      "offer_bulk_sale_price": "64.59",
+      "sku_available_stock": 198,
+      "id": "14:200661229#blonde;200459276:200003637",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "#1",
+         "sku_image": "https://ae01.alicdn.com/kf/S5f647102d9fc492fbd766d75fa9f5a56L.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blonde",
+         "property_value_id": 200661229,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "24inches",
+         "sku_property_name": "Wig Length",
+         "property_value_id": 200003637,
+         "sku_property_id": 200459276
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S8a78f59bf6f44ba6b6f89a828657c995c.jpg",
+       "ali_member_id": 6004147379,
+       "media_id": 5000417144976,
+       "media_url": "https://video.aliexpress-media.com/play/5000417144976.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S5f647102d9fc492fbd766d75fa9f5a56L.jpg;https://ae01.alicdn.com/kf/S4d3ba0b9cf2b44b5acbb558439a6466bL.jpg;https://ae01.alicdn.com/kf/S05243353d42c4db7a0b8bc78dc8767c5o.jpg;https://ae01.alicdn.com/kf/S14cac8c0e2bf4845b0571ccdb26db24fa.jpg;https://ae01.alicdn.com/kf/S5be032272790471fb8f1b55a5d18f29eZ.jpg;https://ae01.alicdn.com/kf/S1533cb16363a4bda9bce2a7917ff94a1T.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 5,
+    "package_length": 20,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011772751702,
+    "sub_product_id": "{\"US\":3256811586436950}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S160ef39dbc134a5788dcadf7b98ef5b41.jpg\",\"style\":{\"width\":800,\"height\":999}}},{\"type\":\"text\",\"data\":{\"content\":\"High Quality Wig Middle Part New In Ombre Caramel Blonde Highlights Synthetic HD Lace Front Wig for Women Glueless Hairline 24''\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Synthetic Wig direct Factory, guarantee the quality\\n\\nThe Soft Futura Quality\\n\\nLightweight cap, airy and cool\\n\\nLuxury Heat Safe Synthetic Hair.\\n\\nThe hairline looks natural and realistic due to the intricate hand tying technique\\n\\nRealistic lace parting & hairline\\n\\nQuick and easy to apply \u2013 look glamorous in an instant!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S05243353d42c4db7a0b8bc78dc8767c5o.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S14cac8c0e2bf4845b0571ccdb26db24fa.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5f647102d9fc492fbd766d75fa9f5a56L.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S086367b3bcff444fbdd250d48af7b3fbV.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sece38ac7c0ce42308e6e115803125a72l.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1533cb16363a4bda9bce2a7917ff94a1T.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbb213fde3996449f8304283980a6e238A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S382aff2a68d544b8ab9a5f8669b1d5e2d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S39b971ff22e74be8a15c9aa9e301ef85c.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8df1f5a32c1a487c917de8b13753da93w.jpg\",\"style\":{\"width\":800,\"height\":866}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3c542534eb6d425cb0a04f52346facbaL.jpg\",\"style\":{\"width\":800,\"height\":1114}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8a14d91fb07743ab9265c74f57d8f53aM.jpg\",\"style\":{\"width\":800,\"height\":972}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1e42ab67b6c84806b793f9a1ffb99d58t.jpg\",\"style\":{\"width\":800,\"height\":1507}}}]}",
+    "subject": "High Quality Wig Middle Part New In Ombre Caramel Blonde Highlights Synthetic HD Lace Front Wig for Women Glueless Hairline 24''",
+    "evaluation_count": "1",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200339142,
+    "product_id": 3256811586436950,
+    "detail": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S160ef39dbc134a5788dcadf7b98ef5b41.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">High Quality Wig Middle Part New In Ombre Caramel Blonde Highlights Synthetic HD Lace Front Wig for Women Glueless Hairline 24&#x27;&#x27;</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Synthetic Wig direct Factory, guarantee the quality<br/><br/>The Soft Futura Quality<br/><br/>Lightweight cap, airy and cool<br/><br/>Luxury Heat Safe Synthetic Hair.<br/><br/>The hairline looks natural and realistic due to the intricate hand tying technique<br/><br/>Realistic lace parting &amp; hairline<br/><br/>Quick and easy to apply \u2013 look glamorous in an instant!</p><div><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S05243353d42c4db7a0b8bc78dc8767c5o.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S14cac8c0e2bf4845b0571ccdb26db24fa.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S5f647102d9fc492fbd766d75fa9f5a56L.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S086367b3bcff444fbdd250d48af7b3fbV.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sece38ac7c0ce42308e6e115803125a72l.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S1533cb16363a4bda9bce2a7917ff94a1T.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sbb213fde3996449f8304283980a6e238A.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S382aff2a68d544b8ab9a5f8669b1d5e2d.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S39b971ff22e74be8a15c9aa9e301ef85c.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S8df1f5a32c1a487c917de8b13753da93w.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S3c542534eb6d425cb0a04f52346facbaL.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S8a14d91fb07743ab9265c74f57d8f53aM.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S1e42ab67b6c84806b793f9a1ffb99d58t.jpg\" slate-data-type=\"image\"/></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1983470493,
+      "attr_name": "Brand Name",
+      "attr_value": "HTRBK"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 1140,
+      "attr_value_id": 33016615,
+      "attr_name": "Feature",
+      "attr_value": "Daily Use"
+     },
+     {
+      "attr_name_id": 200006463,
+      "attr_value_id": 202432843,
+      "attr_name": "Material Grade",
+      "attr_value": "High temperature fiber"
+     },
+     {
+      "attr_name_id": 200000645,
+      "attr_value_id": 203009946,
+      "attr_name": "Lace Wig Type",
+      "attr_value": "Lace Front"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200006457,
+      "attr_value_id": 200744760,
+      "attr_name": "Cap Size",
+      "attr_value": "Average Size"
+     },
+     {
+      "attr_name_id": 200006652,
+      "attr_value_id": 200744691,
+      "attr_name": "Base Material",
+      "attr_value": "Swiss Lace"
+     },
+     {
+      "attr_name_id": 200459275,
+      "attr_value_id": 618,
+      "attr_name": "Lace Color",
+      "attr_value": "Transparent"
+     },
+     {
+      "attr_name_id": 200006661,
+      "attr_value_id": 5050,
+      "attr_name": "Texture",
+      "attr_value": "Water Wave"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Hair Length",
+      "attr_value": "22''24''26''"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature",
+      "attr_value": "Daily/Cosplay/Party"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Hairline",
+      "attr_value": "Preplucked Hairline"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Hair Color",
+      "attr_value": "Ombre Caramel Blonde"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Wigs Design",
+      "attr_value": "Long Hair"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105282502,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "HTRBK Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e81a17923519611826097",
+  "_trace_id_": "212a7b8d17923519611804603e0ee1"
+ }
+}

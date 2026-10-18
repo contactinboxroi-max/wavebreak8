@@ -1,0 +1,205 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200009209:200660850",
+      "offer_sale_price": "33.24",
+      "sku_id": "12000044844973637",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.24",
+      "offer_bulk_sale_price": "33.24",
+      "sku_available_stock": 96,
+      "id": "200009209:200660850",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "EU",
+         "sku_property_name": "Plug Type",
+         "property_value_id": 200660850,
+         "sku_property_id": 200009209
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200009209:200660849",
+      "offer_sale_price": "33.24",
+      "sku_id": "12000044844973636",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.24",
+      "offer_bulk_sale_price": "33.24",
+      "sku_available_stock": 100,
+      "id": "200009209:200660849",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "US",
+         "sku_property_name": "Plug Type",
+         "property_value_id": 200660849,
+         "sku_property_id": 200009209
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200009209:200660852",
+      "offer_sale_price": "33.24",
+      "sku_id": "12000044844973639",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.24",
+      "offer_bulk_sale_price": "33.24",
+      "sku_available_stock": 100,
+      "id": "200009209:200660852",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "AU",
+         "sku_property_name": "Plug Type",
+         "property_value_id": 200660852,
+         "sku_property_id": 200009209
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200009209:200660851",
+      "offer_sale_price": "33.24",
+      "sku_id": "12000044844973638",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.24",
+      "offer_bulk_sale_price": "33.24",
+      "sku_available_stock": 100,
+      "id": "200009209:200660851",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "UK",
+         "sku_property_name": "Plug Type",
+         "property_value_id": 200660851,
+         "sku_property_id": 200009209
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/H517743984d6d49f6b9aabcb0bab01419e.jpg;https://ae01.alicdn.com/kf/Hb48a71e44bff40dea478a6bd9d4447c70.jpg;https://ae01.alicdn.com/kf/H358920b23aa9467493a57cb4fc5183beV.jpg;https://ae01.alicdn.com/kf/He54c81f071a84dc3a92e425bad225b1bC.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.600",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008395778146,
+    "sub_product_id": "{\"US\":3256808209463394}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"To be your best online business choice! If you are unsatisfied for ANY reason, just let us know.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"=================\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Advanced Design, High Portability Brand New! Excellent customer service!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Overvoltage, Shortcircuit protection and Over Temperature Protection.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Wide input Voltage range, could stable work under 100v-240v, which makes it safe for your Devices.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"==================\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Type: AC to DC Standard\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Input: AC 100V - 240V 50-60Hz\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"DC Output: DC\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Connector Size: Barrel Tip\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Compatible Model # or Part #:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Brand New Global AC / DC Adapter Switching Mode Power Supply Cord Cable Class 2 Battery Charger Mains PSU Compatible with:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Davo DAV707 DAV-707 Model: YLJXA-E260040 YLJXAE260040 Wireless Vacuum Cleaner(Barrel Plug Tip )\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Quantity:1 Unit\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note :\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"==============\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"--- We welcome international orders.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"--- Customers would be responsible for the duties and taxes due.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"--- If customers choose the expedite/express service, a local phone number is required by the shipping carrier. So please include a phone number when paying the order.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "AC DC Adapter For Davo DAV707 DAV-707 Model: YLJXA-E260040 YLJXAE260040 Wireless Vacuum Cleaner Power Supply Battery Charger",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 14191101,
+    "product_id": 3256808209463394,
+    "detail": "<p><kse:widget data-widget-type=\"customText\" id=\"1005000000462483\" type=\"custom\"></kse:widget></p><p><br/><br/><br/></p><p class=\"MsoNormal\"><strong><span style=\"font-size:10.5pt;font-family:\u5b8b\u4f53\">To be your best online business choice! If you are unsatisfied for ANY reason, just let us know.</span></strong></p><p><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(243, 58, 17);font-size:20px;font-family:\u5b8b\u4f53\"><strong>Features</strong></span></p><p>=================</p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Advanced Design, High Portability Brand New! Excellent customer service!</span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Overvoltage, Shortcircuit protection and Over Temperature Protection.</span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Wide input Voltage range, could stable work under 100v-240v, which makes it safe for your Devices.</span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(245, 58, 17);font-size:20px;font-family:Calibri\"><strong>Specifications:</strong></span></p><p>==================</p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Type: AC to DC Standard</span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Input: AC 100V - 240V 50-60Hz</span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">DC Output: DC</span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Connector Size: Barrel Tip</span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(246, 59, 18);font-size:24px;font-family:Calibri\">Compatible Model # or Part #:</span></p><p class=\"MsoNormal\"><strong><span style=\"font-size:20px;font-family:Calibri\">Brand New Global AC / DC Adapter Switching Mode Power Supply Cord Cable Class 2 Battery Charger Mains PSU Compatible with:</span></strong></p><p><br/></p><p>Davo DAV707 DAV-707 Model: YLJXA-E260040 YLJXAE260040 Wireless Vacuum Cleaner(Barrel Plug Tip )</p><p><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(241, 56, 16);font-size:20px;font-family:Calibri\"><strong>Package List:</strong></span></p><p><br/></p><p class=\"MsoNormal\"><strong><span style=\"font-size:10.5pt;font-family:Calibri\">Quantity:</span></strong><span style=\"font-size:10.5pt;font-family:Calibri\">1 Unit</span></p><p><br/><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(243, 53, 12);font-size:20px;font-family:\u5b8b\u4f53\"><strong>Note :</strong></span></p><p>==============</p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">--- We welcome international orders.</span></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">--- Customers would be responsible for the duties and taxes due.</span></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">--- If customers choose the expedite/express service, a local phone number is required by the shipping carrier. So please include a phone number when paying the order.</span></p><p><br/><br/><br/><br/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400078606,
+      "attr_value_id": 1984038668,
+      "attr_name": "EU LVD Voltage",
+      "attr_value": "Low voltage: Below 50Vac or 75Vdc"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "For Power Supply Cord Cable Charger"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 1388,
+      "attr_name": "Use",
+      "attr_value": "Switching"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349907,
+      "attr_name": "is_customized",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 195,
+      "attr_value_id": 1385,
+      "attr_name": "Connection",
+      "attr_value": "Plug In"
+     },
+     {
+      "attr_name_id": 196,
+      "attr_value_id": 135,
+      "attr_name": "Output Type",
+      "attr_value": "DC"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101677858,
+    "store_name": "HuiHanPower Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17923520860313721",
+  "_trace_id_": "0b8ded7b17923520860305839e0f31"
+ }
+}

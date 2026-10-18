@@ -1,0 +1,202 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#5pcs;400079803:21897913863",
+      "offer_sale_price": "19.79",
+      "sku_id": "12000060356556656",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.60",
+      "offer_bulk_sale_price": "19.79",
+      "sku_available_stock": 111,
+      "id": "14:10#5pcs;400079803:21897913863",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S546f00ce939d46939de1b961bdd3a05fz.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5pcs",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "No plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 21897913863,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#10pcs;400079803:21897913863",
+      "offer_sale_price": "41.79",
+      "sku_id": "12000060356556657",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "83.56",
+      "offer_bulk_sale_price": "41.79",
+      "sku_available_stock": 111,
+      "id": "14:29#10pcs;400079803:21897913863",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S546f00ce939d46939de1b961bdd3a05fz.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10pcs",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "No plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 21897913863,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#90ml;400079803:21897913863",
+      "offer_sale_price": "5.39",
+      "sku_id": "12000060356556654",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.76",
+      "offer_bulk_sale_price": "5.39",
+      "sku_available_stock": 107,
+      "id": "14:193#90ml;400079803:21897913863",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S546f00ce939d46939de1b961bdd3a05fz.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "90ml",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "No plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 21897913863,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1254#3pcs;400079803:21897913863",
+      "offer_sale_price": "11.99",
+      "sku_id": "12000060356556655",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.97",
+      "offer_bulk_sale_price": "11.99",
+      "sku_available_stock": 109,
+      "id": "14:1254#3pcs;400079803:21897913863",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S546f00ce939d46939de1b961bdd3a05fz.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "No plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 21897913863,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S7beb7426ddb249c29c5d4a01a3a3e00do.jpg;https://ae01.alicdn.com/kf/Sc4fb8741dae44ad0910bf97ba4b596fcV.jpg;https://ae01.alicdn.com/kf/S0079987f878743dfaad30f27b3145a78d.jpg;https://ae01.alicdn.com/kf/Sb0a5f8de3d0f455bb3c0cacc45d7b7b3Q.jpg;https://ae01.alicdn.com/kf/S7c4250a1a3b04fbeb26a861896446d4fy.jpg;https://ae01.alicdn.com/kf/S0a0657259b78453ca7da6c04e391aa9dX.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 3,
+    "package_height": 15,
+    "package_length": 15,
+    "gross_weight": "0.625",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013136732945,
+    "sub_product_id": "{\"US\":3256812950418193}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"HOW TO USE\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"To achieve the best results, shake the bottle thoroughly before each application to activate the sea salt styling formula.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Hold the nozzle approximately 8 to 10 inches away from your hair and spray evenly onto dry or damp roots where you want to build height.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Work your fingers through your hair, lifting and ruffling from the roots to shape and lock in a naturally voluminous, textured look.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"SPECIFICATION\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Name: Fragrance Sea Salt Oil Control Fluffy Spray\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Net content: 90ml \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Ingredients: Sea Salt, Water, Styling Polymers, Fragrance\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shelf life: 3 years\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"ADVANTAGES\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. \u3010INSTANT THREE-DIMENSIONAL VOLUME\u3011 Say goodbye to flat, lifeless hair. This fluffy styling spray lifts hair right from the roots, creating instant three-dimensional volume and natural fullness. Perfect for fine, limp, or thinning hair, it delivers a refreshing, breezy look that boosts your styling confidence throughout the day without weighing your hair down.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. \u3010REFRESHING GLUE-FREE FORMULA\u3011 Formulated with a water-based, glue-free recipe, this volumizing spray offers a clean touch without any sticky residue. It avoids the stiff, crusty feeling common with traditional hairsprays, allowing your hair to move naturally while maintaining its bouncy structure and touchable softness.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. \u3010ALL-DAY STYLING &amp; MATTE FINISH\u3011 Keep your desired hairstyle locked in securely from morning to night. It provides a reliable, long-lasting hold that withstands daily humidity and movement. The sophisticated matte finish ensures your hair looks effortlessly styled and natural, preventing any greasy or artificially wet appearance.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. \u3010OIL CONTROL &amp; DELICATE BLUE FRAGRANCE\u3011 Infused with natural sea salt, this spray quickly absorbs excess scalp oil to keep your hair looking fresh and clean. It is subtly scented with a specially blended, non-irritating fresh blue fragrance that leaves a pleasant, clean aroma, making it ideal for quick midday refreshes.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. \u3010PRODUCT SPECIFICATIONS &amp; PREMIUM INGREDIENTS\u3011 This hair fluffy styling spray features a premium formulation consisting of Sea Salt, Water, Styling Polymers, and Fragrance. Each bottle contains a net content of 100ml (3.38 fl.oz) and offers a reliable shelf life of 3 years, ensuring long-lasting freshness and consistent styling performance whenever you need it.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comment:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please allow a manual measurement variance of 2-5g. We appreciate your understanding regarding slight deviations in replacements.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The actual color of the product might differ slightly from what is shown on your screen due to variations in monitor displays. Thank you for your kind understanding!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The SKU color designates the specific coloration of the product's outer packaging.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Includes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Hair Fluffy Styling Spray (90ml)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S546f00ce939d46939de1b961bdd3a05fz.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8c367dea982a450cb6465a5e01ad7162A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa509a9b5ae174033aafade6f57b1b2fbh.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se97a3a37998b47639d6888791bdf6512O.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc690760699a249c1aa876689bb3d55a9a.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1c2a09c499854f3ab62190214cd8dea4z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0d0fe6bc149f498f86b94a7cb0e9d8ecT.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb9fce27d43d49a6a900aa5dc7c31e17p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7c4250a1a3b04fbeb26a861896446d4fy.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb16dbc039a1e47779a2a893d2059db30z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb93106c4e0144bae990979f211cb962bM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1995cb0c52424d6e9347be489070c08ce.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5e31bcdef4ba487ab08aa591a07c033bc.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0a0657259b78453ca7da6c04e391aa9dX.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb0a5f8de3d0f455bb3c0cacc45d7b7b3Q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4fb8741dae44ad0910bf97ba4b596fcV.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0079987f878743dfaad30f27b3145a78d.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Peach Jo Fluffy Shaping Spray 90ml Peach Scent Volumizing Hair Spray Fine Flat Hair Hold Leave In Styling Spray for Men Women",
+    "evaluation_count": "0",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201218502,
+    "product_id": 3256812950418193,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">HOW TO USE<br>To achieve the best results, shake the bottle thoroughly before each application to activate the  sea salt styling formula.<br>Hold the nozzle approximately 8 to 10 inches away from your hair and spray evenly onto dry or damp roots where you want to build height.<br>Work your fingers through your hair, lifting and ruffling from the roots to shape and lock in a naturally voluminous, textured look.<br><br>SPECIFICATION<br>Name: Fragrance Sea Salt Oil Control Fluffy Spray<br>Net content: 90ml <br>Ingredients: Sea Salt, Water, Styling Polymers, Fragrance<br>Shelf life: 3 years<br><br>ADVANTAGES<br>1. \u3010INSTANT THREE-DIMENSIONAL VOLUME\u3011 Say goodbye to flat, lifeless hair. This fluffy styling spray lifts hair right from the roots, creating instant three-dimensional volume and natural fullness. Perfect for fine, limp, or thinning hair, it delivers a refreshing, breezy look that boosts your styling confidence throughout the day without weighing your hair down.<br>2. \u3010REFRESHING GLUE-FREE FORMULA\u3011 Formulated with a water-based, glue-free recipe, this volumizing spray offers a clean touch without any sticky residue. It avoids the stiff, crusty feeling common with traditional hairsprays, allowing your hair to move naturally while maintaining its bouncy structure and touchable softness.<br>3. \u3010ALL-DAY STYLING &amp; MATTE FINISH\u3011 Keep your desired hairstyle locked in securely from morning to night. It provides a reliable, long-lasting hold that withstands daily humidity and movement. The sophisticated matte finish ensures your hair looks effortlessly styled and natural, preventing any greasy or artificially wet appearance.<br>4. \u3010OIL CONTROL &amp; DELICATE BLUE FRAGRANCE\u3011 Infused with natural sea salt, this spray quickly absorbs excess scalp oil to keep your hair looking fresh and clean. It is subtly scented with a specially blended, non-irritating fresh blue fragrance that leaves a pleasant, clean aroma, making it ideal for quick midday refreshes.<br>5. \u3010PRODUCT SPECIFICATIONS &amp; PREMIUM INGREDIENTS\u3011 This hair fluffy styling spray features a premium formulation consisting of Sea Salt, Water, Styling Polymers, and Fragrance. Each bottle contains a net content of 100ml (3.38 fl.oz) and offers a reliable shelf life of 3 years, ensuring long-lasting freshness and consistent styling performance whenever you need it.<br><br>Comment:<br>Please allow a manual measurement variance of 2-5g. We appreciate your understanding regarding slight deviations in replacements.<br>The actual color of the product might differ slightly from what is shown on your screen due to variations in monitor displays. Thank you for your kind understanding!<br>The SKU color designates the specific coloration of the product's outer packaging.<br><br>Package Includes:<br>1 x Hair Fluffy Styling Spray (90ml)<br></p>\n\t<div><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S546f00ce939d46939de1b961bdd3a05fz.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8c367dea982a450cb6465a5e01ad7162A.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa509a9b5ae174033aafade6f57b1b2fbh.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se97a3a37998b47639d6888791bdf6512O.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc690760699a249c1aa876689bb3d55a9a.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1c2a09c499854f3ab62190214cd8dea4z.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0d0fe6bc149f498f86b94a7cb0e9d8ecT.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb9fce27d43d49a6a900aa5dc7c31e17p.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7c4250a1a3b04fbeb26a861896446d4fy.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb16dbc039a1e47779a2a893d2059db30z.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb93106c4e0144bae990979f211cb962bM.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1995cb0c52424d6e9347be489070c08ce.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5e31bcdef4ba487ab08aa591a07c033bc.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0a0657259b78453ca7da6c04e391aa9dX.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb0a5f8de3d0f455bb3c0cacc45d7b7b3Q.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4fb8741dae44ad0910bf97ba4b596fcV.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0079987f878743dfaad30f27b3145a78d.jpg\"><br></div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\"><br></p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 988,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electric",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105789283,
+    "store_name": "Shop1105789282 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb49d8517923519929385097",
+  "_trace_id_": "2140da8b17923519929363130e0e8b"
+ }
+}

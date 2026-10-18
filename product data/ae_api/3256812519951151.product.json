@@ -1,0 +1,154 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:10#Black 1set",
+      "offer_sale_price": "3.99",
+      "sku_id": "12000059139346659",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.99",
+      "offer_bulk_sale_price": "3.99",
+      "sku_available_stock": 9995,
+      "id": "200000182:10#Black 1set",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S788c2d4eac9e408f8ba2e81d7e3dbe994.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Black 1set",
+         "property_value_id": 10,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S66b959c0196f4b5ba33dc6f99c9a73cbu.jpg;https://ae01.alicdn.com/kf/Sb162a54193444a4098a92002e3afc31cC.jpg;https://ae01.alicdn.com/kf/S647879661fa54c27941528194b9df841h.jpg;https://ae01.alicdn.com/kf/Sb07dd134262844de9c08f57e16599461z.jpg;https://ae01.alicdn.com/kf/S362d5f5f31c04671b6c956f7206d9416a.jpg;https://ae01.alicdn.com/kf/Sc761fe3fc29040f19dc295eb664b688er.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 3,
+    "package_length": 13,
+    "gross_weight": "0.061",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012706265903,
+    "sub_product_id": "{\"US\":3256812519951151}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd3ab9745f40c45d5b489c249d4d4bb0bG.jpg\",\"style\":{\"width\":800,\"height\":56,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.With a cover, waterproof and dustproof.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Easy to install - no need to cut out a big hole in the pane.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.Widely used with electric equipment for power supply: Vehicle, GPS, mobile phone, camera, mp3, etc.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4.Suit for cigarette lighters to install in any 12V motorbike, boat, riding mower, tractor or car.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Type:Cigarette Lighter Socket\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Operating Volatage:12V\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package included:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1PCS X Cigarette Lighter Socket\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1PCS X blue terminal\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se9952853e46b43dfba9667596cbed6abX.jpg\",\"style\":{\"width\":800,\"height\":56,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0b2994341464c63846f117392edfb75x.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2b28134d96ff4ccbaab7003e4f3e44493.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf6da426d238e4e2e9174aa3ed8f69573r.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdaeb9e27bef443bd8b1b267ac2083ec8a.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5c8a237d7a8140e4ae30c87ec62fc24aU.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5641aba7516a4f7e92ced96b7016b1ddE.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}}]}",
+    "subject": "Waterproof 12\u201124V Female Cigarette\u2011Lighter Socket with Wire, Replacement Power Port for Motorbike ATV RV Boat",
+    "evaluation_count": "2",
+    "sales_count": "6",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000476,
+    "product_id": 3256812519951151,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><div><div><div><p><img width=\"800\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd3ab9745f40c45d5b489c249d4d4bb0bG.jpg\" slate-data-type=\"image\"/><br/><strong><span style=\"color:rgb(0, 0, 0);font-size:16px\">Features:</span></strong><br/><span style=\"font-size:16px\">1.With a cover, waterproof and dustproof.<br/>2.Easy to install - no need to cut out a big hole in the pane.<br/>3.Widely used with electric equipment for power supply: Vehicle, GPS, mobile phone, camera, mp3, etc.<br/>4.Suit for cigarette lighters to install in any 12V motorbike, boat, riding mower, tractor or car.</span></p><p><br/><span><span style=\"font-size:16px\"><strong>Specifications:</strong></span></span><br/><span><span style=\"font-size:16px\">Type:Cigarette Lighter Socket</span></span><br/><span><span style=\"font-size:16px\">Operating Volatage:12V</span></span><br/><br/><strong><span style=\"color:rgb(0, 0, 0);font-size:16px\">Package included:</span></strong><br/><span style=\"font-size:16px\">1PCS X Cigarette Lighter Socket</span></p><p><span style=\"font-size:16px\">1PCS X blue terminal</span></p><p><img width=\"800\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se9952853e46b43dfba9667596cbed6abX.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0b2994341464c63846f117392edfb75x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b28134d96ff4ccbaab7003e4f3e44493.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf6da426d238e4e2e9174aa3ed8f69573r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdaeb9e27bef443bd8b1b267ac2083ec8a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5c8a237d7a8140e4ae30c87ec62fc24aU.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5641aba7516a4f7e92ced96b7016b1ddE.jpg\" slate-data-type=\"image\"/></p></div></div></div></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 365210,
+      "attr_name": "Style",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "0.03"
+     },
+     {
+      "attr_name_id": 200000191,
+      "attr_value_id": 803,
+      "attr_name": "External Testing Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 200000192,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "2.16"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000632,
+      "attr_name": "Item Type",
+      "attr_value": "Cigarette Lighter"
+     },
+     {
+      "attr_name_id": 200000193,
+      "attr_value_id": -1,
+      "attr_name": "Item Width",
+      "attr_value": "0.98"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": 200000194,
+      "attr_value_id": -1,
+      "attr_name": "Item Height",
+      "attr_value": "about4.4"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105197053,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105198017 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d6a517923520847297191",
+  "_trace_id_": "2140d36217923520847272784e0cf6"
+ }
+}

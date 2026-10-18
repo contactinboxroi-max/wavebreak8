@@ -19,6 +19,7 @@ LIMITS, stated up front:
     python demand_scan.py --per-cat 10 20635 20742
     python demand_scan.py --new            # NEW_CATS: run once scout.py says its list is used up
     python demand_scan.py --anywhere ...   # sellers in every country (before 2026-10-03, the default)
+    python demand_scan.py --gifts --out x.json  # GIFT_QS: search words instead of categories
 """
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -85,12 +86,24 @@ NEW_CATS = {
     "260764": "nail art", "260772": "nail care tools", "107965": "nail storage", "11855": "brushes & combs",
 }
 ALL_CATS = {**CATS, **NEW_CATS}
+# Search words read like a category (owner "yes smarter supply", 2026-10-18). A "q:<words>" argument
+# carries that label as its "cat", so scout.cat_scores can score it by its own passes. Last year's
+# Christmas sellers: 6 of their 10 passes came from gift words, and all 10 were listings still live,
+# which this search reads from the cloud without Terapeak (511 of that file's 906 had ended).
+GIFT_QS = ("mens bracelet gift", "womens bracelet gift", "secret santa gifts", "white elephant gifts",
+           "gag gifts", "gifts for dad", "gifts for mom", "gifts for teens", "stocking stuffers for men",
+           "stocking stuffers for women", "christmas jewelry", "novelty socks")
+
+
+def label(cat):
+    return cat[2:] if cat.startswith("q:") else ALL_CATS[cat]
 
 
 def scan(tok, cat, per_cat, where=LOCATIONS):
     total, rows, seen = 0, [], set()
     for loc in where:
-        n, got = CS.search(tok, cat=cat, limit=100, location=loc)
+        q = cat.startswith("q:")
+        n, got = CS.search(tok, q=cat[2:] if q else None, cat=None if q else cat, limit=100, location=loc)
         total += n or 0
         rows += [r for r in got if r["legacyId"] not in seen and not seen.add(r["legacyId"])]
     band = [r for r in rows if LO <= r["price"] <= HI]
@@ -101,14 +114,14 @@ def scan(tok, cat, per_cat, where=LOCATIONS):
             groups += 1          # item groups (multi-variation) and unreadable rows land here
             continue
         per_mo = round(d["sold"] * 30.0 / d["ageDays"], 1) if d["sold"] and d["ageDays"] else 0.0
-        out.append(dict(cat=cat, catName=ALL_CATS[cat], itemId=r["legacyId"], title=r["title"],
+        out.append(dict(cat=cat, catName=label(cat), itemId=r["legacyId"], title=r["title"],
                         price=d["price"], shipCost=round(r["total"] - r["price"], 2),
                         fbScore=r["fbScore"], fbPct=r["fbPct"],
                         country=d["country"], shipDays=d["shipDays"], brand=d["brand"],
                         branded=d["brand"].lower() not in LD.NO_BRAND, sold=d["sold"] or 0,
                         ageDays=d["ageDays"], perMo=per_mo, images=d["images"],
                         returns=d["returns"], promoted=d["promoted"]))
-    return dict(cat=cat, name=ALL_CATS[cat], active=total, head=len(rows), inBand=len(band),
+    return dict(cat=cat, name=label(cat), active=total, head=len(rows), inBand=len(band),
                 read=len(out), skipped=groups, rows=out)
 
 
@@ -118,6 +131,8 @@ def main():
     ap.add_argument("--per-cat", type=int, default=25)
     ap.add_argument("--new", action="store_true", help="read NEW_CATS instead of CATS")
     ap.add_argument("--anywhere", action="store_true", help="sellers in every country, not LOCATIONS")
+    ap.add_argument("--gifts", action="store_true", help="read GIFT_QS as q: sources")
+    ap.add_argument("--out", help="save here instead of the dated demand_scan file scout.py reads")
     a = ap.parse_args()
     tok = CS.token()
     def one(c):
@@ -126,11 +141,12 @@ def main():
         print(f"{c:>7} {r['name']:26} read {r['read']:2} skipped {r['skipped']:2}  best {best}/mo", flush=True)
         return r
     with ThreadPoolExecutor(6) as pool:      # 6 categories at once
-        res = list(pool.map(one, a.cats or list(NEW_CATS if a.new else CATS)))
+        res = list(pool.map(one, a.cats + [f"q:{q}" for q in GIFT_QS] * a.gifts
+                            or list(NEW_CATS if a.new else CATS)))
     stamp = dt.date.today().isoformat()
     # A second scan the same day gets its own file (2026-10-03a, b, ...): one name per day
     # overwrote the morning's scan on 2026-10-03, about 1,000 eBay reads lost.
-    out = next(p for s in [""] + list("abcdefghijklmnopqrstuvwxyz")
+    out = Path(a.out) if a.out else next(p for s in [""] + list("abcdefghijklmnopqrstuvwxyz")
                for p in [HERE / "product data" / f"demand_scan_{stamp}{s}.json"] if not p.exists())
     out.write_text(json.dumps(res, indent=1), encoding="utf-8")
     wins = sorted((x for r in res for x in r["rows"]), key=lambda x: -x["perMo"])
