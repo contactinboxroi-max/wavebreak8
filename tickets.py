@@ -26,6 +26,7 @@ events, never stored, so it cannot go stale.
 
     python tickets.py propose NEW_LISTING <key> price=7.99 cost=4.51 ad=0.02 title="..." \\
         --summary "supplier AE 1005009905982018, ivory, 6-11 days, stock 110"
+    python tickets.py propose PROMO <key> listing=960018601102 bid=12.0 --day 2026-10-19 --summary "..."
     python tickets.py approve <card> --quote "yes 1 and 3"
     python tickets.py void <card> --reason "owner changed their mind"
     python tickets.py list                       # every card that is not finished
@@ -44,6 +45,7 @@ import clock
 HERE = Path(__file__).parent
 LEDGER = HERE / "product data" / "autonomy" / "tickets.jsonl"
 TICKET_DAYS = 3
+PLANNED_DAYS = 14   # how far ahead a card's planned day may be, so a yes cannot last for ever
 NEW_LISTING_FIELDS = ("price", "cost", "ad", "title")
 
 
@@ -106,7 +108,9 @@ def cards(today=None):
     return list(out.values())
 
 
-def propose(kind, key, fields, summary=""):
+def propose(kind, key, fields, summary="", day=None):
+    """day: the date the action is planned for, when it is not today. Its yes then lasts to the
+    day after it (owner \"Yes 6\", 2026-10-18), at most PLANNED_DAYS ahead."""
     value, _ = charter.dial(kind)
     if value == "never":
         raise TicketError(f"{kind} is owner-only: its dial reads 'never' and no card can ask for it")
@@ -129,11 +133,16 @@ def propose(kind, key, fields, summary=""):
         if n >= cap:
             raise TicketError(f"already {n} NEW_LISTING cards today; the owner's limit is {cap}")
         summary = f"nets ${net:.2f} to ${best:.2f} a sale, by the buyer's tax. " + summary
+    if day:
+        planned = dt.date.fromisoformat(str(day)[:10])
+        if not today <= planned <= today + dt.timedelta(days=PLANNED_DAYS):
+            raise TicketError(f"a planned day must be today to {PLANNED_DAYS} days ahead, not {planned}")
     cid = hashlib.sha1(json.dumps([kind, key, fields], sort_keys=True).encode()).hexdigest()[:8]
     if any(c["id"] == cid and c["state"] in ("proposed", "approved") for c in cards(today)):
         raise TicketError(f"card {cid} is already open for exactly this")
     return _append({"type": "card", "id": cid, "kind": kind, "key": key, "fields": fields,
-                    "summary": summary, "date": today.isoformat()})
+                    "summary": summary, "date": today.isoformat(),
+                    **({"day": planned.isoformat()} if day else {})})
 
 
 def approve(cid, quote):
@@ -147,6 +156,8 @@ def approve(cid, quote):
     expires = today + dt.timedelta(days=TICKET_DAYS)
     if c["kind"] == "SOCIAL_POST" and c["fields"].get("when"):   # a batch post's yes lasts to the day after its slot; a removal has no slot
         expires = max(expires, dt.date.fromisoformat(c["fields"]["when"][:10]) + dt.timedelta(days=1))
+    if c.get("day"):   # any card with a planned day: its yes lasts to the day after it (owner "Yes 6")
+        expires = max(expires, dt.date.fromisoformat(c["day"]) + dt.timedelta(days=1))
     return _append({"type": "approve", "card": cid, "quote": quote, "date": today.isoformat(),
                     "expires": expires.isoformat()})
 
@@ -334,7 +345,8 @@ def main():
     try:
         if a[:1] == ["propose"] and len(a) >= 3:
             fields = dict(x.split("=", 1) for x in a[3:] if "=" in x and not x.startswith("--"))
-            print(_fmt(dict(propose(a[1], a[2], fields, opt("--summary")), state="proposed")))
+            print(_fmt(dict(propose(a[1], a[2], fields, opt("--summary"), opt("--day") or None),
+                            state="proposed")))
         elif a[:1] == ["approve"] and len(a) >= 2:
             print(f"approved {a[1]}, expires {approve(a[1], opt('--quote'))['expires']}")
         elif a[:1] == ["void"] and len(a) >= 2:
