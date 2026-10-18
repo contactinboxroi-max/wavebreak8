@@ -30,9 +30,10 @@ correcting it to the real China origin looked like the next lever. It is not ava
 `PUT` an offer with a CN `merchantLocationKey` and eBay answers **25019** "Cannot revise
 listing", with the parameter spelling out why: *"It appears you are listing a forward-deployed
 item in a country different from your registered address. These items cannot be listed
-according to our export policy."* So a seller registered in Israel may not declare stock in
-China, full stop. This is a platform rule, not a judgment call, and no address or wording gets
-around it.
+according to our export policy."* So a seller registered in Israel may not declare stock in China
+without eBay's approval under its Overseas Warehouse Block Policy (amended 2026-09-26, below). This
+is a platform rule, not a judgment call: no address or wording gets around it, and applying is the
+owner's.
 **AMENDED 2026-09-26: THE RULE HAS A NAME AND AN APPROVAL ROUTE, SO "FULL STOP" WAS TOO STRONG.**
 It is eBay's Overseas Warehouse Block Policy (export.ebay.com, "Authorization Requirements for
 Forward-Deployed Inventory"): since 2025-04-01 a seller shipping from a warehouse in a country other
@@ -53,9 +54,10 @@ Two mechanical notes from that attempt, both worth keeping:
   cleanup by then, so the offer briefly pointed at a resource that no longer existed. Restored
   to `WB8IL1` and re-verified live. **Never treat a 4xx on an offer PUT as "nothing happened".
   Re-GET and look.**
-The delivery lever that IS left is the shipping service, and it has now been spent.
-**THIS RUN ALSO DROPPED 7 VIDEOS.** An offer PUT re-publishes the listing. See the video section
-below, which is now the proven account of that failure rather than a hypothetical one.
+The delivery lever left after this was the shipping service: Standard here, then Expedited from
+2026-09-25 (below).
+**THIS RUN ALSO DROPPED 7 VIDEOS.** An offer PUT re-publishes the listing; the proven account of
+that failure is in `docs/listings/shared-state.md` ("THE DROP IS NOW PROVEN, 2026-09-16").
 
 ## fishing-pliers WENT LIVE ON THE OLD ECONOMY POLICY. (found 2026-09-22)
 **The 2026-09-16 fix did not reach listings published after it.** fishing-pliers 158307060803,
@@ -63,10 +65,12 @@ published 2026-09-18, carries fulfillment policy **417882274022 "WB8 Intl Free"*
 Browse renders it **2026-10-21 to 2026-11-18**, against 13-33 days on the rest. An offer GET on
 all 33 live offers on 2026-09-22 read **32 on 424678066022, 1 (fishing-pliers) on 417882274022**,
 so the 14-kit readout is NOT affected.
-**THE CAUSE IS A DEFAULT, SO IT WILL RECUR:** `EBAY_FULFILLMENT_POLICY_ID` in the config still
-names 417882274022, and `_templates/kit_apply.py` plus 26 other scripts read it. Every new kit
-built from the template publishes on Economy until that value is changed. Nothing checks it:
-`verify.py` does not compare the fulfillment policy. The config value is the owner's to change.
+**THE CAUSE WAS A DEFAULT:** `EBAY_FULFILLMENT_POLICY_ID` named 417882274022 (Economy) and the
+template read it. Fixed: the owner set it to 424678066022 (Standard), confirmed 2026-09-26 (calendar
+`fulfillment-default-confirm`), and `_templates/kit_apply.py` and `products.py build` now pick the
+policy with `shipping_policy_apply.policy_for()` (below). `verify.py` still does not compare the
+fulfillment policy; `products.py check` checks each product file's delivery promise against its
+supplier days. The config value is the owner's to change.
 **FIXED THE SAME DAY, owner go:** `python shipping_policy_apply.py fishing-pliers --commit`. Offer
 PUT 204, GET-verify on 424678066022, and Trading GetItem on the LIVE listing read
 `StandardShippingFromOutsideUS`, profile "WB8 Intl Standard". verify.py IN SYNC (price 14.99,
@@ -76,27 +80,25 @@ Economy, 2026-10-21 to 2026-11-18, while GetItem already read Standard. So a Bro
 right after a shipping change is not a failure signal. Re-read it later, and trust GetItem for
 what the listing carries. It caught up within minutes: the next Browse read rendered
 `Standard Shipping from outside US`, **2026-10-06 to 2026-10-26**, matching dive-light's window. Journal 433d5300a510, reversal `--revert --commit`.
-**THE DEFAULT IS STILL OPEN:** the config value above still names 417882274022, so the next
-template-built listing will need the same script until the owner changes it.
 
 ## THE NEXT DELIVERY LEVER, IF THERE IS ONE: EXPEDITED, AND ONLY WITH US STOCK. (2026-09-22)
 eBay's own service table, read live off Trading `GeteBayDetails` (ShippingServiceDetails):
 ```
   EconomyShippingFromOutsideUS    table 11-23 days   rendered on our listings 28-55
   StandardShippingFromOutsideUS   table  5-10 days   rendered on our listings 13-33 (live now)
-  ExpeditedShippingFromOutsideUS  table  1-4 days    rendered: NEVER TRIED, unknown
+  ExpeditedShippingFromOutsideUS  table  1-4 days    rendered: tested 2026-09-25 (below); live now at 4 handling days, latest date in shipping_policy_apply.py SHOWN_LATEST
   ExpressShippingFromOutsideUS    table  4-7 days    ValidForSellingFlow false
 ```
 **Do not guess the Expedited render off the other two.** The inflation is not a clean ratio
 (11-23 -> 28-55, 5-10 -> 13-33). The only way to know is one listing, read live, the same way the
 Standard change was tested before the other 15 went out.
-**THE HONESTY PROBLEM IS THE WHOLE QUESTION.** Known-good Choice suppliers deliver in roughly 10
-to 15 days. Any render shorter than that would promise faster than China ships, and late
-delivery is how this account got its "never got it" negative. So Expedited is only honest paired
-with a supplier that ships FROM US STOCK. `docs/lanes.md` (2026-09-22 deep read) found the selling
-listings in six candidate lanes deliver in a median 3 to 6 days, almost all from the US, which is
-why this is the lever worth testing and not a cosmetic one. Untested: US-warehouse unit cost for
-any BOM here, and whether eBay renders Expedited from an IL location at all like the table says.
+**THE HONESTY PROBLEM IS THE WHOLE QUESTION.** Known-good Choice suppliers deliver in roughly 10 to
+15 days. Any render shorter than that would promise faster than China ships, and late delivery is
+how this account got its "never got it" negative. From China, Expedited is honest only with longer
+handling and only for suppliers that fit `shipping_policy_apply.policy_for()` (tested 2026-09-25,
+below; `SHOWN_LATEST` and `MARGIN` in that file hold the current numbers). `docs/lanes.md`
+(2026-09-22 deep read) found the selling listings in six candidate lanes deliver in a median 3 to 6
+days, almost all from the US. Untested: US-warehouse unit cost for any BOM here.
 
 ## EXPEDITED TESTED, 2026-09-25: IT OVERPROMISES FROM CHINA. REVERTED THE SAME MINUTE.
 The owner created policy **426049561022 "WB8 Intl Expedited"** (`ExpeditedShippingFromOutsideUS`,
@@ -110,9 +112,10 @@ but the latest date falls inside real China transit (the supplier alone quotes u
 kit parts up to 14). FAILED the bar. `shipping_policy_apply.py curtain-lights-100 --expedited
 --revert --commit` moved it to Standard straight away: Browse 2026-10-07 to 2026-10-27.
 `verify.py` IN SYNC; the listing has no video.
-**SO: EXPEDITED IS NOT A LEVER WHILE GOODS SHIP FROM CHINA.** It becomes honest only with US
-stock, as the section above said. The policy stays on the account unused (policies are the
-owner's); `--expedited` in `shipping_policy_apply.py` is the way back to it if US stock ever exists.
+**SO: EXPEDITED AT 2 HANDLING DAYS IS NOT A LEVER WHILE GOODS SHIP FROM CHINA** (at 4 handling days
+it passes: see the amendment below). The policy itself is the owner's; `--expedited` in
+`shipping_policy_apply.py` moves a listing onto it and `--expedited --revert` moves it back to
+Standard.
 **AMENDED THE SAME EVENING: EXPEDITED AT 4 HANDLING DAYS PASSES, AND IS LIVE ON ONE LISTING.**
 The owner asked why 11 + 2 = 13 was not good enough (answer: the quote is an estimate; the fishing
 pliers supplier quoting the same 6 to 11 days reads "82.8% within 12 days", so about 1 in 6
@@ -133,54 +136,43 @@ Each rendered 2026-10-09 to 2026-10-14 and passed the same bar. `verify.py` IN S
 three carries a video. (The four listings' old build scripts, which read `EBAY_FULFILLMENT_POLICY_ID`
 and so would have put a listing back on Economy, were deleted 2026-09-28; `products.py build` picks
 the policy by supplier days and refuses a live product.)
-**BUILT THE SAME NIGHT, owner "build it": NEW LISTINGS NO LONGER TAKE THE ECONOMY DEFAULT.** The
-template `_templates/kit_apply.py` and the four single-product builders pick shipping with
-`shipping_policy_apply.policy_for(SUPPLIER_MAX_DAYS)` (the fastest of Expedited / Standard whose
-shown latest date covers the supplier's max + 2 days to buy + 3 days margin; `SHOWN_LATEST` holds
-the 19 and 32 read above) and run `check_shown` right after publish, stopping on a FAIL. Since
-2026-09-28 `products.py build` does the same from the product file's `supplierMaxDays`.
-`python shipping_policy_apply.py --selftest` covers the rule. **What still reads
-`EBAY_FULFILLMENT_POLICY_ID`:** the older kit builders and a few other scripts. The owner was
-guided the same night to change that environment value from Economy to Standard (424678066022).
-**Owner confirmed the save the same night** ("Environment saved"): `EBAY_PRODUCTION_FULFILLMENT_POLICY_ID`
-= 424678066022 (Standard). A running session keeps the old value, so it is checked on the next
-run (calendar `fulfillment-default-confirm`, 2026-09-26).
-**EXPEDITED SHRANK TO 17 DAYS, READ 2026-09-29.** The emotional support turtle 158360250116
-(supplier max 14 days) went live on Expedited and `check_shown` stopped it: buyers see
-2026-10-14 to 2026-10-16, latest 17 days, against the 19 it needs. The same read on all 13 live
-product records shows the same 17 days on every one; the other 12 (supplier max 10 or 11) still
-fit. `SHOWN_LATEST` now holds 17, so `policy_for` gives Expedited only up to a 12-day supplier
-and Standard from 13 days. **Owner, the same day: "Keep it."** The turtle stays on Expedited by the
-owner's choice, with 1 to 3 spare days instead of the 3-day margin (AliExpress quotes Oct 07 to
-13 for an order placed that day, eBay promises Oct 16), so buy the same day as each sale.
-`products.py check` keeps reporting it; the way back, if the owner changes the call:
-`python shipping_policy_apply.py emotional-support-turtle --expedited --revert --commit`.
-**SAME EXCEPTION FOR FOUR CARDS OF 2026-10-04, owner "2".** Cards 9dfeecff (heart-bracelet-braided-red),
-d6c12c1a (stone-bead-bracelet-multicolor), 7ae73f86 (stone-bead-bracelet-purple-braided) and c4f49ba5
-(leather-bracelet-tiger-eye-2stone) each have a supplier max of 14 days, so `policy_for` gives Standard
-(14 + 2 to buy + 3 margin = 19 against Expedited's 17). Claude set out three choices: keep the 3-day
-margin, the turtle's exception for these four only, or a 1-day margin for every new product; the owner
-chose the second. So each of the four, if approved, is built as usual and then moved to Expedited after
-publish (`python shipping_policy_apply.py <key> --expedited`, dry run first, then `--commit`), and each
-of its sales is bought the same day (1 to 2 spare days instead of 3). The rule itself is unchanged:
-`MARGIN` stays 3 for every other product. Claude reports any late delivery on these four. The way back
-for one: `python shipping_policy_apply.py <key> --expedited --revert --commit`.
-**EXPEDITED SHRANK TO 16 DAYS, READ 2026-10-04 (a Sunday).** All 17 Expedited listings show buyers
-2026-10-16 to 2026-10-20, latest 16 days (17 on 2026-09-29, a Tuesday; eBay counts business days, so
-the calendar span may move with the weekday of the order). `check_shown` caught it on
-leather-bracelet-braided-black-21cm (supplier max 12, needs 17). `SHOWN_LATEST` now holds 16, so
-`policy_for` gives Expedited only up to an 11-day supplier and Standard from 12 days; the scout's
-preference for options that fit Expedited (owner "12 days or fewer", 2026-10-03) now means 11 days
-or fewer. Listings already on Expedited were not moved. With no margin, the 16 days still cover
-supplier max + 2 days to buy for every one of them; the margin they keep: 11-day suppliers 3 days
-(the full rule), 12-day suppliers (peacock-figurine-metal, steering-wheel-cover-38cm-grey,
-leather-bracelet-braided-black-21cm) 2 days, 14-day suppliers (emotional-support-turtle,
-heart-bracelet-braided-red) none, so those two are bought the same day as each sale. Shown to the
-owner the same day.
+**BUILT THE SAME NIGHT, owner "build it": NEW LISTINGS NO LONGER TAKE THE ECONOMY DEFAULT.**
+`products.py build` (from the product file's `supplierMaxDays`) and the template
+`_templates/kit_apply.py` pick shipping with `shipping_policy_apply.policy_for()` (the fastest of
+Expedited / Standard whose shown latest date covers the supplier's max + 2 days to buy + `MARGIN`
+spare days; `SHOWN_LATEST` and `MARGIN` in that file hold the current values) and run `check_shown`
+right after publish, stopping on a FAIL. `python shipping_policy_apply.py --selftest` covers the
+rule. **What still reads `EBAY_FULFILLMENT_POLICY_ID`:** the older kit builders and a few other
+scripts; the owner set it to 424678066022 (Standard), confirmed 2026-09-26 (calendar
+`fulfillment-default-confirm`).
+**EXPEDITED SHRANK TO 17 DAYS, READ 2026-09-29** (it has shrunk again since: `SHOWN_LATEST` in
+`shipping_policy_apply.py` holds the current reading). The emotional support turtle 158360250116
+(supplier max 14 days) went live on Expedited and `check_shown` stopped it. **Owner, the same day:
+"Keep it."** The turtle stays on Expedited by the owner's choice, with fewer spare days than the
+store rule's margin, so buy the same day as each sale. Its product file carries `minLatestDays` 14,
+so `products.py check` flags it only if the latest date shown falls under 14 days (owner
+2026-10-08). The way back, if the owner changes the call: `python shipping_policy_apply.py
+emotional-support-turtle --expedited --revert --commit`.
+**FOUR 14-DAY CARDS OF 2026-10-04, owner "2":** cards 9dfeecff (heart-bracelet-braided-red),
+d6c12c1a (stone-bead-bracelet-multicolor), 7ae73f86 (stone-bead-bracelet-purple-braided) and
+c4f49ba5 (leather-bracelet-tiger-eye-2stone) were approved for the turtle's Expedited exception,
+which the owner replaced the same day: all four stay on Standard (below).
+**EXPEDITED SHRANK TO 16 DAYS, READ 2026-10-04 (a Sunday), THEN TO 15 ON 2026-10-07.** eBay counts
+business days, so the calendar span may move with the weekday of the order. `check_shown` caught the
+16-day read on leather-bracelet-braided-black-21cm (supplier max 12). Since 2026-10-07 (owner "Up to
+11 days (2 spare)") `policy_for` gives Expedited to suppliers of up to 11 days (11 + 2 to buy + 2
+spare = 15) and Standard from 12 days; the scout's preference for options that fit Expedited (owner
+"12 days or fewer", 2026-10-03) now means 11 days or fewer. Listings already on Expedited were not
+moved. The three 12-day listings (peacock-figurine-metal, steering-wheel-cover-38cm-grey,
+leather-bracelet-braided-black-21cm) stay on Expedited with 1 spare day by the owner's choice, and
+the turtle is the 2026-09-29 exception; each is recorded on its product file (`_deliveryNote`,
+`minLatestDays` 14).
 **THE FOUR CARDS STAY ON STANDARD, owner "Yes to your recommendation", 2026-10-04.** Once Expedited
 read 16 days, the four 14-day cards would have had no spare day (14 + 2 to buy = 16), or about one if
 bought the same day, against the 1 to 2 the owner had approved. Claude recommended Standard for all
 four; the owner agreed. heart-bracelet-braided-red moved back the same day (offer 297133064011 verified
-on 424678066022, buyers see 2026-10-15 to 2026-11-03); the other three never left Standard. The 12-day
-listings (peacock-figurine-metal, steering-wheel-cover-38cm-grey, leather-bracelet-braided-black-21cm)
-stay on Expedited with 2 spare days, as recommended. The turtle's exception (above) is unchanged.
+on 424678066022, buyers see 2026-10-15 to 2026-11-03); the other three never left Standard. The
+12-day listings (peacock-figurine-metal, steering-wheel-cover-38cm-grey,
+leather-bracelet-braided-black-21cm) stay on Expedited, with 1 spare day since the 15-day read of
+2026-10-07, by the owner's "no move to standard" (each product file's `_deliveryNote`). The turtle's
+exception (above) is unchanged.
