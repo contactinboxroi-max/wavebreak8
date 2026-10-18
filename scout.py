@@ -88,6 +88,7 @@ DATA = HERE / "product data"
 LOG = DATA / "batch_log.md"
 RUNS = DATA / "scout"
 WATCH = DATA / "scout_watch.json"
+EYE = DATA / "scout_eye.jsonl"     # one line per eye check: what was compared and the verdict (owner "Yes 9a")
 SEEN = DATA / "scout_seen.jsonl"   # one line per product read: a cloud session starts fresh, so
                                    # this, not the run files, is what stops a re-read within 14 days
 
@@ -1242,13 +1243,38 @@ def confirm(key, title, name, price=None, ad=None, pick=1):
                            summary=f"from {key}. {summary}")
     b["sells"], b["nets"] = price, nets(price, b["cost"], ad)
     append_log(line(o, verdict=f"PASS, card {card['id']} ({name}), photos checked by Claude"))
+    eye_record(o, "PASS", f"survivor {pick}, card {card['id']} ({name})")
     print(f"card {card['id']} proposed under {name}; PASS line written")
+
+
+def eye_record(o, verdict, why):
+    """One line in scout_eye.jsonl: the links to every picture the eye compared, and its verdict.
+    The sheets themselves are not kept (product data/scout/ is gitignored, and they would add
+    megabytes a day); the links rebuild them while the pages exist. Owner "Yes 9a", 2026-10-18,
+    so a later model's eye can be checked against these verdicts."""
+    rows = []
+    for r in o["survivors"]:
+        ev = r["evidence"][0]
+        rows.append(dict(ebay=ev["legacyId"], ebayImage=ev.get("image"), ebayTitle=ev.get("title"),
+                         ae=r["pid"], sku=r["sku"], props=r["props"], optionImage=r.get("image"),
+                         gallery0=r.get("gallery0"), photo=r["photo"]))
+    pics = {}
+    for pid in dict.fromkeys(r["ae"] for r in rows):
+        try:
+            pics[pid] = [u for _, u in supplier_pictures(pid)]
+        except (OSError, ValueError):
+            pics[pid] = None
+    with EYE.open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps(dict(date=today(), key=o["key"], name=o.get("name"), verdict=verdict,
+                                 why=re.sub("[\u2013\u2014]", "-", why), survivors=rows,
+                                 supplierPictures=pics)) + "\n")
 
 
 def reject(key, why):
     """After the eye check: no survivor on the sheet is the item that sells. One FAIL line."""
     o = last_survivor(key)
     append_log(line(o, verdict=f"FAIL, {why} (Claude's eye check)"))
+    eye_record(o, "FAIL", why)
     print("FAIL line written")
 
 
