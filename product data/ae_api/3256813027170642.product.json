@@ -1,0 +1,193 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#24 inches.",
+      "offer_sale_price": "30.79",
+      "sku_id": "12000060590020294",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "61.58",
+      "offer_bulk_sale_price": "30.79",
+      "sku_available_stock": 20,
+      "id": "14:10#24 inches.",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa458646e187f4930bf0b24b6e361c030O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "24 inches.",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#12 14 16",
+      "offer_sale_price": "23.89",
+      "sku_id": "12000060590020293",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "47.78",
+      "offer_bulk_sale_price": "23.89",
+      "sku_available_stock": 20,
+      "id": "14:175#12 14 16",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd4c8e7d94c3c4ebf979ce747f6c0ca4fZ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12 14 16",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#He is a size 12.",
+      "offer_sale_price": "20.49",
+      "sku_id": "12000060590020292",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "40.98",
+      "offer_bulk_sale_price": "20.49",
+      "sku_available_stock": 20,
+      "id": "14:193#He is a size 12.",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf7641d060f4f43f18c577f90465cbf3e6.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "He is a size 12.",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2f9a3b10da0b4a0f98d4960b4e50f20aM.jpg",
+       "ali_member_id": 6005817787,
+       "media_id": 5000612070287,
+       "media_url": "https://video.aliexpress-media.com/play/5000612070287.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sa66e1ec62ba149b488ee16bb4345203di.jpg;https://ae01.alicdn.com/kf/S6aa409934f254bf7b163e42167817826r.jpg;https://ae01.alicdn.com/kf/S06b788a70f574c9a94b174dac12992d84.jpg;https://ae01.alicdn.com/kf/Sc5c94364573d46768e86e2fa45b1d02cT.jpg;https://ae01.alicdn.com/kf/S5614eb758e9944fda57b57a9648168ecd.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 6,
+    "package_length": 69,
+    "gross_weight": "1.800",
+    "package_type": false,
+    "product_unit": 100000015,
+    "base_unit": 1
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013213485394,
+    "sub_product_id": "{\"US\":3256813027170642}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Notify the buyer: The store quotes in real time, the product price is for reference, and the actual transaction price is determined by negotiation between both parties. Please contact customer service to confirm the price and delivery date before the auction. The price has not yet been determined, and the store has the right not to ship! At the same time, all the goods we sell are genuine and guaranteed by the physical company, please rest assured to buy. Because the actual price or cost of the product will fluctuate. If you want to buy, please send the specific model of the product and the delivery country to the customer service. After confirmation, the customer service will give you the actual price. If you place an order without consulting customer service, we have the right to ask you to make up the difference. Please consult customer service before placing an order. If you live in a remote place, you will have to pay the difference.\\nNote: Please pay the taxes and collect the package when it arrives at your customs. We are not responsible for any customs duties or import taxes.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4f6b01960a444f2ba8df0a1fb8d248aK.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S36591d4663734e5e89f584435cbd03f1m.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6462ae0afebb4128ba503b7c08821455J.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfdbc545b6cee4687b06290c8a219f0dbO.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6462ae0afebb4128ba503b7c08821455J.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc50b646629c64848835c4f01fffd2bf3M.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}}]}",
+    "subject": "Frame Tools, Frame Stud Layouts, Column Frame Fixtures, Woodworking Puzzles Framing Tools",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001845,
+    "product_id": 3256813027170642,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">Notify the buyer: The store quotes in real time, the product price is for reference, and the actual transaction price is determined by negotiation between the two parties. Please contact customer service to confirm the price and delivery date before the auction. The price has not yet been determined, and the store has the right not to deliver the goods! At the same time, all the goods we sell are genuine, guaranteed by the physical company, please rest assured to buy. Because the actual price or cost of the product will fluctuate. If you want to buy, please send the specific model and delivery country of the product to the customer service. After confirmation, the customer service will give you the actual price. If you place an order without consulting customer service, we have the right to ask you to make up the difference. Please consult customer service before placing an order. If you live in a remote place, you will have to pay the difference.<br>\nAttention: When the package arrives at your customs, please pay the tax and pick up the package. We are not responsible for any customs duties or import taxes.<br>\n<img cke-id=\"img93\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf8065e1125ae491187e21011508d4258o.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"> <img cke-id=\"img94\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa526a3ccd43f49df9e5a6121c817301bh.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"> <img cke-id=\"img95\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9be4ad53a0ce4cae836c88c81e5a528aV.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"> <img cke-id=\"img96\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf406c8f22bb4be5a2ca84a0cdb8a04d0.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"> <img cke-id=\"img97\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9be4ad53a0ce4cae836c88c81e5a528aV.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"> <img cke-id=\"img98\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5174d1ad3b0f4341a212084918e1778fF.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352913,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 400016801,
+      "attr_value_id": 7499010,
+      "attr_name": "Waterproofness",
+      "attr_value": "Waterproof"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "brand",
+      "attr_value": "other"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "applicable scenario",
+      "attr_value": "framework tool"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Specifications and models",
+      "attr_value": "12 inch, 12/14/16 inch combination, 24 inch, 12 inch black, 12/14/16 inch combination black, 24 inch black, 16 inch, 16 inch black"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Fixture type",
+      "attr_value": "framework tool"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105823419,
+    "store_name": "Xingsha 01 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e59e617923511294515934",
+  "_trace_id_": "2102f1cd17923511294497278e0db2"
+ }
+}
