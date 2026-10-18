@@ -126,14 +126,17 @@ username is kept: a change that saves one makes that page false.
   (`list.app_token()`), HTTP 200 for category 116743; `products.py` uses it to list eBay's
   RECOMMENDED item specifics before a new listing builds. The category SUGGESTION path is what
   stays blocked.
-- BLOCKED: Taxonomy API 403 (no commerce.taxonomy scope); Trading GetSuggestedCategories +
-  GetCategories edge-blocked ("Service Unavailable - Zero size object"); Fulfillment API 403 (no
+- BLOCKED: the Taxonomy category SUGGESTION path, 403 (no commerce.taxonomy scope;
+  `get_item_aspects_for_category` works, see above); Trading GetSuggestedCategories + GetCategories
+  edge-blocked ("Service Unavailable - Zero size object"); Fulfillment API 403 (no
   sell.fulfillment).
-- Marketing API (volume pricing + Promoted): 403/1100 or 400/2004 ACCESS until sell.marketing is
-  granted. UNBLOCKABLE via `marketing_scope_grant.py` (OAuth re-consent url/exchange, mirrors
-  analytics_scope_grant.py). Prereq: enable sell.marketing on the App keyset. Once granted:
-  `volume_pricing_apply.py` (VOLUME_DISCOUNT) + `promoted_apply.py` (PLS Standard enroll) work.
-  PLS-Standard enroll = bulk_create_ads_by_listing_id into an existing COST_PER_SALE campaign.
+- Marketing API (volume pricing + Promoted): sell.marketing is GRANTED and in use (list.py
+  `OAUTH_SCOPE`, docs/rules/publish.md). `volume_pricing_apply.py` (VOLUME_DISCOUNT) +
+  `promoted_apply.py` (PLS Standard enroll) work. PLS-Standard enroll =
+  bulk_create_ads_by_listing_id into an existing COST_PER_SALE campaign. If a 403/1100 or 400/2004
+  ACCESS error ever returns, `marketing_scope_grant.py` is the owner-run OAuth re-consent (mirrors
+  analytics_scope_grant.py; it writes a new refresh token, so it is the owner's step; prereq:
+  sell.marketing enabled on the App keyset).
 - **VOLUME_DISCOUNT schema (confirmed via API 400s + eBay docs 2026-07-26):** list promotions via
   getPromotions `GET /sell/marketing/v1/promotion` (NOT /item_promotion, which has no collection
   GET). Create body: promotionType VOLUME_DISCOUNT, promotionStatus SCHEDULED (RUNNING is runtime-
@@ -143,12 +146,12 @@ username is kept: a change that saves one makes that page false.
   rule minQuantity 1 / percentageOffOrder 0, then 1-3 ascending tiers (each % strictly higher).
   eBay docs edge-block curl/WebFetch (Akamai) same as Trading GetCategories; WebSearch surfaced it.
 - WORKING: Trading GetItem + GetOrders + GetUser/GetStore/GetFeedback.
-- **GetCategoryFeatures ALSO edge-blocked** (confirmed 2026-08-02 on the cat 87089 variations probe;
-  this line previously listed it as working). So EVERY category-metadata route is dead here and the
-  method is tallying `PrimaryCategory` from GetItem across live comps. See docs/strategy.md
-  "Category lookup: GetItem-tallying is THE method on this account".
-- Token scopes: sell.inventory + sell.account + sell.analytics.readonly (+ sell.marketing after
-  the grant flow).
+- **GetCategoryFeatures ALSO edge-blocked** (confirmed 2026-08-02 on the cat 87089 variations
+  probe). Category CHOICE therefore runs by tallying `PrimaryCategory` from GetItem across live
+  comps (docs/strategy.md "Category lookup: GetItem-tallying is THE method on this account"); a
+  category's recommended aspects come from Taxonomy `get_item_aspects_for_category` (above).
+- Token scopes: sell.inventory + sell.account + sell.analytics.readonly + sell.marketing (list.py
+  `OAUTH_SCOPE`).
 
 
 <!-- Moved out of the root CLAUDE.md on 2026-09-22 by the ICM restructure, VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
@@ -184,8 +187,9 @@ inventory item GROUP carries every shared descriptive aspect. Reading only the S
 aspects on three healthy listings and nearly produced a second false alarm inside an hour.
 `audit_specifics.py` was rewritten to merge item + group, resolve targets from listings.json (the
 old version hardcoded 7 ItemIDs, one of them the ENDED Beach v3), and drop the
-`GetCategorySpecifics` diff (Akamai-blocked here, so there is no authoritative recommended list on
-this account; it compares against the store's own common set instead).
+`GetCategorySpecifics` diff (Akamai-blocked here); it compares against the store's own common set.
+eBay's own recommended list is readable through Taxonomy `get_item_aspects_for_category`, which
+`products.py` uses.
 **It also RETRIES once on the transient `25001` "A system error has occurred" that the Inventory
 API throws on random single SKUs.** Two consecutive runs hit it on two different SKUs, and before
 the retry a failed read rendered as "0 aspects", which is a read failure wearing the costume of a
@@ -207,8 +211,10 @@ positives. Never fill an aspect because the audit flagged it.** GetItem-tally li
 exact leaf to confirm the category uses the name, then confirm the value is documented rather than
 assumed. `audit_specifics.py` now folds known aliases and prints its gap list as questions, not
 findings. `aspects_apply.py` exists as the safe filler (dry-run default, resolves from
-listings.json, refuses unresolvable names) but ships with an **empty PLAN** and all five listings
-in BLOCKED with the reason. **It INJECTS the videoId from video_ids.json rather than echoing the
+listings.json, refuses unresolvable names). Since 2026-09-27 its PLAN holds five singles' values,
+checked against eBay's own Taxonomy list and documented in each product's research record, each
+needing its own COPY yes; the five kit listings above stay in BLOCKED with the reason. **It INJECTS
+the videoId from video_ids.json rather than echoing the
 GET**, because a Seller-Hub-set videoId is invisible to the GET and a full replace would drop it.
 
 ## FEEDBACK REQUESTS HAVE NO API. Settled 2026-08-04, do not re-investigate.
@@ -216,22 +222,22 @@ Trading returns **ErrorCode 2 "Unsupported API call"** for both `RequestFeedback
 `SendFeedbackReminder`, which is the same answer a made-up verb gets. Controls in the same run:
 `GetFeedback` -> Ack Success, `LeaveFeedback` -> 10009 "No <CommentText> exists", a VALIDATION
 error that proves a real verb behind it. (Seller Hub has no "Request feedback" button either: the owner
-checked every order menu on 2026-10-13. The request is a Seller Hub "Message buyer" by the owner.) So it is UI-only and
-`feedback_prep.py` stays a detector whose last step is an owner click. There is no REST feedback
-API in the Sell suite either. **This is the one growth action that genuinely cannot leave the
-browser**, unlike offers-to-watchers (now `watchers_send.py`) which turned out to have a full API.
+checked every order menu on 2026-10-13. The request is a Seller Hub "Message buyer" by the owner.)
+No feedback-request verb exists, and there is no REST feedback API in the Sell suite either. The
+request itself is a plain message to the buyer, and messaging an order's buyer does work through the
+API (`AddMemberMessageAAQToPartner`, Ack Success on a real order 2026-10-10, below), but no script
+sends a feedback request and none has been sent that way: `feedback_prep.py` stays a detector, and
+the owner sends each request from Seller Hub > Message buyer on one yes (calendar
+`feedback-request-balaclava`), never with any reward.
 
-## Tracking upload (Trading `CompleteSale`), 2026-09-24: UNPROVEN, and why
-**PROVEN: the first live upload was order 10-15236-15568 on 2026-10-01** (recorded in the daily operator
-routine's prompt, not here until 2026-10-18); order 08-15312-74280 on 2026-10-18 answered Ack Success
-and re-read with the tracking too. Carrier validation is still unknown.
-`order_guard.py upload` builds a `CompleteSale` with one `ShipmentTrackingDetails` per parcel.
-A probe with a made-up OrderID (the method that proved the Negotiation send) was **refused by the
-cloud session's own auto-mode safety check** ("Modify Shared Resources") before it reached eBay,
-so there is no eBay answer on record, not even a validation error. The first real upload, on a
-real order with the owner's go, is the first test. `upload` GET-verifies by re-reading the order.
-Also unproven: whether eBay recognises AliExpress's carrier name (e.g. Cainiao), which the
-"validated" half of "tracking uploaded on time and validated" depends on.
+## Tracking upload (Trading `CompleteSale`): PROVEN
+**PROVEN: the first live upload was order 10-15236-15568 on 2026-10-01**; 12-15259-30044 on
+2026-10-12 (Ack Success and VERIFIED, carrier name YunExpress Standard Shipping accepted; calendar
+`fulfilment-auto-after-first-upload`) and 08-15312-74280 on 2026-10-18 (Ack Success, re-read with
+the tracking) followed. `order_guard.py upload` builds a `CompleteSale` with one
+`ShipmentTrackingDetails` per parcel and GET-verifies by re-reading the order. Still unknown:
+carrier validation, the "validated" half of "tracking uploaded on time and validated" (eBay
+accepting a carrier name is not proof it validates it).
 
 ## Two "Seller-Hub-only" flows that are actually APIs (found 2026-08-04)
 Both were assumed to need a browser. Neither had ever been tested.
@@ -265,7 +271,8 @@ Both were assumed to need a browser. Neither had ever been tested.
   floor is refused with the offending tiers printed, and anything eBay does not list as eligible is
   refused even when our own margin maths is happy (eligibility is eBay's call, not ours).
   Verified the refusals fire BEFORE any POST, including under `--commit`.
-  **THE SEND ITSELF HAS NEVER RETURNED A 200: there is nothing eligible to send against right now
-  (0 eligible, pro-dive is the only watched listing at 15 watchers and is multi-variation).** So
-  the happy path is proven for auth and schema but NOT end to end. Expect to debug the first real
-  send, and do not treat it as battle-tested.
+  **`watchers_send.py`'s SEND HAS NEVER RETURNED A 200.** The first offer of test T4 (the
+  balaclava's 3 watchers, 2026-10-12) was sent by the owner by hand in Seller Hub, 'Send automated
+  offer' unticked; kits and multi-option listings do not qualify (product data/brand_ab.json
+  `t4-watcher-offers-2026-10`). So the happy path is proven for auth and schema but NOT end to end.
+  Expect to debug the first real send, and do not treat it as battle-tested.
