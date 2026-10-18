@@ -6,15 +6,17 @@ Read `every-write.md` first. For volume pricing or a bid after publishing, also 
 
 <!-- docs/rules.md lines 68-71 -->
 Guardrail 1 of the EXPANDED AUTONOMY rule in `every-write.md`:
-  1. **Publish/republish** - the rehab velocity cap above still governs (one listing at a time, max
-     2-3 store-wide owner-facing actions/day - this cap is now SHARED across publish + the growth
-     sends below, not a separate allowance each). Show the listing, price, margin, and exactly what
-     changed before asking for the go.
+  1. **Publish/republish** - one listing at a time; new listings at most the charter's
+     `new_listings_per_day` (5), approved in one reply (NEW_LISTING) and published one at a time; an
+     end or republish is LISTING (ask). Show the listing, price, margin, and exactly what changed
+     before asking for the go.
 
 <!-- docs/rules.md lines 190-192 -->
-- **PROMOTE every new/replaced listing.** sell.marketing scope now GRANTED -> enroll via
-  `promoted_apply.py "<name>" --commit` (bid from listings.json promotedPct, adds ad into existing
-  COST_PER_SALE campaign 92119803014, auto-skips already-advertised). Owner runs --commit.
+- **PROMOTE every new/replaced listing.** `products.py build --commit` adds the ad at the card's
+  rate right after publishing (one yes covers both, owner 2026-10-01), into the existing
+  COST_PER_SALE campaign 92119803014. If that step fails it prints `python promoted_apply.py <key>
+  --commit` (bid from listings.json promotedPct, auto-skips already-advertised), which runs only
+  when the charter's PROMO dial allows it.
 
 <!-- docs/rules.md lines 315-322 -->
 From the PROMOTE rule: ending or replacing a listing.
