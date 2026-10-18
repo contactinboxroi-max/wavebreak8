@@ -51,17 +51,18 @@ Other tools still read `listings.json` and `fulfillment.json`, and some write th
 - **The 12 old builders were deleted on 2026-09-28** (owner "yes"; git history keeps them), because
   a `--stage` or `--commit` would have put their first-publish copy back and deleted what was added
   since. Each file now refreshes from its own record, not a builder.
-- **Backups and life-cycle fixes stay where their tools write them** (fulfillment.json,
-  listings.json). The record does not copy them, so nothing is kept in two places.
+- **Backups and life-cycle fixes** are written by their tools (`backups.py`, `lifecycle.py`) through
+  `registry.save_listings()` / `save_fulfillment()`, which put each row into its product file and
+  rebuild the two registry files (the 2026-10-01 section below).
 - **Where the record and the registry both hold a field** (title, price, cost, sku, offer, parts),
   `check` reports any difference, and `import` brings the file back in line, printing each field
   it changed. Two homes are tolerated only while every writer is moved over, and never silently.
 
-## Later phases, not built
+## Later phases
 
-1. Point each writer (reprice, title, photo, backups, lifecycle) at the record.
-2. Then generate listings.json and fulfillment.json from the records, so they stop being hand-kept.
-3. Then the owner can set budgets instead of approving tasks one by one.
+Phases 1 and 2 landed on 2026-10-01 (section below): the writers save through `registry.py`, and
+listings.json and fulfillment.json are built from the records. Still listed as not built: 3. the
+owner can set budgets instead of approving tasks one by one.
 
 Colour options (owner, 2026-09-30): a record with `variants` is ONE listing with an option per
 colour, and `build` and `check` handle it as an inventory item group. Each option carries its own
@@ -76,8 +77,10 @@ never published: `kiddush_cup_apply.py` (planned). If it goes ahead, write its p
 Owner "do all 4". Every listing, kits included, has a product file here, and each carries its
 own two registry rows under `registry` (its listings.json row and its fulfillment.json row, with
 their positions). `listings.json` and `fulfillment.json` are BUILT from these files
-(`python registry.py build`); their headers live in `product data/registry_head.json`. The 16
-kits' files are of kind `kit`: they hold only the rows (their copy stays with their builders).
+(`python registry.py build`); their headers live in `product data/registry_head.json`. The kits'
+files (15 live since the ski bag ended on 2026-10-15, plus 2 ended) are of kind `kit`: they hold
+only the rows. A kit's copy is on its live listing and in its block in `docs/listings/KITS.md`; most
+kit builders were deleted on 2026-09-29 (git history keeps them).
 - **Ending a listing** is one change: `python listing_events.py ended <key> --reason "..."` (which
   `end_listing.py` calls itself) sets status "ended", the rows drop out, and every follow-up runs:
   the volume discount drops it, its social posts go, its video diary item closes, and any other
