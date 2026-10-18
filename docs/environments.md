@@ -228,6 +228,11 @@ these two under the guardrails in CRITICAL rules (6% net-margin floor, per-send 
 cadence cap, eligibility check). watchers_prep REWRITTEN 2026-07-28: marks multi-variation
 listings BLOCKED (eBay refuses offers on them) and prints a margin-checked depth instead of the
 bare price cap. Current state: 1 watched listing (pro-dive), 0 sendable.
+**WHO WATCHES THE ROUTINES (2026-10-18, owner):** GitHub Actions `.github/workflows/jobs-watch.yml`,
+outside the Claude account, runs `jobs_watch.py` at 13:07 and 22:07 UTC and opens an issue that
+@mentions the owner when a routine's file has not changed on time; the owner gets it as a GitHub app
+push (Direct Mentions on, confirmed with a test on 2026-10-18). Changing `.github/jobs-watch-test.txt`
+sends a test. It exists because the usage cap stopped every routine for about 42 hours on 2026-10-16/17.
 **CCR ROUTINES, AS OF 2026-09-24 EVENING: ONE DAILY OPERATOR (efficiency item 4, owner go).** The
 live list is the routines tool's answer (`list_triggers`), never this paragraph. What was done:
 - `wavebreak8 daily operator` trig_01TM3ttuNw46bpuQhgo41Gqp, daily 08:49 UTC, push + email, default
