@@ -43,23 +43,23 @@ Read before ANY write to the live store, then the file for that action (`CONTEXT
 - **ACCEPTING TERMS stays owner-only, no exception.** Nothing below authorizes Claude to accept
   eBay/AliExpress/Firebase terms-of-service or policy changes on the owner's behalf. Surface the
   prompt, wait.
-- **EXPANDED AUTONOMY, added 2026-08-04 (owner-authorized, time-boxed through ~2026-09-15, scoped
-  to this remote device, superseding the old blanket "owner performs ALL irreversible actions"
-  line): Claude MAY execute publish/republish, purchases/reorders, and buyer message replies
-  directly** - runs the `--commit` step itself, no more separate owner-run step for these three.
-  Accepting terms (above) is the one category deliberately left out of this expansion. Nothing here
-  loosens the check that made the 2026-07-28 growth-send exception safe: Claude still shows the
-  specifics and waits for an explicit go EVERY time; one approval covers ONE action, never a
-  standing pre-authorization for a later one just because an earlier one was approved.
-  **ONE SCOPED EXCEPTION, ADDED 2026-09-19 (owner-authorized): the BRAND RE-SKIN runs without a
-  per-listing confirm.** The owner asked to re-skin 18 listings without answering 18 times, and
-  chose the NARROW version over arming the whole store. It is implemented as
-  `autonomy.SCOPED_GRANTS["reskin-2026-09"]`: **MEDIA only**, expires **2026-10-16**, and it
-  bypasses exactly ONE thing, the human confirm. **Every other check still runs on a granted
-  action** and a refusal on any of them still refuses, which `_test_scoped_grant.py` asserts.
-  Prices, promos, titles, descriptions, growth sends, purchases and terms are UNCHANGED and still
-  want their own explicit go, and `autonomy.ACTIVATION` is NOT moved, so the store stays
-  SUPERVISED outside MEDIA. Deleting that one dict entry closes the exception.
+- **EXPANDED AUTONOMY (added 2026-08-04, owner-authorized, time-boxed through ~2026-09-15) has
+  ENDED. What may run without a yes is now the charter's dials (`python charter.py`), and where this
+  text and the charter disagree the charter wins (`rules/CONTEXT.md`).** The three actions it
+  covered: publish/republish (a new listing is NEW_LISTING, batch; an end or republish is LISTING,
+  ask), purchases/reorders (paying is PURCHASE, never; an unpaid AliExpress order is SUPPLIER_ORDER,
+  `purchase.md`) and buyer message replies (MESSAGE, ask). Accepting terms (above) stays owner-only.
+  Nothing here loosens the check that made the 2026-07-28 growth-send exception safe: for a publish,
+  a republish and a buyer reply, Claude still shows the specifics and waits for an explicit go EVERY
+  time; one approval covers ONE action, never a standing pre-authorization for a later one just
+  because an earlier one was approved.
+  **ONE SCOPED EXCEPTION, ADDED 2026-09-19 (owner-authorized), NOW THE CHARTER'S MEDIA DIAL.** The
+  brand re-skin grant (`autonomy.SCOPED_GRANTS["reskin-2026-09"]`, replaced 2026-09-24) became the
+  MEDIA dial, `auto` until 2026-11-15 (`python charter.py`). It bypasses exactly ONE thing, the
+  human confirm. **Every other check still runs on an `auto` action** and a refusal on any of them
+  still refuses, which `_test_scoped_grant.py` asserts, and the kits freeze still wins. Prices,
+  promos, titles, descriptions, growth sends, purchases and terms follow their own dials; changing
+  the MEDIA dial is the owner's, in the charter.
   Guardrails, ALL required, for each of the three:
 
 <!-- docs/rules.md lines 80-81 -->
