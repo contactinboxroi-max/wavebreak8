@@ -57,6 +57,7 @@ import urllib.parse
 from pathlib import Path
 
 import list as L
+from pinterest_auth import vault_save, write_env_value
 
 # The scopes we need. pins:write creates pins; boards:write creates the two missing boards.
 SCOPES = ["pins:write", "boards:write", "pins:read", "boards:read", "user_accounts:read"]
@@ -254,22 +255,6 @@ def auto_consent(url):
     return None
 
 
-def write_env_value(key, value):
-    """Replace or append KEY=value in .env, preserving other lines. Never prints value."""
-    p = Path(__file__).with_name(".env")
-    lines = p.read_text(encoding="utf-8").splitlines()
-    out, found = [], False
-    for ln in lines:
-        if ln.strip().startswith(f"{key}=") or ln.strip().startswith(f"{key} ="):
-            out.append(f"{key}={value}")
-            found = True
-        else:
-            out.append(ln)
-    if not found:
-        out.append(f"{key}={value}")
-    p.write_text("\n".join(out) + "\n", encoding="utf-8")
-
-
 def cmd_exchange(code, sandbox=False):
     import requests
     app_id, secret = app_creds()
@@ -312,6 +297,7 @@ def cmd_exchange(code, sandbox=False):
             # pinterest_auth exists.
             write_env_value("PINTEREST_TOKEN_EXPIRES_AT",
                             str(int(time.time() + int(j["expires_in"]))))
+        vault_save("owner re-authorized")
     granted = j.get("scope", "")
     print("OK. New SANDBOX access token written to .env [PINTEREST_SANDBOX_ACCESS_TOKEN]."
           if sandbox else

@@ -268,7 +268,9 @@ a bad credential. With a good OAuth token carrying both write scopes, the same P
 **A TRIAL TOKEN ALSO EXPIRES IN 24 HOURS**, which is worth knowing: the token that read fine on
 2026-09-17 answered `401 Authentication failed.` on a plain board GET by 2026-09-18. It is not a
 durable read credential either. `pinterest_auth.py` now handles the 30-day access-token rotation
-automatically via the refresh token, so the channel cannot silently die once a month.
+automatically via the refresh token, so the channel cannot silently die once a month. Since 2026-10-18 each new
+token pair is also kept encrypted on the `claude/pinterest-token-vault` branch, because cloud
+sessions have no `.env` and were dropping it (docs/environments.md, TWO TOKEN VAULTS).
 
 ### The two ways forward, in order of preference
 

@@ -233,6 +233,13 @@ outside the Claude account, runs `jobs_watch.py` at 13:07 and 22:07 UTC and open
 @mentions the owner when a routine's file has not changed on time; the owner gets it as a GitHub app
 push (Direct Mentions on, confirmed with a test on 2026-10-18). Changing `.github/jobs-watch-test.txt`
 sends a test. It exists because the usage cap stopped every routine for about 42 hours on 2026-10-16/17.
+**TWO TOKEN VAULTS, NEVER MERGE OR DELETE EITHER BRANCH:** `claude/aliexpress-token-vault`
+(docs/aliexpress-api.md) and, since 2026-10-18 (owner "yes 2"), `claude/pinterest-token-vault`.
+Pinterest hands out a new 60-day refresh token on every refresh and a cloud session has no `.env`,
+so every new one was being dropped and the environment's `PINTEREST_REFRESH_TOKEN` would have run
+out about 60 days after the owner set it. `pinterest_auth.py` now pushes each new pair there,
+encrypted with a key derived from `PINTEREST_APP_SECRET`, and every run takes the vault's pair when
+it expires later than its own. First save and a fresh run reading it back: 2026-10-18.
 **CCR ROUTINES, AS OF 2026-09-24 EVENING: ONE DAILY OPERATOR (efficiency item 4, owner go).** The
 live list is the routines tool's answer (`list_triggers`), never this paragraph. What was done:
 - `wavebreak8 daily operator` trig_01TM3ttuNw46bpuQhgo41Gqp, daily 08:49 UTC, push + email, default

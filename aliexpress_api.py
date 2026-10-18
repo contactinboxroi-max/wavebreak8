@@ -114,10 +114,12 @@ def call(api, params=None, session=None):
         return reply
 
 
-def _keys_for_vault():
-    _, secret = keys()
-    return (hashlib.sha256(b"wavebreak8-ae-vault-enc|" + secret.encode()).digest(),
-            hashlib.sha256(b"wavebreak8-ae-vault-mac|" + secret.encode()).digest())
+def _keys_for_vault(secret=None, tag="ae"):
+    """Encryption and tag keys from an app secret (AliExpress's unless given). Each vault has its
+    own tag, so the Pinterest vault (pinterest_auth.py) never shares keys with this one."""
+    secret = secret or keys()[1]
+    return tuple(hashlib.sha256(f"wavebreak8-{tag}-vault-{use}|{secret}".encode()).digest()
+                 for use in ("enc", "mac"))
 
 
 def _stream(key, nonce, n):
@@ -126,24 +128,24 @@ def _stream(key, nonce, n):
     return out[:n]
 
 
-def seal(plain):
+def seal(plain, **vk):
     """Stdlib authenticated encryption: HMAC-SHA256 in counter mode as the keystream, then
     HMAC-SHA256 over nonce+ciphertext as the tag. The distro's `cryptography` is broken in this
     container (missing _cffi_backend) and pip cannot replace a Debian-owned copy, so no dependency."""
-    ek, mk = _keys_for_vault()
+    ek, mk = _keys_for_vault(**vk)
     nonce = os.urandom(16)
     ct = bytes(a ^ b for a, b in zip(plain, _stream(ek, nonce, len(plain))))
     return base64.b64encode(b"v1" + nonce + ct + hmac.new(mk, nonce + ct, hashlib.sha256).digest()).decode()
 
 
-def unseal(text):
-    ek, mk = _keys_for_vault()
+def unseal(text, **vk):
+    ek, mk = _keys_for_vault(**vk)
     raw = base64.b64decode(text)
     if raw[:2] != b"v1":
         raise ValueError("unknown vault format")
     nonce, ct, tag = raw[2:18], raw[18:-32], raw[-32:]
     if not hmac.compare_digest(tag, hmac.new(mk, nonce + ct, hashlib.sha256).digest()):
-        raise ValueError("vault tag mismatch: wrong ALIEXPRESS_APP_SECRET, or the file was altered")
+        raise ValueError("vault tag mismatch: wrong app secret, or the file was altered")
     return bytes(a ^ b for a, b in zip(ct, _stream(ek, nonce, len(ct))))
 
 
@@ -151,38 +153,46 @@ def _git(*args, check=True):
     return subprocess.run(["git", *args], cwd=HERE, capture_output=True, text=True, check=check)
 
 
-def vault_read():
-    """The token reply from the vault branch, or None. Fetches it fresh every time."""
-    if _git("fetch", "-q", "origin", VAULT_BRANCH, check=False).returncode:
-        return None
-    blob = _git("show", f"FETCH_HEAD:{VAULT_NAME}", check=False)
-    if blob.returncode:
-        return None
-    return json.loads(unseal(blob.stdout.strip()))
+def _vault_fetch(branch):
+    """The vault branch's tip as a ref of its own, or None. Not FETCH_HEAD: a second vault's fetch
+    in the same checkout would overwrite that."""
+    ref = f"refs/remotes/origin/{branch}"
+    return None if _git("fetch", "-q", "origin", f"+refs/heads/{branch}:{ref}",
+                        check=False).returncode else ref
 
 
-def vault_write(reply, note):
+def vault_read(branch=VAULT_BRANCH, name=VAULT_NAME, **vk):
+    """The token reply from a vault branch, or None. Fetches it fresh every time."""
+    ref = _vault_fetch(branch)
+    blob = ref and _git("show", f"{ref}:{name}", check=False)
+    if not blob or blob.returncode:
+        return None
+    return json.loads(unseal(blob.stdout.strip(), **vk))
+
+
+def vault_write(reply, note, branch=VAULT_BRANCH, name=VAULT_NAME, title="AliExpress token vault",
+                **vk):
     """Commit the encrypted reply as the vault branch's only file and push it. Plumbing, so the
-    working tree and the current branch are never touched."""
-    enc = seal(json.dumps(reply).encode()) + "\n"
+    working tree and the current branch are never touched. Returns None, or why the push failed."""
+    enc = seal(json.dumps(reply).encode(), **vk) + "\n"
     blob = subprocess.run(["git", "hash-object", "-w", "--stdin"], cwd=HERE, input=enc,
                           capture_output=True, text=True, check=True).stdout.strip()
-    tree = subprocess.run(["git", "mktree"], cwd=HERE, input=f"100644 blob {blob}\t{VAULT_NAME}\n",
+    tree = subprocess.run(["git", "mktree"], cwd=HERE, input=f"100644 blob {blob}\t{name}\n",
                           capture_output=True, text=True, check=True).stdout.strip()
-    parent = ["-p", "FETCH_HEAD"] if not _git("fetch", "-q", "origin", VAULT_BRANCH,
-                                                    check=False).returncode else []
-    commit = _git("commit-tree", tree, *parent, "-m",
-                  f"AliExpress token vault: {note}\n\nEncrypted with a key derived from "
-                  "ALIEXPRESS_APP_SECRET. See docs/aliexpress-api.md.").stdout.strip()
-    push = _git("push", "-q", "origin", f"{commit}:refs/heads/{VAULT_BRANCH}", check=False)
-    if push.returncode:
-        sys.exit(f"Vault push FAILED: {push.stderr.strip()[-300:]}")
+    ref = _vault_fetch(branch)
+    commit = _git("commit-tree", tree, *(["-p", ref] if ref else []), "-m",
+                  f"{title}: {note}\n\nCiphertext only, keyed from the app's secret. "
+                  "See docs/environments.md.").stdout.strip()
+    push = _git("push", "-q", "origin", f"{commit}:refs/heads/{branch}", check=False)
+    return push.stderr.strip()[-300:] if push.returncode else None
 
 
 def save(reply, note):
     # The vault is the only store. No plaintext copy is written: a routine session on a branch
     # whose .gitignore lacks .aliexpress_token.json found one sitting committable (2026-09-23).
-    vault_write(reply, note)
+    err = vault_write(reply, note)
+    if err:
+        sys.exit(f"Vault push FAILED: {err}")
     days = (int(reply.get("expire_time", 0)) / 1000 - time.time()) / 86400
     print(f"Token saved and vaulted on {VAULT_BRANCH}. Access token valid {days:.1f} more days.")
 

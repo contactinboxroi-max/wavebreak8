@@ -6,9 +6,15 @@ that silently dies in 30 days is worse than one that never started, because it l
 it stops. This module refreshes from the CONTINUOUS refresh token (60 day, refreshable
 indefinitely) BEFORE the access token expires, and writes the new pair back to .env.
 
-THE REFRESH TOKEN ROLLS. Each refresh returns a NEW refresh token that must be stored, so this
-module always persists both halves. Dropping the new one would work exactly once and then fail,
-which is the failure this repo keeps paying for in other shapes.
+THE REFRESH TOKEN ROLLS. Each refresh returns a NEW refresh token, good 60 days from that refresh
+(observed 2026-10-18: `refresh_token_expires_in` 5184000). The old one kept working too, but only
+until its own 60 days run out, so dropping the new one fails late and silently.
+
+THE VAULT (owner "yes 2", 2026-10-18). A cloud session has no .env, so it used to drop every new
+pair and keep refreshing from the one in the environment settings, which expires about 60 days
+after the owner set it. Now each new pair is ENCRYPTED with a key derived from
+PINTEREST_APP_SECRET and pushed alone to VAULT["branch"], the same way aliexpress_api.py keeps the
+AliExpress token, and every run takes the vault's pair when it is newer than its own.
 
 USED BY marketing_pins_post.py, so the token handling lives in one place rather than being
 re-implemented per script.
@@ -20,6 +26,7 @@ import sys
 import time
 from pathlib import Path
 
+import aliexpress_api as AE
 import list as L
 
 TOKEN_URL = "https://api.pinterest.com/v5/oauth/token"
@@ -27,6 +34,10 @@ ENV_PATH = Path(__file__).with_name(".env")
 
 # Refresh this long BEFORE expiry, so a run never lands on a token that dies mid-request.
 REFRESH_MARGIN = 2 * 24 * 3600
+
+VAULT = {"branch": "claude/pinterest-token-vault", "name": "pinterest_token.enc", "tag": "pinterest"}
+PAIR = ("PINTEREST_ACCESS_TOKEN", "PINTEREST_REFRESH_TOKEN", "PINTEREST_TOKEN_EXPIRES_AT")
+_VAULT_READ = []    # non-empty once this process has looked: one git fetch per run, not per call
 
 
 def write_env_value(key, value):
@@ -64,6 +75,34 @@ def _expires_at():
         return float(raw) if raw else 0.0
     except (TypeError, ValueError):
         return 0.0
+
+
+def _load_vault():
+    """Take the vault's pair when it expires later than the one this process holds."""
+    if _VAULT_READ or not L.cfg("PINTEREST_APP_SECRET"):
+        return
+    _VAULT_READ.append(1)
+    try:
+        v = AE.vault_read(VAULT["branch"], VAULT["name"], secret=L.cfg("PINTEREST_APP_SECRET"),
+                          tag=VAULT["tag"])
+    except ValueError as e:
+        print(f"Pinterest vault unreadable ({e}); using the stored token.")
+        return
+    if v and float(v.get("PINTEREST_TOKEN_EXPIRES_AT") or 0) > _expires_at():
+        for k in PAIR:
+            L.CFG[k] = str(v[k])
+
+
+def vault_save(note):
+    """Push the pair this process holds to the vault. A failed push only costs the new pair: the
+    one already in the vault or the environment still refreshes until its own 60 days end."""
+    if not L.cfg("PINTEREST_APP_SECRET"):
+        return
+    err = AE.vault_write({k: L.cfg(k) for k in PAIR}, note, VAULT["branch"], VAULT["name"],
+                         "Pinterest token vault", secret=L.cfg("PINTEREST_APP_SECRET"),
+                         tag=VAULT["tag"])
+    print(f"Pinterest vault NOT updated ({err}); the new token lives for this run only."
+          if err else f"New Pinterest token pair saved to the vault ({VAULT['branch']}).")
 
 
 def _creds():
@@ -104,11 +143,13 @@ def _refresh():
     if j.get("expires_in"):
         grant_expiry(j["expires_in"])
     print(f"Refreshed Pinterest token (scopes: {j.get('scope', 'unchanged')}).")
+    vault_save("refreshed")
     return tok
 
 
 def access_token(force_refresh=False):
     """Return a usable access token, refreshing first if it is expired or nearly so."""
+    _load_vault()
     tok = L.cfg("PINTEREST_ACCESS_TOKEN")
     fresh_enough = tok and _expires_at() > time.time() + REFRESH_MARGIN
     if fresh_enough and not force_refresh:
