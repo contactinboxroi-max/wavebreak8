@@ -662,9 +662,10 @@
    "why": "Published 2026-10-18 before 07:00 UTC, when eBay's Browse reads for the day were used up, so the delivery-date check could not run; the volume discount PUT returned 200 but eBay dropped the new id (normal for a fresh listing).",
    "then": "After 07:00 UTC: python -c \"import shipping_policy_apply as S; S.check_shown('960081943930', 14)\" (must read OK), then python volume_pricing_apply.py and, if it still lists + 960081943930, python volume_pricing_apply.py --commit (dial VOLUME_JOIN auto). Same for the cat ball's item id with 14 days. python products.py check <key> should then read 0 differences. Mark this done.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
-   "goal": "orders-arrive"
+   "last_read": "2026-10-18",
+   "outcome": "Done 2026-10-18: SHIPPING CHECK OK on 960081943930: buyers see Standard Shipping from outside US, 2026-10-28 to 2026-11-17, latest 30 days, needs 18 (supplier 14 + buy 2 + margin 2). volume_pricing_apply.py --commit after 07:00 UTC: 61 of 61 enrolled. The cat ball was never published (owner skipped it, diary cat-ball-recheck).",
+   "goal": "orders-arrive",
+   "done": true
   },
   {
    "id": "cat-ball-recheck",
