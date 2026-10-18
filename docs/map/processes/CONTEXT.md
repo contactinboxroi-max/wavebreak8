@@ -68,10 +68,9 @@ follow-on step they were built for.
 
 | Script | What it is | State |
 |---|---|---|
-| `apply_policies.py`, `policies.py` | stamped business policies on pre-rehab listings. Path-1 era. | ran, do not re-run |
+| `policies.py` | stamped business policies on pre-rehab listings with `apply_policies.py` (deleted 2026-10-18, owner "Yes 11a"). Path-1 era. | ran, do not re-run |
 | `seo_enrich_aspects.py` | backfilled missing item specifics. Superseded by `audit_specifics.py` + `aspects_apply.py`. | ran, do not re-run |
 | `beach4_gallery_revise.py` | one-off live revise (beach v4 gallery badge). | ran, keep as record |
-| `restock_sunglasses.py` | restocked two sunglasses variants. Sunglasses is untracked; re-run only if a variant stocks out and the supplier still carries it. | ran, re-run conditionally |
 | `handling_time_apply.py` | set dispatch time on the shared fulfillment policy. | ran, re-run if policy changes |
 | `analytics_scope_grant.py`, `marketing_scope_grant.py` | owner-run OAuth re-consent helpers that added a scope to the token. | ran, re-run only after a token re-mint |
 | `marketing_pins.py`, `marketing_pins_post.py` | off-eBay Pinterest pin specs + API push. The prep ran (docs/marketing/pinterest_pins.md); the push needs an owner-connected account. | prep ran, push parked |
