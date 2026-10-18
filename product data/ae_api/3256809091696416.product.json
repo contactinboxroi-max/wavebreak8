@@ -1,0 +1,248 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:100014064;14:496#Red",
+      "offer_sale_price": "4.49",
+      "sku_id": "12000048587640031",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.99",
+      "offer_bulk_sale_price": "4.49",
+      "sku_available_stock": 0,
+      "id": "5:100014064;14:496#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd2b01e9f46bb4becb463f4d73b2fb4d2I.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064;14:200012032#Blue",
+      "offer_sale_price": "4.33",
+      "sku_id": "12000048587640033",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.02",
+      "offer_bulk_sale_price": "4.33",
+      "sku_available_stock": 97,
+      "id": "5:100014064;14:200012032#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "NAVY",
+         "sku_image": "https://ae01.alicdn.com/kf/S315450c015b442d79cdd666f873d6f81f.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 200012032,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064;14:100015911#Green",
+      "offer_sale_price": "4.33",
+      "sku_id": "12000048587640032",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.02",
+      "offer_bulk_sale_price": "4.33",
+      "sku_available_stock": 90,
+      "id": "5:100014064;14:100015911#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Lavender",
+         "sku_image": "https://ae01.alicdn.com/kf/S1071218c8d9244ad8b8d8e61da68ad55C.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 100015911,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc2bccbfdf11a48bd8890a16be2649da4d.jpg",
+       "ali_member_id": 6001867513,
+       "media_id": 5000256628633,
+       "media_url": "https://video.aliexpress-media.com/play/5000256628633.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S5eca0cb489144f62b93a26ebff141bacy.jpg;https://ae01.alicdn.com/kf/Sade17780f71a41d68a57f6ec341a07b0k.jpg;https://ae01.alicdn.com/kf/Se6e48eeb56b247e3805b9f6a575de0fcg.jpg;https://ae01.alicdn.com/kf/S196e9e879d924460b4533635f9be4cb19.jpg;https://ae01.alicdn.com/kf/S547e5c1e427e4c628b57c5e707d24453h.jpg;https://ae01.alicdn.com/kf/S83833c8e9427408fa9f266a6996c63475.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 2,
+    "package_length": 15,
+    "gross_weight": "0.018",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009278011168,
+    "sub_product_id": "{\"US\":3256809091696416}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Quick Release Nylon Cat Collar Personalized Puppy Pet Kitten Safety Breakaway Necklace Customizable Adjustable For Cats Puppy\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Nylon\u00a0\u00a0\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:17-28cm\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Color:Red,Green,Blue\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Feature: Free engraving ,Durable, Safety Breakaway\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Quick Release Buckle , safety for your pet\u00a0\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Fit for cats and small dogs.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Pls tell us the custom name +tel number by chat or write on note\u00a0\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Eg: LUCKY 123456789\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S83833c8e9427408fa9f266a6996c63475.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb709a49d77b6475fb721a6934601ef75J.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1071218c8d9244ad8b8d8e61da68ad55C.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd2b01e9f46bb4becb463f4d73b2fb4d2I.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S315450c015b442d79cdd666f873d6f81f.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S196e9e879d924460b4533635f9be4cb19.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8a8c66f40235475eabd1861a46a3663d7.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sade17780f71a41d68a57f6ec341a07b0k.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sce4916f329114d4ba2753e5e3750392c3.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0c558bd713764602b9f9688dcaed9da9W.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc40d372570254d01af0adffcef0e5840Y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se6e48eeb56b247e3805b9f6a575de0fcg.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S547e5c1e427e4c628b57c5e707d24453h.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9518a1de309f4e749ecdc84974c76943b.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfac3de3041824b2096a1b9538df03de5h.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Quick Release Nylon Cat Collar Personalized Puppy Pet Kitten Safety Breakaway Necklace Customizable Adjustable For Cats Puppy",
+    "evaluation_count": "37",
+    "sales_count": "27",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003720,
+    "product_id": 3256809091696416,
+    "detail": "<p><strong><span style=\"font-size:20px\">Quick Release Nylon Cat Collar Personalized Puppy Pet Kitten Safety Breakaway Necklace Customizable Adjustable For Cats Puppy</span></strong><br/></p><ul><li><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><span style=\"font-size:18px\">Material: Nylon\u00a0\u00a0</span></p></li><li><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><span style=\"font-size:18px\">Size:17-28cm</span></p></li><li><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><span style=\"font-size:18px\">Color:Red,Green,Blue</span></p></li><li><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><span style=\"font-size:18px\">Feature: Free engraving ,Durable, Safety Breakaway</span></p></li><li><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><span style=\"font-size:18px\">Quick Release Buckle , safety for your pet\u00a0</span></p></li><li><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><span style=\"font-size:18px\">Fit for cats and small dogs.</span></p></li><li><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><span style=\"font-size:18px\">Pls tell us the custom name +tel number by chat or write on note\u00a0</span></p></li><li><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><span style=\"background-color:rgb(255, 102, 0);font-size:18px\"><span style=\"font-size:18px\">Eg: LUCKY 123456789</span></span></p></li></ul><p><img src=\"https://ae01.alicdn.com/kf/S83833c8e9427408fa9f266a6996c63475.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb709a49d77b6475fb721a6934601ef75J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1071218c8d9244ad8b8d8e61da68ad55C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd2b01e9f46bb4becb463f4d73b2fb4d2I.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S315450c015b442d79cdd666f873d6f81f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S196e9e879d924460b4533635f9be4cb19.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8a8c66f40235475eabd1861a46a3663d7.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sade17780f71a41d68a57f6ec341a07b0k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sce4916f329114d4ba2753e5e3750392c3.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0c558bd713764602b9f9688dcaed9da9W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc40d372570254d01af0adffcef0e5840Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se6e48eeb56b247e3805b9f6a575de0fcg.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S547e5c1e427e4c628b57c5e707d24453h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9518a1de309f4e749ecdc84974c76943b.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfac3de3041824b2096a1b9538df03de5h.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 2468,
+      "attr_name": "is_customized",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 201336354,
+      "attr_name": "Feature",
+      "attr_value": "Bells"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 201336359,
+      "attr_name": "Feature",
+      "attr_value": "Personalized"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Nylon"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013847,
+      "attr_name": "Type",
+      "attr_value": "cats"
+     },
+     {
+      "attr_name_id": 19150,
+      "attr_value_id": 202883824,
+      "attr_name": "Decoration",
+      "attr_value": "Sash Small Bell"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "17-28cm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Red,Green,Blue"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature",
+      "attr_value": "Quick Release, Free engraving ,Adjustable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Fit for",
+      "attr_value": "cats and small dogs"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104628291,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "PetJoyZ Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17923514808291071",
+  "_trace_id_": "2102f1cd17923514808278740e0d4f"
+ }
+}

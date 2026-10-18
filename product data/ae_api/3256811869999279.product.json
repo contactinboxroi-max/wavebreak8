@@ -1,0 +1,252 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#INT-11C-B;200007763:201336100",
+      "offer_sale_price": "80.84",
+      "sku_id": "12000057404292759",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "89.82",
+      "offer_bulk_sale_price": "80.84",
+      "sku_available_stock": 138,
+      "id": "14:193#INT-11C-B;200007763:201336100",
+      "sku_bulk_order": 3,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S8bc7741447ac4b31866ecae57e75cfd5d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "INT-11C-B",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S448ef855c2404049b8477bf8d11f0d4dR.png;https://ae01.alicdn.com/kf/S2715ac01193e4707b10d7dc98d7d4577D.jpg;https://ae01.alicdn.com/kf/S4ece78d84256405bb9eff93125ac6128M.jpg;https://ae01.alicdn.com/kf/S8b323df1d93144a2bd4eb4badcd7abbdB.jpg;https://ae01.alicdn.com/kf/S882f410b9ff7468f89284c984c5d6793T.jpg;https://ae01.alicdn.com/kf/Sb083d31829e743f79235317a6989b889k.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 2,
+    "package_length": 19,
+    "gross_weight": "0.180",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012056314031,
+    "sub_product_id": "{\"US\":3256811869999279}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbaeb27eed64e4ac18e674b7602e0881dO.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The INKBIRD INT-11C-B is a smart Bluetooth wireless BBQ thermometer featuring Bluetooth 5.4 technology for a stable connection, letting you take control of the cooking process in real time. The smart app offers multiple menu options and enables you to monitor the state of your food remotely, ensuring that every meal is cooked to perfection and making grilling more precise and effortless.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Main Features\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Bluetooth 5.4 connectivity with 100m/328ft obstacle-free range\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dual sensors simultaneously monitor food and oven temperatures\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00b10.5\u2109/\u00b10.3\u2103 high-precision food temperature measurement\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"LED display clearly shows temperatures in any lighting\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"IP67 waterproof probe, dishwasher-safe\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"APP presets 28 USDA menus with customization support\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High and low food/ambient temperature alerts\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Target temperature alerts and pre-alerts, and timer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Supports Apple Watch connection for smart monitoring\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Supports OTA firmware updates\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Base station stores 60 minutes of offline data\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Probe fully charges in 25 minutes for 25 hours of continuous use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Brand: INKBIRD\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Model: INT-11C-B\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Screen Type: LED\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Screen Size: 33.5*15mm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Bluetooth Function: BLE 5.4\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Bluetooth Connection: 328ft/100m (ultimate connection distance in open space)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Probe Waterproof Rating: IP67 (dishwasher safe)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Probe Measurement Range:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Food temperature: -10~100\u2103/14~212\u2109 (For safe use, the probe will emit an alarm when the temperature reaches 96\u2103/205\u2109)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Ambient temperature: 0-300\u2103/32-572\u2109\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Probe Measurement Accuracy: food \u00b10.5\u2109/\u00b10.3\u2103; ambient \u00b19.0\u00b0F/\u00b15.0\u00b0C\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Temperature Refresh Time: 1 sec\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Probe's Battery Life: 25 hours\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Probe's Charging Time: 25 minutes\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Base's Battery Capacity: 800mAh rechargeable lithium battery\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Base's Charging Time: 3 hours\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Base's Battery Life: approx. 288 hours\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Offline Data Storage: 60 minutes\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Contents\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Meat Thermometer*1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"USB Cable*1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"User Manual*1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2715ac01193e4707b10d7dc98d7d4577D.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Smart and Stable Connectivity: Ultra-Long Distance Multi-Device Synchronization\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Utilizing Bluetooth 5.4 technology, it achieves an ultra-long distance connection of 100m/328ft, offering stronger penetration.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Supports simultaneous monitoring with both smartphones and Apple Watches, eliminating the need to be physically present near the grill.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1b315b15901d4fa1a394b4a289a845d2m.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Dual-Sensor Precise Temperature Control: Professional-Grade Measurement Accuracy\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The probe incorporates two precision sensors, responding to temperature changes in a mere 1 second.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The food sensor has an accuracy of \u00b10.3\u2103/0.5\u00b0F, and the environmental sensor has an accuracy of \u00b19.0\u00b0F/\u00b15.0\u00b0C, with independent calibration supported.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8b323df1d93144a2bd4eb4badcd7abbdB.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S882f410b9ff7468f89284c984c5d6793T.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbfcfc07e22b4bbfb416055a1b382968M.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Fast Charging + Long Battery Life: All-Round Compatibility\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The probe base supports a 25-minute fast charge, providing up to 25 hours of continuous use on a full charge.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Compatible with various cooking appliances such as grills, smokehouses, and ovens, meeting all-day cooking needs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0e0abd0505c24e47974482f576573ecb7.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"USDA Standard Temperature Menu: Precise Grilling Even for Beginners\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The app offers 28 preset USDA standard meat temperatures, covering the needs of common grilled ingredients.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Supports dual temperature alarms for food and oven + intelligent timing to avoid the risks of burning or eating raw food.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9b6dddc98d0649bb9668e557084561efF.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb083d31829e743f79235317a6989b889k.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saa53c43e9fca4e93a88fd474ea1079c65.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "INKBIRD INT-11C-B Dual Sensors Digital Meat Thermometer High Accurate Measurement High and Low Temperature Alarms Support OTA",
+    "evaluation_count": "2",
+    "sales_count": "22",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 153709,
+    "product_id": 3256811869999279,
+    "detail": "<p><kse:widget data-widget-type=\"customText\" id=\"1005000000124497\" type=\"relation\"></kse:widget></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbaeb27eed64e4ac18e674b7602e0881dO.jpg\" slate-data-type=\"image\"/></p><p><br/></p><p><span style=\"font-size:22px;font-family:tahoma, geneva, sans-serif\"><strong>Description</strong></span></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">The INKBIRD INT-11C-B is a smart Bluetooth wireless BBQ thermometer featuring Bluetooth 5.4 technology for a stable connection, letting you take control of the cooking process in real time. The smart app offers multiple menu options and enables you to monitor the state of your food remotely, ensuring that every meal is cooked to perfection and making grilling more precise and effortless.</span></p><p><br/></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\"><strong>Main Features</strong></span></p><ul><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Bluetooth 5.4 connectivity with 100m/328ft obstacle-free range</span></p></li><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Dual sensors simultaneously monitor food and oven temperatures</span></p></li><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">\u00b10.5\u2109/\u00b10.3\u2103 high-precision food temperature measurement</span></p></li><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">LED display clearly shows temperatures in any lighting</span></p></li><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">IP67 waterproof probe, dishwasher-safe</span></p></li><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">APP presets 28 USDA menus with customization support</span></p></li><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">High and low food/ambient temperature alerts</span></p></li><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Target temperature alerts and pre-alerts, and timer</span></p></li><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Supports Apple Watch connection for smart monitoring</span></p></li><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Supports OTA firmware updates</span></p></li><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Base station stores 60 minutes of offline data</span></p></li><li><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Probe fully charges in 25 minutes for 25 hours of continuous use</span></p></li><li><p><br/></p></li></ul><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\"><strong>Specifications</strong></span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Brand: INKBIRD</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Model: INT-11C-B</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Screen Type: LED</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Screen Size: 33.5*15mm</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Bluetooth Function: BLE 5.4</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Bluetooth Connection: 328ft/100m (ultimate connection distance in open space)</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Probe Waterproof Rating: IP67 (dishwasher safe)</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Probe Measurement Range:</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Food temperature: -10~100\u2103/14~212\u2109 (For safe use, the probe will emit an alarm when the temperature reaches 96\u2103/205\u2109)</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Ambient temperature: 0-300\u2103/32-572\u2109</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Probe Measurement Accuracy: food \u00b10.5\u2109/\u00b10.3\u2103; ambient \u00b19.0\u00b0F/\u00b15.0\u00b0C</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Temperature Refresh Time: 1 sec</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Probe&#x27;s Battery Life: 25 hours</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Probe&#x27;s Charging Time: 25 minutes</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Base&#x27;s Battery Capacity: 800mAh rechargeable lithium battery</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Base&#x27;s Charging Time: 3 hours</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Base&#x27;s Battery Life: approx. 288 hours</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Offline Data Storage: 60 minutes</span></p><p><br/></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\"><strong>Package Contents</strong></span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Meat Thermometer*1</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">USB Cable*1</span></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">User Manual*1</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2715ac01193e4707b10d7dc98d7d4577D.jpg\" slate-data-type=\"image\"/></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Smart and Stable Connectivity: Ultra-Long Distance Multi-Device Synchronization</span></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Utilizing Bluetooth 5.4 technology, it achieves an ultra-long distance connection of 100m/328ft, offering stronger penetration.</span></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Supports simultaneous monitoring with both smartphones and Apple Watches, eliminating the need to be physically present near the grill.</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1b315b15901d4fa1a394b4a289a845d2m.jpg\" slate-data-type=\"image\"/></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Dual-Sensor Precise Temperature Control: Professional-Grade Measurement Accuracy</span></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">The probe incorporates two precision sensors, responding to temperature changes in a mere 1 second.</span></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">The food sensor has an accuracy of \u00b10.3\u2103/0.5\u00b0F, and the environmental sensor has an accuracy of \u00b19.0\u00b0F/\u00b15.0\u00b0C, with independent calibration supported.</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8b323df1d93144a2bd4eb4badcd7abbdB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S882f410b9ff7468f89284c984c5d6793T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbfcfc07e22b4bbfb416055a1b382968M.jpg\" slate-data-type=\"image\"/></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Fast Charging + Long Battery Life: All-Round Compatibility</span></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">The probe base supports a 25-minute fast charge, providing up to 25 hours of continuous use on a full charge.</span></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Compatible with various cooking appliances such as grills, smokehouses, and ovens, meeting all-day cooking needs.</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0e0abd0505c24e47974482f576573ecb7.jpg\" slate-data-type=\"image\"/></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">USDA Standard Temperature Menu: Precise Grilling Even for Beginners</span></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">The app offers 28 preset USDA standard meat temperatures, covering the needs of common grilled ingredients.</span></p><p><br/></p><p><span style=\"font-size:18px;font-family:tahoma, geneva, sans-serif\">Supports dual temperature alarms for food and oven + intelligent timing to avoid the risks of burning or eating raw food.</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9b6dddc98d0649bb9668e557084561efF.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb083d31829e743f79235317a6989b889k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saa53c43e9fca4e93a88fd474ea1079c65.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202539930,
+      "attr_name": "Brand Name",
+      "attr_value": "INKBIRD"
+     },
+     {
+      "attr_name_id": 327852040,
+      "attr_value_id": -1,
+      "attr_name": "Inkbird Model",
+      "attr_value": "INT-11C-B"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2468,
+      "attr_name": "Electronic",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2468,
+      "attr_name": "Battery Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 293,
+      "attr_value_id": 2013,
+      "attr_name": "Theory",
+      "attr_value": "Temperature Sensor"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400086809,
+      "attr_value_id": 23399554847,
+      "attr_name": "Semi-finishedproduct",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200057263,
+      "attr_value_id": 201719820,
+      "attr_name": "Max Measuring Temperature",
+      "attr_value": "120\u00b0C  & Above"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 201,
+      "attr_name": "Use",
+      "attr_value": "Household"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 355,
+      "attr_value_id": 320,
+      "attr_name": "Style",
+      "attr_value": "Embedded"
+     },
+     {
+      "attr_name_id": 400062001,
+      "attr_value_id": 24097551176,
+      "attr_name": "Data Record",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200000233,
+      "attr_value_id": 201721818,
+      "attr_name": "Display Size",
+      "attr_value": "1.9 Inches & Under"
+     },
+     {
+      "attr_name_id": 905,
+      "attr_value_id": 360837,
+      "attr_name": "Display Type",
+      "attr_value": "DIGITAL"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2468,
+      "attr_name": "Is Smart Device",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product Name",
+      "attr_value": "BBQ Meat Thermometer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Connection Method",
+      "attr_value": "Bluetooth 5.4"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Connection Distance",
+      "attr_value": "328ft/100m (ultimate connection distance in open space)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Food Temperature Range",
+      "attr_value": "-10~100\u2103/14~212\u2109"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Ambient Temperature Range",
+      "attr_value": "0-300\u2103/32-572\u2109"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Temperature Refresh Time",
+      "attr_value": "1 sec"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Base Battery Capacity",
+      "attr_value": "800mAh rechargeable lithium battery"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Offline Data Storage",
+      "attr_value": "60 minutes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 1",
+      "attr_value": "bluetooth food thermometer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 2",
+      "attr_value": "bluetooth bbq thermometer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 3",
+      "attr_value": "dual-sensors meat thermometer"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101662040,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "INKBIRD Online Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155bd17923515212487832",
+  "_trace_id_": "2140d33617923515212461346e0fee"
+ }
+}

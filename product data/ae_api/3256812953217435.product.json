@@ -1,0 +1,161 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1202#Black",
+      "offer_sale_price": "5.02",
+      "sku_id": "12000060313895179",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.27",
+      "offer_bulk_sale_price": "5.02",
+      "sku_available_stock": 8986,
+      "id": "14:1202#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S39275720f85543b19bc27ea00db060a2M.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 1202,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc4e9e558e45410b86d18cf13cc7a61dg.jpg",
+       "ali_member_id": 240554885,
+       "media_id": 5000615196099,
+       "media_url": "https://video.aliexpress-media.com/play/5000615196099.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S35720edb6069426ca9793fcb9d581c51S.jpg;https://ae01.alicdn.com/kf/Se66f9457ad50467eadfdb8e71a90e785A.jpg;https://ae01.alicdn.com/kf/S653d5c9ce62c4ffeb4fcf02ba718163et.jpg;https://ae01.alicdn.com/kf/S133452be93bd46358ca84df8941abd81s.jpg;https://ae01.alicdn.com/kf/S8b853186e3214485a3e7bcf74ea0432bN.jpg;https://ae01.alicdn.com/kf/S7327cfbad3b14040aee8f0c4437422cfZ.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 6,
+    "package_length": 17,
+    "gross_weight": "0.200",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013139532187,
+    "sub_product_id": "{\"US\":3256812953217435}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scc7735e5a8fb4d3eb284b2cdcddf4827n.jpg\",\"style\":{\"width\":950,\"height\":60}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n\\n\\nFeatures:\\n1. Highly flame-retardant material resists aging; it is resistant to cracking even with frequent use, ensuring a longer service life\\n2. Intelligent circuit design prevents component damage even if the positive and negative terminals are reversed, making it safe for both beginners and experienced users\\n3. Electronic motor testing with a one-button reset tool\u2014no computer required for testing, making operation quick and convenient.\\n4. Wide range of applications: system troubleshooting, emergency roadside assistance, vehicle maintenance and repair, and more.\\n5. Bidirectional drive with controllable forward and reverse rotation: Precisely controls the opening and closing of brakes and the start/stop of motors, providing a clear overview of test status and enabling more accurate diagnostic assessments.\\n\\nParameter:\\nOperating Voltage: Universal DC 12/24V\\nMain Unit Dimensions: 115.4 x 53.8 x 39.4 mm\\nPower Cord Length: Approx. 850 mm\\n\\nPackage include:\\n1 x DC 12V 24V Universal Electronic Motor One-Button Reset Test EPB Emergency Release Tool for Brake Pad Replacement\\n\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4ac8151948b4242a0e2c51fce71b9339.jpg\",\"style\":{\"width\":950,\"height\":60}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S35720edb6069426ca9793fcb9d581c51S.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd88613880d940acacbf7d2d5c6a20ces.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S39275720f85543b19bc27ea00db060a2M.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc6dabe44e0ee4fe29b922f58d41b3818T.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8b853186e3214485a3e7bcf74ea0432bN.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S670878e1dda64700a3b0e9477377a72ce.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd4dedc32e11a40349426333f7670d8502.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S18f21039b994438799c75c7a4ca160dfJ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd1af14326cc44765abba13f113325d9e3.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S133452be93bd46358ca84df8941abd81s.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sab05db68ba384704a3d12c1c20fc368cL.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S12b3b7c6a8cb4136ab2539e4418b0816o.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S653d5c9ce62c4ffeb4fcf02ba718163et.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0a3b423b5f594e49866a7db94f3e5a11s.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4d49e956b3c74e93861d4549b5d329f3y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Car EPB Caliper Motor Release Tool Universal 12V 24V Electronic Parking Brake Repair For Car Repair And Testing Repair Tool",
+    "evaluation_count": "1",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 100007488,
+    "product_id": 3256812953217435,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\"></div></div>\r\n<div class=\"detailmodule_dynamic\"><kse:widget data-widget-type=\"relatedProduct\" id=\"1005000000031725\" title=\"\" type=\"relation\"></kse:widget></div>\r\n<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><br /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scc7735e5a8fb4d3eb284b2cdcddf4827n.jpg\" /><br /><br /><br />Features:</span><br /><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\">1. Highly flame-retardant material resists aging; it is resistant to cracking even with frequent use, ensuring a longer service life</span><br /><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\">2. Intelligent circuit design prevents component damage even if the positive and negative terminals are reversed, making it safe for both beginners and experienced users</span><br /><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\">3. Electronic motor testing with a one-button reset tool&mdash;no computer required for testing, making operation quick and convenient.</span><br /><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\">4. Wide range of applications: system troubleshooting, emergency roadside assistance, vehicle maintenance and repair, and more.</span><br /><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\">5. Bidirectional drive with controllable forward and reverse rotation: Precisely controls the opening and closing of brakes and the start/stop of motors, providing a clear overview of test status and enabling more accurate diagnostic assessments.</span></p>\n<p><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\">Parameter:</span><br /><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\">Operating Voltage: Universal DC 12/24V</span><br /><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\">Main Unit Dimensions: 115.4 x 53.8 x 39.4 mm</span><br /><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\">Power Cord Length: Approx. 850 mm</span></p>\n<p><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\">Package include:</span><br /><span style=\"font-size: 16px; font-family: arial, helvetica, sans-serif;\">1 x DC 12V 24V Universal Electronic Motor One-Button Reset Test EPB Emergency Release Tool for Brake Pad Replacement<br /><br /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4ac8151948b4242a0e2c51fce71b9339.jpg\" /><br /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S35720edb6069426ca9793fcb9d581c51S.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd88613880d940acacbf7d2d5c6a20ces.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S39275720f85543b19bc27ea00db060a2M.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc6dabe44e0ee4fe29b922f58d41b3818T.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8b853186e3214485a3e7bcf74ea0432bN.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S670878e1dda64700a3b0e9477377a72ce.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd4dedc32e11a40349426333f7670d8502.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S18f21039b994438799c75c7a4ca160dfJ.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd1af14326cc44765abba13f113325d9e3.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S133452be93bd46358ca84df8941abd81s.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sab05db68ba384704a3d12c1c20fc368cL.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S12b3b7c6a8cb4136ab2539e4418b0816o.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S653d5c9ce62c4ffeb4fcf02ba718163et.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0a3b423b5f594e49866a7db94f3e5a11s.jpg\" /><img class=\"wscnph\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4d49e956b3c74e93861d4549b5d329f3y.jpg\" /><br /></span></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203490020,
+      "attr_name": "Brand Name",
+      "attr_value": "Aideepen"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 201441181,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Electrical"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349907,
+      "attr_name": "is_customized",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Car EPB Caliper Motor Release Tool"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 1",
+      "attr_value": "High flame retardant material"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 2",
+      "attr_value": "Electronic motor testing"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 3",
+      "attr_value": "Bidirectional drive"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Working voltage",
+      "attr_value": "DC 12V 24V universal"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101395314,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "SeasBoat Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517923517461278923",
+  "_trace_id_": "2141149b17923517461258100e0c76"
+ }
+}
