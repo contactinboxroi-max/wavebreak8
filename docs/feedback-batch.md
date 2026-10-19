@@ -32,7 +32,9 @@ it; a product whose option clears them all is only a SURVIVOR. Claude opens its 
 2026-10-03), then `python scout.py confirm <key> --name <product-key> --title "..."` (the card,
 filed under the product's own key so the card the owner approves is the card that publishes, and
 the PASS line; refused while any supplier picture did not load) or
-`python scout.py reject <key> "what the photos show"` (the FAIL line). `python scout.py watch`
+`python scout.py reject <key> <code> "what the photos show"` (the FAIL line; the code is one of
+`scout.EYE_CODES`, and the command refuses anything else, so the batch log can be read by reason
+and not only by pass or fail: `python scout.py reasons [days]`). `python scout.py watch`
 re-reads the near misses (a photo-matched option short only of stock). The rules below stay the
 rules; the code is how they are applied.
 
@@ -68,6 +70,31 @@ rules; the code is how they are applied.
    rows from a category before the next gets a turn, and prints the order it used. When the list
    is used up, the scout reads the next 20 categories by the same score itself
    (`demand_scan.py --per-cat 50 ...`) and goes on (since 2026-10-04, above).
+   **SINCE 2026-10-19 EVERY FAIL CARRIES A REASON CODE, AND THE EYE'S OWN RECORD IS READ BACK
+   (owner "go" to Claude's proposal under goal 3's rule).** In the 7 days to 2026-10-18 only 8 of
+   233 passed (1 in 29). Of the 225 failures logged in those days about 26 were money and about
+   174 were the supplier item not being the eBay item (a different design, count, size, material
+   or printed message, or a brand on one side): a failure of the MATCH, which no category score
+   can see, because `cat_scores` reads PASS or FAIL alone. Three changes, each fed by what a run
+   already writes, so nothing has to be kept up to date by hand:
+   (a) the automated FAIL writes its first failing check's own code into the line (`[net]`,
+   `[pack]`, `[brand]` and the rest of `r["fails"]`), and the eye check types one of
+   `scout.EYE_CODES`, which `scout.py reject` refuses to skip;
+   (b) `python scout.py reasons [days]` counts those codes over the last logged days, so the two
+   questions separate: where to look, and how well we match;
+   (c) `python scout.py replay [n]` draws the decided cases in `product data/scout_eye.jsonl`
+   again from the links that log keeps, without their verdicts, and `python scout.py replay-score
+   <key>=PASS ... --judge <who>` scores an eye against the record and keeps one line per run in
+   `product data/eye_replay.jsonl` (the owner wrote that log for exactly this, "Yes 9a",
+   2026-10-18). It is how a cheaper or later model is proven against decided cases BEFORE it
+   judges a live one. Blind only to a judge that does not read the log first; for a model called
+   through `route.py` it is blind by construction.
+   The same command prints the split that decides whether a look-alike is worth the eye's time:
+   to 2026-10-19, products with a same-photo candidate on the sheet passed 2 of 3, look-alikes
+   only 3 of 57. Three products is far too few to act on, which is why nothing was changed about
+   which candidates reach the eye. Read back on 2026-11-02 (calendar `reason-codes-readout`):
+   what the codes say about where the list looks, that split with a month of cases behind it, and
+   the eye's agreement on its first replay.
    **SINCE 2026-10-01 SLOW SELLERS GO FIRST (owner "yes" to Claude's proposal under goal 3's
    rule).** In the 7 days to 2026-09-30 only 22 of 674 passed. Of the list's rows checked to
    2026-10-01, those whose eBay listing delivers in 10 days or more passed 5 of 74; those
@@ -224,7 +251,8 @@ rules; the code is how they are applied.
 4. **Log every product checked**, pass or fail, one line each, in `product data/batch_log.md`:
    date, product, supplier id and option, price that sells, cost before tax, profit (worst to best
    case), verdict and reason, then (since 2026-09-25) the candidate group (A, B or C) and the
-   supplier's max delivery days.
+   supplier's max delivery days. Since 2026-10-19 a FAIL's reason opens with its code in square
+   brackets, written by the check that failed or typed from `scout.EYE_CODES` by the eye.
 5. **Record each pass as a card**, so the owner's yes can be checked later (since 2026-09-24):
    `python tickets.py propose NEW_LISTING <key> price=<p> cost=<c> ad=<a> title="<title>"
    --summary "<supplier id and option, delivery, stock>"`. It refuses a card under the floor
@@ -237,8 +265,9 @@ rules; the code is how they are applied.
    supplier link with its rating and sales, delivery estimate, stock, and the honesty bans the
    copy must keep. **Zero passes is a valid answer**: say so, and say what was checked.
 6. Commit ONLY `product data/batch_log.md`, `product data/autonomy/tickets.jsonl`,
-   `product data/scout_seen.jsonl` and the day's `product data/demand_scan_*.json` to master and
-   push. The seen list is what stops tomorrow re-reading today's products (a cloud session starts
+   `product data/scout_seen.jsonl`, `product data/scout_eye.jsonl` (and
+   `product data/eye_replay.jsonl` when a replay ran) and the day's
+   `product data/demand_scan_*.json` to master and push. The seen list is what stops tomorrow re-reading today's products (a cloud session starts
    fresh), and `cat_scores` needs the scans to credit each verdict to its category; the 2026-10-09
    run left both behind.
 7. **Wait for the owner's reply.** It names the approved cards. Record each yes in the owner's own
