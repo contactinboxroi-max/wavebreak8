@@ -313,7 +313,14 @@ rules; the code is how they are applied.
    the research, `python products.py build <key>` (dry run), then `--commit`. **5 to 6 photos**
    (owner, 2026-09-30; the build refuses fewer than 5): the product photo, what is in the pack,
    size, in use, and supplier photos that pass the honesty record (no colour, part or count we
-   do not ship, no watermark). **Copy order** (owner "Yes 1 to 4", 2026-10-12): the description follows
+   do not ship, no watermark). **The first photo fills its square** (owner "Yes 1 to 3",
+   2026-10-19, for photos composed from 2026-10-28, after T1 and T2's publishing window): never a
+   photograph padded with bars to make it square. Crop it to the square around the product, or use
+   a product shot on a plain background, which may rightly leave plain space around a long or thin
+   product. Checked by eye on 2026-10-19 across all 61 live singles: only the gold watch broke it
+   (calendar `watch-hero-crop`). No automatic check, because a bar detector tried that day misread
+   3 of the 4 photos it flagged (the drill gauge, the o-ring box and the tool roll are product
+   shots whose straight edges fooled it). **Copy order** (owner "Yes 1 to 4", 2026-10-12): the description follows
    `_descriptionNote` in `_templates/product.json` (what the buyer gets first, then how it works, in the pack,
    before you buy, and the store line once checked), and the value card's big headline says what the buyer gets
    while the product name goes in its small line. **Every item specific eBay recommends for the category** (owner,

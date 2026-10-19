@@ -1385,3 +1385,28 @@ hand" rather than "its result", which would no longer exist by then.
 of the old number in `docs/feedback-batch.md` were updated; the ones in `docs/goal-driven-design.md`
 were left, because there they describe the state BEFORE the charter existed and are history, not a
 live fact.
+
+## 2026-10-19: first photos fill their square, applied to the one listing that needed it (owner: "Yes 1 to 3")
+**THE YES WAS GIVEN ON NUMBERS THAT TURNED OUT WRONG, so this records what was asked, what was found
+and what was done.** Claude told the owner that 33 of 61 live singles lost more than a fifth of their
+first photo to flat bars, 25 more than a third, median 24.3%, and proposed: (1) new listings get a
+full-frame first photo from 2026-10-28, after T1 and T2's publishing window; (2) the crop folded into
+the planned photo fix of the 7 two-photo listings on 2026-10-27 and 2026-10-28, three of them named as
+badly framed (balaclava-hood-black 64%, black-cat-head-figurine 56%, pants-hanger-multilayer-white
+37%), which would have changed T3's registered comparison group; (3) the crop as each later listing's
+photo fix at day 28 where T3 does not take it. The owner said "Yes 1 to 3".
+**What was wrong:** the measurement counted ANY plain border as waste, so a product correctly shot on
+white, cream or black read as "lost frame". A second, stricter detector also failed, misreading 3 of
+the 4 photos it flagged (the drill gauge, the o-ring box and the tool roll, whose straight edges
+fooled it). **Checked by eye instead, all 61 on one sheet:** only `vintage-oval-watch-gold`, published
+that morning, has a photograph padded with bars. Every other first photo is a product shot on a plain
+or real background, which is right.
+**So what the yes does:** (1) one line in `docs/feedback-batch.md` step 7, for photos composed from
+2026-10-28: never a photograph padded with bars; crop to the square around the product or use a
+product shot on a plain background. No automatic check, since both detectors failed. (2) Nothing: none
+of the 7 has the fault, so their planned fix and T3's comparison group stay exactly as registered.
+(3) The watch alone, at its day-28 first fix if that is an offer fix (calendar `watch-hero-crop`, due
+2026-11-16); before then the lifecycle rule keeps it unchanged. Nothing on eBay changed on 2026-10-19.
+Seen on the same sheet and NOT acted on, because it is a separate question: a few first photos carry
+words or signs (the curtain lights' "What arrives" card and the door stopper's "Black", both inside a
+fix being measured; "OR" on the mop holder and fishing pliers; a "+" on the windshield wand).

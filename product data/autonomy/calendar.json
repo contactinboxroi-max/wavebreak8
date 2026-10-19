@@ -724,6 +724,17 @@
    "goal": "feedback-runway"
   },
   {
+   "id": "watch-hero-crop",
+   "due": "2026-11-16",
+   "what": "The gold watch's first photo: crop it to fill the square, as its photo fix at day 28",
+   "why": "Owner \"Yes 1 to 3\", 2026-10-19. vintage-oval-watch-gold (item 960087098697) went live on 2026-10-19 with its first photo, a supplier scene photograph, padded with black bars down both sides, so the watch shows at about half the size the square allows. It is the only one of 61 live singles with this fault, checked by eye that day. The lifecycle rule keeps a listing unchanged for its first 28 days, so the crop waits for its first fix.",
+   "then": "Run python lifecycle.py. Skip this if the watch is KEEP (it sold) or ended. If its first fix is an OFFER fix, crop the photograph inside the bars to the square around the watch (the before and after shown to the owner on 2026-10-19 kept the whole dial and trimmed only the ends of the bracelet), replace position 0 under the MEDIA dial, then python lifecycle.py fixed vintage-oval-watch-gold offer \"first photo cropped to fill the square\". If lifecycle.py names a VISIBILITY fix instead (shown under 100 times), that fix goes first and the crop waits for the next offer fix. Never both in one step. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "feedback-runway"
+  },
+  {
    "id": "sales-pace-check",
    "due": "2026-11-15",
    "what": "Goal 3's halfway read: are there at least 10 sales, and if not, is the publishing pace the reason",
