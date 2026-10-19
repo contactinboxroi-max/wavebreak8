@@ -278,17 +278,32 @@ def selftest():
     owner = needs_owner(today, results)
     want("an order waiting becomes a job only the owner can do",
          any("Paying the cart is yours only" in o for o in owner))
-    want("the pivot readout shows up once it is within a week",
-         any("STOP-OR-PIVOT" in o for o in coming_due(dt.date(2026, 10, 12))))
+    # The diary items here are this test's own, never real ids. They used to be the live
+    # "pivot-readout-2026-10-16", so the test stopped testing anything the day that item was
+    # marked done (2026-10-17) and read FAIL from then on: a check pinned to live data checks
+    # the data, not the code (docs/goal-driven-design.md section 8).
+    cal = {"fixture-pivot": {"id": "fixture-pivot", "due": "2026-10-16",
+                             "what": "STOP-OR-PIVOT fixture readout", "then": "read it"},
+           "fixture-overdue": {"id": "fixture-overdue", "due": "2026-10-11",
+                               "what": "an overdue fixture item", "then": "python due.py"}}
+    real_cal, G._calendar = G._calendar, lambda: cal
+    try:
+        want("the pivot readout shows up once it is within a week",
+             any("STOP-OR-PIVOT" in o for o in coming_due(dt.date(2026, 10, 12))))
+        cal["fixture-pivot"]["done"] = True
+        want("a done item is not listed as coming due",
+             not any("STOP-OR-PIVOT" in o for o in coming_due(dt.date(2026, 10, 12))))
+        want("an overdue item carries its next step",
+             any("next:" in o for o in coming_due(dt.date(2026, 10, 20))))
+        want("a diary item is not listed as the owner's job",
+             not any("STOP-OR-PIVOT" in o for o in needs_owner(dt.date(2026, 10, 12), results)))
+    finally:
+        G._calendar = real_cal
     import due as D   # a live experiment, not a fixed id: meta-time-of-day closed 2026-10-13 and broke this
     reg = next((e for e in D.experiments() if str(e.get("status", "")).upper() == "REGISTERED"
                 and e.get("readAfter")), None)
     want("a registered experiment shows up in its week", not reg or any(
         o.startswith(f"Experiment {reg['id']}") for o in coming_due(dt.date.fromisoformat(reg["readAfter"]))))
-    want("an overdue item carries its next step",
-         any("next:" in o for o in coming_due(dt.date(2026, 10, 20))))
-    want("a diary item is not listed as the owner's job",
-         not any("STOP-OR-PIVOT" in o for o in needs_owner(dt.date(2026, 10, 12), results)))
     text = render(today, "test", results, [card], ["x"], owner, (0, "all zero", []))
     want("an open card is numbered for a one-line reply", "[1] NEW_LISTING org" in text)
     plain = render_owner(today, clock.EXTERNAL, results, [dict(card, fields=dict(

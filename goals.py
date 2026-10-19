@@ -610,13 +610,31 @@ def selftest():
     want("with no buyer tax the same tier still loses, by less",
          losing_tiers(reg, 0.0) == ["k $7.99 nets $-1.66"])
 
-    goal = {"obligation": "pivot-readout-2026-10-16"}
-    want("the readout reads ok before its date", g_obligation(goal, d(2026, 10, 1))[0] == OK)
-    want("the readout reads behind after its date", g_obligation(goal, d(2026, 10, 20))[0] == BEHIND)
-    std = {"obligation": "seller-standards-check", "target": "Above Standard", "max_age_days": 95}
-    want("a fresh manual read is ok", g_manual_read(std, d(2026, 9, 24))[0] == OK)
-    want("a manual read older than its limit is unknown, not ok",
-         g_manual_read(std, d(2027, 3, 1))[0] == UNKNOWN)
+    # The diary item here is this test's own, never a real id. It used to be
+    # "pivot-readout-2026-10-16", so the test stopped testing anything the day that item was
+    # marked done (2026-10-17) and read FAIL from then on: a check pinned to live data checks
+    # the data, not the code (docs/goal-driven-design.md section 8).
+    cal = {"fixture-readout": {"id": "fixture-readout", "due": "2026-10-16",
+                               "what": "a fixture readout", "then": "read it"}}
+    real_cal, globals()["_calendar"] = _calendar, lambda: cal
+    try:
+        goal = {"obligation": "fixture-readout"}
+        want("the readout reads ok before its date", g_obligation(goal, d(2026, 10, 1))[0] == OK)
+        want("the readout reads behind after its date", g_obligation(goal, d(2026, 10, 20))[0] == BEHIND)
+        cal["fixture-readout"].update(done=True, last_read="2026-10-17")
+        want("once done it reads ok again, however late", g_obligation(goal, d(2026, 10, 20))[0] == OK)
+        # Its own fixture too, for the same reason: pinned to the live seller-standards item,
+        # this pair would have broken on the next dashboard read.
+        cal["fixture-manual"] = {"id": "fixture-manual", "due": "2026-12-19",
+                                 "last_read": "2026-09-21", "last_result": "Above Standard"}
+        std = {"obligation": "fixture-manual", "target": "Above Standard", "max_age_days": 95}
+        want("a fresh manual read is ok", g_manual_read(std, d(2026, 9, 24))[0] == OK)
+        want("a manual read older than its limit is unknown, not ok",
+             g_manual_read(std, d(2027, 3, 1))[0] == UNKNOWN)
+        want("a reading off the target is behind, not ok",
+             g_manual_read(dict(std, target="Top Rated"), d(2026, 9, 24))[0] == BEHIND)
+    finally:
+        globals()["_calendar"] = real_cal
 
     import pinterest_metrics as PM
     save_pm = (PM.totals, PM.batch_start)
