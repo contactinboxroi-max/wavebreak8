@@ -17,6 +17,10 @@ cd "${CLAUDE_PROJECT_DIR:-$(dirname "$0")/../..}"
 
 # 1. Python deps.
 python3 -m pip install --quiet --disable-pip-version-check -r requirements.txt
+# Some container images carry a system Pillow built for another Python. pip counts it as
+# installed, so nothing loads and every carousel post stops (2026-10-19 20:05 run). Own copy then.
+python3 -c "from PIL import Image" 2>/dev/null \
+  || python3 -m pip install --quiet --disable-pip-version-check --ignore-installed pillow
 
 # 2. ffmpeg, needed by compose_video.py. Skip the apt work if already present.
 if ! command -v ffmpeg >/dev/null 2>&1; then
