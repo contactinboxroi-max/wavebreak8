@@ -1345,9 +1345,12 @@ about 20 eBay reads, to find out whether any other seller is listing with our ph
 eBay accepts a takedown from us only if we own a registered trademark and that is a payment the owner
 alone can make. The owner said no. Not to be re-raised unless something changes, such as a buyer or
 a competitor pointing at a copy. Three readings taken along the way stand on their own and are the
-reason this needs no re-measuring: (1) all 68 product files that have a gallery use own-composed PNGs,
-zero supplier mirrors, so the image-integrity rule from the fishing kit is being applied to every new
-single product and not only to the 16 kits; (2) the eBay `Brand` aspect stays `Unbranded`, because the
+reason this needs no re-measuring: (1) all 68 product files that have a gallery use PNGs composed and hosted by the store, with no
+image hotlinked from a supplier, so the image-integrity rule from the fishing kit is being applied to
+every new single product and not only to the 16 kits (CORRECTED the same day: "own-composed" here
+means the store builds and uploads the file. The photograph inside a single's frame is usually the
+supplier's, cropped or padded, which is what that rule allows. Only the kits are fully own-shot
+compositions. Claude first told the owner these were "our own photos", which was too strong); (2) the eBay `Brand` aspect stays `Unbranded`, because the
 parcel ships from the supplier to the buyer with no mark of ours on it, so our name in that field
 would claim something the buyer never receives (`CLAUDE.md`: never claim what a product's record does
 not show); (3) a Store subscription is still the only thing that would unlock the storefront and
