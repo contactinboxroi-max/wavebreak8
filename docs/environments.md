@@ -225,7 +225,7 @@ sends a test. It exists because the usage cap stopped every routine for about 42
 **DASHBOARD (2026-10-19, owner: build it, and "add how many eBay reads are left and what can be done
 with it"):** https://claude.ai/artifact/UGrqgV1b7zohnGia8pxupi, the owner's page in the Claude app.
 The daily operator refreshes it as its step 9c, after the new-products search so the eBay read count
-is the day's real one. To refresh it by hand or in a routine: (1) `python dashboard.py` writes five
+is the day's real one. To refresh it by hand or in a routine: (1) `python app_dashboard.py` writes five
 files to `product data/dashboard/`; exit 1 still writes them, with the unread goal said in them.
 (2) Upload each file with the Artifact tool (`url` above, `asset: true`, `file_path` that file, one
 call each). (3) With ArtifactData, `get` collection `datasets`, doc_id `numbers`, `goals`, `needs`,
