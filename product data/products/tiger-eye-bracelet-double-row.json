@@ -1,0 +1,227 @@
+{
+  "_note": "Started 2026-10-19 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "tiger-eye-bracelet-double-row",
+  "status": "live",
+  "ebay": {
+    "sku": "TIGER-EYE-BRACELET-DOUBLE-ROW",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960087110107",
+    "offerId": "317549205011",
+    "categoryId": "261987",
+    "_categoryNote": "261987 Jewelry & Watches > Fashion Jewelry > Bracelets & Charms: the comp 297516908956's own category (Trading GetItem, 2026-10-19). 1 comp read.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Tiger's Eye Bead Bracelet Double Row Black Stone Spacer Bars Adjustable Unisex",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Two Rows of Brown Tiger's Eye Beads Held by Black Spacer Bars</h2><p>Small 4 mm tiger's eye beads sit in two rows, with a black stone bar every few beads. A braided pull cord closes it: slide the knot to open it up to about 31 cm.</p><ul><li>In the pack: 1 bracelet</li><li>Beads about 4 mm, tiger's eye</li><li>Black stone spacer bars about 10 x 3 mm</li><li>Adjustable cord, opens to about 31 cm (12.2 in)</li><li>Weight about 15 g</li><li>Unisex</li></ul><p>Before you buy: the sizes are the supplier's hand measures and can differ a little. Natural stone varies in colour from bead to bead.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Style": [
+        "Beaded"
+      ],
+      "Type": [
+        "Bracelet"
+      ],
+      "Color": [
+        "Brown"
+      ],
+      "Main Stone": [
+        "Tiger's Eye"
+      ],
+      "Main Stone Color": [
+        "Brown"
+      ],
+      "Material": [
+        "Stone"
+      ],
+      "Shape": [
+        "Round"
+      ],
+      "Main Stone Shape": [
+        "Round"
+      ],
+      "Charm Type": [
+        "Bead"
+      ],
+      "Features": [
+        "Adjustable"
+      ],
+      "Closure": [
+        "Pull Tie"
+      ],
+      "Department": [
+        "Unisex Adults"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Main Stone Width": [
+        "4 mm"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Metal": "no metal: the spec gives Metals Type None",
+      "Secondary Stone": "the supplier calls the spacer bars black gallstone, which eBay does not list; the comp's hematite is not on the supplier record",
+      "Theme": "the record gives no theme",
+      "Number of Gemstones": "the record gives no bead count",
+      "Materials sourced from": "the record gives only the origin of the bracelet (Mainland China), not of its stones",
+      "Main Stone Creation": "the spec says natural stone but gives no test or source, so it is not claimed as an item specific",
+      "Setting Style": "beads on a cord, no setting",
+      "Item Length": "the record gives only the longest the cord opens to (31 cm), not a closed length",
+      "Main Stone Treatment": "the record says nothing about treatment",
+      "Cut Grade": "beads, not cut stones; the record gives no grade",
+      "Metal Purity": "no metal"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/tiger_eye_bracelet_double_row_hero.png",
+        "slug": "tiger-eye-bracelet-double-row-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/TfsAAeSwUKZq1eVo/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/tiger_eye_bracelet_double_row_value.png",
+        "slug": "tiger-eye-bracelet-double-row-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/QqUAAeSw9mhq1eVp/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/tiger_eye_bracelet_double_row_size.png",
+        "slug": "tiger-eye-bracelet-double-row-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/Dy4AAeSwEaFq1eVq/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/tiger_eye_bracelet_double_row_close.png",
+        "slug": "tiger-eye-bracelet-double-row-close",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/JpAAAeSwRQpq1eVr/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/tiger_eye_bracelet_double_row_cord.png",
+        "slug": "tiger-eye-bracelet-double-row-cord",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/lSUAAeSwiHJq1eVs/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/tiger_eye_bracelet_double_row_side.png",
+        "slug": "tiger-eye-bracelet-double-row-side",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/lT8AAeSw1Jxq1eVu/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "22.40",
+    "promotedPct": 0.12,
+    "costBeforeTax": 5.6,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "hematite",
+      "healing",
+      "reiki",
+      "energy",
+      "chakra",
+      "protection",
+      "sterling",
+      "silver",
+      "gold",
+      "magnetic",
+      "8mm",
+      "6mm",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "genuine"
+    ],
+    "required": [
+      "in the pack: 1 bracelet",
+      "natural stone varies"
+    ],
+    "negated": [],
+    "why": "The supplier's spec gives Brand Name NONE, Material Stone, Item Type Natural Stone Beaded Bracelet, Metals Type None, unisex, about 14.88 g, 1 piece; its title gives 4 mm yellow tiger's eye beads and black gallstone spacers, and its measured photo gives 0.4 cm beads, 1 x 0.3 cm bars and an adjustable cord opening to 31 cm. That is all the copy claims. The comp calls the bars hematite; the supplier says black gallstone, so hematite is banned and the bars are called black stone. No healing, reiki or energy claim. The supplier's HHS.SUN watermark is cropped off its frames.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "tiger's eye double row bracelet with black stone spacer bars",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812881904140.html",
+      "option": "NAR01-6",
+      "cost": 3.61,
+      "isChoice": true,
+      "note": "Hand-Accessories Stock Store, store rated 4.6 to 4.7, this product 0 reviews and 0 sales (read 2026-10-19). Option NAR01-6, sku 12000060145229312, $3.61, stock 100, freight $1.99 from CN 8 to 13 days on the card (2026-10-19). Spec: Brand Name NONE, Material Stone. Package 8 x 6 x 5 cm, 0.03 kg."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $3.61 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no clip (product.get returns no video, read 2026-10-19), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "e3a8f27a",
+    "research": "product data/batch_log.md (2026-10-19, ebay-297516908956), product data/scout/2026-10-19_082029.json",
+    "summary": "Single product from the daily feedback batch (Christmas gift read), card e3a8f27a (owner 'yes 1 to 5', 2026-10-19), at a 12% ad. A double row tiger's eye bead bracelet, category 261987, a look-alike of 297516908956 (45 sold in 441 days at $22.90). The supplier product has no reviews or sales yet."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "tiger-eye-bracelet-double-row",
+      "itemId": "960087110107",
+      "title": "Tiger's Eye Bead Bracelet Double Row Black Stone Spacer Bars Adjustable Unisex",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "22.40",
+          "landed": 6.36,
+          "costBeforeTax": 5.6,
+          "skus": [
+            "TIGER-EYE-BRACELET-DOUBLE-ROW"
+          ],
+          "offers": [
+            "317549205011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-19 (offer 317549205011). Built by products.py from product data/products/tiger-eye-bracelet-double-row.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch (Christmas gift read), card e3a8f27a (owner 'yes 1 to 5', 2026-10-19), at a 12% ad. A double row tiger's eye bead bracelet, category 261987, a look-alike of 297516908956 (45 sold in 441 days at $22.90). The supplier product has no reviews or sales yet.)."
+    },
+    "listingsOrder": 73,
+    "fulfillment": {
+      "itemId": "960087110107",
+      "title": "Tiger's Eye Bead Bracelet Double Row Black Stone Spacer Bars Adjustable Unisex",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $22.40, SKU TIGER-EYE-BRACELET-DOUBLE-ROW (offer 317549205011)",
+          "sku": "TIGER-EYE-BRACELET-DOUBLE-ROW",
+          "components": [
+            {
+              "name": "tiger's eye double row bracelet with black stone spacer bars",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812881904140.html",
+              "isChoice": true,
+              "variantPick": "NAR01-6",
+              "cost": 3.61,
+              "note": "Hand-Accessories Stock Store, store rated 4.6 to 4.7, this product 0 reviews and 0 sales (read 2026-10-19). Option NAR01-6, sku 12000060145229312, $3.61, stock 100, freight $1.99 from CN 8 to 13 days on the card (2026-10-19). Spec: Brand Name NONE, Material Stone. Package 8 x 6 x 5 cm, 0.03 kg."
+            }
+          ],
+          "cartRule": "One cart, one item. $3.61 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-19 (offer 317549205011). Built by products.py from product data/products/tiger-eye-bracelet-double-row.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch (Christmas gift read), card e3a8f27a (owner 'yes 1 to 5', 2026-10-19), at a 12% ad. A double row tiger's eye bead bracelet, category 261987, a look-alike of 297516908956 (45 sold in 441 days at $22.90). The supplier product has no reviews or sales yet.)."
+    },
+    "fulfillmentOrder": 74
+  }
+}
