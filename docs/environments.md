@@ -222,6 +222,17 @@ outside the Claude account, runs `jobs_watch.py` at 13:07 and 22:07 UTC and open
 @mentions the owner when a routine's file has not changed on time; the owner gets it as a GitHub app
 push (Direct Mentions on, confirmed with a test on 2026-10-18). Changing `.github/jobs-watch-test.txt`
 sends a test. It exists because the usage cap stopped every routine for about 42 hours on 2026-10-16/17.
+**DASHBOARD (2026-10-19, owner: build it, and "add how many eBay reads are left and what can be done
+with it"):** https://claude.ai/artifact/UGrqgV1b7zohnGia8pxupi, the owner's page in the Claude app.
+The daily operator refreshes it as its step 9c, after the new-products search so the eBay read count
+is the day's real one. To refresh it by hand or in a routine: (1) `python dashboard.py` writes five
+files to `product data/dashboard/`; exit 1 still writes them, with the unread goal said in them.
+(2) Upload each file with the Artifact tool (`url` above, `asset: true`, `file_path` that file, one
+call each). (3) With ArtifactData, `get` collection `datasets`, doc_id `numbers`, `goals`, `needs`,
+`history` and `batch` (each named after its file), then one `batch` of `update`s, each pinned with
+`if_version`, setting `source` to `{"kind": "file", "url": <the upload's url>, "name": <file name>}`
+and `updated` to `{"at": <now, ISO>, "by": "Claude (daily operator)"}`. Change nothing else on the page.
+(4) Commit `product data/dashboard/` to master: `history.csv` keeps one row a day and lives only there.
 **TWO TOKEN VAULTS, NEVER MERGE OR DELETE EITHER BRANCH:** `claude/aliexpress-token-vault`
 (docs/aliexpress-api.md) and, since 2026-10-18 (owner "yes 2"), `claude/pinterest-token-vault`.
 Pinterest hands out a new 60-day refresh token on every refresh and a cloud session has no `.env`,
