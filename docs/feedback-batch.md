@@ -1,8 +1,9 @@
 # The daily feedback-product batch (owner decision 2026-09-24)
 
-**What it is for.** About 20 sales by 2026-11-15, because 8 of the 10 supporting positives age out
-between 2026-11-27 and 2026-12-30 and only about half of buyers leave feedback (29 feedbacks on 56
-items sold). `python scorecard.py` tracks it. The rules come from the FIFTH amendment (`docs/owner-decisions.md`; live values in the charter):
+**What it is for.** About 20 sales by 2026-12-07 (the date moved from 2026-11-15 on 2026-10-19,
+owner "Yes", with the target left at 20; `docs/owner-decisions.md`), because 8 of the 10 supporting
+positives age out between 2026-11-27 and 2026-12-30 and only about half of buyers leave feedback
+(29 feedbacks on 56 items sold), so 20 sales is roughly the 10 new positives the badge needs. `python scorecard.py` tracks it. The rules come from the FIFTH amendment (`docs/owner-decisions.md`; live values in the charter):
 **$3.00 net per sale or more (the charter's `new_product_min_net_usd`; $1.00 until owner "yes 3$", 2026-10-13), up to 5 new listings a day, the owner approves the batch in one
 reply, Claude publishes them one at a time.** Every other guardrail still binds.
 **The daily work behind it** (TWELFTH amendment, 2026-09-28) is in the charter, goal 3's `work`:
@@ -170,7 +171,9 @@ rules; the code is how they are applied.
    2026-12-05.
    **Expected, to be checked against the two windows' sold counts:** most Christmas buying comes
    after 2026-11-15, so this may help the badge in December (8 positives expire 2026-11-27 to
-   2026-12-30) more than the count of 20 sales by 2026-11-15.
+   2026-12-30) more than the count of 20 sales by 2026-11-15. Since 2026-10-19 that count runs to
+   2026-12-07 instead, so the Christmas window and the goal's own window now overlap rather than
+   missing each other, which is part of why the date moved.
    **TESTS T1 AND T2, 2026-10-14 TO 2026-10-27 (owner "Yes 1 to 6", 2026-10-12; registered in
    `product data/brand_ab.json` as `t1-five-a-day-2026-10` and `t2-sold-groups-first-2026-10`).**
    T1: no day is skipped, and the search runs again for missing cards while eBay reads remain, up

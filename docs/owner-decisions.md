@@ -1353,3 +1353,32 @@ would claim something the buyer never receives (`CLAUDE.md`: never claim what a 
 not show); (3) a Store subscription is still the only thing that would unlock the storefront and
 billboard surfaces (Trading `GetStore` ErrorCode 13003, read 2026-09-19), it is a monthly cost, and it
 waits for sales that pay for it.
+
+## 2026-10-19: goal 3's date moves to 2026-12-07, its target stays 20 (owner: "Yes")
+The owner asked for goal 3 to stay ambitious but become reasonable, and to move the date if needed.
+**THE TARGET WAS NOT THE PROBLEM AND DID NOT MOVE.** 20 is derived, not round: about half of this
+account's buyers leave feedback (29 feedbacks on 56 items sold), so 20 sales is roughly 10 new
+positives, and 10 new positives is what turns the January window from 2 positives against 2
+negatives (about 50%) into about 86%. A lower target buys a worse badge, so lowering it was refused.
+**THE DATE WAS UNREACHABLE, measured rather than guessed on 2026-10-19.** 3 sales over 1,225
+listing-days is one sale per 408. 67 listings were published in the 25 days from 2026-09-25, 2.68 a
+day, but only 1.38 a day over the last 8 days as the pass rate fell (`tickets.jsonl`, redeem records
+whose card kind is NEW_LISTING). Running that forward: about 9 or 10 sales by 2026-11-15, reaching 20
+on 2026-12-17 at the recent pace and 2026-12-07 at the 25-day average. **2026-12-07 was chosen for
+exactly that reason:** it is reachable only if publishing returns to a pace the store has already
+held for three weeks, so the stretch is in work the store controls rather than in luck, and it still
+lands while the old positives age out (2026-11-27 to 2026-12-30).
+Three parts, all committed the same day. (1) Charter `feedback-runway`: `by` and `review_on` to
+2026-12-07, the name with it, "before the badge decays" to "as the old positives age out" because
+that is now what happens, and the arithmetic written into `why`. `target` 20, `since` 2026-09-24 and
+the daily work (40 checked, 5 cards, the 1-in-20 rule) all unchanged, and the hold on new sales
+channels stays at 2026-11-15 because that is when the owner reviews everything else. (2) Calendar
+`sales-pace-check`, due 2026-11-15: the old date becomes a pace read, because without it the first
+sign of a miss would be December. It is a diary item rather than a charter field, since the charter
+should not carry a number no code reads (`docs/goal-driven-design.md` section 8). (3) Charter
+`amazon-first-sale`: the owner decides Amazon on 2026-11-15 "with goal 3's progress at 2026-11-15 in
+hand" rather than "its result", which would no longer exist by then.
+`scorecard.py` and `goals.py` both read the date off the charter, so no code changed. The two copies
+of the old number in `docs/feedback-batch.md` were updated; the ones in `docs/goal-driven-design.md`
+were left, because there they describe the state BEFORE the charter existed and are history, not a
+live fact.

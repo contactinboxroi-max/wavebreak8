@@ -724,6 +724,17 @@
    "goal": "feedback-runway"
   },
   {
+   "id": "sales-pace-check",
+   "due": "2026-11-15",
+   "what": "Goal 3's halfway read: are there at least 10 sales, and if not, is the publishing pace the reason",
+   "why": "Goal 3's date moved from 2026-11-15 to 2026-12-07 on 2026-10-19 (owner \"Yes\") with the target left at 20. The old date was the point where a miss became visible; without a read here the first sign of trouble would be December. 10 is what the measured trend gives by this date (one sale per 408 listing-days, 3 over 1,225 to 2026-10-19), so it is a pace check, not an ambition: 20 by 2026-12-07 needs publishing back at its 2.68-a-day average, against 1.38 a day in the 8 days to 2026-10-19.",
+   "then": "Read the sales count and days left from python inbox.py (goal 3), and the publish cadence from product data/autonomy/tickets.jsonl (redeem records whose card kind is NEW_LISTING, by day). Tell the owner three numbers: sales so far, listings published per day over the last 14 days, and what per-day pace the remaining days need for 20 by 2026-12-07. If sales are under 10, say plainly which of the two is short, the pass rate or the publishing, and propose one change; do not propose a lower target, because 20 is what the badge arithmetic needs. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "feedback-runway"
+  },
+  {
    "id": "ad-report-retry",
    "due": "2026-10-22",
    "what": "Pull the promoted listings report again: eBay's report endpoint was down on 2026-10-19",
