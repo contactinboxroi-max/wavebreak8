@@ -1,0 +1,77 @@
+{
+  "job": "funny-balaclava-1",
+  "key": "funny-face-balaclava-grin",
+  "framework": "product story (docs/marketing/carousel.md)",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/funny_balaclava_hero.png",
+      "crop": [
+        0.1,
+        0.02,
+        0.9,
+        0.98
+      ],
+      "title": "On the ski hill? Bring a grin.",
+      "say": "Swipe, meet the grin."
+    },
+    {
+      "kind": "statement",
+      "title": "A laugh on the ski hill",
+      "lines": [
+        "A full face balaclava printed with a grinning, gap-toothed face.",
+        "It covers the head, face and neck."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/funny_balaclava_face.png",
+      "crop": [
+        0,
+        0,
+        1,
+        0.85
+      ],
+      "fit": "cover",
+      "title": "How it goes on",
+      "steps": [
+        "Pull it over your head",
+        "Eye panel sits over your eyes",
+        "Print covers face and neck"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/funny_balaclava_hero.png",
+      "crop": [
+        0.1,
+        0.02,
+        0.9,
+        0.98
+      ],
+      "fit": "cover",
+      "title": "Size and pack",
+      "lines": [
+        "In the pack: 1 balaclava",
+        "One size, fits most adults, stretchy",
+        "Polyester, the supplier's material",
+        "Light fabric panel over the eyes"
+      ]
+    },
+    {
+      "kind": "statement",
+      "title": "What it is not",
+      "lines": [
+        "No goggles, hat or jacket.",
+        "The mask comes on its own.",
+        "Printed colours can vary a little from the photos."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "18.00",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}

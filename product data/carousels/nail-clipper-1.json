@@ -1,0 +1,76 @@
+{
+  "job": "nail-clipper-1",
+  "key": "electric-nail-clipper-grey",
+  "framework": "product story (docs/marketing/carousel.md)",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/electric_nail_clipper_grey_hero.png",
+      "crop": [
+        0.03,
+        0.1,
+        0.97,
+        0.97
+      ],
+      "title": "Trim and file with one tool?",
+      "say": "Swipe, I'll show you the clipper."
+    },
+    {
+      "kind": "statement",
+      "title": "Clip, then smooth the edge",
+      "lines": [
+        "An alloy cutter head trims the nail.",
+        "A grinding disc smooths the edge."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/electric_nail_clipper_grey_top.png",
+      "crop": [
+        0,
+        0.05,
+        1,
+        1
+      ],
+      "fit": "cover",
+      "title": "How it works",
+      "steps": [
+        "Trim with the cutter head",
+        "Smooth the edge with the grinding disc",
+        "Clippings collect in the clear top"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/electric_nail_clipper_grey_buttons.png",
+      "crop": [
+        0,
+        0.05,
+        1,
+        0.95
+      ],
+      "fit": "cover",
+      "title": "Power and pack",
+      "lines": [
+        "In the pack: 1 electric nail clipper",
+        "2 speeds: low for thin nails, high for hard ones",
+        "LED light, USB-C charging, 400 mAh",
+        "The supplier does not list a charging cable"
+      ]
+    },
+    {
+      "kind": "statement",
+      "title": "Before you buy",
+      "lines": [
+        "No charging cable listed, so use your own USB-C cable.",
+        "Keep it dry."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "26.49",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}

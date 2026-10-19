@@ -1,0 +1,77 @@
+{
+  "job": "fryer-basket-steel-18cm-2",
+  "key": "fryer-basket-steel-18cm",
+  "framework": "product story (docs/marketing/carousel.md)",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/fryer_basket_hero.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "title": "Home cook? Drain it in one lift.",
+      "say": "Swipe, I'll show you the basket.",
+      "fit": "contain"
+    },
+    {
+      "kind": "statement",
+      "title": "Fry, blanch or drain",
+      "lines": [
+        "A round wire mesh basket with a long handle.",
+        "Stainless steel, the supplier's material."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/fryer_basket_use.png",
+      "crop": [
+        0.0,
+        0.15,
+        1.0,
+        0.85
+      ],
+      "fit": "cover",
+      "title": "How it works",
+      "steps": [
+        "Lower the basket into the pot",
+        "Lift the food out in one go",
+        "Let it drain"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/fryer_basket_size.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "fit": "contain",
+      "title": "Size and pack",
+      "lines": [
+        "In the pack: 1 basket",
+        "18 cm top, 12 cm base, 11 cm deep",
+        "Handle about 13.5 cm, folds for storage",
+        "Sizes can differ by 1 to 3 cm"
+      ]
+    },
+    {
+      "kind": "statement",
+      "title": "What it is not",
+      "lines": [
+        "A basket only.",
+        "No pot, fryer or oil."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "14.79",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}

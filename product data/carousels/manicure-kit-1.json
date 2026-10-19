@@ -1,0 +1,77 @@
+{
+  "job": "manicure-kit-1",
+  "key": "manicure-kit-19pc-black",
+  "framework": "product story (docs/marketing/carousel.md)",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/manicure_kit_19pc_hero.png",
+      "crop": [
+        0.0,
+        0.0,
+        1,
+        1
+      ],
+      "title": "Travelling? 19 nail tools, one case.",
+      "say": "Swipe, I'll open the case."
+    },
+    {
+      "kind": "statement",
+      "title": "Every tool in its own strap",
+      "lines": [
+        "A hinged black case with a clasp.",
+        "Four nail clippers, a cuticle nipper, eyebrow scissors, tweezers and files.",
+        "Case about 15.5 x 8.3 cm (6.1 x 3.3 in), measured by hand."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/manicure_kit_19pc_case.png",
+      "crop": [
+        0,
+        0.05,
+        1,
+        0.95
+      ],
+      "fit": "cover",
+      "title": "How it works",
+      "steps": [
+        "Open the hinged case",
+        "Take a tool from its elastic strap",
+        "Put it back and close the clasp"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/manicure_kit_19pc_clippers.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "fit": "cover",
+      "title": "What is in the pack",
+      "lines": [
+        "In the pack: 19 tools and the black case",
+        "4 nail clippers: large, small, bevel and mini",
+        "Cuticle nipper, eyebrow scissors, tweezers",
+        "Stainless steel, the supplier's spec"
+      ]
+    },
+    {
+      "kind": "statement",
+      "title": "What it is not",
+      "lines": [
+        "Not a professional or salon kit.",
+        "Not sterilised. Nail care tools for home use."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "18.49",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}
