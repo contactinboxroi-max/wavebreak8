@@ -95,6 +95,33 @@ rules; the code is how they are applied.
    which candidates reach the eye. Read back on 2026-11-02 (calendar `reason-codes-readout`):
    what the codes say about where the list looks, that split with a month of cases behind it, and
    the eye's agreement on its first replay.
+   **SINCE 2026-10-19 A BRAND NAME IN THE SUPPLIER'S SPEC IS NOT A REASON ON ITS OWN (owner
+   "Yes 3" to Claude's proposal).** 230 of the 1,823 failures logged by then read "the spec names
+   a brand", about an eighth of every logged failure, and 216 of those had stock and the promo
+   check already clear, so the name was the only thing known to be wrong. It is also read BEFORE
+   the freight read, so not one of them was ever priced: the rule was discarding them and leaving
+   no record of what it cost. 180 of the names were AliExpress seller marks (AWSTORG,
+   JuanMaoJuan, Huitan), which a buyer and a rights owner never see, because nothing puts that
+   field in our listing. `scout.brand_risk` now stops a product on two tests only: `TITLE_SKIP`
+   knows the name, or the eBay listing the price rests on sells that same brand (its own brand
+   field, or the name as a whole word in its title; under 3 letters the brand field only, because
+   one of the 175 names on file is "D"). Everything else goes on to the ordinary checks, where a
+   mark that can be SEEN is still the eye check's to fail, as it has been: the Pandora box by the
+   name moulded inside it, a Seiko, a Dyson charger. That backstop is what makes this safe to
+   loosen, and it is the only reason it is.
+   Checking the list against those 175 names also found it MISSING 9 brands the blanket rule had
+   been catching by accident: Bandai, BRICKPANDA, Harley Davidson, Hot Toys, KAYOU, keeppley,
+   Maisto, Murata and The Ordinary are now in `TITLE_SKIP`, which skips them on eBay titles too.
+   Twitch and Upwork were measured and left out on purpose: they are platforms rather than makers
+   of goods, and a whole-word `twitch` would skip legitimate fishing rows ("twitch bait"). The
+   eBay brand test still catches either if a listing actually sells it. Against the logged names
+   the new rule stops 36 of the 228 readable rejections and passes 192 on.
+   WHAT IT COSTS EVEN WHEN IT IS RIGHT: eBay and AliExpress reads. These products used to be
+   dropped before the expensive checks and now reach them, at `FREIGHT_READS` of 3 each. If they
+   all fail, the quota was spent to learn that. Read back on 2026-11-02 (calendar
+   `reason-codes-readout`). THE STOP RULE: it goes back to a blanket fail if the eye check then
+   fails more than half of what it let through as `[brand]`, or if 20 or more get through and not
+   one of them passes.
    **SINCE 2026-10-01 SLOW SELLERS GO FIRST (owner "yes" to Claude's proposal under goal 3's
    rule).** In the 7 days to 2026-09-30 only 22 of 674 passed. Of the list's rows checked to
    2026-10-01, those whose eBay listing delivers in 10 days or more passed 5 of 74; those
@@ -205,6 +232,11 @@ rules; the code is how they are applied.
      computer-made does not pass (the charter's NEW_LISTING dial, owner "yes 8b", 2026-10-18).
    - **Nothing that is a brand, trademark or licence** (never "Rummikub"), no weapon parts,
      brand-compatible batteries, food, live plants or anything the listing would overclaim.
+     **A brand name in the SUPPLIER'S spec field is judged by `scout.brand_risk`, not by being
+     there** (owner "Yes 3", 2026-10-19): it stops the product only when `scout.TITLE_SKIP` knows
+     the name, or the eBay listing the price rests on sells that same brand. The name is printed
+     on the log line of every option that carries one, and a mark that can be SEEN is still the
+     eye check's to fail.
    - **Cost = item + freight, before sales tax.** The buyer's tax is not known until an order
      comes in (AliExpress taxes the parcel by where it goes, and it goes to the buyer), so it is
      not guessed. It is set to the worst case, the charter's `buyer_tax_ceiling` (since

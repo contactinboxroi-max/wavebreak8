@@ -25,7 +25,8 @@ ONE PRODUCT, START TO END
      lower if its own photo sells for less.
   5. EVERY option of every supplier product read is checked: net at that price at the floor or more for a
      buyer at the charter's highest US tax at the proposed ad (charter.new_product_net), no
-     one-per-buyer promo, 20+ in stock, no brand in the spec, not a supplier product a live listing
+     one-per-buyer promo, 20+ in stock, no brand in the spec that could get a listing pulled
+     (`brand_risk`), not a supplier product a live listing
      already uses, freight read (every survivor's),
      delivery that fits a shipping policy (shipping_policy_apply.policy_for), and, when both the
      listing and the option state them, a pack count and a length no smaller than the listing's.
@@ -506,6 +507,30 @@ def live_parts():
     return frozenset(suppliers.parts()[0])
 
 
+def brand_risk(name, evidence=()):
+    """Why a brand name in the supplier's spec is a reason to stop, or "" when it is not.
+    Owner "Yes 3", 2026-10-19: 230 of the 1,823 failures logged by then read "the spec names a
+    brand", but 180 of those names were AliExpress seller marks (AWSTORG, JuanMaoJuan, Huitan) that
+    never reach our listing, and 216 were thrown out with stock and promo already clear, BEFORE the
+    freight read that would have priced them. So the field alone is no longer a reason. Two things
+    are: a name TITLE_SKIP already knows, and the brand the eBay listing itself sells, which is the
+    counterfeit case. A mark that can be SEEN is still the eye check's to fail, and it has been
+    doing it (the Pandora case, a Seiko, a Dyson charger), which is what makes this safe to loosen.
+    """
+    low = name.strip().lower()
+    if not low:
+        return ""
+    if TITLE_SKIP.search(name):
+        return f"the supplier's spec names a brand ({name.strip()})"
+    # A name under 3 letters is matched against the eBay brand only, never inside a title: one of
+    # the 175 names on file is literally "D".
+    sells = re.compile(rf"\b{re.escape(low)}\b") if len(low) > 2 else None
+    for r in evidence:
+        if low == (r.get("brand") or "").strip().lower() or (sells and sells.search((r.get("title") or "").lower())):
+            return f"the supplier's spec names the brand the eBay listing sells ({name.strip()})"
+    return ""
+
+
 def judge(prod, price, evidence, anchor_fps, prod_dist):
     """Every option of one supplier product against the price that sells. Returns option rows,
     each with every check it fails ([] = clears them all). Freight is read only for options
@@ -521,6 +546,7 @@ def judge(prod, price, evidence, anchor_fps, prod_dist):
         row = dict(pid=prod["pid"], sku=str(s["sku_id"]), props=s["props"], price=cost,
                    listPrice=s["list_price"], stock=stock, promoLimit=s["promo_limit"],
                    image=s.get("image"), gallery0=(prod["gallery"] or [None])[0], dist=dist,
+                   brand=prod["brand"],
                    aeTitle=prod.get("title", ""), video=prod.get("video") or [],
                    photo="photo-matched" if dist <= SAME else "look-alike",
                    us="united states" in str(s["ships_from"] or "").lower(), fails=[])
@@ -528,8 +554,8 @@ def judge(prod, price, evidence, anchor_fps, prod_dist):
             row["fails"].append(["promo", f"a one-per-buyer promo price (limit {s['promo_limit']})"])
         if stock < MIN_STOCK:
             row["fails"].append(["stock", f"stock {stock}, 20 needed"])
-        if prod["brand"]:
-            row["fails"].append(["brand", f"the supplier's spec names a brand ({prod['brand']})"])
+        if why := brand_risk(prod["brand"], evidence):
+            row["fails"].append(["brand", why])
         if canon(prod["pid"]) in live_parts():
             row["fails"].append(["live", "the store already sells this supplier product"])
         if not cost:
@@ -690,9 +716,9 @@ def evaluate(c):
             # stock (the US feed's first 20 on 2026-09-29: gaming mice, projectors, perfumes).
             # From a feed that is a skip, never counted; for an item someone chose it is a FAIL.
             ok = [x for x in prod["skus"] if int(x["stock"] or 0) >= MIN_STOCK and not A.one_per_buyer(x)]
-            if prod["brand"] or not ok:
-                why = (f"the supplier's spec names a brand ({prod['brand']})" if prod["brand"]
-                       else "no option has 20 or more in stock at a standing price")
+            risk = brand_risk(prod["brand"])
+            if risk or not ok:
+                why = risk or "no option has 20 or more in stock at a standing price"
                 return done(out, t0, "SKIPPED" if c.get("source") == "silent" else "FAIL",
                             why + ", read before any eBay search")
             hero = fetch(prod["gallery"][0])
@@ -821,6 +847,7 @@ def line(o, verdict=None, day=None):
     if b:
         props = ", ".join(f"{v}" for v in (b["props"] or {}).values()) or "one option"
         sup = (f"AE {b['pid']} {props}, sku {b['sku']} (${b['price']:.2f}, stock {b['stock']}"
+               + (f", spec brand {b['brand']}" if b.get("brand") else "")
                + (f", ONE-PER-BUYER PROMO" if any(f[0] == "promo" for f in b["fails"]) else "")
                + (f"; ${b['ship']:.2f} {b['shipFrom']} {b['days']} days" if "ship" in b else "; freight not read")
                + f"), {b['photo']}")
@@ -907,7 +934,9 @@ def sheet(o):
                 out.paste(Image.open(io.BytesIO(raw)).convert("RGB").resize((396, 396)), (400 * i, 430 * j))
         d.text((4, 430 * j + 402), f"{j + 1}. eBay {ev['legacyId']} ${ev['total']:.2f} | AE {r['pid']} "
                f"{', '.join(map(str, r['props'].values()))} ${r['cost']:.2f} | {r['photo']} | "
-               f"nets ${r['nets']['worst']:.2f} at {r['nets']['ad']:.0%} | supplier video: {'yes' if r.get('video') else 'none'}",
+               f"nets ${r['nets']['worst']:.2f} at {r['nets']['ad']:.0%} | supplier video: {'yes' if r.get('video') else 'none'}"
+               # The eye is the backstop for a spec brand since 2026-10-19, so the sheet names it.
+               + (f" | SPEC BRAND {r['brand']}" if r.get("brand") else ""),
                fill="black")
         d.text((4, 430 * j + 416), f"eBay title: {ev.get('title', '')}", fill="black")
     path = RUNS / "eye" / f"{o['key']}.jpg"
@@ -1083,11 +1112,18 @@ FOCUS_CATS = {"259338", "43502", "20620", "46534", "259341", "259344", "112579",
 LOW_CATS = {"31587", "6028", "170090", "16086"}
 # Owner "yes 3", 2026-10-15: car, tool and collectible brands that Claude's eye check failed every time
 # (108 checked to 2026-10-14, 0 passed; 146 of October's 349 eye-check fails were brands or licences).
+# Owner "Yes 3", 2026-10-19: `brand_risk` reads this list against the SUPPLIER'S spec name too, and
+# it was missing 9 brands that had been rejected only by the blanket rule now lifted. Twitch and
+# Upwork were measured and left out on purpose: they are platforms rather than makers of goods, and
+# \btwitch\b would skip legitimate fishing rows ("twitch bait"). The eBay brand test still catches
+# either if a listing actually sells it.
 TITLE_SKIP = re.compile(r"\b(dvd|blu-?ray|\d+-?bd|\d+-?discs?|season|series|region ?1|pokemon|disney|"
                         r"marvel|star wars|great value|needoh|keurig|force factor|nfl|nba|mickey|chiefs|department of sanitation|"
                         r"honda|toyota|ford|f-?150|chevrolet|chevy|silverado|bmw|porsche|hyundai|mazda|nissan|yamaha|suzuki|"
                         r"land rover|range rover|jeep|dewalt|milwaukee|snap-?on|craftsman|porter cable|black ?(?:&|and) ?decker|"
-                        r"kobalt|swarovski|hallmark|lego|lemax|grinch|lionel)\b", re.I)
+                        r"kobalt|swarovski|hallmark|lego|lemax|grinch|lionel|"
+                        r"bandai|brickpanda|harley ?davidson|hot toys|kayou|keeppley|maisto|"
+                        r"murata|the ordinary)\b", re.I)
 PER_CAT = 15      # at most this many rows from one category before the next gets a turn
 SLOW_DAYS = 10    # demand_items reads listings delivered in this many days or more first
 CHRISTMAS_FAST_FROM = "2026-11-20"   # Christmas-file products need Expedited from this day (decide)
@@ -1470,8 +1506,25 @@ def selftest():
          sorted([two(7.00), two(6.00)], key=rank)[0]["cost"] == 6.00)
     _FREIGHT.clear()
     with um.patch.object(A, "freight", return_value=([{**opts[0], "max_delivery_days": 40}], None)):
-        rows = judge(dict(prod, brand="FEICAN", skus=[sku("ok", "3.00", 50)]), 12.99, [], [], 0)
-    want("a brand in the spec fails", "brand" in [f[0] for f in rows[0]["fails"]])
+        rows = judge(dict(prod, brand="DEWALT", skus=[sku("ok", "3.00", 50)]), 12.99, [], [], 0)
+    want("a real brand in the spec fails", "brand" in [f[0] for f in rows[0]["fails"]])
+    want("and the line shows the name on the option", "spec brand DEWALT" in
+         line(dict(key="k", name="n", group="C", best=dict(rows[0], evidence=[], sells=12.99)),
+              verdict="FAIL, [brand] test"))
+    # Owner "Yes 3", 2026-10-19: the spec's brand field is a reason only when the name is one
+    # TITLE_SKIP knows or one the eBay listing itself sells under.
+    want("a brand TITLE_SKIP already knew is a reason", brand_risk("DEWALT"))
+    want("one of the 9 added on 2026-10-19 is a reason", brand_risk("Bandai"))
+    want("an AliExpress seller mark is not", not brand_risk("JuanMaoJuan"))
+    want("an empty spec field is not", not brand_risk(""))
+    want("the brand the eBay listing sells is a reason",
+         brand_risk("Huitan", [{"brand": "Huitan", "title": "stacking ring"}]))
+    want("the same name in the eBay title is a reason",
+         brand_risk("Pandora", [{"brand": "", "title": "Pandora pink zippered jewelry case"}]))
+    want("a seller mark is not matched inside an unrelated title",
+         not brand_risk("Huitan", [{"brand": "", "title": "silver cubic zircon wedding ring"}]))
+    want("a one-letter mark is never matched inside a title",
+         not brand_risk("D", [{"brand": "", "title": "a 3 d printed box"}]))
     # The pot lid cup, 2026-09-28: the same option looks like a $19.99 cup but is photo-identical to
     # a $12.55 one. The photo-identical judgment wins, so it fails at $12.55 instead of passing.
     opt = lambda photo, sells, fails, worst: dict(pid="p", sku="s", props={"Color": "A"}, price=6.88,
