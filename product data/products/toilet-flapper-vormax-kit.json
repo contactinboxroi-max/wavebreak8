@@ -91,7 +91,7 @@
   },
   "money": {
     "price": "22.78",
-    "promotedPct": 0.02,
+    "promotedPct": 0.12,
     "costBeforeTax": 11.24,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
   },
@@ -166,7 +166,7 @@
           ]
         }
       ],
-      "promotedPct": 0.02,
+      "promotedPct": 0.12,
       "_note": "LIVE 2026-10-05 (offer 298991758011). Built by products.py from product data/products/toilet-flapper-vormax-kit.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card bcf589f1 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Dual toilet flapper kit for American Standard Vormax 3 inch, category 259860, a look-alike of 287247792567 ($23.28, 15 sold in 186 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Supplier has 0 sales.)."
     },
     "listingsOrder": 48,
