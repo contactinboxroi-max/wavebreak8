@@ -1314,3 +1314,42 @@ product's record supports. Read 2026-10-29 by Instagram reach per post at 72 hou
 only at 1.5 times the other's median with 5 or more posts each. Test `meta-named-buyer-2026-10`
 (`product data/brand_ab.json`), rule 7g of `docs/marketing/meta.md`, calendar
 `meta-named-buyer-readout`; the daily carousels routine's prompt points to rule 7g.
+
+## 2026-10-19: a brand name in the supplier's spec stops being a reason on its own (owner: "Yes 3")
+The owner asked what it would take to list brands. Claude split the question three ways and showed
+the numbers behind each. Selling a real brand's goods needs an authorized supply line and invoices
+eBay can ask for, which an AliExpress dropship seller cannot give, and one policy hit on an account
+carrying 2 negatives for cancellation and non-delivery is terminal (`docs/account-standing.md`): not
+proposed. "Compatible with" items carry the same takedown exposure for a small market: not proposed.
+The third was the one costing money. 230 of the 1,823 failures logged by that day read "the spec
+names a brand", about an eighth of every logged failure, and 180 of those names were AliExpress
+seller marks (AWSTORG, JuanMaoJuan, Huitan) that nothing puts in our listing. 216 had stock and the
+promo check already clear, and the check runs before the freight read, so not one was ever priced.
+The owner said "Yes 3". `scout.brand_risk` now stops a product only when `scout.TITLE_SKIP` knows the
+name or the eBay listing the price rests on sells that same brand; everything else goes to the
+ordinary checks, where the eye check still fails a mark it can SEE (the Pandora box, a Seiko, a Dyson
+charger), which is the only reason it was safe to loosen. The name rides the option row, prints on
+the log line, and is labelled SPEC BRAND on the eye sheet so that judgment can actually be made.
+Checking the list against the 175 logged names found it MISSING 9 brands the blanket rule had been
+catching by accident: Bandai, BRICKPANDA, Harley Davidson, Hot Toys, KAYOU, keeppley, Maisto, Murata
+and The Ordinary were added. Twitch and Upwork were measured and left out: platforms rather than
+makers of goods, and a whole-word `twitch` would skip legitimate fishing rows ("twitch bait").
+It costs reads, because these products used to be dropped before the expensive checks. Read back
+2026-11-02 on calendar `reason-codes-readout`, which carries the stop rule: back to a blanket fail if
+the eye then fails more than half of what got through as `[brand]`, or if 20 or more get through and
+not one passes. `docs/feedback-batch.md` step 3 and its 2026-10-19 entry carry the rule.
+
+## 2026-10-19: no photo-theft check, and the eBay Brand field stays "Unbranded" (owner: "no proposal 4")
+Claude offered to run 20 of the store's own composed hero images back through `scout.ebay_photo_search`,
+about 20 eBay reads, to find out whether any other seller is listing with our photographs, because
+eBay accepts a takedown from us only if we own a registered trademark and that is a payment the owner
+alone can make. The owner said no. Not to be re-raised unless something changes, such as a buyer or
+a competitor pointing at a copy. Three readings taken along the way stand on their own and are the
+reason this needs no re-measuring: (1) all 68 product files that have a gallery use own-composed PNGs,
+zero supplier mirrors, so the image-integrity rule from the fishing kit is being applied to every new
+single product and not only to the 16 kits; (2) the eBay `Brand` aspect stays `Unbranded`, because the
+parcel ships from the supplier to the buyer with no mark of ours on it, so our name in that field
+would claim something the buyer never receives (`CLAUDE.md`: never claim what a product's record does
+not show); (3) a Store subscription is still the only thing that would unlock the storefront and
+billboard surfaces (Trading `GetStore` ErrorCode 13003, read 2026-09-19), it is a monthly cost, and it
+waits for sales that pay for it.
