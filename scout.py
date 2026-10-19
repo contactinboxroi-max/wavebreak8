@@ -111,6 +111,7 @@ EYE_CODES = {
     "net": "the matching option is under the floor",
     "stock": "not enough stock on the matching option",
 }
+RECHECK = DATA / "candidates" / "recheck.json"   # read first by `daily` (owner, 2026-10-19)
 SEEN = DATA / "scout_seen.jsonl"   # one line per product read: a cloud session starts fresh, so
                                    # this, not the run files, is what stops a re-read within 14 days
 
@@ -1730,6 +1731,11 @@ def main():
         # A given file first (owner yes, 2026-10-03): last year's Christmas sellers have a deadline,
         # 2026-12-05. Its products carry their own group; logged ones are skipped either way.
         sources = ([("file", load_candidates(a.candidates))] if a.candidates else []) + [("C", demand_items())]
+        # Before even that (owner "Yes check them first", 2026-10-19): the products that failed only
+        # on a supplier-spec brand the rule of that day no longer stops. Each has a "re-check after
+        # 2026-10-20" line, so a checked one is logged again and skipped. Delete with the file.
+        if RECHECK.exists():
+            sources.insert(0, ("re-check", load_candidates(RECHECK)))
     cap = charter.limit("new_listings_per_day")
     # Stop at `cap` survivors that are exact photo matches (with the day's confirmed cards) or at
     # eBay's read reserve (Quota); a used-up list is refilled, below. The day's 40 is a minimum, never a stop (owner, 2026-09-29): at 3 passes

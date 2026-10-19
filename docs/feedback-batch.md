@@ -123,6 +123,11 @@ rules; the code is how they are applied.
    `reason-codes-readout`). THE STOP RULE: it goes back to a blanket fail if the eye check then
    fails more than half of what it let through as `[brand]`, or if 20 or more get through and not
    one of them passes.
+   **THE ONES ALREADY REJECTED ARE RE-CHECKED FIRST (owner "Yes check them first", 2026-10-19).**
+   152 logged products had failed only on a supplier-spec brand that the new rule no longer stops
+   (34 more still stop on the name). They are in `product data/candidates/recheck.json`, which
+   `scout.py daily` reads before any other source, and each has a "re-check after 2026-10-20" line
+   in the batch log. They count toward the `[brand]` stop rule like any other.
    **SINCE 2026-10-01 SLOW SELLERS GO FIRST (owner "yes" to Claude's proposal under goal 3's
    rule).** In the 7 days to 2026-09-30 only 22 of 674 passed. Of the list's rows checked to
    2026-10-01, those whose eBay listing delivers in 10 days or more passed 5 of 74; those

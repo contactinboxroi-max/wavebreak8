@@ -1338,6 +1338,10 @@ It costs reads, because these products used to be dropped before the expensive c
 2026-11-02 on calendar `reason-codes-readout`, which carries the stop rule: back to a blanket fail if
 the eye then fails more than half of what got through as `[brand]`, or if 20 or more get through and
 not one passes. `docs/feedback-batch.md` step 3 and its 2026-10-19 entry carry the rule.
+The owner then asked whether the products already rejected that way would be looked at again. They
+would not: a logged product is never re-checked. Owner "Yes check them first": the 152 that failed
+on the brand name alone, and whose name the new rule does not stop, go to the front of the daily run
+from 2026-10-20 (`product data/candidates/recheck.json`, read first by `scout.py daily`).
 
 ## 2026-10-19: no photo-theft check, and the eBay Brand field stays "Unbranded" (owner: "no proposal 4")
 Claude offered to run 20 of the store's own composed hero images back through `scout.ebay_photo_search`,
