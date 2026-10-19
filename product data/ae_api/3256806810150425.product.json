@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "200000182:10#D Shape Black",
-      "offer_sale_price": "13.69",
+      "offer_sale_price": "13.72",
       "sku_id": "12000060794462488",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051620,
-      "sku_price": "27.37",
-      "offer_bulk_sale_price": "13.69",
+      "sku_price": "27.43",
+      "offer_bulk_sale_price": "13.72",
       "sku_available_stock": 6,
       "id": "200000182:10#D Shape Black",
       "ae_sku_property_dtos": {
@@ -29,13 +29,13 @@
      },
      {
       "sku_attr": "200000182:366#D Shape Blue",
-      "offer_sale_price": "13.92",
+      "offer_sale_price": "13.95",
       "sku_id": "12000060794462489",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051616,
-      "sku_price": "27.83",
-      "offer_bulk_sale_price": "13.92",
+      "sku_price": "27.90",
+      "offer_bulk_sale_price": "13.95",
       "sku_available_stock": 3,
       "id": "200000182:366#D Shape Blue",
       "ae_sku_property_dtos": {
@@ -53,13 +53,13 @@
      },
      {
       "sku_attr": "200000182:350852#D Shape Red",
-      "offer_sale_price": "13.25",
+      "offer_sale_price": "13.29",
       "sku_id": "12000060794462490",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051617,
-      "sku_price": "26.51",
-      "offer_bulk_sale_price": "13.25",
+      "sku_price": "26.57",
+      "offer_bulk_sale_price": "13.29",
       "sku_available_stock": 6,
       "id": "200000182:350852#D Shape Red",
       "ae_sku_property_dtos": {
@@ -77,13 +77,13 @@
      },
      {
       "sku_attr": "200000182:200006152#O Shape Blue",
-      "offer_sale_price": "11.89",
+      "offer_sale_price": "11.95",
       "sku_id": "12000038988200544",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051621,
-      "sku_price": "23.79",
-      "offer_bulk_sale_price": "11.89",
+      "sku_price": "23.87",
+      "offer_bulk_sale_price": "11.95",
       "sku_available_stock": 8,
       "id": "200000182:200006152#O Shape Blue",
       "ae_sku_property_dtos": {
@@ -101,13 +101,13 @@
      },
      {
       "sku_attr": "200000182:193#O Shape Black",
-      "offer_sale_price": "9.92",
+      "offer_sale_price": "9.95",
       "sku_id": "12000038988200545",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051619,
-      "sku_price": "19.85",
-      "offer_bulk_sale_price": "9.92",
+      "sku_price": "19.90",
+      "offer_bulk_sale_price": "9.95",
       "sku_available_stock": 23,
       "id": "200000182:193#O Shape Black",
       "ae_sku_property_dtos": {
@@ -130,9 +130,9 @@
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051618,
-      "sku_price": "26.90",
+      "sku_price": "26.93",
       "offer_bulk_sale_price": "13.45",
-      "sku_available_stock": 8,
+      "sku_available_stock": 7,
       "id": "200000182:200004890#O Shape Red",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -150,18 +150,6 @@
     ]
    },
    "ae_multimedia_info_dto": {
-    "ae_video_dtos": {
-     "ae_video_d_t_o": [
-      {
-       "media_status": "approved",
-       "media_type": "video",
-       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S4d694c88a30849d3959304807b64cdefu.jpg",
-       "ali_member_id": 2678280160,
-       "media_id": 5000500426933,
-       "media_url": "https://video.aliexpress-media.com/play/5000500426933.mp4"
-      }
-     ]
-    },
     "image_urls": "https://ae01.alicdn.com/kf/S0a1d6c8e9a5546d88712e3471e1f2ee3C.jpg;https://ae01.alicdn.com/kf/See0de835e6e040e7ae6985678743ab3dr.jpg;https://ae01.alicdn.com/kf/Sd6ac66de8df34d4b9d798eddcee4995dN.jpg;https://ae01.alicdn.com/kf/S72a6c2a9894947f0b45ca89196d997c4n.jpg;https://ae01.alicdn.com/kf/S5c8f8dcdbf6a4bde97df2ed46cb1fed8Y.jpg;https://ae01.alicdn.com/kf/Se508017ef9674b29a277bce1613198ceS.jpg"
    },
    "package_info_dto": {
@@ -294,7 +282,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "21410da317923047702414504",
-  "_trace_id_": "2141315917923047702397421e0fb2"
+  "request_id": "0baf053b17923913129456491",
+  "_trace_id_": "2140d36217923913129431116e0cf9"
  }
 }

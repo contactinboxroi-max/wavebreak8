@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:350850#300B",
-      "offer_sale_price": "7.75",
+      "offer_sale_price": "7.79",
       "sku_id": "12000052926420451",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "15.50",
-      "offer_bulk_sale_price": "7.75",
-      "sku_available_stock": 54,
+      "sku_price": "15.58",
+      "offer_bulk_sale_price": "7.79",
+      "sku_available_stock": 53,
       "id": "14:350850#300B",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -28,12 +28,12 @@
      },
      {
       "sku_attr": "14:350852#301pcs",
-      "offer_sale_price": "9.55",
+      "offer_sale_price": "9.59",
       "sku_id": "12000052926420452",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "19.10",
-      "offer_bulk_sale_price": "9.55",
+      "sku_price": "19.18",
+      "offer_bulk_sale_price": "9.59",
       "sku_available_stock": 7,
       "id": "14:350852#301pcs",
       "ae_sku_property_dtos": {
@@ -55,7 +55,7 @@
       "sku_id": "12000059385358904",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "10.98",
+      "sku_price": "10.99",
       "offer_bulk_sale_price": "5.49",
       "sku_available_stock": 6,
       "id": "14:200003699#180pcs",
@@ -75,18 +75,6 @@
     ]
    },
    "ae_multimedia_info_dto": {
-    "ae_video_dtos": {
-     "ae_video_d_t_o": [
-      {
-       "media_status": "approved",
-       "media_type": "video",
-       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S12b08f6656e94d6381cf85924350602eB.jpg",
-       "ali_member_id": 2673961060,
-       "media_id": 5000489836510,
-       "media_url": "https://video.aliexpress-media.com/play/5000489836510.mp4"
-      }
-     ]
-    },
     "image_urls": "https://ae01.alicdn.com/kf/S360f1c09690f4a2381b02d21d18c53595.jpg;https://ae01.alicdn.com/kf/S9377870e5aef4f318eba4c48a87b1678Q.jpg;https://ae01.alicdn.com/kf/Sc912256bcdbe4808aa13b67a84d213fbO.jpg;https://ae01.alicdn.com/kf/S0c31defdbd32479686bbddbef7a6e0218.jpg;https://ae01.alicdn.com/kf/S30178793da234ef2a8410c5df754b7dbn.jpg;https://ae01.alicdn.com/kf/S9fee4f3f3449464dbd07ae1904e5803ay.jpg"
    },
    "package_info_dto": {
@@ -164,7 +152,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "210155f117923048920991383",
-  "_trace_id_": "2140d33617923048920981096e1052"
+  "request_id": "0bafcbae17923914384477781",
+  "_trace_id_": "2141315917923914384455383e0f4f"
  }
 }
