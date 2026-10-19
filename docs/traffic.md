@@ -85,3 +85,39 @@ real write" rule this file already learned on the classifier.
 CLOUD SESSION.** The AliExpress PDP is unreachable here by every route (see the cloud-session
 section, still true) but the image CDN is not, so the compose scripts fetch their component photos
 fine and all gallery work runs from here with no desktop.
+
+## THE 12% AD RATE, READ 2026-10-19 ON THE OWNER'S ASK. CLICKS YES, SALES NO.
+**The read the owner asked for could not be taken.** `POST /sell/marketing/v1/ad_report_task`
+answered errorId 35001 ("eBay internal system or process") on every window tried, two attempts
+each, INCLUDING 2026-09-16 to 2026-10-16, the exact window that succeeded on 2026-10-17. So the
+endpoint is down, not the request. Parameter facts learned while proving that, worth keeping: dates
+must be `YYYY-MM-DD` (a bare `YYYYMMDD` is parsed as a year and answers 35103 "cannot be in
+future"), a one-day window answers 35104, and `cost_per_sale` and `average_cost_per_sale` are not
+valid metricKeys for this report type (35115 names the valid set; `avg_cost_per_sale` is the real
+spelling). Retry is on the calendar as `ad-report-retry`.
+**WHAT THE COMMITTED REPORT STILL ANSWERS** (`product data/pl_report_20260916_20261016.tsv`, split
+by `listings.json` `promotedPct` with the 15 `kits-frozen` keys removed, so singles only):
+
+| Ad rate | Listings | Impressions | Clicks | CTR | Sales |
+|---|---|---|---|---|---|
+| 12% | 20 | 9,513 | 49 | 0.52% | 1 |
+| 2% | 35 | 8,516 | 8 | 0.09% | 0 |
+| 12% without the balaclava | 19 | 3,747 | 16 | 0.43% | 0 |
+
+**THE CTR GAP SURVIVES THE ROBUSTNESS CHECK THE CLOSED TEST FAILED.** That test (read 2026-10-13,
+"a lead, not a finding") fell apart when its top listing was removed: 2.9401 times became 1.4046.
+Here, dropping the funny-face balaclava, which carries 5,766 of the 12% group's impressions and 33
+of its clicks, still leaves 0.43% against 0.09%, about 4.8 times.
+**AND IT STILL DOES NOT MATTER, FOR THREE REASONS.** (1) One sale across both groups, and it is the
+balaclava, already the store's best clicker. Goal 3 counts sales, not clicks. (2) Impressions per
+listing go the OTHER way once the balaclava is out: 197 at 12% against 243 at 2%. A higher bid
+buying FEWER impressions per listing is not what the rate is supposed to do, and it says the two
+groups are not comparable. (3) They are not: since 2026-10-13 the 12% rate is given only to a card
+whose worst case still nets the floor AT 12%, so the 12% group is selected for margin, which
+usually means a different kind of product. This is no longer a randomised split and cannot be read
+as one.
+**SO: NOTHING CHANGES ABOUT THE AD RATE.** 12% stays the default, because the campaign is
+COST_PER_SALE and costs nothing until something sells, and because the click evidence points the
+right way. It is NOT the lever that reaches goal 3, and no further ad test should be proposed off
+these numbers: `brand_ab.json`'s `_power_rule` bars an eBay design test at any sample size, and
+this is a selection effect, not an arm.
