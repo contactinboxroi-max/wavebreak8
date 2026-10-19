@@ -86,6 +86,13 @@ rules; the code is how they are applied.
    `demand_scan.py` now adds eBay's `itemLocationCountry` filter for `demand_scan.LOCATIONS`
    (CN, HK); `--anywhere` reads every country again. Its stop rule was read 2026-10-07 (calendar
    `china-sellers-readout`): KEEP, 134 checked, 10 passed (7.5%), above the 2.4% bar.
+   **READING DEEPER PAGES DOES NOT HELP (tested 2026-10-19, owner "yes to the deeper search",
+   reverted the same morning).** The idea: the best categories looked used up, so read eBay's
+   listings 101 to 500 instead of the first 100 again. The test said otherwise. The first page was
+   not all checked: its unchecked rows sell under 2 a month. Auto tools and supplies read to
+   listing 391 for 4 new rows selling 2 or more a month, the same 3 to 6 a day the first page
+   gave (2026-10-10 to 10-18); clothes hangers gave 0 either way. The limit is how few China or
+   Hong Kong listings sell 2 a month, not how deep the read goes. Do not propose it again.
    **SINCE 2026-10-03, LAST YEAR'S CHRISTMAS SELLERS ARE READ FIRST (owner "Yes" to Claude's
    proposal under goal 3's rule).** The list above reads the last 30 days of sales, so it cannot
    see products that sell mainly in November and December. Terapeak keeps up to 3 years of eBay
