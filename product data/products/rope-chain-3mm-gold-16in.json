@@ -1,0 +1,228 @@
+{
+  "_note": "Started 2026-10-19 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "rope-chain-3mm-gold-16in",
+  "status": "live",
+  "ebay": {
+    "sku": "ROPE-CHAIN-3MM-GOLD-16IN",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960087166772",
+    "offerId": "317554970011",
+    "categoryId": "137839",
+    "_categoryNote": "137839 Jewelry & Watches > Men's Jewelry > Necklaces & Pendants: the comp 265026741307's own category (Trading GetItem, 2026-10-19). 1 comp read.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Gold Tone Rope Chain Necklace 3mm 16 Inch Twisted Link Chain Men Women",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Thin Gold Tone Rope Chain, 3 mm Wide and 16 Inches Long</h2><p>A twisted rope chain 3 mm wide and 40 cm (about 16 in) long, gold tone over iron alloy, with a lobster clasp. Wear it alone or under a pendant.</p><ul><li>In the pack: 1 chain, 3 mm, 16 in</li><li>Width 3 mm, length 40 cm (about 16 in)</li><li>Gold tone, electroplated iron alloy</li><li>Lobster clasp</li></ul><p>Before you buy: 16 in sits close around the base of most necks; measure a chain you already wear. It is plated iron alloy, not solid gold, and plating can wear with time; keep it away from water and perfume.</p><p>Some photos show several widths together, and only the 3 mm chain ships.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Necklace"
+      ],
+      "Style": [
+        "Chain"
+      ],
+      "Color": [
+        "Gold"
+      ],
+      "Metal": [
+        "Iron"
+      ],
+      "Department": [
+        "Unisex Adults"
+      ],
+      "Necklace Length": [
+        "16 in"
+      ],
+      "Chain Style": [
+        "Rope"
+      ],
+      "Chain Type": [
+        "Rope"
+      ],
+      "Closure": [
+        "Lobster"
+      ],
+      "Thickness": [
+        "3 MM"
+      ],
+      "Chain Length": [
+        "16 Inches"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Metal Purity": "plated iron alloy; no purity applies and the supplier title's 18K is not on the spec",
+      "Main Stone": "no stone",
+      "Main Stone Color": "no stone",
+      "Main Stone Shape": "no stone",
+      "Main Stone Treatment": "no stone",
+      "Main Stone Creation": "no stone",
+      "Material": "metal only, given in Metal",
+      "Setting Style": "no setting",
+      "Cut Grade": "no stone",
+      "Certification": "none",
+      "Diamond Color Grade": "no diamond",
+      "Diamond Clarity Grade": "no diamond",
+      "Colored Diamond Intensity": "no diamond",
+      "Total Carat Weight": "no stone",
+      "Materials sourced from": "the record gives only the origin of the chain (Mainland China)"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/rope_chain_3mm_gold_16in_hero.png",
+        "slug": "rope-chain-3mm-gold-16in-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ufIAAeSwAAdq1ef0/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/rope_chain_3mm_gold_16in_value.png",
+        "slug": "rope-chain-3mm-gold-16in-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/tc0AAeSwJMFq1ef1/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/rope_chain_3mm_gold_16in_clasp.png",
+        "slug": "rope-chain-3mm-gold-16in-clasp",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/V6AAAeSwvH1q1ef2/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/rope_chain_3mm_gold_16in_widths.png",
+        "slug": "rope-chain-3mm-gold-16in-widths",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/u44AAeSwPZNq1ef4/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/rope_chain_3mm_gold_16in_bust.png",
+        "slug": "rope-chain-3mm-gold-16in-bust",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/TNYAAeSwgo9q1ef5/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "10.49",
+    "promotedPct": 0.02,
+    "costBeforeTax": 4.31,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "14k",
+      "18k",
+      "24k",
+      "solid gold",
+      "real gold",
+      "gold filled",
+      "gold plated",
+      "stainless",
+      "sterling",
+      "925",
+      "tarnish free",
+      "tarnish-free",
+      "won't fade",
+      "hypoallergenic",
+      "nickel free",
+      "nickel-free",
+      "waterproof",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "hip hop"
+    ],
+    "required": [
+      "in the pack: 1 chain, 3 mm, 16 in",
+      "only the 3 mm chain ships",
+      "plated iron alloy"
+    ],
+    "negated": [
+      "not solid gold"
+    ],
+    "why": "The supplier's spec gives Brand Name NONE, Metals Type Iron Alloy, Material Iron, Processing Technique Electroplating; the option is 3M Twist Gold, 40CM; its photos show a lobster clasp. That is all the copy claims. Its title's 18K gold is not on the spec, and the comp's 14k plating, stainless steel and nickel-free are not on the supplier record, so all are banned; gold plated is banned too because the spec names electroplating but no gold, so the copy says gold tone. Photos show several widths together; the copy and the value image say only the 3 mm chain ships.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "rope chain necklace 3 mm, 40 cm, gold tone",
+      "supplierUrl": "https://www.aliexpress.us/item/3256810173908343.html",
+      "option": "3M Twist Gold, 40CM",
+      "cost": 2.32,
+      "isChoice": true,
+      "note": "Shop1102843428 Store, store rated 4.4 to 4.6, this product 0 reviews and 1 sale (read 2026-10-19). Option 3M Twist Gold / 40CM, sku 12000052123580649, $2.32, stock 12333, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 13 days (read 2026-10-19). The card's scan picked 2 mm; the 3 mm option matches the comp's 3 mm 16 in and was put on the card. Spec: Brand Name NONE, iron alloy, electroplated."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $2.32 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no clip (product.get returns no video, read 2026-10-19), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "9e68bf13",
+    "research": "product data/batch_log.md (2026-10-19, ebay-265026741307), product data/scout/2026-10-19_082029.json",
+    "summary": "Single product from the daily feedback batch (Christmas gift read), card 9e68bf13 (owner 'yes 1 to 5', 2026-10-19), at a 2% ad. A 3 mm 16 in gold tone rope chain, category 137839, a look-alike of 265026741307 (207 sold in 2093 days, from $10.99). The supplier product has 1 sale and no reviews yet."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "rope-chain-3mm-gold-16in",
+      "itemId": "960087166772",
+      "title": "Gold Tone Rope Chain Necklace 3mm 16 Inch Twisted Link Chain Men Women",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "10.49",
+          "landed": 4.89,
+          "costBeforeTax": 4.31,
+          "skus": [
+            "ROPE-CHAIN-3MM-GOLD-16IN"
+          ],
+          "offers": [
+            "317554970011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-19 (offer 317554970011). Built by products.py from product data/products/rope-chain-3mm-gold-16in.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch (Christmas gift read), card 9e68bf13 (owner 'yes 1 to 5', 2026-10-19), at a 2% ad. A 3 mm 16 in gold tone rope chain, category 137839, a look-alike of 265026741307 (207 sold in 2093 days, from $10.99). The supplier product has 1 sale and no reviews yet.)."
+    },
+    "listingsOrder": 75,
+    "fulfillment": {
+      "itemId": "960087166772",
+      "title": "Gold Tone Rope Chain Necklace 3mm 16 Inch Twisted Link Chain Men Women",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $10.49, SKU ROPE-CHAIN-3MM-GOLD-16IN (offer 317554970011)",
+          "sku": "ROPE-CHAIN-3MM-GOLD-16IN",
+          "components": [
+            {
+              "name": "rope chain necklace 3 mm, 40 cm, gold tone",
+              "supplierUrl": "https://www.aliexpress.us/item/3256810173908343.html",
+              "isChoice": true,
+              "variantPick": "3M Twist Gold, 40CM",
+              "cost": 2.32,
+              "note": "Shop1102843428 Store, store rated 4.4 to 4.6, this product 0 reviews and 1 sale (read 2026-10-19). Option 3M Twist Gold / 40CM, sku 12000052123580649, $2.32, stock 12333, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 13 days (read 2026-10-19). The card's scan picked 2 mm; the 3 mm option matches the comp's 3 mm 16 in and was put on the card. Spec: Brand Name NONE, iron alloy, electroplated."
+            }
+          ],
+          "cartRule": "One cart, one item. $2.32 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-19 (offer 317554970011). Built by products.py from product data/products/rope-chain-3mm-gold-16in.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch (Christmas gift read), card 9e68bf13 (owner 'yes 1 to 5', 2026-10-19), at a 2% ad. A 3 mm 16 in gold tone rope chain, category 137839, a look-alike of 265026741307 (207 sold in 2093 days, from $10.99). The supplier product has 1 sale and no reviews yet.)."
+    },
+    "fulfillmentOrder": 76
+  }
+}
