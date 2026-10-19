@@ -1,0 +1,208 @@
+{
+  "_note": "Started 2026-10-19 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "slipper-socks-fuzzy-red",
+  "status": "live",
+  "ebay": {
+    "sku": "SLIPPER-SOCKS-FUZZY-RED",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960087130010",
+    "offerId": "317552360011",
+    "categoryId": "163588",
+    "_categoryNote": "163588 Clothing, Shoes & Accessories > Women > Women's Clothing > Hosiery & Socks > Socks: the comp 389287225332's own category (Trading GetItem, 2026-10-19). 1 comp read.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 12,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Women's Fuzzy Lined Slipper Socks Non Slip Grip Knit Winter House Socks Red",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Red Knit Slipper Socks With a Fuzzy Lining and Grip Dots</h2><p>Thick cable knit socks with a soft fluffy lining inside and small grip dots on the sole, for wearing around the house. Size EU 35 to 39, for a foot about 24 cm long.</p><ul><li>In the pack: 1 pair, red</li><li>Size EU 35 to 39, foot about 24 cm (9.4 in)</li><li>Fuzzy lining inside, folds over at the top</li><li>Grip dots on the sole</li><li>Red cable knit with a patterned band</li><li>Material per the supplier: wool and polyamide (no percentages given)</li></ul><p>Before you buy: check your foot length. The fit is the supplier's EU 35 to 39 size, about 24 cm, which is roughly US women's 5 to 8. Grip dots help on smooth floors but these are socks, not outdoor shoes.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Style": [
+        "Bed/Slipper Socks"
+      ],
+      "Color": [
+        "Red"
+      ],
+      "Size": [
+        "One Size"
+      ],
+      "Type": [
+        "Socks"
+      ],
+      "Department": [
+        "Women"
+      ],
+      "Pattern": [
+        "Cable Knit"
+      ],
+      "Features": [
+        "Non-Slip"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Number in Pack": [
+        "1"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Sock Length": "the spec says Middle Tube but every photo shows a low ankle slipper sock; they disagree",
+      "Material": "the spec lists wool and polyamide with no percentages; the comp says polyester; no single value is proven",
+      "Theme": "the record gives no theme",
+      "Fabric Type": "the spec lists wool and polyamide with no percentages, so no one fabric is proven",
+      "Handmade": "the record does not say",
+      "Personalize": "not personalised; the record gives no option for it",
+      "Character": "no character on the sock",
+      "Character Family": "no character on the sock"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/slipper_socks_fuzzy_red_hero.png",
+        "slug": "slipper-socks-fuzzy-red-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/pJQAAeSw3NZq1eaC/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/slipper_socks_fuzzy_red_value.png",
+        "slug": "slipper-socks-fuzzy-red-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/QLYAAeSw2Ltq1eaD/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/slipper_socks_fuzzy_red_side.png",
+        "slug": "slipper-socks-fuzzy-red-side",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/OEEAAeSwOXBq1eaE/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/slipper_socks_fuzzy_red_front.png",
+        "slug": "slipper-socks-fuzzy-red-front",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/OcsAAeSwxthq1eaF/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/slipper_socks_fuzzy_red_lining.png",
+        "slug": "slipper-socks-fuzzy-red-lining",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/oEsAAeSwWUhq1eaG/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here.",
+    "_sizeNote": "Size is One Size because eBay accepts only its standard values in 163588 (25129 on 2026-10-19 refused 'EU 35-39'); the listing offers one size, EU 35-39 (foot about 24 cm), stated in the description."
+  },
+  "money": {
+    "price": "15.36",
+    "promotedPct": 0.02,
+    "costBeforeTax": 7.94,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "100% wool",
+      "merino",
+      "sherpa",
+      "cashmere",
+      "waterproof",
+      "outdoor",
+      "heated",
+      "one size fits all",
+      "unisex",
+      "christmas",
+      "premium",
+      "high quality",
+      "best quality",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "luxury",
+      "for men"
+    ],
+    "required": [
+      "in the pack: 1 pair, red",
+      "eu 35 to 39",
+      "no percentages given"
+    ],
+    "negated": [
+      "not outdoor shoes"
+    ],
+    "why": "The supplier's spec gives Brand Name NONE, Material Wool and Polyamide (no percentages), Craft Knit, Thickness Thick, Fabric wool/thick/fluffy, Pieces 1pc; the option is Red 35-39 (24cm); its title says non-slip and the red option's own photo shows grip dots on the sole; the package weighs 0.133 kg, which with every photo showing two socks reads as one pair. That is all the copy claims. No wool percentage, no merino or sherpa; women's size only (the 35-39 option), so no men's or unisex claim. Photos: only the red option's own frame (cropped to each sock) and the lining close-up; every navy, black and mixed-colour frame is left out. The US size is given as roughly 5 to 8 from 24 cm, with the EU size and foot length as the measures to check.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "fuzzy lined knit slipper socks, red",
+      "supplierUrl": "https://www.aliexpress.us/item/3256807995417342.html",
+      "option": "Red, 35-39(24cm)",
+      "cost": 5.95,
+      "isChoice": true,
+      "note": "MZY-Dropshipping Store, product 4.8 stars on 926 reviews, 422 sold, store rated 4.5 to 4.7 (read 2026-10-19). Option Red / 35-39(24cm), sku 12000044139347017, $5.95, stock 302, freight $1.99 from CN 7 to 12 days on the card (2026-10-19). Spec: Brand Name NONE, Wool and Polyamide, knit. Package 23 x 12 x 10 cm, 0.133 kg."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $5.95 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no clip (product.get returns no video, read 2026-10-19), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "105683f6",
+    "research": "product data/batch_log.md (2026-10-19, ebay-389287225332), product data/scout/2026-10-19_082029.json",
+    "summary": "Single product from the daily feedback batch (Christmas gift read, stocking stuffers), card 105683f6 (owner 'yes 1 to 5', 2026-10-19), at a 2% ad. Red fuzzy lined slipper socks, women's EU 35-39, category 163588, a look-alike of 389287225332 (28 sold in 327 days at $15.66). Nets exactly the $3.00 floor at the highest buyer tax."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "slipper-socks-fuzzy-red",
+      "itemId": "960087130010",
+      "title": "Women's Fuzzy Lined Slipper Socks Non Slip Grip Knit Winter House Socks Red",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "15.36",
+          "landed": 9.01,
+          "costBeforeTax": 7.94,
+          "skus": [
+            "SLIPPER-SOCKS-FUZZY-RED"
+          ],
+          "offers": [
+            "317552360011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-19 (offer 317552360011). Built by products.py from product data/products/slipper-socks-fuzzy-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch (Christmas gift read, stocking stuffers), card 105683f6 (owner 'yes 1 to 5', 2026-10-19), at a 2% ad. Red fuzzy lined slipper socks, women's EU 35-39, category 163588, a look-alike of 389287225332 (28 sold in 327 days at $15.66). Nets exactly the $3.00 floor at the highest buyer tax.)."
+    },
+    "listingsOrder": 74,
+    "fulfillment": {
+      "itemId": "960087130010",
+      "title": "Women's Fuzzy Lined Slipper Socks Non Slip Grip Knit Winter House Socks Red",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $15.36, SKU SLIPPER-SOCKS-FUZZY-RED (offer 317552360011)",
+          "sku": "SLIPPER-SOCKS-FUZZY-RED",
+          "components": [
+            {
+              "name": "fuzzy lined knit slipper socks, red",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807995417342.html",
+              "isChoice": true,
+              "variantPick": "Red, 35-39(24cm)",
+              "cost": 5.95,
+              "note": "MZY-Dropshipping Store, product 4.8 stars on 926 reviews, 422 sold, store rated 4.5 to 4.7 (read 2026-10-19). Option Red / 35-39(24cm), sku 12000044139347017, $5.95, stock 302, freight $1.99 from CN 7 to 12 days on the card (2026-10-19). Spec: Brand Name NONE, Wool and Polyamide, knit. Package 23 x 12 x 10 cm, 0.133 kg."
+            }
+          ],
+          "cartRule": "One cart, one item. $5.95 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-19 (offer 317552360011). Built by products.py from product data/products/slipper-socks-fuzzy-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch (Christmas gift read, stocking stuffers), card 105683f6 (owner 'yes 1 to 5', 2026-10-19), at a 2% ad. Red fuzzy lined slipper socks, women's EU 35-39, category 163588, a look-alike of 389287225332 (28 sold in 327 days at $15.66). Nets exactly the $3.00 floor at the highest buyer tax.)."
+    },
+    "fulfillmentOrder": 75
+  }
+}
