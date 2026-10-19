@@ -722,6 +722,17 @@
    "last_read": null,
    "outcome": null,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "reason-codes-readout",
+   "due": "2026-11-02",
+   "what": "Read back the sourcing change of 2026-10-19: reason codes, and the eye's replay",
+   "why": "Goal 3's rule fired on 2026-10-18 (8 of 233 passed, 1 in 29) and the owner said go to three changes rather than a lower floor. They only pay off if they are read: the codes say whether the failures are still the match rather than the money, the same-photo split (2 of 3 against 3 of 57 at the time, far too few) says whether a look-alike is worth the eye's time, and a replay says whether a cheaper or later eye agrees with the record before it judges a live product.",
+   "then": "python scout.py reasons 14, then python scout.py replay 20 in a session that has NOT read product data/scout_eye.jsonl, judge each sheet, and python scout.py replay-score <key>=PASS ... --judge <model or session>. Report to the owner: the codes by count, the same-photo split, the agreement, and what it would change. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "feedback-runway"
   }
  ]
 }

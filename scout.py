@@ -89,6 +89,27 @@ LOG = DATA / "batch_log.md"
 RUNS = DATA / "scout"
 WATCH = DATA / "scout_watch.json"
 EYE = DATA / "scout_eye.jsonl"     # one line per eye check: what was compared and the verdict (owner "Yes 9a")
+REPLAY = DATA / "eye_replay.jsonl"  # one line per replay run: how well an eye agreed with those verdicts
+# The eye check's reason codes (owner "go", 2026-10-19). A code per FAIL, written when the
+# decision is made, so the batch log can be read by reason and not only by pass or fail: 174 of
+# the 225 failures in the 7 days to 2026-10-18 were the supplier item not being the eBay item,
+# which no category score can see. The automated checks already carry their own codes in
+# r["fails"][0] (net, pack, length, promo, stock, brand, live, price, freight, delivery) and
+# `decide` now writes that one into the line; these are the ones Claude types, so they are the
+# ones that need checking against a closed set.
+EYE_CODES = {
+    "item": "a different item: another product, design or purpose",
+    "pack": "a different count: the listing sells a set or pair, the option one, or the reverse",
+    "size": "a different size or length",
+    "material": "a different material or stone",
+    "message": "a printed card, name or message that reads differently",
+    "brand": "a brand or trademark on one side the other cannot carry, copies included",
+    "unshown": "what ships cannot be shown or described: a mystery lot, a random colour, no size, mockups only",
+    "custom": "needs a buyer's own text per order, which the supplier route cannot carry",
+    "policy": "eBay restricts it, or it cannot ship as ordinary mail",
+    "net": "the matching option is under the floor",
+    "stock": "not enough stock on the matching option",
+}
 SEEN = DATA / "scout_seen.jsonl"   # one line per product read: a cloud session starts fresh, so
                                    # this, not the run files, is what stops a re-read within 14 days
 
@@ -728,7 +749,7 @@ def decide(out, t0):
                          for f in out["followed"] if f.get("error") or f.get("aeError"))
         if errs:
             return done(out, t0, "NOT EVALUATED", errs)
-        return done(out, t0, "FAIL", "no supplier found by photo or keyword search")
+        return done(out, t0, "FAIL", "[nosupplier] no supplier found by photo or keyword search")
     # A look-alike is not tied to any one listing, so it gets the lowest price that sells among
     # every listing followed (2026-09-28: a single peeler priced against a $13.45 2-pack that
     # also sells at $6.99). Only its own photo's listings can lower it further.
@@ -773,7 +794,7 @@ def decide(out, t0):
     why = "; ".join(f[1] for f in best["fails"])
     if best["photo"] == "look-alike":
         why += "; it only looks like the listings (not photo-matched)"
-    return done(out, t0, "FAIL", f"closest option: {why}")
+    return done(out, t0, "FAIL", f"[{best['fails'][0][0]}] closest option: {why}")
 
 
 def done(out, t0, verdict, reason):
@@ -1247,7 +1268,7 @@ def confirm(key, title, name, price=None, ad=None, pick=1):
     print(f"card {card['id']} proposed under {name}; PASS line written")
 
 
-def eye_record(o, verdict, why):
+def eye_record(o, verdict, why, code=None):
     """One line in scout_eye.jsonl: the links to every picture the eye compared, and its verdict.
     The sheets themselves are not kept (product data/scout/ is gitignored, and they would add
     megabytes a day); the links rebuild them while the pages exist. Owner "Yes 9a", 2026-10-18,
@@ -1265,16 +1286,121 @@ def eye_record(o, verdict, why):
         except (OSError, ValueError):
             pics[pid] = None
     with EYE.open("a", encoding="utf-8") as fh:
-        fh.write(json.dumps(dict(date=today(), key=o["key"], name=o.get("name"), verdict=verdict,
+        fh.write(json.dumps(dict(date=today(), key=o["key"], name=o.get("name"), verdict=verdict, code=code,
                                  why=re.sub("[\u2013\u2014]", "-", why), survivors=rows,
                                  supplierPictures=pics)) + "\n")
 
 
-def reject(key, why):
-    """After the eye check: no survivor on the sheet is the item that sells. One FAIL line."""
+def reasons(days=7):
+    """Why the batch said no over the last `days` logged days, by reason code, with the eye's own
+    record beside it (owner "go", 2026-10-19).
+
+    Nothing here is kept up to date by hand: the codes are read off the lines the run already
+    writes, and a FAIL line from before 2026-10-19 carries none, so it is counted as such.
+    The split at the end is the one that decides whether a look-alike is worth the eye's time.
+    """
+    import goals as G
+    lines = LOG.read_text(encoding="utf-8").splitlines() if LOG.exists() else []
+    seen = sorted({l[:10] for l in lines if re.match(r"\d{4}-\d\d-\d\d \|", l)})[-days:]
+    if not seen:
+        return print("REASONS  the batch log has no dated line")
+    checked = passed = 0
+    for d in seen:
+        c, p = G.batch_day(lines, d)
+        checked, passed = checked + c, passed + p
+    codes = {}
+    for l in lines:
+        m = re.search(r"\| FAIL, (?:\[([a-z]+)\])?", l)
+        if l[:10] in seen and m:
+            k = m.group(1) or "(no code: before 2026-10-19)"
+            codes[k] = codes.get(k, 0) + 1
+    rate = f"1 in {checked / passed:.0f}" if passed else "none passed"
+    print(f"REASONS  {seen[0]} to {seen[-1]}, {len(seen)} logged day(s) of {LOG.name}")
+    print(f"  checked {checked}, passed {passed} ({rate}; goal 3's bar is 1 in 20)")
+    print("  every FAIL by reason")
+    for k, n in sorted(codes.items(), key=lambda x: -x[1]):
+        print(f"    {n:4d}  {k:12} {EYE_CODES.get(k, '')}")
+    rows = [json.loads(l) for l in (EYE.read_text(encoding="utf-8").splitlines() if EYE.exists() else [])]
+    print(f"  the eye's own record, {len(rows)} decided case(s) in {EYE.name}")
+    for label, want in (("a same-photo candidate on the sheet", True), ("look-alikes only", False)):
+        g = [r for r in rows if any(x["photo"] == "photo-matched" for x in r["survivors"]) == want]
+        print(f"    {label:36} {len(g):4d} product(s), {sum(r['verdict'] == 'PASS' for r in g)} passed")
+
+
+def replay_sheet(r):
+    """One decided case from the eye log, drawn again from the links it kept: per survivor the
+    eBay photo, the option's photo and the supplier's gallery photo. No price and no verdict, so
+    what is judged is the one question the eye answers: is this the same item."""
+    from PIL import ImageDraw
+    rows = r["survivors"][:3]
+    out = Image.new("RGB", (1200, 430 * max(1, len(rows))), "white")
+    d = ImageDraw.Draw(out)
+    for j, x in enumerate(rows):
+        for i, u in enumerate([x.get("ebayImage"), x.get("optionImage") or x.get("gallery0"), x.get("gallery0")]):
+            raw = fetch(u) if u else None
+            if raw:
+                out.paste(Image.open(io.BytesIO(raw)).convert("RGB").resize((396, 396)), (400 * i, 430 * j))
+        d.text((4, 430 * j + 402), f"{j + 1}. eBay {x['ebay']} | AE {x['ae']} "
+               f"{', '.join(map(str, (x['props'] or {}).values()))} | {x['photo']}", fill="black")
+        d.text((4, 430 * j + 416), f"eBay title: {x.get('ebayTitle') or ''}", fill="black")
+    path = RUNS / "replay" / f"{r['key']}.jpg"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    out.save(path, quality=85)
+    return path
+
+
+def replay(n=10):
+    """Rebuild the sheets of the first `n` decided cases WITHOUT their verdicts, so a later or
+    cheaper eye can be scored against the record (the owner wrote this log for that, "Yes 9a",
+    2026-10-18; the reader is "go", 2026-10-19).
+
+    Score with: python scout.py replay-score <key>=PASS <key>=FAIL ... --name <who judged>
+    A case whose pictures have gone from the web rebuilds blank and is skipped by the scorer's
+    count only if nobody judges it. The sheets land in a gitignored folder.
+    """
+    rows = [json.loads(l) for l in (EYE.read_text(encoding="utf-8").splitlines() if EYE.exists() else [])][:n]
+    for r in rows:
+        print(f"{r['key']}  {replay_sheet(r)}")
+    print(f"\n{len(rows)} case(s). Judge each sheet PASS (the survivor is the item that sells) or "
+          f"FAIL, then score them. Do not read {EYE.name} first, or the answer is in front of you.")
+
+
+def replay_score(pairs, name):
+    """Compare verdicts typed as <key>=PASS to the ones on file, print the disagreements and keep
+    one line per run in eye_replay.jsonl, so agreement over time is a number and not a feeling."""
+    rows = {}
+    for l in (EYE.read_text(encoding="utf-8").splitlines() if EYE.exists() else []):
+        r = json.loads(l)
+        rows[r["key"]] = r      # a re-checked key keeps its latest verdict, the one on the sheet
+    agreed, wrong = 0, []
+    for pair in pairs:
+        k, _, v = pair.partition("=")
+        if k not in rows:
+            raise SystemExit(f"{k} is not a case in {EYE.name}")
+        if v.strip().upper() not in ("PASS", "FAIL"):
+            raise SystemExit(f"{k}: judge it PASS or FAIL, not {v!r}")
+        if v.strip().upper() == rows[k]["verdict"]:
+            agreed += 1
+        else:
+            wrong.append(f"  {k}: judged {v.strip().upper()}, the record says {rows[k]['verdict']}"
+                         f" ({rows[k]['why'][:100]})")
+    with REPLAY.open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps(dict(date=today(), name=name, cases=len(pairs), agreed=agreed,
+                                 disagreed=[w.strip().split(":")[0] for w in wrong])) + "\n")
+    print(f"{agreed} of {len(pairs)} agree with the record ({name})")
+    print("\n".join(wrong) if wrong else "  no disagreement")
+
+
+def reject(key, code, why):
+    """After the eye check: no survivor on the sheet is the item that sells. One FAIL line.
+
+    `code` is one of EYE_CODES and is written into the line, so `reasons` can count what the
+    eye rejects for without parsing prose."""
+    if code not in EYE_CODES:
+        raise SystemExit(f"reject needs a code from: {', '.join(sorted(EYE_CODES))}")
     o = last_survivor(key)
-    append_log(line(o, verdict=f"FAIL, {why} (Claude's eye check)"))
-    eye_record(o, "FAIL", why)
+    append_log(line(o, verdict=f"FAIL, [{code}] {why} (Claude's eye check)"))
+    eye_record(o, "FAIL", why, code)
     print("FAIL line written")
 
 
@@ -1467,6 +1593,24 @@ def selftest():
     lines = [line(fail, day="2026-01-01"), line(skip, day="2026-01-01")]
     want("a FAIL line counts as checked, a SKIPPED one does not", G.batch_day(lines, "2026-01-01") == (1, 0))
     want("no dash characters in a line", not re.search("[\\u2013\\u2014]", "".join(lines)))
+    # Reason codes (owner "go", 2026-10-19): one format for both writers, and `reasons` reads it.
+    coded = line(dict(fail, key="c", reason="[net] closest option: nets -$0.32 at $12.99"), day="2026-01-01")
+    want("a coded FAIL line still counts as checked", G.batch_day([coded], "2026-01-01") == (1, 0))
+    want("the code is readable off the line", re.search(r"\| FAIL, (?:\[([a-z]+)\])?", coded).group(1) == "net")
+    try:
+        reject("k", "not-a-code", "why")
+        refused = False
+    except SystemExit:
+        refused = True
+    want("reject refuses a code outside EYE_CODES", refused)
+    import tempfile as _tf
+    global EYE, REPLAY
+    _tmp = Path(_tf.mkdtemp())
+    _e, _r, EYE, REPLAY = EYE, REPLAY, _tmp / "eye.jsonl", _tmp / "replay.jsonl"
+    EYE.write_text(json.dumps(dict(key="k1", verdict="FAIL", why="a different item", survivors=[])) + "\n")
+    replay_score(["k1=PASS"], "selftest")
+    want("a replay disagreement is counted and kept", json.loads(REPLAY.read_text())["agreed"] == 0)
+    EYE, REPLAY = _e, _r
     want("a listing with options counts once", [r["itemId"] for r in uniq([
         {"legacyId": "1", "itemId": "a"}, {"legacyId": "2", "itemId": "b"}, {"legacyId": "1", "itemId": "c"}])] == ["a", "b"])
     # A failed eBay read is tried again, until it has failed on GONE_DAYS different days.
@@ -1497,6 +1641,7 @@ def main():
     ap.add_argument("--ad", type=float)
     ap.add_argument("--pick", type=int, default=1, help="confirm: survivor number on the eye sheet")
     ap.add_argument("--workers", type=int, default=3, help="products read side by side")
+    ap.add_argument("--judge", default="session", help="replay-score: whose eye judged, for the log")
     ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
     if a.selftest or a.cmd == "--selftest":
@@ -1509,8 +1654,14 @@ def main():
         if not a.title:
             raise SystemExit("confirm needs --title (the listing title the card shows the owner)")
         return confirm(a.args[0], a.title, a.name, a.price, a.ad, a.pick)
+    if a.cmd == "reasons":
+        return reasons(int(a.args[0]) if a.args else 7)
+    if a.cmd == "replay":
+        return replay(int(a.args[0]) if a.args else 10)
+    if a.cmd == "replay-score":
+        return replay_score(a.args, a.judge)
     if a.cmd == "reject":
-        return reject(a.args[0], " ".join(a.args[1:]))
+        return reject(a.args[0], a.args[1], " ".join(a.args[2:]))
     if a.cmd not in ("lanes", "item", "feed", "daily"):
         return ap.print_help()
     run = Run(a.log)
