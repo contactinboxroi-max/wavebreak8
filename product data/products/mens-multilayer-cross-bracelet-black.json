@@ -1,0 +1,216 @@
+{
+  "_note": "Started 2026-10-20 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "mens-multilayer-cross-bracelet-black",
+  "status": "live",
+  "ebay": {
+    "sku": "MENS-MULTILAYER-CROSS-BRACELET-BLACK",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960091824354",
+    "offerId": "319021767011",
+    "categoryId": "261987",
+    "_categoryNote": "261987 Jewelry & Watches > Fashion Jewelry > Bracelets & Charms: the comp 227073495548's own category, and 225933014658's too (Trading GetItem, 2026-10-20). 2 of 2 comps agree.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Men's Multilayer Faux Leather Bracelet with Cross Magnetic Clasp Black Silver",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Black Multilayer Bracelet With a Silver Tone Cross</h2><p>Several black faux leather bands, braided and flat, with a flat silver tone cross across the middle and a silver tone magnetic clasp. Made for a hand circumference of about 21.5 cm (8.5 in).</p><ul><li>In the pack: 1 bracelet, black with silver tone cross and clasp</li><li>Bands of PU (faux leather), braided and flat</li><li>Cross and clasp of alloy, silver tone</li><li>Magnetic clasp</li></ul><p>Before you buy: measure your wrist. The size is the supplier's measurement; allow 1 to 2 cm either way. The bands are PU, not real leather, and the metal parts are alloy.</p><p>Some supplier photos show other styles; only this black and silver style ships.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Bracelet"
+      ],
+      "Style": [
+        "Bangle"
+      ],
+      "Material": [
+        "Faux Leather"
+      ],
+      "Metal": [
+        "Alloy"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "Closure": [
+        "Magnetic"
+      ],
+      "Shape": [
+        "Cross"
+      ],
+      "Theme": [
+        "Religious"
+      ],
+      "Department": [
+        "Men"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Metal Purity": "alloy, no purity applies",
+      "Main Stone": "no stone on the bracelet",
+      "Main Stone Color": "no stone on the bracelet",
+      "Secondary Stone": "no stone on the bracelet",
+      "Number of Gemstones": "no stone on the bracelet",
+      "Main Stone Shape": "no stone on the bracelet",
+      "Main Stone Creation": "no stone on the bracelet",
+      "Main Stone Treatment": "no stone on the bracelet",
+      "Cut Grade": "no stone on the bracelet",
+      "Setting Style": "no stone setting",
+      "Charm Type": "the cross is fixed to the band, not a hanging charm",
+      "Materials sourced from": "the record gives only where the bracelet is made (Mainland China)",
+      "Item Length": "the supplier gives a hand circumference of 21.5 cm, not the bracelet's own length"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/mens_multilayer_cross_bracelet_black_hero.png",
+        "slug": "mens-multilayer-cross-bracelet-black-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/a7YAAeSwPh9q11WU/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/mens_multilayer_cross_bracelet_black_value.png",
+        "slug": "mens-multilayer-cross-bracelet-black-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/xjEAAeSw9GRq11WV/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/mens_multilayer_cross_bracelet_black_wrist.png",
+        "slug": "mens-multilayer-cross-bracelet-black-wrist",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/YDwAAeSwJIxq11WW/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/mens_multilayer_cross_bracelet_black_cross.png",
+        "slug": "mens-multilayer-cross-bracelet-black-cross",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/a-4AAeSwPh9q11WX/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/mens_multilayer_cross_bracelet_black_size.png",
+        "slug": "mens-multilayer-cross-bracelet-black-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/loUAAeSwYAhq11WY/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "12.61",
+    "promotedPct": 0.02,
+    "costBeforeTax": 5.98,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "genuine leather",
+      "real leather",
+      "cowhide",
+      "stainless",
+      "titanium",
+      "steel",
+      "sterling",
+      "925",
+      "solid silver",
+      "hypoallergenic",
+      "nickel free",
+      "nickel-free",
+      "tarnish free",
+      "waterproof",
+      "luxury",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping"
+    ],
+    "required": [
+      "in the pack: 1 bracelet, black with silver tone cross and clasp",
+      "measure your wrist",
+      "the bands are pu"
+    ],
+    "negated": [
+      "not real leather"
+    ],
+    "why": "The supplier's spec gives Material Metal, Metals Type Aluminium alloy, Brand Name NONE, and its description says Material PU, Alloy; Type Bangle; hand circumference 21.5 cm; 1 pc. The option is Style 4, whose own photo shows black bands with a silver tone cross and clasp. Its title says leather and luxury, which PU does not back: genuine or real leather and luxury are banned, and no steel is on the record (this is why card 45f1578f was re-filed). The magnetic clasp is from the supplier's own title. Other styles in the gallery do not ship."
+  },
+  "parts": [
+    {
+      "name": "men's multilayer cross bracelet, black, Style 4",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812911055519.html",
+      "option": "Style 4",
+      "cost": 3.99,
+      "isChoice": true,
+      "note": "Shining Bling Store, store rated 4.6 to 4.7, this product 0 reviews and 0 sales (read 2026-10-20). Option Metal Color Style 4 (black bands, silver tone cross and clasp), sku 12000060265482076, $3.99, stock 100, freight $1.99 from CN 8 to 13 days (card 50938152, 2026-10-20). Spec: PU and aluminium alloy."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $3.99 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The card read no supplier video (supplier video: none, 2026-10-20), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "50938152",
+    "research": "product data/batch_log.md (2026-10-20, ebay-227073495548), product data/scout_eye.jsonl (2026-10-20)",
+    "summary": "Single product from the daily feedback batch, card 50938152 (re-filed from 45f1578f without the leather and stainless steel claims; owner 'Yes both', 2026-10-20), at a 2% ad. A black faux leather multilayer bracelet with a silver tone cross, category 261987, a look-alike of 227073495548 (29 sold in 341 days at $12.99). The supplier product has no sales and no reviews yet."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "mens-multilayer-cross-bracelet-black",
+      "itemId": "960091824354",
+      "title": "Men's Multilayer Faux Leather Bracelet with Cross Magnetic Clasp Black Silver",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "12.61",
+          "landed": 6.79,
+          "costBeforeTax": 5.98,
+          "skus": [
+            "MENS-MULTILAYER-CROSS-BRACELET-BLACK"
+          ],
+          "offers": [
+            "319021767011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-20 (offer 319021767011). Built by products.py from product data/products/mens-multilayer-cross-bracelet-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 50938152 (re-filed from 45f1578f without the leather and stainless steel claims; owner 'Yes both', 2026-10-20), at a 2% ad. A black faux leather multilayer bracelet with a silver tone cross, category 261987, a look-alike of 227073495548 (29 sold in 341 days at $12.99). The supplier product has no sales and no reviews yet.)."
+    },
+    "listingsOrder": 80,
+    "fulfillment": {
+      "itemId": "960091824354",
+      "title": "Men's Multilayer Faux Leather Bracelet with Cross Magnetic Clasp Black Silver",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $12.61, SKU MENS-MULTILAYER-CROSS-BRACELET-BLACK (offer 319021767011)",
+          "sku": "MENS-MULTILAYER-CROSS-BRACELET-BLACK",
+          "components": [
+            {
+              "name": "men's multilayer cross bracelet, black, Style 4",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812911055519.html",
+              "isChoice": true,
+              "variantPick": "Style 4",
+              "cost": 3.99,
+              "note": "Shining Bling Store, store rated 4.6 to 4.7, this product 0 reviews and 0 sales (read 2026-10-20). Option Metal Color Style 4 (black bands, silver tone cross and clasp), sku 12000060265482076, $3.99, stock 100, freight $1.99 from CN 8 to 13 days (card 50938152, 2026-10-20). Spec: PU and aluminium alloy."
+            }
+          ],
+          "cartRule": "One cart, one item. $3.99 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-20 (offer 319021767011). Built by products.py from product data/products/mens-multilayer-cross-bracelet-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 50938152 (re-filed from 45f1578f without the leather and stainless steel claims; owner 'Yes both', 2026-10-20), at a 2% ad. A black faux leather multilayer bracelet with a silver tone cross, category 261987, a look-alike of 227073495548 (29 sold in 341 days at $12.99). The supplier product has no sales and no reviews yet.)."
+    },
+    "fulfillmentOrder": 81
+  }
+}
