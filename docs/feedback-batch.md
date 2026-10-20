@@ -128,6 +128,20 @@ rules; the code is how they are applied.
    (34 more still stop on the name). They are in `product data/candidates/recheck.json`, which
    `scout.py daily` reads before any other source, and each has a "re-check after 2026-10-20" line
    in the batch log. They count toward the `[brand]` stop rule like any other.
+   **SINCE 2026-10-21 THE LIST'S $25 TO $50 ROWS GO FIRST (owner "Yes", 2026-10-20, Claude's proposal
+   under goal 3's rule and the profit goal).** Read 2026-10-20 over the 1,852 priced lines logged
+   since 2026-09-25: passes per 100 checked and their average worst-case profit at a 2% ad were 7.3
+   at $2.75 ($10 to $15), 5.4 at $4.21 ($15 to $20), 2.5 at $5.64 ($20 to $30), 4.2 at $7.27 ($30 to
+   $50) and 0.7 ($50 and up, one pass), so $30 to $50 found the most profit a sale per 100 checked
+   (about $30, against about $20 at $10 to $15), on only 12 passes. eBay's unbranded China and Hong
+   Kong listings 30 days or older sold 1.40 a month on average at $10 to $15 and 1.12 at $30 to $50
+   (3,738 listings in the demand scans). `scout.demand_items` puts rows a buyer pays
+   `scout.PRICE_FIRST` ($25 to $50, price plus shipping) for ahead of the rest, each part in the
+   order below. A preference, never a check: the floor and every check are unchanged. It touches the
+   list only; the re-check file and the Christmas file are still read before it. Expected cost:
+   fewer cards a day, so goal 3's count slows. Stop rule, read 2026-11-02 (calendar
+   `price-first-readout`): back to the old order if the $25 to $50 rows checked from 2026-10-21 pass
+   under 1 in 40.
    **SINCE 2026-10-01 SLOW SELLERS GO FIRST (owner "yes" to Claude's proposal under goal 3's
    rule).** In the 7 days to 2026-09-30 only 22 of 674 passed. Of the list's rows checked to
    2026-10-01, those whose eBay listing delivers in 10 days or more passed 5 of 74; those

@@ -1453,3 +1453,18 @@ the most kit traffic (38 views in 90 days, 467 days old). **The three yeses:**
    run: **dive-nav-kit was ended** (GetItem `Completed` at 19:03:39 UTC, 0 sold, 1 watcher lost).
    scuba-mesh-gear-bag-kit and snorkel-care-kit stay live under A: calendar
    `held-kits-watchers-2026-11-03` ends each one still unsold on that date. 12 of the 14 are ended.
+
+## 2026-10-20: the daily search checks $25 to $50 listings first (owner: "Yes")
+The owner asked what to research before 2026-11-15; Claude proposed one question: do products that
+make more a sale sell as often? Read the same day: eBay's unbranded China and Hong Kong listings, 30
+days or older, sold 1.40 a month on average at $10 to $15 and 1.12 at $30 to $50 (3,738 listings in
+the demand scans); our 53 singles live 7 days or more drew a median 4.5 views in 30 days under $12,
+3.4 at $12 to $16, 6.9 at $16 to $25 and 5.6 at $25 and up (more of the pricier ones run the 12% ad,
+12 of 21 against 6 of 32, so that is not a clean comparison; 3 sales cannot be read); and the batch
+log's 1,852 priced lines gave about $30 of profit a sale found per 100 checked at $30 to $50 against
+about $20 at $10 to $15, on 12 passes. At about $7 a sale instead of about $5, $250 a month needs
+about 36 sales instead of 50, which helps and does not close the gap. **The change:** the list's rows
+at $25 to $50 (price plus shipping) are checked first, everything else after in its old order
+(`scout.PRICE_FIRST`, `docs/feedback-batch.md` step 2). The $3 floor and every check are unchanged;
+the re-check and Christmas files still go before the list. Read on 2026-11-02 (calendar
+`price-first-readout`), back to the old order if those rows pass under 1 in 40.

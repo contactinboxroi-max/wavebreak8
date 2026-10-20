@@ -1127,6 +1127,7 @@ TITLE_SKIP = re.compile(r"\b(dvd|blu-?ray|\d+-?bd|\d+-?discs?|season|series|regi
                         r"murata|the ordinary)\b", re.I)
 PER_CAT = 15      # at most this many rows from one category before the next gets a turn
 SLOW_DAYS = 10    # demand_items reads listings delivered in this many days or more first
+PRICE_FIRST = (25.0, 50.0)   # ...and before even those, rows a buyer pays this much for (owner, 2026-10-20)
 CHRISTMAS_FAST_FROM = "2026-11-20"   # Christmas-file products need Expedited from this day (decide)
 
 
@@ -1156,7 +1157,8 @@ def cat_scores():
 def demand_items():
     """eBay's best-seller list: unbranded rows selling 2 or more a month in every demand_scan_*.json,
     best-scoring category first (cat_scores), PER_CAT rows from each in turn, then the rest; each
-    category's rows by sales a month. Skips a row named in the batch log or read in 14 days."""
+    category's rows by sales a month; slow-delivery rows first, and PRICE_FIRST rows before those.
+    Skips a row named in the batch log or read in 14 days."""
     seen, score = recent_keys(), cat_scores()
     text = LOG.read_text(encoding="utf-8") if LOG.exists() else ""
     rows = {}
@@ -1185,7 +1187,16 @@ def demand_items():
     # rule of that morning), so the faster rows still follow in the same order.
     slow = [r for r in first + rest if (r.get("shipDays") or 0) >= SLOW_DAYS]
     print(f"  slow-delivery rows ({SLOW_DAYS}+ days) first: {len(slow)} of {len(first + rest)} rows")
-    for r in slow + [r for r in first + rest if r not in slow]:
+    ordered = slow + [r for r in first + rest if r not in slow]
+    # $25 to $50 rows ahead of all of that (owner "Yes", 2026-10-20), each group keeping the order
+    # above. Read to 2026-10-20: these made about $30 of profit a sale per 100 checked, against
+    # about $20 at $10 to $15 (4.2% passing at $7.27 against 7.3% at $2.75), and eBay's China and
+    # Hong Kong listings sell nearly as often at $30 to $50 as at $10 to $15 (1.12 against 1.40 a
+    # month). A preference, never a check. Stop rule: calendar `price-first-readout`.
+    lo, hi = PRICE_FIRST
+    pricey = {id(r) for r in ordered if lo <= r["price"] + (r.get("shipCost") or 0) <= hi}
+    print(f"  ${lo:.0f} to ${hi:.0f} rows first: {len(pricey)} of {len(ordered)} rows")
+    for r in [r for r in ordered if id(r) in pricey] + [r for r in ordered if id(r) not in pricey]:
         yield {"key": f"ebay-{r['itemId']}", "name": r["title"][:70], "ebay": str(r["itemId"]),
                "source": "silent", "group": "C"}
 

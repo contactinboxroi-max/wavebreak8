@@ -788,6 +788,14 @@
    "what": "End scuba-mesh-gear-bag-kit and snorkel-care-kit if neither has sold since 2026-10-20",
    "why": "The owner decided on 2026-10-20 to end 14 kits (no sale in 90 days) and keep pro-dive-kit. Three gained 1 watcher that day, after the 0-watcher table was shown, and the owner chose A: wait 14 days, then end them if unsold. dive-nav-kit, the third, was ended anyway: the owner first answered B, the end command had already run when the owner interrupted it and switched to A.",
    "then": "python sales_report.py for each itemId (scuba-mesh-gear-bag-kit 158125441569, snorkel-care-kit 158086617150). Any that sold: KEEP and tell the owner. Each one unsold: python tickets.py propose LISTING <key> action=end itemId=<id> --summary \"...\", approve with the owner's quote \"A\" (2026-10-20), then python end_listing.py <key> --commit, one at a time, reading each back. Report what ended in the owner's message."
+  },
+  {
+   "id": "price-first-readout",
+   "due": "2026-11-02",
+   "goal": "profit",
+   "what": "Read the $25 to $50 first order of the daily search (scout.PRICE_FIRST, owner \"Yes\" 2026-10-20)",
+   "why": "On 2026-10-20 the $30 to $50 band found the most profit a sale per 100 products checked (about $30, against about $20 at $10 to $15), but on only 12 passes, and pricier rows pass less often, so the change may cost cards and goal 3's count. It is kept only if it finds profit, which this read decides.",
+   "then": "From product data/batch_log.md lines dated 2026-10-21 or later, priced by their 'at $X' figure: products checked and passed at $25 to $50 and at every other price, the average worst-case profit of the passes in each, and cards published a day against the 7 days before 2026-10-21. STOP RULE: if the $25 to $50 rows pass under 1 in 40, set scout.PRICE_FIRST so it selects nothing (or remove it) and tell the owner. Otherwise report the numbers to the owner with a keep or change recommendation."
   }
  ]
 }
