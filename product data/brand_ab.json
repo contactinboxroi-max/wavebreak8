@@ -672,7 +672,8 @@
         {
           "key": "funny-face-balaclava-grin",
           "itemId": "960018509670",
-          "offer": "10% to 3 watchers, sent by the owner 2026-10-12, buyer price $16.20, worst-case net $2.56 at the 12% ad (was $3.81 at $18.00); journal notes 3b4fa9b13c02 and f44bfe668e5c"
+          "offer": "10% to 3 watchers, sent by the owner 2026-10-12, buyer price $16.20, worst-case net $2.56 at the 12% ad (was $3.81 at $18.00); journal notes 3b4fa9b13c02 and f44bfe668e5c",
+          "result": "Read 2026-10-20: no sale. 960018509670 had no order between 2026-10-12 and 2026-10-19 (order_actuals.jsonl and order_guard.py's live order read: its only order is 12-15259-30044 of 2026-10-07, before the offer). Offer 1 of 3: 0 sales within 7 days. Kill rule not met yet (it needs 3 offers)."
         }
       ],
       "listing_set_note": "Later offers are added as they are sent.",

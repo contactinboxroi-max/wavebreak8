@@ -515,8 +515,9 @@
    "why": "Test plan of 2026-10-12 (owner \"Yes 1 to 6\"; product data/brand_ab.json; Claude Docs page https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61). The owner sent 10% to funny-face-balaclava-grin's 3 watchers on 2026-10-12 at $16.20.",
    "then": "Did 960018509670 sell between 2026-10-12 and 2026-10-19? Read the orders (order_guard.py / sales), then write the result into t4-watcher-offers-2026-10's listing_set in product data/brand_ab.json. Kill rule: the first 3 offers bring 0 sales within 7 days -> stop offers until 2026-11-15. Mark this done.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null
+   "last_read": "2026-10-20",
+   "outcome": "Done 2026-10-20 (a day late): no sale. The balaclava 960018509670 had no order from 2026-10-12 to 2026-10-19; its only order, 12-15259-30044, is from 2026-10-07. Written into t4-watcher-offers-2026-10's listing_set. 0 of 1 offers sold; the kill rule needs 3 offers.",
+   "done": true
   },
   {
    "id": "seller-level-read-after-oct-eval",
@@ -695,6 +696,18 @@
    "what": "Check that the supplier check (06:24 UTC) and the AliExpress token renewal (Monday 06:00 UTC) ran on claude-haiku-5-5",
    "why": "Owner '12A', 2026-10-18: both routines moved from claude-haiku-4-5-20251001 to claude-haiku-5-5. 2026-10-19 is the first run of each on the new model.",
    "then": "get_trigger trig_01YHrKMyF6zDsQx4acpGbNxe and trig_011d3fc4T2CyTJgDVWRyGUtp: last_run SUCCEEDED, and master has a 'Daily supplier check 2026-10-19' commit. If either failed for its model, tell the owner and propose moving it back (a routine's model changes only on the owner's explicit ask). Mark this done.",
+   "repeat_days": null,
+   "last_read": "2026-10-20",
+   "outcome": "Done 2026-10-20 (a day late). Both ran on claude-haiku-5-5 and read SUCCEEDED: the token renewal on 2026-10-19 (06:22 to 06:23 UTC), the supplier check on 2026-10-19 (master ecb9c28) and 2026-10-20. The 2026-10-20 supplier check (all 95 parts alive; lifecycle 3 FIXING, 55 TEST, 3 KEEP, 15 FROZEN) pushed to branch claude/great-noether-u118yo instead of master, saying its session's git rules required a designated branch; Claude cherry-picked it onto master the same day. Not a model failure, so no model change proposed; tomorrow's run is checked (supplier-check-lands-on-master).",
+   "goal": "no-loss",
+   "done": true
+  },
+  {
+   "id": "supplier-check-lands-on-master",
+   "due": "2026-10-21",
+   "what": "Check that the 2026-10-21 supplier check committed to master, not a side branch",
+   "why": "The 2026-10-20 run (trig_01YHrKMyF6zDsQx4acpGbNxe, claude-haiku-5-5) pushed its result to claude/great-noether-u118yo because its session named a designated branch; the 2026-10-19 run committed to master. Claude cherry-picked 2026-10-20 onto master by hand.",
+   "then": "git log origin/master for 'Daily supplier check 2026-10-21'. Present: mark this done. Missing: get_trigger trig_01YHrKMyF6zDsQx4acpGbNxe, read its last session's result, cherry-pick the branch commit onto master, and tell the owner the routine keeps pushing to a side branch, with a proposed one-line change to its prompt (the owner says yes before any routine change).",
    "repeat_days": null,
    "last_read": null,
    "outcome": null,
