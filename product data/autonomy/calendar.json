@@ -780,6 +780,14 @@
    "last_read": null,
    "outcome": null,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "held-kits-watchers-2026-11-03",
+   "due": "2026-11-03",
+   "goal": "profit",
+   "what": "End scuba-mesh-gear-bag-kit and snorkel-care-kit if neither has sold since 2026-10-20",
+   "why": "The owner decided on 2026-10-20 to end 14 kits (no sale in 90 days) and keep pro-dive-kit. Three gained 1 watcher that day, after the 0-watcher table was shown, and the owner chose A: wait 14 days, then end them if unsold. dive-nav-kit, the third, was ended anyway: the owner first answered B, the end command had already run when the owner interrupted it and switched to A.",
+   "then": "python sales_report.py for each itemId (scuba-mesh-gear-bag-kit 158125441569, snorkel-care-kit 158086617150). Any that sold: KEEP and tell the owner. Each one unsold: python tickets.py propose LISTING <key> action=end itemId=<id> --summary \"...\", approve with the owner's quote \"A\" (2026-10-20), then python end_listing.py <key> --commit, one at a time, reading each back. Report what ended in the owner's message."
   }
  ]
 }

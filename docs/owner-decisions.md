@@ -1448,3 +1448,8 @@ the most kit traffic (38 views in 90 days, 467 days old). **The three yeses:**
    (after its fees), minus its AD_FEE charges, minus the product record's landed cost for what sold;
    the cost is the record's, because no AliExpress receipt amount is stored. October to the day:
    $12.74. Review each quarter (`review_on` 2027-01-20). Goal 3 (20 sales) is unchanged.
+   **The three held kits, later the same evening.** The owner answered "B" (end now), then
+   interrupted the first end and switched to "A" (wait 14 days). The interrupted command had already
+   run: **dive-nav-kit was ended** (GetItem `Completed` at 19:03:39 UTC, 0 sold, 1 watcher lost).
+   scuba-mesh-gear-bag-kit and snorkel-care-kit stay live under A: calendar
+   `held-kits-watchers-2026-11-03` ends each one still unsold on that date. 12 of the 14 are ended.
