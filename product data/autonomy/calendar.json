@@ -25,8 +25,8 @@
   },
   {
    "id": "seller-standards-check",
-   "due": "2026-12-19",
-   "last_read": "2026-09-21",
+   "due": "2027-01-18",
+   "last_read": "2026-10-20",
    "what": "Re-read the seller dashboard",
    "why": "Seller level drives Best Match placement and nothing in this repo watches it, while feedback percent had already drifted 85.7% -> 83.3% without anyone noticing. Read 2026-09-21: still Above Standard on the past evaluation (2026-08-20), the current period (2026-09-20) and 'if evaluated today', 0.00% on all four defect metrics, next evaluation 2026-10-20. eBay re-evaluates monthly on the 20th, so a 90-day cycle reads about three evaluations at once. The seller level is the STABLE half of this account; the feedback badge is the moving one.",
    "then": "sellerstandards.ebay.com/dashboard?region=US in a SIGNED-IN browser. GetSellerDashboard is Akamai-blocked on this account, so the dashboard host is the only route. An unsigned browser lands on the hCaptcha wall at /splashui/captcha, which renders as a normal page.",
@@ -526,8 +526,9 @@
    "why": "Test plan of 2026-10-12 (owner \"Yes 1 to 6\"; product data/brand_ab.json; Claude Docs page https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61). eBay evaluates on the 20th; the level reads only in a signed-in browser (seller-standards-check). Last read Above Standard, 2026-09-21.",
    "then": "Ask the owner, in plain words, to open sellerstandards.ebay.com/dashboard?region=US signed in and say the level. If it is below Above Standard, make no new T1 to T3 changes until the owner has seen it. Record the read on seller-standards-check (last_read, last_result). Mark this done.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null
+   "last_read": "2026-10-20",
+   "outcome": "Done 2026-10-20: the owner read the seller level after eBay's 2026-10-20 evaluation: Above Standard (owner, in chat). No hold on T1 to T3. Recorded on seller-standards-check (last_read 2026-10-20, next due 2027-01-18).",
+   "done": true
   },
   {
    "id": "feedback-request-balaclava",
