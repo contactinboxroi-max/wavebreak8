@@ -1,0 +1,184 @@
+{
+  "_note": "Started 2026-10-20 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "epb-release-tool-battery-clips",
+  "status": "live",
+  "ebay": {
+    "sku": "EPB-RELEASE-TOOL-BATTERY-CLIPS",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960091661971",
+    "offerId": "318979145011",
+    "categoryId": "1498",
+    "_categoryNote": "1498 Consumer Electronics > Vehicle Electronics & GPS > Other Vehicle Electronics: the comp 398273401240's own category (Trading GetItem, 2026-10-20), a US-tree leaf. A live Browse search for 'epb release tool electronic parking brake' the same day put 38 of 50 in eBay Motors 179504 Brake Service Tools, which this tool cannot publish to (25005), and 2 of 50 in 1498.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "EPB Release Tool Electronic Parking Brake Reset with Battery Clips",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A 12 V Switch Lead That Drives an Electronic Parking Brake Motor</h2><p>Clip it to a 12 V battery, plug it into the parking brake motor on the rear caliper, and press the rocker switch one way to drive the motor and the other way to reverse it. The middle position stops it. An inline fuse sits on the lead.</p><ul><li>In the pack: 1 tool with battery clips, rocker switch, fuse holder and motor plug</li><li>Red and black battery clips</li><li>3-position rocker switch: forward, stop, reverse</li><li>Black plastic switch box</li></ul><p>Before you buy: the plug suits some VW and Audi EPB motors. Check that your car's parking brake motor plug matches the photo. No probes or other plugs are included. It is not a scan tool and does not read or clear fault codes. Support the car safely and follow its service manual.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Type": [
+        "Electronic Parking Brake Tool"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "Voltage": [
+        "12 V"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/epb_release_tool_battery_clips_hero.png",
+        "slug": "epb-release-tool-battery-clips-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/15YAAeSwUfJq10q-/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/epb_release_tool_battery_clips_value.png",
+        "slug": "epb-release-tool-battery-clips-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/4CsAAeSwwbFq10q~/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/epb_release_tool_battery_clips_parts.png",
+        "slug": "epb-release-tool-battery-clips-parts",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/7iIAAeSwXO9q10rA/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/epb_release_tool_battery_clips_switch.png",
+        "slug": "epb-release-tool-battery-clips-switch",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/xk4AAeSwcolq10rB/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/epb_release_tool_battery_clips_in_use.png",
+        "slug": "epb-release-tool-battery-clips-in-use",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/vjAAAeSwDQRq10rC/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "25.47",
+    "promotedPct": 0.02,
+    "costBeforeTax": 13.04,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "universal",
+      "all cars",
+      "all car",
+      "all vehicles",
+      "diagnostic",
+      "diagnosis",
+      "check engine",
+      "charging system",
+      "waterproof",
+      "scan tool",
+      "obd",
+      "professional",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping"
+    ],
+    "required": [
+      "in the pack: 1 tool with battery clips, rocker switch, fuse holder and motor plug",
+      "the plug suits some vw and audi epb motors",
+      "no probes or other plugs are included"
+    ],
+    "negated": [
+      "not a scan tool"
+    ],
+    "why": "The supplier's spec gives Specification 12V EPB Caliper Tool, Material plastic, Color Black, Package 1 tool; its labelled photo names the power clip, control switch (forward, stop, reverse), fuse holder and motor interface, and says the connector suits some VW and Audi EPB connectors, other cars needing probes that are not in the pack. Its title says Universal and its description claims engine light diagnosis and charging system testing, which the tool does not do: banned. Its banner calls the switch waterproof, unmeasured: banned. The brand field (dawndesslo) is a seller mark not on the product."
+  },
+  "parts": [
+    {
+      "name": "12 V EPB caliper motor release tool with battery clips",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812467377270.html",
+      "option": "Black",
+      "cost": 11.05,
+      "isChoice": true,
+      "note": "YC Moto Parts Store, store rated 4.7 to 4.8, this product 4.9 from 82 reviews, 500+ sold (read 2026-10-20). Option Color Black, sku 12000058938633542, $11.05, stock 974, freight $1.99 from CN 8 to 13 days (card f94da041, 2026-10-20)."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $11.05 is over the $10 US free-ship threshold on its own, but the card read $1.99 freight for this option and the cost counts it. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The card read no supplier video (supplier video: none, 2026-10-20), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "f94da041",
+    "research": "product data/batch_log.md (2026-10-20, ebay-398273401240), product data/scout_eye.jsonl (2026-10-20)",
+    "summary": "Single product from the daily feedback batch, card f94da041 (owner 'Yes 1 to 5', 2026-10-20), at a 2% ad. A 12 V EPB motor release tool with battery clips, category 1498, a look-alike of 398273401240 (6 sold in 69 days at $25.97). The supplier product has 500+ sales at 4.9 from 82 reviews."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "epb-release-tool-battery-clips",
+      "itemId": "960091661971",
+      "title": "EPB Release Tool Electronic Parking Brake Reset with Battery Clips",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "25.47",
+          "landed": 14.8,
+          "costBeforeTax": 13.04,
+          "skus": [
+            "EPB-RELEASE-TOOL-BATTERY-CLIPS"
+          ],
+          "offers": [
+            "318979145011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-20 (offer 318979145011). Built by products.py from product data/products/epb-release-tool-battery-clips.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card f94da041 (owner 'Yes 1 to 5', 2026-10-20), at a 2% ad. A 12 V EPB motor release tool with battery clips, category 1498, a look-alike of 398273401240 (6 sold in 69 days at $25.97). The supplier product has 500+ sales at 4.9 from 82 reviews.)."
+    },
+    "listingsOrder": 77,
+    "fulfillment": {
+      "itemId": "960091661971",
+      "title": "EPB Release Tool Electronic Parking Brake Reset with Battery Clips",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $25.47, SKU EPB-RELEASE-TOOL-BATTERY-CLIPS (offer 318979145011)",
+          "sku": "EPB-RELEASE-TOOL-BATTERY-CLIPS",
+          "components": [
+            {
+              "name": "12 V EPB caliper motor release tool with battery clips",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812467377270.html",
+              "isChoice": true,
+              "variantPick": "Black",
+              "cost": 11.05,
+              "note": "YC Moto Parts Store, store rated 4.7 to 4.8, this product 4.9 from 82 reviews, 500+ sold (read 2026-10-20). Option Color Black, sku 12000058938633542, $11.05, stock 974, freight $1.99 from CN 8 to 13 days (card f94da041, 2026-10-20)."
+            }
+          ],
+          "cartRule": "One cart, one item. $11.05 is over the $10 US free-ship threshold on its own, but the card read $1.99 freight for this option and the cost counts it. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-20 (offer 318979145011). Built by products.py from product data/products/epb-release-tool-battery-clips.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card f94da041 (owner 'Yes 1 to 5', 2026-10-20), at a 2% ad. A 12 V EPB motor release tool with battery clips, category 1498, a look-alike of 398273401240 (6 sold in 69 days at $25.97). The supplier product has 500+ sales at 4.9 from 82 reviews.)."
+    },
+    "fulfillmentOrder": 78
+  }
+}
