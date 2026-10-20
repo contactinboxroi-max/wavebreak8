@@ -81,37 +81,6 @@
       "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: items 2.13 + 2.25 + 3.69 = 8.07, under $10 so + 1.99 ship (component notes)."
     },
     {
-      "key": "family-bundle",
-      "itemId": "158092139802",
-      "title": "Family Snorkel Set Bundle Adult Kids 2 Pack Diving Mask Dry Snorkel GoPro Mount",
-      "groupKey": "family-snorkel-bundle-grp",
-      "_note": "v2 LIVE 2026-07-17. Multi-variation (Adult Color x Kids Color), 5 curated combos. Replaced v1 single-SKU 158092018890 (ended). SKU prefix KIT-fam2-.",
-      "tiers": [
-        {
-          "tier": "Color Combos (5)",
-          "price": "64.99",
-          "landed": 35.76,
-          "costBeforeTax": 33.29,
-          "skus": [
-            "KIT-fam2-blk-blu",
-            "KIT-fam2-blu-blu",
-            "KIT-fam2-blk-red",
-            "KIT-fam2-ylw-ylw",
-            "KIT-fam2-wht-blu"
-          ],
-          "offers": [
-            "209542440011",
-            "209542452011",
-            "209542468011",
-            "209542517011",
-            "209542537011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: adult set 28.40 before tax (same supplier item as pro-dive) + kids set 4.89 before tax (same item as kids-snorkel-set), one cart over $10, free ship."
-    },
-    {
       "key": "dive-nav-kit",
       "itemId": "158112804122",
       "title": "Scuba Diving Navigation Kit Wrist Compass + Slate + Pencil + Coil Gear Lanyard",
@@ -135,75 +104,6 @@
       "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: items 10.19 + 3.96 + 4.28, one cart over $10, free ship (product and component notes)."
     },
     {
-      "key": "cruise-kit",
-      "itemId": "158117343063",
-      "title": "Cruise Essentials Kit Floating Phone Pouch Magnetic Hooks RFID Passport Lanyard",
-      "groupKey": "",
-      "_note": "LIVE 2026-07-25 (offer 215442472011). NEW single-SKU 5-piece counter-seasonal cruise bundle: floating phone pouch + magnetic cabin hooks (3pc) + RFID passport wallet + cruise lanyard w/ waterproof holder + retractable badge reel. Category 93839 (Other Travel Accessories). Category odyssey: 33697 parent -> 25005; 169271 ID-holders -> 25019 acct-not-approved (gated); 93839 mainstream leaf listed OK. Swap-cheap BOM keeps $29.99. 7 EPS imgs (hero+value+5 raw). Built by cruise_kit_apply.py. Landed 13.88 (subtotal ~$12.57 + ~7.5% US tax; free Choice ship needs cart >$10, the US threshold confirmed 2026-07-26). **THE RFID WALLET SUPPLIER WAS REPLACED 2026-09-22 because the original went DEAD; see fulfillment.json. The replacement is $0.38 more, so the margin is $0.38 thinner. The gallery needed no change: the replacement uses the same hero image the composed frame already shows.** Run verify.py for the live profit table rather than quoting a margin from this line.",
-      "tiers": [
-        {
-          "tier": "Single Bundle",
-          "price": "29.99",
-          "landed": 13.88,
-          "costBeforeTax": 12.57,
-          "skus": [
-            "KIT-cruise-kit"
-          ],
-          "offers": [
-            "215442472011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: planned subtotal 12.57 of 5 parts, over $10, free ship (tier note). Pooling across sellers not yet cart-verified for the replacement wallet."
-    },
-    {
-      "key": "dive-light-kit",
-      "itemId": "158124480574",
-      "title": "Underwater Scuba Diving Flashlight IP68 100M Waterproof Dive Torch + LED Strobe",
-      "groupKey": "",
-      "_note": "LIVE 2026-07-27 (offer 217583260011). NEW single-SKU 2-piece DIVE LIGHT SAFETY SET: IP68 100M rechargeable 18650 dive torch (battery + hand rope incl) + water-activated clip-on LED marker strobe (300hr, carabiner). Category 29575 (Scuba & Snorkeling > Lights, GetItem-confirmed on 4 live comps). Persona = safety-minded recreational diver (night/wreck/spearfishing). Differentiator = honest IP68/100M spec + backup marker strobe vs fake-300000LM single-torch junk. ELECTRONICS risk (lithium 18650) owner-accepted. Landed 18.50 (torch 12.40 free-ship own cart + strobe 2.82 +~1.99 ship own cart = ~17.21 + ~7.5% tax; TWO carts not one). Net 10.89 / 27.2% @12% promoted, ~35.2% @4% mature. 4 EPS imgs (hero+value+2 raw). Built by dive_light_kit_apply.py. Video = showcase (strip-safe). REMIND owner: enroll Promoted General @ 12% + attach dive_light_branded.mp4 via Seller Hub.",
-      "tiers": [
-        {
-          "tier": "Single Bundle",
-          "price": "39.99",
-          "landed": 18.5,
-          "costBeforeTax": 17.21,
-          "skus": [
-            "KIT-dive-light"
-          ],
-          "offers": [
-            "217583260011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: two carts: torch 12.40 free ship; strobe 2.82 + 1.99 ship (cartRule)."
-    },
-    {
-      "key": "kayak-deck-bag-kit",
-      "itemId": "158124606956",
-      "title": "Kayak SUP Paddleboard Deck Storage Bag Mesh Net + Floating Phone Pouch Kit",
-      "groupKey": "",
-      "_note": "LIVE 2026-07-27 (offer 217606946011). NEW single-SKU 2-piece KAYAK/SUP DECK bundle: black mesh bungee-mount deck storage bag (37.5x29.5cm, 4 carabiners, one-size) + floating waterproof phone pouch (reused Cruise component). Category 87089 (reused proven Beach/Adventure leaf). DATA-DECIDED over 7 candidates on Terapeak (19 sellers LOW comp, avg sold $34.53, 73% free-ship). Persona = recreational kayaker/SUP paddler. Distinct from Adventure Dry Bag (mesh quick-access on-deck vs sealed dry-sack). Landed 16.97 (TWO Choice carts, different sellers: bag $9.66+$1.99 ship, pouch $2.15+$1.99 ship, +~7.5% tax). Net $8.70 / 24.9% @12% promoted (OWNER-ACCEPTED velocity play at market avg), ~32.9% @4% mature. 5 EPS imgs (hero+value+3 raw). Built by kayak_deck_bag_kit_apply.py. Video kayak_deck_bag_branded.mp4 = HYBRID (reused Cruise pouch clip + KB deck-bag stills), attach via Seller Hub. REMIND owner: enroll 158124606956 in Promoted General @ 12%.",
-      "tiers": [
-        {
-          "tier": "Single Bundle",
-          "price": "34.99",
-          "landed": 16.97,
-          "costBeforeTax": 15.79,
-          "skus": [
-            "KIT-kayak-deck-bag"
-          ],
-          "offers": [
-            "217606946011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: two carts, each under $10: 9.66 + 1.99 and 2.15 + 1.99 (cartRule)."
-    },
-    {
       "key": "scuba-mesh-gear-bag-kit",
       "itemId": "158125441569",
       "title": "Large Mesh Scuba Diving Duffle Bag Snorkeling Gear + Phone Pouch + Anti-Fog Kit",
@@ -225,29 +125,6 @@
       ],
       "promotedPct": 0.12,
       "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: one cart 13.63, free ship IF all 3 pool (cartRule: planned, not cart-verified; an item that does not pool adds ~1.99)."
-    },
-    {
-      "key": "surf-changing-mat-kit",
-      "itemId": "158128630249",
-      "title": "Surf Wetsuit Changing Mat Waterproof Carry Bag + Floating Phone Pouch Kit",
-      "groupKey": "",
-      "_note": "LIVE 2026-07-28 (offer 218495412011). NEW single-SKU 2-piece SURF/DIVE CHANGING bundle: 70cm waterproof-lined wetsuit changing mat that drawstrings into a carry bag (Blue Camo) + floating waterproof phone pouch (reused Cruise component). Category 87089 (reused proven Beach/Adventure/Kayak leaf). Persona = surfer/open-water swimmer/triathlete/diver at the changing moment. Landed 11.15 (ONE pooled Choice cart, both Choice: mat $7.52 + pouch $2.15, clears $10 US free-ship, +~7.5% tax). Net $7.07 / 28.3% @12% promoted, ~36.3% @4% mature. Owns THE CHANGING MOMENT - distinct from Beach Dry / Adventure Dry Bag / Kayak Deck Bag / Scuba Mesh Gear Bag. 5 EPS imgs (hero+value+3 raw). Built by surf_changing_mat_kit_apply.py. Video = own-photo SHOWCASE (strip-safe). REMIND owner: enroll Promoted General @ 12% + volume pricing + attach video via Seller Hub. RECONFIRM cart pooling at first order.",
-      "tiers": [
-        {
-          "tier": "Single Bundle",
-          "price": "24.99",
-          "landed": 11.15,
-          "costBeforeTax": 10.15,
-          "skus": [
-            "KIT-surf-changing-mat"
-          ],
-          "offers": [
-            "218495412011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: ~10.15 at the US-ship price, free ship (cartRule); if the cart lands under $10 it is 9.67 + 1.99 = 11.66."
     },
     {
       "key": "remote-organizer-4",

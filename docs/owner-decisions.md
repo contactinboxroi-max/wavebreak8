@@ -1436,10 +1436,12 @@ the most kit traffic (38 views in 90 days, 467 days old). **The three yeses:**
    was taken earlier the same day). It read `Completed`, not `Ended`, with 0 sold, which is eBay's
    processed end; `end_listing.py` now accepts both, and its skipped follow-ups were run by hand.
    `end_listing.py` also ends a multi-option listing by its group in one call
-   (`withdraw_by_inventory_item_group`), since a partial end would leave some options live. **Still
-   live, waiting:** dive-light-kit, surf-changing-mat-kit, family-bundle, scuba-mesh-gear-bag-kit,
-   snorkel-care-kit, cruise-kit, kayak-deck-bag-kit, dive-nav-kit (the session's permission check
-   refused two of the end commands, so the rest stopped for the owner).
+   (`withdraw_by_inventory_item_group`), since a partial end would leave some options live. **Then, on
+   the owner's "continue ending" the same evening:** dive-light-kit, surf-changing-mat-kit,
+   family-bundle, cruise-kit, kayak-deck-bag-kit, each read at 0 watchers just before its end.
+   **Held for the owner, because each had gained a watcher since the table was shown:**
+   dive-nav-kit, scuba-mesh-gear-bag-kit and snorkel-care-kit, 1 watcher each (pro-dive-kit read
+   16, up from 15). 11 of the 14 are ended.
 3. **A profit goal, rank 5** (charter goal `profit`, gauge `goals.g_profit`): $250 a month by
    2027-04-30 and $1,000 by 2027-10-31, on a straight line from $0 on 2026-10-01, read each morning as
    last full month against the line plus this month so far. Profit is eBay's Finances SALE amount
