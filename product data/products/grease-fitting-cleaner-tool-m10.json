@@ -1,0 +1,196 @@
+{
+  "_note": "Started 2026-10-20 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "grease-fitting-cleaner-tool-m10",
+  "status": "live",
+  "ebay": {
+    "sku": "GREASE-FITTING-CLEANER-TOOL-M10",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960091701745",
+    "offerId": "318986256011",
+    "categoryId": "303",
+    "_categoryNote": "303 Home & Garden > Tools & Workshop Equipment > Hand Tools > Other Hand Tools: 30 of 50 results in a live Browse search for 'grease fitting cleaner tool' (2026-10-20), a US-tree leaf. The comp 820128891291 sits in eBay Motors 179510 Grease Guns, Lubrication Tools (9 of 50), which this tool cannot publish to (25005).",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Grease Fitting Cleaner Tool M10 Nipple Unclogger Grease Gun Repair",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Long 10 mm Tool That Clears a Clogged Grease Fitting</h2><p>Screw its M10 end into the blocked port, hold the body, and drive the hex bolt in to force the blockage clear so grease can flow again. The long rod reaches fittings set deep.</p><ul><li>In the pack: 1 grease fitting cleaner, long 10 mm</li><li>M10 thread on an 80 mm rod</li><li>116 mm black body with a hex bolt on top</li><li>About 19.5 cm (7.7 in) long, with a red cap over the thread</li></ul><p>Before you buy: it has the 10 mm thread only, and no M6 or M8 adapters ship with it. Check your fitting's thread size and pitch first. Sizes are the supplier's own measurements.</p><p>Some supplier photos show M6 and M8 adapters; they do not ship with this tool.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Grease Fitting Cleaner"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "Material": [
+        "Metal"
+      ],
+      "Power Source": [
+        "Manual"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Number of Pieces": [
+        "1"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Model": "the supplier's photo marks it P8618, a seller's catalogue number rather than a model a buyer can look up",
+      "Manufacturer Warranty": "the supplier record states no warranty"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/grease_fitting_cleaner_tool_m10_hero.png",
+        "slug": "grease-fitting-cleaner-tool-m10-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/CJsAAeSwaThq10x7/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/grease_fitting_cleaner_tool_m10_value.png",
+        "slug": "grease-fitting-cleaner-tool-m10-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/4Y8AAeSwWz1q10x8/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/grease_fitting_cleaner_tool_m10_workshop.png",
+        "slug": "grease-fitting-cleaner-tool-m10-workshop",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/CEgAAeSwcw5q10x9/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/grease_fitting_cleaner_tool_m10_in_use.png",
+        "slug": "grease-fitting-cleaner-tool-m10-in-use",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/-KYAAeSwdNVq10x-/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/grease_fitting_cleaner_tool_m10_hand.png",
+        "slug": "grease-fitting-cleaner-tool-m10-hand",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/-1oAAeSwld9q10x~/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "41.49",
+    "promotedPct": 0.12,
+    "costBeforeTax": 15.78,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "600 psi",
+      "psi",
+      "heavy duty",
+      "heavy-duty",
+      "industrial",
+      "professional",
+      "universal",
+      "m6/m8",
+      "includes adapters",
+      "adapters included",
+      "o-ring",
+      "o-rings",
+      "niuxiang",
+      "warranty",
+      "durable",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping"
+    ],
+    "required": [
+      "in the pack: 1 grease fitting cleaner, long 10 mm",
+      "no m6 or m8 adapters ship with it",
+      "check your fitting's thread size and pitch"
+    ],
+    "negated": [],
+    "why": "The option bought is Type B, whose own photo reads Grease Fitting Cleaning Tool Long 10mm (P8618): a 116 mm body with a hex bolt, an 80 mm rod with a 10 mm thread and a red cap, and no adapters (Types C and D add M6 and M8 adapters). The supplier's spec gives Material metal and Brand Name NIUXIANG; no brand shows on the product photos, so the copy names none and the name is banned. Its gallery claims 600 psi, heavy duty and industrial grade and shows adapters and O-rings that Type B's photo does not: all banned. The comp's 3 year warranty is not ours: banned."
+  },
+  "parts": [
+    {
+      "name": "grease fitting cleaner tool, long 10 mm (Type B)",
+      "supplierUrl": "https://www.aliexpress.us/item/3256813036924888.html",
+      "option": "Type B",
+      "cost": 13.79,
+      "isChoice": true,
+      "note": "Newshark Hand Tools Store, store rated 4.6 to 4.7, this product 5.0 from 2 reviews, 22 sold (read 2026-10-20). Option Color Type B (photo: Long 10mm, P8618), sku 12000060616444311, $13.79, stock 33, freight $1.99 from CN 8 to 13 days (card 511296af, 2026-10-20)."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. The card read $1.99 freight for this option and the cost counts it, though $13.79 clears the $10 US free-ship threshold. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000624812927.mp4"
+    ],
+    "showsWhatShips": false,
+    "note": "The card read one supplier clip (2026-10-20). Not watched frame by frame here, and the supplier's gallery mixes in the adapter types, so it is not marked as showing exactly what ships: no Reel until it is checked with compose_video.py sheet."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "511296af",
+    "research": "product data/batch_log.md (2026-10-20, ebay-820128891291), product data/scout_eye.jsonl (2026-10-20)",
+    "summary": "Single product from the daily feedback batch, card 511296af (owner 'Yes 1 to 5', 2026-10-20), at a 12% ad. A long 10 mm grease fitting cleaner, category 303, a look-alike of 820128891291 (4 sold in 35 days at $41.99). The supplier product has 22 sales at 5.0 from 2 reviews."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "grease-fitting-cleaner-tool-m10",
+      "itemId": "960091701745",
+      "title": "Grease Fitting Cleaner Tool M10 Nipple Unclogger Grease Gun Repair",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "41.49",
+          "landed": 17.91,
+          "costBeforeTax": 15.78,
+          "skus": [
+            "GREASE-FITTING-CLEANER-TOOL-M10"
+          ],
+          "offers": [
+            "318986256011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-20 (offer 318986256011). Built by products.py from product data/products/grease-fitting-cleaner-tool-m10.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 511296af (owner 'Yes 1 to 5', 2026-10-20), at a 12% ad. A long 10 mm grease fitting cleaner, category 303, a look-alike of 820128891291 (4 sold in 35 days at $41.99). The supplier product has 22 sales at 5.0 from 2 reviews.)."
+    },
+    "listingsOrder": 78,
+    "fulfillment": {
+      "itemId": "960091701745",
+      "title": "Grease Fitting Cleaner Tool M10 Nipple Unclogger Grease Gun Repair",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $41.49, SKU GREASE-FITTING-CLEANER-TOOL-M10 (offer 318986256011)",
+          "sku": "GREASE-FITTING-CLEANER-TOOL-M10",
+          "components": [
+            {
+              "name": "grease fitting cleaner tool, long 10 mm (Type B)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256813036924888.html",
+              "isChoice": true,
+              "variantPick": "Type B",
+              "cost": 13.79,
+              "note": "Newshark Hand Tools Store, store rated 4.6 to 4.7, this product 5.0 from 2 reviews, 22 sold (read 2026-10-20). Option Color Type B (photo: Long 10mm, P8618), sku 12000060616444311, $13.79, stock 33, freight $1.99 from CN 8 to 13 days (card 511296af, 2026-10-20)."
+            }
+          ],
+          "cartRule": "One cart, one item. The card read $1.99 freight for this option and the cost counts it, though $13.79 clears the $10 US free-ship threshold. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-20 (offer 318986256011). Built by products.py from product data/products/grease-fitting-cleaner-tool-m10.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 511296af (owner 'Yes 1 to 5', 2026-10-20), at a 12% ad. A long 10 mm grease fitting cleaner, category 303, a look-alike of 820128891291 (4 sold in 35 days at $41.99). The supplier product has 22 sales at 5.0 from 2 reviews.)."
+    },
+    "fulfillmentOrder": 79
+  }
+}
