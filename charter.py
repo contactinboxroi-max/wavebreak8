@@ -35,7 +35,7 @@ PATH = HERE / "product data" / "autonomy" / "charter.json"
 
 DIALS = ("auto", "batch", "ask", "never")
 OWNER_ONLY = ("PURCHASE", "TERMS", "CREDENTIAL", "ACCOUNT")
-GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation", "pin_metrics", "meta_metrics")
+GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation", "pin_metrics", "meta_metrics", "profit")
 # The fields of a goal's `work`, by gauge, and what each must be.
 WORK = {"orders": {"pay_within_hours": "count"},
         "sales": {"checked_per_day": "count", "pass_rate_days": "count", "pass_rate_floor": "share"},
@@ -85,7 +85,8 @@ def check(c):
                 "manual_read": ("obligation", "target", "max_age_days"),
                 "obligation": ("obligation",),
                 "pin_metrics": ("targets", "since", "by", "work"),
-                "meta_metrics": ("measure_days", "rule")}.get(g.get("gauge"), ())
+                "meta_metrics": ("measure_days", "rule"),
+                "profit": ("since", "steps")}.get(g.get("gauge"), ())
         for f in need:
             if g.get(f) in (None, ""):
                 out.append(f"goal {gid} ({g['gauge']}) needs {f}")
@@ -299,13 +300,12 @@ def selftest():
 
     real = load()
     want("the real charter loads and obeys its own rules", not check(real))
-    want("the owner's goal order holds: orders, no-loss, sales, standing, readout, pins, meta, amazon",
+    want("the owner's goal order holds: orders, no-loss, sales, standing, profit, pins, meta, amazon",
          [g["id"] for g in goals()] == ["orders-arrive", "no-loss", "feedback-runway",
-                                        "standing", "kits-readout", "pin-attention",
+                                        "standing", "profit", "pin-attention",
                                         "meta-clicks", "amazon-first-sale"])
-    want("the kits freeze holds SOCIAL_POST, so no kit is posted to Meta before 2026-11-15",
-         frozen("pro-dive-kit", "SOCIAL_POST", "2026-11-15") is not None
-         and frozen("pro-dive-kit", "SOCIAL_POST", "2026-11-16") is None)
+    want("the kits freeze is lifted (owner, 2026-10-20), so it no longer holds pro-dive-kit",
+         frozen("pro-dive-kit", "LISTING", "2026-10-20") is None)
 
     bad = json.loads(json.dumps(real))
     bad["dials"]["PURCHASE"]["dial"] = "auto"
@@ -332,12 +332,21 @@ def selftest():
     next(g for g in bad["goals"] if g["id"] == "pin-attention")["work"]["pins_per_day"] = 2.5
     want("half a pin a day is refused", any("pins_per_day" in p for p in check(bad)))
 
-    want("a kit is still frozen for COPY on 2026-10-17 (owner, 2026-09-29)",
-         frozen("cruise-kit", "COPY", "2026-10-17") is not None)
-    want("the kit freeze ends after 2026-11-15",
-         frozen("cruise-kit", "COPY", "2026-11-16") is None)
-    want("a freeze does not touch FULFILMENT", frozen("cruise-kit", "FULFILMENT", "2026-10-01") is None)
-    want("a new product is not in the kit freeze", frozen("remote-organizer-4", "COPY", "2026-10-01") is None)
+    # The real charter holds no freeze since 2026-10-20, so these read a test freeze.
+    fake = json.loads(json.dumps(real))
+    fake["freezes"] = [{"id": "test", "plain": "test", "keys": ["cruise-kit"], "classes": ["COPY"],
+                        "until": "2026-11-15", "source": "test"}]
+    saved = globals()["load"]
+    globals()["load"] = lambda: fake
+    try:
+        want("a listing is frozen for COPY up to its end date",
+             frozen("cruise-kit", "COPY", "2026-10-17") is not None)
+        want("a freeze ends after its end date", frozen("cruise-kit", "COPY", "2026-11-16") is None)
+        want("a freeze does not touch FULFILMENT", frozen("cruise-kit", "FULFILMENT", "2026-10-01") is None)
+        want("a listing outside the freeze is not frozen",
+             frozen("remote-organizer-4", "COPY", "2026-10-01") is None)
+    finally:
+        globals()["load"] = saved
 
     want("MEDIA reads auto inside its window", dial("MEDIA", "2026-10-01")[0] == "auto")
     # The day after MEDIA's own `until`, read from the charter: the owner moves that date.

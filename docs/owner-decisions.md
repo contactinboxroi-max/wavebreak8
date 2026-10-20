@@ -1414,3 +1414,35 @@ of the 7 has the fault, so their planned fix and T3's comparison group stay exac
 Seen on the same sheet and NOT acted on, because it is a separate question: a few first photos carry
 words or signs (the curtain lights' "What arrives" card and the door stopper's "Black", both inside a
 fix being measured; "OR" on the mop holder and fishing pliers; a "+" on the windshield wand).
+
+## 2026-10-20: the kits freeze lifted, 14 kits to end, pro-dive kept, and a profit goal (owner: "Yes 1 to 3")
+The owner asked whether the system's main assumptions raise or lower the odds of making money.
+Claude's read: the product and account rules help (singles over bundles, the $3 floor, the photo match,
+China and Hong Kong sources), but no goal measured money: six of eight read on track while 30 days
+made $66.58 in sales and about $16.81 estimated profit. The owner then answered Claude's questions:
+$250 profit a month by April 2027 and $1,000 a month by October 2027, flexible; costs are the $20 a
+month Claude plan, already paid, and about 1.5 hours a day; the 3 orders cost what the records say;
+money up front only once products are proven; sales matter more than the badge; no special supplier
+access yet, open to looking; and nothing kept the kits frozen, "Let's make the decision now".
+The kits, read 2026-10-20: no kit sold in 90 days; only pro-dive-kit had watchers (15), and it had
+the most kit traffic (38 views in 90 days, 467 days old). **The three yeses:**
+1. **The `kits-frozen` freeze is removed from the charter** (it ran to 2026-11-15). Goal 5, the kit
+   verdict, is decided and retired. pro-dive-kit now follows the ordinary dials. Goal 7's own line
+   "No kit posts until 2026-11-15" is unchanged.
+2. **End 14 kits, one at a time; keep pro-dive-kit live and unchanged.** Each end is a LISTING card
+   approved with the owner's "Yes 1 to 3". Ended 2026-10-20 and read back on GetItem: swim-buoy-kit,
+   pool-swim-kit, beach-dry-set-v4, kids-snorkel-set, adventure-drybag-kit, fishing-tool-kit.
+   **fishing-tool-kit had 1 watcher at the end, where the table shown to the owner said 0** (that read
+   was taken earlier the same day). It read `Completed`, not `Ended`, with 0 sold, which is eBay's
+   processed end; `end_listing.py` now accepts both, and its skipped follow-ups were run by hand.
+   `end_listing.py` also ends a multi-option listing by its group in one call
+   (`withdraw_by_inventory_item_group`), since a partial end would leave some options live. **Still
+   live, waiting:** dive-light-kit, surf-changing-mat-kit, family-bundle, scuba-mesh-gear-bag-kit,
+   snorkel-care-kit, cruise-kit, kayak-deck-bag-kit, dive-nav-kit (the session's permission check
+   refused two of the end commands, so the rest stopped for the owner).
+3. **A profit goal, rank 5** (charter goal `profit`, gauge `goals.g_profit`): $250 a month by
+   2027-04-30 and $1,000 by 2027-10-31, on a straight line from $0 on 2026-10-01, read each morning as
+   last full month against the line plus this month so far. Profit is eBay's Finances SALE amount
+   (after its fees), minus its AD_FEE charges, minus the product record's landed cost for what sold;
+   the cost is the record's, because no AliExpress receipt amount is stored. October to the day:
+   $12.74. Review each quarter (`review_on` 2027-01-20). Goal 3 (20 sales) is unchanged.

@@ -715,6 +715,14 @@ def selftest():
         if "dial" not in d.reason:
             print(f"  FAIL: wrong reason for the ask dial: {d.reason}")
             ok = False
+        # The real charter holds no freeze since 2026-10-20 (owner), so the freeze checks below
+        # read a copy of it, real dials unchanged, with one test freeze added.
+        fz = json.loads(charter.PATH.read_text(encoding="utf-8"))
+        fz["freezes"] = [{"id": "test", "plain": "test", "keys": ["cruise-kit", "dive-nav-kit"],
+                          "classes": ["COPY", "MEDIA", "LISTING"], "until": "2026-11-15",
+                          "source": "test"}]
+        (Path(td) / "frozen.json").write_text(json.dumps(fz), encoding="utf-8")
+        os.environ["WAVEBREAK_CHARTER"] = str(Path(td) / "frozen.json")
         os.environ["WAVEBREAK_FAKE_TODAY"] = "2026-10-01"
         check("a frozen kit is refused for COPY inside the freeze",
               authorize("COPY", "cruise-kit", action="x", reversal="u"), False)
@@ -729,6 +737,7 @@ def selftest():
               authorize("MEDIA", "remote-organizer-4", action="x", reversal="u"), True)
         check("the MEDIA dial still loses to the kit freeze",
               authorize("MEDIA", "dive-nav-kit", action="x", reversal="u"), False)
+        os.environ.pop("WAVEBREAK_CHARTER", None)
         # The day after MEDIA's own `until`, read from the charter: the owner moves that date.
         os.environ["WAVEBREAK_FAKE_TODAY"] = (dt.date.fromisoformat(
             charter.load()["dials"]["MEDIA"]["until"]) + dt.timedelta(days=1)).isoformat()

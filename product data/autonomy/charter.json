@@ -54,16 +54,17 @@
    "review_on": "2026-12-31"
   },
   {
-   "id": "kits-readout",
+   "id": "profit",
    "rank": 5,
-   "name": "The kit verdict (called early: pivot)",
-   "plain": "The kit verdict is called early, 2026-09-26: pivot. The 16 kits (15 since the ski bag was ended for a dead supplier, owner 2026-10-15) stay live and untouched until 2026-11-15, when the owner decides their future in one reply. The confirmation pull still runs on 2026-10-16.",
-   "gauge": "obligation",
-   "obligation": "pivot-readout-2026-10-16",
-   "why": "The owner called it early on the evidence in hand. The freeze, dive-nav position 0 and the 10-16 pull all stay: the pull now confirms the call or is a surprise, and the open delivery question (did fixing the promise produce clicks) is still worth an answer.",
-   "playbook": "product data/autonomy/calendar.json (pivot-readout-2026-10-16, its 'then')",
-   "source": "owner, chat 2026-09-26 (early call of the 2026-09-16 decision rule); docs/owner-decisions.md SIXTH amendment, 2026-09-26; kits untouched to 2026-11-15: FOURTEENTH amendment, owner 'Yes all', 2026-09-29",
-   "review_on": "2026-11-15"
+   "name": "Profit: $250 a month by 2027-04-30, $1,000 a month by 2027-10-31",
+   "plain": "The store makes $250 profit a month by 2027-04-30 and $1,000 a month by 2027-10-31, on a straight line from $0 on 2026-10-01. Profit for a month is what eBay paid on that month's sales after its own fees, minus its ad fees, minus the product record's cost for what sold. Each morning the daily check shows the last full month against the line, and this month so far. The targets are flexible (owner) and reviewed each quarter.",
+   "gauge": "profit",
+   "since": "2026-10-01",
+   "steps": [{"by": "2027-04-30", "usd": 250}, {"by": "2027-10-31", "usd": 1000}],
+   "why": "None of the other goals measured money: on 2026-10-20 six of eight read on track while 30 days made about $16.81 estimated profit. The cost side is the product record's landed cost, not the AliExpress receipt, because no receipt amount is stored; the owner confirmed on 2026-10-20 that the 3 orders cost what the records say. The owner's own costs (the Claude plan, $20 a month, and about 1.5 hours a day) are not subtracted.",
+   "playbook": "docs/owner-decisions.md, 2026-10-20 entry",
+   "source": "owner, chat 2026-10-20 ('$250 a month by April 2027 and $1000 a month by October 2027. Flexible.', then 'Yes 1 to 3'). It takes rank 5 from the kit verdict, which the owner decided the same day.",
+   "review_on": "2027-01-20"
   },
   {
    "id": "pin-attention",
@@ -189,32 +190,7 @@
    "review_on": "2026-11-15"
   }
  },
- "freezes": [
-  {
-   "id": "kits-frozen",
-   "plain": "The 15 kits (the ski bag left the freeze on 2026-10-15 to be ended for a dead supplier): no copy, price, gallery, title or bid change, no end or republish, no Facebook, Instagram or new Pinterest post about them, and no Amazon listing of them. They stay live, so a sale on one still counts. On 2026-11-15 the owner decides their future in one reply.",
-   "keys": [
-    "pro-dive-kit",
-    "snorkel-care-kit",
-    "kids-snorkel-set",
-    "family-bundle",
-    "beach-dry-set-v4",
-    "dive-nav-kit",
-    "cruise-kit",
-    "pool-swim-kit",
-    "adventure-drybag-kit",
-    "swim-buoy-kit",
-    "dive-light-kit",
-    "kayak-deck-bag-kit",
-    "scuba-mesh-gear-bag-kit",
-    "surf-changing-mat-kit",
-    "fishing-tool-kit"
-   ],
-   "classes": ["COPY", "PRICING", "PROMO", "MEDIA", "LISTING", "SOCIAL_POST", "AMAZON"],
-   "until": "2026-11-15",
-   "source": "docs/owner-decisions.md, the 2026-09-16 freeze as restated in its FOURTH amendment, 2026-09-23; SOCIAL_POST added by the EIGHTH amendment, 2026-09-28; extended from 2026-10-16 to 2026-11-15 by the FOURTEENTH amendment, owner 'Yes all', 2026-09-29 (it also covers dive-nav position 0, so that listing's separate freeze, due to end 2026-10-16, was removed); AMAZON added by owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries); ski-snowboard-travel-kit removed so it could be ended (its strap supplier cannot ship to the US, no backup), owner \"yes 1\", chat 2026-10-15"
-  }
- ],
+ "freezes": [],
  "dials": {
   "PRICING": {"dial": "ask", "plain": "Change a live listing's price or volume-pricing tiers.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-11-15"},
   "VOLUME_JOIN": {"dial": "auto", "plain": "Add a live listing to the existing buy-more-save-more volume discount, without a yes, when the volume guard passes it (at 10% off for 3, each unit still nets at least $0.50 and the order nets at least as much as one sale, for a buyer at the highest US tax). Joining only: never removing a listing, never changing the discount's tiers, never any other price. Reported after it runs. A freeze on PRICING still wins.", "source": "owner, chat 2026-10-02: \"it seems unnecessary for me to 'yes' volume listings. make it automatic\"", "review_on": "2026-11-15"},

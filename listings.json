@@ -81,34 +81,6 @@
       "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: items 2.13 + 2.25 + 3.69 = 8.07, under $10 so + 1.99 ship (component notes)."
     },
     {
-      "key": "kids-snorkel-set",
-      "itemId": "158091394019",
-      "title": "Kids Snorkel Set Diving Mask Dry Snorkel Anti-Fog Boys Girls Youth Swim Goggles",
-      "groupKey": "kids-snorkel-set-grp",
-      "tiers": [
-        {
-          "tier": "By Color",
-          "price": "19.99",
-          "landed": 7.36,
-          "costBeforeTax": 6.88,
-          "skus": [
-            "kids-snorkel-v01",
-            "kids-snorkel-v02",
-            "kids-snorkel-v03",
-            "kids-snorkel-v04"
-          ],
-          "offers": [
-            "209403447011",
-            "209403471011",
-            "209403491011",
-            "209403508011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: item 4.94 - 0.05 + 1.99 ship (component note, confirmed 2026-07-17)."
-    },
-    {
       "key": "family-bundle",
       "itemId": "158092139802",
       "title": "Family Snorkel Set Bundle Adult Kids 2 Pack Diving Mask Dry Snorkel GoPro Mount",
@@ -138,53 +110,6 @@
       ],
       "promotedPct": 0.12,
       "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: adult set 28.40 before tax (same supplier item as pro-dive) + kids set 4.89 before tax (same item as kids-snorkel-set), one cart over $10, free ship."
-    },
-    {
-      "key": "beach-dry-set-v4",
-      "itemId": "158144213253",
-      "title": "Waterproof Beach Dry Set Roll-Top Bag + Floating Phone Pouch + Waist Pack Kayak",
-      "groupKey": "beach-dry-set-v4-grp",
-      "_note": "v4 LIVE 2026-08-02. REPLACED v3 (ItemID 158106701694 / offer 212826159011 withdrawn same run). FIRST multi-variation Beach: SIZE-ONLY, 3 SKUs (Capacity 6L/12L/24L), colour is the v5 idea. Category 87089, variations confirmed 2026-08-02 by _probe_87089_vars.py (GetItem tally of 30 live comps: 28 in-cat, 21 with <Variations>) because GetCategoryFeatures is Akamai-blocked on this account. 6 EPS imgs (hero+workflow+sizes+3 raw), a NEW set: v3's gallery could not be reused because layer 3 physically changed from a pink card pouch to a black PVC waist pack. Built by beach_dry_kit_v4_apply.py. TWO reasons v4 exists: (1) v3 was the worst-performing kit of its age cohort (7 impressions / 0 views at 10 days), an invisibility problem, and size is the axis buyers actually type; (2) the v3 BOM BROKE, 2 of 3 components unbuyable on the 2026-08-02 re-read. LANDED IS NOT MONOTONIC: 24L lands CHEAPER than 12L because the bigger bag tips the Choice cart over the $10 US free-ship line, so 24L is the fattest tier and the one to push. 12L beats v3 on margin (28.4% vs 26.9%) at a dollar LOWER price. No video.",
-      "tiers": [
-        {
-          "tier": "6L",
-          "price": "23.99",
-          "landed": 11.09,
-          "costBeforeTax": 10.39,
-          "skus": [
-            "KIT-beach4-6l"
-          ],
-          "offers": [
-            "221997134011"
-          ]
-        },
-        {
-          "tier": "12L",
-          "price": "26.99",
-          "landed": 12.05,
-          "costBeforeTax": 11.28,
-          "skus": [
-            "KIT-beach4-12l"
-          ],
-          "offers": [
-            "221997141011"
-          ]
-        },
-        {
-          "tier": "24L",
-          "price": "29.99",
-          "landed": 10.88,
-          "costBeforeTax": 10.05,
-          "skus": [
-            "KIT-beach4-24l"
-          ],
-          "offers": [
-            "221997163011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: items 3.48/4.37/5.13 + 2.06 + 2.86; 6L and 12L are under $10 so + 1.99 ship, 24L ($10.05) ships free (product note)."
     },
     {
       "key": "dive-nav-kit",
@@ -231,75 +156,6 @@
       ],
       "promotedPct": 0.12,
       "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: planned subtotal 12.57 of 5 parts, over $10, free ship (tier note). Pooling across sellers not yet cart-verified for the replacement wallet."
-    },
-    {
-      "key": "pool-swim-kit",
-      "itemId": "158119731817",
-      "title": "Swim Training Kit Anti-Fog Goggles Silicone Cap Ear Plugs Nose Clip Mesh Bag",
-      "groupKey": "",
-      "_note": "LIVE 2026-07-26 (offer 216545555011). NEW single-SKU 4-piece counter-seasonal indoor-pool/lap-swim bundle: anti-fog mirrored goggles + silicone swim cap + ear plugs & nose clip set (w/ case) + quick-dry drawstring mesh gear bag. Category 74051 (Swimming > Goggles), validated via GetItem on 8 comparables. 6 EPS imgs (hero+value+4 raw). Built by pool_swim_kit_apply.py. Landed 14.28 (BOM subtotal $13.28 US-ship Choice + ~7.5% tax; free ship >$10). THIN margin ~15.8% @12% / 23.8% @4% mature. Promoted @12% LIVE (campaign 92119803014). Video live 2026-07-26.",
-      "tiers": [
-        {
-          "tier": "Single Bundle",
-          "price": "24.99",
-          "landed": 14.28,
-          "costBeforeTax": 13.28,
-          "skus": [
-            "KIT-pool-swim-kit"
-          ],
-          "offers": [
-            "216545555011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: subtotal 13.28, free ship (product note)."
-    },
-    {
-      "key": "adventure-drybag-kit",
-      "itemId": "158121294734",
-      "title": "Waterproof Dry Bag Set 20L + 5 Nesting Floating Phone Pouch Kayak Ski Snowboard",
-      "groupKey": "",
-      "_note": "LIVE 2026-07-26 (offer 216897180011). NEW single-SKU 3-piece OUTDOOR dry-bag SYSTEM: heavy-duty 20L roll-top main bag + 5PC nesting dry bag set (2/5/10/15/20L) + IPX8 floating phone pouch. Category 87089 (reused proven leaf from Beach Dry Set v3, not gated). DISTINCT from Beach (outdoor kayak/fishing/camping vs beach/valuables) - do NOT cannibalize Beach's live traffic + Aug-4 CVR window. Landed 16.73 (BOM subtotal $15.56 US-ship Choice: bag $8.95 + nested $4.06 + pouch $2.55, clears $10 free ship ONE cart, + ~7.5% tax). **THE POUCH SUPPLIER WAS REPLACED 2026-09-22 because the original went DEAD; see fulfillment.json. The replacement is $0.56 more, so the margin is $0.56 thinner. THE PUBLISHED GALLERY STILL SHOWS THE DEAD PART'S PHOTO and has NOT been re-rendered or republished.** 5 EPS imgs (hero+value+3 raw). Built by adventure_drybag_kit_apply.py. Main bag = Blue (matches photo). Color aspect Multicolor. Video NOT built (own-composed stills only per moderation lesson - supplier footage gets stripped). Reconfirm to-the-cent landed at first order. **LANDED 16.73 -> 18.64 ON 2026-09-23.** The 5PC set had been costed at $4.06, which is the price of the supplier's 'Only 1pc bag' variant; a real set is $13.46 to $14.11 there. Re-sourced to a cheaper seller of the identical set ($9.23) and the sky-blue 20L to a seller that still has it ($5.62, the old one reads stock 0). Net at $34.99 is ~$6.31 (18.0%). Detail in fulfillment.json. SEPARATE, OPEN: the set's own size chart reads 1.5L to 6L while this listing says 2-20L (docs/listings/KITS.md). **LIVE COPY FIXED 2026-09-23 (owner go, third freeze override):** description and gallery [0] [1] [3] now state the set's real sizes and show the one mixed set that ships. adventure_size_fix.py, journal 6f0d9b1600f6.",
-      "tiers": [
-        {
-          "tier": "Single Bundle",
-          "price": "34.99",
-          "landed": 18.64,
-          "costBeforeTax": 17.34,
-          "skus": [
-            "KIT-adv-drybag"
-          ],
-          "offers": [
-            "216897180011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: planned subtotal 17.34 (5.62 + 9.23 + 2.49), free ship (tier note, re-sourced 2026-09-23)."
-    },
-    {
-      "key": "swim-buoy-kit",
-      "itemId": "158124328784",
-      "title": "Open Water Swim Buoy Tow Float Dry Bag + Floating Phone Pouch + Whistle Kit",
-      "groupKey": "",
-      "_note": "LIVE 2026-07-27 (offer 217562603011). NEW single-SKU 3-piece OPEN-WATER SWIM SAFETY bundle: hi-vis orange tow buoy w/ dry compartment + waist belt + floating phone pouch (reused Cruise component) + emergency whistle. Category 79801 (Swimming > Inflatable Floats & Tubes, breadcrumb-confirmed on comparable sold listing). DATA-DECIDED over 5 candidates on Terapeak (26 sellers low-comp, avg sold ~$24.75). Persona = open-water swimmer/triathlete, hi-vis orange, one-size buoy (no fit-return risk). Landed 13.36 (BOM subtotal $12.43 US-ship Choice: buoy 8.73 + pouch 2.18 + whistle 1.52, clears $10 free ship ONE cart, + ~7.5% tax). Net $8.58 / 28.6% @12% promoted, ~36.6% @4% mature. 5 EPS imgs (hero+value+3 raw). Built by swim_buoy_kit_apply.py. Video swim_buoy_branded.mp4 = own-composed stills (strip-safe), attach via Seller Hub. REMIND owner: enroll 158124328784 in Promoted General @ 12%.",
-      "tiers": [
-        {
-          "tier": "Single Bundle",
-          "price": "29.99",
-          "landed": 15.57,
-          "costBeforeTax": 14.48,
-          "skus": [
-            "KIT-swim-buoy"
-          ],
-          "offers": [
-            "217562603011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-28 after the buoy re-source (owner yes): subtotal 14.48 (buoy 10.78 + pouch 2.18 + whistle 1.52), landed 15.57 at the same ~7.5% tax. Free ship: the new buoy's freight read shows a $10.00 free-shipping threshold, which it clears alone. Was 12.43 / 13.36 on the old buoy 3256807159301515."
     },
     {
       "key": "dive-light-kit",
@@ -392,29 +248,6 @@
       ],
       "promotedPct": 0.12,
       "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: ~10.15 at the US-ship price, free ship (cartRule); if the cart lands under $10 it is 9.67 + 1.99 = 11.66."
-    },
-    {
-      "key": "fishing-tool-kit",
-      "itemId": "158144109700",
-      "title": "4 Piece Fishing Pliers Kit Lip Gripper Braid Line Scissors Zinger Retractor Set",
-      "groupKey": "",
-      "_note": "LIVE 2026-08-01 (offer 221971246011). NEW single-SKU 4-piece ANGLER HAND-TOOL kit: stainless pliers + 304 stainless folding lip gripper + U-shape braid scissors + zinger retractor. COUNT IS 4 AND WAS CORRECTED DOWN FROM 6 ON 2026-07-31: the supplier title claims a sheath and lanyard, the gallery shows neither, so neither is advertised. Category 179997 (Fishing > Fishing Equipment > Pliers & Hook Removers), FIRST listing in this tree for the account. Persona = shore/bank/pier/kayak angler. Landed 11.59 (ONE pooled Choice cart, all four Choice, subtotal $10.78 clears $10 US free-ship, +~7.5% tax). PRICED $24.99, a deliberate velocity play 17% under the $30.14 comp avg. Net $6.63 / 26.5% @12% promoted, ~34.5% @4% mature. Downside no-pool 22.0% is the floor; do NOT reprice below $24.99. First FISHING listing in the store; cross-links the Kayak Deck Bag Kit 158124606956 (kayak anglers) without cannibalizing it. Built by fishing_tool_kit_apply.py. Video = own-photo SHOWCASE (strip-safe). REMIND owner: enroll Promoted General @ 12% + volume pricing + attach video via Seller Hub. RECONFIRM cart pooling at first order (only $0.78 of headroom over the threshold). PUBLISHED CLEAN on the FIRST commit: no 25019, so the Fishing tree is NOT gated for this account, and no 25002, so cat 179997 genuinely has no required item specifics beyond what we sent. Both were open risks on the build. GALLERY IS 100% OWN-COMPOSED (6 EPS PNGs, zero raw supplier mirrors), a deliberate break from every prior kit forced by the image-integrity audit. NO packageWeightAndSize (FLAT_RATE free ship -> 25101).",
-      "tiers": [
-        {
-          "tier": "Single Bundle",
-          "price": "24.99",
-          "landed": 11.59,
-          "costBeforeTax": 10.78,
-          "skus": [
-            "KIT-fishing-tool-kit"
-          ],
-          "offers": [
-            "221971246011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: subtotal 10.78, free ship by $0.78 (cartRule); under $10 it would add ~1.99."
     },
     {
       "key": "remote-organizer-4",

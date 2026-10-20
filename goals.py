@@ -251,6 +251,71 @@ def g_sales(goal, today):
     return worst(state, work_state), f"{words}. {work_words}"
 
 
+def ramp(steps, since, day):
+    """Dollars a month the goal asks for at `day`: a straight line from $0 at `since` through each
+    step ({"by": date, "usd": n}), flat after the last one."""
+    x0, y0 = since, 0.0
+    for s in steps:
+        x1, y1 = dt.date.fromisoformat(s["by"]), float(s["usd"])
+        if day <= x1:
+            return y0 + (y1 - y0) * max((day - x0).days, 0) / max((x1 - x0).days, 1)
+        x0, y0 = x1, y1
+    return y0
+
+
+def month_profit(tok, now):
+    """{"YYYY-MM": dollars}: what eBay paid on each sale after its own fees (Finances SALE amount),
+    minus its ad fees, minus the product record's landed cost for what sold. The cost is the
+    record's, not the AliExpress receipt, which nothing here stores. A sale the record cannot
+    price raises, so the month is never quietly short of a cost."""
+    import requests
+    import list as L
+    import scorecard as SC
+    reg = {l["itemId"]: l for l in json.loads((HERE / "listings.json").read_text())["listings"]}
+    lines = {}
+    for s in SC.sales(tok, now):
+        lines.setdefault(s["order"], []).append(s)
+    out, offset, start = {}, 0, (now - dt.timedelta(days=62)).strftime("%Y-%m-01T00:00:00.000Z")
+    while True:
+        r = requests.get("https://apiz.ebay.com/sell/finances/v1/transaction?limit=200"
+                         f"&offset={offset}&filter=transactionDate:[{start}..{now:%Y-%m-%dT%H:%M:%S.000Z}]",
+                         headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+        r.raise_for_status()
+        j = r.json()
+        for x in j.get("transactions") or []:
+            month, amt = x["transactionDate"][:7], float(x["amount"]["value"])
+            if x["transactionType"] == "SALE":
+                cost = 0.0
+                for s in lines.get(x.get("orderId"), []):
+                    p = SC.profit({**s, "price": 0.0}, reg, 0, 0)   # = -(landed x qty)
+                    if p is None:
+                        raise RuntimeError(f"order {x.get('orderId')}: no landed cost on file")
+                    cost -= p
+                out[month] = out.get(month, 0.0) + amt - cost
+            elif x["transactionType"] == "NON_SALE_CHARGE" and x.get("feeType") == "AD_FEE":
+                out[month] = out.get(month, 0.0) + (amt if x.get("bookingEntry") == "CREDIT" else -amt)
+        offset += 200
+        if offset >= int(j.get("total") or 0):
+            return out
+
+
+def g_profit(goal, today, months=None):
+    """The owner's money goal (2026-10-20): last full month's profit against the ramp."""
+    if months is None:
+        import list as L
+        months = month_profit(L.mint_access_token(), dt.datetime.now(dt.timezone.utc))
+    since = dt.date.fromisoformat(goal["since"])
+    this = today.strftime("%Y-%m")
+    last_end = today.replace(day=1) - dt.timedelta(days=1)
+    words = f"this month so far ${months.get(this, 0.0):.2f}"
+    if last_end < since:
+        return OK, f"{words}; the first full month read is {since:%B %Y}, on {since.replace(day=28) + dt.timedelta(days=4):%Y-%m}-01"
+    got, want = months.get(last_end.strftime("%Y-%m"), 0.0), ramp(goal["steps"], since, last_end)
+    words = f"{last_end:%B} made ${got:.2f} against ${want:.2f} on the way to " + ", then ".join(
+        f"${s['usd']:,} a month by {s['by']}" for s in goal["steps"]) + f"; {words}"
+    return (OK if got >= want else BEHIND), words
+
+
 def g_manual_read(goal, today):
     cal = _calendar()
     ob = (cal or {}).get(goal["obligation"])
@@ -395,7 +460,7 @@ def g_meta_metrics(goal, today, read=None, posted=None, batch=None):
 
 GAUGES = {"orders": g_orders, "no_loss": g_no_loss, "sales": g_sales,
           "manual_read": g_manual_read, "obligation": g_obligation,
-          "pin_metrics": g_pin_metrics, "meta_metrics": g_meta_metrics}
+          "pin_metrics": g_pin_metrics, "meta_metrics": g_meta_metrics, "profit": g_profit}
 
 
 def read(today=None):
@@ -511,6 +576,14 @@ def selftest():
                                                    d(2026, 9, 24))[0] == OK)
     st, words = pace(0, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 10, 10))
     want(f"no sales by 2026-10-10 is behind ({words})", st == BEHIND)
+    steps = [{"by": "2027-04-30", "usd": 250}, {"by": "2027-10-31", "usd": 1000}]
+    pg = {"since": "2026-10-01", "steps": steps}
+    want("the ramp hits each step", round(ramp(steps, d(2026, 10, 1), d(2027, 4, 30))) == 250
+         and round(ramp(steps, d(2026, 10, 1), d(2027, 10, 31))) == 1000
+         and ramp(steps, d(2026, 10, 1), d(2028, 1, 1)) == 1000)
+    want("before the first full month reads ok", g_profit(pg, d(2026, 10, 20), {})[0] == OK)
+    want("$12 in October is behind", g_profit(pg, d(2026, 11, 2), {"2026-10": 12.0})[0] == BEHIND)
+    want("$40 in October is on the ramp", g_profit(pg, d(2026, 11, 2), {"2026-10": 40.0})[0] == OK)
     want("20 sales is met", pace(20, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 10, 1))[0] == OK)
     want("short after the deadline is missed",
          pace(3, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 11, 20))[1].startswith("missed"))

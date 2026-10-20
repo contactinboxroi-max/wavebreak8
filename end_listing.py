@@ -32,6 +32,9 @@ except (AttributeError, OSError):
     pass
 
 HERE = Path(__file__).parent
+# GetItem reads 'Completed' once eBay has finished processing an end (fishing-tool-kit,
+# 2026-10-20, no sale), so both mean ended.
+ENDED = ("Ended", "Completed")
 
 
 def resolve(key, listings):
@@ -61,11 +64,15 @@ def main():
 
     item_id = str(row["itemId"])
     offers = [o for t in row.get("tiers", []) for o in t.get("offers", [])]
-    if len(offers) != 1:
-        sys.exit(f"Stopped: {a.key} has {len(offers)} offers ({offers}). This tool ends "
-                 f"single-offer listings; a multi-variation kit needs every offer "
-                 f"withdrawn and is not safe to do blind.")
-    offer_id = str(offers[0])
+    group = row.get("groupKey")
+    if len(offers) != 1 and not group:
+        sys.exit(f"Stopped: {a.key} has {len(offers)} offers ({offers}) and no groupKey, so "
+                 f"there is no one call that ends the whole listing.")
+    # A multi-variation listing ends as ONE call on its group, never offer by offer (a partial
+    # withdraw would leave a listing with some options gone).
+    withdraw = ("/sell/inventory/v1/offer/withdraw_by_inventory_item_group",
+                {"inventoryItemGroupKey": group, "marketplaceId": "EBAY_US"}) if len(offers) != 1 \
+        else (f"/sell/inventory/v1/offer/{offers[0]}/withdraw", None)
 
     token = L.mint_access_token()
 
@@ -76,17 +83,18 @@ def main():
         sys.exit(f"GetItem failed for {item_id}: {tag(xml, 'LongMessage') or xml[:200]}")
     print(f"key      {a.key}")
     print(f"itemId   {item_id}")
-    print(f"offer    {offer_id}")
+    print(f"offers   {', '.join(map(str, offers))}" + (f"   group {group}" if len(offers) != 1 else ""))
     print(f"title    {tag(xml, 'Title')}")
     print(f"status   {tag(xml, 'ListingStatus')}   watchers {tag(xml, 'WatchCount') or 0}")
 
-    if tag(xml, "ListingStatus") == "Ended":
+    if tag(xml, "ListingStatus") in ENDED:
         print("\nAlready ended. Nothing to do.")
         return
 
     if not a.commit:
-        print(f"\nDRY RUN. Nothing sent. Would POST /sell/inventory/v1/offer/{offer_id}"
-              f"/withdraw, then re-read GetItem to confirm ListingStatus=Ended.")
+        print(f"\nDRY RUN. Nothing sent. Would POST {withdraw[0]}"
+              + (f" {withdraw[1]}" if withdraw[1] else "")
+              + ", then re-read GetItem to confirm ListingStatus=Ended.")
         print("Its promoted ad is removed BY eBay as part of the end. Do NOT run "
               "unpromote.py afterwards.")
         return
@@ -100,7 +108,7 @@ def main():
         sys.exit(f"Not ended: {why}")
     print(f"allowed: {why}")
 
-    ok, resp = L.api("POST", f"/sell/inventory/v1/offer/{offer_id}/withdraw", token)
+    ok, resp = L.api("POST", withdraw[0], token, withdraw[1])
     print(f"\nwithdraw {'OK' if ok else 'FAIL'}")
     if not ok:
         print(f"  {resp}")
@@ -111,7 +119,7 @@ def main():
     status = tag(xml, "ListingStatus")
     print(f"verify: GetItem ListingStatus = {status!r}   EndTime {tag(xml, 'EndTime')!r}")
     tickets.redeem(card["id"])
-    if status != "Ended":
+    if status not in ENDED:
         sys.exit(f"WARN: offer withdrawn but the LISTING reads {status!r}, not Ended. "
                  f"Check Seller Hub before assuming this worked.")
     # Every follow-up (registry rows, volume discount, social posts, diary) in one step.

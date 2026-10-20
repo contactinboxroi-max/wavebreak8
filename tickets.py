@@ -308,8 +308,8 @@ def selftest():
         ch["dials"]["MEDIA"].pop("until", None)
         ch["dials"]["SUPPLIER_ORDER"] = dict(ch["dials"]["SUPPLIER_ORDER"], dial="auto",
                                              after_first_yes=True)
-        ch["freezes"] = [dict(ch["freezes"][0], keys=["frozen-kit"], classes=["MEDIA"],
-                              until="2026-12-31")]
+        ch["freezes"] = [{"id": "test", "plain": "test", "keys": ["frozen-kit"], "classes": ["MEDIA"],
+                          "until": "2026-12-31", "source": "test"}]
         (Path(td) / "charter.json").write_text(json.dumps(ch), encoding="utf-8")
         os.environ["WAVEBREAK_CHARTER"] = str(Path(td) / "charter.json")
         f = dict(price=9.99)

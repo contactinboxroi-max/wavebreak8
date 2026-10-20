@@ -75,7 +75,7 @@ def goal_for(cls, play):
     if play == "PRICING/blocked-thin":
         return "no-loss"
     if play == "COPY/systemic-ctr":
-        return "kits-readout"     # the 2026-10-16 readout IS this investigation
+        return "feedback-runway"  # the kit readout goal was retired 2026-10-20 (owner)
     return "feedback-runway"
 
 
@@ -741,9 +741,14 @@ def selftest():
                            reversal="read-only")], {"plays": {}})
         want("the owner's goal order beats raw priority", order[0].cls == "FULFILMENT")
         os.environ["WAVEBREAK_FAKE_TODAY"] = "2026-10-01"
-        st, why = execute(cand("COPY", "cruise-kit", "1", "COPY/retitle-for-ctr", "retitle",
-                               "r", 70, AGENT, reversal="u"), False, 30)
-        want("a frozen kit drops out of the plan as FROZEN", st == "FROZEN")
+        saved_frozen = charter.frozen    # no real freeze since 2026-10-20, so a test one
+        charter.frozen = lambda key, cls, today=None: {"id": "test", "until": "2026-11-15"} if key == "cruise-kit" else None
+        try:
+            st, why = execute(cand("COPY", "cruise-kit", "1", "COPY/retitle-for-ctr", "retitle",
+                                   "r", 70, AGENT, reversal="u"), False, 30)
+        finally:
+            charter.frozen = saved_frozen
+        want("a frozen listing drops out of the plan as FROZEN", st == "FROZEN")
         st, _ = execute(cand("COPY", "remote-organizer-4", "1", "COPY/retitle-for-ctr",
                              "retitle", "r", 70, AGENT, reversal="u"), False, 30)
         want("a listing outside the freeze is not marked FROZEN", st != "FROZEN")
