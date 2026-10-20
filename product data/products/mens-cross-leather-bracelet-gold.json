@@ -1,0 +1,218 @@
+{
+  "_note": "Started 2026-10-20 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "mens-cross-leather-bracelet-gold",
+  "status": "live",
+  "ebay": {
+    "sku": "MENS-CROSS-LEATHER-BRACELET-GOLD",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960091795702",
+    "offerId": "319008612011",
+    "categoryId": "261987",
+    "_categoryNote": "261987 Jewelry & Watches > Fashion Jewelry > Bracelets & Charms: the comp 225933014658's own category, and the second comp 227073495548's too (Trading GetItem, 2026-10-20). 2 of 2 comps agree.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Men's Cross Braided Leather Bracelet Magnetic Clasp Gold Tone Cross 21cm Black",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Black Leather Bracelet With a Gold Tone Cross</h2><p>Several black leather bands, braided and flat, with a flat gold tone cross across the middle and a gold tone magnetic clasp joining the ends. It is 21 cm (about 8.3 in) long.</p><ul><li>In the pack: 1 bracelet, black with gold tone cross and clasp, 21 cm</li><li>Leather bands, braided and flat</li><li>Magnetic clasp</li></ul><p>Before you buy: measure your wrist. The bracelet is 21 cm (8.3 in) long by the supplier's measurement; allow about 1 cm either way. The cross and clasp are plated metal, not solid gold, and plating can wear with time.</p><p>Some supplier photos show other colours; only the black and gold tone bracelet ships.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Bracelet"
+      ],
+      "Material": [
+        "Leather"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "Closure": [
+        "Magnetic"
+      ],
+      "Theme": [
+        "Religious"
+      ],
+      "Item Length": [
+        "8.3 in"
+      ],
+      "Department": [
+        "Men"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Shape": [
+        "Cross"
+      ],
+      "Style": [
+        "Charm"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Metal": "the supplier's spec reads Metals Type None and its text says only plated; the base metal is not named",
+      "Metal Purity": "plated, no purity applies",
+      "Main Stone": "no stone on the bracelet",
+      "Main Stone Color": "no stone on the bracelet",
+      "Secondary Stone": "no stone on the bracelet",
+      "Number of Gemstones": "no stone on the bracelet",
+      "Main Stone Shape": "no stone on the bracelet",
+      "Main Stone Creation": "no stone on the bracelet",
+      "Main Stone Treatment": "no stone on the bracelet",
+      "Cut Grade": "no stone on the bracelet",
+      "Setting Style": "no stone setting",
+      "Charm Type": "the cross is fixed to the band, not a hanging charm",
+      "Materials sourced from": "the record gives only where the bracelet is made (Mainland China, Zhejiang)"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/mens_cross_leather_bracelet_gold_hero.png",
+        "slug": "mens-cross-leather-bracelet-gold-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/NhkAAeSwk1Jq11Ng/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/mens_cross_leather_bracelet_gold_value.png",
+        "slug": "mens-cross-leather-bracelet-gold-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/U4kAAeSwqkBq11Nh/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/mens_cross_leather_bracelet_gold_cross.png",
+        "slug": "mens-cross-leather-bracelet-gold-cross",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/1yoAAeSwOn5q11Ni/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/mens_cross_leather_bracelet_gold_clasp.png",
+        "slug": "mens-cross-leather-bracelet-gold-clasp",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/Y-8AAeSwJaNq11Nk/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/mens_cross_leather_bracelet_gold_size.png",
+        "slug": "mens-cross-leather-bracelet-gold-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/X9sAAeSwUM1q11Nl/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "12.30",
+    "promotedPct": 0.02,
+    "costBeforeTax": 4.89,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "stainless",
+      "titanium",
+      "steel",
+      "solid gold",
+      "real gold",
+      "gold plated",
+      "14k",
+      "18k",
+      "24k",
+      "genuine leather",
+      "real leather",
+      "handmade",
+      "hypoallergenic",
+      "nickel free",
+      "nickel-free",
+      "tarnish free",
+      "waterproof",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping"
+    ],
+    "required": [
+      "in the pack: 1 bracelet, black with gold tone cross and clasp, 21 cm",
+      "measure your wrist",
+      "plated metal"
+    ],
+    "negated": [
+      "not solid gold"
+    ],
+    "why": "The supplier's spec gives Material Leather, Metals Type None, Brand Name NONE, Shape Cross; its description says the production process is plated; the option is gold-21CM, whose own photo shows a black multi-band bracelet with a gold tone cross and gold tone clasp. Its title claims stainless steel and titanium steel, which the spec (metals type none) does not back: banned (this is why card 68c8d03e was re-filed). Its title says magnetic clasp and its spec says toggle clasp; the photos show a box clasp, and the approved title and copy say magnetic, from the supplier's title. Handmade and genuine leather are not on the record: banned. Other colours in the gallery do not ship."
+  },
+  "parts": [
+    {
+      "name": "men's cross leather bracelet, gold tone, 21 cm",
+      "supplierUrl": "https://www.aliexpress.us/item/3256807466101228.html",
+      "option": "gold-21CM",
+      "cost": 2.9,
+      "isChoice": true,
+      "note": "A45678113 Store, store rated 4.5 to 4.7, this product 4.4 from 66 reviews, 48 sold (read 2026-10-20). Option Metal Color gold-21CM, sku 12000041662540449, $2.90, stock 9981, freight $1.99 from CN 8 to 13 days (card c0d78821, 2026-10-20). Spec: Material Leather, Metals Type None, plated."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $2.90 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The card read no supplier video (supplier video: none, 2026-10-20), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "c0d78821",
+    "research": "product data/batch_log.md (2026-10-20, ebay-225933014658), product data/scout_eye.jsonl (2026-10-20)",
+    "summary": "Single product from the daily feedback batch, card c0d78821 (re-filed from 68c8d03e without the stainless steel claim; owner 'Yes both', 2026-10-20), at a 2% ad. A black leather bracelet with a gold tone cross, category 261987, a look-alike of 225933014658 (203 sold in 1028 days at $12.80). The supplier product has 48 sales at 4.4 from 66 reviews. Not the same item as the live cross-leather-bracelet-gold (a different supplier and design)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "mens-cross-leather-bracelet-gold",
+      "itemId": "960091795702",
+      "title": "Men's Cross Braided Leather Bracelet Magnetic Clasp Gold Tone Cross 21cm Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "12.30",
+          "landed": 5.55,
+          "costBeforeTax": 4.89,
+          "skus": [
+            "MENS-CROSS-LEATHER-BRACELET-GOLD"
+          ],
+          "offers": [
+            "319008612011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-20 (offer 319008612011). Built by products.py from product data/products/mens-cross-leather-bracelet-gold.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card c0d78821 (re-filed from 68c8d03e without the stainless steel claim; owner 'Yes both', 2026-10-20), at a 2% ad. A black leather bracelet with a gold tone cross, category 261987, a look-alike of 225933014658 (203 sold in 1028 days at $12.80). The supplier product has 48 sales at 4.4 from 66 reviews. Not the same item as the live cross-leather-bracelet-gold (a different supplier and design).)."
+    },
+    "listingsOrder": 79,
+    "fulfillment": {
+      "itemId": "960091795702",
+      "title": "Men's Cross Braided Leather Bracelet Magnetic Clasp Gold Tone Cross 21cm Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $12.30, SKU MENS-CROSS-LEATHER-BRACELET-GOLD (offer 319008612011)",
+          "sku": "MENS-CROSS-LEATHER-BRACELET-GOLD",
+          "components": [
+            {
+              "name": "men's cross leather bracelet, gold tone, 21 cm",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807466101228.html",
+              "isChoice": true,
+              "variantPick": "gold-21CM",
+              "cost": 2.9,
+              "note": "A45678113 Store, store rated 4.5 to 4.7, this product 4.4 from 66 reviews, 48 sold (read 2026-10-20). Option Metal Color gold-21CM, sku 12000041662540449, $2.90, stock 9981, freight $1.99 from CN 8 to 13 days (card c0d78821, 2026-10-20). Spec: Material Leather, Metals Type None, plated."
+            }
+          ],
+          "cartRule": "One cart, one item. $2.90 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-20 (offer 319008612011). Built by products.py from product data/products/mens-cross-leather-bracelet-gold.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card c0d78821 (re-filed from 68c8d03e without the stainless steel claim; owner 'Yes both', 2026-10-20), at a 2% ad. A black leather bracelet with a gold tone cross, category 261987, a look-alike of 225933014658 (203 sold in 1028 days at $12.80). The supplier product has 48 sales at 4.4 from 66 reviews. Not the same item as the live cross-leather-bracelet-gold (a different supplier and design).)."
+    },
+    "fulfillmentOrder": 80
+  }
+}
