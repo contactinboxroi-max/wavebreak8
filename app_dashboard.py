@@ -91,7 +91,7 @@ def needs(today, results):
         rows.append({"kind": "Needs your yes", "text": f"Could not read the cards: {e}"})
         cards = []
     rows += [{"kind": "Needs your yes" if c["state"] == "proposed" else "Approved, not done",
-              "text": f"{c['kind']} {c['key']} (card {c['id']}, expires {c['expires']})"} for c in cards]
+              "text": f"{c['kind']} {c['key']} (card {c['id']}, expires {c.get('expires', 'not set')})"} for c in cards]
     rows += [{"kind": "Needs you", "text": t} for t in inbox.needs_owner(today, results)]
     rows += [{"kind": "Coming due", "text": t.split("\n")[0]} for t in inbox.coming_due(today, full=True)]
     return [dict(r, id=i) for i, r in enumerate(rows)]
