@@ -1481,8 +1481,9 @@ Claude's proposal, read the same day from the batch log and eBay's own answers:
    from `demand_scan.py`.
 2. **The Christmas file is no longer read.** All 1,680 of its listings were read; 894 had ended,
    3,558 failed reads in all, 15 passes. On this day its 381 dead rows spent eBay's daily reads by
-   09:28 UTC. A refresh (2025-11-16 to 2025-12-05) is the owner's to start, on the owner's computer,
-   and is to be built from last year's products rather than their listing numbers.
+   09:28 UTC. A refresh is the owner's to start, on the owner's computer, and means new keywords:
+   both of last year's windows were already read for all 25 (Claude first said one was unread; it
+   was not).
 3. **The photo-match lead was dropped**, not acted on: its effect was Motors (p = 0.0009 overall,
    p = 0.19 in categories we can list in).
 Not proposed, by the rules: a lower floor, a new channel before 2026-11-15, deeper pages. Claude's

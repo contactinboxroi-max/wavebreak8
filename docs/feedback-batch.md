@@ -184,12 +184,12 @@ rules; the code is how they are applied.
    332 reached a verdict (15 passed), 894 stopped answering eBay because they ended, and its failed
    reads came to 3,558 log lines. On 2026-10-21, 381 of the day's 383 "could not be read" lines were
    its rows and they used up eBay's daily reads by about 09:28 UTC, leaving 55 verdicts against 141
-   and 194 the two days before. The paragraph below is the record of why it ran. A REFRESH is the
-   owner's to start (Terapeak reads only on the owner's signed-in computer), for 2025-11-16 to
-   2025-12-05, the window not yet read. If it is refreshed, build the new file from last year's
-   products, not their listing numbers: keep each row's search words and item name and let the
-   best-seller scan find today's live listings for them, because a year-old listing ends and a
-   product does not; and check each row live as the file is written.
+   and 194 the two days before. The paragraph below is the record of why it ran. Both of last
+   year's windows were read for all 25 keywords, so a REFRESH means new keywords, read on the
+   owner's signed-in computer (Terapeak), into a new file so the 1,680 used rows are never read
+   again. 11 of the 15 passes came from jewellery and gift-for-a-person keywords (christmas gifts
+   for women 3 of 33, mens bracelet gift 2 of 29, christmas jewelry 2 of 27, womens bracelet gift 2
+   of 21, christmas gifts for men 2 of 15); lights, storage, car and window decorations gave none.
    **SINCE 2026-10-03, LAST YEAR'S CHRISTMAS SELLERS ARE READ FIRST (owner "Yes" to Claude's
    proposal under goal 3's rule).** The list above reads the last 30 days of sales, so it cannot
    see products that sell mainly in November and December. Terapeak keeps up to 3 years of eBay
