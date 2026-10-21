@@ -1498,3 +1498,19 @@ gift-for-a-person keywords; no rings (sizes) and nothing personalised (printed m
 photo check). They go into a new file that `scout.py daily` reads by itself to 2026-12-05, so the
 1,680 used rows are never read again. Card c7cae795 (the circuit tester) was voided the same day
 (owner: "void card 1").
+
+## 2026-10-21: Etsy, a new line ahead of 2026-11-15 (owner: "I want to proceed anyway", "I'll take that risk")
+The owner asked for a way to grow with no upfront cost that has worked for others, and said to go
+ahead before 2026-11-15 (goal 3's hold on new channels, which the owner may lift). Claude's read:
+Amazon KDP (free, pays to Israel by direct deposit in shekels per KDP's own help page, but no way for
+software to publish) and Etsy digital downloads (an official API that lists a digital file, and
+Etsy delivers it to the buyer by itself). **The owner already has an Etsy seller shop and account.**
+That corrects the 2026-10-12 review, which assumed no shop existed and that Etsy looked closed to
+sellers in Israel. The shop's name and whether it sells anything are not yet recorded here.
+**The owner chose to create an Etsy API app knowing Etsy's own form says:** "If you are not a
+developer and you are requesting an API key at the instruction of someone else, reach out to API
+support at developer@etsy.com." Claude raised it and suggested emailing Etsy first; the owner
+answered "I want to continue anyway. I'll take that risk." The application is filled in truthfully,
+naming the AI coding assistant. Etsy sells only what the seller makes or designs, so the shop sells
+digital downloads, never the eBay products. Before anything is listed, the line enters the charter
+like any other: a goal, a gauge, approval at "ask" and a stop rule written before any data.
