@@ -46,8 +46,7 @@ CATS = {
     "149242": "outdoor cooking", "181033": "garden hand tools", "179308": "plant care",
     "177017": "garden structures", "20742": "dog", "20737": "cat", "20754": "fish & aquarium",
     "3244": "hand tools", "29523": "measuring tools", "130140": "tool storage",
-    "260176": "power tool accs", "34998": "auto tools & supplies", "6028": "car parts & accs",
-    "262266": "vehicle safety & security", "3270": "vehicle electronics", "15052": "portable audio",
+    "260176": "power tool accs", "3270": "vehicle electronics", "15052": "portable audio",
     "48446": "batteries & power", "185067": "smart home & surveillance", "3676": "keyboards & mice",
     "31530": "laptop & desktop accs", "176970": "tablet accs", "182094": "computer cables",
     "35190": "phone mounts", "123417": "phone chargers", "166030": "phone armbands",
@@ -62,13 +61,10 @@ CATS = {
 }
 # Not in CATS, and all under the departments where the first 14 passes clustered: car, home, and
 # nail and beauty (owner yes, 2026-09-29). Read with --new once scout.py's list is used up. IDs and
-# names from eBay's Taxonomy API that day (the car ones from the Motors tree, 100).
+# names from eBay's Taxonomy API that day. The car ones from the Motors tree (100) were removed on
+# 2026-10-21 (owner "Yes proposal"): this account cannot list there (scout.MOTORS_CATS).
 NEW_CATS = {
-    "262202": "car storage & organizers", "262199": "car seats & accs", "180120": "steering wheel covers",
-    "262204": "car sun shades", "262195": "car interior safety", "9887": "car interior other",
-    "14769": "car exterior other", "262198": "car power outlets", "179448": "car care & detailing",
-    "179442": "auto safety kits", "179443": "auto tool storage", "43998": "auto tools other",
-    "180136": "vehicle safety", "60207": "car electronics accs",
+    "60207": "car electronics accs",
     "43503": "closet organizers", "36024": "hooks & hangers", "43506": "shoe organizers",
     "43504": "storage bags", "122772": "drawer liners", "159897": "storage boxes",
     "159898": "storage bins & baskets", "20621": "home organization other", "116743": "clothes hangers",

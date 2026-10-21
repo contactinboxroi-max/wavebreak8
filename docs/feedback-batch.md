@@ -138,7 +138,7 @@ rules; the code is how they are applied.
    (3,738 listings in the demand scans). `scout.demand_items` puts rows a buyer pays
    `scout.PRICE_FIRST` ($25 to $50, price plus shipping) for ahead of the rest, each part in the
    order below. A preference, never a check: the floor and every check are unchanged. It touches the
-   list only; the re-check file and the Christmas file are still read before it. Expected cost:
+   list only; the re-check file is still read before it (the Christmas file stopped 2026-10-21). Expected cost:
    fewer cards a day, so goal 3's count slows. Stop rule, read 2026-11-02 (calendar
    `price-first-readout`): back to the old order if the $25 to $50 rows checked from 2026-10-21 pass
    under 1 in 40.
@@ -167,6 +167,29 @@ rules; the code is how they are applied.
    listing 391 for 4 new rows selling 2 or more a month, the same 3 to 6 a day the first page
    gave (2026-10-10 to 10-18); clothes hangers gave 0 either way. The limit is how few China or
    Hong Kong listings sell 2 a month, not how deep the read goes. Do not propose it again.
+   **SINCE 2026-10-21 THE SEARCH NEVER READS eBay MOTORS (owner "Yes proposal", Claude's proposal
+   under goal 3's rule).** This account cannot list in the Motors tree: a publish answers 25005 and
+   the Inventory API refuses EBAY_MOTORS_US (found 2026-10-03, when steering wheel covers failed to
+   publish). The search went on reading it anyway: to 2026-10-21, 189 products checked in Motors
+   categories gave 13 passes, every one unpublishable, against 11 passes from 385 in categories we can
+   list in. Auto tools and supplies led `cat_scores` on those dead passes, so each refill steered
+   toward Motors; the circuit tester carded and approved on 2026-10-21 was one. The 16 categories
+   that answered 62005 to the Taxonomy API that day are `scout.MOTORS_CATS`, inside `GATED_CATS`
+   (skipped in the stored scans and in every refill) and gone from `demand_scan.py`. Motors also
+   produced the photo-match lead of the same day (photo-matched 1 in 12 against look-alikes 1 in 31,
+   p = 0.0009): in categories we can list in it was 5 of 118 against 25 of 1,024, p = 0.19, so it is
+   not a reason to change anything. Read on 2026-11-02 (calendar `motors-christmas-readout`).
+   **THE CHRISTMAS READ HAS STOPPED (owner "Yes proposal", 2026-10-21): the daily run no longer
+   passes `--candidates`.** The file is read right through: all 1,680 of its listings have log lines,
+   332 reached a verdict (15 passed), 894 stopped answering eBay because they ended, and its failed
+   reads came to 3,558 log lines. On 2026-10-21, 381 of the day's 383 "could not be read" lines were
+   its rows and they used up eBay's daily reads by about 09:28 UTC, leaving 55 verdicts against 141
+   and 194 the two days before. The paragraph below is the record of why it ran. A REFRESH is the
+   owner's to start (Terapeak reads only on the owner's signed-in computer), for 2025-11-16 to
+   2025-12-05, the window not yet read. If it is refreshed, build the new file from last year's
+   products, not their listing numbers: keep each row's search words and item name and let the
+   best-seller scan find today's live listings for them, because a year-old listing ends and a
+   product does not; and check each row live as the file is written.
    **SINCE 2026-10-03, LAST YEAR'S CHRISTMAS SELLERS ARE READ FIRST (owner "Yes" to Claude's
    proposal under goal 3's rule).** The list above reads the last 30 days of sales, so it cannot
    see products that sell mainly in November and December. Terapeak keeps up to 3 years of eBay

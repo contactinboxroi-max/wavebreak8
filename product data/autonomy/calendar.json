@@ -796,6 +796,22 @@
    "what": "Read the $25 to $50 first order of the daily search (scout.PRICE_FIRST, owner \"Yes\" 2026-10-20)",
    "why": "On 2026-10-20 the $30 to $50 band found the most profit a sale per 100 products checked (about $30, against about $20 at $10 to $15), but on only 12 passes, and pricier rows pass less often, so the change may cost cards and goal 3's count. It is kept only if it finds profit, which this read decides.",
    "then": "From product data/batch_log.md lines dated 2026-10-21 or later, priced by their 'at $X' figure: products checked and passed at $25 to $50 and at every other price, the average worst-case profit of the passes in each, and cards published a day against the 7 days before 2026-10-21. STOP RULE: if the $25 to $50 rows pass under 1 in 40, set scout.PRICE_FIRST so it selects nothing (or remove it) and tell the owner. Otherwise report the numbers to the owner with a keep or change recommendation."
+  },
+  {
+   "id": "christmas-off-check-2026-10-22",
+   "due": "2026-10-22",
+   "goal": "feedback-runway",
+   "what": "Check the 2026-10-22 batch read no Christmas-file rows and no eBay Motors rows",
+   "why": "On 2026-10-21 the owner said \"Yes proposal\": stop reading last year's Christmas file and never search eBay Motors. Motors is enforced in code (scout.MOTORS_CATS inside GATED_CATS). The Christmas stop is not: the daily operator routine passes --candidates unless docs/feedback-batch.md step 2 says the Christmas read has stopped, which it now does. This checks the routine read that line.",
+   "then": "In product data/batch_log.md, lines dated 2026-10-22: count those whose reason names Terapeak or whose product is in product data/candidates/christmas_2025.json, and those whose eBay listing came from a scout.MOTORS_CATS category. Both must be 0. If Christmas rows appear, change the --candidates part of step 9 in the wavebreak8 daily operator routine (trig_01TM3ttuNw46bpuQhgo41Gqp) so the command no longer passes it, and tell the owner. Mark this done with the counts."
+  },
+  {
+   "id": "motors-christmas-readout",
+   "due": "2026-11-02",
+   "goal": "feedback-runway",
+   "what": "Read the search without eBay Motors and without the Christmas file (owner \"Yes proposal\" 2026-10-21)",
+   "why": "The proposal expected more products to reach a verdict each day (55 on 2026-10-21 against 141 and 194 the two days before), not a much higher pass rate. It holds only if the eBay best-seller list, given the whole read budget, still finds products.",
+   "then": "From product data/batch_log.md, 2026-10-22 to 2026-11-01: products checked and passed a day (goals.batch_day), and the pass rate; cards that reached a live listing. STOP RULE: if those days pass under 1 in 40, the problem is not where the search looks: say so to the owner and propose something else, never a lower floor. Otherwise report the numbers with a keep or change recommendation."
   }
  ]
 }

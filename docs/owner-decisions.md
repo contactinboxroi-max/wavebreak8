@@ -1468,3 +1468,24 @@ at $25 to $50 (price plus shipping) are checked first, everything else after in 
 (`scout.PRICE_FIRST`, `docs/feedback-batch.md` step 2). The $3 floor and every check are unchanged;
 the re-check and Christmas files still go before the list. Read on 2026-11-02 (calendar
 `price-first-readout`), back to the old order if those rows pass under 1 in 40.
+
+## 2026-10-21: the search stops reading eBay Motors and last year's Christmas list (owner: "Yes proposal")
+Goal 3's rule fired: 19 of 578 passed in the 7 days to 2026-10-21 (1 in 30, the bar is 1 in 20).
+Claude's proposal, read the same day from the batch log and eBay's own answers:
+1. **eBay Motors is never searched.** This account cannot list there (25005 on publish; the
+   Inventory API refuses EBAY_MOTORS_US; known since 2026-10-03). 189 products checked in Motors
+   categories gave 13 passes, all unpublishable; categories we can list in gave 11 from 385. Auto tools
+   and supplies led the category scores on those dead passes, so refills steered toward Motors. The
+   circuit tester (card c7cae795), approved this day as "Yes cards 1 and 2", is in Motors category
+   179478 and cannot be published. The 16 categories are `scout.MOTORS_CATS` (gated) and are gone
+   from `demand_scan.py`.
+2. **The Christmas file is no longer read.** All 1,680 of its listings were read; 894 had ended,
+   3,558 failed reads in all, 15 passes. On this day its 381 dead rows spent eBay's daily reads by
+   09:28 UTC. A refresh (2025-11-16 to 2025-12-05) is the owner's to start, on the owner's computer,
+   and is to be built from last year's products rather than their listing numbers.
+3. **The photo-match lead was dropped**, not acted on: its effect was Motors (p = 0.0009 overall,
+   p = 0.19 in categories we can list in).
+Not proposed, by the rules: a lower floor, a new channel before 2026-11-15, deeper pages. Claude's
+first version of this proposal said to search auto tools first because it passed 1 in 4; it was
+withdrawn the same day when those passes turned out to be unpublishable. Read on 2026-11-02 (calendar
+`motors-christmas-readout`).

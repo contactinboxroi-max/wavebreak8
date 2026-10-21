@@ -1093,9 +1093,16 @@ def recent_keys(days=14):
 # Where the 14 passes to 2026-09-29 clustered: car, home, and nail and beauty. demand_scan.NEW_CATS
 # is all of those departments. 45220 (hair accessories) is gated for this account: the claw clips'
 # publish answered 25019, 2026-09-26. The first 165 of the 2026-09-24 scan were read by hand then.
-FIRST_CATS = {"34998", "6028", "262266", "3270", "43502", "10033", "259338", "259345", "20620",
+FIRST_CATS = {"3270", "43502", "10033", "259338", "259345", "20620",
               "26677", "20697", "63514", "20652", "20635", "47945", "11854"}
-GATED_CATS = {"45220"}
+# Owner "Yes proposal", 2026-10-21: eBay Motors (taxonomy tree 100) is gated too. Its publish answers
+# 25005 under EBAY_US and the Inventory API refuses EBAY_MOTORS_US (products.aspect_gaps, 2026-10-03),
+# so a pass there can never be listed. To 2026-10-21 these took 189 checks and 13 passes, all
+# unpublishable, and 34998 led cat_scores, so every refill steered toward them. Each answered 62005
+# to the Taxonomy API that day; the list is every category demand_scan.py named that did.
+MOTORS_CATS = {"34998", "6028", "262266", "262202", "262199", "180120", "262204", "262195", "9887",
+               "14769", "262198", "179448", "179442", "179443", "43998", "180136"}
+GATED_CATS = {"45220"} | MOTORS_CATS
 READ_BY_HAND = {"demand_scan_2026-09-24.json": 165}
 # Where to look first, and how it pivots (owner, 2026-09-30: "set it up for tomorrow's run, but in
 # a way that's adaptable so that if home cleaning and closet storage fails, it knows to pivot").
@@ -1110,7 +1117,7 @@ FOCUS_CATS = {"259338", "43502", "20620", "46534", "259341", "259344", "112579",
 # Owner yes, 2026-10-02 (goal 3, 22 of 832 passed in 7 days): look first where the week's 24
 # passes came from (added above), sink holiday decor and party supply (1 pass in 82 checks, 40
 # failed as brands or licences), and skip disc sets and named brands before any check (TITLE_SKIP).
-LOW_CATS = {"31587", "6028", "170090", "16086"}
+LOW_CATS = {"31587", "170090", "16086"}
 # Owner "yes 3", 2026-10-15: car, tool and collectible brands that Claude's eye check failed every time
 # (108 checked to 2026-10-14, 0 passed; 146 of October's 349 eye-check fails were brands or licences).
 # Owner "Yes 3", 2026-10-19: `brand_risk` reads this list against the SUPPLIER'S spec name too, and
