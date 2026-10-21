@@ -1490,3 +1490,11 @@ Not proposed, by the rules: a lower floor, a new channel before 2026-11-15, deep
 first version of this proposal said to search auto tools first because it passed 1 in 4; it was
 withdrawn the same day when those passes turned out to be unpublishable. Read on 2026-11-02 (calendar
 `motors-christmas-readout`).
+**The Christmas refresh, later the same day (owner: "Yes").** 8 new keywords, read on the owner's
+computer (desktop queue `terapeak-christmas-2025-jewellery`): necklace gift for her, mens necklace
+gift, couples bracelets, charm bracelet gift, beaded bracelet, earrings gift for her, anklet gift,
+gifts for husband. Chosen because 11 of the old file's 15 passes came from jewellery and
+gift-for-a-person keywords; no rings (sizes) and nothing personalised (printed messages fail the
+photo check). They go into a new file that `scout.py daily` reads by itself to 2026-12-05, so the
+1,680 used rows are never read again. Card c7cae795 (the circuit tester) was voided the same day
+(owner: "void card 1").

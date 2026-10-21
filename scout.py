@@ -112,6 +112,10 @@ EYE_CODES = {
     "stock": "not enough stock on the matching option",
 }
 RECHECK = DATA / "candidates" / "recheck.json"   # read first by `daily` (owner, 2026-10-19)
+# Last year's Christmas jewellery and gift sellers, the owner's desktop read (owner "Yes", 2026-10-21).
+# Read by `daily` whenever it exists, to XMAS_END, so it never waits on the routine passing a flag.
+XMAS = DATA / "candidates" / "christmas_2025_jewellery.json"
+XMAS_END = "2026-12-05"
 SEEN = DATA / "scout_seen.jsonl"   # one line per product read: a cloud session starts fresh, so
                                    # this, not the run files, is what stops a re-read within 14 days
 
@@ -1752,6 +1756,8 @@ def main():
         # Before even that (owner "Yes check them first", 2026-10-19): the products that failed only
         # on a supplier-spec brand the rule of that day no longer stops. Each has a "re-check after
         # 2026-10-20" line, so a checked one is logged again and skipped. Delete with the file.
+        if XMAS.exists() and today() <= XMAS_END and Path(a.candidates or "").name != XMAS.name:
+            sources.insert(0, ("file", load_candidates(XMAS)))
         if RECHECK.exists():
             sources.insert(0, ("re-check", load_candidates(RECHECK)))
     cap = charter.limit("new_listings_per_day")

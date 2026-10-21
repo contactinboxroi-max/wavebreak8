@@ -190,6 +190,12 @@ rules; the code is how they are applied.
    again. 11 of the 15 passes came from jewellery and gift-for-a-person keywords (christmas gifts
    for women 3 of 33, mens bracelet gift 2 of 29, christmas jewelry 2 of 27, womens bracelet gift 2
    of 21, christmas gifts for men 2 of 15); lights, storage, car and window decorations gave none.
+   **THE REFRESH (owner "Yes", 2026-10-21):** 8 keywords in that vein, queued for the owner's
+   computer as desktop queue `terapeak-christmas-2025-jewellery`, into a new file,
+   `product data/candidates/christmas_2025_jewellery.json`. `scout.py daily` reads that file by
+   itself whenever it exists, to 2026-12-05 (`scout.XMAS`, `XMAS_END`), so the daily routine needs no
+   flag for it; `sold_scout.py` skips any listing already in the batch log, so the 1,680 used rows
+   cannot come back.
    **SINCE 2026-10-03, LAST YEAR'S CHRISTMAS SELLERS ARE READ FIRST (owner "Yes" to Claude's
    proposal under goal 3's rule).** The list above reads the last 30 days of sales, so it cannot
    see products that sell mainly in November and December. Terapeak keeps up to 3 years of eBay

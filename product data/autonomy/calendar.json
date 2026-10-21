@@ -803,7 +803,7 @@
    "goal": "feedback-runway",
    "what": "Check the 2026-10-22 batch read no Christmas-file rows and no eBay Motors rows",
    "why": "On 2026-10-21 the owner said \"Yes proposal\": stop reading last year's Christmas file and never search eBay Motors. Motors is enforced in code (scout.MOTORS_CATS inside GATED_CATS). The Christmas stop is not: the daily operator routine passes --candidates unless docs/feedback-batch.md step 2 says the Christmas read has stopped, which it now does. This checks the routine read that line.",
-   "then": "In product data/batch_log.md, lines dated 2026-10-22: count those whose reason names Terapeak or whose product is in product data/candidates/christmas_2025.json, and those whose eBay listing came from a scout.MOTORS_CATS category. Both must be 0. If Christmas rows appear, change the --candidates part of step 9 in the wavebreak8 daily operator routine (trig_01TM3ttuNw46bpuQhgo41Gqp) so the command no longer passes it, and tell the owner. Mark this done with the counts."
+   "then": "In product data/batch_log.md, lines dated 2026-10-22: count those whose product is in product data/candidates/christmas_2025.json (rows from christmas_2025_jewellery.json are expected once the owner's desktop read has run, and do not count), and those whose eBay listing came from a scout.MOTORS_CATS category. Both must be 0. If Christmas rows appear, change the --candidates part of step 9 in the wavebreak8 daily operator routine (trig_01TM3ttuNw46bpuQhgo41Gqp) so the command no longer passes it, and tell the owner. Mark this done with the counts."
   },
   {
    "id": "motors-christmas-readout",

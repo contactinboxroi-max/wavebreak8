@@ -109,5 +109,19 @@
    "shape": "volume falls from the first window to the second on 5 of the 12 keywords and rises on 7, so the gift keywords do not all peak late: white elephant gifts is the one that nearly triples (142 to 394), while christmas jewelry and gifts for teens fall hardest",
    "price": "medians sit between $6.76 and $23.00. gifts for dad is the only keyword with a median over $20 in both windows ($23.00 then $21.46); secret santa gifts is the cheapest ($6.76 then $8.00)"
   }
+ },
+ {
+  "id": "terapeak-christmas-2025-jewellery",
+  "name": "last year's Christmas jewellery and gift sales on eBay's research tool, third read (start Claude on your computer, signed in to eBay)",
+  "added": "2026-10-21",
+  "why": "Owner \"Yes\", 2026-10-21, to new keywords for a Christmas refresh. The first two reads (terapeak-christmas-2025 and -gifts) covered both of last year's windows for 25 keywords and are used up: all 1,680 listings went through the daily batch, and the daily run stopped reading that file the same day. 11 of its 15 passes came from jewellery and gift-for-a-person keywords; lights, storage, car and window decorations gave none, so these 8 keywords stay in that vein (no rings, for sizes; nothing personalised, because printed messages fail the photo check). Terapeak reads only from a signed-in computer.",
+  "questions": [
+   "For each keyword, two dated reads into the NEW file (not christmas_2025.json): python sold_scout.py \"<keyword>\" --from 2025-10-04 --to 2025-11-15 --candidates \"product data/candidates/christmas_2025_jewellery.json\" --no-jev --headless, then the same keyword with --from 2025-11-16 --to 2025-12-05.",
+   "Keywords: necklace gift for her; mens necklace gift; couples bracelets; charm bracelet gift; beaded bracelet; earrings gift for her; anklet gift; gifts for husband.",
+   "If a read prints FAILED READ, run the same command again once: on 2026-10-19 the first read on a cold profile failed and the rerun returned 48 rows. If eBay asks to sign in, run python sold_scout.py --login and let the owner sign in, then go on.",
+   "sold_scout.py skips any listing already named in the batch log, so none of the 1,680 used listings can be filed again. scout.py daily reads this file by itself whenever it exists, to 2026-12-05 (scout.XMAS): do not change the daily routine.",
+   "Commit product data/candidates/christmas_2025_jewellery.json and product data/sold_scout.json to master, push, and mark this entry read with: reads that returned rows, new listings filed, units sold in each window. Tell the owner in plain words how many products were found."
+  ],
+  "status": "pending"
  }
 ]
