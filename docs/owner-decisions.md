@@ -1507,7 +1507,7 @@ software to publish) and Etsy digital downloads (an official API that lists a di
 Etsy delivers it to the buyer by itself). **The owner already has an Etsy seller shop and account.**
 That corrects the 2026-10-12 review, which assumed no shop existed and that Etsy looked closed to
 sellers in Israel. The shop is named Wavebreak8 (renamed by the owner on 2026-10-21); whether it
-already has listings, sales or reviews is not recorded. The app was submitted the same day and
+has no listings, no sales and no reviews (owner: "no. zero"). The app was submitted the same day and
 awaits Etsy's review (calendar `etsy-app-approval`).
 **The owner chose to create an Etsy API app knowing Etsy's own form says:** "If you are not a
 developer and you are requesting an API key at the instruction of someone else, reach out to API
