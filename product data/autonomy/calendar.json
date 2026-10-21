@@ -812,6 +812,14 @@
    "what": "Read the search without eBay Motors and without the Christmas file (owner \"Yes proposal\" 2026-10-21)",
    "why": "The proposal expected more products to reach a verdict each day (55 on 2026-10-21 against 141 and 194 the two days before), not a much higher pass rate. It holds only if the eBay best-seller list, given the whole read budget, still finds products.",
    "then": "From product data/batch_log.md, 2026-10-22 to 2026-11-01: products checked and passed a day (goals.batch_day), and the pass rate; cards that reached a live listing. STOP RULE: if those days pass under 1 in 40, the problem is not where the search looks: say so to the owner and propose something else, never a lower floor. Otherwise report the numbers with a keep or change recommendation."
+  },
+  {
+   "id": "etsy-app-approval",
+   "due": "2026-10-28",
+   "goal": "etsy",
+   "what": "Check whether Etsy approved the Wavebreak8 API app (submitted 2026-10-21)",
+   "why": "The owner created the app on 2026-10-21, at the owner's own risk (docs/owner-decisions.md). Approval reportedly takes 20 days or more. Nothing for the Etsy line is built or listed until it is approved and the owner has saved its two codes as ETSY_API_KEY and ETSY_SHARED_SECRET. This item reads as tied to no goal until the charter has an etsy goal, on purpose: that goal, its gauge and its stop rule come before any listing.",
+   "then": "If ETSY_API_KEY is set in the environment, make one read-only call for the Wavebreak8 shop without printing the key, report whether it answered, and mark this done; the next step is reading what sells in Etsy digital downloads through Etsy's own data, then proposing the first products and the charter goal with its stop rule for the owner's yes. If it is not set, ask the owner in one line whether Etsy answered, and if it is still pending re-date this 7 days on. If Etsy refused, tell the owner and record it in docs/owner-decisions.md."
   }
  ]
 }
