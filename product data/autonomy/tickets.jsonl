@@ -673,3 +673,4 @@
 {"card": "74b2be10", "date": "2026-10-21", "reason": "Already done: volume_pricing_apply.py --commit enrolled this listing on 2026-10-18 (61 of 61 enrolled, diary outcome). Verified live 2026-10-21: 960081943930 is in promotion 1616868090404, 60 of 60 enrolled, nothing missing. The card was never redeemed because the tool enrols the whole target set at once.", "type": "void"}
 {"card": "c7cae795", "date": "2026-10-21", "expires": "2026-10-24", "quote": "Yes cards 1 and 2", "type": "approve"}
 {"card": "0ff10b8b", "date": "2026-10-21", "expires": "2026-10-24", "quote": "Yes cards 1 and 2", "type": "approve"}
+{"card": "c7cae795", "date": "2026-10-21", "reason": "Cannot be published from this account: its source listing 168791162980 is in eBay Motors category 179478, and this account cannot list in the Motors tree (25005 on publish; the Inventory API refuses EBAY_MOTORS_US). Owner said 'void card 1', 2026-10-21.", "type": "void"}
