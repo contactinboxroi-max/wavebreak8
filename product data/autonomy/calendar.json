@@ -539,8 +539,9 @@
    "why": "Test plan of 2026-10-12 (owner \"Yes 1 to 6\"; product data/brand_ab.json; Claude Docs page https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61). Decision 5: a plain feedback request after delivery, never with any reward; GROWTH ask, one yes, the owner clicks Request feedback in Seller Hub. AliExpress estimated delivery 2026-10-21; tracking YT2628021606021086.",
    "then": "Check the tracking shows delivered, then python feedback_prep.py --ship-min 3 (it must list the order). Show the owner the order and ask for the one yes; the owner sends it from Seller Hub > Orders > the order's three-dot menu > Message buyer, with feedback_prep.py's paste message (there is no Request feedback button, owner 2026-10-13), then run python feedback_prep.py sent <order id>. It shares the 1-a-day GROWTH slot with T4 offers. Not delivered yet: move the due date 3 days. Mark this done.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null
+   "last_read": "2026-10-22",
+   "outcome": "Done: the owner said on 2026-10-22 the request was already sent to the buyer as a Seller Hub message (sent on or before 2026-10-22; feedback_requests.json records 2026-10-22, the day the owner told us). No feedback yet.",
+   "done": true
   },
   {
    "id": "t1-early-check",
@@ -709,10 +710,10 @@
    "why": "The 2026-10-20 run (trig_01YHrKMyF6zDsQx4acpGbNxe, claude-haiku-5-5) pushed its result to claude/great-noether-u118yo because its session named a designated branch; the 2026-10-19 run committed to master. Claude cherry-picked 2026-10-20 onto master by hand.",
    "then": "git log origin/master for 'Daily supplier check 2026-10-21'. Present: mark this done. Missing: get_trigger trig_01YHrKMyF6zDsQx4acpGbNxe, read its last session's result, cherry-pick the branch commit onto master, and tell the owner the routine keeps pushing to a side branch, with a proposed one-line change to its prompt (the owner says yes before any routine change).",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
+   "last_read": "2026-10-22",
+   "outcome": "Present on master: 284a26eb 'Daily supplier check 2026-10-21' (and 5a7da67e for 2026-10-22). No cherry-pick or routine change needed.",
    "goal": "no-loss",
-   "done": false
+   "done": true
   },
   {
    "id": "meta-named-buyer-readout",
@@ -803,7 +804,19 @@
    "goal": "feedback-runway",
    "what": "Check the 2026-10-22 batch read no Christmas-file rows and no eBay Motors rows",
    "why": "On 2026-10-21 the owner said \"Yes proposal\": stop reading last year's Christmas file and never search eBay Motors. Motors is enforced in code (scout.MOTORS_CATS inside GATED_CATS). The Christmas stop is not: the daily operator routine passes --candidates unless docs/feedback-batch.md step 2 says the Christmas read has stopped, which it now does. This checks the routine read that line.",
-   "then": "In product data/batch_log.md, lines dated 2026-10-22: count those whose product is in product data/candidates/christmas_2025.json (rows from christmas_2025_jewellery.json are expected once the owner's desktop read has run, and do not count), and those whose eBay listing came from a scout.MOTORS_CATS category. Both must be 0. If Christmas rows appear, change the --candidates part of step 9 in the wavebreak8 daily operator routine (trig_01TM3ttuNw46bpuQhgo41Gqp) so the command no longer passes it, and tell the owner. Mark this done with the counts."
+   "then": "In product data/batch_log.md, lines dated 2026-10-22: count those whose product is in product data/candidates/christmas_2025.json (rows from christmas_2025_jewellery.json are expected once the owner's desktop read has run, and do not count), and those whose eBay listing came from a scout.MOTORS_CATS category. Both must be 0. If Christmas rows appear, change the --candidates part of step 9 in the wavebreak8 daily operator routine (trig_01TM3ttuNw46bpuQhgo41Gqp) so the command no longer passes it, and tell the owner. Mark this done with the counts.",
+   "done": true,
+   "last_read": "2026-10-22",
+   "outcome": "Read 2026-10-22: 392 batch_log lines dated 2026-10-22, 381 of them products in christmas_2025.json (almost all NOT EVALUATED, listings that could not be read), so the stop did not hold: the daily operator routine still passed --candidates christmas_2025.json. Fixed the same day as this item said: step 9 of trig_01TM3ttuNw46bpuQhgo41Gqp no longer passes it and says never to. eBay Motors: 0 of the 20 categories scanned that day is in scout.MOTORS_CATS; the 11 other rows' categories were not read (the Browse limit was used up), and the code gate still holds. Re-check: christmas-off-check-2026-10-23."
+  },
+  {
+   "id": "christmas-off-check-2026-10-23",
+   "due": "2026-10-23",
+   "goal": "feedback-runway",
+   "what": "Check the 2026-10-23 batch read no rows from last year's Christmas file",
+   "why": "On 2026-10-22, 381 of 392 batch rows came from christmas_2025.json although the read stopped on 2026-10-21 (owner \"Yes proposal\"), because the daily operator routine still passed --candidates. Its step 9 was changed on 2026-10-22 to never pass it.",
+   "then": "In product data/batch_log.md, count lines dated 2026-10-23 whose product is in product data/candidates/christmas_2025.json. 0: mark this done. Any: read the routine's prompt (get_trigger trig_01TM3ttuNw46bpuQhgo41Gqp) and its last session to see how the file was still read, and tell the owner.",
+   "repeat_days": null
   },
   {
    "id": "motors-christmas-readout",
@@ -815,11 +828,13 @@
   },
   {
    "id": "etsy-app-approval",
-   "due": "2026-10-28",
+   "due": "2026-10-24",
    "goal": "etsy",
-   "what": "Check whether Etsy approved the Wavebreak8 API app (submitted 2026-10-21)",
+   "what": "Etsy approved the Wavebreak8 API app for personal use (owner, 2026-10-22): make the first read-only call once the owner has saved the two codes",
    "why": "The owner created the app on 2026-10-21, at the owner's own risk (docs/owner-decisions.md). Approval reportedly takes 20 days or more. Nothing for the Etsy line is built or listed until it is approved and the owner has saved its two codes as ETSY_API_KEY and ETSY_SHARED_SECRET. This item reads as tied to no goal until the charter has an etsy goal, on purpose: that goal, its gauge and its stop rule come before any listing.",
-   "then": "If ETSY_API_KEY is set in the environment, make one read-only call for the Wavebreak8 shop without printing the key, report whether it answered, and mark this done; the next step is reading what sells in Etsy digital downloads through Etsy's own data, then proposing the first products and the charter goal with its stop rule for the owner's yes. If it is not set, ask the owner in one line whether Etsy answered, and if it is still pending re-date this 7 days on. If Etsy refused, tell the owner and record it in docs/owner-decisions.md."
+   "then": "If ETSY_API_KEY is set in the environment, make one read-only call for the Wavebreak8 shop without printing the key, report whether it answered, and mark this done; the next step is reading what sells in Etsy digital downloads through Etsy's own data, then proposing the first products and the charter goal with its stop rule for the owner's yes. If it is not set, remind the owner in one line to add ETSY_API_KEY and ETSY_SHARED_SECRET in the cloud environment's settings (never in chat), and re-date this 3 days on.",
+   "last_read": "2026-10-22",
+   "outcome": "The owner said on 2026-10-22 that Etsy approved the app for personal use. ETSY_API_KEY and ETSY_SHARED_SECRET are not yet in the environment, so no call was made."
   }
  ]
 }
