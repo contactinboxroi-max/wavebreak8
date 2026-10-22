@@ -836,6 +836,15 @@
    "then": "If ETSY_API_KEY is set in the environment, make one read-only call for the Wavebreak8 shop without printing the key, report whether it answered, and mark this done; the next step is reading what sells in Etsy digital downloads through Etsy's own data, then proposing the first products and the charter goal with its stop rule for the owner's yes. If it is not set, remind the owner in one line to add ETSY_API_KEY and ETSY_SHARED_SECRET in the cloud environment's settings (never in chat), and re-date this 3 days on.",
    "last_read": "2026-10-22",
    "outcome": "The owner said on 2026-10-22 that Etsy approved the app for personal use. ETSY_API_KEY and ETSY_SHARED_SECRET are not yet in the environment, so no call was made."
+  },
+  {
+   "id": "heating-pad-us-delivery-2026-10-23",
+   "due": "2026-10-23",
+   "goal": "feedback-runway",
+   "what": "Re-read whether the heating pad supplier ships to the US again (card 0ff10b8b, approved to 2026-10-24)",
+   "why": "On 2026-10-22, before publishing heating-pad-60x30-us-plug, aliexpress.ds.freight.query for AE 3256812110994175 answered 505 DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS for all three options (US plug sku 12000058007062365 included), twice, while the same call for another live supplier answered normally. The card read $1.99 from CN, 7 to 12 days, on 2026-10-21. Nothing was built or published. Product facts read the same day for the copy: 10 heat levels, timer 0.5/1/1.5/2 h, controller unplugs to wash, 60 x 30 x 0.8 cm, 75 W, US 100 to 130 V, micro plush, pack 1 pad, 1 controller, 1 manual; Brand Name AFDEAL on the spec only; eBay category 180953 Electric Heating Pads. Not to be claimed: pain relief or therapy, flame retardant or flameproof, safety marks, cotton.",
+   "then": "Run aliexpress_api.freight('3256812110994175','12000058007062365', token). If it answers with US delivery at $1.99 and 12 days at most, and the item is still $14.36, build and publish per docs/feedback-batch.md step 7 before the card expires. If the cost or days differ, the card no longer matches: tell the owner and propose a new card. If it still answers 505, tell the owner the card lapses unused on 2026-10-24 and mark this done.",
+   "repeat_days": null
   }
  ]
 }
