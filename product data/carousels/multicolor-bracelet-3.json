@@ -1,0 +1,13 @@
+{
+ "job": "multicolor-bracelet-3",
+ "key": "stone-bead-bracelet-multicolor",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {"kind": "cover", "photo": "kit images/multicolor_bracelet_hero.png", "crop": [0.08, 0.3, 0.92, 0.72], "title": "No clasp to undo", "say": "Swipe, I'll show you the knot."},
+  {"kind": "statement", "title": "A knot that slides", "lines": ["Sliding knot on brown cord.", "About 16 to 26 cm around (6.3 to 10.2 in)."]},
+  {"kind": "photo", "photo": "kit images/multicolor_bracelet_side.png", "crop": [0.2, 0.1, 0.9, 0.95], "fit": "cover", "title": "How it fits", "steps": ["Slide the knot open", "Put it on your wrist", "Pull the cords to tighten"]},
+  {"kind": "photo", "photo": "kit images/multicolor_bracelet_flat.png", "crop": [0.1, 0.2, 0.9, 0.85], "fit": "cover", "title": "What you get", "lines": ["In the pack: 1 bracelet", "4 mm beads in mixed colors", "Gold tone spacer beads", "For men and women"]},
+  {"kind": "statement", "title": "What it is not", "lines": ["No box or bag, the bracelet comes on its own.", "Stone beads vary a little in colour and pattern."]},
+  {"kind": "end", "title": "Want one?", "price": "12.98", "say": "Tap the link in our bio."}
+ ]
+}
