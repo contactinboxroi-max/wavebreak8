@@ -1,42 +1,42 @@
 [
  {
   "kind": "Approved, not done",
-  "text": "VOLUME_JOIN laundry-clip-hanger-pink (card 74b2be10, expires 2026-10-21)",
+  "text": "NEW_LISTING heating-pad-60x30-us-plug (card 0ff10b8b, expires 2026-10-24)",
   "id": 0
  },
  {
-  "kind": "Needs your yes",
-  "text": "NEW_LISTING circuit-relay-tester-blue (card c7cae795, expires not set)",
+  "kind": "Needs you",
+  "text": "A signed-in read on your phone or desktop: last year's Christmas jewellery and gift sales on eBay's research tool, third read (start Claude on your computer, signed in to eBay)",
   "id": 1
- },
- {
-  "kind": "Needs your yes",
-  "text": "NEW_LISTING heating-pad-60x30-us-plug (card 0ff10b8b, expires not set)",
-  "id": 2
  },
  {
   "kind": "Needs you",
   "text": "Remove Pinterest pin 1124774075719157287 by hand (cruise-kit is no longer live), then reply \"pin removed\": https://www.pinterest.com/pin/1124774075719157287/",
-  "id": 3
+  "id": 2
  },
  {
   "kind": "Coming due",
   "text": "Life cycle: 3 fix(es) and 0 end(s) due: python lifecycle.py",
+  "id": 3
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due overdue: Feedback request for the balaclava buyer (order 12-15259-30044), if delivered",
   "id": 4
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Feedback request for the balaclava buyer (order 12-15259-30044), if delivered",
+  "text": "Due overdue: Check that the 2026-10-21 supplier check committed to master, not a side branch",
   "id": 5
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Check that the 2026-10-21 supplier check committed to master, not a side branch",
+  "text": "Due today: Pull the promoted listings report again: eBay's report endpoint was down on 2026-10-19",
   "id": 6
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-10-22: Pull the promoted listings report again: eBay's report endpoint was down on 2026-10-19",
+  "text": "Due today: Check the 2026-10-22 batch read no Christmas-file rows and no eBay Motors rows",
   "id": 7
  },
  {
@@ -63,5 +63,15 @@
   "kind": "Coming due",
   "text": "Due on 2026-10-28: Attach the closet hanger's mascot Reel to its listing (closet-hanger-5tier-black)",
   "id": 12
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-10-28: Check whether Etsy approved the Wavebreak8 API app (submitted 2026-10-21)",
+  "id": 13
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-10-29: Read the named-buyer post test (product data/brand_ab.json meta-named-buyer-2026-10)",
+  "id": 14
  }
 ]
