@@ -767,9 +767,10 @@
    "why": "The owner asked on 2026-10-19 for the 12% ad rate to be read. POST /sell/marketing/v1/ad_report_task answered errorId 35001 (eBay internal) on every window tried, including 2026-09-16 to 2026-10-16, the exact window that SUCCEEDED on 2026-10-17, and on two attempts each. So the fault is eBay's, not the request. The read that was possible from the committed report is in docs/traffic.md: on singles only, 12% took 49 clicks on 9513 impressions against 2% at 8 on 8516, and 1 sale against 0. What is still missing is the window since the 12% default began on 2026-10-13.",
    "then": "POST /sell/marketing/v1/ad_report_task with reportType LISTING_PERFORMANCE_REPORT, reportFormat TSV_GZIP, BOTH dimensions listing_id and campaign_id, metricKeys impressions, clicks, ctr, sales, ad_fees, and dates as 2026-10-13 to the day before today in YYYY-MM-DD (a bare YYYYMMDD is read as a year; a one-day window answers 35104). Poll /ad_report_task until SUCCESS, download /ad_report/<id> as gzipped TSV, commit it under product data/, and split it by listings.json promotedPct with the kits-frozen keys removed. Report clicks AND sales, because clicks are not what goal 3 counts. If it answers 35001 again, say so and move the date on by 3 days; it is not worth a third session in a row.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
-   "goal": "feedback-runway"
+   "last_read": "2026-10-22",
+   "outcome": "Answered 2026-10-22 (task 328636780014, 2026-10-13 to 2026-10-21): product data/pl_report_20261013_20261021.tsv. Singles only: 12% on 24 listings, 8,066 impressions, 42 clicks (0.52%), 1 sale (the grey steering wheel cover); 2% on 42 listings, 5,152 impressions, 1 click (0.02%), 0 sales. Written into docs/traffic.md.",
+   "goal": "feedback-runway",
+   "done": true
   },
   {
    "id": "reason-codes-readout",

@@ -95,6 +95,21 @@ must be `YYYY-MM-DD` (a bare `YYYYMMDD` is parsed as a year and answers 35103 "c
 future"), a one-day window answers 35104, and `cost_per_sale` and `average_cost_per_sale` are not
 valid metricKeys for this report type (35115 names the valid set; `avg_cost_per_sale` is the real
 spelling). Retry is on the calendar as `ad-report-retry`.
+**THE RETRY ANSWERED, 2026-10-22** (`product data/pl_report_20261013_20261021.tsv`, report task
+328636780014, 2026-10-13 to 2026-10-21, the window since the 12% default began; split the same way,
+singles only):
+
+| Ad rate | Listings | Impressions | Clicks | CTR | Sales |
+|---|---|---|---|---|---|
+| 12% | 24 | 8,066 | 42 | 0.52% | 1 |
+| 2% | 42 | 5,152 | 1 | 0.02% | 0 |
+| 12% without the balaclava | 23 | 5,926 | 25 | 0.42% | 1 |
+
+The one sale is the grey steering wheel cover 960007583822 (ad fee $4.06). The balaclava took 17
+clicks and no sale, the dragon light 13 and no sale. 13 rows are not in listings.json by item id
+(kit listings and ended ones): 2,689 impressions, 0 clicks, 0 sales. Same caveat as below: one
+sale is not a finding, and the 12% group is the newer cards, so the groups are not comparable.
+
 **WHAT THE COMMITTED REPORT STILL ANSWERS** (`product data/pl_report_20260916_20261016.tsv`, split
 by `listings.json` `promotedPct` with the 15 `kits-frozen` keys removed, so singles only):
 
