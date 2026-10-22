@@ -12,7 +12,7 @@
       "tiers": [
         {
           "tier": "Single Bundle",
-          "price": "23.95",
+          "price": "22.49",
           "landed": 10.64,
           "costBeforeTax": 10.06,
           "skus": [
@@ -24,7 +24,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: items 2.13 + 2.25 + 3.69 = 8.07, under $10 so + 1.99 ship (component notes)."
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: items 2.13 + 2.25 + 3.69 = 8.07, under $10 so + 1.99 ship (component notes).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-22",
+            "kind": "offer",
+            "what": "price 23.95 -> 22.49 (card b5a7fb23)",
+            "before": {
+              "views": 5,
+              "impressions": 84
+            },
+            "before_window": "2026-09-24..2026-10-21"
+          }
+        ]
+      }
     },
     "listingsOrder": 1,
     "fulfillment": {

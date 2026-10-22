@@ -13,7 +13,7 @@
       "tiers": [
         {
           "tier": "Single Bundle",
-          "price": "34.99",
+          "price": "32.99",
           "landed": 14.65,
           "costBeforeTax": 13.63,
           "skus": [
@@ -25,9 +25,23 @@
         }
       ],
       "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: one cart 13.63, free ship IF all 3 pool (cartRule: planned, not cart-verified; an item that does not pool adds ~1.99)."
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: one cart 13.63, free ship IF all 3 pool (cartRule: planned, not cart-verified; an item that does not pool adds ~1.99).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-22",
+            "kind": "offer",
+            "what": "price 34.99 -> 32.99 (card 4be9f735)",
+            "before": {
+              "views": 5,
+              "impressions": 132
+            },
+            "before_window": "2026-09-24..2026-10-21"
+          }
+        ]
+      }
     },
-    "listingsOrder": 12,
+    "listingsOrder": 2,
     "fulfillment": {
       "itemId": "158125441569",
       "title": "Scuba Snorkel Dive Gear Mesh Bag Duffel + Floating Phone Pouch + Anti-Fog Kit",
@@ -66,7 +80,7 @@
         }
       ]
     },
-    "fulfillmentOrder": 12
+    "fulfillmentOrder": 2
   },
   "restock": {
     "at": 1,
