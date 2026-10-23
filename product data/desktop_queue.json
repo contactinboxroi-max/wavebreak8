@@ -122,6 +122,17 @@
    "sold_scout.py skips any listing already named in the batch log, so none of the 1,680 used listings can be filed again. scout.py daily reads this file by itself whenever it exists, to 2026-12-05 (scout.XMAS): do not change the daily routine.",
    "Commit product data/candidates/christmas_2025_jewellery.json and product data/sold_scout.json to master, push, and mark this entry read with: reads that returned rows, new listings filed, units sold in each window. Tell the owner in plain words how many products were found."
   ],
-  "status": "pending"
+  "status": "read",
+  "read": "2026-10-23",
+  "result": {
+   "by": "this computer, signed-in chromium profile, sold_scout.py dated read",
+   "reads": "16 of 16 returned rows, none failed and none needed a retry: 8 keywords over Oct 4 to Nov 15 2025, the same 8 over Nov 16 to Dec 5 2025. Every read's rendered date axis read back as the window asked for, so the dayRange trap did not fire",
+   "filed": "540 NEW listings filed as group B candidates in product data/candidates/christmas_2025_jewellery.json; no key repeats inside the file and none of the 1,680 already-used listings came back",
+   "units": "5,974 units sold across the first window, 3,709 across the second (sum of Total sold over the rows each read returned)",
+   "rows": "369 rows in the first window, 371 in the second, after the title filters",
+   "biggest": "beaded bracelet (2,651 units then 1,115) and anklet gift (1,291 then 671) carry the most volume, then mens necklace gift (704 then 369), charm bracelet gift (603 then 607) and gifts for husband (220 then 391); couples bracelets (163 then 191), earrings gift for her (198 then 149) and necklace gift for her (144 then 216) are the smallest",
+   "shape": "the gift keywords do not all peak late: volume falls from the first window to the second on 4 of the 8 (mens necklace gift, beaded bracelet, earrings gift for her, anklet gift), rises on 3 (necklace gift for her, couples bracelets, gifts for husband) and is flat on charm bracelet gift (603 to 607)",
+   "price": "medians sit between $6.54 and $26.58. anklet gift is the only keyword with a median over $20 in both windows ($26.58 then $25.34); beaded bracelet is the cheapest ($6.54 then $8.41)"
+  }
  }
 ]
