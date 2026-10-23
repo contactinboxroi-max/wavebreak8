@@ -1541,3 +1541,5 @@ Fees were then read the same day from Etsy's help pages and are in `docs/etsy.md
 list in USD or ILS, the owner took Claude's recommendation: **USD, paying the 2.5% conversion fee**,
 because the price a US buyer sees is what decides the sale.
 
+The owner then asked for at least three lanes, and for volume: 10 listings a day rather than one. Claude's objection was attention, duplicate-listing risk and cover quality, not Etsy's rules, since Etsy sets no velocity limit on digital listings. **The owner approved the compromise in one reply ("yes and yes"): a burst of 30 listings in three days in one lane, then a hard stop and 14 days of reading, with the weekly attention cap raised from 20 to 60 minutes for those weeks and designs approved in batches of ten.** The lane is Jewish gift stationery and the three lanes are opened in sequence, not together.
+

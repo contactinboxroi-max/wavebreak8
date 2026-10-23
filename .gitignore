@@ -65,3 +65,7 @@ product data/ae_api/*.order_create.json
 # scout.py working files: each run's full reads and the photo sheets for Claude's eye. Machine-local
 # and large; the record is batch_log.md, and product data/scout_seen.jsonl is what stops re-reads.
 product data/scout/
+
+# Etsy print files and covers are generated from etsy_design.py, so they are not committed
+product data/etsy/*/print.pdf
+product data/etsy/*/cover.png
