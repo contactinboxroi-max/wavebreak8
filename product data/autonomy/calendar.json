@@ -866,7 +866,9 @@
    "what": "Finish the Etsy OAuth authorisation: exchange the one-time code and save the refresh token",
    "why": "Owner approved one OAuth authorisation on 2026-10-24, scopes transactions_r and listings_w, and set the app callback URL to https://wavebreak8.pages.dev/etsy-callback. The access token lasts 1 hour and the refresh token 90 days (Etsy's authentication page, read 2026-10-24), so weekly use keeps it alive. Until the code is exchanged, per-order revenue and publishing are not possible; the sales count, listings, views and favorites already work with the API key alone.",
    "then": "When the owner sends the code, run python etsy.py finish <code>. It writes ETSY_REFRESH_TOKEN to .env without printing it. Then prove it: mint an access token and read one receipt call, and report whether it answered, never the token. If the code was already used or expired, run python etsy.py auth again and send a fresh link. Never print the refresh or access token.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "done_note": "2026-10-24: the owner returned the redirect with the code. The state matched the pending request, the exchange answered scope transactions_r listings_w, the refresh token (100 chars) went into .env and was not printed, a fresh access token minted, and GET shops/43941801/receipts answered HTTP 200 with count 0. Publishing and per-order revenue are now possible without another owner click until the refresh token lapses (90 days if unused)."
   },
   {
    "id": "etsy-first-round",
