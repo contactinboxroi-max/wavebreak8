@@ -75,14 +75,14 @@ def post_form(url, fields, token, method="POST"):
         return json.load(r)
 
 
-def upload(kind, listing_id, path, token, content_type=None):
+def upload(kind, listing_id, path, token, content_type=None, rank=1):
     """Upload a file part to a listing: kind is 'files' (the digital download) or 'images'."""
     boundary = "----wb" + uuid.uuid4().hex
     if content_type is None:
         content_type = "application/pdf" if kind == "files" else "image/png"
     field = "file" if kind == "files" else "image"
     parts = []
-    for name, value in (("name", path.name), ("rank", "1")):
+    for name, value in (("name", path.name), ("rank", str(rank))):
         if kind == "images" and name == "name":
             continue
         parts.append((f"--{boundary}\r\nContent-Disposition: form-data; name=\"{name}\"\r\n\r\n"
@@ -105,8 +105,8 @@ def upload_file(listing_id, path, token):
     return upload("files", listing_id, path, token)
 
 
-def upload_image(listing_id, path, token):
-    return upload("images", listing_id, path, token)
+def upload_image(listing_id, path, token, rank=1):
+    return upload("images", listing_id, path, token, rank=rank)
 
 
 def ledger_append(entry):
