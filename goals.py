@@ -251,6 +251,23 @@ def g_sales(goal, today):
     return worst(state, work_state), f"{words}. {work_words}"
 
 
+def g_etsy_sales(goal, today):
+    """Etsy lifetime sales against the goal. The shop row carries `transaction_sold_count`
+    publicly, so this gauge needs no OAuth token (etsy.py)."""
+    import etsy
+    try:
+        row = etsy.shop()
+        n = int(row.get("transaction_sold_count") or 0)
+        live = int(row.get("listing_active_count") or 0)
+    except SystemExit as e:
+        return UNKNOWN, f"could not read the Etsy shop ({e})"
+    except Exception as e:
+        return UNKNOWN, f"could not read the Etsy shop ({type(e).__name__}: {str(e)[:80]})"
+    state, words = pace(n, goal["target"], dt.date.fromisoformat(goal["since"]),
+                        dt.date.fromisoformat(goal["by"]), today)
+    return state, f"{words}, on {live} live listing(s)"
+
+
 def ramp(steps, since, day):
     """Dollars a month the goal asks for at `day`: a straight line from $0 at `since` through each
     step ({"by": date, "usd": n}), flat after the last one."""
@@ -460,7 +477,8 @@ def g_meta_metrics(goal, today, read=None, posted=None, batch=None):
 
 GAUGES = {"orders": g_orders, "no_loss": g_no_loss, "sales": g_sales,
           "manual_read": g_manual_read, "obligation": g_obligation,
-          "pin_metrics": g_pin_metrics, "meta_metrics": g_meta_metrics, "profit": g_profit}
+          "pin_metrics": g_pin_metrics, "meta_metrics": g_meta_metrics, "profit": g_profit,
+          "etsy_sales": g_etsy_sales}
 
 
 def read(today=None):

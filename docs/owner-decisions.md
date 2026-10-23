@@ -1516,3 +1516,25 @@ answered "I want to continue anyway. I'll take that risk." The application is fi
 naming the AI coding assistant. Etsy sells only what the seller makes or designs, so the shop sells
 digital downloads, never the eBay products. Before anything is listed, the line enters the charter
 like any other: a goal, a gauge, approval at "ask" and a stop rule written before any data.
+
+## 2026-10-24: Etsy goal 9, gift stationery, and a 20 minute attention cap (owner: "yes 20 minutes a week", "yes charter")
+Claude put two questions before the line could start: who makes the designs, and what would make
+the owner stop. The owner answered "You propose, I approve" and that it would take a lot to stop
+them, because they do not plan to put much time in anyway. **So the stop rule was written against
+attention and money rather than patience, which is what the owner is actually protecting:** nothing
+is spent without a yes; more than 20 minutes of the owner's week, measured by the asks sent to the
+owner, two weeks in a row pauses the line and Claude redesigns it; a design whose origin cannot be
+shown is never listed; and a family with no views after 30 days is replaced, never discounted.
+Entered the charter as goal 9 `etsy-first-sale`, gauge `etsy_sales`, one sale by 2026-12-31, with
+`docs/etsy.md` as its playbook.
+What was read before writing it, from Etsy's own API on 2026-10-24: a median newly created listing
+gets zero views in the broad niches (wall art alone has 3,410,758 active listings), while the top
+decile of new listings in narrow occasion searches reads about 18 to 22 views a day for gift tags
+and gift card holders, the strongest new gift card book at 2,894 views and 112 favorites in 18 days
+at about $10. The owner had already saved `ETSY_API_KEY` and `ETSY_SHARED_SECRET` in `.env` and in
+the Claude cloud environment; one read-only call answered HTTP 200 for shop 43941801, named
+Wavebreak8, with 0 listings, 0 sales and 0 reviews. The owner then set the app's callback URL and
+approved one OAuth authorisation, scopes `transactions_r` and `listings_w`, so per-order revenue and
+publishing become possible without asking again. Prices and fees were not quoted: Etsy's fee page
+answered 403 without JavaScript on that day and is read in a browser before the first listing.
+

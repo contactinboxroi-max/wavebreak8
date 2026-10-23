@@ -108,6 +108,20 @@
    "playbook": "docs/owner-decisions.md (Amazon entries, 2026-09-29, 2026-09-30 and 2026-10-03)",
    "source": "owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries); parked to 2026-11-15: owner chose 'Park Amazon to Nov 15', chat 2026-10-03",
    "review_on": "2026-11-15"
+  },
+  {
+   "id": "etsy-first-sale",
+   "rank": 9,
+   "name": "First Etsy sale by 2026-12-31",
+   "plain": "One Etsy sale before 2026-12-31, from a shop that had zero listings on 2026-10-24. The work behind it: three printable gift stationery designs per round, gift card holders and gift tags, listed one at a time, priced $6 to $10, with the tags and the cover chosen from the listings that already get views in the same searches. Every week the system reads views and favorites for each listing and changes one element: no views gets new tags and a new cover, views but no favorites gets a new price or cover, favorites but no sale gets a clearer description and file list. Two failed changes retire the design. A family with no views after 30 days is replaced by a different family, never by a lower price or a cheaper design. Stop rule. Money: nothing is spent without the owner's yes, and the only expected cost is Etsy's per-listing fee. Time: if the line needs more than 20 minutes of the owner's week, measured by the asks sent to the owner, two weeks in a row, it pauses and Claude redesigns it before anything new is listed. Origin: a design whose origin cannot be shown as ours is never listed. Direction: no views in 30 days replaces the family, it does not cut the price.",
+   "gauge": "etsy_sales",
+   "target": 1,
+   "since": "2026-10-24",
+   "by": "2026-12-31",
+   "why": "The owner asked for growth with no upfront cost and no attention, and said it would take a lot to stop them (2026-10-24, answering the stop-rule question). So the stop rule bounds attention and money, not patience. Etsy's own data, read with the API on 2026-10-24 before this goal was written: a median newly created listing gets zero views, so a broad niche cannot work; the top decile of new listings in narrow occasion searches reads about 18 to 22 views a day for gift tags and gift card holders, and the strongest new gift card book had 2,894 views and 112 favorites in 18 days at about $10. The shop started at 0 listings, 0 sales and 0 reviews. Sales are readable with the API key alone (shop.transaction_sold_count), so the weekly read needs no token; per-order revenue needs the one-time OAuth with scope transactions_r, and publishing needs listings_w.",
+   "playbook": "docs/etsy.md",
+   "source": "owner yes, chat 2026-10-24: '1. yes 20 minutes a week', '2. yes charter', '3. callback url set'; the line itself was the owner's decision of 2026-10-21 (docs/owner-decisions.md)",
+   "review_on": "2026-12-31"
   }
  ],
  "limits": {

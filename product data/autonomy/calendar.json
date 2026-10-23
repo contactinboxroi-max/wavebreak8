@@ -834,8 +834,10 @@
    "what": "Etsy approved the Wavebreak8 API app for personal use (owner, 2026-10-22): make the first read-only call once the owner has saved the two codes",
    "why": "The owner created the app on 2026-10-21, at the owner's own risk (docs/owner-decisions.md). Approval reportedly takes 20 days or more. Nothing for the Etsy line is built or listed until it is approved and the owner has saved its two codes as ETSY_API_KEY and ETSY_SHARED_SECRET. This item reads as tied to no goal until the charter has an etsy goal, on purpose: that goal, its gauge and its stop rule come before any listing.",
    "then": "If ETSY_API_KEY is set in the environment, make one read-only call for the Wavebreak8 shop without printing the key, report whether it answered, and mark this done; the next step is reading what sells in Etsy digital downloads through Etsy's own data, then proposing the first products and the charter goal with its stop rule for the owner's yes. If it is not set, remind the owner in one line to add ETSY_API_KEY and ETSY_SHARED_SECRET in the cloud environment's settings (never in chat), and re-date this 3 days on.",
-   "last_read": "2026-10-22",
-   "outcome": "The owner said on 2026-10-22 that Etsy approved the app for personal use. ETSY_API_KEY and ETSY_SHARED_SECRET are not yet in the environment, so no call was made."
+   "last_read": "2026-10-24",
+   "outcome": "The owner said on 2026-10-22 that Etsy approved the app for personal use. ETSY_API_KEY and ETSY_SHARED_SECRET are not yet in the environment, so no call was made.",
+   "done": true,
+   "done_note": "2026-10-24: the owner saved ETSY_API_KEY and ETSY_SHARED_SECRET in .env. One read-only call, GET /v3/application/shops?shop_name=Wavebreak8 with x-api-key sent as keystring:shared_secret, answered HTTP 200 for shop_id 43941801: shop_name Wavebreak8, listing_active_count 0, review_count 0, currency USD. No key was printed. The copy of the codes in the cloud environment was not verified from this box; this call used the local .env."
   },
   {
    "id": "heating-pad-us-delivery-2026-10-23",
@@ -855,6 +857,24 @@
    "what": "Read the delivery dates buyers see on the gray heatless curling headband (960104779022)",
    "why": "Published 2026-10-23 (card 637a7514) on shipping policy 424678066022, supplier 8 to 14 days. The after-publish SHIPPING CHECK reads eBay Browse, which answered 429 (daily limit) all that day, so the latest date shown was never read.",
    "then": "python -c \"import shipping_policy_apply as S; S.check_shown('960104779022', 14)\". OK: mark this done. FAIL: tell the owner, the listing promises sooner than the supplier delivers. Still no dates: re-read the next day.",
+   "repeat_days": null
+  },
+  {
+   "id": "etsy-oauth-finish",
+   "due": "2026-10-24",
+   "goal": "etsy-first-sale",
+   "what": "Finish the Etsy OAuth authorisation: exchange the one-time code and save the refresh token",
+   "why": "Owner approved one OAuth authorisation on 2026-10-24, scopes transactions_r and listings_w, and set the app callback URL to https://wavebreak8.pages.dev/etsy-callback. The access token lasts 1 hour and the refresh token 90 days (Etsy's authentication page, read 2026-10-24), so weekly use keeps it alive. Until the code is exchanged, per-order revenue and publishing are not possible; the sales count, listings, views and favorites already work with the API key alone.",
+   "then": "When the owner sends the code, run python etsy.py finish <code>. It writes ETSY_REFRESH_TOKEN to .env without printing it. Then prove it: mint an access token and read one receipt call, and report whether it answered, never the token. If the code was already used or expired, run python etsy.py auth again and send a fresh link. Never print the refresh or access token.",
+   "repeat_days": null
+  },
+  {
+   "id": "etsy-first-round",
+   "due": "2026-10-27",
+   "goal": "etsy-first-sale",
+   "what": "Offer the first three Etsy designs (gift card holders and gift tags) for approval",
+   "why": "Goal 9 starts at zero listings on 2026-10-24. Three designs priced $6 to $10 are the first round, and the owner approves each design, so this is a proposal. Etsy's current fee table has not been read (their fee page answered 403 without JavaScript on 2026-10-24), so the price is confirmed against it before anything is listed.",
+   "then": "Show the owner each design, its price, what the buyer receives, and the fee arithmetic from Etsy's fee page read in a browser. On approval, list them one at a time and record the listing ids here so the weekly read has something to read. No listing without the owner's yes.",
    "repeat_days": null
   }
  ]

@@ -35,7 +35,7 @@ PATH = HERE / "product data" / "autonomy" / "charter.json"
 
 DIALS = ("auto", "batch", "ask", "never")
 OWNER_ONLY = ("PURCHASE", "TERMS", "CREDENTIAL", "ACCOUNT")
-GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation", "pin_metrics", "meta_metrics", "profit")
+GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation", "pin_metrics", "meta_metrics", "profit", "etsy_sales")
 # The fields of a goal's `work`, by gauge, and what each must be.
 WORK = {"orders": {"pay_within_hours": "count"},
         "sales": {"checked_per_day": "count", "pass_rate_days": "count", "pass_rate_floor": "share"},
