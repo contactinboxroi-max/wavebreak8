@@ -1537,4 +1537,7 @@ Wavebreak8, with 0 listings, 0 sales and 0 reviews. The owner then set the app's
 approved one OAuth authorisation, scopes `transactions_r` and `listings_w`, so per-order revenue and
 publishing become possible without asking again. Prices and fees were not quoted: Etsy's fee page
 answered 403 without JavaScript on that day and is read in a browser before the first listing.
+Fees were then read the same day from Etsy's help pages and are in `docs/etsy.md`. Asked whether to
+list in USD or ILS, the owner took Claude's recommendation: **USD, paying the 2.5% conversion fee**,
+because the price a US buyer sees is what decides the sale.
 
