@@ -78,6 +78,21 @@ survive to 2027. At n=12 each new positive is worth about 1.5 points. **The badg
 recover by waiting, it decays by waiting.**
 **DO NOT propose buying feedback or any incentivised-review scheme.** On an account whose
 two negatives are for cancellation and non-delivery, a policy hit is terminal.
+
+## THE BALACLAVA BUYER'S POSITIVE IS IN, MEASURED 2026-10-23.
+Trading `GetFeedback` (`DetailLevel ReturnAll`) now returns **30 feedbacks lifetime, 28 positive
+and 2 negative**. Inside the rolling 12 months (cut 2025-10-23) there are **13, 11 positive and 2
+negative, 84.6% by plain count**; the same count was 12, 10 and 2, 83.3%, before it. The new one is
+**2026-10-21, Positive, item 960018509670 (funny-face-balaclava-grin), "worth the fun"**, the same
+order 12-15259-30044 the feedback request went out for on 2026-10-22. It is the one the owner
+reported in chat on 2026-10-23; `feedback_prep.py` agrees, since that order has dropped out of its
+"buyer has not left feedback yet" list.
+**THE BADGE ITSELF WAS NOT RE-READ** (it needs the signed-in sellerstandards dashboard), so 81.8%
+stays the last BADGE read and the 84.6% above is the plain 12-month count. **The winter floor moves
+with it:** of the 11 positives, the 8 that expire 2026-11-27 to 2026-12-30 are unchanged, so early
+January 2027 now reads 3 positives against 2 negatives, **about 60% by plain count, not the about
+50% written above**; the new positive survives until 2027-10-21. The direction is still decay, and
+the deadline still stands.
 -> Dates, the per-feedback record and the seller-standing measurement: **`docs/account-standing.md`**.
 
 -> The bundle thesis failing its first direct test, and the six paired lane comparisons: **`docs/lanes.md`**.
