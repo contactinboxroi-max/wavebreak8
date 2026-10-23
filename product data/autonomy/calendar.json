@@ -877,8 +877,36 @@
    "what": "Offer the first batch of ten Etsy designs (Hanukkah gift tags), part of a 30-listing burst over three days",
    "why": "Goal 9 starts at zero listings on 2026-10-24. The owner approved a burst of 30 listings in three days in one lane, then a hard stop and 14 days of reading, with the weekly attention cap raised from 20 to 60 minutes for those weeks and designs approved in batches of ten (docs/owner-decisions.md, 2026-10-24). Etsy's fee table was read the same day (docs/etsy.md): $0.20 a listing, 6.5% transaction, 4.5% plus 2 ILS processing for an Israel bank account, and 2.5% conversion on a USD listing, which leaves $4.35 net on a $6 sale and $7.81 on a $10 sale. Chanukah 2026 begins at sunset on Friday 2026-12-4, so listings need to be live in early November.",
    "then": "Show ten designs in one reply, with the price for each and what the buyer receives. On approval, publish them one at a time (draft, digital file, then active), record the listing ids here, and stop when 30 are live or the third day ends. Then nothing new for 14 days while the views and favorites are read. No listing without the owner's yes, and no more than ten published per day.",
-   "then": "Show the owner each design, its price, what the buyer receives, and the fee arithmetic from Etsy's fee page read in a browser. On approval, list them one at a time and record the listing ids here so the weekly read has something to read. No listing without the owner's yes.",
+   "repeat_days": null,
+   "done": true,
+   "done_note": "2026-10-24: day 1 of the burst done. Ten Hanukkah wrap kits are live at $8 each, ids 4601985234, 4601985584, 4601985634, 4601960853, 4601960877, 4601960917, 4601960951, 4601960989, 4601985906 and 4601961133, recorded in product data/etsy/listings.json. Each listing has the 8-page PDF and the cover uploaded, and every one reads active with a file on it. Listing fees so far: $2.00. Day 2 is the games batch and day 3 the calendar batch."
+  },
+  {
+   "id": "etsy-burst-day2",
+   "due": "2026-10-25",
+   "goal": "etsy-first-sale",
+   "what": "Day 2 of the Etsy burst: ten Hanukkah games and activities, then publish",
+   "why": "The demand-led half of the burst. In the Jewish holiday printables niche, games and activities show the strongest view counts measured on 2026-10-24: a Hanukkah bingo listing at 2,671 views, a Rosh Hashanah kids craft at 5,963. The ten kits on day 1 are the design-led bet; these ten test whether format beats design.",
+   "then": "Build ten games and activity printables (bingo sets, memory match, dreidel scorecards, colouring and activity packs) in the same design system, show them in one reply with prices, and on the owner's yes publish them one at a time and add their ids to product data/etsy/listings.json. Stop at ten for the day.",
    "repeat_days": null
+  },
+  {
+   "id": "etsy-burst-day3",
+   "due": "2026-10-26",
+   "goal": "etsy-first-sale",
+   "what": "Day 3 of the Etsy burst: ten listings across the rest of the Jewish calendar",
+   "why": "Stops the shop being a one-holiday shop that dies in January. Rosh Hashanah, Purim, Shabbat and b'nai mitzvah gift stationery reuse the same design system, so each costs a fraction of the first.",
+   "then": "Build ten designs across Rosh Hashanah, Purim, Shabbat and b'nai mitzvah in the same system, show them in one reply with prices, publish on approval one at a time, and add their ids to product data/etsy/listings.json. After this day the burst ends and nothing new is listed for 14 days.",
+   "repeat_days": null
+  },
+  {
+   "id": "etsy-weekly-read",
+   "due": "2026-10-31",
+   "goal": "etsy-first-sale",
+   "what": "Read Etsy views and favourites for every live kit and change one element per listing",
+   "why": "The loop that makes the line improve instead of accumulating listings. Views and favourites are readable with the API key alone. A median new Etsy listing gets no views, so the first job is to tell invisible listings from ignored ones.",
+   "then": "Read each listing id in product data/etsy/listings.json and print views and favourites. Classify each: invisible (no views) gets new tags and a new cover, seen but ignored (views, no favourites) gets a new price or cover, wanted (favourites) gets a clearer description and file list. Change one element only, retire a design after two failed changes, and write the outcome in the journal so the next design starts from it. Record the total attention spent on the owner that week against the 60 minute cap.",
+   "repeat_days": 7
   }
  ]
 }

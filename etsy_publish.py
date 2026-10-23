@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+"""etsy_publish.py - put an Etsy kit live: draft, digital file, then active.
+
+    python etsy_publish.py --list            # kits found on disk
+    python etsy_publish.py --slug ivory-navy-star --dry   # show the listing text only
+    python etsy_publish.py --slug ivory-navy-star         # create, upload, activate
+
+One listing per kit. The digital file is the PDF already in the kit folder. Every listing id is
+appended to product data/etsy/listings.json, the file the weekly read will use.
+"""
+import json
+import sys
+import urllib.parse
+import urllib.request
+import uuid
+from pathlib import Path
+
+import etsy
+
+HERE = Path(__file__).parent
+KITS_DIR = HERE / "product data" / "etsy" / "kits"
+LEDGER = HERE / "product data" / "etsy" / "listings.json"
+SHOP_ID = etsy.SHOP_ID
+TAXONOMY_TAGS = 1327          # Paper & Party Supplies > Paper > Stickers, Labels & Tags > Tags
+PRICE = "8.00"
+QUANTITY = 999
+TAGS = ["hanukkah gift tags", "eight nights gift", "printable gift tags", "hanukkah printable",
+        "gift wrap kit", "print at home", "digital download", "jewish gift tags",
+        "holiday gift tags", "gift card holder", "paper craft", "last minute gift", "hanukkah decor"]
+
+TITLES = {
+    "ivory-navy-star": "Hanukkah Gift Tags, Navy Star, Printable Eight Nights Wrap Kit",
+    "ivory-gold-star": "Hanukkah Gift Tags, Gold Star, Printable Eight Nights Wrap Kit",
+    "white-slate-dreidel": "Hanukkah Gift Tags, Slate Dreidel, Printable Eight Nights Wrap Kit",
+    "white-sage-dreidel": "Hanukkah Gift Tags, Sage Dreidel, Printable Eight Nights Wrap Kit",
+    "ivory-navy-gift": "Hanukkah Gift Tags, Navy Gift Box, Printable Eight Nights Wrap Kit",
+    "ivory-gold-gift": "Hanukkah Gift Tags, Gold Gift Box, Printable Eight Nights Wrap Kit",
+    "white-slate-coin": "Hanukkah Gift Tags, Slate Gelt Coin, Printable Eight Nights Set",
+    "white-sage-coin": "Hanukkah Gift Tags, Sage Gelt Coin, Printable Eight Nights Set",
+    "ivory-navy-dreidel": "Hanukkah Gift Tags, Navy Dreidel, Printable Eight Nights Wrap Kit",
+    "ivory-gold-nights": "Hanukkah Gift Tags, Gold Star, Eight Nights Printable Set",
+}
+
+
+def description(slug):
+    colour = "navy and gold" if "gold" in slug else ("slate" if "slate" in slug else "sage" if "sage" in slug else "navy")
+    return (
+        "Turn eight nights of gifts into a set that looks planned.\n\n"
+        "This is a digital kit: eight numbered gift tags, eight matching wrap labels, and one note "
+        f"card, in {colour}, designed to print at home.\n\n"
+        "WHAT YOU GET\n"
+        "- One PDF, 8 pages: 8 tags (Night One to Night Eight), 8 labels, 1 card\n"
+        "- US Letter and A4, both in the same file\n"
+        "- Cut lines on every tag and label\n"
+        "- Prints on plain paper or light card, no special settings\n\n"
+        "HOW IT WORKS\n"
+        "- Pay, then download the PDF right away.\n"
+        "- Print, cut on the lines, and thread string through the hole.\n"
+        "- Write the names by hand.\n\n"
+        "GOOD TO KNOW\n"
+        "- Not editable. The names are written by hand.\n"
+        "- Nothing ships. This is a digital file.\n"
+        "- Gift cards, gifts and string are not included.\n\n"
+        "If it will not print, message me and I will fix it or refund it.\n"
+    )
+
+
+def post_form(url, fields, token, method="POST"):
+    data = urllib.parse.urlencode(fields, doseq=True).encode()
+    req = urllib.request.Request(url, data=data, method=method, headers={
+        "Content-Type": "application/x-www-form-urlencoded",
+        "x-api-key": f"{etsy.cfg('ETSY_API_KEY')}:{etsy.cfg('ETSY_SHARED_SECRET')}",
+        "Authorization": f"Bearer {token}"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def upload(kind, listing_id, path, token, content_type=None):
+    """Upload a file part to a listing: kind is 'files' (the digital download) or 'images'."""
+    boundary = "----wb" + uuid.uuid4().hex
+    if content_type is None:
+        content_type = "application/pdf" if kind == "files" else "image/png"
+    field = "file" if kind == "files" else "image"
+    parts = []
+    for name, value in (("name", path.name), ("rank", "1")):
+        if kind == "images" and name == "name":
+            continue
+        parts.append((f"--{boundary}\r\nContent-Disposition: form-data; name=\"{name}\"\r\n\r\n"
+                      f"{value}\r\n").encode())
+    parts.append((f"--{boundary}\r\nContent-Disposition: form-data; name=\"{field}\"; "
+                  f"filename=\"{path.name}\"\r\nContent-Type: {content_type}\r\n\r\n").encode()
+                 + path.read_bytes() + b"\r\n")
+    parts.append(f"--{boundary}--\r\n".encode())
+    req = urllib.request.Request(
+        f"{etsy.API}/v3/application/shops/{SHOP_ID}/listings/{listing_id}/{kind}",
+        data=b"".join(parts), method="POST",
+        headers={"Content-Type": f"multipart/form-data; boundary={boundary}",
+                 "x-api-key": f"{etsy.cfg('ETSY_API_KEY')}:{etsy.cfg('ETSY_SHARED_SECRET')}",
+                 "Authorization": f"Bearer {token}"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return json.load(r)
+
+
+def upload_file(listing_id, path, token):
+    return upload("files", listing_id, path, token)
+
+
+def upload_image(listing_id, path, token):
+    return upload("images", listing_id, path, token)
+
+
+def ledger_append(entry):
+    rows = json.loads(LEDGER.read_text(encoding="utf-8")) if LEDGER.exists() else []
+    rows.append(entry)
+    LEDGER.parent.mkdir(parents=True, exist_ok=True)
+    LEDGER.write_text(json.dumps(rows, indent=1) + "\n", encoding="utf-8")
+
+
+def publish(slug, live=True):
+    folder = KITS_DIR / slug
+    pdf = folder / "print.pdf"
+    if not pdf.exists():
+        sys.exit(f"No print.pdf in {folder}")
+    token = etsy.access_token()
+    fields = [("quantity", QUANTITY), ("title", TITLES[slug]), ("description", description(slug)),
+              ("price", PRICE), ("who_made", "i_did"), ("when_made", "2020_2026"),
+              ("taxonomy_id", TAXONOMY_TAGS), ("type", "download"), ("is_supply", "false"),
+              ("is_customizable", "false"), ("should_auto_renew", "true")]
+    fields += [("tags", t) for t in TAGS]
+    row = post_form(f"{etsy.API}/v3/application/shops/{SHOP_ID}/listings", fields, token)
+    listing_id = row["listing_id"]
+    print(f"draft created: {listing_id} | state {row.get('state')}")
+    upload_file(listing_id, pdf, token)
+    print("file uploaded")
+    upload_image(listing_id, folder / "cover.png", token)
+    print("cover uploaded")
+    if live:
+        row = post_form(f"{etsy.API}/v3/application/shops/{SHOP_ID}/listings/{listing_id}",
+                        [("state", "active")], token, method="PATCH")
+        print(f"state now: {row.get('state')}")
+    ledger_append({"slug": slug, "listing_id": listing_id, "price": PRICE,
+                   "title": TITLES[slug], "file": str(pdf.relative_to(HERE))})
+    print(f"recorded in {LEDGER.relative_to(HERE)}")
+
+
+def main(argv):
+    if "--list" in argv:
+        for d in sorted(KITS_DIR.iterdir()):
+            print(d.name)
+        return
+    if "--slug" not in argv:
+        sys.exit("Usage: python etsy_publish.py --slug <kit> [--dry]")
+    slug = argv[argv.index("--slug") + 1]
+    if "--dry" in argv:
+        print(TITLES[slug])
+        print(description(slug))
+        print("tags:", ", ".join(TAGS), f"({len(TAGS)})")
+        return
+    publish(slug)
+
+
+if __name__ == "__main__":
+    main(sys.argv)
