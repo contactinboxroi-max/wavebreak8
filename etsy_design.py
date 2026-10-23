@@ -89,12 +89,35 @@ def motif(d, cx, cy, w, h, kind, ink, gold, weight):
         d.polygon(dn, outline=ink, width=weight)
         d.ellipse([cx - weight, cy - weight, cx + weight, cy + weight], fill=gold)
     elif kind == "dreidel":
-        top, mid, low = cy - h * 0.34, cy + h * 0.02, cy + h * 0.16
-        d.polygon([(cx - w * 0.20, top), (cx + w * 0.20, top), (cx, low)], outline=ink, width=weight)
-        d.rectangle([cx - w * 0.20, top - h * 0.12, cx + w * 0.20, top], outline=ink, width=weight)
-        d.line([cx, top - h * 0.60, cx, top - h * 0.12], fill=ink, width=weight)
-        d.line([cx - w * 0.08, mid, cx + w * 0.08, mid], fill=ink, width=weight)
-        d.line([cx, mid - h * 0.06, cx, mid + h * 0.06], fill=ink, width=weight)
+        # a spinning top: short handle, capped head, tapered body, a letter on the face
+        top, point = cy - h * 0.18, cy + h * 0.44
+        d.polygon([(cx - w * 0.26, top), (cx + w * 0.26, top), (cx + w * 0.15, cy + h * 0.26),
+                   (cx, point), (cx - w * 0.15, cy + h * 0.26)], outline=ink, width=weight)
+        d.rectangle([cx - w * 0.26, top - h * 0.16, cx + w * 0.26, top], outline=ink, width=weight)
+        d.line([cx, top - h * 0.34, cx, top - h * 0.16], fill=ink, width=weight)
+        fn = hebrew(int(w * 0.20))
+        letter = "\u05e0"
+        tw = d.textlength(letter, font=fn)
+        d.text((cx - tw / 2, cy - h * 0.10), letter, font=fn, fill=gold)
+    elif kind == "gift":
+        bw, bh = w * 0.60, h * 0.48
+        x0, x1 = cx - bw / 2, cx + bw / 2
+        y0, y1 = cy - bh / 2 + h * 0.10, cy + bh / 2 + h * 0.10
+        d.rectangle([x0, y0, x1, y1], outline=ink, width=weight)
+        d.rectangle([x0 - weight * 2, y0 - h * 0.13, x1 + weight * 2, y0], outline=ink, width=weight)
+        d.line([cx, y0 - h * 0.13, cx, y1], fill=gold, width=max(2, weight))
+        bow = y0 - h * 0.13
+        d.ellipse([cx - w * 0.20, bow - h * 0.11, cx - w * 0.03, bow + h * 0.05], outline=gold, width=max(2, weight))
+        d.ellipse([cx + w * 0.03, bow - h * 0.11, cx + w * 0.20, bow + h * 0.05], outline=gold, width=max(2, weight))
+        d.ellipse([cx - w * 0.035, bow - h * 0.045, cx + w * 0.035, bow + h * 0.045], fill=gold)
+    elif kind == "coin":
+        r = min(w, h) * 0.42
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=ink, width=weight)
+        r2 = r * 0.58
+        up = [(cx, cy - r2), (cx + r2 * 0.866, cy + r2 * 0.5), (cx - r2 * 0.866, cy + r2 * 0.5)]
+        dn = [(cx, cy + r2), (cx + r2 * 0.866, cy - r2 * 0.5), (cx - r2 * 0.866, cy - r2 * 0.5)]
+        d.polygon(up, outline=gold, width=weight)
+        d.polygon(dn, outline=gold, width=weight)
     elif kind == "menorah":
         base_w, foot = w * 0.86, cy + h * 0.46
         d.line([cx - base_w / 2, foot, cx + base_w / 2, foot], fill=ink, width=weight * 2)
@@ -115,7 +138,7 @@ def motif(d, cx, cy, w, h, kind, ink, gold, weight):
 
 
 # ------------------------------------------------------------------ one tag
-def draw_tag(size, kind, pal, key="hanukkah", with_hebrew=True):
+def draw_tag(size, kind, pal, key="hanukkah", with_hebrew=True, line=None):
     w, h = size
     img = Image.new("RGB", (w, h), pal["paper"])
     d = ImageDraw.Draw(img)
@@ -148,6 +171,8 @@ def draw_tag(size, kind, pal, key="hanukkah", with_hebrew=True):
     d.polygon([(w // 2, y - dd), (w // 2 + dd, y), (w // 2, y + dd), (w // 2 - dd, y)], fill=gold)
 
     line1, to_word, from_word = WORDING[key]
+    if line:
+        line1 = line
     tracked(d, line1, sans(int(w * 0.050)), ink, int(h * 0.585), cx=w // 2, extra=int(w * 0.012))
 
     fy = int(h * 0.685)
@@ -212,36 +237,119 @@ def cover_pair(heroes, title, subtitle, note, out, size=2000):
     bg.save(out, quality=93)
 
 
-def build(name, palettes, key, kind, title, note):
-    """One product: a sheet per palette, each in US Letter and A4, then the cover."""
-    out = OUT / name
+# ------------------------------------------------------------------ the kit
+LABEL = (750, 450)
+CARD = (1500, 2100)
+NUM = ["ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX", "SEVEN", "EIGHT"]
+
+
+def draw_label(size, kind, pal, key):
+    """A wrap label: motif, greeting, one line for a name."""
+    w, h = size
+    img = Image.new("RGB", (w, h), pal["paper"])
+    d = ImageDraw.Draw(img)
+    ink, gold = pal["ink"], pal["accent"]
+    d.rectangle([int(w * 0.03), int(h * 0.06), w - int(w * 0.03), h - int(h * 0.06)],
+                outline=ink, width=max(2, int(w * 0.004)))
+    d.rectangle([int(w * 0.045), int(h * 0.10), w - int(w * 0.045), h - int(h * 0.10)],
+                outline=gold, width=1)
+    motif(d, int(w * 0.20), h // 2, int(w * 0.20), int(h * 0.44), kind, ink, gold, max(3, int(w * 0.006)))
+    tracked(d, WORDING[key][0], sans(int(h * 0.075)), ink, int(h * 0.26), x=int(w * 0.36),
+            extra=int(w * 0.005))
+    f = serif_italic(int(h * 0.11))
+    d.text((int(w * 0.36), int(h * 0.50)), "To", font=f, fill=ink)
+    lx = int(w * 0.36) + d.textlength("To", font=f) + int(w * 0.02)
+    d.line([lx, int(h * 0.62), w - int(w * 0.10), int(h * 0.62)], fill=gold, width=1)
+    return img
+
+
+def draw_card(size, kind, pal, key):
+    """A flat 5x7 note card: the front design, the back blank for writing."""
+    w, h = size
+    img = Image.new("RGB", (w, h), pal["paper"])
+    d = ImageDraw.Draw(img)
+    ink, gold = pal["ink"], pal["accent"]
+    d.rectangle([int(w * 0.06), int(w * 0.045), w - int(w * 0.06), h - int(h * 0.032)],
+                outline=ink, width=4)
+    d.rectangle([int(w * 0.085), int(h * 0.065), w - int(w * 0.085), h - int(h * 0.047)],
+                outline=gold, width=2)
+    fh = hebrew(int(w * 0.05))
+    shown = HEBREW[::-1]
+    tw = d.textlength(shown, font=fh)
+    d.text(((w - tw) / 2, int(h * 0.10)), shown, font=fh, fill=gold)
+    motif(d, w // 2, int(h * 0.30), int(w * 0.30), int(h * 0.24), kind, ink, gold, 5)
+    y = int(h * 0.46)
+    half = int(w * 0.10)
+    d.line([w // 2 - half, y, w // 2 + half, y], fill=gold, width=2)
+    dd = int(w * 0.008)
+    d.polygon([(w // 2, y - dd), (w // 2 + dd, y), (w // 2, y + dd), (w // 2 - dd, y)], fill=gold)
+    tracked(d, WORDING[key][0], sans(int(w * 0.038)), ink, int(h * 0.495), cx=w // 2, extra=int(w * 0.010))
+    f = serif_italic(int(w * 0.034))
+    line = "Eight nights of light"
+    tw = d.textlength(line, font=f)
+    d.text(((w - tw) / 2, int(h * 0.545)), line, font=f, fill=ink)
+    for dx in (-int(w * 0.015), 0, int(w * 0.015)):
+        d.ellipse([w / 2 + dx - 2, int(h * 0.90), w / 2 + dx + 2, int(h * 0.90) + 4], fill=gold)
+    return img
+
+
+def compose(page, images, cols, rows, cell, paper):
+    img = Image.new("RGB", page, paper)
+    tw, th = cell
+    gapx, gapy = int(tw * 0.10), int(th * 0.10)
+    bw, bh = cols * tw + (cols - 1) * gapx, rows * th + (rows - 1) * gapy
+    x0, y0 = (page[0] - bw) // 2, (page[1] - bh) // 2
+    for i, im in enumerate(images):
+        r, c = divmod(i, cols)
+        img.paste(im, (x0 + c * (tw + gapx), y0 + r * (th + gapy)))
+    return img
+
+
+def build_kit(slug, palette, key, kind, title):
+    """One kit: eight numbered tags, eight labels and a card, each in US Letter and A4."""
+    pal = PALETTES[palette]
+    out = OUT / "kits" / slug
     out.mkdir(parents=True, exist_ok=True)
     pages = []
-    for palette in palettes:
-        pal = PALETTES[palette]
-        pages.append(sheet(LETTER, 2, 3, TAG, kind, pal, key))
-        pages.append(sheet(A4, 2, 3, TAG, kind, pal, key))
+    for page in (LETTER, A4):
+        first = [draw_tag(TAG, kind, pal, key, line=f"NIGHT {n}") for n in NUM[:4]]
+        second = [draw_tag(TAG, kind, pal, key, line=f"NIGHT {n}") for n in NUM[4:]]
+        labels = [draw_label(LABEL, kind, pal, key) for _ in range(8)]
+        pages.append(compose(page, first, 2, 2, TAG, pal["paper"]))
+        pages.append(compose(page, second, 2, 2, TAG, pal["paper"]))
+        pages.append(compose(page, labels, 2, 4, LABEL, pal["paper"]))
+        pages.append(compose(page, [draw_card(CARD, kind, pal, key)], 1, 1, CARD, pal["paper"]))
     pages[0].save(out / "print.pdf", save_all=True, append_images=pages[1:], resolution=DPI)
-    heroes = [draw_tag((820, 1435), kind, PALETTES[p], key) for p in palettes]
-    cover_pair(heroes, title, "Print at home. Instant download.", note, out / "cover.png")
+    heroes = [draw_tag((820, 1435), kind, pal, key, line="NIGHT ONE"),
+              draw_tag((820, 1435), kind, pal, key, line="NIGHT EIGHT")]
+    cover_pair(heroes, title, "Print at home. Instant download.",
+               "Eight tags, eight labels, one card. US Letter and A4.", out / "cover.png")
     return out
 
 
+KITS = [
+    ("ivory-navy-star", "ivory-navy", "hanukkah", "star", "Hanukkah Wrap Kit, Navy"),
+    ("ivory-gold-star", "ivory-gold", "hanukkah", "star", "Hanukkah Wrap Kit, Gold"),
+    ("white-slate-dreidel", "white-slate", "nights", "dreidel", "Eight Nights Kit, Slate"),
+    ("white-sage-dreidel", "white-sage", "hanukkah", "dreidel", "Hanukkah Kit, Sage"),
+    ("ivory-navy-gift", "ivory-navy", "nights", "gift", "Eight Nights Kit, Navy"),
+    ("ivory-gold-gift", "ivory-gold", "hanukkah", "gift", "Hanukkah Kit, Gold"),
+    ("white-slate-coin", "white-slate", "hanukkah", "coin", "Hanukkah Kit, Gelt"),
+    ("white-sage-coin", "white-sage", "nights", "coin", "Eight Nights Kit, Gelt"),
+    ("ivory-navy-dreidel", "ivory-navy", "hanukkah", "dreidel", "Hanukkah Kit, Dreidel"),
+    ("ivory-gold-nights", "ivory-gold", "nights", "star", "Eight Nights Kit, Gold"),
+]
+
+
 def main(argv):
-    sets = {
-        "hanukkah-gift-tags": [
-            ("hanukkah-navy-gold", ["ivory-navy", "ivory-gold"], "hanukkah", "star",
-             "Hanukkah Gift Tags", "Twelve tags, two colourways. US Letter and A4."),
-            ("eight-nights-sage", ["white-sage", "white-slate"], "nights", "candles",
-             "Eight Nights Gift Tags", "Twelve tags, two colourways. US Letter and A4."),
-        ],
-    }
-    want = "hanukkah-gift-tags"
+    only = None
     for i, a in enumerate(argv):
-        if a == "--set":
-            want = argv[i + 1]
-    for name, palettes, key, kind, title, note in sets[want]:
-        print(f"wrote {build(name, palettes, key, kind, title, note)}")
+        if a == "--only":
+            only = argv[i + 1]
+    for slug, palette, key, kind, title in KITS:
+        if only and only != slug:
+            continue
+        print(f"wrote {build_kit(slug, palette, key, kind, title)}")
 
 
 if __name__ == "__main__":
