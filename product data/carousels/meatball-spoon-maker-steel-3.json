@@ -1,0 +1,76 @@
+{
+ "job": "meatball-spoon-maker-steel-3",
+ "key": "meatball-spoon-maker-steel",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/meatball_spoon_use.png",
+   "crop": [
+    0.0,
+    0.0,
+    0.8,
+    0.85
+   ],
+   "title": "Sticky hands?",
+   "say": "Swipe, I'll show you the spoon."
+  },
+  {
+   "kind": "statement",
+   "title": "Skip the rolling",
+   "lines": [
+    "Press the mixture through the oval hole to shape a ball.",
+    "A small scoop lifts it off."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/meatball_spoon_helper.png",
+   "crop": [
+    0.0,
+    0.34,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "How it works",
+   "steps": [
+    "Scoop the mixture onto the large spoon",
+    "Press it through the oval hole to shape a ball",
+    "Lift it off with the small scoop"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/meatball_spoon_size.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 meatball spoon and 1 scoop",
+    "Spoon about 26 cm (10.2 in), scoop about 14 cm (5.5 in)",
+    "Stainless steel, hanging loop on the handle",
+    "Sizes can differ slightly"
+   ]
+  },
+  {
+   "kind": "statement",
+   "title": "What it is not",
+   "lines": [
+    "Utensils only.",
+    "No bowl, meat or cutting board."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "16.49",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
