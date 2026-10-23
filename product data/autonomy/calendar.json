@@ -875,7 +875,7 @@
    "due": "2026-10-27",
    "goal": "etsy-first-sale",
    "what": "Offer the first three Etsy designs (gift card holders and gift tags) for approval",
-   "why": "Goal 9 starts at zero listings on 2026-10-24. Three designs priced $6 to $10 are the first round, and the owner approves each design, so this is a proposal. Etsy's current fee table has not been read (their fee page answered 403 without JavaScript on 2026-10-24), so the price is confirmed against it before anything is listed.",
+   "why": "Goal 9 starts at zero listings on 2026-10-24. Three designs priced $6 to $10 are the first round, and the owner approves each design, so this is a proposal. Etsy's fee table was read on 2026-10-24 (docs/etsy.md): $0.20 a listing, 6.5% transaction, 4.5% plus 2 ILS processing for an Israel bank account, and 2.5% conversion on a USD listing, which leaves $4.35 net on a $6 sale and $7.81 on a $10 sale.",
    "then": "Show the owner each design, its price, what the buyer receives, and the fee arithmetic from Etsy's fee page read in a browser. On approval, list them one at a time and record the listing ids here so the weekly read has something to read. No listing without the owner's yes.",
    "repeat_days": null
   }

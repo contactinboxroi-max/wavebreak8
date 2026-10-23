@@ -52,9 +52,39 @@ the refresh token to `.env`. The access token lasts 1 hour and the refresh token
 use keeps it alive and a lapse costs one more click. The callback URL is registered as
 `https://wavebreak8.pages.dev/etsy-callback`; it must match exactly, https and no trailing slash.
 
+## Fees, read 2026-10-24 from Etsy's help pages
+Sources: `help.etsy.com/hc/en-us/articles/115014483627` (listing, transaction, offsite ads) and
+`.../115015628847` (payment processing by country). `etsy.com/legal/fees` itself answered 403
+without JavaScript.
+
+- Listing: $0.20, paid whether or not the item sells. A listing expires after 4 months and an
+  auto-renew costs another $0.20.
+- Transaction: 6.5% of the total order amount.
+- Payment processing, Israel bank account: 4.5% plus 2 ILS per order.
+- Currency conversion: 2.5% when the listing currency differs from the payment account currency.
+  Etsy prices Israel's payment account in ILS, so a USD listing pays this.
+- Offsite Ads: 15% of the order under $10,000 in the past 365 days, 12% at or above, capped at $100
+  an order. Whether a shop under $10,000 can switch it off is read on the shop's own advertising
+  settings, not assumed here.
+- VAT on Etsy's own fees may apply to a seller in Israel. The first fee invoice is where that is
+  read, not a guess.
+
+Net per sale before any VAT on fees, with the conversion fee and after the $0.20 listing fee, at
+USD 1 = ILS 3.1107 (rate read 2026-10-24, so 2 ILS = $0.64):
+
+| Price | Fees | Net | Net as a share of price |
+|---|---|---|---|
+| $4.00 | $1.38 | $2.62 | 65% |
+| $6.00 | $1.65 | $4.35 | 72% |
+| $8.00 | $1.92 | $6.08 | 76% |
+| $10.00 | $2.19 | $7.81 | 78% |
+| $12.00 | $2.46 | $9.54 | 80% |
+
+An order that arrives through an Offsite Ad loses another 15% of the price: at $10 that is $1.50,
+leaving $6.31. The fixed 2 ILS is why a cheap item cannot work: at $4 it is $0.64, a sixth of the
+price before any other fee. The $6 to $10 band keeps it between 6% and 11%.
+
 ## Still unknown before the first listing
-- Etsy's current fee table. Their fee page answered 403 without JavaScript on 2026-10-24, so it is
-  read in a browser before any price is set, never quoted from memory.
 - Etsy's rules on AI-assisted designs and what a listing must disclose about them.
 - The shop's own policies (digital delivery, returns) must be filled in before listing.
 - Cover images: for a digital product the cover is the product, so it is made properly and is never
