@@ -844,6 +844,17 @@
    "what": "Re-read whether the heating pad supplier ships to the US again (card 0ff10b8b, approved to 2026-10-24)",
    "why": "On 2026-10-22, before publishing heating-pad-60x30-us-plug, aliexpress.ds.freight.query for AE 3256812110994175 answered 505 DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS for all three options (US plug sku 12000058007062365 included), twice, while the same call for another live supplier answered normally. The card read $1.99 from CN, 7 to 12 days, on 2026-10-21. Nothing was built or published. Product facts read the same day for the copy: 10 heat levels, timer 0.5/1/1.5/2 h, controller unplugs to wash, 60 x 30 x 0.8 cm, 75 W, US 100 to 130 V, micro plush, pack 1 pad, 1 controller, 1 manual; Brand Name AFDEAL on the spec only; eBay category 180953 Electric Heating Pads. Not to be claimed: pain relief or therapy, flame retardant or flameproof, safety marks, cotton.",
    "then": "Run aliexpress_api.freight('3256812110994175','12000058007062365', token). If it answers with US delivery at $1.99 and 12 days at most, and the item is still $14.36, build and publish per docs/feedback-batch.md step 7 before the card expires. If the cost or days differ, the card no longer matches: tell the owner and propose a new card. If it still answers 505, tell the owner the card lapses unused on 2026-10-24 and mark this done.",
+   "repeat_days": null,
+   "done": true,
+   "done_note": "2026-10-23: aliexpress.ds.freight.query for AE 3256812110994175 still answers 505 DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS for all three options (US plug now $14.39, was $14.36 on the card). Nothing built. The owner was told card 0ff10b8b lapses unused on 2026-10-24."
+  },
+  {
+   "id": "headband-gray-shipping-check-2026-10-24",
+   "due": "2026-10-24",
+   "goal": "orders-arrive",
+   "what": "Read the delivery dates buyers see on the gray heatless curling headband (960104779022)",
+   "why": "Published 2026-10-23 (card 637a7514) on shipping policy 424678066022, supplier 8 to 14 days. The after-publish SHIPPING CHECK reads eBay Browse, which answered 429 (daily limit) all that day, so the latest date shown was never read.",
+   "then": "python -c \"import shipping_policy_apply as S; S.check_shown('960104779022', 14)\". OK: mark this done. FAIL: tell the owner, the listing promises sooner than the supplier delivers. Still no dates: re-read the next day.",
    "repeat_days": null
   }
  ]

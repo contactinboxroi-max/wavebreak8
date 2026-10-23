@@ -1,0 +1,251 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385#60x30CM;14:200004890#UK Plug",
+      "offer_sale_price": "14.69",
+      "sku_id": "12000058007062364",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.98",
+      "offer_bulk_sale_price": "14.69",
+      "sku_available_stock": 92,
+      "id": "5:361385#60x30CM;14:200004890#UK Plug",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S47b5499986b842808436424f7c2d0c6d0.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "UK Plug",
+         "property_value_id": 200004890,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "60x30CM",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#60x30CM;14:200004891#US Plug",
+      "offer_sale_price": "14.39",
+      "sku_id": "12000058007062365",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.37",
+      "offer_bulk_sale_price": "14.39",
+      "sku_available_stock": 77,
+      "id": "5:361385#60x30CM;14:200004891#US Plug",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Lavender",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa0d028f5c7914b3699fad5c2c45e2d5fi.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "US Plug",
+         "property_value_id": 200004891,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "60x30CM",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#60x30CM;14:200004889#EU Plug",
+      "offer_sale_price": "14.05",
+      "sku_id": "12000058007062363",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "28.67",
+      "offer_bulk_sale_price": "14.05",
+      "sku_available_stock": 98,
+      "id": "5:361385#60x30CM;14:200004889#EU Plug",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/S0ad2fd3098504b8fac691ab0fac855b2W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "EU Plug",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "60x30CM",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7c77d2653ab84e958dafc6269d30234cN.jpg",
+       "ali_member_id": 2677634275,
+       "media_id": 5000209080458,
+       "media_url": "https://video.aliexpress-media.com/play/5000209080458.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se5f8db0a28d748f29b07954a7c3b373fo.jpg;https://ae01.alicdn.com/kf/Sef9cc119bac44669b4e58248c7aa0f66b.jpg;https://ae01.alicdn.com/kf/Scb200ad3e2224638b08925d5140b3c74B.jpg;https://ae01.alicdn.com/kf/Saea054e46f484cdcab2e8991437f85a2k.jpg;https://ae01.alicdn.com/kf/S4b566ffd9214471c91906ea8910ffdb66.jpg;https://ae01.alicdn.com/kf/S8d87015cfa3542c7940799ecaa6e4a486.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 9,
+    "package_length": 31,
+    "gross_weight": "0.523",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012297308927,
+    "sub_product_id": "{\"US\":3256812110994175}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Electric Heating Pad Multifunctional Physiotherapy Heating Pad Heating Blanket For Back Legs Shoulders Neck Spine Pain Relief Winter Warmer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Features\u3011\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. The multifunctional heating pad has guaranteed quality and stable performance, it's safe and durable to use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. It has10 levels of intelligent temperature adjustment, When used, it can quickly heat up to reach the temperature you want, and the heating is balanced, allowing you to enjoy it with whole body.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. 4 levels of timing functions are available for you to choose the time you want to use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4.It adopts a double-sided micro-velvet design, which is very comfortable to use\uff0c and the microfiber ensures that the heating pad feels soft, lightweight and easy to store.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. It can be used to warm hands, back, and legs, which is suitable for use in a variety of scenarios, such as office, home, etc.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"6. You can wash it by hand or throw it in the washing machine to keep the heating pad clean.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Specifications\u3011\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: silver gray\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: super soft micro plush\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Working voltage: EU/UK 220-240V, US 100-130V\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Working current: EU/UK 1A, US 2A\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Working frequency: EU/UK 50/60Hz, US 60Hz\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Power: 75W\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product net weight: EU : 0.364KG, UK : 0.407KG, US : 0.378KG\uff1b\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product size: 60*30*0.8CM (23.62*11.81*0.31inch)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Controller cable length: 50+150CM (19.69+59inch)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Packing List\u3011\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Heating pad*1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"EU/US/UK adapter*1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Instructions*1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S94a48517da6b49b3bdbef001560813b6w.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S191175a6970040808db1bebb267790a2E.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S20b4d257914a44b98b23e97a432c9dbbX.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S42111a4ccf404ddabddaae0ad9d5042cr.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd2c1a90107db417982820f02dc6ce37fv.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se8558f9f949a418e95b1567ae2bac5dfo.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7fed076acd7a42de816f958e02b9818fx.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5d9ce1cf73554997a4e7029e498d9eea2.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/See5413c7cd0549a196152f143fe2f46co.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2724c412a89e4f679c9814fa0f188b5dD.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S731f4475612d49b7ba8f83457bd2c334f.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbe941e13dc614c0eb5834d2ee313cd67T.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc6347f5965ab41e7ac618f60c39c15dez.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdf02c56df9c2470aba05f235b8f296939.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "NEW Electric Heating Pad Multifunctional Physiotherapy Heating Pad Warm Blanket For Back Legs Shoulders Neck Spine Pain Relief",
+    "evaluation_count": "0",
+    "sales_count": "31",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200038144,
+    "product_id": 3256812110994175,
+    "detail": "<p><span style=\"font-size:18px\"><strong>Electric Heating Pad Multifunctional Physiotherapy Heating Pad Heating Blanket For Back Legs Shoulders Neck Spine Pain Relief Winter Warmer</strong></span></p><p><br/></p><p><span style=\"color:rgb(0, 156, 224);font-size:16px\"><strong>\u3010Features\u3011</strong></span></p><p><span style=\"font-size:16px\">1. The multifunctional heating pad has guaranteed quality and stable performance, it&#x27;s safe and durable to use.</span></p><p><span style=\"font-size:16px\">2. It has10 levels of intelligent temperature adjustment, When used, it can quickly heat up to reach the temperature you want, and the heating is balanced, allowing you to enjoy it with whole body.</span></p><p><span style=\"font-size:16px\">3. 4 levels of timing functions are available for you to choose the time you want to use.</span></p><p><span style=\"font-size:16px\">4.It adopts a double-sided micro-velvet design, which is very comfortable to use\uff0c and the microfiber ensures that the heating pad feels soft, lightweight and easy to store.</span></p><p><span style=\"font-size:16px\">5. It can be used to warm hands, back, and legs, which is suitable for use in a variety of scenarios, such as office, home, etc.</span></p><p><span style=\"font-size:16px\">6. You can wash it by hand or throw it in the washing machine to keep the heating pad clean.</span></p><p><br/></p><p><span style=\"color:rgb(0, 156, 224);font-size:16px\"><strong>\u3010Specifications\u3011</strong></span></p><p><span style=\"font-size:16px\">Color: silver gray</span></p><p><span style=\"font-size:16px\">Material: super soft micro plush</span></p><p><span style=\"font-size:16px\">Working voltage: EU/UK 220-240V, US 100-130V</span></p><p><span style=\"font-size:16px\">Working current: EU/UK 1A, US 2A</span></p><p><span style=\"font-size:16px\">Working frequency: EU/UK 50/60Hz, US 60Hz</span></p><p><span style=\"font-size:16px\">Power: 75W</span></p><p><span style=\"font-size:16px\">Product net weight: EU : 0.364KG, UK : 0.407KG, US : 0.378KG\uff1b</span></p><p><span style=\"font-size:16px\">Product size: 60*30*0.8CM (23.62*11.81*0.31inch)</span></p><p><span style=\"font-size:16px\">Controller cable length: 50+150CM (19.69+59inch)</span></p><p><br/></p><p><span style=\"color:rgb(0, 156, 224);font-size:16px\"><strong>\u3010Packing List\u3011</strong></span></p><p><span style=\"font-size:16px\">Heating pad*1</span></p><p><span style=\"font-size:16px\">EU/US/UK adapter*1</span></p><p><span style=\"font-size:16px\">Instructions*1</span></p><p><br/></p><p><img src=\"https://ae01.alicdn.com/kf/S94a48517da6b49b3bdbef001560813b6w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S191175a6970040808db1bebb267790a2E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S20b4d257914a44b98b23e97a432c9dbbX.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S42111a4ccf404ddabddaae0ad9d5042cr.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd2c1a90107db417982820f02dc6ce37fv.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se8558f9f949a418e95b1567ae2bac5dfo.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7fed076acd7a42de816f958e02b9818fx.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5d9ce1cf73554997a4e7029e498d9eea2.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/See5413c7cd0549a196152f143fe2f46co.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2724c412a89e4f679c9814fa0f188b5dD.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S731f4475612d49b7ba8f83457bd2c334f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sbe941e13dc614c0eb5834d2ee313cd67T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc6347f5965ab41e7ac618f60c39c15dez.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sdf02c56df9c2470aba05f235b8f296939.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1969351278,
+      "attr_name": "Brand Name",
+      "attr_value": "AFDEAL"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 47,
+      "attr_name": "Material",
+      "attr_value": "COTTON"
+     },
+     {
+      "attr_name_id": 200001353,
+      "attr_value_id": 201572808,
+      "attr_name": "Heat Preservation Duration",
+      "attr_value": "6 Hours & Under"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 1",
+      "attr_value": "Winter Thermal Blankets"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 2",
+      "attr_value": "3 Heat Controller"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 3",
+      "attr_value": "Winter Foot Hand Warmer Sheet"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 4",
+      "attr_value": "Pad for Abdomen Waist Back"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 5",
+      "attr_value": "Neck Back Spine Leg Pain Relief"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 6",
+      "attr_value": "Microplush Electric Heating Pad"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 7",
+      "attr_value": "folding massage pad"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103314623,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Ms.Dear Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf014817927547175814270",
+  "_trace_id_": "2140f88817927547175788015e10c5"
+ }
+}
