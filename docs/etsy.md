@@ -29,6 +29,14 @@ after two failures, which can fail; and the attention question is the 20 minute 
 ## What is sold first
 Gift card holders and gift tags, three designs per round, priced $6 to $10, listed one at a time.
 
+## Print it or send it (added 2026-10-24)
+Every kit delivers three files, not one: the 8-page print PDF, a 4:5 card image and a 9:16 story
+image. The images carry the design and the greeting with no name lines, so they can be texted,
+posted or emailed as the gift tag itself. That adds a second buyer and a second occasion at no extra
+cost: someone with no printer, or someone sending a gift across an ocean an hour before candle
+lighting. The listing copy says plainly that the images are not editable, the same as the PDF.
+The title ends "or Text It" and the tags include `text a gift tag` and `print from phone`.
+
 ## The weekly loop
 1. Read views and favorites for each live listing. This needs the API key only.
 2. Sort each listing into one of three states: invisible (no views), seen but ignored (views, no

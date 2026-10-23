@@ -26,7 +26,8 @@ PRICE = "8.00"
 QUANTITY = 999
 TAGS = ["hanukkah gift tags", "eight nights gift", "printable gift tags", "hanukkah printable",
         "gift wrap kit", "print at home", "digital download", "jewish gift tags",
-        "holiday gift tags", "gift card holder", "paper craft", "last minute gift", "hanukkah decor"]
+        "holiday gift tags", "gift card holder", "text a gift tag", "print from phone",
+        "last minute gift"]
 
 TITLES = {
     "ivory-navy-star": "Hanukkah Gift Tags, Navy Star, Printable Eight Nights Wrap Kit",
@@ -50,9 +51,14 @@ def description(slug):
         f"card, in {colour}, designed to print at home.\n\n"
         "WHAT YOU GET\n"
         "- One PDF, 8 pages: 8 tags (Night One to Night Eight), 8 labels, 1 card\n"
+        "- Two phone images: a square card and a story size, to text or post\n"
         "- US Letter and A4, both in the same file\n"
         "- Cut lines on every tag and label\n"
         "- Prints on plain paper or light card, no special settings\n\n"
+        "PRINT IT OR SEND IT\n"
+        "- Print at home on any printer, or from your phone with AirPrint or Google Print.\n"
+        "- Or send the card image by text, WhatsApp or email. No app, no shipping, no wait.\n"
+        "- The image has no name lines, so it works as the greeting on its own.\n\n"
         "HOW IT WORKS\n"
         "- Pay, then download the PDF right away.\n"
         "- Print, cut on the lines, and thread string through the hole.\n"
@@ -122,16 +128,22 @@ def publish(slug, live=True):
     if not pdf.exists():
         sys.exit(f"No print.pdf in {folder}")
     token = etsy.access_token()
-    fields = [("quantity", QUANTITY), ("title", TITLES[slug]), ("description", description(slug)),
+    fields = [("quantity", QUANTITY), ("title", TITLES[slug] + " or Text It"),
+              ("description", description(slug)),
               ("price", PRICE), ("who_made", "i_did"), ("when_made", "2020_2026"),
               ("taxonomy_id", TAXONOMY_TAGS), ("type", "download"), ("is_supply", "false"),
               ("is_customizable", "false"), ("should_auto_renew", "true")]
-    fields += [("tags", t) for t in TAGS]
+    fields += [("tags", ", ".join(TAGS))]
     row = post_form(f"{etsy.API}/v3/application/shops/{SHOP_ID}/listings", fields, token)
     listing_id = row["listing_id"]
     print(f"draft created: {listing_id} | state {row.get('state')}")
     upload_file(listing_id, pdf, token)
     print("file uploaded")
+    for rank, name in ((2, "share-card.png"), (3, "share-story.png")):
+        p = folder / name
+        if p.exists():
+            upload("files", listing_id, p, token, content_type="image/png", rank=rank)
+            print(f"{name} uploaded")
     upload_image(listing_id, folder / "cover.png", token)
     print("cover uploaded")
     if live:

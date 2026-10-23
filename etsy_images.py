@@ -85,6 +85,65 @@ def size_card(tag, pal, size=2000):
     return img
 
 
+def share_card(pal, kind, key, w=1200, h=1500):
+    """A greeting image with no name lines, sized for a text or a chat, sent as a picture."""
+    img = Image.new("RGB", (w, h), pal["paper"])
+    d = ImageDraw.Draw(img)
+    ink, gold = pal["ink"], pal["accent"]
+    d.rectangle([int(w * 0.055), int(h * 0.045), w - int(w * 0.055), h - int(h * 0.045)],
+                outline=ink, width=max(2, int(w * 0.004)))
+    d.rectangle([int(w * 0.075), int(h * 0.062), w - int(w * 0.075), h - int(h * 0.062)],
+                outline=gold, width=2)
+    fh = D.hebrew(int(w * 0.070))
+    shown = D.HEBREW[::-1]
+    tw = d.textlength(shown, font=fh)
+    d.text(((w - tw) / 2, int(h * 0.10)), shown, font=fh, fill=gold)
+    D.motif(d, w // 2, int(h * 0.36), int(w * 0.34), int(w * 0.30), kind, ink, gold, max(4, int(w * 0.007)))
+    y = int(h * 0.54)
+    half = int(w * 0.13)
+    d.line([w // 2 - half, y, w // 2 + half, y], fill=gold, width=2)
+    dd = int(w * 0.010)
+    d.polygon([(w // 2, y - dd), (w // 2 + dd, y), (w // 2, y + dd), (w // 2 - dd, y)], fill=gold)
+    D.tracked(d, D.WORDING[key][0], D.sans(int(w * 0.050)), ink, int(h * 0.585), cx=w // 2,
+              extra=int(w * 0.012))
+    msg = "Wishing you eight bright nights"
+    fm = D.serif_italic(int(w * 0.040))
+    twm = d.textlength(msg, font=fm)
+    d.text(((w - twm) / 2, int(h * 0.655)), msg, font=fm, fill=(96, 92, 84))
+    for dx in (-int(w * 0.016), 0, int(w * 0.016)):
+        d.ellipse([w / 2 + dx - 2, int(h * 0.90), w / 2 + dx + 2, int(h * 0.90) + 4], fill=gold)
+    return img
+
+
+def share_story(pal, kind, key, w=1080, h=1920):
+    img = Image.new("RGB", (w, h), pal["paper"])
+    d = ImageDraw.Draw(img)
+    ink, gold = pal["ink"], pal["accent"]
+    d.rectangle([int(w * 0.055), int(h * 0.035), w - int(w * 0.055), h - int(h * 0.035)],
+                outline=ink, width=max(2, int(w * 0.004)))
+    d.rectangle([int(w * 0.075), int(h * 0.050), w - int(w * 0.075), h - int(h * 0.050)],
+                outline=gold, width=2)
+    fh = D.hebrew(int(w * 0.085))
+    shown = D.HEBREW[::-1]
+    tw = d.textlength(shown, font=fh)
+    d.text(((w - tw) / 2, int(h * 0.09)), shown, font=fh, fill=gold)
+    D.motif(d, w // 2, int(h * 0.38), int(w * 0.40), int(w * 0.32), kind, ink, gold, max(4, int(w * 0.008)))
+    y = int(h * 0.58)
+    half = int(w * 0.16)
+    d.line([w // 2 - half, y, w // 2 + half, y], fill=gold, width=2)
+    dd = int(w * 0.012)
+    d.polygon([(w // 2, y - dd), (w // 2 + dd, y), (w // 2, y + dd), (w // 2 - dd, y)], fill=gold)
+    D.tracked(d, D.WORDING[key][0], D.sans(int(w * 0.056)), ink, int(h * 0.615), cx=w // 2,
+              extra=int(w * 0.010))
+    msg = "Wishing you eight bright nights"
+    fm = D.serif_italic(int(w * 0.044))
+    twm = d.textlength(msg, font=fm)
+    d.text(((w - twm) / 2, int(h * 0.675)), msg, font=fm, fill=(96, 92, 84))
+    for dx in (-int(w * 0.018), 0, int(w * 0.018)):
+        d.ellipse([w / 2 + dx - 2, int(h * 0.90), w / 2 + dx + 2, int(h * 0.90) + 4], fill=gold)
+    return img
+
+
 def build(slug):
     row = [k for k in D.KITS if k[0] == slug][0]
     _, palette, key, kind, _title = row
@@ -108,6 +167,12 @@ def build(slug):
     written.append(p)
     p = folder / "listing-size.png"
     size_card(hero, pal).save(p, quality=92)
+    written.append(p)
+    p = folder / "share-card.png"
+    share_card(pal, kind, key).save(p, quality=90)
+    written.append(p)
+    p = folder / "share-story.png"
+    share_story(pal, kind, key).save(p, quality=90)
     written.append(p)
     return written
 
