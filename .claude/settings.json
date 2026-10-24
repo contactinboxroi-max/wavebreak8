@@ -18,6 +18,14 @@
     "Running python order_prep.py <buyer> --place (a dry run from live AliExpress reads that proposes a SUPPLIER_ORDER card) and python order_prep.py <buyer> --place --commit to create ONE UNPAID AliExpress order through aliexpress.ds.order.create for one paid eBay sale of this store, exactly as the dry run showed, shipped to that eBay buyer's address. Nothing is paid: the owner pays it themselves in AliExpress (Orders, Awaiting payment), and the script refuses an order already linked, a buyer outside the US, an ambiguous option and anything the card did not show. This is the charter dial SUPPLIER_ORDER=auto with after_first_yes (owner, chat 2026-10-01, 'yes, build it'; first order on the owner's yes 2026-10-07), and the owner approved this line on 2026-10-18 ('yes 7')."
     ]
   },
+  "extraKnownMarketplaces": {
+    "wavebreak8": {
+      "source": { "source": "github", "repo": "contactinboxroi-max/wavebreak8" }
+    }
+  },
+  "enabledPlugins": {
+    "wb8@wavebreak8": true
+  },
   "hooks": {
     "SessionStart": [
       {

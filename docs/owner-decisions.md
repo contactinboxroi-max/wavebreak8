@@ -1554,3 +1554,12 @@ new tool, rule or test when it saves the owner time or waiting (no new Jev round
 Delete old code it replaces. Approved work goes to master with no second yes." Unchanged: Jev keeps
 running as a logged second opinion with no new rounds, deleting old code, and approved work going
 to master with no second yes. Nothing else in the FOURTEENTH amendment's list is reopened by this.
+
+## 2026-10-24: the wb8 mod is switched on in every session of the repo (owner: "yes, switch it on in every session")
+The mod (plugins/wb8, read through mod_status.py) is enabled in the project settings
+(.claude/settings.json: extraKnownMarketplaces wavebreak8 from contactinboxroi-max/wavebreak8, and
+enabledPlugins wb8@wavebreak8), so a session opened in the repo loads it, scheduled jobs included
+where their session loads project plugins. Claude told the owner beforehand that in an unattended
+run the guard then holds a live --commit that lacks an approved card (it stops that step rather
+than reporting it), and that whether the cloud jobs load project plugins was not yet confirmed.
+To switch it off: set "wb8@wavebreak8": false in .claude/settings.json.
