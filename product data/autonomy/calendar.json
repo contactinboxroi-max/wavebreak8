@@ -817,7 +817,10 @@
    "what": "Check the 2026-10-23 batch read no rows from last year's Christmas file",
    "why": "On 2026-10-22, 381 of 392 batch rows came from christmas_2025.json although the read stopped on 2026-10-21 (owner \"Yes proposal\"), because the daily operator routine still passed --candidates. Its step 9 was changed on 2026-10-22 to never pass it.",
    "then": "In product data/batch_log.md, count lines dated 2026-10-23 whose product is in product data/candidates/christmas_2025.json. 0: mark this done. Any: read the routine's prompt (get_trigger trig_01TM3ttuNw46bpuQhgo41Gqp) and its last session to see how the file was still read, and tell the owner.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "last_read": "2026-10-24",
+   "outcome": "Read 2026-10-24: 0 of the 49 batch_log lines dated 2026-10-23 are products in christmas_2025.json (all 49 carry an ebay-<id> key, matched against the file's 1,680 keys). Also 0 of the 448 lines dated 2026-10-24. The stop holds."
   },
   {
    "id": "motors-christmas-readout",
