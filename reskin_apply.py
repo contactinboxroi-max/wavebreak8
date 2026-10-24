@@ -38,6 +38,14 @@ SAFE BY DEFAULT:
     python reskin_apply.py kayak-seat-kit --restore --commit        # put the old gallery back
     python reskin_apply.py --status                                 # what is done, what is left
 
+ONE TIER, AND FIRST-PHOTO FIXES (2026-10-24, owner "build the photo swap tool"). pro-dive's two
+package options carry different galleries, which the whole-listing path rightly refuses.
+    python reskin_apply.py pro-dive-kit --tier "Complete Pro Dive Kit" --images hero.png
+    python reskin_apply.py <key> --insert --images hero.png     # new first photo, keep the rest
+    python reskin_apply.py <key> --tier "<tier>" --restore --commit
+Each tier keeps its own snapshot (<key>.<tier-slug>.json). After a day-28 fix, still run
+`lifecycle.py fixed <key> offer "<what>"` and update the product file's gallery.
+
 NO em dashes anywhere (project rule).
 """
 import argparse
@@ -62,6 +70,7 @@ except (AttributeError, OSError):
 HERE = Path(__file__).parent
 REGISTRY = HERE / "listings.json"
 RESTORE_DIR = HERE / "product data" / "reskin_restore"
+EBAY_MAX_IMAGES = 24
 
 # The one listing with a position-0 freeze, and why. See docs/brand.md. The date lives in the
 # owner's charter (freeze dive-nav-pos0); None once that freeze is removed.
@@ -176,24 +185,41 @@ def load_registry():
     return {x["key"]: x for x in data["listings"]}
 
 
-def target(key):
+def target(key, tier=None):
     """(group_key or None, [skus], item_id) for a listing, from the registry.
 
     The registry is the source of truth for structure, so a listing added later works here
-    without editing this file.
+    without editing this file. `tier` narrows it to one tier's SKUs: on pro-dive the two
+    package options carry different galleries, so the whole listing cannot be one write
+    (2026-10-24).
     """
     reg = load_registry()
     if key not in reg:
         sys.exit(f"unknown listing key {key!r}. Known: {', '.join(sorted(reg))}")
     row = reg[key]
+    tiers = row.get("tiers") or []
+    if tier is not None:
+        names = [t.get("tier") for t in tiers]
+        if tier not in names:
+            sys.exit(f"{key} has no tier {tier!r}. Its tiers: {', '.join(map(repr, names))}")
+        tiers = [t for t in tiers if t.get("tier") == tier]
     skus = []
-    for tier in row.get("tiers") or []:
-        for s in tier.get("skus") or []:
+    for t in tiers:
+        for s in t.get("skus") or []:
             if s not in skus:
                 skus.append(s)
     if not skus:
         sys.exit(f"{key} has no SKUs in listings.json. Refusing to guess.")
     return (row.get("groupKey") or None), skus, str(row["itemId"])
+
+
+def stem(key, tier=None):
+    """The restore snapshot's name: one per listing, or one per tier when --tier is used."""
+    return key + (f".{re.sub(r'[^a-z0-9]+', '-', tier.lower()).strip('-')}" if tier else "")
+
+
+def tier_arg(tier):
+    return f' --tier "{tier}"' if tier else ""
 
 
 def get(path, token):
@@ -204,7 +230,7 @@ def get(path, token):
     return resp
 
 
-def live_gallery(group_key, skus, token):
+def live_gallery(group_key, skus, token, tier=None):
     """Read the gallery, and work out WHERE it lives. Returns (grp, items, gallery, mirrors, swatches).
 
     THERE ARE THREE REAL STRUCTURES AND THE FIRST VERSION OF THIS FUNCTION KNEW ONLY ONE.
@@ -234,6 +260,9 @@ def live_gallery(group_key, skus, token):
         return (it.get("product") or {}).get("imageUrls") or []
 
     group_urls = (grp.get("imageUrls") or []) if grp else []
+    if tier and group_urls:
+        sys.exit(f"the group holds this listing's gallery, so tier {tier!r} cannot be changed "
+                 f"alone: writing the group would change every tier.")
     per_item = {sku: urls_of(it) for sku, it in items.items()}
 
     if group_urls:
@@ -246,8 +275,8 @@ def live_gallery(group_key, skus, token):
         distinct = {tuple(u) for u in per_item.values()}
         if len(distinct) > 1:
             sys.exit(f"no group gallery, and the items carry {len(distinct)} DIFFERENT galleries. "
-                     f"Refusing to guess which is the listing's. Inspect with "
-                     f"_probe_gallery_placement.py first.")
+                     f"Refusing to guess which is the listing's. When each tier carries its own, "
+                     f"pass --tier \"<tier name from listings.json>\" to change one tier.")
         gallery = next(iter(distinct), ())
         gallery = list(gallery)
         mirrors = list(per_item)
@@ -348,13 +377,16 @@ def already_done(key):
     return snap if snap.get("completed") else None
 
 
-def do_reskin(key, images, commit, force=False):
-    group_key, skus, item_id = target(key)
+def do_reskin(key, images, commit, force=False, tier=None, insert=False):
+    """Replace positions 0..n-1 with `images`, or with `insert` put them in front and keep
+    every live frame (a day-28 first-photo fix that keeps the old first photo, 2026-10-24)."""
+    group_key, skus, item_id = target(key, tier)
+    snap = stem(key, tier)
     token = L.mint_access_token()
 
     # GUARD 0: refuse to re-skin a listing that already has a completed re-skin.
     # Placed FIRST, before any read or upload, so a refused re-run costs nothing at all.
-    done = already_done(key)
+    done = already_done(snap)
     if done and not force:
         sys.exit(
             f"\n{key} was ALREADY re-skinned on {done.get('completedOn')}, and its restore "
@@ -363,11 +395,12 @@ def do_reskin(key, images, commit, force=False):
             f"destroys the only way back to the original.\n"
             f"  To re-skin it on purpose: --force (a timestamped snapshot is kept, so the "
             f"original still survives).\n"
-            f"  To undo instead: python reskin_apply.py {key} --restore --commit"
+            f"  To undo instead: python reskin_apply.py {key}{tier_arg(tier)} --restore --commit"
         )
 
-    grp, items, gallery, mirrors, swatches = live_gallery(group_key, skus, token)
-    print(f"\n{key}   itemId {item_id}   group {group_key or '(single-SKU)'}")
+    grp, items, gallery, mirrors, swatches = live_gallery(group_key, skus, token, tier)
+    print(f"\n{key}   itemId {item_id}   group {group_key or '(single-SKU)'}"
+          + (f"   tier {tier!r} ({len(skus)} SKUs)" if tier else ""))
     print(f"live gallery: {len(gallery)} frame(s)")
     if swatches:
         # TWO DIFFERENT REASONS AN ITEM IS LEFT ALONE, and conflating them was wrong. An item
@@ -384,7 +417,7 @@ def do_reskin(key, images, commit, force=False):
         if empty:
             print(f"  {len(empty)} item(s) carry NO image and are LEFT ALONE (the group holds "
                   f"the gallery): {', '.join(empty)}")
-    print(f"  will write: {'group + ' if (group_key and gallery) else ''}{len(mirrors)} item(s)")
+    print(f"  will write: {'group + ' if (grp or {}).get('imageUrls') else ''}{len(mirrors)} item(s)")
 
     # GUARD 2: the dive-nav freeze.
     freeze = FROZEN_POS0.get(key)
@@ -402,28 +435,36 @@ def do_reskin(key, images, commit, force=False):
             sys.exit(f"missing image {p}")
 
     n = len(images)
-    if n > len(gallery):
-        sys.exit(f"{n} replacement images but the live gallery is only {len(gallery)}. "
-                 f"A gallery can grow, but do that deliberately rather than by accident.")
+    if insert:
+        if len(gallery) + n > EBAY_MAX_IMAGES:
+            sys.exit(f"{len(gallery) + n} frames is over eBay's {EBAY_MAX_IMAGES}.")
+        print(f"\ninserting {n} new frame(s) at position 0, keeping all {len(gallery)}:")
+        for j, p in enumerate(images):
+            print(f"  [{j}] NEW     {Path(p).name}")
+        for i, u in enumerate(gallery):
+            print(f"  [{i + n}] was [{i}] {u[:64]}")
+    else:
+        if n > len(gallery):
+            sys.exit(f"{n} replacement images but the live gallery is only {len(gallery)}. "
+                     f"A gallery can grow, but do that deliberately (--insert or --append).")
+        print(f"\nreplacing positions 0-{n - 1} with {n} new frame(s), keeping "
+              f"{len(gallery) - n}:")
+        for i, u in enumerate(gallery):
+            mark = "REPLACE" if i < n else "keep   "
+            new = Path(images[i]).name if i < n else ""
+            print(f"  [{i}] {mark} {new or u[:64]}")
 
-    print(f"\nreplacing positions 0-{n - 1} with {n} new frame(s), keeping "
-          f"{len(gallery) - n}:")
-    for i, u in enumerate(gallery):
-        mark = "REPLACE" if i < n else "keep   "
-        new = Path(images[i]).name if i < n else ""
-        print(f"  [{i}] {mark} {new or u[:64]}")
-
-    restore_path = RESTORE_DIR / f"{key}.json"
-    reversal = f"python reskin_apply.py {key} --restore --commit"
+    restore_path = RESTORE_DIR / f"{snap}.json"
+    reversal = f"python reskin_apply.py {key}{tier_arg(tier)} --restore --commit"
 
     if not commit:
         print(f"\nDRY RUN. Nothing sent.")
         print(f"  would EPS-upload {n} PNG(s)")
-        print(f"  would PUT {'1 group + ' if group_key else ''}{len(skus)} inventory item(s), "
+        print(f"  would PUT {'1 group + ' if (grp or {}).get('imageUrls') else ''}{len(mirrors)} inventory item(s), "
               f"each a FULL REPLACE echoing the live record with imageUrls swapped")
         print(f"  would write the old gallery to {restore_path.relative_to(HERE)} first, so "
               f"`{reversal}` is a real undo")
-        print(f"\nRe-run with --commit. A grant covers this: MEDIA, expires 2026-10-16.")
+        print(f"\nRe-run with --commit. The charter's MEDIA dial decides: {charter.dial('MEDIA')[0]}.")
         return
 
     # Record the OLD gallery BEFORE any write, so the reversal command has something to
@@ -441,17 +482,21 @@ def do_reskin(key, images, commit, force=False):
     RESTORE_DIR.mkdir(parents=True, exist_ok=True)
     if force and restore_path.exists():
         stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
-        keep = RESTORE_DIR / f"{key}.{stamp}.json"
+        keep = RESTORE_DIR / f"{snap}.{stamp}.json"
         keep.write_text(restore_path.read_text(encoding="utf-8"), encoding="utf-8")
         print(f"\nkept the previous snapshot as {keep.name} (it holds the ORIGINAL gallery)")
     snapshot = {"key": key, "groupKey": group_key, "skus": skus, "itemId": item_id,
                 "gallery": gallery, "savedOn": date.today().isoformat(), "completed": False}
+    if tier:
+        snapshot["tier"] = tier
     restore_path.write_text(json.dumps(snapshot, indent=1), encoding="utf-8")
     print(f"\nold gallery saved to {restore_path.relative_to(HERE)}")
 
     with write_gate.acting("MEDIA", key,
-                           action=f"replace gallery positions 0-{n - 1}",
-                           reason="brand re-skin to the sea glass system",
+                           action=(f"insert {n} frame(s) at position 0" if insert
+                                   else f"replace gallery positions 0-{n - 1}")
+                                  + (f", tier {tier}" if tier else ""),
+                           reason="photo change (first-photo fix or re-skin)",
                            reversal=reversal,
                            play="MEDIA/reskin"):
         print("\nEPS upload:")
@@ -462,7 +507,7 @@ def do_reskin(key, images, commit, force=False):
             print(f"  OK  {Path(p).name:<34} -> {url}")
             new_urls.append(url)
 
-        final = new_urls + gallery[n:]
+        final = new_urls + (gallery if insert else gallery[n:])
         print("\nwriting:")
         if not apply_gallery(group_key, skus, items, grp, final, mirrors, token):
             return
@@ -481,10 +526,7 @@ def do_reskin(key, images, commit, force=False):
           "IN SYNC.")
 
 
-EBAY_MAX_IMAGES = 24
-
-
-def do_append(key, images, commit, force=False):
+def do_append(key, images, commit, force=False, tier=None):
     """Add frames AFTER the live gallery, keeping every existing frame where it is.
 
     Added 2026-09-27 (owner "yes 3": more photos on the singles, which carry 3 each). The
@@ -492,12 +534,13 @@ def do_append(key, images, commit, force=False):
     snapshot (<key>.append.json) keeps it apart from the re-skin idempotency guard, and
     `--restore --append` puts the pre-append gallery back.
     """
-    group_key, skus, item_id = target(key)
-    path = RESTORE_DIR / f"{key}.append.json"
+    group_key, skus, item_id = target(key, tier)
+    path = RESTORE_DIR / f"{stem(key, tier)}.append.json"
     if path.exists() and json.loads(path.read_text(encoding="utf-8")).get("completed") \
             and not force:
         sys.exit(f"{key} already had frames appended. Undo first with "
-                 f"`python reskin_apply.py {key} --restore --append --commit`, or pass --force.")
+                 f"`python reskin_apply.py {key}{tier_arg(tier)} --restore --append --commit`, "
+                 f"or pass --force.")
     for p in images or []:
         if not Path(p).exists():
             sys.exit(f"missing image {p}")
@@ -505,7 +548,7 @@ def do_append(key, images, commit, force=False):
         sys.exit("pass --images to append")
 
     token = L.mint_access_token()
-    grp, items, gallery, mirrors, _sw = live_gallery(group_key, skus, token)
+    grp, items, gallery, mirrors, _sw = live_gallery(group_key, skus, token, tier)
     final_n = len(gallery) + len(images)
     print(f"\n{key}   itemId {item_id}   group {group_key or '(single-SKU)'}")
     print(f"live gallery: {len(gallery)} frame(s), appending {len(images)} -> {final_n}")
@@ -516,7 +559,7 @@ def do_append(key, images, commit, force=False):
     for j, p in enumerate(images):
         print(f"  [{len(gallery) + j}] ADD    {Path(p).name}")
 
-    reversal = f"python reskin_apply.py {key} --restore --append --commit"
+    reversal = f"python reskin_apply.py {key}{tier_arg(tier)} --restore --append --commit"
     if not commit:
         print(f"\nDRY RUN. Nothing sent. Undo after a commit: {reversal}")
         return
@@ -549,12 +592,13 @@ def do_append(key, images, commit, force=False):
     print(f"\nDone. Undo with: {reversal}")
 
 
-def do_restore(key, commit, append=False):
-    path = RESTORE_DIR / f"{key}{'.append' if append else ''}.json"
+def do_restore(key, commit, append=False, tier=None):
+    path = RESTORE_DIR / f"{stem(key, tier)}{'.append' if append else ''}.json"
     if not path.exists():
-        sys.exit(f"no saved gallery for {key}. Nothing to restore.")
+        sys.exit(f"no saved gallery for {key}{' tier ' + repr(tier) if tier else ''}. "
+                 f"Nothing to restore.")
     saved = json.loads(path.read_text(encoding="utf-8"))
-    group_key, skus, item_id = target(key)
+    group_key, skus, item_id = target(key, tier)
     token = L.mint_access_token()
 
     print(f"\nRESTORE {key}")
@@ -563,11 +607,11 @@ def do_restore(key, commit, append=False):
         print("\nDRY RUN. Add --commit to put the saved gallery back.")
         return
 
-    grp, items, _old, mirrors, _sw = live_gallery(group_key, skus, token)
+    grp, items, _old, mirrors, _sw = live_gallery(group_key, skus, token, tier)
     with write_gate.acting("MEDIA", key,
                            action="restore the pre-reskin gallery",
                            reason="reversal of the brand re-skin",
-                           reversal=f"python reskin_apply.py {key} --commit",
+                           reversal=f"python reskin_apply.py {key}{tier_arg(tier)} --commit",
                            play="MEDIA/reskin"):
         if not apply_gallery(group_key, skus, items, grp, saved["gallery"], mirrors, token):
             return
@@ -635,6 +679,10 @@ def main():
     ap.add_argument("--append", action="store_true",
                     help="add --images AFTER the live gallery instead of replacing from 0; "
                          "with --restore, undo the append")
+    ap.add_argument("--tier", help="change only this tier's SKUs (its name in listings.json), "
+                                   "for a listing whose tiers carry different galleries")
+    ap.add_argument("--insert", action="store_true",
+                    help="put --images IN FRONT of the live gallery, keeping every frame")
     ap.add_argument("--commit", action="store_true", help="actually write")
     ap.add_argument("--status", action="store_true", help="what is done, what is left")
     a = ap.parse_args()
@@ -644,12 +692,14 @@ def main():
         return
     if not a.key:
         ap.error("pass a listing key, or --status")
+    if a.insert and (a.append or a.restore):
+        ap.error("--insert is its own change: not with --append or --restore")
     if a.restore:
-        do_restore(a.key, a.commit, append=a.append)
+        do_restore(a.key, a.commit, append=a.append, tier=a.tier)
     elif a.append:
-        do_append(a.key, a.images, a.commit, force=a.force)
+        do_append(a.key, a.images, a.commit, force=a.force, tier=a.tier)
     else:
-        do_reskin(a.key, a.images, a.commit, force=a.force)
+        do_reskin(a.key, a.images, a.commit, force=a.force, tier=a.tier, insert=a.insert)
 
 
 if __name__ == "__main__":

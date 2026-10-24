@@ -32,6 +32,9 @@ any endpoint not yet exercised as unproven.
   keeps them. `beach_dry_kit_v4_apply.py`, `ski_snowboard_travel_kit_apply.py` and
   `fishing_tool_kit_apply.py` stay only because other files name them: do not run them
   (`docs/map/processes/CONTEXT.md`). A new product starts as a product file (`products.py new`).
+- Photos on a LIVE listing: `reskin_apply.py <key> --images a.png` (replace from position 0),
+  `--insert` (new first photo, keep the rest), `--append`, `--tier "<tier>"` (one tier, when the
+  tiers carry different galleries, as on pro-dive), `--restore --commit` (undo). Dry run first.
 - Compose: `compose_*_images.py` (Pillow hero/value, all-EPS to dodge 25014), `eps_upload.py`
   (`upload_one` EPS-mirrors a URL); a local file uploads with `upload_local` in
   `pro_complete_images_apply.py`, which `products.py` imports.
