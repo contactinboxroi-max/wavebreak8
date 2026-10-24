@@ -6,6 +6,7 @@
 Eight small cards, one per night, each with a prompt so the grandparent never faces a blank card,
 and eight matching images they can text instead. Built on the same paper, borders and fonts.
 """
+import json
 import sys
 from pathlib import Path
 
@@ -139,13 +140,102 @@ def build(slug, palette, title):
     return out
 
 
+META = {
+    "eight-nights-navy": {
+        "palette": "ivory-navy",
+        "title": "Eight Nights, Eight Messages, Hanukkah Cards from Grandma, Print or Text",
+        "cover": "Eight Nights, Eight Messages, Navy",
+        "who": "Grandma",
+    },
+    "eight-nights-gold": {
+        "palette": "ivory-gold",
+        "title": "Eight Nights, Eight Messages, Hanukkah Cards from Grandpa, Print or Text",
+        "cover": "Eight Nights, Eight Messages, Gold",
+        "who": "Grandpa",
+    },
+}
+PRICE = "10.00"
+TAXONOMY_CARDS = 1272      # Paper & Party Supplies > Paper > Greeting Cards > Holiday & Seasonal
+TAGS = ["gift from grandma", "long distance gift", "hanukkah cards", "gift for grandchild",
+        "eight nights", "grandparent gift", "hanukkah printable", "long distance family",
+        "printable cards", "digital download", "hanukkah gift", "kids hanukkah", "nightly gift"]
+
+
+def description(who):
+    return (
+        "Eight cards. One for each night. So being far away does not feel like nothing.\n\n"
+        f"A set of eight printable Hanukkah cards for a {who.lower()} to give a grandchild, one "
+        "card for each night. Every card carries a short prompt, so you never sit down to a blank "
+        "page and give up.\n\n"
+        "WHAT YOU GET\n"
+        "- One PDF: 8 cards, each on its own page, in US Letter and A4\n"
+        "- Eight matching images, one per night, to send by text instead\n"
+        "- A how to use page with the four ways to play it\n"
+        "- Four writing lines on every card\n\n"
+        "HOW IT WORKS\n"
+        "- Print the eight cards. Write one message on each, using the prompt as a start.\n"
+        "- Hide one for each night, or post the stack so the last one waits.\n"
+        "- Far away: text the matching image, then send your message under it.\n"
+        "- There is no wrong way. A line in your own hand beats any printed sentiment.\n\n"
+        "WHO IT IS FOR\n"
+        "- A grandparent whose grandchildren live too far for a parcel to arrive on time.\n"
+        "- A grandparent who sends money and wants it to feel like something.\n"
+        "- Anyone who means to write and never knows where to begin.\n\n"
+        "GOOD TO KNOW\n"
+        "- Not editable. Cards are ready to print, with room to write by hand.\n"
+        "- Nothing ships. This is a digital file.\n\n"
+        "If it will not print, message me and I will fix it or refund it.\n"
+    )
+
+
+def zipped_images(folder):
+    import zipfile
+    path = folder / "eight-nights-images.zip"
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        for i in range(1, 9):
+            z.write(folder / f"night-{i}.png", f"night-{i}.png")
+    return path
+
+
+def publish(slug):
+    import etsy
+    import etsy_publish as P
+    meta = META[slug]
+    folder = build(slug, meta["palette"], meta["cover"])
+    token = etsy.access_token()
+    fields = [("quantity", "999"), ("title", meta["title"]), ("description", description(meta["who"])),
+              ("price", PRICE), ("who_made", "i_did"), ("when_made", "2020_2026"),
+              ("taxonomy_id", TAXONOMY_CARDS), ("type", "download"), ("is_supply", "false"),
+              ("is_customizable", "false"), ("should_auto_renew", "true"),
+              ("tags", ", ".join(TAGS))]
+    row = P.post_form(f"{etsy.API}/v3/application/shops/{etsy.SHOP_ID}/listings", fields, token)
+    lid = row["listing_id"]
+    print(f"draft {lid}")
+    P.upload("files", lid, folder / "print.pdf", token, content_type="application/pdf", rank=1)
+    P.upload("files", lid, zipped_images(folder), token, content_type="application/zip", rank=2)
+    P.upload("images", lid, folder / "cover.png", token, rank=1)
+    P.upload("images", lid, folder / "listing-card.png", token, rank=2)
+    I.framed(phone_card(3, PROMPTS[2], D.PALETTES[meta["palette"]])).save(folder / "listing-phone.png", quality=92)
+    P.upload("images", lid, folder / "listing-phone.png", token, rank=3)
+    r = P.post_form(f"{etsy.API}/v3/application/shops/{etsy.SHOP_ID}/listings/{lid}",
+                    [("state", "active")], token, method="PATCH")
+    print(f"{lid} state {r.get('state')}")
+    rows = json.loads(P.LEDGER.read_text(encoding="utf-8"))
+    rows.append({"slug": slug, "listing_id": lid, "price": PRICE, "title": meta["title"],
+                 "file": str((folder / "print.pdf").relative_to(P.HERE))})
+    P.LEDGER.write_text(json.dumps(rows, indent=1) + "\n", encoding="utf-8")
+    print("recorded")
+
+
 def main(argv):
     slug = "eight-nights-navy"
     if "--slug" in argv:
         slug = argv[argv.index("--slug") + 1]
-    variants = {"eight-nights-navy": ("ivory-navy", "Eight Nights, Eight Messages, Navy"),
-                "eight-nights-gold": ("ivory-gold", "Eight Nights, Eight Messages, Gold")}
-    palette, title = variants.get(slug, ("ivory-navy", "Eight Nights, Eight Messages"))
+    if "--publish" in argv:
+        publish(slug)
+        return
+    palette, title = META.get(slug, ("ivory-navy", "Eight Nights, Eight Messages"))["palette"], \
+        META.get(slug, {}).get("title", "Eight Nights, Eight Messages")
     print("wrote", build(slug, palette, title))
 
 

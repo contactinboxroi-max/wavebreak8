@@ -894,10 +894,12 @@
    "id": "etsy-burst-day3",
    "due": "2026-10-26",
    "goal": "etsy-first-sale",
-   "what": "Day 3 of the Etsy burst: ten listings across the rest of the Jewish calendar",
-   "why": "Stops the shop being a one-holiday shop that dies in January. Rosh Hashanah, Purim, Shabbat and b'nai mitzvah gift stationery reuse the same design system, so each costs a fraction of the first.",
-   "then": "Build ten designs across Rosh Hashanah, Purim, Shabbat and b'nai mitzvah in the same system, show them in one reply with prices, publish on approval one at a time, and add their ids to product data/etsy/listings.json. After this day the burst ends and nothing new is listed for 14 days.",
-   "repeat_days": null
+   "what": "Day 3 of the Etsy burst: the long distance grandparent line, Eight Nights Eight Messages",
+   "why": "The owner chose to hyper-fixate on one avatar instead of spreading across the calendar. The avatar is a grandparent whose grandchildren are far away, who sends money because a parcel arrives late, and who feels that money alone is thin. Etsy data read 2026-10-24: hanukkah gift for grandchild has 94 listings, long distance grandparent gift has 1,064 with pen pal kits selling at $12.99 to $13.99, so the pain is real and already priced. Volume is small and this is not a scaling line.",
+   "then": "Build eight cards with one prompt each, eight matching images to text, and a how to use page, in two colourways, then publish at $10 and record the ids in product data/etsy/listings.json.",
+   "repeat_days": null,
+   "done": true,
+   "done_note": "2026-10-24: built and published. Grandma and Grandpa versions are live at $10, ids 4602251618 and 4602251844, each with print.pdf, a zip of the eight night images, and three listing images. Built by etsy_grandparent.py, prompts in the same file."
   },
   {
    "id": "etsy-weekly-read",

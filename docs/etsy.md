@@ -100,3 +100,13 @@ price before any other fee. The $6 to $10 band keeps it between 6% and 11%.
 
 
 The phone card was confirmed working on the owner's phone on 2026-10-24: the card renders, the names appear in italic serif, and the confetti falls. It lives at wavebreak8-card.pages.dev, a separate Pages project so the main site is untouched. The chosen design was the navy star.
+
+
+## The avatar, chosen 2026-10-24
+The owner asked to stop spreading and fix one specific buyer. The buyer is the long distance
+grandparent: grandchildren far away, a parcel that arrives late, money sent instead, and the feeling
+that money alone is thin. The product is Eight Nights, Eight Messages: eight cards with one prompt
+each so the card is never blank, eight matching images to text, and a how to use page. $10, two
+colourways. The prompt list lives in etsy_grandparent.py and is the actual product, not the paper.
+Etsy numbers behind the choice: hanukkah gift for grandchild, 94 listings; long distance grandparent
+gift, 1,064 listings with pen pal kits at $12.99 to $13.99. Small volume, real pain, already priced.
