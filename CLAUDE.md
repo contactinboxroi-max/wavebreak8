@@ -68,5 +68,6 @@ more easily: accuracy wins.
 | Which machine can do what, credentials, routines | `docs/environments.md`, `docs/aliexpress-api.md` |
 | Any LLM call or model choice (never for copy or money) | `route.py` |
 | What a file is, what a change would hit | `docs/map/CLAUDE.md` |
+| The wb8 Claude mod (rule guard, store pane, cards band, order alert) | `plugins/wb8/README.md`, `mod_status.py` |
 | Writing or reviewing code / restructuring docs | `Skill(ponytail)` / `Skill(icm-architect)`; vendored tools: `docs/vendor.md` |
 | Anything else, with the warnings behind each route | `docs/navigation.md` |
