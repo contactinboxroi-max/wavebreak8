@@ -305,6 +305,39 @@ def compose(page, images, cols, rows, cell, paper):
     return img
 
 
+def draw_phone_page(page, pal, url="wavebreak8-card.pages.dev"):
+    """The last page of every kit: how to send it as a link instead of printing it."""
+    w, h = page
+    img = Image.new("RGB", page, pal["paper"])
+    d = ImageDraw.Draw(img)
+    ink, gold = pal["ink"], pal["accent"]
+    d.rectangle([int(w * 0.07), int(h * 0.05), w - int(w * 0.07), h - int(h * 0.05)],
+                outline=ink, width=3)
+    d.rectangle([int(w * 0.085), int(h * 0.062), w - int(w * 0.085), h - int(h * 0.062)],
+                outline=gold, width=1)
+    tracked(d, "SEND IT BY PHONE", sans(int(w * 0.028)), ink, int(h * 0.16), cx=w // 2,
+            extra=int(w * 0.008))
+    d.line([w * 0.32, int(h * 0.20), w * 0.68, int(h * 0.20)], fill=gold, width=2)
+    steps = [("1", "Open this address in any browser", url),
+             ("2", "Type the two names", "To and From"),
+             ("3", "Copy the link and send it", "The card opens with confetti")]
+    y = int(h * 0.30)
+    for num, big, small in steps:
+        d.ellipse([w * 0.16, y - 6, w * 0.16 + int(w * 0.05), y - 6 + int(w * 0.05)],
+                  outline=gold, width=2)
+        nf = sans(int(w * 0.024))
+        nw = d.textlength(num, font=nf)
+        d.text((w * 0.16 + int(w * 0.025) - nw / 2, y + int(w * 0.004)), num, font=nf, fill=gold)
+        d.text((w * 0.24, y), big, font=serif_bold(int(w * 0.030)), fill=ink)
+        d.text((w * 0.24, y + int(w * 0.042)), small, font=sans(int(w * 0.020)), fill=(104, 100, 92))
+        y += int(h * 0.115)
+    d.text((w * 0.16, int(h * 0.70)), "Or print the tags and write the names by hand.",
+           font=serif_italic(int(w * 0.022)), fill=(104, 100, 92))
+    for dx in (-int(w * 0.012), 0, int(w * 0.012)):
+        d.ellipse([w / 2 + dx - 2, int(h * 0.90), w / 2 + dx + 2, int(h * 0.90) + 4], fill=gold)
+    return img
+
+
 def build_kit(slug, palette, key, kind, title):
     """One kit: eight numbered tags, eight labels and a card, each in US Letter and A4."""
     pal = PALETTES[palette]
@@ -319,6 +352,7 @@ def build_kit(slug, palette, key, kind, title):
         pages.append(compose(page, second, 2, 2, TAG, pal["paper"]))
         pages.append(compose(page, labels, 2, 4, LABEL, pal["paper"]))
         pages.append(compose(page, [draw_card(CARD, kind, pal, key)], 1, 1, CARD, pal["paper"]))
+        pages.append(draw_phone_page(page, pal))
     pages[0].save(out / "print.pdf", save_all=True, append_images=pages[1:], resolution=DPI)
     heroes = [draw_tag((820, 1435), kind, pal, key, line="NIGHT ONE"),
               draw_tag((820, 1435), kind, pal, key, line="NIGHT EIGHT")]
