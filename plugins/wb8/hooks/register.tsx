@@ -63,6 +63,33 @@ async function runText($: EngineInterface, argv: string[], timeoutMs: number) {
   return { text: '```\n' + text.slice(-12000) + '\n```' + note }
 }
 
+// ---------- the store reading as chat text, where no pane can be drawn ----------
+function storeText(s: Status | null, g: Goals | null, err: string | null, why: string) {
+  const out = [`**wavebreak8 store**${s ? ` (read ${s.at.slice(11, 16)} UTC)` : ''}`]
+  if (err) out.push(`Could not read the store: ${err}`)
+  out.push('', '**Goals**')
+  if (!g) out.push('- not read yet')
+  else if (failed(g.goals)) out.push(`- could not read: ${g.goals.error}`)
+  else for (const x of g.goals) out.push(`- ${x.state}: ${x.rank}. ${x.name}`)
+  if (s) {
+    out.push('', '**eBay reads today**')
+    out.push(failed(s.browse) ? `- could not read: ${s.browse.error}` : `- ${s.browse.left} of ${s.browse.limit} left, resets ${s.browse.reset.slice(11, 16)} UTC`)
+    out.push('', '**Scheduled jobs**')
+    if (failed(s.jobs)) out.push(`- could not read: ${s.jobs.error}`)
+    else for (const j of s.jobs) out.push(`- ${j.overdue ? 'OVERDUE' : 'ok'}: ${j.job}${j.hours === null ? ', no mark found' : `, ${Math.round(j.hours)}h ago`}`)
+    out.push('', '**Cards**')
+    if (failed(s.cards)) out.push(`- could not read: ${s.cards.error}`)
+    else if (s.cards.length === 0) out.push('- none open')
+    else for (const c of s.cards) out.push(`- ${c.state === 'proposed' ? 'NEEDS YOUR YES' : 'approved'}: ${c.id} ${c.kind} ${c.key}`)
+    out.push('', '**Unshipped orders**')
+    if (failed(s.orders)) out.push(`- could not read: ${s.orders.error}`)
+    else if (s.orders.length === 0) out.push('- none')
+    else for (const o of s.orders) out.push(`- ${o.orderId} ${o.buyer}, ${o.age ?? '?'}d old: ${o.items.join('; ')}`)
+  }
+  out.push('', `_The side pane cannot show here (${why}), so this is the same reading as text._`)
+  return out.join('\n')
+}
+
 export const register: Register = on => {
   // ---------- 1. the rule guard ----------
   on('tool.call', { tool: 'Write' }, async ($, e, next) => {
@@ -124,9 +151,15 @@ export const register: Register = on => {
   })
 
   on('command.run', { command: 'store' }, async $ => {
-    await $.ui.open({ id: PANE, title: 'wavebreak8' })
-    void refresh($, true)
-    return { text: 'Store pane opened.' }
+    const opened = await $.ui.open({ id: PANE, title: 'wavebreak8' })
+    if (opened.isPlaced) {
+      void refresh($, true)
+      return { text: 'Store pane opened.' }
+    }
+    // Some surfaces place no panes (2026-10-24: the owner's app showed nothing), so the same
+    // reading goes into the chat instead.
+    if (!(await read($, status)) || !(await read($, goals))) await refresh($, true)
+    return { text: storeText(await read($, status), await read($, goals), await read($, error), opened.reason) }
   })
   on('command.run', { command: 'store-daily' }, $ => runText($, ['python', 'inbox.py', '--owner'], 5 * 60 * 1000))
   on('command.run', { command: 'store-cards' }, $ => runText($, ['python', 'tickets.py', 'list'], 60 * 1000))

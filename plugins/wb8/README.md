@@ -6,7 +6,7 @@ Every reading comes from the repo's `mod_status.py`, so the session must start i
 1. **Rule guard.** Refuses, before they run: text that adds an em or en dash (files, commits,
    commands), `send_later` chat reminders, `reprice_apply.py --commit`, and a live writer's
    `--commit` when the charter dial reads ask or batch and no approved card names the listing.
-2. **Store pane** (`/store`): goals, eBay Browse reads left, scheduled jobs, open cards and
+2. **Store pane** (`/store`; where the app shows no side pane, the same reading prints in the chat): goals, eBay Browse reads left, scheduled jobs, open cards and
    unshipped orders. Quick parts refresh every 5 minutes, goals every 30. A part that cannot be
    read says "could not read", never "none".
 3. **Needs-your-yes band** above the prompt: one Yes button per proposed card, which sends

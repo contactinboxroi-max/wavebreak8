@@ -62,3 +62,20 @@ test('the pane shows an unreadable part as could not read, never as none', async
     await ui.unmount()
   }
 })
+
+test('/store where no surface places panes prints the reading in the chat', async ($, on) => {
+  on('state.get', (_: unknown, e: { key: string }) =>
+    e.key === 'status'
+      ? { value: { value: { shape: 'status-1', value: STATUS }, version: 1 } }
+      : e.key === 'goals'
+        ? { value: { value: { shape: 'goals-1', value: { at: STATUS.at, goals: [{ rank: 3, name: '20 sales by 2026-12-07', state: 'behind', text: '' }] } }, version: 1 } }
+        : { value: { version: 0 } },
+  )
+  on('ui.open', () => ({ value: { isPlaced: false, reason: 'no attached surface places panes' } }))
+  const r = await $.command.run({ command: 'store' })
+  expect(r.text).toContain('behind: 3. 20 sales by 2026-12-07')
+  expect(r.text).toContain('0 of 5000 left')
+  expect(r.text).toContain('NEEDS YOUR YES: b4c47c09 PROMO pro-dive-kit')
+  expect(r.text).toContain('could not read: RuntimeError')
+  expect(r.text).toContain('no attached surface places panes')
+})
