@@ -93,6 +93,19 @@ with it:** of the 11 positives, the 8 that expire 2026-11-27 to 2026-12-30 are u
 January 2027 now reads 3 positives against 2 negatives, **about 60% by plain count, not the about
 50% written above**; the new positive survives until 2027-10-21. The direction is still decay, and
 the deadline still stands.
+## BOTH NEGATIVES ALREADY CARRY A PUBLIC SELLER REPLY. NOTHING LEFT TO DO ON THEM. (read 2026-10-24)
+Trading `GetFeedback` (`CommentType` Negative) returns a `FeedbackResponse` on each, which no file here had
+recorded, so Claude proposed replying on 2026-10-24 (owner "Yes 1 to 7 plus drafts", idea 4) before the read
+showed it was already done:
+- 2026-04-27 "Never got it" (item 157159947957, pro-dive-kit): "Fully refunded. Carrier lost this parcel. We
+  track every order now. Sorry!"
+- 2026-01-16 "Order cancelled by seller without reason" (item 156815585795, the neck fan, ended): "Refunded same
+  day. Supplier stock error, now fixed. Sorry for the trouble."
+**eBay allows one reply per feedback and no edit** (help page id=4103, read 2026-10-24), so no new reply is
+possible. **Removal is closed too:** eBay's feedback policy (help id=4208, read 2026-10-24) takes removal
+requests only within 90 days of the transaction, and both are older. Do not propose either again; the only
+lever left on the badge is new positives from new sales.
+
 -> Dates, the per-feedback record and the seller-standing measurement: **`docs/account-standing.md`**.
 
 -> The bundle thesis failing its first direct test, and the six paired lane comparisons: **`docs/lanes.md`**.
