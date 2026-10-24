@@ -1,0 +1,200 @@
+{
+  "_note": "Started 2026-10-24 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "heating-pad-60x30-9-level-us-plug",
+  "status": "live",
+  "ebay": {
+    "sku": "HEATPAD-60X30-9LV-US",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960109459034",
+    "offerId": "324904633011",
+    "categoryId": "180953",
+    "_categoryNote": "180953 Electric Heating Pads, in Health & Beauty > Health Care > Hot & Cold Therapies: eBay's own category suggestions answered 180953 first for 'electric heating pad' (Taxonomy API, 2026-10-24). The comp 336284177523 lists in 66762 Pet Supplies > Cat Supplies > Beds because its seller frames this same pad as a pet mat; our title and copy sell it as a general heating pad, so that leaf is not followed.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 11,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Electric Heating Pad 60x30cm 9 Heat Levels Timer Washable US Plug",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Soft Heating Pad for Your Back, Shoulders, Legs and Lap</h2><p>Plug it into a US outlet, pick one of 9 heat levels and one of 4 timers (30, 60, 90 or 120 minutes), and it warms up. It is 60 x 30 cm with soft plush on both sides, so it lies flat on a back or a lap.</p><ul><li>In the pack: 1 heating pad, 60 x 30 cm, grey</li><li>1 controller with a US plug</li><li>1 instruction sheet</li><li>9 heat levels, 1 to 9</li><li>4 timers: 30, 60, 90 and 120 minutes</li><li>75 W, 100 to 130 V, 60 Hz</li><li>Hand or machine wash; unplug the controller first and let it dry fully</li></ul><p>Before you buy: this is the US plug, 100 to 130 V. It is not a medical device and we make no health claim.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Electric Heating Pad"
+      ],
+      "Power Source": [
+        "Electric"
+      ],
+      "Color": [
+        "Gray"
+      ],
+      "Features": [
+        "Washable",
+        "With Temperature Settings"
+      ],
+      "Material": [
+        "Fabric"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/heating_pad_9lvl_hero.png",
+        "slug": "heating-pad-9lvl-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/5n4AAeSwQa9q3Kvv/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heating_pad_9lvl_value.png",
+        "slug": "heating-pad-9lvl-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/2kgAAeSwu-1q3Kvx/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heating_pad_9lvl_size.png",
+        "slug": "heating-pad-9lvl-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/xEkAAeSwnQhq3Kvz/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heating_pad_9lvl_use.png",
+        "slug": "heating-pad-9lvl-use",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/-rIAAeSw26lq3Kv1/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heating_pad_9lvl_fabric.png",
+        "slug": "heating-pad-9lvl-fabric",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/xQUAAeSw1Nlq3Kv4/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heating_pad_9lvl_wash.png",
+        "slug": "heating-pad-9lvl-wash",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/8coAAeSwRb5q3Kv5/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "32.45",
+    "promotedPct": 0.12,
+    "costBeforeTax": 14.28,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "physiotherapy",
+      "pain",
+      "relief",
+      "therapy",
+      "muscle",
+      "cure",
+      "safe",
+      "fire",
+      "seconds",
+      "premium",
+      "durable",
+      "quality",
+      "professional",
+      "crystal",
+      "arthritis",
+      "circulation",
+      "blood",
+      "cotton",
+      "waterproof",
+      "fast",
+      "instant"
+    ],
+    "required": [
+      "in the pack: 1 heating pad",
+      "not a medical device",
+      "unplug the controller"
+    ],
+    "negated": [],
+    "why": "The supplier's record (AE 1005009880928888, read 2026-10-24) says: 9 temperature levels, 4 timer settings (30, 60, 90, 120 minutes), 60 x 30 cm, grey, double-sided velvety fabric, US 100 to 130 V, 75 W, hand or machine wash, 1 pad with adapter and manual. Its own copy makes claims the record cannot back: physiotherapy, muscle relaxation, fire-resistant and safe, warmth in seconds, premium comfort, and a 'Super Soft Crystal' material it also calls synthetic fiber. All of those are banned, and no fiber is named. The colour is Grey in the spec and grey in the option photo, so the aspect says Gray and the copy says grey. It is not a medical device and the copy says so."
+  },
+  "parts": [
+    {
+      "name": "Electric heating pad, 60 x 30 cm, US plug",
+      "supplierUrl": "https://www.aliexpress.us/item/1005009880928888.html",
+      "option": "US Plug 110V",
+      "cost": 12.29,
+      "isChoice": true,
+      "note": "AliExpress 1005009880928888, option Color US Plug 110V, sku 12000050462860960, $12.29, stock 67; freight $1.99 CAINIAO_FULFILLMENT_STD from China, 6 to 11 days (read 2026-10-24). The product shows 4.7 from 1842 ratings and 2000+ sold. This replaced AE 3256812110994175 (the 10-level version), which on 2026-10-24 answered DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS for every option while shipping normally to Israel, the UK and Canada."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. The freight read for this option is $1.99 from China, 6 to 11 days, so the cost counts it. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000305702475.mp4"
+    ],
+    "showsWhatShips": false,
+    "note": "The supplier has one clip (media 5000305702475). It has not been watched frame by frame yet, so it is not recorded as showing exactly what ships and no Reel is due. Check its frames against this honesty block before using any of it."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "932e7947",
+    "research": "product data/batch_log.md (2026-10-21, ebay-336284177523); supplier re-read 2026-10-24 (AE 1005009880928888)",
+    "summary": "Single product from the daily batch, re-carded on 2026-10-24 after the supplier behind card 0ff10b8b stopped US delivery: a 9-level 60x30 heating pad, look-alike of 336284177523 ($32.95, 24 in 342 days), US plug, 4.7 from 1842 ratings."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "heating-pad-60x30-9-level-us-plug",
+      "itemId": "960109459034",
+      "title": "Electric Heating Pad 60x30cm 9 Heat Levels Timer Washable US Plug",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "32.45",
+          "landed": 16.21,
+          "costBeforeTax": 14.28,
+          "skus": [
+            "HEATPAD-60X30-9LV-US"
+          ],
+          "offers": [
+            "324904633011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-24 (offer 324904633011). Built by products.py from product data/products/heating-pad-60x30-9-level-us-plug.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, re-carded on 2026-10-24 after the supplier behind card 0ff10b8b stopped US delivery: a 9-level 60x30 heating pad, look-alike of 336284177523 ($32.95, 24 in 342 days), US plug, 4.7 from 1842 ratings.)."
+    },
+    "listingsOrder": 70,
+    "fulfillment": {
+      "itemId": "960109459034",
+      "title": "Electric Heating Pad 60x30cm 9 Heat Levels Timer Washable US Plug",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $32.45, SKU HEATPAD-60X30-9LV-US (offer 324904633011)",
+          "sku": "HEATPAD-60X30-9LV-US",
+          "components": [
+            {
+              "name": "Electric heating pad, 60 x 30 cm, US plug",
+              "supplierUrl": "https://www.aliexpress.us/item/1005009880928888.html",
+              "isChoice": true,
+              "variantPick": "US Plug 110V",
+              "cost": 12.29,
+              "note": "AliExpress 1005009880928888, option Color US Plug 110V, sku 12000050462860960, $12.29, stock 67; freight $1.99 CAINIAO_FULFILLMENT_STD from China, 6 to 11 days (read 2026-10-24). The product shows 4.7 from 1842 ratings and 2000+ sold. This replaced AE 3256812110994175 (the 10-level version), which on 2026-10-24 answered DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS for every option while shipping normally to Israel, the UK and Canada."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. The freight read for this option is $1.99 from China, 6 to 11 days, so the cost counts it. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-24 (offer 324904633011). Built by products.py from product data/products/heating-pad-60x30-9-level-us-plug.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, re-carded on 2026-10-24 after the supplier behind card 0ff10b8b stopped US delivery: a 9-level 60x30 heating pad, look-alike of 336284177523 ($32.95, 24 in 342 days), US plug, 4.7 from 1842 ratings.)."
+    },
+    "fulfillmentOrder": 71
+  }
+}
