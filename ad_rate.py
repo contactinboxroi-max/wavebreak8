@@ -114,9 +114,10 @@ def apply(key, pct, commit=False):
     return [f"Set {head}. Read back {after}% on eBay; card {card['id']} used."]
 
 
-def pick(cards, today, room):
-    """The approved PROMO cards whose planned day has come, oldest day first, at most `room`."""
-    ready = [c for c in cards if c["kind"] == "PROMO" and c["state"] == "approved"
+def pick(cards, today, room, kind="PROMO"):
+    """The approved cards of `kind` whose planned day has come, oldest day first, at most `room`.
+    price_set.py uses it for PRICING."""
+    ready = [c for c in cards if c["kind"] == kind and c["state"] == "approved"
              and c.get("day", c["date"]) <= today]
     return sorted(ready, key=lambda c: (c.get("day", c["date"]), c["date"]))[:max(room, 0)]
 

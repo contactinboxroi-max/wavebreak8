@@ -107,7 +107,10 @@ Continues the PROMOTE rule in `publish.md`: the ads, the closed 12% vs 25% A/B, 
   7 plus drafts"): it needs an approved PROMO card for exactly that listing and rate, keeps to the
   PROMO daily cap, reads the rate back, syncs the registry and journals the undo. A card with a planned
   day is carried out on that day by `listing_events.py sync` (`ad_rate.due`). `promoted_bid_ab.py`
-  stays the closed A/B's record.
+  stays the closed A/B's record. **A single listing's price changes the same way with `price_set.py <key>
+  <price> --commit`** (PRICING card, PRICING cap, only while the listing is unsold, worst case $1.00 or more at
+  its live ad, read back, registry, journal, `lifecycle.py fixed <key> offer`); `price_set.due` carries a
+  card on its planned day. Never `reprice_apply.py` (the 2026-07-17 one-off).
   Volume pricing (buy 2=5% / 3+=10%) LIVE via
   volume_pricing_apply.py, promo 1616868090404@EBAY_US. Covered all **16** listings as of
   2026-08-01 (fishing-tool-kit 158144109700 enrolled that day; ski-snowboard-travel-kit

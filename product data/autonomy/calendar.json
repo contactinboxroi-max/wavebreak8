@@ -950,6 +950,15 @@
    "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 2. Baseline read 2026-10-24 (28 days): looks and gift listings 2,854 showings, 309 views (10.8%), 3 sales; utility listings 2,149 showings, 84 views (3.9%), no sale.",
    "then": "From product data/lifecycle_status.json, for listings published from 2026-10-25, sum showings, views and sales by scout.tier of the category each was found in (its PASS line's eBay row), and set them beside the baseline. Tell the owner in plain words; a result is a lead, not proof. If looks listings draw fewer views per showing than utility ones, propose ending the tier order. Mark this done.",
    "repeat_days": null
+  },
+  {
+   "id": "watch-price-cut-card-2026-11-17",
+   "due": "2026-11-03",
+   "goal": "profit",
+   "what": "Card the gold watch's approved cut to $29.99 for its day 28, 2026-11-17, and show it to the owner in one line",
+   "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 3: four day-28 price cuts. Three were carded that day (price_set.py). vintage-oval-watch-gold's day 28 (2026-11-17) was more than 14 days ahead, and a card cannot be planned further (tickets.PLANNED_DAYS), so the yes is asked again in one line when it can be carded. At $29.99 and a 12% ad it nets $10.35 for a buyer at the highest US tax (read 2026-10-24, cost $8.88).",
+   "then": "Re-read its cost (python verify.py) and net (python price_set.py vintage-oval-watch-gold 29.99). If it has sold (python lifecycle.py says KEEP), mark this done and say so: no cut. Otherwise propose: python tickets.py propose PRICING vintage-oval-watch-gold price=29.99 --day 2026-11-17 --summary \"...\", and ask the owner in one line. On a yes, approve it with the owner's words; price_set.due carries it out on 2026-11-17.",
+   "repeat_days": null
   }
  ]
 }
