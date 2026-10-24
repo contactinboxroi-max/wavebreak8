@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wavebreak8 Hanukkah card</title>
+<meta name="description" content="Type two names, send a Hanukkah card. No app, nothing to install.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #FCFAF4; --ink: #1B3A6B; --gold: #B08D3F; --muted: #6E6A62; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #F4F0E8; color: #23272E;
+         font-family: "Cormorant Garamond", Georgia, serif; }
+  main { max-width: 560px; margin: 0 auto; padding: 24px 18px 56px; }
+  h1 { font-size: 30px; margin: 8px 0 4px; font-weight: 600; }
+  p.lead { margin: 0 0 18px; color: var(--muted); font-size: 18px; }
+  label { display: block; font-size: 15px; letter-spacing: .08em; text-transform: uppercase;
+          color: var(--muted); margin: 14px 0 4px; }
+  input { width: 100%; padding: 12px 14px; font: inherit; font-size: 22px; color: var(--ink);
+          background: #fff; border: 1px solid #D9D2C4; border-radius: 10px; }
+  input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+  .preview { margin: 18px 0; border-radius: 14px; overflow: hidden; background: var(--paper);
+             box-shadow: 0 10px 30px rgba(60,50,35,.12); }
+  canvas#card, canvas#card2 { display: block; width: 100%; height: auto; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; }
+  button { flex: 1 1 200px; padding: 14px 16px; font: inherit; font-size: 18px; border-radius: 10px;
+           border: 1px solid var(--ink); background: var(--ink); color: #fff; cursor: pointer; }
+  button.secondary { background: transparent; color: var(--ink); }
+  button:active { transform: translateY(1px); }
+  .hint { min-height: 22px; color: var(--muted); font-size: 16px; margin: 10px 0 0; }
+  a.make { display: inline-block; margin-top: 14px; color: var(--ink); font-size: 17px; }
+  footer { margin-top: 26px; color: var(--muted); font-size: 14px; text-align: center; }
+  #confetti { position: fixed; inset: 0; pointer-events: none; width: 100%; height: 100%; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <section id="sender">
+    <h1>Send a Hanukkah card</h1>
+    <p class="lead">Type the two names, then send the link. No app, nothing to install.</p>
+    <label for="to">To</label>
+    <input id="to" maxlength="24" placeholder="Daniel" autocomplete="off">
+    <label for="from">From</label>
+    <input id="from" maxlength="24" placeholder="Sarah" autocomplete="off">
+    <div class="preview"><canvas id="card" width="1200" height="1500"></canvas></div>
+    <div class="row">
+      <button id="copy">Copy the link</button>
+      <button id="dl" class="secondary">Save the image</button>
+    </div>
+    <p class="hint" id="hint" aria-live="polite"></p>
+  </section>
+
+  <section id="receiver" hidden>
+    <div class="preview"><canvas id="card2" width="1200" height="1500"></canvas></div>
+    <div class="row">
+      <button id="dl2">Save the image</button>
+      <a id="make" class="make" href="./">Make your own card</a>
+    </div>
+  </section>
+
+  <footer>Made by Wavebreak8</footer>
+</main>
+<canvas id="confetti"></canvas>
+
+<script>
+(function () {
+  "use strict";
+  var INK = "#1B3A6B", GOLD = "#B08D3F", PAPER = "#FCFAF4", MUTED = "#6E6A62";
+  var FONT = '"Cormorant Garamond", Georgia, "Times New Roman", serif';
+
+  function hashParams() {
+    var out = {};
+    var h = location.hash.replace(/^#/, "");
+    if (!h) return out;
+    h.split("&").forEach(function (pair) {
+      var i = pair.indexOf("=");
+      if (i < 0) return;
+      out[decodeURIComponent(pair.slice(0, i))] = decodeURIComponent(pair.slice(i + 1));
+    });
+    return out;
+  }
+
+  function spaced(ctx, text, cx, y, spacing) {
+    var widths = [], total = 0, i;
+    for (i = 0; i < text.length; i++) {
+      var w = ctx.measureText(text[i]).width;
+      widths.push(w);
+      total += w;
+    }
+    total += spacing * Math.max(text.length - 1, 0);
+    var x = cx - total / 2;
+    ctx.textAlign = "left";
+    for (i = 0; i < text.length; i++) {
+      ctx.fillText(text[i], x, y);
+      x += widths[i] + spacing;
+    }
+  }
+
+  function star(ctx, cx, cy, r, lw) {
+    var h = r * 0.866;
+    function tri(points) {
+      ctx.beginPath();
+      ctx.moveTo(points[0][0], points[0][1]);
+      ctx.lineTo(points[1][0], points[1][1]);
+      ctx.lineTo(points[2][0], points[2][1]);
+      ctx.closePath();
+      ctx.stroke();
+    }
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = lw;
+    ctx.lineJoin = "miter";
+    tri([[cx, cy - r], [cx + h, cy + r * 0.5], [cx - h, cy + r * 0.5]]);
+    tri([[cx, cy + r], [cx + h, cy - r * 0.5], [cx - h, cy - r * 0.5]]);
+    ctx.fillStyle = GOLD;
+    ctx.beginPath();
+    ctx.arc(cx, cy, lw * 1.1, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  function drawCard(canvas, to, from) {
+    var ctx = canvas.getContext("2d");
+    var W = canvas.width, H = canvas.height;
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = PAPER;
+    ctx.fillRect(0, 0, W, H);
+
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 6;
+    ctx.strokeRect(W * 0.055, H * 0.045, W * 0.89, H * 0.91);
+    ctx.strokeStyle = GOLD;
+    ctx.lineWidth = 2;
+    ctx.strokeRect(W * 0.075, H * 0.062, W * 0.85, H * 0.876);
+
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = GOLD;
+    ctx.font = '68px Georgia, "Times New Roman", serif';
+    ctx.fillText("\u05d7\u05e0\u05d5\u05db\u05d4", W / 2, H * 0.135);
+
+    star(ctx, W / 2, H * 0.345, 200, 7);
+
+    var y = H * 0.545;
+    ctx.strokeStyle = GOLD;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(W * 0.37, y);
+    ctx.lineTo(W * 0.63, y);
+    ctx.stroke();
+    ctx.fillStyle = GOLD;
+    ctx.beginPath();
+    ctx.moveTo(W / 2, y - 11);
+    ctx.lineTo(W / 2 + 11, y);
+    ctx.lineTo(W / 2, y + 11);
+    ctx.lineTo(W / 2 - 11, y);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.fillStyle = INK;
+    ctx.font = '600 46px ' + FONT;
+    ctx.textAlign = "center";
+    ctx.fillText("HAPPY HANUKKAH", W / 2, H * 0.605);
+
+    function line(label, value, ly) {
+      ctx.strokeStyle = GOLD;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(W * 0.22, ly);
+      ctx.lineTo(W * 0.78, ly);
+      ctx.stroke();
+      ctx.textAlign = "left";
+      ctx.fillStyle = MUTED;
+      ctx.font = 'italic 34px ' + FONT;
+      ctx.fillText(label, W * 0.14, ly - 22);
+      if (value) {
+        ctx.textAlign = "center";
+        ctx.fillStyle = INK;
+        ctx.font = 'italic 64px ' + FONT;
+        ctx.fillText(value, W / 2, ly - 14);
+      }
+    }
+    line("To", to, H * 0.685);
+    line("From", from, H * 0.775);
+
+    ctx.fillStyle = GOLD;
+    for (var i = -1; i <= 1; i++) {
+      ctx.beginPath();
+      ctx.arc(W / 2 + i * 22, H * 0.895, 3.2, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    document.body.dataset.ready = "1";
+  }
+
+  function download(canvas, name) {
+    var a = document.createElement("a");
+    a.href = canvas.toDataURL("image/png");
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }
+
+  function confetti() {
+    var cv = document.getElementById("confetti");
+    var ctx = cv.getContext("2d");
+    var colors = ["#1B3A6B", "#B08D3F", "#FFFFFF", "#7FA7D9", "#F3E3B8"];
+    var dots = [], w, h, start = performance.now(), DURATION = 7000;
+
+    function size() {
+      w = cv.width = window.innerWidth * devicePixelRatio;
+      h = cv.height = window.innerHeight * devicePixelRatio;
+    }
+    size();
+    window.addEventListener("resize", size);
+
+    for (var i = 0; i < 140; i++) {
+      dots.push({
+        x: Math.random() * w,
+        y: -Math.random() * h,
+        r: (3 + Math.random() * 5) * devicePixelRatio,
+        vy: (1.2 + Math.random() * 2.6) * devicePixelRatio,
+        vx: (Math.random() - 0.5) * 1.2 * devicePixelRatio,
+        rot: Math.random() * Math.PI,
+        vr: (Math.random() - 0.5) * 0.12,
+        c: colors[Math.floor(Math.random() * colors.length)]
+      });
+    }
+
+    function frame(now) {
+      var t = now - start;
+      ctx.clearRect(0, 0, w, h);
+      for (var i = 0; i < dots.length; i++) {
+        var d = dots[i];
+        d.y += d.vy;
+        d.x += d.vx + Math.sin((d.y + i) / 90) * 0.5;
+        d.rot += d.vr;
+        if (d.y > h + 20) { d.y = -20; d.x = Math.random() * w; }
+        ctx.save();
+        ctx.translate(d.x, d.y);
+        ctx.rotate(d.rot);
+        ctx.fillStyle = d.c;
+        ctx.fillRect(-d.r, -d.r * 0.6, d.r * 2, d.r * 1.2);
+        ctx.restore();
+      }
+      if (t < DURATION) {
+        requestAnimationFrame(frame);
+      } else {
+        ctx.clearRect(0, 0, w, h);
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function ready() {
+    var p = hashParams();
+    var to = (p.t || "").slice(0, 24);
+    var from = (p.f || "").slice(0, 24);
+    var receiver = Boolean(p.t || p.f);
+    document.getElementById("sender").hidden = receiver;
+    document.getElementById("receiver").hidden = !receiver;
+
+    if (receiver) {
+      var c2 = document.getElementById("card2");
+      drawCard(c2, to, from);
+      document.getElementById("dl2").addEventListener("click", function () {
+        download(c2, "hanukkah-card.png");
+      });
+      confetti();
+      return;
+    }
+
+    var card = document.getElementById("card");
+    var toEl = document.getElementById("to");
+    var fromEl = document.getElementById("from");
+    var hintEl = document.getElementById("hint");
+    function refresh() {
+      drawCard(card, toEl.value.trim(), fromEl.value.trim());
+    }
+    toEl.addEventListener("input", refresh);
+    fromEl.addEventListener("input", refresh);
+    refresh();
+
+    document.getElementById("copy").addEventListener("click", function () {
+      var base = location.origin + location.pathname;
+      var url = base + "#t=" + encodeURIComponent(toEl.value.trim()) +
+                "&f=" + encodeURIComponent(fromEl.value.trim());
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          hintEl.textContent = "Link copied. Send it in any chat.";
+        }, function () {
+          window.prompt("Copy this link", url);
+        });
+      } else {
+        window.prompt("Copy this link", url);
+      }
+    });
+    document.getElementById("dl").addEventListener("click", function () {
+      download(card, "hanukkah-card.png");
+    });
+  }
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(ready).catch(ready);
+  } else {
+    ready();
+  }
+})();
+</script>
+</body>
+</html>
