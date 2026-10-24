@@ -97,3 +97,6 @@ price before any other fee. The $6 to $10 band keeps it between 6% and 11%.
 - The shop's own policies (digital delivery, returns) must be filled in before listing.
 - Cover images: for a digital product the cover is the product, so it is made properly and is never
   a mock-up of something the buyer does not receive.
+
+
+The phone card was confirmed working on the owner's phone on 2026-10-24: the card renders, the names appear in italic serif, and the confetti falls. It lives at wavebreak8-card.pages.dev, a separate Pages project so the main site is untouched. The chosen design was the navy star.
