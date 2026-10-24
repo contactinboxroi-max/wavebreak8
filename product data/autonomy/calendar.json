@@ -567,14 +567,14 @@
   },
   {
    "id": "t3-first-fixes",
-   "due": "2026-10-24",
+   "due": "2026-10-25",
    "goal": "feedback-runway",
    "what": "Test T3 starts: day-28 fixes copy the identical listing that sells",
    "why": "Test plan of 2026-10-12 (owner \"Yes 1 to 6\"; product data/brand_ab.json t3-day28-fix-copy-twin-2026-10). fuse-kit-300 reaches day 28 about 2026-10-24.",
    "then": "From today, when lifecycle.py says FIX DUE on a listing in t3-day28-fix-copy-twin-2026-10's listing_set, the fix follows that entry: one change only; price half = scout.undercut on a fresh read of the identical listing, only if lower than today's price and still $1.00 or more worst case; title half = the selling twin's search words, 80 characters, every word backed by the supplier record, no brand names, honesty bans kept. One PRICING or COPY yes per listing, at most 3 changes a day; a Canada-policy listing's card flags the Canadian-net risk. The owner makes the change in Seller Hub by default, then update the records and run verify.py, then lifecycle.py fixed <key> offer|visibility. NEVER reprice_apply.py. Mark this done once the first T3 fix is recorded.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null
+   "last_read": "2026-10-24",
+   "outcome": "Read 2026-10-24: lifecycle.py says FIX DUE on fuse-kit-300 (price half), pro-dive-kit and remote-organizer-4 (neither in T3). The fresh read of fuse-kit-300's identical listings (377482962425, 336755355636, 336572003388, 318591078806) got 429 from eBay Browse, so no cut was worked out. On the 2026-09-25 read they asked $11.19 to $12.99 (and one $25.98), against our $11.03 landed cost: $0.50 under the cheapest would not clear $1.00 worst case, so T3's rule would make no price fix unless they have risen. Re-dated to 2026-10-25 for the fresh read."
   },
   {
    "id": "donkey-publish-followups",
@@ -855,12 +855,14 @@
   },
   {
    "id": "headband-gray-shipping-check-2026-10-24",
-   "due": "2026-10-24",
+   "due": "2026-10-25",
    "goal": "orders-arrive",
    "what": "Read the delivery dates buyers see on the gray heatless curling headband (960104779022)",
    "why": "Published 2026-10-23 (card 637a7514) on shipping policy 424678066022, supplier 8 to 14 days. The after-publish SHIPPING CHECK reads eBay Browse, which answered 429 (daily limit) all that day, so the latest date shown was never read.",
    "then": "python -c \"import shipping_policy_apply as S; S.check_shown('960104779022', 14)\". OK: mark this done. FAIL: tell the owner, the listing promises sooner than the supplier delivers. Still no dates: re-read the next day.",
-   "repeat_days": null
+   "repeat_days": null,
+   "last_read": "2026-10-24",
+   "outcome": "Read 2026-10-24 about 19:45 UTC: eBay Browse answered 429 (daily limit, spent by the day's product batch), so no dates were read. check_shown now says a refused read plainly instead of 'no dates yet'. Re-dated to 2026-10-25."
   },
   {
    "id": "etsy-oauth-finish",

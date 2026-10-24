@@ -71,6 +71,11 @@ def check_shown(item_id, supplier_max_days, need=None):
     for a listing the owner kept on Expedited (its product file's ebay.minLatestDays)."""
     import clock
     r = rendered(item_id)
+    if isinstance(r, int):   # 2026-10-24: a 429 read as "no dates yet" hid that nothing was read
+        print(f"SHIPPING CHECK: eBay refused the read (HTTP {r}{', the daily limit' if r == 429 else ''}), "
+              f"so nothing was read for {item_id}. Re-read once the limit resets:\n"
+              f"  python -c \"import shipping_policy_apply as S; S.check_shown('{item_id}', {supplier_max_days})\"")
+        return None
     if not r or not r[2]:
         print(f"SHIPPING CHECK: eBay shows no dates yet for {item_id}. Re-read in a few minutes:\n"
               f"  python -c \"import shipping_policy_apply as S; S.check_shown('{item_id}', {supplier_max_days})\"")
@@ -103,12 +108,13 @@ def policy(off):
 
 
 def rendered(item_id):
-    """What the BUYER sees, off Browse. Multi-variation listings return no shippingOptions."""
+    """What the BUYER sees, off Browse, or the HTTP status when Browse refused the read.
+    Multi-variation listings return no shippingOptions."""
     r = requests.get(f"{L.base_url()}/buy/browse/v1/item/v1%7C{item_id}%7C0",
                      headers={"Authorization": f"Bearer {L.app_token()}",
                               "X-EBAY-C-MARKETPLACE-ID": "EBAY_US"}, timeout=40)
     if r.status_code != 200:
-        return None
+        return r.status_code
     for so in r.json().get("shippingOptions") or []:
         return (so.get("shippingServiceCode"), (so.get("minEstimatedDeliveryDate") or "")[:10],
                 (so.get("maxEstimatedDeliveryDate") or "")[:10])
