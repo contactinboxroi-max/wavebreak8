@@ -81,3 +81,5 @@ product data/etsy/games/**/cover.png
 product data/etsy/grandparent/**/print.pdf
 product data/etsy/grandparent/**/*.png
 product data/etsy/grandparent/**/*.zip
+# autonomy.py stamps the first gate use on each machine; per-machine, never a record
+product data/autonomy/state.json
