@@ -128,6 +128,26 @@ rules; the code is how they are applied.
    (34 more still stop on the name). They are in `product data/candidates/recheck.json`, which
    `scout.py daily` reads before any other source, and each has a "re-check after 2026-10-20" line
    in the batch log. They count toward the `[brand]` stop rule like any other.
+   **SINCE 2026-10-25 LOOKS AND GIFT CATEGORIES ARE READ FIRST, HOUSEHOLD UTILITY LAST (owner "Yes 1 to 7
+   plus drafts", 2026-10-24, idea 2, also the change goal 3's rule asked for: 17 of 542 passed in the 7
+   days to 2026-10-23).** Passing the checks is not selling, and `cat_scores` reads only the first. Read
+   2026-10-24 off `product data/lifecycle_status.json` (28 days): the 34 live listings bought for their look
+   or as a gift (jewellery, watch, nail and hair, figurines, novelty, decor, wheel and seat covers) were
+   shown 2,854 times for 309 views (10.8%) and made all 3 sales; the 33 utility listings (cleaning,
+   storage, kitchen, bath, hardware, tools) 2,149 times for 84 views (3.9%) and none; the 12 from the old
+   head-start categories, home cleaning and closet storage, 814 times for 26 views and none. Claude sorted
+   the listings into the groups, and 3 sales is a lead, not proof. Three changes, each a preference and
+   never a check: (a) `demand_scan.LOOKS_NEW` adds 24 categories none of the lists read (fashion and men's
+   jewellery, watches and bands, winter hats and gloves, women's socks, hair styling, makeup brushes,
+   figurines, candle holders, night lights, ornaments, key chains; IDs from eBay's Taxonomy API that day),
+   and `scout.py daily` reads any of them no scan has read before it builds the list; (b) `scout.tier`
+   orders the list looks first (`scout.LOOKS_CATS`, which is now `FOCUS_CATS`), the rest next,
+   household utility last (`scout.UTILITY_CATS`), each part keeping the price and delivery order below;
+   (c) a refill reads categories in the same tier order. Hair accessories (45220) stay gated, and
+   cosmetics, eyelashes and toys were left out. Stop check 2026-11-08 (calendar `looks-first-stop-check`):
+   the tier order ends if looks rows checked from 2026-10-25 pass under 1 in 40 with 100 or more checked.
+   Readout 2026-11-21 (calendar `looks-first-readout`): showings, views and sales of the listings
+   published from 2026-10-25, by tier.
    **SINCE 2026-10-21 THE LIST'S $25 TO $50 ROWS GO FIRST (owner "Yes", 2026-10-20, Claude's proposal
    under goal 3's rule and the profit goal).** Read 2026-10-20 over the 1,852 priced lines logged
    since 2026-09-25: passes per 100 checked and their average worst-case profit at a 2% ad were 7.3

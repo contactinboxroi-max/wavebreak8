@@ -1108,19 +1108,52 @@ MOTORS_CATS = {"34998", "6028", "262266", "262202", "262199", "180120", "262204"
                "14769", "262198", "179448", "179442", "179443", "43998", "180136"}
 GATED_CATS = {"45220"} | MOTORS_CATS
 READ_BY_HAND = {"demand_scan_2026-09-24.json": 165}
-# Where to look first, and how it pivots (owner, 2026-09-30: "set it up for tomorrow's run, but in
-# a way that's adaptable so that if home cleaning and closet storage fails, it knows to pivot").
-# All 4 passes that day were home cleaning and closet storage; signs (trademarks) and car parts
-# (one model each) failed almost every time. A category's score is (passes + head start) /
-# (checked + 10), from its own lines in the batch log, so the head start fades as a category is
-# checked: one that keeps failing sinks below untried ones, one that passes rises.
-FOCUS_CATS = {"259338", "43502", "20620", "46534", "259341", "259344", "112579", "108412", "29509",
-              "129609", "161648", "260133", "43503", "36024", "43506", "43504", "159897", "159898",
-              "20621", "116743", "43516", "20622", "20624", "122772",
-              "20498", "11854", "29523", "36259", "36025"}
-# Owner yes, 2026-10-02 (goal 3, 22 of 832 passed in 7 days): look first where the week's 24
-# passes came from (added above), sink holiday decor and party supply (1 pass in 82 checks, 40
-# failed as brands or licences), and skip disc sets and named brands before any check (TITLE_SKIP).
+# Where to look first, and how it pivots. A category's score is (passes + head start) / (checked +
+# 10), from its own lines in the batch log, so the head start fades as a category is checked: one
+# that keeps failing sinks below untried ones, one that passes rises (owner, 2026-09-30: "adaptable").
+# The head start went to home cleaning and closet storage from 2026-09-30 and to the week's pass
+# categories from 2026-10-02 (docs/owner-decisions.md); since 2026-10-24 it goes to LOOKS_CATS.
+#
+# LOOKS FIRST, HOUSEHOLD UTILITY LAST (owner "Yes 1 to 7 plus drafts", 2026-10-24, idea 2). Passing
+# the checks is not selling, and cat_scores reads only the first. lifecycle_status.json, 28 days to
+# 2026-10-24: the 34 live listings bought for their look or as a gift (jewellery, watch, nail and
+# hair, figurines, novelty, decor, wheel and seat covers) were shown 2,854 times for 309 views
+# (10.8%) and all 3 sales; the 33 utility ones (cleaning, storage, kitchen, bath, hardware, tools)
+# 2,149 times for 84 views (3.9%) and none; the 12 from the old head-start categories 814 times for
+# 26 views and none. Claude sorted the listings into the two groups, and 3 sales is a lead, not
+# proof. So the list is read LOOKS_CATS first, then the rest, then UTILITY_CATS (tier), each part in
+# its old order; a looks category no scan has read is read before the list is built (main). A
+# preference, never a check. Readout and stop rule: calendar `looks-first-readout`.
+LOOKS_CATS = {
+    # already scanned: winter sports (the balaclavas), nail, hair, figurines, decor
+    "36259", "47945", "260764", "260772", "107965", "11854", "11855", "20498", "36025", "10033",
+    "10034", "262984", "52373", "2996", "52357", "163570",
+    # demand_scan.LOOKS_NEW, read from 2026-10-25: jewellery, watches, hats, gloves, socks, beauty, gifts
+    "261987", "155101", "50647", "67681", "50692", "43205", "50677", "261999", "137839", "137856",
+    "137843", "31387", "98624", "262017", "62175", "62172", "163588", "82591", "82597", "261628",
+    "16102", "20702", "166725", "45237",
+}
+UTILITY_CATS = {
+    # home cleaning, laundry, closet and storage (the old head start)
+    "259338", "259345", "20620", "43502", "46534", "259341", "259344", "112579", "108412", "29509",
+    "129609", "161648", "260133", "43503", "36024", "43506", "43504", "159897", "159898", "20621",
+    "116743", "43516", "20622", "20624", "122772", "122847", "170626", "259340",
+    # kitchen, bath, tools, office
+    "20635", "20652", "177009", "259321", "20646", "46283", "20643", "11703", "116005", "20641",
+    "178053", "134727", "122939", "20651", "46285", "11874", "26677", "260590", "260560", "3244",
+    "29523", "130140", "260176", "159907", "25298",
+}
+FOCUS_CATS = LOOKS_CATS
+
+
+def tier(cat):
+    """0 for a looks or gift category, 2 for household utility, 1 for the rest: the list's order."""
+    return 0 if cat in LOOKS_CATS else 2 if cat in UTILITY_CATS else 1
+
+
+# Owner yes, 2026-10-02 (goal 3, 22 of 832 passed in 7 days): sink holiday decor and party supply (1
+# pass in 82 checks, 40 failed as brands or licences), and skip disc sets and named brands before any
+# check (TITLE_SKIP).
 LOW_CATS = {"31587", "170090", "16086"}
 # Owner "yes 3", 2026-10-15: car, tool and collectible brands that Claude's eye check failed every time
 # (108 checked to 2026-10-14, 0 passed; 146 of October's 349 eye-check fails were brands or licences).
@@ -1207,7 +1240,13 @@ def demand_items():
     lo, hi = PRICE_FIRST
     pricey = {id(r) for r in ordered if lo <= r["price"] + (r.get("shipCost") or 0) <= hi}
     print(f"  ${lo:.0f} to ${hi:.0f} rows first: {len(pricey)} of {len(ordered)} rows")
-    for r in [r for r in ordered if id(r) in pricey] + [r for r in ordered if id(r) not in pricey]:
+    ordered = [r for r in ordered if id(r) in pricey] + [r for r in ordered if id(r) not in pricey]
+    # Looks and gift rows first, household utility last (owner "Yes 1 to 7 plus drafts", 2026-10-24):
+    # a stable sort, so each tier keeps the price and delivery order above.
+    ordered.sort(key=lambda r: tier(r["cat"]))
+    print("  looks rows first, utility last: " + ", ".join(
+        f"{n} {sum(1 for r in ordered if tier(r['cat']) == t)}" for t, n in ((0, "looks"), (1, "other"), (2, "utility"))))
+    for r in ordered:
         yield {"key": f"ebay-{r['itemId']}", "name": r["title"][:70], "ebay": str(r["itemId"]),
                "source": "silent", "group": "C"}
 
@@ -1750,6 +1789,14 @@ def main():
     elif a.cmd == "feed":
         sources = [(a.args[0], feed_items(a.args[0], a.limit))]
     else:
+        # A looks or gift category no scan has read yet is read before the list is built, so its rows
+        # can lead the list the same day (owner "Yes 1 to 7 plus drafts", 2026-10-24).
+        scanned = {c["cat"] for p in DATA.glob("demand_scan_*.json") for c in json.loads(p.read_text())}
+        unread = sorted(LOOKS_CATS - scanned - GATED_CATS)
+        if unread:
+            import subprocess
+            print(f"Reading {len(unread)} looks and gift categories no scan has read yet.")
+            subprocess.run([sys.executable, str(HERE / "demand_scan.py"), "--per-cat", "25", *unread], check=False)
         # A given file first (owner yes, 2026-10-03): last year's Christmas sellers have a deadline,
         # 2026-12-05. Its products carry their own group; logged ones are skipped either way.
         sources = ([("file", load_candidates(a.candidates))] if a.candidates else []) + [("C", demand_items())]
@@ -1805,7 +1852,7 @@ def main():
             # are found or eBay's reads run out (owner, 2026-10-04). The refill pivots too: the
             # best-scoring categories not already read today, deeper.
             done = {c["cat"] for p in DATA.glob(f"demand_scan_{today()}*.json") for c in json.loads(p.read_text())}
-            nxt = [c for c, _ in sorted(cat_scores().items(), key=lambda x: -x[1][0])
+            nxt = [c for c, _ in sorted(cat_scores().items(), key=lambda x: (tier(x[0]), -x[1][0]))
                    if c not in done and c not in GATED_CATS][:20]
             if not nxt:
                 print("\nEVERY SCORED CATEGORY WAS READ TODAY: no list left to refill from. Stopped.")

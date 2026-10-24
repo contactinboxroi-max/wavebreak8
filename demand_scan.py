@@ -80,7 +80,22 @@ NEW_CATS = {
     "122939": "garlic presses", "20651": "kitchen gadgets other", "46285": "stove burner covers",
     "260764": "nail art", "260772": "nail care tools", "107965": "nail storage", "11855": "brushes & combs",
 }
-ALL_CATS = {**CATS, **NEW_CATS}
+# Where people shop for how a thing looks or for a gift, which neither list above read (owner "Yes 1 to
+# 7 plus drafts", 2026-10-24, idea 2; scout.LOOKS_CATS reads them first). IDs and names from eBay's
+# Taxonomy API that day. Every department here already carries a live listing of ours (fashion and
+# men's jewellery, watches, winter clothing, women's socks, hair styling), except jewelry boxes, makeup
+# brushes, figurines under Collectibles, candle holders, night lights, ornaments and women's key chains. Left
+# out: hair accessories (45220, gated: scout.GATED_CATS), eyelashes and makeup (cosmetics), toys.
+LOOKS_NEW = {
+    "261987": "bracelets & charms", "155101": "necklaces & pendants", "50647": "earrings",
+    "67681": "rings", "50692": "jewelry sets", "43205": "anklets", "50677": "brooches & pins",
+    "261999": "men's bracelets", "137839": "men's necklaces", "137856": "men's rings",
+    "137843": "cufflinks", "31387": "wristwatches", "98624": "watch bands", "262017": "jewelry boxes",
+    "62175": "winter hats & headwear", "62172": "winter gloves & mittens", "163588": "women's socks",
+    "82591": "hair styling accs", "82597": "makeup brushes", "261628": "collectible figurines",
+    "16102": "candle holders", "20702": "night lights", "166725": "ornaments", "45237": "key chains, women's",
+}
+ALL_CATS = {**CATS, **NEW_CATS, **LOOKS_NEW}
 
 
 def scan(tok, cat, per_cat, where=LOCATIONS):

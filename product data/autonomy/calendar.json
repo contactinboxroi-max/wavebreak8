@@ -932,6 +932,24 @@
    "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 1: the 2% listings that still net $1.00 at 12% for a buyer at the highest US tax move to 12%, at most 2 a day. 20 were carded that day (ad_rate.py, days 2026-10-24 to 2026-11-03). door_draft_stopper_36in_black (nets $1.33 at 12%, read 2026-10-24) was held because it is inside a visibility fix step (title, day 11 of 28 on 2026-10-24), and an ad change moves the very number that fix is read on. A card cannot be planned more than 14 days ahead (tickets.PLANNED_DAYS).",
    "then": "Run python lifecycle.py and read the stopper's step. Once its step has ended, re-read its net at 12% (python ad_rate.py door_draft_stopper_36in_black 12) and show the owner one card: python tickets.py propose PROMO door_draft_stopper_36in_black listing=<itemId> bid=12.0. The 2026-10-24 yes was for the move as a rule; a card carded now asks again because the yes is older than 14 days.",
    "repeat_days": null
+  },
+  {
+   "id": "looks-first-stop-check",
+   "due": "2026-11-08",
+   "goal": "feedback-runway",
+   "what": "Stop check: do the looks and gift rows the daily search reads first still pass?",
+   "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 2: the search reads looks and gift categories first and household utility last (scout.tier, docs/feedback-batch.md step 2). The stop rule was set before any data.",
+   "then": "Count the batch log's PASS and FAIL lines from 2026-10-25 whose eBay row is in a scout.LOOKS_CATS category (cat_scores' join of demand_scan rows to log lines). With 100 or more checked and fewer than 1 in 40 passing, remove the tier sort and tell the owner in plain words; otherwise keep it and say the count. Mark this done.",
+   "repeat_days": null
+  },
+  {
+   "id": "looks-first-readout",
+   "due": "2026-11-21",
+   "goal": "feedback-runway",
+   "what": "Readout: do listings found in looks and gift categories get viewed and sell more than utility ones?",
+   "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 2. Baseline read 2026-10-24 (28 days): looks and gift listings 2,854 showings, 309 views (10.8%), 3 sales; utility listings 2,149 showings, 84 views (3.9%), no sale.",
+   "then": "From product data/lifecycle_status.json, for listings published from 2026-10-25, sum showings, views and sales by scout.tier of the category each was found in (its PASS line's eBay row), and set them beside the baseline. Tell the owner in plain words; a result is a lead, not proof. If looks listings draw fewer views per showing than utility ones, propose ending the tier order. Mark this done.",
+   "repeat_days": null
   }
  ]
 }
