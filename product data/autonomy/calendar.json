@@ -914,6 +914,15 @@
    "why": "The loop that makes the line improve instead of accumulating listings. Views and favourites are readable with the API key alone. A median new Etsy listing gets no views, so the first job is to tell invisible listings from ignored ones.",
    "then": "Read each listing id in product data/etsy/listings.json and print views and favourites. Classify each: invisible (no views) gets new tags and a new cover, seen but ignored (views, no favourites) gets a new price or cover, wanted (favourites) gets a clearer description and file list. Change one element only, retire a design after two failed changes, and write the outcome in the journal so the next design starts from it. Record the total attention spent on the owner that week against the 60 minute cap.",
    "repeat_days": 7
+  },
+  {
+   "id": "wb8-mod-loads-check-2026-10-25",
+   "due": "2026-10-25",
+   "goal": "orders-arrive",
+   "what": "Check the wb8 mod loaded in the 2026-10-25 scheduled jobs and in a new session",
+   "why": "On 2026-10-24 the owner switched the wb8 mod on in every session of the repo (.claude/settings.json enabledPlugins wb8@wavebreak8, docs/owner-decisions.md). Whether cloud sessions and scheduled jobs load a project plugin from this private repo was not confirmed.",
+   "then": "Read the 2026-10-25 daily operator and carousel sessions (list_triggers last_run.session_id, then list_events) for a wb8 load line, a refused step from the wb8 guard, or a plugin error. In a new session, /store must open the pane. Loaded and no step wrongly held: mark this done. Not loaded: tell the owner plainly and propose the fix. A step held wrongly: tell the owner which and why, and fix the guard.",
+   "repeat_days": null
   }
  ]
 }
