@@ -102,22 +102,22 @@ def card_image(b, pal):
     d = ImageDraw.Draw(img)
     ink, gold = pal["ink"], pal["accent"]
     border(d, w, h, pal)
-    D.tracked(d, b["title"], D.sans(int(w * 0.026)), ink, int(h * 0.10), cx=w // 2,
+    D.tracked(d, b["title"], D.sans(int(w * 0.028)), ink, int(h * 0.10), cx=w // 2,
               extra=int(w * 0.008))
-    d.line([w * 0.30, int(h * 0.145), w * 0.70, int(h * 0.145)], fill=gold, width=2)
-    D.motif(d, w // 2, int(h * 0.205), int(w * 0.11), int(w * 0.10), "star", ink, gold, 4)
+    d.line([w * 0.30, int(h * 0.15), w * 0.70, int(h * 0.15)], fill=gold, width=2)
+    D.motif(d, w // 2, int(h * 0.235), int(w * 0.12), int(w * 0.11), "star", ink, gold, 5)
 
-    fh = D.hebrew(int(w * 0.042))
-    y = int(h * 0.28)
-    for line in wrap_hebrew(d, b["hebrew"], fh, w * 0.84):
+    fh = D.hebrew(int(w * 0.048))
+    y = int(h * 0.33)
+    for line in wrap_hebrew(d, b["hebrew"], fh, w * 0.86):
         tw = d.textlength(line, font=fh)
         d.text((w // 2 - tw / 2, y), line, font=fh, fill=ink)
-        y += fh.size * 1.6
+        y += fh.size * 1.85
 
-    y += int(h * 0.02)
-    y = wrapped(d, b["translit"], D.serif_italic(int(w * 0.034)), w * 0.80, w // 2, y, (40, 44, 54))
     y += int(h * 0.03)
-    wrapped(d, b["english"], D.serif(int(w * 0.024)), w * 0.76, w // 2, y, (104, 100, 92))
+    y = wrapped(d, b["translit"], D.serif_italic(int(w * 0.040)), w * 0.82, w // 2, y, (40, 44, 54))
+    y += int(h * 0.035)
+    wrapped(d, b["english"], D.serif(int(w * 0.027)), w * 0.78, w // 2, y, (104, 100, 92))
     if b["note"]:
         D.tracked(d, b["note"].upper(), D.sans(int(w * 0.018)), gold, int(h * 0.86), cx=w // 2,
                   extra=int(w * 0.004))
@@ -209,10 +209,11 @@ def description():
 
 
 META = {
-    "blessings-navy": ("ivory-navy", "Hanukkah Blessings Cards, Navy"),
-    "blessings-gold": ("ivory-gold", "Hanukkah Blessings Cards, Gold"),
+    "blessings-navy": ("ivory-navy", "Hanukkah Blessings Cards, Navy",
+                       "Hanukkah Blessings Cards, Hebrew, Transliteration, English, Navy, Printable"),
+    "blessings-gold": ("ivory-gold", "Hanukkah Blessings Cards, Gold",
+                       "Hanukkah Blessings Cards, Hebrew, Transliteration, English, Gold, Printable"),
 }
-TITLE = "Hanukkah Blessings Cards, Hebrew, Transliteration and English, Candle Lighting, Printable"
 PRICE = "5.00"
 TAXONOMY_CARDS = 1272
 TAGS = ["hanukkah blessings", "candle lighting card", "hebrew blessings", "hanukkah printable",
@@ -223,10 +224,10 @@ TAGS = ["hanukkah blessings", "candle lighting card", "hebrew blessings", "hanuk
 def publish(slug):
     import etsy
     import etsy_publish as P
-    palette, cover_title = META[slug]
+    palette, cover_title, title = META[slug]
     folder = build(slug, palette, cover_title)
     token = etsy.access_token()
-    fields = [("quantity", "999"), ("title", TITLE), ("description", description()),
+    fields = [("quantity", "999"), ("title", title), ("description", description()),
               ("price", PRICE), ("who_made", "i_did"), ("when_made", "2020_2026"),
               ("taxonomy_id", TAXONOMY_CARDS), ("type", "download"), ("is_supply", "false"),
               ("is_customizable", "false"), ("should_auto_renew", "true"),
@@ -241,7 +242,7 @@ def publish(slug):
                     [("state", "active")], token, method="PATCH")
     print(f"{lid} state {r.get('state')}")
     rows = json.loads(P.LEDGER.read_text(encoding="utf-8"))
-    rows.append({"slug": slug, "listing_id": lid, "price": PRICE, "title": TITLE,
+    rows.append({"slug": slug, "listing_id": lid, "price": PRICE, "title": title,
                  "file": str((folder / "print.pdf").relative_to(P.HERE))})
     P.LEDGER.write_text(json.dumps(rows, indent=1) + "\n", encoding="utf-8")
     print("recorded")

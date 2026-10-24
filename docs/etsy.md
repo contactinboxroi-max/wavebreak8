@@ -110,3 +110,13 @@ each so the card is never blank, eight matching images to text, and a how to use
 colourways. The prompt list lives in etsy_grandparent.py and is the actual product, not the paper.
 Etsy numbers behind the choice: hanukkah gift for grandchild, 94 listings; long distance grandparent
 gift, 1,064 listings with pen pal kits at $12.99 to $13.99. Small volume, real pain, already priced.
+
+
+## The bundle, and the order of changes (2026-10-24)
+The Hanukkah Table Bundle at $14 puts the blessings cards, the eight night cards and the gift kit
+in one listing. Separately they list at $5, $10 and $8, so the bundle is a real saving rather than a
+discount on nothing. The owner asked whether to try every idea at once. The answer kept: bundle,
+guarantees and the card page loop are additive; covers change the only thing we can measure, so
+they wait until after the 2026-10-31 read and rotate one listing at a time with the rest as control.
+One new product family a week. Email capture on the card page needs a free form provider and a
+signup by the owner; until that exists the page has no list, only the share loop.
