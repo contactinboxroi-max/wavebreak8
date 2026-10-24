@@ -20,6 +20,8 @@ sync(), everything that follows the product files, each only as far as the owner
      lowered it (RESTOCK dial)
   5. a listing's video diary item closes when the listing is no longer live, and any other open
      diary item still naming an ended listing is reported, never rewritten (it needs judgement)
+  6. an ad rate change the owner approved for a planned day is made on that day, at most the PROMO
+     daily cap (ad_rate.due; owner "Yes 1 to 7 plus drafts", 2026-10-24)
 Publishing already does its own part (products.py: rows, ad, video diary) and then calls sync().
 Returns plain lines for the owner's message. It never ends a listing itself: end_listing.py does.
 """
@@ -215,8 +217,9 @@ def sync(commit=True):
     lst = _read(registry.LISTINGS)["listings"]
     live_keys = {l["key"] for l in lst}
     live_items = {str(l["itemId"]) for l in lst}
+    import ad_rate
     for step in (lambda: restock(commit), lambda: volume(commit), lambda: social_sync.commit() if commit else [],
-                 lambda: diary(live_keys, live_items, write=commit)):
+                 lambda: diary(live_keys, live_items, write=commit), lambda: ad_rate.due(commit)):
         try:
             out += step()
         except Exception as e:  # noqa: BLE001, one failed follow-up never hides the others

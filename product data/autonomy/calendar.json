@@ -923,6 +923,15 @@
    "why": "On 2026-10-24 the owner switched the wb8 mod on in every session of the repo (.claude/settings.json enabledPlugins wb8@wavebreak8, docs/owner-decisions.md). Whether cloud sessions and scheduled jobs load a project plugin from this private repo was not confirmed.",
    "then": "Read the 2026-10-25 daily operator and carousel sessions (list_triggers last_run.session_id, then list_events) for a wb8 load line, a refused step from the wb8 guard, or a plugin error. In a new session, /store must open the pane. Loaded and no step wrongly held: mark this done. Not loaded: tell the owner plainly and propose the fix. A step held wrongly: tell the owner which and why, and fix the guard.",
    "repeat_days": null
+  },
+  {
+   "id": "ad-12pct-door-draft-2026-11-10",
+   "due": "2026-11-10",
+   "goal": "feedback-runway",
+   "what": "Propose the door draft stopper's move from a 2% to a 12% ad, the one of idea 1's 21 listings held back",
+   "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 1: the 2% listings that still net $1.00 at 12% for a buyer at the highest US tax move to 12%, at most 2 a day. 20 were carded that day (ad_rate.py, days 2026-10-24 to 2026-11-03). door_draft_stopper_36in_black (nets $1.33 at 12%, read 2026-10-24) was held because it is inside a visibility fix step (title, day 11 of 28 on 2026-10-24), and an ad change moves the very number that fix is read on. A card cannot be planned more than 14 days ahead (tickets.PLANNED_DAYS).",
+   "then": "Run python lifecycle.py and read the stopper's step. Once its step has ended, re-read its net at 12% (python ad_rate.py door_draft_stopper_36in_black 12) and show the owner one card: python tickets.py propose PROMO door_draft_stopper_36in_black listing=<itemId> bid=12.0. The 2026-10-24 yes was for the move as a rule; a card carded now asks again because the yes is older than 14 days.",
+   "repeat_days": null
   }
  ]
 }

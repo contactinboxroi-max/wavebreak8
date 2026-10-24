@@ -103,6 +103,11 @@ Continues the PROMOTE rule in `publish.md`: the ads, the closed 12% vs 25% A/B, 
   **`promoted_apply.py` CANNOT change a bid. It is ADD-ONLY** and skips already-advertised listings;
   `products.py build --commit` calls its `add_ad` to put a new listing's ad on at the card's rate.
   Bid changes go through `promoted_bid_ab.py` (`bulk_update_ads_bid_by_listing_id`).
+  **Since 2026-10-24 one listing's rate changes with `ad_rate.py <key> <pct> --commit`** (owner "Yes 1 to
+  7 plus drafts"): it needs an approved PROMO card for exactly that listing and rate, keeps to the
+  PROMO daily cap, reads the rate back, syncs the registry and journals the undo. A card with a planned
+  day is carried out on that day by `listing_events.py sync` (`ad_rate.due`). `promoted_bid_ab.py`
+  stays the closed A/B's record.
   Volume pricing (buy 2=5% / 3+=10%) LIVE via
   volume_pricing_apply.py, promo 1616868090404@EBAY_US. Covered all **16** listings as of
   2026-08-01 (fishing-tool-kit 158144109700 enrolled that day; ski-snowboard-travel-kit
