@@ -1254,7 +1254,8 @@ REEL_JOBS["bag_yellow_full2"] = dict(REEL_JOBS["bag_yellow_full"], out="bag_yell
 # footage and steps under a third opening line; the owner watches each before it is scheduled.
 # The owner found the slow motion choppy (2026-10-25): earlier cuts stretch most windows to 0.28x
 # to 0.75x by blending frames. These play every window at real speed, each beat as long as its
-# window, and a window under MIN_BEAT holds its last frame so the words can still be read.
+# window, and a window under MIN_BEAT holds its last frame so the words can still be read. The mop
+# and closet clips repeat frames themselves, so those two read a smoothed copy (_smooth_src).
 MIN_BEAT = 1.4
 
 
@@ -1263,10 +1264,10 @@ def _realtime(beats):
             dict(b, realtime=True, dur=round(max(b["clip"][1] - b["clip"][0], MIN_BEAT), 2)) for b in beats]
 
 
-REEL_JOBS["mop_grey_full3"] = dict(REEL_JOBS["mop_grey_full2"], out="mop_grey_full3_reel.mp4", beats=_realtime([
+REEL_JOBS["mop_grey_full3"] = dict(REEL_JOBS["mop_grey_full2"], out="mop_grey_full3_reel.mp4", smooth=True, beats=_realtime([
     dict(REEL_JOBS["mop_grey_full2"]["beats"][0], say="Stop tripping over the mop"),
     *REEL_JOBS["mop_grey_full2"]["beats"][1:]]))
-REEL_JOBS["closet_black_full3"] = dict(REEL_JOBS["closet_black_full2"], out="closet_black_full3_reel.mp4", beats=_realtime([
+REEL_JOBS["closet_black_full3"] = dict(REEL_JOBS["closet_black_full2"], out="closet_black_full3_reel.mp4", smooth=True, beats=_realtime([
     dict(REEL_JOBS["closet_black_full2"]["beats"][0], say="Out of closet space? Watch this."),
     *REEL_JOBS["closet_black_full2"]["beats"][1:]]))
 REEL_JOBS["bag_yellow_full3"] = dict(REEL_JOBS["bag_yellow_full2"], out="bag_yellow_full3_reel.mp4", beats=_realtime([
@@ -1681,6 +1682,21 @@ def _full_words(c, beat, steps):
         y += lh
 
 
+def _smooth_src(name):
+    """The supplier clip with its repeated frames dropped and the gaps filled by motion-compensated
+    in-between frames, at 30 fps on the clip's own timeline, so clip windows keep their seconds.
+    The mop and closet clips repeat 1 frame in 4 to 1 in 2 unevenly, which played choppy (owner,
+    2026-10-25); the bag clip repeats none and needs none of this."""
+    import subprocess
+    import imageio_ffmpeg
+    out = os.path.join(IMGDIR, os.path.splitext(name)[0] + "_smooth.mp4")
+    if not os.path.exists(out):
+        subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-y", "-i", os.path.join(IMGDIR, name),
+                        "-vf", "mpdecimate,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1",
+                        "-an", "-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p", out], check=True)
+    return out
+
+
 def build_reel(job):
     """Render the Reel: frames, then every sound at its frame, joined by ffmpeg into one MP4."""
     import json, subprocess, wave
@@ -1698,7 +1714,7 @@ def build_reel(job):
     mask = Image.new("L", (WIN * 2, WIN * 2), 0)
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, WIN * 2 - 1, WIN * 2 - 1], 64, fill=255)
     mask = mask.resize((WIN, WIN), Image.LANCZOS)
-    reader = imageio.get_reader(os.path.join(IMGDIR, job["src"]))
+    reader = imageio.get_reader(_smooth_src(job["src"]) if job.get("smooth") else os.path.join(IMGDIR, job["src"]))
     sfps = reader.get_meta_data().get("fps", 25) or 25
     last = reader.count_frames() - 1
     cache = {}
@@ -1729,7 +1745,7 @@ def build_reel(job):
     def clip_frame(beat, k, n):
         c0, c1 = beat["clip"]
         if beat.get("realtime"):                        # 1x, nearest frame, then hold the last one
-            return src(int(min(c0 + k / REEL_FPS, c1) * sfps))
+            return src(int(round(min(c0 + k / REEL_FPS, c1) * sfps)))
         t = c0 + (c1 - c0) * k / max(n - 1, 1)
         f = t * sfps
         i0 = int(f)
