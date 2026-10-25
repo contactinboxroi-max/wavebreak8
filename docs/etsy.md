@@ -72,8 +72,10 @@ without JavaScript.
 - Currency conversion: 2.5% when the listing currency differs from the payment account currency.
   Etsy prices Israel's payment account in ILS, so a USD listing pays this.
 - Offsite Ads: 15% of the order under $10,000 in the past 365 days, 12% at or above, capped at $100
-  an order. Whether a shop under $10,000 can switch it off is read on the shop's own advertising
-  settings, not assumed here.
+  an order. A shop under $10,000 is enrolled automatically and may opt out (Shop Manager, Settings,
+  Offsite Ads); at $10,000 it is enrolled for good (help.etsy.com article 360000338367, read
+  2026-10-25). Whether Wavebreak8 is opted in is not readable with the API key: the owner reads it
+  on that settings page. Enrolled does not mean shown: Etsy picks which listings it advertises.
 - VAT on Etsy's own fees may apply to a seller in Israel. The first fee invoice is where that is
   read, not a guess.
 
