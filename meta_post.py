@@ -126,6 +126,8 @@ def caption_problems(post, p):
     out = [f"banned for {post['key']}: {w!r}" for w in p["honesty"]["banned"] if w.lower() in low]
     out += [f"banned: {pat!r} ({why})" for pat, why in autonomy.copy_violations(text, post["key"])]
     out += ["an en or em dash" for d in DASHES if d in text]
+    # send() adds the closing line itself; one in the caption went out twice on 20 posts (2026-10).
+    out += [f"carries the closing line {t!r}, which send() adds" for t in ("Link in bio", "On Etsy:") if t in text]
     prices = re.findall(r"\$(\d+\.\d\d)", text)
     if prices != [f"{float(price(p)):.2f}"]:
         out.append(f"price in caption {prices} is not the price on file ${price(p)}")
