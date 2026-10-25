@@ -276,3 +276,12 @@ Both were assumed to need a browser. Neither had ever been tested.
   offer' unticked; kits and multi-option listings do not qualify (product data/brand_ab.json
   `t4-watcher-offers-2026-10`). So the happy path is proven for auth and schema but NOT end to end.
   Expect to debug the first real send, and do not treat it as battle-tested.
+
+## Browse read limit (read 2026-10-25)
+`buy.browse` allows 5,000 calls a day, reset at 07:00 UTC (eBay's rate limit read, which costs no
+call: `scout.quota()`). On 2026-10-25 the count reached 5,170 by 11:30 UTC: the daily operator
+spent most of it and then stopped on the Claude usage limit before saving any line, so the day's
+research was lost. A second bucket, `buy.browse.item.bulk` (getItems, 5,000 a day), answers 403
+"Insufficient permissions" for this app: it is a limited release, so it is not a way around the
+limit. Audits that read every live listing through Browse spend the same bucket as the research;
+read them after the day's research, or through Trading GetItem.
