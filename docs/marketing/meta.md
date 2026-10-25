@@ -4,6 +4,21 @@ Written 2026-09-28. The goal, its dials and its stated cost live in the charter 
 EIGHTH amendment of `docs/owner-decisions.md`. This file is the playbook: what exists, what is
 built, and how a post gets from an idea to Meta.
 
+## How a caption reads (audit 2026-10-25, owner "Yes all")
+
+The 2026-10-25 audit read the first 63 posts as machine made: the same opener on 47, the same
+products 4 and 5 times in near identical words, and limits written like a legal notice. So:
+- Open on the moment the buyer knows, in a few words, then what it does, then size and what is in
+  the pack. Inches first, US spelling.
+- A limit the record requires goes in once, plainly ("Smooth walls only."), never as a notice
+  ("no warmth, cold or sound rating is claimed", "as the supplier names them").
+- No back office words: "the supplier's", "the record", "measured by hand".
+- One product at most once a week, and never in words close to its earlier posts.
+  `meta_post.repeat_problems` refuses both; `autonomy.SLOP` refuses hype, back office words, British
+  spelling and a line written twice.
+- The opener test running to 2026-10-29 (`meta-named-buyer-readout`) keeps its assigned openers
+  until it is read.
+
 ## The accounts
 
 | Surface | Name | Notes |

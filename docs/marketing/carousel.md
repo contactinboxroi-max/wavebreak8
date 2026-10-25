@@ -30,7 +30,7 @@ a review: nothing it says may read as a testimonial (`docs/marketing/meta.md` ru
 | kind | What it is | Used for |
 |---|---|---|
 | `cover` | listing photo in a rounded card, headline under it, the mascot and its bubble | slide 1, the thumbnail: it must stop the scroll alone |
-| `statement` | words only on `deep`: a big question or claim, a gold rule, 1 to 3 short lines | the problem, or what the product is NOT |
+| `statement` | words only on `deep`: a big question or claim, a gold rule, 1 to 3 short lines | the problem |
 | `photo` | listing photo card, headline, then ticks (`lines`) or numbered gold discs (`steps`) | how it works, sizes, what is in the pack |
 | `end` | the mascot large, "Want one?", the price pill, "Tap the link in our bio." | always the last slide |
 
@@ -44,9 +44,12 @@ A photo is `fit: "cover"` (fills the card) by default; a diagram or size chart i
 2. **Statement**: the problem, then the fix in one line.
 3. **Photo with steps**: how it works, 3 numbered steps from the listing's own description.
 4. **Photo with ticks**: sizes and what is in the pack, the record's required lines word for word.
-5. Optional **statement** "What it is not": the record's negated and limiting lines (the draft
-   stopper's "Not a pest or insect barrier").
+5. No "What it is not" slide (audit 2026-10-25, owner "Yes all": it read as an empty card). The
+   record's limiting lines go on slide 4 as its last ticks, at most two, in plain words ("Smooth
+   walls only."). So a carousel is 5 slides.
 6. **End** card with the price on file.
+
+Sizes go inches first for the US buyer ("7.1 in (18 cm)"), in US spelling ("color").
 
 ## The honesty rules (enforced by `meta_post.carousel_problems` before anything is sent)
 

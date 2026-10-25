@@ -194,6 +194,24 @@ def schedule_problems(at, history, gap_min, per_day):
     return out
 
 
+REPEAT_DAYS = 7      # one product at most once a week, in fresh words (audit 2026-10-25, owner "Yes all")
+REPEAT_RATIO = 0.6   # past captions of one product measured 0.09 to 0.92 alike, median 0.32
+
+
+def repeat_problems(post, at, history):
+    """The same product too soon, or in words close to one of its earlier posts."""
+    import difflib
+    mine = [h for h in history if h.get("key") == post["key"] and when(h["at"]) <= at]
+    out = []
+    if mine and at - max(when(h["at"]) for h in mine) < dt.timedelta(days=REPEAT_DAYS):
+        out.append(f"{post['key']} was posted under {REPEAT_DAYS} days before")
+    done = {h.get("n") for h in mine}
+    olds = [x["caption"] for x in load(BATCH, {"posts": []})["posts"] if x["n"] in done and x["n"] != post["n"]]
+    if any(difflib.SequenceMatcher(None, post["caption"].lower(), c.lower()).ratio() > REPEAT_RATIO for c in olds):
+        out.append("the caption repeats an earlier post of this product: write it fresh")
+    return out
+
+
 def gates(post, now, history, need_card=True):
     """(product, card) or raise Stop naming every failed gate."""
     p = product(post["key"])
@@ -209,6 +227,7 @@ def gates(post, now, history, need_card=True):
     elif post.get("image") not in photos(p):
         problems.append("the photo is not one of the listing's own photos")
     problems += caption_problems(post, p)
+    problems += repeat_problems(post, now, history)
     problems += schedule_problems(now, history, charter.limit("social_post_min_gap_minutes"),
                                   charter.limit("social_posts_max_per_day"))
     card = None
@@ -455,7 +474,7 @@ def cmd_plan(propose):
         except Stop as e:
             bad.append(str(e))
             continue
-        sim.append({"at": post["when"]})
+        sim.append({"at": post["when"], "key": post["key"], "n": post["n"]})
         print(f"[{post['n']}] {at:%a %d %b %H:%M} UTC  {post['key']}  tests: {post.get('tests')}\n"
               f"    {post['caption']}\n    {'video ' + post['video'] if post.get('video') else 'carousel ' + post['carousel'] if post.get('carousel') else 'photo ' + post['image']}\n    link  {link(p)}")
     if bad:
@@ -559,6 +578,9 @@ def selftest():
          schedule_problems(at, [{"at": "2026-09-29T13:59:00+00:00"}], 60, 3) == [])
     three = [{"at": f"2026-09-29T0{h}:00:00+00:00"} for h in (1, 3, 5)]
     want("a fourth post in one day is refused", schedule_problems(at, three, 60, 3) != [])
+    week = [{"at": "2026-09-25T15:00:00+00:00", "key": "remote-organizer-4", "n": 0}]
+    want("the same product 4 days later is refused", repeat_problems(good, at, week) != [])
+    want("8 days later is fine", repeat_problems(good, at, [dict(week[0], at="2026-09-21T15:00:00+00:00")]) == [])
     want("the photo is the listing's first photo as a JPEG", photo(p).endswith("$_57.JPG"))
     try:
         gates(dict(good, image="https://x/y.jpg"), at, [], need_card=False)
