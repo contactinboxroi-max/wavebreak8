@@ -177,7 +177,7 @@ pin already recorded as posted is skipped. Deleting a pin, editing the profile o
 Pinterest stays owner-only. The honesty bar applies to pin copy exactly as it does to listings. The
 manual queue remains the fallback whenever the script misbehaves.
 **The picture is 2:3, 1000 x 1500 (`compose_pin_images.py`), never the listing's square explainer card**
-(audit 2026-10-25, owner "Yes all": 11 of the 14 live pins were the square card, and Pinterest shows a
+(audit 2026-10-25, owner "Yes all": 10 of the 14 live pins were the square card, and Pinterest shows a
 square pin at two thirds the height of its neighbours). An Etsy pin uses a 2:3 crop of the design,
 not the listing's square cover.
 
