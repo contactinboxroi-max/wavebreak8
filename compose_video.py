@@ -1279,6 +1279,113 @@ REEL_JOBS["pliers_blue_full"] = dict(REEL_JOBS["pliers_blue_meta"], out="pliers_
 REEL_JOBS["bag_yellow_full3"] = dict(REEL_JOBS["bag_yellow_full2"], out="bag_yellow_full3_reel.mp4", beats=_realtime([
     dict(REEL_JOBS["bag_yellow_full2"]["beats"][0], say="Packing for a trip? Start here."),
     *REEL_JOBS["bag_yellow_full2"]["beats"][1:]]))
+# The first voiced cuts (owner "All three", 2026-10-25, docs/marketing/meta.md rule 7i): bag_yellow_full3
+# with an AI voice reading one line per beat, as the store and never as a buyer, only what the product
+# record shows. One cut per voice, to watch side by side. The talk blips go, the music ducks under the
+# voice. Each line is fetched once (python compose_video.py voice <job>) and kept in reels/voice/, so a
+# re-render spends no credits. ElevenLabs' free plan has no commercial licence: posting needs a paid plan.
+BAG_VOICE = ["Packing for a trip?", "A row of elastic pockets inside.",
+             "Roll your socks and underwear into the pockets.", "Bras go in the middle.", "Then zip it shut.",
+             "One bag, into your case.", "One bag, lemon yellow. Clothes not included. Link in bio."]
+VOICES = {"jessica": "cgSgspJ2msm6clMCkdW9", "liam": "TX3LPaxmHKxFdv7VOQHJ", "matilda": "XrExE9yKIg1WjnnlVkGX"}
+for _n, _id in VOICES.items():
+    REEL_JOBS[f"bag_yellow_voice_{_n}"] = dict(REEL_JOBS["bag_yellow_full3"], out=f"bag_yellow_voice_{_n}_reel.mp4",
+                                               voice={"id": _id, "lines": BAG_VOICE})
+VOICE_MODEL = "eleven_multilingual_v2"   # 1 credit a character; v3 is not used, a beta is outside the licence
+VOICE_LEAD = 0.15                        # seconds into its beat each line starts
+VOICE_DUCK = 0.35                        # music and effects under the voice
+
+
+def _voice_file(job, i):
+    import hashlib
+    v = job["voice"]
+    h = hashlib.sha1(f"{v['id']}|{VOICE_MODEL}|{v['lines'][i]}".encode()).hexdigest()[:8]
+    return os.path.join(HERE, "reels", "voice", f"{i:02d}_{h}.mp3")
+
+
+def make_voice(job):
+    """Fetch every line not already on file from ElevenLabs. This is the only step that spends
+    credits (one per character). Neighbouring lines go as context so the take sounds joined."""
+    import requests
+    lines, spent = job["voice"]["lines"], 0
+    for i, text in enumerate(lines):
+        p = _voice_file(job, i)
+        if os.path.exists(p):
+            continue
+        r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{job['voice']['id']}",
+                          params={"output_format": "mp3_44100_128"}, timeout=120,
+                          headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]},
+                          json={"text": text, "model_id": VOICE_MODEL,
+                                "previous_text": " ".join(lines[:i]) or None,
+                                "next_text": " ".join(lines[i + 1:]) or None})
+        if r.status_code != 200 or not r.headers.get("content-type", "").startswith("audio"):
+            sys.exit(f"ElevenLabs line {i}: HTTP {r.status_code} {r.text[:300]}")
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        open(p, "wb").write(r.content)
+        spent += len(text)
+    return spent
+
+
+def _tight_pauses(x, keep=0.3):
+    """Shorten every pause inside a line to at most `keep` seconds (a Reel line is read fast; some
+    voices leave nearly a second between sentences), cutting from the middle of each pause."""
+    hop = SR // 50
+    loud = np.abs(x[:len(x) // hop * hop]).reshape(-1, hop).max(1) > 0.02 * np.abs(x).max()
+    out, i, k = [], 0, int(keep * SR / hop)
+    while i < len(loud):
+        j = i
+        while j < len(loud) and loud[j] == loud[i]:
+            j += 1
+        seg = x[i * hop:j * hop]
+        if not loud[i] and j - i > k:
+            seg = np.concatenate([seg[:k * hop // 2], seg[-(k * hop // 2):]])
+        out.append(seg)
+        i = j
+    return np.concatenate(out + [x[len(loud) * hop:]])
+
+
+def _voice_track(job, n):
+    """(voice samples, duck envelope) n samples long: each line, its silent edges trimmed, at its
+    beat's start plus VOICE_LEAD, or just after the line before when that one runs long. Also returns
+    the notes on lines that start late and the second the voice ends. Stops when a line is missing."""
+    import subprocess
+    import imageio_ffmpeg
+    vo, mask, t, late, free = np.zeros(n), np.zeros(n), 0.0, [], 0.0
+    starts = []
+    for b in job["beats"]:
+        starts.append(t + VOICE_LEAD)
+        t += b["dur"]
+    for i, at in enumerate(starts):
+        p = _voice_file(job, i)
+        if not os.path.exists(p):
+            sys.exit(f"line {i} has no voice on file: run python compose_video.py voice <job> first")
+        raw = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-i", p, "-f", "f32le",
+                              "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+        x = np.frombuffer(raw, np.float32).astype(float)
+        on = np.where(np.abs(x) > 0.02 * np.abs(x).max())[0]
+        x = x[max(on[0] - SR // 50, 0):on[-1] + SR // 10]
+        x = _tight_pauses(x)
+        x *= 0.7 / (np.abs(x).max() + 1e-9)
+        at = max(at, free)
+        a0 = int(at * SR)
+        free = at + len(x) / SR + 0.12
+        if at > starts[i] + 0.3:
+            late.append(f"line {i} starts {at - starts[i]:.2f}s after its beat")
+        x = x[:n - a0]
+        vo[a0:a0 + len(x)] += x
+        mask[a0:a0 + len(x)] = 1
+    w = np.hanning(int(SR * 0.3))
+    mask = np.clip(np.convolve(mask, w / w.sum(), "same"), 0, 1)
+    return vo, 1 - (1 - VOICE_DUCK) * mask, late, free
+
+
+def _fit_voice(job):
+    """The job with its end card held long enough for the voice to finish 0.4s before the end."""
+    total = sum(b["dur"] for b in job["beats"])
+    need = _voice_track(job, int(SR * (total + 10)))[3] + 0.4 - total
+    if need <= 0:
+        return job
+    return dict(job, beats=[*job["beats"][:-1], dict(job["beats"][-1], dur=round(job["beats"][-1]["dur"] + need, 2))])
 
 
 def _ease_back(t):
@@ -1707,6 +1814,8 @@ def build_reel(job):
     """Render the Reel: frames, then every sound at its frame, joined by ffmpeg into one MP4."""
     import json, subprocess, wave
     import imageio_ffmpeg
+    if job.get("voice"):
+        job = _fit_voice(job)
     rec = json.load(open(os.path.join(HERE, "product data", "products", job["record"] + ".json")))
     prices = {x["price"] for x in rec["variants"]["options"]} if rec.get("variants") else {rec["money"]["price"]}
     if len(prices) != 1:
@@ -1826,7 +1935,7 @@ def build_reel(job):
             look = tuple(lv / (np.linalg.norm(lv) + 1e-6))
             chars = int(max(0, k - ARRIVE - 4) * 1.25)
             typing = k >= ARRIVE + 4 and chars < total
-            if typing and chars % 3 == 0 and int(max(0, k - ARRIVE - 5) * 1.25) != chars:
+            if typing and not job.get("voice") and chars % 3 == 0 and int(max(0, k - ARRIVE - 5) * 1.25) != chars:
                 play("blip", fi, 1.0 + 0.08 * ((chars // 3) % 3))
             face = "talk" if typing and (k // 3) % 2 == 0 else ("blink" if fi % 84 in (0, 1, 2, 3) else "open")
             mb = _mascot_frame(fi, face, look)
@@ -1860,6 +1969,11 @@ def build_reel(job):
     wav = os.path.join(IMGDIR, "_" + job["out"].replace(".mp4", ".wav"))
     audio = audio[:int(fi / REEL_FPS * SR)]
     audio += _music(len(audio) / SR)[:len(audio)]
+    if job.get("voice"):
+        vo, duck, late, _ = _voice_track(job, len(audio))
+        audio = audio * duck + vo
+        for m in late:
+            print("VOICE", m)
     pcm = (np.clip(audio, -1, 1) * 32000).astype(np.int16)
     with wave.open(wav, "wb") as w:
         w.setnchannels(1), w.setsampwidth(2), w.setframerate(SR), w.writeframes(pcm.tobytes())
@@ -1946,6 +2060,12 @@ def main():
         src = sys.argv[2] if os.path.exists(sys.argv[2]) else os.path.join(IMGDIR, sys.argv[2])
         every = float(sys.argv[3]) if len(sys.argv) > 3 else SHEET_EVERY
         print(f"SHEET {contact_sheet(src, every)}")
+        return
+    if mode == "voice":
+        key = sys.argv[2] if len(sys.argv) > 2 else ""
+        if not REEL_JOBS.get(key, {}).get("voice"):
+            sys.exit(f"'{key}' is not a voiced reel. voiced: {', '.join(k for k, j in REEL_JOBS.items() if j.get('voice'))}")
+        print(f"SPENT {make_voice(REEL_JOBS[key])} ElevenLabs characters on {key}")
         return
     if mode == "reel":
         key = sys.argv[2] if len(sys.argv) > 2 else "mop_grey"

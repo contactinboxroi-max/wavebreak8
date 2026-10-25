@@ -1637,6 +1637,17 @@ Asked next, the owner chose an AI voiceover for a Reel test over a recorded voic
 ElevenLabs credits. Paying for a voice service is the owner's; the key goes in the environment settings,
 never in chat.
 
+## 2026-10-25: the AI voice test on the travel bag Reel (owner: "All three")
+The ElevenLabs key works; the account is on the free plan (10,000 characters a month), which carries no
+commercial licence, so the cuts are for watching only and posting one needs a paid plan (the owner's).
+Shown and approved: a seven-line script over bag_yellow_full3, spoken as the store, from the product
+record only, in three voices (Jessica, Liam, Matilda). The last line ran about 6 seconds against a
+4-second end card, so it became "One bag, lemon yellow. Clothes not included. Link in bio." (the
+shortening offered with the script), pauses over 0.3 s are cut to 0.3 s, and the end card holds until
+the voice ends. Characters sent: 879 (708 first, 171 for the shorter last line). Built before any voiced
+post: `meta_post.py` sets Meta's AI info label (`is_ai_generated`) on both posts of a voiced Reel and
+stops if Instagram reads it back unlabelled (docs/marketing/meta.md rule 7i).
+
 ## 2026-10-25: 6 posts a day, from every live listing (owner: "Let's do 6 a day", then "All live listings")
 The owner asked for 6 Facebook and Instagram posts a day. Shown first: 6 a day is 42 a week, each product
 may post once in 7 days, and the topics held about 21 products, so the owner chose among opening every live
