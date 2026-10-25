@@ -939,7 +939,9 @@
    "what": "Check the wb8 mod loaded in the 2026-10-25 scheduled jobs and in a new session",
    "why": "On 2026-10-24 the owner switched the wb8 mod on in every session of the repo (.claude/settings.json enabledPlugins wb8@wavebreak8, docs/owner-decisions.md). Whether cloud sessions and scheduled jobs load a project plugin from this private repo was not confirmed.",
    "then": "Read the 2026-10-25 daily operator and carousel sessions (list_triggers last_run.session_id, then list_events) for a wb8 load line, a refused step from the wb8 guard, or a plugin error. In a new session, /store must open the pane. Loaded and no step wrongly held: mark this done. Not loaded: tell the owner plainly and propose the fix. A step held wrongly: tell the owner which and why, and fix the guard.",
-   "repeat_days": null
+   "repeat_days": null,
+   "last_read": "2026-10-25",
+   "outcome": "Read 2026-10-25 in a desktop-app session on the owner's Windows PC: NOT loaded. /store was unknown at session start (the local checkout was 60 commits behind, so plugins/wb8 was not even on disk), and ~/.claude/plugins/installed_plugins.json and known_marketplaces.json name neither wb8 nor the wavebreak8 marketplace: enabledPlugins switches it on but nothing installed it on this machine. Owner told; the install (/plugin install wb8 --marketplace contactinboxroi-max/wavebreak8) runs from a terminal claude session in the repo. The scheduled jobs' half is still unread."
   },
   {
    "id": "ad-12pct-door-draft-2026-11-10",
