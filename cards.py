@@ -42,7 +42,7 @@ def words_problems(head, ticks, foot):
         out.append(f"footer over {FOOT_MAX} characters: {foot!r}")
     text = "\n".join([head, *ticks, foot or ""])
     out += [why for _p, why in autonomy.copy_violations(text)]
-    out += ["an en or em dash" for d in ("–", "—") if d in text]
+    out += ["an en or em dash" for d in ("\u2013", "\u2014") if d in text]
     return out
 
 
