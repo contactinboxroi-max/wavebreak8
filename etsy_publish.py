@@ -4,6 +4,7 @@
     python etsy_publish.py --list            # kits found on disk
     python etsy_publish.py --slug ivory-navy-star --dry   # show the listing text only
     python etsy_publish.py --slug ivory-navy-star         # create, upload, activate
+    python etsy_publish.py --slug ivory-gold-nights --retitle   # put the title above on the live one
 
 One listing per kit. The digital file is the PDF already in the kit folder. Every listing id is
 appended to product data/etsy/listings.json, the file the weekly read will use.
@@ -39,7 +40,7 @@ TITLES = {
     "white-slate-coin": "Hanukkah Gift Tags, Slate Gelt Coin, Printable Eight Nights Set",
     "white-sage-coin": "Hanukkah Gift Tags, Sage Gelt Coin, Printable Eight Nights Set",
     "ivory-navy-dreidel": "Hanukkah Gift Tags, Navy Dreidel, Printable Eight Nights Wrap Kit",
-    "ivory-gold-nights": "Hanukkah Gift Tags, Gold Star, Eight Nights Printable Set",
+    "ivory-gold-nights": "Hanukkah Gift Tags, Gold Star, Eight Nights Wording, Printable Set",
 }
 
 
@@ -200,6 +201,12 @@ def main(argv):
     if "--slug" not in argv:
         sys.exit("Usage: python etsy_publish.py --slug <kit> [--dry]")
     slug = argv[argv.index("--slug") + 1]
+    if "--retitle" in argv:      # put TITLES[slug] on the live listing, nothing else
+        lid = ledger_id(slug)
+        post_form(f"{etsy.API}/v3/application/shops/{SHOP_ID}/listings/{lid}",
+                  [("title", TITLES[slug] + " or Text It")], etsy.access_token(), method="PATCH")
+        print(f"{lid} retitled: {TITLES[slug]} or Text It")
+        return
     if "--dry" in argv:
         print(TITLES[slug])
         print(description(slug))
