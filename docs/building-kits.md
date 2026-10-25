@@ -35,6 +35,10 @@ any endpoint not yet exercised as unproven.
 - Photos on a LIVE listing: `reskin_apply.py <key> --images a.png` (replace from position 0),
   `--insert` (new first photo, keep the rest), `--append`, `--tier "<tier>"` (one tier, when the
   tiers carry different galleries, as on pro-dive), `--restore --commit` (undo). Dry run first.
+- **The explainer card is `cards.value` (since 2026-10-25, audit, owner "Yes all")**: the photo across
+  the card, at most 3 ticks of 26 characters, a headline and an "In the pack" band, every word through
+  the copy check. Write no new value card layout in a one-off script. Sizes inches first. On a live
+  listing it goes in at that listing's next photo fix (`lifecycle.py`), not inside its first 28 days.
 - Compose: `compose_*_images.py` (Pillow hero/value, all-EPS to dodge 25014), `eps_upload.py`
   (`upload_one` EPS-mirrors a URL); a local file uploads with `upload_local` in
   `pro_complete_images_apply.py`, which `products.py` imports.
