@@ -1249,6 +1249,18 @@ REEL_JOBS["closet_black_full2"] = dict(REEL_JOBS["closet_black_full"], out="clos
 REEL_JOBS["bag_yellow_full2"] = dict(REEL_JOBS["bag_yellow_full"], out="bag_yellow_full2_reel.mp4", beats=[
     dict(REEL_JOBS["bag_yellow_full"]["beats"][5], say="Socks and bras, packed in one bag", sfx="pop", hops=0),
     *REEL_JOBS["bag_yellow_full"]["beats"][1:]])
+# Third full-screen cuts (2026-10-25): the second cuts reached 109 to 124 accounts each and no Reel
+# went out after 2026-10-18, so carousels reaching 0 to 4 filled every slot. The same approved
+# footage and steps under a third opening line; the owner watches each before it is scheduled.
+REEL_JOBS["mop_grey_full3"] = dict(REEL_JOBS["mop_grey_full2"], out="mop_grey_full3_reel.mp4", beats=[
+    dict(REEL_JOBS["mop_grey_full2"]["beats"][0], say="Stop tripping over the mop"),
+    *REEL_JOBS["mop_grey_full2"]["beats"][1:]])
+REEL_JOBS["closet_black_full3"] = dict(REEL_JOBS["closet_black_full2"], out="closet_black_full3_reel.mp4", beats=[
+    dict(REEL_JOBS["closet_black_full2"]["beats"][0], say="Out of closet space? Watch this."),
+    *REEL_JOBS["closet_black_full2"]["beats"][1:]])
+REEL_JOBS["bag_yellow_full3"] = dict(REEL_JOBS["bag_yellow_full2"], out="bag_yellow_full3_reel.mp4", beats=[
+    dict(REEL_JOBS["bag_yellow_full2"]["beats"][0], say="Packing for a trip? Start here."),
+    *REEL_JOBS["bag_yellow_full2"]["beats"][1:]])
 
 
 def _ease_back(t):
