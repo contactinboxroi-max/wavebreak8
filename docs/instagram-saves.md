@@ -21,6 +21,13 @@ appear only in that collection. The 6 reels whose caption said little were watch
 (balance 68 to 62, 1 a reel); 4 saves are photo carousels, which vidIQ cannot read (refunded), so
 only their caption is known.
 
+A third export was read 2026-10-25 (`saved_posts.html` and `saved_collections.html`, generated
+2026-10-25 05:53 UTC; not kept): 17 saves made 2026-10-10 to 2026-10-25 and not in the first two, in
+the third table below. The owner gathered 15 of them in a private collection named "After 10/10";
+the 2 left out are rows 36 and 40. vidIQ charged 10 credits a reel this time, not 1, so only the 5
+reels most likely to matter were watched (balance 62 to 12); the rest are judged from the caption
+and say so.
+
 **Piles:** A helps this store. B a real opportunity outside eBay. C does not hold up, or is not worth
 it here. Have: the store already has it.
 
@@ -66,6 +73,28 @@ it here. Have: the store already has it.
 | 31 | collection only | `charles.zhengg`, [reel](https://www.instagram.com/reel/DeON0MOB5oi/) | Watched: `goodnight000/api-anything` copies a website's hidden network calls so an agent can use the site without a browser or a paid API; claims half the time and half the cost; he uses it for LinkedIn outreach and Reddit marketing | C | Row 9 again, with more risk: copying a site's private calls breaks most sites' terms, and eBay already refuses automated reads of its pages. The store reads eBay through eBay's own APIs. Unreviewed code beside the keys. |
 | 32 | collection only | `markbuildsbrands`, [reel](https://www.instagram.com/reel/DaybwWNRvN5/) | Watched: AI image ads. "Direct" ads show the product, "indirect" ones look like a story; write research, buyer, offer and beliefs documents first; copy ads with a Gemini Gem; make images with Nano Banana Pro in Higgsfield; ask Claude for new ad ideas | C | Same as row 21: paid ads, which the store does not run, and AI images of the product. |
 
+## The third export (read 2026-10-25)
+
+| # | Saved | Creator, link | What it says | Pile | Verdict |
+|---|---|---|---|---|---|
+| 33 | 2026-10-10 | `markbuildsbrands`, [reel](https://www.instagram.com/reel/DcwPrU-RNCJ/) | Not watched. Caption: AI image ads, DM "spoon" for the prompts | C | Same creator and topic as rows 21 and 32: paid ads with AI pictures of the product, which the store does not run. |
+| 34 | 2026-10-12 | `lostandlucky`, [reel](https://www.instagram.com/reel/DeWuGEKDTJi/) | A fresh chat for each task, big documents boiled down to one page, and each job sent to the cheapest model that can do it | Have | `route.py` sends checkable sorting work to cheaper models, and `CLAUDE.md` routes to one home per fact instead of whole documents. |
+| 35 | 2026-10-14 | `kem_glitch`, [reel](https://www.instagram.com/reel/DeHK65INHqh/) | Watched: to make an AI workflow reliable, mark each step as done by a person, the model or plain code, save each step's output to its own file, write a check for each step and run it about 5 times. His test: two vague sentences made three models answer differently | Have | The store already works this way: `route.py` takes a `check=` and logs every answer, and the posting and listing tools gate every step in code (`meta_post.py`, `tickets.py`). The point worth keeping: when a routine's results drift, look for the vague sentence in its prompt first. |
+| 36 | 2026-10-15 | `markbuildsbrands`, [reel](https://www.instagram.com/reel/DeiSjYyI5Tf/) | Not watched. Caption: "just keep going" when nothing is working yet | C | Encouragement, no idea to act on. Not in the "After 10/10" collection. |
+| 37 | 2026-10-17 | `sam.gaudet`, [post](https://www.instagram.com/p/DeXU5pvD0-s/) | Not read (a post). Caption: comment "Finder" to make better videos with AI | Unknown | Nothing to judge from the export. |
+| 38 | 2026-10-18 | `uncover.ai`, [post](https://www.instagram.com/p/Dent3k7GI56/) | A software founder found ChatGPT sending him users after he wrote comparison articles answering buyers' questions (source: a Reddit post) | C | Works for a website you own, like row 1. The store sells on eBay and Etsy and has no site; reopen only if the owner opens one. |
+| 39 | 2026-10-19 | `design.deb`, [post](https://www.instagram.com/p/DeYTSCWk0el/) | Carousels that do well: a hook slide that stops the thumb in 2 seconds, one idea per slide, a payoff slide worth saving, one look throughout | Have | `docs/marketing/carousel.md` already follows this. The store's carousels are not losing on design: from 2026-10-19 to 2026-10-25 each reached 0 to 4 accounts, because Instagram showed them almost only to followers, while Reels reached 109 to 124. More carousel polish will not fix reach. |
+| 40 | 2026-10-19 | `lostandlucky`, [reel](https://www.instagram.com/reel/DepfpMrjOda/) | Engelbart's 1962 report: the best software helps people think, not only automates | C | An idea, no action for the store. Not in the "After 10/10" collection. |
+| 41 | 2026-10-22 | `speedy_devv`, [reel](https://www.instagram.com/reel/DeyusrQMOmi/) | Watched: a folder of written rules (hook in the first second, voice timing, every picture on its word) lets Claude make animated explainer videos with no filming; claims 35 million views in 20 days; sells getkeyframes.com | C, one point kept | Animated explainers are what the "only real footage" rule rules out for products, and the store already keeps its Reel rules in code (`compose_video.py` REEL_JOBS). The view counts are his and cannot be checked. Kept: Instagram shows more people the Reels they watch to the end. The store's 3 newest Reels were watched 3.2, 3.6 and 4.6 seconds on average out of 20 to 23 (read 2026-10-25), so most viewers leave in the first 4 seconds. |
+| 42 | 2026-10-23 | `kem_glitch`, [reel](https://www.instagram.com/reel/DehIT3lNgHC/) | Not watched. Caption: "Agentic engineering" | Unknown | The caption says nothing; the creator's other reels here are about building with Claude, not selling. |
+| 43 | 2026-10-24 | `kem_glitch`, [reel](https://www.instagram.com/reel/De4PXaltWfP/) | Not watched. Caption: which effort, which model, what is a task, how to check, how to route | Have | The questions `route.py` answers for the store. |
+| 44 | 2026-10-25 | `thesenuka`, [post](https://www.instagram.com/p/DeXPi1mATeC/) | An ad for an Instagram coaching program | C | Same as rows 13 and 20. |
+| 45 | 2026-10-25 | `kem_glitch`, [reel](https://www.instagram.com/reel/DeZUVT1t5vQ/) | Not watched. Caption: 5 AI agents writing to the same file at once | C | Running several agents in parallel is new tooling with no store problem behind it. |
+| 46 | 2026-10-25 | `itstundeanthony`, [reel](https://www.instagram.com/reel/De1zlGniBQp/) | Watched ("fact or hype"): VoiceStudio, a free open-source voice generator and voice cloner that runs on your own computer, installed through Claude Code; he cloned his voice from a 15-second clip and called it "fact" | C, for now | The store's Reels have no voice, only captions, music and sound effects. The install he showed was for an Apple Silicon Mac, not this cloud machine. A spoken Reel would be a new test, and cloning the owner's own voice is the owner's choice; held with row 48. |
+| 47 | 2026-10-25 | `jens.heitmann`, [reel](https://www.instagram.com/reel/DeqOspGMGVA/) | `morluto/rea`, said to have over 300,000 GitHub stars: point it at another company's app, have it trace how a feature works, then build that feature into your own project | C | Unreviewed code beside the store's keys (`docs/vendor.md`), the star count is not checked, and copying another app's workings breaks most apps' terms. Nothing in the store needs it. |
+| 48 | 2026-10-25 | `nathan.perdriau`, [reel](https://www.instagram.com/reel/Dekxh3PAGCI/) | Watched: a 15-second ad for magnetic tool mats, then his breakdown. It works because the first line calls out one kind of buyer (people who work on their cars), shows the product doing its job, cuts every 2 to 3 seconds and ends on "selling out fast", which he calls fake scarcity | A | The closest save yet to the store's own Reels. Already true of ours: real product in use from the first frame, beats of 2.6 to 3.2 seconds. Not yet: a spoken opening (the ad is a voice talking over the footage; ours are silent apart from music and sound effects) and a named buyer in a Reel's first line (rule 7g tests that on carousels, read 2026-10-29). Never copied: the fake scarcity. Saying stock is running out when it is not misleads buyers (FTC Act section 5) and breaks the honesty rule. Fit: once the named-buyer test reads, try its winning opening on the next Reel cuts, read by average watch time; a spoken-opening test needs the owner's yes. |
+| 49 | 2026-10-25 | `kem_glitch`, [reel](https://www.instagram.com/reel/DclKZARteCP/) | Watched: Simplified Technical English (a plain-writing standard) as a Claude rule. A line in CLAUDE.md or a skill fades as a chat grows; his fix is two Claude Code hooks, one that adds the rules to every message and one that scores every reply and tells the next one what slipped. His own test: 68% less to read | Have, mostly | The store's mod (`plugins/wb8`) already runs a rule guard on writes, and `docs/writing.md` is the owner's standard. His numbers are his own test. A hook that scores Claude's replies to the owner against `docs/writing.md` would be new tooling, held to 2026-11-15 unless the owner asks. |
+
 ## What the lists say as a whole
 
 - First export: 11 of the 16 are about AI tools, all of them Claude add-ons; 3 are about growing on
@@ -73,9 +102,12 @@ it here. Have: the store already has it.
 - Second export: of the 19, 7 are about growing on Instagram (4 of them selling coaching or a
   done-for-you service), 5 are AI tools, 5 are business or life advice (one unread) and 2 are
   paid AI ads. 7 ask for a comment or a message to get a link.
-- Across all 35, none is about what to sell, where to source it, or eBay, so none acts on the
+- Across all 52, none is about what to sell, where to source it, or eBay, so none acts on the
   store's bottleneck (eBay search impressions). The store fits so far (carousels, now adopted;
   borrowed hooks; the copywriting talk; the retention graphs) all serve goal 7 or the copy.
+- Third export: of the 17, 10 are about building with AI, 5 about marketing or ads (one a coaching
+  ad), 2 are advice. Row 48 is the only one about selling a physical product, and it is about the
+  first seconds of a Reel, the store's weak spot by its own numbers (3 to 5 seconds watched of 20).
 - Do not copy the "comment a word for the link" trick: no caption of the store's may promise a
   message or a link by message (`docs/marketing/meta.md`, Marketing skills).
 - 12 of the first 16 were saved in 20 minutes on 2026-10-03 (16:32 to 16:51 UTC, from the first
