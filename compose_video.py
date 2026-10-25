@@ -1252,15 +1252,26 @@ REEL_JOBS["bag_yellow_full2"] = dict(REEL_JOBS["bag_yellow_full"], out="bag_yell
 # Third full-screen cuts (2026-10-25): the second cuts reached 109 to 124 accounts each and no Reel
 # went out after 2026-10-18, so carousels reaching 0 to 4 filled every slot. The same approved
 # footage and steps under a third opening line; the owner watches each before it is scheduled.
-REEL_JOBS["mop_grey_full3"] = dict(REEL_JOBS["mop_grey_full2"], out="mop_grey_full3_reel.mp4", beats=[
+# The owner found the slow motion choppy (2026-10-25): earlier cuts stretch most windows to 0.28x
+# to 0.75x by blending frames. These play every window at real speed, each beat as long as its
+# window, and a window under MIN_BEAT holds its last frame so the words can still be read.
+MIN_BEAT = 1.4
+
+
+def _realtime(beats):
+    return [b if "clip" not in b else
+            dict(b, realtime=True, dur=round(max(b["clip"][1] - b["clip"][0], MIN_BEAT), 2)) for b in beats]
+
+
+REEL_JOBS["mop_grey_full3"] = dict(REEL_JOBS["mop_grey_full2"], out="mop_grey_full3_reel.mp4", beats=_realtime([
     dict(REEL_JOBS["mop_grey_full2"]["beats"][0], say="Stop tripping over the mop"),
-    *REEL_JOBS["mop_grey_full2"]["beats"][1:]])
-REEL_JOBS["closet_black_full3"] = dict(REEL_JOBS["closet_black_full2"], out="closet_black_full3_reel.mp4", beats=[
+    *REEL_JOBS["mop_grey_full2"]["beats"][1:]]))
+REEL_JOBS["closet_black_full3"] = dict(REEL_JOBS["closet_black_full2"], out="closet_black_full3_reel.mp4", beats=_realtime([
     dict(REEL_JOBS["closet_black_full2"]["beats"][0], say="Out of closet space? Watch this."),
-    *REEL_JOBS["closet_black_full2"]["beats"][1:]])
-REEL_JOBS["bag_yellow_full3"] = dict(REEL_JOBS["bag_yellow_full2"], out="bag_yellow_full3_reel.mp4", beats=[
+    *REEL_JOBS["closet_black_full2"]["beats"][1:]]))
+REEL_JOBS["bag_yellow_full3"] = dict(REEL_JOBS["bag_yellow_full2"], out="bag_yellow_full3_reel.mp4", beats=_realtime([
     dict(REEL_JOBS["bag_yellow_full2"]["beats"][0], say="Packing for a trip? Start here."),
-    *REEL_JOBS["bag_yellow_full2"]["beats"][1:]])
+    *REEL_JOBS["bag_yellow_full2"]["beats"][1:]]))
 
 
 def _ease_back(t):
@@ -1717,6 +1728,8 @@ def build_reel(job):
 
     def clip_frame(beat, k, n):
         c0, c1 = beat["clip"]
+        if beat.get("realtime"):                        # 1x, nearest frame, then hold the last one
+            return src(int(min(c0 + k / REEL_FPS, c1) * sfps))
         t = c0 + (c1 - c0) * k / max(n - 1, 1)
         f = t * sfps
         i0 = int(f)
