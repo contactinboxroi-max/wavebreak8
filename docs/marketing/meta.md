@@ -254,6 +254,13 @@ tracking. Tap the link below."
    run no longer pushes every later post one slot back. A voiced Reel is next: the owner chose an AI voice
    (2026-10-25) and is checking for ElevenLabs credits; Meta asks for its "AI info" label on realistic AI
    audio, so how the label is set is settled before the first voiced post.
+7j. **Since 2026-10-26 (owner, 2026-10-25: "Let's do 6 a day", then "All live listings"): 6 posts a day,
+   from every live listing.** Slots 01:00 (Etsy, rule 7h), 12:00, 15:00, 17:00, 20:00 (Reels first, rule 7i)
+   and 23:00 UTC, at least 1 hour apart (charter `social_posts_max_per_day` 6). Any live eBay listing that is
+   not frozen may fill a slot, each at most once in 7 days; the topics of rules 7 to 7f no longer limit which.
+   Told with it: each carousel since 2026-10-19 reached 0 to 4 accounts, so more carousels add little reach
+   on their own; the daily carousel routine now makes about twice as many, and on 2026-10-25 it stopped on
+   the account's usage limit, so it runs a second time at 13:41 UTC to fill what the first left.
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as
    customer testimonials no order backs (deleted the same day, journal). A testimonial that

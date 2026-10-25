@@ -77,8 +77,10 @@ Sizes go inches first for the US buyer ("7.1 in (18 cm)"), in US spelling ("colo
 
 ## The schedule
 
-Three slots a day, 01:00, 15:00 and 20:00 UTC (9pm, 11am and 4pm US Eastern; the routine
-`wavebreak8 Meta posting` runs at 5 past each). Reels where footage is on file, carousels for
+Six slots a day since 2026-10-26 (owner, 2026-10-25): 01:00, 12:00, 15:00, 17:00, 20:00 and 23:00 UTC
+(9pm, 8am, 11am, 1pm, 4pm and 7pm US Eastern; the routine `wavebreak8 Meta posting` runs at 5 past
+each; `wavebreak8 daily carousels` runs at 10:41 and again at 13:41 UTC to fill what the first run left).
+From 2026-10-03 to 2026-10-25 there were three, at 01:00, 15:00 and 20:00. Reels where footage is on file, carousels for
 everything else. How a post did is judged by eBay visits and sales (`analytics_report.py`, the OFFEB
 column, read on Mondays by the daily operator; owner 2026-10-14, `docs/marketing/meta.md` rule 7f),
 with clicks and views for goal 7 (Instagram counts bio link taps for the whole account, never per

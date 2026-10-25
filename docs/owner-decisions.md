@@ -1636,3 +1636,17 @@ the older ones as missed; post 103 (a bracelet carousel of 2026-10-24) was dropp
 Asked next, the owner chose an AI voiceover for a Reel test over a recorded voice and is checking for
 ElevenLabs credits. Paying for a voice service is the owner's; the key goes in the environment settings,
 never in chat.
+
+## 2026-10-25: 6 posts a day, from every live listing (owner: "Let's do 6 a day", then "All live listings")
+The owner asked for 6 Facebook and Instagram posts a day. Shown first: 6 a day is 42 a week, each product
+may post once in 7 days, and the topics held about 21 products, so the owner chose among opening every live
+listing, 2 Etsy posts a day, or repeats after 3 days, and picked "All live listings" (about 70 live, kits
+frozen). Charter: `social_posts_max_per_day` 3 to 6, goal 7 reads 6 a day, the SOCIAL_POST dial text at
+most 6. Slots 01:00, 12:00, 15:00, 17:00, 20:00, 23:00 UTC. Routines: posting at 5 past each slot; the
+carousel routine also at 13:41 UTC, since its 10:41 run on 2026-10-25 stopped on the usage limit and left
+the day's slots empty; its prompt now names the slots, every live listing, and the hashtags every post needs.
+The posting routine now also commits the batch when it drops a post that missed its slot.
+Told with it: carousels reached 0 to 4 accounts each, so 3 more a day add little reach unless the design or
+format changes; the owner asked in the same message for new, higher quality designs to test.
+Also: the owner set `ELEVENLABS_API_KEY` in the environment's secrets; a session started before that cannot
+see it, so the voiced Reel waits for a new session.
