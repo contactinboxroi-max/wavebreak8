@@ -146,8 +146,8 @@
     "urls": [
       "https://video.aliexpress-media.com/play/5000221096540.mp4"
     ],
-    "showsWhatShips": null,
-    "note": "Not watched yet (2026-10-08). Until its frames are checked against this file, no video on this listing."
+    "showsWhatShips": false,
+    "note": "Watched 2026-10-25 (a frame every second, 43 s): only coloured wave light on a wall and ceiling, red, green, blue, purple and mixes; the projector itself never appears, so nothing shows this is the model that ships. Not used."
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {

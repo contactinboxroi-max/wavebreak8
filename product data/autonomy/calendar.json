@@ -1035,6 +1035,15 @@
    "why": "The 2026-10-25 daily operator ran scout.py, opened the eye sheets of 16 eBay listings and ran confirm on two: ebay-237089453472 as angel-wing-figurine-resin-white ('3D Angel Wing Figurine Resin Sculpture Modern Home Decor Statue Ornament Gift') and ebay-178096749161 as squirrel-figurine-miniature-gold, pick 3 ('Squirrel Animal Figurine Miniature Statue Table Desk Home Decoration Toy'). At 10:19 UTC it hit the Claude five-hour session limit and nothing was committed: no log lines, no cards. It had spent the day's 5,000 eBay reads (5,170 counted by 11:30 UTC).",
    "then": "In the 2026-10-26 research, look for these two listings in the run's survivors (none of the 16 were logged, so the same rows come back) and confirm or reject them as their eye sheets show, before the rest. Commit after each confirm so a stop cannot lose them again. Show the owner the cards as usual.",
    "repeat_days": null
+  },
+  {
+   "id": "reel-cuts-weekly",
+   "due": "2026-10-28",
+   "goal": "meta-clicks",
+   "what": "Make next week's Reel cuts for every product with usable footage, send them to the owner to watch in one go, and schedule the approved ones",
+   "why": "Owner \"Yes 1 to 4\", 2026-10-25. From 2026-10-18 to 2026-10-25 no Reel went out because nobody made the next cuts, and carousels reached 0 to 4 accounts each against 109 to 124 for a Reel. A repost needs a new cut (each product at most once in 7 days, in fresh words).",
+   "then": "For mop-holder-6-colors, closet-hanger-5tier-black, travel-underwear-bag-yellow and fishing-pliers-colors (and any product whose supplierVideo.showsWhatShips is true and that is live): add a compose_video.py REEL_JOBS cut with a new opening line, real speed (_realtime) and smooth=True where the clip repeats frames; render, read the frame sheet, send the videos to the owner. Once the owner says yes, add each to product data/meta_batch.json at 20:00 UTC, no product within 7 days of its last post, with 3 to 5 hashtags, and run meta_post.py plan.",
+   "repeat_days": 7
   }
  ]
 }

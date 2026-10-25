@@ -139,7 +139,7 @@
       "https://video.aliexpress-media.com/play/5000305702475.mp4"
     ],
     "showsWhatShips": false,
-    "note": "The supplier has one clip (media 5000305702475). It has not been watched frame by frame yet, so it is not recorded as showing exactly what ships and no Reel is due. Check its frames against this honesty block before using any of it."
+    "note": "Watched 2026-10-25 (a frame every second, 33.5 s): an edited ad with burned-in captions on almost every second, among them 'deep therapy' (therapy is banned for this product), a cat lying on the pad with 'Warm cat bed' and 'Only cover small pets' (a pet use the record does not back), and the boxed pad. Not used."
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {

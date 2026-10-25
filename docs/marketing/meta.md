@@ -239,6 +239,21 @@ tracking. Tap the link below."
    carousel routine leaves these posts as they are and fills an empty 01:00 slot with the Etsy design posted
    longest ago. Posts 104 to 113 (2026-10-25 to 2026-11-03) were written on 2026-10-24. Goal 7 counts their
    Facebook link clicks with the eBay posts' (charter `meta-clicks`).
+7i. **Since 2026-10-25 (owner "Yes 1 to 4"): Reels first, every week.** Over the 28 days to 2026-10-25 the
+   account reached 517 accounts, 507 of them through Reels; each carousel from 2026-10-19 reached 0 to 4.
+   No Reel went out from 2026-10-18 because no new cut was made after the 2026-10-14 round. Now: on every
+   day a product with usable footage has had no Reel for 7 days, the 20:00 UTC slot is a Reel, from new cuts
+   Claude makes each week (calendar `reel-cuts-weekly`) and the owner watches in one go. The products: mop
+   holder, closet hanger, travel bag and, since this yes, the fishing pliers (`pliers_blue_full`, its line
+   spool and lures are props and the end card says so). Not usable (watched 2026-10-25): the steering wheel
+   cover's clip (the cover standing still, a photo showcase), and the fan blade puller, wave projector and
+   heating pad clips (each product file says why). Cuts play at real speed (`_realtime`): the owner found
+   the old slow motion choppy, and clips that repeat frames are smoothed (`smooth=True`). Every post from
+   2026-10-26 carries 3 to 5 hashtags, Instagram only (`hashtags` in the batch, `meta_post.hashtag_problems`).
+   `meta_post.py due` now sends the newest due post and drops older ones that missed their slot, so a missed
+   run no longer pushes every later post one slot back. A voiced Reel is next: the owner chose an AI voice
+   (2026-10-25) and is checking for ElevenLabs credits; Meta asks for its "AI info" label on realistic AI
+   audio, so how the label is set is settled before the first voiced post.
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as
    customer testimonials no order backs (deleted the same day, journal). A testimonial that

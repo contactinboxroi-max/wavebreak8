@@ -134,6 +134,24 @@ def caption_problems(post, p):
     return out
 
 
+HASHTAGS_FROM = "2026-10-26"   # owner "Yes 1 to 4", 2026-10-25: 3 to 5 plain hashtags on each Instagram caption
+
+
+def hashtag_problems(post, p):
+    """Every post from HASHTAGS_FROM carries 3 to 5 hashtags: lower-case words, no '#', none banned
+    for the product. Instagram only; Facebook captions go without them."""
+    import autonomy
+    tags = post.get("hashtags")
+    if tags is None:
+        return [f"no hashtags (3 to 5 on every post from {HASHTAGS_FROM})"] if post["when"] >= HASHTAGS_FROM else []
+    out = [] if 3 <= len(tags) <= 5 else [f"{len(tags)} hashtags, not 3 to 5"]
+    out += [f"hashtag {t!r} is not one lower-case word without '#'" for t in tags if not re.fullmatch(r"[a-z0-9]+", t)]
+    low = f" {' '.join(tags)} "
+    out += [f"hashtag banned for {post['key']}: {w!r}" for w in p["honesty"]["banned"] if w.lower().replace(" ", "") in low]
+    out += [f"hashtag banned: {pat!r} ({why})" for pat, why in autonomy.copy_violations(" ".join(tags), post["key"])]
+    return out
+
+
 def price(p):
     """The price on file: the record's, or the one price every colour option shares."""
     opts = (p.get("variants") or {}).get("options") or []
@@ -227,6 +245,7 @@ def gates(post, now, history, need_card=True):
     elif post.get("image") not in photos(p):
         problems.append("the photo is not one of the listing's own photos")
     problems += caption_problems(post, p)
+    problems += hashtag_problems(post, p)
     problems += repeat_problems(post, now, history)
     problems += schedule_problems(now, history, charter.limit("social_post_min_gap_minutes"),
                                   charter.limit("social_posts_max_per_day"))
@@ -342,6 +361,8 @@ def send(post, p):
     # Instagram captions carry no link and the bio opens the eBay shop, so an Etsy post names the shop.
     tail = "On Etsy: search Wavebreak8." if p.get("etsy") else "Link in bio: all our items on eBay, newest first."
     ig_caption = f"{post['caption']}\n\n{tail}"
+    if post.get("hashtags"):
+        ig_caption += "\n\n" + " ".join("#" + t for t in post["hashtags"])
     if post.get("video"):
         fb_id = fb_reel(post, p)
         ig = call("POST", f"{IG_ID}/media", media_type="REELS", upload_type="resumable",
@@ -505,7 +526,12 @@ def cmd_due(commit):
     if not ready:
         print("Nothing due.")
         return 0
-    post = ready[0]
+    # One post a run and one run a slot, so a missed run used to push every later post one slot back
+    # (2026-10-25: the mop Reel set for 20:00 would have gone out at 01:00). The newest due post goes;
+    # the older ones missed their slot and are dropped, which --commit writes to the batch.
+    post, missed = ready[-1], ready[:-1]
+    for x in missed:
+        print(f"MISSED its slot, dropped: post {x['n']} {x['key']} ({x['when']}), so post {post['n']} keeps its own")
     auto = charter.dial("SOCIAL_POST")[0] == "auto"
     p, card = gates(post, now, posted(), need_card=not auto)
     if auto:   # an approved card still gets used up, so it does not linger as "approved, not done"
@@ -524,6 +550,11 @@ def cmd_due(commit):
         return 0
     import journal
     import tickets
+    if missed:
+        for x in b["posts"]:
+            if x in missed:
+                x["dropped"] = f"{now:%Y-%m-%d}: missed its slot {x['when']}; post {post['n']} went in its place"
+        BATCH.write_text(json.dumps(b, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     rec = dict(send(post, p), batch=b.get("id"), card=cid)
     data = load(POSTED, {"posts": []})
     data["posts"].append(rec)

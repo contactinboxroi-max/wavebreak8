@@ -1270,6 +1270,12 @@ REEL_JOBS["mop_grey_full3"] = dict(REEL_JOBS["mop_grey_full2"], out="mop_grey_fu
 REEL_JOBS["closet_black_full3"] = dict(REEL_JOBS["closet_black_full2"], out="closet_black_full3_reel.mp4", smooth=True, beats=_realtime([
     dict(REEL_JOBS["closet_black_full2"]["beats"][0], say="Out of closet space? Watch this."),
     *REEL_JOBS["closet_black_full2"]["beats"][1:]]))
+# fishing-pliers-colors joins the posted products (owner "Yes 1 to 4", 2026-10-25): its first
+# full-screen cut, the approved pliers_blue windows at real speed, opening on the buyer it is for.
+REEL_JOBS["pliers_blue_full"] = dict(REEL_JOBS["pliers_blue_meta"], out="pliers_blue_full_reel.mp4", full=True,
+                                     smooth=True, beats=_realtime([
+    dict(REEL_JOBS["pliers_blue_meta"]["beats"][0], say="Fishing? One tool for the small jobs."),
+    *REEL_JOBS["pliers_blue_meta"]["beats"][1:]]))
 REEL_JOBS["bag_yellow_full3"] = dict(REEL_JOBS["bag_yellow_full2"], out="bag_yellow_full3_reel.mp4", beats=_realtime([
     dict(REEL_JOBS["bag_yellow_full2"]["beats"][0], say="Packing for a trip? Start here."),
     *REEL_JOBS["bag_yellow_full2"]["beats"][1:]]))

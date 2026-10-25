@@ -1612,3 +1612,27 @@ read-only plan was made (`order_prep.py trhump-14`): AliExpress 3256813129266143
 by the session's own safety check ("Real-World Transactions"), though `.claude/settings.json` names that
 command; so the owner places it in the AliExpress app, or the 08:49 UTC daily operator does, and the owner
 pays it within 24 hours of the sale.
+
+## 2026-10-25: Instagram, Reels first again (owner: "Yes 1 to 4", then "I want AI voice")
+The owner said Instagram was getting no new followers, likes, comments or reposts. Read from Meta: 517
+accounts reached in 28 days, 507 through Reels; every post from 2026-10-19 was a carousel or photo that
+reached 0 to 4 accounts; followers 39 (36 on 2026-09-28). The cause: the 2026-10-14 "Reels first" rule
+needed new cuts, and none was made after that round. The owner watched three new cuts, found the slow
+motion choppy, then watched real-speed versions (with the mop and closet clips smoothed: their supplier
+footage repeats frames) and said "Looks better". The yes, as shown:
+1. **The three Reels**: posts 114 to 116, mop holder 2026-10-25, closet hanger 2026-10-26, travel bag
+   2026-10-27, each 20:00 UTC.
+2. **A Reel every day one can go out**: new cuts each week, watched by the owner in one go (calendar
+   `reel-cuts-weekly`, charter goal 7). With 4 products of usable footage and one post per product a week,
+   that is up to 4 Reels a week, not 7.
+3. **More Reel products**: the fishing pliers join (`pliers_blue_full`, waiting for the owner to watch).
+   The steering wheel cover's clip is the cover standing still, the kind of Reel the 2026-10-13 test ruled
+   out; the fan blade puller, wave projector and heating pad clips were watched and none shows what ships
+   honestly (each product file says why); the circuit tester has ended.
+4. **3 to 5 hashtags on every Instagram caption** from 2026-10-26, checked against each product's bans.
+Found while scheduling: posting ran one slot behind (one post a run, so a missed run never caught up), so
+the 20:00 Reel would have gone out at 01:00. `meta_post.py due` now sends the newest due post and drops
+the older ones as missed; post 103 (a bracelet carousel of 2026-10-24) was dropped that way.
+Asked next, the owner chose an AI voiceover for a Reel test over a recorded voice and is checking for
+ElevenLabs credits. Paying for a voice service is the owner's; the key goes in the environment settings,
+never in chat.

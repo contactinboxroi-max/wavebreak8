@@ -115,8 +115,8 @@
     "urls": [
       "https://video.aliexpress-media.com/play/5000485550789.mp4"
     ],
-    "showsWhatShips": null,
-    "note": "Not watched yet (2026-10-08). Until its frames are checked against this file, no video on this listing."
+    "showsWhatShips": false,
+    "note": "Watched 2026-10-25 (a frame every second, 26.4 s): a handheld walk through a factory floor with machines and stacked parts; the tool sold never appears. Nothing usable, so no Reel and no listing video."
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {
