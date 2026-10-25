@@ -1016,6 +1016,15 @@
    "why": "Audit 2026-10-25: pale flat renders, no photo of the tags in use. Owner chose 'Recommended' (their own photos over stock mockups), 2026-10-25. Fits goal 9's weekly loop (no views gets a new cover) and its 20 minute owner week.",
    "then": "If no photos have arrived, remind the owner in one line of the shot list given 2026-10-25. When they arrive: crop to 2000 x 2000 for the cover, keep the design in focus, no faces, and put each on its listing as the new first photo with etsy_publish.replace on the desktop. Record the change for the weekly read.",
    "repeat_days": null
+  },
+  {
+   "id": "meta-ads-question-2026-11-15",
+   "due": "2026-11-15",
+   "goal": "meta-clicks",
+   "what": "Owner asked 2026-10-25 what would make Meta ads make sense: bring the answer back with the numbers as they stand",
+   "why": "Charter goal 3: a new kind of ad is answered in one line and held to 2026-11-15; goal 7 says no paid boosting. The 2026-10-25 answer: an ad pays only when net profit per order is at least the cost of one sale through ads (cost per click divided by the share of clicks that buy). The store's nets ran $1.00 to $16.59 a sale (verify.py, 2026-10-25), eBay passes Meta no purchase signal, so Meta can only aim at clicks. Etsy's Offsite Ads already advertise on Meta and charge 15% only when a sale comes from them.",
+   "then": "Re-read verify.py's net column, goal 7's clicks and any eBay sales traced to Meta (analytics_report.py OFFEB column). Show the owner in plain words whether any product clears the bar; propose nothing paid unless one does and the owner asks.",
+   "repeat_days": null
   }
  ]
 }
