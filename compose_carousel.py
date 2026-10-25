@@ -221,14 +221,174 @@ def slide(s, n, total):
     return img
 
 
+# ------------------------------------------------------------------------ design styles under test
+# The owner asked for designs that look higher quality and carry what the brand stands for (2026-10-25).
+# A job's "style" picks one; none means the classic look above. The same slide fields drive all three,
+# so a style changes the look and never the words or the photos. Fonts: brand/fonts (OFL licences there).
+PAPER = (246, 243, 238)                       # warm paper, the studio style's ground
+HAIR = (214, 209, 200)
+serif = lambda n: B.load("DMSerifDisplay-Regular.ttf", n)
+sans = lambda n, w="Regular": B.load(f"Inter-{w}.otf", n)
+sans_d = lambda n, w="Bold": B.load(f"InterDisplay-{w}.otf", n)
+
+
+def photo_fill(img, photo, crop, box, fit="cover", bg=None):
+    """The listing photo cropped to `crop`, filling box edge to edge (no card, no shadow)."""
+    x0, y0, x1, y1 = box
+    w, h = x1 - x0, y1 - y0
+    src = Image.open(HERE / photo).convert("RGB")
+    sw, sh = src.size
+    src = src.crop((int(crop[0] * sw), int(crop[1] * sh), int(crop[2] * sw), int(crop[3] * sh)))
+    scale = (max if fit == "cover" else min)(w / src.width, h / src.height)
+    src = src.resize((round(src.width * scale), round(src.height * scale)), Image.LANCZOS)
+    if fit == "cover":
+        src = src.crop(((src.width - w) // 2, (src.height - h) // 2, (src.width - w) // 2 + w, (src.height - h) // 2 + h))
+    else:
+        base = Image.new("RGB", (w, h), bg or (255, 255, 255))
+        base.paste(src, ((w - src.width) // 2, (h - src.height) // 2))
+        src = base
+    img.paste(src, (x0, y0))
+
+
+def lines_at(d, text, fnt, x, y, max_w, lh, fill, max_lines=None):
+    for ln in B.wrap(d, text, fnt, max_w, max_lines=max_lines):
+        d.text((x, y), ln, font=fnt, fill=fill)
+        y += lh
+    return y
+
+
+def studio(s, n, total):
+    """Calm and premium: warm paper, the photo edge to edge, a serif headline in sentence case,
+    small spaced capitals for labels, hairlines instead of boxes, gold only as a short rule."""
+    kind = s["kind"]
+    dark = kind == "statement"
+    img = Image.new("RGBA", (W, H), B.rgba(col("deep"), 255) if dark else PAPER + (255,))
+    d = ImageDraw.Draw(img)
+    ink, soft = (col("on_dark"), col("sky")) if dark else (col("deep"), col("ink_soft"))
+
+    def foot():
+        d.line([(M, H - 104), (W - M, H - 104)], fill=col("sea") if dark else HAIR, width=2)
+        B.draw_text(d, M, H - 78, "WAVEBREAK8", sans(24, "SemiBold"), ink, 0.25)
+        B.draw_text(d, W - M, H - 78, f"{n:02d} / {total:02d}", sans(24, "SemiBold"), ink, 0.1, "right")
+
+    if kind == "end":
+        img.alpha_composite(mascot(400, "talk"), ((W - 400) // 2, 120))
+        y = 560
+        for ln in B.wrap(d, s["title"], serif(124), W - 2 * M):
+            B.draw_text(d, W // 2, y, ln, serif(124), col("deep"), 0, "center")
+            y += 136
+        d.line([(W // 2 - 60, y + 30), (W // 2 + 60, y + 30)], fill=col("gold"), width=6)
+        B.draw_text(d, W // 2, y + 70, f"${s['price']} on eBay", serif(96), col("deep"), 0, "center")
+        B.draw_text(d, W // 2, y + 210, s["say"].upper(), sans(32, "SemiBold"), col("sea"), 0.2, "center")
+        foot()
+        return img
+    if kind == "statement":
+        y = 330
+        for ln in B.wrap(d, s["title"], serif(112), W - 2 * M, max_lines=4):
+            d.text((M, y), ln, font=serif(112), fill=ink)
+            y += 124
+        d.line([(M, y + 36), (M + 120, y + 36)], fill=col("gold"), width=6)
+        y += 90
+        for t in s.get("lines", []):
+            y = lines_at(d, t, sans(46), M, y, W - 2 * M, 62, soft) + 18
+        foot()
+        return img
+    top = 800 if kind == "cover" else 740
+    photo_fill(img, s["photo"], s["crop"], (0, 0, W, top), s.get("fit", "cover"), PAPER)
+    y = top + 44
+    if kind == "cover":
+        B.draw_text(d, M, y - 6, (s.get("kicker") or "everyday fixes").upper(), sans(28, "SemiBold"), col("sea"), 0.25)
+        y += 46
+        for ln in B.wrap(d, s["title"], serif(76), W - 2 * M, max_lines=2):
+            d.text((M, y), ln, font=serif(76), fill=ink)
+            y += 84
+        img.alpha_composite(mascot(120), (M - 16, y + 4))
+        lines_at(d, s["say"], sans(34), M + 116, y + 40, W - 2 * M - 120, 44, soft, 2)
+        foot()
+        return img
+    for ln in B.wrap(d, s["title"], serif(72), W - 2 * M, max_lines=1):
+        d.text((M, y), ln, font=serif(72), fill=ink)
+    y += 108
+    items, numbered = (s.get("steps"), True) if s.get("steps") else (s.get("lines", []), False)
+    for i, t in enumerate(items):
+        d.line([(M, y - 14), (W - M, y - 14)], fill=HAIR, width=2)
+        label = f"{i + 1:02d}" if numbered else "·"
+        B.draw_text(d, M, y, label, sans(38, "SemiBold"), col("sea"), 0.05)
+        y = lines_at(d, t, sans(40), M + 84, y, W - 2 * M - 84, 52, col("ink")) + 26
+    foot()
+    return img
+
+
+def label(s, n, total):
+    """Honest and fact-forward, like a well-made product label: white, a deep strip with the
+    wordmark, a framed photo, a bold sans headline, and the facts in a ruled table."""
+    kind = s["kind"]
+    img = Image.new("RGBA", (W, H), B.rgba(col("deep") if kind == "end" else col("surface"), 255))
+    d = ImageDraw.Draw(img)
+    if kind != "end":
+        d.rectangle([0, 0, W, 96], fill=col("deep"))
+        B.draw_text(d, M, 30, "wavebreak8", sans_d(38, "Bold"), col("on_dark"), -0.01)
+        B.draw_text(d, W - M, 36, f"{n} of {total}", sans(28, "SemiBold"), col("sky2"), 0.05, "right")
+    if kind == "end":
+        img.alpha_composite(mascot(340, "talk"), ((W - 340) // 2, 150))
+        B.draw_text(d, W // 2, 540, s["title"], sans_d(110, "Black"), col("on_dark"), -0.02, "center")
+        f = sans_d(76, "Bold")
+        price = f"${s['price']} on eBay"
+        tw = d.textlength(price, font=f)
+        d.rounded_rectangle([(W - tw) / 2 - 40, 700, (W + tw) / 2 + 40, 810], 18, fill=col("gold"))
+        B.draw_text(d, W // 2, 712, price, f, col("ink"), 0, "center")
+        B.draw_text(d, W // 2, 860, s["say"], sans(38, "SemiBold"), col("on_dark"), 0, "center")
+        B.draw_text(d, W // 2, H - 120, "wavebreak8", sans_d(52, "Bold"), col("sky2"), -0.01, "center")
+        return img
+    if kind == "statement":
+        d.rectangle([0, 96, W, H], fill=col("sky"))
+        y = 330
+        for ln in B.wrap(d, s["title"], sans_d(104, "Black"), W - 2 * M, max_lines=4):
+            d.text((M, y), ln, font=sans_d(104, "Black"), fill=col("deep"))
+            y += 112
+        d.rectangle([M, y + 30, M + 140, y + 40], fill=col("gold"))
+        y += 90
+        for t in s.get("lines", []):
+            y = lines_at(d, t, sans(42, "SemiBold"), M, y, W - 2 * M, 58, col("deep")) + 16
+        return img
+    frame = (M, 140, W - M, 830 if kind == "cover" else 740)
+    d.rectangle(frame, fill=col("surface_alt"))
+    photo_fill(img, s["photo"], s["crop"], (frame[0] + 2, frame[1] + 2, frame[2] - 1, frame[3] - 1),
+               s.get("fit", "cover"), B.rgb(col("surface_alt")))
+    d.rectangle(frame, outline=col("deep"), width=3)
+    y = frame[3] + 40
+    for ln in B.wrap(d, s["title"], sans_d(80 if kind == "cover" else 70, "Bold"), W - 2 * M, max_lines=2):
+        d.text((M, y), ln, font=sans_d(80 if kind == "cover" else 70, "Bold"), fill=col("deep"))
+        y += 90 if kind == "cover" else 80
+    if kind == "cover":
+        img.alpha_composite(mascot(170), (M - 22, y + 10))
+        lines_at(d, s["say"], sans(38, "SemiBold"), M + 160, y + 62, W - 2 * M - 170, 48, col("sea"), 2)
+        return img
+    y += 18
+    items, numbered = (s.get("steps"), True) if s.get("steps") else (s.get("lines", []), False)
+    d.rectangle([M, y, W - M, y + 6], fill=col("deep"))
+    y += 26
+    for i, t in enumerate(items):
+        tag = f"Step {i + 1}" if numbered else "✓"
+        B.draw_text(d, M, y, tag, sans(36, "SemiBold"), col("sea"), 0.02)
+        y = lines_at(d, t, sans(40), M + (170 if numbered else 64), y, W - 2 * M - 180, 52, col("ink")) + 16
+        d.line([(M, y), (W - M, y)], fill=HAIR, width=2)
+        y += 16
+    return img
+
+
+STYLES = {"studio": studio, "label": label}
+
+
 def render(name):
     j = job(name)
     out = OUT / name
     out.mkdir(parents=True, exist_ok=True)
     total = len(j["slides"])
+    draw = STYLES.get(j.get("style"), slide)
     thumbs = []
     for i, s in enumerate(j["slides"], 1):
-        im = slide(s, i, total).convert("RGB")
+        im = draw(s, i, total).convert("RGB")
         im.save(out / f"{i}.jpg", quality=88, optimize=True)
         thumbs.append(im.resize((W // 3, H // 3)))
     sheet = Image.new("RGB", (len(thumbs) * (W // 3 + 12), H // 3), (255, 255, 255))

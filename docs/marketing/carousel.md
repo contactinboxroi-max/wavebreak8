@@ -25,6 +25,18 @@ a review: nothing it says may read as a testimonial (`docs/marketing/meta.md` ru
 - Every slide carries the slide counter (top right) and, except the end card, the wordmark (top
   left). Every slide but the last says "swipe" bottom right.
 
+## Design styles under test (owner, 2026-10-25: "test more designs that look high quality")
+
+A job's `"style"` picks the look; the words, photos and honesty checks are the same in all three.
+- none (classic): the look above, Anton capitals, rounded photo cards, the mascot large.
+- `"studio"`: calm and premium. Warm paper ground, the photo edge to edge, a DM Serif Display headline
+  in sentence case, spaced small capitals for the label (`"kicker"` on the cover, a few words naming the
+  need, never a claim), hairlines instead of boxes, gold only as a short rule, the mascot small.
+- `"label"`: honest and fact-forward, like a product label. A deep strip with the wordmark, the photo
+  in a ruled frame, Inter headlines, steps and facts in a ruled table.
+Samples: `closet-hanger-studio`, `closet-hanger-label` against `closet-hanger-1`. Not posted until the
+owner approves the looks and the test.
+
 ## The slide types (`kind` in the job file)
 
 | kind | What it is | Used for |

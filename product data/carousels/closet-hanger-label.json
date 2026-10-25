@@ -1,0 +1,68 @@
+{
+ "job": "closet-hanger-label",
+ "key": "closet-hanger-5tier-black",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/closet_hanger_hero.png",
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.86
+   ],
+   "title": "5 shirts. One spot on the rod.",
+   "say": "Swipe, I'll show you how it hangs.",
+   "kicker": "Closet space"
+  },
+  {
+   "kind": "statement",
+   "title": "Closet rod full again?",
+   "lines": [
+    "One hook goes on the rod.",
+    "Five hangers hang below it, not beside it."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/closet_hanger_hero.png",
+   "crop": [
+    0.12,
+    0.2,
+    0.72,
+    0.66
+   ],
+   "title": "How it works",
+   "steps": [
+    "Hang the hook on the closet rod",
+    "Clip the hangers on, one below another",
+    "Lift any hanger off when you need it"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/closet_hanger_value.png",
+   "crop": [
+    0.03,
+    0.27,
+    0.51,
+    0.72
+   ],
+   "fit": "contain",
+   "title": "In the pack",
+   "lines": [
+    "1 hook and 5 hangers",
+    "Black",
+    "For shirts, sweaters, T-shirts, coats and jackets"
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "18.75",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "label"
+}
