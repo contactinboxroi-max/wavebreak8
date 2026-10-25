@@ -74,12 +74,8 @@ def build():
     print("wrote", OUT / "cover.png")
 
 
-def publish():
-    build()
-    token = etsy.access_token()
-    title = ("Hanukkah Table Bundle, Blessings Cards, Eight Night Cards, Gift Tags, "
-             "Printable Set, Print at Home")
-    desc = (
+def description():
+    return (
         "The whole table in one purchase.\n\n"
         "Three printable sets that belong together: the candle lighting blessings, the eight night "
         "cards for a grandchild, and the gift kit with tags, labels and a note card. One download, "
@@ -93,10 +89,19 @@ def publish():
         "- Print at home, or from your phone with AirPrint or Google Print.\n"
         "- Open wavebreak8-card.pages.dev, type two names, and send the link.\n\n"
         "GOOD TO KNOW\n"
+        "- God's name is written in the short form on the blessings cards, as on most printed cards.\n"
         "- Nothing is editable, and nothing ships. These are digital files you print.\n"
         "- Bought separately the three sets cost more. This is the bundle price.\n\n"
         "If anything will not print, message me and I will fix it or refund it.\n"
     )
+
+
+def publish():
+    build()
+    token = etsy.access_token()
+    title = ("Hanukkah Table Bundle, Blessings Cards, Eight Night Cards, Gift Tags, "
+             "Printable Set, Print at Home")
+    desc = description()
     tags = ["hanukkah bundle", "hanukkah printable", "candle lighting", "gift tags",
             "eight nights", "hanukkah cards", "jewish printable", "print at home",
             "digital download", "hanukkah decor", "table setting", "grandparent gift",
@@ -123,8 +128,19 @@ def publish():
     print("recorded")
 
 
+def replace():
+    """Put the rebuilt files and photos on the live bundle, keeping its listing id."""
+    build()
+    P.replace(P.ledger_id("hanukkah-table"),
+              [(path, "application/pdf") for _label, path in FILES] + [(IMAGES, "application/zip")],
+              [OUT / "cover.png", OUT / "listing-blessings.png", OUT / "listing-nights.png"],
+              [("description", description())])
+
+
 def main(argv):
-    if "--publish" in argv:
+    if "--replace" in argv:
+        replace()
+    elif "--publish" in argv:
         publish()
     else:
         build()

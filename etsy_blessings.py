@@ -3,6 +3,7 @@
 
     python etsy_blessings.py --slug blessings-navy            # build
     python etsy_blessings.py --slug blessings-navy --publish  # build and put it live
+    python etsy_blessings.py --slug blessings-navy --replace  # rebuild, swap onto the live listing
 
 The avatar is the adult who lights the candles in front of family and cannot read Hebrew
 comfortably. So the card has to be readable at arm's length: the Hebrew for the record, the
@@ -21,12 +22,15 @@ import etsy_design as D
 import etsy_images as I
 
 OUT = D.OUT / "blessings"
+# God's names in the short forms printed cards use, ha-shem and elokeinu, never in full: many
+# buyers will not throw away paper that carries the full names (owner yes, 2026-10-25).
+NAME = "\u05d4\u05f3 \u05d0\u05dc\u05e7\u05d9\u05e0\u05d5"
 CARD = (1500, 2100)
 
 BLESSINGS = [
     {
         "title": "BLESSING OVER THE CANDLES",
-        "hebrew": "\u05d1\u05e8\u05d5\u05da \u05d0\u05ea\u05d4 \u05d9\u05d4\u05d5\u05d4 \u05d0\u05dc\u05d4\u05d9\u05e0\u05d5 "
+        "hebrew": f"\u05d1\u05e8\u05d5\u05da \u05d0\u05ea\u05d4 {NAME} "
                   "\u05de\u05dc\u05da \u05d4\u05e2\u05d5\u05dc\u05dd \u05d0\u05e9\u05e8 \u05e7\u05d3\u05e9\u05e0\u05d5 "
                   "\u05d1\u05de\u05e6\u05d5\u05d5\u05ea\u05d9\u05d5 \u05d5\u05e6\u05d5\u05d5\u05e0\u05d5 "
                   "\u05dc\u05d4\u05d3\u05dc\u05d9\u05e7 \u05e0\u05e8 \u05e9\u05dc \u05d7\u05e0\u05d5\u05db\u05d4",
@@ -38,7 +42,7 @@ BLESSINGS = [
     },
     {
         "title": "BLESSING FOR THE MIRACLE",
-        "hebrew": "\u05d1\u05e8\u05d5\u05da \u05d0\u05ea\u05d4 \u05d9\u05d4\u05d5\u05d4 \u05d0\u05dc\u05d4\u05d9\u05e0\u05d5 "
+        "hebrew": f"\u05d1\u05e8\u05d5\u05da \u05d0\u05ea\u05d4 {NAME} "
                   "\u05de\u05dc\u05da \u05d4\u05e2\u05d5\u05dc\u05dd \u05e9\u05e2\u05e9\u05d4 \u05e0\u05e1\u05d9\u05dd "
                   "\u05dc\u05d0\u05d1\u05d5\u05ea\u05d9\u05e0\u05d5 \u05d1\u05d9\u05de\u05d9\u05dd \u05d4\u05d4\u05dd "
                   "\u05d1\u05d6\u05de\u05df \u05d4\u05d6\u05d4",
@@ -50,7 +54,7 @@ BLESSINGS = [
     },
     {
         "title": "SHEHECHEYANU",
-        "hebrew": "\u05d1\u05e8\u05d5\u05da \u05d0\u05ea\u05d4 \u05d9\u05d4\u05d5\u05d4 \u05d0\u05dc\u05d4\u05d9\u05e0\u05d5 "
+        "hebrew": f"\u05d1\u05e8\u05d5\u05da \u05d0\u05ea\u05d4 {NAME} "
                   "\u05de\u05dc\u05da \u05d4\u05e2\u05d5\u05dc\u05dd \u05e9\u05d4\u05d7\u05d9\u05d9\u05e0\u05d5 "
                   "\u05d5\u05e7\u05d9\u05de\u05e0\u05d5 \u05d5\u05d4\u05d2\u05d9\u05e2\u05e0\u05d5 \u05dc\u05d6\u05de\u05df "
                   "\u05d4\u05d6\u05d4",
@@ -203,6 +207,7 @@ def description():
         "GOOD TO KNOW\n"
         "- The Hebrew is printed without vowel marks, the way it appears on many cards. The "
         "transliteration is the line to read aloud, and it is set larger for that reason.\n"
+        "- God's name is written in the short form, as on most printed cards.\n"
         "- Not editable, and nothing ships. This is a digital file you print.\n\n"
         "If it will not print, message me and I will fix it or refund it.\n"
     )
@@ -255,7 +260,15 @@ def main(argv):
     if "--publish" in argv:
         publish(slug)
         return
-    palette, title = META[slug]
+    if "--replace" in argv:
+        import etsy_publish as P
+        palette, cover_title, _ = META[slug]
+        folder = build(slug, palette, cover_title)
+        P.replace(P.ledger_id(slug), [(folder / "print.pdf", "application/pdf")],
+                  [folder / "cover.png", folder / "listing-card.png", folder / "listing-howto.png"],
+                  [("description", description())])
+        return
+    palette, title, _ = META[slug]
     print("wrote", build(slug, palette, title))
 
 

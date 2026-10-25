@@ -119,6 +119,35 @@ def upload_image(listing_id, path, token, rank=1):
     return upload("images", listing_id, path, token, rank=rank)
 
 
+def replace(listing_id, files, images, fields=()):
+    """Swap a live listing's download files and photos for new ones, keeping its id, views and
+    favorites. files is [(path, content_type)], images is [path], fields are text to PATCH. The new
+    ones go up before the old ones come down, so the listing is never left without a file."""
+    token = etsy.access_token()
+    base = f"{etsy.API}/v3/application/shops/{SHOP_ID}/listings/{listing_id}"
+    old_files = [f["listing_file_id"] for f in
+                 etsy.api(f"/v3/application/shops/{SHOP_ID}/listings/{listing_id}/files", token=token)["results"]]
+    old_images = [i["listing_image_id"] for i in etsy.api(f"/v3/application/listings/{listing_id}/images")["results"]]
+    for rank, (path, ctype) in enumerate(files, start=1):
+        upload("files", listing_id, path, token, content_type=ctype, rank=rank)
+    for rank, path in enumerate(images, start=1):
+        upload("images", listing_id, path, token, rank=rank)
+    for kind, ids in (("files", old_files), ("images", old_images)):
+        for i in ids:
+            req = urllib.request.Request(f"{base}/{kind}/{i}", method="DELETE", headers={
+                "x-api-key": f"{etsy.cfg('ETSY_API_KEY')}:{etsy.cfg('ETSY_SHARED_SECRET')}",
+                "Authorization": f"Bearer {token}"})
+            urllib.request.urlopen(req, timeout=60).close()
+    if fields:
+        post_form(base, list(fields), token, method="PATCH")
+    print(f"{listing_id}: {len(files)} file(s) and {len(images)} photo(s) replaced, "
+          f"{len(old_files)} old file(s) and {len(old_images)} old photo(s) removed")
+
+
+def ledger_id(slug):
+    return next(r["listing_id"] for r in json.loads(LEDGER.read_text(encoding="utf-8")) if r["slug"] == slug)
+
+
 def ledger_append(entry):
     rows = json.loads(LEDGER.read_text(encoding="utf-8")) if LEDGER.exists() else []
     rows.append(entry)

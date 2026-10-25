@@ -987,7 +987,16 @@
    "goal": "pin-attention",
    "what": "Read back the six Etsy pins on Pinterest itself and record them, so goal 6 counts them",
    "why": "Owner 'Yes pins, board created', 2026-10-25: six Etsy pins scheduled through Metricool (posts 405491049, 405491153, 405491206, 405491257, 405491305, 405491366) on board Hanukkah Printables 1124774144377619221, 2026-10-26 and 2026-10-27 at 15:00, 17:00 and 19:00 UTC. The pin rule reads every pin back (board and link) on Pinterest; a scheduled post is not yet a pin.",
-   "then": "For each, read the pin through the Pinterest API (GET /v5/boards/1124774144377619221/pins), check board and link against product data/etsy/pins_2026-10.json, and add it to docs/marketing/pinterest_posted.json as etsy-<slug>::value with pinId, board, via metricool and the Metricool post number. A pin missing or on the wrong board: tell the owner in plain words. Commit both files to master.",
+   "then": "For each, read the pin through the Pinterest API (GET /v5/boards/1124774144377619221/pins), check board and link against product data/etsy/pins_2026-10.json, and add it to docs/marketing/pinterest_posted.json as etsy-<slug>::value with pinId, board, via metricool and the Metricool post number. A pin missing or on the wrong board: tell the owner in plain words. Commit both files to master. Two of the six (405491257 blessings navy, 405491305 the bundle) were set to draft on 2026-10-25 and are not expected until the blessing fix (etsy-blessings-name-fix) is live.",
+   "repeat_days": null
+  },
+  {
+   "id": "etsy-blessings-name-fix",
+   "due": "2026-10-25",
+   "goal": "etsy-first-sale",
+   "what": "On the desktop: put the blessing cards with God's name in the short form on the 3 live Etsy listings, then release the held posts and pins",
+   "why": "Audit 2026-10-25: the blessing cards printed the full four letter name and elohenu in full, which many observant buyers will not throw away. Owner 'Yes all', 2026-10-25. The cloud session has no Etsy write key and no Windows fonts (etsy_design.FONTS is C:/Windows/Fonts), so the build and upload run on the desktop. 0 Etsy sales, so no buyer holds the old file.",
+   "then": "On the desktop, in this order: python etsy_blessings.py --slug blessings-navy --replace, then --slug blessings-gold --replace, then python etsy_bundle.py --replace (it reuses the navy PDF). Open each listing's photos and confirm the Hebrew reads ברוך אתה ה׳ אלקינו. Then remove 'dropped' from posts 107, 108 and 113 in product data/meta_batch.json (move their 'when' to free slots if passed), set Metricool posts 405533634 and 405533673 back to draft false with new dates if theirs passed, update product data/etsy/pins_2026-10.json, and commit to master.",
    "repeat_days": null
   }
  ]
