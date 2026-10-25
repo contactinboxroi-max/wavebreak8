@@ -998,6 +998,24 @@
    "why": "Audit 2026-10-25: the blessing cards printed the full four letter name and elohenu in full, which many observant buyers will not throw away. Owner 'Yes all', 2026-10-25. The cloud session has no Etsy write key and no Windows fonts (etsy_design.FONTS is C:/Windows/Fonts), so the build and upload run on the desktop. 0 Etsy sales, so no buyer holds the old file.",
    "then": "On the desktop, in this order: python etsy_blessings.py --slug blessings-navy --replace, then --slug blessings-gold --replace, then python etsy_bundle.py --replace (it reuses the navy PDF). Open each listing's photos and confirm the Hebrew reads ברוך אתה ה׳ אלקינו. Then remove 'dropped' from posts 107, 108 and 113 in product data/meta_batch.json (move their 'when' to free slots if passed), set Metricool posts 405533634 and 405533673 back to draft false with new dates if theirs passed, update product data/etsy/pins_2026-10.json, and commit to master. Same sitting: python etsy_publish.py --slug ivory-gold-nights --retitle, so listing 4601961133 stops sharing the name 'Gold Star' with 4601985584 (its cards say EIGHT NIGHTS, the other's HAPPY HANUKKAH).",
    "repeat_days": null
+  },
+  {
+   "id": "kit-descriptions-apply-2026-10-26",
+   "due": "2026-10-26",
+   "goal": "no-loss",
+   "what": "Put the 3 approved kit descriptions live: snorkel care and scuba bag on 2026-10-26, pro dive on 2026-10-27 (COPY cap 2 a day)",
+   "why": "Audit 2026-10-25, owner 'Yes kits and site'. Cards 0c240f7e, ee05abdf, 98a34cc3, expire 2026-10-28. 2026-10-25's store-wide cap (18) was already used by the PROMO batch.",
+   "then": "python description_apply.py <key> \"product data/description_drafts/<key>.html\" --commit for snorkel-care-kit and scuba-mesh-gear-bag-kit, then pro-dive-kit the next day. Each reads back; commit the journal, tickets and product data/description_backups to master. Tell the owner in one line.",
+   "repeat_days": null
+  },
+  {
+   "id": "etsy-own-photos",
+   "due": "2026-10-27",
+   "goal": "etsy-first-sale",
+   "what": "Etsy covers from the owner's own photos: ask once, then compose the covers when the photos arrive",
+   "why": "Audit 2026-10-25: pale flat renders, no photo of the tags in use. Owner chose 'Recommended' (their own photos over stock mockups), 2026-10-25. Fits goal 9's weekly loop (no views gets a new cover) and its 20 minute owner week.",
+   "then": "If no photos have arrived, remind the owner in one line of the shot list given 2026-10-25. When they arrive: crop to 2000 x 2000 for the cover, keep the design in focus, no faces, and put each on its listing as the new first photo with etsy_publish.replace on the desktop. Record the change for the weekly read.",
+   "repeat_days": null
   }
  ]
 }
