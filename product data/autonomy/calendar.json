@@ -959,6 +959,24 @@
    "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 3: four day-28 price cuts. Three were carded that day (price_set.py). vintage-oval-watch-gold's day 28 (2026-11-17) was more than 14 days ahead, and a card cannot be planned further (tickets.PLANNED_DAYS), so the yes is asked again in one line when it can be carded. At $29.99 and a 12% ad it nets $10.35 for a buyer at the highest US tax (read 2026-10-24, cost $8.88).",
    "then": "Re-read its cost (python verify.py) and net (python price_set.py vintage-oval-watch-gold 29.99). If it has sold (python lifecycle.py says KEEP), mark this done and say so: no cut. Otherwise propose: python tickets.py propose PRICING vintage-oval-watch-gold price=29.99 --day 2026-11-17 --summary \"...\", and ask the owner in one line. On a yes, approve it with the owner's words; price_set.due carries it out on 2026-11-17.",
    "repeat_days": null
+  },
+  {
+   "id": "etsy-hanukkah-print-tonight-2026-11-30",
+   "due": "2026-11-30",
+   "goal": "etsy-first-sale",
+   "what": "Hanukkah starts the evening of 2026-12-04: let the Etsy posts and pins of 2026-12-01 to 2026-12-12 say a download can be printed the same evening",
+   "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 7: a download has no shipping cutoff, so Etsy sells to the last day. Hanukkah 2026 runs from the evening of 2026-12-04 to 2026-12-12 (web read 2026-10-25, Hebrew calendar listings).",
+   "then": "Add one line to docs/marketing/meta.md rule 7h for those dates: an Etsy caption may say \"Print it tonight.\" (true for every design: Etsy delivers the files at purchase). Commit to master. Change no live listing.",
+   "repeat_days": null
+  },
+  {
+   "id": "etsy-last-minute-2026-12-08",
+   "due": "2026-12-08",
+   "goal": "etsy-first-sale",
+   "what": "Propose to the owner: from 2026-12-10 to 2026-12-24, lean the posts and pins on Etsy downloads, because an eBay gift ordered after about 2026-12-10 no longer lands before Christmas",
+   "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 7. Expedited shows buyers up to 15 days (shipping_policy_apply.SHOWN_LATEST), and from 2026-11-20 a Christmas product passes only on Expedited (scout.CHRISTMAS_FAST_FROM). A download arrives at purchase.",
+   "then": "Re-read SHOWN_LATEST and the Etsy views and favourites. Show the owner in one line which daily post slots and how many pins would move to Etsy designs from 2026-12-10, and which Christmas designs are live by then. Change nothing before the owner's yes.",
+   "repeat_days": null
   }
  ]
 }

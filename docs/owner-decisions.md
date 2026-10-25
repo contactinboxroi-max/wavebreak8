@@ -1563,3 +1563,52 @@ where their session loads project plugins. Claude told the owner beforehand that
 run the guard then holds a live --commit that lacks an approved card (it stops that step rather
 than reporting it), and that whether the cloud jobs load project plugins was not yet confirmed.
 To switch it off: set "wb8@wavebreak8": false in .claude/settings.json.
+
+## 2026-10-24 and 25: seven ideas to make money, and what each became (owner: "Yes 1 to 7 plus drafts", then "Can it be done faster than 2 a day? If so do it")
+The owner asked for ideas to raise the odds of making money, then for "anything else that is under our
+control". Claude read the live store first: in the 28 days to 2026-10-24 the 70 live listings were shown
+5,395 times in eBay search, for 411 views and 3 sales, so being shown stays the limit. Seven ideas were
+shown with their numbers; the owner said yes to all seven and to drafts of feedback replies.
+1. **2% ads to 12%.** eBay's own suggested rate, read 2026-10-24 through its Recommendation API (never read
+   here before), was 12% to 17% for every live listing; 44 sat at 2%, and the 2% listings drew 1 click
+   from 5,152 ad showings (2026-10-13 to 10-21). 21 of the 44 net $1.00 or more at 12% for a buyer at the
+   highest US tax. Built `ad_rate.py` (one listing's rate under an approved PROMO card, read back, registry,
+   journal; `listing_events.py sync` carries a card on its planned day). The manicure set moved on
+   2026-10-24; on 2026-10-25 the owner asked for a faster pace than the 2-a-day cap and 18 more moved at
+   once (`ad_rate.py due --commit --now "<the owner's words>"`), every one read back at 12.0 and
+   `verify.py` IN SYNC. Held at 2%: leather-bracelet-braided-black-21cm (its supplier reads $0.11 dearer,
+   so 12% would net $0.94 worst case, under the $1.00 the yes rested on; card voided) and
+   door_draft_stopper_36in_black (inside a visibility fix step; calendar `ad-12pct-door-draft-2026-11-10`).
+   11 of the moved listings are in test T3 or its photo comparison group; T3's record names them, to be
+   read apart.
+2. **The daily search reads looks and gift categories first, household utility last.** 34 live listings
+   bought for their look or as gifts: 2,854 showings, 309 views, all 3 sales; 33 utility listings: 2,149
+   showings, 84 views, none. `demand_scan.LOOKS_NEW` adds 24 categories (jewellery, watches, winter hats
+   and gloves, socks, hair styling, makeup brushes, figurines, candle holders, night lights, ornaments,
+   key chains); `scout.tier` orders the list and the refill. Stop check 2026-11-08, readout 2026-11-21.
+3. **Four day-28 price cuts, only if still unsold that day.** Built `price_set.py` (PRICING card, unsold
+   check, $1.00 worst-case floor at the live ad, read back, `lifecycle.py fixed`). Carded: peacock $25.50
+   to $19.99 on 2026-10-31 (with idea 1's 12% ad it nets $4.63 worst case, not the $6.90 shown at 2%),
+   dragon light $58.48 to $49.99 and steam brush $49.50 to $39.99 on 2026-11-03. The gold watch's day 28
+   (2026-11-17, cut to $29.99) is past the 14-day card limit: re-asked on 2026-11-03.
+4. **Reply to the two negatives: already done, nothing possible.** GetFeedback shows a seller reply on
+   both; eBay allows one reply and no edit, and removal requests close 90 days after the sale
+   (`docs/account-standing.md`). No drafts could be made.
+5. **Pins to the Etsy designs.** Six pins proposed in `product data/etsy/pins_2026-10.json`, waiting for the
+   owner's one reply under the pin rule, and for a board: "Hanukkah Printables" if the owner creates it,
+   else "Self Care and Gift Ideas". Charter goal 6 now says a pin may point at an Etsy design.
+6. **One of the 3 daily posts is an Etsy design.** `meta_post.py` posts an `etsy-<slug>` design with its
+   Etsy pictures, price and link; `social_sync.py` counts live designs as live, so the daily sync does not
+   drop them. Posts 104 to 113 at 01:00 UTC, 2026-10-25 to 2026-11-03; the carousel routine keeps them and
+   fills the 01:00 slot with an Etsy design from then on (meta.md rule 7h). Charter goal 7 counts clicks to
+   eBay and Etsy listings.
+7. **Etsy sells to the last day.** Hanukkah 2026 runs from the evening of 2026-12-04; calendar
+   `etsy-hanukkah-print-tonight-2026-11-30` and `etsy-last-minute-2026-12-08` (the second is a proposal,
+   for the owner's yes then).
+**Also 2026-10-25, owner "Get Tracy's order ready":** eBay order 26-15309-89861 (buyer trhump-14, one
+funny face balaclava, sold 2026-10-25 01:50 UTC, tracking due on eBay by 2026-10-27 21:59 UTC). The
+read-only plan was made (`order_prep.py trhump-14`): AliExpress 3256813129266143, option "Color: 2"
+(sku 12000060836292657). Creating the unpaid AliExpress order from that cloud session was refused twice
+by the session's own safety check ("Real-World Transactions"), though `.claude/settings.json` names that
+command; so the owner places it in the AliExpress app, or the 08:49 UTC daily operator does, and the owner
+pays it within 24 hours of the sale.
