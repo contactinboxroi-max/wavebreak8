@@ -76,6 +76,10 @@ def description(slug):
 
 
 def post_form(url, fields, token, method="POST"):
+    import autonomy
+    bad = [w for k, v in fields if k in ("title", "description") for _p, w in autonomy.copy_violations(v)]
+    if bad:
+        sys.exit("Refused, the text fails the copy check: " + "; ".join(sorted(set(bad))))
     data = urllib.parse.urlencode(fields, doseq=True).encode()
     req = urllib.request.Request(url, data=data, method=method, headers={
         "Content-Type": "application/x-www-form-urlencoded",

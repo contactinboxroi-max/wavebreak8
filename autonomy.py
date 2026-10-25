@@ -307,9 +307,30 @@ NEVER_CLAIM_BY_LISTING = {
 }
 
 
+# Copy that reads machine made to a buyer (audit 2026-10-25, owner "Yes all"). Not false claims, but
+# the hype, the leaked back office words, the British spelling a US buyer trips on, and God's names
+# written in full on paper that will be thrown away. Applies to every listing, post and Etsy text.
+SLOP = {
+    r"\beverything you need\b|\bzero risk\b|\bcrystal[\s-]?clear\b|\bgame[\s-]?changer\b|"
+    r"\belevate\b|\bmust[\s-]?have\b|\bnext[\s-]?level\b|\beffortless(ly)?\b|\blook no further\b|"
+    r"\bsay goodbye to\b|\bunleash\b|\bultimate\b|\bjust works\b|\bperforming like new\b":
+        "hype a buyer reads as machine written: say what the thing does instead",
+    r"\bsupplier'?s record\b|\bthe record (shows|says|describes)\b|"
+    r"\bthe supplier'?s (own |material|spec|measure|length|size|images?)":
+        "back office words: give the fact, or say 'about' when it is a stated size",
+    r"\bcolour|\bflavour|\bfavourite|\btravell(er|ers|ing|ed)\b|\bfibre|"
+    r"\bcentre\b|\bsterilised\b|\borganiser|\bjewellery\b|\baluminium\b|\bmetres?\b":
+        "British spelling: the buyers are in the US",
+    "\u05d9\u05d4\u05d5\u05d4|\u05d0\u05dc\u05d4\u05d9\u05e0\u05d5|\u05d0\u05dc\u05d5\u05d4\u05d9\u05e0\u05d5|"
+    "\u05d0\u05dc\u05d4\u05d9\u05dd|\u05d0\u05dc\u05d5\u05d4\u05d9\u05dd":
+        "God's name in full: write \u05d4\u05f3 and \u05d0\u05dc\u05e7\u05d9\u05e0\u05d5, as printed cards do",
+}
+
+
 def bans_for(key):
     """Every banned pattern that applies to this listing: global plus its own."""
     out = dict(NEVER_CLAIM_GLOBAL)
+    out.update(SLOP)
     out.update(NEVER_CLAIM_BY_LISTING.get(key or "", {}))
     return out
 
@@ -427,7 +448,10 @@ def copy_violations(text, key=None):
     if not text:
         return []
     low = str(text).lower()
-    return [(pat, why) for pat, why in bans_for(key).items() if re.search(pat, low)]
+    out = [(pat, why) for pat, why in bans_for(key).items() if re.search(pat, low)]
+    lines = [x.strip() for x in str(text).splitlines() if x.strip()]
+    out += [("repeated line", f"{x!r} appears twice") for x in {x for x in lines if lines.count(x) > 1}]
+    return out
 
 
 def authorize(cls, key, action, reversal=None, correction=None, margin_after=None,
