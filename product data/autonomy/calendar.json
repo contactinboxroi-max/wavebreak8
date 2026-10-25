@@ -977,6 +977,15 @@
    "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 7. Expedited shows buyers up to 15 days (shipping_policy_apply.SHOWN_LATEST), and from 2026-11-20 a Christmas product passes only on Expedited (scout.CHRISTMAS_FAST_FROM). A download arrives at purchase.",
    "then": "Re-read SHOWN_LATEST and the Etsy views and favourites. Show the owner in one line which daily post slots and how many pins would move to Etsy designs from 2026-12-10, and which Christmas designs are live by then. Change nothing before the owner's yes.",
    "repeat_days": null
+  },
+  {
+   "id": "etsy-pins-readback-2026-10-28",
+   "due": "2026-10-28",
+   "goal": "pin-attention",
+   "what": "Read back the six Etsy pins on Pinterest itself and record them, so goal 6 counts them",
+   "why": "Owner 'Yes pins, board created', 2026-10-25: six Etsy pins scheduled through Metricool (posts 405491049, 405491153, 405491206, 405491257, 405491305, 405491366) on board Hanukkah Printables 1124774144377619221, 2026-10-26 and 2026-10-27 at 15:00, 17:00 and 19:00 UTC. The pin rule reads every pin back (board and link) on Pinterest; a scheduled post is not yet a pin.",
+   "then": "For each, read the pin through the Pinterest API (GET /v5/boards/1124774144377619221/pins), check board and link against product data/etsy/pins_2026-10.json, and add it to docs/marketing/pinterest_posted.json as etsy-<slug>::value with pinId, board, via metricool and the Metricool post number. A pin missing or on the wrong board: tell the owner in plain words. Commit both files to master.",
+   "repeat_days": null
   }
  ]
 }
