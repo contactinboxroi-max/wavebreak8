@@ -1647,6 +1647,9 @@ shortening offered with the script), pauses over 0.3 s are cut to 0.3 s, and the
 the voice ends. Characters sent: 879 (708 first, 171 for the shorter last line). Built before any voiced
 post: `meta_post.py` sets Meta's AI info label (`is_ai_generated`) on both posts of a voiced Reel and
 stops if Instagram reads it back unlabelled (docs/marketing/meta.md rule 7i).
+After watching, the owner chose **Liam** ("I like Liam for this one"): `bag_yellow_voice_liam` is kept,
+the Jessica and Matilda cuts are removed (in git history). Nothing is scheduled: the key's account read
+free, which has no commercial licence, so a paid plan comes first.
 
 ## 2026-10-25: 6 posts a day, from every live listing (owner: "Let's do 6 a day", then "All live listings")
 The owner asked for 6 Facebook and Instagram posts a day. Shown first: 6 a day is 42 a week, each product

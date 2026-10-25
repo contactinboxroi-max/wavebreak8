@@ -258,10 +258,11 @@ tracking. Tap the link below."
    Reel (Meta added it in June 2026 for every API version, so v21.0 needs no upgrade), and Instagram's own
    read-back must show the label on, or the run stops. ElevenLabs' free plan carries no commercial
    licence, so a voice made on it is for watching only; posting one needs a paid plan, the owner's to buy.
-   The first voiced cuts (owner "All three", 2026-10-25): `bag_yellow_voice_jessica`, `_liam` and
-   `_matilda` in `compose_video.py`, one line per beat (`BAG_VOICE`), fetched once with `python
-   compose_video.py voice <job>` into `reels/voice/`, then `reel <job>`; the end card holds until the
-   voice ends (17.9 to 19.2 s). Sent to the owner to watch; none is in the batch.
+   The first voiced cuts (owner "All three", 2026-10-25) were Jessica, Liam and Matilda; the owner chose
+   Liam, so `bag_yellow_voice_liam` (18.9 s) is the one kept in `compose_video.py`: one line per beat
+   (`BAG_VOICE`), fetched once with `python compose_video.py voice <job>` into `reels/voice/`, then
+   `reel <job>`; the end card holds until the voice ends. Not in the batch: it posts only after a paid
+   ElevenLabs plan and the owner's yes on its post card.
 7j. **Since 2026-10-26 (owner, 2026-10-25: "Let's do 6 a day", then "All live listings"): 6 posts a day,
    from every live listing.** Slots 01:00 (Etsy, rule 7h), 12:00, 15:00, 17:00, 20:00 (Reels first, rule 7i)
    and 23:00 UTC, at least 1 hour apart (charter `social_posts_max_per_day` 6). Any live eBay listing that is

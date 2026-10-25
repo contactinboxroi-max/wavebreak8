@@ -1281,13 +1281,14 @@ REEL_JOBS["bag_yellow_full3"] = dict(REEL_JOBS["bag_yellow_full2"], out="bag_yel
     *REEL_JOBS["bag_yellow_full2"]["beats"][1:]]))
 # The first voiced cuts (owner "All three", 2026-10-25, docs/marketing/meta.md rule 7i): bag_yellow_full3
 # with an AI voice reading one line per beat, as the store and never as a buyer, only what the product
-# record shows. One cut per voice, to watch side by side. The talk blips go, the music ducks under the
+# record shows. Three voices were cut side by side and the owner chose Liam ("I like Liam for this one",
+# 2026-10-25); the other two cuts are in git history. The talk blips go, the music ducks under the
 # voice. Each line is fetched once (python compose_video.py voice <job>) and kept in reels/voice/, so a
 # re-render spends no credits. ElevenLabs' free plan has no commercial licence: posting needs a paid plan.
 BAG_VOICE = ["Packing for a trip?", "A row of elastic pockets inside.",
              "Roll your socks and underwear into the pockets.", "Bras go in the middle.", "Then zip it shut.",
              "One bag, into your case.", "One bag, lemon yellow. Clothes not included. Link in bio."]
-VOICES = {"jessica": "cgSgspJ2msm6clMCkdW9", "liam": "TX3LPaxmHKxFdv7VOQHJ", "matilda": "XrExE9yKIg1WjnnlVkGX"}
+VOICES = {"liam": "TX3LPaxmHKxFdv7VOQHJ"}
 for _n, _id in VOICES.items():
     REEL_JOBS[f"bag_yellow_voice_{_n}"] = dict(REEL_JOBS["bag_yellow_full3"], out=f"bag_yellow_voice_{_n}_reel.mp4",
                                                voice={"id": _id, "lines": BAG_VOICE})
