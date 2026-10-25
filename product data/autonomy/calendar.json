@@ -577,7 +577,20 @@
    "outcome": "Read 2026-10-25 (lifecycle.py --live): fuse-kit-300 ended instead (card 57722ca4), so it leaves the price half. Due today in T3: knife_sharpener_4stage_red (price half): the identical listings read by GetItem ask $4.19 (137490397449, 6 sold), $4.99 (407187237667) and $6.99 (158215848088, the photo-matched one); against our $3.84 cost $0.50 under any of them nets under $1.00 worst case ($6.49 nets $0.59 at 2%), so T3 makes no price fix; the owner is asked what its first fix should be. car_seat_gap_filler_2pc_black (title half): its ad moved 2% to 12% today (ticket 5b10e599), and the selling twin 176789819370 ('2 Packs Car Seat Gap Filler Organizer Universal Fit Extra Storage Pocket Bag', $12.99, 50 sold) adds only words the record bans or does not back, so no title card; held for the owner. bike_mirror_2pack_black (title half): COPY card fa449a77 proposed from twin 820069802479. tool_roll_14pocket_black and windshield_wand_4pad_blue (price half) read FIX DUE a day early; the 3-a-day cap leaves them for 2026-10-26.",
    "endedChecked": [
     "fuse-kit-300"
-   ]
+   ],
+   "done": true,
+   "done_note": "2026-10-25: first T3 fix recorded. bike_mirror_2pack_black title half, card fa449a77 (owner 'yes fa449a77'): inventory PUT 200, GET and Trading GetItem read the new title, aspects unchanged, verify.py IN SYNC, lifecycle.py fixed visibility (before: 1 view, 41 showings, 2026-09-27..2026-10-24)."
+  },
+  {
+   "id": "t3-fixes-2026-10-26",
+   "due": "2026-10-26",
+   "goal": "feedback-runway",
+   "what": "Test T3 day-28 fixes: tool roll and windshield wand (price half); the owner's answer on the knife sharpener and car seat gap filler",
+   "why": "lifecycle.py --live of 2026-10-25 read FIX DUE on tool_roll_14pocket_black and windshield_wand_4pad_blue a day early; the 3-a-day cap held them. knife_sharpener_4stage_red has no T3 price fix ($0.50 under its twins nets under $1.00) and car_seat_gap_filler_2pc_black's ad moved 2% to 12% the same day, so both wait on the owner.",
+   "then": "Follow t3-first-fixes' rule (product data/brand_ab.json t3-day28-fix-copy-twin-2026-10): read each twin fresh (Trading GetItem when Browse is spent), scout.undercut, card only if lower than today's price and $1.00 or more worst case, at most 3 changes a day. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null
   },
   {
    "id": "donkey-publish-followups",
