@@ -1,731 +1,835 @@
 {
-  "_note": "PRE-REGISTERED EXPERIMENTS. Every entry names its hypothesis, its arms, its ONE variable, its primary metric and the date it gets read BEFORE any data arrives. WHY THE DISCIPLINE: the promoted-bid A/B (product data/promoted_bid_ab.json) was read 24 days late and its verdict had to be INCONCLUSIVE, because a 5-listing split at 2 to 7 impressions per listing per day swings 50% week to week. Nothing in the record says what would have counted as a win, so nothing could be concluded from it afterwards. A test whose success condition is written down afterwards is not a test. THIS FILE IS THE ONE THAT WRITES THE CONDITION DOWN FIRST. Read by _read_experiments.py.",
-  "_power_rule": "A test is only registered here if the surface has PER-ITEM metrics. eBay has no per-image metrics at all, so no eBay design test can be registered, at any sample size. That is a capability limit, not a traffic limit, and it does not improve with volume.",
-
-  "experiments": [
-    {
-      "id": "pin-layout-2026-09",
-      "status": "CLOSED",
-      "outcome": "CLOSED UNREAD by the owner, 2026-09-29 (docs/owner-decisions.md FOURTEENTH amendment). It could not start: its listings are kits, held from new pins while the kit freeze runs (to 2026-11-15), or ended (docs/brand-testing.md). The account's pins had 21 impressions from 2026-09-26 to 2026-09-29. No winner is named.",
-      "surface": "pinterest",
-      "registeredOn": "2026-09-19",
-      "readAfter": "2026-10-17",
-      "question": "Which of the eight pin layouts earns the most SAVES per impression?",
-      "hypothesis": "Because pin layouts differ in how much they explain before the click, we believe the layouts that state a PRICE will out-save the ones that do not, for cold feed traffic. We will know this is true when the priced styles beat the unpriced ones on saves per impression.",
-      "one_variable": "LAYOUT ONLY. Hook, price, product, board, palette and destination are identical across all eight for a given listing.",
-      "arms": ["P3a", "P3b", "P3c", "P3d", "P8a", "P8b", "P8c", "P8d"],
-      "arm_families": {
-        "P3": "no bands at all, hierarchy from type and rules",
-        "P8": "coloured head and foot bands"
-      },
-      "controls": ["P3a", "P8a"],
-      "primary_metric": "saves per impression",
-      "secondary_metrics": ["outbound clicks per impression", "impressions"],
-      "guardrail": "outbound clicks per pin must not fall below the pre-test rate",
-      "per_listing_design": "Every style is posted for every listing in the set, so the comparison is WITHIN a listing. Between-listing traffic differences therefore cannot produce a false winner.",
-      "listing_set": ["pro-dive-kit", "snorkel-care-kit", "kids-snorkel-set", "beach-dry-set-v4", "cruise-kit", "kayak-seat-kit"],
-      "read_note": "DIRECTIONAL ONLY. At this account's traffic an eight-arm test cannot reach significance on any realistic effect size. See docs/brand-testing.md section 2 for the arithmetic. Treat the result as a tie-breaker between designs that are already close, never as proof. ADDED 2026-09-26 (owner, docs/owner-decisions.md SEVENTH amendment): under 500 total impressions at the read is a verdict about the PINS (hooks, images, volume), not about Pinterest, which is treated as working; extend, and fix the pins before any new channel.",
-      "kill_condition": "If total impressions across the set are under 500 at the read date, report NOT ENOUGH EXPOSURE and extend rather than naming a winner. A winner chosen on 40 impressions is noise wearing a result's clothes.",
-      "results": null
-    },
-    {
-      "id": "pin-photo-2026-09",
-      "status": "CLOSED",
-      "outcome": "CLOSED UNREAD by the owner, 2026-09-29 (docs/owner-decisions.md FOURTEENTH amendment): no pins by hand, so posting waits for Standard access. 3 of its 10 pins were posted by hand, all on 2026-09-27. Its read needs 1,000 impressions and 20 outbound clicks; the account's pins had 21 impressions from 2026-09-26 to 2026-09-29. No winner is named.",
-      "surface": "pinterest",
-      "registeredOn": "2026-09-27",
-      "readAfter": null,
-      "readRule": "28 days after the LAST of the ten test pins posts, so every pin has had at least 28 days. Posting waits on Pinterest Standard access (calendar: pinterest-standard-access-check). Set readAfter to that date the day the tenth pin posts.",
-      "question": "Does a photo of the product IN USE earn more outbound clicks per impression than a PLAIN product photo?",
-      "hypothesis": "Because an in-use photo shows the problem the product solves, we believe it will out-click a plain product photo for cold feed traffic. We will know this is true when the in-use arm (PHB) beats the plain arm (PHA) on pooled outbound clicks per impression, by the win rule below.",
-      "one_variable": "THE PHOTO ONLY. Both arms of a listing share the frame (gold head, deep foot), the hook from marketing_pins.COPY, the price, the shipping line, the footnote, the board and the destination. Composed by compose_pin_photo_test.py.",
-      "arms": [
-        "PHA",
-        "PHB"
-      ],
-      "arm_meaning": {
-        "PHA": "plain product photo",
-        "PHB": "the product in use"
-      },
-      "controls": [
-        "PHA"
-      ],
-      "listing_set": [
-        "remote-organizer-4",
-        "mop-holder-6",
-        "car_seat_gap_filler_2pc_black",
-        "manicure_set_18pc_green",
-        "knife_sharpener_4stage_red"
-      ],
-      "excluded": {
-        "curtain-lights-100": "no plain photo exists: every supplier frame is a lit room",
-        "fuse-kit-300": "no in-use photo on record",
-        "door_draft_stopper_36in_black": "in-use frames show grey or brown stoppers only, one implying water and insect claims the record does not carry"
-      },
-      "posting_order": "marketing_pins_post.PHOTO_TEST: the arms alternate, so at 2 to 3 pins a day neither arm gets the earlier days.",
-      "primary_metric": "outbound clicks per impression, pooled across the five listings, per arm",
-      "secondary_metrics": [
-        "saves per impression",
-        "impressions",
-        "listings where PHB beats PHA on outbound clicks per impression (of 5)"
-      ],
-      "win_rule": "An arm wins only if its pooled outbound clicks per impression is at least 1.5 times the other arm's AND it wins on at least 4 of the 5 listings. Otherwise report NO CLEAR DIFFERENCE and keep using whichever photo exists for a product.",
-      "kill_condition": "Under 1,000 impressions or under 20 outbound clicks in total at the read: report NOT ENOUGH EXPOSURE and extend 28 days, naming no winner. Under 500 impressions is also the goal 6 verdict on the pins themselves (charter).",
-      "read_note": "DIRECTIONAL ONLY. At a 1% click rate, telling a 50% lift apart needs about 6,000 impressions per arm (docs/brand-testing.md section 2). The win rule guards against noise; it does not make the result proof. Pooling is what makes it readable at all: five listings feed one answer.",
-      "results": null
-    },
-    {
-      "id": "palette-2026-09",
-      "status": "CLOSED_BY_EYE",
-      "surface": "pinterest",
-      "registeredOn": null,
-      "readAfter": null,
-      "question": "Which palette should the store use?",
-      "outcome": "Sea glass (palette C) chosen 2026-09-19 from six colour directions, by eye, on brand_directions.py C_colour.png. NOT tested.",
-      "why_not_tested": "The owner saw the six side by side and picked. Running a test would have cost six weeks to answer a question that a single look settled, and the answer would have been weaker evidence than the look, because a palette preference at this traffic is not measurable. Both earlier palettes stay implemented in brand.py, so a future swap is one constant.",
-      "results": null
-    },
-    {
-      "id": "meta-time-of-day-2026-09",
-      "status": "CLOSED",
-      "outcome": "READ 2026-10-13 at 13:48 UTC (early, at the owner's request): NOT ENOUGH EXPOSURE, no winner. 9 clicks can be tied to the test posts (0 Facebook link clicks; 9 Instagram bio taps: post 2 curtain lights 7, post 13 balaclava 2), under the kill condition's 10 (account-wide bio taps 2026-09-29 to 2026-10-02: 11). By the time each post actually went out, Instagram: morning 0 taps in 58 views, afternoon 2 in 61, evening 7 in 88; Facebook 0 link clicks in every arm. Across all posts to 2026-10-13, the 01:00 UTC posts drew 13 of the 15 taps Meta ties to a post: a lead only, the products differ. The rule's next step: swap the arms in the next batch.",
-      "surface": "facebook and instagram",
-      "registeredOn": "2026-09-28",
-      "readAfter": "2026-10-13",
-      "readRule": "MOVED 2026-10-10 (owner \"Yes all\"): read on 2026-10-13, the end of goal 7's 14 measuring days (calendar meta-day-14-targets), not 2026-10-19. The week 2 posts were dropped before any went out (ended_early), so the test is the posts of 2026-09-29 to 2026-10-02, 10 to 14 days old at the read. Was: 14 days after the last week 1 post (2026-10-05), the end of goal 7's measuring period.",
-      "week2_note": "Posts 18 to 31 (2026-10-05 to 2026-10-09, written 2026-10-02 after the owner's yes to keep posting at 3 a day) repeat 11 week 1 products with the arms rotated (morning to afternoon, afternoon to evening, evening to morning) plus 3 new products, so product and time are less mixed. Read them with week 1 on 2026-10-19 and say which week each click came from.",
-      "stories_note": "From the day Guy starts (owner yes 2026-10-02; expected 2026-10-03, not confirmed) Guy shares each new Instagram post to a Story with a link sticker to its own eBay item. Posts from then get extra exposure, and the 01:00 UTC (04:00 Israel) evening posts are shared hours later than the others, so the evening arm gets less help from Stories. Story link taps are not in the click count. Read the arms with this caveat.",
-      "ended_early": "2026-10-02 (owner 'Yes to all'): the week 2 posts (18 to 35) were dropped before any went out: Instagram and Facebook now post only 9 home products, about 1 a day at 15:00 UTC, with our own photos. Read on 2026-10-19 with the 9 week 1 posts made 2026-09-29 to 2026-10-02 only; with 11 clicks in all, expect NOT ENOUGH EXPOSURE.",
-      "question": "Which posting time earns more clicks through to eBay per view: 11am, 4pm or 9pm Eastern?",
-      "one_variable": "THE POSTING TIME ONLY. Every post is one product photo and one caption to both accounts; each product is posted once, alternating morning and evening, with an afternoon slot added 2026-09-29 (owner: 3 a day starting now) (product data/meta_batch.json, batch meta-2026-09-29).",
-      "arms": [
-        "morning",
-        "afternoon",
-        "evening"
-      ],
-      "arm_meaning": {
-        "morning": "15:00 UTC, 11am Eastern, 8am Pacific",
-        "afternoon": "20:00 UTC, 4pm Eastern, 1pm Pacific (5 posts, 2026-09-29 to 2026-10-03)",
-        "evening": "01:00 UTC, 9pm Eastern, 6pm Pacific"
-      },
-      "primary_metric": "clicks through to eBay per view, pooled per arm, Facebook and Instagram read separately",
-      "win_rule": "An arm wins only if its pooled clicks per view is at least 1.5 times each other arm's. Each product is in one arm only, so product and time are mixed: a win is a lead to repeat with the arms swapped, not a finding.",
-      "kill_condition": "Under 10 clicks in total at the read: report NOT ENOUGH EXPOSURE, name no winner, and swap the arms in the next batch.",
-      "listing_set": [
-        "remote-organizer-4",
-        "curtain-lights-100",
-        "knife_sharpener_4stage_red",
-        "manicure_set_18pc_green",
-        "car_seat_gap_filler_2pc_black",
-        "mop-holder-6",
-        "nail_liner_brush_5pc_pink",
-        "fuse-kit-300",
-        "door_draft_stopper_36in_black",
-        "windshield_wand_4pad_blue",
-        "tool_roll_14pocket_black",
-        "bike_mirror_2pack_black",
-        "balaclava-hood-black",
-        "black-cat-head-figurine",
-        "car-circuit-relay-tester-black",
-        "emotional-support-turtle",
-        "heatless-curl-headband-coffee"
-      ]
-    },
-    {
-      "id": "meta-card-vs-full-reel-2026-10",
-      "status": "CLOSED",
-      "outcome": "READ 2026-10-13 at 13:46 UTC (early, at the owner's request; post 44 was 70.64 hours old): FULL_REEL LEADS, median Instagram reach 34.5 (post 43: 48, post 44: 21) against 6.5 (post 36: 7, post 37: 6), 5.3077 times. A lead, not a finding: 2 posts per arm, different products. Saves and shares 0 on all four; a Reel carries no link, so its clicks cannot be read. Re-checked 2026-10-13 at 15:13 UTC, post 44 past 72 hours: reach 21, average watch 4,518 ms, unchanged; both Reel verdicts stand (5.3077 times here; the photo showcase still fails, bars 36 and 3,057 ms).",
-      "surface": "facebook and instagram",
-      "registeredOn": "2026-10-02",
-      "readAfter": "2026-10-13",
-      "readRule": "MOVED 2026-10-10 (owner \"Yes all\"): read on 2026-10-13 after 15:08 UTC, not 2026-10-25. Both arms were complete on 2026-10-10: posts 38 to 42 were dropped for carousels from 2026-10-04 (product data/meta_batch.json), so the card arm is posts 36 and 37 and the Reel arm posts 43 and 44, and the last of them (post 44, 2026-10-10 15:08 UTC) reaches 72 hours at 2026-10-13 15:08 UTC. Meta reports reach to date, not at 72 hours, so at the read the Reels have had 3 to 5 days and the card posts 9 to 10: that gap can only make the Reels look weaker, so a Reel win stands and a narrow Reel loss may be the gap. Was: 14 days after the last post of the first home-only round (2026-10-11).",
-      "seen_before_move": "Claude read the Reels' Instagram reach and average watch time on 2026-10-10, for another question (docs/instagram-saves.md row 18), before the read date moved; the card posts' numbers were not read. The new date follows the test's own 72-hour rule, not those numbers.",
-      "question": "On the home products, does a full-screen Reel reach more people per post than a photo post of our own explainer card?",
-      "why": "Owner, 2026-10-02, 'Yes to all'. Week 1 read the same day: the framed mop Reel reached 24 Instagram accounts in 44 hours, photo posts of the same age or older 8 to 11; 1 share and 2 saves in 9 posts.",
-      "one_variable": "THE FORMAT ONLY: a photo post of the listing's own explainer card (posts 36 to 42) against a full-screen Reel (compose_video.py mop_grey_full, closet_black_full, queued once the owner has watched them). Same 9 home products, same time (15:00 UTC), same caption style.",
-      "arms": ["card", "full_reel"],
-      "primary_metric": "Instagram reach per post at 72 hours (Meta's per-post 'reach')",
-      "secondary_metrics": ["Instagram views, shares and saves per post", "Reel average watch time against its length", "Facebook views per post", "Instagram bio taps per day, account-wide, read beside the posts made that day"],
-      "win_rule": "An arm wins only if its median reach per post is at least 1.5 times the other's. 7 card posts against at most 2 Reels, and the Reels are different products: a win is a lead, not a finding.",
-      "kill_condition": "Fewer than 2 Reels posted by 2026-10-11: report NOT ENOUGH REELS and name no winner.",
-      "results": {
-        "readOn": "2026-10-13T13:46Z",
-        "card": {
-          "36": {
-            "ig_reach": 7,
-            "ig_views": 16,
-            "fb_views": 2
-          },
-          "37": {
-            "ig_reach": 6,
-            "ig_views": 12,
-            "fb_views": 6
-          }
-        },
-        "full_reel": {
-          "43": {
-            "ig_reach": 48,
-            "ig_views": 47,
-            "ig_avg_watch_ms": 4076,
-            "length_s": 22.8
-          },
-          "44": {
-            "ig_reach": 21,
-            "ig_views": 32,
-            "ig_avg_watch_ms": 4518,
-            "length_s": 20
-          }
-        },
-        "median_reach": {
-          "card": 6.5,
-          "full_reel": 34.5
-        },
-        "ratio": 5.3077
-      }
-    },
-    {
-      "id": "ebay-ad-rate-new-singles-2026-09",
-      "status": "CLOSED",
-      "outcome": "READ 2026-10-13: 12% WINS by the win rule, 2.9401 times (search impressions per listing-day: 12% arm 381 over 59 = 6.4576, 2% arm 123 over 56 = 2.1964). Two independent reads agreed. Sales 0 in both arms; views 7 against 4. A lead, not a finding: window-cleaner-magnetic-blue holds 236 of the 381 (without it 1.4046, no win); the four bracelets read 1.125 against 1.1875 (0.9474); eBay's all-pages TOTAL_IMPRESSION_TOTAL reads 12% at 23.1525 against 26.7143 a day (0.8667); 408 of the 924 possible 6/6 splits of the same 12 listings reach 1.5. Owner \"go 12%\", 2026-10-13, after seeing these caveats: charter new_product_default_ad 0.02 to 0.12, and scout.card_ad sends a card at 2% where 12% misses the $1.00 floor (decision 2 of 2026-10-12).",
-      "surface": "ebay",
-      "registeredOn": "2026-09-29",
-      "readAfter": "2026-10-13",
-      "readRule": "MOVED AGAIN 2026-10-10 (owner \"Yes all\"): read on 2026-10-13, not 2026-10-18, so that if 12% wins the other new listings can move to it five days sooner (goal 3). Each listing is read over the days it has been live by then: 8 to 12 days by the age in product data/lifecycle_status.json (read 2026-10-10), not 14. The arms went live on nearly the same days (ages on 2026-10-10: 12% arm 9, 9, 7, 6, 5, 5; 2% arm 9, 7, 7, 6, 5, 5), so fewer days make the read less certain without tilting it. The win rule is unchanged. Before that: MOVED 2026-10-04 (owner \"Yes 1 and 2\"): read on 2026-10-18, not 2026-11-04, because a 2026-11-04 read is too late to help goal 3 (20 sales by 2026-11-15). Each listing is read over the days it has been live, up to its first 14 (cards proposed 2026-09-30 to 2026-10-06). The win rule is unchanged. If 12% wins, Claude shows the owner the exact list of new and non-kit live listings that would move to 12% (each still at or over the $1.00 worst-case floor) and moves them after that yes. Was: 28 days after the last in-test listing goes live, read 2026-11-04.",
-      "seen_before_move": "Looking up the listings' ages on 2026-10-10, Claude saw one in-test listing's 28-day numbers (window-cleaner-magnetic-blue, 12% arm: 223 impressions, 3 views); no arm totals were read. The new date matches the three Facebook and Instagram reads, not that number.",
-      "question": "Does a 12% promoted-listing ad, set at publish, get a new single product shown in search more often than a 2% ad?",
-      "why": "Owner, 2026-09-29, 'yes, test ads on tomorrow's cards'. The bottleneck read that day: 1,451 impressions and 49 page views across 29 listings in 28 days, 0 sales. Against it: the 12% vs 25% kit test showed no clear lift (+16.7%, z=+1.60), and the 13 new singles at mostly 2% drew 10.54 impressions per listing-day against 2.58 for the 16 kits at 12%.",
-      "one_variable": "THE AD RATE ONLY, set when the listing is published and never changed inside its first 28 days. Only products whose worst-case profit at 12% is $1.00 or more are in the test; in-test cards alternate 12%, 2%, 12% in the order proposed (docs/feedback-batch.md step 3).",
-      "arms": [
-        "ad12",
-        "ad2"
-      ],
-      "primary_metric": "impressions per listing-day over each listing's first 28 days, pooled per arm",
-      "secondary_metrics": [
-        "page views per listing-day",
-        "sales"
-      ],
-      "win_rule": "12% wins only if its pooled impressions per listing-day is at least 1.5 times the 2% arm's. Products differ between arms, so a win is a lead, not a finding.",
-      "kill_condition": "Fewer than 3 listings in either arm by 2026-10-06: report NOT ENOUGH LISTINGS and name no winner.",
-      "listing_set": [
-        {"key": "window-cleaner-magnetic-blue", "arm": "ad12", "itemId": "158368606307"},
-        {"key": "closet-hanger-5tier-black", "arm": "ad2", "itemId": "158368615328"},
-        {"key": "pants-hanger-multilayer-white", "arm": "ad12", "itemId": "158368670254"},
-        {"key": "peacock-figurine-metal", "arm": "ad2", "itemId": "960003223263"},
-        {"key": "parrot-eggs-5pc-white", "arm": "ad12", "itemId": "960003421015"},
-        {"key": "solar-eye-car-light-red", "arm": "ad2", "itemId": "960004471801"},
-        {"key": "steering-wheel-cover-38cm-grey", "arm": "ad12", "itemId": "960007583822"}, {"key": "el-wire-3m-7-colors", "arm": "ad2", "itemId": "960009429264"},
-        {"key": "heart-bracelet-braided-red", "arm": "ad12", "itemId": "960011480439"}, {"key": "stone-bead-bracelet-multicolor", "arm": "ad2", "itemId": "960011518873"},
-        {"key": "leather-bracelet-tiger-eye-2stone", "arm": "ad12", "itemId": "960011522479"}, {"key": "leather-bracelet-braided-black-21cm", "arm": "ad2", "itemId": "960011525302"}
-      ],
-      "listing_set_note": "Filled 2026-10-02 from the cards (tickets.jsonl) and each product's worst-case net at 12% (charter.new_product_net), in the order proposed: 12, 2, 12, 2, 12. Out of the test, at 2%: window-squeegee-2in1-green ($0.72 at 12%) and the solar dragon card d8f513f0 (-$2.19 at 12%, not published). The 2% arm has 2 of the 3 the kill condition needs: the next in-test card proposed by 2026-10-06 goes at 2%. 2026-10-02, second round: solar-eye-car-light-red (card 9aed4ea6, $2.34 worst case at 12%, so in the test) went live at 2%, the third in the 2% arm; both arms now have 3. 2026-10-03: steering-wheel-cover-38cm-grey (card 3e28849c, $9.07 worst case at 12%) went live at 12%, the fourth in the 12% arm; it sits in 74723 Collectibles > Automobilia, not the comps' eBay Motors category 180120, which eBay refused from this tool (owner \"Yes 1\"), so its impressions are not comparable like for like. Later 2026-10-03: shoe-boxes-12pk-black (card 6e326999, -$4.08 worst case at 12%) went live at 2%, out of the test; el-wire-3m-blue-battery (card 6362dda3, $1.63 worst case at 12%, so in the test) went live at 2%, the fourth in the 2% arm, in 116022 String Lights, Fairy Lights. The same night it was replaced by el-wire-3m-7-colors (card 883c4642, owner \"yes\", the same wire in 7 colours at the same $12.99 and 2%, $1.48 worst case at 12% for pink): 960009205239 ended after about 2 hours with no sales, and 960009429264 takes its place in the 2% arm. Strict alternation would have put a new in-test card at 12%; the owner was shown that and chose 2% to keep the arms at 4 and 4. 2026-10-04 (owner \"Yes 1 to 5\"), in the order proposed, alternating from 12%: heart-bracelet-braided-red (card 9dfeecff, $1.38 worst case at 12%) at 12%, stone-bead-bracelet-multicolor (d6c12c1a, $1.40) at 2%, leather-bracelet-tiger-eye-2stone (c4f49ba5, $2.05) at 12%, leather-bracelet-braided-black-21cm (f7a401fe, $1.06) at 2%. Out of the test at 2%: stone-bead-bracelet-purple-braided (7ae73f86, $0.12 worst case at 12%). Arms now 6 and 6. All four sit in 261987 or 261999 jewelry categories, unlike the earlier home and car items, so they compare with each other better than with the rest.",
-      "results": {
-        "readOn": "2026-10-13",
-        "metric": "LISTING_IMPRESSION_TOTAL (search results page plus store; store was 0) per listing-day, complete US Pacific days after the go-live day through 2026-10-12, live dates from eBay StartTime",
-        "ad12": {
-          "listings": 6,
-          "listing_days": 59,
-          "impressions": 381,
-          "imp_per_listing_day": 6.4576,
-          "views": 7,
-          "views_per_listing_day": 0.1186,
-          "sales": 0
-        },
-        "ad2": {
-          "listings": 6,
-          "listing_days": 56,
-          "impressions": 123,
-          "imp_per_listing_day": 2.1964,
-          "views": 4,
-          "views_per_listing_day": 0.0714,
-          "sales": 0
-        },
-        "ratio": 2.9401,
-        "rows": [
-          {
-            "key": "window-cleaner-magnetic-blue",
-            "arm": "ad12",
-            "itemId": "158368606307",
-            "days_counted": 12,
-            "impressions": 236,
-            "views": 3,
-            "sales": 0
-          },
-          {
-            "key": "closet-hanger-5tier-black",
-            "arm": "ad2",
-            "itemId": "158368615328",
-            "days_counted": 12,
-            "impressions": 10,
-            "views": 1,
-            "sales": 0
-          },
-          {
-            "key": "pants-hanger-multilayer-white",
-            "arm": "ad12",
-            "itemId": "158368670254",
-            "days_counted": 12,
-            "impressions": 9,
-            "views": 0,
-            "sales": 0
-          },
-          {
-            "key": "peacock-figurine-metal",
-            "arm": "ad2",
-            "itemId": "960003223263",
-            "days_counted": 10,
-            "impressions": 61,
-            "views": 0,
-            "sales": 0
-          },
-          {
-            "key": "parrot-eggs-5pc-white",
-            "arm": "ad12",
-            "itemId": "960003421015",
-            "days_counted": 10,
-            "impressions": 49,
-            "views": 1,
-            "sales": 0
-          },
-          {
-            "key": "solar-eye-car-light-red",
-            "arm": "ad2",
-            "itemId": "960004471801",
-            "days_counted": 9,
-            "impressions": 20,
-            "views": 0,
-            "sales": 0
-          },
-          {
-            "key": "steering-wheel-cover-38cm-grey",
-            "arm": "ad12",
-            "itemId": "960007583822",
-            "days_counted": 9,
-            "impressions": 69,
-            "views": 3,
-            "sales": 0
-          },
-          {
-            "key": "el-wire-3m-7-colors",
-            "arm": "ad2",
-            "itemId": "960009429264",
-            "days_counted": 9,
-            "impressions": 13,
-            "views": 2,
-            "sales": 0
-          },
-          {
-            "key": "heart-bracelet-braided-red",
-            "arm": "ad12",
-            "itemId": "960011480439",
-            "days_counted": 8,
-            "impressions": 8,
-            "views": 0,
-            "sales": 0
-          },
-          {
-            "key": "stone-bead-bracelet-multicolor",
-            "arm": "ad2",
-            "itemId": "960011518873",
-            "days_counted": 8,
-            "impressions": 6,
-            "views": 1,
-            "sales": 0
-          },
-          {
-            "key": "leather-bracelet-tiger-eye-2stone",
-            "arm": "ad12",
-            "itemId": "960011522479",
-            "days_counted": 8,
-            "impressions": 10,
-            "views": 0,
-            "sales": 0
-          },
-          {
-            "key": "leather-bracelet-braided-black-21cm",
-            "arm": "ad2",
-            "itemId": "960011525302",
-            "days_counted": 8,
-            "impressions": 13,
-            "views": 0,
-            "sales": 0
-          }
-        ],
-        "variants": {
-          "with go-live day": "6.5692 against 2.7143, ratio 2.4202",
-          "exact hours live": "6.6773 against 2.8283, ratio 2.3609",
-          "all-pages TOTAL_IMPRESSION_TOTAL": "23.1525 against 26.7143, ratio 0.8667",
-          "without window-cleaner-magnetic-blue": "3.0851 against 2.1964, ratio 1.4046"
-        }
-      }
-    },
-    {
-      "id": "meta-photo-showcase-reel-2026-10",
-      "status": "CLOSED",
-      "outcome": "READ 2026-10-13 at 13:50 UTC (early, at the owner's request; post 44 was 70.70 hours old): DOES NOT PASS. Post 61 reached 21 Instagram accounts against a bar of 36 (0.75 times the footage Reels' median of 48; it is 0.4375 times), and held viewers 2,141 ms on average against a bar of 3,057 ms (0.75 times the median 4,076 ms; it is 0.525 times). Both are below. The 2026-10-01 rule (no photo showcase videos) stands.",
-      "surface": "facebook and instagram",
-      "registeredOn": "2026-10-07",
-      "readAfter": "2026-10-13",
-      "readRule": "MOVED 2026-10-10 (owner \"Yes all\"): read on 2026-10-13 after 15:08 UTC, one day later than 2026-10-12, because the third footage Reel (post 44, posted 2026-10-10 15:08 UTC) reaches its 72 hours only then; a 2026-10-12 read would set the showcase beside a footage Reel short of 72 hours, which favours the showcase. Meta reports reach to date, so at the read post 61 is 4 days 19 hours old and the footage Reels 3 days to 6 days 14 hours. Was: 72 hours after post 61 (2026-10-08 20:00 UTC), read beside the footage Reels' 72-hour numbers.",
-      "seen_before_move": "Claude read post 61's and the footage Reels' Instagram reach and average watch time on 2026-10-10, for another question (docs/instagram-saves.md row 18), before the read date moved. The new date follows the test's own 72-hour rule, not those numbers.",
-      "question": "Does a Reel built from still product photos (a photo showcase) reach and hold viewers as well as a full-screen Reel cut from real footage?",
-      "why": "Owner, 2026-10-07: rejected the cap carrier Reel as a photo showcase (the 2026-10-01 rule bans them), then asked to post it 'as a test for wether a photo showcase video performs well'. If it does, products with no usable clip could get a Reel.",
-      "one_variable": "THE FOOTAGE ONLY: cap_black_full (still shot of the case plus the supplier's size drawing, 14.8 s, same mascot end card and word style) against the full-screen Reels from moving footage (bag_yellow_full post 58, mop_grey_full post 43, closet_black_full post 44). Different products and post times, so not a clean split.",
-      "arms": [
-        "photo_showcase_reel",
-        "footage_reel"
-      ],
-      "primary_metric": "Instagram reach per post at 72 hours (Meta's per-post 'reach')",
-      "secondary_metrics": [
-        "Instagram views per post and average watch time against the Reel's length",
-        "Facebook views per post",
-        "clicks through to the eBay listing"
-      ],
-      "win_rule": "The photo showcase passes only if its 72-hour reach and average watch time are both at least 0.75 times the footage Reels' median. One post against three: a pass is a lead to try once more, not a rule change.",
-      "kill_condition": "Post 61 not out by 2026-10-09: report NOT POSTED and name no result.",
-      "also": "The eBay copy (cap_black, videoId 15b7c4881a10a45b31978ee1ffffb282) is attached to listing 960029050979 the same day; its effect on one listing cannot be read apart from the listing's own age, so it is not an arm.",
-      "results": {
-        "readOn": "2026-10-13T13:50Z",
-        "photo_showcase_reel": {
-          "61": {
-            "ig_reach": 21,
-            "ig_views": 29,
-            "ig_avg_watch_ms": 2141,
-            "length_s": 14.8
-          }
-        },
-        "footage_reel": {
-          "58": {
-            "ig_reach": 80,
-            "ig_views": 82,
-            "ig_avg_watch_ms": 4071,
-            "length_s": 20
-          },
-          "43": {
-            "ig_reach": 48,
-            "ig_views": 47,
-            "ig_avg_watch_ms": 4076,
-            "length_s": 22.8
-          },
-          "44": {
-            "ig_reach": 21,
-            "ig_views": 32,
-            "ig_avg_watch_ms": 4518,
-            "length_s": 20
-          }
-        },
-        "bars": {
-          "reach": 36,
-          "avg_watch_ms": 3057
-        },
-        "verdict": "DOES NOT PASS"
-      }
-    },
-    {
-      "id": "t1-five-a-day-2026-10",
-      "status": "REGISTERED",
-      "surface": "ebay",
-      "registeredOn": "2026-10-12",
-      "type": "dated measurement (no comparison group; several things change at once)",
-      "readAfter": "2026-11-10",
-      "readRule": "Early check 2026-10-31 on the singles published 2026-10-14 to 2026-10-17 (14 days or more live). Full read 2026-11-10, when the last cards have been live 14 days. Showings (eBay impressions) per listing-day over each listing's days live, pooled, from lifecycle.py's live read. A listing-day is one listing live one day, at most 28 each.",
-      "question": "Do up to 5 new single listings a day, every day, bring their own showings, without taking them from the older listings?",
-      "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's volume-negates-luck idea, applied: nobody can tell in advance which listing eBay will show 77.0 times a day, as it did the balaclava. In the 28 days to 2026-10-11 the 51 singles were shown 3,050 times, 254 views, 2 sales; 57 cards went out 2026-09-25 to 2026-10-12, 3.167 a day against the cap of 5.",
-      "change": "No rule changes: the cap of 5 cards a day and the rerun-until-5 rule already exist (docs/feedback-batch.md). No day is skipped; the search runs again for missing cards while eBay reads remain; the owner answers each day's cards the same day. The $1.00 floor, photo checks and delivery rule are unchanged. New product files carry 2 units (decision 4).",
-      "one_variable": "NOT one variable. The ad rule (decided on the 2026-10-13 read), 2 units, the season, T2's product mix and Facebook and Instagram posts change at the same time, so T1 cannot separate the effect of more listings. The read says so.",
-      "primary_metric": "showings per listing-day of every new single published 2026-10-14 to 2026-10-27 (up to 70, no kits), pooled",
-      "secondary_metrics": [
-        "showings per listing-day of the 26 older singles in baseline.older26 (6.9842 on the 2026-10-12 saved read: 1,327 showings over 190 listing-days)",
-        "cards published per day (tickets.jsonl)",
-        "sales",
-        "Facebook and Instagram posts of T1 listings"
-      ],
-      "baseline": {
-        "newestUnsoldSingles": 5.719,
-        "older26": 6.9842,
-        "older26_keys": [
-          "ac-service-port-caps-brass-pair",
-          "balaclava-hood-black",
-          "black-cat-head-figurine",
-          "cap-carrier-case-black",
-          "car-plastic-restorer-100ml",
-          "christmas-table-runner-poinsettia-150cm",
-          "closet-hanger-5tier-black",
-          "cross-leather-bracelet-gold",
-          "curtain-lights-100",
-          "false-nail-tips-coffin-xxl-504pc",
-          "fan-blade-puller-kit",
-          "fryer-basket-steel-18cm",
-          "heated-steering-wheel-cover-12v-black",
-          "heatless-curl-headband-coffee",
-          "meatball-spoon-maker-steel",
-          "nail_liner_brush_5pc_pink",
-          "ocean-wave-projector-usb",
-          "pants-hanger-multilayer-white",
-          "remote-organizer-4",
-          "solar-dragon-garden-light-black",
-          "steam-hair-brush-3in1-beige",
-          "steering-wheel-cover-38cm-grey",
-          "toilet-flapper-vormax-kit",
-          "travel-underwear-bag-yellow",
-          "window-cleaner-magnetic-blue",
-          "window-squeegee-2in1-green"
-        ],
-        "source": "product data/lifecycle_status.json read 2026-10-12; older26 = singles live before 2026-10-14, not in T3, not sold, age over 0, solar-eye-car-light-red (ended 2026-10-12) left out"
-      },
-      "win_rule": "PASS only if all three: at least 42 new singles published 2026-10-14 to 2026-10-27; they average at least 5.0 showings per listing-day; the older 26 average at least 3.4921 (half of 6.9842). Then keep up to 5 a day to 2026-11-15 and bring the pace to the 2026-11-15 review. A pass is a lead, not proof.",
-      "kill_condition": "2026-10-31: singles published 2026-10-14 to 2026-10-17 under 2.8595 showings per listing-day (half of 5.719) -> the reruns stop, one search a day. 2026-11-10: the older 26 under 3.4921 -> Claude proposes one run a day. Fewer than 28 published by 2026-10-27 -> NOT ENOUGH LISTINGS. Room under eBay's $13,000 monthly selling limit under $568.20 -> publishing pauses until the owner decides.",
-      "listing_set": [],
-      "listing_set_note": "Filled from tickets.jsonl at the read: every NEW_LISTING card redeemed 2026-10-14 to 2026-10-27.",
-      "results": null
-    },
-    {
-      "id": "t2-sold-groups-first-2026-10",
-      "status": "REGISTERED",
-      "surface": "ebay",
-      "registeredOn": "2026-10-12",
-      "type": "dated measurement with a decision rule (brand_ab not_testable: markets are measured, not tested)",
-      "readAfter": "2026-11-10",
-      "readRule": "Read 2026-11-10 from lifecycle.py's live read: showings per listing-day over each listing's days live, pooled per group.",
-      "question": "Are new singles from the two groups that already sold (winter and novelty face masks, nail tools) shown more often than other new singles published on the same days?",
-      "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's starving crowd: both sales came from these groups (balaclava 77.0 showings a day, manicure set 17.33). Growing winter demand is assumed, not measured.",
-      "change": "Each morning before the normal run, Claude checks rows from these groups first, one at a time (python scout.py item <eBay id> --log), then fresh rows from python demand_scan.py --per-cat 100 36259 47945 260764 260772 (Winter Sports and three nail categories; 62175 Hats & Headwear is not in demand_scan.py's list). Passing cards join T1's daily 5. No card is a Halloween product or names Halloween (docs/feedback-batch.md: too late to start). A new product must differ from every live listing (dedupe.py).",
-      "one_variable": "THE PRODUCT GROUP ONLY, inside T1: same days, same ad rule. Products differ between groups, so a pass is a lead, not proof.",
-      "arms": [
-        "A: title names balaclava, ski mask, manicure, pedicure or nail (none naming Halloween)",
-        "B: every other new single published the same days"
-      ],
-      "arms_note": "Groups are decided by the title words at the read. funny-face-balaclava-grin, balaclava-hood-black and manicure_set_18pc_green are in neither group.",
-      "primary_metric": "showings per listing-day, pooled per group, new singles published 2026-10-14 to 2026-10-27",
-      "secondary_metrics": [
-        "views per showing",
-        "sales per group",
-        "passes per product checked per group (batch_log.md)",
-        "Facebook and Instagram posts of each group's listings"
-      ],
-      "win_rule": "Group A's pooled showings per listing-day at least 1.5 times Group B's, with at least 5 listings in Group A (the store's own 1.5 bar, as in ebay-ad-rate-new-singles-2026-09). Then Claude proposes checking these groups first every day from 2026-11-11, for one yes.",
-      "kill_condition": "Fewer than 5 Group A listings published by 2026-10-27 -> NOT ENOUGH LISTINGS, no winner (likely: 3 of 26 earlier such rows passed). If the batch's pass rate falls under 1 in 20 over 7 days (it read 25 of 238, 10.5%, 2026-10-06 to 2026-10-12), stop checking these groups first that day. The $1.00 floor and the photo check are never loosened to fill Group A.",
-      "listing_set": [],
-      "listing_set_note": "Filled at the read from T1's listings by title words.",
-      "results": null
-    },
-    {
-      "id": "t3-day28-fix-copy-twin-2026-10",
-      "_peacockFix_2026_10_24": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24 (idea 3): peacock-figurine-metal's first fix is the owner's cut $25.50 -> $19.99 on 2026-10-31 (card a2d369da, price_set.py), not scout.undercut's $0.50 under the twin, so it is not a price-half case; read it apart.",
-      "_adMoves_2026_10_24": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24 (idea 1): 2% ads move to 12% on listings that still net $1.00 at 12% worst case, 2 a day by ad_rate.py. In this test's listing set: peacock-figurine-metal and fishing-pliers-colors (2026-10-29), car_seat_gap_filler_2pc_black and emotional-support-turtle (2026-10-30), el-wire-3m-7-colors and mop-holder-6-colors (2026-10-31), tool_roll_14pocket_black and stone-bead-bracelet-multicolor (2026-11-01), leather-bracelet-braided-black-21cm (2026-11-02); in the photo comparison group: heatless-curl-headband-coffee (2026-11-02) and closet-hanger-5tier-black (2026-11-03). An ad change moves showings and views, this test's own metrics, so each of these is read apart from the pooled ratio (the journal holds each move's date, play PROMO/bid-up). The owner was told and may hold them until after 2026-11-15 instead.",
-      "status": "REGISTERED",
-      "surface": "ebay",
-      "registeredOn": "2026-10-12",
-      "readAfter": "2026-11-15",
-      "readRule": "Stop check 2026-11-05, final read 2026-11-15. Each half pooled: after-fix rate against the listing's own 28 days before (lifecycle.py saves the before numbers when the fix is recorded), compared with the same ratio for the photo-fix group over the same days.",
-      "question": "At a listing's first fix (day 28, no sale), does copying the identical listing that sells work better than the usual fix? Price half: $0.50 under the cheapest identical listing. Title half: the selling twin's search words.",
-      "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's value equation (next to the identical item our feedback is lower and delivery no faster, so price is the part we can move) and naming (on eBay a name only works as the phrase buyers type). Evidence so far is weak: cheaper new singles drew 0.526 views a day against 0.276 but were shown about equally (5.719 against 5.779), with photos and the search changed at the same time; the one measured title rewrite (a kit) went from 86 to 61 showings.",
-      "change": "Only at the listing's first fix, when lifecycle.py says FIX DUE, and only one change. Price half: scout.undercut from a fresh read of the identical listing; the new price must be below today's and net $1.00 or more worst case, else no price fix. Title half: the twin's search words, 80 characters at most, every word backed by our supplier record, no brand names, every honesty ban kept, no category change. PRICING and COPY are ask: one yes per listing, at most 3 price and title changes a day in all. The change is made by the owner in Seller Hub by default, then Claude updates the records and verify.py must read in sync; or by a tool that names that one listing, its dry run shown first. NEVER reprice_apply.py (the 2026-07-17 one-off: --commit would reprice the frozen pro-dive-kit). Then lifecycle.py fixed <key> offer|visibility.",
-      "one_variable": "ONE change per listing, at its first fix step. Listings, ages and season differ, so the photo-fix group is the comparison.",
-      "arms": [
-        "price half",
-        "title half",
-        "comparison: the 7 two-photo listings getting their planned photo fix on 2026-10-27 and 2026-10-28"
-      ],
-      "primary_metric": "price half: views per listing-day after the fix over the 28 days before, pooled; title half: showings per listing-day, the same way",
-      "secondary_metrics": [
-        "sales",
-        "Facebook and Instagram posts of T3 listings"
-      ],
-      "win_rule": "Each half on its own: pooled after-to-before ratio at least 1.5 and higher than the photo group's. The price half also passes with 2 or more sales by 2026-11-15. A pass is a lead, not proof; then that method is proposed for each later fix of its kind, one yes each.",
-      "kill_condition": "2026-11-05: a half whose pooled ratio is 1.0 or lower stops taking new listings, once the price half has 60 or more listing-days since its fixes or the title half 40. Fewer than 4 listings in a half by 2026-11-03 -> that half reports NOT ENOUGH LISTINGS. No fix is undone inside its 28-day step. A cut that would not lower the price or would leave under $1.00 worst-case net is never made.",
-      "listing_set": [
-        {
-          "key": "fuse-kit-300",
-          "half": "price",
-          "itemId": "158337861157",
-          "day28About": "2026-10-24"
-        },
-        {
-          "key": "knife_sharpener_4stage_red",
-          "half": "price",
-          "itemId": "158343684528",
-          "day28About": "2026-10-25"
-        },
-        {
-          "key": "tool_roll_14pocket_black",
-          "half": "price",
-          "itemId": "158348214966",
-          "day28About": "2026-10-26"
-        },
-        {
-          "key": "windshield_wand_4pad_blue",
-          "half": "price",
-          "itemId": "158348238944",
-          "day28About": "2026-10-26"
-        },
-        {
-          "key": "emotional-support-turtle",
-          "half": "price",
-          "itemId": "158360250116",
-          "day28About": "2026-10-28"
-        },
-        {
-          "key": "fishing-pliers-colors",
-          "half": "price",
-          "itemId": "158373481301",
-          "day28About": "2026-10-30"
-        },
-        {
-          "key": "peacock-figurine-metal",
-          "half": "price",
-          "itemId": "960003223263",
-          "day28About": "2026-10-31"
-        },
-        {
-          "key": "parrot-eggs-5pc-white",
-          "half": "price",
-          "itemId": "960003421015",
-          "day28About": "2026-10-31"
-        },
-        {
-          "key": "car_seat_gap_filler_2pc_black",
-          "half": "title",
-          "itemId": "158343217704",
-          "day28About": "2026-10-25"
-        },
-        {
-          "key": "door_draft_stopper_36in_black",
-          "half": "title",
-          "itemId": "158343288196",
-          "day28About": "2026-10-25"
-        },
-        {
-          "key": "bike_mirror_2pack_black",
-          "half": "title",
-          "itemId": "158349639998",
-          "day28About": "2026-10-26"
-        },
-        {
-          "key": "mop-holder-6-colors",
-          "half": "title",
-          "itemId": "158370028128",
-          "day28About": "2026-10-29"
-        },
-        {
-          "key": "el-wire-3m-7-colors",
-          "half": "title",
-          "itemId": "960009429264",
-          "day28About": "2026-11-01"
-        },
-        {
-          "key": "shoe-boxes-12pk-black",
-          "half": "title",
-          "itemId": "960007837634",
-          "day28About": "2026-11-01"
-        },
-        {
-          "key": "heart-bracelet-braided-red",
-          "half": "lifecycle decides",
-          "itemId": "960011480439",
-          "day28About": "2026-11-02 to 2026-11-03"
-        },
-        {
-          "key": "leather-bracelet-braided-black-21cm",
-          "half": "lifecycle decides",
-          "itemId": "960011525302",
-          "day28About": "2026-11-02 to 2026-11-03"
-        },
-        {
-          "key": "leather-bracelet-tiger-eye-2stone",
-          "half": "lifecycle decides",
-          "itemId": "960011522479",
-          "day28About": "2026-11-02 to 2026-11-03"
-        },
-        {
-          "key": "stone-bead-bracelet-multicolor",
-          "half": "lifecycle decides",
-          "itemId": "960011518873",
-          "day28About": "2026-11-02 to 2026-11-03"
-        },
-        {
-          "key": "stone-bead-bracelet-purple-braided",
-          "half": "lifecycle decides",
-          "itemId": "960011520781",
-          "day28About": "2026-11-02 to 2026-11-03"
-        }
-      ],
-      "listing_set_note": "Candidates on 2026-10-12 counts; a listing joins only if lifecycle.py names that kind of fix on the day (fewer than 100 showings = title, else price). Day-28 dates are approximate (2026-10-12 + 28 - age). The five bracelets join at day 28 (owner decision 3, 2026-10-12: their cuts are held). Left out: remote-organizer-4 and nail_liner_brush_5pc_pink ($0.50 leaves $0.63 and $0.70), steering-wheel-cover-38cm-grey (video due), curtain-lights-100 (already being fixed). Four price-half listings are on policy 426049561022, which ships to Canada (fuse-kit-300, fishing-pliers-colors, emotional-support-turtle, peacock-figurine-metal): each card flags that a cut could make a Canadian order net under $1.00 (calendar canada-test-read). No watcher offer on a T3 listing during its step.",
-      "results": null
-    },
-    {
-      "id": "t4-watcher-offers-2026-10",
-      "status": "REGISTERED",
-      "surface": "ebay",
-      "registeredOn": "2026-10-12",
-      "type": "dated measurement (no comparison group)",
-      "readAfter": "2026-11-15",
-      "readRule": "Offer 1 read on 2026-10-19. All offers read on 2026-11-15, counting offers sent up to 2026-11-08 so each has had 7 days. A sale of the offered listing within 7 days of its offer, read from the order, then product data/order_actuals.jsonl.",
-      "question": "Does a one-time offer to a single's watchers turn into a sale within 7 days, at least 1 time in 3?",
-      "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's core four: warm outreach. On eBay the only warm contact is an offer to a listing's watchers.",
-      "change": "When the watcher check flags a single (python watchers_prep.py --min-watchers 2), Claude shows the owner a card: the discount, the buyer's price and the worst-case net. Kits and multi-option listings do not qualify; the owner's brother's watch does not count. The detector caps a single at 5%, so 10% needs the owner's yes to that depth each time; shallower if any option would fall under the 6% offer floor or $1.00 worst-case net. The owner sends it by hand in Seller Hub, 'Send automated offer' unticked. GROWTH is ask; at most 1 a day (autonomy.py), shared with feedback requests.",
-      "one_variable": "the offer only; it changes no price, title or photo",
-      "primary_metric": "a sale of the offered listing within 7 days of its offer",
-      "secondary_metrics": [
-        "the price paid"
-      ],
-      "win_rule": "At least 1 sale for every 3 offers, each within 7 days of its offer. Then keep offering whenever the detector flags a single, one yes each, to the 2026-11-15 review.",
-      "kill_condition": "The first 3 offers bring 0 sales within 7 days -> stop offers until 2026-11-15. Fewer than 2 offers sent by 2026-11-08 -> NOT ENOUGH OFFERS, no result (the most likely outcome).",
-      "listing_set": [
-        {
-          "key": "funny-face-balaclava-grin",
-          "itemId": "960018509670",
-          "offer": "10% to 3 watchers, sent by the owner 2026-10-12, buyer price $16.20, worst-case net $2.56 at the 12% ad (was $3.81 at $18.00); journal notes 3b4fa9b13c02 and f44bfe668e5c",
-          "result": "Read 2026-10-20: no sale. 960018509670 had no order between 2026-10-12 and 2026-10-19 (order_actuals.jsonl and order_guard.py's live order read: its only order is 12-15259-30044 of 2026-10-07, before the offer). Offer 1 of 3: 0 sales within 7 days. Kill rule not met yet (it needs 3 offers)."
-        }
-      ],
-      "listing_set_note": "Later offers are added as they are sent.",
-      "results": null
-    },
-    {
-      "id": "meta-named-buyer-2026-10",
-      "status": "OPEN",
-      "surface": "facebook and instagram",
-      "registeredOn": "2026-10-18",
-      "readAfter": "2026-10-29",
-      "readRule": "Read on 2026-10-29 after 20:05 UTC, when the last test carousel (the 2026-10-25 20:00 UTC slot) is 72 hours old. Meta reports reach to date, so earlier posts will be older at the read; say so beside the numbers.",
-      "question": "Does a carousel whose opening words name one specific kind of buyer reach more people per post than the usual broad opening ('For anyone who...')?",
-      "why": "Owner, 2026-10-18, 'Yes posts test', after Claude weighed a branded dropshipping guide (Mark Builds Brands, 'Zero to 1k') against the store: its 'purple ocean' idea (aim at one narrow buyer group) was judged wrong for listings, since the kits aimed at narrow groups drew 0 clicks on 2,356 impressions and eBay search already picks the buyer, but testable in posts, where each post is labelled with one test.",
-      "one_variable": "WHO THE OPENING WORDS ADDRESS: the cover slide's title and the caption's first sentence. Arm broad: as now, the cover names the problem ('Where does the broom go?') and the caption opens 'For anyone who...'. Arm named_buyer: the cover title and the caption's first sentence both name one specific kind of buyer the product's record supports ('Renting? No drill needed.', 'For renters who cannot drill into the wall: ...'). Everything else follows carousel.md unchanged: slides 2 onward, photos, price line, last line, slot times.",
-      "assignment": "Every carousel the daily carousels routine adds for the slots from 2026-10-19 15:00 UTC to 2026-10-25 20:00 UTC alternates arms in slot order, the first one named_buyer. Reels in those slots are not in the test. Products are picked as usual (posted longest ago), so the arms hold different products: a win is a lead, not a finding.",
-      "honesty": "The named buyer must follow from what the product's record shows (what it does, its size, who the listing says it is for). Never a word that implies a grade or use the record does not back (professional, salon, nail tech, for men or for women unless the listing says so), never Halloween, and the product's own banned words apply.",
-      "arms": [
-        "broad",
-        "named_buyer"
-      ],
-      "primary_metric": "Instagram reach per post at 72 hours (Meta's per-post 'reach')",
-      "secondary_metrics": [
-        "Instagram views, saves and shares per post",
-        "Facebook views per post",
-        "Instagram bio taps per day, account-wide, read beside the posts made that day (Instagram never ties a bio tap to a post)"
-      ],
-      "win_rule": "An arm leads only if its median reach per post is at least 1.5 times the other's, with at least 5 posts in each arm. Anything less is NO DIFFERENCE and the broad opening stays. If named_buyer leads, Claude proposes it as the carousels' default opening for the owner's yes; nothing changes on the read alone.",
-      "kill_condition": "Fewer than 5 posted carousels in either arm by 2026-10-25 20:00 UTC (routines failing on the usage limit, as both did on 2026-10-18): report NOT ENOUGH POSTS and name no winner.",
-      "power_note": "At about 10 posts per arm and the 6 to 48 reach per post seen so far, only a large difference can be read. That is why the bar is 1.5 times and why a lead is not called a finding.",
-      "results": null
-    }
-  ],
-
-  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",
-  "not_testable": {
-    "_note": "Surfaces where a test is IMPOSSIBLE rather than merely expensive. Recording these stops the same proposal coming back.",
-    "ebay_hero_image": "eBay exposes NO per-image metrics. There is no impression or click data attributable to gallery position 0, so a hero-image test has no metric to read. The 2026-09-16 dive-nav hero test works around this by reading the LISTING's ad impressions and clicks, which is a different and much noisier quantity: it cannot separate the hero image from the title, the price or the season.",
-    "ebay_listing_ctr": "Needs roughly 6000 impressions per arm to detect a 50% lift at a 1% baseline (see .claude/skills/ab-testing/references/sample-size-guide.md). The WHOLE STORE does about 4400 impressions a month, so a 9/9 listing split gives about 2200 per arm. Underpowered by a factor of three BEFORE any allowance for the arms being different products.",
-    "ebay_conversion": "One sale in twelve months. No test of anything conversion-related is readable at this volume.",
-    "niche_selection": "A lane cannot be A/B tested, because the store cannot drive traffic into a lane to measure it. Lane questions are answered by MEASUREMENT (lane_screen.py, sold_scout.py, Terapeak) not by experiment, and the price gate is decided by arithmetic."
+ "_note": "PRE-REGISTERED EXPERIMENTS. Every entry names its hypothesis, its arms, its ONE variable, its primary metric and the date it gets read BEFORE any data arrives. WHY THE DISCIPLINE: the promoted-bid A/B (product data/promoted_bid_ab.json) was read 24 days late and its verdict had to be INCONCLUSIVE, because a 5-listing split at 2 to 7 impressions per listing per day swings 50% week to week. Nothing in the record says what would have counted as a win, so nothing could be concluded from it afterwards. A test whose success condition is written down afterwards is not a test. THIS FILE IS THE ONE THAT WRITES THE CONDITION DOWN FIRST. Read by _read_experiments.py.",
+ "_power_rule": "A test is only registered here if the surface has PER-ITEM metrics. eBay has no per-image metrics at all, so no eBay design test can be registered, at any sample size. That is a capability limit, not a traffic limit, and it does not improve with volume.",
+ "experiments": [
+  {
+   "id": "pin-layout-2026-09",
+   "status": "CLOSED",
+   "outcome": "CLOSED UNREAD by the owner, 2026-09-29 (docs/owner-decisions.md FOURTEENTH amendment). It could not start: its listings are kits, held from new pins while the kit freeze runs (to 2026-11-15), or ended (docs/brand-testing.md). The account's pins had 21 impressions from 2026-09-26 to 2026-09-29. No winner is named.",
+   "surface": "pinterest",
+   "registeredOn": "2026-09-19",
+   "readAfter": "2026-10-17",
+   "question": "Which of the eight pin layouts earns the most SAVES per impression?",
+   "hypothesis": "Because pin layouts differ in how much they explain before the click, we believe the layouts that state a PRICE will out-save the ones that do not, for cold feed traffic. We will know this is true when the priced styles beat the unpriced ones on saves per impression.",
+   "one_variable": "LAYOUT ONLY. Hook, price, product, board, palette and destination are identical across all eight for a given listing.",
+   "arms": [
+    "P3a",
+    "P3b",
+    "P3c",
+    "P3d",
+    "P8a",
+    "P8b",
+    "P8c",
+    "P8d"
+   ],
+   "arm_families": {
+    "P3": "no bands at all, hierarchy from type and rules",
+    "P8": "coloured head and foot bands"
+   },
+   "controls": [
+    "P3a",
+    "P8a"
+   ],
+   "primary_metric": "saves per impression",
+   "secondary_metrics": [
+    "outbound clicks per impression",
+    "impressions"
+   ],
+   "guardrail": "outbound clicks per pin must not fall below the pre-test rate",
+   "per_listing_design": "Every style is posted for every listing in the set, so the comparison is WITHIN a listing. Between-listing traffic differences therefore cannot produce a false winner.",
+   "listing_set": [
+    "pro-dive-kit",
+    "snorkel-care-kit",
+    "kids-snorkel-set",
+    "beach-dry-set-v4",
+    "cruise-kit",
+    "kayak-seat-kit"
+   ],
+   "read_note": "DIRECTIONAL ONLY. At this account's traffic an eight-arm test cannot reach significance on any realistic effect size. See docs/brand-testing.md section 2 for the arithmetic. Treat the result as a tie-breaker between designs that are already close, never as proof. ADDED 2026-09-26 (owner, docs/owner-decisions.md SEVENTH amendment): under 500 total impressions at the read is a verdict about the PINS (hooks, images, volume), not about Pinterest, which is treated as working; extend, and fix the pins before any new channel.",
+   "kill_condition": "If total impressions across the set are under 500 at the read date, report NOT ENOUGH EXPOSURE and extend rather than naming a winner. A winner chosen on 40 impressions is noise wearing a result's clothes.",
+   "results": null
   },
-
-  "the_rule": {
-    "_note": "What to do INSTEAD when a question is not testable. This is the part that stops untestable questions being answered by opinion.",
-    "1_measure_dont_test": "If a question is about a MARKET, measure the market. lane_screen.py reads the active side, sold_scout.py and Terapeak read the sold side. Neither is an experiment and neither needs one.",
-    "2_arithmetic_not_opinion": "If a question is about MARGIN or COST, compute it. verify.py and list.fees_model() answer those exactly. No test can beat arithmetic.",
-    "3_pick_by_eye_and_revisit": "If a question is about TASTE, look at the options side by side and pick, then write down what was picked and why so it is not re-argued. Every design decision in this brand system was made this way.",
-    "4_test_only_where_metrics_exist": "Test only where the surface reports PER-ITEM metrics. Today that is Pinterest and nothing else.",
-    "5_write_the_condition_first": "Any test that does run gets its hypothesis, arms, primary metric and read date recorded here BEFORE the data arrives.",
-    "6_one_variable": "A test changes ONE thing. The promoted-bid A/B is the cautionary case in the other direction: its arms were selected on a fee model that was then found to be wrong, so the test measured a bid change on a margin basis that had moved underneath it."
+  {
+   "id": "pin-photo-2026-09",
+   "status": "CLOSED",
+   "outcome": "CLOSED UNREAD by the owner, 2026-09-29 (docs/owner-decisions.md FOURTEENTH amendment): no pins by hand, so posting waits for Standard access. 3 of its 10 pins were posted by hand, all on 2026-09-27. Its read needs 1,000 impressions and 20 outbound clicks; the account's pins had 21 impressions from 2026-09-26 to 2026-09-29. No winner is named.",
+   "surface": "pinterest",
+   "registeredOn": "2026-09-27",
+   "readAfter": null,
+   "readRule": "28 days after the LAST of the ten test pins posts, so every pin has had at least 28 days. Posting waits on Pinterest Standard access (calendar: pinterest-standard-access-check). Set readAfter to that date the day the tenth pin posts.",
+   "question": "Does a photo of the product IN USE earn more outbound clicks per impression than a PLAIN product photo?",
+   "hypothesis": "Because an in-use photo shows the problem the product solves, we believe it will out-click a plain product photo for cold feed traffic. We will know this is true when the in-use arm (PHB) beats the plain arm (PHA) on pooled outbound clicks per impression, by the win rule below.",
+   "one_variable": "THE PHOTO ONLY. Both arms of a listing share the frame (gold head, deep foot), the hook from marketing_pins.COPY, the price, the shipping line, the footnote, the board and the destination. Composed by compose_pin_photo_test.py.",
+   "arms": [
+    "PHA",
+    "PHB"
+   ],
+   "arm_meaning": {
+    "PHA": "plain product photo",
+    "PHB": "the product in use"
+   },
+   "controls": [
+    "PHA"
+   ],
+   "listing_set": [
+    "remote-organizer-4",
+    "mop-holder-6",
+    "car_seat_gap_filler_2pc_black",
+    "manicure_set_18pc_green",
+    "knife_sharpener_4stage_red"
+   ],
+   "excluded": {
+    "curtain-lights-100": "no plain photo exists: every supplier frame is a lit room",
+    "fuse-kit-300": "no in-use photo on record",
+    "door_draft_stopper_36in_black": "in-use frames show grey or brown stoppers only, one implying water and insect claims the record does not carry"
+   },
+   "posting_order": "marketing_pins_post.PHOTO_TEST: the arms alternate, so at 2 to 3 pins a day neither arm gets the earlier days.",
+   "primary_metric": "outbound clicks per impression, pooled across the five listings, per arm",
+   "secondary_metrics": [
+    "saves per impression",
+    "impressions",
+    "listings where PHB beats PHA on outbound clicks per impression (of 5)"
+   ],
+   "win_rule": "An arm wins only if its pooled outbound clicks per impression is at least 1.5 times the other arm's AND it wins on at least 4 of the 5 listings. Otherwise report NO CLEAR DIFFERENCE and keep using whichever photo exists for a product.",
+   "kill_condition": "Under 1,000 impressions or under 20 outbound clicks in total at the read: report NOT ENOUGH EXPOSURE and extend 28 days, naming no winner. Under 500 impressions is also the goal 6 verdict on the pins themselves (charter).",
+   "read_note": "DIRECTIONAL ONLY. At a 1% click rate, telling a 50% lift apart needs about 6,000 impressions per arm (docs/brand-testing.md section 2). The win rule guards against noise; it does not make the result proof. Pooling is what makes it readable at all: five listings feed one answer.",
+   "results": null
+  },
+  {
+   "id": "palette-2026-09",
+   "status": "CLOSED_BY_EYE",
+   "surface": "pinterest",
+   "registeredOn": null,
+   "readAfter": null,
+   "question": "Which palette should the store use?",
+   "outcome": "Sea glass (palette C) chosen 2026-09-19 from six colour directions, by eye, on brand_directions.py C_colour.png. NOT tested.",
+   "why_not_tested": "The owner saw the six side by side and picked. Running a test would have cost six weeks to answer a question that a single look settled, and the answer would have been weaker evidence than the look, because a palette preference at this traffic is not measurable. Both earlier palettes stay implemented in brand.py, so a future swap is one constant.",
+   "results": null
+  },
+  {
+   "id": "meta-time-of-day-2026-09",
+   "status": "CLOSED",
+   "outcome": "READ 2026-10-13 at 13:48 UTC (early, at the owner's request): NOT ENOUGH EXPOSURE, no winner. 9 clicks can be tied to the test posts (0 Facebook link clicks; 9 Instagram bio taps: post 2 curtain lights 7, post 13 balaclava 2), under the kill condition's 10 (account-wide bio taps 2026-09-29 to 2026-10-02: 11). By the time each post actually went out, Instagram: morning 0 taps in 58 views, afternoon 2 in 61, evening 7 in 88; Facebook 0 link clicks in every arm. Across all posts to 2026-10-13, the 01:00 UTC posts drew 13 of the 15 taps Meta ties to a post: a lead only, the products differ. The rule's next step: swap the arms in the next batch.",
+   "surface": "facebook and instagram",
+   "registeredOn": "2026-09-28",
+   "readAfter": "2026-10-13",
+   "readRule": "MOVED 2026-10-10 (owner \"Yes all\"): read on 2026-10-13, the end of goal 7's 14 measuring days (calendar meta-day-14-targets), not 2026-10-19. The week 2 posts were dropped before any went out (ended_early), so the test is the posts of 2026-09-29 to 2026-10-02, 10 to 14 days old at the read. Was: 14 days after the last week 1 post (2026-10-05), the end of goal 7's measuring period.",
+   "week2_note": "Posts 18 to 31 (2026-10-05 to 2026-10-09, written 2026-10-02 after the owner's yes to keep posting at 3 a day) repeat 11 week 1 products with the arms rotated (morning to afternoon, afternoon to evening, evening to morning) plus 3 new products, so product and time are less mixed. Read them with week 1 on 2026-10-19 and say which week each click came from.",
+   "stories_note": "From the day Guy starts (owner yes 2026-10-02; expected 2026-10-03, not confirmed) Guy shares each new Instagram post to a Story with a link sticker to its own eBay item. Posts from then get extra exposure, and the 01:00 UTC (04:00 Israel) evening posts are shared hours later than the others, so the evening arm gets less help from Stories. Story link taps are not in the click count. Read the arms with this caveat.",
+   "ended_early": "2026-10-02 (owner 'Yes to all'): the week 2 posts (18 to 35) were dropped before any went out: Instagram and Facebook now post only 9 home products, about 1 a day at 15:00 UTC, with our own photos. Read on 2026-10-19 with the 9 week 1 posts made 2026-09-29 to 2026-10-02 only; with 11 clicks in all, expect NOT ENOUGH EXPOSURE.",
+   "question": "Which posting time earns more clicks through to eBay per view: 11am, 4pm or 9pm Eastern?",
+   "one_variable": "THE POSTING TIME ONLY. Every post is one product photo and one caption to both accounts; each product is posted once, alternating morning and evening, with an afternoon slot added 2026-09-29 (owner: 3 a day starting now) (product data/meta_batch.json, batch meta-2026-09-29).",
+   "arms": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "arm_meaning": {
+    "morning": "15:00 UTC, 11am Eastern, 8am Pacific",
+    "afternoon": "20:00 UTC, 4pm Eastern, 1pm Pacific (5 posts, 2026-09-29 to 2026-10-03)",
+    "evening": "01:00 UTC, 9pm Eastern, 6pm Pacific"
+   },
+   "primary_metric": "clicks through to eBay per view, pooled per arm, Facebook and Instagram read separately",
+   "win_rule": "An arm wins only if its pooled clicks per view is at least 1.5 times each other arm's. Each product is in one arm only, so product and time are mixed: a win is a lead to repeat with the arms swapped, not a finding.",
+   "kill_condition": "Under 10 clicks in total at the read: report NOT ENOUGH EXPOSURE, name no winner, and swap the arms in the next batch.",
+   "listing_set": [
+    "remote-organizer-4",
+    "curtain-lights-100",
+    "knife_sharpener_4stage_red",
+    "manicure_set_18pc_green",
+    "car_seat_gap_filler_2pc_black",
+    "mop-holder-6",
+    "nail_liner_brush_5pc_pink",
+    "fuse-kit-300",
+    "door_draft_stopper_36in_black",
+    "windshield_wand_4pad_blue",
+    "tool_roll_14pocket_black",
+    "bike_mirror_2pack_black",
+    "balaclava-hood-black",
+    "black-cat-head-figurine",
+    "car-circuit-relay-tester-black",
+    "emotional-support-turtle",
+    "heatless-curl-headband-coffee"
+   ]
+  },
+  {
+   "id": "meta-card-vs-full-reel-2026-10",
+   "status": "CLOSED",
+   "outcome": "READ 2026-10-13 at 13:46 UTC (early, at the owner's request; post 44 was 70.64 hours old): FULL_REEL LEADS, median Instagram reach 34.5 (post 43: 48, post 44: 21) against 6.5 (post 36: 7, post 37: 6), 5.3077 times. A lead, not a finding: 2 posts per arm, different products. Saves and shares 0 on all four; a Reel carries no link, so its clicks cannot be read. Re-checked 2026-10-13 at 15:13 UTC, post 44 past 72 hours: reach 21, average watch 4,518 ms, unchanged; both Reel verdicts stand (5.3077 times here; the photo showcase still fails, bars 36 and 3,057 ms).",
+   "surface": "facebook and instagram",
+   "registeredOn": "2026-10-02",
+   "readAfter": "2026-10-13",
+   "readRule": "MOVED 2026-10-10 (owner \"Yes all\"): read on 2026-10-13 after 15:08 UTC, not 2026-10-25. Both arms were complete on 2026-10-10: posts 38 to 42 were dropped for carousels from 2026-10-04 (product data/meta_batch.json), so the card arm is posts 36 and 37 and the Reel arm posts 43 and 44, and the last of them (post 44, 2026-10-10 15:08 UTC) reaches 72 hours at 2026-10-13 15:08 UTC. Meta reports reach to date, not at 72 hours, so at the read the Reels have had 3 to 5 days and the card posts 9 to 10: that gap can only make the Reels look weaker, so a Reel win stands and a narrow Reel loss may be the gap. Was: 14 days after the last post of the first home-only round (2026-10-11).",
+   "seen_before_move": "Claude read the Reels' Instagram reach and average watch time on 2026-10-10, for another question (docs/instagram-saves.md row 18), before the read date moved; the card posts' numbers were not read. The new date follows the test's own 72-hour rule, not those numbers.",
+   "question": "On the home products, does a full-screen Reel reach more people per post than a photo post of our own explainer card?",
+   "why": "Owner, 2026-10-02, 'Yes to all'. Week 1 read the same day: the framed mop Reel reached 24 Instagram accounts in 44 hours, photo posts of the same age or older 8 to 11; 1 share and 2 saves in 9 posts.",
+   "one_variable": "THE FORMAT ONLY: a photo post of the listing's own explainer card (posts 36 to 42) against a full-screen Reel (compose_video.py mop_grey_full, closet_black_full, queued once the owner has watched them). Same 9 home products, same time (15:00 UTC), same caption style.",
+   "arms": [
+    "card",
+    "full_reel"
+   ],
+   "primary_metric": "Instagram reach per post at 72 hours (Meta's per-post 'reach')",
+   "secondary_metrics": [
+    "Instagram views, shares and saves per post",
+    "Reel average watch time against its length",
+    "Facebook views per post",
+    "Instagram bio taps per day, account-wide, read beside the posts made that day"
+   ],
+   "win_rule": "An arm wins only if its median reach per post is at least 1.5 times the other's. 7 card posts against at most 2 Reels, and the Reels are different products: a win is a lead, not a finding.",
+   "kill_condition": "Fewer than 2 Reels posted by 2026-10-11: report NOT ENOUGH REELS and name no winner.",
+   "results": {
+    "readOn": "2026-10-13T13:46Z",
+    "card": {
+     "36": {
+      "ig_reach": 7,
+      "ig_views": 16,
+      "fb_views": 2
+     },
+     "37": {
+      "ig_reach": 6,
+      "ig_views": 12,
+      "fb_views": 6
+     }
+    },
+    "full_reel": {
+     "43": {
+      "ig_reach": 48,
+      "ig_views": 47,
+      "ig_avg_watch_ms": 4076,
+      "length_s": 22.8
+     },
+     "44": {
+      "ig_reach": 21,
+      "ig_views": 32,
+      "ig_avg_watch_ms": 4518,
+      "length_s": 20
+     }
+    },
+    "median_reach": {
+     "card": 6.5,
+     "full_reel": 34.5
+    },
+    "ratio": 5.3077
+   }
+  },
+  {
+   "id": "ebay-ad-rate-new-singles-2026-09",
+   "status": "CLOSED",
+   "outcome": "READ 2026-10-13: 12% WINS by the win rule, 2.9401 times (search impressions per listing-day: 12% arm 381 over 59 = 6.4576, 2% arm 123 over 56 = 2.1964). Two independent reads agreed. Sales 0 in both arms; views 7 against 4. A lead, not a finding: window-cleaner-magnetic-blue holds 236 of the 381 (without it 1.4046, no win); the four bracelets read 1.125 against 1.1875 (0.9474); eBay's all-pages TOTAL_IMPRESSION_TOTAL reads 12% at 23.1525 against 26.7143 a day (0.8667); 408 of the 924 possible 6/6 splits of the same 12 listings reach 1.5. Owner \"go 12%\", 2026-10-13, after seeing these caveats: charter new_product_default_ad 0.02 to 0.12, and scout.card_ad sends a card at 2% where 12% misses the $1.00 floor (decision 2 of 2026-10-12).",
+   "surface": "ebay",
+   "registeredOn": "2026-09-29",
+   "readAfter": "2026-10-13",
+   "readRule": "MOVED AGAIN 2026-10-10 (owner \"Yes all\"): read on 2026-10-13, not 2026-10-18, so that if 12% wins the other new listings can move to it five days sooner (goal 3). Each listing is read over the days it has been live by then: 8 to 12 days by the age in product data/lifecycle_status.json (read 2026-10-10), not 14. The arms went live on nearly the same days (ages on 2026-10-10: 12% arm 9, 9, 7, 6, 5, 5; 2% arm 9, 7, 7, 6, 5, 5), so fewer days make the read less certain without tilting it. The win rule is unchanged. Before that: MOVED 2026-10-04 (owner \"Yes 1 and 2\"): read on 2026-10-18, not 2026-11-04, because a 2026-11-04 read is too late to help goal 3 (20 sales by 2026-11-15). Each listing is read over the days it has been live, up to its first 14 (cards proposed 2026-09-30 to 2026-10-06). The win rule is unchanged. If 12% wins, Claude shows the owner the exact list of new and non-kit live listings that would move to 12% (each still at or over the $1.00 worst-case floor) and moves them after that yes. Was: 28 days after the last in-test listing goes live, read 2026-11-04.",
+   "seen_before_move": "Looking up the listings' ages on 2026-10-10, Claude saw one in-test listing's 28-day numbers (window-cleaner-magnetic-blue, 12% arm: 223 impressions, 3 views); no arm totals were read. The new date matches the three Facebook and Instagram reads, not that number.",
+   "question": "Does a 12% promoted-listing ad, set at publish, get a new single product shown in search more often than a 2% ad?",
+   "why": "Owner, 2026-09-29, 'yes, test ads on tomorrow's cards'. The bottleneck read that day: 1,451 impressions and 49 page views across 29 listings in 28 days, 0 sales. Against it: the 12% vs 25% kit test showed no clear lift (+16.7%, z=+1.60), and the 13 new singles at mostly 2% drew 10.54 impressions per listing-day against 2.58 for the 16 kits at 12%.",
+   "one_variable": "THE AD RATE ONLY, set when the listing is published and never changed inside its first 28 days. Only products whose worst-case profit at 12% is $1.00 or more are in the test; in-test cards alternate 12%, 2%, 12% in the order proposed (docs/feedback-batch.md step 3).",
+   "arms": [
+    "ad12",
+    "ad2"
+   ],
+   "primary_metric": "impressions per listing-day over each listing's first 28 days, pooled per arm",
+   "secondary_metrics": [
+    "page views per listing-day",
+    "sales"
+   ],
+   "win_rule": "12% wins only if its pooled impressions per listing-day is at least 1.5 times the 2% arm's. Products differ between arms, so a win is a lead, not a finding.",
+   "kill_condition": "Fewer than 3 listings in either arm by 2026-10-06: report NOT ENOUGH LISTINGS and name no winner.",
+   "listing_set": [
+    {
+     "key": "window-cleaner-magnetic-blue",
+     "arm": "ad12",
+     "itemId": "158368606307"
+    },
+    {
+     "key": "closet-hanger-5tier-black",
+     "arm": "ad2",
+     "itemId": "158368615328"
+    },
+    {
+     "key": "pants-hanger-multilayer-white",
+     "arm": "ad12",
+     "itemId": "158368670254"
+    },
+    {
+     "key": "peacock-figurine-metal",
+     "arm": "ad2",
+     "itemId": "960003223263"
+    },
+    {
+     "key": "parrot-eggs-5pc-white",
+     "arm": "ad12",
+     "itemId": "960003421015"
+    },
+    {
+     "key": "solar-eye-car-light-red",
+     "arm": "ad2",
+     "itemId": "960004471801"
+    },
+    {
+     "key": "steering-wheel-cover-38cm-grey",
+     "arm": "ad12",
+     "itemId": "960007583822"
+    },
+    {
+     "key": "el-wire-3m-7-colors",
+     "arm": "ad2",
+     "itemId": "960009429264"
+    },
+    {
+     "key": "heart-bracelet-braided-red",
+     "arm": "ad12",
+     "itemId": "960011480439"
+    },
+    {
+     "key": "stone-bead-bracelet-multicolor",
+     "arm": "ad2",
+     "itemId": "960011518873"
+    },
+    {
+     "key": "leather-bracelet-tiger-eye-2stone",
+     "arm": "ad12",
+     "itemId": "960011522479"
+    },
+    {
+     "key": "leather-bracelet-braided-black-21cm",
+     "arm": "ad2",
+     "itemId": "960011525302"
+    }
+   ],
+   "listing_set_note": "Filled 2026-10-02 from the cards (tickets.jsonl) and each product's worst-case net at 12% (charter.new_product_net), in the order proposed: 12, 2, 12, 2, 12. Out of the test, at 2%: window-squeegee-2in1-green ($0.72 at 12%) and the solar dragon card d8f513f0 (-$2.19 at 12%, not published). The 2% arm has 2 of the 3 the kill condition needs: the next in-test card proposed by 2026-10-06 goes at 2%. 2026-10-02, second round: solar-eye-car-light-red (card 9aed4ea6, $2.34 worst case at 12%, so in the test) went live at 2%, the third in the 2% arm; both arms now have 3. 2026-10-03: steering-wheel-cover-38cm-grey (card 3e28849c, $9.07 worst case at 12%) went live at 12%, the fourth in the 12% arm; it sits in 74723 Collectibles > Automobilia, not the comps' eBay Motors category 180120, which eBay refused from this tool (owner \"Yes 1\"), so its impressions are not comparable like for like. Later 2026-10-03: shoe-boxes-12pk-black (card 6e326999, -$4.08 worst case at 12%) went live at 2%, out of the test; el-wire-3m-blue-battery (card 6362dda3, $1.63 worst case at 12%, so in the test) went live at 2%, the fourth in the 2% arm, in 116022 String Lights, Fairy Lights. The same night it was replaced by el-wire-3m-7-colors (card 883c4642, owner \"yes\", the same wire in 7 colours at the same $12.99 and 2%, $1.48 worst case at 12% for pink): 960009205239 ended after about 2 hours with no sales, and 960009429264 takes its place in the 2% arm. Strict alternation would have put a new in-test card at 12%; the owner was shown that and chose 2% to keep the arms at 4 and 4. 2026-10-04 (owner \"Yes 1 to 5\"), in the order proposed, alternating from 12%: heart-bracelet-braided-red (card 9dfeecff, $1.38 worst case at 12%) at 12%, stone-bead-bracelet-multicolor (d6c12c1a, $1.40) at 2%, leather-bracelet-tiger-eye-2stone (c4f49ba5, $2.05) at 12%, leather-bracelet-braided-black-21cm (f7a401fe, $1.06) at 2%. Out of the test at 2%: stone-bead-bracelet-purple-braided (7ae73f86, $0.12 worst case at 12%). Arms now 6 and 6. All four sit in 261987 or 261999 jewelry categories, unlike the earlier home and car items, so they compare with each other better than with the rest.",
+   "results": {
+    "readOn": "2026-10-13",
+    "metric": "LISTING_IMPRESSION_TOTAL (search results page plus store; store was 0) per listing-day, complete US Pacific days after the go-live day through 2026-10-12, live dates from eBay StartTime",
+    "ad12": {
+     "listings": 6,
+     "listing_days": 59,
+     "impressions": 381,
+     "imp_per_listing_day": 6.4576,
+     "views": 7,
+     "views_per_listing_day": 0.1186,
+     "sales": 0
+    },
+    "ad2": {
+     "listings": 6,
+     "listing_days": 56,
+     "impressions": 123,
+     "imp_per_listing_day": 2.1964,
+     "views": 4,
+     "views_per_listing_day": 0.0714,
+     "sales": 0
+    },
+    "ratio": 2.9401,
+    "rows": [
+     {
+      "key": "window-cleaner-magnetic-blue",
+      "arm": "ad12",
+      "itemId": "158368606307",
+      "days_counted": 12,
+      "impressions": 236,
+      "views": 3,
+      "sales": 0
+     },
+     {
+      "key": "closet-hanger-5tier-black",
+      "arm": "ad2",
+      "itemId": "158368615328",
+      "days_counted": 12,
+      "impressions": 10,
+      "views": 1,
+      "sales": 0
+     },
+     {
+      "key": "pants-hanger-multilayer-white",
+      "arm": "ad12",
+      "itemId": "158368670254",
+      "days_counted": 12,
+      "impressions": 9,
+      "views": 0,
+      "sales": 0
+     },
+     {
+      "key": "peacock-figurine-metal",
+      "arm": "ad2",
+      "itemId": "960003223263",
+      "days_counted": 10,
+      "impressions": 61,
+      "views": 0,
+      "sales": 0
+     },
+     {
+      "key": "parrot-eggs-5pc-white",
+      "arm": "ad12",
+      "itemId": "960003421015",
+      "days_counted": 10,
+      "impressions": 49,
+      "views": 1,
+      "sales": 0
+     },
+     {
+      "key": "solar-eye-car-light-red",
+      "arm": "ad2",
+      "itemId": "960004471801",
+      "days_counted": 9,
+      "impressions": 20,
+      "views": 0,
+      "sales": 0
+     },
+     {
+      "key": "steering-wheel-cover-38cm-grey",
+      "arm": "ad12",
+      "itemId": "960007583822",
+      "days_counted": 9,
+      "impressions": 69,
+      "views": 3,
+      "sales": 0
+     },
+     {
+      "key": "el-wire-3m-7-colors",
+      "arm": "ad2",
+      "itemId": "960009429264",
+      "days_counted": 9,
+      "impressions": 13,
+      "views": 2,
+      "sales": 0
+     },
+     {
+      "key": "heart-bracelet-braided-red",
+      "arm": "ad12",
+      "itemId": "960011480439",
+      "days_counted": 8,
+      "impressions": 8,
+      "views": 0,
+      "sales": 0
+     },
+     {
+      "key": "stone-bead-bracelet-multicolor",
+      "arm": "ad2",
+      "itemId": "960011518873",
+      "days_counted": 8,
+      "impressions": 6,
+      "views": 1,
+      "sales": 0
+     },
+     {
+      "key": "leather-bracelet-tiger-eye-2stone",
+      "arm": "ad12",
+      "itemId": "960011522479",
+      "days_counted": 8,
+      "impressions": 10,
+      "views": 0,
+      "sales": 0
+     },
+     {
+      "key": "leather-bracelet-braided-black-21cm",
+      "arm": "ad2",
+      "itemId": "960011525302",
+      "days_counted": 8,
+      "impressions": 13,
+      "views": 0,
+      "sales": 0
+     }
+    ],
+    "variants": {
+     "with go-live day": "6.5692 against 2.7143, ratio 2.4202",
+     "exact hours live": "6.6773 against 2.8283, ratio 2.3609",
+     "all-pages TOTAL_IMPRESSION_TOTAL": "23.1525 against 26.7143, ratio 0.8667",
+     "without window-cleaner-magnetic-blue": "3.0851 against 2.1964, ratio 1.4046"
+    }
+   }
+  },
+  {
+   "id": "meta-photo-showcase-reel-2026-10",
+   "status": "CLOSED",
+   "outcome": "READ 2026-10-13 at 13:50 UTC (early, at the owner's request; post 44 was 70.70 hours old): DOES NOT PASS. Post 61 reached 21 Instagram accounts against a bar of 36 (0.75 times the footage Reels' median of 48; it is 0.4375 times), and held viewers 2,141 ms on average against a bar of 3,057 ms (0.75 times the median 4,076 ms; it is 0.525 times). Both are below. The 2026-10-01 rule (no photo showcase videos) stands.",
+   "surface": "facebook and instagram",
+   "registeredOn": "2026-10-07",
+   "readAfter": "2026-10-13",
+   "readRule": "MOVED 2026-10-10 (owner \"Yes all\"): read on 2026-10-13 after 15:08 UTC, one day later than 2026-10-12, because the third footage Reel (post 44, posted 2026-10-10 15:08 UTC) reaches its 72 hours only then; a 2026-10-12 read would set the showcase beside a footage Reel short of 72 hours, which favours the showcase. Meta reports reach to date, so at the read post 61 is 4 days 19 hours old and the footage Reels 3 days to 6 days 14 hours. Was: 72 hours after post 61 (2026-10-08 20:00 UTC), read beside the footage Reels' 72-hour numbers.",
+   "seen_before_move": "Claude read post 61's and the footage Reels' Instagram reach and average watch time on 2026-10-10, for another question (docs/instagram-saves.md row 18), before the read date moved. The new date follows the test's own 72-hour rule, not those numbers.",
+   "question": "Does a Reel built from still product photos (a photo showcase) reach and hold viewers as well as a full-screen Reel cut from real footage?",
+   "why": "Owner, 2026-10-07: rejected the cap carrier Reel as a photo showcase (the 2026-10-01 rule bans them), then asked to post it 'as a test for wether a photo showcase video performs well'. If it does, products with no usable clip could get a Reel.",
+   "one_variable": "THE FOOTAGE ONLY: cap_black_full (still shot of the case plus the supplier's size drawing, 14.8 s, same mascot end card and word style) against the full-screen Reels from moving footage (bag_yellow_full post 58, mop_grey_full post 43, closet_black_full post 44). Different products and post times, so not a clean split.",
+   "arms": [
+    "photo_showcase_reel",
+    "footage_reel"
+   ],
+   "primary_metric": "Instagram reach per post at 72 hours (Meta's per-post 'reach')",
+   "secondary_metrics": [
+    "Instagram views per post and average watch time against the Reel's length",
+    "Facebook views per post",
+    "clicks through to the eBay listing"
+   ],
+   "win_rule": "The photo showcase passes only if its 72-hour reach and average watch time are both at least 0.75 times the footage Reels' median. One post against three: a pass is a lead to try once more, not a rule change.",
+   "kill_condition": "Post 61 not out by 2026-10-09: report NOT POSTED and name no result.",
+   "also": "The eBay copy (cap_black, videoId 15b7c4881a10a45b31978ee1ffffb282) is attached to listing 960029050979 the same day; its effect on one listing cannot be read apart from the listing's own age, so it is not an arm.",
+   "results": {
+    "readOn": "2026-10-13T13:50Z",
+    "photo_showcase_reel": {
+     "61": {
+      "ig_reach": 21,
+      "ig_views": 29,
+      "ig_avg_watch_ms": 2141,
+      "length_s": 14.8
+     }
+    },
+    "footage_reel": {
+     "58": {
+      "ig_reach": 80,
+      "ig_views": 82,
+      "ig_avg_watch_ms": 4071,
+      "length_s": 20
+     },
+     "43": {
+      "ig_reach": 48,
+      "ig_views": 47,
+      "ig_avg_watch_ms": 4076,
+      "length_s": 22.8
+     },
+     "44": {
+      "ig_reach": 21,
+      "ig_views": 32,
+      "ig_avg_watch_ms": 4518,
+      "length_s": 20
+     }
+    },
+    "bars": {
+     "reach": 36,
+     "avg_watch_ms": 3057
+    },
+    "verdict": "DOES NOT PASS"
+   }
+  },
+  {
+   "id": "t1-five-a-day-2026-10",
+   "status": "REGISTERED",
+   "surface": "ebay",
+   "registeredOn": "2026-10-12",
+   "type": "dated measurement (no comparison group; several things change at once)",
+   "readAfter": "2026-11-10",
+   "readRule": "Early check 2026-10-31 on the singles published 2026-10-14 to 2026-10-17 (14 days or more live). Full read 2026-11-10, when the last cards have been live 14 days. Showings (eBay impressions) per listing-day over each listing's days live, pooled, from lifecycle.py's live read. A listing-day is one listing live one day, at most 28 each.",
+   "question": "Do up to 5 new single listings a day, every day, bring their own showings, without taking them from the older listings?",
+   "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's volume-negates-luck idea, applied: nobody can tell in advance which listing eBay will show 77.0 times a day, as it did the balaclava. In the 28 days to 2026-10-11 the 51 singles were shown 3,050 times, 254 views, 2 sales; 57 cards went out 2026-09-25 to 2026-10-12, 3.167 a day against the cap of 5.",
+   "change": "No rule changes: the cap of 5 cards a day and the rerun-until-5 rule already exist (docs/feedback-batch.md). No day is skipped; the search runs again for missing cards while eBay reads remain; the owner answers each day's cards the same day. The $1.00 floor, photo checks and delivery rule are unchanged. New product files carry 2 units (decision 4).",
+   "one_variable": "NOT one variable. The ad rule (decided on the 2026-10-13 read), 2 units, the season, T2's product mix and Facebook and Instagram posts change at the same time, so T1 cannot separate the effect of more listings. The read says so.",
+   "primary_metric": "showings per listing-day of every new single published 2026-10-14 to 2026-10-27 (up to 70, no kits), pooled",
+   "secondary_metrics": [
+    "showings per listing-day of the 26 older singles in baseline.older26 (6.9842 on the 2026-10-12 saved read: 1,327 showings over 190 listing-days)",
+    "cards published per day (tickets.jsonl)",
+    "sales",
+    "Facebook and Instagram posts of T1 listings"
+   ],
+   "baseline": {
+    "newestUnsoldSingles": 5.719,
+    "older26": 6.9842,
+    "older26_keys": [
+     "ac-service-port-caps-brass-pair",
+     "balaclava-hood-black",
+     "black-cat-head-figurine",
+     "cap-carrier-case-black",
+     "car-plastic-restorer-100ml",
+     "christmas-table-runner-poinsettia-150cm",
+     "closet-hanger-5tier-black",
+     "cross-leather-bracelet-gold",
+     "curtain-lights-100",
+     "false-nail-tips-coffin-xxl-504pc",
+     "fan-blade-puller-kit",
+     "fryer-basket-steel-18cm",
+     "heated-steering-wheel-cover-12v-black",
+     "heatless-curl-headband-coffee",
+     "meatball-spoon-maker-steel",
+     "nail_liner_brush_5pc_pink",
+     "ocean-wave-projector-usb",
+     "pants-hanger-multilayer-white",
+     "remote-organizer-4",
+     "solar-dragon-garden-light-black",
+     "steam-hair-brush-3in1-beige",
+     "steering-wheel-cover-38cm-grey",
+     "toilet-flapper-vormax-kit",
+     "travel-underwear-bag-yellow",
+     "window-cleaner-magnetic-blue",
+     "window-squeegee-2in1-green"
+    ],
+    "source": "product data/lifecycle_status.json read 2026-10-12; older26 = singles live before 2026-10-14, not in T3, not sold, age over 0, solar-eye-car-light-red (ended 2026-10-12) left out"
+   },
+   "win_rule": "PASS only if all three: at least 42 new singles published 2026-10-14 to 2026-10-27; they average at least 5.0 showings per listing-day; the older 26 average at least 3.4921 (half of 6.9842). Then keep up to 5 a day to 2026-11-15 and bring the pace to the 2026-11-15 review. A pass is a lead, not proof.",
+   "kill_condition": "2026-10-31: singles published 2026-10-14 to 2026-10-17 under 2.8595 showings per listing-day (half of 5.719) -> the reruns stop, one search a day. 2026-11-10: the older 26 under 3.4921 -> Claude proposes one run a day. Fewer than 28 published by 2026-10-27 -> NOT ENOUGH LISTINGS. Room under eBay's $13,000 monthly selling limit under $568.20 -> publishing pauses until the owner decides.",
+   "listing_set": [],
+   "listing_set_note": "Filled from tickets.jsonl at the read: every NEW_LISTING card redeemed 2026-10-14 to 2026-10-27.",
+   "results": null
+  },
+  {
+   "id": "t2-sold-groups-first-2026-10",
+   "status": "REGISTERED",
+   "surface": "ebay",
+   "registeredOn": "2026-10-12",
+   "type": "dated measurement with a decision rule (brand_ab not_testable: markets are measured, not tested)",
+   "readAfter": "2026-11-10",
+   "readRule": "Read 2026-11-10 from lifecycle.py's live read: showings per listing-day over each listing's days live, pooled per group.",
+   "question": "Are new singles from the two groups that already sold (winter and novelty face masks, nail tools) shown more often than other new singles published on the same days?",
+   "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's starving crowd: both sales came from these groups (balaclava 77.0 showings a day, manicure set 17.33). Growing winter demand is assumed, not measured.",
+   "change": "Each morning before the normal run, Claude checks rows from these groups first, one at a time (python scout.py item <eBay id> --log), then fresh rows from python demand_scan.py --per-cat 100 36259 47945 260764 260772 (Winter Sports and three nail categories; 62175 Hats & Headwear is not in demand_scan.py's list). Passing cards join T1's daily 5. No card is a Halloween product or names Halloween (docs/feedback-batch.md: too late to start). A new product must differ from every live listing (dedupe.py).",
+   "one_variable": "THE PRODUCT GROUP ONLY, inside T1: same days, same ad rule. Products differ between groups, so a pass is a lead, not proof.",
+   "arms": [
+    "A: title names balaclava, ski mask, manicure, pedicure or nail (none naming Halloween)",
+    "B: every other new single published the same days"
+   ],
+   "arms_note": "Groups are decided by the title words at the read. funny-face-balaclava-grin, balaclava-hood-black and manicure_set_18pc_green are in neither group.",
+   "primary_metric": "showings per listing-day, pooled per group, new singles published 2026-10-14 to 2026-10-27",
+   "secondary_metrics": [
+    "views per showing",
+    "sales per group",
+    "passes per product checked per group (batch_log.md)",
+    "Facebook and Instagram posts of each group's listings"
+   ],
+   "win_rule": "Group A's pooled showings per listing-day at least 1.5 times Group B's, with at least 5 listings in Group A (the store's own 1.5 bar, as in ebay-ad-rate-new-singles-2026-09). Then Claude proposes checking these groups first every day from 2026-11-11, for one yes.",
+   "kill_condition": "Fewer than 5 Group A listings published by 2026-10-27 -> NOT ENOUGH LISTINGS, no winner (likely: 3 of 26 earlier such rows passed). If the batch's pass rate falls under 1 in 20 over 7 days (it read 25 of 238, 10.5%, 2026-10-06 to 2026-10-12), stop checking these groups first that day. The $1.00 floor and the photo check are never loosened to fill Group A.",
+   "listing_set": [],
+   "listing_set_note": "Filled at the read from T1's listings by title words.",
+   "results": null
+  },
+  {
+   "id": "t3-day28-fix-copy-twin-2026-10",
+   "_peacockFix_2026_10_24": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24 (idea 3): peacock-figurine-metal's first fix is the owner's cut $25.50 -> $19.99 on 2026-10-31 (card a2d369da, price_set.py), not scout.undercut's $0.50 under the twin, so it is not a price-half case; read it apart.",
+   "_adMoves_2026_10_24": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24 (idea 1): 2% ads move to 12% on listings that still net $1.00 at 12% worst case, 2 a day by ad_rate.py. In this test's listing set: peacock-figurine-metal and fishing-pliers-colors (2026-10-29), car_seat_gap_filler_2pc_black and emotional-support-turtle (2026-10-30), el-wire-3m-7-colors and mop-holder-6-colors (2026-10-31), tool_roll_14pocket_black and stone-bead-bracelet-multicolor (2026-11-01), leather-bracelet-braided-black-21cm (2026-11-02); in the photo comparison group: heatless-curl-headband-coffee (2026-11-02) and closet-hanger-5tier-black (2026-11-03). An ad change moves showings and views, this test's own metrics, so each of these is read apart from the pooled ratio (the journal holds each move's date, play PROMO/bid-up). The owner was told and may hold them until after 2026-11-15 instead.",
+   "status": "REGISTERED",
+   "surface": "ebay",
+   "registeredOn": "2026-10-12",
+   "readAfter": "2026-11-15",
+   "readRule": "Stop check 2026-11-05, final read 2026-11-15. Each half pooled: after-fix rate against the listing's own 28 days before (lifecycle.py saves the before numbers when the fix is recorded), compared with the same ratio for the photo-fix group over the same days.",
+   "question": "At a listing's first fix (day 28, no sale), does copying the identical listing that sells work better than the usual fix? Price half: $0.50 under the cheapest identical listing. Title half: the selling twin's search words.",
+   "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's value equation (next to the identical item our feedback is lower and delivery no faster, so price is the part we can move) and naming (on eBay a name only works as the phrase buyers type). Evidence so far is weak: cheaper new singles drew 0.526 views a day against 0.276 but were shown about equally (5.719 against 5.779), with photos and the search changed at the same time; the one measured title rewrite (a kit) went from 86 to 61 showings.",
+   "change": "Only at the listing's first fix, when lifecycle.py says FIX DUE, and only one change. Price half: scout.undercut from a fresh read of the identical listing; the new price must be below today's and net $1.00 or more worst case, else no price fix. Title half: the twin's search words, 80 characters at most, every word backed by our supplier record, no brand names, every honesty ban kept, no category change. PRICING and COPY are ask: one yes per listing, at most 3 price and title changes a day in all. The change is made by the owner in Seller Hub by default, then Claude updates the records and verify.py must read in sync; or by a tool that names that one listing, its dry run shown first. NEVER reprice_apply.py (the 2026-07-17 one-off: --commit would reprice the frozen pro-dive-kit). Then lifecycle.py fixed <key> offer|visibility.",
+   "one_variable": "ONE change per listing, at its first fix step. Listings, ages and season differ, so the photo-fix group is the comparison.",
+   "arms": [
+    "price half",
+    "title half",
+    "comparison: the 7 two-photo listings getting their planned photo fix on 2026-10-27 and 2026-10-28"
+   ],
+   "primary_metric": "price half: views per listing-day after the fix over the 28 days before, pooled; title half: showings per listing-day, the same way",
+   "secondary_metrics": [
+    "sales",
+    "Facebook and Instagram posts of T3 listings"
+   ],
+   "win_rule": "Each half on its own: pooled after-to-before ratio at least 1.5 and higher than the photo group's. The price half also passes with 2 or more sales by 2026-11-15. A pass is a lead, not proof; then that method is proposed for each later fix of its kind, one yes each.",
+   "kill_condition": "2026-11-05: a half whose pooled ratio is 1.0 or lower stops taking new listings, once the price half has 60 or more listing-days since its fixes or the title half 40. Fewer than 4 listings in a half by 2026-11-03 -> that half reports NOT ENOUGH LISTINGS. No fix is undone inside its 28-day step. A cut that would not lower the price or would leave under $1.00 worst-case net is never made.",
+   "listing_set": [
+    {
+     "key": "fuse-kit-300",
+     "half": "price",
+     "itemId": "158337861157",
+     "day28About": "2026-10-24"
+    },
+    {
+     "key": "knife_sharpener_4stage_red",
+     "half": "price",
+     "itemId": "158343684528",
+     "day28About": "2026-10-25"
+    },
+    {
+     "key": "tool_roll_14pocket_black",
+     "half": "price",
+     "itemId": "158348214966",
+     "day28About": "2026-10-26"
+    },
+    {
+     "key": "windshield_wand_4pad_blue",
+     "half": "price",
+     "itemId": "158348238944",
+     "day28About": "2026-10-26"
+    },
+    {
+     "key": "emotional-support-turtle",
+     "half": "price",
+     "itemId": "158360250116",
+     "day28About": "2026-10-28"
+    },
+    {
+     "key": "fishing-pliers-colors",
+     "half": "price",
+     "itemId": "158373481301",
+     "day28About": "2026-10-30"
+    },
+    {
+     "key": "peacock-figurine-metal",
+     "half": "price",
+     "itemId": "960003223263",
+     "day28About": "2026-10-31"
+    },
+    {
+     "key": "parrot-eggs-5pc-white",
+     "half": "price",
+     "itemId": "960003421015",
+     "day28About": "2026-10-31"
+    },
+    {
+     "key": "car_seat_gap_filler_2pc_black",
+     "half": "title",
+     "itemId": "158343217704",
+     "day28About": "2026-10-25"
+    },
+    {
+     "key": "door_draft_stopper_36in_black",
+     "half": "title",
+     "itemId": "158343288196",
+     "day28About": "2026-10-25"
+    },
+    {
+     "key": "bike_mirror_2pack_black",
+     "half": "title",
+     "itemId": "158349639998",
+     "day28About": "2026-10-26"
+    },
+    {
+     "key": "mop-holder-6-colors",
+     "half": "title",
+     "itemId": "158370028128",
+     "day28About": "2026-10-29"
+    },
+    {
+     "key": "el-wire-3m-7-colors",
+     "half": "title",
+     "itemId": "960009429264",
+     "day28About": "2026-11-01"
+    },
+    {
+     "key": "shoe-boxes-12pk-black",
+     "half": "title",
+     "itemId": "960007837634",
+     "day28About": "2026-11-01"
+    },
+    {
+     "key": "heart-bracelet-braided-red",
+     "half": "lifecycle decides",
+     "itemId": "960011480439",
+     "day28About": "2026-11-02 to 2026-11-03"
+    },
+    {
+     "key": "leather-bracelet-braided-black-21cm",
+     "half": "lifecycle decides",
+     "itemId": "960011525302",
+     "day28About": "2026-11-02 to 2026-11-03"
+    },
+    {
+     "key": "leather-bracelet-tiger-eye-2stone",
+     "half": "lifecycle decides",
+     "itemId": "960011522479",
+     "day28About": "2026-11-02 to 2026-11-03"
+    },
+    {
+     "key": "stone-bead-bracelet-multicolor",
+     "half": "lifecycle decides",
+     "itemId": "960011518873",
+     "day28About": "2026-11-02 to 2026-11-03"
+    },
+    {
+     "key": "stone-bead-bracelet-purple-braided",
+     "half": "lifecycle decides",
+     "itemId": "960011520781",
+     "day28About": "2026-11-02 to 2026-11-03"
+    }
+   ],
+   "listing_set_note": "Candidates on 2026-10-12 counts; a listing joins only if lifecycle.py names that kind of fix on the day (fewer than 100 showings = title, else price). Day-28 dates are approximate (2026-10-12 + 28 - age). The five bracelets join at day 28 (owner decision 3, 2026-10-12: their cuts are held). Left out: remote-organizer-4 and nail_liner_brush_5pc_pink ($0.50 leaves $0.63 and $0.70), steering-wheel-cover-38cm-grey (video due), curtain-lights-100 (already being fixed). Four price-half listings are on policy 426049561022, which ships to Canada (fuse-kit-300, fishing-pliers-colors, emotional-support-turtle, peacock-figurine-metal): each card flags that a cut could make a Canadian order net under $1.00 (calendar canada-test-read). No watcher offer on a T3 listing during its step.",
+   "results": null
+  },
+  {
+   "id": "t4-watcher-offers-2026-10",
+   "status": "REGISTERED",
+   "surface": "ebay",
+   "registeredOn": "2026-10-12",
+   "type": "dated measurement (no comparison group)",
+   "readAfter": "2026-11-15",
+   "readRule": "Offer 1 read on 2026-10-19. All offers read on 2026-11-15, counting offers sent up to 2026-11-08 so each has had 7 days. A sale of the offered listing within 7 days of its offer, read from the order, then product data/order_actuals.jsonl.",
+   "question": "Does a one-time offer to a single's watchers turn into a sale within 7 days, at least 1 time in 3?",
+   "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's core four: warm outreach. On eBay the only warm contact is an offer to a listing's watchers.",
+   "change": "When the watcher check flags a single (python watchers_prep.py --min-watchers 2), Claude shows the owner a card: the discount, the buyer's price and the worst-case net. Kits and multi-option listings do not qualify; the owner's brother's watch does not count. The detector caps a single at 5%, so 10% needs the owner's yes to that depth each time; shallower if any option would fall under the 6% offer floor or $1.00 worst-case net. The owner sends it by hand in Seller Hub, 'Send automated offer' unticked. GROWTH is ask; at most 1 a day (autonomy.py), shared with feedback requests.",
+   "one_variable": "the offer only; it changes no price, title or photo",
+   "primary_metric": "a sale of the offered listing within 7 days of its offer",
+   "secondary_metrics": [
+    "the price paid"
+   ],
+   "win_rule": "At least 1 sale for every 3 offers, each within 7 days of its offer. Then keep offering whenever the detector flags a single, one yes each, to the 2026-11-15 review.",
+   "kill_condition": "The first 3 offers bring 0 sales within 7 days -> stop offers until 2026-11-15. Fewer than 2 offers sent by 2026-11-08 -> NOT ENOUGH OFFERS, no result (the most likely outcome).",
+   "listing_set": [
+    {
+     "key": "funny-face-balaclava-grin",
+     "itemId": "960018509670",
+     "offer": "10% to 3 watchers, sent by the owner 2026-10-12, buyer price $16.20, worst-case net $2.56 at the 12% ad (was $3.81 at $18.00); journal notes 3b4fa9b13c02 and f44bfe668e5c",
+     "result": "Read 2026-10-20: no sale. 960018509670 had no order between 2026-10-12 and 2026-10-19 (order_actuals.jsonl and order_guard.py's live order read: its only order is 12-15259-30044 of 2026-10-07, before the offer). Offer 1 of 3: 0 sales within 7 days. Kill rule not met yet (it needs 3 offers)."
+    }
+   ],
+   "listing_set_note": "Later offers are added as they are sent.",
+   "results": null
+  },
+  {
+   "id": "meta-named-buyer-2026-10",
+   "status": "OPEN",
+   "surface": "facebook and instagram",
+   "registeredOn": "2026-10-18",
+   "readAfter": "2026-10-29",
+   "readRule": "Read on 2026-10-29 after 20:05 UTC, when the last test carousel (the 2026-10-25 20:00 UTC slot) is 72 hours old. Meta reports reach to date, so earlier posts will be older at the read; say so beside the numbers.",
+   "question": "Does a carousel whose opening words name one specific kind of buyer reach more people per post than the usual broad opening ('For anyone who...')?",
+   "why": "Owner, 2026-10-18, 'Yes posts test', after Claude weighed a branded dropshipping guide (Mark Builds Brands, 'Zero to 1k') against the store: its 'purple ocean' idea (aim at one narrow buyer group) was judged wrong for listings, since the kits aimed at narrow groups drew 0 clicks on 2,356 impressions and eBay search already picks the buyer, but testable in posts, where each post is labelled with one test.",
+   "one_variable": "WHO THE OPENING WORDS ADDRESS: the cover slide's title and the caption's first sentence. Arm broad: as now, the cover names the problem ('Where does the broom go?') and the caption opens 'For anyone who...'. Arm named_buyer: the cover title and the caption's first sentence both name one specific kind of buyer the product's record supports ('Renting? No drill needed.', 'For renters who cannot drill into the wall: ...'). Everything else follows carousel.md unchanged: slides 2 onward, photos, price line, last line, slot times.",
+   "assignment": "Every carousel the daily carousels routine adds for the slots from 2026-10-19 15:00 UTC to 2026-10-25 20:00 UTC alternates arms in slot order, the first one named_buyer. Reels in those slots are not in the test. Products are picked as usual (posted longest ago), so the arms hold different products: a win is a lead, not a finding.",
+   "honesty": "The named buyer must follow from what the product's record shows (what it does, its size, who the listing says it is for). Never a word that implies a grade or use the record does not back (professional, salon, nail tech, for men or for women unless the listing says so), never Halloween, and the product's own banned words apply.",
+   "arms": [
+    "broad",
+    "named_buyer"
+   ],
+   "primary_metric": "Instagram reach per post at 72 hours (Meta's per-post 'reach')",
+   "secondary_metrics": [
+    "Instagram views, saves and shares per post",
+    "Facebook views per post",
+    "Instagram bio taps per day, account-wide, read beside the posts made that day (Instagram never ties a bio tap to a post)"
+   ],
+   "win_rule": "An arm leads only if its median reach per post is at least 1.5 times the other's, with at least 5 posts in each arm. Anything less is NO DIFFERENCE and the broad opening stays. If named_buyer leads, Claude proposes it as the carousels' default opening for the owner's yes; nothing changes on the read alone.",
+   "kill_condition": "Fewer than 5 posted carousels in either arm by 2026-10-25 20:00 UTC (routines failing on the usage limit, as both did on 2026-10-18): report NOT ENOUGH POSTS and name no winner.",
+   "power_note": "At about 10 posts per arm and the 6 to 48 reach per post seen so far, only a large difference can be read. That is why the bar is 1.5 times and why a lead is not called a finding.",
+   "results": null
+  },
+  {
+   "id": "meta-carousel-design-2026-10",
+   "status": "OPEN",
+   "surface": "facebook and instagram",
+   "registeredOn": "2026-10-25",
+   "readAfter": "2026-11-09",
+   "readRule": "Read on 2026-11-09 after 23:05 UTC, when the last test carousel (the 2026-11-06 23:00 UTC slot) is 72 hours old. Meta reports reach to date, so earlier posts will be older at the read; say so beside the numbers.",
+   "question": "Does a calmer, higher quality carousel look (studio or label) reach more people and earn more saves and shares per post than the classic look?",
+   "why": "Owner, 2026-10-25: 'I want to test more designs that look high quality and associate what the wavebreak8 brand stands for', then 'Yes 1 and two' after seeing the closet hanger in all three looks. Carousels from 2026-10-19 reached 0 to 4 accounts each.",
+   "one_variable": "THE LOOK: the job's \"style\" in compose_carousel.py. Arm classic: no style (Anton capitals, rounded cards, large mascot). Arm studio: warm paper, edge-to-edge photo, serif headline, hairlines. Arm label: deep wordmark strip, framed photo, Inter headlines, facts in a ruled table. The words, photos, slide order, caption rules, price line and slot times are the same in every arm (docs/marketing/carousel.md).",
+   "assignment": "Every carousel the daily carousels routine adds for the slots from 2026-10-26 12:00 UTC to 2026-11-06 23:00 UTC takes the next arm in the order classic, studio, label, after the last test carousel already in product data/meta_batch.json, the first one classic. Reels and Etsy posts are not in the test. Products are picked as usual (posted longest ago), so the arms hold different products: a win is a lead, not a finding.",
+   "honesty": "A style changes only the look. Every slide still passes meta_post.carousel_problems (the product's bans, the price on file, the listing's own photos). A kicker names the need in a few words, never a claim.",
+   "arms": [
+    "classic",
+    "studio",
+    "label"
+   ],
+   "primary_metric": "Instagram reach per post at 72 hours (Meta's per-post 'reach')",
+   "secondary_metrics": [
+    "Instagram saves and shares per post",
+    "Instagram and Facebook views per post",
+    "Instagram bio taps per day, account-wide, read beside the posts made that day"
+   ],
+   "win_rule": "An arm leads only if its median reach per post is at least 1.5 times classic's, or its saves plus shares per post at least twice classic's, with at least 8 posts in each arm. Anything less is NO DIFFERENCE and classic stays. If an arm leads, Claude proposes it as the default look for the owner's yes; nothing changes on the read alone.",
+   "kill_condition": "Fewer than 8 posted carousels in any arm by 2026-11-06 23:00 UTC (routines failing on their usage limit, for example): read what there is, say it is under-powered, and ask the owner whether to run it another week."
   }
+ ],
+ "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",
+ "not_testable": {
+  "_note": "Surfaces where a test is IMPOSSIBLE rather than merely expensive. Recording these stops the same proposal coming back.",
+  "ebay_hero_image": "eBay exposes NO per-image metrics. There is no impression or click data attributable to gallery position 0, so a hero-image test has no metric to read. The 2026-09-16 dive-nav hero test works around this by reading the LISTING's ad impressions and clicks, which is a different and much noisier quantity: it cannot separate the hero image from the title, the price or the season.",
+  "ebay_listing_ctr": "Needs roughly 6000 impressions per arm to detect a 50% lift at a 1% baseline (see .claude/skills/ab-testing/references/sample-size-guide.md). The WHOLE STORE does about 4400 impressions a month, so a 9/9 listing split gives about 2200 per arm. Underpowered by a factor of three BEFORE any allowance for the arms being different products.",
+  "ebay_conversion": "One sale in twelve months. No test of anything conversion-related is readable at this volume.",
+  "niche_selection": "A lane cannot be A/B tested, because the store cannot drive traffic into a lane to measure it. Lane questions are answered by MEASUREMENT (lane_screen.py, sold_scout.py, Terapeak) not by experiment, and the price gate is decided by arithmetic."
+ },
+ "the_rule": {
+  "_note": "What to do INSTEAD when a question is not testable. This is the part that stops untestable questions being answered by opinion.",
+  "1_measure_dont_test": "If a question is about a MARKET, measure the market. lane_screen.py reads the active side, sold_scout.py and Terapeak read the sold side. Neither is an experiment and neither needs one.",
+  "2_arithmetic_not_opinion": "If a question is about MARGIN or COST, compute it. verify.py and list.fees_model() answer those exactly. No test can beat arithmetic.",
+  "3_pick_by_eye_and_revisit": "If a question is about TASTE, look at the options side by side and pick, then write down what was picked and why so it is not re-argued. Every design decision in this brand system was made this way.",
+  "4_test_only_where_metrics_exist": "Test only where the surface reports PER-ITEM metrics. Today that is Pinterest and nothing else.",
+  "5_write_the_condition_first": "Any test that does run gets its hypothesis, arms, primary metric and read date recorded here BEFORE the data arrives.",
+  "6_one_variable": "A test changes ONE thing. The promoted-bid A/B is the cautionary case in the other direction: its arms were selected on a fee model that was then found to be wrong, so the test measured a bid change on a margin basis that had moved underneath it."
+ }
 }

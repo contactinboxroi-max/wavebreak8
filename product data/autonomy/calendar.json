@@ -1044,6 +1044,15 @@
    "why": "Owner \"Yes 1 to 4\", 2026-10-25. From 2026-10-18 to 2026-10-25 no Reel went out because nobody made the next cuts, and carousels reached 0 to 4 accounts each against 109 to 124 for a Reel. A repost needs a new cut (each product at most once in 7 days, in fresh words).",
    "then": "For mop-holder-6-colors, closet-hanger-5tier-black, travel-underwear-bag-yellow and fishing-pliers-colors (and any product whose supplierVideo.showsWhatShips is true and that is live): add a compose_video.py REEL_JOBS cut with a new opening line, real speed (_realtime) and smooth=True where the clip repeats frames; render, read the frame sheet, send the videos to the owner. Once the owner says yes, add each to product data/meta_batch.json at 20:00 UTC, no product within 7 days of its last post, with 3 to 5 hashtags, and run meta_post.py plan.",
    "repeat_days": 7
+  },
+  {
+   "id": "meta-carousel-design-readout",
+   "due": "2026-11-09",
+   "goal": "meta-clicks",
+   "what": "Read the carousel design test (classic, studio, label) and tell the owner which look leads, if any",
+   "why": "Owner 'Yes 1 and two', 2026-10-25: test meta-carousel-design-2026-10 in product data/brand_ab.json, carousels rotating three looks from 2026-10-26 12:00 to 2026-11-06 23:00 UTC.",
+   "then": "After 23:05 UTC, read each test carousel's Instagram reach, saves, shares and views (meta_post.py per-post insights), group by the job's style, apply the win rule in brand_ab.json, and tell the owner in plain words with the numbers. Propose the winner as the default look for a yes; until then classic stays. The carousel routine's prompt then drops the rotation.",
+   "repeat_days": null
   }
  ]
 }

@@ -34,8 +34,12 @@ A job's `"style"` picks the look; the words, photos and honesty checks are the s
   need, never a claim), hairlines instead of boxes, gold only as a short rule, the mascot small.
 - `"label"`: honest and fact-forward, like a product label. A deep strip with the wordmark, the photo
   in a ruled frame, Inter headlines, steps and facts in a ruled table.
-Samples: `closet-hanger-studio`, `closet-hanger-label` against `closet-hanger-1`. Not posted until the
-owner approves the looks and the test.
+Samples: `closet-hanger-studio`, `closet-hanger-label` against `closet-hanger-1`. The owner approved the
+looks and the test on 2026-10-25 ("Yes 1 and two"): from 2026-10-26 12:00 to 2026-11-06 23:00 UTC every new
+carousel takes the next look in the order classic, studio, label (test `meta-carousel-design-2026-10` in
+`product data/brand_ab.json`, read 2026-11-09, calendar `meta-carousel-design-readout`). Its "tests" field
+reads "design: <classic, studio or label>, the look of the slides against the classic look, Instagram reach,
+saves and shares per post at 72 hours (owner 'Yes 1 and two', 2026-10-25)".
 
 ## The slide types (`kind` in the job file)
 

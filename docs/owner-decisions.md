@@ -1650,3 +1650,10 @@ Told with it: carousels reached 0 to 4 accounts each, so 3 more a day add little
 format changes; the owner asked in the same message for new, higher quality designs to test.
 Also: the owner set `ELEVENLABS_API_KEY` in the environment's secrets; a session started before that cannot
 see it, so the voiced Reel waits for a new session.
+
+## 2026-10-25: the carousel design test and the pliers Reel (owner: "Yes 1 and two")
+1. **Design test**: after seeing the closet hanger carousel in the classic, studio and label looks, the owner
+   approved a 14-day rotation: every new carousel from 2026-10-26 12:00 to 2026-11-06 23:00 UTC takes the next
+   look, read 2026-11-09 (test `meta-carousel-design-2026-10`, `docs/marketing/carousel.md`). Classic stays the
+   default unless the read shows a lead and the owner says yes.
+2. **Fishing pliers Reel**: post 117, 2026-10-28 20:00 UTC (`pliers_blue_full`), the owner having watched it.
