@@ -1026,6 +1026,15 @@
    "why": "Charter goal 3: a new kind of ad is answered in one line and held to 2026-11-15; goal 7 says no paid boosting. The 2026-10-25 answer: an ad pays only when net profit per order is at least the cost of one sale through ads (cost per click divided by the share of clicks that buy). The store's nets ran $1.00 to $16.59 a sale (verify.py, 2026-10-25), eBay passes Meta no purchase signal, so Meta can only aim at clicks. Etsy's Offsite Ads already advertise on Meta and charge 15% only when a sale comes from them.",
    "then": "Re-read verify.py's net column, goal 7's clicks and any eBay sales traced to Meta (analytics_report.py OFFEB column). Show the owner in plain words whether any product clears the bar; propose nothing paid unless one does and the owner asks.",
    "repeat_days": null
+  },
+  {
+   "id": "research-lost-2026-10-25",
+   "due": "2026-10-26",
+   "goal": "feedback-runway",
+   "what": "The 2026-10-25 research was lost: re-check its two confirmed products first",
+   "why": "The 2026-10-25 daily operator ran scout.py, opened the eye sheets of 16 eBay listings and ran confirm on two: ebay-237089453472 as angel-wing-figurine-resin-white ('3D Angel Wing Figurine Resin Sculpture Modern Home Decor Statue Ornament Gift') and ebay-178096749161 as squirrel-figurine-miniature-gold, pick 3 ('Squirrel Animal Figurine Miniature Statue Table Desk Home Decoration Toy'). At 10:19 UTC it hit the Claude five-hour session limit and nothing was committed: no log lines, no cards. It had spent the day's 5,000 eBay reads (5,170 counted by 11:30 UTC).",
+   "then": "In the 2026-10-26 research, look for these two listings in the run's survivors (none of the 16 were logged, so the same rows come back) and confirm or reject them as their eye sheets show, before the rest. Commit after each confirm so a stop cannot lose them again. Show the owner the cards as usual.",
+   "repeat_days": null
   }
  ]
 }
