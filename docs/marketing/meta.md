@@ -213,6 +213,17 @@ tracking. Tap the link below."
    (owner 'Yes posts test', 2026-10-18)". Read on 2026-10-29 (calendar `meta-named-buyer-readout`); this rule
    ends after the 2026-10-25 20:00 UTC slot, and carousels go back to the broad opening unless the owner
    approves the named one at the read.
+7h. **Since 2026-10-25 (owner "Yes 1 to 7 plus drafts", 2026-10-24, idea 6): the 01:00 UTC slot is an Etsy
+   design.** One of the 3 daily posts is a single photo post of one Etsy design (key `etsy-<slug>` from
+   `product data/etsy/listings.json`): its picture one of that listing's own Etsy images, its Facebook link
+   the Etsy listing, its Instagram caption ending "On Etsy: search Wavebreak8." (the bio link opens the eBay
+   shop). `meta_post.py` reads the design's price and pictures from Etsy and refuses one that is not active;
+   `social_sync.py` counts a design in that file as live unless it is marked `retired`. The caption: who it is
+   for, what is in the download, how it prints, "A download, nothing is mailed.", then "$<price> on Etsy."
+   It never says editable, personalized or custom, or that anything ships (`meta_post.ETSY_BANS`). The
+   carousel routine leaves these posts as they are and fills an empty 01:00 slot with the Etsy design posted
+   longest ago. Posts 104 to 113 (2026-10-25 to 2026-11-03) were written on 2026-10-24. Goal 7 counts their
+   Facebook link clicks with the eBay posts' (charter `meta-clicks`).
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as
    customer testimonials no order backs (deleted the same day, journal). A testimonial that

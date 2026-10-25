@@ -110,7 +110,7 @@
   },
   "money": {
     "price": "10.49",
-    "promotedPct": 0.02,
+    "promotedPct": 0.12,
     "costBeforeTax": 4.31,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
   },
@@ -196,7 +196,7 @@
           ]
         }
       ],
-      "promotedPct": 0.02,
+      "promotedPct": 0.12,
       "_note": "LIVE 2026-10-19 (offer 317554970011). Built by products.py from product data/products/rope-chain-3mm-gold-16in.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch (Christmas gift read), card 9e68bf13 (owner 'yes 1 to 5', 2026-10-19), at a 2% ad. A 3 mm 16 in gold tone rope chain, category 137839, a look-alike of 265026741307 (207 sold in 2093 days, from $10.99). The supplier product has 1 sale and no reviews yet.)."
     },
     "listingsOrder": 63,

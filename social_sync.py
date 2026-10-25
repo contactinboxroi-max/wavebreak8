@@ -41,7 +41,10 @@ def _load(rel, empty):
 
 
 def live_keys():
-    return {l["key"] for l in _load("listings.json", {"listings": []})["listings"] if l.get("key")}
+    """Live eBay listings, and the Etsy designs posted as "etsy-<slug>" (owner "Yes 1 to 7 plus
+    drafts", 2026-10-24); a retired design leaves, so its posts are removed like a dead product's."""
+    etsy = {f"etsy-{x['slug']}" for x in _load("product data/etsy/listings.json", []) if not x.get("retired")}
+    return {l["key"] for l in _load("listings.json", {"listings": []})["listings"] if l.get("key")} | etsy
 
 
 def ig_exists(media_id):

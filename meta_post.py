@@ -45,6 +45,12 @@ HERE = Path(__file__).parent
 BATCH = HERE / "product data" / "meta_batch.json"
 POSTED = HERE / "product data" / "meta_posted.json"
 PRODUCTS = HERE / "product data" / "products"
+ETSY = HERE / "product data" / "etsy" / "listings.json"
+# An Etsy design is posted like a product (owner "Yes 1 to 7 plus drafts", 2026-10-24, idea 6): key
+# "etsy-<slug>", its price and photos read from Etsy, its link to the Etsy listing. It is a download:
+# nothing is mailed, the files are not editable and carry no buyer's name, so no caption says otherwise.
+ETSY_BANS = ["editable", "personalized", "personalised", "custom", "free shipping", "we ship", "mailed to",
+             "rabbi", "kosher", "certified"]
 GRAPH = "https://graph.facebook.com/v21.0/"
 PAGE_ID = "995117643693711"          # Wavebreak8, read 2026-09-28 (docs/marketing/meta.md)
 IG_ID = "17841445624740969"          # wavebreak8
@@ -58,6 +64,14 @@ class Stop(Exception):
 # ------------------------------------------------------------------------- records
 
 def product(key):
+    if key.startswith("etsy-"):
+        rec = next((x for x in json.loads(ETSY.read_text(encoding="utf-8")) if f"etsy-{x['slug']}" == key), None)
+        if not rec or rec.get("retired"):
+            raise Stop(f"{key} is not a live design in {ETSY.name}")
+        import etsy
+        if etsy.api(f"/v3/application/listings/{rec['listing_id']}").get("state") != "active":
+            raise Stop(f"{key}: Etsy listing {rec['listing_id']} is not active")
+        return {"key": key, "etsy": rec, "honesty": {"banned": ETSY_BANS}, "money": {"price": rec["price"]}}
     p = json.loads((PRODUCTS / f"{key}.json").read_text(encoding="utf-8"))
     if p.get("status") != "live":
         raise Stop(f"{key} is not live")
@@ -66,7 +80,12 @@ def product(key):
 
 def photos(p):
     """The listing's own photos as eBay's full-size JPEG (Instagram takes JPEG only). A post may
-    use any of them (owner, 2026-10-02), so our explainer card can go out, not the catalog photo."""
+    use any of them (owner, 2026-10-02), so our explainer card can go out, not the catalog photo.
+    An Etsy design's are its listing images as Etsy serves them."""
+    if p.get("etsy"):
+        import etsy
+        got = etsy.api(f"/v3/application/listings/{p['etsy']['listing_id']}/images").get("results") or []
+        return [x["url_fullxfull"] for x in got]
     return [g["url"].split("$_")[0] + "$_57.JPG" for g in p["listing"]["gallery"]]
 
 
@@ -75,7 +94,14 @@ def photo(p):
 
 
 def link(p):
+    if p.get("etsy"):
+        return f"https://www.etsy.com/listing/{p['etsy']['listing_id']}"
     return f"https://www.ebay.com/itm/{p['ebay']['itemId']}"
+
+
+def where(p):
+    """The shop a post sends people to, as its Facebook line names it."""
+    return "Etsy" if p.get("etsy") else "eBay"
 
 
 def load(path, empty):
@@ -260,7 +286,7 @@ def fb_reel(post, p):
     vid = call("POST", f"{PAGE_ID}/video_reels", upload_phase="start")["video_id"]
     upload(f"https://rupload.facebook.com/video-upload/v21.0/{vid}", HERE / post["video"])
     call("POST", f"{PAGE_ID}/video_reels", upload_phase="finish", video_id=vid, video_state="PUBLISHED",
-         description=f"{post['caption']}\n\nOn eBay: {link(p)}")
+         description=f"{post['caption']}\n\nOn {where(p)}: {link(p)}")
     for _ in range(60):
         st = call("GET", vid, fields="status").get("status") or {}
         if st.get("video_status") in ("ready", "published") or \
@@ -285,14 +311,16 @@ def fb_carousel(post, p):
     """A Facebook Page post with every slide attached: each slide uploaded unpublished, then one
     feed post carrying them all and the eBay link."""
     ids = [call("POST", f"{PAGE_ID}/photos", url=u, published="false")["id"] for u in post["images"]]
-    fb = call("POST", f"{PAGE_ID}/feed", message=f"{post['caption']}\n\nOn eBay: {link(p)}",
+    fb = call("POST", f"{PAGE_ID}/feed", message=f"{post['caption']}\n\nOn {where(p)}: {link(p)}",
               attached_media=json.dumps([{"media_fbid": i} for i in ids]))
     return fb["id"]
 
 
 def send(post, p):
     """Facebook first, then Instagram. Returns the record, read back from Meta."""
-    ig_caption = f"{post['caption']}\n\nLink in bio: all our items on eBay, newest first."
+    # Instagram captions carry no link and the bio opens the eBay shop, so an Etsy post names the shop.
+    tail = "On Etsy: search Wavebreak8." if p.get("etsy") else "Link in bio: all our items on eBay, newest first."
+    ig_caption = f"{post['caption']}\n\n{tail}"
     if post.get("video"):
         fb_id = fb_reel(post, p)
         ig = call("POST", f"{IG_ID}/media", media_type="REELS", upload_type="resumable",
@@ -306,7 +334,7 @@ def send(post, p):
         ig = call("POST", f"{IG_ID}/media", media_type="CAROUSEL", children=",".join(kids), caption=ig_caption)
     else:
         fb = call("POST", f"{PAGE_ID}/photos", url=post["image"],
-                  caption=f"{post['caption']}\n\nOn eBay: {link(p)}")
+                  caption=f"{post['caption']}\n\nOn {where(p)}: {link(p)}")
         fb_id = fb.get("post_id") or fb["id"]
         ig = call("POST", f"{IG_ID}/media", image_url=post["image"], caption=ig_caption)
     wait_ig(ig["id"], f"; Facebook post {fb_id} IS live")

@@ -102,7 +102,7 @@
   },
   "money": {
     "price": "12.61",
-    "promotedPct": 0.02,
+    "promotedPct": 0.12,
     "costBeforeTax": 5.98,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
   },
@@ -184,7 +184,7 @@
           ]
         }
       ],
-      "promotedPct": 0.02,
+      "promotedPct": 0.12,
       "_note": "LIVE 2026-10-20 (offer 319021767011). Built by products.py from product data/products/mens-multilayer-cross-bracelet-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 50938152 (re-filed from 45f1578f without the leather and stainless steel claims; owner 'Yes both', 2026-10-20), at a 2% ad. A black faux leather multilayer bracelet with a silver tone cross, category 261987, a look-alike of 227073495548 (29 sold in 341 days at $12.99). The supplier product has no sales and no reviews yet.)."
     },
     "listingsOrder": 68,

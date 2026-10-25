@@ -19,6 +19,7 @@ budget. listing_events.py sync calls it, so the daily operator carries a planned
     python ad_rate.py <key> <pct>             # dry run: live rate, new rate, worst-case net both ways
     python ad_rate.py <key> <pct> --commit
     python ad_rate.py due [--commit]
+    python ad_rate.py due --commit --now "<the owner's words>"   # every approved card today, no cap
     python ad_rate.py --selftest              # offline
 """
 import json
@@ -58,8 +59,10 @@ def budget():
     return autonomy.CLASSES["PROMO"]["daily_cap"] - journal.spent_today("PROMO")
 
 
-def apply(key, pct, commit=False):
-    """[plain lines]. Dry run unless commit."""
+def apply(key, pct, commit=False, pace=None):
+    """[plain lines]. Dry run unless commit. `pace` is the owner's own words asking for the approved
+    changes faster than the daily cap (owner 2026-10-25: "Can it be done faster than 2 a day? If so
+    do it"): the cap is skipped and the words are journalled with the change."""
     import autonomy
     import list as L
     import promoted_bid_ab as P
@@ -89,7 +92,7 @@ def apply(key, pct, commit=False):
     halted, reason = autonomy.stopped()
     if halted:
         return [f"{key}: not changed, the kill switch is on: {reason}"]
-    if budget() <= 0:
+    if budget() <= 0 and not pace:
         return [f"{key}: not changed, today's PROMO budget is used up; card {card['id']} waits."]
     import metrics
     base, _ = metrics.snapshot(iid, days=28, token=token)
@@ -106,7 +109,7 @@ def apply(key, pct, commit=False):
     P.sync_registry(f"{pct:.1f}", keys=[key])
     import journal
     journal.record("PROMO", key, f"ad rate {old:g} -> {pct:g}",
-                   f"owner '{card.get('quote')}', card {card['id']}",
+                   f"owner '{card.get('quote')}', card {card['id']}" + (f"; pace, owner '{pace}'" if pace else ""),
                    f"python ad_rate.py {key} {old:g} --commit (needs a new yes)",
                    before={"bid": f"{old:.1f}"}, after={"bid": f"{pct:.1f}"},
                    metric="impressions", window_days=28, play="PROMO/bid-up", baseline=base)
@@ -122,16 +125,17 @@ def pick(cards, today, room, kind="PROMO"):
     return sorted(ready, key=lambda c: (c.get("day", c["date"]), c["date"]))[:max(room, 0)]
 
 
-def due(commit=False):
-    """Apply (or, without commit, list) the approved PROMO cards whose day has come. [lines]"""
+def due(commit=False, pace=None):
+    """Apply (or, without commit, list) the approved PROMO cards whose day has come. [lines]
+    With `pace` (the owner's words), every approved card goes now, whatever its day, uncapped."""
     import clock
     import tickets
-    today = clock.today()[0].isoformat()
-    room = budget()
+    today = "9999-12-31" if pace else clock.today()[0].isoformat()
+    room = 999 if pace else budget()
     out = []
-    for c in pick(tickets.cards(), today, room if commit else 99):
+    for c in pick(tickets.cards(), today, room if commit else 999):
         f = c["fields"]
-        out += apply(c["key"], f["bid"], commit) if commit else \
+        out += apply(c["key"], f["bid"], commit, pace) if commit else \
             [f"Ad change due: {c['key']} to {f['bid']:g}% (card {c['id']}, day {c.get('day', c['date'])})."]
     return out
 
@@ -165,8 +169,13 @@ def main():
         return 0 if selftest() else 1
     commit = "--commit" in a
     a = [x for x in a if x != "--commit"]
+    pace = a[a.index("--now") + 1] if "--now" in a and a.index("--now") + 1 < len(a) else None
+    if "--now" in a and not pace:
+        print("--now needs the owner's own words asking for the faster pace")
+        return 2
+    a = [x for x in a if x not in ("--now", pace)]
     if a[:1] == ["due"]:
-        lines = due(commit)
+        lines = due(commit, pace)
     elif len(a) == 2:
         lines = apply(a[0], a[1], commit)
     else:
