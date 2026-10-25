@@ -9,6 +9,9 @@ points to the bio link (Instagram captions do not make links clickable). A post 
 uploaded from the file in reels/, made by compose_video.py for that same product. A post with
 "carousel" (and "images") is a carousel (owner, 2026-10-04): a Facebook post with every slide attached
 and an Instagram carousel, from the slides compose_carousel.py drew and Cloudflare Pages serves.
+A Reel whose job carries an AI voice ("voice" in its REEL_JOBS entry) goes out with Meta's "AI info"
+label on both posts (is_ai_generated, Instagram and Facebook Page Reels since June 2026, all API
+versions), and Instagram's own read-back must say the label is on (owner, 2026-10-25).
 
     python meta_post.py check            # read-only: is the key valid, what can it reach
     python meta_post.py plan             # the batch in product data/meta_batch.json, every gate run
@@ -261,10 +264,21 @@ def gates(post, now, history, need_card=True):
     return p, card
 
 
+def ai_label(post):
+    """True when the post's Reel carries an AI voice: Meta asks for its "AI info" label on
+    realistic AI audio, so the label is set from the job itself, never from a flag that can be
+    forgotten in the batch."""
+    if not post.get("reel_job"):
+        return False
+    import compose_video
+    return bool((compose_video.REEL_JOBS.get(post["reel_job"]) or {}).get("voice"))
+
+
 def card_fields(post):
     media = ({"video": post["video"]} if post.get("video") else
              {"carousel": post["carousel"]} if post.get("carousel") else {"image": post["image"]})
-    return {"when": post["when"], "caption": post["caption"], **media}
+    return {"when": post["when"], "caption": post["caption"], **media,
+            **({"ai_label": True} if ai_label(post) else {})}
 
 
 # ------------------------------------------------------------------------------ Meta
@@ -321,12 +335,12 @@ def upload(url, path):
         raise RuntimeError(f"Meta upload {url.split('/')[2]}: {(body.get('error') or {}).get('message') or r.status_code}")
 
 
-def fb_reel(post, p):
+def fb_reel(post, p, ai=False):
     """A Facebook Page Reel from the local file: start, upload, finish, then wait for it."""
     vid = call("POST", f"{PAGE_ID}/video_reels", upload_phase="start")["video_id"]
     upload(f"https://rupload.facebook.com/video-upload/v21.0/{vid}", HERE / post["video"])
     call("POST", f"{PAGE_ID}/video_reels", upload_phase="finish", video_id=vid, video_state="PUBLISHED",
-         description=f"{post['caption']}\n\nOn {where(p)}: {link(p)}")
+         description=f"{post['caption']}\n\nOn {where(p)}: {link(p)}", **({"is_ai_generated": "true"} if ai else {}))
     for _ in range(60):
         st = call("GET", vid, fields="status").get("status") or {}
         if st.get("video_status") in ("ready", "published") or \
@@ -363,10 +377,11 @@ def send(post, p):
     ig_caption = f"{post['caption']}\n\n{tail}"
     if post.get("hashtags"):
         ig_caption += "\n\n" + " ".join("#" + t for t in post["hashtags"])
+    ai = ai_label(post)
     if post.get("video"):
-        fb_id = fb_reel(post, p)
+        fb_id = fb_reel(post, p, ai)
         ig = call("POST", f"{IG_ID}/media", media_type="REELS", upload_type="resumable",
-                  caption=ig_caption, share_to_feed="true")
+                  caption=ig_caption, share_to_feed="true", **({"is_ai_generated": "true"} if ai else {}))
         upload(f"https://rupload.facebook.com/ig-api-upload/v21.0/{ig['id']}", HERE / post["video"])
     elif post.get("carousel"):
         fb_id = fb_carousel(post, p)
@@ -385,9 +400,11 @@ def send(post, p):
     ig_url = call("GET", ig_id, fields="permalink").get("permalink")
     if not (fb_url and ig_url):
         raise RuntimeError(f"read-back failed: facebook {fb_url}, instagram {ig_url}")
+    if ai and call("GET", ig_id, fields="is_ai_generated").get("is_ai_generated") is not True:
+        raise RuntimeError(f"Instagram {ig_url} IS live WITHOUT the AI info label: add it in the app now")
     return {"n": post["n"], "key": post["key"], "at": dt.datetime.now(dt.timezone.utc).isoformat(),
             "tests": post.get("tests"), "facebook": {"id": fb_id, "url": fb_url},
-            "instagram": {"id": ig_id, "url": ig_url}}
+            "instagram": {"id": ig_id, "url": ig_url}, **({"ai_label": True} if ai else {})}
 
 
 def _utc(d):
@@ -649,6 +666,40 @@ def selftest():
     want("a removed post's numbers are never asked for, and the total says it is left out",
          "ig7/insights" not in asked and "fb8/insights" not in asked and s["gone"] == 2
          and (s["fb_views"], s["ig_views"]) == (4, 5) and "2 removed posts not counted" in gone_note(s))
+    import compose_video
+    sent = []
+
+    def meta2(method, path, **k):
+        sent.append((method, path, k))
+        if k.get("upload_phase") == "start":
+            return {"video_id": "v1"}
+        if k.get("fields") == "status":
+            return {"status": {"video_status": "ready"}}
+        if k.get("fields") == "status_code":
+            return {"status_code": "FINISHED"}
+        if k.get("fields") == "is_ai_generated":
+            return {"is_ai_generated": labelled}
+        return {"id": "x1", "permalink_url": "u", "permalink": "u"}
+    reel = {"n": 9, "key": "travel-underwear-bag-yellow", "video": "reels/x.mp4", "reel_job": "bag_yellow_full3",
+            "caption": "c", "when": "2026-10-27T20:00:00Z"}
+    jobs = dict(compose_video.REEL_JOBS, _voiced=dict(compose_video.REEL_JOBS["bag_yellow_full3"], voice={"lines": []}))
+    with um.patch.object(me, "call", side_effect=meta2), um.patch.object(me, "upload"), \
+            um.patch.object(me, "link", return_value="l"), um.patch.object(compose_video, "REEL_JOBS", jobs):
+        labelled = True
+        send(reel, {})
+        plain = [k for _, _, k in sent if "is_ai_generated" in k]
+        sent.clear()
+        rec = send(dict(reel, reel_job="_voiced"), {})
+        flagged = [k for m, _, k in sent if m == "POST" and k.get("is_ai_generated") == "true"]
+        want("a Reel without a voice carries no AI label; a voiced one sets it on Facebook and Instagram",
+             plain == [] and len(flagged) == 2 and rec.get("ai_label") is True
+             and card_fields(dict(reel, reel_job="_voiced")).get("ai_label") is True)
+        labelled = False
+        try:
+            send(dict(reel, reel_job="_voiced"), {})
+            want("a voiced Reel Instagram reads back unlabelled stops the run", False)
+        except RuntimeError as e:
+            want("a voiced Reel Instagram reads back unlabelled stops the run", "WITHOUT the AI info label" in str(e))
     return ok
 
 

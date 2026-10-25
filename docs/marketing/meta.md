@@ -253,7 +253,11 @@ tracking. Tap the link below."
    `meta_post.py due` now sends the newest due post and drops older ones that missed their slot, so a missed
    run no longer pushes every later post one slot back. A voiced Reel is next: the owner chose an AI voice
    (2026-10-25) and is checking for ElevenLabs credits; Meta asks for its "AI info" label on realistic AI
-   audio, so how the label is set is settled before the first voiced post.
+   audio, so how the label is set is settled before the first voiced post. Settled 2026-10-25: a REEL_JOBS
+   job with "voice" makes `meta_post.py` send `is_ai_generated` on the Facebook Page Reel and the Instagram
+   Reel (Meta added it in June 2026 for every API version, so v21.0 needs no upgrade), and Instagram's own
+   read-back must show the label on, or the run stops. ElevenLabs' free plan carries no commercial
+   licence, so a voice made on it is for watching only; posting one needs a paid plan, the owner's to buy.
 7j. **Since 2026-10-26 (owner, 2026-10-25: "Let's do 6 a day", then "All live listings"): 6 posts a day,
    from every live listing.** Slots 01:00 (Etsy, rule 7h), 12:00, 15:00, 17:00, 20:00 (Reels first, rule 7i)
    and 23:00 UTC, at least 1 hour apart (charter `social_posts_max_per_day` 6). Any live eBay listing that is
