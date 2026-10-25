@@ -72,7 +72,7 @@ def main(argv):
     new = Path(argv[argv.index("--restore") + 1] if restore else args[1]).read_text(encoding="utf-8").strip()
     lst = listing(key)
     bad = [w for _p, w in autonomy.copy_violations(plain(new), key)]
-    bad += ["an en or em dash" for d in ("–", "—") if d in new]
+    bad += ["an en or em dash" for d in ("\u2013", "\u2014") if d in new]
     if bad:
         sys.exit(f"Refused, the text fails the copy check: {'; '.join(sorted(set(bad)))}")
     fields = {"desc": digest(new)}
