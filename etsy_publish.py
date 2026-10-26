@@ -133,16 +133,24 @@ def replace(listing_id, files, images, fields=()):
     old_files = [f["listing_file_id"] for f in
                  etsy.api(f"/v3/application/shops/{SHOP_ID}/listings/{listing_id}/files", token=token)["results"]]
     old_images = [i["listing_image_id"] for i in etsy.api(f"/v3/application/listings/{listing_id}/images")["results"]]
-    for rank, (path, ctype) in enumerate(files, start=1):
-        upload("files", listing_id, path, token, content_type=ctype, rank=rank)
-    for rank, path in enumerate(images, start=1):
-        upload("images", listing_id, path, token, rank=rank)
-    for kind, ids in (("files", old_files), ("images", old_images)):
+    def delete(kind, ids):
         for i in ids:
             req = urllib.request.Request(f"{base}/{kind}/{i}", method="DELETE", headers={
                 "x-api-key": f"{etsy.cfg('ETSY_API_KEY')}:{etsy.cfg('ETSY_SHARED_SECRET')}",
                 "Authorization": f"Bearer {token}"})
             urllib.request.urlopen(req, timeout=60).close()
+
+    # Etsy holds at most 5 files a listing: past that, the old files come down first (the bundle's
+    # 4 + 4 answered 400 on 2026-10-26). 0 sales then, so no buyer was mid-download.
+    if len(old_files) + len(files) > 5:
+        delete("files", old_files)
+        old_files = []
+    for rank, (path, ctype) in enumerate(files, start=1):
+        upload("files", listing_id, path, token, content_type=ctype, rank=rank)
+    for rank, path in enumerate(images, start=1):
+        upload("images", listing_id, path, token, rank=rank)
+    delete("files", old_files)
+    delete("images", old_images)
     if fields:
         post_form(base, list(fields), token, method="PATCH")
     print(f"{listing_id}: {len(files)} file(s) and {len(images)} photo(s) replaced, "
