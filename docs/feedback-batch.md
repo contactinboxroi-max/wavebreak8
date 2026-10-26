@@ -372,7 +372,10 @@ rules; the code is how they are applied.
    `product data/eye_replay.jsonl` when a replay ran) and the day's
    `product data/demand_scan_*.json` to master and push. The seen list is what stops tomorrow re-reading today's products (a cloud session starts
    fresh), and `cat_scores` needs the scans to credit each verdict to its category; the 2026-10-09
-   run left both behind.
+   run left both behind. **Commit and push these files after every card and after every batch of
+   eye verdicts, not once at the end** (since 2026-10-26): the 2026-10-24 and 2026-10-25 runs
+   stopped on the Claude usage limit before their one commit, and each lost its whole day of
+   research and the eBay reads it spent.
 7. **Wait for the owner's reply.** It names the approved cards. Record each yes in the owner's own
    words: `python tickets.py approve <card> --quote "<the reply>"` (commit and push the ledger).
    Publish each ONE AT A TIME as a product file, never a new builder script (owner, 2026-09-28):
