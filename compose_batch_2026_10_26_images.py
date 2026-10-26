@@ -157,8 +157,43 @@ def rose():
           note="Batteries (3 AAA) are not included. Other colours in the supplier photos do not ship.")
 
 
+NECK_OPT = "https://ae01.alicdn.com/kf/S264936b6a4b54ed98ab92df61a4afad01.jpeg"
+
+
+def neck():
+    """The option we ship (silver plated love knot, white To My Daughter card, normal box), from its own photo."""
+    path = CACHE / "neck_opt.jpg"
+    if not path.exists():
+        subprocess.run(["curl", "-sS", "--retry", "2", "-A", "Mozilla/5.0", "-o", str(path), NECK_OPT], check=True)
+    im = Image.open(path).convert("RGB")
+    square(im, "daughter_neck_hero.png")
+    square(im.crop((150, 160, 660, 670)), "daughter_neck_card.png")
+    square(im.crop((300, 330, 520, 550)), "daughter_neck_pendant.png")
+    c = Image.new("RGB", (W, H), B.col("surface", V))
+    d = ImageDraw.Draw(c)
+    white = B.rgba(B.col("on_dark", V), 255)
+    d.rectangle([0, 0, W, 250], fill=B.col("deep", V))
+    ctext(d, W / 2, 30, "WHAT IS IN THE BOX", B.display(96), white, -2.0)
+    ctext(d, W / 2, 168, "Daughter love knot necklace", B.text(46, bold=True), white)
+    p2 = fit(im.crop((140, 150, 670, 680)), 700, 700)
+    c.paste(p2, (60, 420))
+    rows = [("1 LOVE KNOT NECKLACE", "silver plated, with zircon stones"),
+            ("1 MESSAGE CARD", "To My Daughter, Love Your Dad"),
+            ("1 GIFT BOX", "white card, normal box"),
+            ("NOT SHOWN HERE", "other cards and boxes in the supplier gallery")]
+    for i, (t, u) in enumerate(rows):
+        y = 420 + i * 190
+        check(d, 870, y, 54, B.col("gold", V))
+        d.text((954, y - 16), t, font=B.display(46), fill=B.col("deep", V))
+        d.text((954, y + 46), u, font=B.text(29), fill=B.col("ink_soft", V))
+    d.rectangle([0, H - 140, W, H], fill=B.col("deep", V))
+    ctext(d, W / 2, H - 116, "In the pack: 1 necklace, 1 card, 1 box", B.text(44, bold=True), white)
+    c.save(OUT_DIR / "daughter_neck_value.png")
+    square(im.crop((60, 100, 740, 780)), "daughter_neck_hand.png")
+
+
 if __name__ == "__main__":
-    want = sys.argv[1:] or ["dog", "angel", "rose"]
+    want = sys.argv[1:] or ["dog", "angel", "rose", "neck"]
     for w in want:
         globals()[w]()
     print(B.describe(V).splitlines()[0])
