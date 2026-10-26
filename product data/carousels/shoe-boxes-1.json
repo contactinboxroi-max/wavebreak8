@@ -1,0 +1,68 @@
+{
+ "job": "shoe-boxes-1",
+ "key": "shoe-boxes-12pk-black",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/shoe_boxes_hero.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "12 boxes. One shoe wall.",
+   "say": "Swipe, I'll show you how they stack.",
+   "fit": "contain"
+  },
+  {
+   "kind": "statement",
+   "title": "Shoes by the door?",
+   "lines": [
+    "Each box has a clear front door.",
+    "Stack them in the shape you need."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/shoe_boxes_room.png",
+   "crop": [
+    0.1,
+    0.0,
+    0.9,
+    0.75
+   ],
+   "title": "Where they go",
+   "steps": [
+    "Pick a spot: closet, entryway or bedroom",
+    "Stack the boxes in the shape you need",
+    "Put a pair behind each clear door"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/shoe_boxes_closet.png",
+   "crop": [
+    0.1,
+    0.4,
+    0.9,
+    0.92
+   ],
+   "title": "Sizes and pack",
+   "lines": [
+    "In the pack: 12 shoe boxes",
+    "Each box 13.2 x 10.1 x 6.42 in",
+    "Fits shoes up to US men's size 11 and US women's size 12",
+    "Measure your shoes. Shoes in the photos are not included."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "48.99",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "label"
+}

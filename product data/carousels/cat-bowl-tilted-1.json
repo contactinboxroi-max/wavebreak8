@@ -1,0 +1,69 @@
+{
+ "job": "cat-bowl-tilted-1",
+ "key": "cat-bowl-tilted-steel-stand",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/cat_bowl_tilted_hero.png",
+   "crop": [
+    0.0,
+    0.05,
+    1.0,
+    0.95
+   ],
+   "title": "Raised, tilted cat bowl",
+   "say": "Swipe, I'll show you the tilt.",
+   "fit": "contain"
+  },
+  {
+   "kind": "statement",
+   "title": "Bowl on the floor?",
+   "lines": [
+    "This stand holds the bowl raised and tipped forward at 15 degrees.",
+    "The bowl lifts straight out to wash."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/cat_bowl_tilted_lift.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "How it works",
+   "steps": [
+    "Set the wire stand on the floor",
+    "Place the bowl in the stand's ring",
+    "Lift the bowl straight out to wash"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/cat_bowl_tilted_stand.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "Sizes and pack",
+   "fit": "contain",
+   "lines": [
+    "In the pack: 1 stainless steel bowl and 1 wire stand",
+    "Bowl about 5.9 in (15 cm) across",
+    "About 4.5 in (11.5 cm) tall on the stand",
+    "Sizes may vary by 1 to 2 cm."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "13.80",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "label"
+}

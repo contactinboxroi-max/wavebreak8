@@ -1,0 +1,67 @@
+{
+ "job": "cross-bracelet-1",
+ "key": "cross-leather-bracelet-gold",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/cross_bracelet_hero.png",
+   "crop": [
+    0.05,
+    0.1,
+    0.95,
+    0.8
+   ],
+   "title": "A gift for him, in black and gold tone",
+   "say": "Swipe, I'll show you the cross."
+  },
+  {
+   "kind": "statement",
+   "title": "Gift for him?",
+   "lines": [
+    "A braided black leather band.",
+    "A gold tone cross sits in the middle, with ribbed beads on both sides."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/cross_bracelet_side.png",
+   "crop": [
+    0.0,
+    0.05,
+    1.0,
+    0.9
+   ],
+   "title": "Check the fit first",
+   "steps": [
+    "Measure around your wrist",
+    "Compare it with 21.5 cm (8.5 in)",
+    "Allow about 1 cm either way"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/cross_bracelet_clasp.png",
+   "crop": [
+    0.0,
+    0.05,
+    1.0,
+    0.95
+   ],
+   "title": "The details",
+   "lines": [
+    "In the pack: 1 bracelet",
+    "Black braided leather band",
+    "Gold tone cross, beads and clasp",
+    "One size: 21.5 cm (8.5 in)",
+    "Measure your wrist before you buy."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "12.40",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "job": "laundry-clip-hanger-1",
+ "key": "laundry-clip-hanger-pink",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/laundry_clip_hanger_pink_hero.png",
+   "crop": [
+    0.12,
+    0.0,
+    0.88,
+    1.0
+   ],
+   "title": "Socks everywhere?",
+   "say": "Swipe, I'll show you the clips.",
+   "fit": "contain"
+  },
+  {
+   "kind": "statement",
+   "title": "One hook, many socks",
+   "lines": [
+    "Clips run all the way round the frame.",
+    "Socks, underwear and ties hang side by side."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/laundry_clip_hanger_pink_flat.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "How it works",
+   "steps": [
+    "Hang the hook on a rail or rod",
+    "Clip socks, underwear or ties round the frame",
+    "Fold the frame flat to put it away"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/laundry_clip_hanger_pink_socks.png",
+   "crop": [
+    0.05,
+    0.0,
+    0.95,
+    1.0
+   ],
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 clip hanger",
+    "Pink plastic frame",
+    "About 12.6 x 12.6 x 13.8 in (32 x 32 x 35 cm)",
+    "The socks in one photo are not included."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "16.94",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

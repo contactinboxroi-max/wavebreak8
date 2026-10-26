@@ -1,0 +1,67 @@
+{
+ "job": "meat-scraper-1",
+ "key": "meat-scraper-fat-trimmer-2pc",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/meat_scraper_slate.png",
+   "crop": [
+    0.0,
+    0.1,
+    1.0,
+    0.9
+   ],
+   "title": "Trimming a brisket?",
+   "say": "Swipe, I'll show you the two sizes."
+  },
+  {
+   "kind": "statement",
+   "title": "Fat to trim, skin to scrape?",
+   "lines": [
+    "The large trimmer takes broad cuts.",
+    "The small one reaches the tight spots."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/meat_scraper_use.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "How it works",
+   "steps": [
+    "Pick the large or small trimmer",
+    "Draw it across the fat or the pork skin",
+    "Rinse with water or wipe with a cloth"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/meat_scraper_size.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "Sizes and pack",
+   "fit": "contain",
+   "lines": [
+    "In the pack: 2 trimmers and 20 blades",
+    "Large trimmer: 6.57 in (16.7 cm) long",
+    "Small trimmer: 5.51 in (14 cm) long",
+    "The blades are sharp: keep them away from children."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "15.51",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
