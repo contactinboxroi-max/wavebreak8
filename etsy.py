@@ -36,7 +36,7 @@ AUTH_URL = "https://www.etsy.com/oauth/connect"
 SHOP_NAME = "Wavebreak8"
 SHOP_ID = 43941801
 REDIRECT_URI = "https://wavebreak8.pages.dev/etsy-callback"
-SCOPES = "transactions_r listings_w"
+SCOPES = "transactions_r listings_r listings_w listings_d"
 PENDING = Path(tempfile.gettempdir()) / "wavebreak8_etsy_pending.json"
 
 

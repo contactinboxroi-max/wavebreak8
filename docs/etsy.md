@@ -50,7 +50,9 @@ The title ends "or Text It" and the tags include `text a gift tag` and `print fr
 ## What the API can and cannot tell us
 - With the API key alone: the shop row (sales count, live listings, reviews), each listing, and its
   views and favorites. `python etsy.py shop` and `python etsy.py sales`.
-- With OAuth (`transactions_r`, `listings_w`): per-order receipts and fees, and publishing.
+- With OAuth (`transactions_r`, `listings_r`, `listings_w`, `listings_d`): per-order receipts and fees, publishing, and
+  swapping a live listing's file and photos (`etsy_publish.replace` reads the old file and deletes it;
+  the first grant of 2026-10-24 lacked `listings_r` and the 2026-10-26 swap answered 403 before any change).
 - Not available at all: units sold per listing. Reviews, favorites and views are the only proxies,
   and they must be described as proxies.
 
