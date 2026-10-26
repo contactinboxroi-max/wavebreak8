@@ -114,8 +114,51 @@ def angel():
           note="The vases, book and cloth in the photos are not included. Size is measured by hand.")
 
 
+ROSE = "3256811431675561"
+ROSE_OPT = "https://ae01.alicdn.com/kf/S0d3793f8ec4648419941e299f32ac07bc.jpg"
+
+
+def rose():
+    """The option we ship (the pink rose, black base, kissing couple), from its own option photo."""
+    path = CACHE / "rose_opt.jpg"
+    if not path.exists():
+        subprocess.run(["curl", "-sS", "--retry", "2", "-A", "Mozilla/5.0", "-o", str(path), ROSE_OPT], check=True)
+    im = Image.open(path).convert("RGB")
+    square(im, "led_rose_hero.png")
+    square(im.crop((680, 560, 1320, 1200)), "led_rose_bloom.png")
+    square(im.crop((680, 1000, 1320, 1640)), "led_rose_couple.png")
+    c = Image.new("RGB", (W, H), B.col("surface", V))
+    d = ImageDraw.Draw(c)
+    white = B.rgba(B.col("on_dark", V), 255)
+    d.rectangle([0, 0, W, 250], fill=B.col("deep", V))
+    ctext(d, W / 2, 30, "SIZE AND POWER", B.display(96), white, -2.0)
+    ctext(d, W / 2, 168, "Light up rose in a dome", B.text(46, bold=True), white)
+    p = fit(im.crop((560, 400, 1360, 1700)), 640, 1000)
+    c.paste(p, (120, 300))
+    rows = [("ABOUT 20 CM TALL", "supplier size sheets say 20 to 21 cm"),
+            ("ABOUT 9 CM ACROSS", "base about 9 to 11 cm, about 3.5 to 4.3 in"),
+            ("BATTERIES NOT INCLUDED", "takes 3 AAA, switch on the base"),
+            ("PINK ROSE, BLACK BASE", "with a kissing couple figure")]
+    for i, (t, u) in enumerate(rows):
+        y = 420 + i * 190
+        check(d, 870, y, 54, B.col("gold", V))
+        d.text((954, y - 16), t, font=B.display(46), fill=B.col("deep", V))
+        d.text((954, y + 46), u, font=B.text(29), fill=B.col("ink_soft", V))
+    d.rectangle([0, H - 140, W, H], fill=B.col("deep", V))
+    ctext(d, W / 2, H - 116, "In the pack: 1 rose dome, no batteries", B.text(44, bold=True), white)
+    c.save(OUT_DIR / "led_rose_size.png")
+    value(im.crop((300, 300, 1620, 1620)), "led_rose_value.png", "A ROSE THAT LIGHTS UP",
+          "Galaxy rose in a dome, pink", [
+              ("1 ROSE DOME", "pink rose, gold stem, string lights"),
+              ("KISSING COUPLE", "a small couple figure at the base"),
+              ("BLACK BASE", "with an on and off switch"),
+              ("A GIFT", "anniversary or birthday"),
+          ], "In the pack: 1 rose dome, no batteries",
+          note="Batteries (3 AAA) are not included. Other colours in the supplier photos do not ship.")
+
+
 if __name__ == "__main__":
-    want = sys.argv[1:] or ["dog", "angel"]
+    want = sys.argv[1:] or ["dog", "angel", "rose"]
     for w in want:
         globals()[w]()
     print(B.describe(V).splitlines()[0])
