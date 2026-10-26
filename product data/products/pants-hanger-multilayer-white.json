@@ -31,8 +31,14 @@
       "Number in Pack": [
         "1"
       ],
+      "Item Height": [
+        "Does Not Apply"
+      ],
       "Features": [
         "Space Saving"
+      ],
+      "Item Length": [
+        "Does Not Apply"
       ],
       "Suitable For": [
         "Pants"
@@ -40,13 +46,7 @@
       "Country of Origin": [
         "China"
       ],
-      "Item Length": [
-        "Does Not Apply"
-      ],
       "Item Width": [
-        "Does Not Apply"
-      ],
-      "Item Height": [
         "Does Not Apply"
       ]
     },
@@ -61,6 +61,16 @@
         "file": "kit images/pants_hanger_value.png",
         "slug": "pants-hanger-value",
         "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/k6wAAeSwEhdqvPyG/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-3",
+        "url": "https://i.ebayimg.com/00/s/ODAwWDgwMA==/z/RjIAAeSwFBtq30Zo/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-4",
+        "url": "https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/d6IAAeSwQi1q30Zp/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -96,8 +106,8 @@
       "supplierUrl": "https://www.aliexpress.us/item/3256811875605872.html",
       "option": "WHITE",
       "cost": 3.28,
-      "note": "Shop1105274218 Store (store 1105278008), item described 4.6, shipping 4.7. Choice item. Option WHITE, sku 12000057401397454, $3.28, stock 83, no one-per-buyer limit, freight $1.99 from CN 6 to 13 days, read 2026-09-30. The item has 10000+ sales and 1529 reviews (4.6). A look-alike of the selling eBay listing (same white 7 bar folding hanger), approved as such.",
-      "isChoice": true
+      "isChoice": true,
+      "note": "Shop1105274218 Store (store 1105278008), item described 4.6, shipping 4.7. Choice item. Option WHITE, sku 12000057401397454, $3.28, stock 83, no one-per-buyer limit, freight $1.99 from CN 6 to 13 days, read 2026-09-30. The item has 10000+ sales and 1529 reviews (4.6). A look-alike of the selling eBay listing (same white 7 bar folding hanger), approved as such."
     }
   ],
   "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
@@ -137,7 +147,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-09-30 (offer 287444237011). Built by products.py from product data/products/pants-hanger-multilayer-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card a8cd088e (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A white 7 bar folding pants hanger, category 116743 Clothes Hangers, a look-alike of 306457269651 (32 sold in 406 days at $12.05). Found by scout.py on 2026-09-30.)."
+      "_note": "LIVE 2026-09-30 (offer 287444237011). Built by products.py from product data/products/pants-hanger-multilayer-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card a8cd088e (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A white 7 bar folding pants hanger, category 116743 Clothes Hangers, a look-alike of 306457269651 (32 sold in 406 days at $12.05). Found by scout.py on 2026-09-30.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-26",
+            "kind": "offer",
+            "what": "photos 2 to 4, supplier photos",
+            "before": {
+              "views": 1,
+              "impressions": 14
+            },
+            "before_window": "2026-09-28..2026-10-25"
+          }
+        ]
+      }
     },
     "listingsOrder": 20,
     "fulfillment": {

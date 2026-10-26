@@ -25,14 +25,8 @@
       "Type": [
         "Figurine"
       ],
-      "Subject": [
-        "Cat"
-      ],
       "Shape": [
         "Cat"
-      ],
-      "Material": [
-        "Resin"
       ],
       "Color": [
         "Black"
@@ -40,11 +34,17 @@
       "Indoor/Outdoor": [
         "Indoor"
       ],
-      "Country of Origin": [
-        "China"
+      "Material": [
+        "Resin"
       ],
       "MPN": [
         "Does Not Apply"
+      ],
+      "Subject": [
+        "Cat"
+      ],
+      "Country of Origin": [
+        "China"
       ]
     },
     "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
@@ -58,6 +58,21 @@
         "file": "kit images/cat_head_figurine_value.png",
         "slug": "cat-head-value",
         "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/jDoAAeSw~XZqu8bn/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-3",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/yVYAAeSwvQ1q30Y-/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-4",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/VBwAAeSwlWdq30Y~/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-5",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/TcIAAeSw2pJq30ZB/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -139,7 +154,21 @@
         }
       ],
       "promotedPct": 0.02,
-      "_note": "LIVE 2026-09-29 (offer 285157809011). Built by products.py from product data/products/black-cat-head-figurine.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card c159e40a (owner: 'yes 1 to 3'). A resin black cat head figurine, category 29511 Ornaments & Statues, where 3 of 4 same-photo listings read sit, including the listing 406252401672 (112 sold in 364 days at $15.99). Found by scout.py on 2026-09-29 from eBay's best-seller list.)."
+      "_note": "LIVE 2026-09-29 (offer 285157809011). Built by products.py from product data/products/black-cat-head-figurine.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card c159e40a (owner: 'yes 1 to 3'). A resin black cat head figurine, category 29511 Ornaments & Statues, where 3 of 4 same-photo listings read sit, including the listing 406252401672 (112 sold in 364 days at $15.99). Found by scout.py on 2026-09-29 from eBay's best-seller list.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-26",
+            "kind": "offer",
+            "what": "photos 2 to 5, supplier photos",
+            "before": {
+              "views": 8,
+              "impressions": 53
+            },
+            "before_window": "2026-09-28..2026-10-25"
+          }
+        ]
+      }
     },
     "listingsOrder": 15,
     "fulfillment": {

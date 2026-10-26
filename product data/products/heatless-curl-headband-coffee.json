@@ -25,6 +25,9 @@
       "Type": [
         "Headband"
       ],
+      "Department": [
+        "Women"
+      ],
       "Color": [
         "Brown"
       ],
@@ -34,17 +37,14 @@
       "Hair Type": [
         "Long Hair"
       ],
+      "MPN": [
+        "Does Not Apply"
+      ],
       "Suitable For": [
         "Hair"
       ],
-      "Department": [
-        "Women"
-      ],
       "Country of Origin": [
         "China"
-      ],
-      "MPN": [
-        "Does Not Apply"
       ]
     },
     "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
@@ -58,6 +58,16 @@
         "file": "kit images/headband_value.png",
         "slug": "headband-value",
         "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/iqAAAeSw-Pdqu7Oa/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-3",
+        "url": "https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/T4cAAeSw~l9q30ZP/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-4",
+        "url": "https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/UQkAAeSwGXxq30ZQ/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -137,7 +147,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-09-29 (offer 284959643011). Built by products.py from product data/products/heatless-curl-headband-coffee.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 82eeff1d (owner: 'yes'). A polyester heatless curling headband, coffee, category 82591 Hair Ties & Styling Accessories, as the photo-matched listing 206549424414 lists it (3 sold in 9 days at $17.99). Found by scout.py on 2026-09-29 from eBay's best-seller list.)."
+      "_note": "LIVE 2026-09-29 (offer 284959643011). Built by products.py from product data/products/heatless-curl-headband-coffee.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 82eeff1d (owner: 'yes'). A polyester heatless curling headband, coffee, category 82591 Hair Ties & Styling Accessories, as the photo-matched listing 206549424414 lists it (3 sold in 9 days at $17.99). Found by scout.py on 2026-09-29 from eBay's best-seller list.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-26",
+            "kind": "offer",
+            "what": "photos 2 to 4, supplier photos",
+            "before": {
+              "views": 1,
+              "impressions": 21
+            },
+            "before_window": "2026-09-28..2026-10-25"
+          }
+        ]
+      }
     },
     "listingsOrder": 14,
     "fulfillment": {

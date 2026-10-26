@@ -22,35 +22,35 @@
       "Brand": [
         "Unbranded"
       ],
+      "Pattern": [
+        "Solid"
+      ],
       "Type": [
         "Balaclava"
       ],
-      "Style": [
-        "Balaclava"
-      ],
-      "Color": [
-        "Black"
+      "Department": [
+        "Unisex Adults"
       ],
       "Size": [
         "One Size"
       ],
+      "Color": [
+        "Black"
+      ],
+      "Style": [
+        "Balaclava"
+      ],
       "Material": [
         "Polyester"
       ],
-      "Pattern": [
-        "Solid"
-      ],
-      "Department": [
-        "Unisex Adults"
+      "MPN": [
+        "Does Not Apply"
       ],
       "Season": [
         "Winter"
       ],
       "Country of Origin": [
         "China"
-      ],
-      "MPN": [
-        "Does Not Apply"
       ]
     },
     "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
@@ -64,6 +64,16 @@
         "file": "kit images/balaclava_hood_value.png",
         "slug": "balaclava-value",
         "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/SqwAAeSwgwVqu8cg/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-3",
+        "url": "https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/UtwAAeSwN7lq30Yy/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-4",
+        "url": "https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/Y4UAAeSw6j1q30Yz/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -138,7 +148,21 @@
         }
       ],
       "promotedPct": 0.02,
-      "_note": "LIVE 2026-09-29 (offer 285160214011). Built by products.py from product data/products/balaclava-hood-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 573eeced (owner: 'yes 1 to 3'). A black polyester balaclava hood, category 62175 Winter Sports Hats & Headwear, as the listing 366023202134 lists it (its black option sold 111, of 283 across 8 colors, in 305 days at $12.99). Found by scout.py on 2026-09-29 from eBay's best-seller list.)."
+      "_note": "LIVE 2026-09-29 (offer 285160214011). Built by products.py from product data/products/balaclava-hood-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 573eeced (owner: 'yes 1 to 3'). A black polyester balaclava hood, category 62175 Winter Sports Hats & Headwear, as the listing 366023202134 lists it (its black option sold 111, of 283 across 8 colors, in 305 days at $12.99). Found by scout.py on 2026-09-29 from eBay's best-seller list.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-26",
+            "kind": "offer",
+            "what": "photos 2 to 4, supplier photos",
+            "before": {
+              "views": 5,
+              "impressions": 59
+            },
+            "before_window": "2026-09-28..2026-10-25"
+          }
+        ]
+      }
     },
     "listingsOrder": 16,
     "fulfillment": {

@@ -31,19 +31,19 @@
       "Number in Pack": [
         "5"
       ],
+      "Item Height": [
+        "Does Not Apply"
+      ],
       "Features": [
         "Space Saving"
-      ],
-      "Country of Origin": [
-        "China"
       ],
       "Item Length": [
         "Does Not Apply"
       ],
-      "Item Width": [
-        "Does Not Apply"
+      "Country of Origin": [
+        "China"
       ],
-      "Item Height": [
+      "Item Width": [
         "Does Not Apply"
       ]
     },
@@ -58,6 +58,21 @@
         "file": "kit images/closet_hanger_value.png",
         "slug": "closet-hanger-value",
         "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/sx8AAeSwp0RqvPof/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-3",
+        "url": "https://i.ebayimg.com/00/s/MTUwMFgxNTAw/z/PXsAAeSw3E1q30Zc/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-4",
+        "url": "https://i.ebayimg.com/00/s/MTUwMFgxNTAw/z/aEwAAeSwkU5q30Ze/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-5",
+        "url": "https://i.ebayimg.com/00/s/MTUwMFgxNTAw/z/zmAAAeSwO3Rq30Zf/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -95,8 +110,8 @@
       "supplierUrl": "https://www.aliexpress.us/item/3256810260056519.html",
       "option": "5pcs",
       "cost": 7.44,
-      "note": "Shop1104558021 Store (store 1104556028), item described 4.5, shipping 4.7. Choice item. Option 5pcs, sku 12000052437354856, $7.44 (list $14.89), stock 45, no one-per-buyer limit, freight $1.99 from CN 6 to 13 days, read 2026-09-30. The item has 1000+ sales and 216 reviews (4.9). Its gallery photo is the selling eBay listing's photo.",
-      "isChoice": true
+      "isChoice": true,
+      "note": "Shop1104558021 Store (store 1104556028), item described 4.5, shipping 4.7. Choice item. Option 5pcs, sku 12000052437354856, $7.44 (list $14.89), stock 45, no one-per-buyer limit, freight $1.99 from CN 6 to 13 days, read 2026-09-30. The item has 1000+ sales and 216 reviews (4.9). Its gallery photo is the selling eBay listing's photo."
     }
   ],
   "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
@@ -136,7 +151,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-09-30 (offer 287416959011). Built by products.py from product data/products/closet-hanger-5tier-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 5fa2304b (owner: 'Yes all 4 cards'), in the 2% arm of the ad test. A 5 tier closet hanger (1 hook, 5 hangers), category 116743 Clothes Hangers, as the listing 800542479020 lists it (4 sold in 40 days at $18.75). Found by scout.py on 2026-09-30.)."
+      "_note": "LIVE 2026-09-30 (offer 287416959011). Built by products.py from product data/products/closet-hanger-5tier-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 5fa2304b (owner: 'Yes all 4 cards'), in the 2% arm of the ad test. A 5 tier closet hanger (1 hook, 5 hangers), category 116743 Clothes Hangers, as the listing 800542479020 lists it (4 sold in 40 days at $18.75). Found by scout.py on 2026-09-30.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-26",
+            "kind": "offer",
+            "what": "photos 2 to 5, supplier photos",
+            "before": {
+              "views": 2,
+              "impressions": 17
+            },
+            "before_window": "2026-09-28..2026-10-25"
+          }
+        ]
+      }
     },
     "listingsOrder": 18,
     "fulfillment": {

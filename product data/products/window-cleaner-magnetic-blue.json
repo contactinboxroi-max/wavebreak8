@@ -25,20 +25,20 @@
       "Type": [
         "Magnetic Window Cleaner"
       ],
-      "For": [
-        "Glass"
+      "Power Source": [
+        "Manual"
       ],
       "Color": [
         "White"
       ],
-      "Material": [
-        "Plastic"
-      ],
-      "Power Source": [
-        "Manual"
-      ],
       "Number in Pack": [
         "1"
+      ],
+      "For": [
+        "Glass"
+      ],
+      "Material": [
+        "Plastic"
       ],
       "Country of Origin": [
         "China"
@@ -55,6 +55,16 @@
         "file": "kit images/window_cleaner_value.png",
         "slug": "window-cleaner-value",
         "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/V3kAAeSwmcFqvPks/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-3",
+        "url": "https://i.ebayimg.com/00/s/ODAwWDgwMA==/z/ElUAAeSwAeRq30Z0/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": null,
+        "slug": "added-after-publish-4",
+        "url": "https://i.ebayimg.com/00/s/ODAwWDgwMA==/z/qlIAAeSw5Wlq30Z1/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -93,8 +103,8 @@
       "supplierUrl": "https://www.aliexpress.us/item/3256807384204491.html",
       "option": "Blue",
       "cost": 13.17,
-      "note": "Onenewgate Store (store 1103925228), item described 4.5, shipping 4.7. Choice item. Option Blue, sku 12000041336501972, $13.17 (list $36.19), stock 93, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 3 sales and 3 reviews (4.7). Photo check by Claude: the same triangle cleaner as the selling eBay listing.",
-      "isChoice": true
+      "isChoice": true,
+      "note": "Onenewgate Store (store 1103925228), item described 4.5, shipping 4.7. Choice item. Option Blue, sku 12000041336501972, $13.17 (list $36.19), stock 93, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 3 sales and 3 reviews (4.7). Photo check by Claude: the same triangle cleaner as the selling eBay listing."
     }
   ],
   "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
@@ -134,7 +144,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-09-30 (offer 287403512011). Built by products.py from product data/products/window-cleaner-magnetic-blue.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9f58fcdf (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A double sided magnetic window cleaner, category 112579 Squeegees & Window Cleaning, as the listing 820091163834 lists it (5 sold in 24 days at $29.99). Found by scout.py on 2026-09-30.)."
+      "_note": "LIVE 2026-09-30 (offer 287403512011). Built by products.py from product data/products/window-cleaner-magnetic-blue.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9f58fcdf (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A double sided magnetic window cleaner, category 112579 Squeegees & Window Cleaning, as the listing 820091163834 lists it (5 sold in 24 days at $29.99). Found by scout.py on 2026-09-30.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-26",
+            "kind": "offer",
+            "what": "photos 2 to 4, supplier photos",
+            "before": {
+              "views": 3,
+              "impressions": 330
+            },
+            "before_window": "2026-09-28..2026-10-25"
+          }
+        ]
+      }
     },
     "listingsOrder": 17,
     "fulfillment": {
