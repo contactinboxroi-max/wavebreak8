@@ -18,7 +18,8 @@ hand.
 the method). `python scout.py daily --log` reads a candidate file given with `--candidates` first
 (since 2026-10-03: last year's Christmas sellers, step 2), then eBay's best-seller list (since
 2026-09-29, owner yes: the unbranded listings selling 2 or more a month in
-`product data/demand_scan_*.json`, car, home, and nail and beauty first), until 5 survivors are exact photo matches or eBay's reads run low. The day's 40 is a minimum, never a stop
+`product data/demand_scan_*.json`, car, home, and nail and beauty first; since 2026-10-26 only rows
+at $10 to $50 with shipping, those selling under 4 a month first, owner "Yes proposal"), until 5 survivors are exact photo matches or eBay's reads run low. The day's 40 is a minimum, never a stop
 (owner, 2026-09-29). **Since 2026-10-04 the run never stops for having found too few (owner: "don't
 stop the product research if 0 passed, or just 1, unless you ran out of API calls"):** when the
 list is used up it refills itself from the next best-scoring categories and goes on, until the

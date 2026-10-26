@@ -1697,3 +1697,15 @@ list); the batch log is read once a run. With it, the list refill keeps half the
    it goes on only if one sells 2+ in 30 days and the floor clears at that price. 31 count fails in the
    9 days, about 14 the same item. Expected: few, unmeasured. Read after 14 days (calendar
    `recount-readout`): checks that qualified, cards, sales.
+
+## 2026-10-26: where the daily search looks, under goal 3's 1 in 20 rule (owner: "Yes proposal")
+The rule fired again for the 7 days to 2026-10-25: 16 of 449 passed (1 in 28), after the 2026-10-21
+change. Read from every decided product since 2026-09-24, eBay Motors left out: at $10 to $50 (price
+plus shipping), eBay listings selling 2 to 4 a month passed 16 of 290 (1 in 18), faster ones 17 of 771
+(1 in 45); under $10 or over $50, 2 of 363 since 2026-09-24. The list read the fastest sellers first.
+**The change:** a best-seller row under $10 or over $50 is not read at all (`scout.PRICE_BAND`), and rows
+selling under 4 a month go first (`scout.SLOW_SELL`), the looks-first and $25-to-$50-first orders kept
+inside that. Told with it: a slower seller's product may also sell slower for us, which 3 sales on 74
+live listings cannot measure; and 1 in 18 to 20 only meets the bar. Not proposed: a lower floor, a new
+channel before 2026-11-15. **Read 2026-11-09** (calendar `search-direction-readout`); stop rule: back
+to the old order if the slow rows pass under 1 in 30 over the 14 days.

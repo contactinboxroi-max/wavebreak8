@@ -1235,6 +1235,16 @@ DEAD_CHECKS = 15
 dead = lambda s: bool(s) and s[1] >= DEAD_CHECKS and s[2] == 0   # s: a cat_scores value
 SLOW_DAYS = 10    # demand_items reads listings delivered in this many days or more first
 PRICE_FIRST = (25.0, 50.0)   # ...and before even those, rows a buyer pays this much for (owner, 2026-10-20)
+# Owner "Yes proposal", 2026-10-26, under goal 3's 1 in 20 rule (16 of 449 in the 7 days to 10-25).
+# Read from every decided product since 2026-09-24, eBay Motors left out: listings under $10 or over
+# $50 passed 2 of 363; at $10 to $50, those selling 2 to 4 a month passed 16 of 290 (1 in 18) and the
+# faster ones 17 of 771 (1 in 45). Stop rule: calendar `search-direction-readout`.
+PRICE_BAND = (10.0, 50.0)    # a best-seller row outside this (price plus shipping) is not read at all
+SLOW_SELL = 4                # rows selling under this many a month are read first
+
+
+def in_band(r):
+    return PRICE_BAND[0] <= r["price"] + (r.get("shipCost") or 0) <= PRICE_BAND[1]
 CHRISTMAS_FAST_FROM = "2026-11-20"   # Christmas-file products need Expedited from this day (decide)
 
 
@@ -1264,8 +1274,9 @@ def cat_scores():
 def demand_items():
     """eBay's best-seller list: unbranded rows selling 2 or more a month in every demand_scan_*.json,
     best-scoring category first (cat_scores), PER_CAT rows from each in turn, then the rest; each
-    category's rows by sales a month; slow-delivery rows first, and PRICE_FIRST rows before those.
-    Skips a row named in the batch log or read in 14 days."""
+    category's rows by sales a month; slow-delivery rows first, PRICE_FIRST rows before those, and
+    rows selling under SLOW_SELL a month before all of that. Only PRICE_BAND rows; skips a row named
+    in the batch log or read in 14 days."""
     seen, score = recent_keys(), cat_scores()
     text = LOG.read_text(encoding="utf-8") if LOG.exists() else ""
     rows = {}
@@ -1276,7 +1287,7 @@ def demand_items():
         for r in scan[READ_BY_HAND.get(path.name, 0):]:
             rows.setdefault(str(r["itemId"]), r)
     rows = [r for i, r in rows.items()
-            if r["cat"] not in GATED_CATS and not skipped(r["title"])
+            if r["cat"] not in GATED_CATS and not skipped(r["title"]) and in_band(r)
             and not dead(score.get(r["cat"])) and i not in text and f"ebay-{i}" not in seen]
     print(f"  categories with 0 passes in {DEAD_CHECKS}+ checks, not read: "
           f"{sum(1 for s in score.values() if dead(s))}")
@@ -1306,8 +1317,12 @@ def demand_items():
     pricey = {id(r) for r in ordered if lo <= r["price"] + (r.get("shipCost") or 0) <= hi}
     print(f"  ${lo:.0f} to ${hi:.0f} rows first: {len(pricey)} of {len(ordered)} rows")
     ordered = [r for r in ordered if id(r) in pricey] + [r for r in ordered if id(r) not in pricey]
+    # Slow sellers ahead of that (PRICE_BAND's note), each group keeping the order above.
+    ordered.sort(key=lambda r: r["perMo"] >= SLOW_SELL)
+    print(f"  selling under {SLOW_SELL} a month first: {sum(1 for r in ordered if r['perMo'] < SLOW_SELL)} of "
+          f"{len(ordered)} rows (only ${PRICE_BAND[0]:.0f} to ${PRICE_BAND[1]:.0f} rows are read)")
     # Looks and gift rows first, household utility last (owner "Yes 1 to 7 plus drafts", 2026-10-24):
-    # a stable sort, so each tier keeps the price and delivery order above.
+    # a stable sort, so each tier keeps the speed, price and delivery order above.
     ordered.sort(key=lambda r: tier(r["cat"]))
     print("  looks rows first, utility last: " + ", ".join(
         f"{n} {sum(1 for r in ordered if tier(r['cat']) == t)}" for t, n in ((0, "looks"), (1, "other"), (2, "utility"))))
@@ -1859,6 +1874,9 @@ def selftest():
     o = run._record(look("ebay-99"))
     want("a look-alike past the run's eye checks is skipped, back in 14 days",
          o["verdict"] == "SKIPPED" and "re-check after" in o["line"])
+    want("a row under $10 or over $50 with shipping is not read, one inside is",
+         not in_band({"price": 8.0, "shipCost": 1.5}) and not in_band({"price": 49.0, "shipCost": 2.0})
+         and in_band({"price": 8.0, "shipCost": 2.0}) and in_band({"price": 50.0}))
     want("a part for a named brand passes the title screen",
          not skipped("Film Holder 35mm Compatible with Epson V600") and not skipped("Pinch Roller for TASCAM 32"))
     want("the brand on its own, or a brand outside the part list, does not",
