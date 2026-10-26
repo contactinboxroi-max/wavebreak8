@@ -1,11 +1,11 @@
 {
   "_note": "Started 2026-10-26 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "led-rose-couple-dome",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "LED-ROSE-COUPLE-DOME",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
+    "itemId": "960118070398",
     "offerId": "326612543011",
     "categoryId": "4959",
     "_categoryNote": "4959 Home & Garden > Home Decor > Floral Decor: 12 of 12 live comps for 'galaxy rose glass dome light up gift for her' (Browse search then Trading GetItem PrimaryCategory, 2026-10-26). The look-alike comp 387859573372 sits in a jewelry leaf (155101), which does not fit a decor lamp.",
@@ -34,11 +34,13 @@
       ],
       "Occasion": [
         "Anniversary"
+      ],
+      "Product": [
+        "Rose"
       ]
     },
     "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
     "aspectsSkipped": {
-      "Product": "The supplier record does not state it as a field; we do not invent a value.",
       "Material": "The supplier record does not state it as a field; we do not invent a value.",
       "Type": "The supplier record does not state it as a field; we do not invent a value.",
       "Common Name": "The supplier record does not state it as a field; we do not invent a value.",
@@ -143,5 +145,54 @@
     "research": "product data/batch_log.md (2026-10-26, ebay-387859573372), product data/scout/2026-10-26_090440.json",
     "summary": "Light up rose in a dome with a kissing couple, pink option, card 9ed869b5 (owner 'Yes cards', 2026-10-26). Look-alike of eBay comp 387859573372 (42 sold at $27.99), 12% ad."
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "led-rose-couple-dome",
+      "itemId": "960118070398",
+      "title": "LED Galaxy Rose in Glass Dome with Kissing Couple Figures Anniversary Gift",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "27.49",
+          "landed": 10.03,
+          "costBeforeTax": 8.84,
+          "skus": [
+            "LED-ROSE-COUPLE-DOME"
+          ],
+          "offers": [
+            "326612543011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-26 (offer 326612543011). Built by products.py from product data/products/led-rose-couple-dome.json, which holds the copy, the honesty bans and the evidence (Light up rose in a dome with a kissing couple, pink option, card 9ed869b5 (owner 'Yes cards', 2026-10-26). Look-alike of eBay comp 387859573372 (42 sold at $27.99), 12% ad.)."
+    },
+    "listingsOrder": 72,
+    "fulfillment": {
+      "itemId": "960118070398",
+      "title": "LED Galaxy Rose in Glass Dome with Kissing Couple Figures Anniversary Gift",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $27.49, SKU LED-ROSE-COUPLE-DOME (offer 326612543011)",
+          "sku": "LED-ROSE-COUPLE-DOME",
+          "components": [
+            {
+              "name": "galaxy rose in dome with kissing couple, pink rose, black base",
+              "supplierUrl": "https://www.aliexpress.us/item/3256811431675561.html",
+              "isChoice": false,
+              "variantPick": "rose",
+              "cost": 6.85,
+              "note": "Item 3256811431675561, option 'rose' (Color value YELLOW in the API, option photo shows a pink rose on a black base), sku 12000056067391993, $6.85 (list $13.98), stock 103, freight $1.99 AliExpress Selection Standard from CN 7 to 12 days, read 2026-10-26. Batteries not included (3 AAA), 20 cm tall, 9 cm wide on the size sheet."
+            }
+          ],
+          "cartRule": "One cart, one item, option rose. $6.85 is under the $10 US free-ship threshold, so freight $1.99 applies. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-26 (offer 326612543011). Built by products.py from product data/products/led-rose-couple-dome.json, which holds the copy, the honesty bans and the evidence (Light up rose in a dome with a kissing couple, pink option, card 9ed869b5 (owner 'Yes cards', 2026-10-26). Look-alike of eBay comp 387859573372 (42 sold at $27.99), 12% ad.)."
+    },
+    "fulfillmentOrder": 73
+  }
 }
