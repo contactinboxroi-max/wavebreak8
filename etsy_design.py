@@ -36,36 +36,43 @@ WORDING = {
 HEBREW = "\u05d7\u05e0\u05d5\u05db\u05d4"   # chanukah, in Hebrew
 
 
+LINUX_FONTS = Path("/usr/share/fonts/truetype/freefont")   # the cloud session has these, not the Windows set
+
+
 def font(names, size):
     for n in names:
-        p = FONTS / n
+        p = FONTS / n if "/" not in n else Path(n)
         if p.exists():
             return ImageFont.truetype(str(p), size)
     return ImageFont.load_default()
 
 
+def _free(name):
+    return str(LINUX_FONTS / name)
+
+
 def serif(size):
-    return font(["georgia.ttf", "times.ttf"], size)
+    return font(["georgia.ttf", "times.ttf", _free("FreeSerif.ttf")], size)
 
 
 def serif_italic(size):
-    return font(["georgiai.ttf", "timesi.ttf"], size)
+    return font(["georgiai.ttf", "timesi.ttf", _free("FreeSerifItalic.ttf")], size)
 
 
 def serif_bold(size):
-    return font(["georgiab.ttf", "timesbd.ttf"], size)
+    return font(["georgiab.ttf", "timesbd.ttf", _free("FreeSerifBold.ttf")], size)
 
 
 def sans(size):
-    return font(["segoeui.ttf", "arial.ttf"], size)
+    return font(["segoeui.ttf", "arial.ttf", _free("FreeSans.ttf")], size)
 
 
 def sans_light(size):
-    return font(["segoeuil.ttf", "segoeui.ttf"], size)
+    return font(["segoeuil.ttf", "segoeui.ttf", _free("FreeSans.ttf")], size)
 
 
 def hebrew(size):
-    return font(["david.ttf", "gisha.ttf", "frank.ttf"], size)
+    return font(["david.ttf", "gisha.ttf", "frank.ttf", _free("FreeSerif.ttf")], size)
 
 
 def tracked(d, text, ft, fill, y, cx=None, x=None, extra=6):

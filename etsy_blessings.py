@@ -16,11 +16,13 @@ import json
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, features
 
 import etsy_design as D
 import etsy_images as I
 
+# With libraqm Pillow lays Hebrew out right to left itself; reversing as well would print it backwards.
+RAQM = features.check("raqm")
 OUT = D.OUT / "blessings"
 # God's names in the short forms printed cards use, ha-shem and elokeinu, never in full: many
 # buyers will not throw away paper that carries the full names (owner yes, 2026-10-25).
@@ -140,14 +142,14 @@ def wrap_hebrew(d, text, font, width):
     lines, cur = [], ""
     for word in words:
         trial = (cur + " " + word).strip()
-        if d.textlength(trial[::-1], font=font) <= width or not cur:
+        if d.textlength(trial if RAQM else trial[::-1], font=font) <= width or not cur:
             cur = trial
         else:
             lines.append(cur)
             cur = word
     if cur:
         lines.append(cur)
-    return [line[::-1] for line in lines]
+    return lines if RAQM else [line[::-1] for line in lines]
 
 
 def how_to_image(pal):
