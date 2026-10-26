@@ -11,7 +11,7 @@
       "currency_code": "USD",
       "sku_price": "7.95",
       "offer_bulk_sale_price": "3.89",
-      "sku_available_stock": 177,
+      "sku_available_stock": 173,
       "id": "14:29",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -28,6 +28,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3ff6cea5fee24dd2a3b2e0163c180595M.jpg",
+       "ali_member_id": 6004358722,
+       "media_id": 5000482860020,
+       "media_url": "https://video.aliexpress-media.com/play/5000482860020.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/S9b63bfcc518d40d3a382452b647fad29l.jpg;https://ae01.alicdn.com/kf/S140ba4c1a9a742e1bc2c9d6b3353652e3.jpg;https://ae01.alicdn.com/kf/Sb5763a9848fd4f73a7163dd191e1b5c3K.jpg;https://ae01.alicdn.com/kf/Sd96b16c51bbc4a18aa5f597795a87221B.jpg;https://ae01.alicdn.com/kf/S4cd15d6271b0417bbd888b649d946de0V.jpg;https://ae01.alicdn.com/kf/S8b0bf74639de4918a9d41f117256ed07T.jpg"
    },
    "package_info_dto": {
@@ -49,7 +61,7 @@
    "ae_item_base_info_dto": {
     "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S78623682c0d24436bc49a56b2d8222129.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4cc9f52d14fe49e0948f82a4655c0043Q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S672f7c580ff44575981dab299d5b10d8e.jpg\",\"style\":{\"width\":799,\"height\":799}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se69ab5a6c19742b2a21644899c1f799dF.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf80a491b8bb54532abbc5b0d1c42a59dp.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4ad20730775a4b18996459aa5bc20dcfA.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
     "subject": "Multi-Layer Pants Hanger Space Saving Closet Organizer Foldable Trousers Clothes Rack Wardrobe Storage with Non Slip Clips",
-    "evaluation_count": "1695",
+    "evaluation_count": "1706",
     "sales_count": "10000+",
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "4.6",
@@ -117,7 +129,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "0b8deea517928789129243805",
-  "_trace_id_": "2151fd3a17928789129236813e0e98"
+  "request_id": "0bb49d8517929960301687728",
+  "_trace_id_": "2140d36117929960301674318e0d57"
  }
 }

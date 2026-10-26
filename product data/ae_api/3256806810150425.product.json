@@ -10,7 +10,7 @@
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051620,
-      "sku_price": "27.48",
+      "sku_price": "27.49",
       "offer_bulk_sale_price": "13.75",
       "sku_available_stock": 5,
       "id": "200000182:10#D Shape Black",
@@ -34,7 +34,7 @@
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051616,
-      "sku_price": "27.91",
+      "sku_price": "27.92",
       "offer_bulk_sale_price": "13.95",
       "sku_available_stock": 2,
       "id": "200000182:366#D Shape Blue",
@@ -58,7 +58,7 @@
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051617,
-      "sku_price": "26.59",
+      "sku_price": "26.61",
       "offer_bulk_sale_price": "13.29",
       "sku_available_stock": 6,
       "id": "200000182:350852#D Shape Red",
@@ -77,13 +77,13 @@
      },
      {
       "sku_attr": "200000182:200006152#O Shape Blue",
-      "offer_sale_price": "11.92",
+      "offer_sale_price": "11.95",
       "sku_id": "12000038988200544",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051621,
-      "sku_price": "23.85",
-      "offer_bulk_sale_price": "11.92",
+      "sku_price": "23.89",
+      "offer_bulk_sale_price": "11.95",
       "sku_available_stock": 6,
       "id": "200000182:200006152#O Shape Blue",
       "ae_sku_property_dtos": {
@@ -106,9 +106,9 @@
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051619,
-      "sku_price": "19.91",
+      "sku_price": "19.92",
       "offer_bulk_sale_price": "9.95",
-      "sku_available_stock": 23,
+      "sku_available_stock": 20,
       "id": "200000182:193#O Shape Black",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -125,14 +125,14 @@
      },
      {
       "sku_attr": "200000182:200004890#O Shape Red",
-      "offer_sale_price": "11.29",
+      "offer_sale_price": "11.33",
       "sku_id": "12000038988200546",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000032287051618,
-      "sku_price": "22.60",
-      "offer_bulk_sale_price": "11.29",
-      "sku_available_stock": 9,
+      "sku_price": "22.65",
+      "offer_bulk_sale_price": "11.33",
+      "sku_available_stock": 12,
       "id": "200000182:200004890#O Shape Red",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -150,18 +150,6 @@
     ]
    },
    "ae_multimedia_info_dto": {
-    "ae_video_dtos": {
-     "ae_video_d_t_o": [
-      {
-       "media_status": "approved",
-       "media_type": "video",
-       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S4d694c88a30849d3959304807b64cdefu.jpg",
-       "ali_member_id": 2678280160,
-       "media_id": 5000500426933,
-       "media_url": "https://video.aliexpress-media.com/play/5000500426933.mp4"
-      }
-     ]
-    },
     "image_urls": "https://ae01.alicdn.com/kf/S0a1d6c8e9a5546d88712e3471e1f2ee3C.jpg;https://ae01.alicdn.com/kf/See0de835e6e040e7ae6985678743ab3dr.jpg;https://ae01.alicdn.com/kf/Sd6ac66de8df34d4b9d798eddcee4995dN.jpg;https://ae01.alicdn.com/kf/S72a6c2a9894947f0b45ca89196d997c4n.jpg;https://ae01.alicdn.com/kf/S5c8f8dcdbf6a4bde97df2ed46cb1fed8Y.jpg;https://ae01.alicdn.com/kf/Se508017ef9674b29a277bce1613198ceS.jpg"
    },
    "package_info_dto": {
@@ -294,7 +282,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "210155bd17928787867307213",
-  "_trace_id_": "2140d36117928787867287546e0d34"
+  "request_id": "210126a717929959197586672",
+  "_trace_id_": "210152bd17929959197571238e1094"
  }
 }
