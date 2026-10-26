@@ -1,0 +1,193 @@
+{
+  "_note": "Started 2026-10-26 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "brass-gentleman-dog-figurine",
+  "status": "live",
+  "ebay": {
+    "sku": "BRASS-GENTLEMAN-DOG-FIGURINE",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960117961496",
+    "offerId": "326584314011",
+    "categoryId": "261628",
+    "_categoryNote": "261628 Collectibles > Decorative Collectibles > Sculptures & Figurines: the category of the comp 880023700630 itself (Trading GetItem, 2026-10-26), a brass dog figurine, photo match, 2 sold in 9 days at $12.49.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 12,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Brass Gentleman Dog Figurine Mini Statue Desk Decoration 4.5cm",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Small Brass Dog in a Suit and Bow Tie for Your Desk or Shelf</h2><p>One brass dog figurine, standing upright in a jacket, waistcoat and bow tie with a small cup in one hand. It is 4.5 cm tall and 1.5 cm wide (about 1.77 x 0.59 in), the supplier's measurement, so it is a mini piece for a desk, bookshelf or cabinet.</p><ul><li>In the pack: 1 brass dog figurine</li><li>Material: brass with an antique finish</li><li>Details: carved fur and clothing texture</li></ul><p>Before you buy: it is very small, about the height of a thumb. The size is measured by hand, so allow a small difference. The antique finish makes each piece a little different in colour, which is not a fault. Avoid hard knocks. The table and background in the photos are not included.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Figurine"
+      ],
+      "Material": [
+        "Brass"
+      ],
+      "Subject": [
+        "Dog"
+      ],
+      "Theme": [
+        "Animal"
+      ],
+      "Color": [
+        "Brass"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Collection": "The supplier record does not state it as a field; the copy gives the size in cm and inches and we do not invent a value.",
+      "Character Family": "The supplier record does not state it as a field; the copy gives the size in cm and inches and we do not invent a value.",
+      "Occasion": "The supplier record does not state it as a field; the copy gives the size in cm and inches and we do not invent a value.",
+      "Pattern": "The supplier record does not state it as a field; the copy gives the size in cm and inches and we do not invent a value.",
+      "Size": "The supplier record does not state it as a field; the copy gives the size in cm and inches and we do not invent a value.",
+      "Department": "The supplier record does not state it as a field; the copy gives the size in cm and inches and we do not invent a value.",
+      "Time Period Manufactured": "The supplier record does not state it as a field; the copy gives the size in cm and inches and we do not invent a value.",
+      "Style": "The supplier record does not state it as a field; the copy gives the size in cm and inches and we do not invent a value.",
+      "Finish": "The supplier record does not state it as a field; the copy gives the size in cm and inches and we do not invent a value."
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/brass_dog_hero.png",
+        "slug": "hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/Qc4AAeSw4OJq3zQU/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/brass_dog_angle.png",
+        "slug": "angle",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/PfAAAeSwdz1q3zQV/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/brass_dog_size.png",
+        "slug": "size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/H4MAAeSwIr1q3zQW/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/brass_dog_back.png",
+        "slug": "back",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/3cgAAeSwVBRq3zQX/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/brass_dog_value.png",
+        "slug": "value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ResAAeSwsWpq3zQY/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "11.99",
+    "promotedPct": 0.02,
+    "costBeforeTax": 5.44,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "vintage",
+      "hand carved",
+      "hand-carved",
+      "handmade",
+      "hand made",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "solid gold",
+      "real gold",
+      "antique brass from",
+      "collectible value",
+      "rare"
+    ],
+    "required": [
+      "in the pack: 1 brass dog figurine",
+      "the table and background in the photos are not included"
+    ],
+    "negated": [],
+    "why": "The supplier's title says Vintage, and its text says solid brass, antique finished, carved details and a collectible art ornament. We keep brass and antique finish (its words) and the 4.5 x 1.5 cm size, and claim nothing about age, hand work, value or rarity. The photos show a wooden table and a dark background that do not ship.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "brass gentleman dog figurine",
+      "supplierUrl": "https://www.aliexpress.us/item/3256813000085339.html",
+      "option": "one option (no variants)",
+      "cost": 3.45,
+      "isChoice": false,
+      "note": "Item 3256813000085339, sku 12000060447499503, $3.45 (list $6.89), stock 1998, freight $1.99 AliExpress Selection Standard from CN 7 to 12 days, read 2026-10-26. 2 sales, 0 reviews. Text: solid brass, antique finish, 4.5 x 1.5 cm, 1 x brass gentleman dog figurine."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $3.45 is under the $10 US free-ship threshold, so freight $1.99 applies (AliExpress Selection Standard). Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no clip (product.get returns none, read 2026-10-26), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "fdf54571",
+    "research": "product data/batch_log.md (2026-10-26, ebay-880023700630), product data/scout/2026-10-26_090440.json",
+    "summary": "Brass gentleman dog figurine, card fdf54571 (owner 'Yes cards', 2026-10-26). Photo match to eBay comp 880023700630 (2 sold in 9 days at $12.49), category 261628, 2% ad."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "brass-gentleman-dog-figurine",
+      "itemId": "960117961496",
+      "title": "Brass Gentleman Dog Figurine Mini Statue Desk Decoration 4.5cm",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "11.99",
+          "landed": 6.17,
+          "costBeforeTax": 5.44,
+          "skus": [
+            "BRASS-GENTLEMAN-DOG-FIGURINE"
+          ],
+          "offers": [
+            "326584314011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-26 (offer 326584314011). Built by products.py from product data/products/brass-gentleman-dog-figurine.json, which holds the copy, the honesty bans and the evidence (Brass gentleman dog figurine, card fdf54571 (owner 'Yes cards', 2026-10-26). Photo match to eBay comp 880023700630 (2 sold in 9 days at $12.49), category 261628, 2% ad.)."
+    },
+    "listingsOrder": 70,
+    "fulfillment": {
+      "itemId": "960117961496",
+      "title": "Brass Gentleman Dog Figurine Mini Statue Desk Decoration 4.5cm",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $11.99, SKU BRASS-GENTLEMAN-DOG-FIGURINE (offer 326584314011)",
+          "sku": "BRASS-GENTLEMAN-DOG-FIGURINE",
+          "components": [
+            {
+              "name": "brass gentleman dog figurine",
+              "supplierUrl": "https://www.aliexpress.us/item/3256813000085339.html",
+              "isChoice": false,
+              "variantPick": "one option (no variants)",
+              "cost": 3.45,
+              "note": "Item 3256813000085339, sku 12000060447499503, $3.45 (list $6.89), stock 1998, freight $1.99 AliExpress Selection Standard from CN 7 to 12 days, read 2026-10-26. 2 sales, 0 reviews. Text: solid brass, antique finish, 4.5 x 1.5 cm, 1 x brass gentleman dog figurine."
+            }
+          ],
+          "cartRule": "One cart, one item. $3.45 is under the $10 US free-ship threshold, so freight $1.99 applies (AliExpress Selection Standard). Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-26 (offer 326584314011). Built by products.py from product data/products/brass-gentleman-dog-figurine.json, which holds the copy, the honesty bans and the evidence (Brass gentleman dog figurine, card fdf54571 (owner 'Yes cards', 2026-10-26). Photo match to eBay comp 880023700630 (2 sold in 9 days at $12.49), category 261628, 2% ad.)."
+    },
+    "fulfillmentOrder": 71
+  }
+}
