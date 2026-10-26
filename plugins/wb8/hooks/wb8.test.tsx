@@ -79,3 +79,25 @@ test('/store where no surface places panes prints the reading in the chat', asyn
   expect(r.text).toContain('could not read: RuntimeError')
   expect(r.text).toContain('no attached surface places panes')
 })
+
+test('while a reading runs the pane says so and offers no Refresh; a stale mark offers it again', async ($, on) => {
+  let since = Date.now()
+  on('state.get', (_: unknown, e: { key: string }) =>
+    e.key === 'status'
+      ? { value: { value: { shape: 'status-1', value: STATUS }, version: 1 } }
+      : e.key === 'busy'
+        ? { value: { value: since, version: 1 } }
+        : { value: { version: 0 } },
+  )
+  for (const surface of ['desktop', 'terminal'] as const) {
+    since = Date.now()
+    let ui = await $.ui.mount({ plugin: 'wb8', component: 'Pane', requestId: 'wb8-store', surface, props: { title: 'wavebreak8', isFocused: false, bodyColumns: 60, placement: 'dock', scroll: { offset: 0, bodyRows: 40 }, view: {} } } as any)
+    expect((await ui.find({ type: 'Text', text: /Reading the store, 2 to 3 minutes/ }))?.text).toBeTruthy()
+    expect(await ui.find({ type: 'Button', key: 'refresh' } as any)).toBeFalsy()
+    await ui.unmount()
+    since = Date.now() - 6 * 60 * 1000
+    ui = await $.ui.mount({ plugin: 'wb8', component: 'Pane', requestId: 'wb8-store', surface, props: { title: 'wavebreak8', isFocused: false, bodyColumns: 60, placement: 'dock', scroll: { offset: 0, bodyRows: 40 }, view: {} } } as any)
+    expect(await ui.find({ type: 'Button', key: 'refresh' } as any)).toBeTruthy()
+    await ui.unmount()
+  }
+})

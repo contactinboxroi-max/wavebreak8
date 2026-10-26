@@ -20,6 +20,7 @@ declare module 'claude-code' {
       goals: Shaped<Goals | null>
       seen: string[]
       error: string | null
+      busy: number | null
     }
   }
 }

@@ -17,6 +17,12 @@ const status = atom({ plugin: 'wb8', key: 'status' } as const, null, { shape: 's
 const goals = atom({ plugin: 'wb8', key: 'goals' } as const, null, { shape: 'goals-1' })
 const seen = atom({ plugin: 'wb8', key: 'seen' } as const, [])
 const error = atom({ plugin: 'wb8', key: 'error' } as const, null)
+// When the running reading started (ms), so the pane can say so: a full reading takes 2 to 3
+// minutes (153 s on 2026-10-26). Kept in state, so a reload mid-reading could leave it set; one
+// older than the reading's own timeout counts as finished.
+const busy = atom({ plugin: 'wb8', key: 'busy' } as const, null)
+const TIMEOUT_MS = 5 * 60 * 1000
+const running = (since: number | null) => since !== null && Date.now() - since < TIMEOUT_MS
 
 const dashes = (s: string) => (s.match(DASH) ?? []).length
 const failed = (v: unknown): v is { error: string } =>
@@ -24,9 +30,11 @@ const failed = (v: unknown): v is { error: string } =>
 
 // ---------- readings ----------
 async function refresh($: EngineInterface, withGoals: boolean) {
+  if (running(await read($, busy))) return // one reading at a time; a second press does nothing
+  await update($, busy, () => Date.now())
   try {
     const r = await $.process.run(['python', 'mod_status.py', ...(withGoals ? ['--goals'] : [])], {
-      timeoutMs: 5 * 60 * 1000,
+      timeoutMs: TIMEOUT_MS,
     })
     const out = JSON.parse(r.stdout) as Status & Partial<Goals>
     await update($, status, () => ({ at: out.at, browse: out.browse, jobs: out.jobs, cards: out.cards, orders: out.orders }))
@@ -38,6 +46,8 @@ async function refresh($: EngineInterface, withGoals: boolean) {
     await alertOrders($, out)
   } catch (err) {
     await update($, error, () => `the store reading failed: ${String(err).slice(0, 160)}`)
+  } finally {
+    await update($, busy, () => null)
   }
 }
 
@@ -171,18 +181,21 @@ export const register: Register = on => {
     const s = await read($, status)
     const g = await read($, goals)
     const err = await read($, error)
+    const reading = running(await read($, busy))
     const tone = (state: string) => (state === 'ok' ? 'success' : state === 'behind' ? 'warning' : 'error')
 
     return (
       <Box flexDirection="column">
         <Box>
-          <Text dimColor>{s ? `Read ${s.at.slice(11, 16)} UTC ` : 'Reading the store... '}</Text>
-          <Button key="refresh" label="Refresh" onPress={() => refresh($, true)} />
+          <Text dimColor>{s ? `Read ${s.at.slice(11, 16)} UTC ` : ''}</Text>
+          {reading
+            ? <Text color="warning">Reading the store, 2 to 3 minutes...</Text>
+            : <Button key="refresh" label="Refresh" onPress={() => refresh($, true)} />}
         </Box>
         {err && <Text color="error">{err}</Text>}
 
         <Text bold>Goals</Text>
-        {!g && <Text dimColor>reading (about a minute)</Text>}
+        {!g && <Text dimColor>reading (2 to 3 minutes)</Text>}
         {g && failed(g.goals) && <Text color="error">could not read: {g.goals.error}</Text>}
         {g && !failed(g.goals) &&
           g.goals.map(goal => (
