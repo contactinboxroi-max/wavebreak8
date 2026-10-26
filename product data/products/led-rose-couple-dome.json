@@ -6,7 +6,7 @@
     "sku": "LED-ROSE-COUPLE-DOME",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
     "itemId": null,
-    "offerId": null,
+    "offerId": "326612543011",
     "categoryId": "4959",
     "_categoryNote": "4959 Home & Garden > Home Decor > Floral Decor: 12 of 12 live comps for 'galaxy rose glass dome light up gift for her' (Browse search then Trading GetItem PrimaryCategory, 2026-10-26). The look-alike comp 387859573372 sits in a jewelry leaf (155101), which does not fit a decor lamp.",
     "quantity": 2,
@@ -15,7 +15,7 @@
     "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
   },
   "listing": {
-    "title": "LED Galaxy Rose in Glass Dome with Kissing Couple Figures Anniversary Gift for Wife",
+    "title": "LED Galaxy Rose in Glass Dome with Kissing Couple Figures Anniversary Gift",
     "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
     "descriptionHtml": "<h2>A Pink Light Up Rose in a Dome, With a Kissing Couple at the Base</h2><p>One pink galaxy rose with a gold stem and a string of small LED lights, set in a clear dome on a black base. A small kissing couple figure sits among soft coloured beads at the bottom. It stands about 20 cm tall (supplier size sheets say 20 to 21 cm, about 8 in) and the base is about 9 to 11 cm across (about 3.5 to 4.3 in).</p><ul><li>In the pack: 1 rose dome</li><li>Colour: pink rose, black base</li><li>Power: 3 AAA batteries, not included; the switch is on the base</li></ul><p>Before you buy: batteries are not included. The size is measured by hand, so allow a small difference. The other colours, wooden bases and figures in some of the supplier's photos are not what ships; this listing is the pink rose with the black base and the kissing couple.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
     "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
@@ -28,36 +28,49 @@
       ],
       "Country of Origin": [
         "China"
+      ],
+      "Artificial/Fresh": [
+        "Artificial"
+      ],
+      "Occasion": [
+        "Anniversary"
       ]
     },
     "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-    "aspectsSkipped": {},
+    "aspectsSkipped": {
+      "Product": "The supplier record does not state it as a field; we do not invent a value.",
+      "Material": "The supplier record does not state it as a field; we do not invent a value.",
+      "Type": "The supplier record does not state it as a field; we do not invent a value.",
+      "Common Name": "The supplier record does not state it as a field; we do not invent a value.",
+      "Form": "The supplier record does not state it as a field; we do not invent a value.",
+      "MPN": "The supplier record does not state it as a field; we do not invent a value."
+    },
     "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
     "gallery": [
       {
         "file": "kit images/led_rose_hero.png",
         "slug": "hero",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/rmAAAeSwVmtq3zsZ/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/led_rose_bloom.png",
         "slug": "bloom",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~OYAAeSw-bJq3zsa/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/led_rose_couple.png",
         "slug": "couple",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/rB4AAeSw4OJq3zsc/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/led_rose_size.png",
         "slug": "size",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/LYIAAeSw991q3zsd/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/led_rose_value.png",
         "slug": "value",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/L5MAAeSwZe9q3zse/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -126,7 +139,7 @@
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {
-    "card": "9ed869b5",
+    "card": "2087e8f8",
     "research": "product data/batch_log.md (2026-10-26, ebay-387859573372), product data/scout/2026-10-26_090440.json",
     "summary": "Light up rose in a dome with a kissing couple, pink option, card 9ed869b5 (owner 'Yes cards', 2026-10-26). Look-alike of eBay comp 387859573372 (42 sold at $27.99), 12% ad."
   },
