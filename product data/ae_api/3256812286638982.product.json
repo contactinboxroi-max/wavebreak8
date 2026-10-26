@@ -1,0 +1,623 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1052#Winter;26:200007968#945ml",
+      "offer_sale_price": "51.89",
+      "sku_id": "12000058494836937",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "103.80",
+      "offer_bulk_sale_price": "51.89",
+      "sku_available_stock": 0,
+      "id": "14:1052#Winter;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb692df3c56574811b4f9cc47348e0fb0t.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Winter",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#Down to Earth;26:200007968#945ml",
+      "offer_sale_price": "47.89",
+      "sku_id": "12000058494836936",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "104.11",
+      "offer_bulk_sale_price": "47.89",
+      "sku_available_stock": 5,
+      "id": "14:175#Down to Earth;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Se8f68c720f6345f8a064f51e5db60cecJ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Down to Earth",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:496#Candy Coated;26:200007968#945ml",
+      "offer_sale_price": "48.09",
+      "sku_id": "12000058494836939",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "104.54",
+      "offer_bulk_sale_price": "48.09",
+      "sku_available_stock": 2,
+      "id": "14:496#Candy Coated;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbdc4ceee4bee4bc9a53c7e258eb2fe717.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Candy Coated",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#Rose Quartz;26:200007968#945ml",
+      "offer_sale_price": "47.89",
+      "sku_id": "12000058494836938",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "104.11",
+      "offer_bulk_sale_price": "47.89",
+      "sku_available_stock": 2,
+      "id": "14:10#Rose Quartz;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S81339c49976b4fb5b9e684270839bd97Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Rose Quartz",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#Blue Jay;26:200007968#945ml",
+      "offer_sale_price": "47.79",
+      "sku_id": "12000058494836941",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "103.89",
+      "offer_bulk_sale_price": "47.79",
+      "sku_available_stock": 2,
+      "id": "14:365458#Blue Jay;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfdf0355defff4d1d94a14a6b8e647b4do.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue Jay",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Shy Marshmallow;26:200007968#945ml",
+      "offer_sale_price": "47.89",
+      "sku_id": "12000058494836940",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "104.11",
+      "offer_bulk_sale_price": "47.89",
+      "sku_available_stock": 4,
+      "id": "14:173#Shy Marshmallow;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S2dd1501852ae4a97b5760d5ea9255269D.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Shy Marshmallow",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#Beachfront;26:200007968#945ml",
+      "offer_sale_price": "55.49",
+      "sku_id": "12000058494836943",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "111.03",
+      "offer_bulk_sale_price": "55.49",
+      "sku_available_stock": 0,
+      "id": "14:200003699#Beachfront;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb9b96ff400d34574a9212ff6c0f8d5aek.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Beachfront",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852#Coastal Mist;26:200007968#945ml",
+      "offer_sale_price": "48.69",
+      "sku_id": "12000058494836942",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "105.85",
+      "offer_bulk_sale_price": "48.69",
+      "sku_available_stock": 1,
+      "id": "14:350852#Coastal Mist;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S3e4a4440a8e341888568e222edf3e953j.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Coastal Mist",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#Neo Sage;26:200007968#945ml",
+      "offer_sale_price": "48.09",
+      "sku_id": "12000058494836935",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "104.54",
+      "offer_bulk_sale_price": "48.09",
+      "sku_available_stock": 93,
+      "id": "14:366#Neo Sage;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S6a5687832e74474ab9b65d3b767c5262o.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Neo Sage",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Sunny Daze;26:200007968#945ml",
+      "offer_sale_price": "47.89",
+      "sku_id": "12000058494836934",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "104.11",
+      "offer_bulk_sale_price": "47.89",
+      "sku_available_stock": 69,
+      "id": "14:193#Sunny Daze;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa962b60483a84497a13417fe1c89fca22.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Sunny Daze",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:100018786#Sugar High;26:200007968#945ml",
+      "offer_sale_price": "48.09",
+      "sku_id": "12000058494836945",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "104.54",
+      "offer_bulk_sale_price": "48.09",
+      "sku_available_stock": 92,
+      "id": "14:100018786#Sugar High;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Clear",
+         "sku_image": "https://ae01.alicdn.com/kf/S3d9288a796a74cc694d9566dbd9f7b7aQ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Sugar High",
+         "property_value_id": 100018786,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Open Air;26:200007968#945ml",
+      "offer_sale_price": "47.79",
+      "sku_id": "12000058494836944",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "103.89",
+      "offer_bulk_sale_price": "47.79",
+      "sku_available_stock": 7,
+      "id": "14:29#Open Air;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Se6331173e47b4ed8924088631a5a20c7k.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Open Air",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365016#Very Very Dark;26:200007968#945ml",
+      "offer_sale_price": "47.89",
+      "sku_id": "12000058494836947",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "104.11",
+      "offer_bulk_sale_price": "47.89",
+      "sku_available_stock": 4,
+      "id": "14:365016#Very Very Dark;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "VIOLET/\u7d2b\u7f57\u5170",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa6bcdb65d93e468ba8ed8bcba4547170t.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Very Very Dark",
+         "property_value_id": 365016,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#Peachy Keen;26:200007968#945ml",
+      "offer_sale_price": "55.49",
+      "sku_id": "12000058494836946",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "111.03",
+      "offer_bulk_sale_price": "55.49",
+      "sku_available_stock": 0,
+      "id": "14:200002984#Peachy Keen;26:200007968#945ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S972be4c92d0941b185223eae07a98690G.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Peachy Keen",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "901-1000ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "945ml",
+         "property_value_id": 200007968,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0588643aadf847c3b8fd9620327f8887y.jpg",
+       "ali_member_id": 6005102408,
+       "media_id": 5000534500264,
+       "media_url": "https://video.aliexpress-media.com/play/5000534500264.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sd9d9b51764084e5f8e982ece0fdbf9d9x.jpg;https://ae01.alicdn.com/kf/S5bb3fc4344d04fcbb0778a5f3bbccdbdL.jpg;https://ae01.alicdn.com/kf/See6db27c894f478da53aed53717a871du.jpg;https://ae01.alicdn.com/kf/S7465813bcad64083bfb8b77cb3ad4fcfW.jpg;https://ae01.alicdn.com/kf/S4d4471670c3b44b9b0edde0cea77ff7bB.jpg;https://ae01.alicdn.com/kf/Sabf22203d7d940fb8ce115a3a77c28e3P.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 11,
+    "package_length": 31,
+    "gross_weight": "0.564",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012472953734,
+    "sub_product_id": "{\"US\":3256812286638982}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S54890cf1c80142fc83542c495d05d822J.jpg\",\"style\":{\"width\":790,\"height\":974}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1b6451a3a5694af99c301339bb654d07R.jpg\",\"style\":{\"width\":790,\"height\":1294}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3b28912ca05940d495b69e00bf9339cdZ.jpg\",\"style\":{\"width\":790,\"height\":1520}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6b32d0ea9bf446e7be3d0a14f05887828.jpg\",\"style\":{\"width\":790,\"height\":974}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S362cd87196af4b58ac61b3a77929d68bZ.jpg\",\"style\":{\"width\":790,\"height\":1517}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3f6c724d6bd47dcbed1938e55082c59d.jpg\",\"style\":{\"width\":790,\"height\":1059}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc8744abc01e44276bde4a1c8213575c6w.jpg\",\"style\":{\"width\":790,\"height\":653}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3433578220fa429a83c6c52daef71869f.jpg\",\"style\":{\"width\":790,\"height\":1122}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S410b89242d93465cb389ed2d026430a5g.jpg\",\"style\":{\"width\":1125,\"height\":231}}}]}",
+    "subject": "Owala Insulated Cup, Straw, Stainless Steel Insulated Water Cup, Large Capacity Portable Outdoor Insulated Kettle 32oz",
+    "evaluation_count": "29",
+    "sales_count": "247",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003291,
+    "product_id": 3256812286638982,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S54890cf1c80142fc83542c495d05d822J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1b6451a3a5694af99c301339bb654d07R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3b28912ca05940d495b69e00bf9339cdZ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6b32d0ea9bf446e7be3d0a14f05887828.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S362cd87196af4b58ac61b3a77929d68bZ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3f6c724d6bd47dcbed1938e55082c59d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc8744abc01e44276bde4a1c8213575c6w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3433578220fa429a83c6c52daef71869f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S410b89242d93465cb389ed2d026430a5g.jpg\" slate-data-type=\"image\"/></p><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 204257072,
+      "attr_name": "Brand Name",
+      "attr_value": "OWALA"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200001175,
+      "attr_value_id": 200136090,
+      "attr_name": "Applicable People",
+      "attr_value": "Lovers"
+     },
+     {
+      "attr_name_id": 19425,
+      "attr_value_id": 326766668,
+      "attr_name": "Metal Type",
+      "attr_value": "304 Stainless Steel"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007065,
+      "attr_name": "Certification",
+      "attr_value": "CE / EU"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 202098654,
+      "attr_name": "Certification",
+      "attr_value": "FCM"
+     },
+     {
+      "attr_name_id": 100004842,
+      "attr_value_id": 100007542,
+      "attr_name": "Drinkware Type",
+      "attr_value": "Vacuum Flasks & Thermoses"
+     },
+     {
+      "attr_name_id": 200001506,
+      "attr_value_id": 206,
+      "attr_name": "Glass Liner Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 200001434,
+      "attr_value_id": 200010199,
+      "attr_name": "Thermal Insulation Performance",
+      "attr_value": "6-12 hours"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 200003802,
+      "attr_name": "Feature",
+      "attr_value": "Portable"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 200684965,
+      "attr_name": "Feature",
+      "attr_value": "Large capacity"
+     },
+     {
+      "attr_name_id": 200001509,
+      "attr_value_id": 136,
+      "attr_name": "Bottle Type",
+      "attr_value": "Vacuum"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 200010193,
+      "attr_name": "Shape",
+      "attr_value": "Straight Cup"
+     },
+     {
+      "attr_name_id": 100005862,
+      "attr_value_id": 200010343,
+      "attr_name": "Production",
+      "attr_value": "Outdoor Travel Cup"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "brand",
+      "attr_value": "owaLa"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "model",
+      "attr_value": "32oz"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Cup lid material",
+      "attr_value": "TPE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Cup lid type",
+      "attr_value": "flip-top"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105568461,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Shop1105572498 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a799017930300941808620",
+  "_trace_id_": "2141149b17930300941785681e0dcb"
+ }
+}

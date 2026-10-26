@@ -1,0 +1,192 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000581:4#60ml boxed",
+      "offer_sale_price": "2.72",
+      "sku_id": "12000060794829806",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.73",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.72",
+      "sku_available_stock": 10,
+      "id": "200000581:4#60ml boxed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Other",
+         "sku_image": "https://ae01.alicdn.com/kf/S549a82b298eb4dd78a671d838a16b7e2Z.jpg",
+         "sku_property_name": "NET WT",
+         "property_value_definition_name": "60ml boxed",
+         "property_value_id": 4,
+         "sku_property_id": 200000581
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S913d4440755141dab7185221fbb19a0aC.jpg",
+       "ali_member_id": 6000909954,
+       "media_id": 5000632994592,
+       "media_url": "https://video.aliexpress-media.com/play/5000632994592.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sb03006b0439b48ee9c69d6a45f9b3403M.png;https://ae01.alicdn.com/kf/S549a82b298eb4dd78a671d838a16b7e2Z.jpg;https://ae01.alicdn.com/kf/Sb2a118e0dcf344d1b193ea104c16d346O.jpg;https://ae01.alicdn.com/kf/Sc24dba345d40490b8fa767c065c0e80di.jpg;https://ae01.alicdn.com/kf/S3b9434f465a743e1b32ce1208ec87da8o.jpg;https://ae01.alicdn.com/kf/Sb96f105bc65148548e4d90248f8e6709r.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 3,
+    "package_height": 3,
+    "package_length": 11,
+    "gross_weight": "0.103",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013321394879,
+    "sub_product_id": "{\"US\":3256813135080127}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Repair Serum Facial Spray Deep Hydrating Face Essence Strengthens Skin Barrier Soothes Dry Rough Skin Daily Facial Skin Care\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3f718576a607413d8a12f60779190503U.png\",\"style\":{\"width\":1400,\"height\":90}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                                          Specifications:\\n                                          \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cfProvide you with fast and free shipping\\n                                          \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cfCondition: 100% brand new and high quality\\n                                          \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cfItem Type:Repair Serum Facial Spray\\n                                         \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                         \u25cfContent: 60ml boxed\\n                        \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                         \u25cfShelf life: 3 years \\n                         \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cfStorage method: Store in a cool dry place\\n                         \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\\n                        \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                         1.This facial repair serum spray delivers deep hydration for your skin, helps to strengthen the skin barrier and effectively relieve tight and dry skin condition in daily skincare routine.\\n                        \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                         2.Featuring fine mist spray texture, the lightweight repair essence can be quickly absorbed by skin, it will not leave sticky feeling and brings comfortable using experience for all skin types.\\n                        \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                         3.The gentle formula of this face repair serum works to improve rough skin texture, helps your skin stay plump and hydrated, you can re\u2011spray anytime during daytime for extra moisture supplement.\\n                        \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                         4.Portable pump\u2011spray design makes this hydrating repair serum convenient for your daily facial care, it supports long\u2011lasting hydration and keeps your skin soothing and comfortable all day long.\\n                        \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                         \u00a0\\n                        \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                          How to use:\\n                         \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                            1.Cleanse and dry your face.\\n                           \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                            2.Apply 2\u20113 drops of this product evenly to your face.\\n                           \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n                            3.Gently massage until absorbed.\\n                           \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notice:\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Actual color may be slightly different from the image due to different monitor and light effect\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Please allow 1-3cm deviation due to manual measurement\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf913b6cf692f43928e73bb62723380b8J.png\",\"style\":{\"width\":1400,\"height\":90}}},{\"type\":\"text\",\"data\":{\"content\":\"60ml boxed Repair Serum Facial Spray\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3a574cfeb77437dab29cf95e08145b2j.png\",\"style\":{\"width\":1400,\"height\":90}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S549a82b298eb4dd78a671d838a16b7e2Z.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb03006b0439b48ee9c69d6a45f9b3403M.png\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb96f105bc65148548e4d90248f8e6709r.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2a118e0dcf344d1b193ea104c16d346O.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc24dba345d40490b8fa767c065c0e80di.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb85ac840da946ebb5d032482bdd8528E.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S639098cab2064ad2b096492c6f69ac10M.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3b9434f465a743e1b32ce1208ec87da8o.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd63396e9c80f4a4d896f5bb880c66b73U.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Repair Serum Facial Spray Deep Hydrating Face Essence Strengthens Skin Barrier Soothes Dry Rough Skin Daily Facial Skin Care",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200004021,
+    "product_id": 3256813135080127,
+    "detail": "<p><strong><span style=\"font-size:28px\">Repair Serum Facial Spray Deep Hydrating Face Essence Strengthens Skin Barrier Soothes Dry Rough Skin Daily Facial Skin Care</span></strong></p><p><br/><img width=\"750\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3f718576a607413d8a12f60779190503U.png\" slate-data-type=\"image\"/><br/><br/></p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\"><div id=\"offer-template-0\"><div id=\"offer-template-0\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_dynamic\"><div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\"><div id=\"offer-template-0\"><div id=\"offer-template-0\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_dynamic\"><div id=\"offer-template-0\" style=\"text-align:left\" align=\"left\"><span style=\"font-size:24px\"><strong>Specifications:</strong></span><span style=\"font-size:24px\"><br/>\u25cfProvide you with fast and free shipping<br/>\u25cfCondition: 100% brand new and high quality<br/>\u25cfItem Type:Repair Serum Facial Spray</span></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div><div><span style=\"font-size:24px\">\u25cfContent: 60ml boxed</span></div><div><span style=\"font-size:24px\">\u25cfShelf life: 3 years <br/>\u25cfStorage method: Store in a cool dry place<br/><br/></span><span style=\"font-size:24px\"><strong>Features:</strong></span></div><div><span style=\"font-size:24px\">1.This facial repair serum spray delivers deep hydration for your skin, helps to strengthen the skin barrier and effectively relieve tight and dry skin condition in daily skincare routine.</span></div><div><span style=\"font-size:24px\">2.Featuring fine mist spray texture, the lightweight repair essence can be quickly absorbed by skin, it will not leave sticky feeling and brings comfortable using experience for all skin types.</span></div><div><span style=\"font-size:24px\">3.The gentle formula of this face repair serum works to improve rough skin texture, helps your skin stay plump and hydrated, you can re\u2011spray anytime during daytime for extra moisture supplement.</span></div><div><span style=\"font-size:24px\">4.Portable pump\u2011spray design makes this hydrating repair serum convenient for your daily facial care, it supports long\u2011lasting hydration and keeps your skin soothing and comfortable all day long.</span></div><div>\u00a0</div><div><div><span style=\"font-size:24px\"><strong>How to use:</strong></span></div><div><div><div><span style=\"font-size:24px\">1.Cleanse and dry your face.</span></div><div><span style=\"font-size:24px\">2.Apply 2\u20113 drops of this product evenly to your face.</span></div><div><span style=\"font-size:24px\">3.Gently massage until absorbed.</span></div><div><br/></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\"><div id=\"offer-template-0\"><div id=\"offer-template-0\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_dynamic\"><p><span style=\"font-size:24px\"><strong>Notice:\u00a0</strong></span></p><p><span style=\"font-size:24px\">*Actual color may be slightly different from the image due to different monitor and light effect<br/></span></p><p><span style=\"font-size:24px\">*Please allow 1-3cm deviation due to manual measurement</span></p><div><br/></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div><p><img width=\"750\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf913b6cf692f43928e73bb62723380b8J.png\" slate-data-type=\"image\"/><br/></p><p><br/></p><p><strong><span style=\"font-size:26px\">60ml boxed Repair Serum Facial Spray</span></strong></p><p><br/><img width=\"750\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3a574cfeb77437dab29cf95e08145b2j.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S549a82b298eb4dd78a671d838a16b7e2Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb03006b0439b48ee9c69d6a45f9b3403M.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb96f105bc65148548e4d90248f8e6709r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2a118e0dcf344d1b193ea104c16d346O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc24dba345d40490b8fa767c065c0e80di.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb85ac840da946ebb5d032482bdd8528E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S639098cab2064ad2b096492c6f69ac10M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3b9434f465a743e1b32ce1208ec87da8o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd63396e9c80f4a4d896f5bb880c66b73U.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 340865805,
+      "attr_value_id": 149452867,
+      "attr_name": "Period After Opening",
+      "attr_value": "24 months"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200001170,
+      "attr_value_id": 201442832,
+      "attr_name": "Formulation",
+      "attr_value": "Liquid"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 973,
+      "attr_value_id": 200003038,
+      "attr_name": "Feature",
+      "attr_value": "Moisturizing"
+     },
+     {
+      "attr_name_id": 973,
+      "attr_value_id": 200003036,
+      "attr_name": "Feature",
+      "attr_value": "Anti-Aging"
+     },
+     {
+      "attr_name_id": 973,
+      "attr_value_id": 200003039,
+      "attr_name": "Feature",
+      "attr_value": "Oil-control"
+     },
+     {
+      "attr_name_id": 973,
+      "attr_value_id": 200003041,
+      "attr_name": "Feature",
+      "attr_value": "Whitening"
+     },
+     {
+      "attr_name_id": 200349264,
+      "attr_value_id": 360544,
+      "attr_name": "Country/Region of Manufacture",
+      "attr_value": "China Mainland"
+     },
+     {
+      "attr_name_id": 653,
+      "attr_value_id": -1,
+      "attr_name": "Shelf Life",
+      "attr_value": "3years"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 201442895,
+      "attr_name": "Item Type",
+      "attr_value": "face serum"
+     },
+     {
+      "attr_name_id": 1413,
+      "attr_value_id": -1,
+      "attr_name": "Ingredient",
+      "attr_value": "Natural plant"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104198049,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Roxelis Perfume Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf723f17930313534071495",
+  "_trace_id_": "2102f1cd17930313534051114e0f36"
+ }
+}

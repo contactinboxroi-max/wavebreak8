@@ -136,6 +136,7 @@ FREIGHT_MORE = 8     # further freight reads per product, best option first, to 
 OWN_CHECKS = 8       # own-photo checks per product, to fill the eye sheet
 PROMO_AD = 0.12
 QUOTA_FLOOR = 80     # eBay reads kept back: one product costs about 40 to 60
+LOOKALIKE_EYE = 10   # look-alike survivors a run sent to Claude's eye (Run._record)
 FEEDS = {"us": "AEB_US Local Items", "top": "AEB_Topseller_PriceRange0~20$"}
 NO_BRAND = {"", "none", "no", "no brand", "nobrand", "noenname_null", "unbranded", "generic",
             "oem", "n/a", "na", "other"}
@@ -336,12 +337,17 @@ def ebay_photo_search(raw):
 
 def item_row(legacy):
     """One eBay listing as a search row, by its number, or None. A listing with options answers
-    only by its group, so that is the second try (handoff/ph.py)."""
+    only by its group, so that is the second try (handoff/ph.py). None only when eBay answered that
+    it is not there (a 4xx): an outage or the daily limit (5xx, 429) raises, so the line says the read
+    failed and the listing is read again, never counted as ended (logged)."""
     base, h = f"{L.base_url()}/buy/browse/v1/item", CS._hdr(ebay_tok())
     r = requests.get(f"{base}/get_item_by_legacy_id", params={"legacy_item_id": legacy}, headers=h, timeout=40)
     if r.status_code == 200:
         return CS.summary_row(r.json())
     g = requests.get(f"{base}/get_items_by_item_group", params={"item_group_id": legacy}, headers=h, timeout=40)
+    for x in (r, g):
+        if x.status_code == 429 or x.status_code >= 500:
+            x.raise_for_status()
     items = g.json().get("items") if g.status_code == 200 else None
     return dict(CS.summary_row(items[0]), options=True) if items else None
 
@@ -897,9 +903,11 @@ def logged(key):
     products were logged that way during an eBay outage and would otherwise never be read again.
     Except an eBay listing that failed to read on GONE_DAYS different days: it has ended. From
     2026-10-09 to 2026-10-12, 511 of last year's Christmas listings failed every day, at 2 reads
-    each, about 1,000 of the 5,000 a day (owner, 2026-10-12: "fix the search")."""
-    text = LOG.read_text(encoding="utf-8") if LOG.exists() else ""
-    lines = [l for l in text.splitlines() if f"({key})" in l]
+    each, about 1,000 of the 5,000 a day (owner, 2026-10-12: "fix the search").
+    Since 2026-10-26 one day is enough (owner "yes all 6"): of 1,078 listings that ever failed, 5 read
+    later, and the 2nd and 3rd tries of the rest cost about 2,800 reads from 2026-10-12 to 10-26.
+    An outage no longer lands here: item_row raises on it, so its line is a failed read."""
+    lines = _log_index().get(key, [])
     if len({l[:10] for l in lines if EBAY_GONE.search(l)}) >= GONE_DAYS:
         return True
     lines = [l for l in lines if not READ_FAILED.search(l)]
@@ -914,12 +922,28 @@ def logged(key):
 READ_FAILED = re.compile(r"NOT EVALUATED, (?:eBay listing \d+ could not be read|AliExpress item \d+ could not be read|"
                          r"no eBay listing of it could be read|a read failed after retries|.*the eBay daily limit)")
 EBAY_GONE = re.compile(r"NOT EVALUATED, eBay listing \d+ could not be read")
-GONE_DAYS = 3   # an outage is a day; an ended listing fails every day
+GONE_DAYS = 1   # eBay answered "not there"; an outage raises in item_row and is retried
+_INDEX = {}     # LOG path: {key: its lines}, read once a run (logged)
+
+
+def _log_index():
+    """Each batch_log line under every (key) it names, read once a run and kept current by
+    append_log. Read per product it was the slow part of a rerun: 7,679 lines by 2026-10-26."""
+    if LOG not in _INDEX:
+        idx = {}
+        for l in (LOG.read_text(encoding="utf-8").splitlines() if LOG.exists() else []):
+            for k in set(re.findall(r"\(([^()\s]+)\)", l)):
+                idx.setdefault(k, []).append(l)
+        _INDEX[LOG] = idx
+    return _INDEX[LOG]
 
 
 def append_log(text):
     with LOG.open("a", encoding="utf-8") as f:
         f.write(text.rstrip("\n") + "\n")
+    if LOG in _INDEX:
+        for k in set(re.findall(r"\(([^()\s]+)\)", text)):
+            _INDEX[LOG].setdefault(k, []).append(text.rstrip("\n"))
 
 
 # ---------- sheets for Claude's eye ----------
@@ -1016,6 +1040,17 @@ class Run:
 
     def _record(self, o):
         tail = ""
+        # At most LOOKALIKE_EYE look-alike survivors a run go to Claude's eye (owner "yes all 6",
+        # 2026-10-26): to then 13 of 276 look-alikes passed it against 4 of 10 same-photo ones, and
+        # eye checks spend the Claude usage whose limit lost the whole of 2026-10-25. One past the
+        # cap is SKIPPED, never a FAIL, and comes back in 14 days: a best-seller row is not read again
+        # for 14 days anyway (recent_keys), and a file's row by its re-check date (logged).
+        if (o["verdict"] == "SURVIVOR" and o["reason"].startswith("look-alike") and LOOKALIKE_EYE <= sum(
+                1 for x in self.rows if x["verdict"] == "SURVIVOR" and x["reason"].startswith("look-alike"))):
+            back = (dt.date.fromisoformat(today()) + dt.timedelta(days=14)).isoformat()
+            o.update(verdict="SKIPPED", reason=f"look-alike past this run's {LOOKALIKE_EYE} eye checks, "
+                                               f"re-check after {back}")
+            o["line"] = line(o)
         if o["verdict"] == "SURVIVOR":
             try:
                 path, n, total = all_sheet(o)
@@ -1168,8 +1203,23 @@ TITLE_SKIP = re.compile(r"\b(dvd|blu-?ray|\d+-?bd|\d+-?discs?|season|series|regi
                         r"land rover|range rover|jeep|dewalt|milwaukee|snap-?on|craftsman|porter cable|black ?(?:&|and) ?decker|"
                         r"kobalt|swarovski|hallmark|lego|lemax|grinch|lionel|"
                         r"bandai|brickpanda|harley ?davidson|hot toys|kayou|keeppley|maisto|"
-                        r"murata|the ordinary)\b", re.I)
+                        r"murata|the ordinary|"
+                        # Owner "yes all 6", 2026-10-26: the brands Claude's eye failed from 2026-10-18
+                        # to 10-26 (54 of 286 eye checks were brand fails), each read about 60 eBay
+                        # reads first. Names that are also plain words (apple, coach, ping, merit,
+                        # azure, plano, nest) are left out on purpose, as twitch is above.
+                        r"owala|freesip|hydro ?flask|pandora|kendra scott|skinoren|wayne goss|davines|"
+                        r"kerastase|dyson|seiko|raketa|casio|g-?shock|nintendo|joy-?con|louis vuitton|"
+                        r"lectric|sylvania|vegamour|epson|bombas|dr\.? ?pepper|sram|shimano|bts|"
+                        r"royale high|mcintosh|veuve clicquot|ferrari|green lantern|ghibli|totoro|sanrio|"
+                        r"cinnamoroll|kuromi|hello kitty|bath (?:&|and) body works|mercedes|jbl|tascam|"
+                        r"bostitch|nebo|recaro|hair biolabs|pinky pop|nhl|mlb|stanley cup|nike|"
+                        r"cohiba|mossy oak)\b", re.I)
 PER_CAT = 15      # at most this many rows from one category before the next gets a turn
+# A category with no pass in this many checks is no longer read (owner "yes all 6", 2026-10-26: 29
+# categories had 0 passes in 10 or more checks, while the best, 34998, passed 9 of 37).
+DEAD_CHECKS = 15
+dead = lambda s: bool(s) and s[1] >= DEAD_CHECKS and s[2] == 0   # s: a cat_scores value
 SLOW_DAYS = 10    # demand_items reads listings delivered in this many days or more first
 PRICE_FIRST = (25.0, 50.0)   # ...and before even those, rows a buyer pays this much for (owner, 2026-10-20)
 CHRISTMAS_FAST_FROM = "2026-11-20"   # Christmas-file products need Expedited from this day (decide)
@@ -1214,7 +1264,9 @@ def demand_items():
             rows.setdefault(str(r["itemId"]), r)
     rows = [r for i, r in rows.items()
             if r["cat"] not in GATED_CATS and not TITLE_SKIP.search(r["title"])
-            and i not in text and f"ebay-{i}" not in seen]
+            and not dead(score.get(r["cat"])) and i not in text and f"ebay-{i}" not in seen]
+    print(f"  categories with 0 passes in {DEAD_CHECKS}+ checks, not read: "
+          f"{sum(1 for s in score.values() if dead(s))}")
     by_cat = {}
     for r in sorted(rows, key=lambda r: -r["perMo"]):
         by_cat.setdefault(r["cat"], []).append(r)
@@ -1728,16 +1780,28 @@ def selftest():
     EYE, REPLAY = _e, _r
     want("a listing with options counts once", [r["itemId"] for r in uniq([
         {"legacyId": "1", "itemId": "a"}, {"legacyId": "2", "itemId": "b"}, {"legacyId": "1", "itemId": "c"}])] == ["a", "b"])
-    # A failed eBay read is tried again, until it has failed on GONE_DAYS different days.
+    # eBay saying a listing is not there ends it; a failed read (an outage) is tried again.
     global LOG
     import tempfile
     real, LOG = LOG, Path(tempfile.mkdtemp()) / "log.md"
     gone = lambda d: f"{d} | x (ebay-1) | - | NOT EVALUATED, eBay listing 1 could not be read (scout) | B | n/a"
-    LOG.write_text("\n".join(gone(d) for d in ("2026-01-01", "2026-01-02")) + "\n")
-    want("a listing that failed to read on 2 days is read again", not logged("ebay-1"))
-    append_log(gone("2026-01-03"))
-    want("one that failed on 3 days is not", logged("ebay-1"))
+    LOG.write_text(gone("2026-01-01").replace("eBay listing 1 could not be read", "a read failed after retries (HTTPError)") + "\n")
+    want("a listing whose read failed is read again", not logged("ebay-1"))
+    append_log(gone(today()))
+    want("one eBay said is not there is not, even later the same day", logged("ebay-1"))
+    want("a key inside another key's line is not mistaken for it", not logged("ebay-11"))
     LOG = real
+    want("a brand the eye failed is skipped by title", TITLE_SKIP.search("Owala 32oz FreeSip Water Bottle"))
+    want("a plain word that is also a brand is not", not TITLE_SKIP.search("Apple slicer coach whistle"))
+    want("a category at 0 of 15 is dead", dead((0.0, 15, 0)) and not dead((0.0, 14, 0)) and not dead((0.1, 30, 1)))
+    run = Run(False)
+    run.path = Path(tempfile.mkdtemp()) / "run.json"
+    look = lambda k: dict(key=k, name=k, group="C", verdict="SURVIVOR", seconds=1,
+                          reason="look-alike: every check cleared; Claude's eye next")
+    run.rows = [look(f"ebay-{i}") for i in range(LOOKALIKE_EYE)]
+    o = run._record(look("ebay-99"))
+    want("a look-alike past the run's eye checks is skipped, back in 14 days",
+         o["verdict"] == "SKIPPED" and "re-check after" in o["line"])
     return ok
 
 
@@ -1852,8 +1916,16 @@ def main():
             # are found or eBay's reads run out (owner, 2026-10-04). The refill pivots too: the
             # best-scoring categories not already read today, deeper.
             done = {c["cat"] for p in DATA.glob(f"demand_scan_{today()}*.json") for c in json.loads(p.read_text())}
-            nxt = [c for c, _ in sorted(cat_scores().items(), key=lambda x: (tier(x[0]), -x[1][0]))
-                   if c not in done and c not in GATED_CATS][:20]
+            # demand_scan keeps no reserve of its own: on 2026-10-26 a 20-category refill took the day
+            # from 180 reads to 0. So at most half the reads above the reserve go to it, about 51 a
+            # category at --per-cat 50, and the rest stay for checking what it finds.
+            left = quota()
+            fits = 20 if left is None else max(0, (left - QUOTA_FLOOR) // 2 // 51)
+            nxt = [c for c, s in sorted(cat_scores().items(), key=lambda x: (tier(x[0]), -x[1][0]))
+                   if c not in done and c not in GATED_CATS and not dead(s)][:min(20, fits)]
+            if not fits:
+                print(f"\nTOO FEW eBay READS LEFT TO REFILL THE LIST ({left}). Stopped.")
+                break
             if not nxt:
                 print("\nEVERY SCORED CATEGORY WAS READ TODAY: no list left to refill from. Stopped.")
                 break

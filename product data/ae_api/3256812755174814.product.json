@@ -1,0 +1,329 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173#Cinnamoroll;26:200007964#580ml",
+      "offer_sale_price": "22.25",
+      "sku_id": "12000059797827482",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "45.40",
+      "offer_bulk_sale_price": "22.25",
+      "sku_available_stock": 96,
+      "id": "14:173#Cinnamoroll;26:200007964#580ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd7fe6486b3c24f56884031529a558668O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Cinnamoroll",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "501-600ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "580ml",
+         "property_value_id": 200007964,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#Kuromi;26:200007964#580ml",
+      "offer_sale_price": "22.19",
+      "sku_id": "12000059797827481",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "45.29",
+      "offer_bulk_sale_price": "22.19",
+      "sku_available_stock": 99,
+      "id": "14:10#Kuromi;26:200007964#580ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf1f8ab6680994ea2afc6684fefe26847o.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Kuromi",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "501-600ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "580ml",
+         "property_value_id": 200007964,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#My Melody;26:200007964#580ml",
+      "offer_sale_price": "21.59",
+      "sku_id": "12000059797827480",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "44.06",
+      "offer_bulk_sale_price": "21.59",
+      "sku_available_stock": 100,
+      "id": "14:175#My Melody;26:200007964#580ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdf4ed544707443c99b857a26e11a9865l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "My Melody",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "501-600ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "580ml",
+         "property_value_id": 200007964,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Hello Kitty;26:200007964#580ml",
+      "offer_sale_price": "21.59",
+      "sku_id": "12000059797827479",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "44.06",
+      "offer_bulk_sale_price": "21.59",
+      "sku_available_stock": 100,
+      "id": "14:193#Hello Kitty;26:200007964#580ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa43b239ae3ff42969e282df7decf88a4i.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Hello Kitty",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "501-600ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "580ml",
+         "property_value_id": 200007964,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8bf0880a20184398bf5a7a33d4075841H.jpg;https://ae01.alicdn.com/kf/Sd3c911c6da2e4e37abe873e9e8122c3b0.jpg;https://ae01.alicdn.com/kf/Sed28f5d1c7dc4fc1a1d4c4dc603d7f99X.jpg;https://ae01.alicdn.com/kf/S0d0cdfa28cf94d7f86a2f689a7fb087aP.jpg;https://ae01.alicdn.com/kf/Se65a71a333f44c969ccd5141e734ae2f8.jpg;https://ae01.alicdn.com/kf/Sdf4ed544707443c99b857a26e11a9865l.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 9,
+    "package_length": 29,
+    "gross_weight": "0.422",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012941489566,
+    "sub_product_id": "{\"US\":3256812755174814}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Description:\\nProduct Name: 580ml Cartoon Insulated Bottle\\nProduct Material:\\nInner Liner: Food-grade SUS316L Stainless Steel\\nOuter Body: 304 Stainless Steel\\nLid: PP Plastic\\nSealing Ring & Straw: Food-Grade Silicone\\nProduct Capacity: 580ML\\nProduct Size: 75x72x249mm\\nProduct Features:\\n1. Dual Drinking Spout Design for Flexible Use\\n2-in-1 drinking structure with straw mouth and straight sip mouth. Two-stage spring flip lock prevents hot water splashing and scalding accidents. One-click pop-up lid with safety lock, easy to open with one hand for kids.\\n2. Premium SUS316L Liner Long-Lasting Heat & Cold Preservation\\nAdopted upgraded SUS316L stainless steel inner liner, better corrosion resistance than 304 stainless steel, resistant to acidic drinks like coffee, juice, milk and soda. Vacuum insulated layer keeps drinks hot up to 12 hours and cold up to 24 hours.\\n3. Leakproof Portable & Detachable Easy Cleaning\\nFull bottle detachable structure, no dead corners for deep cleaning. Built-in volume scale inside the liner for accurate water intake. Equipped with woven hand lanyard, 360\u00b0 leakproof sealed lid, can be put into school backpack side pocket without water spilling.\\n4. Humanized Anti-Slip Bottom & Durable Workmanship\\nThickened silicone anti-slip bottom pad avoids scratching desks and keeps the bottle stable when placed. All parts are made of safe food-contact materials, BPA-free, drop-resistant lid structure, durable for daily school and outdoor use.\\nProduct Usage:\\n1. Daily drinking water for primary and secondary school students during school hours;\\n2. Portable water cup for kids in kindergarten, outdoor trips, picnics and camping;\\n3. Office workers use it to keep coffee cold or hot tea & warm water;\\n4. Collection gift for Sanrio fans, birthday presents and holiday souvenirs.\\nProduct Display:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S36ff4a4b7d174f89978c876ef2566a2bE.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1b8a746478cc4822a4f5bb559f4946ecZ.jpg\",\"style\":{\"width\":750,\"height\":1190}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S73559c5ae05d4e8ab2e3b4cbb22a7d01r.jpg\",\"style\":{\"width\":750,\"height\":1831}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf8659e2c74ad4b9d9a61e7d0e466097dK.jpg\",\"style\":{\"width\":750,\"height\":1545}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S119830162e8b4597a27990e01772bc42L.jpg\",\"style\":{\"width\":750,\"height\":1273}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7580360dcc27463db08f5172570bb2c9S.jpg\",\"style\":{\"width\":750,\"height\":1273}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S67e5a73b4725419eb306d1db701676a74.jpg\",\"style\":{\"width\":750,\"height\":1272}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S06e3f4391bdc4d3d9002c3a762f333deg.jpg\",\"style\":{\"width\":750,\"height\":1273}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S71f38b24264140a4a3d553e718a1e885h.jpg\",\"style\":{\"width\":750,\"height\":1328}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S90fc09f182f34bcaafa85a2bc346a9a4X.jpg\",\"style\":{\"width\":750,\"height\":1249}}}]}",
+    "subject": "X&W Sanrio 580ML Insulated Water Bottle 316L Stainless Steel Kid Dual-Drinking Straw Cup Leakproof Thermal Flask Boys Girls Gift",
+    "evaluation_count": "0",
+    "sales_count": "6",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003291,
+    "product_id": 3256812755174814,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"font-size:20px\"><span style=\"background-color:rgb(241, 196, 15)\">Product Description:</span></span><br/><span style=\"font-size:18px\"><br/></span><span style=\"font-size:18px\"><span style=\"color:rgb(231, 76, 60)\"><strong>Product Name:</strong></span></span><span style=\"font-size:18px\"> 580ml Cartoon Insulated Bottle<br/></span><span style=\"font-size:18px\"><span style=\"color:rgb(231, 76, 60)\"><strong>Product Material:\u00a0</strong></span></span><span style=\"font-size:18px\"><br/>Inner Liner: Food-grade SUS316L Stainless Steel<br/>Outer Body: 304 Stainless Steel<br/>Lid: PP Plastic<br/>Sealing Ring &amp; Straw: Food-Grade Silicone<br/></span><span style=\"font-size:18px\"><strong><span style=\"color:rgb(231, 76, 60)\">Product Capacity:</span></strong></span><span style=\"font-size:18px\">580ML<br/></span><span style=\"font-size:18px\"><span style=\"color:rgb(231, 76, 60)\"><strong>Product Size: </strong></span></span><span style=\"font-size:18px\">75x72x249mm<br/></span><span style=\"color:rgb(231, 76, 60)\"><span style=\"font-size:18px\"><strong>Product Features:</strong></span></span><span style=\"font-size:18px\"><br/></span><span style=\"font-size:18px\"><span style=\"color:rgb(230, 126, 34)\">1. Dual Drinking Spout Design for Flexible Use\u00a0</span></span><span style=\"font-size:18px\"><br/>2-in-1 drinking structure with straw mouth and straight sip mouth. Two-stage spring flip lock prevents hot water splashing and scalding accidents. One-click pop-up lid with safety lock, easy to open with one hand for kids.<br/></span><span style=\"font-size:18px\"><span style=\"color:rgb(230, 126, 34)\">2. Premium SUS316L Liner Long-Lasting Heat &amp; Cold Preservation\u00a0</span></span><span style=\"font-size:18px\"><br/>Adopted upgraded SUS316L stainless steel inner liner, better corrosion resistance than 304 stainless steel, resistant to acidic drinks like coffee, juice, milk and soda. Vacuum insulated layer keeps drinks hot up to 12 hours and cold up to 24 hours.<br/></span><span style=\"font-size:18px\"><span style=\"color:rgb(230, 126, 34)\">3. Leakproof Portable &amp; Detachable Easy Cleaning</span></span><span style=\"font-size:18px\"><br/>Full bottle detachable structure, no dead corners for deep cleaning. Built-in volume scale inside the liner for accurate water intake. Equipped with woven hand lanyard, 360\u00b0 leakproof sealed lid, can be put into school backpack side pocket without water spilling.<br/></span><span style=\"font-size:18px\"><span style=\"color:rgb(230, 126, 34)\">4. Humanized Anti-Slip Bottom &amp; Durable Workmanship</span></span><span style=\"font-size:18px\"><br/>Thickened silicone anti-slip bottom pad avoids scratching desks and keeps the bottle stable when placed. All parts are made of safe food-contact materials, BPA-free, drop-resistant lid structure, durable for daily school and outdoor use.<br/></span><span style=\"font-size:18px\"><strong><span style=\"color:rgb(231, 76, 60)\">Product Usage:</span></strong></span><span style=\"font-size:18px\"><br/>1. Daily drinking water for primary and secondary school students during school hours;<br/>2. Portable water cup for kids in kindergarten, outdoor trips, picnics and camping;<br/>3. Office workers use it to keep coffee cold or hot tea &amp; warm water;<br/>4. Collection gift for Sanrio fans, birthday presents and holiday souvenirs.</span><br/><br/><span style=\"font-size:20px\"><span style=\"background-color:rgb(241, 196, 15)\">Product Display:</span></span><br/></p><p style=\"text-align:center;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S36ff4a4b7d174f89978c876ef2566a2bE.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1b8a746478cc4822a4f5bb559f4946ecZ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S73559c5ae05d4e8ab2e3b4cbb22a7d01r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf8659e2c74ad4b9d9a61e7d0e466097dK.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S119830162e8b4597a27990e01772bc42L.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7580360dcc27463db08f5172570bb2c9S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S67e5a73b4725419eb306d1db701676a74.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S06e3f4391bdc4d3d9002c3a762f333deg.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S71f38b24264140a4a3d553e718a1e885h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S90fc09f182f34bcaafa85a2bc346a9a4X.jpg\" slate-data-type=\"image\"/></p></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201481183,
+      "attr_name": "Brand Name",
+      "attr_value": "XW"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200001175,
+      "attr_value_id": 492,
+      "attr_name": "Applicable People",
+      "attr_value": "Children"
+     },
+     {
+      "attr_name_id": 19425,
+      "attr_value_id": 390504082,
+      "attr_name": "Metal Type",
+      "attr_value": "316 Stainless Steel"
+     },
+     {
+      "attr_name_id": 100004842,
+      "attr_value_id": 100007542,
+      "attr_name": "Drinkware Type",
+      "attr_value": "Vacuum Flasks & Thermoses"
+     },
+     {
+      "attr_name_id": 200001506,
+      "attr_value_id": 206,
+      "attr_name": "Glass Liner Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 20234,
+      "attr_value_id": 206,
+      "attr_name": "Metal Type",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 200001507,
+      "attr_value_id": 206,
+      "attr_name": "Thermos Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 200001434,
+      "attr_value_id": 200010199,
+      "attr_name": "Thermal Insulation Performance",
+      "attr_value": "6-12 hours"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 200003802,
+      "attr_name": "Feature",
+      "attr_value": "Portable"
+     },
+     {
+      "attr_name_id": 200001509,
+      "attr_value_id": 136,
+      "attr_name": "Bottle Type",
+      "attr_value": "Vacuum"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 200010193,
+      "attr_name": "Shape",
+      "attr_value": "Straight Cup"
+     },
+     {
+      "attr_name_id": 100005862,
+      "attr_value_id": 100018922,
+      "attr_name": "Production",
+      "attr_value": "Vacuum Flasks"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Inner Liner",
+      "attr_value": "316 Stainless Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Lid Material",
+      "attr_value": "PP"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Cup Category",
+      "attr_value": "Insulated Water Bottle"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Outer Shell Material",
+      "attr_value": "304 Stainless Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features",
+      "attr_value": "Portable, Insulated, Pop Open, Easy Washing"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suitable Occasions",
+      "attr_value": "Christmas, Valentine's Day, Chinese New Year, Father's Day, Mother's D"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Style",
+      "attr_value": "Cartoon"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103086030,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Black Myth Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "d742fa9d17930300719181952",
+  "_trace_id_": "2140d33617930300719166849e0d73"
+ }
+}

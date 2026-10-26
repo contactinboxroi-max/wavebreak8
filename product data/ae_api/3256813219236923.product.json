@@ -1,0 +1,200 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200321266:1410#1 Box",
+      "offer_sale_price": "5.29",
+      "sku_id": "12000061043843419",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.76",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.29",
+      "sku_available_stock": 10,
+      "id": "200321266:1410#1 Box",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "ROSE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb2dd2ef419d349fa8eff1783690e7af1f.jpg",
+         "sku_property_name": "Scent Type",
+         "property_value_definition_name": "1 Box",
+         "property_value_id": 1410,
+         "sku_property_id": 200321266
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200321266:2674#2 Boxes",
+      "offer_sale_price": "8.22",
+      "sku_id": "12000061043843420",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.69",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.22",
+      "sku_available_stock": 9,
+      "id": "200321266:2674#2 Boxes",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "LEMON",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb2dd2ef419d349fa8eff1783690e7af1f.jpg",
+         "sku_property_name": "Scent Type",
+         "property_value_definition_name": "2 Boxes",
+         "property_value_id": 2674,
+         "sku_property_id": 200321266
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200321266:6023#3 Boxes",
+      "offer_sale_price": "11.79",
+      "sku_id": "12000061043843421",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.80",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "11.79",
+      "sku_available_stock": 9,
+      "id": "200321266:6023#3 Boxes",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Green Tea",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb2dd2ef419d349fa8eff1783690e7af1f.jpg",
+         "sku_property_name": "Scent Type",
+         "property_value_definition_name": "3 Boxes",
+         "property_value_id": 6023,
+         "sku_property_id": 200321266
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1d5990d58b3e480aa021453c06fdda2a5.jpg",
+       "ali_member_id": 2679795489,
+       "media_id": 5000644224743,
+       "media_url": "https://video.aliexpress-media.com/play/5000644224743.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sb2dd2ef419d349fa8eff1783690e7af1f.jpg;https://ae01.alicdn.com/kf/Sdecbe7f24fa044b3828b710169cbf55bY.jpg;https://ae01.alicdn.com/kf/S29b1dd0eec8f45d3a763b70223759bc79.jpg;https://ae01.alicdn.com/kf/S9af7b013f74840fd80c3b46b4affebd8t.jpg;https://ae01.alicdn.com/kf/S48ee46fa16314aca87eb6e02accc981bp.jpg;https://ae01.alicdn.com/kf/Sd03e583fd9734728a73ae6d4d77436828.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 8,
+    "package_length": 25,
+    "gross_weight": "0.182",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013405551675,
+    "sub_product_id": "{\"US\":3256813219236923}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"About this item\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Long-Lasting Freshness: Drop a single capsule into your drain to help neutralize unpleasant odors and leave behind a clean, fresh scent. It's an effortless way to maintain a fresher kitchen or bathroom between regular cleanings.\\nSimple Drop-In Design: No measuring or complicated prep required. Just place one capsule into the drain as directed and allow the water-soluble film to dissolve naturally.\\nEffectively Freshens Drains: The balanced formula is designed to manage stubborn drain odors while releasing a pleasant fragrance. Ideal for routine upkeep in sinks, shower drains, and bathtubs.\\nVersatile Household Use: Suitable for most standard home plumbing, including kitchen and bathroom sinks. Keep a supply on hand for convenient, whole-house drain freshening.\\nConvenient Value Pack: A generous supply of pre-measured capsules makes routine drain care simple and hassle-free. Store in a cool, dry place and follow package instructions before use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package List\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Drain Deodorizer Pods\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdecbe7f24fa044b3828b710169cbf55bY.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S29b1dd0eec8f45d3a763b70223759bc79.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9af7b013f74840fd80c3b46b4affebd8t.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd03e583fd9734728a73ae6d4d77436828.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6ec10d8b4ee24b0794e9882674f3f775i.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S48ee46fa16314aca87eb6e02accc981bp.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "50pcs Box Drain Deodorizer Odor Eliminator Pods Bathroom Sink Freshener Instant Fresh Fragrance Bio Enzyme Drain Cleaner",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003880,
+    "product_id": 3256813219236923,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">About this item</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Long-Lasting Freshness: Drop a single capsule into your drain to help neutralize unpleasant odors and leave behind a clean, fresh scent. It&#x27;s an effortless way to maintain a fresher kitchen or bathroom between regular cleanings.<br/>Simple Drop-In Design: No measuring or complicated prep required. Just place one capsule into the drain as directed and allow the water-soluble film to dissolve naturally.<br/>Effectively Freshens Drains: The balanced formula is designed to manage stubborn drain odors while releasing a pleasant fragrance. Ideal for routine upkeep in sinks, shower drains, and bathtubs.<br/>Versatile Household Use: Suitable for most standard home plumbing, including kitchen and bathroom sinks. Keep a supply on hand for convenient, whole-house drain freshening.<br/>Convenient Value Pack: A generous supply of pre-measured capsules makes routine drain care simple and hassle-free. Store in a cool, dry place and follow package instructions before use.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Package List</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1 x Drain Deodorizer Pods</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdecbe7f24fa044b3828b710169cbf55bY.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S29b1dd0eec8f45d3a763b70223759bc79.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9af7b013f74840fd80c3b46b4affebd8t.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd03e583fd9734728a73ae6d4d77436828.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6ec10d8b4ee24b0794e9882674f3f775i.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S48ee46fa16314aca87eb6e02accc981bp.jpg\" slate-data-type=\"image\"/></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007726,
+      "attr_name": "Type",
+      "attr_value": "Drain Cleaners"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 706,
+      "attr_name": "Shape",
+      "attr_value": "Liquid"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Odor Removal Gels"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103842470,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Bang For Buck Goods Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155f117930304901855768",
+  "_trace_id_": "21013cc617930304901837869e0e92"
+ }
+}

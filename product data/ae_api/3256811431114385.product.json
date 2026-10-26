@@ -1,0 +1,321 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:496;26:75367556",
+      "offer_sale_price": "19.49",
+      "sku_id": "12000056066159325",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "40.60",
+      "offer_bulk_sale_price": "19.49",
+      "sku_available_stock": 2,
+      "id": "14:496;26:75367556",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/S553a75d01f6d48f6b990bcadd3caa845O.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "500ml",
+         "sku_property_name": "Capacity",
+         "property_value_id": 75367556,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10;26:75367556",
+      "offer_sale_price": "15.39",
+      "sku_id": "12000056066159324",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "30.78",
+      "offer_bulk_sale_price": "15.39",
+      "sku_available_stock": 5,
+      "id": "14:10;26:75367556",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S8d56ef3759184a8b99ebdd7916fbe0f4s.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "500ml",
+         "sku_property_name": "Capacity",
+         "property_value_id": 75367556,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052;26:75367556",
+      "offer_sale_price": "16.95",
+      "sku_id": "12000056066159327",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.90",
+      "offer_bulk_sale_price": "16.95",
+      "sku_available_stock": 2,
+      "id": "14:1052;26:75367556",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S3aaf73ad43b04893ac8261878a250cb6x.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "500ml",
+         "sku_property_name": "Capacity",
+         "property_value_id": 75367556,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173;26:75367556",
+      "offer_sale_price": "19.65",
+      "sku_id": "12000056066159326",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "40.94",
+      "offer_bulk_sale_price": "19.65",
+      "sku_available_stock": 1,
+      "id": "14:173;26:75367556",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S37646abf98774fae9cce3722e028fd04q.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "500ml",
+         "sku_property_name": "Capacity",
+         "property_value_id": 75367556,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S99c6536086314c9c9b5f9a2981d708f2W.jpg;https://ae01.alicdn.com/kf/Sa6c708564146421481faf5b6a91040479.jpg;https://ae01.alicdn.com/kf/S0020ff32e8b44217831ec67da7f846a9Y.jpg;https://ae01.alicdn.com/kf/S7033ba3d0a6943ab947155bf7ebec732k.jpg;https://ae01.alicdn.com/kf/S087f08728d06497e8adfdcaeddb98939s.jpg;https://ae01.alicdn.com/kf/S2e35aefd75e243a5aa2416fc1cdc383dx.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 12,
+    "package_length": 27,
+    "gross_weight": "0.414",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011617429137,
+    "sub_product_id": "{\"US\":3256811431114385}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u2728\u00a0Official Licensed Design\u00a0- Featuring adorable graphics, officially licensed with high-quality printing for lasting cuteness.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2728\u00a0One Lid, Two Drinking Modes\u00a0- Innovative pop-up lid offers versatility: press the button for convenient direct sipping, or use the included detachable straw for a fun, spill-resistant experience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2728\u00a0Long-Lasting Temperature Control\u00a0- Constructed with 316 stainless steel interior and vacuum insulation technology. Keeps drinks hot for up to 8 hours and cold for up to 12 hours.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2728\u00a0Portable & User-Friendly\u00a0- The integrated handle offers hassle-free portability\u2014carry it in hand or hook it to your bag. Combined with a lightweight build\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2728\u00a0Safe & Durable Material\u00a0- Food-grade 316 stainless steel interior, leak-proof seal. Built to last with everyday use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2728\u00a0Perfect for All Activities\u00a0- Your ideal hydration companion for school, office, outdoor adventures, gym workouts, road trips, and more.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S31d4d069269545f088be174ac5798489P.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7f561c91afd14adc8ed82f907ba95a724.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1994b720e22a4020abd1e93f55ceb688y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5eef5e800eb44cd885c97bf803666689E.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6169acbf01fd40e0bfe73e8124ae1d33B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se0ca03f2425643ac8cd965e870dc5975V.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S63613d2d4e434e5d885396e3b1f744b6k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S840e6035e72347e08aa16cf102252d7c7.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S40695eeaaee441c0bebe319c360e7921T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbee12bcdceae44cfb152c46d62db8a0cv.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8722d9dd68c4431837949d7d03e77d1a.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "1pc HelloKitty Stainless Steel Thermos 500ml - One Lid, Two Drinking Modes, Pop-Up Lid with Portable Handle for Travel & Sports",
+    "evaluation_count": "2",
+    "sales_count": "17",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003291,
+    "product_id": 3256811431114385,
+    "detail": "<p><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">\u2728</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><strong><span>Official Licensed Design</span></strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">- Featuring adorable  graphics, officially licensed with high-quality printing for lasting cuteness.</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">\u2728</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><strong><span>One Lid, Two Drinking Modes</span></strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">- Innovative pop-up lid offers versatility: press the button for convenient direct sipping, or use the included detachable straw for a fun, spill-resistant experience.</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">\u2728</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><strong><span>Long-Lasting Temperature Control</span></strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">- Constructed with 316 stainless steel interior and vacuum insulation technology. Keeps drinks hot for up to 8 hours and cold  for up to 12 hours.</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">\u2728</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><strong><span>Portable &amp; User-Friendly</span></strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">- The integrated handle offers hassle-free portability\u2014carry it in hand or hook it to your bag. Combined with a lightweight build</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">\u2728</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><strong><span>Safe &amp; Durable Material</span></strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">- Food-grade 316 stainless steel interior,  leak-proof seal. Built to last with everyday use.</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">\u2728</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><strong><span>Perfect for All Activities</span></strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\"><span>\u00a0</span></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(15, 17, 21);font-size:16px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif\">- Your ideal hydration companion for school, office, outdoor adventures, gym workouts, road trips, and more.</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S31d4d069269545f088be174ac5798489P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f561c91afd14adc8ed82f907ba95a724.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1994b720e22a4020abd1e93f55ceb688y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5eef5e800eb44cd885c97bf803666689E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6169acbf01fd40e0bfe73e8124ae1d33B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se0ca03f2425643ac8cd965e870dc5975V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S63613d2d4e434e5d885396e3b1f744b6k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S840e6035e72347e08aa16cf102252d7c7.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S40695eeaaee441c0bebe319c360e7921T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbee12bcdceae44cfb152c46d62db8a0cv.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8722d9dd68c4431837949d7d03e77d1a.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 3349973,
+      "attr_name": "Brand Name",
+      "attr_value": "Sanrio"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200001175,
+      "attr_value_id": 200136090,
+      "attr_name": "Applicable People",
+      "attr_value": "Lovers"
+     },
+     {
+      "attr_name_id": 19425,
+      "attr_value_id": 390504082,
+      "attr_name": "Metal Type",
+      "attr_value": "316 Stainless Steel"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "A-3439"
+     },
+     {
+      "attr_name_id": 100004842,
+      "attr_value_id": 100007542,
+      "attr_name": "Drinkware Type",
+      "attr_value": "Vacuum Flasks & Thermoses"
+     },
+     {
+      "attr_name_id": 200001506,
+      "attr_value_id": 206,
+      "attr_name": "Glass Liner Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 20234,
+      "attr_value_id": 206,
+      "attr_name": "Metal Type",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 200001507,
+      "attr_value_id": 206,
+      "attr_name": "Thermos Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 200001434,
+      "attr_value_id": 200010199,
+      "attr_name": "Thermal Insulation Performance",
+      "attr_value": "6-12 hours"
+     },
+     {
+      "attr_name_id": 200001509,
+      "attr_value_id": 365418,
+      "attr_name": "Bottle Type",
+      "attr_value": "Normal"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 200010193,
+      "attr_name": "Shape",
+      "attr_value": "Straight Cup"
+     },
+     {
+      "attr_name_id": 100005862,
+      "attr_value_id": 100018922,
+      "attr_name": "Production",
+      "attr_value": "Vacuum Flasks"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 1",
+      "attr_value": "With a hand strap"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 2",
+      "attr_value": "portable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 3",
+      "attr_value": "Dual drinking spouts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 4",
+      "attr_value": "Sealed and watertight"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 5",
+      "attr_value": "Keep hot and cold"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 6",
+      "attr_value": "vacuum flask"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 7",
+      "attr_value": "travel mug"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 8",
+      "attr_value": "cartoon"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 9",
+      "attr_value": "hot water bottle"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105137193,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Vriuknt Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101694617930300565963473",
+  "_trace_id_": "2140d33617930300565947836e0ebe"
+ }
+}

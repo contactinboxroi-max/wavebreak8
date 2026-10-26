@@ -1,0 +1,248 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200321266:1410#2 pcs",
+      "offer_sale_price": "10.45",
+      "sku_id": "12000058638330105",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.90",
+      "offer_bulk_sale_price": "10.45",
+      "sku_available_stock": 7,
+      "id": "200321266:1410#2 pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "ROSE",
+         "sku_image": "https://ae01.alicdn.com/kf/S3ea79385fa854ed5a3e4582577e80253l.png",
+         "sku_property_name": "Scent Type",
+         "property_value_definition_name": "2 pcs",
+         "property_value_id": 1410,
+         "sku_property_id": 200321266
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200321266:2674#3 pcs",
+      "offer_sale_price": "15.15",
+      "sku_id": "12000058638330106",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "30.31",
+      "offer_bulk_sale_price": "15.15",
+      "sku_available_stock": 24,
+      "id": "200321266:2674#3 pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "LEMON",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa099ec78af244546b9bab0b43d85575ez.png",
+         "sku_property_name": "Scent Type",
+         "property_value_definition_name": "3 pcs",
+         "property_value_id": 2674,
+         "sku_property_id": 200321266
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200321266:202637902#1 pc",
+      "offer_sale_price": "6.45",
+      "sku_id": "12000058393072877",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.90",
+      "offer_bulk_sale_price": "6.45",
+      "sku_available_stock": 26,
+      "id": "200321266:202637902#1 pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Lilac",
+         "sku_image": "https://ae01.alicdn.com/kf/S2dfff08478f848d0bbbb6e1104bb2342T.jpg",
+         "sku_property_name": "Scent Type",
+         "property_value_definition_name": "1 pc",
+         "property_value_id": 202637902,
+         "sku_property_id": 200321266
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S99aaac91873e4decb7ca47f26632a910h.jpg",
+       "ali_member_id": 6004889008,
+       "media_id": 5000536540015,
+       "media_url": "https://video.aliexpress-media.com/play/5000536540015.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S513c68474243493e89738b3e80ef44c6Z.png;https://ae01.alicdn.com/kf/S6a9a7c4b48c245ed9d9e10f837aecaaen.jpg;https://ae01.alicdn.com/kf/Sf2afd9620d4a42fdb7231885f675d106r.jpg;https://ae01.alicdn.com/kf/Sb258b3268b6343af86dff6b3d66567des.jpg;https://ae01.alicdn.com/kf/S3510849308314c9c94e606e13c207df1v.jpg;https://ae01.alicdn.com/kf/S7a36682f19f540b89878400be2a9d6d5d.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 12,
+    "package_length": 22,
+    "gross_weight": "0.437",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012435431044,
+    "sub_product_id": "{\"US\":3256812249116292}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S78eb5fd44e564f2bb0888bc8bcee0d85Q.png\",\"style\":{\"width\":790,\"height\":955}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se824f3d4d4db487c8e25956609102449m.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S03f88eea7432422fa5e015a7ccb3a09dO.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2043ce83092d4a0490ee2ad228660bf9s.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8057fadc104648a2873ea02baebad4046.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf40ca7762d04266983b30ef01a94ac7z.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S38151392de3047099cc09e699106caf6v.png\",\"style\":{\"width\":790,\"height\":955}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4fa419973d2f44949a51b1ea817d7f6eZ.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa210cb50996f4279a558e4476a2450adU.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdd4d142c62f94ec2a86b722402c02d389.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S80192d5367744d6d8376230c25088ad27.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S887737c93ee942b5aff87861044bec5aS.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sea4fe089a3524d2796c1ae5b49a0421dH.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2f2cb746535e4fe5ba7c67d56f4e5de6g.png\",\"style\":{\"width\":790,\"height\":955}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sea1f600a79cb41d188ae7399205c71e6p.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se6932e292b194db6be02270967ccebf9A.png\",\"style\":{\"width\":790,\"height\":956}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S07098f7e1f094dd79b12c05ff61e42d5t.png\",\"style\":{\"width\":790,\"height\":956}}}]}",
+    "subject": "Sewer Deodorant Cleaner Odor Removal Drain Unblocker Water Soluble Scented Gel Airs Freshener for Kitchen Bathroom Drains",
+    "evaluation_count": "24",
+    "sales_count": "146",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003880,
+    "product_id": 3256812249116292,
+    "detail": "<div class=\"detailmodule_html\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S78eb5fd44e564f2bb0888bc8bcee0d85Q.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se824f3d4d4db487c8e25956609102449m.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S03f88eea7432422fa5e015a7ccb3a09dO.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2043ce83092d4a0490ee2ad228660bf9s.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8057fadc104648a2873ea02baebad4046.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf40ca7762d04266983b30ef01a94ac7z.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S38151392de3047099cc09e699106caf6v.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4fa419973d2f44949a51b1ea817d7f6eZ.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa210cb50996f4279a558e4476a2450adU.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdd4d142c62f94ec2a86b722402c02d389.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S80192d5367744d6d8376230c25088ad27.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S887737c93ee942b5aff87861044bec5aS.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sea4fe089a3524d2796c1ae5b49a0421dH.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2f2cb746535e4fe5ba7c67d56f4e5de6g.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sea1f600a79cb41d188ae7399205c71e6p.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se6932e292b194db6be02270967ccebf9A.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S07098f7e1f094dd79b12c05ff61e42d5t.png\" slate-data-type=\"image\"/></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007726,
+      "attr_name": "Type",
+      "attr_value": "Drain Cleaners"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type",
+      "attr_value": "Drain Cleaners"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type 1",
+      "attr_value": "Disposal Cleaner Deodorizer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type 2",
+      "attr_value": "Odor Removal Sewer Cleaner Scented Gel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type 3",
+      "attr_value": "Gel Odor-Eliminator"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type 4",
+      "attr_value": "Garbage Disposal Cleaner Deodorizer Gel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type 5",
+      "attr_value": "Garbage Disposal Freshener Cleaner"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Occasion",
+      "attr_value": "Kitchen, Bathroom,Sinks Drains"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 1",
+      "attr_value": "Airs Freshener For Sinks Drains"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 2",
+      "attr_value": "Gel Water Film Soluble In Water"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 3",
+      "attr_value": "Simply Fresh-Scented"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 4",
+      "attr_value": "Powerful Deep Cleaning Gel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 5",
+      "attr_value": "Powerful Sewer Deodorant Cleaning Gel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105425395,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Potato Home Goods Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf014817930305100887593",
+  "_trace_id_": "2140d36117930305100852036e0ea0"
+ }
+}

@@ -39,6 +39,20 @@ and not only by pass or fail: `python scout.py reasons [days]`). `python scout.p
 re-reads the near misses (a photo-matched option short only of stock). The rules below stay the
 rules; the code is how they are applied.
 
+**Changed 2026-10-26 (owner "yes all 6"), read from the batch log and `scout_eye.jsonl` to that day.**
+(1) An eBay listing that eBay answers is not there is ended after one day, not three: of 1,078 that
+ever failed, 5 read later, and the 2nd and 3rd tries cost about 2,800 reads from 2026-10-12. An
+outage or the daily limit is a failed read and is always tried again. (2) `TITLE_SKIP` carries the
+brands the eye failed from 2026-10-18 (54 of 286 eye checks were brand fails). (3) A category with
+0 passes in 15 checks is not read (`scout.DEAD_CHECKS`; 14 categories on that day). (4) At most 10
+look-alike survivors a run go to the eye (`scout.LOOKALIKE_EYE`); one past that is SKIPPED and comes
+back in 14 days. Look-alikes passed 13 of 276, same-photo ones 4 of 10. (5) Last year's Christmas
+lists are not rebuilt once used up: since 2026-10-12 they passed 12 of 3,190 (0.4%), the best-seller
+list 15 of 474 (3.2%). This is the answer to goal 3's "under 1 in 20" rule for that week: more of the
+best-seller list, not old lists. (6) The batch log is read once a run, not once a product. With the
+same yes: the list refill gets at most half the reads above the reserve, after a refill took the day
+from 180 reads to 0.
+
 ## Each run
 
 0. `python inbox.py` (since 2026-09-24 the one start command: store health, the goals, any card

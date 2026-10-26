@@ -1,0 +1,180 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "400037202:18375734443",
+      "offer_sale_price": "18.45",
+      "sku_id": "12000052376732230",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.05",
+      "offer_bulk_sale_price": "18.45",
+      "sku_available_stock": 200,
+      "id": "400037202:18375734443",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "30ml",
+         "sku_property_name": "Net-weight",
+         "property_value_id": 18375734443,
+         "sku_property_id": 400037202
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S03951fe492564a8e9bc948130a6248a39.jpg;https://ae01.alicdn.com/kf/Sdc96c5cc5bf24615a1c92e05dccbc068n.jpg;https://ae01.alicdn.com/kf/S106fd51faea74f5d95b7e19734e527b4A.jpg;https://ae01.alicdn.com/kf/S92e0dcff7b304af1a275cda4fea4886dv.jpg;https://ae01.alicdn.com/kf/Sb10e8089e6974fb8a505c3848991b2fcG.jpg;https://ae01.alicdn.com/kf/Sa8362248c7a849ef853158eaf590e6a4G.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 3,
+    "package_height": 3,
+    "package_length": 11,
+    "gross_weight": "0.050",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010428139376,
+    "sub_product_id": "{\"US\":3256810241824624}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf674781120474f6baa2ed68e8ba920170.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4738f432f5cb41c8947c6e819c21abcbw.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S31f4e214f23b48da8fc9751b58a79047Q.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S075ed3e3cb8d45ebbd77f6e59b1d9924h.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S454926aef73d4cbab971150d381f2140B.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9f32c1ecd9bc4607bae3e3987c3694cdF.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfe98c999711c49c2a1f4d9b8aec89938T.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7e17de017744edaade14cc6d33292553.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1254286be1c746c1b1ce243a394bfabcY.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbbc48675bd7d4c84a49c1f19fedf73eeL.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Description:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Discover the power of our OUHOE Vitamin C 15% Serum, a lightweight and potent facial serum designed to integrate seamlessly into your daily skincare ritual. This advanced formula is enriched with a stable form of Vitamin C, a renowned antioxidant that helps to support your skin's natural health and vitality. It works to provide a noticeable boost of hydration and promote a more even-looking skin tone, leaving your complexion with a fresh, healthy-looking glow.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Say hello to skin that feels smoother, looks more vibrant, and is deeply nourished.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Key Features & Benefits:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Potent Antioxidant Protection:\u00a0Formulated with 15% Vitamin C, this serum helps to defend the skin against environmental stressors and free radicals from daily exposure.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Promotes a Radiant Glow:\u00a0Regular use of this serum can help improve the appearance of dull skin, contributing to a more luminous, radiant, and awake-looking complexion.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Hydrates & Nourishes:\u00a0The lightweight, fast-absorbing texture delivers an intensive moisture boost to the skin, helping it to feel soft, supple, and comfortably hydrated throughout the day.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Supports Skin Health:\u00a0This serum is crafted to support the skin's natural barrier function, promoting the look of firmness and vitality for a more youthful-looking appearance.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Gentle & Effective Formula:\u00a0Designed for daily use on most skin types. The non-greasy, non-sticky formula layers perfectly under moisturizer and makeup.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Main Ingredients:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Vitamin C (15%):\u00a0A powerful antioxidant known for its role in supporting skin health and contributing to a brightened complexion.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"How to Use:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"After cleansing and toning your face in the morning and/or evening, apply a few drops of the Vitamin C Serum to your face and neck.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Gently pat and smooth over the skin until fully absorbed.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Follow with your favorite moisturizer and, during the day, always finish with a sunscreen for optimal protection.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"For best results, incorporate into your daily skincare routine.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Name:\u00a0Vitamin C 15% Serum\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Brand:\u00a0OUHOE\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Net Content:\u00a030ml / 1.0 Fl Oz\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Shelf Life:\u00a03 Years\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Storage:\u00a0Store in a cool, dry place away from direct sunlight to maintain the potency of the formula.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Includes:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x OUHOE Vitamin C 15% Serum (30ml)\",\"style\":{}}}]}",
+    "subject": "Vitamin C 15% Serum - 30ml Antioxidant Face Serum for Radiant Skin - Daily Moisturizing & Nourishing Serum",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003308,
+    "product_id": 3256810241824624,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf674781120474f6baa2ed68e8ba920170.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4738f432f5cb41c8947c6e819c21abcbw.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S31f4e214f23b48da8fc9751b58a79047Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S075ed3e3cb8d45ebbd77f6e59b1d9924h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S454926aef73d4cbab971150d381f2140B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9f32c1ecd9bc4607bae3e3987c3694cdF.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfe98c999711c49c2a1f4d9b8aec89938T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7e17de017744edaade14cc6d33292553.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1254286be1c746c1b1ce243a394bfabcY.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbbc48675bd7d4c84a49c1f19fedf73eeL.jpg\" slate-data-type=\"image\"/></p><p><br/><br/></p><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><strong><span>Product Description:</span></strong></p><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><span>Discover the power of our OUHOE Vitamin C 15% Serum, a lightweight and potent facial serum designed to integrate seamlessly into your daily skincare ritual. This advanced formula is enriched with a stable form of Vitamin C, a renowned antioxidant that helps to support your skin&#x27;s natural health and vitality. It works to provide a noticeable boost of hydration and promote a more even-looking skin tone, leaving your complexion with a fresh, healthy-looking glow.</span></p><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><span>Say hello to skin that feels smoother, looks more vibrant, and is deeply nourished.</span></p><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><strong><span>Key Features &amp; Benefits:</span></strong></p><ul style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px;padding-left:18px\" align=\"start\"><li><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><strong><span>Potent Antioxidant Protection:</span></strong><span>\u00a0Formulated with 15% Vitamin C, this serum helps to defend the skin against environmental stressors and free radicals from daily exposure.</span></p></li><li style=\"margin-top:6px\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><strong><span>Promotes a Radiant Glow:</span></strong><span>\u00a0Regular use of this serum can help improve the appearance of dull skin, contributing to a more luminous, radiant, and awake-looking complexion.</span></p></li><li style=\"margin-top:6px\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><strong><span>Hydrates &amp; Nourishes:</span></strong><span>\u00a0The lightweight, fast-absorbing texture delivers an intensive moisture boost to the skin, helping it to feel soft, supple, and comfortably hydrated throughout the day.</span></p></li><li style=\"margin-top:6px\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><strong><span>Supports Skin Health:</span></strong><span>\u00a0This serum is crafted to support the skin&#x27;s natural barrier function, promoting the look of firmness and vitality for a more youthful-looking appearance.</span></p></li><li style=\"margin-top:6px\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><strong><span>Gentle &amp; Effective Formula:</span></strong><span>\u00a0Designed for daily use on most skin types. The non-greasy, non-sticky formula layers perfectly under moisturizer and makeup.</span></p></li></ul><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><strong><span>Main Ingredients:</span></strong></p><ul style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px;padding-left:18px\" align=\"start\"><li><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><strong><span>Vitamin C (15%):</span></strong><span>\u00a0A powerful antioxidant known for its role in supporting skin health and contributing to a brightened complexion.</span></p></li></ul><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><strong><span>How to Use:</span></strong></p><ol style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px;padding-left:18px\" align=\"start\"><li><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><span>After cleansing and toning your face in the morning and/or evening, apply a few drops of the Vitamin C Serum to your face and neck.</span></p></li><li style=\"margin-top:6px\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><span>Gently pat and smooth over the skin until fully absorbed.</span></p></li><li style=\"margin-top:6px\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><span>Follow with your favorite moisturizer and, during the day, always finish with a sunscreen for optimal protection.</span></p></li><li style=\"margin-top:6px\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><span>For best results, incorporate into your daily skincare routine.</span></p></li></ol><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><strong><span>Specifications:</span></strong></p><ul style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px;padding-left:18px\" align=\"start\"><li><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><strong><span>Product Name:</span></strong><span>\u00a0Vitamin C 15% Serum</span></p></li><li style=\"margin-top:6px\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><strong><span>Brand:</span></strong><span>\u00a0OUHOE</span></p></li><li style=\"margin-top:6px\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><strong><span>Net Content:</span></strong><span>\u00a030ml / 1.0 Fl Oz</span></p></li><li style=\"margin-top:6px\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><strong><span>Shelf Life:</span></strong><span>\u00a03 Years</span></p></li><li style=\"margin-top:6px\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><strong><span>Storage:</span></strong><span>\u00a0Store in a cool, dry place away from direct sunlight to maintain the potency of the formula.</span></p></li></ul><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><strong><span>Package Includes:</span></strong></p><ul style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px;padding-left:18px\" align=\"start\"><li><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\"><span>1 x OUHOE Vitamin C 15% Serum (30ml)</span></p></li></ul><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 21540615159,
+      "attr_name": "Brand Name",
+      "attr_value": "ouhoe"
+     },
+     {
+      "attr_name_id": 200001170,
+      "attr_value_id": 200006194,
+      "attr_name": "Formulation",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 340865805,
+      "attr_value_id": 21349534918,
+      "attr_name": "Period After Opening",
+      "attr_value": "12 months"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 653,
+      "attr_value_id": -1,
+      "attr_name": "Shelf Life",
+      "attr_value": "3 years"
+     },
+     {
+      "attr_name_id": 140,
+      "attr_value_id": -1,
+      "attr_name": "Weight",
+      "attr_value": "30ml"
+     },
+     {
+      "attr_name_id": 1413,
+      "attr_value_id": -1,
+      "attr_name": "Ingredient",
+      "attr_value": "GENTIANA SCABRA EXTRACT HYALURONIC ACID"
+     },
+     {
+      "attr_name_id": 200001174,
+      "attr_value_id": 200006146,
+      "attr_name": "Benefit",
+      "attr_value": "Nutritious"
+     },
+     {
+      "attr_name_id": 200001174,
+      "attr_value_id": 5080,
+      "attr_name": "Benefit",
+      "attr_value": "Moisturizer"
+     },
+     {
+      "attr_name_id": 200001174,
+      "attr_value_id": 200006121,
+      "attr_name": "Benefit",
+      "attr_value": "Hydrating"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 200006162,
+      "attr_name": "Type",
+      "attr_value": "Makeup Primer"
+     },
+     {
+      "attr_name_id": 200349264,
+      "attr_value_id": 360544,
+      "attr_name": "Country/Region of Manufacture",
+      "attr_value": "China Mainland"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 491,
+      "attr_value_id": 200006086,
+      "attr_name": "Size",
+      "attr_value": "Full Size"
+     },
+     {
+      "attr_name_id": 200000581,
+      "attr_value_id": -1,
+      "attr_name": "NET WT",
+      "attr_value": "30ml"
+     },
+     {
+      "attr_name_id": 200001185,
+      "attr_value_id": 349906,
+      "attr_name": "Sunblock",
+      "attr_value": "No"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105136104,
+    "store_name": "Vofilo Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2102ece217930313456046018",
+  "_trace_id_": "2151fd3a17930313456032467e0ed4"
+ }
+}

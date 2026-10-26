@@ -1,0 +1,187 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "43:5244#A",
+      "offer_sale_price": "10.05",
+      "sku_id": "12000059538772130",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.51",
+      "offer_bulk_sale_price": "10.05",
+      "sku_available_stock": 30,
+      "id": "43:5244#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Anti-Itching",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf3dbd82ba46741c588ee64352afebb412.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "A",
+         "property_value_id": 5244,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336262#B",
+      "offer_sale_price": "9.99",
+      "sku_id": "12000059538772131",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.39",
+      "offer_bulk_sale_price": "9.99",
+      "sku_available_stock": 32,
+      "id": "43:201336262#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Anti-Dandruff",
+         "sku_image": "https://ae01.alicdn.com/kf/S86f18082511b42eaa439b153f07856baP.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "B",
+         "property_value_id": 201336262,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336259#C",
+      "offer_sale_price": "10.12",
+      "sku_id": "12000059538772132",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.65",
+      "offer_bulk_sale_price": "10.12",
+      "sku_available_stock": 96,
+      "id": "43:201336259#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Nourishing",
+         "sku_image": "https://ae01.alicdn.com/kf/S27c08ea760d34ce1a5f73639430eba71x.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "C",
+         "property_value_id": 201336259,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336263#D",
+      "offer_sale_price": "9.69",
+      "sku_id": "12000059538772133",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.77",
+      "offer_bulk_sale_price": "9.69",
+      "sku_available_stock": 95,
+      "id": "43:201336263#D",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Moisturizing",
+         "sku_image": "https://ae01.alicdn.com/kf/S7fe2f7107a1546db97dd3f14798dce83C.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "D",
+         "property_value_id": 201336263,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sd71e648ba97c489da82bb9ffd2ca9155i.jpg;https://ae01.alicdn.com/kf/S2d955041e4464d7da4c3a569439d9c4aP.jpg;https://ae01.alicdn.com/kf/Sb957e3bd549444b585e2a7ebd0ff2457o.jpg;https://ae01.alicdn.com/kf/Sb5f4db01291e4f57a8ad8822b11d78eee.jpg;https://ae01.alicdn.com/kf/S144b4148743b4410bc10a0ae3ade7c085.jpg;https://ae01.alicdn.com/kf/S2ceeca664a1c424e83784e2e6ab321998.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 8,
+    "package_length": 24,
+    "gross_weight": "0.358",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012852640865,
+    "sub_product_id": "{\"US\":3256812666326113}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Name:3-in-1 hair coloring shampoo\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 200ml\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: As shown\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Easy At-Home Care: Designed for busy professionals, this formula simplifies your daily care routine. Simply apply directly to dry hair in the shower, leave on for 15-20 minutes, then rinse thoroughly to enjoy a refreshed, vibrant hair color without the need for expensive salon visits.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Gentle Plant-Based Ingredients: Enriched with 5 plant extracts including ginseng, this gentle, non-irritating hair dye cleanses while imparting rich color to your hair. It offers excellent color protection, keeping your hair vibrant during your daily showers.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Natural Herbal Formula: This unique formula blends traditional saponins, Polygonum multiflorum, and Ganoderma lucidum to nourish hair while protecting the color. Gentle nourishment leaves hair soft and shiny, making it an ideal alternative to strong hair dyes.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Wide Range of Color Options: This product offers a variety of shades, including dark brown, light brown, red, and purple, to meet your individual needs. It provides an even coloring effect for men and women who want to easily cover gray hair at home. 5. Easy-to-use dispenser: The 200ml bottle design provides precise proportions without the hassle of mixing. This self-service hair dyeing system is ideal for quick DIY touch-ups, saving preparation time. It only takes 20 minutes to evenly apply the dye from roots to ends.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package includes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Manual measurement may have an error of 2-5 grams. Please understand if a replacement is needed.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Due to differences in monitors, the image may not reflect the actual color of the product. Thank you very much!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. The SKU color is the product packaging coloPackage includes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 *3-in-1 hair coloring shampoo\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3dbd82ba46741c588ee64352afebb412.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S86f18082511b42eaa439b153f07856baP.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27c08ea760d34ce1a5f73639430eba71x.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7fe2f7107a1546db97dd3f14798dce83C.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2d955041e4464d7da4c3a569439d9c4aP.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd71e648ba97c489da82bb9ffd2ca9155i.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1236974566244843a77271f7eade3463P.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scd505fc9cda540839f376a51ead9456fc.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb957e3bd549444b585e2a7ebd0ff2457o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb5f4db01291e4f57a8ad8822b11d78eee.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S144b4148743b4410bc10a0ae3ade7c085.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2ceeca664a1c424e83784e2e6ab321998.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9f278f1573ad4eda994dad5146809fd2C.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se6b89f1f27314cccb989232cd2953c67Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb0fbe53e16f141eb835b2635c7f3d802j.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0386f2ebf52f4526a1c575eb1af4b75eF.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "POLAR 3 In 1 Hair Dye Shampoo Herbal Nourishing Gray Hair Coverage Shampoo Long Lasting Natural Hair Color Shampoo Multi Color",
+    "evaluation_count": "2",
+    "sales_count": "130",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001177,
+    "product_id": 3256812666326113,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">Product Description<br>Product Name:3-in-1 hair coloring shampoo<br>Size: 200ml<br>Color: As shown<br><br><br>Features<br>1. Easy At-Home Care: Designed for busy professionals, this formula simplifies your daily care routine. Simply apply directly to dry hair in the shower, leave on for 15-20 minutes, then rinse thoroughly to enjoy a refreshed, vibrant hair color without the need for expensive salon visits.<br><br><br>2. Gentle Plant-Based Ingredients: Enriched with 5 plant extracts including ginseng, this gentle, non-irritating hair dye cleanses while imparting rich color to your hair. It offers excellent color protection, keeping your hair vibrant during your daily showers.<br><br><br>3. Natural Herbal Formula: This unique formula blends traditional saponins, Polygonum multiflorum, and Ganoderma lucidum to nourish hair while protecting the color. Gentle nourishment leaves hair soft and shiny, making it an ideal alternative to strong hair dyes.<br><br><br>4. Wide Range of Color Options: This product offers a variety of shades, including dark brown, light brown, red, and purple, to meet your individual needs. It provides an even coloring effect for men and women who want to easily cover gray hair at home. 5. Easy-to-use dispenser: The 200ml bottle design provides precise proportions without the hassle of mixing. This self-service hair dyeing system is ideal for quick DIY touch-ups, saving preparation time. It only takes 20 minutes to evenly apply the dye from roots to ends.<br><br><br>Package includes:<br>Notes:<br>1. Manual measurement may have an error of 2-5 grams. Please understand if a replacement is needed.<br>2. Due to differences in monitors, the image may not reflect the actual color of the product. Thank you very much!<br>3. The SKU color is the product packaging coloPackage includes:<br>1 *3-in-1 hair coloring shampoo<br></p>\n\t<div><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3dbd82ba46741c588ee64352afebb412.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S86f18082511b42eaa439b153f07856baP.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27c08ea760d34ce1a5f73639430eba71x.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7fe2f7107a1546db97dd3f14798dce83C.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2d955041e4464d7da4c3a569439d9c4aP.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd71e648ba97c489da82bb9ffd2ca9155i.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1236974566244843a77271f7eade3463P.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scd505fc9cda540839f376a51ead9456fc.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb957e3bd549444b585e2a7ebd0ff2457o.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb5f4db01291e4f57a8ad8822b11d78eee.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S144b4148743b4410bc10a0ae3ade7c085.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2ceeca664a1c424e83784e2e6ab321998.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9f278f1573ad4eda994dad5146809fd2C.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se6b89f1f27314cccb989232cd2953c67Z.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb0fbe53e16f141eb835b2635c7f3d802j.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0386f2ebf52f4526a1c575eb1af4b75eF.jpg\"><br></div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\"><br></p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 340865805,
+      "attr_value_id": 149452867,
+      "attr_name": "Period After Opening",
+      "attr_value": "24 months"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105606998,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Sun 632 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a745617930314126583750",
+  "_trace_id_": "2151fd2c17930314126577282e0fe9"
+ }
+}

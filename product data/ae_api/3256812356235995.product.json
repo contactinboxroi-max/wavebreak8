@@ -1,0 +1,200 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:100006058#C10M-53R (CN)",
+      "offer_sale_price": "12.89",
+      "sku_id": "12000058668526451",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.89",
+      "offer_bulk_sale_price": "12.89",
+      "sku_available_stock": 200,
+      "id": "14:100006058#C10M-53R (CN)",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Antique Zinc",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc2e01d4ac71e4de09aec8223a6cb4e36a.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C10M-53R (CN)",
+         "property_value_id": 100006058,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:100006057#Domestic RHI-112A",
+      "offer_sale_price": "16.85",
+      "sku_id": "12000058668526450",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.85",
+      "offer_bulk_sale_price": "16.85",
+      "sku_available_stock": 200,
+      "id": "14:100006057#Domestic RHI-112A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "antique silver",
+         "sku_image": "https://ae01.alicdn.com/kf/Sabd0b706a7ba41c6a8d8bab05c44a13dQ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Domestic RHI-112A",
+         "property_value_id": 100006057,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:100006056#HU-10S",
+      "offer_sale_price": "16.85",
+      "sku_id": "12000058668526449",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.85",
+      "offer_bulk_sale_price": "16.85",
+      "sku_available_stock": 200,
+      "id": "14:100006056#HU-10S",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Antique Copper",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc5f6ca5898ba4bd48b2bc7b67eaf06f7s.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "HU-10S",
+         "property_value_id": 100006056,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:100006055#RHI-112A",
+      "offer_sale_price": "19.25",
+      "sku_id": "12000058668526448",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.25",
+      "offer_bulk_sale_price": "19.25",
+      "sku_available_stock": 200,
+      "id": "14:100006055#RHI-112A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Antique Brass",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd8d3b77ffbd64906bca78e065f2adcfev.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "RHI-112A",
+         "property_value_id": 100006055,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000537844838.jpg",
+       "ali_member_id": 6005225088,
+       "media_id": 5000537844838,
+       "media_url": "https://video.aliexpress-media.com/play/5000537844838.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S911b2a40f06b47118d338b4f9395232cG.jpg;https://ae01.alicdn.com/kf/S58d70f56cf0b4f1f83ea2faab6441121P.jpg;https://ae01.alicdn.com/kf/Sd875cb8ea0fa4522add139ad3008568bU.jpg;https://ae01.alicdn.com/kf/S7b725886de5e4a68932d32bb1faab068w.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 11,
+    "package_length": 11,
+    "gross_weight": "0.300",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012542550747,
+    "sub_product_id": "{\"US\":3256812356235995}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb871c4ebcb464a62afffb58960a440eds.jpg\",\"style\":{\"width\":2480,\"height\":192,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sad348991b19f4e41bfe4ecfcd7c96785b.jpg\",\"style\":{\"width\":2480,\"height\":1636,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S266fbe1e4e6c410ca1dc4e8728ed8b712.jpg\",\"style\":{\"width\":2480,\"height\":1152,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S69a37ebeffe64fe193edf81d22db4cfcj.jpg\",\"style\":{\"width\":2480,\"height\":2432,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S268d5d338597405f819b124d21c6470an.jpg\",\"style\":{\"width\":2480,\"height\":464,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9c30f202596f43d09f1af7f7c79116f1R.jpg\",\"style\":{\"width\":2480,\"height\":616,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S043a3d2e08ff49bf8cbb9e05d95c904dT.jpg\",\"style\":{\"width\":2480,\"height\":192,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0e28653c9e744e0aa53a4852ccc0a59H.jpg\",\"style\":{\"width\":2480,\"height\":192,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5a5bd84aee1c494b8890450ced69f3c0k.jpg\",\"style\":{\"width\":2480,\"height\":196,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seb84bf60c9e94fd9833891fa4486f9004.jpg\",\"style\":{\"width\":2480,\"height\":192,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0135cae0db6b4c08a993c13c2430da3eC.jpg\",\"style\":{\"width\":2480,\"height\":192,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7ffe042df536447fb2bf9fc103ffc1132.jpg\",\"style\":{\"width\":2480,\"height\":196,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S11fac03b4bcd43058217db45f9376d11b.jpg\",\"style\":{\"width\":2480,\"height\":192,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1cb79662611345d6addd9c7db4c792b1a.jpg\",\"style\":{\"width\":2480,\"height\":192,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5a01a7f8762c4b958c0af48f29831256h.jpg\",\"style\":{\"width\":2480,\"height\":196,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8e8ff18d52c74b1a9736fc95e588c663G.jpg\",\"style\":{\"width\":2480,\"height\":192,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8f2036ea129740b9b442ff6b8f5dce72y.jpg\",\"style\":{\"width\":2480,\"height\":336,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0b73e9ca74d4299a27d4752c0ebc81fg.jpg\",\"style\":{\"width\":2480,\"height\":356,\"paddingBottom\":10}}}]}",
+    "subject": "Royi Store Japan Original Temperature and Humidity Sensor RHI-112A Special Offer, Dedicated for Dehumidifiers!",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 32813,
+    "product_id": 3256812356235995,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img cke-id=\"img96\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb871c4ebcb464a62afffb58960a440eds.jpg?width=2480&height=192&hash=2672\"> &nbsp;<img cke-id=\"img98\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sad348991b19f4e41bfe4ecfcd7c96785b.jpg?width=2480&height=1636&hash=4116\"> <img cke-id=\"img99\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S266fbe1e4e6c410ca1dc4e8728ed8b712.jpg?width=2480&height=1152&hash=3632\"> <img cke-id=\"img100\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S69a37ebeffe64fe193edf81d22db4cfcj.jpg?width=2480&height=2432&hash=4912\"> <img cke-id=\"img101\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S268d5d338597405f819b124d21c6470an.jpg?width=2480&height=464&hash=2944\"> <img cke-id=\"img102\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9c30f202596f43d09f1af7f7c79116f1R.jpg?width=2480&height=616&hash=3096\"> <img cke-id=\"img103\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S043a3d2e08ff49bf8cbb9e05d95c904dT.jpg?width=2480&height=192&hash=2672\"> <img cke-id=\"img104\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0e28653c9e744e0aa53a4852ccc0a59H.jpg?width=2480&height=192&hash=2672\"> <img cke-id=\"img105\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5a5bd84aee1c494b8890450ced69f3c0k.jpg?width=2480&height=196&hash=2676\"> <img cke-id=\"img106\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seb84bf60c9e94fd9833891fa4486f9004.jpg?width=2480&height=192&hash=2672\"> <img cke-id=\"img107\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0135cae0db6b4c08a993c13c2430da3eC.jpg?width=2480&height=192&hash=2672\"> <img cke-id=\"img108\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7ffe042df536447fb2bf9fc103ffc1132.jpg?width=2480&height=196&hash=2676\"> <img cke-id=\"img109\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S11fac03b4bcd43058217db45f9376d11b.jpg?width=2480&height=192&hash=2672\"> <img cke-id=\"img110\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1cb79662611345d6addd9c7db4c792b1a.jpg?width=2480&height=192&hash=2672\"> <img cke-id=\"img111\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5a01a7f8762c4b958c0af48f29831256h.jpg?width=2480&height=196&hash=2676\"> <img cke-id=\"img112\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8e8ff18d52c74b1a9736fc95e588c663G.jpg?width=2480&height=192&hash=2672\"> <img cke-id=\"img113\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8f2036ea129740b9b442ff6b8f5dce72y.jpg?width=2480&height=336&hash=2816\"> <img cke-id=\"img114\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0b73e9ca74d4299a27d4752c0ebc81fg.jpg?width=2480&height=356&hash=2836\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400063002,
+      "attr_value_id": 1954460627,
+      "attr_name": "Facet Count",
+      "attr_value": "3"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105523528,
+    "shipping_speed_rating": "5.0",
+    "communication_rating": "5.0",
+    "store_name": "Royi Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517930298043554987",
+  "_trace_id_": "2141149b17930298043536400e0ee6"
+ }
+}

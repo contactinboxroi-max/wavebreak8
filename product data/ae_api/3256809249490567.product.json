@@ -1,0 +1,176 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "43:201336265#B",
+      "offer_sale_price": "5.25",
+      "sku_id": "12000049092042686",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.70",
+      "offer_bulk_sale_price": "5.25",
+      "sku_available_stock": 1,
+      "id": "43:201336265#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Damage Repaired",
+         "sku_image": "https://ae01.alicdn.com/kf/S7b0eec91f5fb4bcfa5b480f8723c05e1r.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "B",
+         "property_value_id": 201336265,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336259#C",
+      "offer_sale_price": "3.19",
+      "sku_id": "12000049092042684",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.51",
+      "offer_bulk_sale_price": "3.19",
+      "sku_available_stock": 2,
+      "id": "43:201336259#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Nourishing",
+         "sku_image": "https://ae01.alicdn.com/kf/S8402d4fac6504762909172c685bd221dj.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "C",
+         "property_value_id": 201336259,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336264#A",
+      "offer_sale_price": "5.55",
+      "sku_id": "12000049092042685",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.33",
+      "offer_bulk_sale_price": "5.55",
+      "sku_available_stock": 23,
+      "id": "43:201336264#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Smoothing & Straightening",
+         "sku_image": "https://ae01.alicdn.com/kf/Saeec29cdce7d45959eb9a782fd0c9241Q.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "A",
+         "property_value_id": 201336264,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sae5709ed56484246ba8b5c48bb09d37ax.jpg;https://ae01.alicdn.com/kf/S3b6fb39381dc4a8d8fa30c9947a13774L.jpg;https://ae01.alicdn.com/kf/S534a220cc2bd4f63b893f9dbfc547636u.jpg;https://ae01.alicdn.com/kf/S9955b112744c44ceb68487c1bebe0012t.jpg;https://ae01.alicdn.com/kf/Sa53a26a84ddf417285cf59a4e4b9ee9ee.jpg;https://ae01.alicdn.com/kf/S075eacd779c94146bfae4a4fd392ec9eO.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 8,
+    "package_length": 13,
+    "gross_weight": "0.150",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009435805319,
+    "sub_product_id": "{\"US\":3256809249490567}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Net weight: 30ml /122.6ML\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shelf life: 3 years\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Strengthens hair roots\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Repairs damaged hair\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Softens and soothes scalp\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Improve hair quality and health\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"How to use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Massage onto scalp or other affected areas for 2-5 minutes. Use as a leave-in or overnight.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. For best results, use as part of your daily hair care routine to make your hair strong, shiny and prevent damage.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package includes\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Batana Hair Care Oil\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"<img src=\\\"https://instudio.mabangapp.com/img/202448/BOH6203/BOH6203A_W.jpg\\\" style=\\\"width: 800px;\\\">\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"<img src=\\\"https://instudio.mabangapp.com/img/202448/BOH6203/BOH6203B_W.jpg\\\" style=\\\"width: 800px;\\\">\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"<img src=\\\"https://instudio.mabangapp.com/img/202448/BOH6203/BOH6203g08.jpg\\\" style=\\\"width: 800px;\\\">\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"<img style=\\\"max-width: 100%;width: 800px;vertical-align: middle;\\\" src=\\\"https://instudio.mabangapp.com/img/202431/BOH2300/BOH2300g01.jpg\\\">\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"<img style=\\\"max-width: 100%;width: 800px;vertical-align: middle;\\\" src=\\\"https://instudio.mabangapp.com/img/202431/BOH2300/BOH2300g04.jpg\\\">\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"<img style=\\\"max-width: 100%;width: 800px;vertical-align: middle;\\\" src=\\\"https://instudio.mabangapp.com/img/202431/BOH2300/BOH2300g06.jpg\\\">\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"<img style=\\\"max-width: 100%;width: 800px;vertical-align: middle;\\\" src=\\\"https://instudio.mabangapp.com/img/202431/BOH2300/BOH2300g08.jpg\\\">\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"<img style=\\\"max-width: 100%;width: 800px;vertical-align: middle;\\\" src=\\\"https://instudio.mabangapp.com/img/202431/BOH2300/BOH2300g09.jpg\\\">\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"<img style=\\\"max-width: 100%;width: 800px;vertical-align: middle;\\\" src=\\\"https://instudio.mabangapp.com/img/202431/BOH2300/BOH2300g10.jpg\\\">\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dear buyer,Welcome to our store. There are so many useful and cheap item in our store. Have a nice day!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4c9b8014831640f18756ebbaf6cf4004K.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7d006fe73c60465cbe60a804990c58d2Y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc280ad073e91474b8b6329b69129f024J.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8402d4fac6504762909172c685bd221dj.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S410fd9a7f104418db21f416af2c71ffdQ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S534a220cc2bd4f63b893f9dbfc547636u.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9955b112744c44ceb68487c1bebe0012t.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S075eacd779c94146bfae4a4fd392ec9eO.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa53a26a84ddf417285cf59a4e4b9ee9ee.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Natural Rosemary Batana Hair Care Essential Oil Repair Damaged Strengthen Roots Anti-Breakage Oils Hair Care",
+    "evaluation_count": "7",
+    "sales_count": "147",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.1",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001170,
+    "product_id": 3256809249490567,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\">Description<br/>Net weight: 30ml /122.6ML<br/>Shelf life: 3 years<br/></p><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\"><br/></p><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\">Features<br/>Strengthens hair roots<br/>Repairs damaged hair<br/>Softens and soothes scalp<br/>Improve hair quality and health<br/><br/>How to use<br/>1. Massage onto scalp or other affected areas for 2-5 minutes. Use as a leave-in or overnight.<br/>2. For best results, use as part of your daily hair care routine to make your hair strong, shiny and prevent damage.<br/><br/>Package includes<br/>1*Batana Hair Care Oil</p><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S4c9b8014831640f18756ebbaf6cf4004K.jpg\" slate-data-type=\"image\"/></p><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S7d006fe73c60465cbe60a804990c58d2Y.jpg\" slate-data-type=\"image\"/></p><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/Sc280ad073e91474b8b6329b69129f024J.jpg\" slate-data-type=\"image\"/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S8402d4fac6504762909172c685bd221dj.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S410fd9a7f104418db21f416af2c71ffdQ.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S534a220cc2bd4f63b893f9dbfc547636u.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S9955b112744c44ceb68487c1bebe0012t.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S075eacd779c94146bfae4a4fd392ec9eO.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/Sa53a26a84ddf417285cf59a4e4b9ee9ee.jpg\" slate-data-type=\"image\"/><br/><br/></p><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\">Dear buyer,Welcome to our store. There are so many useful and cheap item in our store. Have a nice day!</p></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006040,
+      "attr_name": "Gender",
+      "attr_value": "Women"
+     },
+     {
+      "attr_name_id": 340865805,
+      "attr_value_id": 21349534918,
+      "attr_name": "Period After Opening",
+      "attr_value": "12 months"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200307299,
+      "attr_name": "Item Type",
+      "attr_value": "Conditioner"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103837417,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Infinite Mi Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17930298037434488",
+  "_trace_id_": "2151fce817930298037417958e0cc1"
+ }
+}

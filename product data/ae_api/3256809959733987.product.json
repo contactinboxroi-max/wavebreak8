@@ -1,0 +1,366 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#US plug",
+      "offer_sale_price": "16.29",
+      "sku_id": "12000051310941807",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "50",
+         "wholesale_price": "14.81",
+         "discount": 0.36
+        },
+        {
+         "min_quantity": "10",
+         "wholesale_price": "15.13",
+         "discount": 0.35
+        },
+        {
+         "min_quantity": "3",
+         "wholesale_price": "15.30",
+         "discount": 0.34
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.50",
+      "offer_bulk_sale_price": "16.29",
+      "sku_available_stock": 997,
+      "id": "14:29#US plug",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S7066d67395c14cbfbc6cf54872743767a.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "US plug",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#EU plug",
+      "offer_sale_price": "16.29",
+      "sku_id": "12000051310941809",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "50",
+         "wholesale_price": "14.81",
+         "discount": 0.36
+        },
+        {
+         "min_quantity": "10",
+         "wholesale_price": "15.13",
+         "discount": 0.35
+        },
+        {
+         "min_quantity": "3",
+         "wholesale_price": "15.30",
+         "discount": 0.34
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.50",
+      "offer_bulk_sale_price": "16.29",
+      "sku_available_stock": 993,
+      "id": "14:193#EU plug",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S7220543be315419b905e787c1f854f37s.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "EU plug",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#UK plug",
+      "offer_sale_price": "16.29",
+      "sku_id": "12000051310941808",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "50",
+         "wholesale_price": "14.81",
+         "discount": 0.36
+        },
+        {
+         "min_quantity": "10",
+         "wholesale_price": "15.13",
+         "discount": 0.35
+        },
+        {
+         "min_quantity": "3",
+         "wholesale_price": "15.30",
+         "discount": 0.34
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.50",
+      "offer_bulk_sale_price": "16.29",
+      "sku_available_stock": 999,
+      "id": "14:173#UK plug",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc1820a8ba9d148dcb4b7b433868f7c8cj.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "UK plug",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S8c4db40f8af044e4a546cc10a9c0c774S.jpg",
+       "ali_member_id": 2658075491,
+       "media_id": 5000500186872,
+       "media_url": "https://video.aliexpress-media.com/play/5000500186872.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se8e87374e9c249419e6decebe118ea2fI.jpg;https://ae01.alicdn.com/kf/Se96a7e85b09c4a19a9d76ae326a9a4ebE.jpg;https://ae01.alicdn.com/kf/S0b0e622401224770a012ae3f692c1c85N.jpg;https://ae01.alicdn.com/kf/S5430fc7c6012495698f300ee03e311649.jpg;https://ae01.alicdn.com/kf/Se6b52eae8b914edc91b8e9df8aa6a8d9m.jpg;https://ae01.alicdn.com/kf/S591feef102d34d738816d087fb1f41330.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 10,
+    "package_length": 25,
+    "gross_weight": "0.200",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010146048739,
+    "sub_product_id": "{\"US\":3256809959733987}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Compatible with For Bosch 14.4-18V Li-ion Battery\u00a0Portable Battery Replacement Charger\u00a0GAL1860CV Lithium Battery Charger Adapter\\n-Made of durable and reliable material, long service life.\\n-It is easy to use, convenient to carry with.\\n-The best replacement for the old or damaged one.\\n-Provide convenience to charge your electric tool anytime and anywhere.\\nCompatible with for Bosch 14.4-18V batteries\\nSuitable for Bosch 14.4V batteries:\\nBAT607/BAT607G/BAT614/BAT614G /2 607 336 078/2 607 336 150/2 607 336 224/2 607 336 234/\\n2 607 336 318/2 607 336 600/2 607 336 607/2 607 336 608/ 2 607 336 740\\nFor Bosch 18V batteries:\\n3601H61S10/2 607 336 091/2 607 336 092/2 607 336 169/ 2 607 336 170/2 607 336 235/\\n2 607 336 236/2 607 336 815/BAT609/BAT609G/BAT618/BAT618G\\nPackage Include:\\n1 * Battery Charger (not include battery)\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc8596e689f92455bac7ebd3edc27bd3e4.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6c435a6c1c6b4a88b65ccb28e4a876c8H.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S05642d329270411b98bb313c68e8bc4cO.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5f305f61e7f74169b8c5b1fd5413d04ds.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0685107e9ec346708e7d605cbbb0147d6.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc4640fb90f1b4f2688ec6d105351db8cc.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scdf7406cf4fc42238c1f6e582518043dr.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S07d2c334bd4847b4ae221339248c48a42.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saa08ffb6f22b4c3aa3d22e2620af37b0h.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Compatible with For Bosch 14.4-18V Li-ion Battery\u00a0Portable Battery Replacement Charger\u00a0GAL1860CV Lithium Battery Charger Adapter",
+    "evaluation_count": "2",
+    "sales_count": "6",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 100000433,
+    "product_id": 3256809959733987,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><strong><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><span style=\"font-size:22px\">Compatible with For Bosch 14.4-18V Li-ion Battery\u00a0Portable Battery Replacement Charger\u00a0GAL1860CV Lithium Battery Charger Adapter\u00a0</span></span></strong><br/><br/><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><span style=\"font-size:20px\">-Made of durable and reliable material, long service life.<br/><br/>-It is easy to use, convenient to carry with.<br/><br/>-The best replacement for the old or damaged one.<br/><br/>-Provide convenience to charge your electric tool anytime and anywhere.<br/><br/></span></span><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><span style=\"font-size:20px\"><strong>Compatible with for Bosch 14.4-18V batteries</strong></span></span></div><p><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><span style=\"font-size:20px\">Suitable for Bosch 14.4V batteries:</span></span></p><p><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><span style=\"font-size:20px\">BAT607/BAT607G/BAT614/BAT614G /2 607 336 078/2 607 336 150/2 607 336 224/2 607 336 234/</span></span></p><p><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><span style=\"font-size:20px\">2 607 336 318/2 607 336 600/2 607 336 607/2 607 336 608/ 2 607 336 740</span></span></p><p><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><span style=\"font-size:20px\">For Bosch 18V batteries:</span></span></p><p><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><span style=\"font-size:20px\">3601H61S10/2 607 336 091/2 607 336 092/2 607 336 169/ 2 607 336 170/2 607 336 235/</span></span></p><p><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><span style=\"font-size:20px\">2 607 336 236/2 607 336 815/BAT609/BAT609G/BAT618/BAT618G<br/><br/></span></span><span style=\"font-size:20px\"><span style=\"color:rgb(34, 34, 34);font-size:20px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong>Package Include:</strong></span></span></span><span style=\"font-size:20px\"><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><br/>1 * Battery Charger (not include battery)<br/></span></span></span><img src=\"https://ae01.alicdn.com/kf/Sc8596e689f92455bac7ebd3edc27bd3e4.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><span style=\"font-size:20px\"><br/></span></span><img src=\"https://ae01.alicdn.com/kf/S6c435a6c1c6b4a88b65ccb28e4a876c8H.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S05642d329270411b98bb313c68e8bc4cO.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5f305f61e7f74169b8c5b1fd5413d04ds.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0685107e9ec346708e7d605cbbb0147d6.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc4640fb90f1b4f2688ec6d105351db8cc.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scdf7406cf4fc42238c1f6e582518043dr.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S07d2c334bd4847b4ae221339248c48a42.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Saa08ffb6f22b4c3aa3d22e2620af37b0h.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></p><div>\u00a0</div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200259270,
+      "attr_value_id": 349906,
+      "attr_name": "Quick charge",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 282009259,
+      "attr_value_id": 2467,
+      "attr_name": "Data Transmission",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200259271,
+      "attr_value_id": 349906,
+      "attr_name": "Intelligent Charge",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 100007812,
+      "attr_value_id": 1983354403,
+      "attr_name": "Output Power",
+      "attr_value": "\u226437.5"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200253277,
+      "attr_value_id": 349906,
+      "attr_name": "Display screen",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 230105484,
+      "attr_value_id": 1984037075,
+      "attr_name": "Voltage range",
+      "attr_value": "High voltage (50-1000V DC, 75-1000V AC)"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 100013470,
+      "attr_name": "Power Source",
+      "attr_value": "Ac"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 7434,
+      "attr_name": "Type",
+      "attr_value": "Battery charger"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 350338,
+      "attr_name": "Use",
+      "attr_value": "Standard Battery"
+     },
+     {
+      "attr_name_id": 227992113,
+      "attr_value_id": 2467,
+      "attr_name": "GaN",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 336107033,
+      "attr_value_id": 9390368,
+      "attr_name": "Compatible Devices",
+      "attr_value": "Battery"
+     },
+     {
+      "attr_name_id": 552,
+      "attr_value_id": 200003391,
+      "attr_name": "Output Current",
+      "attr_value": "1A"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Battery Charger For Bosch 14.4-18V"
+     },
+     {
+      "attr_name_id": 200000941,
+      "attr_value_id": 350216,
+      "attr_name": "Package",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 1",
+      "attr_value": "GAL1860CV Lithium Battery Charger Adapter"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 2",
+      "attr_value": "GAL1860CV Battery Charger"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 3",
+      "attr_value": "For Bosch 14.4-18V Li-ion Battery"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 4",
+      "attr_value": "Compatible with For Bosch 14.4-18V Li-ion Battery"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 5",
+      "attr_value": "Portable Battery Replacement Charger"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 6",
+      "attr_value": "Replacement Charger For Bosch 14.4-18V"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 7",
+      "attr_value": "Battery Charger For Bosch 14.4-18V"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 8",
+      "attr_value": "Lithium Battery Charger Adapter For Bosch 14.4-18V"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 9",
+      "attr_value": "For Bosch 14.4V- 18V Battery"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 10",
+      "attr_value": "Made of durable and reliable material"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101957238,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "ZHUOYUEJIA Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a799017930314253807771",
+  "_trace_id_": "2151fca717930314253797463e0cf9"
+ }
+}
