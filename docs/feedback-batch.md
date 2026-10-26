@@ -317,6 +317,16 @@ from 180 reads to 0.
      computer-made does not pass (the charter's NEW_LISTING dial, owner "yes 8b", 2026-10-18).
    - **Nothing that is a brand, trademark or licence** (never "Rummikub"), no weapon parts,
      brand-compatible batteries, food, live plants or anything the listing would overclaim.
+     **Except a part that fits a named brand (owner "yes both", 2026-10-26):** it passes when it
+     carries no brand name, logo or look of its own, the supplier names the same models it fits as
+     the eBay listing, and the title says "for", "fits" or "compatible with" before the brand
+     (`scout.PART_BRANDS`; `confirm` refuses the brand on its own). Never batteries or battery
+     adapters, wall chargers, jewelry, clothing or fashion accessories, or a car part named by model.
+   - **A count mismatch on the same item is priced again before it fails (owner "yes both",
+     2026-10-26):** when eBay sells a pack and the supplier's option is fewer of the same item, run
+     `python scout.py recount <key> [--pick N]` before `reject ... pack`. It goes on only if an eBay
+     listing of the option's own photo sells 2+ in 30 days and the floor clears at its price; then
+     the new survivor is eye-checked and confirmed as usual, titled with the supplier's count.
      **A brand name in the SUPPLIER'S spec field is judged by `scout.brand_risk`, not by being
      there** (owner "Yes 3", 2026-10-19): it stops the product only when `scout.TITLE_SKIP` knows
      the name, or the eBay listing the price rests on sells that same brand. The name is printed

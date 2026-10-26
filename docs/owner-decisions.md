@@ -1675,3 +1675,25 @@ see it, so the voiced Reel waits for a new session.
    look, read 2026-11-09 (test `meta-carousel-design-2026-10`, `docs/marketing/carousel.md`). Classic stays the
    default unless the read shows a lead and the owner says yes.
 2. **Fishing pliers Reel**: post 117, 2026-10-28 20:00 UTC (`pliers_blue_full`), the owner having watched it.
+
+## 2026-10-26: the product search spends fewer reads, and two photo check rules loosen (owner: "yes all 6", then "yes both")
+**"yes all 6"**, after Claude read the batch log and `scout_eye.jsonl` to this day: a listing eBay
+answers is not there is ended after one day (of 1,078 that failed, 5 read later); `TITLE_SKIP` carries
+the brands the photo check failed from 2026-10-18; a category at 0 passes in 15 checks is not read; at
+most 10 look-alike survivors a run go to the photo check (look-alikes passed 13 of 276, same-photo ones
+4 of 10); last year's Christmas lists are not rebuilt (0.4% passing against 3.2% for the best-seller
+list); the batch log is read once a run. With it, the list refill keeps half the reads above the reserve.
+**"yes both"**, on two proposals read from 302 photo checks, 2026-10-18 to 10-26:
+1. **Parts that fit a named brand.** A part may pass when it carries no brand name, logo or look of its
+   own, the supplier names the same models it fits as the eBay listing, and the title says "for",
+   "fits" or "compatible with" before the brand (eBay's search manipulation policy, read this day: those
+   words are not allowed before brands of jewelry, clothing and accessories). Still out: batteries and
+   battery adapters, wall chargers, fashion accessories, car parts named by model. Of 20 such fails in
+   the 9 days, 5 would have become cards (Lectric display, TASCAM pinch roller, Epson print head, Epson
+   film holder, RHI-112A sensor). Part brands: `scout.PART_BRANDS`. **Stop rule:** any removal by a
+   brand owner or any "does not fit" return pauses the rule and comes back to the owner.
+2. **The same item in a smaller count.** When eBay sells a pack and the supplier sells fewer of the
+   same item, `python scout.py recount <key>` prices the option against eBay listings of its own photo;
+   it goes on only if one sells 2+ in 30 days and the floor clears at that price. 31 count fails in the
+   9 days, about 14 the same item. Expected: few, unmeasured. Read after 14 days (calendar
+   `recount-readout`): checks that qualified, cards, sales.

@@ -1215,6 +1215,19 @@ TITLE_SKIP = re.compile(r"\b(dvd|blu-?ray|\d+-?bd|\d+-?discs?|season|series|regi
                         r"cinnamoroll|kuromi|hello kitty|bath (?:&|and) body works|mercedes|jbl|tascam|"
                         r"bostitch|nebo|recaro|hair biolabs|pinky pop|nhl|mlb|stanley cup|nike|"
                         r"cohiba|mossy oak)\b", re.I)
+# Parts that fit a named brand pass when the title says so first (owner "yes both", 2026-10-26;
+# eBay's search manipulation policy asks for "fits", "for" or "compatible with" before the name).
+# Only these part brands: tools and cars failed the eye every time (2026-10-15), and jewelry,
+# clothing and fashion accessories may not carry the words at all.
+PART_BRANDS = r"(?:epson|tascam|lectric|nintendo|jbl|shimano|sram|dyson)\b"
+COMPAT = re.compile(r"\b(?:for|fits|compatible with)\s+(?:the\s+)?" + PART_BRANDS, re.I)
+
+
+def skipped(title):
+    """TITLE_SKIP's match in a title once each "for <part brand>" is taken out, or None."""
+    return TITLE_SKIP.search(COMPAT.sub(" ", title or ""))
+
+
 PER_CAT = 15      # at most this many rows from one category before the next gets a turn
 # A category with no pass in this many checks is no longer read (owner "yes all 6", 2026-10-26: 29
 # categories had 0 passes in 10 or more checks, while the best, 34998, passed 9 of 37).
@@ -1263,7 +1276,7 @@ def demand_items():
         for r in scan[READ_BY_HAND.get(path.name, 0):]:
             rows.setdefault(str(r["itemId"]), r)
     rows = [r for i, r in rows.items()
-            if r["cat"] not in GATED_CATS and not TITLE_SKIP.search(r["title"])
+            if r["cat"] not in GATED_CATS and not skipped(r["title"])
             and not dead(score.get(r["cat"])) and i not in text and f"ebay-{i}" not in seen]
     print(f"  categories with 0 passes in {DEAD_CHECKS}+ checks, not read: "
           f"{sum(1 for s in score.values() if dead(s))}")
@@ -1398,6 +1411,9 @@ def confirm(key, title, name, price=None, ad=None, pick=1):
                          "for example shoe-boxes-12pk-black")
     if (HERE / "product data" / "products" / f"{name}.json").exists():
         raise SystemExit(f"--name {name}: a product file with that key already exists")
+    if m := re.search(r"\b" + PART_BRANDS, COMPAT.sub(" ", title), re.I):
+        raise SystemExit(f"--title names {m.group(0)!r} on its own: a part brand only follows \"for\", "
+                         f"\"fits\" or \"compatible with\" (eBay's search manipulation policy)")
     b = o["best"] = o["survivors"][pick - 1]
     if ad is None:
         top = charter.limit("new_product_default_ad")
@@ -1552,6 +1568,47 @@ def reject(key, code, why):
     append_log(line(o, verdict=f"FAIL, [{code}] {why} (Claude's eye check)"))
     eye_record(o, "FAIL", why, code)
     print("FAIL line written")
+
+
+def recount(key, pick=1):
+    """The same item in a smaller count (owner "yes both", 2026-10-26): when the eBay listing sells a
+    pack and the supplier's option is fewer of the same item, price the option against eBay
+    listings of ITS OWN photo instead. It may go on only when one of them sells 2 or more in 30 days
+    and the option clears the floor at that price: the pack's sales prove nothing about a single.
+    9 days to 2026-10-26: 31 eye fails on count, about 14 the same item in a smaller count.
+    Costs one photo search and up to COPIES detail reads. A pass is a new survivor in its own run
+    file, so the eye checks it against the new listings and `confirm` takes it as usual."""
+    check_quota()
+    o = last_survivor(key)
+    b = dict(o["survivors"][pick - 1])
+    photo = b.get("image") or b.get("gallery0")
+    raw = fetch(photo) if photo else None
+    if not raw:
+        raise SystemExit(f"{key}: the option's photo could not be read")
+    own = fps([photo])
+    found = [r for r in uniq(ebay_photo_search(raw)) if r["imageUrls"]]
+    fps([r["imageUrls"][0] for r in found])
+    same = sorted((r for r in found if distance(fps(r["imageUrls"][:1]), own) <= SAME),
+                  key=lambda r: r["total"])[:COPIES]
+    fast = [r for r in details(same) if r.get("fast")]
+    print(f"{key}: {len(found)} eBay listings by the option's photo, {len(same)} the same photo, "
+          f"{len(fast)} with {MIN_SALES_30D}+ sales in 30 days")
+    if not fast:
+        print("  no listing of this count sells: the count fail stands")
+        return None
+    reprice(b, round(min(r["total"] for r in fast), 2), compact(fast), charter.limit("new_product_min_net_usd"))
+    b.update(photo="photo-matched", dist=0)
+    for ev in b["evidence"][:3]:
+        print(f"  {ev['legacyId']} ${ev['total']:.2f} ({ev['sold']} in {ev['age']} days) {ev['title'][:70]}")
+    print(f"  nets {money(b['nets']['worst'])} to {money(b['nets']['best'])} at ${b['sells']:.2f}")
+    if b["fails"]:
+        print("  still fails: " + "; ".join(f[1] for f in b["fails"]))
+        return None
+    run = Run(False)
+    o2 = dict(o, survivors=[b], best=b, verdict="SURVIVOR", seconds=0,
+              reason=f"recount: the option's own count sells at ${b['sells']:.2f}; Claude's eye next")
+    o2["line"] = line(o2)
+    return run._record(o2)
 
 
 # ---------- offline check ----------
@@ -1802,6 +1859,35 @@ def selftest():
     o = run._record(look("ebay-99"))
     want("a look-alike past the run's eye checks is skipped, back in 14 days",
          o["verdict"] == "SKIPPED" and "re-check after" in o["line"])
+    want("a part for a named brand passes the title screen",
+         not skipped("Film Holder 35mm Compatible with Epson V600") and not skipped("Pinch Roller for TASCAM 32"))
+    want("the brand on its own, or a brand outside the part list, does not",
+         skipped("Epson V600 Film Holder") and skipped("Strap for Owala bottle"))
+    # recount: the option's own photo sells on its own, at a price that clears the floor.
+    keep = {k: globals()[k] for k in ("check_quota", "last_survivor", "fetch", "fps", "ebay_photo_search", "details")}
+    single = dict(legacyId="5", itemId="v1|5|0", title="Dust Pan Heavy Duty Metal", total=19.99, sold=9, age=20,
+                  imageUrls=["u5"], fast=True, per30=9)
+    surv = dict(key="ebay-9", name="3 pack dust pans", group="C", verdict="SURVIVOR", reason="look-alike: x",
+                survivors=[dict(pid="1", sku="2", props={}, price=3.0, cost=5.0, image="opt", fails=[], stock=50,
+                                ship=2.0, shipFrom="CN", days="7-12", maxDays=12, policy="p",
+                                photo="look-alike", sells=39.99, evidence=[], nets={})])
+    globals().update(check_quota=lambda: 5000, last_survivor=lambda k: surv, fetch=lambda u: b"x",
+                     fps=lambda urls: [0], ebay_photo_search=lambda raw: [single], details=lambda rows: rows)
+    Run.__init__, init = (lambda self, log: (setattr(self, "path", Path(tempfile.mkdtemp()) / "r.json"),
+                          setattr(self, "log", False), setattr(self, "t0", time.time()),
+                          setattr(self, "rows", []), setattr(self, "lock", threading.Lock()))[0]), Run.__init__
+    global sheet, all_sheet
+    sheet, all_sheet, keep_sheets = (lambda o: HERE / "s.jpg"), (lambda o: (HERE / "a.jpg", 1, 1)), (sheet, all_sheet)
+    try:
+        got = recount("ebay-9")
+        want("a single that sells on its own becomes a new survivor at its own price",
+             got and got["verdict"] == "SURVIVOR" and got["survivors"][0]["sells"] == 19.99)
+        single["fast"] = False
+        want("one that does not sell leaves the count fail standing", recount("ebay-9") is None)
+    finally:
+        globals().update(keep)
+        Run.__init__ = init
+        sheet, all_sheet = keep_sheets
     return ok
 
 
@@ -1841,6 +1927,8 @@ def main():
         return replay_score(a.args, a.judge)
     if a.cmd == "reject":
         return reject(a.args[0], a.args[1], " ".join(a.args[2:]))
+    if a.cmd == "recount":
+        return recount(a.args[0], a.pick)
     if a.cmd not in ("lanes", "item", "feed", "daily"):
         return ap.print_help()
     run = Run(a.log)

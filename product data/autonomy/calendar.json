@@ -1077,6 +1077,15 @@
       "why": "Owner 'Yes 1 and two', 2026-10-25: test meta-carousel-design-2026-10 in product data/brand_ab.json, carousels rotating three looks from 2026-10-26 12:00 to 2026-11-06 23:00 UTC.",
       "then": "After 23:05 UTC, read each test carousel's Instagram reach, saves, shares and views (meta_post.py per-post insights), group by the job's style, apply the win rule in brand_ab.json, and tell the owner in plain words with the numbers. Propose the winner as the default look for a yes; until then classic stays. The carousel routine's prompt then drops the rotation.",
       "repeat_days": null
+    },
+    {
+      "id": "recount-readout",
+      "due": "2026-11-09",
+      "goal": "sales",
+      "what": "Read the two loosened photo check rules (parts for a named brand, the same item in a smaller count) and tell the owner",
+      "why": "Owner 'yes both', 2026-10-26 (docs/owner-decisions.md): compatible parts and scout.py recount, with a 14 day read.",
+      "then": "From batch_log.md and scout_eye.jsonl since 2026-10-27: how many products qualified under each rule, how many became cards, published, sold, returned, and any brand owner removal. Propose keep, change or stop, for a yes.",
+      "repeat_days": null
     }
   ]
 }
