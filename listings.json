@@ -284,7 +284,7 @@
       "tiers": [
         {
           "tier": "Single",
-          "price": "16.99",
+          "price": "18.49",
           "landed": 10.11,
           "costBeforeTax": 8.91,
           "skus": [
@@ -296,7 +296,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-09-26 (offer 277432825011). Single product from the daily feedback batch, card 4c746ccd (owner: 'Yes 1, 2 and 3.'). 18 stainless steel nail care tools in a hinged case with elastic straps, green case, category 11872 Manicure & Pedicure Tools & Kits, published on the first attempt. $16.99 at a 2% promoted bid: nets $3.22 for a buyer at the highest US tax, $4.81 with none; $1.08 at the lane's usual sold price of $13.97. The lane is quiet (median seller 0.3 a month). Supplier AE 1005007456970647 option SET086-18pcs set $6.92 + $1.99, stock 180 on 2026-09-26. Honesty bans in product data/products/manicure_set_18pc_green.json: no brand, no Germany or German steel, no sterilisation, no professional or salon claim, no rust proofing, no weight. The supplier's option name says Red while its own option photo is a green case (the photo is the authority, same call as door_draft_stopper_36in_black), and its gallery carries an OURINER brand mark and a German flag, neither of which is used. Research record product data/kits/manicure_set_18pc.json."
+      "_note": "LIVE 2026-09-26 (offer 277432825011). Single product from the daily feedback batch, card 4c746ccd (owner: 'Yes 1, 2 and 3.'). 18 stainless steel nail care tools in a hinged case with elastic straps, green case, category 11872 Manicure & Pedicure Tools & Kits, published on the first attempt. $16.99 at a 2% promoted bid: nets $3.22 for a buyer at the highest US tax, $4.81 with none; $1.08 at the lane's usual sold price of $13.97. The lane is quiet (median seller 0.3 a month). Supplier AE 1005007456970647 option SET086-18pcs set $6.92 + $1.99, stock 180 on 2026-09-26. Honesty bans in product data/products/manicure_set_18pc_green.json: no brand, no Germany or German steel, no sterilisation, no professional or salon claim, no rust proofing, no weight. The supplier's option name says Red while its own option photo is a green case (the photo is the authority, same call as door_draft_stopper_36in_black), and its gallery carries an OURINER brand mark and a German flag, neither of which is used. Research record product data/kits/manicure_set_18pc.json.",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-27",
+            "kind": "offer",
+            "what": "price 16.99 -> 18.49 (owner idea 3, card e09e3881)",
+            "before": {
+              "views": 47,
+              "impressions": 416
+            },
+            "before_window": "2026-09-29..2026-10-26"
+          }
+        ]
+      }
     },
     {
       "key": "knife_sharpener_4stage_red",

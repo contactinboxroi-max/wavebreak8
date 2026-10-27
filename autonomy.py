@@ -160,7 +160,7 @@ Decision = namedtuple("Decision", "ok reason mode cls key")
 # forget what it already spent, and so the count and the audit trail can never
 # disagree. undo=NO_UNDO forces owner-only regardless of the disposition field.
 CLASSES = {
-    "PRICING":    dict(disposition=AUTO, daily_cap=2, undo=BY_COMMAND,
+    "PRICING":    dict(disposition=AUTO, daily_cap=3, undo=BY_COMMAND,
                        what="change a listing's price or volume-pricing tiers"),
     "PROMO":      dict(disposition=AUTO, daily_cap=2, undo=BY_COMMAND,
                        what="change a promoted-listing bid, enrol or unenrol an ad"),

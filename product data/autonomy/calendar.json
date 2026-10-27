@@ -1186,8 +1186,10 @@
       "why": "On 2026-10-27 the day's PRICING budget of 3 was used by the tool roll and windshield wand cuts; the card expires 2026-10-30.",
       "then": "python price_set.py manicure_set_18pc_green 18.49 --commit; it reads back, uses the card and records lifecycle fixed offer. Commit the product file, listings.json, journal and tickets. Mark this done.",
       "repeat_days": null,
-      "last_read": null,
-      "outcome": null
+      "last_read": "2026-10-27",
+      "outcome": null,
+      "done": true,
+      "done_note": "2026-10-27: set the same day after the owner raised the PRICING daily cap 2 -> 3 ('Raise the daily price limit'). $18.49 read back on eBay, card e09e3881 used, lifecycle fixed offer."
     }
   ]
 }
