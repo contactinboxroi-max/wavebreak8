@@ -213,7 +213,11 @@ Anyone with the repo AND the App Secret can read the store's AliExpress orders. 
 refresh returned a new 30-day access token AND a new refresh token, but `refresh_token_valid_time`
 did NOT move (2026-11-22 07:29 UTC before and after). So renewing can keep access alive only up
 to the approval's own end, and **nothing automated can extend that. Only the owner approving again
-does.** Current approval ends **2026-11-22**.
+does.** Current approval ends **2026-12-26** (owner re-approved 2026-10-27; the weekly routine,
+fired by hand, exchanged the code and vaulted a 30-day access token). That day the first code the
+owner saved was refused ("InvalidCode: Invalid authorization code", tried about 3 minutes after it
+was saved); a second approval, copied only up to the next `&` and run within about 2 minutes,
+worked. So copy the code alone and run `--renew` right after saving it.
 
 **`python aliexpress_api.py --renew`** does the whole job: exchanges a NEW `ALIEXPRESS_AUTH_CODE`
 if the owner saved one (a spent code is recognised by a hash stored in the vault and never

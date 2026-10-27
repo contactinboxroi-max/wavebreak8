@@ -57,13 +57,15 @@
     },
     {
       "id": "credential-rotation-review",
-      "due": "2026-11-01",
-      "what": "Check the refresh-token expiry runway READ 2026-10-12: the AliExpress approval (refresh_token_valid_time) ends 2026-11-22 07:29 UTC and a refresh does not move it; only a fresh owner approval does (aliexpress_api.renew). Ask the owner for it before then.",
+      "due": "2026-12-12",
+      "what": "Ask the owner to re-approve AliExpress before the approval ends 2026-12-26 (re-approved 2026-10-27; refresh_token_valid_time moves only on a fresh owner approval, aliexpress_api.renew).",
       "why": "Token expiry is the system's only total-stop failure and its remedy is OWNER-ONLY. The mint date of the current token is UNRECORDED, so remaining life is unmeasurable until someone records it or rotates.",
       "then": "python cred_health.py. If it still reads UNKNOWN, either record the real mint date or rotate via oauth.py to start the clock.",
       "repeat_days": 180,
       "done": false,
-      "goal": "orders-arrive"
+      "goal": "orders-arrive",
+      "last_read": "2026-10-27",
+      "outcome": "2026-10-27: owner re-approved early (the old approval ended 2026-11-22). --renew: token vaulted, access 30.0 days, approval good until 2026-12-26 (60 days). The first saved code was refused as invalid; the second worked."
     },
     {
       "id": "dive-light-gallery-readout",
