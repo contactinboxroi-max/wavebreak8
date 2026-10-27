@@ -1,0 +1,68 @@
+{
+ "job": "ac-port-caps-1",
+ "key": "ac-service-port-caps-brass-pair",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/ac_port_caps_hero.png",
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.82
+   ],
+   "title": "A/C port cap missing?",
+   "say": "Swipe, I'll show you the pair."
+  },
+  {
+   "kind": "statement",
+   "title": "Replace a lost or broken cap",
+   "lines": [
+    "One cap for the high side port, one for the low side.",
+    "An O-ring sits inside each cap."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/ac_port_caps_inside.png",
+   "crop": [
+    0.05,
+    0.2,
+    0.95,
+    0.8
+   ],
+   "fit": "cover",
+   "title": "How they go on",
+   "steps": [
+    "H cap to the high side port, L cap to the low side",
+    "Screw each cap on by hand",
+    "An O-ring sits inside each cap"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/ac_port_caps_angle.png",
+   "crop": [
+    0.0,
+    0.05,
+    1.0,
+    0.95
+   ],
+   "fit": "contain",
+   "title": "What is in the pack",
+   "lines": [
+    "In the pack: 2 caps, marked H and L",
+    "Brass, gold color, with a ridged edge",
+    "Made for R134a systems",
+    "Check that your car's A/C is R134a first."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "11.56",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

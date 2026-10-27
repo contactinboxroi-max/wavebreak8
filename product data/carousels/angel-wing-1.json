@@ -1,0 +1,69 @@
+{
+ "job": "angel-wing-1",
+ "key": "angel-wing-figurine-white",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/angel_wing_hero.png",
+   "crop": [
+    0.0,
+    0.12,
+    1.0,
+    0.88
+   ],
+   "title": "Wings open, head down",
+   "say": "Swipe, I'll show you the size.",
+   "kicker": "Shelf and mantel"
+  },
+  {
+   "kind": "statement",
+   "title": "A white angel with carved feathers",
+   "lines": [
+    "Seated, arms around her knees, wings spread wide.",
+    "One piece in white resin."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/angel_wing_size.png",
+   "crop": [
+    0.0,
+    0.15,
+    1.0,
+    0.85
+   ],
+   "fit": "contain",
+   "title": "Check the size",
+   "steps": [
+    "6.3 in (16 cm) wide",
+    "3.9 in (10 cm) high",
+    "2.4 in (6 cm) deep"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/angel_wing_back.png",
+   "crop": [
+    0.05,
+    0.2,
+    0.95,
+    0.85
+   ],
+   "fit": "contain",
+   "title": "What is in the pack",
+   "lines": [
+    "In the pack: 1 angel wing figurine",
+    "Allow a difference of 1 to 2 cm in size",
+    "The vases, book and cloth in the photos are not included."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "15.10",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "studio"
+}
