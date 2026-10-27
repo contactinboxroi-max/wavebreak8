@@ -1,0 +1,216 @@
+{
+  "_note": "Started 2026-10-27 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "copper-magnet-bracelet-hammered",
+  "status": "live",
+  "ebay": {
+    "sku": "COPPER-TONE-MAGNET-CUFF",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960122054863",
+    "offerId": "327682693011",
+    "categoryId": "261987",
+    "_categoryNote": "261987 Fashion Jewelry > Bracelets & Charms: the category of the comp 407163189520 itself (Trading GetItem, 2026-10-27), a look-alike solid copper magnetic cuff, 45 sold in 65 days at $17.99; the store's own bracelets sit there too.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Copper Tone Magnetic Cuff Bracelet Hammered 6 Magnets Adjustable Women Men",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Hammered Copper Tone Cuff with 6 Magnets</h2><p>An open cuff bracelet with a hammered finish and 3 magnets on the inside of each end, 6 in all. It is zinc alloy with a copper colour finish, not solid copper. It measures 68 to 72 mm across (about 2.7 to 2.8 in) and weighs about 30 g, the supplier's figures.</p><ul><li>In the pack: 1 cuff bracelet</li><li>Fits: women and men</li><li>Packed in: a plain zip bag, no gift box</li></ul><p>Before you buy: this is a fashion bracelet, and we make no health claim for the magnets. The supplier says the opening is adjustable. Sizes are measured by hand, so allow a small difference. The glass, bowl and wood in the photos are not included.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Bracelet"
+      ],
+      "Style": [
+        "Cuff"
+      ],
+      "Color": [
+        "Copper"
+      ],
+      "Metal": [
+        "Zinc Alloy"
+      ],
+      "Material": [
+        "Zinc Alloy"
+      ],
+      "Department": [
+        "Unisex Adults"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Main Stone": "no stone on the bracelet",
+      "Main Stone Color": "no stone on the bracelet",
+      "Secondary Stone": "no stone on the bracelet",
+      "Number of Gemstones": "no stone on the bracelet",
+      "Main Stone Shape": "no stone on the bracelet",
+      "Main Stone Creation": "no stone on the bracelet",
+      "Main Stone Treatment": "no stone on the bracelet",
+      "Cut Grade": "no stone on the bracelet",
+      "Setting Style": "no stone setting",
+      "Charm Type": "no charm on the bracelet",
+      "Metal Purity": "zinc alloy, no purity applies",
+      "Shape": "the supplier record names no shape",
+      "Theme": "the supplier record names no theme",
+      "Item Length": "the record gives a diameter (68 to 72 mm), not a length",
+      "Materials sourced from": "the record gives only where it is made (Mainland China)"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/copper_cuff_hero.png",
+        "slug": "hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/uAYAAeSwlZtq4IhA/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/copper_cuff_magnets.png",
+        "slug": "magnets",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/K5gAAeSwsEpq4IhC/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/copper_cuff_glass.png",
+        "slug": "glass",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/mKEAAeSwRDBq4IhD/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/copper_cuff_front.png",
+        "slug": "front",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/Lc8AAeSwCHlq4IhF/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/copper_cuff_value.png",
+        "slug": "value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/f5YAAeSwxqFq4IhG/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "17.49",
+    "promotedPct": 0.12,
+    "costBeforeTax": 5.64,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "solid copper",
+      "pure copper",
+      "100% copper",
+      "real copper",
+      "genuine copper",
+      "copper bracelet",
+      "therapy",
+      "therapeutic",
+      "healing",
+      "heal",
+      "arthritis",
+      "pain relief",
+      "relieves",
+      "cure",
+      "health benefit",
+      "gift box included",
+      "velvet bag",
+      "handmade",
+      "hand made",
+      "hand hammered",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping"
+    ],
+    "required": [
+      "zinc alloy",
+      "in the pack: 1 cuff bracelet",
+      "no gift box"
+    ],
+    "negated": [
+      "not solid copper",
+      "no health claim"
+    ],
+    "why": "The supplier's spec reads Metals Type Zinc Alloy and its text Material: Zinc alloy, Color: Copper Red, while the eBay comp it was matched to is solid copper and sells on copper and on healing. So the copy says zinc alloy and not solid copper, and claims nothing about health, hand work or a box. Two supplier photos show a gift box and a velvet bag: they belong to the dearer options (Metal Color 2 and 3) and are not used; ours ships in a plain OPP zip bag.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "copper tone magnetic cuff bracelet",
+      "supplierUrl": "https://www.aliexpress.us/item/3256810599003903.html",
+      "option": "Metal Color 1, Diameter 68-72mm (sku 12000053502253936): the bracelet alone, OPP bag",
+      "cost": 3.65,
+      "isChoice": true,
+      "note": "Item 3256810599003903, sku 12000053502253936, $3.65 (list $7.28), stock 196, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 7 to 13 days, read 2026-10-27. 51 sales, 15 reviews at 4.3. Spec: Metals Type Zinc Alloy, Cuff Bracelet, Unisex, Choice yes. Text: zinc alloy, copper red, adjustable opening, 30 g, OPP zipper bag."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $3.65 is under the $10 US free-ship threshold, so freight $1.99 applies (CAINIAO_FULFILLMENT_STD). Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no clip (product.get returns none, read 2026-10-27), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "feca6607",
+    "research": "product data/batch_log.md (2026-10-27, ebay-407163189520, PASS then HELD [material]), product data/scout_eye.jsonl",
+    "summary": "Copper tone magnetic cuff bracelet, card feca6607 (owner 'Publish honest', 2026-10-27; replaces d33f5625, whose title said copper). Zinc alloy look-alike of solid copper comp 407163189520 (45 sold in 65 days at $17.99), category 261987, 12% ad, Expedited 5d by rule (supplier max 13 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "copper-magnet-bracelet-hammered",
+      "itemId": "960122054863",
+      "title": "Copper Tone Magnetic Cuff Bracelet Hammered 6 Magnets Adjustable Women Men",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "17.49",
+          "landed": 6.4,
+          "costBeforeTax": 5.64,
+          "skus": [
+            "COPPER-TONE-MAGNET-CUFF"
+          ],
+          "offers": [
+            "327682693011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-27 (offer 327682693011). Built by products.py from product data/products/copper-magnet-bracelet-hammered.json, which holds the copy, the honesty bans and the evidence (Copper tone magnetic cuff bracelet, card feca6607 (owner 'Publish honest', 2026-10-27; replaces d33f5625, whose title said copper). Zinc alloy look-alike of solid copper comp 407163189520 (45 sold in 65 days at $17.99), category 261987, 12% ad, Expedited 5d by rule (supplier max 13 days).)."
+    },
+    "listingsOrder": 74,
+    "fulfillment": {
+      "itemId": "960122054863",
+      "title": "Copper Tone Magnetic Cuff Bracelet Hammered 6 Magnets Adjustable Women Men",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $17.49, SKU COPPER-TONE-MAGNET-CUFF (offer 327682693011)",
+          "sku": "COPPER-TONE-MAGNET-CUFF",
+          "components": [
+            {
+              "name": "copper tone magnetic cuff bracelet",
+              "supplierUrl": "https://www.aliexpress.us/item/3256810599003903.html",
+              "isChoice": true,
+              "variantPick": "Metal Color 1, Diameter 68-72mm (sku 12000053502253936): the bracelet alone, OPP bag",
+              "cost": 3.65,
+              "note": "Item 3256810599003903, sku 12000053502253936, $3.65 (list $7.28), stock 196, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 7 to 13 days, read 2026-10-27. 51 sales, 15 reviews at 4.3. Spec: Metals Type Zinc Alloy, Cuff Bracelet, Unisex, Choice yes. Text: zinc alloy, copper red, adjustable opening, 30 g, OPP zipper bag."
+            }
+          ],
+          "cartRule": "One cart, one item. $3.65 is under the $10 US free-ship threshold, so freight $1.99 applies (CAINIAO_FULFILLMENT_STD). Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-27 (offer 327682693011). Built by products.py from product data/products/copper-magnet-bracelet-hammered.json, which holds the copy, the honesty bans and the evidence (Copper tone magnetic cuff bracelet, card feca6607 (owner 'Publish honest', 2026-10-27; replaces d33f5625, whose title said copper). Zinc alloy look-alike of solid copper comp 407163189520 (45 sold in 65 days at $17.99), category 261987, 12% ad, Expedited 5d by rule (supplier max 13 days).)."
+    },
+    "fulfillmentOrder": 75
+  }
+}

@@ -1757,3 +1757,8 @@ each checked (`docs/delivery.md`). The two approved cards were re-checked at pub
 the Route 66 decanter's 16 supplier pictures are all computer-made, which the charter's NEW_LISTING rule bars
 (owner "yes 8b", 2026-10-18), so card e5e7f8fe was voided; the copper bracelet's supplier record reads zinc
 alloy in a copper colour while the selling comp is solid copper, so card d33f5625 waits for the owner.
+**Then (owner: "Publish honest"):** the bracelet went live as 960122054863, "Copper Tone Magnetic Cuff
+Bracelet Hammered 6 Magnets Adjustable Women Men" (card feca6607 under the NEW_LISTING title exception,
+replacing d33f5625), $17.49 at a 12% ad, on Expedited 5d. Its copy says zinc alloy, not solid copper,
+makes no health claim, and names the plain bag; the two supplier photos with a gift box or velvet bag
+were left out.

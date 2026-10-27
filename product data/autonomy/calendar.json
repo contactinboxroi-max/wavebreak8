@@ -1168,7 +1168,7 @@
       "goal": "feedback-runway",
       "what": "Re-read the delivery dates buyers see on the 20 listings moved to Expedited 5d on 2026-10-27",
       "why": "Browse hit its daily limit partway through the move, so some were confirmed only by GetItem (the service and 5 handling days), not by the date shown (docs/delivery.md).",
-      "then": "For each key in docs/delivery.md's 2026-10-27 list: python -c \"import shipping_policy_apply as S; S.check_shown('<itemId>', <supplierMaxDays>)\". A FAIL: python shipping_policy_apply.py <key> --expedited5 --revert --commit at once and tell the owner. Browse spent again: run it after the daily batch's reads reset, never skip it.",
+      "then": "For each key in docs/delivery.md's 2026-10-27 list: python -c \"import shipping_policy_apply as S; S.check_shown('<itemId>', <supplierMaxDays>)\". A FAIL: python shipping_policy_apply.py <key> --expedited5 --revert --commit at once and tell the owner. Browse spent again: run it after the daily batch's reads reset, never skip it. Also the copper tone cuff 960122054863 (copper-magnet-bracelet-hammered, supplier 13 days), published 2026-10-27 on Expedited 5d while Browse was spent.",
       "repeat_days": null
     }
   ]
