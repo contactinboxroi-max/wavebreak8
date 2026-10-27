@@ -145,7 +145,21 @@
         }
       ],
       "promotedPct": 0.02,
-      "_note": "LIVE 2026-09-26 (offer 277449190011). Single product from the daily feedback batch, card 775ac93f (owner: 'Yes 1, 2 and 3.'). A hand-held 4 slot kitchen knife sharpener with an anti-slip base, red and black, category 116005 Sharpeners, published on the first attempt. $7.99 at a 2% promoted bid: nets $1.80 for a buyer at the highest US tax, $2.50 with none; $2.23 at the lane's usual sold price of $8.52 and $1.23 at the $6.99 seller, but it loses $1.19 at the $4.99 the cheapest moving sellers ask. Supplier AE 1005007062364830 Red $1.85 + $1.99, stock 2,209 on 2026-09-26. Honesty bans in product data/products/knife_sharpener_4stage_red.json: no metal named (its spec says Material Other and Metal Type Aluminum alloy while the photos show steel coloured cutters), no slot function, no tungsten, ceramic or diamond, no angle guide, no 'sharpens every knife', no Eco-Friendly and no dimensions. Research record product data/kits/knife_sharpener_4stage.json."
+      "_note": "LIVE 2026-09-26 (offer 277449190011). Single product from the daily feedback batch, card 775ac93f (owner: 'Yes 1, 2 and 3.'). A hand-held 4 slot kitchen knife sharpener with an anti-slip base, red and black, category 116005 Sharpeners, published on the first attempt. $7.99 at a 2% promoted bid: nets $1.80 for a buyer at the highest US tax, $2.50 with none; $2.23 at the lane's usual sold price of $8.52 and $1.23 at the $6.99 seller, but it loses $1.19 at the $4.99 the cheapest moving sellers ask. Supplier AE 1005007062364830 Red $1.85 + $1.99, stock 2,209 on 2026-09-26. Honesty bans in product data/products/knife_sharpener_4stage_red.json: no metal named (its spec says Material Other and Metal Type Aluminum alloy while the photos show steel coloured cutters), no slot function, no tungsten, ceramic or diamond, no angle guide, no 'sharpens every knife', no Eco-Friendly and no dimensions. Research record product data/kits/knife_sharpener_4stage.json.",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-27",
+            "kind": "offer",
+            "what": "photo 6, the supplier's hand-held photo (photos 4 and 5 were added 2026-10-26)",
+            "before": {
+              "views": 4,
+              "impressions": 111
+            },
+            "before_window": "2026-09-29..2026-10-26"
+          }
+        ]
+      }
     },
     "listingsOrder": 8,
     "fulfillment": {

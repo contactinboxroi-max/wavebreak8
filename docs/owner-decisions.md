@@ -1762,3 +1762,8 @@ Bracelet Hammered 6 Magnets Adjustable Women Men" (card feca6607 under the NEW_L
 replacing d33f5625), $17.49 at a 12% ad, on Expedited 5d. Its copy says zinc alloy, not solid copper,
 makes no health claim, and names the plain bag; the two supplier photos with a gift box or velvet bag
 were left out.
+
+## 2026-10-27: day-28 fixes and the store pane (owner: "Yes 1 to 3", "Knife: new photos, if none leave as is", "Seat gap filler: same as sharpener", "No need to tell each session to install")
+- Price cards approved: tool roll $9.69 -> $9.19 (3f2627af), windshield wand $9.99 -> $9.94 (fdec228b), manicure set $16.99 -> $18.49 (e09e3881, set 2026-10-28 because the day's 3 PRICING changes were used).
+- A listing at its first fix with no price room gets new supplier photos, and if none of the unused ones are usable (a claim the record does not back, another colour, a computer-made graphic), it is left as is. Applied to the knife sharpener (photo 6 added), the car seat gap filler and the nail liner brushes (both left as is).
+- The wb8 pane is for the owner's local sessions only: cloud sessions and scheduled jobs are not made to install it.

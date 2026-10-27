@@ -59,7 +59,7 @@
   },
   "money": {
     "promotedPct": 0.02,
-    "price": "9.99",
+    "price": "9.94",
     "costBeforeTax": 5.2
   },
   "honesty": {
@@ -129,7 +129,7 @@
       "tiers": [
         {
           "tier": "Single",
-          "price": "9.99",
+          "price": "9.94",
           "landed": 5.9,
           "costBeforeTax": 5.2,
           "skus": [
@@ -141,7 +141,21 @@
         }
       ],
       "promotedPct": 0.02,
-      "_note": "LIVE 2026-09-27 (offer 279810177011). Single product from the daily feedback batch, card 4a7561ee (owner: 'Yes 1 and 2'). A windshield cleaning wand with 4 pads (1 fitted, 3 spare), blue, category 259621 Cleaning Products (24 of 40 comps; eBay Motors avoided after its 25005 refusals), published on the first attempt. $9.99 at a 2% promoted bid: nets $1.77 for a buyer at the highest US tax, $2.80 with none; only $0.64 at 12%, so the bid stays at 2%. Cheaper sellers move at $6.22 and $5.22. Supplier AE 1005006893741431 'Blue and 3pcs Rag' $3.21 + $1.99, stock 184, CN 6-10 days, Expedited. Honesty bans in product data/products/windshield_wand_4pad_blue.json: no microfiber, anti-fog, rotating head or length; no cleaner included. Research record product data/kits/windshield_wand_4pad.json."
+      "_note": "LIVE 2026-09-27 (offer 279810177011). Single product from the daily feedback batch, card 4a7561ee (owner: 'Yes 1 and 2'). A windshield cleaning wand with 4 pads (1 fitted, 3 spare), blue, category 259621 Cleaning Products (24 of 40 comps; eBay Motors avoided after its 25005 refusals), published on the first attempt. $9.99 at a 2% promoted bid: nets $1.77 for a buyer at the highest US tax, $2.80 with none; only $0.64 at 12%, so the bid stays at 2%. Cheaper sellers move at $6.22 and $5.22. Supplier AE 1005006893741431 'Blue and 3pcs Rag' $3.21 + $1.99, stock 184, CN 6-10 days, Expedited. Honesty bans in product data/products/windshield_wand_4pad_blue.json: no microfiber, anti-fog, rotating head or length; no cleaner included. Research record product data/kits/windshield_wand_4pad.json.",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-27",
+            "kind": "offer",
+            "what": "price 9.99 -> 9.94 (owner idea 3, card fdec228b)",
+            "before": {
+              "views": 7,
+              "impressions": 161
+            },
+            "before_window": "2026-09-29..2026-10-26"
+          }
+        ]
+      }
     },
     "listingsOrder": 10,
     "fulfillment": {

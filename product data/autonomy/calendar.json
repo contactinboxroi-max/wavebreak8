@@ -593,7 +593,9 @@
       "then": "Follow t3-first-fixes' rule (product data/brand_ab.json t3-day28-fix-copy-twin-2026-10): read each twin fresh (Trading GetItem when Browse is spent), scout.undercut, card only if lower than today's price and $1.00 or more worst case, at most 3 changes a day. Mark this done.",
       "repeat_days": null,
       "last_read": "2026-10-27",
-      "outcome": "2026-10-27: twins read by Trading GetItem (Browse spent). tool_roll_14pocket_black: card 3f2627af $9.69 -> $9.19 ($0.50 under 377387851221 at $9.69), worst case $1.10 at its 12% ad. windshield_wand_4pad_blue: card fdec228b $9.99 -> $9.94 ($0.50 under 377150182611 and 377178279923 at $10.44), worst case $1.73 at 2%; only 5 cents, the owner told. Also from lifecycle: manicure_set_18pc_green margin card e09e3881 $16.99 -> $18.49 (10.6% under the 12% floor). All three proposed, waiting on the owner's yes; then price_set.py <key> <price> --commit, which records lifecycle.py fixed. nail_liner_brush_5pc_pink (not in T3): $6.99 nets $0.70, no price fix; a photo fix (3 photos now) is the next step. knife_sharpener_4stage_red and car_seat_gap_filler_2pc_black: still waiting on the owner's answer."
+      "outcome": "2026-10-27: twins read by Trading GetItem (Browse spent). tool_roll_14pocket_black: card 3f2627af $9.69 -> $9.19 ($0.50 under 377387851221 at $9.69), worst case $1.10 at its 12% ad. windshield_wand_4pad_blue: card fdec228b $9.99 -> $9.94 ($0.50 under 377150182611 and 377178279923 at $10.44), worst case $1.73 at 2%; only 5 cents, the owner told. Also from lifecycle: manicure_set_18pc_green margin card e09e3881 $16.99 -> $18.49 (10.6% under the 12% floor). All three proposed, waiting on the owner's yes; then price_set.py <key> <price> --commit, which records lifecycle.py fixed. nail_liner_brush_5pc_pink (not in T3): $6.99 nets $0.70, no price fix; a photo fix (3 photos now) is the next step. knife_sharpener_4stage_red and car_seat_gap_filler_2pc_black: still waiting on the owner's answer.",
+      "done": true,
+      "done_note": "2026-10-27, owner 'Yes 1 to 3': tool roll $9.69 -> $9.19 (card 3f2627af) and windshield wand $9.99 -> $9.94 (card fdec228b) set by price_set.py, read back on eBay, lifecycle fixed offer. Manicure set card e09e3881 waits a day (PRICING budget of 3 used): diary manicure-price-2026-10-28. Owner on the knife sharpener and car seat gap filler: 'new photos, if none leave as is'. Knife: photo 6 added (the supplier's hand-held photo, journal b709d9b0ea66), lifecycle fixed offer. Car seat gap filler: no usable unused supplier photo (one shows items in the slot like a phone, the listing must say not a phone holder; one is a computer-made problem graphic; one carries a driving-safety claim), so left as is. Nail liner brushes, same rule: the unused photos show black handles, bristle lengths in mm (banned), the word premium (banned) or gel curing steps, so left as is."
     },
     {
       "id": "donkey-publish-followups",
@@ -945,7 +947,9 @@
       "then": "Read the 2026-10-25 daily operator and carousel sessions (list_triggers last_run.session_id, then list_events) for a wb8 load line, a refused step from the wb8 guard, or a plugin error. In a new session, /store must open the pane. Loaded and no step wrongly held: mark this done. Not loaded: tell the owner plainly and propose the fix. A step held wrongly: tell the owner which and why, and fix the guard.",
       "repeat_days": null,
       "last_read": "2026-10-27",
-      "outcome": "Read 2026-10-25 in a desktop-app session on the owner's Windows PC: NOT loaded. /store was unknown at session start (the local checkout was 60 commits behind, so plugins/wb8 was not even on disk), and ~/.claude/plugins/installed_plugins.json and known_marketplaces.json name neither wb8 nor the wavebreak8 marketplace: enabledPlugins switches it on but nothing installed it on this machine. Owner told; the install (/plugin install wb8 --marketplace contactinboxroi-max/wavebreak8) runs from a terminal claude session in the repo. The scheduled jobs' half is still unread. Read 2026-10-27 in a cloud session (this repo, resumed): NOT loaded either. ~/.claude/plugins/installed_plugins.json is empty, no /store command is offered, and the session start hook names only the toolchain. enabledPlugins alone does not install a plugin from this private repo. The 2026-10-27 daily operator's system events show only the Stop hook and no wb8 hook or plugin error. Owner told 2026-10-27; fix proposed: the session start hook installs wb8 from the checked-out repo (local marketplace), so it loads from the next session on."
+      "outcome": "Read 2026-10-25 in a desktop-app session on the owner's Windows PC: NOT loaded. /store was unknown at session start (the local checkout was 60 commits behind, so plugins/wb8 was not even on disk), and ~/.claude/plugins/installed_plugins.json and known_marketplaces.json name neither wb8 nor the wavebreak8 marketplace: enabledPlugins switches it on but nothing installed it on this machine. Owner told; the install (/plugin install wb8 --marketplace contactinboxroi-max/wavebreak8) runs from a terminal claude session in the repo. The scheduled jobs' half is still unread. Read 2026-10-27 in a cloud session (this repo, resumed): NOT loaded either. ~/.claude/plugins/installed_plugins.json is empty, no /store command is offered, and the session start hook names only the toolchain. enabledPlugins alone does not install a plugin from this private repo. The 2026-10-27 daily operator's system events show only the Stop hook and no wb8 hook or plugin error. Owner told 2026-10-27; fix proposed: the session start hook installs wb8 from the checked-out repo (local marketplace), so it loads from the next session on.",
+      "done": true,
+      "done_note": "2026-10-27: owner: no install in cloud sessions or scheduled jobs; the pane is for local sessions, installed there by hand (/plugin install wb8 --marketplace contactinboxroi-max/wavebreak8)."
     },
     {
       "id": "ad-12pct-door-draft-2026-11-10",
@@ -1173,6 +1177,17 @@
       "why": "Browse hit its daily limit partway through the move, so some were confirmed only by GetItem (the service and 5 handling days), not by the date shown (docs/delivery.md).",
       "then": "For each key in docs/delivery.md's 2026-10-27 list: python -c \"import shipping_policy_apply as S; S.check_shown('<itemId>', <supplierMaxDays>)\". A FAIL: python shipping_policy_apply.py <key> --expedited5 --revert --commit at once and tell the owner. Browse spent again: run it after the daily batch's reads reset, never skip it. Also the copper tone cuff 960122054863 (copper-magnet-bracelet-hammered, supplier 13 days), published 2026-10-27 on Expedited 5d while Browse was spent.",
       "repeat_days": null
+    },
+    {
+      "id": "manicure-price-2026-10-28",
+      "due": "2026-10-28",
+      "goal": "no-loss",
+      "what": "Set the manicure set's approved price: $16.99 -> $18.49 (card e09e3881, owner 'Yes 1 to 3')",
+      "why": "On 2026-10-27 the day's PRICING budget of 3 was used by the tool roll and windshield wand cuts; the card expires 2026-10-30.",
+      "then": "python price_set.py manicure_set_18pc_green 18.49 --commit; it reads back, uses the card and records lifecycle fixed offer. Commit the product file, listings.json, journal and tickets. Mark this done.",
+      "repeat_days": null,
+      "last_read": null,
+      "outcome": null
     }
   ]
 }
