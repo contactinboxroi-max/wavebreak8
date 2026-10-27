@@ -1,177 +1,172 @@
 [
  {
   "kind": "Approved, not done",
-  "text": "VOLUME_JOIN heatless-curling-headband-gray (card 7bd19c07, expires 2026-10-26)",
+  "text": "VOLUME_JOIN heating-pad-60x30-9-level-us-plug (card da5e8b66, expires 2026-10-27)",
   "id": 0
  },
  {
   "kind": "Approved, not done",
-  "text": "VOLUME_JOIN heating-pad-60x30-9-level-us-plug (card da5e8b66, expires 2026-10-27)",
+  "text": "PRICING peacock-figurine-metal (card a2d369da, expires 2026-11-01)",
   "id": 1
  },
  {
   "kind": "Approved, not done",
-  "text": "PRICING peacock-figurine-metal (card a2d369da, expires 2026-11-01)",
+  "text": "PRICING solar-dragon-garden-light-black (card b549cda2, expires 2026-11-04)",
   "id": 2
  },
  {
   "kind": "Approved, not done",
-  "text": "PRICING solar-dragon-garden-light-black (card b549cda2, expires 2026-11-04)",
+  "text": "PRICING steam-hair-brush-3in1-beige (card 4f1132b0, expires 2026-11-04)",
   "id": 3
  },
  {
   "kind": "Approved, not done",
-  "text": "PRICING steam-hair-brush-3in1-beige (card 4f1132b0, expires 2026-11-04)",
+  "text": "COPY pro-dive-kit (card 98a34cc3, expires 2026-10-28)",
   "id": 4
  },
  {
   "kind": "Approved, not done",
-  "text": "COPY snorkel-care-kit (card 0c240f7e, expires 2026-10-28)",
+  "text": "VOLUME_JOIN brass-gentleman-dog-figurine (card cc16967d, expires 2026-10-29)",
   "id": 5
  },
  {
   "kind": "Approved, not done",
-  "text": "COPY scuba-mesh-gear-bag-kit (card ee05abdf, expires 2026-10-28)",
+  "text": "VOLUME_JOIN angel-wing-figurine-white (card 37a65448, expires 2026-10-29)",
   "id": 6
  },
  {
-  "kind": "Approved, not done",
-  "text": "COPY pro-dive-kit (card 98a34cc3, expires 2026-10-28)",
+  "kind": "Needs your yes",
+  "text": "NEW_LISTING copper-magnet-bracelet-hammered (card d33f5625, expires not set)",
   "id": 7
  },
  {
   "kind": "Needs your yes",
-  "text": "NEW_LISTING led-rose-couple-dome (card 9ed869b5, expires not set)",
+  "text": "NEW_LISTING route66-gas-pump-decanter (card e5e7f8fe, expires not set)",
   "id": 8
- },
- {
-  "kind": "Needs your yes",
-  "text": "NEW_LISTING soulmate-love-knot-card-necklace (card af11a0b2, expires not set)",
-  "id": 9
- },
- {
-  "kind": "Needs your yes",
-  "text": "NEW_LISTING angel-wing-figurine-white (card b5f3c73e, expires not set)",
-  "id": 10
- },
- {
-  "kind": "Needs your yes",
-  "text": "NEW_LISTING brass-gentleman-dog-figurine (card fdf54571, expires not set)",
-  "id": 11
  },
  {
   "kind": "Coming due",
   "text": "Life cycle: 6 fix(es) and 0 end(s) due: python lifecycle.py",
-  "id": 12
+  "id": 9
  },
  {
   "kind": "Coming due",
   "text": "Due overdue: Check the wb8 mod loaded in the 2026-10-25 scheduled jobs and in a new session",
+  "id": 10
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due overdue: Test T3 day-28 fixes: tool roll and windshield wand (price half); the owner's answer on the knife sharpener and car seat gap filler",
+  "id": 11
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due overdue: Put the 3 approved kit descriptions live: snorkel care and scuba bag on 2026-10-26, pro dive on 2026-10-27 (COPY cap 2 a day)",
+  "id": 12
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due overdue: The 2026-10-25 research was lost: re-check its two confirmed products first",
   "id": 13
  },
  {
   "kind": "Coming due",
-  "text": "Due overdue: On the desktop: put the blessing cards with God's name in the short form on the 3 live Etsy listings, then release the held posts and pins",
+  "text": "Due today: Etsy covers from the owner's own photos: ask once, then compose the covers when the photos arrive",
   "id": 14
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Add photos (to 5 or 6) to the 7 live listings that went live with 2, as each one's first fix",
+  "text": "Due on 2026-10-28: Attach the closet hanger's mascot Reel to its listing (closet-hanger-5tier-black)",
   "id": 15
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Test T3 day-28 fixes: tool roll and windshield wand (price half); the owner's answer on the knife sharpener and car seat gap filler",
+  "text": "Due on 2026-10-28: Read back the six Etsy pins on Pinterest itself and record them, so goal 6 counts them",
   "id": 16
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Read the delivery dates buyers see on the gray heatless curling headband (960104779022)",
+  "text": "Due on 2026-10-28: Make next week's Reel cuts for every product with usable footage, send them to the owner to watch in one go, and schedule the approved ones",
   "id": 17
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Put the 3 approved kit descriptions live: snorkel care and scuba bag on 2026-10-26, pro dive on 2026-10-27 (COPY cap 2 a day)",
+  "text": "Due on 2026-10-28: Get the owner's yes on the exact wording of the two post claims (delivery record, holiday deadline), then turn them on",
   "id": 18
  },
  {
   "kind": "Coming due",
-  "text": "Due today: The 2026-10-25 research was lost: re-check its two confirmed products first",
+  "text": "Due on 2026-10-29: Read the named-buyer post test (product data/brand_ab.json meta-named-buyer-2026-10)",
   "id": 19
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-10-27: Etsy covers from the owner's own photos: ask once, then compose the covers when the photos arrive",
+  "text": "Due on 2026-10-29: Test a second Expedited policy with 5 handling days on one Standard listing, so a 12 to 14 day supplier can show a latest date under 20 days instead of 31",
   "id": 20
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-10-28: Attach the closet hanger's mascot Reel to its listing (closet-hanger-5tier-black)",
+  "text": "Due on 2026-10-29: Has the owner added the Etsy shop and the week's Reel products to the Instagram bio links?",
   "id": 21
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-10-28: Read back the six Etsy pins on Pinterest itself and record them, so goal 6 counts them",
+  "text": "Due on 2026-10-31: Check whether Pinterest has granted Standard access to app 1594926 (applied 2026-09-26; not granted when read 2026-10-04, no email from Pinterest since the 2026-09-26 acknowledgement; the owner submitted a support ticket through help.pinterest.com the same day, with the 403 code 29 error; Pinterest answers by email to the owner's Gmail). READ 2026-10-10 in the owner's Gmail: Pinterest declined the request on 2026-10-05 (pinbot email; the support reply from Omaira the same day said the video showed the sign-in but not the app using Pinterest, docs/marketing/growth_sop.md); support closed the ticket unanswered (its survey email came 2026-10-10); no new submission since. The third demo video is the owner's to record and submit (docs/marketing/pinterest_demo_3.md).",
   "id": 22
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-10-28: Make next week's Reel cuts for every product with usable footage, send them to the owner to watch in one go, and schedule the approved ones",
+  "text": "Due on 2026-10-31: Follow up eBay's Application Growth Check (raise the Buy Browse limit from 5,000 a day; ask for getItems). READ 2026-10-10 in the owner's Gmail: eBay Developer Support answered incident 261002-000054 on 2026-10-03 that they are checking with the eBay business team and will keep us informed; no answer since. The live limit read the same day is still 5,000 calls a day (5,170 counted, 0 left, resets 07:00 UTC). The owner's follow-up by email was REJECTED twice (sent 2026-10-18 05:38 UTC and 2026-10-19 08:22 UTC from hugi.liron@gmail.com; each answered within a minute 'Error Response: sender is not in contact or cc list', 'Please reply with the same email address that is used to open ticket'), although the 2026-10-02 email update from the same address was accepted. So it has NOT reached eBay. The owner then posted it on the ticket itself at https://developer.ebay.com/my/support/tickets on 2026-10-19 (owner: \"it's added\"); the ticket reads In Progress. That is the route for any later follow-up, not email.",
   "id": 23
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-10-29: Read the named-buyer post test (product data/brand_ab.json meta-named-buyer-2026-10)",
+  "text": "Due on 2026-10-31: Test T1 early check: are the first new singles (2026-10-14 to 2026-10-17) shown enough?",
   "id": 24
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-10-31: Check whether Pinterest has granted Standard access to app 1594926 (applied 2026-09-26; not granted when read 2026-10-04, no email from Pinterest since the 2026-09-26 acknowledgement; the owner submitted a support ticket through help.pinterest.com the same day, with the 403 code 29 error; Pinterest answers by email to the owner's Gmail). READ 2026-10-10 in the owner's Gmail: Pinterest declined the request on 2026-10-05 (pinbot email; the support reply from Omaira the same day said the video showed the sign-in but not the app using Pinterest, docs/marketing/growth_sop.md); support closed the ticket unanswered (its survey email came 2026-10-10); no new submission since. The third demo video is the owner's to record and submit (docs/marketing/pinterest_demo_3.md).",
+  "text": "Due on 2026-10-31: Read Etsy views and favourites for every live kit and change one element per listing",
   "id": 25
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-10-31: Follow up eBay's Application Growth Check (raise the Buy Browse limit from 5,000 a day; ask for getItems). READ 2026-10-10 in the owner's Gmail: eBay Developer Support answered incident 261002-000054 on 2026-10-03 that they are checking with the eBay business team and will keep us informed; no answer since. The live limit read the same day is still 5,000 calls a day (5,170 counted, 0 left, resets 07:00 UTC). The owner's follow-up by email was REJECTED twice (sent 2026-10-18 05:38 UTC and 2026-10-19 08:22 UTC from hugi.liron@gmail.com; each answered within a minute 'Error Response: sender is not in contact or cc list', 'Please reply with the same email address that is used to open ticket'), although the 2026-10-02 email update from the same address was accepted. So it has NOT reached eBay. The owner then posted it on the ticket itself at https://developer.ebay.com/my/support/tickets on 2026-10-19 (owner: \"it's added\"); the ticket reads In Progress. That is the route for any later follow-up, not email.",
+  "text": "Due on 2026-11-01: Check the refresh-token expiry runway READ 2026-10-12: the AliExpress approval (refresh_token_valid_time) ends 2026-11-22 07:29 UTC and a refresh does not move it; only a fresh owner approval does (aliexpress_api.renew). Ask the owner for it before then.",
   "id": 26
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-10-31: Test T1 early check: are the first new singles (2026-10-14 to 2026-10-17) shown enough?",
+  "text": "Due on 2026-11-01: Recheck the 27 inch mesh cat ball: are there buyer reviews with photos yet, on AliExpress or eBay?",
   "id": 27
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-10-31: Read Etsy views and favourites for every live kit and change one element per listing",
+  "text": "Due on 2026-11-01: Day 2 of the Etsy burst: ten Hanukkah games and activities, then publish",
   "id": 28
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-01: Check the refresh-token expiry runway READ 2026-10-12: the AliExpress approval (refresh_token_valid_time) ends 2026-11-22 07:29 UTC and a refresh does not move it; only a fresh owner approval does (aliexpress_api.renew). Ask the owner for it before then.",
+  "text": "Due on 2026-11-02: Read back the sourcing changes of 2026-10-19: reason codes, the eye's replay, and the loosened supplier-brand rule",
   "id": 29
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-01: Recheck the 27 inch mesh cat ball: are there buyer reviews with photos yet, on AliExpress or eBay?",
+  "text": "Due on 2026-11-02: Read the $25 to $50 first order of the daily search (scout.PRICE_FIRST, owner \"Yes\" 2026-10-20)",
   "id": 30
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-01: Day 2 of the Etsy burst: ten Hanukkah games and activities, then publish",
+  "text": "Due on 2026-11-02: Read the search without eBay Motors and without the Christmas file (owner \"Yes proposal\" 2026-10-21)",
   "id": 31
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-02: Read back the sourcing changes of 2026-10-19: reason codes, the eye's replay, and the loosened supplier-brand rule",
+  "text": "Due on 2026-11-03: End scuba-mesh-gear-bag-kit and snorkel-care-kit if neither has sold since 2026-10-20",
   "id": 32
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-02: Read the $25 to $50 first order of the daily search (scout.PRICE_FIRST, owner \"Yes\" 2026-10-20)",
+  "text": "Due on 2026-11-03: Card the gold watch's approved cut to $29.99 for its day 28, 2026-11-17, and show it to the owner in one line",
   "id": 33
- },
- {
-  "kind": "Coming due",
-  "text": "Due on 2026-11-02: Read the search without eBay Motors and without the Christmas file (owner \"Yes proposal\" 2026-10-21)",
-  "id": 34
  }
 ]
