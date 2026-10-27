@@ -176,3 +176,17 @@ on 424678066022, buyers see 2026-10-15 to 2026-11-03); the other three never lef
 leather-bracelet-braided-black-21cm) stay on Expedited, with 1 spare day since the 15-day read of
 2026-10-07, by the owner's "no move to standard" (each product file's `_deliveryNote`). The turtle's
 exception (above) is unchanged.
+
+## EXPEDITED AT 5 HANDLING DAYS, TESTED 2026-10-27: LATEST 17 DAYS. FITS 12 AND 13 DAY SUPPLIERS.
+Owner "Yes all" (item 1), then "Done items 1 to 3": the owner copied 426049561022 in Seller Hub as
+**430167209022 "WB8 Intl Expedited 5d"**; a policy GET showed it identical except the name and 5 handling
+days. Bar set first (card 200acf5c): keep the test listing only if Browse's latest date is at least 18 days
+out (its supplier 14 + 2 to buy + 2 spare) and earlier than Standard's. heart-bracelet-braided-red
+960011480439 moved at about 09:40 UTC: Browse rendered `Expedited Shipping from outside US`, **2026-11-10 to
+2026-11-13, latest 17 days**, read twice; the 4-day policy read 16 the same day and Standard 31
+(2026-11-27). **FAILED for a 14-day supplier by one day** and went straight back to 424678066022 (Browse
+2026-11-06 to 2026-11-27, `verify.py` IN SYNC, no video on it). So the 5-day policy covers a supplier of
+up to 13 days under the store rule: `SHOWN_LATEST` and `policy_for` in `shipping_policy_apply.py` now pick it
+for 12 and 13 day suppliers on new listings, and `--expedited5` moves one live listing. Read on a Tuesday:
+the 4-day policy has read 15 to 19 across weekdays, so `check_shown` after each move is what catches a
+shorter week. On 2026-10-27, 20 live Standard singles had 12 or 13 day suppliers and 26 had 14.

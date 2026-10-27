@@ -1742,3 +1742,11 @@ of 20, 30 and 16 days; 1 of 74 descriptions named the 30-day returns policy in w
 8. **The 77.8% read is recorded** in `docs/account-standing.md`.
 Not proposed: rewarded reviews, invented urgency, a promise sooner than eBay's date, or a landing
 page (new channels wait for 2026-11-15).
+**Later the same day (owner: "Yes wording", "Done items 1 to 3"):** the two post claims are on
+(`meta_post.CLAIMS_APPROVED`; captions ask for them with tokens filled at send time, rule 7k in
+`docs/marketing/meta.md`). The owner sent the steering wheel buyer's feedback ask (recorded), set the
+5 Instagram bio links (Etsy captions now end "Link in bio: our Etsy shop."), and made policy 430167209022
+"WB8 Intl Expedited 5d". Its test on the 14-day heart bracelet read a latest date 17 days out, one day
+short of that supplier's 18, so the bracelet went straight back to Standard (`docs/delivery.md`). It fits
+12 and 13 day suppliers, so new listings with those take it; moving the 20 live ones waits for the
+owner (calendar `expedited-5day-rollout`).

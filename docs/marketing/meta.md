@@ -271,6 +271,24 @@ tracking. Tap the link below."
    Told with it: each carousel since 2026-10-19 reached 0 to 4 accounts, so more carousels add little reach
    on their own; the daily carousel routine now makes about twice as many, and on 2026-10-25 it stopped on
    the account's usage limit, so it runs a second time at 13:41 UTC to fill what the first left.
+7k. **Since 2026-10-28 (owner "Yes all", then "Yes wording", 2026-10-27): two claims, filled in at send
+   time and never typed.** A caption asks for them with a token and `meta_post.fill` puts in the line as it
+   reads when the post goes out, or drops it when it cannot be said that day (`python meta_post.py claims
+   <key>` shows both lines today):
+   - `[delivery record]` becomes, for example, "Our last 3 delivered orders arrived 7, 8 and 13 days after
+     purchase." from `product data/deliveries.json`. Dropped when fewer than 2 orders have arrived, when any
+     of the last 3 was late, or while any order is late.
+   - `[deadline Hanukkah]` and `[deadline Christmas]` become "Want it by Christmas? Order by November 21.",
+     worked out from that listing's own live eBay latest date with 2 spare days, so eBay's latest date
+     lands by 2026-12-04 (the first night) or 2026-12-24. Dropped once the date has passed, and on a colour
+     group (eBay shows no dates for one). Read 2026-10-27: Standard listings Hanukkah 2026-11-01 and
+     Christmas 2026-11-21, Expedited 2026-11-16 and 2026-12-06.
+   Every post for a gift product carries `[deadline Christmas]` (and `[deadline Hanukkah]` until
+   2026-11-16) on both arms of any test, so it is never the variable. Gift products: the daughter necklace,
+   the LED rose dome, the watch, every bracelet and the rope chain, the slipper socks, the heated steering
+   wheel cover, the heating pad and the figurines. `[delivery record]` may go on any eBay post. From the
+   day a holiday's last eBay deadline passes, that holiday's Etsy captions carry "Print it tonight." A
+   typed claim is checked against the same numbers and refused on any difference.
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as
    customer testimonials no order backs (deleted the same day, journal). A testimonial that
@@ -293,6 +311,12 @@ so an older product sits lower on that page. Instagram product tags were weighed
 Meta allows them only for products sold on a website the seller owns, never a marketplace.
 Instagram's API cannot add a Story link sticker (2026-10-14), and adding it by hand is paused (rule
 7f), so a Story goes without it for now.
+
+**Since 2026-10-27 (owner "Done items 1 to 3") the bio carries 5 links:** all our items on eBay (the address
+above), the Etsy shop `https://www.etsy.com/shop/Wavebreak8`, and three of the week's Reel products
+(travel underwear bag 960018643329, fishing pliers 158373481301, closet hanger 158368615328). Etsy
+captions on Instagram now end "Link in bio: our Etsy shop." The owner swaps the three product links;
+each Monday Claude lists that week's Reel products (calendar `instagram-bio-reel-links`).
 
 ## Marketing skills
 

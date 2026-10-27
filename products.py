@@ -639,10 +639,13 @@ def do_check_group(key, r):
         pols = {x["value"]: ((L.api("GET", f"/sell/inventory/v1/offer/{x['offerId']}", token)[1]
                               or {}).get("listingPolicies") or {}).get("fulfillmentPolicyId")
                 for x in options(r)}
-        if all(str(v) == str(want_pol) for v in pols.values()):
+        # A slower policy is still an honest one: only a latest date sooner than the rule fails
+        # (2026-10-27, when Expedited 5d made Standard "slower than it could be" for 12 to 13 days).
+        need = int(r["ebay"]["supplierMaxDays"]) + SP.BUY_DAYS + SP.MARGIN
+        if all(str(v) == str(want_pol) or SP.SHOWN_LATEST.get(str(v), 0) >= need for v in pols.values()):
             shown = True
-            print(f"SHIPPING CHECK OK by policy: every option on {want_pol}, the policy for "
-                  f"{r['ebay']['supplierMaxDays']} supplier days")
+            print(f"SHIPPING CHECK OK by policy: every option on a policy that covers "
+                  f"{r['ebay']['supplierMaxDays']} supplier days ({sorted(set(pols.values()))}; fastest {want_pol})")
         else:
             diffs.append(f"LIVE shipping policy {pols} is not {want_pol}, the one for "
                          f"{r['ebay']['supplierMaxDays']} supplier days")

@@ -156,10 +156,13 @@ def hashtag_problems(post, p):
     return out
 
 
-# Two claims a caption may make (owner "Yes all", 2026-10-27), each worked out at post time and
-# never typed: the store's delivery record, and the last day to order for a holiday. Both stay
-# refused until the owner says yes to the exact wording below (CLAIMS_APPROVED).
-CLAIMS_APPROVED = False
+# Two claims a caption may make (owner "Yes all", then "Yes wording", 2026-10-27), each worked out
+# at post time and never typed: the store's delivery record, and the last day to order for a
+# holiday. A caption asks for them with a token, [delivery record], [deadline Christmas] or
+# [deadline Hanukkah], and fill() puts in the line as it reads at send time, or leaves it out when
+# it cannot be said today. A typed line is still checked against the same numbers.
+CLAIMS_APPROVED = True
+TOKEN = re.compile(r"\s*\[(delivery record|deadline (Hanukkah|Christmas))\]")
 NEEDED_BY = {"Hanukkah": dt.date(2026, 12, 4), "Christmas": dt.date(2026, 12, 24)}   # first night; Christmas Eve
 DEADLINE_SPARE = 2   # eBay's span moves a day or two with the weekday (docs/delivery.md)
 
@@ -191,6 +194,18 @@ def record_line(days=None):
         return None
     ds = [str(x) for x in days]
     return f"Our last {len(ds)} delivered orders arrived {', '.join(ds[:-1])} and {ds[-1]} days after purchase."
+
+
+def fill(caption, key):
+    """The caption with each claim token replaced by its line as of now, or dropped."""
+    if not TOKEN.search(caption):
+        return caption
+    p = product(key) if "[deadline" in caption else None
+
+    def one(m):
+        line = record_line() if m.group(1) == "delivery record" else deadline_line(p, m.group(2))
+        return f" {line}" if line else ""
+    return TOKEN.sub(one, caption).strip()
 
 
 def claim_problems(post, p):
@@ -332,7 +347,7 @@ def ai_label(post):
 def card_fields(post):
     media = ({"video": post["video"]} if post.get("video") else
              {"carousel": post["carousel"]} if post.get("carousel") else {"image": post["image"]})
-    return {"when": post["when"], "caption": post["caption"], **media,
+    return {"when": post["when"], "caption": post.get("_raw", post["caption"]), **media,
             **({"ai_label": True} if ai_label(post) else {})}
 
 
@@ -427,8 +442,9 @@ def fb_carousel(post, p):
 
 def send(post, p):
     """Facebook first, then Instagram. Returns the record, read back from Meta."""
-    # Instagram captions carry no link and the bio opens the eBay shop, so an Etsy post names the shop.
-    tail = "On Etsy: search Wavebreak8." if p.get("etsy") else "Link in bio: all our items on eBay, newest first."
+    # Instagram captions carry no link. The bio carries the eBay shop and, since 2026-10-27 (owner
+    # "Done items 1 to 3"), the Etsy shop as well.
+    tail = "Link in bio: our Etsy shop." if p.get("etsy") else "Link in bio: all our items on eBay, newest first."
     ig_caption = f"{post['caption']}\n\n{tail}"
     if post.get("hashtags"):
         ig_caption += "\n\n" + " ".join("#" + t for t in post["hashtags"])
@@ -562,6 +578,7 @@ def cmd_plan(propose):
     sim, bad = list(posted()), []
     for post in posts:
         at = when(post["when"])
+        post = dict(post, caption=fill(post["caption"], post["key"]), _raw=post["caption"])
         try:
             p, _ = gates(post, at, sim, need_card=False)
         except Stop as e:
@@ -605,6 +622,7 @@ def cmd_due(commit):
     for x in missed:
         print(f"MISSED its slot, dropped: post {x['n']} {x['key']} ({x['when']}), so post {post['n']} keeps its own")
     auto = charter.dial("SOCIAL_POST")[0] == "auto"
+    post = dict(post, caption=fill(post["caption"], post["key"]), _raw=post["caption"])
     p, card = gates(post, now, posted(), need_card=not auto)
     if auto:   # an approved card still gets used up, so it does not linger as "approved, not done"
         import tickets
@@ -677,10 +695,20 @@ def selftest():
     want("the delivery record reads as approved", record_line([7, 8, 13])
          == "Our last 3 delivered orders arrived 7, 8 and 13 days after purchase.")
     want("no record line when the record cannot be quoted", record_line([]) is None)
-    if not CLAIMS_APPROVED:
-        want("a deadline claim waits for the owner's wording yes", claim_problems(
-            dict(good, caption="Want it by Christmas? Order by December 6. $7.99"), p) != [])
     want("a caption with neither claim is untouched", claim_problems(good, p) == [])
+    real = globals()["record_line"], globals()["deadline_line"]
+    try:
+        globals()["record_line"] = lambda days=None: "Our last 3 delivered orders arrived 7, 8 and 13 days after purchase."
+        globals()["deadline_line"] = lambda p, h, today=None: None if h == "Hanukkah" else "Want it by Christmas? Order by December 6."
+        want("tokens fill with today's lines", fill("Four remotes. [delivery record] [deadline Christmas] $7.99", "remote-organizer-4")
+             == "Four remotes. Our last 3 delivered orders arrived 7, 8 and 13 days after purchase. Want it by Christmas? Order by December 6. $7.99")
+        want("a claim that cannot be made today is left out cleanly",
+             fill("Four remotes. [deadline Hanukkah] $7.99", "remote-organizer-4") == "Four remotes. $7.99")
+        globals()["record_line"] = lambda days=None: None
+        want("a filled caption with a wrong record is refused", claim_problems(
+            dict(good, caption="Our last 3 delivered orders arrived 1, 2 and 3 days after purchase. $7.99"), p) != [])
+    finally:
+        globals()["record_line"], globals()["deadline_line"] = real
     at = dt.datetime(2026, 9, 29, 15, tzinfo=dt.timezone.utc)
     hist = [{"at": "2026-09-29T14:30:00+00:00"}]
     want("30 minutes after the last post is refused", schedule_problems(at, hist, 60, 3) != [])

@@ -21,6 +21,8 @@ offer PUT re-publishes the listing, so run video_audit.py after a commit.
     python shipping_policy_apply.py fishing-pliers --revert --commit   # back to Economy
     python shipping_policy_apply.py curtain-lights-100 --expedited             # dry run, to Expedited
     python shipping_policy_apply.py curtain-lights-100 --expedited --revert    # Expedited -> Standard
+    python shipping_policy_apply.py heart-bracelet-braided-red --expedited5 --commit           # Standard -> Expedited 5d
+    python shipping_policy_apply.py heart-bracelet-braided-red --expedited5 --revert --commit  # Expedited 5d -> Standard
 """
 import argparse
 import json
@@ -40,6 +42,12 @@ SLOW = "417882274022"   # WB8 Intl Free, EconomyShippingFromOutsideUS
 # showed 14-19 days and curtain-lights-100 stays on it (docs/delivery.md). Before moving any
 # other listing: read what the buyer sees and keep it only if the latest date covers transit.
 EXPEDITED = "426049561022"
+# WB8 Intl Expedited 5d: the same policy with 5 handling days, made by the owner in Seller Hub on
+# 2026-10-27 (owner "Yes all", item 1) so a 12 to 14 day supplier might show a latest date under
+# 20 days instead of Standard's 31. Read 2026-10-27 on heart-bracelet-braided-red: 2026-11-10 to
+# 2026-11-13, latest 17 days (4 handling days read 16 the same day), so it covers a supplier of up
+# to 13 days; the 14-day bracelet failed the bar and went straight back to Standard.
+EXPEDITED_5 = "430167209022"
 
 # The latest delivery date buyers were SHOWN, in days from the order, read live 2026-09-25
 # (docs/delivery.md). Economy is never picked: it shows 27-55 days for the same parcel.
@@ -48,7 +56,8 @@ EXPEDITED = "426049561022"
 # Re-read 2026-10-04 (a Sunday) on all 17 Expedited listings: 2026-10-16 to 2026-10-20, latest
 # 16 days. check_shown() caught it on leather-bracelet-braided-black-21cm (supplier max 12).
 # Re-read 2026-10-07 on every Expedited listing: 2026-10-19 to 2026-10-21, latest 15 days.
-SHOWN_LATEST = {EXPEDITED: 15, FAST: 32}
+# Expedited 5d read 2026-10-27 (a Tuesday): latest 17 days.
+SHOWN_LATEST = {EXPEDITED: 15, EXPEDITED_5: 17, FAST: 32}
 BUY_DAYS = 2      # sale to our order on AliExpress
 MARGIN = 2        # spare days (owner 2026-10-07: 2, was 3); the supplier's quote is an estimate: 82.8% within 12 days on a "6-11" supplier
 
@@ -58,7 +67,7 @@ def policy_for(supplier_max_days):
     the days to buy and MARGIN. Used by every builder instead of EBAY_FULFILLMENT_POLICY_ID,
     which named Economy and put four new listings at 27-55 days on 2026-09-24/25."""
     need = int(supplier_max_days) + BUY_DAYS + MARGIN
-    for pid in (EXPEDITED, FAST):
+    for pid in (EXPEDITED, EXPEDITED_5, FAST):
         if need <= SHOWN_LATEST[pid]:
             return pid
     sys.exit(f"Stopped: a {supplier_max_days}-day supplier fits no shipping policy honestly.")
@@ -93,10 +102,11 @@ def check_shown(item_id, supplier_max_days, need=None):
 
 def selftest():
     assert policy_for(10) == EXPEDITED and policy_for(11) == EXPEDITED
-    assert policy_for(12) == FAST and policy_for(27) == FAST
+    assert policy_for(12) == EXPEDITED_5 and policy_for(13) == EXPEDITED_5
+    assert policy_for(14) == FAST and policy_for(SHOWN_LATEST[FAST] - BUY_DAYS - MARGIN) == FAST
     try:
-        policy_for(28)
-        raise AssertionError("28 days must fit nothing")
+        policy_for(SHOWN_LATEST[FAST] - BUY_DAYS - MARGIN + 1)   # was a fixed 28, stale once Standard read 32
+        raise AssertionError("a supplier slower than Standard's latest date must fit nothing")
     except SystemExit:
         pass
     print("selftest ok")
@@ -130,8 +140,12 @@ def main():
     ap.add_argument("--revert", action="store_true")
     ap.add_argument("--expedited", action="store_true",
                     help="to Expedited from Economy or Standard; with --revert, Expedited -> Standard")
+    ap.add_argument("--expedited5", action="store_true",
+                    help="Standard -> Expedited with 5 handling days; with --revert, back to Standard")
     a = ap.parse_args()
-    if a.expedited:
+    if a.expedited5:
+        src, dst = ((EXPEDITED_5,), FAST) if a.revert else ((FAST,), EXPEDITED_5)
+    elif a.expedited:
         src, dst = ((EXPEDITED,), FAST) if a.revert else ((SLOW, FAST), EXPEDITED)
     else:
         src, dst = ((FAST,), SLOW) if a.revert else ((SLOW,), FAST)
@@ -177,7 +191,7 @@ def main():
         got = policy(v) if ok2 else None
         if got != dst:
             print(f"\nFAILED on offer {oid}: PUT ok={ok}, offer now on {got}.")
-            flag = " --expedited" if a.expedited else ""
+            flag = " --expedited5" if a.expedited5 else " --expedited" if a.expedited else ""
             sys.exit(f"Stopped. Undo: python shipping_policy_apply.py {a.key}{flag} "
                      + ("--commit" if a.revert else "--revert --commit"))
         print(f"    offer {oid} verified on {got}")
