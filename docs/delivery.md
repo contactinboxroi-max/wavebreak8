@@ -190,3 +190,17 @@ up to 13 days under the store rule: `SHOWN_LATEST` and `policy_for` in `shipping
 for 12 and 13 day suppliers on new listings, and `--expedited5` moves one live listing. Read on a Tuesday:
 the 4-day policy has read 15 to 19 across weekdays, so `check_shown` after each move is what catches a
 shorter week. On 2026-10-27, 20 live Standard singles had 12 or 13 day suppliers and 26 had 14.
+**THE 20 MOVED THE SAME DAY (owner "Yes 1 to 3", then "go all today" after asking why not 3 a day).** Every
+live Standard single with a 12 or 13 day supplier, one at a time, gift products first, each offer GET-verified
+on 430167209022, a LISTING card per move: led-rose-couple-dome, slipper-socks-fuzzy-red,
+tiger-eye-bracelet-double-row, cross-leather-bracelet-gold, mens-cross-leather-bracelet-gold,
+mens-multilayer-cross-bracelet-black, rope-chain-3mm-gold-16in, angel-wing-figurine-white,
+brass-gentleman-dog-figurine, electric-nail-clipper-grey, closet-hanger-5tier-black, travel-underwear-bag-yellow,
+pants-hanger-multilayer-white, cap-carrier-case-black, circuit-tester-2in1-black, epb-release-tool-battery-clips,
+fan-blade-puller-kit, fryer-basket-steel-18cm, grease-fitting-cleaner-tool-m10, meatball-spoon-maker-steel.
+**Browse ran out of reads partway (errorId 2001, the daily limit, mostly spent by that morning's product
+search)**, so the first moves were read on Browse and the rest were confirmed only by Trading GetItem
+(`ExpeditedShippingFromOutsideUS`, DispatchTimeMax 5) on all 20; the dates buyers see are re-read on
+2026-10-28 (calendar `expedited-5day-reread`). Both listings with a video (travel bag, cap carrier) kept it,
+because their videoIds live on the inventory record; `verify.py` IN SYNC, `order_path_audit.py` exit 0. The
+26 singles with 14-day suppliers stay on Standard: the 5-day policy would leave them 1 spare day.

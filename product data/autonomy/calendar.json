@@ -1157,6 +1157,18 @@
       "what": "Owner's yes to move the 20 live Standard singles whose suppliers quote 12 or 13 days onto Expedited 5d, 3 a day, gift products first",
       "why": "Expedited 5d read 17 days latest on 2026-10-27 against Standard's 31 (docs/delivery.md). It changes those listings inside their 28-day test, which the life cycle rule forbids, so it is the owner's call; LISTING dial ask.",
       "then": "On the yes: card each move (LISTING, policy=430167209022), at most 3 a day, gift products first (led-rose-couple-dome, slipper-socks-fuzzy-red, the 13-day bracelets, rope-chain-3mm-gold-16in), then python shipping_policy_apply.py <key> --expedited5 --commit, python -c \"import shipping_policy_apply as S; S.check_shown('<itemId>', <days>)\" and move back on a FAIL, then verify.py. Note the move in each listing's lifecycle so its read says why. No yes: ask once more, then drop it until 2026-11-15.",
+      "repeat_days": null,
+      "done": true,
+      "last_read": "2026-10-27",
+      "outcome": "Owner 'Yes 1 to 3' then 'go all today', 2026-10-27: all 20 moved and confirmed by GetItem; Browse ran out partway, so the shown dates are re-read 2026-10-28 (expedited-5day-reread). docs/delivery.md."
+    },
+    {
+      "id": "expedited-5day-reread",
+      "due": "2026-10-28",
+      "goal": "feedback-runway",
+      "what": "Re-read the delivery dates buyers see on the 20 listings moved to Expedited 5d on 2026-10-27",
+      "why": "Browse hit its daily limit partway through the move, so some were confirmed only by GetItem (the service and 5 handling days), not by the date shown (docs/delivery.md).",
+      "then": "For each key in docs/delivery.md's 2026-10-27 list: python -c \"import shipping_policy_apply as S; S.check_shown('<itemId>', <supplierMaxDays>)\". A FAIL: python shipping_policy_apply.py <key> --expedited5 --revert --commit at once and tell the owner. Browse spent again: run it after the daily batch's reads reset, never skip it.",
       "repeat_days": null
     }
   ]

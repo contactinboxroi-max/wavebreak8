@@ -12,7 +12,8 @@
     "quantity": 3,
     "_quantityNote": "Low on hand on purpose, not a typo.",
     "supplierMaxDays": 13,
-    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "_deliveryNote": "Moved from Standard 424678066022 to Expedited 5d 430167209022 on 2026-10-27 (owner 'Yes 1 to 3', 'go all today'; docs/delivery.md): buyers see a latest date about 17 days out instead of 31. The move came inside its 28-day step, so that step's read straddles the change."
   },
   "listing": {
     "title": "Stainless Steel Meatball Maker Spoon Set with Scoop Kitchen Tool",

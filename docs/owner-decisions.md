@@ -1750,3 +1750,10 @@ page (new channels wait for 2026-11-15).
 short of that supplier's 18, so the bracelet went straight back to Standard (`docs/delivery.md`). It fits
 12 and 13 day suppliers, so new listings with those take it; moving the 20 live ones waits for the
 owner (calendar `expedited-5day-rollout`).
+**Then (owner: "Yes 1 to 3", "Yes recommendation", "go all today"):** the owner asked why 3 a day; the
+answer was that the pace was Claude's caution, not a measured eBay limit (the 2026-09-16 move of all 32
+offers did no harm), so all 20 Standard singles with 12 or 13 day suppliers moved that day, one at a time,
+each checked (`docs/delivery.md`). The two approved cards were re-checked at publish and **not published**:
+the Route 66 decanter's 16 supplier pictures are all computer-made, which the charter's NEW_LISTING rule bars
+(owner "yes 8b", 2026-10-18), so card e5e7f8fe was voided; the copper bracelet's supplier record reads zinc
+alloy in a copper colour while the selling comp is solid copper, so card d33f5625 waits for the owner.
