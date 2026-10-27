@@ -536,7 +536,7 @@ def selftest():
         "may come sooner. If anything is wrong when it arrives, message us here first and we'll make it right.")
     assert "Our last" not in note_text(buyer, "order", {"a": rec["a"]})
     assert "Our last" not in note_text({**buyer, "latest": datetime(2026, 11, 5, tzinfo=timezone.utc)}, "order", rec)
-    assert "—" not in note_text(buyer, "order", rec) and "–" not in note_text(buyer, "order", rec)
+    assert not any(d in note_text(buyer, "order", rec) for d in ("\u2013", "\u2014"))
     # THE SHAPE OF A REAL REPLY, recorded 2026-10-01 off AliExpress order 1122992483096963
     # (the manicure set for eBay 10-15236-15568). A parcel record exists from the moment the
     # order is paid and `mail_no` stays empty until the seller hands it to a carrier.
