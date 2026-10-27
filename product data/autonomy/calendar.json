@@ -586,14 +586,14 @@
     },
     {
       "id": "t3-fixes-2026-10-26",
-      "due": "2026-10-26",
+      "due": "2026-10-28",
       "goal": "feedback-runway",
       "what": "Test T3 day-28 fixes: tool roll and windshield wand (price half); the owner's answer on the knife sharpener and car seat gap filler",
       "why": "lifecycle.py --live of 2026-10-25 read FIX DUE on tool_roll_14pocket_black and windshield_wand_4pad_blue a day early; the 3-a-day cap held them. knife_sharpener_4stage_red has no T3 price fix ($0.50 under its twins nets under $1.00) and car_seat_gap_filler_2pc_black's ad moved 2% to 12% the same day, so both wait on the owner.",
       "then": "Follow t3-first-fixes' rule (product data/brand_ab.json t3-day28-fix-copy-twin-2026-10): read each twin fresh (Trading GetItem when Browse is spent), scout.undercut, card only if lower than today's price and $1.00 or more worst case, at most 3 changes a day. Mark this done.",
       "repeat_days": null,
-      "last_read": "2026-10-26",
-      "outcome": "2026-10-26: not done. lifecycle shows tool roll and windshield wand FIX DUE; reading their identical twins needs eBay Browse, spent by the day's search. Run after 07:00 UTC tomorrow before the search."
+      "last_read": "2026-10-27",
+      "outcome": "2026-10-27: twins read by Trading GetItem (Browse spent). tool_roll_14pocket_black: card 3f2627af $9.69 -> $9.19 ($0.50 under 377387851221 at $9.69), worst case $1.10 at its 12% ad. windshield_wand_4pad_blue: card fdec228b $9.99 -> $9.94 ($0.50 under 377150182611 and 377178279923 at $10.44), worst case $1.73 at 2%; only 5 cents, the owner told. Also from lifecycle: manicure_set_18pc_green margin card e09e3881 $16.99 -> $18.49 (10.6% under the 12% floor). All three proposed, waiting on the owner's yes; then price_set.py <key> <price> --commit, which records lifecycle.py fixed. nail_liner_brush_5pc_pink (not in T3): $6.99 nets $0.70, no price fix; a photo fix (3 photos now) is the next step. knife_sharpener_4stage_red and car_seat_gap_filler_2pc_black: still waiting on the owner's answer."
     },
     {
       "id": "donkey-publish-followups",
@@ -944,8 +944,8 @@
       "why": "On 2026-10-24 the owner switched the wb8 mod on in every session of the repo (.claude/settings.json enabledPlugins wb8@wavebreak8, docs/owner-decisions.md). Whether cloud sessions and scheduled jobs load a project plugin from this private repo was not confirmed.",
       "then": "Read the 2026-10-25 daily operator and carousel sessions (list_triggers last_run.session_id, then list_events) for a wb8 load line, a refused step from the wb8 guard, or a plugin error. In a new session, /store must open the pane. Loaded and no step wrongly held: mark this done. Not loaded: tell the owner plainly and propose the fix. A step held wrongly: tell the owner which and why, and fix the guard.",
       "repeat_days": null,
-      "last_read": "2026-10-25",
-      "outcome": "Read 2026-10-25 in a desktop-app session on the owner's Windows PC: NOT loaded. /store was unknown at session start (the local checkout was 60 commits behind, so plugins/wb8 was not even on disk), and ~/.claude/plugins/installed_plugins.json and known_marketplaces.json name neither wb8 nor the wavebreak8 marketplace: enabledPlugins switches it on but nothing installed it on this machine. Owner told; the install (/plugin install wb8 --marketplace contactinboxroi-max/wavebreak8) runs from a terminal claude session in the repo. The scheduled jobs' half is still unread."
+      "last_read": "2026-10-27",
+      "outcome": "Read 2026-10-25 in a desktop-app session on the owner's Windows PC: NOT loaded. /store was unknown at session start (the local checkout was 60 commits behind, so plugins/wb8 was not even on disk), and ~/.claude/plugins/installed_plugins.json and known_marketplaces.json name neither wb8 nor the wavebreak8 marketplace: enabledPlugins switches it on but nothing installed it on this machine. Owner told; the install (/plugin install wb8 --marketplace contactinboxroi-max/wavebreak8) runs from a terminal claude session in the repo. The scheduled jobs' half is still unread. Read 2026-10-27 in a cloud session (this repo, resumed): NOT loaded either. ~/.claude/plugins/installed_plugins.json is empty, no /store command is offered, and the session start hook names only the toolchain. enabledPlugins alone does not install a plugin from this private repo. The 2026-10-27 daily operator's system events show only the Stop hook and no wb8 hook or plugin error. Owner told 2026-10-27; fix proposed: the session start hook installs wb8 from the checked-out repo (local marketplace), so it loads from the next session on."
     },
     {
       "id": "ad-12pct-door-draft-2026-11-10",
@@ -1029,7 +1029,10 @@
       "what": "Put the 3 approved kit descriptions live: snorkel care and scuba bag on 2026-10-26, pro dive on 2026-10-27 (COPY cap 2 a day)",
       "why": "Audit 2026-10-25, owner 'Yes kits and site'. Cards 0c240f7e, ee05abdf, 98a34cc3, expire 2026-10-28. 2026-10-25's store-wide cap (18) was already used by the PROMO batch.",
       "then": "python description_apply.py <key> \"product data/description_drafts/<key>.html\" --commit for snorkel-care-kit and scuba-mesh-gear-bag-kit, then pro-dive-kit the next day. Each reads back; commit the journal, tickets and product data/description_backups to master. Tell the owner in one line.",
-      "repeat_days": null
+      "repeat_days": null,
+      "done": true,
+      "last_read": "2026-10-27",
+      "done_note": "2026-10-26: snorkel-care-kit (card 0c240f7e) and scuba-mesh-gear-bag-kit (card ee05abdf) live. 2026-10-27: pro-dive-kit (card 98a34cc3) replaced and read back, backup product data/description_backups/pro-dive-kit_2026-10-27.html."
     },
     {
       "id": "etsy-own-photos",
@@ -1051,14 +1054,14 @@
     },
     {
       "id": "research-lost-2026-10-25",
-      "due": "2026-10-26",
+      "due": "2026-10-28",
       "goal": "feedback-runway",
       "what": "The 2026-10-25 research was lost: re-check its two confirmed products first",
       "why": "The 2026-10-25 daily operator ran scout.py, opened the eye sheets of 16 eBay listings and ran confirm on two: ebay-237089453472 as angel-wing-figurine-resin-white ('3D Angel Wing Figurine Resin Sculpture Modern Home Decor Statue Ornament Gift') and ebay-178096749161 as squirrel-figurine-miniature-gold, pick 3 ('Squirrel Animal Figurine Miniature Statue Table Desk Home Decoration Toy'). At 10:19 UTC it hit the Claude five-hour session limit and nothing was committed: no log lines, no cards. It had spent the day's 5,000 eBay reads (5,170 counted by 11:30 UTC).",
       "then": "In the 2026-10-26 research, look for these two listings in the run's survivors (none of the 16 were logged, so the same rows come back) and confirm or reject them as their eye sheets show, before the rest. Commit after each confirm so a stop cannot lose them again. Show the owner the cards as usual.",
       "repeat_days": null,
-      "last_read": "2026-10-26",
-      "outcome": "2026-10-26: the angel wing came back and is live (card b5f3c73e). The squirrel (ebay-178096749161) did not come back in the 2026-10-26 survivors and has no log line; eBay reads were spent, so re-check it in tomorrow's run."
+      "last_read": "2026-10-27",
+      "outcome": "2026-10-26: the angel wing came back and is live (card b5f3c73e). The squirrel (ebay-178096749161) did not come back in the 2026-10-26 survivors and has no log line; eBay reads were spent, so re-check it in tomorrow's run. 2026-10-27: the squirrel did not come back in today's run either (no log line), and Browse is spent; re-check with python scout.py item 178096749161 after 07:00 UTC 2026-10-28."
     },
     {
       "id": "reel-cuts-weekly",
