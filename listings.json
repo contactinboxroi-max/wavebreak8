@@ -1142,7 +1142,7 @@
       "tiers": [
         {
           "tier": "Single",
-          "price": "49.50",
+          "price": "39.99",
           "landed": 18.88,
           "costBeforeTax": 16.63,
           "skus": [
@@ -1154,7 +1154,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-05 (offer 298985475011). Built by products.py from product data/products/steam-hair-brush-3in1-beige.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card b5582461 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. 3 in 1 electric steam hair brush, beige, category 11855, a look-alike of 407040466728 ($50.00, 24 sold in 96 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days).)."
+      "_note": "LIVE 2026-10-05 (offer 298985475011). Built by products.py from product data/products/steam-hair-brush-3in1-beige.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card b5582461 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. 3 in 1 electric steam hair brush, beige, category 11855, a look-alike of 407040466728 ($50.00, 24 sold in 96 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days).).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-27",
+            "kind": "offer",
+            "what": "price 49.5 -> 39.99 (owner idea 3, card 4f1132b0)",
+            "before": {
+              "views": 2,
+              "impressions": 19
+            },
+            "before_window": "2026-09-29..2026-10-26"
+          }
+        ]
+      }
     },
     {
       "key": "toilet-flapper-vormax-kit",
@@ -1208,7 +1222,7 @@
       "tiers": [
         {
           "tier": "Single",
-          "price": "58.48",
+          "price": "49.99",
           "landed": 28.9,
           "costBeforeTax": 25.46,
           "skus": [
@@ -1220,7 +1234,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-05 (offer 299008942011). Built by products.py from product data/products/solar-dragon-garden-light-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures.)."
+      "_note": "LIVE 2026-10-05 (offer 299008942011). Built by products.py from product data/products/solar-dragon-garden-light-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-27",
+            "kind": "offer",
+            "what": "price 58.48 -> 49.99 (owner idea 3, card b549cda2)",
+            "before": {
+              "views": 37,
+              "impressions": 281
+            },
+            "before_window": "2026-09-29..2026-10-26"
+          }
+        ]
+      }
     },
     {
       "key": "meatball-spoon-maker-steel",

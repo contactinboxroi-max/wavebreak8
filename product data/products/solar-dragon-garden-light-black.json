@@ -96,7 +96,7 @@
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
   },
   "money": {
-    "price": "58.48",
+    "price": "49.99",
     "promotedPct": 0.12,
     "costBeforeTax": 25.46,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
@@ -163,7 +163,7 @@
       "tiers": [
         {
           "tier": "Single",
-          "price": "58.48",
+          "price": "49.99",
           "landed": 28.9,
           "costBeforeTax": 25.46,
           "skus": [
@@ -175,7 +175,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-05 (offer 299008942011). Built by products.py from product data/products/solar-dragon-garden-light-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures.)."
+      "_note": "LIVE 2026-10-05 (offer 299008942011). Built by products.py from product data/products/solar-dragon-garden-light-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-27",
+            "kind": "offer",
+            "what": "price 58.48 -> 49.99 (owner idea 3, card b549cda2)",
+            "before": {
+              "views": 37,
+              "impressions": 281
+            },
+            "before_window": "2026-09-29..2026-10-26"
+          }
+        ]
+      }
     },
     "listingsOrder": 37,
     "fulfillment": {
