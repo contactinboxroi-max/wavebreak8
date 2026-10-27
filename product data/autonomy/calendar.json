@@ -1095,6 +1095,42 @@
       "why": "Owner 'Yes proposal', 2026-10-26 (docs/owner-decisions.md), under goal 3's 1 in 20 rule.",
       "then": "From batch_log.md since 2026-10-27, best-seller rows only: pass rate for rows selling under 4 a month and for faster rows, and cards, published, sold and returned by band. If the slow rows pass under 1 in 30, say so and propose going back to the old order (scout.SLOW_SELL); else propose keeping it, for a yes.",
       "repeat_days": null
+    },
+    {
+      "id": "expedited-5day-test",
+      "due": "2026-10-29",
+      "goal": "feedback-runway",
+      "what": "Test a second Expedited policy with 5 handling days on one Standard listing, so a 12 to 14 day supplier can show a latest date under 20 days instead of 31",
+      "why": "Owner 'Yes all', 2026-10-27, item 1 (docs/owner-decisions.md). 50 of 70 readable listings showed Standard's latest date 31 days out on 2026-10-27 while the three delivered orders took 7, 8 and 13 days. Policies are the owner's (ACCOUNT never): the owner copies 'WB8 Intl Expedited' 426049561022 in Seller Hub, names it 'WB8 Intl Expedited 5d', sets handling to 5 business days, changes nothing else.",
+      "then": "Look for the policy: GET /sell/account/v1/fulfillment_policy?marketplace_id=EBAY_US, name 'WB8 Intl Expedited 5d', handlingTime 5. Not there: remind the owner once, due 2 days on. There: add its id to shipping_policy_apply.py beside EXPEDITED, then move ONE listing: heart-bracelet-braided-red 960011518873 (supplier 14 days, Standard, its 28-day test ends about 2026-11-02 with no sale, so the move is its step 1 fix), or if it sold, another 14-day Standard single at its test end. Pass bar set before the move: Browse latest date at least 18 days out (14 + 2 to buy + 2 spare) AND earlier than Standard's latest, read twice minutes apart. Fail: move it back to 424678066022 the same minute. Pass: tell the owner, and card the other Standard singles one at a time (LISTING ask), each against its own supplier days.",
+      "repeat_days": null
+    },
+    {
+      "id": "meta-claims-wording",
+      "due": "2026-10-28",
+      "goal": "meta-clicks",
+      "what": "Get the owner's yes on the exact wording of the two post claims (delivery record, holiday deadline), then turn them on",
+      "why": "Owner 'Yes all', 2026-10-27, items 5 and 6: shown first because they are a new kind of claim. meta_post.CLAIMS_APPROVED is False until then, so no caption can carry either line.",
+      "then": "On the yes: set CLAIMS_APPROVED = True in meta_post.py, add rule 7i to docs/marketing/meta.md (gift products carry the deadline line while it has a date; after Standard and Expedited deadlines pass, gift slots go to Etsy designs with 'Print it tonight.'), run python meta_post.py --selftest, commit to master. Hanukkah's Standard deadline is 2026-11-01, so the first gift posts must be in that week's batch. No yes by the due day: ask once more, due 1 day on.",
+      "repeat_days": null
+    },
+    {
+      "id": "instagram-bio-links",
+      "due": "2026-10-29",
+      "goal": "meta-clicks",
+      "what": "Has the owner added the Etsy shop and the week's Reel products to the Instagram bio links?",
+      "why": "Owner 'Yes all', 2026-10-27, item 7: the Instagram path to a product was caption, profile, bio link, then a hunt through every item; Etsy posts said 'search Wavebreak8'. Instagram's API cannot edit a bio, so it is the owner's.",
+      "then": "Ask the owner (Claude cannot read the bio). Done: change meta_post.py's Etsy closing line from 'On Etsy: search Wavebreak8.' to 'Etsy link in bio.' and record the links in docs/marketing/meta.md 'Links that work'; each Monday, list the week's Reel products so the owner can swap the 3 product links. Not done: remind once, then drop it.",
+      "repeat_days": null
+    },
+    {
+      "id": "buyer-note-readout",
+      "due": "2026-12-07",
+      "goal": "feedback-runway",
+      "what": "Read the tracking-day notes: feedback rate and any complaint, orders with a note against orders without",
+      "why": "Owner 'Yes all', 2026-10-27, item 3. The case for the note was one buyer (the 2026-10-10 balaclava note, then a positive unasked), which is a hint and not a finding.",
+      "then": "From tickets.jsonl MESSAGE cards since 2026-10-27 and GetFeedback: per order, note sent or not, feedback left or not, any case or return. Tell the owner the counts as they are; with under 10 orders say it decides nothing.",
+      "repeat_days": null
     }
   ]
 }

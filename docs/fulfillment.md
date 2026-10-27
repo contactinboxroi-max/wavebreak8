@@ -210,6 +210,11 @@ new-shopper promo.**
    ship-by risk, stalled parcels, and anything near or past the latest delivery date eBay promised.
    **Commit `product data/order_links.json` to master right after a `link`**, or the daily routine
    cannot see it. The July 2026 order shipped with no tracking; this is the check that stops a repeat.
+   **Since 2026-10-27 (owner "Yes all"):** once tracking is on eBay, `python order_guard.py note
+   <order> --thing <word>` drafts the tracking-day note as a MESSAGE card (each one waits for the
+   owner's yes) and `--send` sends it; the daily check flags a shipped order with no card. Each run
+   also keeps every arrival in `product data/deliveries.json` (no buyer), which the note, the feedback
+   ask and the posts read: commit it to master with the links.
 
 - **RUN `python order_path_audit.py` BEFORE ANYTHING ELSE THAT DEPENDS ON AN ORDER RESOLVING.**
   It synthesizes the order line every LIVE variation would produce, from the variation values

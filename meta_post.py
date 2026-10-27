@@ -20,6 +20,7 @@ versions), and Instagram's own read-back must say the label is on (owner, 2026-1
     python meta_post.py due --commit     # posts at most ONE approved post whose time has come
     python meta_post.py delete <n>       # deletes post n on Facebook; Instagram has no API delete
     python meta_post.py stats [YYYY-MM-DD]  # read-only: clicks and views since that day (default: first post)
+    python meta_post.py claims <key> ...    # read-only: the delivery record and holiday deadline lines today
     python meta_post.py --selftest
 
 EVERY GATE RUNS BEFORE ANY SEND, and a failed gate stops the run with nothing posted:
@@ -155,6 +156,59 @@ def hashtag_problems(post, p):
     return out
 
 
+# Two claims a caption may make (owner "Yes all", 2026-10-27), each worked out at post time and
+# never typed: the store's delivery record, and the last day to order for a holiday. Both stay
+# refused until the owner says yes to the exact wording below (CLAIMS_APPROVED).
+CLAIMS_APPROVED = False
+NEEDED_BY = {"Hanukkah": dt.date(2026, 12, 4), "Christmas": dt.date(2026, 12, 24)}   # first night; Christmas Eve
+DEADLINE_SPARE = 2   # eBay's span moves a day or two with the weekday (docs/delivery.md)
+
+
+def order_by(p, holiday, today=None):
+    """The last day to order so eBay's latest date, read live off this listing, still lands by
+    NEEDED_BY with DEADLINE_SPARE days to spare. None when it cannot be read or has passed."""
+    import clock
+    import shipping_policy_apply as SP
+    today = today or clock.today()[0]
+    r = SP.rendered(p["ebay"]["itemId"]) if p.get("ebay") else None
+    if not isinstance(r, tuple) or not r[2]:
+        return None   # a colour group shows Browse no dates, so it carries no deadline
+    last = NEEDED_BY[holiday] - dt.timedelta(days=(dt.date.fromisoformat(r[2]) - today).days + DEADLINE_SPARE)
+    return last if last >= today else None
+
+
+def deadline_line(p, holiday, today=None):
+    d = order_by(p, holiday, today)
+    return f"Want it by {holiday}? Order by {d:%B} {d.day}." if d else None
+
+
+def record_line(days=None):
+    """The delivery record in words, or None when order_guard says it cannot be quoted honestly."""
+    if days is None:
+        import order_guard
+        days = order_guard.record_days()
+    if not days:
+        return None
+    ds = [str(x) for x in days]
+    return f"Our last {len(ds)} delivered orders arrived {', '.join(ds[:-1])} and {ds[-1]} days after purchase."
+
+
+def claim_problems(post, p):
+    text = post["caption"]
+    said_record = "orders arrived" in text
+    said_deadline = [h for h in NEEDED_BY if h in text and re.search(r"[Oo]rder by", text)]
+    if (said_record or said_deadline) and not CLAIMS_APPROVED:
+        return ["a delivery record or holiday deadline claim, before the owner approved its wording"]
+    out = []
+    if said_record and (record_line() or "\0") not in text:
+        out.append(f"the delivery record says {record_line()!r} now, not what the caption says")
+    for h in said_deadline:
+        line = deadline_line(p, h)
+        if (line or "\0") not in text:
+            out.append(f"the {h} deadline off eBay's live date is {line!r}")
+    return out
+
+
 def price(p):
     """The price on file: the record's, or the one price every colour option shares."""
     opts = (p.get("variants") or {}).get("options") or []
@@ -248,6 +302,7 @@ def gates(post, now, history, need_card=True):
     elif post.get("image") not in photos(p):
         problems.append("the photo is not one of the listing's own photos")
     problems += caption_problems(post, p)
+    problems += claim_problems(post, p)
     problems += hashtag_problems(post, p)
     problems += repeat_problems(post, now, history)
     problems += schedule_problems(now, history, charter.limit("social_post_min_gap_minutes"),
@@ -619,6 +674,13 @@ def selftest():
     want("a wrong price is caught", caption_problems(dict(good, caption="Remotes. $6.99"), p) != [])
     want("an em dash is caught",
          "an en or em dash" in caption_problems(dict(good, caption="One spot \u2014 $7.99"), p))
+    want("the delivery record reads as approved", record_line([7, 8, 13])
+         == "Our last 3 delivered orders arrived 7, 8 and 13 days after purchase.")
+    want("no record line when the record cannot be quoted", record_line([]) is None)
+    if not CLAIMS_APPROVED:
+        want("a deadline claim waits for the owner's wording yes", claim_problems(
+            dict(good, caption="Want it by Christmas? Order by December 6. $7.99"), p) != [])
+    want("a caption with neither claim is untouched", claim_problems(good, p) == [])
     at = dt.datetime(2026, 9, 29, 15, tzinfo=dt.timezone.utc)
     hist = [{"at": "2026-09-29T14:30:00+00:00"}]
     want("30 minutes after the last post is refused", schedule_problems(at, hist, 60, 3) != [])
@@ -718,6 +780,12 @@ def main():
             return cmd_stats(a[1] if len(a) > 1 else None)
         if a[:1] == ["delete"] and len(a) > 1:
             return cmd_delete(a[1])
+        if a[:1] == ["claims"]:   # read-only: the two claim lines as they read today, per product
+            print(record_line() or "delivery record: cannot be quoted today")
+            for key in a[1:]:
+                p = product(key)
+                print(key, "|", " | ".join(deadline_line(p, h) or f"{h}: no date (passed or unreadable)" for h in NEEDED_BY))
+            return 0
     except (Stop, RuntimeError) as e:
         print(f"STOPPED: {e}")
         return 1

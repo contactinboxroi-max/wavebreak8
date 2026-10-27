@@ -112,6 +112,19 @@ def guard(r):
     return out
 
 
+RETURNS_LINE = "Not happy within 30 days? Full refund, and we cover return shipping."
+
+
+def returns_gap(r):
+    """[problem] when a new record's description does not say the store's returns policy in words
+    (owner "Yes all", 2026-10-27: the live policy is 30 days, seller pays return shipping, money
+    back, and 1 of 74 descriptions said so). Live listings are not touched by it."""
+    blobs = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", sep, r["listing"]["descriptionHtml"])).lower()
+             for sep in (" ", "")]   # tags as spaces, then removed, as guard() reads them
+    return ([] if any(RETURNS_LINE.lower() in b for b in blobs)
+            else [f"the description must carry the returns line: {RETURNS_LINE!r}"])
+
+
 def unfilled(x, path=""):
     """Every field still carrying the template's placeholder. Notes (keys starting with _) are
     skipped. A record that can build half-filled is worse than none: it lists a literal
@@ -483,7 +496,7 @@ def do_check(key):
         left = unfilled(r)
         # An ended record is history: the draft rules (blanks, guard, 5 photos) are not its.
         probs = ([] if left or r.get("status") == "ended"
-                 else [f"COPY GUARD: {g}" for g in guard(r)] + shape(r) + aspect_gaps(r))
+                 else [f"COPY GUARD: {g}" for g in guard(r)] + shape(r) + aspect_gaps(r) + returns_gap(r))
         left = [] if r.get("status") == "ended" else left
         print(f"CHECK {key}: a {r.get('status')} record, not on eBay, so nothing to compare. "
               f"{len(left)} blank(s) left" + (": " + ", ".join(left) if left else "") +
@@ -861,7 +874,7 @@ def do_build(key, stage, commit, reupload):
                  + ", ".join(left))
     problems = [f"COPY GUARD: {g}" for g in guard(r)] + shape(r)
     if r["status"] != "live":
-        problems += aspect_gaps(r)
+        problems += aspect_gaps(r) + returns_gap(r)
     if problems:
         sys.exit("Stopped: " + "; ".join(problems))
     if options(r):

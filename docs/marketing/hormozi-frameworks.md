@@ -257,7 +257,8 @@ reading, TikTok, Shopify, Meta's Muse and AI shopping agents had all been looked
 
 **Shown, and not chosen by the owner, so nothing changed:**
 - A note to each buyer the day tracking goes up, giving eBay's delivery window and asking them to
-  message the store if the parcel has not arrived by the last date. His example is a train
+  message the store if the parcel has not arrived by the last date. **Chosen on 2026-10-27** (owner "Yes all",
+  `docs/owner-decisions.md`), with the store's real delivery record in it. His example is a train
   platform: a countdown to the next train makes the same wait feel shorter. Both of the store's
   lifetime negatives are delivery complaints (`docs/account-standing.md`).
 

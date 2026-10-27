@@ -1709,3 +1709,36 @@ inside that. Told with it: a slower seller's product may also sell slower for us
 live listings cannot measure; and 1 in 18 to 20 only meets the bar. Not proposed: a lower floor, a new
 channel before 2026-11-15. **Read 2026-11-09** (calendar `search-direction-readout`); stop rule: back
 to the old order if the slow rows pass under 1 in 30 over the 14 days.
+
+## 2026-10-27: the buyer's path, walked stop by stop the way Hormozi would (owner: "Yes all")
+The owner asked for every place a buyer meets the store, structured for an easier, faster path to
+what they want. Claude read it stop by stop against the value equation (what they want, how sure
+they are, how long they wait, how much effort) and proposed 8 changes; the owner said yes to all.
+Measured that day: 73 listings shown 5,500 times in 28 days (2026-09-28 to 10-26), 433 page views
+(93 from outside eBay), 4 sales; eBay's own listing data read the badge at **77.8%** (score 24, below);
+50 of the 70 listings Browse could read showed Standard's latest date 31 days out (2026-11-27), 20
+Expedited at 16 days; the three delivered orders arrived 8 (2026-09-30 to 10-08), 13 (10-07 to
+10-20) and 7 days (10-17 to 10-24, by the supplier's tracking) after the sale, against latest dates
+of 20, 30 and 16 days; 1 of 74 descriptions named the 30-day returns policy in words.
+1. **A shorter honest date on Standard listings:** the owner copies the Expedited policy with 5
+   handling days in Seller Hub; one listing is tested against a bar set first (calendar
+   `expedited-5day-test`). Unknown until read: what eBay shows, and any cost in search.
+2. **Feedback is asked 1 day after arrival** (eBay's date or the supplier's tracking), not 12 days
+   after shipping: `feedback_prep.py`. The owner still sends each one.
+3. **The tracking-day note**, shown 2026-10-03 and not chosen then, is chosen now: `python
+   order_guard.py note <order> --thing <word>` drafts it as a MESSAGE card, `--send` sends it on the
+   yes, and the daily check flags a shipped order with no card. First one sent 2026-10-27 to the
+   balaclava buyer of 26-15309-89861 (card d4605f05, Ack Success, in eBay's sent folder). Readout
+   2026-12-07 (calendar `buyer-note-readout`).
+4. **Every new listing's description carries "Not happy within 30 days? Full refund, and we cover
+   return shipping."** (`products.py` refuses a new record without it). Live listings are not touched.
+5. and 6. **Two post claims, worked out at post time and never typed:** the delivery record ("Our
+   last 3 delivered orders arrived 7, 8 and 13 days after purchase.", from `product data/deliveries.json`,
+   refused when any of the last 3 or any open order is late) and a holiday deadline from each
+   listing's live eBay date with 2 spare days. Both refused by `meta_post.py` until the owner says yes
+   to the exact wording (calendar `meta-claims-wording`).
+7. **Instagram bio links:** the owner adds the Etsy shop and the week's Reel products (calendar
+   `instagram-bio-links`).
+8. **The 77.8% read is recorded** in `docs/account-standing.md`.
+Not proposed: rewarded reviews, invented urgency, a promise sooner than eBay's date, or a landing
+page (new channels wait for 2026-11-15).

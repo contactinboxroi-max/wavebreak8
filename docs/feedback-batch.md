@@ -418,7 +418,9 @@ from 180 reads to 0.
    3 of the 4 photos it flagged (the drill gauge, the o-ring box and the tool roll are product
    shots whose straight edges fooled it). **Copy order** (owner "Yes 1 to 4", 2026-10-12): the description follows
    `_descriptionNote` in `_templates/product.json` (what the buyer gets first, then how it works, in the pack,
-   before you buy, and the store line once checked), and the value card's big headline says what the buyer gets
+   before you buy, the returns line word for word (owner "Yes all", 2026-10-27: "Not happy within 30 days? Full
+   refund, and we cover return shipping."; `products.py check` and `build` refuse a new record without it), and the
+   store line once checked), and the value card's big headline says what the buyer gets
    while the product name goes in its small line. **Every item specific eBay recommends for the category** (owner,
    2026-10-02; the build lists the ones missing): set it when the supplier record or live comps
    prove the value, else name it in `listing.aspectsSkipped` with why. Never invent one. The commit writes

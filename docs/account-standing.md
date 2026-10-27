@@ -109,3 +109,13 @@ lever left on the badge is new positives from new sales.
 -> Dates, the per-feedback record and the seller-standing measurement: **`docs/account-standing.md`**.
 
 -> The bundle thesis failing its first direct test, and the six paired lane comparisons: **`docs/lanes.md`**.
+
+## THE BADGE READS 77.8% ON THE LISTINGS, READ 2026-10-27.
+eBay's Browse item read (`seller.feedbackPercentage`, the figure buyers see beside each listing) returns
+**77.8%, feedback score 24**, the same on all four listings read (960018509670, 960007583822, 158343614922,
+960109459034). The last BADGE read above was 81.8% on 2026-09-19. 77.8% is what 7 positives and 2
+negatives give, so eBay is likely counting 9 ratings where the plain 12-month count above finds 13; why
+the two differ is not known. If it is 9: one new positive makes 80.0%, one new negative 70.0%, and
+climbing back from 70.0% to 77.8% takes 4 positives. It is falling sooner than the 2026-09-16 dates
+predicted. Re-read it the same way (Browse `get_item_by_legacy_id`, any live listing) rather than
+quoting this number later.

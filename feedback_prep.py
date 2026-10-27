@@ -23,16 +23,17 @@ Do not go looking for it again.
     python feedback_prep.py sent <order id> # record a request the owner sent, so it is never asked twice
 
 Candidate rule (per order line):
-  * order has a ShippedTime (it left the door), AND
-  * shipped between --ship-min and --ship-max days ago (transit + 5-7d of use,
-    minus ancient orders not worth nagging), AND
+  * order has a ShippedTime (it left the door), no more than --ship-max days ago, AND
+  * it ARRIVED at least ARRIVED_MIN day ago, by eBay's delivery date or the supplier's tracking
+    (order_guard.py keeps both in product data/deliveries.json), so the ask lands while the buyer
+    is happiest (owner "Yes all", 2026-10-27). Only when no arrival is known does the old proxy
+    apply: shipped at least --ship-min days ago, AND
   * the buyer has NOT already left feedback on that item (cross-checked against
     GetFeedback: a FeedbackDetail whose CommentingUser == the buyer and ItemID
     matches = already reviewed -> skip).
 
-DELIVERY CAVEAT: eBay Trading gives ShippedTime, not a guaranteed delivery date.
-"days since ship" is a proxy. China-ship transit is long, hence the default
---ship-min of 12. Owner eyeballs the tracking before requesting if unsure.
+DELIVERY CAVEAT: an order with no recorded arrival falls back to "days since ship", a proxy;
+China-ship transit is long, hence the --ship-min of 12. Each row says which one it used.
 """
 import json
 import re
@@ -46,6 +47,7 @@ import active_listings as A
 DEFAULT_LOOKBACK = 30   # days of orders to scan: GetOrders answers Failure past 30 (2026-10-12)
 DEFAULT_SHIP_MIN = 12   # min days since ship to assume delivered + used
 DEFAULT_SHIP_MAX = 60   # don't nag orders older than this
+ARRIVED_MIN = 1         # days after arrival before asking (owner: "1 to 2 days after it arrives")
 SENT = Path(__file__).with_name("product data") / "feedback_requests.json"   # order id -> date the owner asked
 
 REQUEST_MESSAGE = (
@@ -70,7 +72,8 @@ def parse_dt(s):
         return None
     s = s.strip().replace("Z", "+00:00")
     try:
-        return datetime.fromisoformat(s)
+        d = datetime.fromisoformat(s)
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)   # a bare day from deliveries.json
     except ValueError:
         # eBay sometimes has milliseconds without offset handling above
         try:
@@ -97,10 +100,12 @@ def parse_order(o):
     ship_name = tagval("Name", g1(r"<ShippingAddress>(.*?)</ShippingAddress>", o))
     lines = []
     ship_times = []
+    arrived = ""
     for tr in re.findall(r"<Transaction>(.*?)</Transaction>", o, re.S):
         st = tagval("ShippedTime", tr)
         if st:
             ship_times.append(st)
+        arrived = tagval("ActualDeliveryTime", tr) or arrived
         lines.append({
             "itemId": tagval("ItemID", tr),
             "title": tagval("Title", tr),
@@ -114,6 +119,7 @@ def parse_order(o):
         "shipName": ship_name,
         "createdTime": tagval("CreatedTime", o),
         "shippedTime": latest_ship,
+        "arrivedTime": arrived,
         "lines": lines,
     }
 
@@ -163,13 +169,19 @@ def main():
     sent = json.loads(SENT.read_text(encoding="utf-8")) if SENT.exists() else {}
     orders = [parse_order(o) for o in get_orders(token, lookback)]
     reviewed = get_reviewed_pairs(token)
+    import order_guard
+    arrivals = order_guard.load_deliveries()
 
     candidates = []
     for o in orders:
         if not o["shippedTime"]:
             continue
         d = days_ago(parse_dt(o["shippedTime"]), now)
-        if d is None or d < ship_min or d > ship_max:
+        if d is None or d > ship_max:
+            continue
+        arrived = parse_dt(o["arrivedTime"]) or parse_dt((arrivals.get(o["orderId"]) or {}).get("arrived"))
+        a = days_ago(arrived, now)
+        if (a < ARRIVED_MIN) if a is not None else (d < ship_min):
             continue
         if o["orderId"] in sent:   # asked once already; never ask a buyer twice
             continue
@@ -178,13 +190,13 @@ def main():
                       if (o["buyer"].lower(), ln["itemId"]) not in reviewed]
         if not unreviewed:
             continue
-        candidates.append({"order": o, "daysSinceShip": d, "unreviewed": unreviewed})
+        candidates.append({"order": o, "daysSinceShip": d, "daysSinceArrival": a, "unreviewed": unreviewed})
 
     candidates.sort(key=lambda c: c["daysSinceShip"], reverse=True)
 
     print(f"ENV {L.env_name()}   feedback-request candidates")
-    print(f"window: shipped {ship_min}-{ship_max} days ago, buyer has not left feedback yet")
-    print(f"(ShippedTime is a delivery proxy - eyeball tracking if unsure)\n")
+    print(f"window: arrived {ARRIVED_MIN}+ days ago (or, with no arrival on record, shipped {ship_min}+ days ago),"
+          f" shipped at most {ship_max} days ago, buyer has not left feedback yet\n")
 
     if not candidates:
         print("No ripe candidates. Either nothing shipped in the window, or every "
@@ -196,7 +208,9 @@ def main():
         o = c["order"]
         print("=" * 60)
         print(f"BUYER {o['buyer']}   ({o['shipName']})")
-        print(f"  order {o['orderId']}   shipped {c['daysSinceShip']}d ago")
+        print(f"  order {o['orderId']}   shipped {c['daysSinceShip']}d ago, "
+              + (f"arrived {c['daysSinceArrival']}d ago" if c["daysSinceArrival"] is not None
+                 else "arrival unknown: check the tracking before asking"))
         for ln in c["unreviewed"]:
             print(f"  item {ln['itemId']}  {ln['title'][:52]}")
     print("=" * 60)

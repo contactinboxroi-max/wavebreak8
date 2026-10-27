@@ -16,7 +16,19 @@ this is the check that protects the feedback badge.
     python order_guard.py upload <eBay order>            # DRY RUN: the tracking it would add
     python order_guard.py upload <eBay order> --commit   # adds it on eBay when the charter allows (FULFILMENT).
         add  --tracking NUMBER --carrier NAME  when the AliExpress read fails or is wrong
+    python order_guard.py note <eBay order> --thing balaclava          # drafts the tracking-day note, as a MESSAGE card
+    python order_guard.py note <eBay order> --thing balaclava --send   # sends it once the owner's yes is on that card
     python order_guard.py --selftest
+
+THE TRACKING-DAY NOTE (owner "Yes all", 2026-10-27). Once tracking is on eBay, the buyer gets one
+short note: eBay's latest date, the store's real delivery record when it can be said honestly
+(`record_days`), and "message us here first". Each note waits for the owner's yes (charter dial
+MESSAGE), and the daily check flags a shipped order that has no note card yet.
+
+THE DELIVERY RECORD. Every run keeps each arrival, and each order past eBay's latest date with no
+arrival, in product data/deliveries.json (sale, arrival, latest date; no buyer), because GetOrders
+forgets an order after its window. The note and the posts quote it; a late order in the last few
+stops them quoting it at all, so nothing is cherry-picked.
 
 THE LINK. After the owner pays on AliExpress, `link` records which AliExpress order(s) fill
 which eBay order in product data/order_links.json (a kit can span several AliExpress orders,
@@ -40,10 +52,11 @@ routine's record), again on 08-15312-74280 on 2026-10-18 (Ack Success, re-read s
 check before it reached eBay, so the first real upload is the first test. Dry-run it first.
 (3) Whether eBay recognises the carrier name AliExpress gives, which "validated" depends on.
 """
+import hashlib
 import json
 import re
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -53,7 +66,12 @@ import order_prep as OP
 
 HERE = Path(__file__).resolve().parent
 LINKS = HERE / "product data" / "order_links.json"
+DELIVERIES = HERE / "product data" / "deliveries.json"
 RAW = HERE / "product data" / "ae_api"
+NOTE_DAYS = 3       # a shipped order this new with no note card is flagged
+RECORD_N = 3        # how many recent orders the delivery record quotes
+NOTE_SUBJECT = "Your order has shipped"
+WORDS = "zero one two three four five six seven eight nine".split()
 WINDOW_DAYS = 60    # covers the 13-33 day promise plus about 25 days of lateness
 AT_RISK_DAYS = 5    # warn this long before the latest promised delivery date
 STALL_DAYS = 10     # no new tracking scan for this long = stalled
@@ -101,6 +119,7 @@ def ebay_orders(days=WINDOW_DAYS):
         "handleBy": when(OP.tagval("HandleByTime", o)),
         "latest": when(OP.tagval("EstimatedDeliveryTimeMax", o)),
         "delivered": when(OP.tagval("ActualDeliveryTime", o)),
+        "items": list(dict.fromkeys(re.findall(r"<ItemID>(\d+)</ItemID>", o))),
         "tracking": sorted(set(re.findall(
             r"<ShipmentTrackingNumber>(.*?)</ShipmentTrackingNumber>", o))),
     } for o in re.findall(r"<Order>(.*?)</Order>", xml, re.S)]
@@ -242,6 +261,96 @@ def load_links():
     return json.loads(LINKS.read_text()) if LINKS.exists() else {}
 
 
+def load_deliveries():
+    return json.loads(DELIVERIES.read_text()) if DELIVERIES.exists() else {}
+
+
+def record_arrivals(rows, now):
+    """Keep each arrival, and each order past eBay's latest date with none, after GetOrders
+    forgets it. Writes only when something changed; commit the file to master like the links."""
+    rec = load_deliveries()
+    before = json.dumps(rec, sort_keys=True)
+    for o, parcels, state, _, _ in rows:
+        arrived = o["delivered"] or max(
+            (p["at"] for p in parcels if p.get("delivered") and p.get("at")), default=None)
+        if state == "DELIVERED" and arrived:
+            rec[o["id"]] = {"sold": day(o["created"]), "arrived": day(arrived),
+                            "latest": day(o["latest"]), "by": "eBay" if o["delivered"] else "supplier"}
+        elif o["latest"] and now > o["latest"]:
+            rec[o["id"]] = {"sold": day(o["created"]), "arrived": None, "latest": day(o["latest"])}
+    if json.dumps(rec, sort_keys=True) != before:
+        DELIVERIES.write_text(json.dumps(rec, indent=1, sort_keys=True) + "\n")
+    return rec
+
+
+def record_days(rec=None, exclude=(), n=RECORD_N):
+    """Days from sale to arrival for the last n recorded orders, or None when the record cannot be
+    quoted honestly: fewer than 2 of them, any of them late, or any recorded order still late."""
+    rec = {k: v for k, v in (load_deliveries() if rec is None else rec).items() if k not in exclude}
+    if any(not v.get("arrived") for v in rec.values()):
+        return None
+    last = sorted(rec.values(), key=lambda v: v["sold"])[-n:]
+    if len(last) < 2 or any(v["arrived"] > v["latest"] for v in last):
+        return None
+    return sorted((date.fromisoformat(v["arrived"]) - date.fromisoformat(v["sold"])).days for v in last)
+
+
+def note_text(o, thing="order", rec=None):
+    """The tracking-day note, word for word as the owner approved it on 2026-10-27."""
+    latest = o["latest"]
+    text = (f"Hi, your {thing} is on its way, and the tracking is on your eBay order. "
+            f"eBay shows it arriving by {latest:%B} {latest.day}.")
+    days = record_days(rec, exclude={o["id"]})
+    if days and days[-1] < (latest - o["created"]).days:
+        span = f"{days[0]} to {days[-1]} days" if days[0] != days[-1] else f"{days[0]} days"
+        text += f" Our last {WORDS[len(days)]} orders arrived {span} after purchase, so it may come sooner."
+    return text + " If anything is wrong when it arrives, message us here first and we'll make it right."
+
+
+def note(order_id, thing, send):
+    o = next((x for x in ebay_orders() if x["id"] == order_id), None)
+    if not o:
+        sys.exit(f"No eBay order {order_id} in the last {WINDOW_DAYS} days.")
+    if not o["tracking"] or o["delivered"] or not o["latest"] or not o["items"]:
+        sys.exit(f"eBay {order_id} needs tracking on eBay, no arrival yet, a latest date and an item. Nothing drafted.")
+    body = note_text(o, thing)
+    fields = {"to": o["buyer"], "item": o["items"][0], "body": hashlib.sha256(body.encode()).hexdigest()[:12]}
+    print(f"To {o['buyer']}, eBay {order_id}, item {o['items'][0]}, subject \"{NOTE_SUBJECT}\":\n  {body}")
+    import tickets
+    if not send:
+        try:
+            c = tickets.propose("MESSAGE", order_id, fields, f"Message buyer {o['buyer']} on eBay {order_id}: {body}")
+            print(f"Card {c['id']} waits for the owner's yes: python tickets.py approve {c['id']} --quote \"...\"")
+        except tickets.TicketError as e:
+            print(e)
+        return 0
+    ok, why, card = tickets.allowed("MESSAGE", order_id, **fields)
+    if not ok:
+        sys.exit(f"Not sent: {why}")
+    xml = A.trading("AddMemberMessageAAQToPartner", L.mint_access_token(),
+                    f"<ItemID>{o['items'][0]}</ItemID><MemberMessage><Subject>{escape(NOTE_SUBJECT)}</Subject>"
+                    f"<Body>{escape(body)}</Body><QuestionType>Shipping</QuestionType>"
+                    f"<RecipientID>{escape(o['buyer'])}</RecipientID></MemberMessage>")
+    ack = OP.tagval("Ack", xml)
+    print(f"AddMemberMessageAAQToPartner Ack: {ack or 'none'}")
+    for m in re.findall(r"<LongMessage>(.*?)</LongMessage>", xml, re.S):
+        print(f"  eBay says: {m}")
+    if ack not in ("Success", "Warning"):
+        return 1
+    tickets.redeem(card["id"])
+    return 0
+
+
+def noted():
+    """eBay orders that already have a MESSAGE card, in any state. Empty when the ledger cannot be
+    read, so the flag says too much rather than too little."""
+    try:
+        import tickets
+        return {c["key"] for c in tickets.cards() if c["kind"] == "MESSAGE"}
+    except Exception:
+        return set()
+
+
 def check(auto=False):
     now = datetime.now(timezone.utc)
     try:
@@ -250,7 +359,7 @@ def check(auto=False):
         print(f"COULD NOT READ eBay ORDERS: {type(e).__name__}: {e}")
         print("Nothing is proven about deliveries. Do NOT read this as 'all fine'.")
         return 1
-    links, tok, rows = load_links(), None, []
+    links, tok, rows, carded = load_links(), None, [], noted()
     for o in orders:
         if o["status"] in ("Cancelled", "Inactive"):
             continue
@@ -266,7 +375,14 @@ def check(auto=False):
                 parcels = [{"error": f"AliExpress read failed: {e}"}]
         verdict = classify(o, parcels, now)
         if verdict:
-            rows.append((o, parcels, *verdict))
+            state, needs, text = verdict
+            if (state == "IN TRANSIT" and o["shipped"] and now - o["shipped"] <= timedelta(days=NOTE_DAYS)
+                    and o["id"] not in carded):
+                needs = True
+                text += (f"\n      No tracking-day note card yet (owner 2026-10-27): "
+                         f"python order_guard.py note {o['id']} --thing <word for the item>")
+            rows.append((o, parcels, state, needs, text))
+    record_arrivals(rows, now)
 
     if not rows:
         print(f"No bought orders to watch in the last {WINDOW_DAYS} days.")
@@ -403,6 +519,24 @@ def selftest():
     assert DELIVERED.search("Delivered") and not DELIVERED.search("Undelivered")
     assert NOT_DELIVERED.search("Delivery attempted")
     assert when("1790271122557") and when("2026-07-04T09:15:20.000Z") and when("") is None
+
+    # The delivery record and the note, against the three real arrivals of 2026-10.
+    rec = {"a": {"sold": "2026-09-30", "arrived": "2026-10-08", "latest": "2026-10-20"},
+           "b": {"sold": "2026-10-07", "arrived": "2026-10-20", "latest": "2026-11-06"},
+           "c": {"sold": "2026-10-17", "arrived": "2026-10-24", "latest": "2026-11-02"}}
+    assert record_days(rec) == [7, 8, 13]
+    assert record_days({"a": rec["a"]}) is None   # one arrival is not a record
+    assert record_days({**rec, "d": {"sold": "2026-10-01", "arrived": None, "latest": "2026-10-20"}}) is None
+    assert record_days({**rec, "c": {**rec["c"], "arrived": "2026-11-03"}}) is None   # a late one stops it
+    buyer = {"id": "z", "created": datetime(2026, 10, 25, tzinfo=timezone.utc),
+             "latest": datetime(2026, 11, 24, 8, tzinfo=timezone.utc)}
+    assert note_text(buyer, "balaclava", rec) == (
+        "Hi, your balaclava is on its way, and the tracking is on your eBay order. eBay shows it "
+        "arriving by November 24. Our last three orders arrived 7 to 13 days after purchase, so it "
+        "may come sooner. If anything is wrong when it arrives, message us here first and we'll make it right.")
+    assert "Our last" not in note_text(buyer, "order", {"a": rec["a"]})
+    assert "Our last" not in note_text({**buyer, "latest": datetime(2026, 11, 5, tzinfo=timezone.utc)}, "order", rec)
+    assert "—" not in note_text(buyer, "order", rec) and "–" not in note_text(buyer, "order", rec)
     # THE SHAPE OF A REAL REPLY, recorded 2026-10-01 off AliExpress order 1122992483096963
     # (the manicure set for eBay 10-15236-15568). A parcel record exists from the moment the
     # order is paid and `mail_no` stays empty until the seller hands it to a carrier.
@@ -452,13 +586,15 @@ def selftest():
 def main():
     argv = sys.argv[1:]
     flag = lambda name: argv[argv.index(name) + 1] if name in argv[:-1] else None
-    words = [a for a in argv if not a.startswith("--") and a not in (flag("--tracking"), flag("--carrier"))]
+    words = [a for a in argv if not a.startswith("--") and a not in (flag("--tracking"), flag("--carrier"), flag("--thing"))]
     if "--selftest" in argv:
         return selftest()
     if words[:1] == ["link"] and len(words) >= 3:
         return link(words[1], words[2:])
     if words[:1] == ["upload"] and len(words) == 2:
         return upload(words[1], "--commit" in argv, flag("--tracking"), flag("--carrier"))
+    if words[:1] == ["note"] and len(words) == 2:
+        return note(words[1], flag("--thing") or "order", "--send" in argv)
     if words:
         sys.exit(__doc__.split("THE LINK")[0])
     return check("--auto" in argv)
