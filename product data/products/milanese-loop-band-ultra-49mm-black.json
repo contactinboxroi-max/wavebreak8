@@ -1,12 +1,12 @@
 {
   "_note": "Started 2026-10-28 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "milanese-loop-band-ultra-49mm-black",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "MESH-LOOP-BAND-ULTRA-49-BLACK",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
-    "offerId": null,
+    "itemId": "960125991774",
+    "offerId": "329496879011",
     "categoryId": "98624",
     "_categoryNote": "98624 Jewelry & Watches > Watches, Parts & Accessories > Watch Accessories > Wristwatch Bands: the category of the comp 398295137863 itself (Trading GetItem, 2026-10-28), a variation listing of Milanese loop bands for Apple Watch, 5 sold in 72 days at $41.70.",
     "quantity": 2,
@@ -56,32 +56,32 @@
       {
         "file": "kit images/band_black_hero.png",
         "slug": "hero",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/PJ4AAeSwaK9q4cnf/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/band_black_value.png",
         "slug": "value",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/k1EAAeSwSBZq4cnh/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/band_black_flat.png",
         "slug": "flat",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/NAoAAeSwmZ5q4cni/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/band_black_clasp.png",
         "slug": "clasp",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/h6kAAeSwUhFq4cnj/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/band_black_detail.png",
         "slug": "detail",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ii4AAeSw8bFq4cnk/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/band_black_fit.png",
         "slug": "fit",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/n4wAAeSwI8Jq4cnl/$_1.PNG?set_id=8800005007"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -152,5 +152,54 @@
     "research": "product data/batch_log.md (2026-10-28, ebay-398295137863), product data/scout_eye.jsonl",
     "summary": "Black mesh loop band for Apple Watch Ultra 49mm, card 4f9e576b (owner 'Yes 1 to 4', 2026-10-28, after 'allow Apple Watch band'). Photo-matched to comp 398295137863 (5 sold in 72 days at $41.70), category 98624, 12% ad, supplier max 13 days."
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "milanese-loop-band-ultra-49mm-black",
+      "itemId": "960125991774",
+      "title": "Milanese Loop Mesh Band Strap for Apple Watch Ultra 49mm Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "41.20",
+          "landed": 15.9,
+          "costBeforeTax": 14.01,
+          "skus": [
+            "MESH-LOOP-BAND-ULTRA-49-BLACK"
+          ],
+          "offers": [
+            "329496879011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-28 (offer 329496879011). Built by products.py from product data/products/milanese-loop-band-ultra-49mm-black.json, which holds the copy, the honesty bans and the evidence (Black mesh loop band for Apple Watch Ultra 49mm, card 4f9e576b (owner 'Yes 1 to 4', 2026-10-28, after 'allow Apple Watch band'). Photo-matched to comp 398295137863 (5 sold in 72 days at $41.70), category 98624, 12% ad, supplier max 13 days.)."
+    },
+    "listingsOrder": 77,
+    "fulfillment": {
+      "itemId": "960125991774",
+      "title": "Milanese Loop Mesh Band Strap for Apple Watch Ultra 49mm Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $41.20, SKU MESH-LOOP-BAND-ULTRA-49-BLACK (offer 329496879011)",
+          "sku": "MESH-LOOP-BAND-ULTRA-49-BLACK",
+          "components": [
+            {
+              "name": "black mesh loop band, Ultra 49mm",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807824745210.html",
+              "isChoice": true,
+              "variantPick": "Black, Ultra 3 2 1 49mm (sku 12000043244382562)",
+              "cost": 12.02,
+              "note": "Item 3256807824745210, sku 12000043244382562, $12.02, stock 1983, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 7 to 13 days, read 2026-10-28. Jansin Watchband Store: 1 sale, 1 review at 5.0. Spec: Band Material Type Stainless Steel, Item Type Watchbands, Choice yes."
+            }
+          ],
+          "cartRule": "One cart, one item. $12.02 is over the $10 US free-ship threshold only if the supplier's Choice free shipping applies; the read shows freight $1.99 (CAINIAO_FULFILLMENT_STD), so cost is $14.01. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-28 (offer 329496879011). Built by products.py from product data/products/milanese-loop-band-ultra-49mm-black.json, which holds the copy, the honesty bans and the evidence (Black mesh loop band for Apple Watch Ultra 49mm, card 4f9e576b (owner 'Yes 1 to 4', 2026-10-28, after 'allow Apple Watch band'). Photo-matched to comp 398295137863 (5 sold in 72 days at $41.70), category 98624, 12% ad, supplier max 13 days.)."
+    },
+    "fulfillmentOrder": 78
+  }
 }

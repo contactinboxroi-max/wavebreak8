@@ -46,40 +46,15 @@ TRADING_HOST = {
 
 
 def upload_local(path, name, token):
-    """Raw multipart UploadSiteHostedPictures for a LOCAL file -> EPS FullURL."""
-    boundary = "----ebaymime" + uuid.uuid4().hex
-    xml = ('<?xml version="1.0" encoding="utf-8"?>'
-           '<UploadSiteHostedPicturesRequest xmlns="urn:ebay:apis:eBLBaseComponents">'
-           '<ErrorLanguage>en_US</ErrorLanguage><WarningLevel>High</WarningLevel>'
-           f'<PictureName>{name}</PictureName>'
-           '<PictureSet>Supersize</PictureSet>'
-           '</UploadSiteHostedPicturesRequest>')
-    data = path.read_bytes()
-    body = b"".join([
-        f"--{boundary}\r\n".encode(),
-        b'Content-Disposition: form-data; name="XML Payload"\r\n',
-        b"Content-Type: text/xml; charset=utf-8\r\n\r\n",
-        xml.encode("utf-8"), b"\r\n",
-        f"--{boundary}\r\n".encode(),
-        f'Content-Disposition: form-data; name="image"; filename="{path.name}"\r\n'.encode(),
-        b"Content-Type: application/octet-stream\r\n\r\n",
-        data, b"\r\n",
-        f"--{boundary}--\r\n".encode(),
-    ])
-    headers = {
-        "X-EBAY-API-CALL-NAME": "UploadSiteHostedPictures",
-        "X-EBAY-API-SITEID": "0",
-        "X-EBAY-API-COMPATIBILITY-LEVEL": "1155",
-        "X-EBAY-API-IAF-TOKEN": token,
-        "Content-Type": f"multipart/form-data; boundary={boundary}",
-    }
-    r = requests.post(TRADING_HOST[L.env_name()], headers=headers, data=body, timeout=90)
-    xmlr = r.text
-    ack = A.tag(xmlr, "Ack")
-    full = A.tag(xmlr, "FullURL")
-    if ack not in ("Success", "Warning") or not full:
-        errs = "; ".join(re.findall(r"<LongMessage>(.*?)</LongMessage>", xmlr, re.S)) or xmlr[:400]
-        raise RuntimeError(f"{name}: EPS upload failed ({ack}): {errs}")
+    """A LOCAL file -> eBay picture URL, through the Media API's createImageFromFile. The Trading
+    call this replaced (UploadSiteHostedPictures) answered 410 Gone from 2026-10-28."""
+    host = {"sandbox": "https://apim.sandbox.ebay.com", "production": "https://apim.ebay.com"}[L.env_name()]
+    r = requests.post(f"{host}/commerce/media/v1_beta/image/create_image_from_file",
+                      headers={"Authorization": f"Bearer {token}"},
+                      files={"image": (path.name, path.read_bytes())}, timeout=120)
+    full = r.json().get("imageUrl") if r.content and r.status_code in (200, 201) else None
+    if not full:
+        raise RuntimeError(f"{name}: picture upload failed ({r.status_code}): {r.text[:400]}")
     return full
 
 

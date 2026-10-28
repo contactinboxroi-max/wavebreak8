@@ -1,12 +1,12 @@
 {
   "_note": "Started 2026-10-28 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "leather-cord-cross-necklace-brown",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "LEATHER-CORD-CROSS-NECKLACE-BROWN",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
-    "offerId": null,
+    "itemId": "960125985599",
+    "offerId": "329491688011",
     "categoryId": "137839",
     "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
     "quantity": 2,
@@ -73,27 +73,27 @@
       {
         "file": "kit images/leather-cord-cross-necklace-brown_hero.png",
         "slug": "leather-cord-cross-necklace-brown-hero",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/D~cAAeSwJXJq4cj7/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/leather-cord-cross-necklace-brown_value.png",
         "slug": "leather-cord-cross-necklace-brown-value",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/gsAAAeSwPhxq4cj9/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/leather-cord-cross-necklace-brown_hand.png",
         "slug": "leather-cord-cross-necklace-brown-hand",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/TFcAAeSwmKxq4cj-/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/leather-cord-cross-necklace-brown_close.png",
         "slug": "leather-cord-cross-necklace-brown-close",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/a7MAAeSwBoNq4ckA/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/leather-cord-cross-necklace-brown_detail.png",
         "slug": "leather-cord-cross-necklace-brown-detail",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/fIkAAeSwK~xq4ckC/$_1.PNG?set_id=8800005007"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -152,5 +152,54 @@
     "research": "product data/batch_log.md (2026-10-28, ebay-110710026821)",
     "summary": "Single product from the daily feedback batch, card 1265c912 (owner 'Yes 1 to 4', 2026-10-28), a look-alike of eBay 110710026821 (men's cross pendant on a brown cord, 13.29 there). Category 137839 Necklaces and Pendants, 24 of 33 live comps and the comp itself. Found by scout.py on 2026-10-28."
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "leather-cord-cross-necklace-brown",
+      "itemId": "960125985599",
+      "title": "Men's Retro Cross Pendant Necklace Adjustable Brown Cord Surfer Choker",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "12.97",
+          "landed": 5.61,
+          "costBeforeTax": 4.94,
+          "skus": [
+            "LEATHER-CORD-CROSS-NECKLACE-BROWN"
+          ],
+          "offers": [
+            "329491688011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-28 (offer 329491688011). Built by products.py from product data/products/leather-cord-cross-necklace-brown.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 1265c912 (owner 'Yes 1 to 4', 2026-10-28), a look-alike of eBay 110710026821 (men's cross pendant on a brown cord, 13.29 there). Category 137839 Necklaces and Pendants, 24 of 33 live comps and the comp itself. Found by scout.py on 2026-10-28.)."
+    },
+    "listingsOrder": 75,
+    "fulfillment": {
+      "itemId": "960125985599",
+      "title": "Men's Retro Cross Pendant Necklace Adjustable Brown Cord Surfer Choker",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $12.97, SKU LEATHER-CORD-CROSS-NECKLACE-BROWN (offer 329491688011)",
+          "sku": "LEATHER-CORD-CROSS-NECKLACE-BROWN",
+          "components": [
+            {
+              "name": "Cross pendant necklace, brown cord",
+              "supplierUrl": "https://www.aliexpress.us/item/3256813002850454.html",
+              "isChoice": true,
+              "variantPick": "Brown",
+              "cost": 2.95,
+              "note": "FTCY Jewelry Official Store (store rating 4.8 shipping 4.9 on 2026-10-28 read), 2 sales and 0 reviews. Option Brown, sku 12000060537638595, $2.95, stock 197, freight $1.99 from CN 8 to 13 days, read 2026-10-28. Photo check by Claude: a look-alike of eBay 110710026821 (solid cross, not a cut-out dog tag)."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. Item $2.95 plus freight $1.99 = $4.94 before tax; the freight read charged shipping, so the cost carries it. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-28 (offer 329491688011). Built by products.py from product data/products/leather-cord-cross-necklace-brown.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 1265c912 (owner 'Yes 1 to 4', 2026-10-28), a look-alike of eBay 110710026821 (men's cross pendant on a brown cord, 13.29 there). Category 137839 Necklaces and Pendants, 24 of 33 live comps and the comp itself. Found by scout.py on 2026-10-28.)."
+    },
+    "fulfillmentOrder": 76
+  }
 }

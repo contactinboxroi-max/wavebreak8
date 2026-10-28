@@ -1,12 +1,12 @@
 {
   "_note": "Started 2026-10-28 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "gold-oval-dainty-watch-roman",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "GOLD-OVAL-DAINTY-WATCH-ROMAN",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
-    "offerId": null,
+    "itemId": "960125990065",
+    "offerId": "329495299011",
     "categoryId": "31387",
     "_categoryNote": "31387 Jewelry & Watches > Watches, Parts & Accessories > Watches > Wristwatches: the same category the live sibling vintage-oval-watch-gold uses (comp 296876883329, Trading GetItem 2026-10-19); this card's comp is 318785210665, a gold oval women's wrist watch, not read for its own category.",
     "quantity": 2,
@@ -93,27 +93,27 @@
       {
         "file": "kit images/gold_oval_dainty_watch_roman_hero.png",
         "slug": "gold-oval-dainty-watch-roman-hero",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/hqcAAeSwK~xq4cmV/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/gold_oval_dainty_watch_roman_value.png",
         "slug": "gold-oval-dainty-watch-roman-value",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/maYAAeSwI8Jq4cmW/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/gold_oval_dainty_watch_roman_size.png",
         "slug": "gold-oval-dainty-watch-roman-size",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ca0AAeSwZ~tq4cmX/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/gold_oval_dainty_watch_roman_flat.png",
         "slug": "gold-oval-dainty-watch-roman-flat",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/rUEAAeSwcfZq4cmZ/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/gold_oval_dainty_watch_roman_band.png",
         "slug": "gold-oval-dainty-watch-roman-band",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/hxIAAeSwK~xq4cma/$_1.PNG?set_id=8800005007"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -185,5 +185,54 @@
     "research": "product data/batch_log.md (2026-10-28, ebay-318785210665), product data/scout/2026-10-28_085506.json",
     "summary": "Single product from the daily feedback batch, card 871bbb6a (owner 'Yes 1 to 4', 2026-10-28), at a 12% ad. A women's gold tone oval quartz watch, look-alike to eBay 318785210665 (5 sold in 62 days at $24.99); the supplier option is the gold dial."
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "gold-oval-dainty-watch-roman",
+      "itemId": "960125990065",
+      "title": "Gold Oval Dainty Women's Wrist Watch Roman Numeral Quartz Vintage Style Gift",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "24.49",
+          "landed": 9.13,
+          "costBeforeTax": 8.04,
+          "skus": [
+            "GOLD-OVAL-DAINTY-WATCH-ROMAN"
+          ],
+          "offers": [
+            "329495299011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-28 (offer 329495299011). Built by products.py from product data/products/gold-oval-dainty-watch-roman.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 871bbb6a (owner 'Yes 1 to 4', 2026-10-28), at a 12% ad. A women's gold tone oval quartz watch, look-alike to eBay 318785210665 (5 sold in 62 days at $24.99); the supplier option is the gold dial.)."
+    },
+    "listingsOrder": 76,
+    "fulfillment": {
+      "itemId": "960125990065",
+      "title": "Gold Oval Dainty Women's Wrist Watch Roman Numeral Quartz Vintage Style Gift",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $24.49, SKU GOLD-OVAL-DAINTY-WATCH-ROMAN (offer 329495299011)",
+          "sku": "GOLD-OVAL-DAINTY-WATCH-ROMAN",
+          "components": [
+            {
+              "name": "gold oval women's quartz watch, gold dial",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812766933206.html",
+              "isChoice": true,
+              "variantPick": "Gold",
+              "cost": 6.05,
+              "note": "YO Bloom Store, product has 0 reviews and 0 sold on AliExpress (read 2026-10-28), sku 12000059830615404 option Gold $6.05, stock 499, freight $1.99 from CN 8 to 13 days on the card (policy 430167209022). Spec: Brand Name NONE, quartz, battery included, alloy, glass window, No Waterproof. Package 10 x 10 x 5 cm, 0.070 kg."
+            }
+          ],
+          "cartRule": "One cart, one item. $6.05 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-28 (offer 329495299011). Built by products.py from product data/products/gold-oval-dainty-watch-roman.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 871bbb6a (owner 'Yes 1 to 4', 2026-10-28), at a 12% ad. A women's gold tone oval quartz watch, look-alike to eBay 318785210665 (5 sold in 62 days at $24.99); the supplier option is the gold dial.)."
+    },
+    "fulfillmentOrder": 77
+  }
 }
