@@ -384,7 +384,10 @@ from 180 reads to 0.
 5. **Record each pass as a card**, so the owner's yes can be checked later (since 2026-09-24):
    `python tickets.py propose NEW_LISTING <key> price=<p> cost=<c> ad=<a> title="<title>"
    --summary "<supplier id and option, delivery, stock>"`. It refuses a card under the floor
-   and a sixth card in one day, both read from the charter. **Show up to 5 passes in ONE message**:
+   and a sixth card in one day, both read from the charter, and a title over eBay's 80
+   characters. `scout.py confirm` also refuses a title with a brand, or a material the
+   supplier's spec and description do not show (owner "Yes 1 to 3", 2026-10-28: 47 of 127 cards
+   had been voided, 33 after the yes). **Show up to 5 passes in ONE message**:
    since 2026-09-24 that message is `python inbox.py --owner`, sent unchanged, which already
    numbers the cards and prints each one's title, price, cost, ad and net. Add after it, per card,
    what it cannot know: the supplier's option photo, the

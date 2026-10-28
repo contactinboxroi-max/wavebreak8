@@ -1228,6 +1228,38 @@ def skipped(title):
     return TITLE_SKIP.search(COMPAT.sub(" ", title or ""))
 
 
+# A material named in a card's title must be in the supplier's own spec or written description, and
+# a magnet there or in the supplier's own title (owner "Yes 1 to 3", 2026-10-28). 8 of the 47 voided
+# cards to 2026-10-27 named one the record did not show (satin, EVA, leather, stainless, copper, a
+# magnetic clasp), most after the yes. Glass is left out: "Glass Cleaning Tool" names a use.
+MATERIALS = re.compile(r"\b(leather|suede|satin|silk|cotton|linen|wool|cashmere|velvet|bamboo|wood(?:en)?|"
+                       r"ceramic|porcelain|silicone|eva|stainless|brass|copper|titanium|"
+                       r"alumin(?:um|ium)|sterling|925|tungsten|carbon fiber|magnet(?:ic|s)?|marble|jade|"
+                       r"alcantara)\b", re.I)
+# Honest wording that names a material without claiming it: "Copper Tone", "PU Leather".
+NOT_CLAIM = re.compile(r"\b(?:faux|pu|imitation|vegan|synthetic|artificial)\s+[\w-]+|"
+                       r"\b[\w-]+[\s-](?:tone|colou?r|finish|look|effect|style|print|pattern)\b", re.I)
+STEM = lambda w: re.sub(r"^(magnet|alumin|wood).*", r"\1", w.lower())
+
+
+def spec_text(raw):
+    """The supplier's spec values (colour fields left out: "Copper" there is a colour, not a metal)
+    and its written description, lower case, from one saved product reply."""
+    props = A.as_list(A.find(raw, "ae_item_properties"))
+    vals = [str(p.get("attr_value") or "") for p in props
+            if not re.search(r"colou?r", str(p.get("attr_name") or ""), re.I)]
+    desc = re.sub(r"<[^>]+>", " ", str(A.find(raw, "detail") or ""))
+    return " ".join(vals + [desc]).lower()
+
+
+def unshown_materials(title, text, ae_title=""):
+    """Every material the title claims that `text` (spec_text) does not name. A magnet may also
+    rest on the supplier's own title: its spec has no field for one."""
+    claims = dict.fromkeys(STEM(m) for m in MATERIALS.findall(NOT_CLAIM.sub(" ", title or "")))
+    seen = lambda w: re.search(r"\b" + re.escape(w), text + (" " + ae_title.lower() if w == "magnet" else ""))
+    return [w for w in claims if not seen(w)]
+
+
 PER_CAT = 15      # at most this many rows from one category before the next gets a turn
 # A category with no pass in this many checks is no longer read (owner "yes all 6", 2026-10-26: 29
 # categories had 0 passes in 10 or more checks, while the best, 34998, passed 9 of 37).
@@ -1429,7 +1461,20 @@ def confirm(key, title, name, price=None, ad=None, pick=1):
     if m := re.search(r"\b" + PART_BRANDS, COMPAT.sub(" ", title), re.I):
         raise SystemExit(f"--title names {m.group(0)!r} on its own: a part brand only follows \"for\", "
                          f"\"fits\" or \"compatible with\" (eBay's search manipulation policy)")
+    if m := skipped(title):
+        raise SystemExit(f"--title names the brand {m.group(0)!r}: a card's title carries no brand")
     b = o["best"] = o["survivors"][pick - 1]
+    raw = A.RAW_DIR / f"{b['pid']}.product.json"
+    if not raw.exists():
+        ae_read(b["pid"])
+    if not raw.exists():
+        raise SystemExit(f"{key}: the supplier record {raw.name} could not be read, so the title's "
+                         "materials cannot be checked")
+    raw = json.loads(raw.read_text())
+    if gaps := unshown_materials(title, spec_text(raw), str(A.find(raw, "subject") or "")):
+        raise SystemExit(f"--title claims {', '.join(gaps)}, which the supplier's spec and description "
+                         f"(AE {b['pid']}) do not show. Use the record's words, or 'tone', 'colour', "
+                         "'look' or 'PU' where the title only names a look")
     if ad is None:
         top = charter.limit("new_product_default_ad")
         ad = card_ad(price or undercut(b["sells"], b["cost"], top), b["cost"])
@@ -1865,6 +1910,14 @@ def selftest():
     LOG = real
     want("a brand the eye failed is skipped by title", TITLE_SKIP.search("Owala 32oz FreeSip Water Bottle"))
     want("a plain word that is also a brand is not", not TITLE_SKIP.search("Apple slicer coach whistle"))
+    spec = spec_text({"ae_item_properties": [{"attr_name": "Metals Type", "attr_value": "Zinc Alloy"},
+                                             {"attr_name": "Color", "attr_value": "Copper"}],
+                      "detail": "<p>Material: <b>PU</b> and stainless steel chain</p>"})
+    want("a metal only the colour field names is not shown", unshown_materials("Copper Cuff Bracelet", spec) == ["copper"])
+    want("'Copper Tone' and 'PU Leather' claim nothing", not unshown_materials("Copper Tone PU Leather Cuff", spec))
+    want("the written description counts", not unshown_materials("Stainless Steel Chain", spec))
+    want("a magnet may rest on the supplier's title, a metal may not",
+         unshown_materials("Magnetic Titanium Clasp", spec, "Magnetic Titanium Bracelet") == ["titanium"])
     want("a category at 0 of 15 is dead", dead((0.0, 15, 0)) and not dead((0.0, 14, 0)) and not dead((0.1, 30, 1)))
     run = Run(False)
     run.path = Path(tempfile.mkdtemp()) / "run.json"

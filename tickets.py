@@ -120,7 +120,10 @@ def propose(kind, key, fields, summary="", day=None):
         missing = [f for f in NEW_LISTING_FIELDS if f not in fields]
         if missing:
             raise TicketError(f"a NEW_LISTING card needs {', '.join(missing)}")
-        net = charter.new_product_net(fields["price"], fields["cost"], fields["ad"])
+        # 6 of the 47 voided cards to 2026-10-27 were over eBay's 80, most after the owner's yes.
+        if len(fields["title"]) > 80:
+            raise TicketError(f"the title is {len(fields['title'])} characters, over eBay's 80")
+        net =charter.new_product_net(fields["price"], fields["cost"], fields["ad"])
         best = charter.new_product_net(fields["price"], fields["cost"], fields["ad"], tax=0)
         floor = charter.limit("new_product_min_net_usd")
         if net < floor:
@@ -277,6 +280,8 @@ def selftest():
         want("a card under the $3.00 floor cannot",
              raises(propose, "NEW_LISTING", "cheap", dict(good, cost=6.50)))
         want("the same card twice is refused", raises(propose, "NEW_LISTING", "org", good))
+        want("a title over eBay's 80 characters is refused",
+             raises(propose, "NEW_LISTING", "long", dict(good, title="x" * 81)))
         want("PURCHASE cannot be carded", raises(propose, "PURCHASE", "cart", {"total": 9}))
         want("an unapproved card does not cover the action",
              raises(check, "NEW_LISTING", "org", **good))

@@ -5,9 +5,10 @@ THE RULE IS THE OWNER'S (docs/owner-decisions.md TENTH amendment, 2026-09-28). I
 live in the charter (lifecycle_* limits), not here:
   TEST   the first 28 days after publishing. Nothing changes, so the result can be read.
   FIX    no sale by the end of a step: change ONE thing, then wait another 28 days.
-           offer       3+ page views or a watcher (interest, no buy), or shown 100+ times in
-                       search but not clicked: change the price or the first photo.
            visibility  shown under 100 times in search: change the title or the category.
+           offer       shown 100+ times: change the price or the first photo.
+         How often eBay showed it decides, not views or watchers (owner "Yes 1 to 3",
+         2026-10-28): a photo or a price cannot sell a listing almost nobody is shown.
   KEEP   a sale within the last 56 days. A kept listing whose margin is under the charter's
          autonomous_min_margin (12%) gets an offer fix proposed.
   END    3 fix steps and still no sale, and the number the last fix aimed at did not at
@@ -35,6 +36,13 @@ THE FIELD. `lifecycle.fixes` on a listings.json listing, written only by `fixed`
     {"date", "kind", "what", "before": {"views", "impressions"}, "before_window"}
 Checked by this script: a malformed row is reported, never guessed around.
 
+WHERE IT RANKS (owner "Yes 1 to 3", 2026-10-28). From day 3, each --live read also searches eBay
+(Browse, Best Match, new fixed-price items) for the listing's own main words, once in RANK_DAYS,
+and keeps its place in the first 200 results under `rank` in the status file. In the 28 days to
+2026-10-27, 39 of 73 listings were shown under 50 times, and nothing said whether eBay could find
+them: a listing not in the first 200 for its own words is a visibility problem whatever its photo.
+Best Match without a buyer's sign-in is the organic skeleton of the page, not a screenshot of it.
+
 READ-ONLY toward eBay. --live writes only `product data/lifecycle_status.json`.
 Exit codes: 0 nothing due, 10 a fix or an end is due, 1 could not check.
 """
@@ -49,7 +57,13 @@ HERE = Path(__file__).parent
 LISTINGS = HERE / "listings.json"
 STATE = HERE / "product data" / "lifecycle_status.json"
 KINDS = ("offer", "visibility")
-MIN_VIEWS, MIN_SHOWN = 3, 100   # the fix-kind split, from the draft the owner approved
+MIN_SHOWN = 100   # the fix-kind split, from the draft the owner approved
+RANK_FROM, RANK_DAYS, RANK_DEPTH = 3, 7, 200   # first read on day 3, again weekly, 200 deep
+# Words a buyer does not search by: kept short, as ctr_scout.STOP is, plus colours and units.
+NOT_SEARCHED = set("""a an the and or for with to of in on at by from is are this that it your you
+new set kit pcs pc piece pack pk free ship shipping us usa men's women's mens womens gift cm mm in ft
+black white red blue green pink grey gray gold silver yellow brown beige coffee purple orange navy
+ivory multicolor multicolour colors colours tone""".split())
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -65,10 +79,30 @@ def rules():
     return r
 
 
-def fix_kind(views, shown, watchers):
-    if views >= MIN_VIEWS or watchers >= 1:
-        return "offer"
+def fix_kind(shown):
     return "visibility" if shown < MIN_SHOWN else "offer"
+
+
+def main_words(title, n=4):
+    """The first n words of a title a buyer would type: no numbers, sizes, colours or filler.
+    Short on purpose: Browse ANDs every word, and a six-word query once matched nothing."""
+    return " ".join([w for w in re.findall(r"[A-Za-z][A-Za-z'-]*", title or "")
+                     if w.lower() not in NOT_SEARCHED][:n])
+
+
+def rank_read(tok, iid, title, today):
+    """{date, q, total, rank} for one listing; rank None = not in the first RANK_DEPTH."""
+    import ctr_scout as C
+    q = main_words(title)
+    total, rows = C.search(tok, q, limit=RANK_DEPTH)
+    return {"date": str(today), "q": q, "total": total, "rank": C.our_rank(rows, iid)}
+
+
+def rank_words(rk):
+    if not rk:
+        return ""
+    where = f"#{rk['rank']}" if rk["rank"] else f"not in the first {RANK_DEPTH}"
+    return f"ranks {where} of {rk['total']} for {rk['q']!r} ({rk['date']})"
 
 
 def doubled(before, after, factor):
@@ -91,7 +125,7 @@ def stage(today, published, last_sale, fixes, last28, cycle, watchers, margin, f
                                "propose an offer fix (price)")
         return "KEEP", f"sold {last_sale}, within {keep} days"
     live = [f for f in fixes if not last_sale or dt.date.fromisoformat(f["date"]) > last_sale]
-    kind = fix_kind(last28["views"], last28["impressions"], watchers)
+    kind = fix_kind(last28["impressions"])
     seen = (f"{last28['views']} views, shown {last28['impressions']} times, "
             f"{watchers} watcher(s) in 28 days")
     if not live:
@@ -201,7 +235,7 @@ def read_live(today):
     prior = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     ls, m, r = data["listings"], data["feesModel"], rules()
     ids = [str(x["itemId"]) for x in ls]
-    tok, atok = L.mint_access_token(), AR.mint_analytics_token()
+    tok, atok, btok = L.mint_access_token(), AR.mint_analytics_token(), None
     ages = {i: a for i, (_, a) in AR.all_active(tok).items()}
     sales = last_sales(tok, today)
     y = today - dt.timedelta(days=1)
@@ -238,7 +272,15 @@ def read_live(today):
         st, words = stage(today, today - dt.timedelta(days=age), sales.get(iid), fixes,
                           last28[iid], cycle, wc, margin_of(x, m),
                           fz["until"] if fz else None, r)
-        rows[key] = {"itemId": iid, "stage": st, "words": words, "age": age,
+        rk = was.get("rank")
+        if age >= RANK_FROM and snap["title"] and (
+                not rk or (today - dt.date.fromisoformat(rk["date"])).days >= RANK_DAYS):
+            try:
+                btok = btok or L.app_token()
+                rk = rank_read(btok, iid, snap["title"], today)
+            except (Exception, SystemExit) as e:   # a failed search keeps the last read, says so
+                problems.append(f"{key}: the rank search failed ({type(e).__name__}: {str(e)[:80]})")
+        rows[key] = {"itemId": iid, "stage": st, "words": words, "age": age, "rank": rk,
                      "last_sale": str(sales[iid]) if iid in sales else None,
                      "last28": last28[iid], "watchers": wc, "fixes": len(fixes), "snap": snap}
     if found:
@@ -260,7 +302,12 @@ def report():
     counts = {k: sum(1 for _, v in rows if v["stage"] == k) for k in order}
     print(f"LIFECYCLE  read {s['read']}: " + ", ".join(f"{v} {k}" for k, v in counts.items() if v))
     for key, v in rows:
-        print(f"  {v['stage']:<8} {key:<36} {v['words']}")
+        rk = rank_words(v.get("rank")) if v["stage"] in ("FIX DUE", "END DUE", "TEST") else ""
+        print(f"  {v['stage']:<8} {key:<36} {v['words']}" + (f"; {rk}" if rk else ""))
+    read = [v["rank"] for _, v in rows if v.get("rank")]
+    if read:
+        print(f"RANK  {sum(1 for x in read if not x['rank'])} of {len(read)} listings read are not in "
+              f"the first {RANK_DEPTH} eBay results for their own main words")
     for p in s.get("problems", []):
         print(f"  PROBLEM  {p}")
     if counts["FIX DUE"] or counts["END DUE"]:
@@ -307,7 +354,8 @@ def selftest():
         ("frozen wins", stage(T, T - dt.timedelta(days=90), None, [], z, z, 0, .2, "2026-11-16", r)[0], "FROZEN"),
         ("day 28, no sale", stage(T, T - dt.timedelta(days=28), None, [], z, z, 0, .2, None, r)[0], "FIX DUE"),
         ("unseen -> visibility", stage(T, T - dt.timedelta(days=40), None, [], {"views": 0, "impressions": 20}, z, 0, .2, None, r)[1].split(": ")[1][:10], "visibility"),
-        ("a watcher -> offer", stage(T, T - dt.timedelta(days=40), None, [], {"views": 0, "impressions": 20}, z, 1, .2, None, r)[1].split(": ")[1][:5], "offer"),
+        ("rarely shown, even with views and a watcher -> visibility", stage(T, T - dt.timedelta(days=40), None, [], {"views": 7, "impressions": 36}, z, 1, .2, None, r)[1].split(": ")[1][:10], "visibility"),
+        ("shown 100+ -> offer", stage(T, T - dt.timedelta(days=40), None, [], {"views": 0, "impressions": 100}, z, 0, .2, None, r)[1].split(": ")[1][:5], "offer"),
         ("sold recently keeps", stage(T, T - dt.timedelta(days=90), T - dt.timedelta(days=10), [], z, z, 0, .2, None, r)[0], "KEEP"),
         ("kept but thin margin", stage(T, T - dt.timedelta(days=90), T - dt.timedelta(days=10), [], z, z, 0, .08, None, r)[0], "FIX DUE"),
         ("no sale in 56 days", stage(T, T - dt.timedelta(days=200), T - dt.timedelta(days=60), [], z, z, 0, .2, None, r)[0], "FIX DUE"),
@@ -321,6 +369,9 @@ def selftest():
         ("a sale after fixes keeps", stage(T, T - dt.timedelta(days=150), T - dt.timedelta(days=3), [fx(90), fx(60), fx(30)], z, z, 0, .2, None, r)[0], "KEEP"),
         ("bad row is caught", bool(check({"key": "k", "lifecycle": {"fixes": [{"date": "x"}]}})), True),
         ("price change -> offer fix", detected_fix(changes(_s(), _s(price="27.99")), T, z)["kind"], "offer"),
+        ("main words drop sizes, colours and filler", main_words("Men's Braided Leather Cross Bracelet Gold Tone 21.5 cm"), "Braided Leather Cross Bracelet"),
+        ("main words keep at most 4", main_words("Fishing Pliers Stainless Steel Split Ring Hook Remover"), "Fishing Pliers Stainless Steel"),
+        ("an unranked read says so", rank_words({"date": "2026-11-01", "q": "q", "total": 900, "rank": None})[:26], "ranks not in the first 200"),
         ("title change -> visibility fix", detected_fix(changes(_s(), _s(title="New")), T, z)["kind"], "visibility"),
         ("no change, no fix", changes(_s(), _s()), []),
         ("half-read snapshot never compared", changes(_s(), _s(photo=None)), []),
