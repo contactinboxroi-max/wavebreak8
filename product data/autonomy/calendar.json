@@ -1194,6 +1194,15 @@
       "outcome": null,
       "done": true,
       "done_note": "2026-10-27: set the same day after the owner raised the PRICING daily cap 2 -> 3 ('Raise the daily price limit'). $18.49 read back on eBay, card e09e3881 used, lifecycle fixed offer."
+    },
+    {
+      "id": "reexamine-failed-2026-10-28",
+      "due": "2026-10-29",
+      "what": "Re-check 7 failed products the owner asked to see again, with eBay reads (only 40 were left on 2026-10-28)",
+      "why": "Owner 2026-10-28: check each failed product individually. The supplier side was read that day; the eBay demand side (does the supplier's count sell) needs 40 to 60 reads each.",
+      "then": "For each: python scout.py item <id>, then recount where the count is the issue. 145477141376 (fuzzy socks, single pairs), 398160943197 (mood ring, single), 398163526619 (palace brooch, single), 397002081789 (opal earrings, size waiver asked), 225000774488 (tennis chain, list as 4mm), 407034915145 (Tascam pinch roller), 356231513267 (multi tool pen, one). Show the owner each result in one line and build a card only for a pass. Mark this done.",
+      "repeat_days": null,
+      "goal": "feedback-runway"
     }
   ]
 }
