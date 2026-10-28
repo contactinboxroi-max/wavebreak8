@@ -1080,7 +1080,9 @@
       "what": "Make next week's Reel cuts for every product with usable footage, send them to the owner to watch in one go, and schedule the approved ones",
       "why": "Owner \"Yes 1 to 4\", 2026-10-25. From 2026-10-18 to 2026-10-25 no Reel went out because nobody made the next cuts, and carousels reached 0 to 4 accounts each against 109 to 124 for a Reel. A repost needs a new cut (each product at most once in 7 days, in fresh words).",
       "then": "For mop-holder-6-colors, closet-hanger-5tier-black, travel-underwear-bag-yellow and fishing-pliers-colors (and any product whose supplierVideo.showsWhatShips is true and that is live): add a compose_video.py REEL_JOBS cut with a new opening line, real speed (_realtime) and smooth=True where the clip repeats frames; render, read the frame sheet, send the videos to the owner. Once the owner says yes, add each to product data/meta_batch.json at 20:00 UTC, no product within 7 days of its last post, with 3 to 5 hashtags, and run meta_post.py plan.",
-      "repeat_days": 7
+      "repeat_days": 7,
+      "done": "2026-10-28",
+      "last_result": "Cuts closet_black_full4, bag_yellow_full4, pliers_blue_full2 watched and approved ('Yes videos'). Scheduled: pliers cut replaces the old cut in post 117 (today 20:00 UTC, stainless removed from its caption), closet hanger post 130 on 2026-11-02 20:00 UTC, travel bag post 131 on 2026-11-03 20:00 UTC. Mop holder skipped (ended)."
     },
     {
       "id": "meta-carousel-design-readout",
