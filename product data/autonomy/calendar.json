@@ -1062,14 +1062,14 @@
     },
     {
       "id": "research-lost-2026-10-25",
-      "due": "2026-10-28",
+      "due": "2026-10-29",
       "goal": "feedback-runway",
       "what": "The 2026-10-25 research was lost: re-check its two confirmed products first",
       "why": "The 2026-10-25 daily operator ran scout.py, opened the eye sheets of 16 eBay listings and ran confirm on two: ebay-237089453472 as angel-wing-figurine-resin-white ('3D Angel Wing Figurine Resin Sculpture Modern Home Decor Statue Ornament Gift') and ebay-178096749161 as squirrel-figurine-miniature-gold, pick 3 ('Squirrel Animal Figurine Miniature Statue Table Desk Home Decoration Toy'). At 10:19 UTC it hit the Claude five-hour session limit and nothing was committed: no log lines, no cards. It had spent the day's 5,000 eBay reads (5,170 counted by 11:30 UTC).",
       "then": "In the 2026-10-26 research, look for these two listings in the run's survivors (none of the 16 were logged, so the same rows come back) and confirm or reject them as their eye sheets show, before the rest. Commit after each confirm so a stop cannot lose them again. Show the owner the cards as usual.",
       "repeat_days": null,
       "last_read": "2026-10-27",
-      "outcome": "2026-10-26: the angel wing came back and is live (card b5f3c73e). The squirrel (ebay-178096749161) did not come back in the 2026-10-26 survivors and has no log line; eBay reads were spent, so re-check it in tomorrow's run. 2026-10-27: the squirrel did not come back in today's run either (no log line), and Browse is spent; re-check with python scout.py item 178096749161 after 07:00 UTC 2026-10-28."
+      "outcome": "2026-10-26: the angel wing came back and is live (card b5f3c73e). The squirrel (ebay-178096749161) did not come back in the 2026-10-26 survivors and has no log line; eBay reads were spent, so re-check it in tomorrow's run. 2026-10-27: the squirrel did not come back in today's run either (no log line), and Browse is spent; re-check with python scout.py item 178096749161 after 07:00 UTC 2026-10-28. 2026-10-28: eBay reads were at 40, so it is queued first in product data/candidates/recheck.json for the 2026-10-29 run."
     },
     {
       "id": "reel-cuts-weekly",
