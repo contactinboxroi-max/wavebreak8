@@ -1,0 +1,189 @@
+{
+  "_note": "Started 2026-10-28 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "gold-oval-dainty-watch-roman",
+  "status": "draft",
+  "ebay": {
+    "sku": "GOLD-OVAL-DAINTY-WATCH-ROMAN",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": null,
+    "offerId": null,
+    "categoryId": "31387",
+    "_categoryNote": "31387 Jewelry & Watches > Watches, Parts & Accessories > Watches > Wristwatches: the same category the live sibling vintage-oval-watch-gold uses (comp 296876883329, Trading GetItem 2026-10-19); this card's comp is 318785210665, a gold oval women's wrist watch, not read for its own category.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Gold Oval Dainty Women's Wrist Watch Roman Numeral Quartz Vintage Style Gift",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Small Gold Tone Oval Watch With Roman Numerals and a Link Band</h2><p>A quartz watch with a 19 mm oval dial on a gold tone link band. The battery is included.</p><ul><li>In the pack: 1 watch</li><li>Dial 19 mm, case 9 mm thick</li><li>Band about 19 cm around</li><li>Case and band: alloy, gold tone, with a glass window</li><li>Movement: quartz, battery included</li><li>Not waterproof: keep it dry</li></ul><p>Before you buy: the band is about 19 cm (7.5 in) around; measure your wrist. The dial carries a small maker's mark. The sizes are the supplier's measures.</p><p>The pearls, glassware and metal stand in our photos are not included: 1 watch ships.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Department": [
+        "Women"
+      ],
+      "Type": [
+        "Wristwatch"
+      ],
+      "Customized": [
+        "No"
+      ],
+      "Style": [
+        "Casual"
+      ],
+      "Movement": [
+        "Quartz"
+      ],
+      "Display": [
+        "Analog"
+      ],
+      "Dial Color": [
+        "Gold"
+      ],
+      "Band Color": [
+        "Gold"
+      ],
+      "Case Color": [
+        "Gold"
+      ],
+      "Case Material": [
+        "Alloy"
+      ],
+      "Band Material": [
+        "Alloy"
+      ],
+      "Case Size": [
+        "19 mm"
+      ],
+      "Case Thickness": [
+        "9 mm"
+      ],
+      "Watch Shape": [
+        "Oval"
+      ],
+      "Band/Strap": [
+        "Bracelet"
+      ],
+      "With Original Box/Packaging": [
+        "No"
+      ],
+      "With Papers": [
+        "No"
+      ],
+      "Indices": [
+        "Roman Numerals"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Model": "the supplier's model number field is blank (---)",
+      "Reference Number": "the supplier gives no reference number",
+      "Year Manufactured": "the supplier record gives no year of manufacture",
+      "Band Width": "the supplier's band width field is blank (--)",
+      "Features": "the supplier spec says no waterproofing and lists no feature that eBay's Features values name",
+      "Water Resistance": "the supplier spec says No Waterproof, so no depth rating exists to state",
+      "Bezel Color": "no bezel colour is given in the spec; the photos show a gold case ring only"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/gold_oval_dainty_watch_roman_hero.png",
+        "slug": "gold-oval-dainty-watch-roman-hero",
+        "url": null
+      },
+      {
+        "file": "kit images/gold_oval_dainty_watch_roman_value.png",
+        "slug": "gold-oval-dainty-watch-roman-value",
+        "url": null
+      },
+      {
+        "file": "kit images/gold_oval_dainty_watch_roman_size.png",
+        "slug": "gold-oval-dainty-watch-roman-size",
+        "url": null
+      },
+      {
+        "file": "kit images/gold_oval_dainty_watch_roman_flat.png",
+        "slug": "gold-oval-dainty-watch-roman-flat",
+        "url": null
+      },
+      {
+        "file": "kit images/gold_oval_dainty_watch_roman_band.png",
+        "slug": "gold-oval-dainty-watch-roman-band",
+        "url": null
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "24.49",
+    "promotedPct": 0.12,
+    "costBeforeTax": 8.04,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "waterproof",
+      "swim",
+      "dive",
+      "diamond",
+      "sapphire",
+      "stainless",
+      "real gold",
+      "gold plated",
+      "plated",
+      "14k",
+      "18k",
+      "solid gold",
+      "luxury",
+      "designer",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "antique",
+      "genuine",
+      "tassel",
+      "water resistant"
+    ],
+    "required": [
+      "in the pack: 1 watch",
+      "keep it dry",
+      "1 watch ships"
+    ],
+    "negated": [
+      "not waterproof"
+    ],
+    "why": "The supplier's spec gives Brand Name NONE, quartz, battery included, alloy case and band, glass window, No Waterproof, no package; its description gives dial about 19 mm, thickness about 9 mm and a 19 cm perimeter (also on its photo). That is all the copy claims. The supplier's title says Gold Plated, Antique Finish and Tassel Chains, none of which the record shows, so they are banned; the spec says case shape Round but every photo and its title show an oval, so the copy says oval. The dial reads Eliyina, a maker's mark the spec does not name as a brand: never named in the copy. Only the Gold dial option ships; every photo used is the gold dial (the gallery's other dial colours are not used). The pearls, glassware and stand in the photos are named as not included.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "gold oval women's quartz watch, gold dial",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812766933206.html",
+      "option": "Gold",
+      "cost": 6.05,
+      "isChoice": true,
+      "note": "YO Bloom Store, product has 0 reviews and 0 sold on AliExpress (read 2026-10-28), sku 12000059830615404 option Gold $6.05, stock 499, freight $1.99 from CN 8 to 13 days on the card (policy 430167209022). Spec: Brand Name NONE, quartz, battery included, alloy, glass window, No Waterproof. Package 10 x 10 x 5 cm, 0.070 kg."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $6.05 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no clip (the card says supplier video: none, read 2026-10-28), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "871bbb6a",
+    "research": "product data/batch_log.md (2026-10-28, ebay-318785210665), product data/scout/2026-10-28_085506.json",
+    "summary": "Single product from the daily feedback batch, card 871bbb6a (owner 'Yes 1 to 4', 2026-10-28), at a 12% ad. A women's gold tone oval quartz watch, look-alike to eBay 318785210665 (5 sold in 62 days at $24.99); the supplier option is the gold dial."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+}

@@ -1,0 +1,156 @@
+{
+  "_note": "Started 2026-10-28 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "leather-cord-cross-necklace-brown",
+  "status": "draft",
+  "ebay": {
+    "sku": "LEATHER-CORD-CROSS-NECKLACE-BROWN",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": null,
+    "offerId": null,
+    "categoryId": "137839",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Men's Retro Cross Pendant Necklace Adjustable Brown Cord Surfer Choker",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Retro Cross Pendant Necklace on a Brown Knotted Cord</h2><p>A solid, aged-silver tone cross hangs from a brown knotted cord, a simple retro look you can wear every day. The supplier lists it as unisex.</p><ul><li>In the pack: 1 cross pendant necklace on a brown cord</li><li>Cross pendant in a metal alloy, silver tone, aged finish</li><li>Brown cord with knots</li></ul><p>Before you buy: the supplier gives no pendant size or cord length, so check the photos for the look and proportions. Color is the brown cord shown. A black cord shown in some supplier photos is not included.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Pendant Necklace"
+      ],
+      "Metal": [
+        "Alloy"
+      ],
+      "Color": [
+        "Brown"
+      ],
+      "Style": [
+        "Retro"
+      ],
+      "Occasion": [
+        "Party"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Department": [
+        "Unisex Adults"
+      ],
+      "Main Stone": [
+        "No Stone"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Material": "the supplier lists 'Rope Leather Necklace' but also 'Metal', and gives no cord material in its spec, so no cord material is claimed",
+      "Length": "the supplier record gives no cord or necklace length",
+      "Pendant Size": "the supplier record gives no pendant size",
+      "Metal Purity": "not stated by the supplier for a fashion alloy item",
+      "Main Stone Color": "no stone, diamond or grading in the supplier record or photos (a plain metal cross on a cord), so the diamond and stone grading specifics do not apply",
+      "Necklace Length": "the supplier record gives no necklace length",
+      "Diamond Color Grade": "no stone, diamond or grading in the supplier record or photos (a plain metal cross on a cord), so the diamond and stone grading specifics do not apply",
+      "Main Stone Shape": "no stone, diamond or grading in the supplier record or photos (a plain metal cross on a cord), so the diamond and stone grading specifics do not apply",
+      "Materials sourced from": "the supplier record does not say where the materials come from",
+      "Setting Style": "no stone, diamond or grading in the supplier record or photos (a plain metal cross on a cord), so the diamond and stone grading specifics do not apply",
+      "Main Stone Treatment": "no stone, diamond or grading in the supplier record or photos (a plain metal cross on a cord), so the diamond and stone grading specifics do not apply",
+      "Main Stone Creation": "no stone, diamond or grading in the supplier record or photos (a plain metal cross on a cord), so the diamond and stone grading specifics do not apply",
+      "Cut Grade": "no stone, diamond or grading in the supplier record or photos (a plain metal cross on a cord), so the diamond and stone grading specifics do not apply",
+      "Certification": "no stone, diamond or grading in the supplier record or photos (a plain metal cross on a cord), so the diamond and stone grading specifics do not apply",
+      "Colored Diamond Intensity": "no stone, diamond or grading in the supplier record or photos (a plain metal cross on a cord), so the diamond and stone grading specifics do not apply",
+      "Diamond Clarity Grade": "no stone, diamond or grading in the supplier record or photos (a plain metal cross on a cord), so the diamond and stone grading specifics do not apply",
+      "Total Carat Weight": "no stone, diamond or grading in the supplier record or photos (a plain metal cross on a cord), so the diamond and stone grading specifics do not apply"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/leather-cord-cross-necklace-brown_hero.png",
+        "slug": "leather-cord-cross-necklace-brown-hero",
+        "url": null
+      },
+      {
+        "file": "kit images/leather-cord-cross-necklace-brown_value.png",
+        "slug": "leather-cord-cross-necklace-brown-value",
+        "url": null
+      },
+      {
+        "file": "kit images/leather-cord-cross-necklace-brown_hand.png",
+        "slug": "leather-cord-cross-necklace-brown-hand",
+        "url": null
+      },
+      {
+        "file": "kit images/leather-cord-cross-necklace-brown_close.png",
+        "slug": "leather-cord-cross-necklace-brown-close",
+        "url": null
+      },
+      {
+        "file": "kit images/leather-cord-cross-necklace-brown_detail.png",
+        "slug": "leather-cord-cross-necklace-brown-detail",
+        "url": null
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "12.97",
+    "promotedPct": 0.12,
+    "costBeforeTax": 4.94,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "genuine leather",
+      "real leather",
+      "leather cord",
+      "stainless",
+      "sterling",
+      "titanium",
+      "adjustable length",
+      "waterproof",
+      "hypoallergenic",
+      "black cord",
+      "dog tag"
+    ],
+    "required": [
+      "Brown knotted cord",
+      "1 cross pendant necklace"
+    ],
+    "negated": [
+      "A black cord shown in some supplier photos is not included"
+    ],
+    "why": "the supplier's title says 'Rope Leather Necklace' but its spec shows only 'Metal' and 'Copper Alloy' and no cord material, so leather, stainless and sterling are banned. It gives no size, so none is claimed. The eBay comp is a dog tag with a cut-out cross; this is a solid cross, so 'dog tag' is banned. Some supplier photos show a black cord, which is not the option bought (Brown), so the copy says it is not included.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Cross pendant necklace, brown cord",
+      "supplierUrl": "https://www.aliexpress.us/item/3256813002850454.html",
+      "option": "Brown",
+      "cost": 2.95,
+      "isChoice": true,
+      "note": "FTCY Jewelry Official Store (store rating 4.8 shipping 4.9 on 2026-10-28 read), 2 sales and 0 reviews. Option Brown, sku 12000060537638595, $2.95, stock 197, freight $1.99 from CN 8 to 13 days, read 2026-10-28. Photo check by Claude: a look-alike of eBay 110710026821 (solid cross, not a cut-out dog tag)."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. Item $2.95 plus freight $1.99 = $4.94 before tax; the freight read charged shipping, so the cost carries it. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": false,
+    "note": "The supplier has no clip (card 1265c912: supplier video none), so no video (owner's rule 2026-10-01)."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "1265c912",
+    "research": "product data/batch_log.md (2026-10-28, ebay-110710026821)",
+    "summary": "Single product from the daily feedback batch, card 1265c912 (owner 'Yes 1 to 4', 2026-10-28), a look-alike of eBay 110710026821 (men's cross pendant on a brown cord, 13.29 there). Category 137839 Necklaces and Pendants, 24 of 33 live comps and the comp itself. Found by scout.py on 2026-10-28."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+}

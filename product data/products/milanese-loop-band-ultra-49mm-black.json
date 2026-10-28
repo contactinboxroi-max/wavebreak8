@@ -1,0 +1,156 @@
+{
+  "_note": "Started 2026-10-28 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "milanese-loop-band-ultra-49mm-black",
+  "status": "draft",
+  "ebay": {
+    "sku": "MESH-LOOP-BAND-ULTRA-49-BLACK",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": null,
+    "offerId": null,
+    "categoryId": "98624",
+    "_categoryNote": "98624 Jewelry & Watches > Watches, Parts & Accessories > Watch Accessories > Wristwatch Bands: the category of the comp 398295137863 itself (Trading GetItem, 2026-10-28), a variation listing of Milanese loop bands for Apple Watch, 5 sold in 72 days at $41.70.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Milanese Loop Mesh Band Strap for Apple Watch Ultra 49mm Black",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Black Stainless Steel Mesh Loop Band for Apple Watch Ultra</h2><p>A woven mesh loop band in black, made to fit the 49mm Apple Watch Ultra 1, Ultra 2 and Ultra 3. The supplier lists the band material as stainless steel and gives this option as black, for Ultra 3, 2 and 1 at 49mm.</p><ul><li>In the pack: 1 mesh loop band</li><li>Colour: black</li><li>Fits: Apple Watch Ultra 1, 2 and 3, 49mm cases</li><li>The watch in the photos is not included</li></ul><p>Before you buy: this option is for the 49mm Ultra cases only. It is not listed for other Apple Watch sizes or models, so check your case size first. The band is not made by Apple and carries no Apple mark. Colours may look a little different on your screen.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Compatible Brand": [
+        "Apple"
+      ],
+      "Compatible Model": [
+        "For Apple Watch Ultra",
+        "For Apple Watch Ultra 2"
+      ],
+      "Material": [
+        "Stainless Steel"
+      ],
+      "Type": [
+        "Wristwatch Band"
+      ],
+      "Department": [
+        "Unisex"
+      ],
+      "Band Type": [
+        "Milanese/Mesh Band"
+      ],
+      "Color": [
+        "Black"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Band Width": "the supplier record gives the watch case size (49mm), not the band width in millimetres",
+      "Theme": "the supplier record names no theme"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/band_black_hero.png",
+        "slug": "hero",
+        "url": null
+      },
+      {
+        "file": "kit images/band_black_value.png",
+        "slug": "value",
+        "url": null
+      },
+      {
+        "file": "kit images/band_black_flat.png",
+        "slug": "flat",
+        "url": null
+      },
+      {
+        "file": "kit images/band_black_clasp.png",
+        "slug": "clasp",
+        "url": null
+      },
+      {
+        "file": "kit images/band_black_detail.png",
+        "slug": "detail",
+        "url": null
+      },
+      {
+        "file": "kit images/band_black_fit.png",
+        "slug": "fit",
+        "url": null
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "41.20",
+    "promotedPct": 0.12,
+    "costBeforeTax": 14.01,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "titanium",
+      "magnetic",
+      "waterproof",
+      "hypoallergenic",
+      "genuine apple",
+      "official apple",
+      "original apple",
+      "series 11",
+      "series 10",
+      "series 9",
+      "series 8",
+      "series 7",
+      "series 6",
+      "series 5",
+      "series 4",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "ultra 4,"
+    ],
+    "required": [
+      "stainless steel",
+      "apple watch ultra 1, 2 and 3",
+      "the watch in the photos is not included"
+    ],
+    "negated": [
+      "not made by apple",
+      "not listed for other apple watch"
+    ],
+    "why": "The supplier's spec reads Band Material Type Stainless Steel and the option is Black, Ultra 3 2 1 49mm; its title and spec also name Series 11 to 5 and a Titanium colour, which belong to other options and to the eBay comp (Ultra 4, Series 12, Titanium). So the copy claims only black, stainless steel and the 49mm Ultra 1 to 3 fit, says the band is not Apple's and that the watch is not included, and never says magnetic (the spec does not) or titanium. Supplier photos in titanium, silver and rose colours are not used.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "black mesh loop band, Ultra 49mm",
+      "supplierUrl": "https://www.aliexpress.us/item/3256807824745210.html",
+      "option": "Black, Ultra 3 2 1 49mm (sku 12000043244382562)",
+      "cost": 12.02,
+      "isChoice": true,
+      "note": "Item 3256807824745210, sku 12000043244382562, $12.02, stock 1983, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 7 to 13 days, read 2026-10-28. Jansin Watchband Store: 1 sale, 1 review at 5.0. Spec: Band Material Type Stainless Steel, Item Type Watchbands, Choice yes."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $12.02 is over the $10 US free-ship threshold only if the supplier's Choice free shipping applies; the read shows freight $1.99 (CAINIAO_FULFILLMENT_STD), so cost is $14.01. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no clip (scout summary: supplier video none), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "4f9e576b",
+    "research": "product data/batch_log.md (2026-10-28, ebay-398295137863), product data/scout_eye.jsonl",
+    "summary": "Black mesh loop band for Apple Watch Ultra 49mm, card 4f9e576b (owner 'Yes 1 to 4', 2026-10-28, after 'allow Apple Watch band'). Photo-matched to comp 398295137863 (5 sold in 72 days at $41.70), category 98624, 12% ad, supplier max 13 days."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+}
