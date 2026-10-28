@@ -1086,10 +1086,17 @@ class Run:
         return counted
 
 
+def floor():
+    """QUOTA_FLOOR plus the reads the calendar's due checks still need (due.reads_owed)."""
+    import due
+    return QUOTA_FLOOR + due.reads_owed()
+
+
 def check_quota():
     left = quota()
-    if left is not None and left < QUOTA_FLOOR:
-        raise Quota(f"eBay reads left today: {left}")
+    if left is not None and left < floor():
+        raise Quota(f"eBay reads left today: {left}, under {floor()} ({QUOTA_FLOOR} reserve plus "
+                    f"{floor() - QUOTA_FLOOR} kept for the calendar's due checks, python due.py)")
     return left
 
 
@@ -2081,7 +2088,7 @@ def main():
             # from 180 reads to 0. So at most half the reads above the reserve go to it, about 51 a
             # category at --per-cat 50, and the rest stay for checking what it finds.
             left = quota()
-            fits = 20 if left is None else max(0, (left - QUOTA_FLOOR) // 2 // 51)
+            fits = 20 if left is None else max(0, (left - floor()) // 2 // 51)
             nxt = [c for c, s in sorted(cat_scores().items(), key=lambda x: (tier(x[0]), -x[1][0]))
                    if c not in done and c not in GATED_CATS and not dead(s)][:min(20, fits)]
             if not fits:

@@ -127,7 +127,21 @@ def ebay_orders(days=WINDOW_DAYS):
 
 def ae_track(ae_id, tok):
     """Parcels for one AliExpress order: [{number, carrier, last, at, delivered}], or a single
-    {"none": ...} (no tracking yet) or {"error": ...} (could not be read)."""
+    {"none": ...} (no tracking yet) or {"error": ...} (could not be read).
+
+    A failed read is tried once more after a pause, and its reply is kept as
+    <id>.tracking.error.json: on 2026-10-28 the first daily message read one order UNREAD, the
+    next run a minute later read it fine, and the good reply had overwritten the bad one."""
+    import time
+    got = _ae_track_once(ae_id, tok)
+    if any("error" in p for p in got):
+        (RAW / f"{ae_id}.tracking.json").replace(RAW / f"{ae_id}.tracking.error.json")
+        time.sleep(3)
+        got = _ae_track_once(ae_id, tok)
+    return got
+
+
+def _ae_track_once(ae_id, tok):
     import aliexpress_api as AE
     reply = AE.call("aliexpress.ds.order.tracking.get",
                     {"ae_order_id": ae_id, "language": "en_US"}, session=tok)

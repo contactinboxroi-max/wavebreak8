@@ -44,7 +44,7 @@ WORK = {"orders": {"pay_within_hours": "count"},
 # Names that USED to hold a charter value in code. A literal re-definition of any of them is a
 # second home for a rule, which is cause C in docs/goal-driven-design.md section 8.
 MOVED_NAMES = ("MIN_MARGIN_AUTONOMOUS", "MIN_MARGIN_OFFER", "SCOPED_GRANTS", "MARGIN_FLOOR",
-               "GOAL_SALES", "GOAL_DATE", "PLAN_START", "FROZEN_POS0")
+               "GOAL_SALES", "GOAL_DATE", "PLAN_START", "FROZEN_POS0", "DAILY_STORE_WIDE_CAP")
 
 
 class CharterError(Exception):
@@ -126,6 +126,8 @@ def check(c):
         for f in ("review_on", "until"):
             if d.get(f) and not _date(d[f]):
                 out.append(f"dial {kind} {f} is not a date")
+        if "daily_cap" in d and not (type(d["daily_cap"]) is int and d["daily_cap"] >= 0):
+            out.append(f"dial {kind} daily_cap is not a whole number of 0 or more")
     for kind in OWNER_ONLY:
         if (dials.get(kind) or {}).get("dial") != "never":
             out.append(f"{kind} must be 'never'. It is owner-only and no setting unlocks it")
@@ -165,6 +167,13 @@ def limit(name):
         return load()["limits"][name]["value"]
     except KeyError:
         raise CharterError(f"no limit named {name!r} in the charter")
+
+
+def daily_cap(kind):
+    """How many actions of this kind may be committed in one day, from its dial (owner,
+    2026-10-28: the caps moved here from autonomy.CLASSES so the owner's numbers have one home).
+    None when the dial sets none."""
+    return (load()["dials"].get(kind) or {}).get("daily_cap")
 
 
 def dial(kind, today=None):
@@ -282,6 +291,7 @@ def describe(today=None):
         extra = f" until {d['until']}" if d.get("until") else ""
         lines.append(f"  {kind:<15}{d['dial']}{extra}"
                      + (f" (reads '{now}' today)" if now != d["dial"] else "")
+                     + (f", at most {d['daily_cap']} a day" if "daily_cap" in d else "")
                      + f": {d['plain']}")
     due = due_for_review(today)
     lines += ["", f"DUE FOR REVIEW ({len(due)})"]

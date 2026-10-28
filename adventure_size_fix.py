@@ -21,7 +21,7 @@ Title, price, aspects, policies and the video do not change.
 TWO RESOURCES, TWO FULL REPLACES, in this order: the inventory ITEM first (gallery), then the
 OFFER (description). The offer PUT re-publishes the listing from the item record, so doing it
 second publishes both. Both bodies are echoed from a GET of the same resource; no GET, no PUT.
-Guards reused, not copied: title_apply.drop_bad_weight (25709), video_guard (the item carries
+Guards reused, not copied: title_set.drop_bad_weight (25709), video_guard (the item carries
 a video, see VIDEO_ID, and a full replace can drop it). The DRY RUN BUILDS BOTH
 BODIES and runs both guards, because a dry run that stops before the body proves nothing
 (docs/ebay-api.md, the 2026-09-16 dive-nav lesson).
@@ -45,7 +45,7 @@ import video_guard
 from active_listings import trading, tag
 from eps_upload import upload_one
 from pro_complete_images_apply import upload_local
-from title_apply import drop_bad_weight
+from title_set import drop_bad_weight
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")

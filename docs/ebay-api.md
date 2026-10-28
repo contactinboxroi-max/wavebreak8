@@ -18,9 +18,9 @@ READ THIS before building/repricing/republishing any listing, or when any eBay e
   KIT- SKUs**. Only the 8 pro-dive variations (1.5 lb) are clean. Not an edge case: ANY
   `PUT /sell/inventory/v1/inventory_item/<sku>` fires it, even when weight is untouched and only
   the title changes. Every write path needs the drop guard, not just aspect enrichment.
-  Have it: `seo_enrich_aspects.py` (`_drop_bad_weight`), `title_apply.py` (`drop_bad_weight`,
-  added after this exact 400 on KIT-adv-drybag), `dive_nav_gallery_revise.py` and
-  `video_attach.py` (both import title_apply's). **GROUPS ARE IMMUNE: an inventory item GROUP
+  Have it: `seo_enrich_aspects.py` (`_drop_bad_weight`), `title_set.py` (`drop_bad_weight`,
+  added to title_apply.py after this exact 400 on KIT-adv-drybag, moved 2026-10-28), and
+  `dive_nav_gallery_revise.py`, `video_attach.py`, `reskin_apply.py` and the adventure fixes (all import it). **GROUPS ARE IMMUNE: an inventory item GROUP
   carries no weight**, which is why `video_attach.py` ran clean on the group path for a year and
   then failed on all five of its first real single-SKU sends (2026-09-16).
   Safe because all kits are FLAT_RATE free ship, so the block is not needed.

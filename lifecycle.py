@@ -243,6 +243,11 @@ def read_live(today):
     fmt = lambda d: d.strftime("%Y%m%d")
     last28 = AR.traffic(atok, ids, fmt(y - dt.timedelta(days=r["cycle_days"] - 1)), fmt(y))
     rows, problems, found = {}, [], []
+    # Rank reads spend eBay Browse reads; they stop short of what the calendar's due checks need
+    # (due.reads_owed), so a weekly rank never starves a must-do check (2026-10-28).
+    import scout
+    left = scout.quota()
+    room = 10 ** 6 if left is None else left - scout.floor()
     for x in ls:
         iid, key = str(x["itemId"]), x["key"]
         problems += check(x)
@@ -274,8 +279,12 @@ def read_live(today):
                           last28[iid], cycle, wc, margin_of(x, m),
                           fz["until"] if fz else None, r)
         rk = was.get("rank")
-        if age >= RANK_FROM and snap["title"] and (
+        if age >= RANK_FROM and snap["title"] and room <= 0 and (
                 not rk or (today - dt.date.fromisoformat(rk["date"])).days >= RANK_DAYS):
+            problems.append(f"{key}: rank not re-read, the eBay reads left are kept for due checks")
+        elif age >= RANK_FROM and snap["title"] and (
+                not rk or (today - dt.date.fromisoformat(rk["date"])).days >= RANK_DAYS):
+            room -= 1
             try:
                 btok = btok or L.app_token()
                 rk = rank_read(btok, iid, snap["title"], today)

@@ -55,6 +55,23 @@ def obligations():
     return json.loads(CALENDAR.read_text(encoding="utf-8")).get("obligations", [])
 
 
+def reads_owed(now=None):
+    """eBay Browse reads the obligations due by today still need (their `ebay_reads`). scout.py
+    and lifecycle.py keep these back, so a must-do check is never starved by the daily search:
+    on 2026-10-28 the Expedited re-read and the turtle's twin search both met a spent limit.
+    Only for a check made OUTSIDE scout.py: a scout.py run kept short of its own reads would
+    starve itself."""
+    now = now or today()[0]
+    total = 0
+    for o in obligations():
+        try:
+            if not o.get("done") and dt.date.fromisoformat(o["due"]) <= now:
+                total += int(o.get("ebay_reads") or 0)
+        except (KeyError, ValueError, TypeError):
+            continue
+    return total
+
+
 def experiments():
     if not EXPERIMENTS.exists():
         return []
@@ -87,7 +104,8 @@ def main():
     if overdue:
         print(f"OVERDUE ({len(overdue)}). These are owed now.")
         for n, o, d in overdue:
-            print(f"  [{-n:>3}d late] {o['id']}  ({d})")
+            print(f"  [{-n:>3}d late] {o['id']}  ({d})"
+                  + (f"  needs {o['ebay_reads']} eBay reads" if o.get("ebay_reads") else ""))
             print(f"              {o.get('what','')}")
             print(f"        NEXT: {o.get('then','(no next step recorded)')}")
         print()
@@ -95,6 +113,11 @@ def main():
         print(f"WITHIN {SOON_DAYS} DAYS ({len(soon)}).")
         for n, o, d in soon:
             print(f"  [in {n:>3}d] {o['id']}  ({d})  {o.get('what','')}")
+        print()
+    owed = reads_owed(now)
+    if owed:
+        print(f"eBay READS KEPT BACK for what is due today or overdue: {owed} (scout.py and "
+              f"lifecycle.py stop short of them). Run those first.")
         print()
     # The date key is `readAfter`. An earlier draft guessed `read_on`, matched nothing
     # and printed nothing, which is the silent-empty-read failure this repo keeps paying

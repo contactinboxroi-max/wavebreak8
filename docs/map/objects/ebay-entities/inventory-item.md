@@ -41,7 +41,7 @@ Citations: `list.py:191`, `list.py:266`, `video_guard.py:91`.
 
 | Surface | Role |
 |---|---|
-| `title_apply.py`, `aspects_apply.py`, `*_kit_apply.py`, `products.py build` | write, full replace (`products.py` refuses a live product) |
+| `title_set.py`, `aspects_apply.py`, `*_kit_apply.py`, `products.py build` | write, full replace (`products.py` refuses a live product) |
 | `audit_specifics.py` | read, merged with the group |
 | `video_guard.py` | injects `videoIds` into outbound PUTs |
 

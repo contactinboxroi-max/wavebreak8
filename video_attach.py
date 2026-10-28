@@ -251,8 +251,8 @@ def main():
         # served, though only videoIds changed here. Groups carry no weight, which is why the
         # group path never hit this and the item path failed on all 5 of its first real sends
         # (2026-09-16). Safe to drop: every kit is FLAT_RATE free ship, so the block is unused.
-        # Reuses title_apply's guard rather than adding yet another copy.
-        from title_apply import drop_bad_weight
+        # Reuses title_set's guard rather than adding yet another copy.
+        from title_set import drop_bad_weight
         drop_bad_weight({"kind": "item"}, body)
         field = "product.videoIds"
         carried = (f"{', '.join(k for k in body if k != 'product')}, "

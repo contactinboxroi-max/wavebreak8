@@ -8,10 +8,11 @@ hand-written PUT; this is that PUT, once, with its checks. price_set.py is its t
 
 One change, in order: the product file's honesty guard on the new title (banned words, 80
 characters), an approved, unexpired COPY card for exactly that title (tickets.allowed), the kill
-switch, the day's COPY budget (autonomy.CLASSES), the live inventory item read and PUT back whole
-with only product.title changed (so photos, aspects and any video are carried as eBay holds them),
-a GET that must read the new title back, the registry and the product file, the journal with its
-undo, `lifecycle.py fixed <key> visibility` so the next 28 days start, then the card used up.
+switch, the day's COPY budget and the store-wide one (description_apply.budget), the live
+inventory item read and PUT back whole with only product.title changed (so photos, aspects and any
+video are carried as eBay holds them; an invalid zero weight is dropped, drop_bad_weight), a GET
+that must read the new title back, the registry and the product file, the journal with its undo,
+`lifecycle.py fixed <key> visibility` so the next 28 days start, then the card used up.
 Single-option listings only.
 
     python title_set.py <key> "<title>"            # dry run
@@ -21,6 +22,27 @@ import json
 import sys
 
 import registry
+
+
+def drop_bad_weight(t, rec):
+    """Drop stale/invalid packageWeightAndSize before PUT.
+
+    Bulk migration left some inventory items at weight 0.0 POUND, which the
+    Inventory API rejects on write with 25709 "Invalid value for weight.value."
+    even when the title is the only field changing. These listings are FLAT_RATE
+    free ship, so the block is not needed. Items only (groups carry no weight).
+    Moved here from title_apply.py when that was deleted (2026-10-28); reskin_apply.py,
+    video_attach.py and the gallery and size fixes import it from here.
+    """
+    if t["kind"] != "item":
+        return
+    pw = rec.get("packageWeightAndSize")
+    if not pw:
+        return
+    wv = (pw.get("weight") or {}).get("value")
+    if not wv or float(wv) <= 0:
+        rec.pop("packageWeightAndSize", None)
+        print(f"  (dropped invalid packageWeightAndSize weight={wv} to avoid 25709)")
 
 
 def apply(key, title, commit=False):
@@ -66,6 +88,7 @@ def apply(key, title, commit=False):
     if not room:
         return [f"{key}: not changed, {why}; card {card['id']} waits."]
     it["product"]["title"] = title
+    drop_bad_weight({"kind": "item"}, it)
     ok, res = L.api("PUT", f"/sell/inventory/v1/inventory_item/{sku}", token, it)
     if not ok:
         return [f"{key}: eBay refused the change ({json.dumps(res)[:200]}); card {card['id']} unused."]

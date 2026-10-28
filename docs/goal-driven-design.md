@@ -62,7 +62,7 @@ must stay where they are.
 | Watch the store (read-only) | `due.py`, `store_status.py`, `verify.py`, `scorecard.py`, `coverage_audit.py`, `video_audit.py`, `order_path_audit.py`, `suppliers.py`, `cred_health.py` |
 | Find products | `demand_scan.py`, `winner_match.py`, `shortlist.py`, `lane_deep.py`, `wide_screen.py`, `cj_screen.py`, `aliexpress_api.py`, `sold_scout.py`, `ctr_scout.py`, `appearance_audit.py` |
 | Build and publish a listing | `products.py` (a single product; `_templates/kit_apply.py` for a kit), `brand.py`, `compose_video.py`, `video_attach.py`, `promoted_apply.py`, `volume_pricing_apply.py` |
-| Change a live listing | `title_apply.py`, `aspects_apply.py`, `reprice_apply.py`, `promoted_bid_ab.py`, `reskin_apply.py`, `end_listing.py` |
+| Change a live listing | `title_set.py`, `price_set.py`, `ad_rate.py`, `aspects_apply.py`, `reprice_apply.py`, `promoted_bid_ab.py`, `reskin_apply.py`, `end_listing.py` |
 | Fulfil orders | `new_orders.py`, `order_prep.py`, `order_guard.py`, `fulfillment.json` |
 | Grow | `watchers_prep.py`, `watchers_send.py`, `feedback_prep.py`, the Pinterest scripts |
 | Safety and decisions | `autonomy.py` (rules and gate), `write_gate.py` (hooks every eBay write), `journal.py` (log with undo), `metrics.py`, `learn.py` (scores results), `autopilot.py` (planner), `selfcheck.py`, `clock.py`, `route.py` (cheap-model router) |

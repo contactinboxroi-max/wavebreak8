@@ -140,6 +140,18 @@ def volume(commit=True):
                                f"yet. A listing published minutes ago is often dropped at first; the next "
                                f"sync retries it under the same approval. No yes is needed.")
             adds = [i for i in adds if i not in ok]
+    if commit:
+        # A listing eBay dropped at first and took on a later sync (2026-10-05, again 2026-10-28)
+        # never passed through the add path above, so its approved card stayed open and the daily
+        # message showed finished work as not done. Use up any card whose listing is now enrolled.
+        import tickets
+        ok_, cur = L.api("GET", f"/sell/marketing/v1/item_promotion/{p['promotionId']}", token)
+        enrolled = set((cur.get("inventoryCriterion") or {}).get("listingIds") or []) if ok_ else set()
+        for c in tickets.cards():
+            iid = str(int(float(c["fields"].get("itemId", 0) or 0)))
+            if c["kind"] == "VOLUME_JOIN" and c["state"] == "approved" and iid in enrolled:
+                tickets.redeem(c["id"])
+                out.append(f"Volume discount: {c['key']} ({iid}) is enrolled; card {c['id']} used.")
     if adds:
         out.append(f"Volume discount: {len(adds)} live listing(s) could join it ({', '.join(adds)}); "
                    f"not added here (a PRICING freeze, or the VOLUME_JOIN dial refused): "

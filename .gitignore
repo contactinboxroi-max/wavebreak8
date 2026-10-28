@@ -59,6 +59,7 @@ product data/autonomy/clock_cache.json
 
 # order_guard.py tracking replies. They can carry the buyer's town, so they stay local.
 product data/ae_api/*.tracking.json
+product data/ae_api/*.tracking.error.json
 # order_prep.py --place --commit replies, kept local for the same reason.
 product data/ae_api/*.order_create.json
 

@@ -158,19 +158,21 @@ Decision = namedtuple("Decision", "ok reason mode cls key")
 
 # daily_cap is per calendar day, counted off the journal so a crashed run cannot
 # forget what it already spent, and so the count and the audit trail can never
-# disagree. undo=NO_UNDO forces owner-only regardless of the disposition field.
+# disagree. THE NUMBERS LIVE IN THE CHARTER since 2026-10-28 (owner "Fix 1 to 7"), each as
+# `daily_cap` on its kind's dial (python charter.py shows them); None below is filled from there
+# just after this dict. The comments beside each kind keep the history of its number. undo=NO_UNDO forces owner-only regardless of the disposition field.
 CLASSES = {
-    "PRICING":    dict(disposition=AUTO, daily_cap=10, undo=BY_COMMAND,
+    "PRICING":    dict(disposition=AUTO, daily_cap=None, undo=BY_COMMAND,
                        what="change a listing's price or volume-pricing tiers"),
     # PROMO 2 -> 25, LISTING 1 -> 5, MEDIA 18 -> 40, FULFILMENT 12 -> 50, SUPPLIER_SWAP 3 -> 20 and
     # DAILY_STORE_WIDE_CAP 18 -> 80 (owner, 2026-10-28: "yes 1 to 6"). Every dial and per-action check is unchanged.
-    "PROMO":      dict(disposition=AUTO, daily_cap=25, undo=BY_COMMAND,
+    "PROMO":      dict(disposition=AUTO, daily_cap=None, undo=BY_COMMAND,
                        what="change a promoted-listing bid, enrol or unenrol an ad"),
     # COPY 2 -> 25 (owner, 2026-10-28: "Increase the daily title change cap to 25"). Each change
     # still needs its own yes (charter dial COPY=ask); DAILY_STORE_WIDE_CAP still bounds the day.
-    "COPY":       dict(disposition=AUTO, daily_cap=25, undo=BY_COMMAND,
+    "COPY":       dict(disposition=AUTO, daily_cap=None, undo=BY_COMMAND,
                        what="rewrite a title, aspect, description or cross-link"),
-    "LISTING":    dict(disposition=AUTO, daily_cap=5, undo=BY_COMMAND,
+    "LISTING":    dict(disposition=AUTO, daily_cap=None, undo=BY_COMMAND,
                        what="publish, republish or end a listing"),
     # MEDIA is at 18 because THAT IS THE CATALOGUE SIZE, and because the re-skin is bounded by
     # per-listing idempotency rather than by this number (see reskin_apply.already_done). The
@@ -178,9 +180,9 @@ CLASSES = {
     # PROMO and COPY change what a buyer PAYS or what the listing SAYS, which is a different
     # risk from changing a picture. LISTING stays at 1 because publishing is the one action that
     # creates a new indexable page rather than editing an existing one.
-    "MEDIA":      dict(disposition=AUTO, daily_cap=40, undo=BY_COMMAND,
+    "MEDIA":      dict(disposition=AUTO, daily_cap=None, undo=BY_COMMAND,
                        what="compose and attach gallery images or video"),
-    "FULFILMENT": dict(disposition=AUTO, daily_cap=50, undo=BY_COMMAND,
+    "FULFILMENT": dict(disposition=AUTO, daily_cap=None, undo=BY_COMMAND,
                        what="resolve an order to a prep plan, build the supplier cart, "
                             "fill the buyer's address. STOPS AT PAY."),
 
@@ -188,12 +190,12 @@ CLASSES = {
     # honesty gate runs on the drafted text, the margin floor runs on the offer.
     # Records only: swaps a dead part's supplier and cost in fulfillment.json and listings.json,
     # never an eBay call. Undone by `backups.py undo`. Owner dial and 12% floor 2026-09-28.
-    "SUPPLIER_SWAP": dict(disposition=AUTO, daily_cap=20, undo=BY_COMMAND,
+    "SUPPLIER_SWAP": dict(disposition=AUTO, daily_cap=None, undo=BY_COMMAND,
                           what="swap a DEAD part to its same-photo backup in the records"),
 
-    "MESSAGE":    dict(disposition=AUTO, daily_cap=8, undo=BY_CORRECTION,
+    "MESSAGE":    dict(disposition=AUTO, daily_cap=None, undo=BY_CORRECTION,
                        what="reply to a buyer message"),
-    "GROWTH":     dict(disposition=AUTO, daily_cap=1, undo=BY_CORRECTION,
+    "GROWTH":     dict(disposition=AUTO, daily_cap=None, undo=BY_CORRECTION,
                        what="send an offer to watchers or request feedback"),
 
     "PURCHASE":   dict(disposition=OWNER_ONLY, daily_cap=0, undo=NO_UNDO,
@@ -243,7 +245,12 @@ CLASSES = {
 # notice or a defect uptick after a batch day, the FIRST thing to lower is this constant.
 # RAISED 18 -> 80 on 2026-10-28 (owner "yes 1 to 6"): the catalogue had grown to 78 listings, so
 # the argument above (the cap is the size of one pass over the catalogue) now gives about 80.
-DAILY_STORE_WIDE_CAP = 80
+for _kind, _spec in CLASSES.items():
+    if _spec["daily_cap"] is None:
+        _spec["daily_cap"] = charter.daily_cap(_kind)
+        if _spec["daily_cap"] is None:
+            raise charter.CharterError(f"the charter's {_kind} dial has no daily_cap")
+DAILY_STORE_WIDE_CAP = charter.limit("daily_actions_store_wide")   # the charter's, since 2026-10-28
 REACTIVE = ("FULFILMENT", "MESSAGE")
 
 # Classes whose actions change what the store earns per sale. For these the margin

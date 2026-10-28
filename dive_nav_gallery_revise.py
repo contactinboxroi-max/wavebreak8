@@ -39,7 +39,7 @@ import list as L
 import video_guard
 from pro_complete_images_apply import upload_local
 from active_listings import trading, tag
-from title_apply import drop_bad_weight
+from title_set import drop_bad_weight
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -102,7 +102,7 @@ def main():
     # the value it just served, even though this script changes only imageUrls. The first
     # --commit on 2026-09-16 died here. docs/ebay-api.md says to check every new apply
     # script for this before its first commit; this one was not. Dropping it is safe: the
-    # kit is FLAT_RATE free ship, so the block is unused. Reuses title_apply's guard rather
+    # kit is FLAT_RATE free ship, so the block is unused. Reuses title_set's guard rather
     # than adding a third copy. Single-SKU listing, so the target is always an item.
     drop_bad_weight({"kind": "item"}, body)
 

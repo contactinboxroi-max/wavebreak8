@@ -814,7 +814,10 @@
       "goal": "profit",
       "what": "End scuba-mesh-gear-bag-kit and snorkel-care-kit if neither has sold since 2026-10-20",
       "why": "The owner decided on 2026-10-20 to end 14 kits (no sale in 90 days) and keep pro-dive-kit. Three gained 1 watcher that day, after the 0-watcher table was shown, and the owner chose A: wait 14 days, then end them if unsold. dive-nav-kit, the third, was ended anyway: the owner first answered B, the end command had already run when the owner interrupted it and switched to A.",
-      "then": "python sales_report.py for each itemId (scuba-mesh-gear-bag-kit 158125441569, snorkel-care-kit 158086617150). Any that sold: KEEP and tell the owner. Each one unsold: python tickets.py propose LISTING <key> action=end itemId=<id> --summary \"...\", approve with the owner's quote \"A\" (2026-10-20), then python end_listing.py <key> --commit, one at a time, reading each back. Report what ended in the owner's message."
+      "then": "python sales_report.py for each itemId (scuba-mesh-gear-bag-kit 158125441569, snorkel-care-kit 158086617150). Any that sold: KEEP and tell the owner. Each one unsold: python tickets.py propose LISTING <key> action=end itemId=<id> --summary \"...\", approve with the owner's quote \"A\" (2026-10-20), then python end_listing.py <key> --commit, one at a time, reading each back. Report what ended in the owner's message.",
+      "endedChecked": [
+        "dive-nav-kit"
+      ]
     },
     {
       "id": "price-first-readout",
@@ -1098,7 +1101,7 @@
     {
       "id": "recount-readout",
       "due": "2026-11-09",
-      "goal": "sales",
+      "goal": "feedback-runway",
       "what": "Read the two loosened photo check rules (parts for a named brand, the same item in a smaller count) and tell the owner",
       "why": "Owner 'yes both', 2026-10-26 (docs/owner-decisions.md): compatible parts and scout.py recount, with a 14 day read.",
       "then": "From batch_log.md and scout_eye.jsonl since 2026-10-27: how many products qualified under each rule, how many became cards, published, sold, returned, and any brand owner removal. Propose keep, change or stop, for a yes.",
@@ -1107,7 +1110,7 @@
     {
       "id": "search-direction-readout",
       "due": "2026-11-09",
-      "goal": "sales",
+      "goal": "feedback-runway",
       "what": "Read the search direction change ($10 to $50 only, slow sellers first) and tell the owner",
       "why": "Owner 'Yes proposal', 2026-10-26 (docs/owner-decisions.md), under goal 3's 1 in 20 rule.",
       "then": "From batch_log.md since 2026-10-27, best-seller rows only: pass rate for rows selling under 4 a month and for faster rows, and cards, published, sold and returned by band. If the slow rows pass under 1 in 30, say so and propose going back to the old order (scout.SLOW_SELL); else propose keeping it, for a yes.",
@@ -1188,7 +1191,8 @@
       "then": "For each key in docs/delivery.md's 2026-10-27 list: python -c \"import shipping_policy_apply as S; S.check_shown('<itemId>', <supplierMaxDays>)\". A FAIL: python shipping_policy_apply.py <key> --expedited5 --revert --commit at once and tell the owner. Browse spent again: run it after the daily batch's reads reset, never skip it. Also the copper tone cuff 960122054863 (copper-magnet-bracelet-hammered, supplier 13 days), published 2026-10-27 on Expedited 5d while Browse was spent.",
       "repeat_days": null,
       "last_read": "2026-10-28",
-      "outcome": "2026-10-28 11:36 UTC: check_shown on 960122054863 answered HTTP 429 (Browse daily limit spent), so nothing was read. Moved to 2026-10-29, after the 07:00 UTC reset, per this entry's 'never skip it'."
+      "outcome": "2026-10-28 11:36 UTC: check_shown on 960122054863 answered HTTP 429 (Browse daily limit spent), so nothing was read. Moved to 2026-10-29, after the 07:00 UTC reset, per this entry's 'never skip it'.",
+      "ebay_reads": 21
     },
     {
       "id": "manicure-price-2026-10-28",
@@ -1215,16 +1219,17 @@
     {
       "id": "turtle-title-twin-2026-10-29",
       "due": "2026-10-29",
-      "goal": "sales",
+      "goal": "feedback-runway",
       "what": "Find emotional-support-turtle's selling twin for its first fix (visibility, T3 title half) and card the title",
       "why": "lifecycle.py FIX DUE 2026-10-28 (shown 36 times, 7 views, 0 watchers in 28 days; ranks #1 of 22 for its own words, so the phrase itself is rarely searched). Its photo-matched twin 800604452910 is deleted (GetItem error 17, 2026-10-28) and Browse was spent that day.",
       "then": "After the 07:00 UTC Browse reset: search 'turtle figurine' and 'emotional support turtle' in 36025, GetItem the top sellers of the same resin turtle with card, and propose a COPY card from the selling twin's search words (80 characters, every word backed, products.guard clean, honesty bans kept: no glass, no stress or anxiety claim). If no identical selling twin, tell the owner in one line and propose the category or title change the reads support.",
-      "repeat_days": null
+      "repeat_days": null,
+      "ebay_reads": 6
     },
     {
       "id": "t3-title-cards-2026-10-29",
       "due": "2026-10-29",
-      "goal": "sales",
+      "goal": "feedback-runway",
       "what": "Set the two approved T3 titles: nail liner brushes (card ebed1c6a) and car seat gap filler (card 0d005e12)",
       "why": "Owner 'Yes 1 and 2', 2026-10-28. Not set that day: the COPY budget (2 a day, autonomy.CLASSES) was already spent by the fishing pliers' three copy changes. Cards expire 2026-10-31.",
       "then": "python title_set.py nail_liner_brush_5pc_pink \"5pcs Nail Art Liner Brushes Set Gel Striping Detailing Drawing Brushes Pink\" --commit, then python title_set.py car_seat_gap_filler_2pc_black \"2 Pack Car Seat Gap Filler Organizer Universal Seat Gap Storage Strip Black\" --commit. Each reads the title back, records the journal and lifecycle fix and uses its card. Then python verify.py, commit, tell the owner in one line, mark this done.",

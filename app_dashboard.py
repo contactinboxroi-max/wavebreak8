@@ -62,7 +62,7 @@ def reads(checked_today):
     """eBay's own count of today's Browse reads, and what is left of them worth: products that
     can still be checked, at the reads each product checked today cost."""
     out = {"limit": None, "used": None, "left": None, "reset_utc": None, "reset_israel": None,
-           "reserve": scout.QUOTA_FLOOR, "checked_today": checked_today, "per_product": None,
+           "reserve": scout.floor(), "checked_today": checked_today, "per_product": None,
            "products_left": None, "asked_limit": ASKED_LIMIT, "error": None}
     try:
         r = scout.requests.get(f"{scout.L.base_url()}/developer/analytics/v1_beta/rate_limit/",
@@ -79,7 +79,7 @@ def reads(checked_today):
                reset_israel=reset.astimezone(ZoneInfo("Asia/Jerusalem")).strftime("%Y-%m-%d %H:%M"))
     if checked_today:
         out["per_product"] = round(rate["count"] / checked_today)
-        out["products_left"] = max(rate["remaining"] - scout.QUOTA_FLOOR, 0) // max(out["per_product"], 1)
+        out["products_left"] = max(rate["remaining"] - scout.floor(), 0) // max(out["per_product"], 1)
     return out
 
 

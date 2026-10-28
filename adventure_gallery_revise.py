@@ -56,7 +56,7 @@ import video_guard
 from pro_complete_images_apply import upload_local
 from eps_upload import upload_one
 from active_listings import trading, tag
-from title_apply import drop_bad_weight
+from title_set import drop_bad_weight
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -142,7 +142,7 @@ def main():
 
     # 25709. The GET hands back packageWeightAndSize weight 0.0 POUND (bulk-migration residue)
     # and the PUT then REFUSES the value it just served, even though this script changes only
-    # imageUrls. Reuses title_apply's guard rather than adding another copy.
+    # imageUrls. Reuses title_set's guard rather than adding another copy.
     drop_bad_weight({"kind": "item"}, body)
 
     # video_guard runs inside L.api, but a silently-un-carried video is the one failure this

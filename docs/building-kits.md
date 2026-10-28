@@ -24,8 +24,8 @@ any endpoint not yet exercised as unproven.
 - `dashboard.py` - local web dashboard (localhost:8000), listings + reorder links.
 - `analytics_report.py --days N` - read-only eBay Analytics getTrafficReport (views/impr/CTR/CVR/
   txn per listing). `analytics_scope_grant.py` = re-consent flow if scope drops.
-- `reprice_apply.py` / `title_apply.py <target>` - one-off live reprice / title (registry-driven,
-  one target/run). `seo_enrich_aspects.py` - merge missing item specifics (non-destructive, skips
+- `reprice_apply.py` - one-off live reprice (registry-driven, one target/run). `title_set.py <key> "<title>"`
+  - one live title under an approved COPY card (title_apply.py, its predecessor, deleted 2026-10-28). `seo_enrich_aspects.py` - merge missing item specifics (non-destructive, skips
   variation axes, drops stale 0.0 weight to dodge 25709).
 - Per-kit builders (all but three) and the one-off guarantee and image edits (all but
   `pro_complete_images_apply.py`) were DELETED 2026-09-29 (owner: "delete old code"); git history

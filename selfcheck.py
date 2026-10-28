@@ -227,7 +227,7 @@ def check_honesty_claims_absent_from_live_copy(f):
             hits += 1
             f.add(FAIL, "honesty",
                   f"live title on {l.get('key')} matches banned claim {pat}: {why}",
-                  f"retitle via title_apply.py")
+                  f"retitle via title_set.py (an approved COPY card)")
     if not hits:
         f.add(OK, "honesty",
               f"no banned claim appears in any of "
@@ -414,7 +414,8 @@ CHECKS = [
 ]
 
 
-def run(brief=False, with_selftests=True):
+def findings(with_selftests=True):
+    """Every check run, nothing printed or journalled. inbox.py reads the failures from here."""
     f = Findings()
     for c in CHECKS:
         try:
@@ -423,6 +424,11 @@ def run(brief=False, with_selftests=True):
             f.add(FAIL, c.__name__, f"the check itself raised {type(e).__name__}: {e}",
                   "a broken check reads exactly like a passing one")
     check_spine_selftests_pass(f, run=with_selftests)
+    return f
+
+
+def run(brief=False, with_selftests=True):
+    f = findings(with_selftests)
 
     print("SELFCHECK  the repo auditing its own governance\n")
     for r in f.rows:

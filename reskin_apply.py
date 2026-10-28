@@ -23,7 +23,7 @@ THE FOUR GUARDS, and each one exists because something already went wrong withou
 
   3. WEIGHT. The GET hands back `packageWeightAndSize` weight 0.0 POUND on 65 of 79 inventory
      items, and the PUT then refuses the value it just served (error 25709), though this script
-     only changes imageUrls. Reuses title_apply.drop_bad_weight rather than adding a third copy.
+     only changes imageUrls. Reuses title_set.drop_bad_weight rather than adding a third copy.
 
   4. DRIFT. The live gallery must be what the registry implies. If something outside this repo
      changed it, the runner refuses rather than guessing which positions are ours to replace.
@@ -60,7 +60,7 @@ import list as L
 import write_gate
 from active_listings import trading, tag
 from pro_complete_images_apply import upload_local
-from title_apply import drop_bad_weight
+from title_set import drop_bad_weight
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")

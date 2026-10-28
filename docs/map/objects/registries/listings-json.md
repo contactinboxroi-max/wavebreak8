@@ -63,7 +63,7 @@ Citations: `verify.py:74`, `verify.py:347`, `verify.py:384`, `list.py:143`.
 | Surface | Role |
 |---|---|
 | 44 root scripts | read |
-| `title_apply.sync_registry` (`title_apply.py:186`), `promoted_bid_ab.sync_registry` (`promoted_bid_ab.py:253`) | write back |
+| `title_set.apply` (`registry.save_listings`), `promoted_bid_ab.sync_registry` (`promoted_bid_ab.py:253`) | write back |
 | `registry.py build` (via `registry.save_listings`) | the only writer since 2026-10-01: the write-backs above go through it |
 | `verify.py` | checks price, title, bid, sku, groupKey, fees, landed floor against live |
 | owner | reads for prices; the root CLAUDE.md says trust this file over its own prose |

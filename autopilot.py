@@ -306,7 +306,7 @@ def propose(state):
                 f"{impr:.0f} impressions and {views:.0f} views in {days}d. eBay is "
                 f"surfacing it and buyers are scrolling past.",
                 70, AGENT, metric="ctr",
-                reversal=f"python title_apply.py {key} --title <old> --commit",
+                reversal=f"python title_set.py {key} \"<old>\" --commit",
                 evidence=f"impr={impr:.0f} views={views:.0f} age={age}",
                 note="Run ctr_scout.py first. Check the lane's dominant spelling and "
                      "whether comps lead with a size word. Do NOT add a claim the "
@@ -336,7 +336,7 @@ def propose(state):
                     if worst is not None else
                     f"only {impr:.0f} impressions in {days}d at {age}d old.",
                     58, AGENT, metric="impressions",
-                    reversal=f"python title_apply.py {key} --title <old> --commit",
+                    reversal=f"python title_set.py {key} \"<old>\" --commit",
                     evidence=f"impr={impr:.0f} age={age}",
                     note="Margin is too thin to buy impressions with bid, so the lever "
                          "is reach, not spend."))

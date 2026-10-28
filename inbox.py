@@ -177,7 +177,8 @@ def upkeep(fresh):
     if not items:
         return ["All clear."]
     say = {"review:": "Review with you:", "not on master:": "Saved but not on the main copy yet:",
-           "re-defined:": "A rule written in two places:", "no goal:": "Diary items tied to no goal:"}
+           "re-defined:": "A rule written in two places:", "no goal:": "Diary items tied to no goal:",
+           "self-check:": "The store's self-check fails:"}
     out = []
     for d in detail:
         for a, b in say.items():
@@ -230,6 +231,27 @@ def render(today, src, results, open_cards, done, owner, fresh, soon=()):
     return "\n".join(out)
 
 
+def with_selfcheck(fresh):
+    """The freshness tuple plus selfcheck.py's failures, so one is seen the day it appears: the
+    goal-order selftest failed from 2026-10-24 (goal 9) to 2026-10-28 and nobody saw it. Run here,
+    not in goals.freshness, because selfcheck runs inbox.py's and goals.py's own selftests."""
+    import contextlib
+    import io
+    items, line, detail = fresh
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            import selfcheck
+            fails = [r["msg"] for r in selfcheck.findings().failed()]
+    except Exception as e:   # could not run: say so, never read it as fine
+        return items + 1, line + "; self-check could not run", detail + [
+            f"self-check: could not run ({type(e).__name__})"]
+    line += f"; {len(fails)} self-check failure(s)"
+    if fails:
+        detail = detail + ["self-check: " + "; ".join(m[:90] for m in fails[:3])
+                           + " (python selfcheck.py)"]
+    return items + len(fails), line, detail
+
+
 def main():
     if "--selftest" in sys.argv[1:]:
         return 0 if selftest() else 1
@@ -240,6 +262,7 @@ def main():
     except charter.CharterError as e:
         print(f"THE DAILY MESSAGE COULD NOT BE BUILT: {e}")
         return 1
+    fresh = with_selfcheck(fresh)
     try:
         open_cards = [c for c in tickets.cards(today) if c["state"] in ("proposed", "approved")]
     except tickets.TicketError as e:

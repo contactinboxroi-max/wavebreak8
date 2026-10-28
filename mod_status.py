@@ -85,7 +85,7 @@ def goals():
 
 
 # live writer -> the charter dial its --commit falls under
-WRITERS = {"title_apply.py": "COPY", "aspects_apply.py": "COPY", "cross_links_apply.py": "COPY",
+WRITERS = {"title_set.py": "COPY", "aspects_apply.py": "COPY", "cross_links_apply.py": "COPY",
            "volume_pricing_apply.py": "PRICING", "promoted_apply.py": "PROMO",
            "watchers_send.py": "GROWTH", "end_listing.py": "LISTING", "products.py": "NEW_LISTING",
            "reskin_apply.py": "MEDIA", "video_attach.py": "MEDIA"}
