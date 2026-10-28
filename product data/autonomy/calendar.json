@@ -1220,6 +1220,15 @@
       "why": "lifecycle.py FIX DUE 2026-10-28 (shown 36 times, 7 views, 0 watchers in 28 days; ranks #1 of 22 for its own words, so the phrase itself is rarely searched). Its photo-matched twin 800604452910 is deleted (GetItem error 17, 2026-10-28) and Browse was spent that day.",
       "then": "After the 07:00 UTC Browse reset: search 'turtle figurine' and 'emotional support turtle' in 36025, GetItem the top sellers of the same resin turtle with card, and propose a COPY card from the selling twin's search words (80 characters, every word backed, products.guard clean, honesty bans kept: no glass, no stress or anxiety claim). If no identical selling twin, tell the owner in one line and propose the category or title change the reads support.",
       "repeat_days": null
+    },
+    {
+      "id": "t3-title-cards-2026-10-29",
+      "due": "2026-10-29",
+      "goal": "sales",
+      "what": "Set the two approved T3 titles: nail liner brushes (card ebed1c6a) and car seat gap filler (card 0d005e12)",
+      "why": "Owner 'Yes 1 and 2', 2026-10-28. Not set that day: the COPY budget (2 a day, autonomy.CLASSES) was already spent by the fishing pliers' three copy changes. Cards expire 2026-10-31.",
+      "then": "python title_set.py nail_liner_brush_5pc_pink \"5pcs Nail Art Liner Brushes Set Gel Striping Detailing Drawing Brushes Pink\" --commit, then python title_set.py car_seat_gap_filler_2pc_black \"2 Pack Car Seat Gap Filler Organizer Universal Seat Gap Storage Strip Black\" --commit. Each reads the title back, records the journal and lifecycle fix and uses its card. Then python verify.py, commit, tell the owner in one line, mark this done.",
+      "repeat_days": null
     }
   ]
 }

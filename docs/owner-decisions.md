@@ -1781,3 +1781,9 @@ Read from the card ledger, the batch log and eBay's traffic report for 2026-09-2
 1. The look-alike eye cap went from 10 to 25 a run (`scout.LOOKALIKE_EYE`): about 20 look-alikes that cleared every check were left unseen that day.
 2. `scout.PART_BRANDS` adds "apple watch": a watch band may be titled "for Apple Watch".
 3. Owner asked for five cards from the day's failures: gold oval watch, Apple Watch band, leather cord cross necklace, ceramic-look flower stake (single, priced $17.99 so a buyer at the highest tax nets $3.09, because eBay's $22.99 is for a set of 4), and a re-read of the antique brooch (stays failed: no size in either record).
+
+## 2026-10-28: two first-fix titles under test T3's title half (owner: "Yes 1 and 2")
+Visibility fixes at day 28 (shown under 100 times, no sale), each copying the identical selling listing's search words, every word backed by the supplier's own title and the copy guard clean:
+1. Nail liner brushes, card ebed1c6a: "5pcs Nail Art Liner Brushes Set Gel Striping Detailing Drawing Brushes Pink" (twin 397192632943, $7.49, 10 sold).
+2. Car seat gap filler, card 0d005e12: "2 Pack Car Seat Gap Filler Organizer Universal Seat Gap Storage Strip Black" (twin 176789819370, $12.99, 50 sold). Told with it: the selling twins all sit in eBay Motors leaves this account cannot list in (25005), and ours in 66693 Baby Car Seat Accessories is likely the bigger reason it is shown little.
+Set on 2026-10-29 (the day's COPY budget of 2 was spent) with the new `title_set.py`, the title twin of `price_set.py`: copy guard, approved card, kill switch, COPY budget, the live inventory item PUT back whole with only the title changed, read back, registry, journal, `lifecycle.py fixed <key> visibility`, card used. The turtle's first fix waits for a fresh twin search (calendar `turtle-title-twin-2026-10-29`).

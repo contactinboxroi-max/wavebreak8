@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""title_set.py - change one live single listing's title, under the owner's approved COPY card.
+
+WHY IT EXISTS (2026-10-28). Test T3's title half (a listing's first fix copies the selling twin's
+search words) and the visibility fix of 2026-10-28 (shown under 100 times in 28 days: title or
+category) make a live title change a regular step. The first one (bike mirror, 2026-10-25) was a
+hand-written PUT; this is that PUT, once, with its checks. price_set.py is its twin for prices.
+
+One change, in order: the product file's honesty guard on the new title (banned words, 80
+characters), an approved, unexpired COPY card for exactly that title (tickets.allowed), the kill
+switch, the day's COPY budget (autonomy.CLASSES), the live inventory item read and PUT back whole
+with only product.title changed (so photos, aspects and any video are carried as eBay holds them),
+a GET that must read the new title back, the registry and the product file, the journal with its
+undo, `lifecycle.py fixed <key> visibility` so the next 28 days start, then the card used up.
+Single-option listings only.
+
+    python title_set.py <key> "<title>"            # dry run
+    python title_set.py <key> "<title>" --commit
+"""
+import json
+import sys
+
+import registry
+
+
+def apply(key, title, commit=False):
+    """[plain lines]. Dry run unless commit."""
+    import ad_rate
+    import autonomy
+    import list as L
+    import products
+    import tickets
+    row = ad_rate._row(key)
+    if not row or len(row["tiers"]) != 1 or len(row["tiers"][0]["skus"]) != 1:
+        return [f"{key}: not a live single-option listing; nothing changed."]
+    sku = row["tiers"][0]["skus"][0]
+    f = registry.DIR / f"{key}.json"
+    rec = registry._read(f)
+    trial = json.loads(json.dumps(rec))
+    trial["listing"]["title"] = title
+    bad = products.guard(trial)
+    if bad:
+        return [f"{key}: not changed, the new title fails the copy guard: {'; '.join(bad)}"]
+    token = L.mint_access_token()
+    ok, it = L.api("GET", f"/sell/inventory/v1/inventory_item/{sku}", token)
+    old = (it.get("product") or {}).get("title") if ok else None
+    if old is None:
+        return [f"{key}: could not read its live title; nothing changed."]
+    head = f"{key} ({sku}): {old!r} -> {title!r} ({len(title)} characters)"
+    if old == title:
+        return [f"{key}: eBay already holds that title; nothing changed."]
+    if not commit:
+        try:
+            c = tickets.check("COPY", key, title=title)
+            return [f"DRY RUN {head}. Card {c['id']} covers it."]
+        except tickets.TicketError as e:
+            return [f"DRY RUN {head}. {e}"]
+    ok, why, card = tickets.allowed("COPY", key, title=title)
+    if not ok:
+        return [f"{key}: not changed. {why}"]
+    halted, reason = autonomy.stopped()
+    if halted:
+        return [f"{key}: not changed, the kill switch is on: {reason}"]
+    if autonomy.CLASSES["COPY"]["daily_cap"] - __import__("journal").spent_today("COPY") <= 0:
+        return [f"{key}: not changed, today's COPY budget is used up; card {card['id']} waits."]
+    it["product"]["title"] = title
+    ok, res = L.api("PUT", f"/sell/inventory/v1/inventory_item/{sku}", token, it)
+    if not ok:
+        return [f"{key}: eBay refused the change ({json.dumps(res)[:200]}); card {card['id']} unused."]
+    ok, back = L.api("GET", f"/sell/inventory/v1/inventory_item/{sku}", token)
+    after = (back.get("product") or {}).get("title") if ok else None
+    if after != title:
+        return [f"{key}: eBay answered 200 but reads {after!r} back. Look in Seller Hub before "
+                f"anything else; card {card['id']} left unused."]
+    data = json.loads(registry.LISTINGS.read_text(encoding="utf-8"))
+    next(r for r in data["listings"] if r["key"] == key)["title"] = title
+    registry.save_listings(data)
+    rec = registry._read(f)
+    rec["listing"]["title"] = title
+    registry._write(f, rec)
+    import clock
+    import journal
+    import lifecycle
+    undo = f"python title_set.py {key} {json.dumps(old)} --commit (needs a new yes)"
+    journal.record("COPY", key, f"title {old!r} -> {title!r}", f"owner '{card.get('quote')}', card {card['id']}",
+                   undo, before={"title": old}, after={"title": title}, metric="impressions",
+                   window_days=28, play="COPY/title-twin")
+    lifecycle.fixed(key, "visibility", f"title to the selling twin's search words (card {card['id']}): "
+                    f"{title!r}", clock.today()[0])
+    tickets.redeem(card["id"])
+    return [f"Set {head}. Read back on eBay; card {card['id']} used; its next 28 days start today."]
+
+
+def main():
+    a = sys.argv[1:]
+    commit = "--commit" in a
+    a = [x for x in a if x != "--commit"]
+    if len(a) != 2:
+        print(__doc__)
+        return 2
+    print("\n".join(apply(a[0], a[1], commit)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
