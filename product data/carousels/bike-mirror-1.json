@@ -1,0 +1,69 @@
+{
+ "job": "bike-mirror-1",
+ "key": "bike_mirror_2pack_black",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/bike_mirror_hero.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.8
+   ],
+   "title": "Mirrors for both sides",
+   "say": "Swipe, I'll show you the fit.",
+   "kicker": "Bike handlebars"
+  },
+  {
+   "kind": "statement",
+   "title": "Two round mirrors for your handlebar",
+   "lines": [
+    "One for each side.",
+    "Each sits on a bendable arm and the mirror turns on the end."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/bike_mirror_fit.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.7
+   ],
+   "fit": "contain",
+   "title": "How it goes on",
+   "steps": [
+    "Fit the ring shims to the clamp",
+    "Clamp it to the bar and tighten the thumb screw",
+    "Bend the arm and turn the mirror to suit"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/bike_mirror_value.png",
+   "crop": [
+    0.0,
+    0.1,
+    1.0,
+    0.9
+   ],
+   "fit": "contain",
+   "title": "What is in the box",
+   "lines": [
+    "In the box: 2 mirrors, 4 rubber strips, 2 ring shims",
+    "Bendable arm, black",
+    "Check the clamp against your handlebar before you ride."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "13.99",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "studio"
+}

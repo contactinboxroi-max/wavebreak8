@@ -1,0 +1,68 @@
+{
+ "job": "poinsettia-runner-1",
+ "key": "christmas-table-runner-poinsettia-150cm",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/table_runner_poinsettia_hero.png",
+   "crop": [
+    0,
+    0.0,
+    1,
+    0.85
+   ],
+   "title": "Christmas table looking plain?",
+   "say": "Swipe, I'll show you the size."
+  },
+  {
+   "kind": "statement",
+   "title": "Poinsettias, pinecones and pine branches",
+   "lines": [
+    "Printed on a rustic cream background.",
+    "For a dining table, sideboard or console."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/table_runner_poinsettia_console.png",
+   "crop": [
+    0,
+    0.1,
+    1,
+    0.95
+   ],
+   "fit": "cover",
+   "title": "Where it goes",
+   "steps": [
+    "Down the middle of a dining table",
+    "Along a sideboard",
+    "On a console for the season"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/table_runner_poinsettia_size.png",
+   "crop": [
+    0,
+    0.14,
+    1,
+    0.9
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 table runner",
+    "59 in x 13 in (150 cm x 33 cm)",
+    "Polyester, printed on the top side",
+    "One size ships. Measure your table first."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "13.99",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

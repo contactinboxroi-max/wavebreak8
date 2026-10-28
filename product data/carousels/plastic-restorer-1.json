@@ -1,0 +1,68 @@
+{
+ "job": "plastic-restorer-1",
+ "key": "car-plastic-restorer-100ml",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/plastic_restorer_hero.png",
+   "crop": [
+    0.0,
+    0.05,
+    1.0,
+    0.95
+   ],
+   "title": "Faded black plastic trim?",
+   "say": "Swipe, I'll show you how to use it."
+  },
+  {
+   "kind": "statement",
+   "title": "A black lotion for faded car plastic",
+   "lines": [
+    "For dashboards, door trim, bumpers and other black plastic parts.",
+    "It comes with an applicator sponge."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/plastic_restorer_door.png",
+   "crop": [
+    0.0,
+    0.1,
+    1.0,
+    0.95
+   ],
+   "fit": "cover",
+   "title": "How to use it",
+   "steps": [
+    "Try it on a small hidden spot first",
+    "Put a small amount on the sponge",
+    "Spread it evenly over clean, dry plastic"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/plastic_restorer_pack.png",
+   "crop": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ],
+   "fit": "contain",
+   "title": "What is in the pack",
+   "lines": [
+    "In the pack: 1 bottle (100 ml, 3.38 fl oz) and 1 applicator sponge",
+    "Water based. Results depend on how faded the plastic is.",
+    "Not for paint, glass or fabric."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "18.49",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "label"
+}

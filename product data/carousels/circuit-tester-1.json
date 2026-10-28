@@ -1,0 +1,69 @@
+{
+ "job": "circuit-tester-1",
+ "key": "circuit-tester-2in1-black",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/circuit_tester_2in1_hero.png",
+   "crop": [
+    0,
+    0.0,
+    1,
+    0.9
+   ],
+   "title": "Is this wire live?",
+   "say": "Swipe, I'll show you how.",
+   "kicker": "Car wiring"
+  },
+  {
+   "kind": "statement",
+   "title": "Clip on, touch the probe, read the light",
+   "lines": [
+    "Red light shows positive, green light shows negative or ground.",
+    "No light means no voltage at that point."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/circuit_tester_2in1_howto.png",
+   "crop": [
+    0,
+    0.1,
+    1,
+    0.9
+   ],
+   "fit": "contain",
+   "title": "How the test works",
+   "steps": [
+    "Clip red to the battery positive and black to negative",
+    "Touch the probe to a wire or terminal",
+    "Read the light and the display"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/circuit_tester_2in1_value.png",
+   "crop": [
+    0,
+    0.1,
+    1,
+    0.9
+   ],
+   "fit": "contain",
+   "title": "What is in the pack",
+   "lines": [
+    "In the pack: 1 tester with its leads",
+    "12 V and 24 V vehicle circuits, DC",
+    "For DC vehicle circuits only. Never connect it to household AC power."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "41.30",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "studio"
+}

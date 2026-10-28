@@ -1,0 +1,68 @@
+{
+ "job": "copper-cuff-1",
+ "key": "copper-magnet-bracelet-hammered",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/copper_cuff_hero.png",
+   "crop": [
+    0,
+    0.05,
+    1,
+    0.85
+   ],
+   "title": "Six magnets on a hammered cuff",
+   "say": "Swipe, I'll show you the cuff."
+  },
+  {
+   "kind": "statement",
+   "title": "A hammered cuff with 3 magnets in each end",
+   "lines": [
+    "Zinc alloy with a copper tone finish.",
+    "An open cuff for women and men."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/copper_cuff_magnets.png",
+   "crop": [
+    0,
+    0.1,
+    1,
+    0.9
+   ],
+   "fit": "cover",
+   "title": "How it wears",
+   "steps": [
+    "Open cuff with a hammered finish",
+    "3 magnets inside each end, 6 in all",
+    "The opening is adjustable"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/copper_cuff_front.png",
+   "crop": [
+    0,
+    0.2,
+    1,
+    0.95
+   ],
+   "fit": "cover",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 cuff bracelet",
+    "2.7 to 2.8 in (68 to 72 mm) across",
+    "Zinc alloy, copper tone finish",
+    "No gift box. The glass and bowl in the photos are not included."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "17.49",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
