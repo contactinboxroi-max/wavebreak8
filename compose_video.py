@@ -1279,6 +1279,21 @@ REEL_JOBS["pliers_blue_full"] = dict(REEL_JOBS["pliers_blue_meta"], out="pliers_
 REEL_JOBS["bag_yellow_full3"] = dict(REEL_JOBS["bag_yellow_full2"], out="bag_yellow_full3_reel.mp4", beats=_realtime([
     dict(REEL_JOBS["bag_yellow_full2"]["beats"][0], say="Packing for a trip? Start here."),
     *REEL_JOBS["bag_yellow_full2"]["beats"][1:]]))
+# Fourth cuts (2026-10-28, owner "Yes 1 to 4" of 2026-10-25: each product at most once in 7 days, in
+# fresh words): the same approved windows at real speed under a new opening line. The pliers cut's
+# fifth beat no longer says "Stainless steel" (the listing's copy dropped it 2026-10-28: the supplier
+# spec says ABS), and "Fits a pocket" goes with it; it recaps the three jobs shown instead.
+REEL_JOBS["closet_black_full4"] = dict(REEL_JOBS["closet_black_full3"], out="closet_black_full4_reel.mp4", beats=[
+    dict(REEL_JOBS["closet_black_full3"]["beats"][0], say="Five shirts. One spot on the rod."),
+    *REEL_JOBS["closet_black_full3"]["beats"][1:]])
+REEL_JOBS["bag_yellow_full4"] = dict(REEL_JOBS["bag_yellow_full3"], out="bag_yellow_full4_reel.mp4", beats=[
+    dict(REEL_JOBS["bag_yellow_full3"]["beats"][0], say="Socks and bras, all in one bag."),
+    *REEL_JOBS["bag_yellow_full3"]["beats"][1:]])
+REEL_JOBS["pliers_blue_full2"] = dict(REEL_JOBS["pliers_blue_full"], out="pliers_blue_full2_reel.mp4", beats=[
+    dict(REEL_JOBS["pliers_blue_full"]["beats"][0], say="The pliers for small fishing jobs."),
+    *REEL_JOBS["pliers_blue_full"]["beats"][1:4],
+    dict(REEL_JOBS["pliers_blue_full"]["beats"][4], say="Snip, trim, open rings."),
+    REEL_JOBS["pliers_blue_full"]["beats"][5]])
 # The first voiced cuts (owner "All three", 2026-10-25, docs/marketing/meta.md rule 7i): bag_yellow_full3
 # with an AI voice reading one line per beat, as the store and never as a buyer, only what the product
 # record shows. Three voices were cut side by side and the owner chose Liam ("I like Liam for this one",
