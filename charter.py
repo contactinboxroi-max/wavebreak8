@@ -300,10 +300,10 @@ def selftest():
 
     real = load()
     want("the real charter loads and obeys its own rules", not check(real))
-    want("the owner's goal order holds: orders, no-loss, sales, standing, profit, pins, meta, amazon",
+    want("the owner's goal order holds: orders, no-loss, sales, standing, profit, pins, meta, amazon, etsy",
          [g["id"] for g in goals()] == ["orders-arrive", "no-loss", "feedback-runway",
                                         "standing", "profit", "pin-attention",
-                                        "meta-clicks", "amazon-first-sale"])
+                                        "meta-clicks", "amazon-first-sale", "etsy-first-sale"])
     want("the kits freeze is lifted (owner, 2026-10-20), so it no longer holds pro-dive-kit",
          frozen("pro-dive-kit", "LISTING", "2026-10-20") is None)
 

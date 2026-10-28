@@ -334,17 +334,24 @@ def check_new_modules_have_selftests(f):
 
 
 def check_journal_integrity(f):
-    """Every committed action must carry a reversal, and the ledger must parse."""
+    """Every committed action must carry a reversal, and the ledger must parse.
+
+    A class is known if autonomy.CLASSES or the charter's dials name it (SOCIAL_POST and
+    COMMENT_REPLY live only in the charter). The reversal rule is for actions that can run
+    without the owner (journal.record): one whose charter dial reads 'ask' ran on a yes and may
+    have no undo, as a deleted Instagram comment cannot be restored (2026-10-02, owner)."""
     import autonomy
+    import charter
     import journal
+    dials = charter.load()["dials"]
     rows = journal.read_all()
     bad_class, no_undo = [], []
     for e in rows:
         if e.get("type") != journal.ACTION or e.get("dry_run"):
             continue
-        if e.get("class") not in autonomy.CLASSES:
+        if e.get("class") not in autonomy.CLASSES and e.get("class") not in dials:
             bad_class.append(e.get("id"))
-        if not e.get("reversal"):
+        if not e.get("reversal") and (dials.get(e.get("class")) or {}).get("dial") != "ask":
             no_undo.append(e.get("id"))
     if bad_class:
         f.add(FAIL, "journal",
