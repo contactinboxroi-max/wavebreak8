@@ -328,7 +328,9 @@
       "why": "Owner, 2026-10-01: of the 21 listings with no video, only the closet hanger's supplier clip shows exactly what ships. Due the day its 28-day test ends (same day as its photo fix, two-photo-listings-photo-fix), because the owner chose on 2026-09-30 to keep those tests clean.",
       "then": "The owner already approved reels/closet_black_reel.mp4 (2026-09-30), which is also the yes to attach it: add a video_upload.py job for it, then video_upload.py <job> --stage and video_attach.py <job> --commit, read the GetItem verify line, and mark this done.",
       "repeat_days": null,
-      "goal": "orders-arrive"
+      "goal": "orders-arrive",
+      "done": "2026-10-28",
+      "last_result": "Closet hanger Reel attached 2026-10-28 (job closet_black, videoId 81b9b6d41a10a2d846e574dfffffd7e8, charter dial MEDIA=auto, GetItem confirmed)."
     },
     {
       "id": "video-fishing-pliers-colors",

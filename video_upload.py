@@ -82,6 +82,9 @@ VIDEO_MAP = {
     # (owner: "upload it as a test for wether a photo showcase video performs well").
     "cap_black": {"mp4": "../reels/cap_black_reel.mp4", "key": "cap-carrier-case-black",
                   "title": "Baseball Cap Carrier Case Black"},
+    # ADDED 2026-10-28: the closet hanger's supplier-clip Reel, approved by the owner 2026-09-30 (diary video-closet-hanger-5tier-black).
+    "closet_black": {"mp4": "../reels/closet_black_reel.mp4", "key": "closet-hanger-5tier-black",
+                     "title": "Closet Hanger 5 Tier Black"},
 }
 
 
