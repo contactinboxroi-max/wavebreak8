@@ -86,8 +86,9 @@ def fix_kind(shown):
 def main_words(title, n=4):
     """The first n words of a title a buyer would type: no numbers, sizes, colours or filler.
     Short on purpose: Browse ANDs every word, and a six-word query once matched nothing."""
-    return " ".join([w for w in re.findall(r"[A-Za-z][A-Za-z'-]*", title or "")
-                     if w.lower() not in NOT_SEARCHED][:n])
+    import html   # eBay's GetItem sends Men&apos;s, which read as "Men apos s" (2026-10-28)
+    return " ".join([w for w in re.findall(r"[A-Za-z][A-Za-z'-]*", html.unescape(title or ""))
+                     if w.lower() not in NOT_SEARCHED and len(w) > 1][:n])
 
 
 def rank_read(tok, iid, title, today):
@@ -370,6 +371,7 @@ def selftest():
         ("bad row is caught", bool(check({"key": "k", "lifecycle": {"fixes": [{"date": "x"}]}})), True),
         ("price change -> offer fix", detected_fix(changes(_s(), _s(price="27.99")), T, z)["kind"], "offer"),
         ("main words drop sizes, colours and filler", main_words("Men's Braided Leather Cross Bracelet Gold Tone 21.5 cm"), "Braided Leather Cross Bracelet"),
+        ("an escaped apostrophe and a lone x are read right", main_words("Men&apos;s Heating Pad 60x30 cm"), "Heating Pad"),
         ("main words keep at most 4", main_words("Fishing Pliers Stainless Steel Split Ring Hook Remover"), "Fishing Pliers Stainless Steel"),
         ("an unranked read says so", rank_words({"date": "2026-11-01", "q": "q", "total": 900, "rank": None})[:26], "ranks not in the first 200"),
         ("title change -> visibility fix", detected_fix(changes(_s(), _s(title="New")), T, z)["kind"], "visibility"),
