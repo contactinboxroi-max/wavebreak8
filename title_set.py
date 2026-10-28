@@ -61,8 +61,10 @@ def apply(key, title, commit=False):
     halted, reason = autonomy.stopped()
     if halted:
         return [f"{key}: not changed, the kill switch is on: {reason}"]
-    if autonomy.CLASSES["COPY"]["daily_cap"] - __import__("journal").spent_today("COPY") <= 0:
-        return [f"{key}: not changed, today's COPY budget is used up; card {card['id']} waits."]
+    import description_apply
+    room, why = description_apply.budget()   # COPY's own cap and the store-wide one
+    if not room:
+        return [f"{key}: not changed, {why}; card {card['id']} waits."]
     it["product"]["title"] = title
     ok, res = L.api("PUT", f"/sell/inventory/v1/inventory_item/{sku}", token, it)
     if not ok:

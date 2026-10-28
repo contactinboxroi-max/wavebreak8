@@ -1228,7 +1228,9 @@
       "what": "Set the two approved T3 titles: nail liner brushes (card ebed1c6a) and car seat gap filler (card 0d005e12)",
       "why": "Owner 'Yes 1 and 2', 2026-10-28. Not set that day: the COPY budget (2 a day, autonomy.CLASSES) was already spent by the fishing pliers' three copy changes. Cards expire 2026-10-31.",
       "then": "python title_set.py nail_liner_brush_5pc_pink \"5pcs Nail Art Liner Brushes Set Gel Striping Detailing Drawing Brushes Pink\" --commit, then python title_set.py car_seat_gap_filler_2pc_black \"2 Pack Car Seat Gap Filler Organizer Universal Seat Gap Storage Strip Black\" --commit. Each reads the title back, records the journal and lifecycle fix and uses its card. Then python verify.py, commit, tell the owner in one line, mark this done.",
-      "repeat_days": null
+      "repeat_days": null,
+      "done": true,
+      "done_note": "2026-10-28: set the same day after the owner raised the COPY cap to 25. Both titles read back by inventory GET and Trading GetItem, verify.py IN SYNC, lifecycle fixed visibility (before: nail 8 views, 59 shown; gap filler 0 views, 38 shown, 2026-09-30..2026-10-27), cards used."
     }
   ]
 }

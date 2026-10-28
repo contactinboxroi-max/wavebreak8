@@ -164,7 +164,9 @@ CLASSES = {
                        what="change a listing's price or volume-pricing tiers"),
     "PROMO":      dict(disposition=AUTO, daily_cap=2, undo=BY_COMMAND,
                        what="change a promoted-listing bid, enrol or unenrol an ad"),
-    "COPY":       dict(disposition=AUTO, daily_cap=2, undo=BY_COMMAND,
+    # COPY 2 -> 25 (owner, 2026-10-28: "Increase the daily title change cap to 25"). Each change
+    # still needs its own yes (charter dial COPY=ask); DAILY_STORE_WIDE_CAP still bounds the day.
+    "COPY":       dict(disposition=AUTO, daily_cap=25, undo=BY_COMMAND,
                        what="rewrite a title, aspect, description or cross-link"),
     "LISTING":    dict(disposition=AUTO, daily_cap=1, undo=BY_COMMAND,
                        what="publish, republish or end a listing"),
