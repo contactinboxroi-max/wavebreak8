@@ -1,0 +1,317 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:201447598#Withe",
+      "offer_sale_price": "6.05",
+      "sku_id": "12000059830615403",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.05",
+      "offer_bulk_sale_price": "6.05",
+      "sku_available_stock": 499,
+      "id": "14:201447598#Withe",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/Secdb491cd55148b9b16d0d09ca0d2733Q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Withe",
+         "property_value_id": 201447598,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:100013777#Leopard",
+      "offer_sale_price": "6.05",
+      "sku_id": "12000059830615407",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.05",
+      "offer_bulk_sale_price": "6.05",
+      "sku_available_stock": 499,
+      "id": "14:100013777#Leopard",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd533178c23ac4306a1a738f064904ac3M.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Leopard",
+         "property_value_id": 100013777,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200000080#Black",
+      "offer_sale_price": "6.09",
+      "sku_id": "12000059830615406",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.09",
+      "offer_bulk_sale_price": "6.09",
+      "sku_available_stock": 499,
+      "id": "14:200000080#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Multicolor",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd85d1fb0693041f2a85e237f3faff413d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 200000080,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200005100#Green",
+      "offer_sale_price": "6.09",
+      "sku_id": "12000059830615405",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.09",
+      "offer_bulk_sale_price": "6.09",
+      "sku_available_stock": 499,
+      "id": "14:200005100#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Coffee",
+         "sku_image": "https://ae01.alicdn.com/kf/S1f3be51ab3ab4868a61cca37271fabdef.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 200005100,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:201447303#Gold",
+      "offer_sale_price": "6.05",
+      "sku_id": "12000059830615404",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.05",
+      "offer_bulk_sale_price": "6.05",
+      "sku_available_stock": 499,
+      "id": "14:201447303#Gold",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rose",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa0f5327d122447f1a95e64591bf02b75Q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Gold",
+         "property_value_id": 201447303,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S31565b353f6742e9b56c85ef361ab41d1.jpg;https://ae01.alicdn.com/kf/S135f595c0a8947119ae46a8a4bda2497O.jpg;https://ae01.alicdn.com/kf/S202f64b4130f4642a8d7a196166569e8o.jpg;https://ae01.alicdn.com/kf/Seba9e60d82224a218c22fb742ab1de932.jpg;https://ae01.alicdn.com/kf/S5c966853ddbb4572959552699670f7e9i.jpg;https://ae01.alicdn.com/kf/Sd70111cff7574f4fb0f6bf30d58f0ae50.png"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.070",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012953247958,
+    "sub_product_id": "{\"US\":3256812766933206}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Condition: Brand New&High Quality\\r\\nItem Type: Quartz Watch\\r\\nMaterial: Alloy, Glass\\r\\nThickness: Approx.9mm(0.35in) \\r\\nWatch Case Diameter: Approx.19mm(0.75in) \\r\\nColor: Gold+White, Gold, Gold+Black, Gold+Green, Gold+Leopard Print\\n\\nPackage Includes: 1PC * Women's Quartz Watch\\r\\n\\r\\nThe clean lines and geometric shape give it a modern and sophisticated look, perfect for the fashion - forward woman. The round face provides ample space for clear and easy - to - read numerals or markers, ensuring that you can tell the time at a glance.\\r\\n The shiny gold casing and chains catch the light beautifully, drawing attention to your wrist. It pairs well with both gold jewelry and other metallic accessories, allowing you to create a coordinated and polished look. This gold watch is not just a time, keeping device; it's a statement piece that elevates your overall style.\\r\\nOne of the most distinctive features of this watch is its eye - catching tassel chains. These delicate chains add a playful and bohemian touch to the otherwise classic design. The tassels sway gently with your movements, creating a dynamic and lively effect. They are not only aesthetically pleasing but also add a sense of femininity and whimsy to the watch.\\r\\n\\r\\nNotes:\\r\\n1. Due to the light and screen setting difference, the item's color may be slightly different from the pictures.\\r\\n2. Please allow slight dimension difference due to different manual measurement.\\r\\n3. 1cm=0.39''.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd70111cff7574f4fb0f6bf30d58f0ae50.png\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3e3d4d5f068749adbaed51bd014daa5ai.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S69fe6e19ec3844a09a1aa483dbdf4341f.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se6a67cdc0c834191b90133b985bef16d8.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S817fcee327e5428ebe8e212fc06b06f3h.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S60182225d60a46e1ab8cc34e985bee81A.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S76d0dc55e62047dcb9fbbb1b3a06928fZ.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5c966853ddbb4572959552699670f7e9i.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S221a697ce8194f48b793c7210198fe8c8.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7f38b8b9441848aeb296eaac7288b9ffo.png\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7a1a6641958d4631ba7fa6710b6f0aafi.jpg\",\"style\":{}}}]}",
+    "subject": "Gold Plated Bracelet Watch Quartz Movement Tassel Chains Quartz Wristwatch Oval Dial Antique Finish Ladies Watch For Women",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200363144,
+    "product_id": 3256812766933206,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Condition: Brand New&High Quality<br>Item Type: Quartz Watch<br>Material: Alloy, Glass<br>Thickness: Approx.9mm(0.35in) <br>Watch Case Diameter: Approx.19mm(0.75in) <br>Color: Gold+White, Gold, Gold+Black, Gold+Green, Gold+Leopard Print\n\nPackage Includes: 1PC * Women's Quartz Watch<br><br>The clean lines and geometric shape give it a modern and sophisticated look, perfect for the fashion - forward woman. The round face provides ample space for clear and easy - to - read numerals or markers, ensuring that you can tell the time at a glance.<br> The shiny gold casing and chains catch the light beautifully, drawing attention to your wrist. It pairs well with both gold jewelry and other metallic accessories, allowing you to create a coordinated and polished look. This gold watch is not just a time, keeping device; it's a statement piece that elevates your overall style.<br>One of the most distinctive features of this watch is its eye - catching tassel chains. These delicate chains add a playful and bohemian touch to the otherwise classic design. The tassels sway gently with your movements, creating a dynamic and lively effect. They are not only aesthetically pleasing but also add a sense of femininity and whimsy to the watch.<br><br>Notes:<br>1. Due to the light and screen setting difference, the item's color may be slightly different from the pictures.<br>2. Please allow slight dimension difference due to different manual measurement.<br>3. 1cm=0.39''.</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd70111cff7574f4fb0f6bf30d58f0ae50.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3e3d4d5f068749adbaed51bd014daa5ai.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S69fe6e19ec3844a09a1aa483dbdf4341f.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se6a67cdc0c834191b90133b985bef16d8.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S817fcee327e5428ebe8e212fc06b06f3h.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S60182225d60a46e1ab8cc34e985bee81A.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S76d0dc55e62047dcb9fbbb1b3a06928fZ.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5c966853ddbb4572959552699670f7e9i.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S221a697ce8194f48b793c7210198fe8c8.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f38b8b9441848aeb296eaac7288b9ffo.png\"  class=\"detail-desc-decorate-image\" ></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7a1a6641958d4631ba7fa6710b6f0aafi.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2468,
+      "attr_name": "Battery Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200000057,
+      "attr_value_id": 201447452,
+      "attr_name": "Water Resistance Depth",
+      "attr_value": "No Waterproof"
+     },
+     {
+      "attr_name_id": 581,
+      "attr_value_id": 1568,
+      "attr_name": "Movement",
+      "attr_value": "Quartz"
+     },
+     {
+      "attr_name_id": 200000050,
+      "attr_value_id": 499,
+      "attr_name": "Band Material Type",
+      "attr_value": "Alloy"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000051,
+      "attr_value_id": -1,
+      "attr_name": "Band Width",
+      "attr_value": "--"
+     },
+     {
+      "attr_name_id": 400030258,
+      "attr_value_id": 1981208056,
+      "attr_name": "Movement origin",
+      "attr_value": "CN (Origin)"
+     },
+     {
+      "attr_name_id": 905,
+      "attr_value_id": 1983479201,
+      "attr_name": "Display Type",
+      "attr_value": "Needle"
+     },
+     {
+      "attr_name_id": 20280,
+      "attr_value_id": 499,
+      "attr_name": "Case Material",
+      "attr_value": "Alloy"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 350525,
+      "attr_name": "Feature",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 200000052,
+      "attr_value_id": -1,
+      "attr_name": "Band Length",
+      "attr_value": "--"
+     },
+     {
+      "attr_name_id": 200000046,
+      "attr_value_id": -1,
+      "attr_name": "Dial Diameter",
+      "attr_value": "--"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200004494,
+      "attr_name": "Style",
+      "attr_value": "Fashion & Casual"
+     },
+     {
+      "attr_name_id": 200000053,
+      "attr_value_id": 200000081,
+      "attr_name": "Clasp Type",
+      "attr_value": "Bracelet Clasp"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "---"
+     },
+     {
+      "attr_name_id": 200000041,
+      "attr_value_id": 346,
+      "attr_name": "Dial Window Material Type",
+      "attr_value": "Glass"
+     },
+     {
+      "attr_name_id": 200009205,
+      "attr_value_id": -1,
+      "attr_name": "Case Thickness",
+      "attr_value": "--"
+     },
+     {
+      "attr_name_id": 100005870,
+      "attr_value_id": 201445137,
+      "attr_name": "Boxes & Cases Material",
+      "attr_value": "No package"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000047,
+      "attr_value_id": 353,
+      "attr_name": "Case Shape",
+      "attr_value": "Round"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104863250,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "YO Bloom Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e81a17931870812464431",
+  "_trace_id_": "0b8ded7b17931870812445507e1107"
+ }
+}

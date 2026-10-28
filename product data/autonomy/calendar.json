@@ -1046,12 +1046,14 @@
     },
     {
       "id": "etsy-own-photos",
-      "due": "2026-10-27",
+      "due": "2026-10-31",
       "goal": "etsy-first-sale",
       "what": "Etsy covers from the owner's own photos: ask once, then compose the covers when the photos arrive",
       "why": "Audit 2026-10-25: pale flat renders, no photo of the tags in use. Owner chose 'Recommended' (their own photos over stock mockups), 2026-10-25. Fits goal 9's weekly loop (no views gets a new cover) and its 20 minute owner week.",
       "then": "If no photos have arrived, remind the owner in one line of the shot list given 2026-10-25. When they arrive: crop to 2000 x 2000 for the cover, keep the design in focus, no faces, and put each on its listing as the new first photo with etsy_publish.replace on the desktop. Record the change for the weekly read.",
-      "repeat_days": null
+      "repeat_days": null,
+      "last_read": "2026-10-28",
+      "outcome": "2026-10-28: no photos yet; reminded the owner in one line of the 2026-10-25 shot list. Next look with the Etsy weekly read on 2026-10-31."
     },
     {
       "id": "meta-ads-question-2026-11-15",
@@ -1179,12 +1181,14 @@
     },
     {
       "id": "expedited-5day-reread",
-      "due": "2026-10-28",
+      "due": "2026-10-29",
       "goal": "feedback-runway",
       "what": "Re-read the delivery dates buyers see on the 20 listings moved to Expedited 5d on 2026-10-27",
       "why": "Browse hit its daily limit partway through the move, so some were confirmed only by GetItem (the service and 5 handling days), not by the date shown (docs/delivery.md).",
       "then": "For each key in docs/delivery.md's 2026-10-27 list: python -c \"import shipping_policy_apply as S; S.check_shown('<itemId>', <supplierMaxDays>)\". A FAIL: python shipping_policy_apply.py <key> --expedited5 --revert --commit at once and tell the owner. Browse spent again: run it after the daily batch's reads reset, never skip it. Also the copper tone cuff 960122054863 (copper-magnet-bracelet-hammered, supplier 13 days), published 2026-10-27 on Expedited 5d while Browse was spent.",
-      "repeat_days": null
+      "repeat_days": null,
+      "last_read": "2026-10-28",
+      "outcome": "2026-10-28 11:36 UTC: check_shown on 960122054863 answered HTTP 429 (Browse daily limit spent), so nothing was read. Moved to 2026-10-29, after the 07:00 UTC reset, per this entry's 'never skip it'."
     },
     {
       "id": "manicure-price-2026-10-28",
@@ -1207,6 +1211,15 @@
       "then": "For each: python scout.py item <id>, then recount where the count is the issue. 145477141376 (fuzzy socks, single pairs), 398160943197 (mood ring, single), 398163526619 (palace brooch, single), 397002081789 (opal earrings, size waiver asked), 225000774488 (tennis chain, list as 4mm), 407034915145 (Tascam pinch roller), 356231513267 (multi tool pen, one). Show the owner each result in one line and build a card only for a pass. Mark this done.",
       "repeat_days": null,
       "goal": "feedback-runway"
+    },
+    {
+      "id": "turtle-title-twin-2026-10-29",
+      "due": "2026-10-29",
+      "goal": "sales",
+      "what": "Find emotional-support-turtle's selling twin for its first fix (visibility, T3 title half) and card the title",
+      "why": "lifecycle.py FIX DUE 2026-10-28 (shown 36 times, 7 views, 0 watchers in 28 days; ranks #1 of 22 for its own words, so the phrase itself is rarely searched). Its photo-matched twin 800604452910 is deleted (GetItem error 17, 2026-10-28) and Browse was spent that day.",
+      "then": "After the 07:00 UTC Browse reset: search 'turtle figurine' and 'emotional support turtle' in 36025, GetItem the top sellers of the same resin turtle with card, and propose a COPY card from the selling twin's search words (80 characters, every word backed, products.guard clean, honesty bans kept: no glass, no stress or anxiety claim). If no identical selling twin, tell the owner in one line and propose the category or title change the reads support.",
+      "repeat_days": null
     }
   ]
 }

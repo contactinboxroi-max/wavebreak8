@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:200006151#19pcs",
-      "offer_sale_price": "5.25",
+      "offer_sale_price": "5.15",
       "sku_id": "12000038883386332",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000053441377014,
-      "sku_price": "10.94",
-      "offer_bulk_sale_price": "5.25",
+      "sku_price": "10.73",
+      "offer_bulk_sale_price": "5.15",
       "sku_available_stock": 5,
       "id": "14:200006151#19pcs",
       "ae_sku_property_dtos": {
@@ -29,13 +29,13 @@
      },
      {
       "sku_attr": "14:10#21pcs",
-      "offer_sale_price": "8.85",
+      "offer_sale_price": "8.69",
       "sku_id": "12000038883386330",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000053441377010,
-      "sku_price": "17.67",
-      "offer_bulk_sale_price": "8.85",
+      "sku_price": "17.38",
+      "offer_bulk_sale_price": "8.69",
       "sku_available_stock": 0,
       "id": "14:10#21pcs",
       "ae_sku_property_dtos": {
@@ -52,14 +52,38 @@
       }
      },
      {
+      "sku_attr": "14:29#13pcs",
+      "offer_sale_price": "6.19",
+      "sku_id": "12000061380260150",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000053441377011,
+      "sku_price": "12.41",
+      "offer_bulk_sale_price": "6.19",
+      "sku_available_stock": 0,
+      "id": "14:29#13pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc382df280d2446b983c0628292b8276fw.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "13pcs",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
       "sku_attr": "14:193#9pcs",
-      "offer_sale_price": "5.19",
-      "sku_id": "12000061342620293",
+      "offer_sale_price": "5.15",
+      "sku_id": "12000061380260148",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000053441377012,
-      "sku_price": "10.41",
-      "offer_bulk_sale_price": "5.19",
+      "sku_price": "10.29",
+      "offer_bulk_sale_price": "5.15",
       "sku_available_stock": 0,
       "id": "14:193#9pcs",
       "ae_sku_property_dtos": {
@@ -77,13 +101,13 @@
      },
      {
       "sku_attr": "14:1052#4pcs",
-      "offer_sale_price": "3.75",
-      "sku_id": "12000061342620294",
+      "offer_sale_price": "3.69",
+      "sku_id": "12000061380260149",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000053441377013,
-      "sku_price": "7.51",
-      "offer_bulk_sale_price": "3.75",
+      "sku_price": "7.40",
+      "offer_bulk_sale_price": "3.69",
       "sku_available_stock": 0,
       "id": "14:1052#4pcs",
       "ae_sku_property_dtos": {
@@ -94,30 +118,6 @@
          "sku_property_name": "Color",
          "property_value_definition_name": "4pcs",
          "property_value_id": 1052,
-         "sku_property_id": 14
-        }
-       ]
-      }
-     },
-     {
-      "sku_attr": "14:29#13pcs",
-      "offer_sale_price": "6.29",
-      "sku_id": "12000061342620295",
-      "price_include_tax": false,
-      "currency_code": "USD",
-      "sl_related_skuId": 12000053441377011,
-      "sku_price": "12.60",
-      "offer_bulk_sale_price": "6.29",
-      "sku_available_stock": 0,
-      "id": "14:29#13pcs",
-      "ae_sku_property_dtos": {
-       "ae_sku_property_d_t_o": [
-        {
-         "sku_property_value": "WHITE",
-         "sku_image": "https://ae01.alicdn.com/kf/Sc382df280d2446b983c0628292b8276fw.jpg",
-         "sku_property_name": "Color",
-         "property_value_definition_name": "13pcs",
-         "property_value_id": 29,
          "sku_property_id": 14
         }
        ]
@@ -222,7 +222,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "0baf014817931687294783514",
-  "_trace_id_": "2140d33617931687294778528e0f00"
+  "request_id": "21015bde17931869150531437",
+  "_trace_id_": "21013cc617931869150515046e0f8e"
  }
 }
