@@ -162,13 +162,15 @@ Decision = namedtuple("Decision", "ok reason mode cls key")
 CLASSES = {
     "PRICING":    dict(disposition=AUTO, daily_cap=10, undo=BY_COMMAND,
                        what="change a listing's price or volume-pricing tiers"),
-    "PROMO":      dict(disposition=AUTO, daily_cap=2, undo=BY_COMMAND,
+    # PROMO 2 -> 25, LISTING 1 -> 5, MEDIA 18 -> 40, FULFILMENT 12 -> 50, SUPPLIER_SWAP 3 -> 20 and
+    # DAILY_STORE_WIDE_CAP 18 -> 80 (owner, 2026-10-28: "yes 1 to 6"). Every dial and per-action check is unchanged.
+    "PROMO":      dict(disposition=AUTO, daily_cap=25, undo=BY_COMMAND,
                        what="change a promoted-listing bid, enrol or unenrol an ad"),
     # COPY 2 -> 25 (owner, 2026-10-28: "Increase the daily title change cap to 25"). Each change
     # still needs its own yes (charter dial COPY=ask); DAILY_STORE_WIDE_CAP still bounds the day.
     "COPY":       dict(disposition=AUTO, daily_cap=25, undo=BY_COMMAND,
                        what="rewrite a title, aspect, description or cross-link"),
-    "LISTING":    dict(disposition=AUTO, daily_cap=1, undo=BY_COMMAND,
+    "LISTING":    dict(disposition=AUTO, daily_cap=5, undo=BY_COMMAND,
                        what="publish, republish or end a listing"),
     # MEDIA is at 18 because THAT IS THE CATALOGUE SIZE, and because the re-skin is bounded by
     # per-listing idempotency rather than by this number (see reskin_apply.already_done). The
@@ -176,9 +178,9 @@ CLASSES = {
     # PROMO and COPY change what a buyer PAYS or what the listing SAYS, which is a different
     # risk from changing a picture. LISTING stays at 1 because publishing is the one action that
     # creates a new indexable page rather than editing an existing one.
-    "MEDIA":      dict(disposition=AUTO, daily_cap=18, undo=BY_COMMAND,
+    "MEDIA":      dict(disposition=AUTO, daily_cap=40, undo=BY_COMMAND,
                        what="compose and attach gallery images or video"),
-    "FULFILMENT": dict(disposition=AUTO, daily_cap=12, undo=BY_COMMAND,
+    "FULFILMENT": dict(disposition=AUTO, daily_cap=50, undo=BY_COMMAND,
                        what="resolve an order to a prep plan, build the supplier cart, "
                             "fill the buyer's address. STOPS AT PAY."),
 
@@ -186,7 +188,7 @@ CLASSES = {
     # honesty gate runs on the drafted text, the margin floor runs on the offer.
     # Records only: swaps a dead part's supplier and cost in fulfillment.json and listings.json,
     # never an eBay call. Undone by `backups.py undo`. Owner dial and 12% floor 2026-09-28.
-    "SUPPLIER_SWAP": dict(disposition=AUTO, daily_cap=3, undo=BY_COMMAND,
+    "SUPPLIER_SWAP": dict(disposition=AUTO, daily_cap=20, undo=BY_COMMAND,
                           what="swap a DEAD part to its same-photo backup in the records"),
 
     "MESSAGE":    dict(disposition=AUTO, daily_cap=8, undo=BY_CORRECTION,
@@ -239,7 +241,9 @@ CLASSES = {
 # SO THIS REMAINS A JUDGEMENT CALL, but a better-bounded one than the 6 it replaces: 18 is the
 # size of the work, not a guess about the account. If the account ever shows a warning, a velocity
 # notice or a defect uptick after a batch day, the FIRST thing to lower is this constant.
-DAILY_STORE_WIDE_CAP = 18
+# RAISED 18 -> 80 on 2026-10-28 (owner "yes 1 to 6"): the catalogue had grown to 78 listings, so
+# the argument above (the cap is the size of one pass over the catalogue) now gives about 80.
+DAILY_STORE_WIDE_CAP = 80
 REACTIVE = ("FULFILMENT", "MESSAGE")
 
 # Classes whose actions change what the store earns per sale. For these the margin
