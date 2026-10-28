@@ -1016,7 +1016,9 @@
       "what": "Read back the six Etsy pins on Pinterest itself and record them, so goal 6 counts them",
       "why": "Owner 'Yes pins, board created', 2026-10-25: six Etsy pins scheduled through Metricool (posts 405491049, 405491153, 405491206, 405491257, 405491305, 405491366) on board Hanukkah Printables 1124774144377619221, 2026-10-26 and 2026-10-27 at 15:00, 17:00 and 19:00 UTC. The pin rule reads every pin back (board and link) on Pinterest; a scheduled post is not yet a pin.",
       "then": "For each, read the pin through the Pinterest API (GET /v5/boards/1124774144377619221/pins), check board and link against product data/etsy/pins_2026-10.json, and add it to docs/marketing/pinterest_posted.json as etsy-<slug>::value with pinId, board, via metricool and the Metricool post number. A pin missing or on the wrong board: tell the owner in plain words. Commit both files to master. Two of the six (405491257 blessings navy, 405491305 the bundle) were set to draft on 2026-10-25 and are not expected until the blessing fix (etsy-blessings-name-fix) is live.",
-      "repeat_days": null
+      "repeat_days": null,
+      "done": "2026-10-28",
+      "last_result": "All six Etsy pins read back from the Pinterest API on board Hanukkah Printables 1124774144377619221: board and link match product data/etsy/pins_2026-10.json for all six; recorded in docs/marketing/pinterest_posted.json as etsy-<slug>::value (posted 2026-10-26 and 2026-10-27)."
     },
     {
       "id": "etsy-blessings-name-fix",

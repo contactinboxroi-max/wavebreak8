@@ -159,6 +159,60 @@
       "via": "metricool",
       "verified": "API GET /v5/boards/1124774144377530312/pins read board and link 2026-10-17",
       "note": "Metricool post 395847699 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 4 of 4"
+    },
+    "etsy-ivory-navy-star::value": {
+      "pinId": "1124774075722556582",
+      "board": "Hanukkah Printables",
+      "style": "value",
+      "ts": 1793027103,
+      "via": "metricool",
+      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+      "note": "Metricool post 405491049; Etsy listing 4601985234"
+    },
+    "etsy-eight-nights-navy::value": {
+      "pinId": "1124774075722565759",
+      "board": "Hanukkah Printables",
+      "style": "value",
+      "ts": 1793034298,
+      "via": "metricool",
+      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+      "note": "Metricool post 405491153; Etsy listing 4602251618"
+    },
+    "etsy-hanukkah-bingo-navy::value": {
+      "pinId": "1124774075722575419",
+      "board": "Hanukkah Printables",
+      "style": "value",
+      "ts": 1793041466,
+      "via": "metricool",
+      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+      "note": "Metricool post 405491206; Etsy listing 4602243560"
+    },
+    "etsy-blessings-navy::value": {
+      "pinId": "1124774075722644220",
+      "board": "Hanukkah Printables",
+      "style": "value",
+      "ts": 1793113754,
+      "via": "metricool",
+      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+      "note": "Metricool post 406697068; Etsy listing 4602235547"
+    },
+    "etsy-hanukkah-table::value": {
+      "pinId": "1124774075722653189",
+      "board": "Hanukkah Printables",
+      "style": "value",
+      "ts": 1793120716,
+      "via": "metricool",
+      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+      "note": "Metricool post 406697102; Etsy listing 4602261854"
+    },
+    "etsy-ivory-gold-gift::value": {
+      "pinId": "1124774075722664023",
+      "board": "Hanukkah Printables",
+      "style": "value",
+      "ts": 1793127932,
+      "via": "metricool",
+      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+      "note": "Metricool post 405491366; Etsy listing 4601960917"
     }
   },
   "_note": "RECONCILED FROM THE BOARDS, NOT FROM THIS FILE'S OWN HISTORY. A crash truncated this file on 2026-09-19 and a live pin read as pinId null, so it is rebuilt by reading each pin page with pinterest_audit.py. Two known defects are NOT recorded here because they are not useful pins: an ORPHAN with no destination (1124774075719156653) and a cruise-kit pin on the WRONG BOARD (1124774075719157287, on Dry Bags and Water Carry instead of Cruise and Travel). Board URL format is /hugiliron/<board-slug>/: the handle is hugiliron, NOT wavebreak8, which is only the display name."
