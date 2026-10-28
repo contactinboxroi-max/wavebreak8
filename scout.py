@@ -136,7 +136,7 @@ FREIGHT_MORE = 8     # further freight reads per product, best option first, to 
 OWN_CHECKS = 8       # own-photo checks per product, to fill the eye sheet
 PROMO_AD = 0.12
 QUOTA_FLOOR = 80     # eBay reads kept back: one product costs about 40 to 60
-LOOKALIKE_EYE = 10   # look-alike survivors a run sent to Claude's eye (Run._record)
+LOOKALIKE_EYE = 25   # look-alike survivors a run sent to Claude's eye (Run._record); 10 until 2026-10-28
 FEEDS = {"us": "AEB_US Local Items", "top": "AEB_Topseller_PriceRange0~20$"}
 NO_BRAND = {"", "none", "no", "no brand", "nobrand", "noenname_null", "unbranded", "generic",
             "oem", "n/a", "na", "other"}
@@ -1218,8 +1218,10 @@ TITLE_SKIP = re.compile(r"\b(dvd|blu-?ray|\d+-?bd|\d+-?discs?|season|series|regi
 # Parts that fit a named brand pass when the title says so first (owner "yes both", 2026-10-26;
 # eBay's search manipulation policy asks for "fits", "for" or "compatible with" before the name).
 # Only these part brands: tools and cars failed the eye every time (2026-10-15), and jewelry,
-# clothing and fashion accessories may not carry the words at all.
-PART_BRANDS = r"(?:epson|tascam|lectric|nintendo|jbl|shimano|sram|dyson)\b"
+# clothing and fashion accessories may not carry the words at all. Except "for Apple Watch" on a
+# watch band (owner "allow Apple Watch band", 2026-10-28): the title says "for Apple Watch", the band
+# carries no Apple mark, and "apple" on its own stays refused.
+PART_BRANDS = r"(?:epson|tascam|lectric|nintendo|jbl|shimano|sram|dyson|apple watch)\b"
 COMPAT = re.compile(r"\b(?:for|fits|compatible with)\s+(?:the\s+)?" + PART_BRANDS, re.I)
 
 

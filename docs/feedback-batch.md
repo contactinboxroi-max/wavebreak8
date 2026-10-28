@@ -53,6 +53,11 @@ list 15 of 474 (3.2%). This is the answer to goal 3's "under 1 in 20" rule for t
 best-seller list, not old lists. (6) The batch log is read once a run, not once a product. With the
 same yes: the list refill gets at most half the reads above the reserve, after a refill took the day
 from 180 reads to 0.
+**Changed 2026-10-28 (owner "yes rule change" and "allow Apple Watch band").** (1) The look-alike eye cap
+(`scout.LOOKALIKE_EYE`) went from 10 to 25 a run: on 2026-10-28 about 20 look-alikes that cleared every check
+were never seen, and the day gave 0 cards. Verdicts are committed as they are made, so a usage limit no
+longer loses the day. (2) `scout.PART_BRANDS` adds "apple watch": a watch band may be titled "for Apple
+Watch", with no Apple mark on the band. A bare "Apple" in a title stays refused.
 
 ## Each run
 
