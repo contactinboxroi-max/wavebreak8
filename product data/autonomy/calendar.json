@@ -1076,7 +1076,9 @@
       "then": "In the 2026-10-26 research, look for these two listings in the run's survivors (none of the 16 were logged, so the same rows come back) and confirm or reject them as their eye sheets show, before the rest. Commit after each confirm so a stop cannot lose them again. Show the owner the cards as usual.",
       "repeat_days": null,
       "last_read": "2026-10-27",
-      "outcome": "2026-10-26: the angel wing came back and is live (card b5f3c73e). The squirrel (ebay-178096749161) did not come back in the 2026-10-26 survivors and has no log line; eBay reads were spent, so re-check it in tomorrow's run. 2026-10-27: the squirrel did not come back in today's run either (no log line), and Browse is spent; re-check with python scout.py item 178096749161 after 07:00 UTC 2026-10-28. 2026-10-28: eBay reads were at 40, so it is queued first in product data/candidates/recheck.json for the 2026-10-29 run."
+      "outcome": "2026-10-26: the angel wing came back and is live (card b5f3c73e). The squirrel (ebay-178096749161) did not come back in the 2026-10-26 survivors and has no log line; eBay reads were spent, so re-check it in tomorrow's run. 2026-10-27: the squirrel did not come back in today's run either (no log line), and Browse is spent; re-check with python scout.py item 178096749161 after 07:00 UTC 2026-10-28. 2026-10-28: eBay reads were at 40, so it is queued first in product data/candidates/recheck.json for the 2026-10-29 run.",
+      "done": true,
+      "done_note": "2026-10-29: the squirrel came back in today's run and was confirmed as card 1fdab228 (owner yes, publishing). The angel wing went live on 2026-10-26."
     },
     {
       "id": "reel-cuts-weekly",
@@ -1192,7 +1194,9 @@
       "repeat_days": null,
       "last_read": "2026-10-28",
       "outcome": "2026-10-28 11:36 UTC: check_shown on 960122054863 answered HTTP 429 (Browse daily limit spent), so nothing was read. Moved to 2026-10-29, after the 07:00 UTC reset, per this entry's 'never skip it'.",
-      "ebay_reads": 21
+      "ebay_reads": 21,
+      "done": true,
+      "done_note": "2026-10-29: check_shown on all 20 moved listings plus copper-magnet-bracelet-hammered: all OK, Expedited Shipping from outside US shows 2026-11-13 to 2026-11-17, latest 19 days, each above its needed days. Nothing reverted."
     },
     {
       "id": "manicure-price-2026-10-28",
