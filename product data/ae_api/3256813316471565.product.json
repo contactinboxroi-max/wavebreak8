@@ -1,0 +1,165 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#Black",
+      "offer_sale_price": "12.15",
+      "sku_id": "12000061321428573",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "24.31",
+      "offer_bulk_sale_price": "12.15",
+      "sku_available_stock": 30,
+      "id": "14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S18775959229743e085797d211a75fd54u.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#Red",
+      "offer_sale_price": "12.15",
+      "sku_id": "12000061321428574",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "24.32",
+      "offer_bulk_sale_price": "12.15",
+      "sku_available_stock": 30,
+      "id": "14:10#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S5136ef5c190548a29717f8646285a7caA.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/play/5000652856301.mp4",
+       "ali_member_id": 2676073191,
+       "media_id": 5000652856301,
+       "media_url": "https://video.aliexpress-media.com/play/5000652856301.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sd7f64bf219bc431cb0aadb1cc8ed11f31.jpg;https://ae01.alicdn.com/kf/Sb869470891874e24b6ab587781b811a4N.jpg;https://ae01.alicdn.com/kf/S5e2e732976f34e17ad6e8d7acf88b73dX.jpg;https://ae01.alicdn.com/kf/Sc4ae6782e2b34691b3903adf9716e0911.jpg;https://ae01.alicdn.com/kf/Sf4c70d7bccfd4a6db234d9a509cb5c1b5.jpg;https://ae01.alicdn.com/kf/S2202e8e5e83840129c0b83cdbeb51eafR.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 4,
+    "package_length": 18,
+    "gross_weight": "0.439",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013502786317,
+    "sub_product_id": "{\"US\":3256813316471565}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Material: High Carbon Steel, TPR\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 16 x 13.4 cm / 6.3\\\" x 5.28\\\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010ADJUSTABLE RESISTANCE\u3011Designed for home gyms, this trainer offers a wide resistance range of 5 to 165 kg (11 to 363.7 lbs). Enthusiasts and climbers can customize tension instantly, making it suitable for evening quiet routines.\u3010PROGRESS TRACKING\u3011Ideal for office workers and athletes at their desks, this red and black device tracks daily exercise. The mechanical counter registers 0 to 9999 presses, allowing for structured routines during work breaks.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010ERGONOMIC TPR GRIP\u3011Featuring an ergonomic handle coated in slip-resistant TPR rubber, this device ensures comfortable placement for all fingers. The curved handle shape prevents hand fatigue during high-repetition training sessions.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010QUIET AND PORTABLE\u3011Weighing just 395g, this silent compact unit fits easily in backpacks for gym commutes or travel. Use it quietly in library study areas or office cubicles without producing any clicking sounds to distract nearby people.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010SOLID STEEL BUILD\u3011Engineered with strong titanium steel and a dual-layer coil spring, this 13.4 x 16 cm / 5.28\\\" x 6.30\\\" portable equipment provides consistent tension. The rugged construction withstands intense daily workouts.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x Hand Grip Strengthener\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S18775959229743e085797d211a75fd54u.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5136ef5c190548a29717f8646285a7caA.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7f64bf219bc431cb0aadb1cc8ed11f31.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb869470891874e24b6ab587781b811a4N.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4ae6782e2b34691b3903adf9716e0911.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4c70d7bccfd4a6db234d9a509cb5c1b5.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb9b392fd1ee44151a7b157b28f5781350.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8906797293714d0daa33e692871aa55bv.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfe2c19aa5edc4f478ca71a97f34eccd0H.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa507dedfa2c740e9b0e435dca9375881f.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S30ebfbebb00c43b79e4aaa710b2ab6331.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1f9a4d9b05674965b81c417f75482d85s.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2202e8e5e83840129c0b83cdbeb51eafR.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5edacc368a134f77b7554f83b13763062.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sed7205ca5c0f4672b9f1afec953ae46bB.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5e2e732976f34e17ad6e8d7acf88b73dX.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa0cf83001e2c4558944afafb5b2ba2772.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8513774c7694d89a34057bfa9a2fa464.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d7c6c79acdd48668ff82237918182f0I.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Grip Strength Device Universal Professional Hand Training Adjustable Counting Arm Muscle Training Device Finger Strength Device",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001961,
+    "product_id": 3256813316471565,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">Material: High Carbon Steel, TPR<br>Size: 16 x 13.4 cm / 6.3\" x 5.28\"<br>\u3010ADJUSTABLE RESISTANCE\u3011Designed for home gyms, this trainer offers a wide resistance range of 5 to 165 kg (11 to 363.7 lbs). Enthusiasts and climbers can customize tension instantly, making it suitable for evening quiet routines.\u3010PROGRESS TRACKING\u3011Ideal for office workers and athletes at their desks, this red and black device tracks daily exercise. The mechanical counter registers 0 to 9999 presses, allowing for structured routines during work breaks.<br>\u3010ERGONOMIC TPR GRIP\u3011Featuring an ergonomic handle coated in slip-resistant TPR rubber, this device ensures comfortable placement for all fingers. The curved handle shape prevents hand fatigue during high-repetition training sessions.<br>\u3010QUIET AND PORTABLE\u3011Weighing just 395g, this silent compact unit fits easily in backpacks for gym commutes or travel. Use it quietly in library study areas or office cubicles without producing any clicking sounds to distract nearby people.<br>\u3010SOLID STEEL BUILD\u3011Engineered with strong titanium steel and a dual-layer coil spring, this 13.4 x 16 cm / 5.28\" x 6.30\" portable equipment provides consistent tension. The rugged construction withstands intense daily workouts.<br>Package list:<br>1x Hand Grip Strengthener<br></p>\n\t<div><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S18775959229743e085797d211a75fd54u.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5136ef5c190548a29717f8646285a7caA.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7f64bf219bc431cb0aadb1cc8ed11f31.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb869470891874e24b6ab587781b811a4N.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4ae6782e2b34691b3903adf9716e0911.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4c70d7bccfd4a6db234d9a509cb5c1b5.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb9b392fd1ee44151a7b157b28f5781350.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8906797293714d0daa33e692871aa55bv.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfe2c19aa5edc4f478ca71a97f34eccd0H.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa507dedfa2c740e9b0e435dca9375881f.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S30ebfbebb00c43b79e4aaa710b2ab6331.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1f9a4d9b05674965b81c417f75482d85s.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2202e8e5e83840129c0b83cdbeb51eafR.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5edacc368a134f77b7554f83b13763062.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sed7205ca5c0f4672b9f1afec953ae46bB.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5e2e732976f34e17ad6e8d7acf88b73dX.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa0cf83001e2c4558944afafb5b2ba2772.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8513774c7694d89a34057bfa9a2fa464.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d7c6c79acdd48668ff82237918182f0I.jpg\"><br></div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\"><br></p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000043,
+      "attr_value_id": 1882,
+      "attr_name": "Department Name",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 200011253,
+      "attr_name": "Type",
+      "attr_value": "Gripping Ring"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200009238,
+      "attr_value_id": 316890768,
+      "attr_name": "Type of sports",
+      "attr_value": "Strength Training"
+     },
+     {
+      "attr_name_id": 236918833,
+      "attr_value_id": 200004310,
+      "attr_name": "Training Site",
+      "attr_value": "ARMS"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103126035,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1103117037 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210126a717932672073852845",
+  "_trace_id_": "2140f89017932672073831244e1021"
+ }
+}

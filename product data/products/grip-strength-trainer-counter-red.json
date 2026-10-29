@@ -1,0 +1,215 @@
+{
+  "_note": "Started 2026-10-29 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "grip-strength-trainer-counter-red",
+  "status": "live",
+  "ebay": {
+    "sku": "GRIP-STRENGTH-TRAINER-RED",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960128254996",
+    "offerId": "331713889011",
+    "categoryId": "137862",
+    "_categoryNote": "The leaf id, from live comps: Trading GetItem of the comp 880039997433 on 2026-10-29 (PrimaryCategory 137862, Sporting Goods > Fitness, Running & Yoga > Fitness Equipment & Gear > Hand Grippers). GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Hand Grip Strength Trainer Adjustable Hand Gripper Strengthener with Counter Red",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Red Hand Grip Trainer With a Built-In Press Counter</h2><p>One hand gripper with an adjustable spring: turn the knob to change the resistance, squeeze the handle, and the counter on the grip counts each press from 0 to 9999, with a reset button. The supplier gives the resistance range as 5 to 165 kg. It is made of steel and TPR rubber (the supplier's spec).</p><ul><li>In the pack: 1 hand grip trainer</li><li>Size: about 6.3 x 5.28 in (16 x 13.4 cm), the supplier's measurement</li><li>Weight: about 395 g, the supplier's figure</li><li>Colour: red and black</li></ul><p>Before you buy: it is a hand gripper for training grip strength, not a medical device. Sizes are measured by hand, so allow a small difference. The gym, weights and hands in the supplier's other pictures are not included.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Hand Gripper"
+      ],
+      "Color": [
+        "Red"
+      ],
+      "Material": [
+        "Steel",
+        "TPR"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Item Length": [
+        "6.3 in"
+      ],
+      "Item Width": [
+        "5.28 in"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Department": [
+        "Unisex"
+      ],
+      "Sport/Activity": [
+        "Strength Training"
+      ],
+      "Features": [
+        "Adjustable",
+        "Counter"
+      ],
+      "Item Weight": [
+        "13.9 oz"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Model": "the supplier names no model number"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/grip_trainer_hero.png",
+        "slug": "grip-trainer-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/RNEAAeSw919q4xbj/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/grip_trainer_value.png",
+        "slug": "grip-trainer-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/bXwAAeSwevJq4xbl/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/grip_trainer_size.png",
+        "slug": "grip-trainer-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/w00AAeSwc0tq4xbm/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/grip_trainer_counter.png",
+        "slug": "grip-trainer-counter",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/b2wAAeSwveVq4xbn/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/grip_trainer_spring.png",
+        "slug": "grip-trainer-spring",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/FNoAAeSwhrlq4xbo/$_1.PNG?set_id=8800005007"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "27.49",
+    "promotedPct": 0.02,
+    "costBeforeTax": 14.14,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "safety hammer",
+      "window",
+      "glass breaker",
+      "titanium",
+      "aviation",
+      "professional",
+      "premium",
+      "high quality",
+      "high-quality",
+      "durable",
+      "rugged",
+      "withstands",
+      "long-lasting",
+      "lifespan",
+      "unbreakable",
+      "quiet",
+      "silent",
+      "therapy",
+      "rehab",
+      "injury",
+      "arthritis",
+      "carpal",
+      "medical grade",
+      "quality checked",
+      "inspected",
+      "fast shipping"
+    ],
+    "required": [
+      "in the pack: 1 hand grip trainer",
+      "the gym, weights and hands in the supplier's other pictures are not included"
+    ],
+    "negated": [],
+    "why": "The supplier's pictures and copy claim a window-breaking safety hammer, titanium and aviation-grade steel, a rugged build that withstands intense workouts, silent use and a premium structure; its spec says only High Carbon Steel and TPR, a size of 16 x 13.4 cm and a 5 to 165 kg adjustable range, a 0 to 9999 counter and 395 g. The copy keeps to those. No health claim is made.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "hand grip trainer with press counter, red",
+      "supplierUrl": "https://www.aliexpress.us/item/3256813316471565.html",
+      "option": "Red",
+      "cost": 12.15,
+      "isChoice": false,
+      "note": "Choice listing, store reads rating 0.0 (new item, 0 sales, 0 reviews, 2026-10-29). Option Color Red, sku 12000061321428574, $12.15 (list $24.32), stock 30, freight $1.99 from CN 8 to 14 days, read 2026-10-29. Spec: Brand Name NONE, Type Gripping Ring, Origin Mainland China; description: High Carbon Steel and TPR, size 16 x 13.4 cm, 5 to 165 kg, counter 0 to 9999, 395 g, package 1x Hand Grip Strengthener. The Black option is the same product in black."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $12.15 is above the $10 US free-ship threshold, but the freight read for this option gave $1.99, which is what the cost on the card uses. Stock is only 30 on this option. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000652856301.mp4"
+    ],
+    "showsWhatShips": false,
+    "note": "Watched on 2026-10-29 (compose_video.py sheet, 16 frames): the clip is computer-made, a gym scene whose counter glows blue and shows changing numbers in 3 to 5 s, and its device and hands change between shots. It does not reliably show what ships, so no Reel (owner, 2026-10-01: no qualified supplier clip, no video)."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "a5107b86",
+    "research": "product data/batch_log.md (2026-10-29, ebay-880039997433), product data/scout/2026-10-29_085437.json and product data/ae_api/3256813316471565.product.json",
+    "summary": "Single product from the daily feedback batch, card a5107b86 (owner: 'Yes cards', 2026-10-29). A red hand grip trainer with a press counter, a look-alike of eBay 880039997433 (5 sold in 7 days at $27.99), category 137862 Hand Grippers. Found by scout.py on 2026-10-29; eye check passed. Supplier stock is 30."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "grip-strength-trainer-counter-red",
+      "itemId": "960128254996",
+      "title": "Hand Grip Strength Trainer Adjustable Hand Gripper Strengthener with Counter Red",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "27.49",
+          "landed": 16.05,
+          "costBeforeTax": 14.14,
+          "skus": [
+            "GRIP-STRENGTH-TRAINER-RED"
+          ],
+          "offers": [
+            "331713889011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-29 (offer 331713889011). Built by products.py from product data/products/grip-strength-trainer-counter-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card a5107b86 (owner: 'Yes cards', 2026-10-29). A red hand grip trainer with a press counter, a look-alike of eBay 880039997433 (5 sold in 7 days at $27.99), category 137862 Hand Grippers. Found by scout.py on 2026-10-29; eye check passed. Supplier stock is 30.)."
+    },
+    "listingsOrder": 79,
+    "fulfillment": {
+      "itemId": "960128254996",
+      "title": "Hand Grip Strength Trainer Adjustable Hand Gripper Strengthener with Counter Red",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $27.49, SKU GRIP-STRENGTH-TRAINER-RED (offer 331713889011)",
+          "sku": "GRIP-STRENGTH-TRAINER-RED",
+          "components": [
+            {
+              "name": "hand grip trainer with press counter, red",
+              "supplierUrl": "https://www.aliexpress.us/item/3256813316471565.html",
+              "isChoice": false,
+              "variantPick": "Red",
+              "cost": 12.15,
+              "note": "Choice listing, store reads rating 0.0 (new item, 0 sales, 0 reviews, 2026-10-29). Option Color Red, sku 12000061321428574, $12.15 (list $24.32), stock 30, freight $1.99 from CN 8 to 14 days, read 2026-10-29. Spec: Brand Name NONE, Type Gripping Ring, Origin Mainland China; description: High Carbon Steel and TPR, size 16 x 13.4 cm, 5 to 165 kg, counter 0 to 9999, 395 g, package 1x Hand Grip Strengthener. The Black option is the same product in black."
+            }
+          ],
+          "cartRule": "One cart, one item. $12.15 is above the $10 US free-ship threshold, but the freight read for this option gave $1.99, which is what the cost on the card uses. Stock is only 30 on this option. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-29 (offer 331713889011). Built by products.py from product data/products/grip-strength-trainer-counter-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card a5107b86 (owner: 'Yes cards', 2026-10-29). A red hand grip trainer with a press counter, a look-alike of eBay 880039997433 (5 sold in 7 days at $27.99), category 137862 Hand Grippers. Found by scout.py on 2026-10-29; eye check passed. Supplier stock is 30.)."
+    },
+    "fulfillmentOrder": 80
+  }
+}
