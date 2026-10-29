@@ -173,31 +173,31 @@
      },
      {
       "sku_attr": "200001034:6145#Style B",
-      "offer_sale_price": "3.31",
+      "offer_sale_price": "3.32",
       "sku_id": "12000060611128401",
       "wholesale_price_tiers": {
        "wholesale_price": [
         {
          "min_quantity": "50",
-         "wholesale_price": "3.21",
+         "wholesale_price": "3.22",
          "discount": 0.39
         },
         {
          "min_quantity": "10",
-         "wholesale_price": "3.24",
+         "wholesale_price": "3.25",
          "discount": 0.38
         },
         {
          "min_quantity": "3",
-         "wholesale_price": "3.27",
+         "wholesale_price": "3.28",
          "discount": 0.38
         }
        ]
       },
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "5.31",
-      "offer_bulk_sale_price": "3.31",
+      "sku_price": "5.32",
+      "offer_bulk_sale_price": "3.32",
       "sku_available_stock": 9999,
       "id": "200001034:6145#Style B",
       "ae_sku_property_dtos": {
@@ -257,23 +257,23 @@
      },
      {
       "sku_attr": "200001034:35869094#Style D",
-      "offer_sale_price": "3.29",
+      "offer_sale_price": "3.28",
       "sku_id": "12000060611128403",
       "wholesale_price_tiers": {
        "wholesale_price": [
         {
          "min_quantity": "50",
-         "wholesale_price": "3.19",
+         "wholesale_price": "3.18",
          "discount": 0.39
         },
         {
          "min_quantity": "10",
-         "wholesale_price": "3.22",
+         "wholesale_price": "3.21",
          "discount": 0.38
         },
         {
          "min_quantity": "3",
-         "wholesale_price": "3.25",
+         "wholesale_price": "3.24",
          "discount": 0.38
         }
        ]
@@ -281,7 +281,7 @@
       "price_include_tax": false,
       "currency_code": "USD",
       "sku_price": "5.26",
-      "offer_bulk_sale_price": "3.29",
+      "offer_bulk_sale_price": "3.28",
       "sku_available_stock": 9999,
       "id": "200001034:35869094#Style D",
       "ae_sku_property_dtos": {
@@ -480,7 +480,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "210155bd17931871225558047",
-  "_trace_id_": "2140da8b17931871225541334e0d30"
+  "request_id": "2141138a17932553576757179",
+  "_trace_id_": "2102f1cd17932553576745482e0dcd"
  }
 }
