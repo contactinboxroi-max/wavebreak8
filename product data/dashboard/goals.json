@@ -3,19 +3,19 @@
   "rank": 1,
   "name": "Orders arrive safely",
   "state": "ok",
-  "words": "ORDERS     nothing unshipped; DELIVERY   4 bought order(s): 3 DELIVERED, 1 IN TRANSIT; MESSAGES   no buyer mail awaiting reply (29 eBay notices)"
+  "words": "ORDERS     nothing unshipped; DELIVERY   4 bought order(s): 3 DELIVERED, 1 IN TRANSIT; MESSAGES   no buyer mail awaiting reply (31 eBay notices)"
  },
  {
   "rank": 2,
   "name": "No listing loses money",
-  "state": "ok",
-  "words": "every listing nets $0 or more a sale at the price on file, even for a buyer at the highest US tax; PRICING    in sync with live eBay; SUPPLIERS  all 79 parts ALIVE, last read 2026-10-28; no supplier price puts a listing below $0"
+  "state": "behind",
+  "words": "SUPPLIERS  ACTION: supplier price rose under 1 listing(s), now below $0 a sale: shoe-boxes-12pk-black (python suppliers.py)"
  },
  {
   "rank": 3,
   "name": "20 sales by 2026-12-07",
   "state": "behind",
-  "words": "behind pace: 4 of 20, 40 days left to 2026-12-07, need about 2.8 a week. eBay's monthly selling limit: $5,135.77 of $13,000.00 and 248 of 1,100 units used (stock on live listings plus this month's sales). Work yesterday (2026-10-27): 53 products checked (target 40), 2 passed, 1 published. Only 10 of 324 passed in the 7 days to 2026-10-27, under 1 in 20: Claude proposes a change to where products are looked for, never a lower profit floor"
+  "words": "behind pace: 4 of 20, 39 days left to 2026-12-07, need about 2.9 a week. eBay's monthly selling limit: $5,293.09 of $13,000.00 and 254 of 1,100 units used (stock on live listings plus this month's sales). Work yesterday (2026-10-28): 52 products checked (target 40), 4 passed, 3 published. Only 12 of 321 passed in the 7 days to 2026-10-28, under 1 in 20: Claude proposes a change to where products are looked for, never a lower profit floor"
  },
  {
   "rank": 4,
@@ -33,24 +33,24 @@
   "rank": 6,
   "name": "The pin channel earns attention",
   "state": "behind",
-  "words": "views behind pace: 197 of 5000, 18 days left to 2026-11-15, need about 1867.8 a week; clicks behind pace: 1 of 50, 18 days left to 2026-11-15, need about 19.1 a week. Pins: the 2-a-day count is waiting on Pinterest's Standard access; until then pins go through Metricool, at most 20 a month (owner 2026-10-03)"
+  "words": "views behind pace: 229 of 5000, 17 days left to 2026-11-15, need about 1964.5 a week; clicks behind pace: 2 of 50, 17 days left to 2026-11-15, need about 19.8 a week. Pins: the 2-a-day count is waiting on Pinterest's Standard access; until then pins go through Metricool, at most 20 a month (owner 2026-10-03)"
  },
  {
   "rank": 7,
   "name": "Facebook and Instagram: fast testing that earns clicks",
   "state": "behind",
-  "words": "views on pace: 1763 of 2500, 18 days left to 2026-11-15, need about 286.6 a week; clicks behind pace: 18 of 40, 18 days left to 2026-11-15, need about 8.6 a week (5 removed posts not counted: Meta keeps no numbers for a removed post). Posts made 2026-10-21 to 2026-10-27: 26 (scheduled 25)"
+  "words": "views on pace: 1936 of 2500, 17 days left to 2026-11-15, need about 232.2 a week; clicks behind pace: 18 of 40, 17 days left to 2026-11-15, need about 9.1 a week (5 removed posts not counted: Meta keeps no numbers for a removed post). Posts made 2026-10-22 to 2026-10-28: 29 (scheduled 28)"
  },
  {
   "rank": 8,
   "name": "Amazon: parked until 2026-11-15",
   "state": "ok",
-  "words": "due 2026-11-15, in 18 days"
+  "words": "due 2026-11-15, in 17 days"
  },
  {
   "rank": 9,
   "name": "First Etsy sale by 2026-12-31",
   "state": "behind",
-  "words": "behind pace: 0 of 1, 64 days left to 2026-12-31, need about 0.1 a week, on 18 live listing(s)"
+  "words": "behind pace: 0 of 1, 63 days left to 2026-12-31, need about 0.1 a week, on 18 live listing(s)"
  }
 ]
