@@ -10,7 +10,7 @@
     "_supplierMaxDaysNote": "The supplier's maximum for both colours, read 2026-09-30 (6 to 13 days, CAINIAO_FULFILLMENT_STD). mop-holder-6 still carries 11 from its 2026-09-25 read."
   },
   "listing": {
-    "title": "6 Pack Mop Broom Holder Wall Mount Self Adhesive Grip Clip No Drill White Grey",
+    "title": "6 Pack Broom Holder Wall Mount Mop Gripper Self Adhesive No Drill White Grey",
     "descriptionHtml": "<h2>6 Pack Mop and Broom Holder, Wall Mount, White or Grey</h2><p>Get mops and brooms off the floor. Stick a clip to the wall, then push the handle into its roller grip. Six clips in the pack, all in the colour you pick.</p><ul><li>6 clips, each on its own clear self-adhesive pad</li><li>Color: pick white or grey. You get 6 clips of that one colour, on clear pads</li><li>Material: plastic</li><li>No drilling: wipe the wall clean, peel the pad, press it on without bubbles, then slide the clip onto the pad</li><li>For smooth, clean surfaces only. Not for rough surfaces such as stucco, wallpaper or natural marble.</li><li>Each clip weighs about 22 g</li></ul><p>You get 6 clips. Mop and broom not included. See photos for size.</p>",
     "aspects": {
       "Brand": [
@@ -182,7 +182,7 @@
     "listing": {
       "key": "mop-holder-6-colors",
       "itemId": "158370028128",
-      "title": "6 Pack Mop Broom Holder Wall Mount Self Adhesive Grip Clip No Drill White Grey",
+      "title": "6 Pack Broom Holder Wall Mount Mop Gripper Self Adhesive No Drill White Grey",
       "groupKey": "mop-holder-6-colors-grp",
       "promotedPct": 0.12,
       "_note": "LIVE 2026-09-30 (offers White 287859392011, Grey 287859559011). One listing, an option per color. Built by products.py from product data/products/mop-holder-6-colors.json, which holds the copy, the honesty bans and the evidence (The colour-option pilot (owner, 2026-09-30): mop-holder-6's product in white or grey, so the supplier's grey demo video shows a colour the store sells. $11.99 at a 2% promoted bid, same as the white listing.).",
@@ -211,7 +211,21 @@
             "287859559011"
           ]
         }
-      ]
+      ],
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-29",
+            "kind": "visibility",
+            "what": "title to the selling twin's search words (card 4c708028): '6 Pack Broom Holder Wall Mount Mop Gripper Self Adhesive No Drill White Grey'",
+            "before": {
+              "views": 0,
+              "impressions": 17
+            },
+            "before_window": "2026-10-01..2026-10-28"
+          }
+        ]
+      }
     },
     "listingsOrder": 21,
     "fulfillment": {

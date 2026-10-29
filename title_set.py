@@ -13,7 +13,8 @@ inventory item read and PUT back whole with only product.title changed (so photo
 video are carried as eBay holds them; an invalid zero weight is dropped, drop_bad_weight), a GET
 that must read the new title back, the registry and the product file, the journal with its undo,
 `lifecycle.py fixed <key> visibility` so the next 28 days start, then the card used up.
-Single-option listings only.
+A listing with options (a groupKey, such as a colour pick) changes the inventory_item_group's
+title the same way, as description_apply.py does for its description (2026-10-29, mop holder).
 
     python title_set.py <key> "<title>"            # dry run
     python title_set.py <key> "<title>" --commit
@@ -53,9 +54,12 @@ def apply(key, title, commit=False):
     import products
     import tickets
     row = ad_rate._row(key)
-    if not row or len(row["tiers"]) != 1 or len(row["tiers"][0]["skus"]) != 1:
-        return [f"{key}: not a live single-option listing; nothing changed."]
-    sku = row["tiers"][0]["skus"][0]
+    group = row and row.get("groupKey")
+    if not row or (not group and (len(row["tiers"]) != 1 or len(row["tiers"][0]["skus"]) != 1)):
+        return [f"{key}: not a live single-option or group listing; nothing changed."]
+    sku = group or row["tiers"][0]["skus"][0]
+    path = f"/sell/inventory/v1/{'inventory_item_group' if group else 'inventory_item'}/{sku}"
+    title_of = (lambda r: r.get("title")) if group else (lambda r: (r.get("product") or {}).get("title"))
     f = registry.DIR / f"{key}.json"
     rec = registry._read(f)
     trial = json.loads(json.dumps(rec))
@@ -64,8 +68,8 @@ def apply(key, title, commit=False):
     if bad:
         return [f"{key}: not changed, the new title fails the copy guard: {'; '.join(bad)}"]
     token = L.mint_access_token()
-    ok, it = L.api("GET", f"/sell/inventory/v1/inventory_item/{sku}", token)
-    old = (it.get("product") or {}).get("title") if ok else None
+    ok, it = L.api("GET", path, token)
+    old = title_of(it) if ok else None
     if old is None:
         return [f"{key}: could not read its live title; nothing changed."]
     head = f"{key} ({sku}): {old!r} -> {title!r} ({len(title)} characters)"
@@ -87,13 +91,16 @@ def apply(key, title, commit=False):
     room, why = description_apply.budget()   # COPY's own cap and the store-wide one
     if not room:
         return [f"{key}: not changed, {why}; card {card['id']} waits."]
-    it["product"]["title"] = title
-    drop_bad_weight({"kind": "item"}, it)
-    ok, res = L.api("PUT", f"/sell/inventory/v1/inventory_item/{sku}", token, it)
+    if group:
+        it["title"] = title
+    else:
+        it["product"]["title"] = title
+        drop_bad_weight({"kind": "item"}, it)
+    ok, res = L.api("PUT", path, token, it)
     if not ok:
         return [f"{key}: eBay refused the change ({json.dumps(res)[:200]}); card {card['id']} unused."]
-    ok, back = L.api("GET", f"/sell/inventory/v1/inventory_item/{sku}", token)
-    after = (back.get("product") or {}).get("title") if ok else None
+    ok, back = L.api("GET", path, token)
+    after = title_of(back) if ok else None
     if after != title:
         return [f"{key}: eBay answered 200 but reads {after!r} back. Look in Seller Hub before "
                 f"anything else; card {card['id']} left unused."]
