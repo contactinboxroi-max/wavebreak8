@@ -1,0 +1,67 @@
+{
+ "job": "tool-roll-1",
+ "key": "tool_roll_14pocket_black",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/tool_roll_hero.png",
+   "crop": [
+    0.5,
+    0.44,
+    1.0,
+    0.79
+   ],
+   "title": "Wrenches rattling loose in the toolbox?",
+   "say": "Swipe, I'll show you the roll."
+  },
+  {
+   "kind": "statement",
+   "title": "An empty fabric roll with 14 pockets",
+   "lines": [
+    "Black fabric with red trim and two holes at the top corners.",
+    "Lay it flat, fill it, roll it up."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/tool_roll_value.png",
+   "crop": [
+    0.03,
+    0.22,
+    0.5,
+    0.82
+   ],
+   "fit": "contain",
+   "title": "How it works",
+   "steps": [
+    "Lay the roll flat to fill it",
+    "One wrench to a pocket, smallest to largest",
+    "Roll it up for the toolbox or the truck"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/tool_roll_fit.png",
+   "crop": [
+    0.0,
+    0.2,
+    1.0,
+    0.72
+   ],
+   "fit": "contain",
+   "title": "What you get",
+   "lines": [
+    "14 pockets, printed with the sizes 8 to 24 mm",
+    "Wrenches are not included. You get the empty roll.",
+    "The wrenches in the photo only show the fit."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "9.19",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

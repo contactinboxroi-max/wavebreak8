@@ -1,0 +1,69 @@
+{
+ "job": "iron-remover-1",
+ "key": "iron-powder-rust-remover-100ml",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/iron_remover_hero.png",
+   "crop": [
+    0.0,
+    0.18,
+    1.0,
+    0.88
+   ],
+   "title": "Rust spots on wheels?",
+   "say": "Swipe, I'll show you how to use it."
+  },
+  {
+   "kind": "statement",
+   "title": "A trigger spray for rust spots on metal parts",
+   "lines": [
+    "For car wheels and other metal parts, such as aluminum and stainless steel.",
+    "It comes with a sponge and a towel."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/iron_remover_howto.png",
+   "crop": [
+    0.0,
+    0.2,
+    1.0,
+    0.75
+   ],
+   "fit": "contain",
+   "title": "How to use it",
+   "steps": [
+    "Shake the bottle, then spray onto the spot",
+    "Rinse with clean water",
+    "Wipe dry with the towel"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/iron_remover_value.png",
+   "crop": [
+    0.03,
+    0.3,
+    0.52,
+    0.68
+   ],
+   "fit": "contain",
+   "title": "What is in the pack",
+   "lines": [
+    "In the pack: 1 spray bottle (100 ml, 3.38 fl oz), 1 sponge and 1 towel",
+    "The box in the photos is not in the pack.",
+    "Results depend on the surface and how much rust there is.",
+    "Try it on a small hidden spot first."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "18.49",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "label"
+}
