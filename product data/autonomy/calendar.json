@@ -1213,9 +1213,9 @@
     },
     {
       "id": "reexamine-failed-2026-10-28",
-      "due": "2026-10-30",
+      "due": "2026-10-31",
       "what": "Recount 5 of the 7 failed products the owner asked to see again (the item checks ran 2026-10-29)",
-      "why": "Owner 2026-10-28: check each failed product individually. The daily scout of 2026-10-29 ran all 7 through the item and eye checks: 5 failed on count (socks 1 pair vs 6, mood ring 1 vs 25, brooch 1 vs 10, Tascam pinch roller 1 vs 2, multi tool pen 1 vs 2), the opal earrings on material (eBay natural fire opal, supplier lab-made opal) and the tennis chain on size (eBay 5mm, supplier 4mm). The recounts were refused that day at 60 eBay reads left, under the 80 reserve.",
+      "why": "Owner 2026-10-28: check each failed product individually. The daily scout of 2026-10-29 ran all 7 through the item and eye checks: 5 failed on count (socks 1 pair vs 6, mood ring 1 vs 25, brooch 1 vs 10, Tascam pinch roller 1 vs 2, multi tool pen 1 vs 2), the opal earrings on material (eBay natural fire opal, supplier lab-made opal) and the tennis chain on size (eBay 5mm, supplier 4mm). The recounts were refused that day at 60 eBay reads left, under the 80 reserve. Tried again 2026-10-30 at 11:55 UTC: 0 eBay reads left that day (the daily batch used them), so moved to 2026-10-31.",
       "then": "After the 07:00 UTC reset: python scout.py recount ebay-<id> for 145477141376, 398160943197, 398163526619, 407034915145, 356231513267 (about 17 reads each). Show the owner each result in one line; a pass goes to Claude's eye, then a card only if it passes. The opal and tennis chain fails stand unless the owner rules otherwise. Mark this done.",
       "ebay_reads": 85,
       "repeat_days": null,
