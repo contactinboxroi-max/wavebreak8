@@ -747,10 +747,10 @@
       "why": "Owner 'Yes posts test', 2026-10-18: carousels from 2026-10-19 15:00 to 2026-10-25 20:00 UTC alternate a broad opening against one that names one kind of buyer. The last post is 72 hours old after 2026-10-28 20:00 UTC.",
       "then": "After 20:05 UTC: read each test carousel's Instagram reach (and views, saves, shares, Facebook views) from Meta, apply the win rule and kill condition as written, write results and outcome into the experiment and set it CLOSED. Tell the owner in plain words. If named_buyer leads, propose it as the default opening for one yes; otherwise say the broad opening stays. Rule 7g of docs/marketing/meta.md ends either way. Mark this done.",
       "repeat_days": null,
-      "last_read": null,
-      "outcome": null,
+      "last_read": "2026-10-30",
+      "outcome": "PAID 2026-10-30, a day late. Broad leads by the rule (median reach 3 against 2, exactly 1.5 times, 8 posts per arm), on 1 to 4 accounts per post: a lead, not a finding. The broad opening stays; rule 7g ends. Results in product data/brand_ab.json.",
       "goal": "meta-clicks",
-      "done": false
+      "done": true
     },
     {
       "id": "nov15-decision-page",

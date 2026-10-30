@@ -16,8 +16,7 @@ products 4 and 5 times in near identical words, and limits written like a legal 
 - One product at most once a week, and never in words close to its earlier posts.
   `meta_post.repeat_problems` refuses both; `autonomy.SLOP` refuses hype, back office words, British
   spelling and a line written twice.
-- The opener test running to 2026-10-29 (`meta-named-buyer-readout`) keeps its assigned openers
-  until it is read.
+- The opener test (`meta-named-buyer-readout`) was read on 2026-10-30: the broad opening stays (rule 7g).
 
 ## The accounts
 
@@ -227,7 +226,8 @@ tracking. Tap the link below."
    the opening words name one kind of buyer against 'For anyone who', Instagram reach per post at 72 hours
    (owner 'Yes posts test', 2026-10-18)". Read on 2026-10-29 (calendar `meta-named-buyer-readout`); this rule
    ends after the 2026-10-25 20:00 UTC slot, and carousels go back to the broad opening unless the owner
-   approves the named one at the read.
+   approves the named one at the read. **ENDED, read 2026-10-30:** broad led by the rule (median reach 3
+   against 2, 8 posts per arm, on 1 to 4 accounts per post), so the broad opening stays.
 7h. **Since 2026-10-25 (owner "Yes 1 to 7 plus drafts", 2026-10-24, idea 6): the 01:00 UTC slot is an Etsy
    design.** One of the 3 daily posts is a single photo post of one Etsy design (key `etsy-<slug>` from
    `product data/etsy/listings.json`): its picture one of that listing's own Etsy images, its Facebook link

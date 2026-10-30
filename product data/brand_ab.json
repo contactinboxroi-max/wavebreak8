@@ -763,7 +763,7 @@
   },
   {
    "id": "meta-named-buyer-2026-10",
-   "status": "OPEN",
+   "status": "CLOSED",
    "surface": "facebook and instagram",
    "registeredOn": "2026-10-18",
    "readAfter": "2026-10-29",
@@ -786,7 +786,171 @@
    "win_rule": "An arm leads only if its median reach per post is at least 1.5 times the other's, with at least 5 posts in each arm. Anything less is NO DIFFERENCE and the broad opening stays. If named_buyer leads, Claude proposes it as the carousels' default opening for the owner's yes; nothing changes on the read alone.",
    "kill_condition": "Fewer than 5 posted carousels in either arm by 2026-10-25 20:00 UTC (routines failing on the usage limit, as both did on 2026-10-18): report NOT ENOUGH POSTS and name no winner.",
    "power_note": "At about 10 posts per arm and the 6 to 48 reach per post seen so far, only a large difference can be read. That is why the bar is 1.5 times and why a lead is not called a finding.",
-   "results": null
+   "results": {
+    "readOn": "2026-10-30T11:50Z",
+    "named_buyer": {
+     "87": {
+      "key": "funny-face-balaclava-grin",
+      "posted": "2026-10-19T15:10",
+      "ig_reach": 2,
+      "ig_views": 6,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 2
+     },
+     "89": {
+      "key": "manicure-kit-19pc-black",
+      "posted": "2026-10-20T15:08",
+      "ig_reach": 3,
+      "ig_views": 10,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 1
+     },
+     "91": {
+      "key": "fryer-basket-steel-18cm",
+      "posted": "2026-10-21T01:07",
+      "ig_reach": 2,
+      "ig_views": 10,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 0
+     },
+     "93": {
+      "key": "knife_sharpener_4stage_red",
+      "posted": "2026-10-21T20:07",
+      "ig_reach": 3,
+      "ig_views": 14,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 0
+     },
+     "95": {
+      "key": "heart-bracelet-braided-red",
+      "posted": "2026-10-22T15:11",
+      "ig_reach": 2,
+      "ig_views": 11,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 1
+     },
+     "97": {
+      "key": "window-squeegee-2in1-green",
+      "posted": "2026-10-23T01:07",
+      "ig_reach": 2,
+      "ig_views": 6,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 0
+     },
+     "99": {
+      "key": "pants-hanger-multilayer-white",
+      "posted": "2026-10-23T20:08",
+      "ig_reach": 2,
+      "ig_views": 6,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 1
+     },
+     "101": {
+      "key": "leather-bracelet-tiger-eye-2stone",
+      "posted": "2026-10-24T20:07",
+      "ig_reach": 1,
+      "ig_views": 4,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 1
+     }
+    },
+    "broad": {
+     "88": {
+      "key": "electric-nail-clipper-grey",
+      "posted": "2026-10-20T01:07",
+      "ig_reach": 3,
+      "ig_views": 12,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 2
+     },
+     "90": {
+      "key": "balaclava-hood-black",
+      "posted": "2026-10-20T20:09",
+      "ig_reach": 3,
+      "ig_views": 17,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 0
+     },
+     "92": {
+      "key": "curtain-lights-100",
+      "posted": "2026-10-21T15:07",
+      "ig_reach": 2,
+      "ig_views": 8,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 0
+     },
+     "94": {
+      "key": "door_draft_stopper_36in_black",
+      "posted": "2026-10-22T01:07",
+      "ig_reach": 3,
+      "ig_views": 11,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 2
+     },
+     "96": {
+      "key": "window-cleaner-magnetic-blue",
+      "posted": "2026-10-22T20:08",
+      "ig_reach": 2,
+      "ig_views": 9,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 0
+     },
+     "98": {
+      "key": "stone-bead-bracelet-multicolor",
+      "posted": "2026-10-23T15:17",
+      "ig_reach": 3,
+      "ig_views": 7,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 0
+     },
+     "100": {
+      "key": "cap-carrier-case-black",
+      "posted": "2026-10-24T01:07",
+      "ig_reach": 4,
+      "ig_views": 15,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 1
+     },
+     "102": {
+      "key": "meatball-spoon-maker-steel",
+      "posted": "2026-10-25T01:07",
+      "ig_reach": 2,
+      "ig_views": 5,
+      "ig_saves": 0,
+      "ig_shares": 0,
+      "fb_views": 1
+     }
+    },
+    "median_reach": {
+     "named_buyer": 2,
+     "broad": 3
+    },
+    "ratio": 1.5,
+    "median_ig_views": {
+     "named_buyer": 8,
+     "broad": 10
+    },
+    "bio_taps_2026-10-19_to_2026-10-25": 0,
+    "not_posted": {
+     "103": "leather-bracelet-braided-black-21cm, named_buyer, slot 2026-10-24 20:00 UTC: no record in meta_posted.json"
+    }
+   },
+   "outcome": "READ 2026-10-30 at 11:50 UTC, a day late (calendar due 2026-10-29); every post was 131 to 261 hours old, past 72 hours, and Meta reports reach to date, so the earlier posts had longer. 16 of 17 test carousels posted, 8 per arm (post 103 never posted). BROAD LEADS by the rule as written: median Instagram reach 3 against 2 for named_buyer, exactly 1.5 times, the bar. A lead, not a finding: reach was 1 to 4 accounts on every post, so the gap is one account per post, and the arms held different products. Instagram views median 10 broad against 8 named_buyer; saves and shares 0 on all 16; Facebook views 6 per arm in total; 0 Instagram bio taps across 2026-10-19 to 2026-10-25. The broad opening stays (the rule's default either way); nothing is proposed. Rule 7g ends."
   },
   {
    "id": "meta-carousel-design-2026-10",
