@@ -28,6 +28,12 @@ the 2 left out are rows 36 and 40. vidIQ charged 10 credits a reel this time, no
 reels most likely to matter were watched (balance 62 to 12); the rest are judged from the caption
 and say so.
 
+A fourth export was read 2026-10-30 (`saved_posts.html` and `saved_collections.html`, generated
+2026-10-30 14:32 UTC; not kept): 9 saves made 2026-10-27 to 2026-10-30 and not in the first three, in
+the fourth table below, all 9 in a private collection named "After 27/10". vidIQ held 12 credits at
+10 a reel (renews 2026-11-03), so only one reel was watched (balance 12 to 2); the rest are judged
+from the caption and say so.
+
 **Piles:** A helps this store. B a real opportunity outside eBay. C does not hold up, or is not worth
 it here. Have: the store already has it.
 
@@ -95,6 +101,20 @@ it here. Have: the store already has it.
 | 48 | 2026-10-25 | `nathan.perdriau`, [reel](https://www.instagram.com/reel/Dekxh3PAGCI/) | Watched: a 15-second ad for magnetic tool mats, then his breakdown. It works because the first line calls out one kind of buyer (people who work on their cars), shows the product doing its job, cuts every 2 to 3 seconds and ends on "selling out fast", which he calls fake scarcity | A | The closest save yet to the store's own Reels. Already true of ours: real product in use from the first frame, beats of 2.6 to 3.2 seconds. Not yet: a spoken opening (the ad is a voice talking over the footage; ours are silent apart from music and sound effects) and a named buyer in a Reel's first line (rule 7g tests that on carousels, read 2026-10-29). Never copied: the fake scarcity. Saying stock is running out when it is not misleads buyers (FTC Act section 5) and breaks the honesty rule. Fit: once the named-buyer test reads, try its winning opening on the next Reel cuts, read by average watch time; a spoken-opening test needs the owner's yes. |
 | 49 | 2026-10-25 | `kem_glitch`, [reel](https://www.instagram.com/reel/DclKZARteCP/) | Watched: Simplified Technical English (a plain-writing standard) as a Claude rule. A line in CLAUDE.md or a skill fades as a chat grows; his fix is two Claude Code hooks, one that adds the rules to every message and one that scores every reply and tells the next one what slipped. His own test: 68% less to read | Have, mostly | The store's mod (`plugins/wb8`) already runs a rule guard on writes, and `docs/writing.md` is the owner's standard. His numbers are his own test. A hook that scores Claude's replies to the owner against `docs/writing.md` would be new tooling, held to 2026-11-15 unless the owner asks. |
 
+## The fourth export (read 2026-10-30)
+
+| # | Saved | Creator, link | What it says | Pile | Verdict |
+|---|---|---|---|---|---|
+| 50 | 2026-10-27 | `liamjohnston.ai`, [post](https://www.instagram.com/p/De8I3VcjtKq/) | Not read (a post). Caption: comment "Hook" for his Claude skill and a guide to it | Have | The store already writes openings with `Skill(hooksmith)`. The skill itself is not named. |
+| 51 | 2026-10-27 | `angus.sewell`, [reel](https://www.instagram.com/reel/De-HXzJtpku/) | Not watched. Caption: "My actual system", comment "test" for the prompts | Unknown | The caption does not say what the system does. |
+| 52 | 2026-10-27 | `kem_glitch`, [reel](https://www.instagram.com/reel/DezGALzNCuf/) | Not watched. Caption: settings that cut the cost of an AI model's built-in web search | C | No store problem behind it: the store's model cost is set in `route.py`, and its searches read eBay and AliExpress through their own APIs. |
+| 53 | 2026-10-28 | `hormozi`, [post](https://www.instagram.com/p/DfBatfzl4sF/) | Comment "100LEADS" for a free scaling roadmap | Have | The same Acquisition.com lead form as row 3. |
+| 54 | 2026-10-30 | `hormozi`, [reel](https://www.instagram.com/reel/DfFZ_AYIMTO/) | Comment "MAP" for the roadmap; caption: no one is coming to save you, own where you are | Have | Row 3 again, with general advice in the caption. |
+| 55 | 2026-10-30 | `olli.rasmussen`, [post](https://www.instagram.com/p/DfFWZz-gOjz/) | Not read (a carousel). Caption: 10 free GitHub repositories that replace paid apps, naming free versions of CapCut, Notion, Loom and Semrush; comment "GITHUB" for the links | C | The store pays for none of the four named, and any repository would need a review before it runs beside the store's keys (`docs/vendor.md`). The other six are on the slides, not read. |
+| 56 | 2026-10-30 | `kem_glitch`, [reel](https://www.instagram.com/reel/DdyqnietB8C/) | Not watched. Caption: let the chat compact itself instead of writing handover notes between sessions | Have | Claude Code already compacts a long session on its own, and the store keeps what must outlive a session in files (`CLAUDE.md`, the calendar, the ledgers), not in a chat. |
+| 57 | 2026-10-30 | `itstundeanthony`, [reel](https://www.instagram.com/reel/DfIM7fyIZXI/) | Watched ("fact or hype"): Handy, a free open-source speech-to-text app, a free version of the paid Wispr Flow (vidIQ heard "Whisperflow"); shown with 34.5K GitHub stars; he had Claude install it on a Mac, it typed what he said at once, and it spelled his mother's name right where Wispr Flow did not; he called it "fact" | Owner's choice | Not for the store: it runs on a person's own computer, not this cloud machine. It may suit the owner, who could speak messages to Claude instead of typing them. The test was one name, his own; the star count is not checked. Installing it is the owner's call on the owner's computer. |
+| 58 | 2026-10-30 | `kem_glitch`, [reel](https://www.instagram.com/reel/DeRkynPNA6l/) | Not watched. Caption: what no one says about Haiku 5.5 | Have | Which model does which job is `route.py`'s question. |
+
 ## What the lists say as a whole
 
 - First export: 11 of the 16 are about AI tools, all of them Claude add-ons; 3 are about growing on
@@ -105,6 +125,10 @@ it here. Have: the store already has it.
 - Across all 52, none is about what to sell, where to source it, or eBay, so none acts on the
   store's bottleneck (eBay search impressions). The store fits so far (carousels, now adopted;
   borrowed hooks; the copywriting talk; the retention graphs) all serve goal 7 or the copy.
+- Fourth export: of the 9, 6 are about building with AI, 2 are the same Hormozi lead form and 1 is
+  free software; none is about what to sell, and none acts on the store's goals. 7 ask for a comment
+  to get a link. The one watched, a free dictation app (row 57), is a convenience for the owner, not
+  the store.
 - Third export: of the 17, 10 are about building with AI, 5 about marketing or ads (one a coaching
   ad), 2 are advice. Row 48 is the only one about selling a physical product, and it is about the
   first seconds of a Reel, the store's weak spot by its own numbers (3 to 5 seconds watched of 20).
