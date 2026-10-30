@@ -1243,6 +1243,15 @@
       "repeat_days": null,
       "done": true,
       "done_note": "2026-10-28: set the same day after the owner raised the COPY cap to 25. Both titles read back by inventory GET and Trading GetItem, verify.py IN SYNC, lifecycle fixed visibility (before: nail 8 views, 59 shown; gap filler 0 views, 38 shown, 2026-09-30..2026-10-27), cards used."
+    },
+    {
+      "id": "zirconia-shipping-check",
+      "due": "2026-10-31",
+      "what": "Read the delivery dates eBay shows buyers on the blue zirconia set (960132667856)",
+      "why": "Published 2026-10-30; the build's SHIPPING CHECK could not run because eBay answered 429 (daily read limit). A promise sooner than the supplier's 15 days would be a late-delivery risk.",
+      "then": "python -c \"import shipping_policy_apply as S; S.check_shown('960132667856', 15)\", then python products.py check blue-zirconia-halo-jewelry-set-3pc",
+      "repeat_days": null,
+      "done": false
     }
   ]
 }

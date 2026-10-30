@@ -1,0 +1,236 @@
+{
+  "_note": "Started 2026-10-30 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "blue-zirconia-halo-jewelry-set-3pc",
+  "status": "live",
+  "ebay": {
+    "sku": "BLUE-ZIRCONIA-HALO-SET-3PC",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960132667856",
+    "offerId": "333201819011",
+    "categoryId": "50692",
+    "_categoryNote": "The leaf id, from live comps: Trading GetItem of the comp 178276783600 on 2026-10-30 (PrimaryCategory 50692, Jewelry & Watches > Fashion Jewelry > Jewelry Sets), the one photo-matched listing on the card. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 15,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Blue Zirconia Halo Jewelry Set Necklace Drop Earrings Ring 3 Piece Set",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Matching Blue Stone Necklace, Drop Earrings and Ring</h2><p>Each piece has an oval blue stone set inside a halo of small clear stones, in a silver colour in every supplier photo. The supplier gives the stone material as cubic zirconia. It is fashion jewelry, not fine jewelry.</p><ul><li>In the pack: 1 necklace, 2 earrings (one pair), 1 ring</li><li>Stones: blue and clear cubic zirconia, the supplier's spec</li></ul><p>Before you buy: the supplier gives no ring size, chain length or metal type, so we do not state them. The model, the clothing and the display box in the supplier's other pictures are not included.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Jewelry Set"
+      ],
+      "Main Stone": [
+        "Cubic Zirconia"
+      ],
+      "Main Stone Color": [
+        "Blue"
+      ],
+      "Secondary Stone": [
+        "Cubic Zirconia"
+      ],
+      "Color": [
+        "Blue"
+      ],
+      "Department": [
+        "Women"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Main Stone Shape": [
+        "Oval"
+      ],
+      "Number of Pieces": [
+        "3"
+      ],
+      "Occasion": [
+        "Party/Cocktail"
+      ],
+      "Set Includes": [
+        "Necklace",
+        "Earrings",
+        "Ring"
+      ],
+      "Material": [
+        "Cubic Zirconia"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Metal": "the supplier's spec reads Metals Type None and No Plating; it names no metal",
+      "Base Metal": "the supplier names no base metal (the comp's own spec says zinc alloy, which is not our supplier's record)",
+      "Metal Purity": "no metal is named, so no purity can be",
+      "Ring Size": "the supplier gives no ring size",
+      "Necklace Length": "the supplier gives no chain length",
+      "Main Stone Creation": "the supplier says cubic zirconia and no more",
+      "Main Stone Treatment": "not stated by the supplier",
+      "Setting Style": "the photos show a halo of small stones, but the supplier names no setting style",
+      "Style": "the supplier's Style field reads TRENDY, which is not an eBay value",
+      "Materials sourced from": "not stated by the supplier",
+      "Cut Grade": "the supplier gives no cut grade"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/zirconia_set_hero.png",
+        "slug": "zirconia-set-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/UuIAAeSwcPVq5IOE/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/zirconia_set_value.png",
+        "slug": "zirconia-set-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/xZIAAeSwwblq5IOF/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/zirconia_set_table.png",
+        "slug": "zirconia-set-table",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/koQAAeSwWJFq5IOG/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/zirconia_set_earrings.png",
+        "slug": "zirconia-set-earrings",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/i6wAAeSwZKxq5IOH/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/zirconia_set_worn.png",
+        "slug": "zirconia-set-worn",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/UzMAAeSwcPVq5IOJ/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/zirconia_set_pendant.png",
+        "slug": "zirconia-set-pendant",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ksIAAeSwWJFq5IOK/$_1.PNG?set_id=8800005007"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "18.41",
+    "promotedPct": 0.12,
+    "costBeforeTax": 8.11,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "sterling",
+      "925",
+      "silver plated",
+      "silver-plated",
+      "white gold",
+      "platinum",
+      "sapphire",
+      "diamond",
+      "genuine",
+      "real stone",
+      "natural",
+      "gemstone",
+      "crystal",
+      "hypoallergenic",
+      "nickel free",
+      "nickel-free",
+      "tarnish",
+      "adjustable",
+      "one size",
+      "fits all",
+      "premium",
+      "luxury",
+      "high quality",
+      "high-quality",
+      "durable",
+      "not easy to fall off",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "free gift",
+      "buy 4"
+    ],
+    "required": [
+      "in the pack: 1 necklace, 2 earrings (one pair), 1 ring",
+      "the supplier gives no ring size, chain length or metal type",
+      "the model, the clothing and the display box in the supplier's other pictures are not included"
+    ],
+    "negated": [],
+    "why": "The supplier's title says imitation crystal and pave-set zircon; its spec says Material Cubic zirconia, Metals Type None, No Plating, Jewelry Sets Type Necklace/Earrings/Ring, and gives no ring size or chain length. Its option field reads 'Light Yellow Gold Color' under the name '3pcs set', but all six photos show a silver colour, so the copy says silver colour as seen in the photos and claims no metal. The comp's copy claims silver plated alloy and simulated sapphire, and its own store's promise of a 'Buy 4 get a free gift' is the supplier's, not ours; none of that is in our record. The ring band may be open in two photos but is not clear, so adjustable is banned."
+  },
+  "parts": [
+    {
+      "name": "blue zirconia halo jewelry set, necklace, earrings and ring",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812835098789.html",
+      "option": "3pcs set",
+      "cost": 4.43,
+      "isChoice": false,
+      "note": "Store Shop1105797070 Store (CN), product rating 3.0 from 1 review, 1 sale, read 2026-10-30. Option Metal color '3pcs set ' (sku 12000060095494598, the only option), $4.43 (list $7.73), stock 998, freight $3.68 from CN 8 to 15 days, read 2026-10-30. Spec: Brand Name NONE, Origin Mainland China, Material Cubic zirconia, Metals Type None, Plating No Plating, Jewelry Sets Type Necklace/Earrings/Ring, Gender Women, Occasion Party. No sizes given. The description is a promo line ('Buy 4 Get a Free Jewelry Gift') and the six photos."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $4.43 is under the $10 US free-ship threshold, so the freight read for this option, $3.68, is in the cost on the card ($8.11). Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no video (product.get read 2026-10-30, and the card says supplier video: none). No Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "446c464f",
+    "research": "product data/batch_log.md (2026-10-30, ebay-178276783600), product data/scout_eye.jsonl and product data/ae_api/3256812835098789.product.json",
+    "summary": "Single product from the daily feedback batch, card 446c464f (owner: 'Yes 1', 2026-10-30). A blue cubic zirconia halo necklace, earrings and ring set, photo-matched to eBay 178276783600 (8 sold in 119 days at $18.91), category 50692 Jewelry Sets. Found by scout.py on 2026-10-30; eye check passed."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "blue-zirconia-halo-jewelry-set-3pc",
+      "itemId": "960132667856",
+      "title": "Blue Zirconia Halo Jewelry Set Necklace Drop Earrings Ring 3 Piece Set",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "18.41",
+          "landed": 9.2,
+          "costBeforeTax": 8.11,
+          "skus": [
+            "BLUE-ZIRCONIA-HALO-SET-3PC"
+          ],
+          "offers": [
+            "333201819011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-30 (offer 333201819011). Built by products.py from product data/products/blue-zirconia-halo-jewelry-set-3pc.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 446c464f (owner: 'Yes 1', 2026-10-30). A blue cubic zirconia halo necklace, earrings and ring set, photo-matched to eBay 178276783600 (8 sold in 119 days at $18.91), category 50692 Jewelry Sets. Found by scout.py on 2026-10-30; eye check passed.)."
+    },
+    "listingsOrder": 80,
+    "fulfillment": {
+      "itemId": "960132667856",
+      "title": "Blue Zirconia Halo Jewelry Set Necklace Drop Earrings Ring 3 Piece Set",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $18.41, SKU BLUE-ZIRCONIA-HALO-SET-3PC (offer 333201819011)",
+          "sku": "BLUE-ZIRCONIA-HALO-SET-3PC",
+          "components": [
+            {
+              "name": "blue zirconia halo jewelry set, necklace, earrings and ring",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812835098789.html",
+              "isChoice": false,
+              "variantPick": "3pcs set",
+              "cost": 4.43,
+              "note": "Store Shop1105797070 Store (CN), product rating 3.0 from 1 review, 1 sale, read 2026-10-30. Option Metal color '3pcs set ' (sku 12000060095494598, the only option), $4.43 (list $7.73), stock 998, freight $3.68 from CN 8 to 15 days, read 2026-10-30. Spec: Brand Name NONE, Origin Mainland China, Material Cubic zirconia, Metals Type None, Plating No Plating, Jewelry Sets Type Necklace/Earrings/Ring, Gender Women, Occasion Party. No sizes given. The description is a promo line ('Buy 4 Get a Free Jewelry Gift') and the six photos."
+            }
+          ],
+          "cartRule": "One cart, one item. $4.43 is under the $10 US free-ship threshold, so the freight read for this option, $3.68, is in the cost on the card ($8.11). Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-30 (offer 333201819011). Built by products.py from product data/products/blue-zirconia-halo-jewelry-set-3pc.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 446c464f (owner: 'Yes 1', 2026-10-30). A blue cubic zirconia halo necklace, earrings and ring set, photo-matched to eBay 178276783600 (8 sold in 119 days at $18.91), category 50692 Jewelry Sets. Found by scout.py on 2026-10-30; eye check passed.)."
+    },
+    "fulfillmentOrder": 81
+  }
+}
