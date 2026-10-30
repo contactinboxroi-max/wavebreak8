@@ -1,0 +1,70 @@
+{
+ "job": "windshield-wand-1",
+ "key": "windshield_wand_4pad_blue",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/windshield_wand_hero.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "title": "Can't reach the glass?",
+   "say": "Swipe, I'll show you the wand.",
+   "fit": "contain"
+  },
+  {
+   "kind": "statement",
+   "title": "A long handle does the reaching",
+   "lines": [
+    "Wipe the inside of the windshield and car windows.",
+    "Four pads come with it, so a used one can be swapped."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/windshield_wand_value.png",
+   "crop": [
+    0.0,
+    0.2,
+    1.0,
+    0.88
+   ],
+   "fit": "cover",
+   "title": "How it works",
+   "steps": [
+    "Slip a pad onto the head",
+    "Wipe the inside of the glass with the long handle",
+    "Pull the pad off and slip on a clean one"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/windshield_wand_pads.png",
+   "crop": [
+    0.0,
+    0.1,
+    1.0,
+    0.9
+   ],
+   "fit": "contain",
+   "title": "In the box",
+   "lines": [
+    "1 wand and 4 pads (1 fitted, 3 spare)",
+    "Pads come in blue shades",
+    "Long plastic handle with a hanging hole",
+    "A hand tool. No cleaning spray is included."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "9.94",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "label"
+}

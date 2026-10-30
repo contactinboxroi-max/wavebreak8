@@ -1,0 +1,67 @@
+{
+ "job": "grease-cleaner-1",
+ "key": "grease-fitting-cleaner-tool-m10",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/grease_fitting_cleaner_tool_m10_in_use.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.9
+   ],
+   "title": "Clogged grease fitting?",
+   "say": "Swipe, I'll show you the tool."
+  },
+  {
+   "kind": "statement",
+   "title": "Screw it in, drive the bolt",
+   "lines": [
+    "The M10 end screws into the blocked port.",
+    "The hex bolt on top forces the blockage clear so grease can flow."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/grease_fitting_cleaner_tool_m10_hand.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "How it works",
+   "steps": [
+    "Screw the M10 end into the blocked port",
+    "Hold the body",
+    "Drive the hex bolt in to clear the blockage"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/grease_fitting_cleaner_tool_m10_value.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 grease fitting cleaner, long 10 mm",
+    "About 7.7 in (19.5 cm) long, M10 thread only",
+    "No M6 or M8 adapters ship with it. Check your fitting's thread size and pitch first."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "41.49",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

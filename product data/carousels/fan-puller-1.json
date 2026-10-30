@@ -1,0 +1,69 @@
+{
+ "job": "fan-puller-1",
+ "key": "fan-blade-puller-kit",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/fan_puller_hero.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "Fan wheel stuck?",
+   "say": "Swipe, I'll show you the puller.",
+   "kicker": "Range hood repair"
+  },
+  {
+   "kind": "statement",
+   "title": "Three screws clamp, one screw pulls",
+   "lines": [
+    "Three short screws clamp the motor shaft from the sides.",
+    "The long center screw pushes on the shaft end and draws the wheel off."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/fan_puller_steps.png",
+   "crop": [
+    0.0,
+    0.1,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "How to use",
+   "steps": [
+    "Align the center screw with the motor shaft",
+    "Tighten the three screws to clamp the shaft",
+    "Turn the center screw with the wrench to draw the wheel off"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/fan_puller_size.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 puller and 1 hex wrench",
+    "Ring 1.65 in (42 mm) across, 0.65 in high",
+    "Check your wheel's hub fits inside the 42 mm ring."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "18.45",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "studio"
+}
