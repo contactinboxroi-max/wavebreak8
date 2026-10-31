@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:29#20ml",
-      "offer_sale_price": "2.49",
+      "offer_sale_price": "2.43",
       "sku_id": "12000045203544939",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "7.55",
-      "offer_bulk_sale_price": "2.49",
-      "sku_available_stock": 3,
+      "sku_price": "7.36",
+      "offer_bulk_sale_price": "2.43",
+      "sku_available_stock": 9,
       "id": "14:29#20ml",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -32,10 +32,10 @@
     "image_urls": "https://ae01.alicdn.com/kf/Se58bafb608df44cba350c81c938fbc4fy.jpg;https://ae01.alicdn.com/kf/S2465c4d107be42d895f44d1449a64d08F.jpg;https://ae01.alicdn.com/kf/S9e34a26a031348c68717c5659f61e087W.jpg;https://ae01.alicdn.com/kf/S7e29ffd0e05b42b6a410b803169c22b78.jpg;https://ae01.alicdn.com/kf/Se74116aa2cfd4784b472dcd598fba6bfM.jpg;https://ae01.alicdn.com/kf/Sbd577a9ed03345508c0007967eb936449.jpg"
    },
    "package_info_dto": {
-    "package_width": 18,
+    "package_width": 16,
     "package_height": 3,
-    "package_length": 19,
-    "gross_weight": "0.046",
+    "package_length": 18,
+    "gross_weight": "0.042",
     "package_type": false,
     "product_unit": 100000015
    },
@@ -232,7 +232,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "2140c5a217933417252651017",
-  "_trace_id_": "2140f89017933417252638960e10a5"
+  "request_id": "210155f117934280254438149",
+  "_trace_id_": "2140f89017934280254426569e118c"
  }
 }
