@@ -33,6 +33,21 @@ Left out on purpose: fake scarcity ("only 3 left"), fake reviews, any claim a pr
 Every block passes its product's `honesty` lists (0 banned words, every required line present,
 0 dashes). The $5 two-gift discount of the PayPal draft is gone: the eBay listings do not offer it.
 
+**How a buyer buys (2026-11-01, owner "make it the easiest").** Each gift has a 1 or 2 picker and
+"Buy now on eBay", which opens eBay's own checkout for that gift with the quantity already set
+(`pay.ebay.com/rxo?action=create&item=<id>&quantity=<n>`; a signed-out buyer meets eBay's sign-in
+first). "Or see it on eBay first" opens the listing. Read and settled the same day:
+- **Adding to the buyer's eBay cart from our page does not work.** `cart.payments.ebay.com/sc/add`
+  and `cart.ebay.com/sc/add` with `item=iid:<id>,qty:1` both land on an empty cart (eBay's cart takes
+  adds only from its own pages). Buying several different gifts in one payment means Add to cart on
+  each listing, which the FAQ says.
+- **Two of the same gift save 5%**: the store's free volume promotion 1616868090404 (buy 2 = 5%,
+  3+ = 10%, running to 2027-07-25, all five enrolled, read 2026-11-01). The page offers 1 or 2 only,
+  because four of the five carry 2 on hand on purpose (owner, 2026-10-12, the monthly selling limit),
+  so a 3 would fail at checkout. If a gift sells down to 1, "2" fails at eBay checkout until restock.
+- **A discount for two DIFFERENT gifts** needs eBay's order discount, which is Store gated (a paid
+  eBay Store subscription, `docs/strategy.md`). Paying is the owner's decision, so it is not built.
+
 ## 2. The money
 
 Prices are the live eBay prices (offers read 2026-11-01). Net is `verify.py`'s figure for a buyer at

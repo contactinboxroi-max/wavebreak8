@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Christmas Gifts for Her Under $40 | Wavebreak8</title>
-<meta name="description" content="Five small Christmas gifts for her, $13.90 to $39.49, free tracked shipping in the US, bought safely on eBay. Every gift says exactly what is in the pack. Not happy within 30 days? Full refund.">
+<meta name="description" content="Five small Christmas gifts for her, $13.90 to $39.49, free tracked shipping in the US, bought safely on eBay. Two of the same gift save 5%. Every gift says exactly what is in the pack. Not happy within 30 days? Full refund.">
 <meta property="og:title" content="Christmas gifts for her under $40">
 <meta property="og:description" content="Five small gifts, free tracked US shipping, a 30 day full refund, bought on eBay. Order by November 21 for the best chance before Christmas.">
 <meta property="og:image" content="https://wavebreak8.pages.dev/gifts/img/necklace-1.jpg">
@@ -44,8 +44,14 @@
   details { font-size: 14px; color: var(--soft); }
   summary { cursor: pointer; color: var(--sea); font-weight: bold; padding: 6px 0; }
   details ul { margin: 6px 0 0; padding-left: 18px; }
-  .add { margin-top: auto; background: var(--deep); color: #fff; border: 0; border-radius: 8px; padding: 13px; font-size: 16px; font-weight: bold; cursor: pointer; text-align: center; text-decoration: none; }
+  .add { background: var(--deep); color: #fff; border: 0; border-radius: 8px; padding: 13px; font-size: 16px; font-weight: bold; cursor: pointer; text-align: center; text-decoration: none; }
   .add:hover { background: var(--sea); }
+  .qty { display: flex; gap: 8px; margin-top: auto; }
+  .qty button { flex: 1; min-height: 44px; border: 2px solid var(--line); background: #fff; border-radius: 8px; font-size: 16px; font-weight: bold; color: var(--deep); cursor: pointer; padding: 6px 4px; line-height: 1.15; }
+  .qty button small { display: block; font-size: 12px; font-weight: normal; color: var(--red); }
+  .qty button.on { border-color: var(--deep); background: var(--sky); }
+  .sum { font-size: 15px; color: var(--deep); min-height: 22px; }
+  .see { text-align: center; color: var(--sea); font-size: 14px; padding: 6px 0 0; }
   .proof { font-size: 14px; background: var(--sun); border-radius: 8px; padding: 8px 10px; color: var(--deep); }
   .panel { background: var(--sun); border-radius: 12px; padding: 20px 22px; margin-top: 18px; }
   .panel h3 { margin: 0 0 6px; color: var(--deep); }
@@ -70,7 +76,7 @@
       <div class="promise"><b>Free tracked shipping</b>Anywhere in the US. Delivery takes 13 to 33 days.</div>
       <div class="promise"><b>30 day full refund</b>Not happy? Full refund, and we cover return shipping.</div>
       <div class="promise"><b>eBay Money Back Guarantee</b>You buy on eBay, so every order is covered by eBay's own guarantee too.</div>
-      <div class="promise"><b>Pay on eBay</b>Each button opens the gift on eBay. We never see your card or bank details.</div>
+      <div class="promise"><b>Two of a gift, save 5%</b>Buy two of the same gift and eBay takes 5% off at checkout.</div>
     </div>
     <div class="clock" id="clock"></div>
   </div>
@@ -78,7 +84,7 @@
 
 <main class="wrap">
   <h2>The gifts</h2>
-  <p class="lead">Tap a picture's dots to see more photos. Open "What ships" before you buy: it lists everything in the pack. "Buy on eBay" opens the gift in our eBay store, where you pay.</p>
+  <p class="lead">Pick how many, then tap "Buy now on eBay": it opens eBay's checkout for that gift, where you pay. Open "What ships" first: it lists everything in the pack.</p>
 
   <div class="gifts">
 
@@ -95,7 +101,10 @@
           <li>The box is the supplier's standard box; the black cards, gold chains and wooden boxes in some supplier pictures are not what ships.</li>
           <li>The pendant is small, so check the photo for scale.</li>
         </ul></details>
-        <a class="add" href="https://www.ebay.com/itm/960118141830" target="_blank" rel="noopener">Buy on eBay</a>
+        <div class="qty" role="group" aria-label="How many"><button type="button" data-q="1" class="on">1</button><button type="button" data-q="2">2 <small>save 5%</small></button></div>
+        <div class="sum"></div>
+        <a class="add" data-item="960118141830" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960118141830&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
+        <a class="see" href="https://www.ebay.com/itm/960118141830" target="_blank" rel="noopener">or see it on eBay first</a>
       </div>
     </article>
 
@@ -112,7 +121,10 @@
           <li>The other colours, wooden bases and figures in some of the supplier's photos are not what ships.</li>
           <li>The size is measured by hand, so allow a small difference.</li>
         </ul></details>
-        <a class="add" href="https://www.ebay.com/itm/960118070398" target="_blank" rel="noopener">Buy on eBay</a>
+        <div class="qty" role="group" aria-label="How many"><button type="button" data-q="1" class="on">1</button><button type="button" data-q="2">2 <small>save 5%</small></button></div>
+        <div class="sum"></div>
+        <a class="add" data-item="960118070398" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960118070398&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
+        <a class="see" href="https://www.ebay.com/itm/960118070398" target="_blank" rel="noopener">or see it on eBay first</a>
       </div>
     </article>
 
@@ -131,7 +143,10 @@
           <li>Alloy case and band, gold tone. The dial carries a small maker's mark.</li>
           <li>The ring, books and papers in the photos are not included.</li>
         </ul></details>
-        <a class="add" href="https://www.ebay.com/itm/960087098697" target="_blank" rel="noopener">Buy on eBay</a>
+        <div class="qty" role="group" aria-label="How many"><button type="button" data-q="1" class="on">1</button><button type="button" data-q="2">2 <small>save 5%</small></button></div>
+        <div class="sum"></div>
+        <a class="add" data-item="960087098697" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960087098697&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
+        <a class="see" href="https://www.ebay.com/itm/960087098697" target="_blank" rel="noopener">or see it on eBay first</a>
       </div>
     </article>
 
@@ -148,7 +163,10 @@
           <li>Not waterproof: keep it dry.</li>
           <li>Alloy case and band, gold tone. The dial carries a small maker's mark.</li>
         </ul></details>
-        <a class="add" href="https://www.ebay.com/itm/960125990065" target="_blank" rel="noopener">Buy on eBay</a>
+        <div class="qty" role="group" aria-label="How many"><button type="button" data-q="1" class="on">1</button><button type="button" data-q="2">2 <small>save 5%</small></button></div>
+        <div class="sum"></div>
+        <a class="add" data-item="960125990065" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960125990065&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
+        <a class="see" href="https://www.ebay.com/itm/960125990065" target="_blank" rel="noopener">or see it on eBay first</a>
       </div>
     </article>
 
@@ -164,7 +182,10 @@
           <li>Stone beads vary a little in colour and pattern from one bracelet to the next.</li>
           <li>Fits 16 to 26 cm around (6.3 to 10.2 in), the supplier's measurement.</li>
         </ul></details>
-        <a class="add" href="https://www.ebay.com/itm/960011480439" target="_blank" rel="noopener">Buy on eBay</a>
+        <div class="qty" role="group" aria-label="How many"><button type="button" data-q="1" class="on">1</button><button type="button" data-q="2">2 <small>save 5%</small></button></div>
+        <div class="sum"></div>
+        <a class="add" data-item="960011480439" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960011480439&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
+        <a class="see" href="https://www.ebay.com/itm/960011480439" target="_blank" rel="noopener">or see it on eBay first</a>
       </div>
     </article>
 
@@ -181,8 +202,10 @@
     <p>Delivery takes 13 to 33 days, with tracking. Your gift ships from our supplier's warehouse in China straight to the address you give eBay. For the best chance before Christmas, order by November 21.</p>
     <h3>Can I add a gift note?</h3>
     <p>Not yet. Your gift ships straight from the supplier, so we cannot add a handwritten note. The daughter necklace comes on its own printed card.</p>
+    <h3>Buying different gifts?</h3>
+    <p>Each "Buy now" button pays for one gift. To pay once for several different gifts, tap "or see it on eBay first" on each one, choose Add to cart on eBay, then check out from your eBay cart.</p>
     <h3>How do I pay?</h3>
-    <p>On eBay, with any way of paying eBay accepts. We never see your card or bank details.</p>
+    <p>On eBay, with any way of paying eBay accepts. If you are not signed in to eBay, "Buy now" asks you to sign in first. We never see your card or bank details.</p>
     <h3>How do I reach you?</h3>
     <p>Message us on eBay from your order, or from any of our listings. We answer every message.</p>
   </section>
@@ -207,6 +230,20 @@ document.querySelectorAll(".gift").forEach(g => {
     dots.appendChild(b);
   });
   g.querySelector(".shots").appendChild(dots);
+});
+
+const OFF = { 1: 0, 2: 0.05 };
+const money = v => "$" + v.toFixed(2);
+document.querySelectorAll(".gift").forEach(g => {
+  const price = Number(g.dataset.price), buy = g.querySelector(".add"), sum = g.querySelector(".sum");
+  const pick = n => {
+    g.querySelectorAll(".qty button").forEach(b => b.classList.toggle("on", Number(b.dataset.q) === n));
+    const full = Math.round(price * n * 100) / 100, pay = Math.round(full * (1 - OFF[n]) * 100) / 100;
+    sum.textContent = n === 1 ? "1 gift: " + money(pay) : n + " of this gift: " + money(pay) + " (you save " + money(full - pay) + ")";
+    buy.href = buy.href.replace(/quantity=\d+/, "quantity=" + n);
+  };
+  g.querySelectorAll(".qty button").forEach(b => b.onclick = () => pick(Number(b.dataset.q)));
+  pick(1);
 });
 
 const days = Math.ceil((ORDER_BY - new Date()) / 86400000);
