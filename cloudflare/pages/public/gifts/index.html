@@ -19,7 +19,7 @@
   .mark { font-weight: bold; color: var(--deep); letter-spacing: .5px; font-size: 15px; }
   h1 { font-size: clamp(28px, 5vw, 42px); line-height: 1.12; margin: 12px 0 12px; color: var(--deep); max-width: 760px; }
   header p { font-size: 18px; margin: 0; color: var(--soft); max-width: 640px; }
-  .promises { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-top: 22px; }
+  .promises { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 22px; }
   .promise { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 15px; }
   .promise b { display: block; color: var(--deep); }
   .clock { margin-top: 18px; font-size: 15px; color: var(--deep); }
@@ -65,18 +65,18 @@
 </head>
 <body>
 
-<div class="bar">Free tracked shipping in the US. <b id="barline">Order by November 21 for the best chance before Christmas.</b></div>
+<div class="bar">Free tracked US shipping. <b id="barline">Order by Nov 21 for the best chance before Christmas.</b></div>
 
 <header>
   <div class="wrap">
     <div class="mark">wavebreak8</div>
-    <h1>A Christmas gift for her, chosen in two minutes, with no surprises when she opens it.</h1>
-    <p>Five small gifts from $13.90 to $39.49. Every one says exactly what is in the pack and what is not, so the box she opens matches the picture you saw.</p>
+    <h1>Christmas gifts for her. What you see is what she opens.</h1>
+    <p>Five gifts, $13.90 to $39.49. Each one lists exactly what ships.</p>
     <div class="promises">
-      <div class="promise"><b>Free tracked shipping</b>Anywhere in the US. Delivery takes 13 to 33 days.</div>
-      <div class="promise"><b>30 day full refund</b>Not happy? Full refund, and we cover return shipping.</div>
-      <div class="promise"><b>eBay Money Back Guarantee</b>You buy on eBay, so every order is covered by eBay's own guarantee too.</div>
-      <div class="promise"><b>Two of a gift, save 5%</b>Buy two of the same gift and eBay takes 5% off at checkout.</div>
+      <div class="promise"><b>Free shipping</b>Tracked, 13 to 33 days</div>
+      <div class="promise"><b>30 day refund</b>We pay return shipping</div>
+      <div class="promise"><b>Paid on eBay</b>eBay Money Back Guarantee</div>
+      <div class="promise"><b>Buy 2, save 5%</b>Two of the same gift</div>
     </div>
     <div class="clock" id="clock"></div>
   </div>
@@ -84,7 +84,6 @@
 
 <main class="wrap">
   <h2>The gifts</h2>
-  <p class="lead">Pick how many, then tap "Buy now on eBay": it opens eBay's checkout for that gift, where you pay. Open "What ships" first: it lists everything in the pack.</p>
 
   <div class="gifts">
 
@@ -93,18 +92,18 @@
       <div class="body">
         <div class="for">For a daughter, from Dad</div>
         <h3>Love Knot Necklace on a "To My Daughter" Card</h3>
-        <div class="price">$34.99 <small>free shipping</small></div>
-        <p>A silver plated love knot pendant with zircon stones, on a white card that reads To My Daughter and ends Love, Your Dad. It comes in a gift box, ready to give.</p>
+        <div class="price">$34.99</div>
+        <p>Silver plated pendant on a printed card ending "Love, Your Dad". Gift box included.</p>
         <details><summary>What ships</summary><ul>
           <li>In the pack: 1 necklace, 1 message card, 1 gift box.</li>
           <li>The card text is printed as shown and cannot be changed.</li>
-          <li>The box is the supplier's standard box; the black cards, gold chains and wooden boxes in some supplier pictures are not what ships.</li>
+          <li>Black cards, gold chains and wooden boxes in some supplier pictures are not what ships.</li>
           <li>The pendant is small, so check the photo for scale.</li>
         </ul></details>
         <div class="qty" role="group" aria-label="How many"><button type="button" data-q="1" class="on">1</button><button type="button" data-q="2">2 <small>save 5%</small></button></div>
         <div class="sum"></div>
         <a class="add" data-item="960118141830" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960118141830&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
-        <a class="see" href="https://www.ebay.com/itm/960118141830" target="_blank" rel="noopener">or see it on eBay first</a>
+        <a class="see" href="https://www.ebay.com/itm/960118141830" target="_blank" rel="noopener">See it on eBay</a>
       </div>
     </article>
 
@@ -113,8 +112,8 @@
       <div class="body">
         <div class="for">For a partner, an anniversary</div>
         <h3>Pink Light Up Rose in a Dome, With a Kissing Couple</h3>
-        <div class="price">$27.49 <small>free shipping</small></div>
-        <p>A pink galaxy rose with a string of small LED lights, in a clear dome on a black base, with a small kissing couple among soft coloured beads. About 20 cm (8 in) tall.</p>
+        <div class="price">$27.49</div>
+        <p>Lights up, in a clear dome. About 8 in tall.</p>
         <details><summary>What ships</summary><ul>
           <li>In the pack: 1 rose dome, pink rose, black base.</li>
           <li>Power: 3 AAA batteries; batteries are not included. The switch is on the base.</li>
@@ -124,7 +123,7 @@
         <div class="qty" role="group" aria-label="How many"><button type="button" data-q="1" class="on">1</button><button type="button" data-q="2">2 <small>save 5%</small></button></div>
         <div class="sum"></div>
         <a class="add" data-item="960118070398" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960118070398&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
-        <a class="see" href="https://www.ebay.com/itm/960118070398" target="_blank" rel="noopener">or see it on eBay first</a>
+        <a class="see" href="https://www.ebay.com/itm/960118070398" target="_blank" rel="noopener">See it on eBay</a>
       </div>
     </article>
 
@@ -133,9 +132,9 @@
       <div class="body">
         <div class="for">For her, everyday wear</div>
         <h3>Small Gold Tone Watch, Oval Face, Flower Link Band</h3>
-        <div class="price">$39.49 <small>free shipping</small></div>
-        <p>A quartz watch with a 20 mm oval dial on a gold tone link band, with a small flower between the links. Battery included, hook clasp.</p>
-        <div class="proof">The same watch: 4.9 stars from 281 reviews at our supplier (read October 19, 2026).</div>
+        <div class="price">$39.49</div>
+        <p>20 mm oval dial, flower link band. Battery included.</p>
+        <div class="proof">4.9 stars from 281 reviews at our supplier (Oct 19, 2026)</div>
         <details><summary>What ships</summary><ul>
           <li>In the pack: 1 watch. Some photos show more than one watch: 1 watch ships.</li>
           <li>Band about 20 cm (7.9 in) long and 6 mm wide; measure her wrist.</li>
@@ -146,7 +145,7 @@
         <div class="qty" role="group" aria-label="How many"><button type="button" data-q="1" class="on">1</button><button type="button" data-q="2">2 <small>save 5%</small></button></div>
         <div class="sum"></div>
         <a class="add" data-item="960087098697" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960087098697&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
-        <a class="see" href="https://www.ebay.com/itm/960087098697" target="_blank" rel="noopener">or see it on eBay first</a>
+        <a class="see" href="https://www.ebay.com/itm/960087098697" target="_blank" rel="noopener">See it on eBay</a>
       </div>
     </article>
 
@@ -155,8 +154,8 @@
       <div class="body">
         <div class="for">For her, a classic look</div>
         <h3>Small Gold Tone Oval Watch With Roman Numerals</h3>
-        <div class="price">$24.49 <small>free shipping</small></div>
-        <p>A quartz watch with a 19 mm oval dial, Roman numerals and a gold tone link band, with a glass window. Battery included.</p>
+        <div class="price">$24.49</div>
+        <p>19 mm oval dial, Roman numerals. Battery included.</p>
         <details><summary>What ships</summary><ul>
           <li>In the pack: 1 watch. The pearls, glassware and metal stand in the photos are not included: 1 watch ships.</li>
           <li>Band about 19 cm (7.5 in) around; measure her wrist.</li>
@@ -166,7 +165,7 @@
         <div class="qty" role="group" aria-label="How many"><button type="button" data-q="1" class="on">1</button><button type="button" data-q="2">2 <small>save 5%</small></button></div>
         <div class="sum"></div>
         <a class="add" data-item="960125990065" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960125990065&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
-        <a class="see" href="https://www.ebay.com/itm/960125990065" target="_blank" rel="noopener">or see it on eBay first</a>
+        <a class="see" href="https://www.ebay.com/itm/960125990065" target="_blank" rel="noopener">See it on eBay</a>
       </div>
     </article>
 
@@ -175,8 +174,8 @@
       <div class="body">
         <div class="for">For her, a stocking gift</div>
         <h3>Red Heart Charm Bracelet, Braided Stone Beads</h3>
-        <div class="price">$13.90 <small>free shipping</small></div>
-        <p>A red heart charm in a gold tone frame, with two rows of round stone beads in red, blue-green and brown braided onto light brown cord. A sliding knot fits wrists from 16 to 26 cm.</p>
+        <div class="price">$13.90</div>
+        <p>Braided stone beads, sliding knot. Fits 6.3 to 10.2 in wrists.</p>
         <details><summary>What ships</summary><ul>
           <li>In the pack: 1 bracelet. The bracelet comes on its own, with no box or bag.</li>
           <li>Stone beads vary a little in colour and pattern from one bracelet to the next.</li>
@@ -185,29 +184,22 @@
         <div class="qty" role="group" aria-label="How many"><button type="button" data-q="1" class="on">1</button><button type="button" data-q="2">2 <small>save 5%</small></button></div>
         <div class="sum"></div>
         <a class="add" data-item="960011480439" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960011480439&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
-        <a class="see" href="https://www.ebay.com/itm/960011480439" target="_blank" rel="noopener">or see it on eBay first</a>
+        <a class="see" href="https://www.ebay.com/itm/960011480439" target="_blank" rel="noopener">See it on eBay</a>
       </div>
     </article>
 
   </div>
 
-  <div class="panel">
-    <h3>Our promise: what you see is what she opens</h3>
-    <p>Supplier photos often show extras that never arrive. Ours say so on every gift, under "What ships". If anything is not as described, or she simply does not love it, tell us within 30 days of delivery for a full refund, and we cover return shipping.</p>
-  </div>
-
   <section class="faq">
     <h2>Questions</h2>
     <h3>When will it arrive?</h3>
-    <p>Delivery takes 13 to 33 days, with tracking. Your gift ships from our supplier's warehouse in China straight to the address you give eBay. For the best chance before Christmas, order by November 21.</p>
-    <h3>Can I add a gift note?</h3>
-    <p>Not yet. Your gift ships straight from the supplier, so we cannot add a handwritten note. The daughter necklace comes on its own printed card.</p>
-    <h3>Buying different gifts?</h3>
-    <p>Each "Buy now" button pays for one gift. To pay once for several different gifts, tap "or see it on eBay first" on each one, choose Add to cart on eBay, then check out from your eBay cart.</p>
-    <h3>How do I pay?</h3>
-    <p>On eBay, with any way of paying eBay accepts. If you are not signed in to eBay, "Buy now" asks you to sign in first. We never see your card or bank details.</p>
-    <h3>How do I reach you?</h3>
-    <p>Message us on eBay from your order, or from any of our listings. We answer every message.</p>
+    <p>13 to 33 days, tracked. It ships from our supplier in China.</p>
+    <h3>Not happy?</h3>
+    <p>Full refund within 30 days. We pay return shipping.</p>
+    <h3>Several different gifts?</h3>
+    <p>Tap "See it on eBay" on each, add to your eBay cart, pay once.</p>
+    <h3>Gift note?</h3>
+    <p>Not possible: gifts ship straight from the supplier.</p>
   </section>
 </main>
 
@@ -239,7 +231,7 @@ document.querySelectorAll(".gift").forEach(g => {
   const pick = n => {
     g.querySelectorAll(".qty button").forEach(b => b.classList.toggle("on", Number(b.dataset.q) === n));
     const full = Math.round(price * n * 100) / 100, pay = Math.round(full * (1 - OFF[n]) * 100) / 100;
-    sum.textContent = n === 1 ? "1 gift: " + money(pay) : n + " of this gift: " + money(pay) + " (you save " + money(full - pay) + ")";
+    sum.textContent = n === 1 ? "" : "2 for " + money(pay) + ", you save " + money(full - pay);
     buy.href = buy.href.replace(/quantity=\d+/, "quantity=" + n);
   };
   g.querySelectorAll(".qty button").forEach(b => b.onclick = () => pick(Number(b.dataset.q)));
@@ -248,7 +240,7 @@ document.querySelectorAll(".gift").forEach(g => {
 
 const days = Math.ceil((ORDER_BY - new Date()) / 86400000);
 if (days > 0) {
-  document.getElementById("clock").innerHTML = "<b>" + days + (days === 1 ? " day" : " days") + " left</b> to order for the best chance of delivery before Christmas.";
+  document.getElementById("clock").innerHTML = "<b>" + days + (days === 1 ? " day" : " days") + " left</b> to order for the best chance before Christmas.";
 } else {
   document.getElementById("barline").textContent = "Ordered now, it may arrive after Christmas: delivery takes 13 to 33 days.";
 }
