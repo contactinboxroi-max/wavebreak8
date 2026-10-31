@@ -1261,7 +1261,8 @@
    "why": "Post 152, the gift page Reel, ends its Instagram caption with \"Link in bio: our Christmas gift page.\" Instagram captions do not make links clickable, so without the bio link that line points nowhere.",
    "then": "Ask the owner whether the bio link is in. If not by 14:30 UTC, mark post 152 dropped in product data/meta_batch.json (dropped: reason) and re-queue it to the next free slot once it is.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "done_note": "2026-11-01: owner said \"Added it\" (the gift page is in the Instagram bio links). Not read back: META_PAGE_TOKEN is not on this machine."
   }
  ]
 }
