@@ -23,7 +23,7 @@ looking nothing like the photo. That fear is the one this store already answers 
 | His piece | On the page |
 |---|---|
 | Dream outcome | "A Christmas gift for her, chosen in two minutes, with no surprises when she opens it" |
-| Perceived likelihood (proof) | "What ships" on every gift; the oval watch's 4.9 stars from 281 reviews at the supplier, with its read date |
+| Perceived likelihood (proof) | "What ships" on every gift; the oval watch's 4.9 stars from 66 ratings at the supplier (review feed read 2026-11-01; the product file's "281 reviews" of 2026-10-19 did not match the feed) |
 | Time delay | Real window, 13 to 33 days, the one eBay shows on these listings (`docs/delivery.md`) |
 | Effort | Five gifts only, each tagged with who it is for |
 | Risk reversal | 30 day full refund, return shipping covered (live return policy 417870064022 on all five, read 2026-11-01), plus eBay's Money Back Guarantee |
@@ -127,3 +127,25 @@ to 2026-12-24, read from eBay orders (they count toward goal 3 as well). Dial SH
 change to the live page shown first). Stop rule: if the page has been live 14 days with 0 sales on
 the five, one thing changes (the offer or the traffic, never a lower price); if the next 14 days
 also bring 0, the page comes down. Paid ads only with the owner's yes and the stop rule in section 4.
+
+## 7. Buyer reviews and photos (read 2026-11-01, owner asked for real customer photos)
+
+None of the five gifts has sold on eBay, so the store has no buyer photo of its own. The supplier's
+review feed (`feedback.aliexpress.com/pc/searchEvaluation.do?productId=<id>`) read the same day:
+
+| Gift | Ratings | Photo reviews that show what ships |
+|---|---|---|
+| vintage-oval-watch-gold | 66, 4.9 stars, 98.5% positive | several; best: US, 5 stars, 2026-02-17, 3 photos, evaluation 60095502355475428 |
+| daughter-love-knot-necklace-card | 24, 4.5 stars, 88% positive | 1: US, 5 stars, 2026-09-15, option Style2 Normal box (the one that ships), evaluation 60099007991378984 |
+| led-rose-couple-dome | 4, 5 stars | 0: its only photo is the blue option; pink ships |
+| gold-oval-dainty-watch-roman | 0 | 0 |
+| heart-bracelet-braided-red | 0 | 0 |
+
+Rules for using them, all from the store's own bars:
+- Never as "our customers": they bought from the supplier. Label every one "a buyer of this same
+  item at our supplier" (FTC rule on reviews, 16 CFR 465.2, `docs/marketing/meta.md` item 8).
+- Read every review before quoting it: one 5 star watch review says "waterproof and stainless
+  steel", both banned for that product. Skip the four identical 2026-02-06 watch reviews from one
+  country (copies), and photos of other options (the necklace's LED boxes, the blue rose).
+- The photos belong to the buyers who took them. Copying them onto the page is not done without
+  the owner's decision on that risk; quoting the star count and a short line is the safe default.
