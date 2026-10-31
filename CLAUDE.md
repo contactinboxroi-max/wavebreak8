@@ -62,6 +62,7 @@ more easily: accuracy wins.
 | Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)` |
 | Ideas from the owner's Instagram saves, and their verdicts | `docs/instagram-saves.md` |
 | Pinterest pins (goal 6) | `docs/marketing/growth_sop.md`, `docs/marketing/pinterest_pins.md`; pin search words: `Skill(pinterest-seo)` |
+| The own gift shop (wavebreak8.pages.dev/gifts, PayPal): offer, money, orders by hand, ads | `docs/shop.md` |
 | Buyers outside the US (Canada, Australia, UK, EU) | `docs/international.md`, `intl_screen.py` |
 | Brand, images, video | `docs/brand.md`, `docs/video.md` |
 | Proposing or reading a test | `docs/brand-testing.md`, `Skill(ab-testing)` |
