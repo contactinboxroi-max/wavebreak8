@@ -9,6 +9,8 @@ points to the bio link (Instagram captions do not make links clickable). A post 
 uploaded from the file in reels/, made by compose_video.py for that same product. A post with
 "carousel" (and "images") is a carousel (owner, 2026-10-04): a Facebook post with every slide attached
 and an Instagram carousel, from the slides compose_carousel.py drew and Cloudflare Pages serves.
+A post whose key is a PAGES entry (owner, 2026-11-01) is a Reel for a page of several live listings:
+it links to that page, and its caption is checked against every listing on it.
 A Reel whose job carries an AI voice ("voice" in its REEL_JOBS entry) goes out with Meta's "AI info"
 label on both posts (is_ai_generated, Instagram and Facebook Page Reels since June 2026, all API
 versions), and Instagram's own read-back must say the label is on (owner, 2026-10-25).
@@ -55,6 +57,14 @@ ETSY = HERE / "product data" / "etsy" / "listings.json"
 # nothing is mailed, the files are not editable and carry no buyer's name, so no caption says otherwise.
 ETSY_BANS = ["editable", "personalized", "personalised", "custom", "free shipping", "we ship", "mailed to",
              "rabbi", "kosher", "certified"]
+# Pages a post may send people to instead of one listing (owner "Yes, queue it", 2026-11-01,
+# docs/shop.md). The page's only Reel is the one the owner allowed as a photo video
+# (docs/owner-decisions.md 2026-11-01); its items must all be live listings.
+PAGES = {"gifts-page": {
+    "url": "https://wavebreak8.pages.dev/gifts", "name": "our Christmas gift page",
+    "items": ["daughter-love-knot-necklace-card", "led-rose-couple-dome", "vintage-oval-watch-gold",
+              "gold-oval-dainty-watch-roman", "heart-bracelet-braided-red"],
+    "videos": ["reels/brag-output/brag.mp4"]}}
 GRAPH = "https://graph.facebook.com/v21.0/"
 PAGE_ID = "995117643693711"          # Wavebreak8, read 2026-09-28 (docs/marketing/meta.md)
 IG_ID = "17841445624740969"          # wavebreak8
@@ -68,6 +78,10 @@ class Stop(Exception):
 # ------------------------------------------------------------------------- records
 
 def product(key):
+    if key in PAGES:
+        items = [product(k) for k in PAGES[key]["items"]]
+        banned = sorted({w for i in items for w in i["honesty"]["banned"]})
+        return {"key": key, "page": PAGES[key], "items": items, "honesty": {"banned": banned}}
     if key.startswith("etsy-"):
         rec = next((x for x in json.loads(ETSY.read_text(encoding="utf-8")) if f"etsy-{x['slug']}" == key), None)
         if not rec or rec.get("retired"):
@@ -98,6 +112,8 @@ def photo(p):
 
 
 def link(p):
+    if p.get("page"):
+        return p["page"]["url"]
     if p.get("etsy"):
         return f"https://www.etsy.com/listing/{p['etsy']['listing_id']}"
     return f"https://www.ebay.com/itm/{p['ebay']['itemId']}"
@@ -105,7 +121,7 @@ def link(p):
 
 def where(p):
     """The shop a post sends people to, as its Facebook line names it."""
-    return "Etsy" if p.get("etsy") else "eBay"
+    return p["page"]["name"] if p.get("page") else "Etsy" if p.get("etsy") else "eBay"
 
 
 def load(path, empty):
@@ -128,12 +144,16 @@ def caption_problems(post, p):
     text = post["caption"]
     low = f" {text.lower()} "
     out = [f"banned for {post['key']}: {w!r}" for w in p["honesty"]["banned"] if w.lower() in low]
-    out += [f"banned: {pat!r} ({why})" for pat, why in autonomy.copy_violations(text, post["key"])]
+    keys = [post["key"]] + [i["key"] for i in p.get("items", [])]
+    out += sorted({f"banned: {pat!r} ({why})" for k in keys for pat, why in autonomy.copy_violations(text, k)})
     out += ["an en or em dash" for d in DASHES if d in text]
     # send() adds the closing line itself; one in the caption went out twice on 20 posts (2026-10).
     out += [f"carries the closing line {t!r}, which send() adds" for t in ("Link in bio", "On Etsy:") if t in text]
     prices = re.findall(r"\$(\d+\.\d\d)", text)
-    if prices != [f"{float(price(p)):.2f}"]:
+    if p.get("page"):   # every price named must be one of the page's live prices
+        live = {f"{float(price(i)):.2f}" for i in p["items"]}
+        out += [f"price ${x} in caption is not the price of any item on {post['key']}" for x in prices if x not in live]
+    elif prices != [f"{float(price(p)):.2f}"]:
         out.append(f"price in caption {prices} is not the price on file ${price(p)}")
     return out
 
@@ -248,6 +268,15 @@ def reel_problems(post):
     return out
 
 
+def page_problems(post, p):
+    """A page post is a Reel, and only one the owner allowed for that page, in this checkout."""
+    if not post.get("video"):
+        return [f"a {post['key']} post is a Reel; photo and carousel posts are for one listing"]
+    if post["video"] not in p["page"]["videos"]:
+        return [f"{post['video']} is not a video allowed for {post['key']}"]
+    return [] if (HERE / post["video"]).exists() else [f"{post['video']} is not in this checkout"]
+
+
 def carousel_problems(post, p):
     """A carousel must be a compose_carousel.py job made for this exact product, drawn only from the
     listing's own photos, posted with exactly that job's slide addresses, every slide on disk, and
@@ -310,7 +339,9 @@ def gates(post, now, history, need_card=True):
         problems.append(f"{post['key']} is frozen for SOCIAL_POST")
     if charter.dial("SOCIAL_POST")[0] == "never":
         problems.append("the SOCIAL_POST dial reads never")
-    if post.get("video"):
+    if p.get("page"):
+        problems += page_problems(post, p)
+    elif post.get("video"):
         problems += reel_problems(post)
     elif post.get("carousel"):
         problems += carousel_problems(post, p)
@@ -444,7 +475,8 @@ def send(post, p):
     """Facebook first, then Instagram. Returns the record, read back from Meta."""
     # Instagram captions carry no link. The bio carries the eBay shop and, since 2026-10-27 (owner
     # "Done items 1 to 3"), the Etsy shop as well.
-    tail = "Link in bio: our Etsy shop." if p.get("etsy") else "Link in bio: all our items on eBay, newest first."
+    tail = (f"Link in bio: {p['page']['name']}." if p.get("page") else
+            "Link in bio: our Etsy shop." if p.get("etsy") else "Link in bio: all our items on eBay, newest first.")
     ig_caption = f"{post['caption']}\n\n{tail}"
     if post.get("hashtags"):
         ig_caption += "\n\n" + " ".join("#" + t for t in post["hashtags"])
@@ -790,6 +822,17 @@ def selftest():
             want("a voiced Reel Instagram reads back unlabelled stops the run", False)
         except RuntimeError as e:
             want("a voiced Reel Instagram reads back unlabelled stops the run", "WITHOUT the AI info label" in str(e))
+    gp = product("gifts-page")
+    gpost = {"n": 0, "key": "gifts-page", "video": "reels/brag-output/brag.mp4", "when": "2026-11-02T15:00:00Z",
+             "caption": f"Five gifts, ${float(price(gp['items'][4])):.2f} to ${float(price(gp['items'][2])):.2f}."}
+    want("a page post links to the page and is checked against every item's bans",
+         link(gp) == PAGES["gifts-page"]["url"] and set(gp["items"][0]["honesty"]["banned"]) <= set(gp["honesty"]["banned"]))
+    want("a page caption naming its items' live prices passes", caption_problems(gpost, gp) == [])
+    want("a price no item on the page has is refused", caption_problems(dict(gpost, caption="Gifts at $12.34."), gp) != [])
+    want("a word any item bans is refused on the page", caption_problems(dict(gpost, caption="Batteries included, forever."), gp) != [])
+    want("only the allowed video goes out for the page",
+         page_problems(gpost, gp) == [] and page_problems(dict(gpost, video="reels/x.mp4"), gp) != []
+         and page_problems({"key": "gifts-page", "image": "x"}, gp) != [])
     return ok
 
 

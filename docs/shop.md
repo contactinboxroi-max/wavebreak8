@@ -170,3 +170,11 @@ other store with the same photo files (so no "same item" elsewhere to quote; rec
 reviews are not this product's and are not used. Opening one AliExpress item page then raised
 AliExpress's bot check (CAPTCHA); browsing stopped there, it is not bypassed. Proof for these three
 comes from this store's own buyers once they sell.
+
+**The gift page Reel is queued (owner "Yes, queue it", 2026-11-01):** post 152 in
+`product data/meta_batch.json`, 2026-11-02 15:00 UTC, the first free slot. `meta_post.py` gained
+page posts (`PAGES["gifts-page"]`): the Facebook line links the page, Instagram says "Link in bio:
+our Christmas gift page.", the caption is checked against every gift's bans and may name only their
+live prices, and the only allowed video is `reels/brag-output/brag.mp4`. `social_sync.py` counts the
+page live while all five gifts are. The owner adds wavebreak8.pages.dev/gifts to the Instagram bio
+before it posts.

@@ -42,9 +42,12 @@ def _load(rel, empty):
 
 def live_keys():
     """Live eBay listings, and the Etsy designs posted as "etsy-<slug>" (owner "Yes 1 to 7 plus
-    drafts", 2026-10-24); a retired design leaves, so its posts are removed like a dead product's."""
+    drafts", 2026-10-24); a retired design leaves, so its posts are removed like a dead product's.
+    A page post (meta_post.PAGES, 2026-11-01) is live while every listing on its page is."""
+    from meta_post import PAGES
     etsy = {f"etsy-{x['slug']}" for x in _load("product data/etsy/listings.json", []) if not x.get("retired")}
-    return {l["key"] for l in _load("listings.json", {"listings": []})["listings"] if l.get("key")} | etsy
+    live = {l["key"] for l in _load("listings.json", {"listings": []})["listings"] if l.get("key")} | etsy
+    return live | {k for k, pg in PAGES.items() if set(pg["items"]) <= live}
 
 
 def ig_exists(media_id):
