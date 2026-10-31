@@ -146,7 +146,8 @@ left out. A dropped batch post does not count as scheduled.
 
 1. **Only real footage.** The listing-video rule applies: a Reel shows the real products, ideally
    in motion, never a slideshow of marketing cards. A product with no such footage gets a carousel
-   (rule 7c, `docs/marketing/carousel.md`).
+   (rule 7c, `docs/marketing/carousel.md`). One exception, owner 2026-11-01: the gift page video
+   `reels/brag-output/brag.mp4` (`docs/owner-decisions.md`).
 2. **Honesty.** Read the product's block in `docs/listings/KITS.md` before writing a caption.
    Supplier footage is used only where it shows exactly what ships. No em or en dashes.
 3. **One test per post.** Label every post with the one thing it tests (the opening seconds,

@@ -1805,3 +1805,11 @@ Payoneer takes a flat $1.00 fee on each eBay payout it receives, whatever the am
 ## 2026-10-29: mop holder first fix, title (owner: "Yes", card 4c708028)
 Visibility fix at day 28 (shown 17 times, 0 views, not in the first 200 of 7,615 for 'Mop Broom Holder Wall'): "6 Pack Mop Broom Holder Wall Mount Self Adhesive Grip Clip No Drill White Grey" -> "6 Pack Broom Holder Wall Mount Mop Gripper Self Adhesive No Drill White Grey". It leads with the phrase most rivals open with and takes "Gripper" from the two selling twins of the same clip (267421997545, 12 pcs, 27 sold; 375430834132, 4 pack, 14 sold) and from mop-holder-6's approved title. Category 36024 kept: about 9 in 10 rivals in three searches sit there. Told with it: both twins sell for less ($11.39 for 12, $7.15 for 4, free shipping) against our $11.99 for 6, so the next fix, if this one does not sell, is the price.
 `title_set.py` now also sets a listing with options (a groupKey): the inventory_item_group's title, PUT back whole and read back, as `description_apply.py` does for descriptions. Read back on the live listing by GetItem, verify.py IN SYNC. The turtle's first fix was its title of the same day (card 61fb79fc), already recorded.
+
+## 2026-11-01: the gift page video may post as a Reel (owner: "Yes, allow it")
+One exception to `docs/marketing/meta.md` rule 1 ("never a slideshow of marketing cards"):
+`reels/brag-output/brag.mp4`, the 21 s gift page video, built from real photos only (our product
+photos and three supplier buyer photos, each labelled), with motion but no footage of a product
+moving. None of the five gifts has a supplier clip that shows only what ships. The exception covers
+this one video, not photo videos in general. It points at wavebreak8.pages.dev/gifts, so it posts
+only after that page is live (`docs/shop.md`).
