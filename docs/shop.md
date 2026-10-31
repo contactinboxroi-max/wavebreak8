@@ -149,3 +149,12 @@ Rules for using them, all from the store's own bars:
   country (copies), and photos of other options (the necklace's LED boxes, the blue rose).
 - The photos belong to the buyers who took them. Copying them onto the page is not done without
   the owner's decision on that risk; quoting the star count and a short line is the safe default.
+
+**On the page since 2026-11-01 (owner "Quotes and photos").** One labelled quote each on the oval
+watch (evaluation 60095502355475428) and the necklace (60099007991378984), with the supplier's
+rating and its read date. The owner accepted the photo risk. Photos picked (viewed, show what
+ships, no faces): necklace `kf/A6121744f40b6439f8881433403335173E.jpg`, watch
+`kf/A8cc6578f17ce491197cecf035b02722a8.jpg` (60095502355475428) and
+`kf/Aab3baf9910f04c4ca674e3dca67623c3v.jpg` (60099229034005650, translated review). Claude did not
+download them: the image server refuses scripted downloads and getting around that is a bot block
+bypass, so the owner saves them by hand and Claude adds them.
