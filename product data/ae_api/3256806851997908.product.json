@@ -1,0 +1,264 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000639:201452416;200001034:5740#style1",
+      "offer_sale_price": "2.01",
+      "sku_id": "12000039179774690",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000044610112494,
+      "sku_price": "4.02",
+      "offer_bulk_sale_price": "2.01",
+      "sku_available_stock": 2,
+      "id": "200000639:201452416;200001034:5740#style1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Hot Stamping",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfe1c95a4b033494bbcf8ff7cff116678G.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "style1",
+         "property_value_id": 5740,
+         "sku_property_id": 200001034
+        },
+        {
+         "sku_property_value": "19cm",
+         "sku_property_name": "Length",
+         "property_value_id": 201452416,
+         "sku_property_id": 200000639
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000639:201452416;200001034:6145#style2",
+      "offer_sale_price": "2.14",
+      "sku_id": "12000039179774689",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000044610112495,
+      "sku_price": "4.29",
+      "offer_bulk_sale_price": "2.14",
+      "sku_available_stock": 8,
+      "id": "200000639:201452416;200001034:6145#style2",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "REDDISH BROWN",
+         "sku_image": "https://ae01.alicdn.com/kf/S2060bd21831f439eafd1cae4d34a1d86Z.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "style2",
+         "property_value_id": 6145,
+         "sku_property_id": 200001034
+        },
+        {
+         "sku_property_value": "19cm",
+         "sku_property_name": "Length",
+         "property_value_id": 201452416,
+         "sku_property_id": 200000639
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000639:201452416;200001034:361180#style3",
+      "offer_sale_price": "1.90",
+      "sku_id": "12000061330853619",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000044610112496,
+      "sku_price": "3.80",
+      "offer_bulk_sale_price": "1.90",
+      "sku_available_stock": 16,
+      "id": "200000639:201452416;200001034:361180#style3",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "19cm",
+         "sku_property_name": "Length",
+         "property_value_id": 201452416,
+         "sku_property_id": 200000639
+        },
+        {
+         "sku_property_value": "Light Yellow Gold Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S5f411a58c85e456db7ad6d55ff922723N.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "style3",
+         "property_value_id": 361180,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S5bf4c752355543f7bef2a219390ba625N.png;https://ae01.alicdn.com/kf/S52811ad4462649cab380478f64e2fdfeW.jpg;https://ae01.alicdn.com/kf/S84d6bd486c35412c95dc037a02f618e37.jpg;https://ae01.alicdn.com/kf/S5f411a58c85e456db7ad6d55ff922723N.jpg;https://ae01.alicdn.com/kf/Sfe1c95a4b033494bbcf8ff7cff116678G.jpg;https://ae01.alicdn.com/kf/S2060bd21831f439eafd1cae4d34a1d86Z.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 0,
+    "package_height": 0,
+    "package_length": 0,
+    "gross_weight": "0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007038312660,
+    "sub_product_id": "{\"US\":3256806851997908}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5bf4c752355543f7bef2a219390ba625N.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S52811ad4462649cab380478f64e2fdfeW.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2060bd21831f439eafd1cae4d34a1d86Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5f411a58c85e456db7ad6d55ff922723N.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S84d6bd486c35412c95dc037a02f618e37.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "8mm Volcanic Stone Bracelet for Men Lava Wooden Beads Bracelet Tibetan Buddha Male Wrist Chain Jewelry Handmade Elastic Bracelet",
+    "evaluation_count": "1911",
+    "sales_count": "3000+",
+    "sl_related_product_id": 1005008325107241,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 200000147,
+    "product_id": 3256806851997908,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S5bf4c752355543f7bef2a219390ba625N.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S52811ad4462649cab380478f64e2fdfeW.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2060bd21831f439eafd1cae4d34a1d86Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5f411a58c85e456db7ad6d55ff922723N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S84d6bd486c35412c95dc037a02f618e37.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006038,
+      "attr_name": "Gender",
+      "attr_value": "Men"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 201300292,
+      "attr_name": "Metals Type",
+      "attr_value": "Iron Alloy"
+     },
+     {
+      "attr_name_id": 200000220,
+      "attr_value_id": 200000577,
+      "attr_name": "Bracelets Type",
+      "attr_value": "Strand Bracelets"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015199,
+      "attr_name": "CN",
+      "attr_value": "Jiangxi"
+     },
+     {
+      "attr_name_id": 200000171,
+      "attr_value_id": 201454680,
+      "attr_name": "Chain Type",
+      "attr_value": "Beaded Bracelet"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000868,
+      "attr_name": "Item Type",
+      "attr_value": "Bracelets"
+     },
+     {
+      "attr_name_id": 200000172,
+      "attr_value_id": 200003454,
+      "attr_name": "Clasp Type",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352915,
+      "attr_name": "Material",
+      "attr_value": "Stone"
+     },
+     {
+      "attr_name_id": 99,
+      "attr_value_id": 200744531,
+      "attr_name": "Compatibility",
+      "attr_value": "All Compatible"
+     },
+     {
+      "attr_name_id": 200000784,
+      "attr_value_id": 200003595,
+      "attr_name": "Shape\\pattern",
+      "attr_value": "Ball"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "B041"
+     },
+     {
+      "attr_name_id": 20258,
+      "attr_value_id": 200005697,
+      "attr_name": "Setting Type",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200572195,
+      "attr_name": "Style",
+      "attr_value": "Vintage"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 200003454,
+      "attr_name": "Function",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0babf45217934871061602687",
+  "_trace_id_": "2140f88817934871061579000e0cc6"
+ }
+}

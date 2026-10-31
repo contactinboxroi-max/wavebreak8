@@ -158,3 +158,13 @@ ships, no faces): necklace `kf/A6121744f40b6439f8881433403335173E.jpg`, watch
 `kf/Aab3baf9910f04c4ca674e3dca67623c3v.jpg` (60099229034005650, translated review). Claude did not
 download them: the image server refuses scripted downloads and getting around that is a bot block
 bypass, so the owner saves them by hand and Claude adds them.
+
+**More reviews searched 2026-11-01 (owner "try finding quotes for the other products").** The three
+supplier photos are on the page (owner saved them by hand). For the rose, roman watch and heart
+bracelet nothing usable exists: the rose's 4 ratings are stars only, all on the blue and red
+options; the roman watch and the bracelet have 0. `backups.py find` on all five parts found no
+other store with the same photo files (so no "same item" elsewhere to quote; recorded in
+`product data/backup_search.json`). A browser search showed look-alike domes, but a look-alike's
+reviews are not this product's and are not used. Opening one AliExpress item page then raised
+AliExpress's bot check (CAPTCHA); browsing stopped there, it is not bypassed. Proof for these three
+comes from this store's own buyers once they sell.
