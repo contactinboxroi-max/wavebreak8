@@ -6,8 +6,10 @@ Hormozi and Markbuildsbrands would. PayPal's business signup asked for a busines
 number, which the owner does not have (the business registration was declined 2026-10-03). So on
 2026-11-01 (owner "yes") the page became a gift page whose buttons open the eBay listings: eBay takes
 the payment, no registration needed, and every sale counts toward goal 3. This file is the page's
-one home: the offer, the money, orders, and the launch plan. NOTHING HERE IS LIVE until the owner
-says yes to the deploy, and nothing here is a charter goal until the owner says yes to section 6.
+one home: the offer, the money, orders, and the launch plan. LIVE since 2026-11-01 (owner "Yes, deploy
+it"): wrangler deployment d1812dbc of the whole `cloudflare/pages` folder; read back the same day,
+the gifts page, home page, privacy page and the eBay deletion endpoint all answer. Nothing here is a
+charter goal until the owner says yes to section 6.
 
 Page: `cloudflare/pages/public/gifts/index.html`, photos in `gifts/img/` (copied from `kit images/`,
 our own files). Privacy: `cloudflare/pages/public/privacy.html`, section "Our gift shop" (the page
