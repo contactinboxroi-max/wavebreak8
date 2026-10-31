@@ -1,0 +1,67 @@
+{
+ "job": "mens-cross-gold-1",
+ "key": "mens-cross-leather-bracelet-gold",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/mens_cross_leather_bracelet_gold_hero.png",
+   "crop": [
+    0.05,
+    0.02,
+    0.95,
+    0.98
+   ],
+   "title": "Gold cross on black",
+   "say": "Swipe, I'll show you the cross."
+  },
+  {
+   "kind": "statement",
+   "title": "Want it plain, with one gold detail?",
+   "lines": [
+    "Several leather bands, braided and flat.",
+    "A flat gold tone cross runs across the middle."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/mens_cross_leather_bracelet_gold_size.png",
+   "crop": [
+    0.1,
+    0.18,
+    0.9,
+    0.95
+   ],
+   "fit": "contain",
+   "title": "Check the fit first",
+   "steps": [
+    "Measure your wrist",
+    "The bracelet is 8.3 in (21 cm) long",
+    "Allow about 1 cm either way"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/mens_cross_leather_bracelet_gold_clasp.png",
+   "crop": [
+    0.0,
+    0.14,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "The details",
+   "lines": [
+    "In the pack: 1 bracelet, black with gold tone cross and clasp, 21 cm",
+    "Magnetic clasp, gold tone",
+    "The cross and clasp are plated metal."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "12.30",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

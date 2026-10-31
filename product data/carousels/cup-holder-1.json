@@ -1,0 +1,70 @@
+{
+ "job": "cup-holder-1",
+ "key": "car-cup-holder-door-clip-black",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/cup_holder_hero.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "Nowhere to set your drink?",
+   "say": "Swipe, I'll show you the clip.",
+   "kicker": "Drink in the car"
+  },
+  {
+   "kind": "statement",
+   "title": "A small holder that clips on",
+   "lines": [
+    "One black plastic holder gives a cup or bottle a place to sit.",
+    "Listed for cars, trucks and other vehicles."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/cup_holder_use.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "How it works",
+   "steps": [
+    "Clip the holder on",
+    "Set your cup or bottle in it",
+    "Check your drink fits a holder this size first"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/cup_holder_side.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 black cup holder",
+    "Black PP plastic",
+    "About 3.1 x 2 in (8 x 5 cm)",
+    "Check that your cup or bottle fits a holder this size."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "11.67",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "studio"
+}

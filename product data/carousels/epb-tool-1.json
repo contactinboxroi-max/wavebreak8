@@ -1,0 +1,67 @@
+{
+ "job": "epb-tool-1",
+ "key": "epb-release-tool-battery-clips",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/epb_release_tool_battery_clips_hero.png",
+   "crop": [
+    0.0,
+    0.05,
+    1.0,
+    0.95
+   ],
+   "title": "EPB motor, one switch",
+   "say": "Swipe, I'll show you the switch."
+  },
+  {
+   "kind": "statement",
+   "title": "One rocker switch, two directions",
+   "lines": [
+    "Clip it to a 12 V battery and plug it into the parking brake motor on the rear caliper.",
+    "One way drives the motor, the other reverses it. The middle stops it."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/epb_release_tool_battery_clips_parts.png",
+   "crop": [
+    0.0,
+    0.17,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "How it connects",
+   "steps": [
+    "Clip it to a 12 V battery",
+    "Plug it into the parking brake motor",
+    "Press the rocker switch one way or the other"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/epb_release_tool_battery_clips_switch.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "What is in the pack",
+   "lines": [
+    "In the pack: 1 tool with battery clips, rocker switch, fuse holder and motor plug",
+    "The plug suits some VW and Audi EPB motors.",
+    "No probes or other plugs are included."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "25.47",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

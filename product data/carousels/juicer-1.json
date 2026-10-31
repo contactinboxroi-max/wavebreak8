@@ -1,0 +1,69 @@
+{
+ "job": "juicer-1",
+ "key": "manual-citrus-juicer-aluminum-silver",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/citrus_juicer_hero.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "Juice a lemon by hand",
+   "say": "Swipe, I'll show you the press."
+  },
+  {
+   "kind": "statement",
+   "title": "Cut, set, press",
+   "lines": [
+    "Cut the fruit, set it in the trough and press the handle down.",
+    "Aluminum body, no power needed."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/citrus_juicer_steps.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "How to use it",
+   "steps": [
+    "Cut the fruit to a suitable size",
+    "Put the pieces in the trough",
+    "Press the handle down"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/citrus_juicer_size.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 manual juicer, silver",
+    "Aluminum, with a part that lifts out for rinsing",
+    "Sizes are on this photo, in inches",
+    "Rinse by hand."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "18.49",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "label"
+}

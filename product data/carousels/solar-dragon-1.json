@@ -1,0 +1,68 @@
+{
+ "job": "solar-dragon-1",
+ "key": "solar-dragon-garden-light-black",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/solar_dragon_hero.png",
+   "crop": [
+    0.05,
+    0.0,
+    0.95,
+    1.0
+   ],
+   "title": "A dragon for the flower bed",
+   "say": "Swipe, I'll show you the flame.",
+   "kicker": "Garden decor"
+  },
+  {
+   "kind": "statement",
+   "title": "A small solar ornament",
+   "lines": [
+    "A black dragon on a garden stake, with a fiber optic flame that glows from its mouth.",
+    "A small solar panel on its back charges it, so there is no wiring."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/solar_dragon_fit.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "Setting it up",
+   "steps": [
+    "Join the pole parts",
+    "Push the stake into the soil"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/solar_dragon_hero.png",
+   "crop": [
+    0.15,
+    0.15,
+    0.85,
+    0.85
+   ],
+   "fit": "cover",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 dragon light and its stake",
+    "Dragon about 5.9 x 5.9 x 3.5 in (about 15 x 15 x 9 cm), not counting the stake",
+    "The size is approximate. It is a small ornament."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "49.99",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "studio"
+}
