@@ -58,6 +58,13 @@ from 180 reads to 0.
 were never seen, and the day gave 0 cards. Verdicts are committed as they are made, so a usage limit no
 longer loses the day. (2) `scout.PART_BRANDS` adds "apple watch": a watch band may be titled "for Apple
 Watch", with no Apple mark on the band. A bare "Apple" in a title stays refused.
+**Changed 2026-11-01 (owner "Yes proposal", goal 3's 1 in 20 rule).** The look-alike eye cap went from 25
+to 40 a run. On 2026-10-28, 10-29 and 10-30 each run stopped at the cap (25, 24 and 22 look-alikes
+judged), and look-alikes passed the eye 5 of 69 after the 25 cap began. Expected about 1 more card a day
+where the list reaches the cap; 2026-10-31 stopped at 11, so a short day gains nothing. Where the search
+looks is unchanged: the 2026-10-26 order is read 2026-11-09. Read back 2026-11-08 (calendar
+`lookalike-cap-40-readout`): the 26th to 40th look-alikes of each day (in `scout_eye.jsonl` order) back to
+25 if they pass under 1 in 30.
 
 ## Each run
 

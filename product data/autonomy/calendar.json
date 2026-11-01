@@ -1263,6 +1263,16 @@
    "repeat_days": null,
    "done": true,
    "done_note": "2026-11-01: owner said \"Added it\" (the gift page is in the Instagram bio links). Not read back: META_PAGE_TOKEN is not on this machine."
+  },
+  {
+   "id": "lookalike-cap-40-readout",
+   "due": "2026-11-08",
+   "goal": "feedback-runway",
+   "what": "Read the look-alike eye cap raise (25 -> 40, owner \"Yes proposal\" 2026-11-01)",
+   "why": "Runs of 2026-10-28 to 10-30 stopped at the 25 cap; look-alikes passed the eye 5 of 69 under it. Expected about 1 more card a day where the list reaches the cap.",
+   "then": "From product data/scout_eye.jsonl, 2026-11-02 to 2026-11-08: for each day, the look-alike records in file order; count the 26th to 40th and how many passed, and the days that reached 40. If they pass under 1 in 30, set scout.LOOKALIKE_EYE back to 25 and tell the owner in one line; otherwise keep it and report cards and sales from those products.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

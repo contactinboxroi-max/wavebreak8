@@ -1813,3 +1813,15 @@ photos and three supplier buyer photos, each labelled), with motion but no foota
 moving. None of the five gifts has a supplier clip that shows only what ships. The exception covers
 this one video, not photo videos in general. It points at wavebreak8.pages.dev/gifts, so it posts
 only after that page is live (`docs/shop.md`).
+
+## 2026-11-01: the look-alike eye cap goes from 25 to 40 a run (owner: "Yes proposal")
+Goal 3's rule fired: 15 of 367 passed in the 7 days to 2026-10-31 (1 in 24). Claude did not propose a
+new place to look: the 2026-10-26 order ($10 to $50, slower sellers first) is 5 days old and is read
+2026-11-09, and in its first 5 days 10 of 218 passed (1 in 22), up from 1 in 28. What the week showed:
+since 2026-10-19 same-photo matches passed 8 of 85 and look-alikes 22 of 705; at the eye, same-photo
+7 of 25 and look-alikes 21 of 385; 515 products with no supplier match passed 0. Runs of 2026-10-28 to
+10-30 each stopped at the 25 look-alike cap, and look-alikes passed the eye 5 of 69 under it.
+**The change:** `scout.LOOKALIKE_EYE` 25 -> 40. Expected about 1 more card a day on days that reach the
+cap (an estimate from 69 cases; more cards is not more sales). Cost: Claude usage per run (the usage
+limit lost all of 2026-10-25). Unknown: why 2026-10-31 stopped at 11. **Read 2026-11-08** (calendar
+`lookalike-cap-40-readout`); stop rule: back to 25 if the 26th to 40th look-alikes pass under 1 in 30.

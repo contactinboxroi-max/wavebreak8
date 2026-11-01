@@ -136,7 +136,7 @@ FREIGHT_MORE = 8     # further freight reads per product, best option first, to 
 OWN_CHECKS = 8       # own-photo checks per product, to fill the eye sheet
 PROMO_AD = 0.12
 QUOTA_FLOOR = 80     # eBay reads kept back: one product costs about 40 to 60
-LOOKALIKE_EYE = 25   # look-alike survivors a run sent to Claude's eye (Run._record); 10 until 2026-10-28
+LOOKALIKE_EYE = 40   # look-alike survivors a run sent to Claude's eye (Run._record); 10 until 2026-10-28, 25 until 2026-11-01
 FEEDS = {"us": "AEB_US Local Items", "top": "AEB_Topseller_PriceRange0~20$"}
 NO_BRAND = {"", "none", "no", "no brand", "nobrand", "noenname_null", "unbranded", "generic",
             "oem", "n/a", "na", "other"}
