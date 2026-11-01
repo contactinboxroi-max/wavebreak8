@@ -1447,6 +1447,16 @@
    "what": "Weekly: python backups.py find --api (AliExpress search plus Jev) for every live part without a backup, then python backups.py to list them",
    "why": "Owner 'Build all', 2026-11-02: a backup used to count only with the identical photo file; Jev now also records the same item photographed or saved differently (jevMatch). Swaps to a Jev-only match still wait for the owner's yes (the SUPPLIER_SWAP dial swaps only on the same photo files).",
    "then": "Report how many parts gained a backup; nothing to ask the owner unless a part is DEAD."
+  },
+  {
+   "id": "peacock-offer-828eb27c-readout",
+   "due": "2026-11-08",
+   "goal": "feedback-runway",
+   "what": "Check whether the one-time 5% peacock offer produced a paid sale",
+   "why": "Owner Yes, card 828eb27c. eBay accepted offer 92228694316 on 2026-11-01 at 18.99, status PENDING, journal 86f90743624a. Estimated worst-case profit 3.94. This was a one-time exception to the watcher-count rule. Public price was cut on 2026-10-31, so a subsequent sale alone cannot isolate the offer effect.",
+   "then": "Read orders for listing 960003223263 and offer 92228694316 if available. Report accepted, declined, expired or unknown only when verified; record any paid sale and actual profit if available. Add the outcome to journal action 86f90743624a. Do not send another offer without a new approval.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
