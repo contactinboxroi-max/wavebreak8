@@ -121,6 +121,14 @@ than that sale's net. Proposed: $5 a day for 7 days on Direct 1 and Indirect 1 (
 $12.91), set up and paid by the owner in Meta Ads Manager. Stop at $35 spent with 0 sales; keep
 going only while cost per sale stays under the advertised gift's net.
 
+**Google (owner "Yes 2-5", 2026-11-01).** wavebreak8.pages.dev is a verified URL-prefix property in
+the owner's Google Search Console (owner: "Verified, sitemap submitted", 2026-11-01), with
+`sitemap.xml` (home, gifts, privacy) submitted and a real `robots.txt`. The ownership file is served by
+`cloudflare/pages/functions/google79cc187e8c1026ef.html.js` (Pages 308-redirects any public `.html`,
+which Google does not accept); never delete it, or the site unverifies. Search Console is read in the
+owner's browser only; this repo has no access to it. A new page rarely ranks within 3 weeks, so this
+is for after Christmas as much as before it.
+
 ## 5. Owner only
 
 1. Say yes to the deploy: the gifts page and the privacy update go live on the existing free
