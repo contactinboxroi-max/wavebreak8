@@ -290,6 +290,14 @@ tracking. Tap the link below."
    wheel cover, the heating pad and the figurines. `[delivery record]` may go on any eBay post. From the
    day a holiday's last eBay deadline passes, that holiday's Etsy captions carry "Print it tonight." A
    typed claim is checked against the same numbers and refused on any difference.
+7l. **2026-11-02 to 2026-11-21 (owner "Yes 2-5", 2026-11-01): one gift post a day goes via the gift
+   page.** The 17:00 UTC slot gets one of the five gifts on wavebreak8.pages.dev/gifts (`meta_post.PAGES
+   ["gifts-page"]["anchors"]`), the one posted longest ago that the 7 day rule allows, as an ordinary
+   carousel of that gift with `"via": "gifts-page"`. Every gate runs as for any post of that gift; only
+   the link changes: Facebook links the page at that gift (`/gifts/#necklace` and so on) and Instagram
+   says "Link in bio: our Christmas gift page." With 5 gifts and the 7 day rule that is about 5 such posts
+   a week; a day with no gift allowed fills the slot as usual. Its clicks count in goal 7 like any post.
+   It stops after 2026-11-21, the Christmas order-by date (`PAGES["gifts-page"]["via_until"]`).
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as
    customer testimonials no order backs (deleted the same day, journal). A testimonial that

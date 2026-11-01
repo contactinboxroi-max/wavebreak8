@@ -64,7 +64,14 @@ PAGES = {"gifts-page": {
     "url": "https://wavebreak8.pages.dev/gifts", "name": "our Christmas gift page",
     "items": ["daughter-love-knot-necklace-card", "led-rose-couple-dome", "vintage-oval-watch-gold",
               "gold-oval-dainty-watch-roman", "heart-bracelet-braided-red"],
-    "videos": ["reels/brag-output/brag.mp4"]}}
+    "videos": ["reels/brag-output/brag.mp4"],
+    # Each gift's place on the page (its article id), so a post about one gift opens the page at it
+    # (owner "Yes 2-5", 2026-11-01). A post about one gift with "via": "gifts-page" is an ordinary
+    # photo or carousel post of that gift, every gate unchanged, whose link is the page at the gift.
+    "anchors": {"daughter-love-knot-necklace-card": "necklace", "led-rose-couple-dome": "rose",
+                "vintage-oval-watch-gold": "oval-watch", "gold-oval-dainty-watch-roman": "roman-watch",
+                "heart-bracelet-braided-red": "heart-bracelet"},
+    "via_until": "2026-11-21"}}
 GRAPH = "https://graph.facebook.com/v21.0/"
 PAGE_ID = "995117643693711"          # Wavebreak8, read 2026-09-28 (docs/marketing/meta.md)
 IG_ID = "17841445624740969"          # wavebreak8
@@ -112,6 +119,8 @@ def photo(p):
 
 
 def link(p):
+    if p.get("via"):
+        return p["via"]["url"]
     if p.get("page"):
         return p["page"]["url"]
     if p.get("etsy"):
@@ -121,7 +130,8 @@ def link(p):
 
 def where(p):
     """The shop a post sends people to, as its Facebook line names it."""
-    return p["page"]["name"] if p.get("page") else "Etsy" if p.get("etsy") else "eBay"
+    page = p.get("via") or p.get("page")
+    return page["name"] if page else "Etsy" if p.get("etsy") else "eBay"
 
 
 def load(path, empty):
@@ -277,6 +287,23 @@ def page_problems(post, p):
     return [] if (HERE / post["video"]).exists() else [f"{post['video']} is not in this checkout"]
 
 
+def via_problems(post, p):
+    """A post about one gift that sends people to a page instead of the listing: the page must
+    exist, still allow it on the post's date, and carry this gift. On success p gains "via" (the
+    page at the gift), which link(), where() and send() use."""
+    if not post.get("via"):
+        return []
+    page = PAGES.get(post["via"])
+    if not page or p.get("page") or p.get("etsy"):
+        return [f"{post['key']} cannot go via {post['via']!r}"]
+    if post["key"] not in page.get("anchors", {}):
+        return [f"{post['key']} is not on {post['via']}"]
+    if post["when"][:10] > page["via_until"]:
+        return [f"posts via {post['via']} end {page['via_until']}"]
+    p["via"] = {"url": f"{page['url']}/#{page['anchors'][post['key']]}", "name": page["name"]}
+    return []
+
+
 def carousel_problems(post, p):
     """A carousel must be a compose_carousel.py job made for this exact product, drawn only from the
     listing's own photos, posted with exactly that job's slide addresses, every slide on disk, and
@@ -347,6 +374,7 @@ def gates(post, now, history, need_card=True):
         problems += carousel_problems(post, p)
     elif post.get("image") not in photos(p):
         problems.append("the photo is not one of the listing's own photos")
+    problems += via_problems(post, p)
     problems += caption_problems(post, p)
     problems += claim_problems(post, p)
     problems += hashtag_problems(post, p)
@@ -475,7 +503,8 @@ def send(post, p):
     """Facebook first, then Instagram. Returns the record, read back from Meta."""
     # Instagram captions carry no link. The bio carries the eBay shop and, since 2026-10-27 (owner
     # "Done items 1 to 3"), the Etsy shop as well.
-    tail = (f"Link in bio: {p['page']['name']}." if p.get("page") else
+    page = p.get("via") or p.get("page")
+    tail = (f"Link in bio: {page['name']}." if page else
             "Link in bio: our Etsy shop." if p.get("etsy") else "Link in bio: all our items on eBay, newest first.")
     ig_caption = f"{post['caption']}\n\n{tail}"
     if post.get("hashtags"):
@@ -833,6 +862,15 @@ def selftest():
     want("only the allowed video goes out for the page",
          page_problems(gpost, gp) == [] and page_problems(dict(gpost, video="reels/x.mp4"), gp) != []
          and page_problems({"key": "gifts-page", "image": "x"}, gp) != [])
+    gift = {"ebay": {"itemId": "1"}, "honesty": {"banned": []}}
+    want("a gift post via the page links to the page at that gift",
+         via_problems({"key": "daughter-love-knot-necklace-card", "via": "gifts-page", "when": "2026-11-05T12:00:00Z"}, gift) == []
+         and link(gift) == "https://wavebreak8.pages.dev/gifts/#necklace" and where(gift) == "our Christmas gift page")
+    want("a post via the page is refused after its end date and for a product not on it",
+         via_problems({"key": "daughter-love-knot-necklace-card", "via": "gifts-page", "when": "2026-11-22T12:00:00Z"},
+                      {"ebay": {"itemId": "1"}}) != []
+         and via_problems({"key": "mop-holder-6-colors", "via": "gifts-page", "when": "2026-11-05T12:00:00Z"},
+                          {"ebay": {"itemId": "1"}}) != [])
     return ok
 
 
