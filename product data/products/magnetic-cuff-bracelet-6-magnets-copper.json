@@ -169,8 +169,8 @@
     "urls": [
       "https://video.aliexpress-media.com/play/287454040858.mp4"
     ],
-    "showsWhatShips": null,
-    "note": "Named on the card by scout.py; not yet watched frame by frame, so no Reel until it is (and the 9 magnet option or any therapy caption in it would rule seconds out)."
+    "showsWhatShips": false,
+    "note": "Watched frame by frame 2026-11-01 (compose_video.py sheet, 1 frame a second, 19.2 s, 720x720, no text on screen). It shows a cuff with 4 magnets at each end (8 in all, clear at 15 to 19 s and 0 to 4 s), not the 6 magnet option we ship (3 at each end). Seconds 5 to 14 show mostly the outside of the same 8 magnet cuff. So no second shows exactly what ships: no Reel, no video on the listing (owner, 2026-10-01)."
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {
