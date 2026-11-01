@@ -1,0 +1,231 @@
+{
+  "_note": "Started 2026-11-01 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "magnetic-cuff-bracelet-6-magnets-copper",
+  "status": "live",
+  "ebay": {
+    "sku": "MAGNET-CUFF-6-COPPER-COLOR",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960140161345",
+    "offerId": "335718235011",
+    "categoryId": "261987",
+    "_categoryNote": "261987 Fashion Jewelry > Bracelets & Charms: the category of the comp 407311854274 itself (Trading GetItem, 2026-11-01), the look-alike copper magnetic cuff with 6 magnets, 2 sold in 8 days at $16.99; the store's other bracelets and the hammered cuff sit there too.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Magnetic Cuff Bracelet for Women Men 6 Magnets Adjustable Bangle",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Copper Color Open Cuff with 6 Magnets</h2><p>An open cuff bracelet with 3 magnets set on the inside of each end, 6 in all. It is 8 mm wide (about 0.3 in) and 2 mm thick, about 17 cm (6.7 in) around the inside, and weighs about 22.3 g, the supplier's figures. Ease the ends open or closed by hand to fit your wrist.</p><ul><li>In the pack: 1 cuff bracelet</li><li>Fits: women and men</li><li>Packed in: a plain plastic bag, no gift box</li></ul><p>Before you buy: this is a fashion bracelet, and we make no health claim for the magnets. The supplier lists the finish as copper plated, so we do not claim it is solid copper. Sizes are measured by hand, so allow a small difference.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Bracelet"
+      ],
+      "Style": [
+        "Cuff"
+      ],
+      "Color": [
+        "Copper"
+      ],
+      "Department": [
+        "Unisex Adults"
+      ],
+      "Features": [
+        "Adjustable"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Metal": "the supplier's spec says Metals Type Copper but Plating Antique Copper Plated, so the base metal is not proven",
+      "Material": "the same conflict: Material Metal, Metals Type Copper, Plating Antique Copper Plated",
+      "Base Metal": "the same conflict: the base metal under the copper plating is not named",
+      "Metal Purity": "no purity is proven; the supplier's 'Pure Copper' is contradicted by its own plating field",
+      "Main Stone": "no stone on the bracelet",
+      "Main Stone Color": "no stone on the bracelet",
+      "Secondary Stone": "no stone on the bracelet",
+      "Number of Gemstones": "no stone on the bracelet",
+      "Main Stone Shape": "no stone on the bracelet",
+      "Main Stone Creation": "no stone on the bracelet",
+      "Main Stone Treatment": "no stone on the bracelet",
+      "Cut Grade": "no stone on the bracelet",
+      "Setting Style": "no stone setting",
+      "Charm Type": "no charm on the bracelet",
+      "Shape": "the supplier names 'Geometric' for a round cuff, so neither is proven",
+      "Theme": "the supplier record names no theme",
+      "Item Length": "the record gives an inner perimeter (17 cm), set in the description, not an item length",
+      "Materials sourced from": "the record gives only where it is made (Mainland China)"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/magnet_cuff_hero.png",
+        "slug": "hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~z8AAeSw~nNq5whJ/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/magnet_cuff_value.png",
+        "slug": "value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/QiwAAeSw15dq5whK/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/magnet_cuff_wrist.png",
+        "slug": "wrist",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/qgIAAeSwPhxq5whL/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/magnet_cuff_close.png",
+        "slug": "close",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/S7kAAeSwWJFq5whN/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/magnet_cuff_two.png",
+        "slug": "two",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/AQgAAeSwPYhq5whO/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/magnet_cuff_arm.png",
+        "slug": "arm",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~NMAAeSw0SZq5whP/$_1.PNG?set_id=8800005007"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "16.49",
+    "promotedPct": 0.02,
+    "costBeforeTax": 8.68,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "pure copper",
+      "solid copper",
+      "100% copper",
+      "99%",
+      "real copper",
+      "genuine copper",
+      "copper bracelet",
+      "therapy",
+      "therapeutic",
+      "healing",
+      "heal ",
+      "arthritis",
+      "pain",
+      "relief",
+      "relieves",
+      "circulation",
+      "energy",
+      "cure",
+      "health benefit",
+      "neodymium",
+      "gauss",
+      "fitness",
+      "vinterly",
+      "9 magnets",
+      "9pcs",
+      "high polished",
+      "gift box included",
+      "velvet",
+      "handmade",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping"
+    ],
+    "required": [
+      "in the pack: 1 cuff bracelet",
+      "no gift box",
+      "copper plated",
+      "no health claim"
+    ],
+    "negated": [
+      "do not claim it is solid copper"
+    ],
+    "why": "The supplier's title says Pure Copper and its photos and text claim magnetic therapy, arthritis and pain relief, blood circulation, 1500 to 2000 Gs magnets and neodymium; its spec says Metals Type Copper but Plating Antique Copper Plated and Function fitness tracker. None of that is proven, so the copy says copper color and copper plated, not solid copper, and claims nothing about health or magnet strength. The spec brand is Vinterly (the store's own name, and one photo carries its logo, cropped off here); the bracelet itself shows no mark, so the listing is Unbranded and never names it. Ours is the 6 magnet option (sku 12000051336392717): every 9 magnet photo is left out. The spec says high polished but the photos show a brushed finish, so neither finish is claimed. Package per spec: OPP bag, envelope."
+  },
+  "parts": [
+    {
+      "name": "copper color magnetic cuff, 6 magnets",
+      "supplierUrl": "https://www.aliexpress.us/item/3256809964157873.html",
+      "option": "Metal Color: inlay 6pcs magnets (sku 12000051336392717)",
+      "cost": 6.69,
+      "isChoice": true,
+      "note": "Vinterly Official Store. Item 3256809964157873, sku 12000051336392717, $6.69 (list $6.84), stock 89, freight $1.99 from CN 7 to 13 days (card 7f3858cd, 2026-11-01). 19 sales, 10 reviews at 5.0, read 2026-11-01. Spec: Cuff Bracelet, Unisex, width 8mm, thickness 2mm, inner perimeter 17cm, weight 22.3g, Plating Antique Copper Plated, Choice yes."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $6.69 is under the $10 US free-ship threshold, so freight $1.99 applies. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/287454040858.mp4"
+    ],
+    "showsWhatShips": null,
+    "note": "Named on the card by scout.py; not yet watched frame by frame, so no Reel until it is (and the 9 magnet option or any therapy caption in it would rule seconds out)."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "7f3858cd",
+    "research": "product data/batch_log.md (2026-11-01, ebay-407311854274, PASS)",
+    "summary": "Copper color magnetic cuff with 6 magnets, card 7f3858cd (owner 'Yes 1, 2 and 3', 2026-11-01). Look-alike of comp 407311854274 (2 sold in 8 days at $16.99), category 261987, 2% ad, supplier max 13 days."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "magnetic-cuff-bracelet-6-magnets-copper",
+      "itemId": "960140161345",
+      "title": "Magnetic Cuff Bracelet for Women Men 6 Magnets Adjustable Bangle",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "16.49",
+          "landed": 9.85,
+          "costBeforeTax": 8.68,
+          "skus": [
+            "MAGNET-CUFF-6-COPPER-COLOR"
+          ],
+          "offers": [
+            "335718235011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-11-01 (offer 335718235011). Built by products.py from product data/products/magnetic-cuff-bracelet-6-magnets-copper.json, which holds the copy, the honesty bans and the evidence (Copper color magnetic cuff with 6 magnets, card 7f3858cd (owner 'Yes 1, 2 and 3', 2026-11-01). Look-alike of comp 407311854274 (2 sold in 8 days at $16.99), category 261987, 2% ad, supplier max 13 days.)."
+    },
+    "listingsOrder": 83,
+    "fulfillment": {
+      "itemId": "960140161345",
+      "title": "Magnetic Cuff Bracelet for Women Men 6 Magnets Adjustable Bangle",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $16.49, SKU MAGNET-CUFF-6-COPPER-COLOR (offer 335718235011)",
+          "sku": "MAGNET-CUFF-6-COPPER-COLOR",
+          "components": [
+            {
+              "name": "copper color magnetic cuff, 6 magnets",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809964157873.html",
+              "isChoice": true,
+              "variantPick": "Metal Color: inlay 6pcs magnets (sku 12000051336392717)",
+              "cost": 6.69,
+              "note": "Vinterly Official Store. Item 3256809964157873, sku 12000051336392717, $6.69 (list $6.84), stock 89, freight $1.99 from CN 7 to 13 days (card 7f3858cd, 2026-11-01). 19 sales, 10 reviews at 5.0, read 2026-11-01. Spec: Cuff Bracelet, Unisex, width 8mm, thickness 2mm, inner perimeter 17cm, weight 22.3g, Plating Antique Copper Plated, Choice yes."
+            }
+          ],
+          "cartRule": "One cart, one item. $6.69 is under the $10 US free-ship threshold, so freight $1.99 applies. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-11-01 (offer 335718235011). Built by products.py from product data/products/magnetic-cuff-bracelet-6-magnets-copper.json, which holds the copy, the honesty bans and the evidence (Copper color magnetic cuff with 6 magnets, card 7f3858cd (owner 'Yes 1, 2 and 3', 2026-11-01). Look-alike of comp 407311854274 (2 sold in 8 days at $16.99), category 261987, 2% ad, supplier max 13 days.)."
+    },
+    "fulfillmentOrder": 84
+  }
+}
