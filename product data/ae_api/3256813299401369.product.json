@@ -1,0 +1,200 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Silver",
+      "offer_sale_price": "1.60",
+      "sku_id": "12000061208893840",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.09",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.60",
+      "sku_available_stock": 500,
+      "id": "14:29#Silver",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc4c95eb0e6b4457dac9c506eb70262c0U.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Silver",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#Red",
+      "offer_sale_price": "1.60",
+      "sku_id": "12000061208893841",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.09",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.60",
+      "sku_available_stock": 500,
+      "id": "14:10#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc83b82b5e4c8477d9a17ca1c112a9aa85.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black",
+      "offer_sale_price": "1.53",
+      "sku_id": "12000061208893842",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.91",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.53",
+      "sku_available_stock": 499,
+      "id": "14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S32a7fb7f79fd41d78d5b8b52692c5734P.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sf6cca71027d14dc99e8226c55c41f7d6y.jpg;https://ae01.alicdn.com/kf/S1b08b786b2ac4303b47bae6f1e805a59h.jpg;https://ae01.alicdn.com/kf/S666af57f10e647749ce8dfe66379c362d.jpg;https://ae01.alicdn.com/kf/S899af026509542c190aedb731240f00dZ.jpg;https://ae01.alicdn.com/kf/S549c8b6843494d5a9ae719d965cc8286q.jpg;https://ae01.alicdn.com/kf/S37eac88128a645d89b60f544f71a47d1T.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 3,
+    "package_height": 3,
+    "package_length": 15,
+    "gross_weight": "0.03",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013485716121,
+    "sub_product_id": "{\"US\":3256813299401369}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Multifunction Features:\\n1. ballpoint pen\\n2. a flathead screwdriver\\n3. A Phillips screwdriver\\n4. cm/inch ruler\\n5.Touch screen stylus\\n6. Spirit level\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf20c94adea164760a8920e0c7153a355q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1b08b786b2ac4303b47bae6f1e805a59h.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S666af57f10e647749ce8dfe66379c362d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S899af026509542c190aedb731240f00dZ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S549c8b6843494d5a9ae719d965cc8286q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S37eac88128a645d89b60f544f71a47d1T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S32a7fb7f79fd41d78d5b8b52692c5734P.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc83b82b5e4c8477d9a17ca1c112a9aa85.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4c95eb0e6b4457dac9c506eb70262c0U.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Multifunction 6 In 1 Ballpoint Pen Handheld Tool Technical Ruler Measure Screwdriver Touch Screen Stylus Spirit Level Gadget",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 21110701,
+    "product_id": 3256813299401369,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"> <p><span style=\"font-size:18px\"><strong><u>Multifunction Features:</u></strong></span><br /> <span style=\"font-size:18px\">1. ballpoint pen</span><br /> <span style=\"font-size:18px\">2. a flathead screwdriver</span><br /> <span style=\"font-size:18px\">3. A Phillips screwdriver</span><br /> <span style=\"font-size:18px\">4. cm/inch ruler</span><br /> <span style=\"font-size:18px\">5.Touch screen stylus</span><br /> <span style=\"font-size:18px\">6. Spirit level</span></p> <p><img cke-id=\"img36\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf20c94adea164760a8920e0c7153a355q.jpg\" style=\"width:800px\" width=\"800px\" /></p> <p><img cke-id=\"img37\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1b08b786b2ac4303b47bae6f1e805a59h.jpg\" style=\"width:800px\" width=\"800px\" /></p> <p><img cke-id=\"img38\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S666af57f10e647749ce8dfe66379c362d.jpg\" style=\"width:800px\" width=\"800px\" /></p> <p><img cke-id=\"img39\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S899af026509542c190aedb731240f00dZ.jpg\" style=\"width:800px\" width=\"800px\" /></p> <p><img cke-id=\"img40\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S549c8b6843494d5a9ae719d965cc8286q.jpg\" style=\"width:800px\" width=\"800px\" /></p> <p><img cke-id=\"img41\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S37eac88128a645d89b60f544f71a47d1T.jpg\" style=\"width:800px\" width=\"800px\" /></p> <div>\n &nbsp;\n</div> <img cke-id=\"img100\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S32a7fb7f79fd41d78d5b8b52692c5734P.jpg\" /><img cke-id=\"img101\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc83b82b5e4c8477d9a17ca1c112a9aa85.jpg\" /><img cke-id=\"img102\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4c95eb0e6b4457dac9c506eb70262c0U.jpg\" /><p>&nbsp;</p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Ballpoint Pen"
+     },
+     {
+      "attr_name_id": 100002186,
+      "attr_value_id": 349907,
+      "attr_name": "Novelty",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007806,
+      "attr_name": "Type",
+      "attr_value": "Ballpoint pen"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100007830,
+      "attr_name": "Use",
+      "attr_value": "Office & School Pen"
+     },
+     {
+      "attr_name_id": 200001253,
+      "attr_value_id": 349906,
+      "attr_name": "Erasable Or Not",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000825,
+      "attr_value_id": 2757,
+      "attr_name": "Writing Point",
+      "attr_value": "1.0mm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104781449,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Shop1104778469 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2102ece217935239585753107",
+  "_trace_id_": "2151fca717935239585743946e0ff1"
+ }
+}

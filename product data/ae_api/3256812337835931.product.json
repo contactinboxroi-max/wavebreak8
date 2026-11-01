@@ -1,0 +1,221 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200002984#Red",
+      "offer_sale_price": "3.39",
+      "sku_id": "12000058622462550",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.39",
+      "offer_bulk_sale_price": "3.39",
+      "sku_available_stock": 499,
+      "id": "14:200002984#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S72f669e407244d478553b257066591cbS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:496#Yellow",
+      "offer_sale_price": "3.39",
+      "sku_id": "12000058622462551",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.39",
+      "offer_bulk_sale_price": "3.39",
+      "sku_available_stock": 497,
+      "id": "14:496#Yellow",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/Scfed6d71071a49d489dd1376832d65e60.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Yellow",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#Blue",
+      "offer_sale_price": "3.39",
+      "sku_id": "12000058622462548",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.39",
+      "offer_bulk_sale_price": "3.39",
+      "sku_available_stock": 499,
+      "id": "14:366#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S35d612943bf847248d6b40f2b27c3bd7Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#White",
+      "offer_sale_price": "3.39",
+      "sku_id": "12000058622462549",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.39",
+      "offer_bulk_sale_price": "3.39",
+      "sku_available_stock": 496,
+      "id": "14:10#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfaf588205d2049d9a4d9f8b4463bcddeF.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Black",
+      "offer_sale_price": "3.55",
+      "sku_id": "12000058622462547",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.55",
+      "offer_bulk_sale_price": "3.55",
+      "sku_available_stock": 499,
+      "id": "14:29#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S8dda338b3d0745729b3d949942b4fb4bL.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S0b8f05884b6c437c8d1b140fcc5dfd19e.jpg;https://ae01.alicdn.com/kf/S462cf63c690e4adcabfd89defae0c605k.jpg;https://ae01.alicdn.com/kf/S4194049f149f481093bb9da95a08948aA.jpg;https://ae01.alicdn.com/kf/S93dedc2a8dc3442c81ca0643def20dc4x.jpg;https://ae01.alicdn.com/kf/S319144f8c06a4426b010663355eaca50O.jpg;https://ae01.alicdn.com/kf/Sa936f81ca6bc42ecbcb1bc4498f67507Q.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.029",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012524150683,
+    "sub_product_id": "{\"US\":3256812337835931}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Brand New and High Quality\\r\\nName: Multifunction Screwdriver Pen\\r\\nType: Tool Pen\\r\\nMaterial: Metal\\r\\nColor: Black, Blue, Red, Gold, Yellow,\\r\\nFor People: Construction, Engineers, Carpenters, etc.\\r\\nOccasion: Home Improvement, Work\\n\\nPackage Includes:\\r\\n1PC Multifunction Tool Pen\\r\\n\\r\\nFeatures:\\r\\n1.6-IN-1 Multitool Pen:Our gift pen is the aluminum iron material, not the\\r\\nplastic, It's actually as very handy and useful ballpoint pen, stylus pen, small\\r\\nlevel, and measurement, small screwdriver and Phillips-head too.\\r\\n2. Different measuring scales: And the other3 are metric, 1/100 m, 1/200 m, and 1/300 m. Easy to use for measure.\\r\\n3. Laser Engraving Finish: Engraved content is designed as a lasting customization method and will not disappear easily\\r\\n4. Gift and Office Use: Suitable as a stationery pen, office writing tool, or customized gift\\r\\n\\r\\nTips:\\r\\n1. Due to the light and monitors effect, colors may have lightly difference\\r\\n2. Please allow slightly size errors due to manual measurement. Thank you for your understanding!\\r\\n\\r\\nTips:\\r\\n1. Due to the light and monitors effect, colors may have lightly difference\\r\\n2. Please allow slightly size errors due to manual measurement. Thank you for your understanding!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S420a08820eb147b686bfec8bd34010b7c.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb69dcd3e34448d2a1c3335b3bb3b881P.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5c6aa01de4d544e49315ead30e27d54a2.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S96c2298946c14ed48b9b43416c76397cV.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf893a161d1bf4153b094232e8bd649b77.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0ed3a2983c22433386b71e775102f833v.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa3c2c8fcd00b4708a953637f943d9f5dz.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S00e75bc781d84eb2a2d20c090d852093o.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7e1a9998b614cc38adb0093bc97a6c3i.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S272364ad3a7f44549576e2ed164b7e93H.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6e86ba20be4a444cb8c5a2b9c7ee9b5bu.jpg\",\"style\":{}}}]}",
+    "subject": "Metal Multifunction Screwdriver Pen Laser Engraving Multifunction Ballpoint Pen Screwdriver Function Custom Logo Tool Pen",
+    "evaluation_count": "0",
+    "sales_count": "6",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 21110703,
+    "product_id": 3256812337835931,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Brand New and High Quality<br>Name: Multifunction Screwdriver Pen<br>Type: Tool Pen<br>Material: Metal<br>Color: Black, Blue, Red, Gold, Yellow,<br>For People: Construction, Engineers, Carpenters, etc.<br>Occasion: Home Improvement, Work\n\nPackage Includes:<br>1PC Multifunction Tool Pen<br><br>Features:<br>1.6-IN-1 Multitool Pen:Our gift pen is the aluminum iron material, not the<br>plastic, It's actually as very handy and useful ballpoint pen, stylus pen, small<br>level, and measurement, small screwdriver and Phillips-head too.<br>2. Different measuring scales: And the other3 are metric, 1/100 m, 1/200 m, and 1/300 m. Easy to use for measure.<br>3. Laser Engraving Finish: Engraved content is designed as a lasting customization method and will not disappear easily<br>4. Gift and Office Use: Suitable as a stationery pen, office writing tool, or customized gift<br><br>Tips:<br>1. Due to the light and monitors effect, colors may have lightly difference<br>2. Please allow slightly size errors due to manual measurement. Thank you for your understanding!<br><br>Tips:<br>1. Due to the light and monitors effect, colors may have lightly difference<br>2. Please allow slightly size errors due to manual measurement. Thank you for your understanding!</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S420a08820eb147b686bfec8bd34010b7c.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb69dcd3e34448d2a1c3335b3bb3b881P.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5c6aa01de4d544e49315ead30e27d54a2.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S96c2298946c14ed48b9b43416c76397cV.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf893a161d1bf4153b094232e8bd649b77.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0ed3a2983c22433386b71e775102f833v.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa3c2c8fcd00b4708a953637f943d9f5dz.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S00e75bc781d84eb2a2d20c090d852093o.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7e1a9998b614cc38adb0093bc97a6c3i.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S272364ad3a7f44549576e2ed164b7e93H.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6e86ba20be4a444cb8c5a2b9c7ee9b5bu.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200001249,
+      "attr_value_id": 200008650,
+      "attr_name": "Package Quantity",
+      "attr_value": "SINGLE"
+     },
+     {
+      "attr_name_id": 200001255,
+      "attr_value_id": 200008649,
+      "attr_name": "Ink Filling Type",
+      "attr_value": "Not Applicable"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000825,
+      "attr_value_id": 200007693,
+      "attr_name": "Writing Point",
+      "attr_value": "0.8mm"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104154571,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Jenny Digital Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf723f17935239633395796",
+  "_trace_id_": "2151fca717935239633388412e0ea7"
+ }
+}

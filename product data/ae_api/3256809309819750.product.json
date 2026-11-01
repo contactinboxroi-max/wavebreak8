@@ -1,0 +1,234 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Silver",
+      "offer_sale_price": "1.30",
+      "sku_id": "12000049280723311",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.60",
+      "offer_bulk_sale_price": "1.30",
+      "sku_available_stock": 1723,
+      "id": "14:29#Silver",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S3b18c6ca6a2b438fad6cc09bc103d2eff.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Silver",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black",
+      "offer_sale_price": "1.34",
+      "sku_id": "12000049280723315",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.68",
+      "offer_bulk_sale_price": "1.34",
+      "sku_available_stock": 153,
+      "id": "14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa477dd05152543bc98e7d20d60e2b45fX.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Blue",
+      "offer_sale_price": "1.32",
+      "sku_id": "12000049280723314",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.63",
+      "offer_bulk_sale_price": "1.32",
+      "sku_available_stock": 122,
+      "id": "14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S09cfa59ca5b6416eb7f8a43b4fc2a119Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#Red",
+      "offer_sale_price": "1.33",
+      "sku_id": "12000049280723313",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.66",
+      "offer_bulk_sale_price": "1.33",
+      "sku_available_stock": 54,
+      "id": "14:10#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S0a6cf8cd04b2451eb2bad0b2747b7cbb3.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#Yellow",
+      "offer_sale_price": "1.33",
+      "sku_id": "12000049280723312",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.66",
+      "offer_bulk_sale_price": "1.33",
+      "sku_available_stock": 161,
+      "id": "14:366#Yellow",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S4d4efd3276ec4cd290337930312a67caz.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Yellow",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8cec8952b7f14a7382fea5bbd3452a0e2.jpg;https://ae01.alicdn.com/kf/S60c2a7901b4e4728b8076e164ba9ad0fy.jpg;https://ae01.alicdn.com/kf/S027863aa73f14e35ba585e3b7cfb45bb4.jpg;https://ae01.alicdn.com/kf/S60ff22e158fa443285e5bdd7a5195edbh.jpg;https://ae01.alicdn.com/kf/S1a2016371dfa40fba6bb9c8771e54fb8T.jpg;https://ae01.alicdn.com/kf/Sf92faeed6deb4e3c95d15bd3e90a79a0c.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 3,
+    "package_height": 1,
+    "package_length": 15,
+    "gross_weight": "0.015",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009496134502,
+    "sub_product_id": "{\"US\":3256809309819750}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0da36384a3a2428d9ba4840af93d4f0fj.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S60c2a7901b4e4728b8076e164ba9ad0fy.jpg\",\"style\":{\"width\":876,\"height\":907}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S027863aa73f14e35ba585e3b7cfb45bb4.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1a2016371dfa40fba6bb9c8771e54fb8T.jpg\",\"style\":{\"width\":1000,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf92faeed6deb4e3c95d15bd3e90a79a0c.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S60ff22e158fa443285e5bdd7a5195edbh.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1428e3687cd843dd9e4d92bad49b3a66q.jpg\",\"style\":{\"width\":1356,\"height\":1436}}}]}",
+    "subject": "7 in 1 Multifunctional Pen Touch Screen Stylus Capacitive Pen with Screwdriver Ruler Levelgauge Refillable Ballpoint Pencil Tool",
+    "evaluation_count": "12047",
+    "sales_count": "5000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 21110701,
+    "product_id": 3256809309819750,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_text-image\">\n <img class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S0da36384a3a2428d9ba4840af93d4f0fj.jpg\" /> \n <img class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S60c2a7901b4e4728b8076e164ba9ad0fy.jpg\" /> \n <img class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S027863aa73f14e35ba585e3b7cfb45bb4.jpg\" /> \n <img class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S1a2016371dfa40fba6bb9c8771e54fb8T.jpg\" /> \n <img class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sf92faeed6deb4e3c95d15bd3e90a79a0c.jpg\" /> \n <img class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S60ff22e158fa443285e5bdd7a5195edbh.jpg\" /> \n <img class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S1428e3687cd843dd9e4d92bad49b3a66q.jpg\" />\n</div><p>&nbsp;</p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "7 in 1 multifunction ballpoint pen"
+     },
+     {
+      "attr_name_id": 100002186,
+      "attr_value_id": 349907,
+      "attr_name": "Novelty",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007806,
+      "attr_name": "Type",
+      "attr_value": "Ballpoint pen"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100007830,
+      "attr_name": "Use",
+      "attr_value": "Office & School Pen"
+     },
+     {
+      "attr_name_id": 200001253,
+      "attr_value_id": 349906,
+      "attr_name": "Erasable Or Not",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104993076,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Shop1105000058 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bafcbae17935240020528240",
+  "_trace_id_": "2141315917935240020497892e0caa"
+ }
+}

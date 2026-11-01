@@ -1,0 +1,134 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#1pcs",
+      "offer_sale_price": "10.15",
+      "sku_id": "12000059871458927",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.91",
+      "offer_bulk_sale_price": "10.15",
+      "sku_available_stock": 1498,
+      "id": "14:10#1pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pcs",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:4#2pcs",
+      "offer_sale_price": "19.75",
+      "sku_id": "12000059871458928",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "32.92",
+      "offer_bulk_sale_price": "19.75",
+      "sku_available_stock": 1499,
+      "id": "14:4#2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 4,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Aa653f240ad8544208e5cea734a629693N.jpg;https://ae01.alicdn.com/kf/S20c5806d8d354dcbaa187c85cac1571bQ.jpg;https://ae01.alicdn.com/kf/S43eccea088334efcb2461f840b15ed9d0.jpg;https://ae01.alicdn.com/kf/S57910a315bbf40de89da4a6b09b1869cd.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.001",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009496794659,
+    "sub_product_id": "{\"US\":3256809310479907}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Aa653f240ad8544208e5cea734a629693N.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S57910a315bbf40de89da4a6b09b1869cd.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S43eccea088334efcb2461f840b15ed9d0.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S20c5806d8d354dcbaa187c85cac1571bQ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "PINCH ROLLER FITS FOR TASCAM 32 33-2 33-4 34 34B REALISTIC TR-3000 TEAC X-3R X-3MK2 X-300 X-300R TIRES Rubber Aging Replacement",
+    "evaluation_count": "2",
+    "sales_count": "7",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201229114,
+    "product_id": 3256809310479907,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"text-align:center\" align=\"center\"><kse:widget data-widget-type=\"customText\" id=\"1005000005448034\" type=\"custom\"></kse:widget></p><h6 style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;letter-spacing:normal;text-align:center;white-space:normal;color:rgb(0, 0, 0);box-sizing:border-box\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Aa653f240ad8544208e5cea734a629693N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S57910a315bbf40de89da4a6b09b1869cd.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S43eccea088334efcb2461f840b15ed9d0.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S20c5806d8d354dcbaa187c85cac1571bQ.jpg\" slate-data-type=\"image\"/><br/></h6></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203539406,
+      "attr_name": "Brand Name",
+      "attr_value": "Hryuejro"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 22478900485,
+      "attr_name": "Item Type",
+      "attr_value": "Laptop Bottom Case Rubber Feet"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 282164739,
+      "attr_value_id": -1,
+      "attr_name": "Part Number",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102840363,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1102847354 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17935238479007603",
+  "_trace_id_": "2151fd3a17935238478996058e0e56"
+ }
+}

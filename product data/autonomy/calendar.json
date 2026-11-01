@@ -1225,7 +1225,9 @@
    "then": "After the 07:00 UTC reset: python scout.py recount ebay-<id> for 145477141376, 398160943197, 398163526619, 407034915145, 356231513267 (about 17 reads each). Show the owner each result in one line; a pass goes to Claude's eye, then a card only if it passes. The opal and tennis chain fails stand unless the owner rules otherwise. Mark this done.",
    "ebay_reads": 85,
    "repeat_days": null,
-   "goal": "feedback-runway"
+   "goal": "feedback-runway",
+   "done": true,
+   "done_note": "2026-11-01: re-ran scout.py item for each (the 2026-10-29 run files stayed in the cloud), then scout.py recount. All 5 count fails stand: no eBay listing of the option's own photo sells 2+ in 30 days. Socks 145477141376 (0 same photo of 100), mood ring 398160943197 (1 of 100), brooch 398163526619 (1 of 100), pinch roller 407034915145 (1 of 100), multi tool pen 356231513267 (16 of 100). No card. The opal and tennis chain fails stand."
   },
   {
    "id": "turtle-title-twin-2026-10-29",
