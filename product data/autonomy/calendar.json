@@ -1303,6 +1303,16 @@
    "then": "For each, exactly as recorded in that file (title, description, image, link, board): Metricool createScheduledPost (blogId 7216209, timezone Asia/Jerusalem, pinterest only, autoPublish true) a few minutes ahead; then read it back through the Pinterest API (pinterest_metrics._headers(), GET /v5/boards/<board_id>/pins, then GET /v5/pins/<id>) for board and link before the next. Any wrong board, link or failure stops and goes to the owner. Record each in docs/marketing/pinterest_posted.json (key '<product key>::gift-page', board name, style 'gift-page', via 'metricool', the Metricool post id) and commit to master.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "gsc-first-read",
+   "due": "2026-11-02",
+   "goal": "gift-page-sales",
+   "what": "First read of Google Search Console through gsc.py (the owner's read-only robot, 2026-11-01)",
+   "why": "Owner set up service account wavebreak8-search-reader in Google Cloud project wavebreak8-search, Restricted in Search Console, key saved as GSC_SERVICE_ACCOUNT_B64. A session started after the save is the first that can see it.",
+   "then": "Run python gsc.py. Exit 0: tell the owner in one line that the robot reads (expect 0 searches this early) and mark this done. Exit 1: quote the line word for word; 'no GSC_SERVICE_ACCOUNT_B64' means the key is not in this environment yet, a 403 means the robot is not a user on the property. On 2026-11-15, if Google shows the site, propose adding its one line to the daily message (inbox.py).",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
