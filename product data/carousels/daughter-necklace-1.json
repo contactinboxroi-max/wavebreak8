@@ -1,0 +1,67 @@
+{
+ "job": "daughter-necklace-1",
+ "key": "daughter-love-knot-necklace-card",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/daughter_neck_hand.png",
+   "crop": [
+    0.0,
+    0.1,
+    1.0,
+    0.95
+   ],
+   "title": "A necklace and a note from Dad",
+   "say": "Swipe, I'll show you the card."
+  },
+  {
+   "kind": "statement",
+   "title": "A gift with words in it",
+   "lines": [
+    "A silver plated love knot pendant with zircon stones, on a fine chain.",
+    "It lies on a white To My Daughter card that ends Love, Your Dad."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/daughter_neck_hero.png",
+   "crop": [
+    0,
+    0.05,
+    1,
+    0.95
+   ],
+   "fit": "cover",
+   "title": "Giving it",
+   "steps": [
+    "Hand over the gift box",
+    "She opens it and reads the card",
+    "Ready for a birthday, graduation or Christmas"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/daughter_neck_value.png",
+   "crop": [
+    0.03,
+    0.26,
+    0.5,
+    0.72
+   ],
+   "fit": "cover",
+   "title": "What is in the box",
+   "lines": [
+    "In the pack: 1 necklace, 1 message card, 1 gift box",
+    "Card text cannot be changed.",
+    "Black cards, gold chains and wooden boxes are not what ships."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "34.99",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

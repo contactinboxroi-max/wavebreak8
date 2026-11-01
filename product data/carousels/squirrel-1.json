@@ -1,0 +1,68 @@
+{
+ "job": "squirrel-1",
+ "key": "brass-squirrel-figurine",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "style": "label",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/brass_squirrel_branch.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "title": "A squirrel for your desk",
+   "say": "Swipe, I'll show you the acorns."
+  },
+  {
+   "kind": "statement",
+   "title": "A squirrel with a branch",
+   "lines": [
+    "One standing metal squirrel carrying a branch with two acorn shapes hanging from it.",
+    "Described as brass."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/brass_squirrel_hero.png",
+   "crop": [
+    0.1,
+    0.05,
+    0.9,
+    0.95
+   ],
+   "fit": "cover",
+   "title": "Where it goes",
+   "steps": [
+    "Stand it on a shelf or desk",
+    "Turn it so the acorns face the room"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/brass_squirrel_front.png",
+   "crop": [
+    0.05,
+    0.0,
+    0.95,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 squirrel figurine",
+    "About 1.69 in long x 1.77 in tall (4.3 x 4.5 cm)",
+    "About 49 g",
+    "The wood screen and table in the photos are not included."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "13.99",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

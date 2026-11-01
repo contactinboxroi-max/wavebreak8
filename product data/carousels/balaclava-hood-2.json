@@ -1,0 +1,69 @@
+{
+ "job": "balaclava-hood-2",
+ "key": "balaclava-hood-black",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "style": "label",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/balaclava_hood_value.png",
+   "crop": [
+    0.03,
+    0.27,
+    0.51,
+    0.75
+   ],
+   "title": "Cold neck on the ski lift?",
+   "say": "Swipe, I'll show you the hood."
+  },
+  {
+   "kind": "statement",
+   "title": "Head, face and neck",
+   "lines": [
+    "A pullover hood in black polyester.",
+    "The face cover wears up or pulls down."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/balaclava_hood_hero.png",
+   "crop": [
+    0.15,
+    0.05,
+    0.85,
+    0.85
+   ],
+   "fit": "cover",
+   "title": "How it works",
+   "steps": [
+    "Pull the hood over your head",
+    "Wear the face cover up",
+    "Or pull it down"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/balaclava_hood_hero.png",
+   "crop": [
+    0.1,
+    0.05,
+    0.8,
+    0.95
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 hood",
+    "Material: polyester",
+    "About 13 x 13.8 in (33 x 35 cm), one size, for men and women",
+    "Allow 1 to 3 cm either way on the size."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "12.99",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

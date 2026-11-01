@@ -1,0 +1,69 @@
+{
+ "job": "ocean-projector-1",
+ "key": "ocean-wave-projector-usb",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "style": "studio",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/ocean_projector_hero.png",
+   "crop": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ],
+   "title": "Waves on your ceiling",
+   "say": "Swipe, I'll show you the remote.",
+   "kicker": "Bedroom night light"
+  },
+  {
+   "kind": "statement",
+   "title": "A dome that moves the light",
+   "lines": [
+    "It throws a moving wave pattern across the ceiling and walls.",
+    "The dome rotates, slow or fast, from the remote."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/ocean_projector_night.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.85
+   ],
+   "fit": "cover",
+   "title": "Setting it up",
+   "steps": [
+    "Plug the USB cable into any USB port",
+    "Pick a color on the remote",
+    "Set the dome to turn slow or fast"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/ocean_projector_value.png",
+   "crop": [
+    0.03,
+    0.26,
+    0.5,
+    0.72
+   ],
+   "fit": "cover",
+   "title": "Pack and power",
+   "lines": [
+    "In the pack: 1 projector, 1 remote and 1 USB cable",
+    "7 color settings. 5 V USB, no power adapter.",
+    "Indoor use. The pattern depends on the room."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "11.99",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
