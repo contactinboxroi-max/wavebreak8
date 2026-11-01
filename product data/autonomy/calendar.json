@@ -1312,6 +1312,37 @@
    "why": "Owner set up service account wavebreak8-search-reader in Google Cloud project wavebreak8-search, Restricted in Search Console, key saved as GSC_SERVICE_ACCOUNT_B64. A session started after the save is the first that can see it.",
    "then": "Run python gsc.py. Exit 0: tell the owner in one line that the robot reads (expect 0 searches this early) and mark this done. Exit 1: quote the line word for word; 'no GSC_SERVICE_ACCOUNT_B64' means the key is not in this environment yet, a 403 means the robot is not a user on the property. On 2026-11-15, if Google shows the site, propose adding its one line to the daily message (inbox.py).",
    "repeat_days": null,
+   "done": true,
+   "done_note": "2026-11-01: python gsc.py exit 0. The robot reads: 0 searches showed the site 2026-10-04 to 2026-11-01, sitemap not read by Google yet, 0 errors. Owner told."
+  },
+  {
+   "id": "gsc-request-indexing-retry",
+   "due": "2026-11-02",
+   "goal": "gift-page-sales",
+   "what": "OWNER: in Search Console, URL Inspection on https://wavebreak8.pages.dev/gifts/ and click Request indexing",
+   "why": "Owner tried 2026-11-01 and Google answered 'Quota exceeded' (the daily cap on indexing requests was already used that day). The page reads 'URL is not on Google', referring page none detected.",
+   "then": "Remind the owner in one line. gsc.py cannot do it (read-only robot). Mark done when the owner says it went through.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "gift-guide-replies",
+   "due": "2026-11-08",
+   "goal": "gift-page-sales",
+   "what": "Read the owner's Gmail for answers from the gift guide writers",
+   "why": "Owner 'yes go ahead with 3, 4 and 5', 2026-11-01: six Gmail drafts made, not sent (to hello@thenorthernprepster.com, athoughtfulplaceblog@gmail.com, hello@thegritandpolish.com, plus templates A, B and C with no recipient). The owner sends them. Most bloggers' 2026 pitch windows ran mid September to October, so expect little.",
+   "then": "Search Gmail for replies from those three addresses and any the owner added. Tell the owner in one line who answered. Never reply for the owner, never offer a free sample (the owner's money). Mark done.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "gift-pins-round2",
+   "due": "2026-11-09",
+   "goal": "gift-page-sales",
+   "what": "Read clicks on the five gift page pins and propose a second round of new pins for the ones that drew clicks",
+   "why": "Owner 'yes go ahead with 3, 4 and 5', 2026-11-01. Pinterest favours fresh pins over repeats, and the order by date is 2026-11-21, so a second round has to go out by about 2026-11-12 to matter.",
+   "then": "Read each pin in docs/marketing/pinterest_posted.json with style 'gift-page' through pinterest_metrics.py (impressions, outbound clicks, saves since posting). Propose to the owner, one line each: a new pin (different photo from the product's own images, new title, same gift page anchor link) for every gift with an outbound click; none for gifts with 0. At most 3 pins a day (docs/marketing/growth_sop.md). On a yes, post as gift-pins-day2 did and record it. Mark done.",
+   "repeat_days": null,
    "done": false
   }
  ]
