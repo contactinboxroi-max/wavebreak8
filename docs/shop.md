@@ -110,7 +110,11 @@ Drafts, all using our real photos:
   bar. The drafts promise only what the product file shows.
 
 **The paid test, approved 2026-11-01 (owner "Yes both"); the owner sets it up and pays in Meta Ads
-Manager, Claude never does.** Hormozi's math sets the stop rule: an ad sale must cost less
+Manager, Claude never does.** Held to a decision on 2026-11-08 (owner "Hold until 11-08", same day):
+the free steps run first, and the ad, if it runs, goes 2026-11-09 to 11-16, before the 2026-11-21
+order-by date. Its website URL is `https://wavebreak8.pages.dev/gifts/#necklace`, which opens the
+page at the necklace (the article's `id="necklace"`), so the ad lands on the gift it shows.
+Hormozi's math sets the stop rule: an ad sale must cost less
 than that sale's net. Proposed: $5 a day for 7 days on Direct 1 and Indirect 1 (the necklace, net
 $12.91), set up and paid by the owner in Meta Ads Manager. Stop at $35 spent with 0 sales; keep
 going only while cost per sale stays under the advertised gift's net.
