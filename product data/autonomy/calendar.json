@@ -1344,6 +1344,26 @@
    "then": "Read each pin in docs/marketing/pinterest_posted.json with style 'gift-page' through pinterest_metrics.py (impressions, outbound clicks, saves since posting). Propose to the owner, one line each: a new pin (different photo from the product's own images, new title, same gift page anchor link) for every gift with an outbound click; none for gifts with 0. At most 3 pins a day (docs/marketing/growth_sop.md). On a yes, post as gift-pins-day2 did and record it. Mark done.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "listing-pins-2026-11",
+   "due": "2026-11-02",
+   "goal": "pin-channel",
+   "what": "Post the 7 listing pins in product data/pins_listings_2026-11.json, at most 3 a day, once the owner has said go to that exact batch",
+   "why": "Owner 'Yes 1 to 3', 2026-11-01: spend the month's Metricool pins on listings that sell or draw visits from outside eBay (balaclava 52 of 165 October views from outside eBay; the steering wheel cover and manicure set sold). Pictures composed by compose_listing_pins.py from each listing's own eBay photos and live at wavebreak8.pages.dev/c/pins-2026-11/. growth_sop.md: the owner's go covers exactly the batch shown.",
+   "then": "No go yet: ask once in one line. On the go: post as gift-pins-day2 does (Metricool createScheduledPost, blogId 7216209, pinterest only), each read back through the Pinterest API for board and link before the next, recorded in docs/marketing/pinterest_posted.json with style 'listing-photo'; the 2 gift pins of 2026-11-02 count toward the day's 3. Mark done when all 7 are up.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "steering-reel-watch",
+   "due": "2026-11-02",
+   "goal": "meta-clicks",
+   "what": "The owner watches reels/steering_grey_full_reel.mp4 (the steering wheel cover's first Reel); on a yes, add it to product data/meta_batch.json at the next free slot",
+   "why": "Owner 'Yes 1 to 3', 2026-11-01: Reels reached 109 to 124 accounts each against 0 to 4 for carousels, and this product sold. Built from the supplier clip (supplierVideo.showsWhatShips true), whole cover in every shot (compose_video.py job steering_grey_full, 'tall').",
+   "then": "No answer: ask once. On a yes: add the post (reel, caption with 3 to 5 plain hashtags, checked by python meta_post.py plan against the product's bans), commit to master. Notes from the owner go back into the job and it is cut again.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

@@ -1294,6 +1294,31 @@ REEL_JOBS["pliers_blue_full2"] = dict(REEL_JOBS["pliers_blue_full"], out="pliers
     *REEL_JOBS["pliers_blue_full"]["beats"][1:4],
     dict(REEL_JOBS["pliers_blue_full"]["beats"][4], say="Snip, trim, open rings."),
     REEL_JOBS["pliers_blue_full"]["beats"][5]])
+# steering-wheel-cover-38cm-grey (owner "Yes 1 to 3", 2026-11-01: a Reel for a product that sold):
+# the supplier's 21.1 s clip of the dark grey cover alone, leaning on a wall (product file,
+# supplierVideo, watched 2026-10-03). Only the windows with the whole cover in frame are used
+# (0 to 2.9 s, 10 to 11.6 s, 19 to 21 s); 4 to 9 s and 12 to 17 s cut its left side off. No step
+# badges: the clip shows no fitting. Words keep to the record: dark grey, suede, round wheels 37 to
+# 38 cm, measure first, 1 cover (banned there: universal, black, breathable, durable and more).
+REEL_JOBS["steering_grey_full"] = {
+    "src": "_reel_steering-grey.mp4", "out": "steering_grey_full_reel.mp4", "full": True, "tall": True,
+    "record": "steering-wheel-cover-38cm-grey", "steps": 0, "hero": "steering_wheel_cover_hero.png",
+    "beats": _realtime([
+        {"clip": (0.0, 2.9), "say": "Steering wheel looking tired?", "sfx": "pop",
+         "at": (250, 1405), "look": (540, 700)},
+        {"clip": (10.0, 11.6), "say": "A soft dark grey suede cover.", "sfx": "glide",
+         "at": (830, 1405), "look": (540, 800)},
+        {"clip": (19.0, 21.0), "say": "For round wheels, 37 to 38 cm.", "sfx": "glide",
+         "at": (260, 1425), "look": (540, 800)},
+        {"clip": (1.0, 2.9), "say": "Measure your wheel first!", "sfx": "pling",
+         "at": (820, 1405), "look": (540, 750), "hops": 3},
+        {"dur": 4.0, "end": ["1 cover.", "Dark grey, 38 cm."],
+         "small": "Fits round wheels 37 to 38 cm. Not a steering wheel.",
+         "say": "Measure first. Link in bio!", "sfx": "pling", "at": (250, 1410),
+         "look": (540, 900), "rock": True},
+    ]),
+}
+
 # The first voiced cuts (owner "All three", 2026-10-25, docs/marketing/meta.md rule 7i): bag_yellow_full3
 # with an AI voice reading one line per beat, as the store and never as a buyer, only what the product
 # record shows. Three voices were cut side by side and the owner chose Liam ("I like Liam for this one",
@@ -1756,9 +1781,15 @@ FULL_SIDE = 1440     # a square clip's size in a full-screen Reel: a 1920-tall c
                      # source is 3 times enlarged and blurry, and cuts more of the product off
 
 
-def _full_frame(fr, zoom, ya):
+def _full_frame(fr, zoom, ya, tall=False):
     """A full-screen Reel frame: the clip as large as it stays sharp, its sides trimmed, and its
-    own blurred, darkened copy filling the bands above and below."""
+    own blurred, darkened copy filling the bands above and below. tall (a job's "tall": True): the
+    clip is already 9:16, so the whole frame fills the screen with nothing trimmed (a square crop
+    of a tall clip cut the steering wheel cover's sides off, 2026-11-01)."""
+    if tall:
+        sw, sh = fr.width / zoom, fr.height / zoom
+        x0, y0 = (fr.width - sw) / 2, (fr.height - sh) * ya
+        return fr.resize((REEL_W, REEL_H), Image.LANCZOS, box=(x0, y0, x0 + sw, y0 + sh))
     s = REEL_H / fr.height
     bg = fr.resize((max(1, int(fr.width * s / 10)), REEL_H // 10), Image.BILINEAR)
     bg = bg.filter(ImageFilter.GaussianBlur(4)).resize((int(fr.width * s), REEL_H), Image.BILINEAR)
@@ -1902,7 +1933,8 @@ def build_reel(job):
         total = len(beat["say"])
         for k in range(n):
             if bare:                                    # fade the footage only, so no old words show
-                foot = _full_frame(clip_frame(beat, k, n), beat.get("zoom", 1.0) + 0.06 * k / n, beat.get("ya", 0.5))
+                foot = _full_frame(clip_frame(beat, k, n), beat.get("zoom", 1.0) + 0.06 * k / n, beat.get("ya", 0.5),
+                                   job.get("tall", False))
                 if prev_full is not None and k < 7:
                     foot = Image.blend(prev_full, foot, k / 7)
                 c = foot.copy()

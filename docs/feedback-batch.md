@@ -273,8 +273,14 @@ looks is unchanged: the 2026-10-26 order is read 2026-11-09. Read back 2026-11-0
    `product data/brand_ab.json` as `t1-five-a-day-2026-10` and `t2-sold-groups-first-2026-10`).**
    T1: no day is skipped, and the search runs again for missing cards while eBay reads remain, up
    to 5 cards a day; nothing else changes. T2: each morning BEFORE the normal run, check the rows
-   whose title names balaclava, ski mask, manicure, pedicure or nail first, one at a time
-   (`python scout.py item <eBay id> --log`), then fresh rows from `python demand_scan.py --per-cat
+   whose title names balaclava, ski mask, manicure, pedicure, nail or steering wheel cover first
+   (steering wheel cover added 2026-11-01, owner "Yes 1 to 3": it sold at $31.59 on 2026-10-17;
+   the T2 read must count it as a change made mid-test), one at a time
+   (`python scout.py item <eBay id> --log`). Among those rows, a design, size or colour that the
+   US-located sellers in the first 20 search results do not offer goes first (owner, same day:
+   in 4 searches read 2026-11-01, 16 to 19 of the top 20 were US-located and usually cheaper; the
+   balaclava's toothless grin face is one the top US sellers do not sell). A preference, never a
+   check. Then fresh rows from `python demand_scan.py --per-cat
    100 36259 47945 260764 260772` (62175 Hats & Headwear is not in its list). Passing cards join
    the day's 5. No card is a Halloween product or names Halloween. The floor and every check
    in step 3 are unchanged, and are never loosened to fill T2. New product files carry 2 units, not
