@@ -1285,12 +1285,12 @@
    "done": false
   },
   {
-   "id": "gift-ad-test-start",
-   "due": "2026-11-03",
+   "id": "gift-ad-test-decide",
+   "due": "2026-11-08",
    "goal": "gift-page-sales",
-   "what": "OWNER: has the necklace ad test started in Meta Ads Manager? Record its start date and daily spend",
-   "why": "Owner 'Yes both', 2026-11-01: $5 a day for 7 days, Direct 1 and Indirect 1 of docs/shop.md section 4, set up and paid by the owner. Claude cannot see the spend unless the owner says it.",
-   "then": "Ask the owner once in one line. When it has started, write the start date here and add a check 7 days on: total spent, gift page sales (python goals.py, goal 10), and the stop rule ($35 with 0 sales stops it; it goes on only while each ad sale costs less than $12.91).",
+   "what": "Decide the necklace ad test with the owner: run 2026-11-09 to 11-16, or keep the $35",
+   "why": "Owner 'Hold until 11-08, add the direct necklace link', 2026-11-01. Held a week so the free steps run first (the gift page Reel of 2026-11-02, warm outreach, a pin): a $35 test on a page with no proof would end in 0 or 1 sale and teach nothing. The ad only helps before 2026-11-21, the Christmas order-by date.",
+   "then": "Read goal 10 (python goals.py) and the gift page Reel's clicks (meta_post / Meta statistics). Show the owner in a few lines: sales on the five gifts since 2026-11-01, clicks from the Reel and any pin, and the seller badge (Browse feedbackPercentage). Recommend run if the page shows a sale or real interest, keep the $35 if nothing. If they run it: the ad draft in docs/shop.md section 4, website URL https://wavebreak8.pages.dev/gifts/#necklace, $5 a day for 7 days, stop at $35 with 0 sales; ask once for the start date and spend.",
    "repeat_days": null,
    "done": false
   }
