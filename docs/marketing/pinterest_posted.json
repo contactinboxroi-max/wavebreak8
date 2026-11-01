@@ -213,6 +213,15 @@
       "via": "metricool",
       "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
       "note": "Metricool post 405491366; Etsy listing 4601960917"
+    },
+    "daughter-love-knot-necklace-card::gift-page": {
+      "pinId": "1124774075723087528",
+      "board": "Self Care and Gift Ideas",
+      "style": "gift-page",
+      "ts": 1793529066,
+      "via": "metricool",
+      "verified": "API GET /v5/boards/1124774144377503185/pins then /v5/pins read board and link 2026-11-01",
+      "note": "Metricool post 412800401; link https://wavebreak8.pages.dev/gifts/#necklace; gift pin 1 of 5 (owner 'Yes 2-5', 'Use existing boards')"
     }
   },
   "_note": "RECONCILED FROM THE BOARDS, NOT FROM THIS FILE'S OWN HISTORY. A crash truncated this file on 2026-09-19 and a live pin read as pinId null, so it is rebuilt by reading each pin page with pinterest_audit.py. Two known defects are NOT recorded here because they are not useful pins: an ORPHAN with no destination (1124774075719156653) and a cruise-kit pin on the WRONG BOARD (1124774075719157287, on Dry Bags and Water Carry instead of Cruise and Travel). Board URL format is /hugiliron/<board-slug>/: the handle is hugiliron, NOT wavebreak8, which is only the display name."
