@@ -1825,3 +1825,19 @@ since 2026-10-19 same-photo matches passed 8 of 85 and look-alikes 22 of 705; at
 cap (an estimate from 69 cases; more cards is not more sales). Cost: Claude usage per run (the usage
 limit lost all of 2026-10-25). Unknown: why 2026-10-31 stopped at 11. **Read 2026-11-08** (calendar
 `lookalike-cap-40-readout`); stop rule: back to 25 if the 26th to 40th look-alikes pass under 1 in 30.
+
+## 2026-11-01: the gift page becomes goal 10, and its paid ad test is approved (owner: "Yes both")
+1. **Goal 10, `gift-page-sales`:** 5 sales across the five gift listings on wavebreak8.pages.dev/gifts
+   (960118141830, 960118070398, 960087098697, 960125990065, 960011480439) from 2026-11-01 to
+   2026-12-24, read from eBay orders; they count toward goal 3 too. Stop rule: 14 days live with 0
+   sales on the five changes one thing (the offer or the traffic, never a lower price); 14 more with
+   0 takes the page down. A new gauge, `listing_sales` in goals.py, counts units sold on a goal's own
+   listings and says the stop rule when it fires; charter.py knows the gauge. Review 2026-11-15.
+2. **The paid test of `docs/shop.md` section 4:** $5 a day for 7 days on the necklace, Direct 1 and
+   Indirect 1, set up and paid by the owner in Meta Ads Manager. Stop at $35 spent with 0 sales; go on
+   only while each ad sale costs less than that gift's net ($12.91 for the necklace at the highest US
+   tax). This is the owner's choice against principle 9 (no paid boosting until profits can be
+   reinvested) for this one test only; goal 7's "no paid boosting" for the daily posts is unchanged.
+   Claude never pays, creates or edits the ad. Checked before it was handed over: both ad texts carry
+   none of the necklace's banned words and no dashes, and the necklace's live shipping is free
+   (fulfillment policy 424678066022, StandardShippingFromOutsideUS, read 2026-11-01).

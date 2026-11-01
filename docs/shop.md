@@ -8,8 +8,8 @@ number, which the owner does not have (the business registration was declined 20
 the payment, no registration needed, and every sale counts toward goal 3. This file is the page's
 one home: the offer, the money, orders, and the launch plan. LIVE since 2026-11-01 (owner "Yes, deploy
 it"): wrangler deployment d1812dbc of the whole `cloudflare/pages` folder; read back the same day,
-the gifts page, home page, privacy page and the eBay deletion endpoint all answer. Nothing here is a
-charter goal until the owner says yes to section 6.
+the gifts page, home page, privacy page and the eBay deletion endpoint all answer. Since 2026-11-01 (owner "Yes both") it is charter goal 10,
+`gift-page-sales` (section 6), and the paid test of section 4 is approved for the owner to run.
 
 Page: `cloudflare/pages/public/gifts/index.html`, photos in `gifts/img/` (copied from `kit images/`,
 our own files). Privacy: `cloudflare/pages/public/privacy.html`, section "Our gift shop" (the page
@@ -109,7 +109,8 @@ Drafts, all using our real photos:
 - Shame and guilt hooks that promise results ("12 years of acne ... in 9 days") break the honesty
   bar. The drafts promise only what the product file shows.
 
-**If the owner chooses a paid test**, Hormozi's math sets the stop rule: an ad sale must cost less
+**The paid test, approved 2026-11-01 (owner "Yes both"); the owner sets it up and pays in Meta Ads
+Manager, Claude never does.** Hormozi's math sets the stop rule: an ad sale must cost less
 than that sale's net. Proposed: $5 a day for 7 days on Direct 1 and Indirect 1 (the necklace, net
 $12.91), set up and paid by the owner in Meta Ads Manager. Stop at $35 spent with 0 sales; keep
 going only while cost per sale stays under the advertised gift's net.
@@ -122,7 +123,7 @@ going only while cost per sale stays under the advertised gift's net.
 2. Any paid ad: the owner's money and the owner's Meta Ads Manager.
 3. Later, optional: a business registration and a PayPal business account, for the PayPal route.
 
-## 6. Charter goal, as proposed (not written to the charter until the owner says yes)
+## 6. Charter goal 10 (owner "Yes both", 2026-11-01; `python charter.py`, gauge `listing_sales`)
 
 Goal 10, the gift page: 5 sales across the five gift listings above from the day the page goes live
 to 2026-12-24, read from eBay orders (they count toward goal 3 as well). Dial SHOP_DEPLOY ask (each

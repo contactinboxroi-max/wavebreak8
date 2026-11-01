@@ -35,7 +35,7 @@ PATH = HERE / "product data" / "autonomy" / "charter.json"
 
 DIALS = ("auto", "batch", "ask", "never")
 OWNER_ONLY = ("PURCHASE", "TERMS", "CREDENTIAL", "ACCOUNT")
-GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation", "pin_metrics", "meta_metrics", "profit", "etsy_sales")
+GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation", "pin_metrics", "meta_metrics", "profit", "etsy_sales", "listing_sales")
 # The fields of a goal's `work`, by gauge, and what each must be.
 WORK = {"orders": {"pay_within_hours": "count"},
         "sales": {"checked_per_day": "count", "pass_rate_days": "count", "pass_rate_floor": "share"},
@@ -86,7 +86,8 @@ def check(c):
                 "obligation": ("obligation",),
                 "pin_metrics": ("targets", "since", "by", "work"),
                 "meta_metrics": ("measure_days", "rule"),
-                "profit": ("since", "steps")}.get(g.get("gauge"), ())
+                "profit": ("since", "steps"),
+                "listing_sales": ("target", "since", "by", "items", "stop_days")}.get(g.get("gauge"), ())
         for f in need:
             if g.get(f) in (None, ""):
                 out.append(f"goal {gid} ({g['gauge']}) needs {f}")
@@ -310,10 +311,11 @@ def selftest():
 
     real = load()
     want("the real charter loads and obeys its own rules", not check(real))
-    want("the owner's goal order holds: orders, no-loss, sales, standing, profit, pins, meta, amazon, etsy",
+    want("the owner's goal order holds: orders, no-loss, sales, standing, profit, pins, meta, amazon, etsy, gift page",
          [g["id"] for g in goals()] == ["orders-arrive", "no-loss", "feedback-runway",
                                         "standing", "profit", "pin-attention",
-                                        "meta-clicks", "amazon-first-sale", "etsy-first-sale"])
+                                        "meta-clicks", "amazon-first-sale", "etsy-first-sale",
+                                        "gift-page-sales"])
     want("the kits freeze is lifted (owner, 2026-10-20), so it no longer holds pro-dive-kit",
          frozen("pro-dive-kit", "LISTING", "2026-10-20") is None)
 

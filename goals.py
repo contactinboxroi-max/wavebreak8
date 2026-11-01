@@ -268,6 +268,33 @@ def g_etsy_sales(goal, today):
     return state, f"{words}, on {live} live listing(s)"
 
 
+def listing_sales_words(n, goal, today):
+    """(state, words) for a count of sales on named listings, with the goal's stop rule: after
+    stop_days live with 0 sales one thing changes, after twice that with 0 the line stops."""
+    since = dt.date.fromisoformat(goal["since"])
+    state, words = pace(n, goal["target"], since, dt.date.fromisoformat(goal["by"]), today)
+    live, stop = (today - since).days, goal["stop_days"]
+    if n == 0 and live >= 2 * stop:
+        return BEHIND, f"{words}. STOP RULE: {live} days live with 0 sales, the page comes down"
+    if n == 0 and live >= stop:
+        return BEHIND, f"{words}. STOP RULE: {live} days live with 0 sales, change one thing (the offer or the traffic, never a lower price)"
+    return state, words
+
+
+def g_listing_sales(goal, today, sold=None):
+    """Units sold on the goal's own eBay listings (goal["items"]) since goal["since"]."""
+    if sold is None:
+        import list as L
+        import scorecard as SC
+        try:
+            sold = SC.sales(L.mint_access_token(), dt.datetime.now(dt.timezone.utc))
+        except (Exception, SystemExit) as e:
+            return UNKNOWN, f"could not read eBay orders ({type(e).__name__}: {str(e)[:80]})"
+    since, items = dt.date.fromisoformat(goal["since"]), {str(i) for i in goal["items"]}
+    n = sum(s["qty"] for s in sold if s["item"] in items and s["at"].date() >= since)
+    return listing_sales_words(n, goal, today)
+
+
 def ramp(steps, since, day):
     """Dollars a month the goal asks for at `day`: a straight line from $0 at `since` through each
     step ({"by": date, "usd": n}), flat after the last one."""
@@ -478,7 +505,7 @@ def g_meta_metrics(goal, today, read=None, posted=None, batch=None):
 GAUGES = {"orders": g_orders, "no_loss": g_no_loss, "sales": g_sales,
           "manual_read": g_manual_read, "obligation": g_obligation,
           "pin_metrics": g_pin_metrics, "meta_metrics": g_meta_metrics, "profit": g_profit,
-          "etsy_sales": g_etsy_sales}
+          "etsy_sales": g_etsy_sales, "listing_sales": g_listing_sales}
 
 
 def read(today=None):
@@ -594,6 +621,14 @@ def selftest():
                                                    d(2026, 9, 24))[0] == OK)
     st, words = pace(0, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 10, 10))
     want(f"no sales by 2026-10-10 is behind ({words})", st == BEHIND)
+    lg = {"since": "2026-11-01", "by": "2026-12-24", "target": 5, "stop_days": 14, "items": ["1"]}
+    at = dt.datetime(2026, 11, 3, tzinfo=dt.timezone.utc)
+    want("listing sales count only the named items", g_listing_sales(lg, d(2026, 11, 3), [
+        {"item": "1", "qty": 2, "at": at}, {"item": "2", "qty": 1, "at": at}])[1].startswith("on pace: 2 of 5"))
+    want("14 days with 0 sales fires the change rule",
+         "change one thing" in g_listing_sales(lg, d(2026, 11, 15), [])[1])
+    want("28 days with 0 sales takes the page down",
+         "comes down" in g_listing_sales(lg, d(2026, 11, 29), [])[1])
     steps = [{"by": "2027-04-30", "usd": 250}, {"by": "2027-10-31", "usd": 1000}]
     pg = {"since": "2026-10-01", "steps": steps}
     want("the ramp hits each step", round(ramp(steps, d(2026, 10, 1), d(2027, 4, 30))) == 250
