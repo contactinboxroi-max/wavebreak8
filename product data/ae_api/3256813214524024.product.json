@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:29#1PCS",
-      "offer_sale_price": "29.89",
+      "offer_sale_price": "29.39",
       "sku_id": "12000061060944541",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "31.16",
-      "offer_bulk_sale_price": "29.89",
-      "sku_available_stock": 3,
+      "sku_price": "31.76",
+      "offer_bulk_sale_price": "29.39",
+      "sku_available_stock": 2,
       "id": "14:29#1PCS",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -28,12 +28,12 @@
      },
      {
       "sku_attr": "14:7506782#3PCS",
-      "offer_sale_price": "73.19",
+      "offer_sale_price": "72.89",
       "sku_id": "12000061060944543",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "76.74",
-      "offer_bulk_sale_price": "73.19",
+      "sku_price": "79.51",
+      "offer_bulk_sale_price": "72.89",
       "sku_available_stock": 1,
       "id": "14:7506782#3PCS",
       "ae_sku_property_dtos": {
@@ -51,12 +51,12 @@
      },
      {
       "sku_attr": "14:1063#2PCS",
-      "offer_sale_price": "53.39",
+      "offer_sale_price": "53.29",
       "sku_id": "12000061060944542",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "55.78",
-      "offer_bulk_sale_price": "53.39",
+      "sku_price": "57.73",
+      "offer_bulk_sale_price": "53.29",
       "sku_available_stock": 1,
       "id": "14:1063#2PCS",
       "ae_sku_property_dtos": {
@@ -97,7 +97,7 @@
     "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S973aa78ad4cf4ead8d3eebf49f8210e2p.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se1ac38f933d24e69adfb371eb021ac1dw.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa3d38465b9954bbfb3edeb68bd380f5e0.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6c08da8f6a50474b9d9fe58061775b38e.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc066a38b226d47e18baf3a8e1f669404p.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1d93ac4284004e318d2ce19340acf660m.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
     "subject": "Rolling Cat Hamster Ball for Outside Pop up Catio Outdoor Cat Enclosure Portable Lightweight Ball Cage for Indoor Cats Foldable",
     "evaluation_count": "0",
-    "sales_count": "1",
+    "sales_count": "4",
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "0.0",
     "separated_listing": false,
@@ -166,13 +166,16 @@
    },
    "ae_store_info": {
     "store_id": 1105839732,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.3",
     "store_name": "Zewanxs Store",
-    "store_country_code": "CN"
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
    }
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "0bb4a80e17923044187757798",
-  "_trace_id_": "214114e317923044187732959e0eba"
+  "request_id": "212e59e617935233527045903",
+  "_trace_id_": "2151fca717935233527026313e0fd0"
  }
 }

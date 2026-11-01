@@ -5,15 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "5:100014066#One size;14:193#1PC",
-      "offer_sale_price": "25.49",
+      "offer_sale_price": "26.89",
       "sku_id": "12000061092548369",
-      "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "60.70",
-      "buy_amount_limit_set_by_promotion": "1",
-      "offer_bulk_sale_price": "25.49",
-      "sku_available_stock": 499,
+      "sku_price": "57.21",
+      "offer_bulk_sale_price": "26.89",
+      "sku_available_stock": 496,
       "id": "5:100014066#One size;14:193#1PC",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -41,10 +39,10 @@
     "image_urls": "https://ae01.alicdn.com/kf/S104a7cdc832b4fd3a8ebead1ad87b245j.jpg;https://ae01.alicdn.com/kf/Se99abc1641124843af8c546a901634bfN.jpg;https://ae01.alicdn.com/kf/Sabb224a9a004496186858722bd4afa8dz.png;https://ae01.alicdn.com/kf/S15ebfc5fac2f40c4999ec7c73c49831aD.png;https://ae01.alicdn.com/kf/S43c1885930da445baeeab815e8a8ff33g.jpg;https://ae01.alicdn.com/kf/S6f98c8e159e7444d820e6674720f76d0t.png"
    },
    "package_info_dto": {
-    "package_width": 45,
-    "package_height": 1,
-    "package_length": 45,
-    "gross_weight": "0.48",
+    "package_width": 36,
+    "package_height": 3,
+    "package_length": 37,
+    "gross_weight": "0.340",
     "package_type": false,
     "product_unit": 100000015
    },
@@ -60,7 +58,7 @@
     "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"1.Breathable polyester mesh with flexible metal frame, smooth zipper, ideal for small cats & dogs.\\n2.Spherical pet playpen, creates private space for pets indoors and outdoors.\\n3.Quick assembly, foldable design for easy storage and carry.\\n4.Soft mesh ensures good ventilation and protects pet paws.\\n5.Note: For small pets only. Slight measuring error & color difference may exist.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2d3c1d4da5cf430bbac652e6f09bb49ag.jpg\",\"style\":{\"width\":1280,\"height\":1280}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9d3fe144cb864849ae7b9017fef4c0cbE.jpg\",\"style\":{\"width\":1280,\"height\":1280}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S43c1885930da445baeeab815e8a8ff33g.jpg\",\"style\":{\"width\":1280,\"height\":1280,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4425badcafcf434a83d0def39e0f1123u.jpg\",\"style\":{\"width\":1280,\"height\":1280,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se99abc1641124843af8c546a901634bfN.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8e7817ed0044669a871deb948d66597n.jpg\",\"style\":{\"width\":1280,\"height\":1280}}}]}",
     "subject": "360\u00b0 Panoramic Pop-Up Rolling Cat Playpen Ball, Foldable Zipper Mesh Pet Enclosure Indoor Outdoor for Cat Kitten Small Animals",
     "evaluation_count": "0",
-    "sales_count": "0",
+    "sales_count": "4",
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "0.0",
     "separated_listing": false,
@@ -118,16 +116,16 @@
    },
    "ae_store_info": {
     "store_id": 1105722552,
-    "shipping_speed_rating": "4.8",
-    "communication_rating": "5.0",
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.8",
     "store_name": "PICK NOW Store",
     "store_country_code": "CN",
-    "item_as_described_rating": "4.7"
+    "item_as_described_rating": "4.5"
    }
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "213ba8d017923044259565597",
-  "_trace_id_": "2140d36217923044259541640e0dbe"
+  "request_id": "2151e8f117935233637396278",
+  "_trace_id_": "214114e317935233637377749e0dc0"
  }
 }

@@ -219,7 +219,7 @@
   },
   {
    "id": "pinterest-standard-access-check",
-   "due": "2026-10-31",
+   "due": "2026-11-07",
    "what": "Check whether Pinterest has granted Standard access to app 1594926 (applied 2026-09-26; not granted when read 2026-10-04, no email from Pinterest since the 2026-09-26 acknowledgement; the owner submitted a support ticket through help.pinterest.com the same day, with the 403 code 29 error; Pinterest answers by email to the owner's Gmail). READ 2026-10-10 in the owner's Gmail: Pinterest declined the request on 2026-10-05 (pinbot email; the support reply from Omaira the same day said the video showed the sign-in but not the app using Pinterest, docs/marketing/growth_sop.md); support closed the ticket unanswered (its survey email came 2026-10-10); no new submission since. The third demo video is the owner's to record and submit (docs/marketing/pinterest_demo_3.md).",
    "why": "Owner, 2026-09-26: no pins by hand, posting waits for approval. Until then pins go out only through Metricool, at most 20 a month (owner 2026-10-03), and goal 6's 2-a-day count waits.",
    "then": "Read the owner's Gmail for Pinterest's answer. Not submitted yet: remind the owner of the third demo video (docs/marketing/pinterest_demo_3.md) in one line and move due 7 days on. Submitted, no answer: move due 7 days on, say nothing else. Granted: show the owner (1) creating the 5 new boards through marketing_pins_post.py --create-board, one yes, and (2) the first dry-run batch of 2 to 3 singles; post only on the owner's go, per docs/marketing/growth_sop.md.",
@@ -227,8 +227,8 @@
    "done": false,
    "goal": "pin-attention",
    "last_result": "2026-10-05: REJECTED a second time (email from pinbot and Pinterest support). The demo showed the sign-in but not the app using Pinterest. Next: the owner records the third demo (docs/marketing/pinterest_demo_3.md) and resubmits; check for the answer after that.",
-   "last_read": "2026-10-24",
-   "outcome": "Read 2026-10-24 in the owner's Gmail: nothing from Pinterest since the October developer newsletter (pinbot, 2026-10-15). Still declined (2026-10-05) and not resubmitted; the third demo video is the owner's to record (docs/marketing/pinterest_demo_3.md), reminded in one line the same day. Pins keep going through Metricool. Next read 2026-10-31."
+   "last_read": "2026-11-01",
+   "outcome": "Read 2026-11-01 in the owner's Gmail: nothing from Pinterest since 2026-10-24. Still declined, not resubmitted; the third demo video (docs/marketing/pinterest_demo_3.md) is the owner's, reminded in one line 2026-11-01."
   },
   {
    "id": "canada-test-policy-check",
@@ -369,14 +369,14 @@
   },
   {
    "id": "ebay-growth-check-reply",
-   "due": "2026-10-31",
+   "due": "2026-11-07",
    "what": "Follow up eBay's Application Growth Check (raise the Buy Browse limit from 5,000 a day; ask for getItems). READ 2026-10-10 in the owner's Gmail: eBay Developer Support answered incident 261002-000054 on 2026-10-03 that they are checking with the eBay business team and will keep us informed; no answer since. The live limit read the same day is still 5,000 calls a day (5,170 counted, 0 left, resets 07:00 UTC). The owner's follow-up by email was REJECTED twice (sent 2026-10-18 05:38 UTC and 2026-10-19 08:22 UTC from hugi.liron@gmail.com; each answered within a minute 'Error Response: sender is not in contact or cc list', 'Please reply with the same email address that is used to open ticket'), although the 2026-10-02 email update from the same address was accepted. So it has NOT reached eBay. The owner then posted it on the ticket itself at https://developer.ebay.com/my/support/tickets on 2026-10-19 (owner: \"it's added\"); the ticket reads In Progress. That is the route for any later follow-up, not email.",
    "why": "Owner submitted it 2026-10-02 in the developer portal (eBay incident 261002-000054, answer promised in 1 to 2 business days, reply by email to _EDP_CSPORTAL@dts.ebay.com between the marker lines) (Support, Application Growth Check, purpose Increase My Call Limit, 25,000 a day asked). The daily batch stops at eBay's 5,000 Browse reads (4,960 used 2026-10-02), about 140 products checked a day, which caps goal 3's new listings. Since the same night the app is SUBSCRIBED to Marketplace Account Deletion notifications (endpoint https://wavebreak8.pages.dev/ebay-deletion), no longer exempt; the form says this is required.",
    "then": "Read eBay's answer in the owner's Gmail (eBay Developer Support, incident 261002-000054; the developer portal's Support, My Tickets shows the same). Read the limit live: GET /developer/analytics/v1_beta/rate_limit/?api_name=browse&api_context=buy (scout.check_quota). If raised, say the new limit; if eBay asked questions, draft the answers for the owner. Mark this done. Still being checked and the limit unchanged: move due 7 days on.",
    "repeat_days": null,
    "goal": "feedback-runway",
-   "last_read": "2026-10-24",
-   "outcome": "Read 2026-10-24: eBay Developer Support answered incident 261002-000054 by email on 2026-10-24 07:09 UTC, after the owner's 2026-10-19 post on the ticket: 'We are checking with our eBay business team on the status of your Application Growth Check request. We will keep you informed of any updates.' No questions asked. Live limit read the same evening: buy.browse limit 5,000 a day, 5,200 counted, 0 left, resets 2026-10-25 07:00 UTC, so unchanged. Next read 2026-10-31; any follow-up goes on the ticket in the developer portal, not by email."
+   "last_read": "2026-11-01",
+   "outcome": "Read 2026-11-01: no reply since eBay Developer Support's 2026-10-24 email ('checking with our eBay business team'); the Browse limit reads 5,000 (scout.quota, 2026-11-01)."
   },
   {
    "id": "video-steering-wheel-cover-38cm-grey",
@@ -559,7 +559,9 @@
    "then": "From lifecycle.py's live read: pooled showings per listing-day of the singles published 2026-10-14 to 2026-10-17. Under 2.8595 -> the reruns stop and the search runs once a day; tell the owner. Write the number into t1-five-a-day-2026-10 in product data/brand_ab.json. Mark this done.",
    "repeat_days": null,
    "last_read": null,
-   "outcome": null
+   "outcome": null,
+   "done": true,
+   "done_note": "2026-11-01: 4 singles published 2026-10-14 to 10-17 by eBay's start date: 388 showings over 70 listing-days, 5.5429 pooled, above 2.8595, so the reruns continue. Written to brand_ab.json t1-five-a-day-2026-10.earlyCheck."
   },
   {
    "id": "t3-stop-check",
@@ -706,7 +708,9 @@
    "repeat_days": null,
    "last_read": null,
    "outcome": null,
-   "goal": "feedback-runway"
+   "goal": "feedback-runway",
+   "done": true,
+   "done_note": "2026-11-01: 11 supplier listings read live: 7 reviews in all (3256813168994417 2, 3256813175580419 2, 3256813203686583 2, 3256813219173636 1), all star-only with no photo or text; eBay 147634014566 (8 sold) has 0 feedback for the item. No buyer photos, so it stays skipped."
   },
   {
    "id": "system-items-4-to-12",
@@ -938,12 +942,14 @@
   },
   {
    "id": "etsy-weekly-read",
-   "due": "2026-10-31",
+   "due": "2026-11-07",
    "goal": "etsy-first-sale",
    "what": "Read Etsy views and favourites for every live kit and change one element per listing",
    "why": "The loop that makes the line improve instead of accumulating listings. Views and favourites are readable with the API key alone. A median new Etsy listing gets no views, so the first job is to tell invisible listings from ignored ones.",
    "then": "Read each listing id in product data/etsy/listings.json and print views and favourites. Classify each: invisible (no views) gets new tags and a new cover, seen but ignored (views, no favourites) gets a new price or cover, wanted (favourites) gets a clearer description and file list. Change one element only, retire a design after two failed changes, and write the outcome in the journal so the next design starts from it. Record the total attention spent on the owner that week against the 60 minute cap.",
-   "repeat_days": 7
+   "repeat_days": 7,
+   "last_read": "2026-11-01",
+   "outcome": "Read 2026-11-01: 18 live designs, 20 views, 0 favourites, 0 sales. Invisible (0 views, new tags and cover due): ivory-gold-star, white-sage-dreidel, ivory-navy-gift, ivory-gold-nights, hanukkah-bingo-gold, hanukkah-bingo-sage, eight-nights-navy, eight-nights-gold, blessings-navy. Seen, no favourites (new price or cover due): ivory-navy-star 1, white-slate-dreidel 1, ivory-gold-gift 8, white-slate-coin 1, white-sage-coin 1, ivory-navy-dreidel 2, hanukkah-bingo-navy 2, blessings-gold 1, hanukkah-table 3. No change made: covers wait on the owner's photos (2026-10-25), and a tag or price change is COPY ask, so it waits for the owner's yes. Owner attention this week: none spent."
   },
   {
    "id": "wb8-mod-loads-check-2026-10-25",
@@ -1049,14 +1055,14 @@
   },
   {
    "id": "etsy-own-photos",
-   "due": "2026-10-31",
+   "due": "2026-11-07",
    "goal": "etsy-first-sale",
    "what": "Etsy covers from the owner's own photos: ask once, then compose the covers when the photos arrive",
    "why": "Audit 2026-10-25: pale flat renders, no photo of the tags in use. Owner chose 'Recommended' (their own photos over stock mockups), 2026-10-25. Fits goal 9's weekly loop (no views gets a new cover) and its 20 minute owner week.",
    "then": "If no photos have arrived, remind the owner in one line of the shot list given 2026-10-25. When they arrive: crop to 2000 x 2000 for the cover, keep the design in focus, no faces, and put each on its listing as the new first photo with etsy_publish.replace on the desktop. Record the change for the weekly read.",
    "repeat_days": null,
-   "last_read": "2026-10-28",
-   "outcome": "2026-10-28: no photos yet; reminded the owner in one line of the 2026-10-25 shot list. Next look with the Etsy weekly read on 2026-10-31."
+   "last_read": "2026-11-01",
+   "outcome": "2026-11-01: no photos yet; reminded the owner in one line of the 2026-10-25 shot list. Next look with the Etsy weekly read on 2026-11-07."
   },
   {
    "id": "meta-ads-question-2026-11-15",
@@ -1251,7 +1257,9 @@
    "why": "Published 2026-10-30; the build's SHIPPING CHECK could not run because eBay answered 429 (daily read limit). A promise sooner than the supplier's 15 days would be a late-delivery risk.",
    "then": "python -c \"import shipping_policy_apply as S; S.check_shown('960132667856', 15)\", then python products.py check blue-zirconia-halo-jewelry-set-3pc",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "goal": "orders-arrive",
+   "done_note": "2026-11-01: SHIPPING CHECK OK, buyers see Standard 2026-11-12 to 2026-12-02 (latest 31 days, needs 19); products.py check 0 differences."
   },
   {
    "id": "gifts-page-bio-link",

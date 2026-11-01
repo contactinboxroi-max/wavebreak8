@@ -556,7 +556,35 @@
    "kill_condition": "2026-10-31: singles published 2026-10-14 to 2026-10-17 under 2.8595 showings per listing-day (half of 5.719) -> the reruns stop, one search a day. 2026-11-10: the older 26 under 3.4921 -> Claude proposes one run a day. Fewer than 28 published by 2026-10-27 -> NOT ENOUGH LISTINGS. Room under eBay's $13,000 monthly selling limit under $568.20 -> publishing pauses until the owner decides.",
    "listing_set": [],
    "listing_set_note": "Filled from tickets.jsonl at the read: every NEW_LISTING card redeemed 2026-10-14 to 2026-10-27.",
-   "results": null
+   "results": null,
+   "earlyCheck": {
+    "read": "2026-11-01",
+    "source": "product data/lifecycle_status.json (lifecycle.py live read 2026-11-01; last28 = 2026-10-04 to 2026-10-31, so whole life)",
+    "listings": {
+     "circuit-tester-2in1-black": [
+      93,
+      18
+     ],
+     "donkey-figurine-resin-black": [
+      115,
+      18
+     ],
+     "manicure-kit-19pc-black": [
+      167,
+      17
+     ],
+     "electric-nail-clipper-grey": [
+      13,
+      17
+     ]
+    },
+    "showings": 388,
+    "listingDays": 70,
+    "pooled": 5.5429,
+    "bar": 2.8595,
+    "verdict": "above the bar: the reruns continue",
+    "note": "Published 2026-10-14 to 2026-10-17 by eBay's own start date (age in the live read); the registry notes put circuit tester and donkey on 2026-10-13 (Israel time). Only 4 singles went live in those 4 days, not up to 20. Not a comparison: several things changed at once (one_variable)."
+   }
   },
   {
    "id": "t2-sold-groups-first-2026-10",

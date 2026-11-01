@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:10#A3",
-      "offer_sale_price": "23.39",
+      "offer_sale_price": "20.85",
       "sku_id": "12000061050074155",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "43.31",
-      "offer_bulk_sale_price": "23.39",
-      "sku_available_stock": 49,
+      "sku_price": "43.44",
+      "offer_bulk_sale_price": "20.85",
+      "sku_available_stock": 0,
       "id": "14:10#A3",
       "sku_bulk_order": 2,
       "ae_sku_property_dtos": {
@@ -29,13 +29,13 @@
      },
      {
       "sku_attr": "14:1052#A2",
-      "offer_sale_price": "23.39",
+      "offer_sale_price": "20.85",
       "sku_id": "12000061050074154",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "43.31",
-      "offer_bulk_sale_price": "23.39",
-      "sku_available_stock": 50,
+      "sku_price": "43.44",
+      "offer_bulk_sale_price": "20.85",
+      "sku_available_stock": 0,
       "id": "14:1052#A2",
       "sku_bulk_order": 2,
       "ae_sku_property_dtos": {
@@ -53,13 +53,13 @@
      },
      {
       "sku_attr": "14:29#A1",
-      "offer_sale_price": "23.39",
+      "offer_sale_price": "20.85",
       "sku_id": "12000061050074153",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "43.31",
-      "offer_bulk_sale_price": "23.39",
-      "sku_available_stock": 49,
+      "sku_price": "43.44",
+      "offer_bulk_sale_price": "20.85",
+      "sku_available_stock": 43,
       "id": "14:29#A1",
       "sku_bulk_order": 2,
       "ae_sku_property_dtos": {
@@ -77,13 +77,13 @@
      },
      {
       "sku_attr": "14:193#A4",
-      "offer_sale_price": "23.39",
+      "offer_sale_price": "20.85",
       "sku_id": "12000061050074156",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "43.31",
-      "offer_bulk_sale_price": "23.39",
-      "sku_available_stock": 49,
+      "sku_price": "43.44",
+      "offer_bulk_sale_price": "20.85",
+      "sku_available_stock": 0,
       "id": "14:193#A4",
       "sku_bulk_order": 2,
       "ae_sku_property_dtos": {
@@ -102,18 +102,6 @@
     ]
    },
    "ae_multimedia_info_dto": {
-    "ae_video_dtos": {
-     "ae_video_d_t_o": [
-      {
-       "media_status": "approved",
-       "media_type": "video",
-       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb3d9f26229044be5916358fbf95d8dbcr.jpg",
-       "ali_member_id": 6005844062,
-       "media_id": 5000631752452,
-       "media_url": "https://video.aliexpress-media.com/play/5000631752452.mp4"
-      }
-     ]
-    },
     "image_urls": "https://ae01.alicdn.com/kf/S52b7acce0a884340bd5697afc4b566ae1.jpg;https://ae01.alicdn.com/kf/S3e7a6c3248504db085fcc1aac2d6e0b6s.jpg;https://ae01.alicdn.com/kf/S659024fc3cb54736ad2a9aaa02db57fcW.jpg;https://ae01.alicdn.com/kf/S6c1409f670fc4e67b416bc489350b94dR.jpg;https://ae01.alicdn.com/kf/S450521f80b58490aa41c5ea3471f2122O.jpg;https://ae01.alicdn.com/kf/S41aee7fc1d624f1bab9bc1bb971e5841X.jpg"
    },
    "package_info_dto": {
@@ -136,7 +124,7 @@
     "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6e5c00595ce64264bbaf609dbcb10685J.jpg\",\"style\":{\"width\":1600,\"height\":1600,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se4aa012ebf004cf0987419f52b98d56f9.jpg\",\"style\":{\"width\":1600,\"height\":1600,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6a8afdd21f364f77b934c020e2c64843p.jpg\",\"style\":{\"width\":1600,\"height\":1600,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfaae182164244b3380128daa03bbbfe6t.jpg\",\"style\":{\"width\":1600,\"height\":1600,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7b3978183c346a8ae51847a318dba822.jpg\",\"style\":{\"width\":1600,\"height\":1600,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S53ec09ce26e8462a969f529ceaf2f9d9p.jpg\",\"style\":{\"width\":1600,\"height\":1600,\"paddingBottom\":10}}}]}",
     "subject": "Outdoor Cat Exercise Ball, 360 Degree Panoramic Pop Up Rolling Cat Playpen, Foldable Black Mesh Cat Cage Enclosure Breathable",
     "evaluation_count": "0",
-    "sales_count": "1",
+    "sales_count": "8",
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "0.0",
     "separated_listing": false,
@@ -183,7 +171,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "2101521417923044287282107",
-  "_trace_id_": "2140f89017923044287262498e0cd2"
+  "request_id": "212a745617935233447021500",
+  "_trace_id_": "2151fca717935233447015844e0fd0"
  }
 }
