@@ -10,7 +10,7 @@
     "_supplierMaxDaysNote": "The supplier's maximum for all 7 colours, read 2026-10-03 (10 to 15 days, CAINIAO_FULFILLMENT_STD, $1.99)."
   },
   "listing": {
-    "title": "EL Wire Neon Glow Light String 3m 9.8ft Battery Box Car Party Decor 7 Colors",
+    "title": "Neon Light Glow EL Wire String Strip Decor Car Party 3m 9.8ft + Battery Box",
     "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
     "descriptionHtml": "<h2>EL Wire Neon Glow Light, 3 m (9.8 ft), with Battery Box, 7 Colours</h2><p>A thin wire that glows along its whole length when it is switched on. It bends into curves and shapes, so it can outline a car dashboard, a costume, a bike, a Christmas tree or a party table. It runs from a small battery box, so it needs no wall outlet.</p><ul><li>In the pack: 1 EL wire, 3 m (9.8 ft) long, and 1 battery box</li><li>Colour: pick blue, green, red, white, pink, purple or orange. You get one wire in one colour</li><li>Wire about 2.3 mm thick, the supplier's size</li><li>Battery box: takes 2 AA batteries</li><li>3 modes: steady, slow flash and fast flash, as the supplier describes the battery box</li></ul><p>2 AA batteries are not included. This is EL (electroluminescent) wire: the light comes from the whole wire, not from separate bulbs or dots.</p>",
     "aspects": {
@@ -355,7 +355,7 @@
     "listing": {
       "key": "el-wire-3m-7-colors",
       "itemId": "960009429264",
-      "title": "EL Wire Neon Glow Light String 3m 9.8ft Battery Box Car Party Decor 7 Colors",
+      "title": "Neon Light Glow EL Wire String Strip Decor Car Party 3m 9.8ft + Battery Box",
       "groupKey": "el-wire-3m-7-colors-grp",
       "promotedPct": 0.12,
       "_note": "LIVE 2026-10-03 (offers Blue 296262897011, Green 296262955011, Red 296262993011, White 296263042011, Pink 296263083011, Purple 296263131011, Orange 296263173011). One listing, an option per color. Built by products.py from product data/products/el-wire-3m-7-colors.json, which holds the copy, the honesty bans and the evidence (EL wire, 3 m, with a 3V battery box, in the 7 colours the copied listing 281113937872 sells on its 9 ft battery pack (blue 3,261 sold, green 2,049, red 2,019, white 1,976, pink 1,336, purple 1,133, orange 852). Card 883c4642 (owner: 'yes'), replacing the blue-only listing 960009205239 (card 6362dda3), in the 2% arm of the ad test in its place. Found by scout.py on 2026-10-03 in last year's Christmas sellers.).",
@@ -444,7 +444,21 @@
             "296263173011"
           ]
         }
-      ]
+      ],
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-01",
+            "kind": "visibility",
+            "what": "title to the selling twin's search words (card c67b659c): 'Neon Light Glow EL Wire String Strip Decor Car Party 3m 9.8ft + Battery Box'",
+            "before": {
+              "views": 10,
+              "impressions": 29
+            },
+            "before_window": "2026-10-04..2026-10-31"
+          }
+        ]
+      }
     },
     "listingsOrder": 27,
     "fulfillment": {
