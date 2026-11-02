@@ -71,7 +71,16 @@ PAGES = {"gifts-page": {
     "anchors": {"daughter-love-knot-necklace-card": "necklace", "led-rose-couple-dome": "rose",
                 "vintage-oval-watch-gold": "oval-watch", "gold-oval-dainty-watch-roman": "roman-watch",
                 "heart-bracelet-braided-red": "heart-bracelet"},
-    "via_until": "2026-11-21"}}
+    "via_until": "2026-11-21"},
+    # The brand video (owner "yes post the brand video", 2026-11-02): buyers' photos of six live listings,
+    # pointing at the whole eBay shop. Its caption is checked against all six.
+    "ebay-store": {
+    "url": "https://www.ebay.com/usr/wavebreak8", "name": "all our items on eBay",
+    "items": ["car_seat_gap_filler_2pc_black", "bike_mirror_2pack_black", "cat-bowl-tilted-steel-stand",
+              "closet-hanger-5tier-black", "cap-carrier-case-black", "angel-wing-figurine-white"],
+    "videos": ["reels/drafts-2026-11/brand.mp4"]}}
+# Videos made outside compose_video.py whose voice is AI (Kokoro, 2026-11-02): they carry the AI info label too.
+AI_VOICED = {"reels/drafts-2026-11/brand.mp4"}
 GRAPH = "https://graph.facebook.com/v21.0/"
 PAGE_ID = "995117643693711"          # Wavebreak8, read 2026-09-28 (docs/marketing/meta.md)
 IG_ID = "17841445624740969"          # wavebreak8
@@ -407,6 +416,8 @@ def ai_label(post):
     """True when the post's Reel carries an AI voice: Meta asks for its "AI info" label on
     realistic AI audio, so the label is set from the job itself, never from a flag that can be
     forgotten in the batch."""
+    if post.get("video") in AI_VOICED:
+        return True
     if not post.get("reel_job"):
         return False
     import compose_video

@@ -1875,3 +1875,7 @@ as invalid (HTTP 401, 2026-11-02), and installing a free local voice (Kokoro) wa
 permission check on outside code; the owner then said **"use Kokoro"**: the nine lines are read by Kokoro's
 "Heart" voice (`render.py voice brand <model dir>`), its rated best; the scenes were lengthened to fit the
 voice (29.4 s). A voiced post carries Meta's AI info label. Still a draft: posting it needs the owner's yes.
+After watching the voiced cut, the owner said **"yes post the brand video"**: post 162, 2026-11-04 15:00 UTC,
+key `ebay-store` (a new `meta_post.PAGES` entry: the six listings in the video, linking to
+ebay.com/usr/wavebreak8). The caption is checked against all six records; Meta's AI info label goes on both
+posts through `meta_post.AI_VOICED`.
