@@ -1860,3 +1860,17 @@ carousel. The photo Reel code and the cut were removed (git history has them). T
 Reel stays queued (owner "keep steering", after watching it and the raw supplier clip): real footage,
 but plain (the cover leaning on a wall, nobody fitting it), so expect less reach than the Reels that
 show the product in use.
+
+## 2026-11-02, later: the gap filler Reel from buyer photos, and a voice for the brand video (owner: "yes second video", "can you add ai voiceover for the brand video", "maybe switch to a happier music")
+Asked to start while the photo sort runs, the owner chose "Both, one of each": two drafts from buyer photos
+that `footage.py` sorted and Claude checked by eye, each labelled on screen "A buyer of this same item at our
+supplier" (`reels/drafts-2026-11/`). After watching, the owner said **"yes second video"**: the car seat gap
+filler Reel (`gap.mp4`, 20 s) is post 158, 2026-11-03 17:00 UTC. It is a photo video, so it goes out as a
+one-off the owner allowed by name (`meta_post.OWNER_VIDEOS`); goal 7's footage-only Reel rule is unchanged
+and each further photo video needs its own yes.
+The brand video (`brand.mp4`) is not approved to post. It now has brighter music (C major, claps, a
+glockenspiel hook) and a nine-line voiceover script (`VO` in `reels/drafts-2026-11/work/render.py`), read as
+the store, never as a buyer. No voice is recorded yet: the `ELEVENLABS_API_KEY` in the environment is refused
+as invalid (HTTP 401, 2026-11-02), and installing a free local voice (Kokoro) was blocked by this session's
+permission check on outside code. Either the owner puts a working ElevenLabs key in the environment's
+secrets, or allows the install. A voiced post carries Meta's AI info label.

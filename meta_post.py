@@ -263,10 +263,20 @@ def price(p):
     return got.pop()
 
 
+# Videos the owner watched and allowed one by one for one product, outside the footage-only Reel rule
+# (goal 7). Each is a photo video, so each needs its own yes; the rule itself stays as it is.
+OWNER_VIDEOS = {"reels/drafts-2026-11/gap.mp4": "car_seat_gap_filler_2pc_black"}   # "yes second video", 2026-11-02
+
+
 def reel_problems(post):
     """A Reel post must be a file this repo made for this exact product (a compose_video.py
-    REEL_JOBS job whose record is the post's key), in the tracked reels/ folder."""
+    REEL_JOBS job whose record is the post's key, or a video in OWNER_VIDEOS), in the tracked
+    reels/ folder."""
     import compose_video
+    if not post.get("reel_job") and post["video"] in OWNER_VIDEOS:
+        if OWNER_VIDEOS[post["video"]] != post["key"]:
+            return [f"{post['video']} was allowed for {OWNER_VIDEOS[post['video']]}, not {post['key']}"]
+        return [] if (HERE / post["video"]).exists() else [f"{post['video']} is not in this checkout"]
     job = compose_video.REEL_JOBS.get(post.get("reel_job"))
     out = []
     if not job:

@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 import imageio_ffmpeg
+import numpy as np
 from PIL import Image, ImageDraw
 
 HERE = Path(__file__).resolve().parent
@@ -230,12 +231,130 @@ def frame(scenes, t):
     return c
 
 
+# The brand video's voiceover, one line per scene, read as the store (never as a buyer), saying only
+# what the scenes show and the product records allow. A line's audio goes in voice/brand_NN.wav;
+# with every line on file the render mixes them in and lowers the music under the voice.
+VO = {"brand": ["These aren't our photos. Our buyers took them.",
+                "Our photo of the car seat gap filler. And a buyer's photo of the same one.",
+                "Bike mirrors, on buyers' bikes.",
+                "A raised cat bowl, in a buyer's home.",
+                "A five tier closet hanger, full of shirts.",
+                "Real homes. Real cars.",
+                "We also say what it isn't. Not a phone holder. Caps not included.",
+                "Free US shipping. Thirty day returns, and we pay the return label.",
+                "wavebreak8. What you see is what ships."]}
+SR = g.SR
+
+
+def happy_music(scenes, dur):
+    """Bright C major pop at 96 BPM (owner, 2026-11-02: "maybe switch to a happier music"):
+    C G Am F, a bouncing eighth-note pluck, glockenspiel hook, kick on 1 and 3, claps on 2 and 4,
+    offbeat hats, and a sparkle on each cut. Made here with numpy, no outside track."""
+    n = int(dur * SR) + SR
+    out = np.zeros(n)
+    hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+
+    def add(s0, v):
+        s0 = int(s0 * SR)
+        e = min(n, s0 + len(v))
+        if e > s0:
+            out[s0:e] += v[: e - s0]
+
+    def tone(f, secs, decay, harm=(1, 0.5, 0.25)):
+        t = np.arange(int(secs * SR)) / SR
+        v = sum(a * np.sin(2 * np.pi * f * (k + 1) * t) for k, a in enumerate(harm))
+        return v * np.exp(-t * decay) * np.minimum(1, t / 0.004)
+
+    chords = [[60, 64, 67], [55, 59, 62], [57, 60, 64], [53, 57, 60]]    # C G Am F
+    bar = 4 * BEAT
+    for b in range(int(dur / bar) + 1):
+        ch = chords[b % 4]
+        for e in range(8):                                    # eighth-note pluck, up and down the chord
+            m = ch[[0, 1, 2, 1, 0, 1, 2, 1][e]] + 12
+            add(b * bar + e * BEAT / 2, 0.06 * tone(hz(m), 0.4, 9))
+        for e in range(8):                                    # bass, bouncing root and octave
+            m = ch[0] - 24 + (12 if e % 2 else 0)
+            add(b * bar + e * BEAT / 2, 0.09 * tone(hz(m), 0.28, 10, (1, 0.3)))
+    hook = [76, 79, 81, 79, 76, 74, 72, 74, 76, 79, 84, 83, 81, 79, 76, 79]
+    for k in range(int(dur / (BEAT / 2))):
+        if k % 16 in (1, 5, 9, 13) or (k // 16) % 2:          # the hook plays on every other bar pair
+            continue
+        add(k * BEAT / 2, 0.05 * tone(hz(hook[k % 16]), 1.0, 5, (1, 0, 0.35, 0, 0.12)))
+    rng = np.random.default_rng(8)
+    for k in range(int(dur / BEAT)):
+        s = k * BEAT
+        t = np.arange(int(0.3 * SR)) / SR
+        if k % 2 == 0:
+            ph = 2 * np.pi * np.cumsum(55 + 90 * np.exp(-t * 35)) / SR
+            add(s, 0.25 * np.sin(ph) * np.exp(-t * 12))
+        else:
+            cl = rng.standard_normal(int(0.12 * SR)) * np.exp(-np.arange(int(0.12 * SR)) / SR * 38)
+            add(s, 0.06 * np.diff(cl, prepend=0))
+            add(s + 0.012, 0.04 * np.diff(cl, prepend=0))
+        hat = np.diff(rng.standard_normal(int(0.04 * SR) + 1)) * np.exp(-np.arange(int(0.04 * SR)) / SR * 90)
+        add(s + BEAT / 2, 0.035 * hat)
+    for b0, _, _ in scenes[1:]:
+        add(b0 * BEAT, 0.03 * sum(tone(hz(m), 0.9, 5, (1,)) for m in (84, 88, 91, 96)))
+    return out[: int(dur * SR)]
+
+
+def voice(name, n):
+    """(voice samples, music level) when every line of VO[name] is on file, else None."""
+    files = [HERE / "voice" / f"{name}_{i:02d}.wav" for i in range(len(VO.get(name, [])))]
+    if not files or not all(f.exists() for f in files):
+        return None
+    ff = imageio_ffmpeg.get_ffmpeg_exe()
+    vo, mask, free = np.zeros(n), np.zeros(n), 0.0
+    for (b0, _, _), f in zip(JOBS[name], files):
+        raw = subprocess.run([ff, "-loglevel", "error", "-i", str(f), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                             capture_output=True, check=True).stdout
+        x = np.frombuffer(raw, np.float32).astype(float)
+        on = np.where(np.abs(x) > 0.02 * np.abs(x).max())[0]
+        x = x[on[0]:on[-1] + SR // 10] * 0.8 / (np.abs(x).max() + 1e-9)
+        at = max(b0 * BEAT + 0.15, free)
+        a0 = int(at * SR)
+        x = x[: max(0, n - a0)]
+        vo[a0:a0 + len(x)] += x
+        mask[a0:a0 + len(x)] = 1
+        free = at + len(x) / SR + 0.12
+        if at > b0 * BEAT + 0.6:
+            print(f"line {f.stem} starts {at - b0 * BEAT:.2f} s into its scene")
+    w = np.hanning(int(SR * 0.3))
+    mask = np.clip(np.convolve(mask, w / w.sum(), "same"), 0, 1)
+    return vo, 1 - 0.65 * mask
+
+
+def write_audio(name, scenes, dur):
+    import wave
+    n = int(dur * SR)
+    mix = happy_music(scenes, dur)
+    v = voice(name, n)
+    if v:
+        mix = mix * v[1] + v[0]
+    fl = int(1.2 * SR)
+    mix[-fl:] *= np.linspace(1, 0, fl)
+    mix = np.tanh(mix * 1.4) / np.tanh(1.4)
+    mix *= 0.89 / np.max(np.abs(mix))
+    pcm = (mix * 32767).astype("<i2")
+    p = HERE / f"{name}_audio.wav"
+    with wave.open(str(p), "wb") as w:
+        w.setnchannels(2)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(np.stack([pcm, pcm], axis=1).tobytes())
+    print("voice:", "mixed in" if v else "none on file")
+    return p
+
+
 def render(name):
     scenes = JOBS[name]
     dur = scenes[-1][1] * BEAT
     n = round(dur * FPS)
-    g.DUR, g.SCENES, g.WORK = dur, scenes, HERE      # music() reads these: length, cut whooshes, where to write
-    wav = g.music()
+    if name == "gap":                                  # the approved cut keeps its music
+        g.DUR, g.SCENES, g.WORK = dur, scenes, HERE   # music() reads these: length, cut whooshes, where to write
+        wav = g.music()
+    else:
+        wav = write_audio(name, scenes, dur)
     out = HERE.parent / f"{name}.mp4"
     frame(scenes, 1.8).save(HERE.parent / f"{name}.jpg", quality=90)
     ff = imageio_ffmpeg.get_ffmpeg_exe()
