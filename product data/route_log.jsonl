@@ -1285,3 +1285,4 @@
 {"ts": "2026-11-02T12:23:26.600139+00:00", "task": "bulk", "rung": "free", "model": "dots-studio/dots-3-note-preview:free", "ms": 23840, "cost": 0.0, "chars": 3, "rejected": false, "tried": []}
 {"ts": "2026-11-02T12:23:29.348949+00:00", "task": "bulk", "rung": "free", "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free", "ms": 2748, "cost": 0.0, "chars": 3, "rejected": false, "tried": []}
 {"ts": "2026-11-02T12:23:43.998709+00:00", "task": "bulk", "rung": "free", "model": "dots-studio/dots-3-note-preview:free", "ms": 14649, "cost": 0.0, "chars": 3, "rejected": false, "tried": []}
+{"ts": "2026-11-02T12:23:52.440029+00:00", "task": "bulk", "rung": "cheap", "model": "openai/gpt-6-luna", "ms": 7502, "cost": 0.000525675, "chars": 3, "rejected": false, "tried": ["free:HTTPError"]}
