@@ -1910,3 +1910,19 @@ today's supplier item plus shipping. Made with the new `price_set.py --cost` (PR
 7b40604a): any live stage, the 28-day clock left alone, read back from eBay. The two queued brand videos
 that show the remote holder (`theirs`, `homes`) were re-rendered at $8.55 and their captions corrected; the
 caption gate had passed the old $7.99 only because the knife sharpener in the same video costs $7.99.
+
+## 2026-11-02, later: AI footage within limits, and Jev on photos (owner: "Yes both optional decisions")
+1. **AI footage**, the wording shown that morning, now in goal 7 of the charter: AI-made footage only for
+   scenes that show no product (settings and mood, backgrounds, the mascot); never a product, its size,
+   colour or how it works, never people using a product, never buyers or reviews, never in eBay listings or
+   the gift page's product photos; every post that uses it carries the AI-made label on Facebook, Instagram
+   and Pinterest.
+2. **Jev on photos**: the owner allows TypeSafe's experimental image feature (the
+   `TypeSafe-Danger-Zone-Images` header) for sorting buyer photos. Earlier the same day the session's
+   permission check blocked that header as a safety bypass, and it was not worked around.
+Also: Search Console's Request indexing answered "Quota exceeded" a second day (2026-11-02, 15:29 Israel
+time). The sitemap naming /gifts/ is submitted but Google has not read it yet (gsc.py, same day).
+   Tried after the yes: the first call with the header reached Jev (it refused only because one image was
+   not a plain JPEG, so the image feature itself was accepted); the retry with converted images was blocked
+   again by this session's permission check as a safety bypass, and was not worked around. Jev on photos
+   needs the owner to allow it in the session's permission settings; until then photos stay on route.py.
