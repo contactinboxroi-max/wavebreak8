@@ -29,6 +29,14 @@ video belongs to that buyer, so on screen it is labelled "a buyer of this same i
     python footage.py <key> [<key>]   # just these
     python footage.py summary         # what the library holds, per product
     python footage.py youtube [<key> ...]   # YouTube search for these (default: not yet searched)
+    python footage.py sort [<key> ...]      # route.py sorts buyer photos: our item or not, a face or not
+
+SORTING GOES THROUGH route.py (owner, 2026-11-02: "Consider using routes.py"): many items, low
+stakes, and a right answer has a fixed shape, so check= rejects anything else and the ladder climbs
+("bulk": free, then cheap; DAILY_CAP bounds the spend). It is a first filter only: a photo marked
+"same" is still looked at before it goes in a video. Tried 2026-11-02 on 3 balaclava photos: it
+called the two moustache-face photos "different" (right: that is the option we do not sell) and a
+close-up of the eye panel "same" (should have been "unclear").
 """
 import io
 import json
@@ -261,6 +269,62 @@ def youtube(only=None, per=10):
         lp.write_text(json.dumps(links, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+SHOWS = {"product alone", "product worn or used", "packaging", "other"}
+MATCH = {"same", "similar", "different", "unclear"}
+
+
+def _ours(item_id):
+    """The listing's first photo at full size, the reference every buyer photo is compared with."""
+    import xml.etree.ElementTree as ET
+    import active_listings as A
+    import list as L
+    root = ET.fromstring(A.trading("GetItem", L.mint_access_token(),
+                                   f"<ItemID>{item_id}</ItemID><DetailLevel>ReturnAll</DetailLevel>"))
+    u = next(root.iter("{urn:ebay:apis:eBLBaseComponents}PictureURL")).text
+    return re.sub(r"\$_\d+\.\w+(\?.*)?$", "$_57.JPG", u)
+
+
+def _answer(text):
+    try:
+        d = json.loads(text[text.find("{"):text.rfind("}") + 1])
+    except ValueError:
+        return None
+    ok = d.get("match") in MATCH and d.get("shows") in SHOWS and isinstance(d.get("face"), bool)
+    return d if ok else None
+
+
+def sort(only=None):
+    import route
+    man = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    for key, p in sorted(man["products"].items()):
+        if only and key not in only:
+            continue
+        todo = [c for c in p["clips"] if c["source"] == "review-photo" and c.get("fetched") and "ai" not in c]
+        if not todo:
+            continue
+        prod = json.loads((PRODUCTS / f"{key}.json").read_text(encoding="utf-8"))
+        what = (prod.get("listing") or {}).get("title") or key.replace("-", " ")
+        ours = _ours(p["itemId"])
+        n = 0
+        for c in todo:
+            prompt = [{"type": "text", "text":
+                       f"Image 1 is our listing photo of: {what}. Image 2 is a buyer's review photo. Answer only "
+                       'JSON: {"match": "same"|"similar"|"different"|"unclear" (is image 2 the same item, same '
+                       'design and colour, as image 1?), "face": true|false (is a real person\'s face visible?), '
+                       '"shows": "product alone"|"product worn or used"|"packaging"|"other"}'},
+                      {"type": "image_url", "image_url": {"url": ours}},
+                      {"type": "image_url", "image_url": {"url": c["url"]}}]
+            text, meta = route.ask("bulk", prompt, check=lambda t: _answer(t) is not None)
+            if text is None:
+                print(f"{key}: no rung answered ({meta['tried']}); stopping here")
+                break
+            c["ai"] = dict(_answer(text), model=meta["model"], rung=meta["rung"])
+            n += 1
+        MANIFEST.write_text(json.dumps(man, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        same = sum(1 for c in p["clips"] if (c.get("ai") or {}).get("match") == "same")
+        print(f"{key}: sorted {n}, {same} marked same item", flush=True)
+
+
 def summary(man):
     rows = []
     for key, p in sorted(man.get("products", {}).items()):
@@ -280,6 +344,8 @@ def main():
     man = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {"products": {}}
     if a[:1] == ["summary"]:
         return summary(man)
+    if a[:1] == ["sort"]:
+        return sort(set(a[1:]) or None)
     if a[:1] == ["youtube"]:
         return youtube(set(a[1:]) or None)
     try:
