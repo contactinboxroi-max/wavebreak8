@@ -241,3 +241,6 @@
 {"ts": "2026-09-24T16:19:23.392585+00:00", "task": "junk-filter", "rung": "jev", "model": "jev-latest", "ms": 1610, "cost": null, "chars": 6801, "rejected": false, "tried": [], "metered": false}
 {"ts": "2026-09-24T19:26:25.043597+00:00", "task": "second-opinion-review", "rung": "jev", "model": "jev-1.13.0", "ms": 698, "cost": null, "chars": 5527, "rejected": false, "tried": [], "metered": false}
 {"ts": "2026-09-24T19:26:40.684866+00:00", "task": "second-opinion-review", "rung": "jev", "model": "jev-1.13.0", "ms": 660, "cost": null, "chars": 5527, "rejected": false, "tried": [], "metered": false}
+{"ts": "2026-11-02T08:19:22.023576+00:00", "task": "bulk", "rung": "cheap", "model": "openai/gpt-6-luna", "ms": 8696, "cost": 0.000874425, "chars": 3, "rejected": false, "tried": ["free:HTTPError"]}
+{"ts": "2026-11-02T08:20:24.866995+00:00", "task": "bulk", "rung": "free", "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free", "ms": 62843, "cost": 0.0, "chars": 3, "rejected": false, "tried": []}
+{"ts": "2026-11-02T08:20:42.836850+00:00", "task": "bulk", "rung": "free", "model": "dots-studio/dots-3-note-preview:free", "ms": 17969, "cost": 0.0, "chars": 3, "rejected": false, "tried": []}
