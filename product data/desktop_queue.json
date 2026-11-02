@@ -153,7 +153,7 @@
   "id": "bracelet-backup-cart-2026-11",
   "name": "the heart bracelet's backup seller: price in the cart",
   "added": "2026-11-02",
-  "status": "pending",
+  "status": "done",
   "url": "https://www.aliexpress.us/item/1005010420953965.html",
   "why": "Owner 'yes', 2026-11-02: the heart bracelet (heart-bracelet-braided-red) now nets $0.16 a sale at its supplier's API price (item $2.55 + shipping $5.46). The backup 1005010420953965 option Style A is the same bracelet by eye and reads $2.08 + $4.21 shipping, 6 to 15 days, which would net $2.12. An API price is a candidate; the cart is the authority. Read only: add to cart to see the price, never pay.",
   "questions": [
@@ -161,6 +161,8 @@
    "Add it to the cart (do not check out) and note the cart's item and shipping total; remove it after.",
    "Do the same for our current supplier https://www.aliexpress.us/item/3256813035770923.html, Style A (sku 12000060611128400), so the two compare on the same day.",
    "Write the four numbers into the bracelet's backup row (product data/products/heart-bracelet-braided-red.json, backups, eyeCheck) and tell the owner which is cheaper; the swap itself waits for the owner's yes."
-  ]
+  ],
+  "read": "2026-11-02",
+  "result": "Same hour, ship to US, quantity 1, Style A on both. Backup (MaxRunning Store, page opens as 3256810234639213): item $2.08 + shipping $4.21 = $6.29 in the cart, page 'Fastest delivery in 6 days'. Current (El Vestido Perfecto Store, 3256813035770923): item $2.55 + shipping $5.46 = $8.01 in the cart, delivery Nov 12 to 19 (82.2% within 14 days). Cart summary for both: items $4.63, shipping $9.67, estimated $14.30. Both removed; cart empty after. Written to the backup row's eyeCheck in the product file and fulfillment.json. The swap waits for the owner's yes."
  }
 ]
