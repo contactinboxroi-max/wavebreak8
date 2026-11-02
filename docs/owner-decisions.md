@@ -1870,7 +1870,8 @@ one-off the owner allowed by name (`meta_post.OWNER_VIDEOS`); goal 7's footage-o
 and each further photo video needs its own yes.
 The brand video (`brand.mp4`) is not approved to post. It now has brighter music (C major, claps, a
 glockenspiel hook) and a nine-line voiceover script (`VO` in `reels/drafts-2026-11/work/render.py`), read as
-the store, never as a buyer. No voice is recorded yet: the `ELEVENLABS_API_KEY` in the environment is refused
+the store, never as a buyer. The `ELEVENLABS_API_KEY` in the environment is refused
 as invalid (HTTP 401, 2026-11-02), and installing a free local voice (Kokoro) was blocked by this session's
-permission check on outside code. Either the owner puts a working ElevenLabs key in the environment's
-secrets, or allows the install. A voiced post carries Meta's AI info label.
+permission check on outside code; the owner then said **"use Kokoro"**: the nine lines are read by Kokoro's
+"Heart" voice (`render.py voice brand <model dir>`), its rated best; the scenes were lengthened to fit the
+voice (29.4 s). A voiced post carries Meta's AI info label. Still a draft: posting it needs the owner's yes.

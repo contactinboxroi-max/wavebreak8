@@ -147,8 +147,8 @@ def b_outro(c, lt, t):
     pill(c, "On eBay: wavebreak8", font(BOLD, 58), WHITE, DEEP, W / 2, 1250, prog(lt, 1.2), padx=40, pady=22)
 
 
-BRAND = [(0, 4, b_hook), (4, 10, b_gap), (10, 14, b_mirror), (14, 18, b_bowl), (18, 22, b_closet),
-         (22, 26, b_more), (26, 32, b_honest), (32, 36, b_promise), (36, 42, b_outro)]
+BRAND = [(0, 4, b_hook), (4, 11, b_gap), (11, 15, b_mirror), (15, 19, b_bowl), (19, 23, b_closet),
+         (23, 27, b_more), (27, 34, b_honest), (34, 41, b_promise), (41, 47, b_outro)]   # sized to the voice
 
 
 # ---------------- GAP: one product Reel, the car seat gap filler ----------------
@@ -386,6 +386,23 @@ def stills():
         print(HERE / f"{name}_sheet.jpg")
 
 
+def record(name, model_dir, who="af_heart", speed=1.1):
+    """Read every VO line with Kokoro (owner "use Kokoro", 2026-11-02): an open voice model under the
+    Apache 2.0 licence that runs on this machine, free. The model files (about 350 MB) stay outside the
+    repo: kokoro-v1.0.onnx and voices-v1.0.bin from github.com/thewh1teagle/kokoro-onnx releases."""
+    import soundfile
+    from kokoro_onnx import Kokoro
+    k = Kokoro(str(Path(model_dir) / "kokoro-v1.0.onnx"), str(Path(model_dir) / "voices-v1.0.bin"))
+    (HERE / "voice").mkdir(exist_ok=True)
+    for i, line in enumerate(VO[name]):
+        samples, rate = k.create(line.replace("wavebreak8", "wave break eight"), voice=who, speed=speed, lang="en-us")
+        soundfile.write(HERE / "voice" / f"{name}_{i:02d}.wav", samples, rate)
+        print(f"{i:02d} {len(samples) / rate:.2f} s  {line}")
+
+
 if __name__ == "__main__":
     arg = sys.argv[1] if len(sys.argv) > 1 else "stills"
-    stills() if arg == "stills" else render(arg)
+    if arg == "voice":      # python render.py voice brand <model dir>
+        record(sys.argv[2], sys.argv[3])
+    else:
+        stills() if arg == "stills" else render(arg)
