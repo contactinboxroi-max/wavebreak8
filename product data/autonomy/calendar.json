@@ -1408,7 +1408,8 @@
    "why": "Footage library, 2026-11-02 (footage/funny-face-balaclava-grin, supplier 3256813129266143 reviews): option 1 is the moustache face (6 of 6 photos); option 2 is the toothless grin (10 photos), but 2 of the 9 option 2 buyers with photos show the moustache face (review 50230241876171655, RU, 2026-10-30, 2 photos; review 50232147254090382, RU, 2026-10-30, 1 photo). Either the supplier sometimes sends the wrong face or those buyers bought both faces and reviewed under one; the reviews do not say which. Our two balaclava sales (2026-10-07, 2026-10-25) were delivered with no complaint on file. The product record bans the moustache face.",
    "then": "Tell the owner in plain words and propose: every balaclava order to this supplier carries the order note 'Color 2 only: the toothless grin face, no moustache. Please check before shipping.' (docs/fulfillment.md, order notes), and the backups.py same-photo search runs for a second supplier. Act only on the owner's yes. Mark done with the answer.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "done_note": "2026-11-02, owner 'yes balaclava note' (after 'Can't we also list the mustache face? If not, yes'). Not listed: the moustache face is the 'Old Man' mask US sellers sell at $7.99 to $10.99 (6 of the top 8 on 2026-11-02) against our $7.28 landed cost; its card failed 2026-10-08. EXPLAINED: the supplier labels 15 SKUs 'Color 2', each a different face (one a moustache face with a cigarette), so the reviews' 'Color:2' does not name one face. Our sku 12000060836292657 is the toothless grin (photo checked), stock 8526. The order record now says to pick that exact SKU and to message the seller. No second supplier: the only same-photo match of 69 read through the AliExpress API was the same product under its other id (1005013315580895)."
   }
  ]
 }

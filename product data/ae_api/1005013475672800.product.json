@@ -1,0 +1,230 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173#C",
+      "offer_sale_price": "3.33",
+      "sku_id": "12000061184565028",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.40",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.33",
+      "sku_available_stock": 2774,
+      "id": "14:173#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S30d524934d2d4f8c98568d8925e198a4W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#B",
+      "offer_sale_price": "3.33",
+      "sku_id": "12000061184565027",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.40",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.33",
+      "sku_available_stock": 2773,
+      "id": "14:10#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S1633421b4f0f4cf5b9077afcf7e37516q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#A",
+      "offer_sale_price": "3.29",
+      "sku_id": "12000061184565026",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.31",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.29",
+      "sku_available_stock": 2775,
+      "id": "14:29#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd753dfa015834641bded5be9dbdd9fa8n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc5545646d82641208e5e7325dd8e805ez.jpg",
+       "ali_member_id": 2678809030,
+       "media_id": 5000649828875,
+       "media_url": "https://video.aliexpress-media.com/play/5000649828875.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/See7fd8577c394361817a6d3ebc23ea0dI.jpg;https://ae01.alicdn.com/kf/Sec8ee13f3bf6409d882f061a21d876e9p.jpg;https://ae01.alicdn.com/kf/Sa10f6977e38044558fced1ccb51929b96.jpg;https://ae01.alicdn.com/kf/S6e2bce1c74ee406d950d1a164d373574X.jpg;https://ae01.alicdn.com/kf/Sf2cd7d0341cf48bf87624528b7a959b47.jpg;https://ae01.alicdn.com/kf/S3e5165b2a7c54c948e4804986647d5730.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 1,
+    "package_length": 26,
+    "gross_weight": "0.044",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013475672800,
+    "sub_product_id": "{\"US\":3256813289358048}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Brand New and High Quality\\nMaterial: Polyester\\nSize: 55-63 cm / 21.65\\\" - 24.8\\\"\\n\u3010WINTER SPORT FIT\u3011Designed for winter skiers and snowboarders tackling windy slopes, this balaclava fits snug under goggles. The highly elastic fabric accommodates head circumferences within the 55-63cm color range, staying secure during fast movement.\\n\u3010REALISTIC 3D PRINT\u3011This funny face mask features high-definition digital printing with realistic skin textures, wrinkles, and stubble. It is ideal for pranksters and costume parties, bringing instant laughs during winter holiday gatherings.\\n\u3010THERMAL POLYESTER COMFORT\u3011Crafted from soft polyester, this headpiece offers lightweight warmth without bulk. The breathable fabric allows ventilation, keeping your face warm in freezing temperatures while preventing moisture buildup.\\n\u3010SNUG WINDPROOF COVERAGE\u3011The four-way stretch construction takes less than 2 seconds to slide on, offering complete neck and face coverage. It blocks chilly gusts during morning motorcycle rides or cold winter runs without slipping down.\\n\u3010FUNNY PHOTO SESSIONS\u3011Stand out during night ski trips or group outings. The hilarious wrinkly old man expression makes a memorable holiday gift and ensures your group photos at the ski cabin are filled with unforgettable memories.\\nPackage list:\\n1x Balaclava Face Mask\\nTips:\\n1. Due to the light and monitors effect, colors may have lightly difference\\n2. Please allow slightly size errors due to manual measurement. Thank you for your understanding!\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sec8ee13f3bf6409d882f061a21d876e9p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa10f6977e38044558fced1ccb51929b96.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3851045d6c86450e8b41b4460017d8e6y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S03c506c6fb9345929fbc7f3bef2013efg.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sad59d988ecd84371a687cae01fdac68bP.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2c021d54fdb944219e5d94f1e3b57fbef.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S82eeca7c034c48e2ba32863668b5eab3D.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S88027304fa95446cb91a78b9e4e57744p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d6b8076260a4561912b7f756850844c2.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se9616e0a78de4462af2ce7799f2aa680r.jpg\",\"style\":{\"width\":800,\"height\":1047}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc20a986b6c1f4a898bad01e659965be7p.jpg\",\"style\":{\"width\":800,\"height\":1694}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3214560fc8914cb7bfa3d9f4a2943e8dw.jpg\",\"style\":{\"width\":800,\"height\":1712}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S52f1c9c2ef53407fb2b465588d990bb86.jpg\",\"style\":{\"width\":800,\"height\":1724}}}]}",
+    "subject": "Funny 3D Face Balaclava** Hat Full Face Covering* Hood Balaclava Motorcycle Riding Skiing Face Mask Outdoor Warm Balaclava Hat",
+    "evaluation_count": "0",
+    "sales_count": "10",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000447,
+    "product_id": 1005013475672800,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"position:relative\"><span style=\"font-size:16px\"><span>Brand New and High Quality</span></span></div><div style=\"position:relative\"><span style=\"font-size:16px\"><span>Material: Polyester</span></span></div><div style=\"position:relative\"><span style=\"font-size:16px\"><span>Size: 55-63 cm / 21.65&quot; - 24.8&quot;</span></span></div><div style=\"position:relative\"><span>\u3010WINTER SPORT FIT\u3011Designed for winter skiers and snowboarders tackling windy slopes, this balaclava fits snug under goggles. The highly elastic fabric accommodates head circumferences within the 55-63cm color range, staying secure during fast movement.</span></div><div style=\"position:relative\"><span>\u3010REALISTIC 3D PRINT\u3011This funny face mask features high-definition digital printing with realistic skin textures, wrinkles, and stubble. It is ideal for pranksters and costume parties, bringing instant laughs during winter holiday gatherings.</span></div><div style=\"position:relative\"><span>\u3010THERMAL POLYESTER COMFORT\u3011Crafted from soft polyester, this headpiece offers lightweight warmth without bulk. The breathable fabric allows ventilation, keeping your face warm in freezing temperatures while preventing moisture buildup.</span></div><div style=\"position:relative\"><span>\u3010SNUG WINDPROOF COVERAGE\u3011The four-way stretch construction takes less than 2 seconds to slide on, offering complete neck and face coverage. It blocks chilly gusts during morning motorcycle rides or cold winter runs without slipping down.</span></div><div style=\"position:relative\"><span>\u3010FUNNY PHOTO SESSIONS\u3011Stand out during night ski trips or group outings. The hilarious wrinkly old man expression makes a memorable holiday gift and ensures your group photos at the ski cabin are filled with unforgettable memories.</span></div><div style=\"position:relative\"><span>Package list:</span></div><div style=\"position:relative\"><span>1x Balaclava Face Mask</span></div><div style=\"position:relative\"><span>Tips:</span></div><div style=\"position:relative\"><span>1. Due to the light and monitors effect, colors may have lightly difference</span></div><div style=\"position:relative\"><span>2. Please allow slightly size errors due to manual measurement. Thank you for your understanding!</span></div><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sec8ee13f3bf6409d882f061a21d876e9p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa10f6977e38044558fced1ccb51929b96.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3851045d6c86450e8b41b4460017d8e6y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S03c506c6fb9345929fbc7f3bef2013efg.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sad59d988ecd84371a687cae01fdac68bP.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2c021d54fdb944219e5d94f1e3b57fbef.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S82eeca7c034c48e2ba32863668b5eab3D.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S88027304fa95446cb91a78b9e4e57744p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d6b8076260a4561912b7f756850844c2.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se9616e0a78de4462af2ce7799f2aa680r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc20a986b6c1f4a898bad01e659965be7p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3214560fc8914cb7bfa3d9f4a2943e8dw.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S52f1c9c2ef53407fb2b465588d990bb86.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 200000043,
+      "attr_value_id": 4100,
+      "attr_name": "Department Name",
+      "attr_value": "Adult"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "NK306-308"
+     },
+     {
+      "attr_name_id": 200006489,
+      "attr_value_id": 84,
+      "attr_name": "Applicable Scene",
+      "attr_value": "Outdoor"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 973,
+      "attr_value_id": 12208988521,
+      "attr_name": "Feature",
+      "attr_value": "Decorate\u00a0"
+     },
+     {
+      "attr_name_id": 200443303,
+      "attr_value_id": 200010266,
+      "attr_name": "Applicable Season",
+      "attr_value": "Four Seasons"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 104727278,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Non-Woven"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001173,
+      "attr_name": "Item Type",
+      "attr_value": "Skullies & Beanies"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103564031,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "4.3",
+    "store_name": "Wholesale Drop Shipping Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "3.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101694617936081673383565",
+  "_trace_id_": "2140f88817936081673363433e0f7b"
+ }
+}

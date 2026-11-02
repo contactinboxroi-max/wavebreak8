@@ -1,0 +1,187 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:771#A",
+      "offer_sale_price": "5.04",
+      "sku_id": "12000060879023663",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.58",
+      "offer_bulk_sale_price": "5.04",
+      "sku_available_stock": 14,
+      "id": "14:771#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S4b2f6605383940479b842807b90bca3fl.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#C",
+      "offer_sale_price": "4.36",
+      "sku_id": "12000060879023665",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.90",
+      "offer_bulk_sale_price": "4.36",
+      "sku_available_stock": 5,
+      "id": "14:173#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sefd54a591dbe4170a02db2f7ebe50593M.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#B",
+      "offer_sale_price": "4.38",
+      "sku_id": "12000060879023664",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.92",
+      "offer_bulk_sale_price": "4.38",
+      "sku_available_stock": 24,
+      "id": "14:193#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S562c67552a1d490c9032f81d0428c24ce.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S3b232849bc0b463ba459a5bf68c3e4a4k.jpg;https://ae01.alicdn.com/kf/Sd9a2fd7285f142dcb1f9cf886d547b2bG.jpg;https://ae01.alicdn.com/kf/Se392d947d8424cebb007109a8d12eeb7l.jpg;https://ae01.alicdn.com/kf/S4b2f6605383940479b842807b90bca3fl.jpg;https://ae01.alicdn.com/kf/S562c67552a1d490c9032f81d0428c24ce.jpg;https://ae01.alicdn.com/kf/Sefd54a591dbe4170a02db2f7ebe50593M.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 15,
+    "package_length": 15,
+    "gross_weight": "0.060",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013354032430,
+    "sub_product_id": "{\"US\":3256813167717678}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Realistic Face Print Design: The high-definition printing process restores realistic facial details to instantly switch to a humorous look. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Windproof Full Coverage Structure: The one-piece hooded design completely wraps your head, face, and neck to provide effective wind protections. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Enlarged Eye Hole Cutout: The widened eye area accommodates ski goggles or regular glasses while ensuring unobstructed vision. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High-Elastic Breathable Fabric: The lightweight stretch material conforms closely to your facial contours and offers a comfortable wearing experience. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Extended Neck Protections Design: The lengthened neck extension can be easily tucked into the inner layer of your jacket to enhance overall warmth. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: High-Elastic Breathable Fabric \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Solid Background With Realistic Face Print \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Style: Funny Ski Mask \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Include: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * Realistic 3D Face Print Ski Mask\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4b2f6605383940479b842807b90bca3fl.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S562c67552a1d490c9032f81d0428c24ce.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sefd54a591dbe4170a02db2f7ebe50593M.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se392d947d8424cebb007109a8d12eeb7l.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9a2fd7285f142dcb1f9cf886d547b2bG.jpg\",\"style\":{\"width\":1440,\"height\":1440}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd940d995e6c3447cbf5a626da4803c45K.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Funny Old Man Ski Mask Realistic Face Balaclava Summer Winter Full Face Mask for Skiing Snowboarding Outdoor Sports",
+    "evaluation_count": "0",
+    "sales_count": "19",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 100001831,
+    "product_id": 1005013354032430,
+    "detail": "<p>Features:</p><br/><p>Realistic Face Print Design: The high-definition printing process restores realistic facial details to instantly switch to a humorous look.</p><br/><p>Windproof Full Coverage Structure: The one-piece hooded design completely wraps your head, face, and neck to provide effective wind protections.</p><br/><p>Enlarged Eye Hole Cutout: The widened eye area accommodates ski goggles or regular glasses while ensuring unobstructed vision.</p><br/><p>High-Elastic Breathable Fabric: The lightweight stretch material conforms closely to your facial contours and offers a comfortable wearing experience.</p><br/><p>Extended Neck Protections Design: The lengthened neck extension can be easily tucked into the inner layer of your jacket to enhance overall warmth.</p><br/><p>Specifications:</p><br/><p>Material: High-Elastic Breathable Fabric</p><br/><p>Color: Solid Background With Realistic Face Print</p><br/><p>Style: Funny Ski Mask</p><br/><p>Include:</p><br/><p>1 * Realistic 3D Face Print Ski Mask</p><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4b2f6605383940479b842807b90bca3fl.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S562c67552a1d490c9032f81d0428c24ce.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sefd54a591dbe4170a02db2f7ebe50593M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se392d947d8424cebb007109a8d12eeb7l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9a2fd7285f142dcb1f9cf886d547b2bG.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd940d995e6c3447cbf5a626da4803c45K.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 544,
+      "attr_name": "Occasion",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2467,
+      "attr_name": "Electronic",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 20650,
+      "attr_value_id": -1,
+      "attr_name": "Mask Material",
+      "attr_value": "Cooling fabric"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 227611301,
+      "attr_value_id": 1888,
+      "attr_name": "Age",
+      "attr_value": "adults"
+     },
+     {
+      "attr_name_id": 200001493,
+      "attr_value_id": 200010783,
+      "attr_name": "Cover Area",
+      "attr_value": "Full Face"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101754923,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Windfall Life Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0babf45217936082722427233",
+  "_trace_id_": "210152bd17936082722413560e0dbf"
+ }
+}
