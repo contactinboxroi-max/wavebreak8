@@ -7,24 +7,39 @@
    "delivery_options": {
     "delivery_option_d_t_o": [
      {
-      "code": "YUNEXPRESS_STANDARD",
+      "code": "CAINIAO_STANDARD",
       "shipping_fee_currency": "USD",
       "free_shipping": false,
       "mayHavePFS": false,
       "guaranteed_delivery_days": "60",
-      "max_delivery_days": 14,
+      "max_delivery_days": 17,
       "tracking": true,
-      "shipping_fee_format": "$4.82",
-      "delivery_date_desc": "Oct 11 - 18",
-      "company": "YunExpress Standard Shipping",
+      "shipping_fee_format": "$5.46",
+      "delivery_date_desc": "Nov 12 - 19",
+      "company": "AliExpress standard shipping",
       "ship_from_country": "CN",
-      "min_delivery_days": 7,
-      "shipping_fee_cent": "4.82"
+      "min_delivery_days": 10,
+      "shipping_fee_cent": "5.46"
+     },
+     {
+      "code": "CAINIAO_PREMIUM",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 16,
+      "tracking": true,
+      "shipping_fee_format": "$6.60",
+      "delivery_date_desc": "Nov 10 - 18",
+      "company": "AliExpress Premium shipping",
+      "ship_from_country": "CN",
+      "min_delivery_days": 8,
+      "shipping_fee_cent": "6.60"
      }
     ]
    }
   },
-  "request_id": "213ba8d017910994290701910",
-  "_trace_id_": "2140d33617910994290698698e1079"
+  "request_id": "21015bde17936209591318508",
+  "_trace_id_": "21013cc617936209591295170e0e11"
  }
 }

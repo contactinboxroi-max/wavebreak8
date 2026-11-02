@@ -919,7 +919,36 @@
               "isChoice": false,
               "variantPick": "Color: Style A (shown as Hot Stamping on the page; sku 12000060611128400)",
               "cost": 2.12,
-              "note": "El Vestido Perfecto Store (store 1101604762): a new listing with 0 sold and 0 reviews, read 2026-10-04. Option Style A, sku 12000060611128400, $2.12, stock 9999, freight $4.82 from CN 7 to 14 days. Spec: Brand Name NONE, Material Stone, Metals Type None, Origin Mainland China; description: Perimeter 16-26cm (6.30-10.24in), Material Stone, 1 Pc Bracelet."
+              "note": "El Vestido Perfecto Store (store 1101604762): a new listing with 0 sold and 0 reviews, read 2026-10-04. Option Style A, sku 12000060611128400, $2.12, stock 9999, freight $4.82 from CN 7 to 14 days. Spec: Brand Name NONE, Material Stone, Metals Type None, Origin Mainland China; description: Perimeter 16-26cm (6.30-10.24in), Material Stone, 1 Pc Bracelet.",
+              "backups": [
+                {
+                  "supplierItem": "1005010420953965",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005010420953965.html",
+                  "option": {
+                    "Metal Color": "Style A"
+                  },
+                  "skuId": "12000052355340975",
+                  "cost": 2.08,
+                  "stock": 9983,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "YUNEXPRESS_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "4.21",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 15
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "MaxRunning Store",
+                  "sharesStock": false,
+                  "eyeCheck": "same design by eye 2026-11-02: its Style A option photo is our Style A photo re-saved (the files differ, the picture does not). 6 to 15 days, against our supplier's 10 to 17 the same day."
+                }
+              ]
             }
           ],
           "cartRule": "One cart, one item. $2.12 is under the $10 US free-ship threshold, so the supplier's $4.82 freight applies. Plus the buyer-state sales tax at checkout. Buy the same day as each sale (owner option 2, 2026-10-04: Expedited with 1 to 2 spare days)."
@@ -2020,7 +2049,35 @@
               "isChoice": false,
               "variantPick": "Style2 Normal box",
               "cost": 3.42,
-              "note": "Item 3256806962691248, option Style2 Normal box (Metal Color Silver Plated), sku 12000044283028211, $3.42, stock 987, freight $6.27 CAINIAO_STANDARD from CN 7 to 14 days, read 2026-10-26. Spec: Brand NONE, zircon, copper alloy."
+              "note": "Item 3256806962691248, option Style2 Normal box (Metal Color Silver Plated), sku 12000044283028211, $3.42, stock 987, freight $6.27 CAINIAO_STANDARD from CN 7 to 14 days, read 2026-10-26. Spec: Brand NONE, zircon, copper alloy.",
+              "backups": [
+                {
+                  "supplierItem": "1005007572271379",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005007572271379.html",
+                  "option": {
+                    "Metal Color": "Silver Normal box"
+                  },
+                  "skuId": "12000041346839349",
+                  "cost": 3.42,
+                  "stock": 919,
+                  "photoMatch": "partial",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "6.80",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 17
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "GiftPalace Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One cart, one item. $3.42 is under the $10 US free-ship threshold, so freight $6.27 applies. Plus the buyer-state sales tax at checkout."
