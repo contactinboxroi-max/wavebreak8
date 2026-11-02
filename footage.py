@@ -8,8 +8,13 @@ Sources, all read the way the store already reads AliExpress (its API and the pu
             (product data/backup_search.json, photos "same"): the same item, another seller
   review    buyer photos and videos in our supplier's reviews (feedback.aliexpress.com), each kept
             with its review id, country, date and stars; reviews marked AI-made (aigc) are skipped
-Not read: YouTube, TikTok and Instagram. Their terms forbid downloading by script; links to a
-creator's video can be listed, and using one needs that creator's permission.
+  youtube   (links only) YouTube's official search API (YouTube Data API v3, key YOUTUBE_API_KEY from
+            the owner's Google Cloud project; free quota 10,000 units a day, 100 a search): each
+            result's link, channel and thumbnail into product data/footage_links.json, thumbnails
+            tiled per product into footage/<key>/youtube.jpg to check against what ships. Videos
+            are never downloaded (YouTube's terms); using one needs its creator's permission.
+Not read: TikTok (no public search API), Instagram (its hashtag search needs Meta's "Public Content
+Access" review), Reddit (its API needs an app and charges for business use).
 
 Files go to footage/<product key>/ (not in git: a few hundred MB; any file can be fetched again from
 its url). The record of what exists is product data/footage.json (in git). A video gets a contact
@@ -23,6 +28,7 @@ video belongs to that buyer, so on screen it is labelled "a buyer of this same i
     python footage.py                 # every live product
     python footage.py <key> [<key>]   # just these
     python footage.py summary         # what the library holds, per product
+    python footage.py youtube [<key> ...]   # YouTube search for these (default: not yet searched)
 """
 import io
 import json
@@ -201,6 +207,60 @@ def gather(prod, tok, tw, old):
     return {"key": key, "itemId": (prod.get("ebay") or {}).get("itemId"), "clips": out}
 
 
+def youtube(only=None, per=10):
+    """YouTube Data API search per product title; links and thumbnails, never the videos."""
+    import os
+    from PIL import Image, ImageDraw
+    keyv = os.environ.get("YOUTUBE_API_KEY")
+    if not keyv:
+        try:
+            from dotenv import dotenv_values
+            keyv = dotenv_values(HERE / ".env").get("YOUTUBE_API_KEY")
+        except ImportError:
+            pass
+    if not keyv:
+        raise SystemExit("no YOUTUBE_API_KEY (owner: Google Cloud project wavebreak8-search, enable YouTube "
+                         "Data API v3, create an API key, add it to the cloud environment's settings)")
+    lp = HERE / "product data" / "footage_links.json"
+    links = json.loads(lp.read_text(encoding="utf-8"))
+    done = links.setdefault("youtube_searched", {})
+    for prod in live_products(only):
+        key = prod["key"]
+        if not only and key in done:
+            continue
+        title = (prod.get("listing") or {}).get("title") or key.replace("-", " ")
+        q = " ".join(title.split()[:8])
+        r = requests.get("https://www.googleapis.com/youtube/v3/search", timeout=40, params={
+            "key": keyv, "part": "snippet", "type": "video", "q": q, "maxResults": per, "regionCode": "US"})
+        if r.status_code != 200:
+            print(f"{key}: YouTube answered {r.status_code} {r.text[:160]}")
+            break
+        rows, thumbs = [], []
+        for it in r.json().get("items", []):
+            vid, sn = it["id"]["videoId"], it["snippet"]
+            rows.append({"url": f"https://www.youtube.com/watch?v={vid}", "title": sn["title"],
+                         "channel": sn["channelTitle"], "published": sn["publishedAt"][:10],
+                         "kind": "YouTube video", "match": "not checked yet"})
+            t = requests.get(sn["thumbnails"]["high"]["url"], timeout=30)
+            if t.status_code == 200:
+                thumbs.append((vid, Image.open(io.BytesIO(t.content)).convert("RGB")))
+        have = {x["url"] for x in links["products"].setdefault(key, [])}
+        links["products"][key] += [x for x in rows if x["url"] not in have]
+        done[key] = {"query": q, "date": time.strftime("%Y-%m-%d"), "results": len(rows)}
+        if thumbs:
+            W = 320
+            g = Image.new("RGB", (W * 5, 240 * ((len(thumbs) + 4) // 5)), "white")
+            d = ImageDraw.Draw(g)
+            for i, (vid, im) in enumerate(thumbs):
+                im.thumbnail((W, 240))
+                g.paste(im, ((i % 5) * W, (i // 5) * 240))
+                d.text(((i % 5) * W + 4, (i // 5) * 240 + 4), vid, fill="red")
+            (LIB / key).mkdir(parents=True, exist_ok=True)
+            g.save(LIB / key / "youtube.jpg", quality=80)
+        print(f"{key}: {len(rows)} YouTube result(s) for '{q}'", flush=True)
+        lp.write_text(json.dumps(links, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def summary(man):
     rows = []
     for key, p in sorted(man.get("products", {}).items()):
@@ -220,6 +280,8 @@ def main():
     man = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {"products": {}}
     if a[:1] == ["summary"]:
         return summary(man)
+    if a[:1] == ["youtube"]:
+        return youtube(set(a[1:]) or None)
     try:
         import aliexpress_api as A
         tok = A.token()

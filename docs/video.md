@@ -7,7 +7,7 @@ product file's `supplierVideo`), videos of the same item from other sellers whos
 files (`backup_search.json`, "twin"), and the buyer photos and videos in our supplier's reviews. Files
 in `footage/<key>/` (not in git, re-fetchable), the record in `product data/footage.json`, a contact
 sheet (one frame a second) beside each video. A clip's `watched` stays null until someone has looked
-and written what it shows. YouTube, TikTok and Instagram are not downloaded (their terms); a buyer's
+and written what it shows. YouTube is searched through its official API (`python footage.py youtube`, key `YOUTUBE_API_KEY`), links and thumbnails only; TikTok has no public search API, Instagram's hashtag search needs Meta's Public Content Access review (answered #10 on 2026-11-02), Reddit's API needs an app and charges business use. Nothing from YouTube, TikTok or Instagram is downloaded (their terms); a buyer's
 photo or video is labelled as from a buyer at our supplier, and using it in an ad is the owner's call.
 New products run `python footage.py <key>` after publish (`docs/feedback-batch.md`); the whole store
 is re-read weekly for new reviews (calendar `footage-weekly`).
