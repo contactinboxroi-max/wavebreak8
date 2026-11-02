@@ -212,7 +212,31 @@
               "isChoice": true,
               "variantPick": "Color: With Box  Beige (two spaces on the page; sku 12000058797160174)",
               "cost": 14.64,
-              "note": "Field makeup Store (store 1101803060), item as described 4.7, rated 5.0, 10 sold, 2 reviews, read 2026-10-05. Choice item. Option With Box Beige, sku 12000058797160174, $14.64, stock 144, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material ABS, Model CHU6263, Size 7.8x21.7cm."
+              "note": "Field makeup Store (store 1101803060), item as described 4.7, rated 5.0, 10 sold, 2 reviews, read 2026-10-05. Choice item. Option With Box Beige, sku 12000058797160174, $14.64, stock 144, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material ABS, Model CHU6263, Size 7.8x21.7cm.",
+              "backups": [
+                {
+                  "supplierItem": "1005012517771274",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012517771274.html",
+                  "option": {
+                    "Color": "white"
+                  },
+                  "skuId": "12000058587683075",
+                  "cost": 12.79,
+                  "stock": 3,
+                  "photoMatch": "different",
+                  "freight": {
+                    "error": "508: DELIVERY_RATE_LIMIT_FOR_SINGLE_PRODUCT"
+                  },
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.77
+                  },
+                  "store": "Kaza Factory Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item. $14.64 is over the $10 US free-ship threshold, but the card's freight read was $1.99 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout."

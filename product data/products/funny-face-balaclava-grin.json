@@ -191,7 +191,40 @@
               "variantPick": "Color: 2 (the toothless grin face; sku 12000060836292657)",
               "cost": 2.91,
               "note": "PICK THE EXACT SKU, NOT JUST 'Color 2' (read 2026-11-02): the supplier now uses the label 'Color 2' on 15 SKUs with different faces, one of them a moustache face with a cigarette. Ours is sku 12000060836292657 (the toothless grin, no moustache; its hidden colour name is 'black'). Check the tile's photo before paying. Also message the seller with the order (owner 'yes balaclava note', 2026-11-02): 'Toothless grin face only, sku 12000060836292657, no moustache. Please check before shipping.' Nice Attire Store (store 1105587119), item as described 4.3, 28 sold, no reviews yet, read 2026-10-05. Option 2, sku 12000060836292657, $2.91, stock 9917, freight $4.40 from CN 7 to 14 days. Spec: Brand Name NONE, Material POLYESTER, Department Adult, Gender Unisex.",
-              "skuId": "12000060836292657"
+              "skuId": "12000060836292657",
+              "backups": [
+                {
+                  "supplierItem": "1005013310694475",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005013310694475.html",
+                  "option": {
+                    "Color": "A",
+                    "Size": "Dralonstyle"
+                  },
+                  "skuId": "12000060823934284",
+                  "cost": 4.75,
+                  "stock": 621,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "5.70",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 17
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.52
+                  },
+                  "store": "Shop1105639127 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One cart, one item from one store. $2.91 is under the $10 US free-ship threshold, so the supplier's $4.40 freight applies. Plus the buyer-state sales tax at checkout."

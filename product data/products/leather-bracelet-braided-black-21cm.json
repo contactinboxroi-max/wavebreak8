@@ -205,7 +205,36 @@
               "isChoice": true,
               "variantPick": "Metal Color: Black AND Length: 21cm AND Main Stone Color: black (shown as Hot Stamping on the page; sku 12000043082334075)",
               "cost": 2.17,
-              "note": "Stone's Store (store 1103576287), rated 4.9, 327 sold, 91 reviews, read 2026-10-04. Choice item. Option Black / 21cm / black (the only option), sku 12000043082334075, $2.17, stock 36, freight $1.99 from CN 9 to 12 days. Spec: Brand Name NONE, Gender Men, Material Leather, Metals Type Zinc Alloy, Origin Mainland China."
+              "note": "Stone's Store (store 1103576287), rated 4.9, 327 sold, 91 reviews, read 2026-10-04. Choice item. Option Black / 21cm / black (the only option), sku 12000043082334075, $2.17, stock 36, freight $1.99 from CN 9 to 12 days. Spec: Brand Name NONE, Gender Men, Material Leather, Metals Type Zinc Alloy, Origin Mainland China.",
+              "backups": [
+                {
+                  "supplierItem": "1005011809873450",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005011809873450.html",
+                  "option": {
+                    "Metal Color": "Black",
+                    "Length": "21cm"
+                  },
+                  "skuId": "12000056656009001",
+                  "cost": 2.26,
+                  "stock": 58,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "YiWuShiGe Accessories Store",
+                  "sharesStock": true
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item. $2.17 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."

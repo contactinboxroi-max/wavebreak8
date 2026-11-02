@@ -1,0 +1,225 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:201447613#3 meters",
+      "offer_sale_price": "8.59",
+      "sku_id": "12000039721552148",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.18",
+      "offer_bulk_sale_price": "8.59",
+      "sku_available_stock": 50,
+      "id": "136:201447613#3 meters",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "4300K White Yellow",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "3 meters",
+         "property_value_id": 201447613,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:201447612#2 meters",
+      "offer_sale_price": "6.89",
+      "sku_id": "12000039721552149",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.78",
+      "offer_bulk_sale_price": "6.89",
+      "sku_available_stock": 45,
+      "id": "136:201447612#2 meters",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "3000K Golden",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "2 meters",
+         "property_value_id": 201447612,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:200002572#5 meters",
+      "offer_sale_price": "10.45",
+      "sku_id": "12000039721552146",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.90",
+      "offer_bulk_sale_price": "10.45",
+      "sku_available_stock": 73,
+      "id": "136:200002572#5 meters",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "changeable",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "5 meters",
+         "property_value_id": 200002572,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:200003940#4 meters",
+      "offer_sale_price": "9.59",
+      "sku_id": "12000039721552147",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.18",
+      "offer_bulk_sale_price": "9.59",
+      "sku_available_stock": 32,
+      "id": "136:200003940#4 meters",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Cold White",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "4 meters",
+         "property_value_id": 200003940,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1fd8c01ae5a24ce3a6d17e158d723873I.jpg",
+       "ali_member_id": 2683730034,
+       "media_id": 5000118948901,
+       "media_url": "https://video.aliexpress-media.com/play/5000118948901.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sfc1d79606ccb40e0803f647c676a00957.jpg;https://ae01.alicdn.com/kf/S89dbf17fd8a24e46b9d5786a7398f345e.jpg;https://ae01.alicdn.com/kf/S74fb901a802c417db8129403c72405a3T.jpg;https://ae01.alicdn.com/kf/S70be7d2f43ac49e1a4fd2b0c168c37afX.jpg;https://ae01.alicdn.com/kf/Sbc3ab802f0b14b359a93000a53a3a5c3K.jpg;https://ae01.alicdn.com/kf/Saab431956a72479e81f2b707e40b1da8A.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 4,
+    "package_length": 15,
+    "gross_weight": "0.092",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007181133146,
+    "sub_product_id": "{\"US\":3256806994818394}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.USB interface, plug and play. Perfect for car decoration, parties, camping, bar decoration and more.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Multiple RGB color modes for you to choose from, 360-degree adjustable.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Flexible, easy to install, can be folded into any shape and cut to any length.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Button and APP control, more convenient to operate. Easily control lights anytime and anywhere; music and sound control create a relaxing and enjoyable atmosphere.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Make your car colorful.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Name: Central Control Atmosphere Light\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: optical fiber + high-brightness LED lamp beads\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Light source: LED lamp beads\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Light color: colorful\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Voltage: 5V\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Installation location: center console\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Control: buttons, APP control\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Applicable models: General\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Length: 2/3/4/5m\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing included:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 *\u00a0Central Control Atmosphere Light\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * Installation Tools\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * Instruction Manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Due to manual measurements and slight color variations, please allow 1-3 cm (0.4-1.18 inches) difference to suit different display settings.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Due to the light and screen difference, the item's color may be slightly different from the pictures. Please understand.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S800e3eab31da47eebc6b15226c5fa0f68.jpg\",\"style\":{\"width\":800,\"height\":1257}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0ec24d674eff46ea9e7871f29cfe081ci.jpg\",\"style\":{\"width\":800,\"height\":1192}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se3505ef9555c470eae41446c64c19a97S.jpg\",\"style\":{\"width\":800,\"height\":1327}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S22a89193b0c242d5a81812e49156eb21D.jpg\",\"style\":{\"width\":800,\"height\":872}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfebd8c2f1cf04b998d40781c8bd6134d3.jpg\",\"style\":{\"width\":800,\"height\":837}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7a30fbf92f184727a50d1653cb978fe6N.jpg\",\"style\":{\"width\":800,\"height\":1286}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0face7f0c2774a21867091c3475fd14cX.jpg\",\"style\":{\"width\":800,\"height\":1210}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa0e60a0829554deba7d878bc72102ab1E.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4f39840fb0f5424284ed57c4d2b2a3d7p.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4f2a515f063b45de8092f83f7283b655h.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9b7bbe143e044de898d22f2fc529c471z.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sab671257709a4f25a14388552faafe79P.jpg\",\"style\":{\"width\":800,\"height\":980}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5c6012d823dc4a8eaa76c1f96afcd656O.jpg\",\"style\":{\"width\":800,\"height\":971}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa00784b302684d3387e1b1b6cfcdf978s.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se89906694b8340d7abea9d20b4685cfao.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S90caaecb520643fa8c5113a6281005abZ.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "2/3/4/5M Car Interior RGB Atmosphere Light Ambient LED Light Strip USB Fiber Optic Atmosphere Lamp Decor Support APP Control",
+    "evaluation_count": "265",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200187142,
+    "product_id": 1005007181133146,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><strong><span style=\"font-size:14pt\"><span>Features:</span></span></strong></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"font-family:&quot;Times New Roman&quot;\"><span style=\"color:rgb(16, 18, 20)\"><span>1.USB interface, plug and play. Perfect for car decoration, parties, camping, bar decoration and more.</span></span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"font-family:&quot;Times New Roman&quot;\"><span style=\"color:rgb(16, 18, 20)\"><span>2. Multiple RGB color modes for you to choose from, 360-degree adjustable.</span></span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"font-family:&quot;Times New Roman&quot;\"><span style=\"color:rgb(16, 18, 20)\"><span>3. Flexible, easy to install, can be folded into any shape and cut to any length.</span></span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"font-family:&quot;Times New Roman&quot;\"><span style=\"color:rgb(16, 18, 20)\"><span>4. Button and APP control, more convenient to operate. Easily control lights anytime and anywhere; music and sound control create a relaxing and enjoyable atmosphere.</span></span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"font-family:&quot;Times New Roman&quot;\"><span style=\"color:rgb(16, 18, 20)\"><span>5. Make your car colorful.</span></span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><strong><span style=\"font-size:14pt\"><span><span style=\"font-family:&quot;Times New Roman&quot;\">Specification:</span></span></span></strong></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>Name: Central Control Atmosphere Light</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>Material: optical fiber + high-brightness LED lamp beads</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>Light source: LED lamp beads</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>Light color: colorful</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>Voltage: 5V</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>Installation location: center console</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>Control: buttons, APP control</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>Applicable models: General</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>Length: 2/3/4/5m</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><strong><span style=\"font-size:14pt\"><span>P</span></span></strong></span></span><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><strong><span style=\"font-size:14pt\"><span><span style=\"font-family:&quot;Times New Roman&quot;\">acking included:</span></span></span></strong></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>1 *\u00a0Central Control Atmosphere Light</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>1 * Installation Tools</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span style=\"color:rgb(16, 18, 20)\"><span>1 * Instruction Manual</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><strong><span style=\"font-size:14pt\"><span>Note</span></span></strong></span></span><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><strong><span style=\"font-size:14pt\"><span><span style=\"font-family:&quot;Times New Roman&quot;\">:</span></span></span></strong></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span><span style=\"font-family:&quot;Times New Roman&quot;\">1. Due to manual measurements and slight color variations, please allow 1-3 cm (0.4-1.18 inches) difference to suit different display settings.</span></span></span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:12px\"><span style=\"color:rgb(103, 106, 108)\"><span style=\"font-size:14pt\"><span><span style=\"font-family:&quot;Times New Roman&quot;\">2. Due to the light and screen difference, the item&#x27;s color may be slightly different from the pictures. Please understand.</span></span></span></span></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7d22b45ffbea49eb88f6084a268adf055.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4367c4f113854b4a8883f2c091d19ceeP.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3809ad6213dd4d4c8e4726f92c0b1dd6l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8b4d98b2f6b24976998f856a4ba70fe4F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9667a608089e4dc3ba1c15deb86b2bd0E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa72351f832dc49e49bf66de60f6d98a6W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se800458d336944d6be2bbcd1e7848f12C.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saa9b0061a972499cb2c5d25c71f76b0ck.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S593078888bf74c37a277311db3852ecbI.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc96b3e3a954f4b0692a70b1e33dd647bd.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6759a09ee25548d9b9c2523539ba6f459.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2a7545f8eb254fe08846f1a50132dcded.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S97fc24225f9b42a7ac6101bb6298d5b2A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S572ff13a725c4e1ba0d2cd15cab59122K.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6c0524b6dc19497ba19dd34f49c700571.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4a1b1ad6d7804bdd85424fa2de279fd3Y.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 2889736703,
+      "attr_name": "Brand Name",
+      "attr_value": "GZQGT"
+     },
+     {
+      "attr_name_id": 340062610,
+      "attr_value_id": 23399582356,
+      "attr_name": "Mounting Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 202549806,
+      "attr_name": "Item Type",
+      "attr_value": "Atmosphere lamp"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400092413,
+      "attr_value_id": 23399554847,
+      "attr_name": "remotely controlled\uff1f",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 400089410,
+      "attr_value_id": 23399554847,
+      "attr_name": "Is Itself Accessories",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "RGB"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 8816,
+      "attr_name": "Voltage",
+      "attr_value": "5V"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103743668,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "QGT Light Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517936283340185747",
+  "_trace_id_": "212a7b8d17936283340182482e0fb7"
+ }
+}

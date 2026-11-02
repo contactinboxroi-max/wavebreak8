@@ -1480,7 +1480,36 @@
               "isChoice": true,
               "variantPick": "Metal Color: Black AND Length: 21cm AND Main Stone Color: black (shown as Hot Stamping on the page; sku 12000043082334075)",
               "cost": 2.17,
-              "note": "Stone's Store (store 1103576287), rated 4.9, 327 sold, 91 reviews, read 2026-10-04. Choice item. Option Black / 21cm / black (the only option), sku 12000043082334075, $2.17, stock 36, freight $1.99 from CN 9 to 12 days. Spec: Brand Name NONE, Gender Men, Material Leather, Metals Type Zinc Alloy, Origin Mainland China."
+              "note": "Stone's Store (store 1103576287), rated 4.9, 327 sold, 91 reviews, read 2026-10-04. Choice item. Option Black / 21cm / black (the only option), sku 12000043082334075, $2.17, stock 36, freight $1.99 from CN 9 to 12 days. Spec: Brand Name NONE, Gender Men, Material Leather, Metals Type Zinc Alloy, Origin Mainland China.",
+              "backups": [
+                {
+                  "supplierItem": "1005011809873450",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005011809873450.html",
+                  "option": {
+                    "Metal Color": "Black",
+                    "Length": "21cm"
+                  },
+                  "skuId": "12000056656009001",
+                  "cost": 2.26,
+                  "stock": 58,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "YiWuShiGe Accessories Store",
+                  "sharesStock": true
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item. $2.17 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
@@ -1504,7 +1533,40 @@
               "variantPick": "Color: 2 (the toothless grin face; sku 12000060836292657)",
               "cost": 2.91,
               "note": "PICK THE EXACT SKU, NOT JUST 'Color 2' (read 2026-11-02): the supplier now uses the label 'Color 2' on 15 SKUs with different faces, one of them a moustache face with a cigarette. Ours is sku 12000060836292657 (the toothless grin, no moustache; its hidden colour name is 'black'). Check the tile's photo before paying. Also message the seller with the order (owner 'yes balaclava note', 2026-11-02): 'Toothless grin face only, sku 12000060836292657, no moustache. Please check before shipping.' Nice Attire Store (store 1105587119), item as described 4.3, 28 sold, no reviews yet, read 2026-10-05. Option 2, sku 12000060836292657, $2.91, stock 9917, freight $4.40 from CN 7 to 14 days. Spec: Brand Name NONE, Material POLYESTER, Department Adult, Gender Unisex.",
-              "skuId": "12000060836292657"
+              "skuId": "12000060836292657",
+              "backups": [
+                {
+                  "supplierItem": "1005013310694475",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005013310694475.html",
+                  "option": {
+                    "Color": "A",
+                    "Size": "Dralonstyle"
+                  },
+                  "skuId": "12000060823934284",
+                  "cost": 4.75,
+                  "stock": 621,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "5.70",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 17
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.52
+                  },
+                  "store": "Shop1105639127 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One cart, one item from one store. $2.91 is under the $10 US free-ship threshold, so the supplier's $4.40 freight applies. Plus the buyer-state sales tax at checkout."
@@ -1527,7 +1589,31 @@
               "isChoice": true,
               "variantPick": "Color: With Box  Beige (two spaces on the page; sku 12000058797160174)",
               "cost": 14.64,
-              "note": "Field makeup Store (store 1101803060), item as described 4.7, rated 5.0, 10 sold, 2 reviews, read 2026-10-05. Choice item. Option With Box Beige, sku 12000058797160174, $14.64, stock 144, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material ABS, Model CHU6263, Size 7.8x21.7cm."
+              "note": "Field makeup Store (store 1101803060), item as described 4.7, rated 5.0, 10 sold, 2 reviews, read 2026-10-05. Choice item. Option With Box Beige, sku 12000058797160174, $14.64, stock 144, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material ABS, Model CHU6263, Size 7.8x21.7cm.",
+              "backups": [
+                {
+                  "supplierItem": "1005012517771274",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012517771274.html",
+                  "option": {
+                    "Color": "white"
+                  },
+                  "skuId": "12000058587683075",
+                  "cost": 12.79,
+                  "stock": 3,
+                  "photoMatch": "different",
+                  "freight": {
+                    "error": "508: DELIVERY_RATE_LIMIT_FOR_SINGLE_PRODUCT"
+                  },
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.77
+                  },
+                  "store": "Kaza Factory Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item. $14.64 is over the $10 US free-ship threshold, but the card's freight read was $1.99 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout."
