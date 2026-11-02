@@ -1,0 +1,8459 @@
+[
+ {
+  "key": "ebay-298716195425",
+  "date": "2026-10-18",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377572138473",
+  "date": "2026-10-18",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "different",
+    0.79
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-237102003139",
+  "date": "2026-10-18",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.63
+   ],
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.71
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377539330519",
+  "date": "2026-10-18",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.85
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-860002444673",
+  "date": "2026-10-18",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-196244991777",
+  "date": "2026-10-18",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "same",
+    1.0
+   ],
+   [
+    "same",
+    1.0
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377256264262",
+  "date": "2026-10-18",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.81
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-820212800038",
+  "date": "2026-10-18",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366678439134",
+  "date": "2026-10-18",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-267411570904",
+  "date": "2026-10-18",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.85
+   ],
+   [
+    "similar",
+    0.8
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-296876883329",
+  "date": "2026-10-19",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-396581970465",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.76
+   ],
+   [
+    "similar",
+    0.73
+   ],
+   [
+    "similar",
+    0.87
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-165941784278",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.93
+   ],
+   [
+    "similar",
+    0.92
+   ],
+   [
+    "similar",
+    0.97
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-181494176039",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "similar",
+    0.71
+   ],
+   [
+    "similar",
+    0.64
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-354197621127",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.51
+   ],
+   [
+    "similar",
+    0.52
+   ],
+   [
+    "similar",
+    0.44
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-167277535453",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 529 We are curren"
+   ],
+   [
+    "similar",
+    0.43
+   ],
+   [
+    "different",
+    0.49
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-156617559542",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.73
+   ],
+   [
+    "similar",
+    0.8
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-226078814809",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "different",
+    0.83
+   ],
+   [
+    "different",
+    1.0
+   ],
+   [
+    "different",
+    0.97
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-126184633512",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-334978446955",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ],
+   [
+    "different",
+    0.96
+   ],
+   [
+    "different",
+    0.97
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-165176909300",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "different",
+    0.63
+   ],
+   [
+    "different",
+    0.39
+   ],
+   [
+    "similar",
+    0.6
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-125458808020",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.53
+   ],
+   [
+    "similar",
+    0.57
+   ],
+   [
+    "similar",
+    0.67
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-226879647073",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "different",
+    0.25
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-292446897230",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.76
+   ],
+   [
+    "similar",
+    0.85
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-292446898108",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.75
+   ],
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.88
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-389144910069",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.73
+   ],
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.76
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-257105044271",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-294500983323",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.67
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-136694563813",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.87
+   ],
+   [
+    "similar",
+    0.57
+   ],
+   [
+    "similar",
+    0.75
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-236045735929",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "different",
+    0.33
+   ],
+   [
+    "similar",
+    0.43
+   ],
+   [
+    "similar",
+    0.44
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-375041122191",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-297516908956",
+  "date": "2026-10-19",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.33
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-286040811905",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "different",
+    0.31
+   ],
+   [
+    "different",
+    0.51
+   ],
+   [
+    "different",
+    0.53
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-297766253717",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.87
+   ],
+   [
+    "similar",
+    0.96
+   ],
+   [
+    "same",
+    0.4
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-364580446193",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.6
+   ],
+   [
+    "similar",
+    0.51
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-174612605055",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.6
+   ],
+   [
+    "similar",
+    0.6
+   ],
+   [
+    "different",
+    0.4
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-397007911710",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-297444466346",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.36
+   ],
+   [
+    "same",
+    0.43
+   ],
+   [
+    "similar",
+    0.93
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-326437859560",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-167267772077",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-226802706798",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.81
+   ],
+   [
+    "similar",
+    0.56
+   ],
+   [
+    "similar",
+    0.68
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-336203467739",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "same",
+    0.81
+   ],
+   [
+    "different",
+    0.21
+   ],
+   [
+    "similar",
+    0.84
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-274656490288",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.91
+   ],
+   [
+    "similar",
+    0.89
+   ],
+   [
+    "similar",
+    0.88
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-274841576596",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.69
+   ],
+   [
+    "similar",
+    0.47
+   ],
+   [
+    "similar",
+    0.6
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-127486916393",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-266754838918",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "different",
+    0.37
+   ],
+   [
+    "different",
+    0.57
+   ],
+   [
+    "different",
+    0.48
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-176629887594",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.85
+   ],
+   [
+    "similar",
+    0.85
+   ],
+   [
+    "similar",
+    0.87
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-127437987471",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.95
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-176724605005",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "different",
+    0.83
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-282551262236",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.85
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-267075079891",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ],
+   [
+    "different",
+    0.96
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-167931666217",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.92
+   ],
+   [
+    "similar",
+    0.89
+   ],
+   [
+    "similar",
+    0.93
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-116836362511",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "same",
+    0.52
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-356231513267",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.96
+   ],
+   [
+    "similar",
+    0.92
+   ],
+   [
+    "same",
+    0.63
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-389287225332",
+  "date": "2026-10-19",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.99
+   ],
+   [
+    "similar",
+    0.45
+   ],
+   [
+    "similar",
+    0.97
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-265026741307",
+  "date": "2026-10-19",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "same",
+    0.48
+   ],
+   [
+    "same",
+    0.79
+   ],
+   [
+    "same",
+    0.84
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-397002081789",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.52
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-116727615894",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.61
+   ],
+   [
+    "different",
+    0.52
+   ],
+   [
+    "different",
+    0.59
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-225000774488",
+  "date": "2026-10-19",
+  "eye": "FAIL",
+  "code": null,
+  "jev": [
+   [
+    "same",
+    0.28
+   ],
+   [
+    "similar",
+    0.55
+   ],
+   [
+    "similar",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-186279434663",
+  "date": "2026-10-19",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "same",
+    0.96
+   ],
+   [
+    "similar",
+    0.99
+   ],
+   [
+    "same",
+    0.96
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-316074188756",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 529 We are curren"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-177606537255",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.76
+   ],
+   [
+    "similar",
+    0.81
+   ],
+   [
+    "similar",
+    0.65
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-257264477739",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    0.77
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-358119439057",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-404458366572",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800634738151",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.65
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-326307544886",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    0.59
+   ],
+   [
+    "same",
+    0.65
+   ],
+   [
+    "same",
+    0.64
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-167395121883",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.73
+   ],
+   [
+    "different",
+    0.77
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-206410601376",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.64
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-406983846123",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.52
+   ],
+   [
+    "similar",
+    0.35
+   ],
+   [
+    "similar",
+    0.4
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407092894229",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.87
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-365472153873",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-137707272614",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.63
+   ],
+   [
+    "similar",
+    0.57
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-198669932597",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.61
+   ],
+   [
+    "similar",
+    0.63
+   ],
+   [
+    "similar",
+    0.64
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-198139804335",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.88
+   ],
+   [
+    "different",
+    0.88
+   ],
+   [
+    "same",
+    0.17
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-393529929505",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "same",
+    0.45
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-137306989045",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "similar",
+    0.31
+   ],
+   [
+    "similar",
+    0.49
+   ],
+   [
+    "similar",
+    0.25
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366693881993",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.73
+   ],
+   [
+    "similar",
+    0.97
+   ],
+   [
+    "similar",
+    0.97
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-198451678373",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.99
+   ],
+   [
+    "different",
+    0.97
+   ],
+   [
+    "same",
+    0.4
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-176166902120",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.49
+   ],
+   [
+    "similar",
+    0.75
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366358409886",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-318858367086",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.99
+   ],
+   [
+    "different",
+    0.97
+   ],
+   [
+    "different",
+    0.93
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-188875794450",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.65
+   ],
+   [
+    "different",
+    0.6
+   ],
+   [
+    "similar",
+    0.6
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-354291846283",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398210031807",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.73
+   ],
+   [
+    "different",
+    0.79
+   ],
+   [
+    "different",
+    0.55
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-388901125212",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.48
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-204181195915",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "similar",
+    0.69
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-317127100095",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.81
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-396951516311",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-226958758520",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.32
+   ],
+   [
+    "similar",
+    0.29
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-145506547958",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.49
+   ],
+   [
+    "similar",
+    0.47
+   ],
+   [
+    "similar",
+    0.4
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-188938874609",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.81
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-265929028125",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.61
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-298667028516",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.47
+   ],
+   [
+    "different",
+    0.41
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-800605354721",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.39
+   ],
+   [
+    "similar",
+    0.39
+   ],
+   [
+    "similar",
+    0.49
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-286797897557",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.45
+   ],
+   [
+    "different",
+    0.32
+   ],
+   [
+    "different",
+    0.4
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-389842448447",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.52
+   ],
+   [
+    "same",
+    0.59
+   ],
+   [
+    "similar",
+    0.51
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-127448132857",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.85
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-297787126285",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.29
+   ],
+   [
+    "different",
+    0.4
+   ],
+   [
+    "similar",
+    0.39
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-177798404443",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.73
+   ],
+   [
+    "same",
+    0.6
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377034127152",
+  "date": "2026-10-20",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.32
+   ],
+   [
+    "same",
+    0.97
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-358153256539",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.51
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-318671113780",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-127167352021",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "different",
+    0.99
+   ],
+   [
+    "different",
+    1.0
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407034915145",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    0.45
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398273401240",
+  "date": "2026-10-20",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.44
+   ],
+   [
+    "same",
+    0.72
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-286710454896",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.65
+   ],
+   [
+    "different",
+    0.64
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-156132771830",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.45
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800372013191",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.88
+   ],
+   [
+    "different",
+    0.81
+   ],
+   [
+    "different",
+    0.96
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-318704946853",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.51
+   ],
+   [
+    "similar",
+    0.47
+   ],
+   [
+    "similar",
+    0.61
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-307088551823",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.57
+   ],
+   [
+    "similar",
+    0.51
+   ],
+   [
+    "similar",
+    0.61
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-205817296589",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    0.52
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-147037040817",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.45
+   ],
+   [
+    "similar",
+    0.89
+   ],
+   [
+    "similar",
+    0.92
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-137768036290",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "similar",
+    0.85
+   ],
+   [
+    "similar",
+    0.76
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-820128891291",
+  "date": "2026-10-20",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "similar",
+    0.39
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-840007099480",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "policy",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800704038931",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.87
+   ],
+   [
+    "similar",
+    0.88
+   ],
+   [
+    "similar",
+    0.88
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-287485526940",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.63
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-298414886852",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.81
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-195405070919",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366696793311",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.63
+   ],
+   [
+    "similar",
+    0.65
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-365901721149",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "similar",
+    0.69
+   ],
+   [
+    "similar",
+    0.8
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377273838565",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.37
+   ],
+   [
+    "similar",
+    0.52
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-137722865613",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "same",
+    0.25
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-307206369268",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    0.36
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407281204287",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "policy",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-178268863403",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "policy",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-318894848174",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 529 We are curren"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-133094685146",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366389313221",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    0.31
+   ],
+   [
+    "similar",
+    0.31
+   ],
+   [
+    "similar",
+    0.59
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-316860098641",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.8
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-225933014658",
+  "date": "2026-10-20",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.96
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-165922174301",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "similar",
+    0.85
+   ],
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.8
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-406330956810",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "message",
+  "jev": [
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.83
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-297265044832",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "message",
+  "jev": [
+   [
+    "same",
+    0.92
+   ],
+   [
+    "same",
+    0.83
+   ],
+   [
+    "same",
+    0.88
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-266759605731",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.67
+   ],
+   [
+    "different",
+    0.61
+   ],
+   [
+    "different",
+    0.61
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-396885912837",
+  "date": "2026-10-20",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.97
+   ],
+   [
+    "different",
+    0.99
+   ],
+   [
+    "different",
+    0.95
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-227073495548",
+  "date": "2026-10-20",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "similar",
+    0.89
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-167126468308",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-156847638487",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.57
+   ],
+   [
+    "similar",
+    0.52
+   ],
+   [
+    "different",
+    0.49
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-388088656991",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.88
+   ],
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.4
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-166917120146",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-186061132628",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.77
+   ],
+   [
+    "different",
+    0.99
+   ],
+   [
+    "different",
+    0.96
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-297700128729",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.91
+   ],
+   [
+    "similar",
+    0.81
+   ],
+   [
+    "similar",
+    0.93
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-396884710161",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.87
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-177044797809",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 529 We are curren"
+   ],
+   [
+    "similar",
+    0.65
+   ],
+   [
+    "different",
+    0.39
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-145477141376",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.67
+   ],
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.71
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-146220005837",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.63
+   ],
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "similar",
+    0.55
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-182838511073",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.85
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-277308144639",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "similar",
+    0.73
+   ],
+   [
+    "similar",
+    0.43
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-146506178449",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "same",
+    0.47
+   ],
+   [
+    "similar",
+    0.52
+   ],
+   [
+    "same",
+    0.37
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-306437757882",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.65
+   ],
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "similar",
+    0.72
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-396788855957",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.56
+   ],
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "similar",
+    0.8
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-395576057444",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.51
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-226284738653",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.76
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-297345293406",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "similar",
+    0.39
+   ],
+   [
+    "similar",
+    0.92
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-137592770720",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-146874213925",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "policy",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.39
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-318937392554",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "similar",
+    0.57
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-820165536395",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.61
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-168173389211",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.63
+   ],
+   [
+    "different",
+    0.49
+   ],
+   [
+    "different",
+    0.76
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-307174932440",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ],
+   [
+    "similar",
+    0.96
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-178518356944",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 529 We are curren"
+   ],
+   [
+    "same",
+    0.65
+   ],
+   [
+    "similar",
+    0.95
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-168791162980",
+  "date": "2026-10-21",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.96
+   ],
+   [
+    "similar",
+    0.95
+   ],
+   [
+    "same",
+    0.77
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-198712447435",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "same",
+    0.56
+   ],
+   [
+    "same",
+    0.52
+   ],
+   [
+    "similar",
+    0.49
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-387760797456",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800703682146",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "similar",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800803449399",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377250826749",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "same",
+    0.96
+   ],
+   [
+    "same",
+    0.99
+   ],
+   [
+    "same",
+    0.99
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-336284177523",
+  "date": "2026-10-21",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "same",
+    0.67
+   ],
+   [
+    "same",
+    0.75
+   ],
+   [
+    "same",
+    0.67
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-137784344055",
+  "date": "2026-10-21",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.69
+   ],
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.83
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-298731771657",
+  "date": "2026-10-22",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "different",
+    0.85
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-318919719178",
+  "date": "2026-10-22",
+  "eye": "FAIL",
+  "code": "policy",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-206599112761",
+  "date": "2026-10-22",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "similar",
+    0.91
+   ],
+   [
+    "similar",
+    0.93
+   ],
+   [
+    "similar",
+    0.96
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-266812794396",
+  "date": "2026-10-22",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.55
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-227576805565",
+  "date": "2026-10-22",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "different",
+    0.47
+   ],
+   [
+    "similar",
+    0.83
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-128072135792",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.37
+   ],
+   [
+    "similar",
+    0.41
+   ],
+   [
+    "similar",
+    0.39
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-135436757036",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.56
+   ],
+   [
+    "similar",
+    0.59
+   ],
+   [
+    "different",
+    0.75
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-137853145674",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "similar",
+    0.47
+   ],
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "similar",
+    0.48
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-168692673697",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.41
+   ],
+   [
+    "similar",
+    0.59
+   ],
+   [
+    "similar",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-168692673698",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.59
+   ],
+   [
+    "similar",
+    0.48
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-178395737040",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.6
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "different",
+    0.36
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-178435597762",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.65
+   ],
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "similar",
+    0.47
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-188903368427",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.6
+   ],
+   [
+    "similar",
+    0.69
+   ],
+   [
+    "similar",
+    0.76
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-198717278430",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.67
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-205945261123",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.48
+   ],
+   [
+    "similar",
+    0.89
+   ],
+   [
+    "similar",
+    0.87
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-227551686861",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-287506049449",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.77
+   ],
+   [
+    "similar",
+    0.65
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-287603246271",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-307204824793",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.95
+   ],
+   [
+    "similar",
+    0.92
+   ],
+   [
+    "similar",
+    0.92
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-307231705511",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.53
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-402392661700",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.48
+   ],
+   [
+    "similar",
+    0.65
+   ],
+   [
+    "similar",
+    0.4
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-402848026440",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "similar",
+    0.88
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407191554582",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.85
+   ],
+   [
+    "different",
+    0.84
+   ],
+   [
+    "different",
+    0.87
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-407290153912",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.44
+   ],
+   [
+    "different",
+    0.55
+   ],
+   [
+    "different",
+    0.75
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-800679833147",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.68
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-800717729902",
+  "date": "2026-10-23",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.96
+   ],
+   [
+    "similar",
+    0.97
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-860019776298",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.79
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-860065864257",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.68
+   ],
+   [
+    "different",
+    0.89
+   ],
+   [
+    "different",
+    0.68
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-880025774716",
+  "date": "2026-10-23",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.76
+   ],
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "similar",
+    0.83
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-266463779905",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.36
+   ],
+   [
+    "similar",
+    0.6
+   ],
+   [
+    "similar",
+    0.63
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-387635804019",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.43
+   ],
+   [
+    "different",
+    0.53
+   ],
+   [
+    "different",
+    0.52
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-375585649401",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.39
+   ],
+   [
+    "similar",
+    0.33
+   ],
+   [
+    "similar",
+    0.33
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-236020002823",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.6
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-297176078230",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.91
+   ],
+   [
+    "similar",
+    0.92
+   ],
+   [
+    "similar",
+    0.75
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-165873129858",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.88
+   ],
+   [
+    "similar",
+    0.89
+   ],
+   [
+    "similar",
+    0.92
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-306352073603",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.41
+   ],
+   [
+    "different",
+    0.39
+   ],
+   [
+    "similar",
+    0.47
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-175657683435",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.4
+   ],
+   [
+    "different",
+    0.4
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-395409891518",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.87
+   ],
+   [
+    "similar",
+    0.91
+   ],
+   [
+    "same",
+    0.41
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-112866752387",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.79
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-156857113065",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.93
+   ],
+   [
+    "similar",
+    0.88
+   ],
+   [
+    "similar",
+    0.83
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-165795210044",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "similar",
+    0.93
+   ],
+   [
+    "similar",
+    0.93
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-396281003113",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-226744978420",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "different",
+    0.48
+   ],
+   [
+    "different",
+    0.44
+   ],
+   [
+    "different",
+    0.39
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-185362825508",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.49
+   ],
+   [
+    "similar",
+    0.63
+   ],
+   [
+    "similar",
+    0.65
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-305579132523",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "different",
+    0.37
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 529 We are curren"
+   ],
+   [
+    "different",
+    0.4
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-335773138327",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.77
+   ],
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "similar",
+    0.64
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-406022220312",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.77
+   ],
+   [
+    "similar",
+    0.49
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-177502180333",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.85
+   ],
+   [
+    "similar",
+    0.88
+   ],
+   [
+    "similar",
+    0.85
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-395511120098",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.77
+   ],
+   [
+    "similar",
+    0.81
+   ],
+   [
+    "similar",
+    0.84
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-388916331483",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "different",
+    0.48
+   ],
+   [
+    "similar",
+    0.44
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-397233727304",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "similar",
+    0.76
+   ],
+   [
+    "similar",
+    0.83
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-266325651409",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.6
+   ],
+   [
+    "different",
+    0.76
+   ],
+   [
+    "different",
+    0.69
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-277371598498",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.65
+   ],
+   [
+    "similar",
+    0.59
+   ],
+   [
+    "similar",
+    0.6
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-365607390886",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.69
+   ],
+   [
+    "similar",
+    0.81
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-356228881526",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.31
+   ],
+   [
+    "similar",
+    0.29
+   ],
+   [
+    "similar",
+    0.91
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-264857831405",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "similar",
+    0.32
+   ],
+   [
+    "different",
+    0.89
+   ],
+   [
+    "similar",
+    0.72
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-166751251309",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "similar",
+    0.83
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-315126238466",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "message",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.71
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-186576901978",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.8
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-254851986438",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "same",
+    0.37
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-364035678654",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "message",
+  "jev": [
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.96
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-266511643588",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "message",
+  "jev": [
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "similar",
+    0.81
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-127537038439",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.57
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-186021457652",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "similar",
+    0.35
+   ],
+   [
+    "similar",
+    0.4
+   ],
+   [
+    "different",
+    0.41
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-167236785310",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "similar",
+    0.87
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-203555272233",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.71
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-173965190484",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.63
+   ],
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.8
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-182700499571",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.65
+   ],
+   [
+    "similar",
+    0.61
+   ],
+   [
+    "similar",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-313177580701",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.71
+   ],
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "similar",
+    0.76
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-144944397359",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.76
+   ],
+   [
+    "similar",
+    0.63
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-187594619217",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.73
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-187142449763",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.91
+   ],
+   [
+    "similar",
+    0.88
+   ],
+   [
+    "similar",
+    0.87
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-165667174099",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.97
+   ],
+   [
+    "similar",
+    0.97
+   ],
+   [
+    "similar",
+    0.96
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-204162560392",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "different",
+    0.43
+   ],
+   [
+    "different",
+    0.25
+   ],
+   [
+    "different",
+    0.49
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-306277997108",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ],
+   [
+    "similar",
+    0.96
+   ],
+   [
+    "similar",
+    0.96
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-256863722350",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.96
+   ],
+   [
+    "similar",
+    0.89
+   ],
+   [
+    "similar",
+    0.89
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-167325662455",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.39
+   ],
+   [
+    "similar",
+    0.47
+   ],
+   [
+    "similar",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-175752085719",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "different",
+    0.79
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-335926963820",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.85
+   ],
+   [
+    "similar",
+    0.75
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-387859573372",
+  "date": "2026-10-26",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.92
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ],
+   [
+    "similar",
+    0.92
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-266507725757",
+  "date": "2026-10-26",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.73
+   ],
+   [
+    "similar",
+    0.4
+   ],
+   [
+    "similar",
+    0.55
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407274676920",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.95
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366718282856",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.4
+   ],
+   [
+    "different",
+    0.43
+   ],
+   [
+    "different",
+    0.57
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-407277433864",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.73
+   ],
+   [
+    "different",
+    0.72
+   ],
+   [
+    "different",
+    0.76
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-362700924705",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "similar",
+    0.39
+   ],
+   [
+    "same",
+    0.79
+   ],
+   [
+    "similar",
+    0.95
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-326080723129",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.39
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-940016457346",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    1.0
+   ],
+   [
+    "similar",
+    0.4
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398382746318",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.52
+   ],
+   [
+    "similar",
+    0.44
+   ],
+   [
+    "similar",
+    0.41
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-318363671778",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.49
+   ],
+   [
+    "similar",
+    0.47
+   ],
+   [
+    "similar",
+    0.47
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398393543187",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "different",
+    0.29
+   ],
+   [
+    "different",
+    0.39
+   ],
+   [
+    "same",
+    0.13
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398163526619",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "same",
+    0.97
+   ],
+   [
+    "same",
+    0.92
+   ],
+   [
+    "same",
+    1.0
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398197980922",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.36
+   ],
+   [
+    "same",
+    0.91
+   ],
+   [
+    "different",
+    0.39
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-237089453472",
+  "date": "2026-10-26",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398343324581",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.44
+   ],
+   [
+    "similar",
+    0.36
+   ],
+   [
+    "similar",
+    0.31
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366502263570",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-298687970681",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.65
+   ],
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.52
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-298465968994",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-287556255810",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.44
+   ],
+   [
+    "different",
+    0.79
+   ],
+   [
+    "different",
+    0.43
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407246098848",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.75
+   ],
+   [
+    "similar",
+    0.59
+   ],
+   [
+    "similar",
+    0.55
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-880039970520",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.87
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-366750423191",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "same",
+    0.77
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-364848091770",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.75
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-385602669546",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.8
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-287616818613",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "similar",
+    0.52
+   ],
+   [
+    "similar",
+    0.37
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377524666188",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-406842842988",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-880023700630",
+  "date": "2026-10-26",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-920028769948",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.6
+   ],
+   [
+    "similar",
+    0.63
+   ],
+   [
+    "similar",
+    0.83
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377081512411",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.87
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-281510771122",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.56
+   ],
+   [
+    "similar",
+    0.48
+   ],
+   [
+    "similar",
+    0.49
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-178182041400",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "different",
+    0.88
+   ],
+   [
+    "similar",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-880031422056",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "different",
+    0.97
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-358642742576",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    1.0
+   ],
+   [
+    "similar",
+    0.37
+   ],
+   [
+    "similar",
+    0.55
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-176856159017",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.81
+   ],
+   [
+    "different",
+    0.48
+   ],
+   [
+    "different",
+    0.39
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-358642742578",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.4
+   ],
+   [
+    "similar",
+    0.41
+   ],
+   [
+    "similar",
+    0.48
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-147644219616",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-158326951086",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-820081189584",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.45
+   ],
+   [
+    "similar",
+    0.47
+   ],
+   [
+    "similar",
+    0.35
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-820097488641",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.87
+   ],
+   [
+    "similar",
+    0.88
+   ],
+   [
+    "similar",
+    0.92
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-137693577937",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "similar",
+    0.67
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-307203158281",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-127902943425",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "same",
+    0.76
+   ],
+   [
+    "same",
+    0.83
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 529 We are curren"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-307223622434",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    1.0
+   ],
+   [
+    "different",
+    1.0
+   ],
+   [
+    "same",
+    0.69
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-237094330973",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.92
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-860077835217",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.76
+   ],
+   [
+    "different",
+    0.36
+   ],
+   [
+    "different",
+    0.93
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-800827781520",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.89
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-358684180089",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.41
+   ],
+   [
+    "different",
+    0.45
+   ],
+   [
+    "different",
+    0.44
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-298661835769",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.37
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-389839371737",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.24
+   ],
+   [
+    "different",
+    0.28
+   ],
+   [
+    "similar",
+    0.25
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-147644219616",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-227539282600",
+  "date": "2026-10-26",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-189047287879",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.93
+   ],
+   [
+    "similar",
+    0.93
+   ],
+   [
+    "similar",
+    0.84
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-386971755399",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-196944278729",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "similar",
+    0.88
+   ],
+   [
+    "similar",
+    0.91
+   ],
+   [
+    "similar",
+    0.84
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-381579756959",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.71
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-387353709517",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.75
+   ],
+   [
+    "similar",
+    0.6
+   ],
+   [
+    "similar",
+    0.68
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-327267051322",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "similar",
+    0.81
+   ],
+   [
+    "same",
+    0.89
+   ],
+   [
+    "similar",
+    0.72
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-363026229551",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.51
+   ],
+   [
+    "similar",
+    0.48
+   ],
+   [
+    "similar",
+    0.83
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-193042758674",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.68
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-383835674655",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.63
+   ],
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.44
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407163189520",
+  "date": "2026-10-27",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "same",
+    0.84
+   ],
+   [
+    "similar",
+    0.93
+   ],
+   [
+    "same",
+    0.8
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398160943197",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "same",
+    0.53
+   ],
+   [
+    "same",
+    0.75
+   ],
+   [
+    "same",
+    0.76
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-168646352396",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    0.99
+   ],
+   [
+    "same",
+    0.99
+   ],
+   [
+    "same",
+    0.93
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-168646356499",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    0.99
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "same",
+    0.61
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-318866857682",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    1.0
+   ],
+   [
+    "same",
+    1.0
+   ],
+   [
+    "same",
+    1.0
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-860002749954",
+  "date": "2026-10-27",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.76
+   ],
+   [
+    "similar",
+    0.71
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800148555746",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-316109555618",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.76
+   ],
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.85
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407185200288",
+  "date": "2026-10-27",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "similar",
+    0.67
+   ],
+   [
+    "similar",
+    0.68
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398295137863",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    0.31
+   ],
+   [
+    "same",
+    0.29
+   ],
+   [
+    "similar",
+    0.73
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-315244093818",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.81
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.95
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407269187929",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    1.0
+   ],
+   [
+    "similar",
+    0.91
+   ],
+   [
+    "similar",
+    0.99
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-147557296636",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "same",
+    0.99
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ],
+   [
+    "similar",
+    0.81
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-318785210665",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.85
+   ],
+   [
+    "similar",
+    0.87
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-110710026821",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.83
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398248090178",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-298647719317",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-336840466184",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "unshown",
+  "jev": [
+   [
+    "same",
+    0.89
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-920013817253",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "same",
+    0.45
+   ],
+   [
+    "similar",
+    0.6
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-145110640262",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.71
+   ],
+   [
+    "similar",
+    0.73
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-194686948789",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.39
+   ],
+   [
+    "similar",
+    0.61
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-157187892328",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "similar",
+    0.76
+   ],
+   [
+    "similar",
+    0.6
+   ],
+   [
+    "similar",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398023579972",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.55
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-128096021351",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    0.8
+   ],
+   [
+    "similar",
+    0.87
+   ],
+   [
+    "similar",
+    0.87
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-257422698658",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-147652562708",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "similar",
+    0.57
+   ],
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "different",
+    0.93
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377479469283",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-188125770399",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "same",
+    0.35
+   ],
+   [
+    "similar",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800636772596",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.96
+   ],
+   [
+    "different",
+    0.95
+   ],
+   [
+    "different",
+    0.96
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-389694880971",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.41
+   ],
+   [
+    "different",
+    0.52
+   ],
+   [
+    "similar",
+    0.43
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800586825245",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.8
+   ],
+   [
+    "different",
+    0.87
+   ],
+   [
+    "different",
+    0.92
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-206177815615",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.93
+   ],
+   [
+    "different",
+    0.96
+   ],
+   [
+    "different",
+    0.95
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-800122864919",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.71
+   ],
+   [
+    "similar",
+    0.4
+   ],
+   [
+    "same",
+    0.35
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407091433006",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.61
+   ],
+   [
+    "similar",
+    0.88
+   ],
+   [
+    "similar",
+    0.71
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-318785210665",
+  "date": "2026-10-28",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.85
+   ],
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.85
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398295137863",
+  "date": "2026-10-28",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.25
+   ],
+   [
+    "same",
+    0.32
+   ],
+   [
+    "similar",
+    0.73
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-110710026821",
+  "date": "2026-10-28",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.79
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800122864919",
+  "date": "2026-10-28",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.73
+   ],
+   [
+    "similar",
+    0.44
+   ],
+   [
+    "same",
+    0.29
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-145110640262",
+  "date": "2026-10-28",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "similar",
+    0.79
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398163526619",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "same",
+    0.97
+   ],
+   [
+    "same",
+    0.89
+   ],
+   [
+    "same",
+    1.0
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398160943197",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "same",
+    0.49
+   ],
+   [
+    "same",
+    0.77
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-184931790011",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "policy",
+  "jev": [
+   [
+    "similar",
+    0.56
+   ],
+   [
+    "similar",
+    0.57
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-354986690787",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.59
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-397002081789",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "similar",
+    0.55
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-145477141376",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.37
+   ],
+   [
+    "similar",
+    0.79
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-178096749161",
+  "date": "2026-10-29",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.52
+   ],
+   [
+    "similar",
+    0.57
+   ],
+   [
+    "same",
+    0.93
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-356231513267",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "same",
+    0.51
+   ],
+   [
+    "different",
+    0.49
+   ],
+   [
+    "same",
+    0.63
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-363569206679",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.47
+   ],
+   [
+    "similar",
+    0.4
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-120939931852",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.73
+   ],
+   [
+    "similar",
+    0.83
+   ],
+   [
+    "similar",
+    0.76
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-362736685908",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "similar",
+    0.53
+   ],
+   [
+    "similar",
+    0.52
+   ],
+   [
+    "similar",
+    0.49
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-198684228135",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.32
+   ],
+   [
+    "similar",
+    0.57
+   ],
+   [
+    "similar",
+    0.24
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-900020251865",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "similar",
+    0.87
+   ],
+   [
+    "similar",
+    0.95
+   ],
+   [
+    "similar",
+    0.89
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377593122306",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "policy",
+  "jev": [
+   [
+    "similar",
+    0.6
+   ],
+   [
+    "same",
+    0.29
+   ],
+   [
+    "similar",
+    0.36
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407271239475",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.93
+   ],
+   [
+    "different",
+    0.93
+   ],
+   [
+    "different",
+    0.95
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-206647127721",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.95
+   ],
+   [
+    "different",
+    0.89
+   ],
+   [
+    "different",
+    0.92
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-800675842524",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.95
+   ],
+   [
+    "different",
+    0.96
+   ],
+   [
+    "similar",
+    0.53
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-404389001961",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.6
+   ],
+   [
+    "similar",
+    0.51
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-315369834717",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "policy",
+  "jev": [
+   [
+    "similar",
+    0.35
+   ],
+   [
+    "similar",
+    0.35
+   ],
+   [
+    "similar",
+    0.69
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-176523724075",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.92
+   ],
+   [
+    "similar",
+    0.93
+   ],
+   [
+    "same",
+    0.57
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-128070043553",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-880039997433",
+  "date": "2026-10-29",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.93
+   ],
+   [
+    "same",
+    0.89
+   ],
+   [
+    "similar",
+    0.89
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-225000774488",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "similar",
+    0.67
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-307151140971",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.61
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ],
+   [
+    "similar",
+    0.32
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366377560264",
+  "date": "2026-10-29",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.39
+   ],
+   [
+    "similar",
+    0.41
+   ],
+   [
+    "similar",
+    0.29
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407262763594",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.75
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "different",
+    0.75
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-327290299678",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.37
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-327265532033",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.73
+   ],
+   [
+    "similar",
+    0.71
+   ],
+   [
+    "similar",
+    0.76
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-336858817731",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800828627708",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-900034578087",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-187037883937",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.43
+   ],
+   [
+    "different",
+    0.35
+   ],
+   [
+    "similar",
+    0.29
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377607267779",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.44
+   ],
+   [
+    "similar",
+    0.43
+   ],
+   [
+    "similar",
+    0.93
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-317087285677",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 529 We are curren"
+   ],
+   [
+    "similar",
+    0.55
+   ],
+   [
+    "similar",
+    0.55
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-389358998111",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "error",
+    "image file is truncated (15 bytes not processed)"
+   ],
+   [
+    "same",
+    0.6
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-298677182371",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.67
+   ],
+   [
+    "similar",
+    0.64
+   ],
+   [
+    "similar",
+    0.75
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-267772814650",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "same",
+    0.65
+   ],
+   [
+    "similar",
+    0.93
+   ],
+   [
+    "same",
+    0.84
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-178196354372",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.68
+   ],
+   [
+    "similar",
+    0.67
+   ],
+   [
+    "similar",
+    0.77
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-387231205246",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.85
+   ],
+   [
+    "similar",
+    0.91
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-163266222019",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "same",
+    0.31
+   ],
+   [
+    "similar",
+    0.29
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-920074667410",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.77
+   ],
+   [
+    "similar",
+    0.67
+   ],
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-336838706945",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.88
+   ],
+   [
+    "similar",
+    0.87
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-137612060260",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366768466400",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398105424275",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "policy",
+  "jev": [
+   [
+    "different",
+    0.41
+   ],
+   [
+    "similar",
+    0.53
+   ],
+   [
+    "similar",
+    0.33
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-128134269655",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398105798760",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "policy",
+  "jev": [
+   [
+    "similar",
+    0.45
+   ],
+   [
+    "same",
+    0.16
+   ],
+   [
+    "same",
+    0.32
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-287060032975",
+  "date": "2026-10-30",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-178276783600",
+  "date": "2026-10-30",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "same",
+    1.0
+   ],
+   [
+    "similar",
+    0.97
+   ],
+   [
+    "similar",
+    0.47
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-365933100971",
+  "date": "2026-10-31",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.45
+   ],
+   [
+    "similar",
+    0.39
+   ],
+   [
+    "similar",
+    0.65
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-327267051881",
+  "date": "2026-10-31",
+  "eye": "FAIL",
+  "code": "material",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-134693497446",
+  "date": "2026-10-31",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "similar",
+    0.51
+   ],
+   [
+    "similar",
+    0.51
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-389173736594",
+  "date": "2026-10-31",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.56
+   ],
+   [
+    "similar",
+    0.56
+   ],
+   [
+    "similar",
+    0.64
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800787525041",
+  "date": "2026-10-31",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.83
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-397088575192",
+  "date": "2026-10-31",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "same",
+    0.16
+   ],
+   [
+    "different",
+    0.48
+   ],
+   [
+    "similar",
+    0.28
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366289202867",
+  "date": "2026-10-31",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "same",
+    0.6
+   ],
+   [
+    "same",
+    0.6
+   ],
+   [
+    "same",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407174424765",
+  "date": "2026-10-31",
+  "eye": "FAIL",
+  "code": "policy",
+  "jev": [
+   [
+    "same",
+    0.67
+   ],
+   [
+    "same",
+    0.69
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-206508655456",
+  "date": "2026-10-31",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-860013136748",
+  "date": "2026-10-31",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "same",
+    0.49
+   ],
+   [
+    "same",
+    0.97
+   ],
+   [
+    "same",
+    0.45
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-287673702255",
+  "date": "2026-10-31",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "same",
+    0.95
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-840020116252",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.41
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-267809467413",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.35
+   ],
+   [
+    "similar",
+    0.51
+   ],
+   [
+    "similar",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-237127052494",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.99
+   ],
+   [
+    "similar",
+    1.0
+   ],
+   [
+    "same",
+    0.49
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-880060805609",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.72
+   ],
+   [
+    "different",
+    0.75
+   ],
+   [
+    "different",
+    0.75
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-407310853405",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-397005810973",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "different",
+    0.92
+   ],
+   [
+    "different",
+    0.95
+   ],
+   [
+    "different",
+    0.99
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-285722661661",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "error",
+    "'NoneType' object has no attribute 'read'"
+   ],
+   [
+    "different",
+    0.59
+   ],
+   [
+    "similar",
+    0.89
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800053028851",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.31
+   ],
+   [
+    "similar",
+    0.69
+   ],
+   [
+    "similar",
+    0.52
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-314289095448",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.47
+   ],
+   [
+    "similar",
+    0.52
+   ],
+   [
+    "similar",
+    0.57
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407271551180",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.71
+   ],
+   [
+    "similar",
+    0.61
+   ],
+   [
+    "similar",
+    0.63
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-278443759599",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.81
+   ],
+   [
+    "similar",
+    0.84
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-191273454162",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.84
+   ],
+   [
+    "similar",
+    0.8
+   ],
+   [
+    "similar",
+    0.72
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-860090712270",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.72
+   ],
+   [
+    "similar",
+    0.71
+   ],
+   [
+    "similar",
+    0.81
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-398366056419",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "same",
+    0.8
+   ],
+   [
+    "same",
+    0.57
+   ],
+   [
+    "same",
+    0.67
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-198753120567",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.89
+   ],
+   [
+    "different",
+    0.95
+   ],
+   [
+    "different",
+    0.93
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-366725826212",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.71
+   ],
+   [
+    "different",
+    0.89
+   ],
+   [
+    "different",
+    0.29
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-820291081770",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.97
+   ],
+   [
+    "different",
+    0.44
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-388519235398",
+  "date": "2026-11-01",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.43
+   ],
+   [
+    "similar",
+    0.59
+   ],
+   [
+    "similar",
+    0.73
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407311854274",
+  "date": "2026-11-01",
+  "eye": "PASS",
+  "code": null,
+  "jev": [
+   [
+    "similar",
+    0.95
+   ],
+   [
+    "similar",
+    0.92
+   ],
+   [
+    "same",
+    0.45
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-377572201775",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "size",
+  "jev": [
+   [
+    "same",
+    0.73
+   ],
+   [
+    "same",
+    0.77
+   ],
+   [
+    "same",
+    0.76
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800731375128",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.72
+   ],
+   [
+    "similar",
+    0.61
+   ],
+   [
+    "different",
+    0.56
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-314404168646",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.67
+   ],
+   [
+    "similar",
+    0.53
+   ],
+   [
+    "similar",
+    0.53
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-840005147997",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.89
+   ],
+   [
+    "similar",
+    0.27
+   ],
+   [
+    "similar",
+    0.88
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-362666367732",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.65
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 529 We are curren"
+   ],
+   [
+    "similar",
+    0.88
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366718145602",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "similar",
+    0.85
+   ],
+   [
+    "similar",
+    0.88
+   ],
+   [
+    "similar",
+    0.89
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-366762616173",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.8
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-147654607809",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "different",
+    0.47
+   ],
+   [
+    "different",
+    0.31
+   ],
+   [
+    "different",
+    0.33
+   ]
+  ],
+  "drop": true
+ },
+ {
+  "key": "ebay-185223280564",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "pack",
+  "jev": [
+   [
+    "similar",
+    0.56
+   ],
+   [
+    "same",
+    0.35
+   ],
+   [
+    "same",
+    0.71
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-298667033316",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "brand",
+  "jev": [
+   [
+    "similar",
+    0.79
+   ],
+   [
+    "similar",
+    0.73
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-407331280321",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ],
+   [
+    "error",
+    "POST https://api.typesafe.ai/v1/systemone: 400 Invalid image"
+   ]
+  ],
+  "drop": false
+ },
+ {
+  "key": "ebay-800862462881",
+  "date": "2026-11-02",
+  "eye": "FAIL",
+  "code": "item",
+  "jev": [
+   [
+    "different",
+    0.95
+   ],
+   [
+    "different",
+    1.0
+   ],
+   [
+    "different",
+    0.96
+   ]
+  ],
+  "drop": true
+ }
+]

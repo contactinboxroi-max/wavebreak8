@@ -28,7 +28,7 @@ After Claude's eye check, if fewer than 5 cards stand and reads remain, run `pyt
 --log` again: it looks only for the cards still missing. It adds one rule
 the owner set that day: **an eBay listing with fewer than 2 sales in the last 30 days is skipped
 before any supplier work, and a skip is never counted toward the target.** Every check below is in
-it; a product whose option clears them all is only a SURVIVOR. Claude opens its two sheets
+it; a product whose option clears them all is only a SURVIVOR. **Take the survivors in the order `python scout.py eyeorder` prints** (photo-matched first, then look-alikes by Jev's score: owner "Build all", 2026-11-02; replayed on the 441 decided cases, Jev's top 40 held 12 of the 29 passes against about 3 by chance, and as a filter it failed its bar, so it orders and never drops). Claude opens its two sheets
 (`product data/scout/eye/<key>.jpg`: the eBay photo beside the option's own photo; and
 `<key>_all.jpg`: every supplier picture, gallery and description, owner "yes to all 4",
 2026-10-03), then `python scout.py confirm <key> --name <product-key> --title "..."` (the card,

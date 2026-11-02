@@ -179,7 +179,39 @@
               "isChoice": true,
               "variantPick": "Coffee",
               "cost": 5.52,
-              "note": "let us into Store (store 1101774215), item described 4.6 of 5, shipping 4.7. Choice item. Option Coffee, sku 12000059293565275, $5.52, stock 498, no one-per-buyer limit, freight $1.99 from CN 8 to 14 days, read 2026-09-29."
+              "note": "let us into Store (store 1101774215), item described 4.6 of 5, shipping 4.7. Choice item. Option Coffee, sku 12000059293565275, $5.52, stock 498, no one-per-buyer limit, freight $1.99 from CN 8 to 14 days, read 2026-09-29.",
+              "backups": [
+                {
+                  "supplierItem": "1005012799205537",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012799205537.html",
+                  "option": {
+                    "Color": "Coffee"
+                  },
+                  "skuId": "12000059409846831",
+                  "cost": 7.45,
+                  "stock": 58,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 8,
+                      "max_delivery_days": 14
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 1.0
+                  },
+                  "store": "Shop1105631533 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $5.52 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."

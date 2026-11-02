@@ -167,7 +167,40 @@
               "isChoice": true,
               "variantPick": "Pink",
               "cost": 2.11,
-              "note": "JinZi Nail Art Store, 5,000+ sold, rating 4.8 of 5 on 1,322 reviews. Choice item. Stock 286 on the Pink option on 2026-09-27."
+              "note": "JinZi Nail Art Store, 5,000+ sold, rating 4.8 of 5 on 1,322 reviews. Choice item. Stock 286 on the Pink option on 2026-09-27.",
+              "backups": [
+                {
+                  "supplierItem": "1005009786656597",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005009786656597.html",
+                  "option": {
+                    "Color": "PINK",
+                    "Ships From": "China Mainland"
+                  },
+                  "skuId": "12000050171348953",
+                  "cost": 2.64,
+                  "stock": 11,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.85
+                  },
+                  "store": "Nibiru DU Manicure Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $2.11 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."

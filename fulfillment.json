@@ -34,14 +34,74 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
               "cost": 2.42,
               "isChoice": true,
-              "note": "20ml. Landed in >$10 Choice cart = item 2.25 + tax 0.17, ship FREE. (Alone = $4.52 w/ 1.99 ship.)"
+              "note": "20ml. Landed in >$10 Choice cart = item 2.25 + tax 0.17, ship FREE. (Alone = $4.52 w/ 1.99 ship.)",
+              "backups": [
+                {
+                  "supplierItem": "1005008672913420",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008672913420.html",
+                  "option": {
+                    "Color": "20ml"
+                  },
+                  "skuId": "12000046182572449",
+                  "cost": 2.16,
+                  "stock": 1,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD_PRE_SG",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 16
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.99
+                  },
+                  "store": "Ali Global Choice Store",
+                  "sharesStock": true
+                }
+              ]
             },
             {
               "name": "Mesh quick-dry carry/drain bag",
               "supplierUrl": "https://www.aliexpress.us/item/3256809198370250.html",
               "cost": 2.84,
               "isChoice": true,
-              "note": "Black. Landed in >$10 Choice cart = item 2.65 + tax 0.19, ship FREE."
+              "note": "Black. Landed in >$10 Choice cart = item 2.65 + tax 0.19, ship FREE.",
+              "backups": [
+                {
+                  "supplierItem": "1005007254827740",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005007254827740.html",
+                  "option": {
+                    "Color": "Default"
+                  },
+                  "skuId": "12000039962261310",
+                  "cost": 2.99,
+                  "stock": 14,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "Global Selection Center Store",
+                  "sharesStock": true
+                }
+              ]
             }
           ]
         },
@@ -79,7 +139,39 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
               "cost": 2.42,
               "isChoice": true,
-              "note": "same SKU as Pro Dive Kit anti-fog. item 2.25 + tax 0.17"
+              "note": "same SKU as Pro Dive Kit anti-fog. item 2.25 + tax 0.17",
+              "backups": [
+                {
+                  "supplierItem": "1005008672913420",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008672913420.html",
+                  "option": {
+                    "Color": "20ml"
+                  },
+                  "skuId": "12000046182572449",
+                  "cost": 2.16,
+                  "stock": 1,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD_PRE_SG",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 16
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.99
+                  },
+                  "store": "Ali Global Choice Store",
+                  "sharesStock": true
+                }
+              ]
             },
             {
               "name": "Silicone snorkel mouthpiece",
@@ -151,7 +243,39 @@
               "cost": 2.37,
               "isChoice": true,
               "variantPick": "Default 20ml",
-              "note": "Reused Snorkel Care component. Choice, pools into the same free-ship cart."
+              "note": "Reused Snorkel Care component. Choice, pools into the same free-ship cart.",
+              "backups": [
+                {
+                  "supplierItem": "1005008672913420",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008672913420.html",
+                  "option": {
+                    "Color": "20ml"
+                  },
+                  "skuId": "12000046182572449",
+                  "cost": 2.16,
+                  "stock": 1,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD_PRE_SG",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 16
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.99
+                  },
+                  "store": "Ali Global Choice Store",
+                  "sharesStock": true
+                }
+              ]
             }
           ],
           "cartRule": "ONE Choice cart, all 3 items. Subtotal $13.63 > $10 US free-ship threshold -> FREE ship IF they pool (planned). RECONFIRM pooling at first cart: if any item does NOT pool, it pays ~$1.99 flat ship (margin risk). Ship-to = eBay buyer address. STOP at cart, owner pays."
@@ -197,7 +321,39 @@
               "cost": 2.52,
               "isChoice": true,
               "variantPick": "Color: White (its photo is cream / ivory)",
-              "note": "HomelyChef Store, 4.3 stars on 3,754 reviews. Same product as AliExpress 1005009905982018, sku 12000050538451517. Do NOT pick black: the listing sells ivory."
+              "note": "HomelyChef Store, 4.3 stars on 3,754 reviews. Same product as AliExpress 1005009905982018, sku 12000050538451517. Do NOT pick black: the listing sells ivory.",
+              "backups": [
+                {
+                  "supplierItem": "1005012403844666",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012403844666.html",
+                  "option": {
+                    "Color": "White"
+                  },
+                  "skuId": "12000058273901734",
+                  "cost": 3.22,
+                  "stock": 10,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 12
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.97
+                  },
+                  "store": "Magical Trade Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $1.99 flat shipping (under $10). Plus ~7% buyer-state sales tax at checkout."
@@ -242,7 +398,39 @@
               "cost": 3.23,
               "isChoice": true,
               "variantPick": "Color Name: black (the only variant)",
-              "note": "Shop1103837725 Store, 2,821 evaluations at 4.4 stars, 5,000+ orders. Stock was 274 on 2026-09-26."
+              "note": "Shop1103837725 Store, 2,821 evaluations at 4.4 stars, 5,000+ orders. Stock was 274 on 2026-09-26.",
+              "backups": [
+                {
+                  "supplierItem": "1005010634327137",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005010634327137.html",
+                  "option": {
+                    "Color Name": "black"
+                  },
+                  "skuId": "12000053037455159",
+                  "cost": 2.75,
+                  "stock": 153,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.56
+                  },
+                  "store": "Shop1104273762 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $3.23 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
@@ -339,7 +527,40 @@
               "cost": 1.85,
               "isChoice": true,
               "variantPick": "Red",
-              "note": "Shop1103515678 Store, 9,309 evaluations at 4.4 stars, 10,000+ orders. Stock was 2,209 on 2026-09-26."
+              "note": "Shop1103515678 Store, 9,309 evaluations at 4.4 stars, 10,000+ orders. Stock was 2,209 on 2026-09-26.",
+              "backups": [
+                {
+                  "supplierItem": "1005007062648389",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005007062648389.html",
+                  "option": {
+                    "Color": "Red",
+                    "Size": "Sharpeners"
+                  },
+                  "skuId": "12000039280079544",
+                  "cost": 3.42,
+                  "stock": 2575,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 1.0
+                  },
+                  "store": "Shop1103515678 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $1.85 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
@@ -385,7 +606,39 @@
               "isChoice": true,
               "variantPick": "Blue and 3pcs Rag",
               "cost": 3.21,
-              "note": "Shop1102659735 Store, 10,000+ sold, rating 4.4 of 5. Choice item. Stock 184 on 2026-09-27."
+              "note": "Shop1102659735 Store, 10,000+ sold, rating 4.4 of 5. Choice item. Stock 184 on 2026-09-27.",
+              "backups": [
+                {
+                  "supplierItem": "1005012201657210",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012201657210.html",
+                  "option": {
+                    "Color": "Blue and 3pcs Rag"
+                  },
+                  "skuId": "12000057762096603",
+                  "cost": 2.13,
+                  "stock": 84,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.99
+                  },
+                  "store": "Shop1105380028 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $3.21 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
@@ -408,7 +661,39 @@
               "isChoice": true,
               "variantPick": "2pcs",
               "cost": 6.41,
-              "note": "YC Go Outdoor Cycling Store, 1,000+ sold, rating 4.5 of 5 on 552 reviews. Choice item. Stock 44 on the 2pcs option on 2026-09-27."
+              "note": "YC Go Outdoor Cycling Store, 1,000+ sold, rating 4.5 of 5 on 552 reviews. Choice item. Stock 44 on the 2pcs option on 2026-09-27.",
+              "backups": [
+                {
+                  "supplierItem": "1005009639312871",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005009639312871.html",
+                  "option": {
+                    "Color": "2PCS"
+                  },
+                  "skuId": "12000049724869258",
+                  "cost": 7.75,
+                  "stock": 8,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.83
+                  },
+                  "store": "DOMEN Global Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $6.41 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
@@ -431,7 +716,40 @@
               "isChoice": true,
               "variantPick": "Pink",
               "cost": 2.11,
-              "note": "JinZi Nail Art Store, 5,000+ sold, rating 4.8 of 5 on 1,322 reviews. Choice item. Stock 286 on the Pink option on 2026-09-27."
+              "note": "JinZi Nail Art Store, 5,000+ sold, rating 4.8 of 5 on 1,322 reviews. Choice item. Stock 286 on the Pink option on 2026-09-27.",
+              "backups": [
+                {
+                  "supplierItem": "1005009786656597",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005009786656597.html",
+                  "option": {
+                    "Color": "PINK",
+                    "Ships From": "China Mainland"
+                  },
+                  "skuId": "12000050171348953",
+                  "cost": 2.64,
+                  "stock": 11,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.85
+                  },
+                  "store": "Nibiru DU Manicure Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $2.11 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
@@ -477,7 +795,39 @@
               "isChoice": true,
               "variantPick": "Coffee",
               "cost": 5.52,
-              "note": "let us into Store (store 1101774215), item described 4.6 of 5, shipping 4.7. Choice item. Option Coffee, sku 12000059293565275, $5.52, stock 498, no one-per-buyer limit, freight $1.99 from CN 8 to 14 days, read 2026-09-29."
+              "note": "let us into Store (store 1101774215), item described 4.6 of 5, shipping 4.7. Choice item. Option Coffee, sku 12000059293565275, $5.52, stock 498, no one-per-buyer limit, freight $1.99 from CN 8 to 14 days, read 2026-09-29.",
+              "backups": [
+                {
+                  "supplierItem": "1005012799205537",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012799205537.html",
+                  "option": {
+                    "Color": "Coffee"
+                  },
+                  "skuId": "12000059409846831",
+                  "cost": 7.45,
+                  "stock": 58,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 8,
+                      "max_delivery_days": 14
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 1.0
+                  },
+                  "store": "Shop1105631533 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $5.52 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
@@ -500,7 +850,39 @@
               "isChoice": true,
               "variantPick": "as show",
               "cost": 8.04,
-              "note": "Shop1105679011 Store (store 1105677010), item described 4.5 of 5, shipping 4.7. Choice item. Option 'as show', sku 12000059912150904, $8.04 (a sale price; list $16.41), stock 44, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-29. The item has 6 sales and 1 review."
+              "note": "Shop1105679011 Store (store 1105677010), item described 4.5 of 5, shipping 4.7. Choice item. Option 'as show', sku 12000059912150904, $8.04 (a sale price; list $16.41), stock 44, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-29. The item has 6 sales and 1 review.",
+              "backups": [
+                {
+                  "supplierItem": "1005009718350846",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005009718350846.html",
+                  "option": {
+                    "Color": "as show"
+                  },
+                  "skuId": "12000049941474629",
+                  "cost": 7.85,
+                  "stock": 390,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 13
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 1.0
+                  },
+                  "store": "Shop1105053044 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $8.04 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."

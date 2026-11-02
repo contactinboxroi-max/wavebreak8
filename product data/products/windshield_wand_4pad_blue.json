@@ -173,7 +173,39 @@
               "isChoice": true,
               "variantPick": "Blue and 3pcs Rag",
               "cost": 3.21,
-              "note": "Shop1102659735 Store, 10,000+ sold, rating 4.4 of 5. Choice item. Stock 184 on 2026-09-27."
+              "note": "Shop1102659735 Store, 10,000+ sold, rating 4.4 of 5. Choice item. Stock 184 on 2026-09-27.",
+              "backups": [
+                {
+                  "supplierItem": "1005012201657210",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012201657210.html",
+                  "option": {
+                    "Color": "Blue and 3pcs Rag"
+                  },
+                  "skuId": "12000057762096603",
+                  "cost": 2.13,
+                  "stock": 84,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.99
+                  },
+                  "store": "Shop1105380028 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $3.21 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."

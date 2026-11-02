@@ -1929,3 +1929,22 @@ time). The sitemap naming /gifts/ is submitted but Google has not read it yet (g
    Then the owner said **"Add the permission"**: `.claude/settings.json` autoMode.allow names
    `python jev_photos.py` with the header and why. First test (`python jev_photos.py test`): 4 of 4 right
    (3 same, 1 different; confidences 0.28 to 0.87), 0.3 to 12.6 seconds a pair.
+
+## 2026-11-02, later: Jev across the system (owner: "Build all")
+After the photo sort moved to Jev, the owner approved all four further uses:
+1. **Daily search, the eye's order.** Replayed first over the 441 decided eye cases (`jev_photos.py eyetest`,
+   `product data/jev_eye_test.json`) against a bar written before the run: as a filter Jev would have dropped
+   0 of the 29 passes but only 14% of the fails (bar 30%), so it is NOT a filter. As an order its top 40 held
+   12 of the 29 passes against about 3 by chance. So each look-alike survivor carries Jev's score
+   (`scout.jev_look`) and `python scout.py eyeorder` lists the day's survivors likeliest first. Nothing is dropped.
+2. **Backups by picture.** `python backups.py find --api`: AliExpress search API from the cloud, and Jev's look
+   when the photo files differ (`jevMatch`), Jev picking the option when the words tie. SUPPLIER_SWAP still
+   swaps on its own only to the same photo files; a Jev-only backup is shown and its swap waits for a yes.
+   Weekly: `backups-find-weekly`.
+3. **Review watch.** `python review_watch.py`: Jev sorts each new supplier review (as pictured, not as
+   pictured, quality, shipping, nothing useful) and flags a product at 2 or more "not as pictured" in 90 days.
+   First run 2026-11-02: 81 supplier products, 8 flagged, none needing a change (the complaints were about
+   options we do not sell, the cat bowl's "1pc Bowl", the EL wire's ice blue, or are already answered by our
+   copy: the tool roll's "tools not included", the cuff's "zinc alloy, not solid copper"). Weekly: `review-watch`.
+4. **Small jobs.** `footage.py sort` uses Jev by default (`--route` keeps route.py); `footage.py thumbs` has
+   Jev check each saved YouTube thumbnail, so the web video search goes from 12 to 30 products a day.

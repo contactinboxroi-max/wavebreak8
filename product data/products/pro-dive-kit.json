@@ -85,14 +85,74 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
               "cost": 2.42,
               "isChoice": true,
-              "note": "20ml. Landed in >$10 Choice cart = item 2.25 + tax 0.17, ship FREE. (Alone = $4.52 w/ 1.99 ship.)"
+              "note": "20ml. Landed in >$10 Choice cart = item 2.25 + tax 0.17, ship FREE. (Alone = $4.52 w/ 1.99 ship.)",
+              "backups": [
+                {
+                  "supplierItem": "1005008672913420",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008672913420.html",
+                  "option": {
+                    "Color": "20ml"
+                  },
+                  "skuId": "12000046182572449",
+                  "cost": 2.16,
+                  "stock": 1,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD_PRE_SG",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 16
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.99
+                  },
+                  "store": "Ali Global Choice Store",
+                  "sharesStock": true
+                }
+              ]
             },
             {
               "name": "Mesh quick-dry carry/drain bag",
               "supplierUrl": "https://www.aliexpress.us/item/3256809198370250.html",
               "cost": 2.84,
               "isChoice": true,
-              "note": "Black. Landed in >$10 Choice cart = item 2.65 + tax 0.19, ship FREE."
+              "note": "Black. Landed in >$10 Choice cart = item 2.65 + tax 0.19, ship FREE.",
+              "backups": [
+                {
+                  "supplierItem": "1005007254827740",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005007254827740.html",
+                  "option": {
+                    "Color": "Default"
+                  },
+                  "skuId": "12000039962261310",
+                  "cost": 2.99,
+                  "stock": 14,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "Global Selection Center Store",
+                  "sharesStock": true
+                }
+              ]
             }
           ]
         },

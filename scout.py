@@ -1022,6 +1022,51 @@ def all_sheet(o):
     return path, loaded, len(pics)
 
 
+# ---------- Jev's look, for the eye's order ----------
+
+def jev_look(o):
+    """Jev's view of a look-alike survivor: each survivor's eBay photo against its option photo, scored
+    0 to 1 (same high, similar middle, different low). It ORDERS the eye's work and drops nothing
+    (owner "Build all", 2026-11-02). Replayed over the 441 decided cases in scout_eye.jsonl that day
+    (product data/jev_eye_test.json): as a filter it would have dropped 0 of the 29 the eye passed but
+    only 14% of the fails, under the 30% bar set before the run, so it is not a filter; as an order,
+    its top 40 held 12 of the 29 passes against about 3 by chance. None when Jev could not answer."""
+    try:
+        import jev_photos
+        import typesafe_sdk as t
+        c, best = t.TypeSafeClient(), None
+        for r in o["survivors"][:3]:
+            a = jev_photos.compare(c, r["evidence"][0]["image"], r.get("image") or r["gallery0"],
+                                   jev_photos.EYE_STATE).answers["match"]
+            v = {"same": 0.5 + 0.5 * a.confidence, "similar": 0.5, "unclear": 0.3,
+                 "different": 0.3 * (1 - a.confidence)}[a.choice]
+            if best is None or v > best["score"]:
+                best = {"choice": a.choice, "confidence": round(a.confidence, 2), "score": round(v, 2)}
+        return best
+    except Exception as e:   # noqa: BLE001, no Jev answer leaves the order as it was, never drops
+        return {"error": f"{type(e).__name__}: {str(e)[:60]}"}
+
+
+def eyeorder():
+    """Today's survivors not yet decided, in the order the eye should take them: photo-matched first,
+    then look-alikes by Jev's score, highest first; one with no score last."""
+    decided = {json.loads(l)["key"] for l in (EYE.read_text(encoding="utf-8").splitlines() if EYE.exists() else []) if l.strip()}
+    rows = {}
+    for f in sorted(RUNS.glob(f"{today()}_*.json")):
+        for o in json.loads(f.read_text(encoding="utf-8")).get("rows", []):
+            if o["verdict"] == "SURVIVOR" and o["key"] not in decided:
+                rows[o["key"]] = o
+    key = lambda o: (not o["reason"].startswith("look-alike"), (o.get("jev") or {}).get("score", -1))
+    todo = sorted(rows.values(), key=key, reverse=True)
+    print(f"EYE ORDER  {len(todo)} survivor(s) not yet decided today, the likeliest first")
+    for o in todo:
+        j = o.get("jev") or {}
+        tag = "photo-matched" if not o["reason"].startswith("look-alike") else (
+            f"Jev {j['choice']} {j['confidence']}" if "choice" in j else "Jev no answer")
+        print(f"  {o['key']:28} {tag:22} eye sheet: product data/scout/eye/{o['key']}.jpg")
+    return 0
+
+
 # ---------- runs ----------
 
 class Run:
@@ -1035,6 +1080,8 @@ class Run:
             print(f"  {c['key']}: already logged, not re-checked")
             return None
         o = evaluate(c)
+        if o["verdict"] == "SURVIVOR" and o["reason"].startswith("look-alike"):
+            o["jev"] = jev_look(o)   # outside the lock: it is a few seconds of network
         with self.lock:              # products run side by side (--workers); the record is one at a time
             return self._record(o)
 
@@ -1057,7 +1104,9 @@ class Run:
                 o["pictures"] = {"sheet": str(path.relative_to(HERE)), "loaded": n, "total": total}
             except Exception as e:  # noqa: BLE001, a sheet that cannot be made blocks confirm, not the run
                 o["pictures"] = {"sheet": f"not made: {e}", "loaded": 0, "total": 0}
-            tail = (f"  eye sheets: {sheet(o).relative_to(HERE)} and {o['pictures']['sheet']} "
+            j = o.get("jev") or {}
+            tail = (f"  {'Jev ' + j['choice'] + ' ' + str(j['confidence']) + ',' if 'choice' in j else ''}"
+                    f"  eye sheets: {sheet(o).relative_to(HERE)} and {o['pictures']['sheet']} "
                     f"(every supplier picture: {o['pictures']['loaded']} of {o['pictures']['total']} loaded)")
         self.rows.append(o)
         if self.log:
@@ -1995,6 +2044,8 @@ def main():
     _pace_ae()
     if a.cmd == "watch":
         return watch()
+    if a.cmd == "eyeorder":
+        return eyeorder()
     if a.cmd == "confirm":
         if not a.title:
             raise SystemExit("confirm needs --title (the listing title the card shows the owner)")

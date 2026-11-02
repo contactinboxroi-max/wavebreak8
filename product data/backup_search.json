@@ -1,47 +1,973 @@
 {
- "read": "2026-10-31",
+ "read": "2026-11-02",
+ "via": "backups.py find --api",
  "parts": {
-  "3256813035770923": {
-   "name": "Red heart braided bracelet, Style A",
-   "query": "Retro Beads Weave Bracelets Hand",
+  "3256804453967780": {
+   "name": "Mask + dry-snorkel + GoPro mount SET (base)",
+   "query": "Wet Low Volume Diving Mask",
    "candidates": [
     {
-     "id": "3256806851997908",
+     "id": "1005002583418204",
      "photos": "different",
-     "title": "8mm Volcanic Stone Bracelet for Men Lava Wooden Beads Bracelet Tibetan",
-     "orders": 10000
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.4
+     },
+     "title": "Free Diving Goggles Mask Similar Apollo Alloy Liquid Silica Gel Scuba "
     },
     {
-     "id": "3256806984249160",
+     "id": "1005008153780849",
      "photos": "different",
-     "title": "Set Braided Wrap Leather Bracelets for Men Vintage Life Tree Rudder Ch",
-     "orders": 10000
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.68
+     },
+     "title": "Frameless Diving Mask Wet Snorkel Set Low Internal Volume Pure Soft Si"
     },
     {
-     "id": "3256806808813934",
+     "id": "1005009979424183",
      "photos": "different",
-     "title": "6/4PCS 3Style PU Wodeen Braided Wrap Leather Bracelet for Men Vintage ",
-     "orders": 5000
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.8
+     },
+     "title": "Breathable Diving Mask: Waterproof, Anti-Fog, Full-Dry Snorkel Mask fo"
     },
     {
-     "id": "3256806823805047",
+     "id": "1005012242960096",
      "photos": "different",
-     "title": "4 Pieces Set Faceted Glass Beads Stretch Bracelet AB Effected Glass Be",
-     "orders": 5000
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.75
+     },
+     "title": "WAVE Branciiia Stylish Low Volume Anti-Fog Diving Mask Big Eyes Design"
     },
     {
-     "id": "3256808368201164",
+     "id": "1005007225381883",
      "photos": "different",
-     "title": "KKBEAD Handmade Braided Bracelet Jewelry for Women 4mm High Quality Go",
-     "orders": 5000
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.63
+     },
+     "title": "Professional Wet Low Volume Freediving Mask, Snorkeling Goggles, Divin"
     },
     {
-     "id": "3256806677588426",
+     "id": "1005007306004184",
      "photos": "different",
-     "title": "6Pcs/set Bohemian Evil Eye Bracelet Set For Women Fatima Hand Heart Ch",
-     "orders": 5000
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.84
+     },
+     "title": "Diving Masks Foldable Anti-Fog Snorkel Mask Set with Full Dry Top Syst"
     }
    ]
+  },
+  "3256808266481523": {
+   "name": "Anti-fog spray 20ml",
+   "query": "Anti Fog Spray for Glasses",
+   "candidates": [
+    {
+     "id": "1005012073475064",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.84
+     },
+     "title": "Anti-fog Spray Glass Anti Fog Coating Agent Long-lasting Effect Car Ca"
+    },
+    {
+     "id": "1005011558127575",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.72
+     },
+     "title": "Eyeglass Anti-Fog Spray 20Ml Prevents Fogging Cleans Lenses For Clear "
+    },
+    {
+     "id": "1005008672913420",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.99
+     },
+     "title": "20ml Anti Fog Spray for Glasses Windshield Defogger Eyeglass Lens Glas"
+    },
+    {
+     "id": "1005011561552050",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.95
+     },
+     "title": "Fasilawei Anti-Fog Spray for Glasses - Efficient Solution for Swimming"
+    },
+    {
+     "id": "1005012075241090",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.99
+     },
+     "title": "Anti Fog Spray for Glasses Windshield Defogger Eyeglass Lens Glass Cle"
+    },
+    {
+     "id": "1005011712984408",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.99
+     },
+     "title": "Anti Fog Spray For Swim Goggles Glass Cleaner Lens Cleaner Spray Anti-"
+    }
+   ],
+   "recorded": "1005008672913420"
+  },
+  "3256809198370250": {
+   "name": "Mesh quick-dry carry/drain bag",
+   "query": "Scuba Swim Diving Drawstring Snorkeling",
+   "candidates": [
+    {
+     "id": "1005010748907601",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.92
+     },
+     "title": "Silicone Snorkel Soft Flexible Foldable Easy-Breath Anti-Drop Adults S"
+    },
+    {
+     "id": "1005012297504650",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 1.0
+     },
+     "title": "Full Dry Diving Breathing Tube 1m 2m 4m Long Swimming Respirator Adult"
+    },
+    {
+     "id": "1005006740637735",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.93
+     },
+     "title": "Soft Silicone Diving Snorkel Portable Foldable Easy-Breath Wet Scuba W"
+    },
+    {
+     "id": "1005007254827740",
+     "photos": "same",
+     "jev": null,
+     "title": "Scuba Swim Diving Drawstring \tSnorkeling Storage Mesh Bag Quick Drying"
+    }
+   ],
+   "recorded": "1005007254827740"
+  },
+  "3256809366609092": {
+   "name": "Snorkel keeper clip / strap retainer",
+   "query": "Scuba Diving Tube Holder Retainer",
+   "candidates": [
+    {
+     "id": "1005009414593814",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.89
+     },
+     "title": "Plastic Clip Snorkel Mask Keeper Holder Retainer For Scuba Diving Sili"
+    },
+    {
+     "id": "1005006705101317",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.87
+     },
+     "title": "Plastic Clip Snorkel Mask Keeper Holder Retainer For Scuba Diving Sili"
+    },
+    {
+     "id": "1005007091034649",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.83
+     },
+     "title": "4pc Scuba Diving Diver Hose Clip Retainer Holder Elastic Rope Fixing B"
+    },
+    {
+     "id": "1005011680095851",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.88
+     },
+     "title": "Plastic Clip Snorkel Mask Keeper Holder Retainer For Scuba Diving Sili"
+    },
+    {
+     "id": "1005007099450891",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.48
+     },
+     "title": "Scuba Diving Hose Retainer Rope Clip Holder Elastic Rope Bungee S6N7 D"
+    },
+    {
+     "id": "1005010607750570",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.69
+     },
+     "title": "Scuba Diving Tank Cylinder D-Ring Holder For Hose Clamps Stainless Ste"
+    }
+   ]
+  },
+  "3256810429518521": {
+   "name": "Large mesh scuba/snorkel gear duffle bag (Black, 70x28x28cm)",
+   "query": "Dive Bag Mesh Snorkel Gear",
+   "candidates": [
+    {
+     "id": "1005012872948964",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.36
+     },
+     "title": "Quick-Dry Mesh Dive Bag - Waterproof Drawstring Backpack for Snorkelin"
+    },
+    {
+     "id": "1005009135261643",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.39
+     },
+     "title": "Quick-Dry Mesh Dive Bag - Waterproof Drawstring Backpack for Snorkelin"
+    },
+    {
+     "id": "1005009985706669",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.37
+     },
+     "title": "Dive Mesh Bag Quick Dry Mesh Bag for Snorkeling Swimming Lightweight C"
+    },
+    {
+     "id": "1005010321426093",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.81
+     },
+     "title": "Oversized Mesh Scuba Diving Bag, 80cm Large Gear Backpack for Swim Fin"
+    },
+    {
+     "id": "1005009567325092",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.51
+     },
+     "title": "Snorkeling Equipment Mesh Gear Bag Oversized 19''x 27''Mesh Dive Bag S"
+    },
+    {
+     "id": "1005007315755578",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.51
+     },
+     "title": "Scuba Diving Snorkeling Mesh Backpack Dive Gear Dry Bag Sack Pack Beac"
+    }
+   ]
+  },
+  "3256806677515929": {
+   "name": "Floating airbag waterproof phone pouch (Black)",
+   "query": "One Pack HighQuality Universal Waterproof",
+   "candidates": [
+    {
+     "id": "1005007341990710",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 1.0
+     },
+     "title": "Men's Waterproof Large Capacity Fanny Pack, Adjustable Strap For Outdo"
+    },
+    {
+     "id": "1005010698037756",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.95
+     },
+     "title": "Fixed Universal Waterproof and Anti-fog Mobile Phone Case For Bathhous"
+    },
+    {
+     "id": "1005006041232533",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.73
+     },
+     "title": "Swimming Waterproof Dry Bag Pack Rafting Kayaking River Trekking Float"
+    },
+    {
+     "id": "1005005985882211",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.72
+     },
+     "title": "Waterproof Dry Bag Pack Swimming Rafting Kayaking River Trekking Float"
+    },
+    {
+     "id": "1005012056175172",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.73
+     },
+     "title": "Waterproof Phone Case Swimming Water Proof Bag Universal Underwater Ph"
+    },
+    {
+     "id": "1005005888954862",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 1.0
+     },
+     "title": "Sport Hydration Pack Backpack Water-proof Nylon Water Bag with 3 Liter"
+    }
+   ]
+  },
+  "3256809372819444": {
+   "name": "LED curtain string lights 3x1M 100 LEDs, WARM WHITE, USB with remote",
+   "query": "Christmas Home Decoration USB Modes",
+   "candidates": [
+    {
+     "id": "1005012925396006",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.73
+     },
+     "title": "USB Christmas Projector Light 4/6/10 Modes Switchable Patterns LED Pro"
+    },
+    {
+     "id": "1005013136278595",
+     "photos": "different",
+     "jev": {
+      "error": "TypeSafeInternalServerError: POST https://api.typesafe.ai/v1/systemone: 529 We are curren"
+     },
+     "title": "Christmas Home Decoration USB 8 Modes Fairy Garland Lights LED Curtain"
+    },
+    {
+     "id": "1005012795754971",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.44
+     },
+     "title": "USB Christmas Tree Lights 8 Modes Vertical Hanging String Lights Easy "
+    },
+    {
+     "id": "1005012704520488",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.57
+     },
+     "title": "Christmas Home Decoration USB 8 Modes Fairy Garland Lights LED Curtain"
+    },
+    {
+     "id": "1005013411886455",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.53
+     },
+     "title": "USB Christmas Tree Wrap String Lights, Easy Install LED Tree Lights, P"
+    },
+    {
+     "id": "1005013126127527",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.93
+     },
+     "title": "Christmas Home Decoration USB 8 Modes Fairy Garland Lights LED Curtain"
+    }
+   ],
+   "unrecorded": "1005013126127527 same item, option unclear"
+  },
+  "3256807271381687": {
+   "name": "Car seat gap filler strip, 2 pcs, black",
+   "query": "Car Seat Gap Filler Organizer",
+   "candidates": [
+    {
+     "id": "1005010634327137",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.56
+     },
+     "title": "2PCS car seat gap filler organizer waterproof car seat gap plug strip"
+    },
+    {
+     "id": "1005007629048986",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.72
+     },
+     "title": "2pcs Car Seat Gap Filler Organizer Waterproof Car Seat Gap Plug Strip "
+    },
+    {
+     "id": "1005007842458825",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.44
+     },
+     "title": "2pc Car Seat Gap Filler Organizer Pu Waterproof Car Seat Gap Plug Stri"
+    },
+    {
+     "id": "1005010094229094",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.51
+     },
+     "title": "2Pcs Car Seat Gap Filler Organizer PU Universal Car Seat Gap Anti-leak"
+    },
+    {
+     "id": "1005010774214778",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.64
+     },
+     "title": "2Pcs Car Seat Gap Filler Organizer PU Universal Car Seat Gap Anti-leak"
+    },
+    {
+     "id": "1005010053404688",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 1.0
+     },
+     "title": "2Pcs Car Seat Gap Filler Organizer PU Universal Car Seat Gap Anti-leak"
+    }
+   ],
+   "recorded": "1005010634327137"
+  },
+  "3256808032714394": {
+   "name": "Under door draft stopper, twin foam tube in a fabric cover, black, 93 cm",
+   "query": "Door Draft Stopper Under Door",
+   "candidates": [
+    {
+     "id": "1005004295089906",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.71
+     },
+     "title": "PU Under Door Draft Stopper Bottom Door Sealing Strip Wind Noise Acust"
+    },
+    {
+     "id": "1005008207133180",
+     "photos": "same",
+     "jev": null,
+     "title": "Door Draft Stopper 36inch Under Door Draft Noise Blocker Window Breeze"
+    }
+   ],
+   "unrecorded": "1005008207133180 same item, option unclear"
+  },
+  "3256806876050078": {
+   "name": "4 stage kitchen knife sharpener, hand held, red and black, anti-slip base",
+   "query": "Kitchen Knife Sharpener Household MultiFunctional",
+   "candidates": [
+    {
+     "id": "1005009694544372",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.76
+     },
+     "title": "Kitchen Electric Knife Sharpener Multifunctional Automatic Professiona"
+    },
+    {
+     "id": "1005009567614496",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.83
+     },
+     "title": "4 in 1 Kitchen Knife Sharpener, Portable Non slip Base Multi function "
+    },
+    {
+     "id": "1005010653200919",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.84
+     },
+     "title": "Multifunctional Kitchen Knife Sharpener 4 Segments Portable with Non-s"
+    },
+    {
+     "id": "1005007062648389",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 1.0
+     },
+     "title": "Kitchen 4Segment Knife Sharpener Household Multi-Functional Hand-Held "
+    },
+    {
+     "id": "1005012711224918",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.8
+     },
+     "title": "Kitchen Electric Knife Sharpener Multifunctional Automatic Professiona"
+    },
+    {
+     "id": "1005010179294912",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.87
+     },
+     "title": "Multifunctional Kitchen Knife Sharpener 4 Segments Portable with Non-s"
+    }
+   ],
+   "recorded": "1005007062648389"
+  },
+  "3256811623811685": {
+   "name": "14 pocket wrench roll, black with red trim, empty",
+   "query": "Tool Organizer Roll Durable Wrench",
+   "candidates": [
+    {
+     "id": "1005012099696388",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.4
+     },
+     "title": "14-Pocket Tool Organizer Roll. Durable Wrench Storage Bag with Portabl"
+    },
+    {
+     "id": "1005012927306595",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.41
+     },
+     "title": "14-Pocket Tool Organizer Roll. Durable Wrench Storage Bag with Portabl"
+    },
+    {
+     "id": "1005013168952566",
+     "photos": "different",
+     "jev": {
+      "error": "TypeSafeInternalServerError: POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+     },
+     "title": "Tool Roll Up Bag 14 Pocket Wrench Organizer Durable Portable Storage P"
+    },
+    {
+     "id": "1005012415553054",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.95
+     },
+     "title": "Durable Wrench Storage Bag with Portable Handle 14-Pocket Tool Organiz"
+    },
+    {
+     "id": "1005012436688186",
+     "photos": "different",
+     "jev": {
+      "error": "TypeSafeInternalServerError: POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+     },
+     "title": "14-Pocket Tool Organizer Roll Portable Wrench Organizer Pouch Bag Dura"
+    },
+    {
+     "id": "1005012514621429",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.96
+     },
+     "title": "Multi-Pocket Tool Organizer Roll, Durable Wrench Storage Bag, Perfect "
+    }
+   ],
+   "unrecorded": "1005012415553054 same item, option unclear"
+  },
+  "3256806707426679": {
+   "name": "Windshield cleaning wand with 4 pads (1 fitted, 3 spare), blue",
+   "query": "Car Window Cleaner Brush Kit",
+   "candidates": [
+    {
+     "id": "1005012201657210",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.99
+     },
+     "title": "Car Window Cleaner Brush Kit Windshield Cleaning Wash Tool Inside Inte"
+    },
+    {
+     "id": "1005008626695871",
+     "photos": "different",
+     "jev": {
+      "error": "TypeSafeInternalServerError: POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+     },
+     "title": "New Car Window Cleaner Brush Kit Windshield Cleaning Wash Tool Inside "
+    },
+    {
+     "id": "1005011958541834",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.84
+     },
+     "title": "Car Window Cleaning Brush, Car Window Brush Microfiber Extendable Hand"
+    },
+    {
+     "id": "1005008709718268",
+     "photos": "different",
+     "jev": {
+      "error": "TypeSafeInternalServerError: POST https://api.typesafe.ai/v1/systemone: 503 Image process"
+     },
+     "title": "Car Window Cleaner Brush Kit Microfiber Windshield Cleaning Tool Auto "
+    },
+    {
+     "id": "1005012791086069",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 1.0
+     },
+     "title": "Car Window Cleaner Brush Kit Windshield Cleaning Wash Tool Inside Inte"
+    },
+    {
+     "id": "1005012488821109",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 1.0
+     },
+     "title": "Car Window Cleaner Brush Kit Windshield Cleaning Wash Tool Inside Inte"
+    }
+   ],
+   "recorded": "1005012201657210"
+  },
+  "3256807206993797": {
+   "name": "Bike handlebar mirror, 2 pack, round, bendable arm, black",
+   "query": "Bicycle Rearview Handlebar Mirrors Rotatable",
+   "candidates": [
+    {
+     "id": "1005007634853914",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.85
+     },
+     "title": "Bike Rear View Mirror Reflector Adjustable Rotatable Handlebar Mirror "
+    },
+    {
+     "id": "1005008083540583",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.73
+     },
+     "title": "Universal Bicycle Mirror Rearview Adjustable Rotate Wide-Angle Cycling"
+    },
+    {
+     "id": "1005007059982412",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.83
+     },
+     "title": "Bicycle Rearview Mirror 360\u00b0 Rotatable Universal Cycling Handlebar Rea"
+    },
+    {
+     "id": "1005009639312871",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.83
+     },
+     "title": "DOMEN Bicycle Rearview Handlebar Mirrors 360 Rotatable for Bike Motorc"
+    },
+    {
+     "id": "1005010779343157",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.77
+     },
+     "title": "Bicycle Rearview Mirror Bike Handlebar End Mirror HD Mirrors 360\u00b0 Rota"
+    },
+    {
+     "id": "1005007310050515",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.83
+     },
+     "title": "Bike Rear View Mirror Reflector Adjustable Rotatable Handlebar Mirror "
+    }
+   ],
+   "recorded": "1005009639312871"
+  },
+  "3256808290920022": {
+   "name": "Nail art liner brush set, 5 pcs, pink handles",
+   "query": "Nail Art Liner Brush Set",
+   "candidates": [
+    {
+     "id": "1005007457277100",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.97
+     },
+     "title": "Nail Brush Pen 5pcs/set Nail Art Liner Brushes Set Elongated Striping "
+    },
+    {
+     "id": "1005006995415683",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.97
+     },
+     "title": "Nail Brush Wood Handle Gel Nail Art Liner DIY Painting Brush Drawing L"
+    },
+    {
+     "id": "1005006959634541",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.92
+     },
+     "title": "5PCS/set 6/9/12/15/18mm Nail Liner Brush Set Drawing Lines Stripe Pain"
+    },
+    {
+     "id": "1005009570810454",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.37
+     },
+     "title": "15pcs Nail Art Liner Brush Kit UV Gel Nail Brush Set French Stripe Lin"
+    },
+    {
+     "id": "1005005759059246",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.88
+     },
+     "title": "Nails Art Liner Brushes Elongated Lines Striping Drawing Painting  6/9"
+    },
+    {
+     "id": "1005009786656597",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.85
+     },
+     "title": "5pcs Nail Art Liner Brush Set UV Gel Nail Brushes Kits French Stripe L"
+    }
+   ],
+   "recorded": "1005009786656597"
+  },
+  "3256812809067402": {
+   "name": "Emotional support turtle figurine with encouragement card",
+   "query": "Handmade Craft Glass Animal Figurine",
+   "candidates": [
+    {
+     "id": "1005012163210451",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.75
+     },
+     "title": "Brass Vintage Small Yak Figurine Miniature Animal Statue Office Desk H"
+    },
+    {
+     "id": "1005002019288919",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.64
+     },
+     "title": "Handmade Mini Glass Bird Figurine Cute Tiny Animal Craft Ornament for "
+    },
+    {
+     "id": "1005013099914124",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.65
+     },
+     "title": "Handmade Craft Glass Animal Figurine Encouragement Keepsake Decor for "
+    },
+    {
+     "id": "1005010501266567",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.36
+     },
+     "title": "Creative Glass Peacock Hedgehog Figurines Cute Bird Animal Home Decora"
+    },
+    {
+     "id": "1005012652585495",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 1.0
+     },
+     "title": "3D Animal Beaded DIY Craft Kit,Hand Beading Supplies Set, Relaxing Adu"
+    },
+    {
+     "id": "1005006700758068",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.92
+     },
+     "title": "Cute Animals Micro Landscape Ornaments Cat Duck Sheep Squirrel Frog Tu"
+    }
+   ]
+  },
+  "3256812591969415": {
+   "name": "Heatless curling headband, coffee",
+   "query": "Simple In Heatless Curls Headband",
+   "candidates": [
+    {
+     "id": "1005010798935161",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.6
+     },
+     "title": "Heatless Curling Rod Headband for Lazy Hair - Silk Ribbon Soft Wave Fo"
+    },
+    {
+     "id": "1005012799205537",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 1.0
+     },
+     "title": "Fashion 2 In 1 Heatless Curls Headband Soft No Heat Hair Styling Tool "
+    },
+    {
+     "id": "1005012970281407",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.89
+     },
+     "title": "Heatless Curls Headband No Heat Overnight Hair Curler Soft Fabric Long"
+    },
+    {
+     "id": "1005012771021328",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.81
+     },
+     "title": "Simple 2 In 1 Heatless Curls Headband Soft No Heat Hair Styling Tool L"
+    },
+    {
+     "id": "1005008804848405",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.65
+     },
+     "title": "Heatless Curling Headband for Overnight Curls Satin No Heat Hair Rolle"
+    },
+    {
+     "id": "1005007266078652",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.48
+     },
+     "title": "Heatless Curling Headband Silk Hair Curler Hair Scrunchie Without Heat"
+    }
+   ],
+   "recorded": "1005012799205537"
+  },
+  "3256812784807842": {
+   "name": "Black cat head figurine",
+   "query": "Decorative Black Cat Stone Figurine",
+   "candidates": [
+    {
+     "id": "1005009718350846",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 1.0
+     },
+     "title": "Decorative Black Cat Stone Figurine Resin Cat Head Healing Stone Marbl"
+    },
+    {
+     "id": "1005007205495510",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.65
+     },
+     "title": "White Black Cat Statue - Geometric Modern Room Decor Figurine Sculptur"
+    },
+    {
+     "id": "1005010773108499",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.97
+     },
+     "title": "Exquisite Purple-Black Cat Stone Resin Sculpture A Meticulously Crafte"
+    },
+    {
+     "id": "1005008927245201",
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.33
+     },
+     "title": "Cute Cat Animals Figurine Decorative Wooden Ornament Kitten Statue Cal"
+    },
+    {
+     "id": "1005009964694709",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.53
+     },
+     "title": "Resin Black Cat Sculpture Home Decor Hand-Carved Luxury Black Cat Figu"
+    },
+    {
+     "id": "1005010165595060",
+     "photos": "different",
+     "jev": {
+      "choice": "same",
+      "confidence": 0.57
+     },
+     "title": "Black Cat Figurine Resin Cat Head Healing Stone Marble Texture Cat Sto"
+    }
+   ],
+   "recorded": "1005009718350846"
   }
  }
 }

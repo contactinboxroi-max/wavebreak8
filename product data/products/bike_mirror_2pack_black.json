@@ -176,7 +176,39 @@
               "isChoice": true,
               "variantPick": "2pcs",
               "cost": 6.41,
-              "note": "YC Go Outdoor Cycling Store, 1,000+ sold, rating 4.5 of 5 on 552 reviews. Choice item. Stock 44 on the 2pcs option on 2026-09-27."
+              "note": "YC Go Outdoor Cycling Store, 1,000+ sold, rating 4.5 of 5 on 552 reviews. Choice item. Stock 44 on the 2pcs option on 2026-09-27.",
+              "backups": [
+                {
+                  "supplierItem": "1005009639312871",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005009639312871.html",
+                  "option": {
+                    "Color": "2PCS"
+                  },
+                  "skuId": "12000049724869258",
+                  "cost": 7.75,
+                  "stock": 8,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.83
+                  },
+                  "store": "DOMEN Global Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $6.41 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."

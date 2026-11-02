@@ -183,7 +183,39 @@
               "cost": 2.52,
               "isChoice": true,
               "variantPick": "Color: White (its photo is cream / ivory)",
-              "note": "HomelyChef Store, 4.3 stars on 3,754 reviews. Same product as AliExpress 1005009905982018, sku 12000050538451517. Do NOT pick black: the listing sells ivory."
+              "note": "HomelyChef Store, 4.3 stars on 3,754 reviews. Same product as AliExpress 1005009905982018, sku 12000050538451517. Do NOT pick black: the listing sells ivory.",
+              "backups": [
+                {
+                  "supplierItem": "1005012403844666",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012403844666.html",
+                  "option": {
+                    "Color": "White"
+                  },
+                  "skuId": "12000058273901734",
+                  "cost": 3.22,
+                  "stock": 10,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 12
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.97
+                  },
+                  "store": "Magical Trade Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $1.99 flat shipping (under $10). Plus ~7% buyer-state sales tax at checkout."

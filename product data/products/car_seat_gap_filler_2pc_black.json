@@ -183,7 +183,39 @@
               "cost": 3.23,
               "isChoice": true,
               "variantPick": "Color Name: black (the only variant)",
-              "note": "Shop1103837725 Store, 2,821 evaluations at 4.4 stars, 5,000+ orders. Stock was 274 on 2026-09-26."
+              "note": "Shop1103837725 Store, 2,821 evaluations at 4.4 stars, 5,000+ orders. Stock was 274 on 2026-09-26.",
+              "backups": [
+                {
+                  "supplierItem": "1005010634327137",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005010634327137.html",
+                  "option": {
+                    "Color Name": "black"
+                  },
+                  "skuId": "12000053037455159",
+                  "cost": 2.75,
+                  "stock": 153,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.56
+                  },
+                  "store": "Shop1104273762 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $3.23 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."

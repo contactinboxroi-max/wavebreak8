@@ -73,7 +73,39 @@
               "cost": 2.37,
               "isChoice": true,
               "variantPick": "Default 20ml",
-              "note": "Reused Snorkel Care component. Choice, pools into the same free-ship cart."
+              "note": "Reused Snorkel Care component. Choice, pools into the same free-ship cart.",
+              "backups": [
+                {
+                  "supplierItem": "1005008672913420",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008672913420.html",
+                  "option": {
+                    "Color": "20ml"
+                  },
+                  "skuId": "12000046182572449",
+                  "cost": 2.16,
+                  "stock": 1,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD_PRE_SG",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 16
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.99
+                  },
+                  "store": "Ali Global Choice Store",
+                  "sharesStock": true
+                }
+              ]
             }
           ],
           "cartRule": "ONE Choice cart, all 3 items. Subtotal $13.63 > $10 US free-ship threshold -> FREE ship IF they pool (planned). RECONFIRM pooling at first cart: if any item does NOT pool, it pays ~$1.99 flat ship (margin risk). Ship-to = eBay buyer address. STOP at cart, owner pays."

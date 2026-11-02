@@ -61,7 +61,39 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
               "cost": 2.42,
               "isChoice": true,
-              "note": "same SKU as Pro Dive Kit anti-fog. item 2.25 + tax 0.17"
+              "note": "same SKU as Pro Dive Kit anti-fog. item 2.25 + tax 0.17",
+              "backups": [
+                {
+                  "supplierItem": "1005008672913420",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008672913420.html",
+                  "option": {
+                    "Color": "20ml"
+                  },
+                  "skuId": "12000046182572449",
+                  "cost": 2.16,
+                  "stock": 1,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD_PRE_SG",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 16
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.99
+                  },
+                  "store": "Ali Global Choice Store",
+                  "sharesStock": true
+                }
+              ]
             },
             {
               "name": "Silicone snorkel mouthpiece",

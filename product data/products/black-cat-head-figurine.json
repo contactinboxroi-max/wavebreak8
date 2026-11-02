@@ -186,7 +186,39 @@
               "isChoice": true,
               "variantPick": "as show",
               "cost": 8.04,
-              "note": "Shop1105679011 Store (store 1105677010), item described 4.5 of 5, shipping 4.7. Choice item. Option 'as show', sku 12000059912150904, $8.04 (a sale price; list $16.41), stock 44, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-29. The item has 6 sales and 1 review."
+              "note": "Shop1105679011 Store (store 1105677010), item described 4.5 of 5, shipping 4.7. Choice item. Option 'as show', sku 12000059912150904, $8.04 (a sale price; list $16.41), stock 44, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-29. The item has 6 sales and 1 review.",
+              "backups": [
+                {
+                  "supplierItem": "1005009718350846",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005009718350846.html",
+                  "option": {
+                    "Color": "as show"
+                  },
+                  "skuId": "12000049941474629",
+                  "cost": 7.85,
+                  "stock": 390,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 13
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 1.0
+                  },
+                  "store": "Shop1105053044 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $8.04 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
