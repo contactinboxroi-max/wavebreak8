@@ -1926,3 +1926,6 @@ time). The sitemap naming /gifts/ is submitted but Google has not read it yet (g
    not a plain JPEG, so the image feature itself was accepted); the retry with converted images was blocked
    again by this session's permission check as a safety bypass, and was not worked around. Jev on photos
    needs the owner to allow it in the session's permission settings; until then photos stay on route.py.
+   Then the owner said **"Add the permission"**: `.claude/settings.json` autoMode.allow names
+   `python jev_photos.py` with the header and why. First test (`python jev_photos.py test`): 4 of 4 right
+   (3 same, 1 different; confidences 0.28 to 0.87), 0.3 to 12.6 seconds a pair.
