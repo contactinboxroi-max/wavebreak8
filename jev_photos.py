@@ -7,6 +7,7 @@ own opt-in name; it switches nothing off). Answers: match same / similar / diffe
 face yes / no, each with Jev's confidence. Images go as plain JPEG (Jev refuses anything else).
 
     python jev_photos.py test     # 4 pairs whose answer is known: 3 same, 1 different
+    python jev_photos.py eyetest  # replay Jev over the daily search's past eye decisions (scout_eye.jsonl)
     python jev_photos.py sort     # every fetched buyer photo in product data/footage.json not yet
                                   # sorted; same fields as footage.py sort, model "jev"
 
@@ -15,6 +16,7 @@ through route.py (about 19 seconds a photo) is finished here (about 1 second). I
 photos, so a stop loses little, and skips a photo that already has an answer, so it resumes.
 """
 import io
+import json
 import sys
 import time
 from pathlib import Path
@@ -27,17 +29,21 @@ HEADER = {"TypeSafe-Danger-Zone-Images": "true"}
 
 
 def _jpeg(path):
-    im = Image.open(path).convert("RGB")
+    """Plain JPEG bytes from a file path, raw image bytes, or an http(s) address."""
+    if isinstance(path, str) and path.startswith("http"):
+        import requests
+        path = requests.get(path, timeout=40, headers={"User-Agent": "Mozilla/5.0", "Accept": "image/jpeg,image/png"}).content
+    im = Image.open(io.BytesIO(path) if isinstance(path, bytes) else path).convert("RGB")
     im.thumbnail((800, 800))
     buf = io.BytesIO()
     im.save(buf, "JPEG", quality=85)
     return buf.getvalue()
 
 
-def compare(client, ours, theirs):
+def compare(client, ours, theirs, state="Image ours is our listing photo of a product. Image theirs is a buyer's photo."):
     import typesafe_sdk as t
     return client.system_one(
-        state="Image ours is our listing photo of a product. Image theirs is a buyer's photo.",
+        state=state,
         questions={
             "match": t.Choice(instructions="Is the item in image theirs the same item, same design and colour, as in image ours?",
                               criteria={"same": "the same item, same design and colour",
@@ -70,7 +76,7 @@ def test():
     return 0 if right == len(pairs) else 1
 
 
-def sort():
+def sort(only=None):
     import json
     from concurrent.futures import ThreadPoolExecutor
     import requests
@@ -81,6 +87,8 @@ def sort():
     save = lambda: footage.MANIFEST.write_text(json.dumps(man, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     done = 0
     for key, p in sorted(man["products"].items()):
+        if only and key not in only:
+            continue
         todo = [x for x in p["clips"] if x["source"] == "review-photo" and x.get("fetched") and "ai" not in x]
         if not todo:
             continue
@@ -117,6 +125,56 @@ def sort():
     return 0
 
 
+EYE_STATE = ("Image ours is the photo of a product listed on eBay. Image theirs is a supplier's photo of one option "
+             "it sells.")
+EYE_TEST = HERE / "product data" / "jev_eye_test.json"
+
+
+def eyetest():
+    """Replay Jev over every decided case in product data/scout_eye.jsonl (the eye's own record).
+
+    For each case, up to 3 survivor options: eBay photo against the option's photo. Jev would DROP a
+    case only when it calls every option it could read 'different'. The bar was written before the
+    run (owner "Build all", 2026-11-02): Jev may pre-screen look-alikes only if it would have dropped
+    at most 1 of the cases the eye PASSED and at least 30% of the cases it FAILED.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    import typesafe_sdk as t
+    c = t.TypeSafeClient()
+    rows = [json.loads(l) for l in (HERE / "product data" / "scout_eye.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+
+    def one(r):
+        got = []
+        for s in r["survivors"][:3]:
+            try:
+                a = compare(c, s["ebayImage"], s["optionImage"], EYE_STATE).answers["match"]
+                got.append([a.choice, round(a.confidence, 2)])
+            except Exception as e:   # an image that will not load is not a 'different'
+                got.append(["error", str(e)[:60]])
+        read = [g for g in got if g[0] != "error"]
+        return {"key": r["key"], "date": r["date"], "eye": r["verdict"], "code": r.get("code"),
+                "jev": got, "drop": bool(read) and all(g[0] == "different" for g in read)}
+
+    with ThreadPoolExecutor(4) as pool:
+        out = list(pool.map(one, rows))
+    EYE_TEST.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
+    p = [o for o in out if o["eye"] == "PASS"]
+    f = [o for o in out if o["eye"] == "FAIL"]
+    pd, fd = sum(o["drop"] for o in p), sum(o["drop"] for o in f)
+    print(f"eye PASS cases: {len(p)}, Jev would drop {pd}: " + ", ".join(o["key"] for o in p if o["drop"]))
+    print(f"eye FAIL cases: {len(f)}, Jev would drop {fd} ({fd / max(len(f), 1):.0%})")
+    by = {}
+    for o in f:
+        by.setdefault(o["code"], [0, 0])
+        by[o["code"]][0] += 1
+        by[o["code"]][1] += o["drop"]
+    print("  by the eye's reason: " + ", ".join(f"{k} {d}/{n}" for k, (n, d) in sorted(by.items(), key=lambda x: -x[1][0])))
+    ok = pd <= 1 and fd >= 0.30 * len(f)
+    print("BAR " + ("MET" if ok else "NOT MET") + ": at most 1 pass dropped and at least 30% of fails dropped")
+    return 0 if ok else 1
+
+
 if __name__ == "__main__":
     arg = sys.argv[1:2]
-    sys.exit(test() if arg == ["test"] else sort() if arg == ["sort"] else print(__doc__) or 2)
+    sys.exit(test() if arg == ["test"] else sort() if arg == ["sort"] else eyetest() if arg == ["eyetest"]
+             else print(__doc__) or 2)

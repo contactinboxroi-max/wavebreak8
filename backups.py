@@ -11,6 +11,8 @@ A replacement found in advance, while nothing is on fire, turns that into one co
                                                # read both through the API, record the backup
     python backups.py find [<part>]            # search every part without one; records only
                                                # same-photo matches, reports the rest
+    python backups.py find --api [<part>]      # the same from the cloud: AliExpress search API, and
+                                               # Jev's look when the photo files differ (jevMatch)
     python backups.py swap <part> [<backup>]   # print the exact change, touch nothing
     python backups.py auto                     # swap each DEAD part whose same-photo backup is
                                                # ALIVE, through autonomy.authorize (charter dial
@@ -115,6 +117,154 @@ def photo_match(part_imgs, cand_imgs):
     if part_imgs[0] in cand_imgs:
         return "same"
     return "partial" if set(part_imgs) & set(cand_imgs) else "different"
+
+
+def hero(pid):
+    """The first gallery image address from the raw product.get reply, or None."""
+    f = RAW / f"{pid}.product.json"
+    if not f.exists():
+        return None
+    import aliexpress_api as A
+    urls = [u for u in str(A.find(load(f), "image_urls") or "").split(";") if u]
+    return urls[0] if urls else None
+
+
+def jev_match(part, cand):
+    """Jev's look at the two hero pictures, for a candidate whose photo FILES differ (owner "Build
+    all", 2026-11-02; the heart bracelet's same bracelet re-saved under another file name read
+    'different' here). {"choice", "confidence"} or {"error"}. It never makes a backup 'same': the
+    SUPPLIER_SWAP dial swaps on its own only to the same photo files; a Jev 'same' is shown to the
+    owner as a backup to look at, and its swap waits for a yes."""
+    a, b = hero(part), hero(cand)
+    if not (a and b):
+        return {"error": "no saved picture"}
+    try:
+        import jev_photos
+        import typesafe_sdk as t
+        r = jev_photos.compare(t.TypeSafeClient(), a, b, "Image ours is the photo of a product we sell. Image "
+                               "theirs is another seller's photo.").answers["match"]
+        return {"choice": r.choice, "confidence": round(r.confidence, 2)}
+    except Exception as e:   # Jev unreachable or a picture that will not load: no verdict, never 'same'
+        return {"error": f"{type(e).__name__}: {str(e)[:60]}"}
+
+
+JEV_SAME = 0.5   # the confidence a Jev 'same' needs before a candidate is recorded
+
+
+def jev_option(part, text, skus):
+    """The candidate option whose own photo Jev calls the same as the photo of the option we buy
+    (named by its 'sku <number>' in the part's record), when exactly one clears JEV_SAME; else None."""
+    import aliexpress_api as A
+    m = re.search(r"sku (\d{10,})", text)
+    f = RAW / f"{part}.product.json"
+    if not (m and f.exists()):
+        return None
+    p, _ = A.parse_product(part, load(f))
+    ours = next((s.get("image") for s in (p or {}).get("skus", []) if str(s["sku_id"]) == m.group(1)), None)
+    if not ours:
+        return None
+    import jev_photos
+    import typesafe_sdk as t
+    c, hits = t.TypeSafeClient(), []
+    for s in skus:
+        if not s.get("image"):
+            continue
+        try:
+            r = jev_photos.compare(c, ours, s["image"], "Image ours is the photo of the option we sell. Image theirs "
+                                   "is one option another seller offers.").answers["match"]
+        except Exception:   # an unreadable option photo is not a match
+            continue
+        if r.choice == "same" and r.confidence >= JEV_SAME:
+            hits.append(s)
+    return hits[0] if len(hits) == 1 else None
+
+
+def find_api(only=None, per=6):
+    """find, from the cloud: AliExpress's own search API instead of a browser page, and Jev for a
+    candidate whose photo files differ. Records the first file-'same' candidate, else the first
+    Jev-'same' one (photoMatch keeps the file verdict; jevMatch says what Jev saw). Read-only toward
+    AliExpress and eBay; writes only the backups field and product data/backup_search.json."""
+    import aliexpress_api as A
+    import clock
+    import suppliers as S
+    import winner_match as WM
+    from supplier_audit import canon
+    day, _ = clock.today_str()
+    state = S.load_state()
+    todo = {}
+    for _, _, c in components(load(FULFILLMENT), only):
+        pid = canon(item_id(c["supplierUrl"]))
+        if not c.get("backups") and pid not in todo:
+            todo[pid] = c
+    print(f"FIND (API + Jev)  {len(todo)} part(s) without a backup.\n")
+    tok = A.token()
+    out = HERE / "product data" / "backup_search.json"
+    report = {"read": day, "via": "backups.py find --api", "parts": {}}
+    recorded = 0
+    for i, (pid, c) in enumerate(todo.items(), 1):
+        title = state.get(pid, {}).get("title") or c["name"]
+        words = [w for w in (re.sub(r"[^A-Za-z]", "", w) for w in title.split() if not re.search(r"\d", w)) if len(w) > 1]
+        rows, query = [], ""
+        for n in (5, 3):
+            query = " ".join(words[:n])
+            try:
+                rows = [r for r in WM.ae_search(tok, query, []) if canon(str(r.get("itemId"))) != pid][:per]
+            except Exception as e:   # a failed search is not 'nothing found'
+                rows = []
+                report["parts"][pid] = {"name": c["name"], "query": query, "failed": str(e)[:80]}
+            if rows:
+                break
+        if not rows:
+            report["parts"].setdefault(pid, {"name": c["name"], "query": query, "failed": "0 results"})
+            print(f"  [{i}/{len(todo)}] {pid}  {c['name'][:40]}: search read 0 results")
+            continue
+        mine = images(pid)
+        cands, chosen = [], None
+        for r in rows:
+            cid = str(r["itemId"])
+            p, err = _read(A, cid, tok)
+            if err:
+                cands.append({"id": cid, "error": str(err)[:60]})
+                continue
+            m = photo_match(mine, images(cid))
+            j = jev_match(pid, cid) if m != "same" else None
+            cands.append({"id": cid, "photos": m, "jev": j, "title": (p["title"] or "")[:70]})
+            if chosen is None and (m == "same" or (j or {}).get("choice") == "same"
+                                   and j.get("confidence", 0) >= JEV_SAME):
+                chosen = (cid, p, m, j)
+            if chosen and chosen[2] == "same":
+                break
+        report["parts"][pid] = {"name": c["name"], "query": query, "candidates": cands}
+        if chosen is None:
+            print(f"  [{i}/{len(todo)}] {pid}  {c['name'][:40]}: no same item among {len(cands)}")
+            continue
+        cid, p, m, j = chosen
+        text = " ".join(str(c.get(k, "")) for k in ("name", "note", "variantPick"))
+        live = [s for s in p["skus"] if str(s["stock"]) != "0"]
+        s = pick_option(live, text) if live else None
+        if s is None and live:   # the words tie (a note that says "White ... do NOT pick black"): Jev on the option photos
+            s = jev_option(pid, text, live)
+        if s is None:
+            report["parts"][pid]["unrecorded"] = f"{cid} same item, option unclear"
+            print(f"  [{i}/{len(todo)}] {pid}  {c['name'][:40]}: {cid} same item, option unclear (backups.py add --option)")
+            continue
+        opts, ferr = _read(A, cid, tok, "freight", s["sku_id"])
+        row = _row(cid, s, opts, ferr, m, day, "backups.py find --api")
+        if j:
+            row["jevMatch"] = j
+        row["store"], row["sharesStock"] = _source(pid, cid)
+        ful = load(FULFILLMENT)
+        for _, _, cc in components(ful, pid):
+            cc["backups"] = [b for b in cc.get("backups", []) if b["supplierItem"] != cid] + [row]
+        save(FULFILLMENT, ful)
+        report["parts"][pid]["recorded"] = cid
+        recorded += 1
+        print(f"  [{i}/{len(todo)}] {pid}  {c['name'][:40]}: RECORDED {cid} photos {m}"
+              f"{f', Jev {j}' if j else ''}, {s['props']} ${s['price']}")
+        out.write_text(json.dumps(report, indent=1) + "\n", encoding="utf-8")
+    out.write_text(json.dumps(report, indent=1) + "\n", encoding="utf-8")
+    print(f"\n{recorded} backup(s) recorded. Every candidate read is in {out.relative_to(HERE)}.")
+    return 0
 
 
 def add(part, cand, option):
@@ -336,7 +486,9 @@ def show():
         print(f"  {pid}  {c['name'][:50]}  [{st}]")
         for b in bs:
             bst = state.get(b["supplierItem"], {})
+            jm = b.get("jevMatch") or {}
             print(f"      backup {b['supplierItem']}  ${b['cost']}  photos {b['photoMatch']}  "
+                  f"{'Jev ' + jm['choice'] + ' ' + str(jm.get('confidence')) + '  ' if jm.get('choice') else ''}"
                   f"{'SHARES STOCK  ' if b.get('sharesStock') else ''}"
                   f"{bst.get('status', 'not re-read')} {bst.get('read', b['read'])}")
     print(f"\n{len(seen) - len(without)} of {len(seen)} parts have a backup on record.")
@@ -558,13 +710,14 @@ def main():
     ap.add_argument("other", nargs="?")
     ap.add_argument("--option", help="text that picks one option, e.g. orange")
     ap.add_argument("--commit", action="store_true")
+    ap.add_argument("--api", action="store_true", help="find through the search API and Jev (works from the cloud)")
     a = ap.parse_args()
     if a.cmd == "add":
         if not (a.part and a.other):
             ap.error("add needs <part> <candidate>")
         return add(a.part, a.other, a.option)
     if a.cmd == "find":
-        return find(a.part)
+        return find_api(a.part) if a.api else find(a.part)
     if a.cmd == "auto":
         return auto()
     if a.cmd == "undo":

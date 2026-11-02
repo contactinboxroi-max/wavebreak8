@@ -29,9 +29,13 @@ video belongs to that buyer, so on screen it is labelled "a buyer of this same i
     python footage.py <key> [<key>]   # just these
     python footage.py summary         # what the library holds, per product
     python footage.py youtube [<key> ...]   # YouTube search for these (default: not yet searched)
-    python footage.py sort [<key> ...]      # route.py sorts buyer photos: our item or not, a face or not
+    python footage.py sort [<key> ...]      # Jev sorts buyer photos: our item or not, a face or not
+    python footage.py sort --route [<key>]  # the same through route.py (the free and cheap models)
+    python footage.py thumbs [<key> ...]    # Jev checks each saved web video's thumbnail against our photo
 
-SORTING GOES THROUGH route.py (owner, 2026-11-02: "Consider using routes.py"): many items, low
+SORTING GOES THROUGH JEV since 2026-11-02 (owner "yes switch to Jev", then "Build all": jev_photos.py,
+4 of 4 on its first test, about a second a photo against route.py's 19). route.py stays as --route.
+It was first sent through route.py (owner, 2026-11-02: "Consider using routes.py"): many items, low
 stakes, and a right answer has a fixed shape, so check= rejects anything else and the ladder climbs
 ("bulk": free, then cheap; DAILY_CAP bounds the spend). It is a first filter only: a photo marked
 "same" is still looked at before it goes in a video. Tried 2026-11-02 on 3 balaclava photos: it
@@ -341,13 +345,59 @@ def summary(man):
     print(f"products with at least one video: {sum(1 for r in rows if r[1] + r[2] + r[3])} of {len(rows)}")
 
 
+YT = re.compile(r"(?:youtube\.com/(?:shorts/|watch\?v=)|youtu\.be/)([\w-]{11})")
+
+
+def thumbs(only=None):
+    """Jev looks at each saved YouTube link's thumbnail beside our listing photo (owner "Build all",
+    2026-11-02) and writes its verdict into the link's `jev` field. The person's own `match` note is
+    kept: a thumbnail cannot show scale, so 'same' means worth watching, never usable as it stands."""
+    import jev_photos
+    import typesafe_sdk as t
+    c = t.TypeSafeClient()
+    lp = HERE / "product data" / "footage_links.json"
+    links = json.loads(lp.read_text(encoding="utf-8"))
+    n = 0
+    for key, rows in links.get("products", {}).items():
+        if only and key not in only:
+            continue
+        todo = [x for x in rows if YT.search(x.get("url", "")) and "jev" not in x]
+        if not todo:
+            continue
+        f = PRODUCTS / f"{key}.json"
+        if not f.exists():
+            continue
+        ours = LIB / key / "_ours.jpg"
+        if not ours.exists():
+            ours.parent.mkdir(parents=True, exist_ok=True)
+            ours.write_bytes(requests.get(_ours(json.loads(f.read_text(encoding="utf-8"))["ebay"]["itemId"]), timeout=60).content)
+        for x in todo:
+            vid = YT.search(x["url"]).group(1)
+            try:
+                a = jev_photos.compare(c, ours, f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
+                                       "Image ours is our listing photo of a product. Image theirs is the thumbnail of "
+                                       "a video found on the web.").answers["match"]
+                x["jev"] = {"choice": a.choice, "confidence": round(a.confidence, 2), "date": time.strftime("%Y-%m-%d")}
+                n += 1
+            except Exception as e:   # a thumbnail that will not load stays unchecked
+                print(f"  {key} {vid}: {type(e).__name__}")
+        print(f"{key}: " + ", ".join(f"{YT.search(x['url']).group(1)} {x.get('jev', {}).get('choice', '?')}" for x in todo))
+        lp.write_text(json.dumps(links, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"{n} thumbnail(s) checked by Jev")
+
+
 def main():
     a = sys.argv[1:]
     man = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {"products": {}}
     if a[:1] == ["summary"]:
         return summary(man)
     if a[:1] == ["sort"]:
-        return sort(set(a[1:]) or None)
+        if "--route" in a:
+            return sort(set(a[1:]) - {"--route"} or None)
+        import jev_photos
+        return jev_photos.sort(set(a[1:]) or None)
+    if a[:1] == ["thumbs"]:
+        return thumbs(set(a[1:]) or None)
     if a[:1] == ["youtube"]:
         return youtube(set(a[1:]) or None)
     try:

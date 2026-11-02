@@ -1394,9 +1394,9 @@
    "id": "footage-web-search",
    "due": "2026-11-03",
    "goal": "meta-clicks",
-   "what": "Search the web for videos of 12 more live products a day until all 84 are searched (product data/footage_links.json lists the ones done)",
-   "why": "Owner, 2026-11-02: 'search across the entire Google ... if there's footage of my products out there on the internet, I want you to find it', without vidIQ. 15 of 84 searched that day. Finding: a whole-web search returns product listings, rarely video pages; searches limited to video sites (youtube.com, tiktok.com, lazada video) are what surface videos.",
-   "then": "If YOUTUBE_API_KEY is in the environment: python footage.py youtube (every product not yet searched, about 100 searches a day free), then sort each thumbnail through route.py ('bulk' ladder with a check=, as footage.py sort does for buyer photos) and look at every one marked same before writing the verdict in footage_links.json 'match'. Otherwise, by hand: For each next product not in footage_links.json: one WebSearch with no site limit (to catch any brand or maker video page) and one limited to youtube.com and tiktok.com, using the product's own words from its title. Check every YouTube result's thumbnail (i.ytimg.com/vi/<id>/hqdefault.jpg) against the listing's photos and write the verdict in 'match' (same item, look-alike, different, or misleading on size or colour). Never download from YouTube, TikTok or a marketplace; a usable video needs its creator's permission, which the owner asks for. Tell the owner in one line which products have a same-item video. Repeat daily until all 84 are in the file, then mark done.",
+   "what": "Search the web for videos of 30 more live products a day until all 84 are searched (product data/footage_links.json lists the ones done)",
+   "why": "Owner, 2026-11-02: 'search across the entire Google ... if there's footage of my products out there on the internet, I want you to find it', without vidIQ. 15 of 84 searched that day. Finding: a whole-web search returns product listings, rarely video pages; searches limited to video sites (youtube.com, tiktok.com, lazada video) are what surface videos. Raised from 12 to 30 a day on 2026-11-02 (owner 'Build all'): Jev now checks the thumbnails, which was most of each product's time.",
+   "then": "If YOUTUBE_API_KEY is in the environment: python footage.py youtube (every product not yet searched, about 100 searches a day free), then python footage.py thumbs (Jev checks every saved YouTube thumbnail against our listing photo, about a second each) and look at every one Jev marks same before writing the verdict in footage_links.json 'match'. Otherwise, by hand: For each next product not in footage_links.json: one WebSearch with no site limit (to catch any brand or maker video page) and one limited to youtube.com and tiktok.com, using the product's own words from its title. Save every YouTube result's link in footage_links.json, run python footage.py thumbs so Jev checks the thumbnails, look at the ones it marks same, and write the verdict in 'match' (same item, look-alike, different, or misleading on size or colour). Never download from YouTube, TikTok or a marketplace; a usable video needs its creator's permission, which the owner asks for. Tell the owner in one line which products have a same-item video. Repeat daily until all 84 are in the file, then mark done.",
    "repeat_days": 1,
    "done": false
   },
@@ -1427,6 +1427,24 @@
    "why": "Started 2026-11-02 (owner: gather and use every real photo of our products). Each background run stops at the session's 2 hour limit; 1,027 of 3,226 photos were sorted when the second run stopped (648 marked same item, 37 with a face). About 19 seconds a photo on route.py's free and cheap models, so about 11.5 hours remain. Cost so far is cents.",
    "then": "When it reaches 3,226, tell the owner the totals (same item, faces) in plain words, and that every photo is still looked at by eye before use (the sort called grey-eared cat bowls 'same' though ours is all silver).",
    "repeat_days": 1
+  },
+  {
+   "id": "review-watch",
+   "due": "2026-11-09",
+   "goal": "orders-safe",
+   "repeat_days": 7,
+   "what": "Weekly: python review_watch.py (Jev sorts our suppliers' newest buyer reviews) and tell the owner any product it flags for 'not as pictured' reviews",
+   "why": "Owner 'Build all', 2026-11-02: the balaclava's reviews showed 2 of 9 option-2 buyers got the wrong face, a risk nothing else would catch before a buyer of ours complained.",
+   "then": "For each flagged product: read the flagged reviews and whether they bought our option; if they did, tell the owner in one line and propose the fix (a supplier note, a backup, or ending the listing)."
+  },
+  {
+   "id": "backups-find-weekly",
+   "due": "2026-11-09",
+   "goal": "orders-safe",
+   "repeat_days": 7,
+   "what": "Weekly: python backups.py find --api (AliExpress search plus Jev) for every live part without a backup, then python backups.py to list them",
+   "why": "Owner 'Build all', 2026-11-02: a backup used to count only with the identical photo file; Jev now also records the same item photographed or saved differently (jevMatch). Swaps to a Jev-only match still wait for the owner's yes (the SUPPLIER_SWAP dial swaps only on the same photo files).",
+   "then": "Report how many parts gained a backup; nothing to ask the owner unless a part is DEAD."
   }
  ]
 }
