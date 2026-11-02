@@ -1,0 +1,16 @@
+{
+ "job": "led-rose-1",
+ "key": "led-rose-couple-dome",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "style": "studio",
+ "slides": [
+  {"kind": "cover", "photo": "kit images/led_rose_hero.png", "crop": [0.2, 0.2, 0.8, 0.95],
+   "title": "A rose that lights up", "say": "Swipe, I'll show you the couple.", "kicker": "Anniversary gift"},
+  {"kind": "statement", "title": "A dome with a small love story", "lines": ["A pink rose on a gold stem with a string of small LED lights.", "A kissing couple figure sits at the base."]},
+  {"kind": "photo", "photo": "kit images/led_rose_couple.png", "crop": [0.0, 0.0, 1.0, 1.0], "fit": "cover",
+   "title": "Setting it up", "steps": ["Put in 3 AAA batteries", "Switch it on at the base", "Set it on a shelf or nightstand"]},
+  {"kind": "photo", "photo": "kit images/led_rose_size.png", "crop": [0.07, 0.18, 0.47, 0.82], "fit": "contain",
+   "title": "Size and pack", "lines": ["About 8 in (20 cm) tall", "Base about 3.5 to 4.3 in (9 to 11 cm) across", "In the pack: 1 rose dome", "Batteries are not included."]},
+  {"kind": "end", "title": "Want one?", "price": "27.49", "say": "Tap the link in our bio."}
+ ]
+}

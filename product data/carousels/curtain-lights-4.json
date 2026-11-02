@@ -1,0 +1,15 @@
+{
+ "job": "curtain-lights-4",
+ "key": "curtain-lights-100",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {"kind": "cover", "photo": "kit images/curtain_lights_hero.png", "crop": [0.06, 0.0, 0.94, 0.86],
+   "title": "Window looking plain?", "say": "Swipe, I'll show you the glow."},
+  {"kind": "statement", "title": "Ten warm strands", "lines": ["100 warm white LEDs hang from one top wire.", "Eight light modes, dimmable from the remote."]},
+  {"kind": "photo", "photo": "kit images/curtain_lights_hero.png", "crop": [0.06, 0.0, 0.94, 0.86], "fit": "cover",
+   "title": "Three steps", "steps": ["Plug the USB cable into an adapter, power bank or computer", "Press ON on the remote", "Pick a mode and dim it up or down"]},
+  {"kind": "photo", "photo": "kit images/curtain_lights_size.png", "crop": [0.05, 0.2, 0.95, 0.68], "fit": "contain",
+   "title": "Size and pack", "lines": ["3 m wide x 1 m drop (9.8 x 3.3 ft)", "USB cable about 2 m (6.5 ft), 5 V", "One curtain light, USB controller and remote", "The short size: the drop is 1 m (3.3 ft). Indoor use. Remote battery not included."]},
+  {"kind": "end", "title": "Want one?", "price": "8.99", "say": "Tap the link in our bio."}
+ ]
+}

@@ -1865,7 +1865,7 @@ show the product in use.
 Asked to start while the photo sort runs, the owner chose "Both, one of each": two drafts from buyer photos
 that `footage.py` sorted and Claude checked by eye, each labelled on screen "A buyer of this same item at our
 supplier" (`reels/drafts-2026-11/`). After watching, the owner said **"yes second video"**: the car seat gap
-filler Reel (`gap.mp4`, 20 s) is post 158, 2026-11-03 17:00 UTC. It is a photo video, so it goes out as a
+filler Reel (`gap.mp4`, 20 s) is post 161, 2026-11-04 17:00 UTC (the posting routine filled every 2026-11-03 slot first). It is a photo video, so it goes out as a
 one-off the owner allowed by name (`meta_post.OWNER_VIDEOS`); goal 7's footage-only Reel rule is unchanged
 and each further photo video needs its own yes.
 The brand video (`brand.mp4`) is not approved to post. It now has brighter music (C major, claps, a

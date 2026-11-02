@@ -1,0 +1,16 @@
+{
+ "job": "headband-1",
+ "key": "heatless-curl-headband-coffee",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "style": "label",
+ "slides": [
+  {"kind": "cover", "photo": "kit images/headband_hero.png", "crop": [0.04, 0.04, 0.96, 0.96],
+   "title": "Curls with no heat", "say": "Swipe, I'll show you how to wrap."},
+  {"kind": "statement", "title": "Wrap it, tie it, sleep", "lines": ["A long ribbon band you wrap your hair around.", "By day it is a headband."]},
+  {"kind": "photo", "photo": "kit images/headband_hero.png", "crop": [0.04, 0.04, 0.58, 0.64], "fit": "cover",
+   "title": "Three steps", "steps": ["Wrap a section of hair around one ribbon end", "Tie the band off", "Leave it in overnight"]},
+  {"kind": "photo", "photo": "kit images/headband_hero.png", "crop": [0.56, 0.04, 0.92, 0.96], "fit": "contain",
+   "title": "Size and pack", "lines": ["In the pack: 1 headband", "Polyester, coffee color (dark brown)", "About 22.8 x 9.1 in (58 x 23 cm)", "Allow 1 to 2 cm difference. Curls depend on your hair and how damp it is."]},
+  {"kind": "end", "title": "Want one?", "price": "17.99", "say": "Tap the link in our bio."}
+ ]
+}
