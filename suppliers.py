@@ -222,10 +222,13 @@ def spare(days_on_file, days_today):
     return P.SHOWN_LATEST[P.policy_for(days_on_file)] - days_today - P.BUY_DAYS
 
 
+ACCEPTED_SPARE = 1   # owner "yes", 2026-11-02: a live listing whose supplier slowed by a day may keep 1
+                     # spare day instead of moving to a slower policy; new listings keep MARGIN (2)
+
+
 def promise_short(days_on_file, days_today):
-    import shipping_policy_apply as P
     left = spare(days_on_file, days_today)
-    return left is not None and left < P.MARGIN
+    return left is not None and left < ACCEPTED_SPARE
 
 
 def read_freight(tok, pid, sku):
@@ -365,7 +368,7 @@ def report(show_all=False):
           f"number on file, or no read; kit parts are not compared). {len(rows)} listing(s) priced; "
           f"shipping not read for {noship} (item price only). Under ${WARN_NET:.2f} net a sale at the "
           f"highest US tax: {len(low)}. Supplier slower than on file: {len(slower)}, of which the spare "
-          f"days before eBay's latest date fall under the rule: {len(short)}.")
+          f"days before eBay's latest date fall under {ACCEPTED_SPARE}: {len(short)}.")
     for label, on_file, today, net, d0, d1, ok in sorted(rows, key=lambda r: r[3]):
         flag = [f"NET UNDER ${WARN_NET:.2f}"] if net < WARN_NET else []
         left = spare(d0, d1)

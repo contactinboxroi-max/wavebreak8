@@ -1899,3 +1899,8 @@ quote went from 14 to 17 days, which the check could not see; the real worst-cas
 prices each listing at today's item plus shipping (COST WATCH), and says ACTION when a listing falls under
 $1.00 net a sale at the highest US tax (`WARN_NET`), or when its supplier now quotes more days than eBay's
 shown promise covers (the same rule as `shipping_policy_apply.policy_for`). Read-only; it changes no listing.
+Then, shown the first read (4 listings under $1 net; 9 whose supplier slowed from 13 to 14 days, leaving
+1 spare day before eBay's latest date instead of the rule's 2), the owner said **"yes"** to: keep those
+listings on their policy with 1 spare day for now (`suppliers.ACCEPTED_SPARE`; new listings keep 2), check
+the heart bracelet's backup seller in the cart (desktop job `bracelet-backup-cart-2026-11`), and propose a
+price change or an end for the other three under $1.
