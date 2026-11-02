@@ -45,6 +45,21 @@ def hook(buyer, l1, l2):
     return f
 
 
+def split(short, buyer, l1, l2):
+    """Opening that shows what it says: our listing photo on top, the buyer's photo below."""
+    def f(c, lt, t):
+        c.paste(R.gradient(R.SUN, R.SKY))
+        a, b = R.prog(lt, 0.05), R.prog(lt, 0.7)
+        R.card(c, R.photo(R.OURS / f"{short}.jpg", (900, 620), zoom=1.0 + 0.03 * lt / 2.5), (90, 80), alpha=a)
+        R.pill(c, "Our photo", R.font(R.SEMI, 40), R.DEEP, R.WHITE, W / 2, 640, a, padx=26, pady=12)
+        R.card(c, R.photo(R.BUY / buyer, (900, 620)), (90, 1080 + int(60 * (1 - b))), alpha=b)
+        R.pill(c, "A buyer's photo", R.font(R.SEMI, 40), R.WHITE, R.DEEP, W / 2, 1640, b, padx=26, pady=12)
+        R.text(c, "same item, at our supplier", R.font(R.SEMI, 32), R.SOFT, W / 2, 1720, R.prog(lt, 0.9))
+        R.text(c, l1, R.font(R.BLACK, 76), R.DEEP, W / 2, 790, a, rise=int(24 * (1 - a)))
+        R.text(c, l2, R.font(R.BLACK, 76), R.RED, W / 2, 890, b, rise=int(24 * (1 - b)))
+    return f
+
+
 def pair(short, buyer, name):
     return lambda c, lt, t: R.pair(c, lt, f"{short}.jpg", buyer, name, price(short))
 
@@ -99,7 +114,7 @@ END = "wavebreak8. What you see is what ships."
 JOBS = {
     # 1. Our listing photo beside a buyer's photo of the same item.
     "theirs": [
-        (hook("knife-3.jpg", "Our photo.", "A buyer's photo."), "Our photo. A buyer's photo. Same item."),
+        (split("knife", "knife-3.jpg", "Our photo. A buyer's photo.", "Same item."), "Our photo. A buyer's photo. Same item."),
         (pair("mani", "mani-32.jpg", "18 piece manicure set"), "Our eighteen piece manicure set. And a buyer's, from our supplier."),
         (pair("wand", "wand-34.jpg", "Windshield cleaning wand"), "Our windshield wand. And one in a buyer's car."),
         (pair("knife", "knife-20.jpg", "4 stage knife sharpener"), "Our knife sharpener. And a buyer's, in use."),
