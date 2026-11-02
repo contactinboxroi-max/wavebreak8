@@ -249,6 +249,24 @@
       "via": "metricool",
       "verified": "API GET /v5/boards/<board>/pins read board and link 2026-11-02",
       "note": "Metricool post 413628819; link https://wavebreak8.pages.dev/gifts/#oval-watch; gift pin 4 of 5 (owner 'Yes 2-5', 'Use existing boards')"
+    },
+    "gold-oval-dainty-watch-roman::gift-page": {
+      "pinId": "1124774075723172317",
+      "board": "Self Care and Gift Ideas",
+      "style": "gift-page",
+      "ts": 1793605039,
+      "via": "metricool",
+      "verified": "API GET /v5/boards/<board>/pins read board and link 2026-11-02",
+      "note": "Metricool post 413635015; link https://wavebreak8.pages.dev/gifts/#roman-watch; gift pin 5 of 5 (owner 'Yes 2-5', 'Use existing boards')"
+    },
+    "funny-face-balaclava-grin::listing-photo-1": {
+      "pinId": "1124774075723172649",
+      "board": "Snow Travel and Gear",
+      "style": "listing-photo",
+      "ts": 1793605399,
+      "via": "metricool",
+      "verified": "API GET /v5/boards/<board>/pins read board and link 2026-11-02",
+      "note": "Metricool post 413638329; link https://www.ebay.com/itm/960018509670; listing pin 1 of 7 (owner 'go pins', 2026-11-02; product data/pins_listings_2026-11.json)"
     }
   },
   "_note": "RECONCILED FROM THE BOARDS, NOT FROM THIS FILE'S OWN HISTORY. A crash truncated this file on 2026-09-19 and a live pin read as pinId null, so it is rebuilt by reading each pin page with pinterest_audit.py. Two known defects are NOT recorded here because they are not useful pins: an ORPHAN with no destination (1124774075719156653) and a cruise-kit pin on the WRONG BOARD (1124774075719157287, on Dry Bags and Water Carry instead of Cruise and Travel). Board URL format is /hugiliron/<board-slug>/: the handle is hugiliron, NOT wavebreak8, which is only the display name."

@@ -1302,7 +1302,8 @@
    "why": "Owner 'Yes 2-5' then 'Use existing boards', 2026-11-01: five gift pins to the gift page, at most 3 a day (docs/marketing/growth_sop.md). Pins 1 to 3 went out 2026-11-01.",
    "then": "For each, exactly as recorded in that file (title, description, image, link, board): Metricool createScheduledPost (blogId 7216209, timezone Asia/Jerusalem, pinterest only, autoPublish true) a few minutes ahead; then read it back through the Pinterest API (pinterest_metrics._headers(), GET /v5/boards/<board_id>/pins, then GET /v5/pins/<id>) for board and link before the next. Any wrong board, link or failure stops and goes to the owner. Record each in docs/marketing/pinterest_posted.json (key '<product key>::gift-page', board name, style 'gift-page', via 'metricool', the Metricool post id) and commit to master.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "done_note": "2026-11-02: pin 4 oval watch 1124774075723172054 and pin 5 Roman watch 1124774075723172317, both read back (board Self Care and Gift Ideas, gift page links). All 5 gift pins are up."
   },
   {
    "id": "gsc-first-read",
@@ -1347,13 +1348,15 @@
   },
   {
    "id": "listing-pins-2026-11",
-   "due": "2026-11-02",
+   "due": "2026-11-03",
    "goal": "pin-channel",
-   "what": "Post the 7 listing pins in product data/pins_listings_2026-11.json, at most 3 a day, once the owner has said go to that exact batch",
+   "what": "Post the remaining 6 listing pins in product data/pins_listings_2026-11.json, 3 on 2026-11-03 and 3 on 2026-11-04 (the owner said 'go pins', 2026-11-02)",
    "why": "Owner 'Yes 1 to 3', 2026-11-01: spend the month's Metricool pins on listings that sell or draw visits from outside eBay (balaclava 52 of 165 October views from outside eBay; the steering wheel cover and manicure set sold). Pictures composed by compose_listing_pins.py from each listing's own eBay photos and live at wavebreak8.pages.dev/c/pins-2026-11/. growth_sop.md: the owner's go covers exactly the batch shown.",
    "then": "No go yet: ask once in one line. On the go: post as gift-pins-day2 does (Metricool createScheduledPost, blogId 7216209, pinterest only), each read back through the Pinterest API for board and link before the next, recorded in docs/marketing/pinterest_posted.json with style 'listing-photo'; the 2 gift pins of 2026-11-02 count toward the day's 3. Mark done when all 7 are up.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "last_read": "2026-11-02",
+   "outcome": "2026-11-02: owner 'go pins'. Pin 1 balaclava-grin-1 up, 1124774075723172649, read back on Snow Travel and Gear linking 960018509670 (with the 2 gift pins, 3 that day). Left: balaclava-grin-2, manicure-green-1, steering-grey-1 on 11-03; steering-grey-2, steering-grey-3, turtle-card-1 on 11-04. Skip any already in pinterest_posted.json."
   },
   {
    "id": "steering-reel-watch",
