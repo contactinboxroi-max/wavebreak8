@@ -1883,3 +1883,10 @@ Then, after watching three more drafts (`theirs`, `inbox`, `homes`, built by `re
 the owner said **"yes post all three"**: posts 163 to 165, 2026-11-05 to 2026-11-07 at 15:00 UTC, keys
 `ebay-store-theirs`, `ebay-store-inbox`, `ebay-store-homes` (one `PAGES` entry each, so each caption is checked
 against its own listings), all with the AI info label. Read at 72 hours: `brand-videos-readout`, 2026-11-10.
+
+## 2026-11-02, later: the gift page's shipping box (owner: "yes change the gift page bar")
+The top "Free shipping" box read "Tracked, 12 to 31 days", which put the slowest window in front of every
+visitor although 3 of the 5 gifts show 14 to 17 days on eBay (read 2026-11-02). It now reads "Tracked.
+Dates shown for each gift"; each gift's own line keeps its real eBay window (the necklace and the bracelet
+still 11 to 31 days: their supplier's 14 days plus 2 to buy plus 2 spare is more than the faster policy's 17).
+Deployed and read back; `site_check.py` passes at both widths.
