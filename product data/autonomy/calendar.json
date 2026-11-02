@@ -1426,7 +1426,9 @@
    "what": "Continue the buyer photo sort: python footage.py sort (resumes where it stopped; saves every 20 photos)",
    "why": "Started 2026-11-02 (owner: gather and use every real photo of our products). Each background run stops at the session's 2 hour limit; 1,027 of 3,226 photos were sorted when the second run stopped (648 marked same item, 37 with a face). About 19 seconds a photo on route.py's free and cheap models, so about 11.5 hours remain. Cost so far is cents.",
    "then": "When it reaches 3,226, tell the owner the totals (same item, faces) in plain words, and that every photo is still looked at by eye before use (the sort called grey-eared cat bowls 'same' though ours is all silver).",
-   "repeat_days": 1
+   "repeat_days": 1,
+   "done": true,
+   "outcome": "2026-11-02: 3,117 of 3,226 buyer photos sorted (1,061 by route.py, the rest by Jev); 109 Jev could not read stay unsorted. 1,844 marked same item, 99 show a face, 1,797 same item with no face across 33 products, 646 of them showing the item in use."
   },
   {
    "id": "review-watch",

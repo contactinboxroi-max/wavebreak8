@@ -997,7 +997,35 @@
               "isChoice": true,
               "variantPick": "WHITE",
               "cost": 3.28,
-              "note": "Shop1105274218 Store (store 1105278008), item described 4.6, shipping 4.7. Choice item. Option WHITE, sku 12000057401397454, $3.28, stock 83, no one-per-buyer limit, freight $1.99 from CN 6 to 13 days, read 2026-09-30. The item has 10000+ sales and 1529 reviews (4.6). A look-alike of the selling eBay listing (same white 7 bar folding hanger), approved as such."
+              "note": "Shop1105274218 Store (store 1105278008), item described 4.6, shipping 4.7. Choice item. Option WHITE, sku 12000057401397454, $3.28, stock 83, no one-per-buyer limit, freight $1.99 from CN 6 to 13 days, read 2026-09-30. The item has 10000+ sales and 1529 reviews (4.6). A look-alike of the selling eBay listing (same white 7 bar folding hanger), approved as such.",
+              "backups": [
+                {
+                  "supplierItem": "1005010228874323",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005010228874323.html",
+                  "option": {
+                    "Color": "WHITE"
+                  },
+                  "skuId": "12000059465954206",
+                  "cost": 3.09,
+                  "stock": 10,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "Stone's Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $3.28 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
@@ -1096,7 +1124,37 @@
               "isChoice": true,
               "variantPick": "A",
               "cost": 5.81,
-              "note": "Nestly shop (its tag is on every gallery photo, cropped off ours). Choice item. Option A, sku 12000057612394116, $5.81, stock 23, no one-per-buyer limit, freight $1.99 from CN 6 to 12 days, read 2026-10-02. Spec: Material Metal, Brand Name NONE, Recommend Age 14+."
+              "note": "Nestly shop (its tag is on every gallery photo, cropped off ours). Choice item. Option A, sku 12000057612394116, $5.81, stock 23, no one-per-buyer limit, freight $1.99 from CN 6 to 12 days, read 2026-10-02. Spec: Material Metal, Brand Name NONE, Recommend Age 14+.",
+              "backups": [
+                {
+                  "supplierItem": "1005011756736364",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005011756736364.html",
+                  "option": {},
+                  "skuId": "12000056444964000",
+                  "cost": 5.89,
+                  "stock": 3,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 13
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 1.0
+                  },
+                  "store": "Best Home Furnishings Department Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $5.81 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
