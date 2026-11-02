@@ -1379,6 +1379,16 @@
    "repeat_days": null,
    "done": true,
    "done_note": "2026-11-02: cancelled, owner 'photo Reels off' the same day (the balaclava photo Reel 'feels like Slop'). Nothing was posted."
+  },
+  {
+   "id": "footage-weekly",
+   "due": "2026-11-09",
+   "goal": "meta-clicks",
+   "what": "Re-read the footage library for every live product (python footage.py): new buyer photos and videos, new supplier clips",
+   "why": "Owner, 2026-11-02: every real video and buyer photo of every product we list is gathered and used in the videos (docs/video.md, footage library).",
+   "then": "Run python footage.py, then python footage.py summary. Watch the contact sheet of every new video (footage/<key>/*.sheet.jpg) and write in product data/footage.json what it shows and whether it shows exactly what ships. Tell the owner in one line what is new. Commit the manifest.",
+   "repeat_days": 7,
+   "done": false
   }
  ]
 }

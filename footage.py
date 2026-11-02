@@ -1,0 +1,241 @@
+#!/usr/bin/env python3
+"""footage.py - a library of every real video and buyer photo of each live product (owner, 2026-11-02:
+"every single real footage of every single product we list ... stored and used in the videos").
+
+Sources, all read the way the store already reads AliExpress (its API and the public review feed):
+  supplier  the video on our own supplier's product (AliExpress API, product.get: ae_video_dtos)
+  twin      the video on another AliExpress product whose photos are the SAME files as our part's
+            (product data/backup_search.json, photos "same"): the same item, another seller
+  review    buyer photos and videos in our supplier's reviews (feedback.aliexpress.com), each kept
+            with its review id, country, date and stars; reviews marked AI-made (aigc) are skipped
+Not read: YouTube, TikTok and Instagram. Their terms forbid downloading by script; links to a
+creator's video can be listed, and using one needs that creator's permission.
+
+Files go to footage/<product key>/ (not in git: a few hundred MB; any file can be fetched again from
+its url). The record of what exists is product data/footage.json (in git). A video gets a contact
+sheet beside it (one frame a second) so it can be watched before use; `watched` stays null until a
+person or Claude has looked and written what it shows and whether it shows what ships.
+
+Who owns what: a supplier's video is its advertising for the item we resell; a buyer's photo or
+video belongs to that buyer, so on screen it is labelled "a buyer of this same item at our supplier"
+(FTC 16 CFR 465.2, docs/marketing/meta.md item 8). Using buyer media in an ad is the owner's call.
+
+    python footage.py                 # every live product
+    python footage.py <key> [<key>]   # just these
+    python footage.py summary         # what the library holds, per product
+"""
+import io
+import json
+import re
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+HERE = Path(__file__).parent
+PRODUCTS = HERE / "product data" / "products"
+MANIFEST = HERE / "product data" / "footage.json"
+LIB = HERE / "footage"
+RAW = HERE / "product data" / "ae_api"
+UA = {"User-Agent": "Mozilla/5.0", "Referer": "https://www.aliexpress.com/"}
+MP4 = re.compile(r"https?://[^\"'\s]+?\.mp4")
+
+
+def ae_id(url):
+    m = re.search(r"/item/(\d+)", url or "")
+    return m.group(1) if m else None
+
+
+def live_products(only=None):
+    for f in sorted(PRODUCTS.glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if d.get("status") == "live" and (not only or d.get("key") in only):
+            yield d
+
+
+def twins():
+    """Our part's AliExpress id -> ids whose photos are the same files (backups.py find)."""
+    p = HERE / "product data" / "backup_search.json"
+    out = {}
+    if p.exists():
+        for pid, part in (json.loads(p.read_text(encoding="utf-8")).get("parts") or {}).items():
+            out[pid] = [c["id"] for c in part.get("candidates", []) if c.get("photos") == "same"]
+    return out
+
+
+def product_videos(pid, tok):
+    """Video urls on one AliExpress product: the saved API reply if there is one, else a live read."""
+    raw = RAW / f"{pid}.product.json"
+    if not raw.exists() and tok:
+        import aliexpress_api as A
+        time.sleep(0.6)   # the app is rate-limited
+        try:
+            A.product(pid, tok)
+        except Exception as e:
+            print(f"  {pid}: supplier read failed ({type(e).__name__})")
+    return sorted(set(MP4.findall(raw.read_text()))) if raw.exists() else []
+
+
+def reviews(pid, pages=3):
+    """Buyer media in one product's reviews: photos and any video links, newest reviews first."""
+    out = []
+    for page in range(1, pages + 1):
+        data = {}
+        for attempt in range(3):   # the feed sometimes answers empty or not JSON; a retry usually reads it
+            try:
+                r = requests.get("https://feedback.aliexpress.com/pc/searchEvaluation.do", headers=UA, timeout=40,
+                                 params={"productId": pid, "lang": "en_US", "country": "US", "page": page,
+                                         "pageSize": 50, "filter": "image", "sort": "complex_default"})
+                data = r.json().get("data") or {}
+            except Exception:
+                data = {}
+            if data.get("evaViewList") is not None:
+                break
+            time.sleep(4 * (attempt + 1))
+        if data.get("evaViewList") is None:
+            print(f"  {pid}: review feed did not answer (page {page})")
+            break
+        for e in data.get("evaViewList") or []:
+            if e.get("aigc"):
+                continue
+            vids = MP4.findall(json.dumps(e))
+            if not (e.get("images") or vids):
+                continue
+            out.append({"review": e.get("evaluationIdStr") or str(e.get("evaluationId")),
+                        "country": e.get("buyerCountry"), "date": e.get("evalDate"),
+                        "stars": (e.get("buyerEval") or 0) // 20, "option": e.get("skuInfo"),
+                        "text": (e.get("buyerTranslationFeedback") or e.get("buyerFeedback") or "")[:300],
+                        "photos": e.get("images") or [], "videos": vids})
+        if page >= (data.get("totalPage") or 0):
+            break
+        time.sleep(1)
+    return out
+
+
+def fetch(url, path):
+    if path.exists() and path.stat().st_size:
+        return True
+    try:
+        r = requests.get(url, headers=UA, timeout=120)
+    except Exception:
+        return False
+    if r.status_code != 200 or len(r.content) < 1000:
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(r.content)
+    return True
+
+
+def sheet(video):
+    """One frame a second in a grid beside the video, to watch it before use. Returns seconds."""
+    import imageio.v2 as imageio
+    from PIL import Image
+    try:
+        rd = imageio.get_reader(str(video))
+        meta = rd.get_meta_data()
+        fps, secs = meta.get("fps") or 25, meta.get("duration") or 0
+        frames = []
+        for s in range(int(secs) + 1):
+            try:
+                im = Image.fromarray(rd.get_data(int(s * fps))).convert("RGB")
+            except Exception:
+                break
+            im.thumbnail((240, 240))
+            frames.append(im)
+        rd.close()
+    except Exception:
+        return None
+    if frames:
+        cols = 6
+        w, h = 240, max(f.height for f in frames)
+        g = Image.new("RGB", (w * cols, h * ((len(frames) + cols - 1) // cols)), "white")
+        for i, f in enumerate(frames):
+            g.paste(f, ((i % cols) * w, (i // cols) * h))
+        g.save(video.with_suffix(".sheet.jpg"), quality=80)
+    return round(secs, 1)
+
+
+def gather(prod, tok, tw, old):
+    key = prod["key"]
+    known = {c["url"]: c for c in old.get("clips", [])}
+    clips = []
+    sv = prod.get("supplierVideo") or {}
+    first = ae_id((prod.get("parts") or [{}])[0].get("supplierUrl"))
+    for url in sv.get("urls") or []:   # clips read off the supplier's page by hand, already in the product file
+        clips.append(dict(known.get(url, {}), url=url, source="supplier", aeId=first, part="(product file)",
+                          watched=known.get(url, {}).get("watched") or (sv.get("note") if sv.get("showsWhatShips") is not None else None),
+                          showsWhatShips=sv.get("showsWhatShips")))
+    for part in prod.get("parts") or []:
+        pid = ae_id(part.get("supplierUrl"))
+        if not pid:
+            continue
+        for kind, ids in (("supplier", [pid]), ("twin", tw.get(pid, []))):
+            for i in ids:
+                for url in product_videos(i, tok):
+                    clips.append(dict(known.get(url, {}), url=url, source=kind, aeId=i, part=part.get("name")))
+        for rv in reviews(pid):
+            for n, url in enumerate(rv["photos"]):
+                clips.append(dict(known.get(url, {}), url=url, source="review-photo", aeId=pid, part=part.get("name"),
+                                  review=rv["review"], country=rv["country"], date=rv["date"], stars=rv["stars"],
+                                  option=rv["option"], text=rv["text"]))
+            for url in rv["videos"]:
+                clips.append(dict(known.get(url, {}), url=url, source="review-video", aeId=pid, part=part.get("name"),
+                                  review=rv["review"], country=rv["country"], date=rv["date"], stars=rv["stars"],
+                                  option=rv["option"], text=rv["text"]))
+    seen, out = set(), []
+    for c in clips:
+        if c["url"] in seen:
+            continue
+        seen.add(c["url"])
+        out.append(c)
+        ext = ".mp4" if c["url"].endswith(".mp4") else ".jpg"
+        name = re.sub(r"[^A-Za-z0-9]+", "_", c["url"].split("/")[-1].split("?")[0])[-60:]
+        path = LIB / key / f"{c['source']}_{c['aeId']}_{name}"
+        path = path if path.suffix else path.with_suffix(ext)
+        c["file"] = str(path.relative_to(HERE))
+        c["fetched"] = fetch(c["url"], path)
+        if c["fetched"] and ext == ".mp4" and "seconds" not in c:
+            c["seconds"] = sheet(path)
+        c.setdefault("watched", None)
+    return {"key": key, "itemId": (prod.get("ebay") or {}).get("itemId"), "clips": out}
+
+
+def summary(man):
+    rows = []
+    for key, p in sorted(man.get("products", {}).items()):
+        c = p["clips"]
+        n = lambda s: sum(1 for x in c if x["source"] == s and x.get("fetched"))
+        rows.append((key, n("supplier"), n("twin"), n("review-video"), n("review-photo")))
+    print(f"{'product':44} supplier  twin  buyer-video  buyer-photo")
+    for r in rows:
+        print(f"{r[0][:44]:44} {r[1]:8} {r[2]:5} {r[3]:12} {r[4]:12}")
+    t = [sum(r[i] for r in rows) for i in range(1, 5)]
+    print(f"{'TOTAL (' + str(len(rows)) + ' products)':44} {t[0]:8} {t[1]:5} {t[2]:12} {t[3]:12}")
+    print(f"products with at least one video: {sum(1 for r in rows if r[1] + r[2] + r[3])} of {len(rows)}")
+
+
+def main():
+    a = sys.argv[1:]
+    man = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {"products": {}}
+    if a[:1] == ["summary"]:
+        return summary(man)
+    try:
+        import aliexpress_api as A
+        tok = A.token()
+    except Exception as e:
+        print(f"No AliExpress token ({type(e).__name__}): saved supplier reads only.")
+        tok = None
+    tw = twins()
+    for prod in live_products(set(a) or None):
+        res = gather(prod, tok, tw, man["products"].get(prod["key"], {}))
+        man["products"][prod["key"]] = res
+        v = sum(1 for c in res["clips"] if c["url"].endswith(".mp4") and c.get("fetched"))
+        ph = sum(1 for c in res["clips"] if c["source"] == "review-photo" and c.get("fetched"))
+        print(f"{prod['key']}: {v} video(s), {ph} buyer photo(s)", flush=True)
+        MANIFEST.write_text(json.dumps(man, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    summary(man)
+
+
+if __name__ == "__main__":
+    main()

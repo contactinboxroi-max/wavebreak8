@@ -1,5 +1,17 @@
 # Listing video (compose_video.py)
 
+## THE FOOTAGE LIBRARY (owner, 2026-11-02)
+"Every single real footage of every single product we list ... stored and used in the videos."
+`python footage.py` gathers, for every live product: the supplier's own video (AliExpress API and the
+product file's `supplierVideo`), videos of the same item from other sellers whose photos are the same
+files (`backup_search.json`, "twin"), and the buyer photos and videos in our supplier's reviews. Files
+in `footage/<key>/` (not in git, re-fetchable), the record in `product data/footage.json`, a contact
+sheet (one frame a second) beside each video. A clip's `watched` stays null until someone has looked
+and written what it shows. YouTube, TikTok and Instagram are not downloaded (their terms); a buyer's
+photo or video is labelled as from a buyer at our supplier, and using it in an ad is the owner's call.
+New products run `python footage.py <key>` after publish (`docs/feedback-batch.md`); the whole store
+is re-read weekly for new reviews (calendar `footage-weekly`).
+
 ## THE RULE SINCE 2026-10-01 (owner): NO QUALIFIED SUPPLIER CLIP, NO VIDEO
 A listing gets a video only when its supplier has a clip that shows exactly what ships (the product
 file's `supplierVideo.showsWhatShips` is true), and that video is a mascot Reel

@@ -447,7 +447,9 @@ looks is unchanged: the 2026-10-26 order is read 2026-11-09. Read back 2026-11-0
    prove the value, else name it in `listing.aspectsSkipped` with why. Never invent one. The commit writes
    the `listings.json` and `fulfillment.json` entries itself. Then promote at the approved ad %,
    `volume_pricing_apply.py` (dry run first), `verify.py`, `order_path_audit.py` and
-   `python products.py check <key>`. After publish the build reads the dates buyers are
+   `python products.py check <key>`, then `python footage.py <key>` (owner, 2026-11-02: every real
+   video and buyer photo of every product is gathered into the footage library, `docs/video.md`).
+   After publish the build reads the dates buyers are
    shown (`SHIPPING CHECK`) and stops if the latest one is sooner than real delivery. **The go
    covers exactly what the card showed.** A
    different price, title or supplier needs a new go, and `products.py build --commit` enforces it:
