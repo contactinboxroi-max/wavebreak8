@@ -142,9 +142,11 @@
   "cartRule": "One Choice cart, one item. Item $2.95 plus freight $1.99 = $4.94 before tax; the freight read charged shipping, so the cost carries it. Plus the buyer-state sales tax at checkout.",
   "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
   "supplierVideo": {
-    "urls": [],
-    "showsWhatShips": false,
-    "note": "The supplier has no clip (card 1265c912: supplier video none), so no video (owner's rule 2026-10-01)."
+    "urls": [
+      "https://video.aliexpress-media.com/play/u/ae_sg_item/3000906123227/p/1/e/6/t/10301/5000621896812.mp4"
+    ],
+    "showsWhatShips": null,
+    "note": "Supplier page read 2026-11-02 (desktop queue, page source): the page carries a clip the saved API reply did not. Not watched yet, so no Reel until its frames show what ships. Earlier note: The supplier has no clip (card 1265c912: supplier video none), so no video (owner's rule 2026-10-01)."
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {

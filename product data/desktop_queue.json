@@ -145,7 +145,9 @@
    "Then run python footage.py <key> for those products, so the videos download and get contact sheets, and commit product data/footage.json and the product files to master.",
    "Report how many of the 84 live products have at least one supplier video, and list the products whose page showed a check."
   ],
-  "status": "pending"
+  "status": "done",
+  "read": "2026-11-02",
+  "result": "All 78 supplier pages of the 84 live products read in the warm local profile (6 products have no supplierUrl in their product file: el-wire-3m-7-colors, fishing-pliers-colors, mop-holder-6-colors, pro-dive-kit, scuba-mesh-gear-bag-kit, snorkel-care-kit). One bot check, on ac-service-port-caps-brass-pair, solved by hand by the owner; no other page showed one. 28 products' pages carry a supplier clip; 21 were already in their product files (same video id, older URL form). 7 new: angel-wing-figurine-white, daughter-love-knot-necklace-card, leather-bracelet-braided-black-21cm, leather-cord-cross-necklace-brown, manual-citrus-juicer-aluminum-silver, meatball-spoon-maker-steel, milanese-loop-band-ultra-49mm-black, written to supplierVideo.urls with showsWhatShips null and fetched by footage.py with contact sheets. footage.py summary: 33 of 84 live products have at least one video."
  },
  {
   "id": "bracelet-backup-cart-2026-11",

@@ -142,9 +142,11 @@
   "cartRule": "One cart, one item. $12.02 is over the $10 US free-ship threshold only if the supplier's Choice free shipping applies; the read shows freight $1.99 (CAINIAO_FULFILLMENT_STD), so cost is $14.01. Plus the buyer-state sales tax at checkout.",
   "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
   "supplierVideo": {
-    "urls": [],
+    "urls": [
+      "https://video.aliexpress-media.com/play/u/ae_sg_item/2211000210447/p/1/e/6/t/10301/5000459168794.mp4"
+    ],
     "showsWhatShips": null,
-    "note": "The supplier has no clip (scout summary: supplier video none), so no Reel."
+    "note": "Supplier page read 2026-11-02 (desktop queue, page source): the page carries a clip the saved API reply did not. Not watched yet, so no Reel until its frames show what ships. Earlier note: The supplier has no clip (scout summary: supplier video none), so no Reel."
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {
