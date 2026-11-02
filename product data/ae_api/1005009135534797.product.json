@@ -1,0 +1,193 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006152#1pc",
+      "offer_sale_price": "3.39",
+      "sku_id": "12000048432328505",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.53",
+      "offer_bulk_sale_price": "3.39",
+      "sku_available_stock": 6,
+      "id": "14:200006152#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S78d77af6c70148db91feecd19e79b933n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002130#1pc",
+      "offer_sale_price": "3.39",
+      "sku_id": "12000048432328506",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.53",
+      "offer_bulk_sale_price": "3.39",
+      "sku_available_stock": 16,
+      "id": "14:200002130#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Ivory",
+         "sku_image": "https://ae01.alicdn.com/kf/S10fccd6b5f9b4b4d8dca60cf3d1af08aN.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 200002130,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006156#2PC white",
+      "offer_sale_price": "5.85",
+      "sku_id": "12000051291455240",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.00",
+      "offer_bulk_sale_price": "5.85",
+      "sku_available_stock": 5,
+      "id": "14:200006156#2PC white",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "plum",
+         "sku_image": "https://ae01.alicdn.com/kf/S82ed3fdbdbbe4918a2f0402866e30c0eL.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PC white",
+         "property_value_id": 200006156,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:100013775#2PC grey",
+      "offer_sale_price": "5.75",
+      "sku_id": "12000051291455241",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.78",
+      "offer_bulk_sale_price": "5.75",
+      "sku_available_stock": 15,
+      "id": "14:100013775#2PC grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S3cc4f06fcdc241dbbbd9f0fe69073de6i.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PC grey",
+         "property_value_id": 100013775,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S17ba130b79b946d988de9f1edeef81208.jpg",
+       "ali_member_id": 2674104104,
+       "media_id": 5000251044739,
+       "media_url": "https://video.aliexpress-media.com/play/5000251044739.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S3cc4f06fcdc241dbbbd9f0fe69073de6i.jpg;https://ae01.alicdn.com/kf/S82ed3fdbdbbe4918a2f0402866e30c0eL.jpg;https://ae01.alicdn.com/kf/Sc3257007e2424f0db5ad34339f6d41dbl.jpg;https://ae01.alicdn.com/kf/S8014cda98f6c45d887a2c3ecd0d43d65k.jpg;https://ae01.alicdn.com/kf/Sc3340235e38f4fbc81c327fd058f05b7m.jpg;https://ae01.alicdn.com/kf/Sefa9fb194d7e4e148324b62ce06925c0u.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 4,
+    "package_length": 12,
+    "gross_weight": "0.093",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009135534797,
+    "sub_product_id": "{\"US\":3256808949220045}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Suction Cup Hanger Clothes Hanger Storage Rack Household Hanger Multi-function Storage Artifact Household Balconies Wall Hanging\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Welcome\u00a0to\u00a0our\u00a0store,\u00a0we\u00a0will\u00a0provide\u00a0the\u00a0best\u00a0service\u00a0for\u00a0dropshipping\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Description\uff1a\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"100%\u00a0New\u00a0and\u00a0High\u00a0Quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note\uff1a\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2460It\u00a0is\u00a0manual\u00a0measurement,\u00a0there\u00a0may\u00a0be\u00a01-2mm\u00a0error.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The material is plastic, not stainless steel. Please consider this before placing your order.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2461Due\u00a0to\u00a0the\u00a0difference\u00a0between\u00a0different\u00a0monitors,\u00a0the\u00a0picture\u00a0may\u00a0not\u00a0reflect\u00a0the\u00a0actual\u00a0color\u00a0of\u00a0the\u00a0item.\u00a0Please\u00a0understand,Thank\u00a0you\uff01\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S37e77ca35e244af79013a10e2cb77073C.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9dca1018be574255a1175e24ddc31284q.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4f728523a1684fdb88bdadacbbbd5187W.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5af4970813994a8fb7d70bcbedcfbad0A.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S585e5dd5957e44f29e8258c23b0f65fbT.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S02454712e10447dd9dc39db5a9bef1f6l.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd3fd2cb6ee424e84bf17343044978164O.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd260b5019fc9497e9c6f2be141d3f707t.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sde9ef38de5d14ee2be4b4b7ed379f75bm.jpg\",\"style\":{\"width\":1340,\"height\":1785}}}]}",
+    "subject": "Suction Cup Hanger Clothes Hanger Storage Rack Household Hanger Multi-function Storage Artifact Household Balconies Wall Hanging",
+    "evaluation_count": "669",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.3",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200041144,
+    "product_id": 1005009135534797,
+    "detail": "<p><span style=\"font-size:22px;font-family:georgia, serif\"><strong>Suction Cup Hanger Clothes Hanger Storage Rack Household Hanger Multi-function Storage Artifact Household Balconies Wall Hanging</strong></span></p><p><br/></p><p><span style=\"font-size:22px;font-family:georgia, serif\">Welcome\u00a0to\u00a0our\u00a0store,\u00a0we\u00a0will\u00a0provide\u00a0the\u00a0best\u00a0service\u00a0for\u00a0dropshipping\u00a0</span></p><p><span style=\"font-size:22px;font-family:georgia, serif\">Description\uff1a</span></p><p><span style=\"font-size:22px;font-family:georgia, serif\">100%\u00a0New\u00a0and\u00a0High\u00a0Quality</span></p><p><span style=\"font-size:22px;font-family:georgia, serif\">Note\uff1a</span></p><p><span style=\"font-size:22px;font-family:georgia, serif\">\u2460It\u00a0is\u00a0manual\u00a0measurement,\u00a0there\u00a0may\u00a0be\u00a01-2mm\u00a0error</span><span style=\"background-color:rgb(247, 247, 247);color:rgb(17, 17, 17);font-size:28px;font-family:georgia, serif\"><span style=\"font-size:22px;font-family:georgia, serif\">.</span></span></p><br/><p><span style=\"background-color:rgb(247, 247, 247);color:rgb(17, 17, 17);font-size:28px;font-family:georgia, serif\"><span style=\"font-size:22px;font-family:georgia, serif\">The material is plastic, not stainless steel. Please consider this before placing your order.</span></span></p><p><span style=\"font-size:22px;font-family:georgia, serif\">\u2461Due\u00a0to\u00a0the\u00a0difference\u00a0between\u00a0different\u00a0monitors,\u00a0the\u00a0picture\u00a0may\u00a0not\u00a0reflect\u00a0the\u00a0actual\u00a0color\u00a0of\u00a0the\u00a0item.\u00a0Please\u00a0understand,Thank\u00a0you\uff01</span></p><p><img src=\"https://ae01.alicdn.com/kf/S37e77ca35e244af79013a10e2cb77073C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9dca1018be574255a1175e24ddc31284q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4f728523a1684fdb88bdadacbbbd5187W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5af4970813994a8fb7d70bcbedcfbad0A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S585e5dd5957e44f29e8258c23b0f65fbT.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S02454712e10447dd9dc39db5a9bef1f6l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd3fd2cb6ee424e84bf17343044978164O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd260b5019fc9497e9c6f2be141d3f707t.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sde9ef38de5d14ee2be4b4b7ed379f75bm.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 351785,
+      "attr_name": "Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102858086,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Oaoleer Household Products Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140fd5217936279900586778",
+  "_trace_id_": "21013cc617936279900561111e1021"
+ }
+}

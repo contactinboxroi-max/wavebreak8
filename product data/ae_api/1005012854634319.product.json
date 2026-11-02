@@ -1,0 +1,118 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Black",
+      "offer_sale_price": "22.82",
+      "sku_id": "12000059517167105",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "53.08",
+      "offer_bulk_sale_price": "22.82",
+      "sku_available_stock": 3,
+      "id": "14:29#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd1dbd9667695496db73964f5059a144fz.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S7aef400e53d44da783726f609c98332cQ.jpg;https://ae01.alicdn.com/kf/Sa87b02923a5b4a6fb58a562202d449fav.jpg;https://ae01.alicdn.com/kf/S765afddb34db4d27943601bb7ad13b2bB.jpg;https://ae01.alicdn.com/kf/S6014a52146d747e5a97e9a826891c10cl.jpg;https://ae01.alicdn.com/kf/Sd1dbd9667695496db73964f5059a144fz.jpg;https://ae01.alicdn.com/kf/S030bc4d2a0a4455494e288edf9300ee9z.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 5,
+    "package_length": 34,
+    "gross_weight": "0.547",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012854634319,
+    "sub_product_id": "{\"US\":3256812668319567}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S78063a083b8345388c0cf360f58c41f2c.png\",\"style\":{\"width\":1000,\"height\":100}}},{\"type\":\"text\",\"data\":{\"content\":\"Wall parking rack*1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfcc7aeb5b47846ba8b20112f114771f4h.png\",\"style\":{\"width\":1000,\"height\":100}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n 1.Save Valuable Floor Space\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Horizontal wall-mounted bike rack keeps your bicycle hung on the wall, freeing up floor area in apartments, garages and storage rooms. Perfect solution to solve messy indoor bicycle storage troubles.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n 2.Sleek Low-profile Structure & Standard Specs\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Combines 30cm solid wood support rods and nylon brackets. Net weight 400g, minimalist flat design without bulky protrusions. Equipped with anti-slip rubber strips to stabilize the bike frame firmly.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n 3.Premium Solid Wood & Durable Nylon Material\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Made of natural solid wood dowels and high-strength 3D printed nylon brackets. Sturdy, stable and resistant to deformation. Smooth surface prevents scratches to your valuable bike frame.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n 4.Wide Application for Cycling Enthusiasts\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Designed for road bikes, gravel bikes and city bicycles. Ideal for home cyclists, indoor bike display, small apartment storage and private cycling workshop storage use.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n 5.Complete Mounting Hardware & Easy Setup\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Full installation accessories included: brackets, wooden rods, expansion bolts and anti-slip pads. Comes with detailed installation guide, you can finish wall mounting quickly without extra purchased parts.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sea547055ae214b979197f0f25023b440f.png\",\"style\":{\"width\":1000,\"height\":100}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6555bc0c276340619c3b99fa1b24fecdc.jpg\",\"style\":{\"width\":790,\"height\":1210}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4ea32143b824fad964d4e25d1f1b9df1.jpg\",\"style\":{\"width\":790,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S01fb6e2d738648a3b194920ff48e319fT.jpg\",\"style\":{\"width\":790,\"height\":444}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd4c359ccbaf7424c982c197c1adb9ba5V.jpg\",\"style\":{\"width\":790,\"height\":922}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S51539ad260394372a51ca078f37dfe1aW.jpg\",\"style\":{\"width\":790,\"height\":449}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4348fbd5a041421190b8fd7d038dbf6ck.jpg\",\"style\":{\"width\":790,\"height\":1071}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf5c21b42bf2f42598d9bc4906a3e5de0G.jpg\",\"style\":{\"width\":790,\"height\":432}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6c7bb690f72049b5aea97ff87010e806L.jpg\",\"style\":{\"width\":790,\"height\":1070}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6572af3616684d58b241c8ab5a2bebc7d.jpg\",\"style\":{\"width\":790,\"height\":1365}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8cd12bf1e50d4604b98678104e029ef37.jpg\",\"style\":{\"width\":790,\"height\":888}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1e3d868a21d5416fb826f3800d94df0er.jpg\",\"style\":{\"width\":790,\"height\":1018}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5194c1fedfbd40df8a4c9abdb5c353269.jpg\",\"style\":{\"width\":790,\"height\":837}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se7d48459beab43239e83773d7ff34a1ao.jpg\",\"style\":{\"width\":790,\"height\":875}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se5cde092470e466cbc42c534a850d780m.jpg\",\"style\":{\"width\":790,\"height\":168}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6fb1ccaf5b454ac4a80291cc794948c1F.jpg\",\"style\":{\"width\":790,\"height\":887}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3e07f88d6bf140f0ba58c3ab555536afE.jpg\",\"style\":{\"width\":790,\"height\":830}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf42fb3141d64e148eea5ff262d8abfb8.jpg\",\"style\":{\"width\":790,\"height\":880}}}]}",
+    "subject": "Bicycle Storage Hanger Wall Mounted Bike Storage Rack Wooden Solid Wood Wall Hanging Bracket for Road and Mountain Bikes",
+    "evaluation_count": "0",
+    "sales_count": "21",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001411,
+    "product_id": 1005012854634319,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S78063a083b8345388c0cf360f58c41f2c.png\" slate-data-type=\"image\"/></p><p><br/></p><p>Wall parking rack*1</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfcc7aeb5b47846ba8b20112f114771f4h.png\" slate-data-type=\"image\"/></p><p><br/></p><div><span style=\"background-color:rgba(0, 0, 0, 0);color:rgb(0, 0, 0);font-size:16px;font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;\"><strong>1.Save Valuable Floor Space</strong></span></div><div>Horizontal wall-mounted bike rack keeps your bicycle hung on the wall, freeing up floor area in apartments, garages and storage rooms. Perfect solution to solve messy indoor bicycle storage troubles.</div><div><span style=\"background-color:rgba(0, 0, 0, 0);color:rgb(0, 0, 0);font-size:16px;font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;\"><strong>2.Sleek Low-profile Structure &amp; Standard Specs</strong></span></div><div>Combines 30cm solid wood support rods and nylon brackets. Net weight 400g, minimalist flat design without bulky protrusions. Equipped with anti-slip rubber strips to stabilize the bike frame firmly.</div><div><span style=\"background-color:rgba(0, 0, 0, 0);color:rgb(0, 0, 0);font-size:16px;font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;\"><strong>3.Premium Solid Wood &amp; Durable Nylon Material</strong></span></div><div>Made of natural solid wood dowels and high-strength 3D printed nylon brackets. Sturdy, stable and resistant to deformation. Smooth surface prevents scratches to your valuable bike frame.</div><div><span style=\"background-color:rgba(0, 0, 0, 0);color:rgb(0, 0, 0);font-size:16px;font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;\"><strong>4.Wide Application for Cycling Enthusiasts</strong></span></div><div>Designed for road bikes, gravel bikes and city bicycles. Ideal for home cyclists, indoor bike display, small apartment storage and private cycling workshop storage use.</div><div><span style=\"background-color:rgba(0, 0, 0, 0);color:rgb(0, 0, 0);font-size:16px;font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;\"><strong>5.Complete Mounting Hardware &amp; Easy Setup</strong></span></div><div>Full installation accessories included: brackets, wooden rods, expansion bolts and anti-slip pads. Comes with detailed installation guide, you can finish wall mounting quickly without extra purchased parts.</div><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sea547055ae214b979197f0f25023b440f.png\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6555bc0c276340619c3b99fa1b24fecdc.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4ea32143b824fad964d4e25d1f1b9df1.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S01fb6e2d738648a3b194920ff48e319fT.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd4c359ccbaf7424c982c197c1adb9ba5V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S51539ad260394372a51ca078f37dfe1aW.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4348fbd5a041421190b8fd7d038dbf6ck.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf5c21b42bf2f42598d9bc4906a3e5de0G.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6c7bb690f72049b5aea97ff87010e806L.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6572af3616684d58b241c8ab5a2bebc7d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8cd12bf1e50d4604b98678104e029ef37.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1e3d868a21d5416fb826f3800d94df0er.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5194c1fedfbd40df8a4c9abdb5c353269.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se7d48459beab43239e83773d7ff34a1ao.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se5cde092470e466cbc42c534a850d780m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6fb1ccaf5b454ac4a80291cc794948c1F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3e07f88d6bf140f0ba58c3ab555536afE.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf42fb3141d64e148eea5ff262d8abfb8.jpg\" slate-data-type=\"image\"/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 365210,
+      "attr_name": "Shape",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 26,
+      "attr_value_id": -1,
+      "attr_name": "Capacity",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105726025,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "RidersSport Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101694617936280896084146",
+  "_trace_id_": "2101611117936280896061735e10ac"
+ }
+}
