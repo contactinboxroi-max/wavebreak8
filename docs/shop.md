@@ -26,10 +26,10 @@ looking nothing like the photo. That fear is the one this store already answers 
 |---|---|
 | Dream outcome | "A Christmas gift for her, chosen in two minutes, with no surprises when she opens it" |
 | Perceived likelihood (proof) | "What ships" on every gift; the oval watch's 4.9 stars from 66 ratings at the supplier (review feed read 2026-11-01; the product file's "281 reviews" of 2026-10-19 did not match the feed) |
-| Time delay | Real window, 13 to 33 days, the one eBay shows on these listings (`docs/delivery.md`) |
+| Time delay | Each gift's own window as eBay showed it for an order on 2026-11-01 (`shipping_policy_apply.rendered`): oval watch 12 to 16 days, rose dome and Roman watch 15 to 17 (Expedited 5d), necklace and heart bracelet 11 to 31 (Standard). Was one 13 to 33 day line for all five until 2026-11-02 (owner "yes gift page"). Re-read if a policy moves |
 | Effort | Five gifts only, each tagged with who it is for |
 | Risk reversal | 30 day full refund, return shipping covered (live return policy 417870064022 on all five, read 2026-11-01), plus eBay's Money Back Guarantee |
-| Urgency, real only | Order by 2026-11-21 (33 days before 2026-12-24); after it the bar says it may arrive after Christmas |
+| Urgency, real only | Per gift since 2026-11-02 (owner "yes gift page"): the two watches and the rose by 2026-12-07 (17 days before 2026-12-24), the necklace and the bracelet by 2026-11-21 (kept from the 33 day line; their latest is now 31). The bar and the clock count down to each; after a date the bar says those gifts may arrive after Christmas |
 
 Left out on purpose: fake scarcity ("only 3 left"), fake reviews, any claim a product file bans.
 Every block passes its product's `honesty` lists (0 banned words, every required line present,
