@@ -1399,6 +1399,16 @@
    "then": "If YOUTUBE_API_KEY is in the environment: python footage.py youtube (every product not yet searched, about 100 searches a day free), then sort each thumbnail through route.py ('bulk' ladder with a check=, as footage.py sort does for buyer photos) and look at every one marked same before writing the verdict in footage_links.json 'match'. Otherwise, by hand: For each next product not in footage_links.json: one WebSearch with no site limit (to catch any brand or maker video page) and one limited to youtube.com and tiktok.com, using the product's own words from its title. Check every YouTube result's thumbnail (i.ytimg.com/vi/<id>/hqdefault.jpg) against the listing's photos and write the verdict in 'match' (same item, look-alike, different, or misleading on size or colour). Never download from YouTube, TikTok or a marketplace; a usable video needs its creator's permission, which the owner asks for. Tell the owner in one line which products have a same-item video. Repeat daily until all 84 are in the file, then mark done.",
    "repeat_days": 1,
    "done": false
+  },
+  {
+   "id": "balaclava-option2-mixup",
+   "due": "2026-11-03",
+   "goal": "orders-safe",
+   "what": "Owner decision: the balaclava supplier may ship the moustache face under option 2 (the toothless grin we sell)",
+   "why": "Footage library, 2026-11-02 (footage/funny-face-balaclava-grin, supplier 3256813129266143 reviews): option 1 is the moustache face (6 of 6 photos); option 2 is the toothless grin (10 photos), but 2 of the 9 option 2 buyers with photos show the moustache face (review 50230241876171655, RU, 2026-10-30, 2 photos; review 50232147254090382, RU, 2026-10-30, 1 photo). Either the supplier sometimes sends the wrong face or those buyers bought both faces and reviewed under one; the reviews do not say which. Our two balaclava sales (2026-10-07, 2026-10-25) were delivered with no complaint on file. The product record bans the moustache face.",
+   "then": "Tell the owner in plain words and propose: every balaclava order to this supplier carries the order note 'Color 2 only: the toothless grin face, no moustache. Please check before shipping.' (docs/fulfillment.md, order notes), and the backups.py same-photo search runs for a second supplier. Act only on the owner's yes. Mark done with the answer.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
