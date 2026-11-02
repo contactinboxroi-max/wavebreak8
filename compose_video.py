@@ -13,7 +13,6 @@ Frames built with Pillow/numpy. Run from project root.
 Every build also writes a contact sheet (_sheet_<name>.png) beside the video.
 """
 
-import io
 import os
 import sys
 
@@ -1295,31 +1294,6 @@ REEL_JOBS["pliers_blue_full2"] = dict(REEL_JOBS["pliers_blue_full"], out="pliers
     *REEL_JOBS["pliers_blue_full"]["beats"][1:4],
     dict(REEL_JOBS["pliers_blue_full"]["beats"][4], say="Snip, trim, open rings."),
     REEL_JOBS["pliers_blue_full"]["beats"][5]])
-# The first photo Reel (owner "yes photo Reels", 2026-11-02): funny-face-balaclava-grin, the store's
-# best seller, which has no supplier clip. Only its two plain photos (1 and 2: the toothless grin, the
-# option we buy); photos 3 to 5 are text cards. Words keep to its record: polyester, one size fits
-# most adults, no goggles (banned there: wool, fleece, thermal, windproof, waterproof, the moustache
-# face). No Halloween wording (T2, docs/feedback-batch.md).
-REEL_JOBS["balaclava_grin_photos"] = {
-    "src": "_photos_balaclava-grin.mp4", "photos": ("960018509670", (1, 2, 1, 2)),
-    "out": "balaclava_grin_photos_reel.mp4", "full": True, "tall": True,
-    "record": "funny-face-balaclava-grin", "steps": 0, "hero": "funny_balaclava_hero.png",
-    "beats": _realtime([
-        {"clip": (0.0, 2.9), "say": "Want a ski mask that gets a laugh?", "sfx": "pop",
-         "at": (250, 1405), "look": (540, 700)},
-        {"clip": (3.0, 5.9), "say": "A full face toothless grin print.", "sfx": "glide",
-         "at": (830, 1405), "look": (540, 800)},
-        {"clip": (6.0, 8.9), "say": "Stretchy polyester. Fits most adults.", "sfx": "glide",
-         "at": (260, 1425), "look": (540, 800)},
-        {"clip": (9.0, 11.9), "say": "Head, face and neck, all covered.", "sfx": "pling",
-         "at": (820, 1405), "look": (540, 750), "hops": 3},
-        {"dur": 4.0, "end": ["1 balaclava.", "Toothless grin face."],
-         "small": "No goggles. One size fits most adults.",
-         "say": "Get the grin. Link in bio!", "sfx": "pling", "at": (250, 1410),
-         "look": (540, 900), "rock": True},
-    ]),
-}
-
 # steering-wheel-cover-38cm-grey (owner "Yes 1 to 3", 2026-11-01: a Reel for a product that sold):
 # the supplier's 21.1 s clip of the dark grey cover alone, leaning on a wall (product file,
 # supplierVideo, watched 2026-10-03). Only the windows with the whole cover in frame are used
@@ -1868,43 +1842,6 @@ def _full_words(c, beat, steps):
         y += lh
 
 
-def _photo_src(job):
-    """A photo Reel's footage (owner "yes photo Reels", 2026-11-02, goal 7): the listing's OWN eBay
-    photos, never AI-made or stock, each held PHOTO_SECS seconds with a slow push in, on a 9:16
-    frame whose top and bottom bands are the same photo blurred and darkened. Written once to
-    kit images/<src>; the job then reads it like a supplier clip ("tall": True), so its windows
-    are photo i at i*PHOTO_SECS to (i+1)*PHOTO_SECS. job["photos"]: (eBay item id, photo numbers)."""
-    import re, xml.etree.ElementTree as ET
-    import requests
-    import active_listings as A
-    import list as L
-    out = os.path.join(IMGDIR, job["src"])
-    if os.path.exists(out):
-        return
-    item, picks = job["photos"]
-    root = ET.fromstring(A.trading("GetItem", L.mint_access_token(),
-                                   f"<ItemID>{item}</ItemID><DetailLevel>ReturnAll</DetailLevel>"))
-    urls = [re.sub(r"\$_\d+\.\w+(\?.*)?$", "$_57.JPG", u.text)
-            for u in root.iter("{urn:ebay:apis:eBLBaseComponents}PictureURL")]
-    w = imageio.get_writer(out, fps=REEL_FPS, codec="libx264", quality=9, macro_block_size=8)
-    for n in picks:
-        im = Image.open(io.BytesIO(requests.get(urls[n - 1], timeout=60).content)).convert("RGB")
-        bg = im.resize((REEL_H, REEL_H)).filter(ImageFilter.GaussianBlur(30)).point(lambda v: int(v * 0.55))
-        bg = bg.crop(((REEL_H - REEL_W) // 2, 0, (REEL_H + REEL_W) // 2, REEL_H))
-        frames = int(PHOTO_SECS * REEL_FPS)
-        for k in range(frames):
-            z = 1.0 + 0.08 * k / frames
-            side = int(REEL_W * z)
-            f = bg.copy()
-            ph = im.resize((side, side), Image.LANCZOS)
-            f.paste(ph, ((REEL_W - side) // 2, (REEL_H - side) // 2))
-            w.append_data(np.asarray(f))
-    w.close()
-
-
-PHOTO_SECS = 3.0
-
-
 def _smooth_src(name):
     """The supplier clip with its repeated frames dropped and the gaps filled by motion-compensated
     in-between frames, at 30 fps on the clip's own timeline, so clip windows keep their seconds.
@@ -1939,8 +1876,6 @@ def build_reel(job):
     mask = Image.new("L", (WIN * 2, WIN * 2), 0)
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, WIN * 2 - 1, WIN * 2 - 1], 64, fill=255)
     mask = mask.resize((WIN, WIN), Image.LANCZOS)
-    if job.get("photos"):
-        _photo_src(job)
     reader = imageio.get_reader(_smooth_src(job["src"]) if job.get("smooth") else os.path.join(IMGDIR, job["src"]))
     sfps = reader.get_meta_data().get("fps", 25) or 25
     last = reader.count_frames() - 1

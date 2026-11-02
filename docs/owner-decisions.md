@@ -1852,3 +1852,11 @@ listings (`docs/video.md`, owner 2026-10-01), every product's banned words, at m
 **Said before the yes:** the 109 to 124 reach came from footage Reels, so photo Reels may reach fewer;
 and in July the owner turned down "just a slideshow" for listing videos. So the first two weeks are a
 test, read 2026-11-16 (calendar `photo-reels-readout`): reach per Reel, photo Reels against footage Reels.
+
+## 2026-11-02, later: photo Reels off again (owner: "photo Reels off")
+The first photo Reel (the balaclava, its two listing photos with a slow zoom) "feels like Slop" (owner).
+Goal 7 is back to: a Reel only from supplier footage that shows what ships; every other product gets a
+carousel. The photo Reel code and the cut were removed (git history has them). The steering wheel cover
+Reel stays queued (owner "keep steering", after watching it and the raw supplier clip): real footage,
+but plain (the cover leaning on a wall, nobody fitting it), so expect less reach than the Reels that
+show the product in use.
