@@ -134,5 +134,17 @@
    "shape": "the gift keywords do not all peak late: volume falls from the first window to the second on 4 of the 8 (mens necklace gift, beaded bracelet, earrings gift for her, anklet gift), rises on 3 (necklace gift for her, couples bracelets, gifts for husband) and is flat on charm bracelet gift (603 to 607)",
    "price": "medians sit between $6.54 and $26.58. anklet gift is the only keyword with a median over $20 in both windows ($26.58 then $25.34); beaded bracelet is the cheapest ($6.54 then $8.41)"
   }
+ },
+ {
+  "id": "supplier-videos-2026-11",
+  "name": "the supplier's product video for every live product (start Claude on your computer)",
+  "added": "2026-11-02",
+  "why": "Owner, 2026-11-02: every real video of every product we list is gathered for the videos (docs/video.md, footage library). The AliExpress API carries a video for few of our suppliers, and the product pages, where the videos are, answer the cloud session with a bot check. The owner's own browser reads them normally. If AliExpress shows a check, the owner solves it by hand or the item waits; it is never worked around.",
+  "questions": [
+   "For each live product file (python products.py show <key>, status live), open each part's supplierUrl in the browser and find the product video in the page source: the regex https?://[^\"']*video\\.aliexpress-media[^\"']*\\.mp4 (docs/video.md, the PDP technique). Write every url found into that product file's supplierVideo.urls (keep what is there), with showsWhatShips null.",
+   "Then run python footage.py <key> for those products, so the videos download and get contact sheets, and commit product data/footage.json and the product files to master.",
+   "Report how many of the 84 live products have at least one supplier video, and list the products whose page showed a check."
+  ],
+  "status": "pending"
  }
 ]
