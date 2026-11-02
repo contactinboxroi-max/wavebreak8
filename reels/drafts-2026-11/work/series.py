@@ -7,9 +7,9 @@
 Each job is a list of scenes, each with the line the voice reads over it. A scene lasts as long as
 its line needs (at least 4 beats), so nothing is rushed. Same look, helpers, music and Kokoro voice
 as the first brand video (render.py). Buyer photos are picked by eye, the same colour and design as
-ours (work/sources.json says where each came from). Prices come from listings.json at render time.
+ours (work/sources.json says where each came from). Prices come from listings.json at render time
+(render.price), saved beside the video as <job>.prices.json.
 """
-import json
 import math
 import subprocess
 import sys
@@ -23,15 +23,13 @@ sys.path.insert(0, str(HERE))
 import render as R  # noqa: E402
 
 W, H, FPS, BEAT = R.W, R.H, R.FPS, R.BEAT
-LIVE = {r["key"]: r["tiers"][0]["price"] for r in
-        json.loads((R.ROOT / "listings.json").read_text(encoding="utf-8"))["listings"]}
 KEYS = {"mani": "manicure_set_18pc_green", "wand": "windshield_wand_4pad_blue", "knife": "knife_sharpener_4stage_red",
         "remote": "remote-organizer-4", "roll": "tool_roll_14pocket_black", "pants": "pants-hanger-multilayer-white",
         "door": "door_draft_stopper_36in_black", "lights": "curtain-lights-100"}
 
 
 def price(short):
-    return f"${float(LIVE[KEYS[short]]):.2f}"
+    return R.price(KEYS[short])
 
 
 def hook(buyer, l1, l2):
@@ -182,6 +180,7 @@ def render(job):
     dur = sc[-1][1] * BEAT
     wav = R.write_audio(job, sc, dur)
     out = HERE.parent / f"{job}.mp4"
+    R.SHOWN.clear()
     R.frame(sc, 1.8).save(HERE.parent / f"{job}.jpg", quality=90)
     ff = imageio_ffmpeg.get_ffmpeg_exe()
     silent = HERE / f"{job}_video.mp4"
@@ -196,6 +195,7 @@ def render(job):
                     "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
     silent.unlink()
     wav.unlink()
+    R.save_prices(out)
     print("done", out, f"{dur:.2f} s")
 
 

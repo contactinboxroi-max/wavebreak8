@@ -7,9 +7,11 @@
 Same method and drawing helpers as the gift page video (reels/brag-output/work/render.py).
 Every photo is either our own eBay listing photo (work/ours) or a buyer's review photo of the
 same item at our supplier (work/buyer, sorted by footage.py then checked by eye). work/sources.json
-maps each file to where it came from. Prices, return terms and shipping read live 2026-11-02.
+maps each file to where it came from. Return terms and shipping read live 2026-11-02; prices come from
+listings.json at render time and are saved beside the video as <name>.prices.json (meta_post.py checks them).
 """
 import importlib.util
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -30,6 +32,21 @@ BLACK, BOLD, SEMI = g.BLACK, g.BOLD, g.SEMI
 font, text, pill, card, photo, prog, gradient, scrim = g.font, g.text, g.pill, g.card, g.photo, g.prog, g.gradient, g.scrim
 BUY, OURS = HERE / "buyer", HERE / "ours"
 LABEL = "A buyer of this same item at our supplier"
+LIVE = {r["key"]: r["tiers"][0]["price"] for r in
+        json.loads((ROOT / "listings.json").read_text(encoding="utf-8"))["listings"]}
+SHOWN = {}   # every price drawn in this render, by listing key
+
+
+def price(key):
+    """A listing's price as listings.json has it now, noted in SHOWN as it is drawn."""
+    SHOWN[key] = f"{float(LIVE[key]):.2f}"
+    return f"${SHOWN[key]}"
+
+
+def save_prices(out):
+    """<video>.prices.json beside the video: the prices it shows. meta_post.py refuses to post the video
+    once any of them is not the item's price on file (a price change after a render, 2026-11-02)."""
+    out.with_suffix(".prices.json").write_text(json.dumps(SHOWN, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
 def bleed(c, f, lt, length, focus=(0.5, 0.5), zoom=0.06):
@@ -82,19 +99,19 @@ def b_hook(c, lt, t):
 
 
 def b_gap(c, lt, t):
-    pair(c, lt, "gap.jpg", "gap-14.jpg", "Car seat gap filler", "$12.99")
+    pair(c, lt, "gap.jpg", "gap-14.jpg", "Car seat gap filler", price("car_seat_gap_filler_2pc_black"))
 
 
 def b_mirror(c, lt, t):
-    duo(c, lt, "mirror-25.jpg", "mirror-18.jpg", "Bike mirror, 2 pack", "$13.99")
+    duo(c, lt, "mirror-25.jpg", "mirror-18.jpg", "Bike mirror, 2 pack", price("bike_mirror_2pack_black"))
 
 
 def b_bowl(c, lt, t):
-    duo(c, lt, "catbowl-31.jpg", "catbowl-35.jpg", "Raised cat bowl", "$13.80")
+    duo(c, lt, "catbowl-31.jpg", "catbowl-35.jpg", "Raised cat bowl", price("cat-bowl-tilted-steel-stand"))
 
 
 def b_closet(c, lt, t):
-    duo(c, lt, "closet-1.jpg", "closet-11.jpg", "5 tier closet hanger", "$18.75")
+    duo(c, lt, "closet-1.jpg", "closet-11.jpg", "5 tier closet hanger", price("closet-hanger-5tier-black"))
 
 
 def b_more(c, lt, t):
@@ -209,7 +226,7 @@ def p_outro(c, lt, t):
         card(c, photo(BUY / f, (320, 420)), (x, 280 + int(40 * (1 - p)) + (0 if i == 1 else 40)), alpha=p, r=28, angle=ang)
     a = prog(lt, 0.4)
     text(c, "Car seat gap filler, 2 pack", font(BLACK, 72), DEEP, W / 2, 880, a, rise=int(24 * (1 - a)))
-    pill(c, "$12.99", font(BOLD, 84), WHITE, RED, W / 2, 1000, prog(lt, 0.6), padx=44, pady=14)
+    pill(c, price("car_seat_gap_filler_2pc_black"), font(BOLD, 84), WHITE, RED, W / 2, 1000, prog(lt, 0.6), padx=44, pady=14)
     text(c, "Free US shipping  ·  30 day returns", font(SEMI, 46), SEA, W / 2, 1200, prog(lt, 0.9))
     pill(c, "On eBay: wavebreak8", font(BOLD, 58), WHITE, DEEP, W / 2, 1340, prog(lt, 1.2), padx=40, pady=22)
 
@@ -356,6 +373,7 @@ def render(name):
     else:
         wav = write_audio(name, scenes, dur)
     out = HERE.parent / f"{name}.mp4"
+    SHOWN.clear()
     frame(scenes, 1.8).save(HERE.parent / f"{name}.jpg", quality=90)
     ff = imageio_ffmpeg.get_ffmpeg_exe()
     silent = HERE / f"{name}_video.mp4"
@@ -370,6 +388,7 @@ def render(name):
                     "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
     silent.unlink()
     wav.unlink()
+    save_prices(out)
     print("done", out, f"{dur:.2f} s")
 
 

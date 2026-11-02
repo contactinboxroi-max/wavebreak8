@@ -30,7 +30,10 @@ EVERY GATE RUNS BEFORE ANY SEND, and a failed gate stops the run with nothing po
     unless the charter's SOCIAL_POST dial reads auto (owner 'Yes', 2026-09-29);
   - the kits freeze (charter.frozen on SOCIAL_POST);
   - the caption: no word the product's own record bans, no global ban, no en or em dash, the
-    price in the caption equal to the price on file, the eBay link to the product's own item;
+    price in the caption equal to the price on file, the eBay link to the product's own item; on a
+    page with "names", each price right after the name of its own item and equal to that item's price;
+  - a video that shows prices (PAGES videos, AI_VOICED, OWNER_VIDEOS): every price in its
+    <name>.prices.json still the price on file, so a price change after a render stops the post;
   - not already live: the caption's opening is matched against the Page's and Instagram's own
     recent posts, so a lost record can never cause a second copy (added 2026-09-30);
   - at least social_post_min_gap_minutes since the last post, at most social_posts_max_per_day
@@ -88,6 +91,21 @@ for _k, _items in {"theirs": ["manicure_set_18pc_green", "windshield_wand_4pad_b
                    "homes": ["curtain-lights-100", "pants-hanger-multilayer-white", "remote-organizer-4",
                              "knife_sharpener_4stage_red", "door_draft_stopper_36in_black"]}.items():
     PAGES[f"ebay-store-{_k}"] = dict(PAGES["ebay-store"], items=_items, videos=[f"reels/drafts-2026-11/{_k}.mp4"])
+# What a caption calls each item, so each price is checked against its own item and not just against
+# any price on the page: on 2026-11-02 "ivory remote holder $7.99" passed after the holder went to $8.55,
+# because the knife sharpener in the same video is $7.99. A page with "names" needs each price in its
+# caption right after one of these (case does not matter). A page without them keeps the set check.
+CAPTION_NAMES = {"car_seat_gap_filler_2pc_black": ["gap filler"], "bike_mirror_2pack_black": ["bike mirror"],
+                 "cat-bowl-tilted-steel-stand": ["cat bowl"], "closet-hanger-5tier-black": ["closet hanger"],
+                 "cap-carrier-case-black": ["cap case", "cap carrier"], "angel-wing-figurine-white": ["angel"],
+                 "manicure_set_18pc_green": ["manicure set"],
+                 "windshield_wand_4pad_blue": ["windshield wand", "windshield cleaning wand"],
+                 "knife_sharpener_4stage_red": ["knife sharpener"], "remote-organizer-4": ["remote holder"],
+                 "tool_roll_14pocket_black": ["wrench roll", "tool roll"], "pants-hanger-multilayer-white": ["pants hanger"],
+                 "door_draft_stopper_36in_black": ["draft stopper"], "curtain-lights-100": ["curtain lights"]}
+NAME_GAP = 15   # at most this many characters between a name and its price ("bike mirror 2 pack $13.99")
+for _k in [k for k in PAGES if k.startswith("ebay-store")]:
+    PAGES[_k]["names"] = {i: CAPTION_NAMES[i] for i in PAGES[_k]["items"]}
 # Videos made outside compose_video.py whose voice is AI (Kokoro, 2026-11-02): they carry the AI info label too.
 AI_VOICED = {f"reels/drafts-2026-11/{v}.mp4" for v in ("brand", "theirs", "inbox", "homes")}
 GRAPH = "https://graph.facebook.com/v21.0/"
@@ -178,7 +196,9 @@ def caption_problems(post, p):
     # send() adds the closing line itself; one in the caption went out twice on 20 posts (2026-10).
     out += [f"carries the closing line {t!r}, which send() adds" for t in ("Link in bio", "On Etsy:") if t in text]
     prices = re.findall(r"\$(\d+\.\d\d)", text)
-    if p.get("page"):   # every price named must be one of the page's live prices
+    if p.get("page", {}).get("names"):
+        out += named_price_problems(text, post["key"], p)
+    elif p.get("page"):   # every price named must be one of the page's live prices
         live = {f"{float(price(i)):.2f}" for i in p["items"]}
         out += [f"price ${x} in caption is not the price of any item on {post['key']}" for x in prices if x not in live]
     elif prices != [f"{float(price(p)):.2f}"]:
@@ -186,7 +206,48 @@ def caption_problems(post, p):
     return out
 
 
-HASHTAGS_FROM = "2026-10-26"   # owner "Yes 1 to 4", 2026-10-25: 3 to 5 plain hashtags on each Instagram caption
+def named_price_problems(text, key, p):
+    """Each $x.xx in a page caption must come right after a name of one item on the page (its
+    page's "names") and equal that item's live price."""
+    names = p["page"]["names"]
+    item_of = {n.lower(): k for k, ns in names.items() for n in ns}
+    live = {i["key"]: f"{float(price(i)):.2f}" for i in p["items"]}
+    alts = "|".join(re.escape(n) for n in sorted(item_of, key=len, reverse=True))
+    out, last = [], None   # (name, item, where the name ends) of the latest name not yet given a price
+    for m in re.finditer(rf"\$(\d+\.\d\d)|\b(?:{alts})", text, re.I):
+        if not m.group(1):
+            last = (m.group(0), item_of[m.group(0).lower()], m.end())
+        elif not last or m.start() - last[2] > NAME_GAP:
+            out.append(f"price ${m.group(1)} in caption does not follow the name of an item on {key}"
+                       f" (names: {', '.join(sorted(item_of))})")
+        elif m.group(1) != live[last[1]]:
+            out.append(f"price ${m.group(1)} follows {last[0]!r}, but {last[1]} is ${live[last[1]]}")
+        if m.group(1):
+            last = None
+    return out
+
+
+def video_price_problems(video):
+    """A video that draws prices (the brand videos, the gift page video) keeps the prices it was
+    drawn with next to it, <name>.prices.json, written by its render script. Any of them that is no
+    longer the item's price on file means the video shows a wrong price: render it again."""
+    rec = (HERE / video).with_suffix(".prices.json")
+    if not rec.exists():
+        return [f"{video} has no {rec.name}: no record of the prices it shows"]
+    out = []
+    for k, was in json.loads(rec.read_text(encoding="utf-8")).items():
+        now = f"{float(price(product(k))):.2f}"
+        if now != was:
+            out.append(f"{video} shows {k} at ${was}, but its price is now ${now}: render the video again")
+    return out
+
+
+def priced_videos():
+    """Videos whose frames carry prices: every page video, the AI voiced ones, and OWNER_VIDEOS."""
+    return {v for pg in PAGES.values() for v in pg["videos"]} | AI_VOICED | set(OWNER_VIDEOS)
+
+
+HASHTAGS_FROM ="2026-10-26"   # owner "Yes 1 to 4", 2026-10-25: 3 to 5 plain hashtags on each Instagram caption
 
 
 def hashtag_problems(post, p):
@@ -402,6 +463,8 @@ def gates(post, now, history, need_card=True):
         problems += carousel_problems(post, p)
     elif post.get("image") not in photos(p):
         problems.append("the photo is not one of the listing's own photos")
+    if post.get("video") in priced_videos():
+        problems += video_price_problems(post["video"])
     problems += via_problems(post, p)
     problems += caption_problems(post, p)
     problems += claim_problems(post, p)
@@ -775,8 +838,9 @@ def selftest():
         ok = ok and bool(cond)
 
     p = product("remote-organizer-4")
+    rp = f"${float(price(p)):.2f}"
     good = {"n": 1, "key": "remote-organizer-4", "image": photo(p), "when": "2026-09-29T15:00:00Z",
-            "caption": "Four remotes, one spot. Remotes not included. $7.99 on eBay."}
+            "caption": f"Four remotes, one spot. Remotes not included. {rp} on eBay."}
     want("a clean caption at the price on file passes", caption_problems(good, p) == [])
     want("a word the product bans is caught",
          any("white" in x for x in caption_problems(dict(good, caption="White. $7.99"), p)))
@@ -889,6 +953,23 @@ def selftest():
     want("a page caption naming its items' live prices passes", caption_problems(gpost, gp) == [])
     want("a price no item on the page has is refused", caption_problems(dict(gpost, caption="Gifts at $12.34."), gp) != [])
     want("a word any item bans is refused on the page", caption_problems(dict(gpost, caption="Batteries included, forever."), gp) != [])
+    th = product("ebay-store-theirs")
+    tp = {i["key"]: f"${float(price(i)):.2f}" for i in th["items"]}
+    knife, remote = tp["knife_sharpener_4stage_red"], tp["remote-organizer-4"]
+    tpost = {"n": 0, "key": "ebay-store-theirs", "caption": f"4 stage knife sharpener {knife} and ivory remote holder {remote}."}
+    want("a named page caption with each price after its own item passes", caption_problems(tpost, th) == [])
+    swapped = dict(tpost, caption=f"4 stage knife sharpener {knife} and ivory remote holder {knife}.")
+    want("another item's price after a name is caught (the $7.99 remote holder, 2026-11-02)",
+         knife == remote or any("remote holder" in x for x in caption_problems(swapped, th)))
+    want("a price after no name, or far after one, is caught",
+         caption_problems(dict(tpost, caption=f"Gifts from {knife}."), th) != []
+         and caption_problems(dict(tpost, caption=f"The knife sharpener, our best seller for years, {knife}."), th) != [])
+    want("every brand video has a record of its prices, and each still matches",
+         all(video_price_problems(v) == [] for v in AI_VOICED))
+    with um.patch.object(me, "price", return_value="99.99"):
+        want("a price change after a render stops the video", any("render the video again" in x
+                                                                  for x in video_price_problems("reels/drafts-2026-11/theirs.mp4")))
+    want("a video with no price record is refused", video_price_problems("reels/x.mp4") != [])
     want("only the allowed video goes out for the page",
          page_problems(gpost, gp) == [] and page_problems(dict(gpost, video="reels/x.mp4"), gp) != []
          and page_problems({"key": "gifts-page", "image": "x"}, gp) != [])

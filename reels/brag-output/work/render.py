@@ -3,6 +3,10 @@ muxes with the ffmpeg that ships in imageio_ffmpeg. Every frame is a pure functi
 
     python reels/brag-output/work/render.py            # full render -> reels/brag-output/brag.mp4
     python reels/brag-output/work/render.py --stills   # stills of every scene and transition
+
+Its prices are typed in the scenes. reels/brag-output/brag.prices.json holds them (all five gifts, since the
+"$13.90 to $39.49" range rests on every one), and meta_post.py refuses the video once one is not the price
+on file. Change a price here and change it there too.
 """
 import math
 import subprocess
