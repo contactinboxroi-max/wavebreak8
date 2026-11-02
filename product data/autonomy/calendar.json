@@ -1363,6 +1363,17 @@
    "why": "Owner 'Yes 1 to 3', 2026-11-01: Reels reached 109 to 124 accounts each against 0 to 4 for carousels, and this product sold. Built from the supplier clip (supplierVideo.showsWhatShips true), whole cover in every shot (compose_video.py job steering_grey_full, 'tall').",
    "then": "No answer: ask once. On a yes: add the post (reel, caption with 3 to 5 plain hashtags, checked by python meta_post.py plan against the product's bans), commit to master. Notes from the owner go back into the job and it is cut again.",
    "repeat_days": null,
+   "done": true,
+   "done_note": "2026-11-02: owner 'yes Reel'. Queued as post 157, 2026-11-03 15:00 UTC; meta_post.py plan passes."
+  },
+  {
+   "id": "photo-reels-readout",
+   "due": "2026-11-16",
+   "goal": "meta-clicks",
+   "what": "Read the photo Reels test: reach per Reel, photo Reels against footage Reels, and clicks through to the listings",
+   "why": "Owner 'yes photo Reels', 2026-11-02 (docs/owner-decisions.md): any product may get a Reel from its listing's own photos. Footage Reels reached 109 to 124 accounts each, carousels 0 to 4. The first photo Reel is balaclava_grin_photos (compose_video.py, _photo_src); each new cut is watched by the owner before it is scheduled.",
+   "then": "Read Meta's reach and clicks per post since 2026-11-02 (meta stats), split photo Reels, footage Reels and carousels. Tell the owner in plain words which leads and by how much, with the counts; if photo Reels reach under 20 accounts each on average, say so and propose going back to carousels for products without footage.",
+   "repeat_days": null,
    "done": false
   }
  ]

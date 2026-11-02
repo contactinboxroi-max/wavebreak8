@@ -1841,3 +1841,14 @@ limit lost all of 2026-10-25). Unknown: why 2026-10-31 stopped at 11. **Read 202
    Claude never pays, creates or edits the ad. Checked before it was handed over: both ad texts carry
    none of the necklace's banned words and no dashes, and the necklace's live shipping is free
    (fulfillment policy 424678066022, StandardShippingFromOutsideUS, read 2026-11-01).
+
+## 2026-11-02: Reels from a listing's own photos on Facebook and Instagram (owner: "yes photo Reels")
+Asked after the reach numbers: Reels with supplier footage reached 109 to 124 accounts each, carousels
+0 to 4. Goal 7 said a Reel only when a supplier video shows exactly what ships; every other product
+got a carousel. **Now:** any product may get a Reel, from the supplier's video when one shows what
+ships, otherwise from the listing's own real photos, moving, with words on screen. Never AI-made or
+stock pictures. Carousels stop being the default. **Unchanged:** the rule for videos attached to eBay
+listings (`docs/video.md`, owner 2026-10-01), every product's banned words, at most 6 posts a day.
+**Said before the yes:** the 109 to 124 reach came from footage Reels, so photo Reels may reach fewer;
+and in July the owner turned down "just a slideshow" for listing videos. So the first two weeks are a
+test, read 2026-11-16 (calendar `photo-reels-readout`): reach per Reel, photo Reels against footage Reels.
