@@ -111,7 +111,7 @@
   "money": {
     "price": "13.90",
     "promotedPct": 0.12,
-    "costBeforeTax": 6.94,
+    "costBeforeTax": 6.29,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
   },
   "honesty": {
@@ -151,11 +151,11 @@
   "parts": [
     {
       "name": "Red heart braided bracelet, Style A",
-      "supplierUrl": "https://www.aliexpress.us/item/3256813035770923.html",
-      "option": "Color: Style A (shown as Hot Stamping on the page; sku 12000060611128400)",
-      "cost": 2.12,
+      "supplierUrl": "https://www.aliexpress.us/item/1005010420953965.html",
+      "option": "Metal Color: Style A (sku 12000052355340975)",
+      "cost": 2.08,
       "isChoice": false,
-      "note": "El Vestido Perfecto Store (store 1101604762): a new listing with 0 sold and 0 reviews, read 2026-10-04. Option Style A, sku 12000060611128400, $2.12, stock 9999, freight $4.82 from CN 7 to 14 days. Spec: Brand Name NONE, Material Stone, Metals Type None, Origin Mainland China; description: Perimeter 16-26cm (6.30-10.24in), Material Stone, 1 Pc Bracelet."
+      "note": "SWAPPED 2026-11-02 (owner card c013b870, 'Yes c013b870') from 3256813035770923 (see `replaced`, do not re-order it). MaxRunning Store; the page now opens as item 3256810234639213, same listing. Pick Metal Color: Style A (sku 12000052355340975). Cart 2026-11-02, ship to US, quantity 1: item $2.08 + shipping $4.21 = $6.29; page fastest 6 days, API 6 to 15. Photo files differ from the old part; the Style A picture is the same by eye and the spec matches the listing (stone, 16 to 26 cm, 1 piece, brand NONE). The cart is the authority."
     }
   ],
   "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
@@ -185,8 +185,8 @@
         {
           "tier": "Single",
           "price": "13.90",
-          "landed": 7.88,
-          "costBeforeTax": 6.94,
+          "landed": 7.14,
+          "costBeforeTax": 6.29,
           "skus": [
             "HEART-BRACELET-RED"
           ],
@@ -210,43 +210,25 @@
           "components": [
             {
               "name": "Red heart braided bracelet, Style A",
-              "supplierUrl": "https://www.aliexpress.us/item/3256813035770923.html",
+              "supplierUrl": "https://www.aliexpress.us/item/1005010420953965.html",
               "isChoice": false,
-              "variantPick": "Color: Style A (shown as Hot Stamping on the page; sku 12000060611128400)",
-              "cost": 2.12,
-              "note": "El Vestido Perfecto Store (store 1101604762): a new listing with 0 sold and 0 reviews, read 2026-10-04. Option Style A, sku 12000060611128400, $2.12, stock 9999, freight $4.82 from CN 7 to 14 days. Spec: Brand Name NONE, Material Stone, Metals Type None, Origin Mainland China; description: Perimeter 16-26cm (6.30-10.24in), Material Stone, 1 Pc Bracelet.",
-              "backups": [
+              "variantPick": "Metal Color: Style A (sku 12000052355340975)",
+              "cost": 2.08,
+              "note": "SWAPPED 2026-11-02 (owner card c013b870, 'Yes c013b870') from 3256813035770923 (see `replaced`, do not re-order it). MaxRunning Store; the page now opens as item 3256810234639213, same listing. Pick Metal Color: Style A (sku 12000052355340975). Cart 2026-11-02, ship to US, quantity 1: item $2.08 + shipping $4.21 = $6.29; page fastest 6 days, API 6 to 15. Photo files differ from the old part; the Style A picture is the same by eye and the spec matches the listing (stone, 16 to 26 cm, 1 piece, brand NONE). The cart is the authority.",
+              "backups": [],
+              "replaced": [
                 {
-                  "supplierItem": "1005010420953965",
-                  "supplierUrl": "https://www.aliexpress.us/item/1005010420953965.html",
-                  "option": {
-                    "Metal Color": "Style A"
-                  },
-                  "skuId": "12000052355340975",
-                  "cost": 2.08,
-                  "stock": 9983,
-                  "photoMatch": "different",
-                  "freight": [
-                    {
-                      "code": "YUNEXPRESS_STANDARD",
-                      "ship_from_country": "CN",
-                      "free_shipping": false,
-                      "shipping_fee_cent": "4.21",
-                      "free_shipping_threshold": null,
-                      "min_delivery_days": 6,
-                      "max_delivery_days": 15
-                    }
-                  ],
-                  "read": "2026-11-02",
-                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
-                  "store": "MaxRunning Store",
-                  "sharesStock": false,
-                  "eyeCheck": "same design by eye 2026-11-02: its Style A option photo is our Style A photo re-saved (the files differ, the picture does not). 6 to 15 days, against our supplier's 10 to 17 the same day. Cart read 2026-11-02 (desktop queue, local AliExpress profile, ship to US, quantity 1, both the same hour): this backup's Style A is item $2.08 + shipping $4.21 = $6.29, the page saying 'Fastest delivery in 6 days' (the page now opens as item 3256810234639213, same listing, MaxRunning Store); our supplier's Style A (3256813035770923, El Vestido Perfecto Store) is item $2.55 + shipping $5.46 = $8.01, delivery Nov 12 to 19 (82.2% within 14 days). The backup is $1.72 cheaper before tax. The sign-in cookie was present but the page header read 'Sign in / Register'. Both were removed from the cart; the cart was empty after. A swap waits for the owner's yes."
+                  "supplierUrl": "https://www.aliexpress.us/item/3256813035770923.html",
+                  "cost": 2.12,
+                  "note": "El Vestido Perfecto Store (store 1101604762): a new listing with 0 sold and 0 reviews, read 2026-10-04. Option Style A, sku 12000060611128400, $2.12, stock 9999, freight $4.82 from CN 7 to 14 days. Spec: Brand Name NONE, Material Stone, Metals Type None, Origin Mainland China; description: Perimeter 16-26cm (6.30-10.24in), Material Stone, 1 Pc Bracelet.",
+                  "variantPick": "Color: Style A (shown as Hot Stamping on the page; sku 12000060611128400)",
+                  "isChoice": false,
+                  "replaced": "2026-11-02"
                 }
               ]
             }
           ],
-          "cartRule": "One cart, one item. $2.12 is under the $10 US free-ship threshold, so the supplier's $4.82 freight applies. Plus the buyer-state sales tax at checkout. Buy the same day as each sale (owner option 2, 2026-10-04: Expedited with 1 to 2 spare days)."
+          "cartRule": "One cart, one item. $2.08 is under the $10 US free-ship threshold, so the supplier's $4.21 freight applies. Plus the buyer-state sales tax at checkout. Buy the same day as each sale (owner option 2, 2026-10-04: Expedited with 1 to 2 spare days)."
         }
       ],
       "_note": "LIVE 2026-10-04 (offer 297133064011). Built by products.py from product data/products/heart-bracelet-braided-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9dfeecff (owner: 'Yes 1 to 5'), in the 12% arm of the ad test. Red heart charm braided bracelet, category 261987, a look-alike of 396976782525 and 165667218777 ($13.90 each, 157 and 515 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
