@@ -1,0 +1,313 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200001034:361180#Black",
+      "offer_sale_price": "1.95",
+      "sku_id": "12000036946118133",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.74",
+      "offer_bulk_sale_price": "1.95",
+      "sku_available_stock": 89,
+      "id": "200001034:361180#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Yellow Gold Color",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc8c55f76fec340bf8af853e36a70ddaam.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 361180,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001034:361187#Blue",
+      "offer_sale_price": "1.92",
+      "sku_id": "12000036946118135",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.65",
+      "offer_bulk_sale_price": "1.92",
+      "sku_available_stock": 42,
+      "id": "200001034:361187#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/S247b688217fc442bb72baae8f04a62f1k.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 361187,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001034:361181#Gold",
+      "offer_sale_price": "2.30",
+      "sku_id": "12000036946118134",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.57",
+      "offer_bulk_sale_price": "2.30",
+      "sku_available_stock": 22,
+      "id": "200001034:361181#Gold",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold-color",
+         "sku_image": "https://ae01.alicdn.com/kf/S8e438f9c9b3e4ad2ba418191ad756951M.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "Gold",
+         "property_value_id": 361181,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001034:361188#Silver",
+      "offer_sale_price": "2.32",
+      "sku_id": "12000036946118136",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.82",
+      "offer_bulk_sale_price": "2.32",
+      "sku_available_stock": 25,
+      "id": "200001034:361188#Silver",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/S2908bc4253714fbe82cbac01dc914a3a6.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "Silver",
+         "property_value_id": 361188,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1637d298c58e4351bc8f4895f389f0aeH.jpg",
+       "ali_member_id": 2675785116,
+       "media_id": 5000485444723,
+       "media_url": "https://video.aliexpress-media.com/play/5000485444723.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S5a6a851ff8fe4ad39bc56673a5b0957cl.jpg;https://ae01.alicdn.com/kf/Se50ad30e0dd54189a69068e965c1db91s.jpg;https://ae01.alicdn.com/kf/S74b2180a26b948a699e14cd6dc968496u.jpg;https://ae01.alicdn.com/kf/S9b17ed14250149a289700448647704cbt.jpg;https://ae01.alicdn.com/kf/Sd0c0b545b8bd4aca9b959da11ab952d7A.jpg;https://ae01.alicdn.com/kf/S64a265ab14ce485dbd36adee82b8fbf4w.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 1,
+    "package_length": 11,
+    "gross_weight": "0.022",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006374992600,
+    "sub_product_id": "{\"US\":3256806188677848}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S121d3000c1c74c10b8e56b7bcc87b904i.jpg\",\"style\":{\"width\":951,\"height\":38}}},{\"type\":\"text\",\"data\":{\"content\":\"Necklace Type: Pendant Necklaces\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Chain Type: Link\u00a0Chain\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Alloy\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Applicable Gender: \u00a0Children's, Men's, Unisex, Women's\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Style: Trendy\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Pendant Size: Ahout 6*4CM\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Gold Silver Black Blue Color\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1965d4730d7445909177115604d8cbb6Z.jpg\",\"style\":{\"width\":951,\"height\":38}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S84d87711df73412da58d1b330ebf5235L.jpg\",\"style\":{\"width\":1000,\"height\":665}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2c7ac3e5efe24229a2a21d7fd5ae8d74r.jpg\",\"style\":{\"width\":1000,\"height\":665}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6b68f15d7de6465facae23968ae07abf0.jpg\",\"style\":{\"width\":1000,\"height\":665}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S385e1f7cc9eb4c24abd724f554751688Y.jpg\",\"style\":{\"width\":1000,\"height\":665}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfa9f35ad81ce425495f05dc0a3de60b2N.jpg\",\"style\":{\"width\":1000,\"height\":665}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9c0a8cd63a32475e8651c6b29c94bdebj.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S33996af1752447ea978c2d861802e6b1A.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S491f8b600267457a8d59ca1960eaedd3V.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa83a2090c5ba4406935016815e275539q.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "2024 New Male Crystal Cross Jesus Pendant Gold/Black/Blue Color Zirconia Cross Pendant Necklace Stainless Steel Jewelry",
+    "evaluation_count": "1524",
+    "sales_count": "3000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000162,
+    "product_id": 1005006374992600,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S121d3000c1c74c10b8e56b7bcc87b904i.jpg\" slate-data-type=\"image\"/></div><div><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Necklace Type: Pendant Necklaces</p></div><div><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Chain Type: Link\u00a0Chain</p></div><div><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Material: Alloy</p></div><div><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Applicable Gender: \u00a0Children&#x27;s, Men&#x27;s, Unisex, Women&#x27;s</p></div><div><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Style: Trendy</p></div><div><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Pendant Size: Ahout 6*4CM</p></div><div><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Color: Gold Silver Black Blue Color</p></div><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S1965d4730d7445909177115604d8cbb6Z.jpg\" slate-data-type=\"image\"/></div><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S84d87711df73412da58d1b330ebf5235L.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S2c7ac3e5efe24229a2a21d7fd5ae8d74r.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S6b68f15d7de6465facae23968ae07abf0.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S385e1f7cc9eb4c24abd724f554751688Y.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sfa9f35ad81ce425495f05dc0a3de60b2N.jpg\" slate-data-type=\"image\"/></div><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S9c0a8cd63a32475e8651c6b29c94bdebj.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S33996af1752447ea978c2d861802e6b1A.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S491f8b600267457a8d59ca1960eaedd3V.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sa83a2090c5ba4406935016815e275539q.jpg\" slate-data-type=\"image\"/></div><p><br/></p></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 91153184,
+      "attr_name": "Brand Name",
+      "attr_value": "SUMENG"
+     },
+     {
+      "attr_name_id": 400049602,
+      "attr_value_id": 23399591357,
+      "attr_name": "Setting Material",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 400,
+      "attr_name": "Metals Type",
+      "attr_value": "Zinc Alloy"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 200000221,
+      "attr_value_id": 100014226,
+      "attr_name": "Necklace Type",
+      "attr_value": "Pendant Necklaces"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 200744535,
+      "attr_name": "Function",
+      "attr_value": "Mood Tracker"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Pendant Necklace"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200003768,
+      "attr_name": "Style",
+      "attr_value": "TRENDY"
+     },
+     {
+      "attr_name_id": 200000784,
+      "attr_value_id": 1533,
+      "attr_name": "Shape\\pattern",
+      "attr_value": "Cross"
+     },
+     {
+      "attr_name_id": 200000640,
+      "attr_value_id": -1,
+      "attr_name": "Pendant Size",
+      "attr_value": "About 6*4CM"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 200000171,
+      "attr_value_id": 200661270,
+      "attr_name": "Chain Type",
+      "attr_value": "Beads"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 361229,
+      "attr_name": "Item Type",
+      "attr_value": "NECKLACES"
+     },
+     {
+      "attr_name_id": 99,
+      "attr_value_id": 200744531,
+      "attr_name": "Compatibility",
+      "attr_value": "All Compatible"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Occasion",
+      "attr_value": "Party, Wedding, Anniversary, Festival"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Gold Silver Black Blue Color"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Gender",
+      "attr_value": "Children's, Men's, Unisex, Women's"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Packing",
+      "attr_value": "OPP package"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Gifts For",
+      "attr_value": "Son & Daughter,Father & Mother"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Chain Length",
+      "attr_value": "Ahout 60cm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103065368,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "China Fashion Jewelry Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf723f17936299932481825",
+  "_trace_id_": "2141149b17936299932464125e0e1f"
+ }
+}

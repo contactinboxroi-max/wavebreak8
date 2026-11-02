@@ -176,7 +176,37 @@
               "isChoice": false,
               "variantPick": "one option (no variants)",
               "cost": 5.59,
-              "note": "Item 3256811655989759, sku 12000056754106563, $5.59 (list $11.18), stock 120, freight $1.99 AliExpress Selection Standard from CN 7 to 12 days, read 2026-10-26. Text: resin, 1 piece angel wing statue, size 18x5x6cm; size picture 16CM x 10CM x 6CM."
+              "note": "Item 3256811655989759, sku 12000056754106563, $5.59 (list $11.18), stock 120, freight $1.99 AliExpress Selection Standard from CN 7 to 12 days, read 2026-10-26. Text: resin, 1 piece angel wing statue, size 18x5x6cm; size picture 16CM x 10CM x 6CM.",
+              "backups": [
+                {
+                  "supplierItem": "1005009613022326",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005009613022326.html",
+                  "option": {},
+                  "skuId": "12000049632571399",
+                  "cost": 7.15,
+                  "stock": 7,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.95
+                  },
+                  "store": "LiveSupply Shop Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One cart, one item. $5.59 is under the $10 US free-ship threshold, so freight $1.99 applies (AliExpress Selection Standard). Plus the buyer-state sales tax at checkout."

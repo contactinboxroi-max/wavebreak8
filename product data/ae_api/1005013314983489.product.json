@@ -1,0 +1,135 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:193#1set",
+      "offer_sale_price": "15.19",
+      "sku_id": "12000060860174831",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.65",
+      "offer_bulk_sale_price": "15.19",
+      "sku_available_stock": 8,
+      "id": "200000182:193#1set",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd3d8e0c1dd5f4a829bee794b96f14ae06.png",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "1set",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:347#2set",
+      "offer_sale_price": "25.29",
+      "sku_id": "12000060860174832",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "53.81",
+      "offer_bulk_sale_price": "25.29",
+      "sku_available_stock": 10,
+      "id": "200000182:347#2set",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SILVER",
+         "sku_image": "https://ae01.alicdn.com/kf/Scdc2fdc7d90740979ace36af5ef70515D.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "2set",
+         "property_value_id": 347,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S1b102bd928154e26b080c39e36bf51d8s.jpg;https://ae01.alicdn.com/kf/S27b51bbe21ab4577b047e0042e68db2e5.jpg;https://ae01.alicdn.com/kf/Scc54fad1b68b48f0923644ea798a8e30z.jpg;https://ae01.alicdn.com/kf/S5fc6cf87f29f498dbd5dcbeac1bfbf1eN.jpg;https://ae01.alicdn.com/kf/S812bd204f6d54cfd953f08979aba40c7w.jpg;https://ae01.alicdn.com/kf/Sd3d8e0c1dd5f4a829bee794b96f14ae06.png"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 8,
+    "package_length": 16,
+    "gross_weight": "0.172",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013314983489,
+    "sub_product_id": "{\"US\":3256813128668737}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Introduction\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This auto heated steering wheel cover is specially designed to improve the grip experience of the steering wheel in low-temperature environments and optimize hand touch. It fits most standard vehicle steering wheels, and car owners can finish the installation by themselves.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"It features extremely easy operation: fix the cover onto the steering wheel, plug the power cord into the cigarette lighter socket, and adjust the temperature as needed.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"It delivers warm and comfortable hand feeling during cold winter days. The surface fiber provides soft and delicate touch. It closely fits the outer ring of the steering wheel and will not easily shift during driving and steering, without interfering with normal steering operation. The fiber fabric is bend-resistant; the surface is not easy to crack after repeated disassembly and assembly, bringing you a pleasant driving experience in winter.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Warning\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Do not use this product when the car engine is turned off for a long time to avoid draining the vehicle battery.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Check the power cord regularly. Stop using it immediately if the wire is damaged, overheated or abnormal.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Do not modify or cut the built-in heating wire of the product.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Keep away from sharp objects to prevent scratching the surface fabric.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This product is only used for heating the steering wheel. Do not use it for other purposes.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please turn off the power and unplug the cigarette lighter plug before leaving the vehicle.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Do not install it in a way that affects the normal pop-up of the airbag. Improper installation may cause safety hazards.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S502f400b23074194b4169625817c439eZ.jpg\",\"style\":{\"width\":6667,\"height\":6667}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S93b296b88b274098ae60a2bacee53b04b.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "12V Heated Steering Wheel Cover, Low-Temp Heating Fiber, Comfortable Non-Slip Sturdy Durable Handmade Steering Wheel Protector",
+    "evaluation_count": "2",
+    "sales_count": "23",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000490,
+    "product_id": 1005013314983489,
+    "detail": "<br/><h1><span style=\"font-size:24px\">Product Introduction</span></h1><p><span style=\"font-size:24px\">This auto heated steering wheel cover is specially designed to improve the grip experience of the steering wheel in low-temperature environments and optimize hand touch. It fits most standard vehicle steering wheels, and car owners can finish the installation by themselves.</span></p><p><span style=\"font-size:24px\">It features extremely easy operation: fix the cover onto the steering wheel, plug the power cord into the cigarette lighter socket, and adjust the temperature as needed.</span></p><p><span style=\"font-size:24px\">It delivers warm and comfortable hand feeling during cold winter days. The surface fiber provides soft and delicate touch. It closely fits the outer ring of the steering wheel and will not easily shift during driving and steering, without interfering with normal steering operation. The fiber fabric is bend-resistant; the surface is not easy to crack after repeated disassembly and assembly, bringing you a pleasant driving experience in winter.</span></p><h1><span style=\"font-size:24px\">Warning</span></h1><ol><li><p><span style=\"font-size:24px\">Do not use this product when the car engine is turned off for a long time to avoid draining the vehicle battery.</span></p></li><li><p><span style=\"font-size:24px\">Check the power cord regularly. Stop using it immediately if the wire is damaged, overheated or abnormal.</span></p></li><li><p><span style=\"font-size:24px\">Do not modify or cut the built-in heating wire of the product.</span></p></li><li><p><span style=\"font-size:24px\">Keep away from sharp objects to prevent scratching the surface fabric.</span></p></li><li><p><span style=\"font-size:24px\">This product is only used for heating the steering wheel. Do not use it for other purposes.</span></p></li><li><p><span style=\"font-size:24px\">Please turn off the power and unplug the cigarette lighter plug before leaving the vehicle.</span></p></li><li><p><span style=\"font-size:24px\">Do not install it in a way that affects the normal pop-up of the airbag. Improper installation may cause safety hazards.</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S502f400b23074194b4169625817c439eZ.jpg\" slate-data-type=\"image\"/><span style=\"font-size:24px\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S93b296b88b274098ae60a2bacee53b04b.jpg\" slate-data-type=\"image\"/><span style=\"font-size:24px\"></span></p></li></ol><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000645,
+      "attr_name": "Item Type",
+      "attr_value": "Steering Wheels & Steering Wheel Hubs"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105773196,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.8",
+    "store_name": "Shop1105773195 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117936290230657143",
+  "_trace_id_": "2101611117936290230642917e0fe5"
+ }
+}

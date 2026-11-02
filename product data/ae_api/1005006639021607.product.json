@@ -1,0 +1,198 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "9.55",
+      "sku_id": "12000037896287774",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "21.70",
+      "offer_bulk_sale_price": "9.55",
+      "sku_available_stock": 13,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S6518781e6dfc4b2e82b19588f74c3ecaB.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852",
+      "offer_sale_price": "8.75",
+      "sku_id": "12000037896287773",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.89",
+      "offer_bulk_sale_price": "8.75",
+      "sku_available_stock": 1,
+      "id": "14:350852",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S6dbf52b878714bc79a3f3242af072104K.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#Black and brown",
+      "offer_sale_price": "9.59",
+      "sku_id": "12000038905980549",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.97",
+      "offer_bulk_sale_price": "9.59",
+      "sku_available_stock": 0,
+      "id": "14:365458#Black and brown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S2fdc6e15738b47bf950c4f4308f88546e.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black and brown",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S00418d11ba81415db18d143d9031f82fC.jpg",
+       "ali_member_id": 2671009018,
+       "media_id": 1100218627081,
+       "media_url": "https://video.aliexpress-media.com/play/1100218627081.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S00418d11ba81415db18d143d9031f82fC.jpg;https://ae01.alicdn.com/kf/Sf36140701dbe465cb2cbbd9cc70ea61fu.jpg;https://ae01.alicdn.com/kf/S54892850eb8e4bd19360199ff5697d9dq.jpg;https://ae01.alicdn.com/kf/S21ae1b9ed2424fabba7fa248a6303161W.jpg;https://ae01.alicdn.com/kf/Sfa465943090c4d4680e98ed051a25fa8O.jpg;https://ae01.alicdn.com/kf/S488d4d338f504674a07cdc228540568dv.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 18,
+    "package_height": 7,
+    "package_length": 32,
+    "gross_weight": "0.308",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006639021607,
+    "sub_product_id": "{\"US\":3256806452706855}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"PU Leather Material\",\"style\":{\"color\":\"rgb(25, 25, 25)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted from high-quality PU leather, this crossbody bag offers durability and a luxurious feel, perfect for the modern man.\",\"style\":{\"color\":\"rgb(117, 117, 117)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Anti-Theft Design\",\"style\":{\"color\":\"rgb(25, 25, 25)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The anti-theft feature of this bag provides peace of mind, ensuring your belongings are secure wherever you go.\",\"style\":{\"color\":\"rgb(117, 117, 117)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Multifunctional Use\",\"style\":{\"color\":\"rgb(25, 25, 25)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This versatile bag can be worn as a crossbody or chest bag, making it ideal for various occasions and styles.\",\"style\":{\"color\":\"rgb(117, 117, 117)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Casual Style\",\"style\":{\"color\":\"rgb(25, 25, 25)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"With its casual style, this bag is perfect for everyday use, whether you're out for a walk or heading to a social event.\",\"style\":{\"color\":\"rgb(117, 117, 117)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Oxford Main Material\",\"style\":{\"color\":\"rgb(25, 25, 25)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The Oxford material used in the main composition of the bag ensures longevity and resists wear and tear.\",\"style\":{\"color\":\"rgb(117, 117, 117)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5647bf59e16d4f6880fe8e085256489ap.jpg\",\"style\":{\"width\":936,\"height\":100}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"color\":\"rgb(102, 102, 102)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The bottom of the shoulder strap can be detachable, making it convenient for people with different back methods to use\",\"style\":{\"color\":\"rgb(102, 102, 102)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High density nylon fabric, light weight, soft and comfortable, zero burden travel\",\"style\":{\"color\":\"rgb(102, 102, 102)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weak light source reflective strip design, safe for night travel, thoughtful and practical\",\"style\":{\"color\":\"rgb(102, 102, 102)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Multi layer storage for easy storage\",\"style\":{\"color\":\"rgb(102, 102, 102)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This backpack fits perfectly with the popular casual urban style of this season, with a compact front zipper pocket design that can store phones and keys. It is specially designed with USB charging and anti-theft password lock, which is convenient and practical\",\"style\":{\"color\":\"rgb(102, 102, 102)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"color\":\"rgb(102, 102, 102)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Manual measuring. please allow 1-3cm error, thank you\",\"style\":{\"color\":\"rgb(102, 102, 102)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Due to the difference between dilferent monitors, thepicture may notreflect the actual color of the item. We guarantee the style is the same as shown in the picture.\",\"style\":{\"color\":\"rgb(102, 102, 102)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. We accept drop shipping and wholesale\",\"style\":{\"color\":\"rgb(102, 102, 102)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hef7db650ea1a41e9a65256af7058b97fE.jpg?width=790&height=1161&hash=1951\",\"style\":{\"width\":790,\"height\":1161}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbfe39bdc25714e5790d7de972730d26cn.jpg\",\"style\":{\"width\":790,\"height\":990}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S619e4850bfd84d37ba0a63da00ceea07C.jpg\",\"style\":{\"width\":790,\"height\":1195}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H499160f4823a4e889575f6df3f7d4232X.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H4f6fdf1c99aa4732b10445efab8fc5c7o.jpeg\",\"style\":{\"width\":790,\"height\":1491}}},{\"type\":\"text\",\"data\":{\"content\":\"Double-Security Encrypted Anti-Theft Lock\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Featuring a three-digit password anti-theft lock design with an initial code of 000, it securely locks the zipper to prevent theft by keeping the chest bag's zipper closed. Simply press the switch to unlock.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H85537ac99624417882d2c9d166ab057f9.jpeg\",\"style\":{\"width\":790,\"height\":917}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H0e7a24002d3649c191b9bdbda53ae811Z.jpeg\",\"style\":{\"width\":790,\"height\":1339}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H8d99ff2502a24e1f86e6c4675093f9baK.jpeg\",\"style\":{\"width\":790,\"height\":804}}},{\"type\":\"text\",\"data\":{\"content\":\"\\\\n \u00a0\\\\n\",\"style\":{\"color\":\"rgb(102, 102, 102)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hbc1fa63ee964438f9fbad5c42ccdb982v.jpeg\",\"style\":{\"width\":790,\"height\":1508}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H461aca5fd7d34a11a24df217661b4e2bp.jpeg\",\"style\":{\"width\":790,\"height\":896}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H3de5c733d015497b8b457e1ed2e258e3A.jpg?width=790&height=752&hash=1542\",\"style\":{\"width\":790,\"height\":752}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H57f273498f6945deb8d93a5be6e5d0e4s.jpg?width=790&height=75&hash=865\",\"style\":{\"width\":790,\"height\":75}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hfc9b22cd526f4e6d8736398340241e85F.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H297b3478ba324ee38e1e22f14a5197c5C.jpg?width=800&height=900&hash=1700\",\"style\":{\"width\":800,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H38c5bf7fe33c467788a03a99ca408c2ea.jpg?width=800&height=1000&hash=1800\",\"style\":{\"width\":800,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H9bca76ab0c8d47f99bfe1a4cef0e3f94k.jpg?width=800&height=1000&hash=1800\",\"style\":{\"width\":800,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H588f3a8fc4ba45c7a0e5e97b85c3e7f1T.jpg?width=800&height=900&hash=1700\",\"style\":{\"width\":800,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Ha9f5cc005b174ba79235271075a3b026n.jpg?width=800&height=1000&hash=1800\",\"style\":{\"width\":800,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hbc2ef3151ecb47f5af6afac97cdaf69cs.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H9bca76ab0c8d47f99bfe1a4cef0e3f94k.jpg?width=800&height=1000&hash=1800\",\"style\":{\"width\":800,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H0907bf8c99c04ceea0600d4ebbbf17a6l.jpg?width=790&height=933&hash=1723\",\"style\":{\"width\":790,\"height\":933}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H7e8fd7b58e6b4d15a50b5d49ea967c5d4.jpeg\",\"style\":{\"width\":790,\"height\":873}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hec3f84e3b295434885dc7cfdeaf2ef10C.jpeg\",\"style\":{\"width\":790,\"height\":928}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H8a03b1c573da43ea8788bad724c9761ci.jpg?width=790&height=1362&hash=2152\",\"style\":{\"width\":790,\"height\":1362}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hcb9553695e0c4f51a5f84f48b47cc8aaf.jpeg\",\"style\":{\"width\":790,\"height\":805}}}]}",
+    "subject": "New Brand Designer Men Crossbody Bag PU Leather Classic Anti-Theft Shoulder Bag Chest Bag Multifunctional for Men",
+    "evaluation_count": "807",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201396505,
+    "product_id": 1005006639021607,
+    "detail": "<div class=\"detailmodule_text\"><br/><p style=\"font-family:OpenSans;font-size:14px;font-weight:bold;text-align:left;color:rgb(25, 25, 25);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">PU Leather Material</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(117, 117, 117);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">Crafted from high-quality PU leather, this crossbody bag offers durability and a luxurious feel, perfect for the modern man.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:bold;text-align:left;color:rgb(25, 25, 25);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">Anti-Theft Design</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(117, 117, 117);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">The anti-theft feature of this bag provides peace of mind, ensuring your belongings are secure wherever you go.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:bold;text-align:left;color:rgb(25, 25, 25);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">Multifunctional Use</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(117, 117, 117);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">This versatile bag can be worn as a crossbody or chest bag, making it ideal for various occasions and styles.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:bold;text-align:left;color:rgb(25, 25, 25);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">Casual Style</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(117, 117, 117);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">With its casual style, this bag is perfect for everyday use, whether you&#x27;re out for a walk or heading to a social event.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:bold;text-align:left;color:rgb(25, 25, 25);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">Oxford Main Material</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(117, 117, 117);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">The Oxford material used in the main composition of the bag ensures longevity and resists wear and tear.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5647bf59e16d4f6880fe8e085256489ap.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">Specification:</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">The bottom of the shoulder strap can be detachable, making it convenient for people with different back methods to use</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">High density nylon fabric, light weight, soft and comfortable, zero burden travel</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">Weak light source reflective strip design, safe for night travel, thoughtful and practical</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">Multi layer storage for easy storage</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">This backpack fits perfectly with the popular casual urban style of this season, with a compact front zipper pocket design that can store phones and keys. It is specially designed with USB charging and anti-theft password lock, which is convenient and practical</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">Note:</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">1. Manual measuring. please allow 1-3cm error, thank you</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">2. Due to the difference between dilferent monitors, thepicture may notreflect the actual color of the item. We guarantee the style is the same as shown in the picture.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">3. We accept drop shipping and wholesale</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hef7db650ea1a41e9a65256af7058b97fE.jpg?width=790&amp;height=1161&amp;hash=1951\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbfe39bdc25714e5790d7de972730d26cn.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S619e4850bfd84d37ba0a63da00ceea07C.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H499160f4823a4e889575f6df3f7d4232X.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H4f6fdf1c99aa4732b10445efab8fc5c7o.jpeg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"></div><div class=\"detailmodule_image\"></div><p><strong><span style=\"background-color:rgb(255, 255, 255);color:rgb(42, 47, 69);font-size:16px;font-family:&quot;PingFang SC&quot;\">Double-Security Encrypted Anti-Theft Lock</span></strong><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(42, 47, 69);font-size:16px;font-family:&quot;PingFang SC&quot;\">Featuring a three-digit password anti-theft lock design with an </span><strong><span style=\"background-color:rgb(255, 255, 255);color:rgb(42, 47, 69);font-size:16px;font-family:&quot;PingFang SC&quot;\">initial code</span></strong><span style=\"background-color:rgb(255, 255, 255);color:rgb(42, 47, 69);font-size:16px;font-family:&quot;PingFang SC&quot;\"> of </span><strong><span style=\"background-color:rgb(255, 255, 255);color:rgb(42, 47, 69);font-size:16px;font-family:&quot;PingFang SC&quot;\">000</span></strong><span style=\"background-color:rgb(255, 255, 255);color:rgb(42, 47, 69);font-size:16px;font-family:&quot;PingFang SC&quot;\">, it securely locks the zipper to prevent theft by keeping the chest bag&#x27;s zipper closed. Simply press the switch to unlock.</span></p><div class=\"detailmodule_image\"></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H85537ac99624417882d2c9d166ab057f9.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H0e7a24002d3649c191b9bdbda53ae811Z.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H8d99ff2502a24e1f86e6c4675093f9baK.jpeg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);display:block;width:100%\" align=\"left\">\\n     \u00a0\\n</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hbc1fa63ee964438f9fbad5c42ccdb982v.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H461aca5fd7d34a11a24df217661b4e2bp.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H3de5c733d015497b8b457e1ed2e258e3A.jpg?width=790&amp;height=752&amp;hash=1542\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H57f273498f6945deb8d93a5be6e5d0e4s.jpg?width=790&amp;height=75&amp;hash=865\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hfc9b22cd526f4e6d8736398340241e85F.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H297b3478ba324ee38e1e22f14a5197c5C.jpg?width=800&amp;height=900&amp;hash=1700\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H38c5bf7fe33c467788a03a99ca408c2ea.jpg?width=800&amp;height=1000&amp;hash=1800\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H9bca76ab0c8d47f99bfe1a4cef0e3f94k.jpg?width=800&amp;height=1000&amp;hash=1800\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H588f3a8fc4ba45c7a0e5e97b85c3e7f1T.jpg?width=800&amp;height=900&amp;hash=1700\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Ha9f5cc005b174ba79235271075a3b026n.jpg?width=800&amp;height=1000&amp;hash=1800\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hbc2ef3151ecb47f5af6afac97cdaf69cs.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H9bca76ab0c8d47f99bfe1a4cef0e3f94k.jpg?width=800&amp;height=1000&amp;hash=1800\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H0907bf8c99c04ceea0600d4ebbbf17a6l.jpg?width=790&amp;height=933&amp;hash=1723\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H7e8fd7b58e6b4d15a50b5d49ea967c5d4.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hec3f84e3b295434885dc7cfdeaf2ef10C.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H8a03b1c573da43ea8788bad724c9761ci.jpg?width=790&amp;height=1362&amp;hash=2152\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hcb9553695e0c4f51a5f84f48b47cc8aaf.jpeg\" slate-data-type=\"image\"/></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 9935147295,
+      "attr_name": "Brand Name",
+      "attr_value": "rilibegan"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 20205,
+      "attr_value_id": 360758,
+      "attr_name": "Main Material",
+      "attr_value": "Oxford"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200000072,
+      "attr_name": "Style",
+      "attr_value": "Casual"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001615,
+      "attr_name": "Item Type",
+      "attr_value": "Waist packs"
+     },
+     {
+      "attr_name_id": 200005985,
+      "attr_value_id": 200660004,
+      "attr_name": "Place Of Origin",
+      "attr_value": "China (mainland)"
+     },
+     {
+      "attr_name_id": 200000400,
+      "attr_value_id": 63,
+      "attr_name": "Material Composition",
+      "attr_value": "Nylon"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200001248,
+      "attr_name": "Pattern Type",
+      "attr_value": "Solid"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102522231,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "rilibegan Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140f54817936300154695190",
+  "_trace_id_": "2101611117936300154686265e0e7b"
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#wave point",
+      "offer_sale_price": "5.12",
+      "sku_id": "12000052540156033",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.24",
+      "offer_bulk_sale_price": "5.12",
+      "sku_available_stock": 8,
+      "id": "14:29#wave point",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S8a5b5fa906174b77af39654eca1b718bw.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "wave point",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#plaid",
+      "offer_sale_price": "5.09",
+      "sku_id": "12000052540156034",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.18",
+      "offer_bulk_sale_price": "5.09",
+      "sku_available_stock": 19,
+      "id": "14:193#plaid",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbcd6a897ea7744b5a2da9416745b2343s.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "plaid",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#petals",
+      "offer_sale_price": "5.05",
+      "sku_id": "12000052540156035",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.10",
+      "offer_bulk_sale_price": "5.05",
+      "sku_available_stock": 0,
+      "id": "14:175#petals",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S21446ce7c1ca42a19f4c2c02b89fc52a0.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "petals",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0d7e8f65f8e84cccbedf15a24286000dP.jpg",
+       "ali_member_id": 2677202495,
+       "media_id": 5000520122221,
+       "media_url": "https://video.aliexpress-media.com/play/5000520122221.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S28df3aac2c144ef182180bed86b617a2P.jpeg;https://ae01.alicdn.com/kf/S9a9ac20bf6fc48c78ac93c1592aa677a3.jpeg;https://ae01.alicdn.com/kf/Sf7eedc6873374c5cb482852348fc3d172.jpeg;https://ae01.alicdn.com/kf/Sb8d3ea30b5214bf69e1c0959e8797622T.jpeg;https://ae01.alicdn.com/kf/S9462291ead0b4ff0a5717095f8ab000ad.jpeg;https://ae01.alicdn.com/kf/S1a0b8e9a68784988a988b4ca18dea2f96.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 6,
+    "package_length": 14,
+    "gross_weight": "0.174",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010478505120,
+    "sub_product_id": "{\"US\":3256810292190368}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6a0cdaf5dee64172a96f64dfb0ed8b43x.jpeg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6ff3021b0f2446f9b6e78fb61a572004K.jpeg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1a0b8e9a68784988a988b4ca18dea2f96.jpeg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S42a06fdd11f34eea8df33766a1b7b110Y.jpeg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7053385ff7e640888b97654fded69386R.jpeg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1a14246e299c482197442948af39e26ct.jpeg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1c5bd2e6cc204e70beb196ea51347e6aC.jpeg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S58aaa690c30d470abaa4f29e29ddfd3dJ.jpeg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S21446ce7c1ca42a19f4c2c02b89fc52a0.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8a5b5fa906174b77af39654eca1b718bw.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbcd6a897ea7744b5a2da9416745b2343s.jpeg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Stainless Steel Elevated Pet Bowls - Cat Dog Food Water Dishes, Raised Feeding Bowls for Pets",
+    "evaluation_count": "9",
+    "sales_count": "112",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003781,
+    "product_id": 1005010478505120,
+    "detail": "<p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6a0cdaf5dee64172a96f64dfb0ed8b43x.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6ff3021b0f2446f9b6e78fb61a572004K.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1a0b8e9a68784988a988b4ca18dea2f96.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S42a06fdd11f34eea8df33766a1b7b110Y.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7053385ff7e640888b97654fded69386R.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1a14246e299c482197442948af39e26ct.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1c5bd2e6cc204e70beb196ea51347e6aC.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S58aaa690c30d470abaa4f29e29ddfd3dJ.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S21446ce7c1ca42a19f4c2c02b89fc52a0.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8a5b5fa906174b77af39654eca1b718bw.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbcd6a897ea7744b5a2da9416745b2343s.jpeg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1124,
+      "attr_value_id": 1984091052,
+      "attr_name": "Power Source",
+      "attr_value": "Hand powered"
+     },
+     {
+      "attr_name_id": 400092204,
+      "attr_value_id": 391964234,
+      "attr_name": "Container Shape",
+      "attr_value": "Cylindrical"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 100007563,
+      "attr_name": "Item Type",
+      "attr_value": "Bowls"
+     },
+     {
+      "attr_name_id": 213726505,
+      "attr_value_id": 1984089234,
+      "attr_name": "Item Form",
+      "attr_value": "Open"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013848,
+      "attr_name": "Type",
+      "attr_value": "Dogs"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Stainless Steel Raised Pet Bowl",
+      "attr_value": "Stainless Steel Raised Pet Bowl"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Cat Water and Food Dish",
+      "attr_value": "Cat Water and Food Dish"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Spill-Proof Detachable Feeding Bowl",
+      "attr_value": "Spill-Proof Detachable Feeding Bowl"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "cartoon pet neck protection",
+      "attr_value": "cartoon pet neck protection"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "cat high neck bowl",
+      "attr_value": "cat high neck bowl"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "retro high foot bowl feeding water",
+      "attr_value": "retro high foot bowl feeding water"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Pet high-foot bowl",
+      "attr_value": "Pet high-foot bowl"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "large capacity neck protection",
+      "attr_value": "large capacity neck protection"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "anti-slip and overturned pet bowl",
+      "attr_value": "anti-slip and overturned pet bowl"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103232155,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Pet Delight Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21015bde17936295324033396",
+  "_trace_id_": "2140d36117936295324021396e0e65"
+ }
+}

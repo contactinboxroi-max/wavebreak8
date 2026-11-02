@@ -1,0 +1,236 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:496#270Pcs;200007763:201336100",
+      "offer_sale_price": "6.82",
+      "sku_id": "12000028461566835",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.82",
+      "offer_bulk_sale_price": "6.82",
+      "sku_available_stock": 3,
+      "id": "200000182:496#270Pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/Hd7d8bec0d4f947b493c25879a24a7f2bh.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "270Pcs",
+         "property_value_id": 496,
+         "sku_property_id": 200000182
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:175#270Pcs;200007763:201336100",
+      "offer_sale_price": "7.16",
+      "sku_id": "12000028461566833",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.16",
+      "offer_bulk_sale_price": "7.16",
+      "sku_available_stock": 1,
+      "id": "200000182:175#270Pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Hd02abf6b476c469395d9f6cce58a253cf.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "270Pcs",
+         "property_value_id": 175,
+         "sku_property_id": 200000182
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Ha11bc6ac7466426fb39ddba4d5351c82N.jpg;https://ae01.alicdn.com/kf/H78eadf290c9d449697c89c7958e8132cb.jpg;https://ae01.alicdn.com/kf/H94c7f384bac9473697468e77db32933fu.jpg;https://ae01.alicdn.com/kf/Hbf8993640df54f52b806909d83eb4b8aK.jpg;https://ae01.alicdn.com/kf/H31be53582c5e4552937ec95b37f6d220R.jpg;https://ae01.alicdn.com/kf/H4825137253ad4f8da09eb42061d3a9edb.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.165",
+    "package_type": true,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005003271013760,
+    "sub_product_id": "{\"US\":3256803084699008}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Feature:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Waterproof, UV protection, corrosion resistance, high temperature resistance, abrasion resistance\\nVarious O-rings with convenient resealable plastic housing\\nThere are 18 most commonly used O-ring sizes\\nHydrogenated nitrile rubber (HNBR), also known as highly saturated nitrile rubber (HSN), is a special type of nitrile rubber (NBR) suitable for mission-critical applications\\nThe formulation of HNBR can meet the application temperature range of -45\u00b0C to 165\u00b0C, and HNBR is classified as a DH polymer by ASTM\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#d0021b\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Purple/Green\\nShape: O-ring\\nScope of application: automobile air-conditioning compressor\\nWhether standard parts: standard parts\\nPurpose: hole sealing, shaft sealing\\nSize: 18 models (pictured)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#d0021b\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 box of rubber ring classification (includes 270)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#d0021b\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please allow 1-2mm errors due to manual measurement\\nItem color displayed in photos may be showing slightly different on your computer monitor since monitors are not calibrated same\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#d0021b\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Ha11bc6ac7466426fb39ddba4d5351c82N.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hf52a946fa9654240966d27392b96d581V.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H48688466da2542bf9ea8200d09333322c.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H96f8027b8ef44025a8b1bc1e56aa5401H.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H80730bcac4bb41d2a3364a5005a42483E.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/He2fa43367942495fa4481e7b74a078b2U.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H78eadf290c9d449697c89c7958e8132cb.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H6fc9a209f6fd429897866d82deda3207Z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H0ac42ddccb9b47908b2a3720e4903bd7K.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "270Pcs 18 Sizes Universal Car Air Conditioning HNBR O Rings Car Auto Repair Tools Rubber Air Conditioning Refrigerant Ring Set",
+    "evaluation_count": "105",
+    "sales_count": "395",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200000428,
+    "product_id": 1005003271013760,
+    "detail": "<div class=\"detailmodule_dynamic\"><kse:widget data-widget-type=\"customText\" id=\"1005000000528148\" type=\"relation\"></kse:widget></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_text\"><p style=\"font-weight:bold;text-align:left;display:block;width:100%\" align=\"left\">Feature:</p><p style=\"font-weight:bold;text-align:left;color:rgb(208, 2, 27);display:block;width:100%\" align=\"left\">Waterproof, UV protection, corrosion resistance, high temperature resistance, abrasion resistance<br/>Various O-rings with convenient resealable plastic housing<br/>There are 18 most commonly used O-ring sizes<br/>Hydrogenated nitrile rubber (HNBR), also known as highly saturated nitrile rubber (HSN), is a special type of nitrile rubber (NBR) suitable for mission-critical applications<br/>The formulation of HNBR can meet the application temperature range of -45\u00b0C to 165\u00b0C, and HNBR is classified as a DH polymer by ASTM</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Specification:</p><p style=\"font-weight:bold;text-align:left;color:rgb(208, 2, 27);display:block;width:100%\" align=\"left\">Color: Purple/Green<br/>Shape: O-ring<br/>Scope of application: automobile air-conditioning compressor<br/>Whether standard parts: standard parts<br/>Purpose: hole sealing, shaft sealing<br/>Size: 18 models (pictured)</p></div><div class=\"detailmodule_text\"><p style=\"font-weight:bold;text-align:left;display:block;width:100%\" align=\"left\">Package Included:</p><p style=\"font-weight:bold;text-align:left;color:rgb(208, 2, 27);display:block;width:100%\" align=\"left\">1 box of rubber ring classification (includes 270)</p></div><div class=\"detailmodule_text\"><p style=\"font-weight:bold;text-align:left;display:block;width:100%\" align=\"left\">Note:</p><p style=\"font-weight:bold;text-align:left;color:rgb(208, 2, 27);display:block;width:100%\" align=\"left\">Please allow 1-2mm errors due to manual measurement<br/>Item color displayed in photos may be showing slightly different on your computer monitor since monitors are not calibrated same</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Ha11bc6ac7466426fb39ddba4d5351c82N.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Hf52a946fa9654240966d27392b96d581V.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H48688466da2542bf9ea8200d09333322c.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H96f8027b8ef44025a8b1bc1e56aa5401H.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H80730bcac4bb41d2a3364a5005a42483E.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/He2fa43367942495fa4481e7b74a078b2U.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H78eadf290c9d449697c89c7958e8132cb.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H6fc9a209f6fd429897866d82deda3207Z.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H0ac42ddccb9b47908b2a3720e4903bd7K.jpg\" slate-data-type=\"image\"/></div><p><br/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Style",
+      "attr_value": "18 sizes kit O-ring"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Scope of application",
+      "attr_value": "Car air conditioning repair rubber ring"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Is it a standard part",
+      "attr_value": "Standard Parts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Nature 1",
+      "attr_value": "High temperature resistance"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Nature 2",
+      "attr_value": "wear resistance"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Nature 3",
+      "attr_value": "corrosion resistance"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Shape",
+      "attr_value": "O-ring"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "Air Conditioning HNBR O Rings"
+     },
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 95026615,
+      "attr_name": "Brand Name",
+      "attr_value": "ledom"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000630,
+      "attr_name": "Item Type",
+      "attr_value": "Air-conditioning Installation"
+     },
+     {
+      "attr_name_id": 200000194,
+      "attr_value_id": -1,
+      "attr_name": "Item Height",
+      "attr_value": "1.18"
+     },
+     {
+      "attr_name_id": 200000193,
+      "attr_value_id": -1,
+      "attr_name": "Item Width",
+      "attr_value": "3.93"
+     },
+     {
+      "attr_name_id": 200000192,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "9.04"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Nitrile rubber"
+     },
+     {
+      "attr_name_id": 200000187,
+      "attr_value_id": -1,
+      "attr_name": "Model Name",
+      "attr_value": "270PCS Nitrile rubber"
+     },
+     {
+      "attr_name_id": 200000191,
+      "attr_value_id": 803,
+      "attr_name": "External Testing Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101391157,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Ledom Car Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155f117936292077002444",
+  "_trace_id_": "2140da8b17936292076992905e0d2f"
+ }
+}

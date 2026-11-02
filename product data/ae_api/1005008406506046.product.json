@@ -1,0 +1,237 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:12764924#46cm-Width;14:200004889#12PCS-46x43cm",
+      "offer_sale_price": "2.38",
+      "sku_id": "12000044908173914",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000061006515328,
+      "sku_price": "5.68",
+      "offer_bulk_sale_price": "2.38",
+      "sku_available_stock": 11,
+      "id": "5:12764924#46cm-Width;14:200004889#12PCS-46x43cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/S0a97efffab5b479080ae85f076bf1381H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12PCS-46x43cm",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "szie",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "46cm-Width",
+         "property_value_id": 12764924,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:12764924#46cm-Width;14:1254#5M-Length",
+      "offer_sale_price": "4.09",
+      "sku_id": "12000044908173912",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000061006515327,
+      "sku_price": "9.28",
+      "offer_bulk_sale_price": "4.09",
+      "sku_available_stock": 4,
+      "id": "5:12764924#46cm-Width;14:1254#5M-Length",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S7ebe1e319ba04a658b5fd93333f113118.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5M-Length",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "szie",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "46cm-Width",
+         "property_value_id": 12764924,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:12764924#46cm-Width;14:100018786#10M-Length",
+      "offer_sale_price": "4.75",
+      "sku_id": "12000044908173913",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000061006515329,
+      "sku_price": "10.80",
+      "offer_bulk_sale_price": "4.75",
+      "sku_available_stock": 6,
+      "id": "5:12764924#46cm-Width;14:100018786#10M-Length",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Clear",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbadc0eb092d740c9a8f22594aafa97cfa.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10M-Length",
+         "property_value_id": 100018786,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "szie",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "46cm-Width",
+         "property_value_id": 12764924,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000636694045.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000636694045,
+       "media_url": "https://video.aliexpress-media.com/play/5000636694045.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S1f4dc706dc184f8daede12238746c16bG.jpg;https://ae01.alicdn.com/kf/S9eb3c462e99e4a30bc1a17b980bdcb2az.jpg;https://ae01.alicdn.com/kf/Sdfa5ba3a213946e09e00443e820bfbf62.jpg;https://ae01.alicdn.com/kf/S6306d060a0f941bdb3c311ef67097f5a9.jpg;https://ae01.alicdn.com/kf/S6d7df55c1539474dafd93cfb6531495eC.jpg;https://ae01.alicdn.com/kf/S8680e9ef95934f369e517376139f2dcds.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 24,
+    "package_height": 3,
+    "package_length": 25,
+    "gross_weight": "0.064",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008406506046,
+    "sub_product_id": "{\"US\":3256808220191294}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"100% brand new and high quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Paper\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: White\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 46cmx5/10M\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package includes: 1PC\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ufe0f Note: Due to the light and screen difference, the item's color may be slightly different from the pictures. Please understand and please allow some differences due to manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdfa5ba3a213946e09e00443e820bfbf62.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9eb3c462e99e4a30bc1a17b980bdcb2az.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6306d060a0f941bdb3c311ef67097f5a9.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1f4dc706dc184f8daede12238746c16bG.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d7df55c1539474dafd93cfb6531495eC.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8680e9ef95934f369e517376139f2dcds.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Kitchen Oil Stickers Range Hood Filter Set High-Performance Oil Absorption Smoke-Free Universal Fit Durable Sticker Protection",
+    "evaluation_count": "162",
+    "sales_count": "327",
+    "sl_related_product_id": 1005013401260673,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 201222023,
+    "product_id": 1005008406506046,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Product description:</p><p>100% brand new and high quality</p><p>Material: Paper</p><p>Color: White</p><p>Size: 46cmx5/10M</p><p>Package includes: 1PC</p><p>\ufe0f Note: Due to the light and screen difference, the item&#x27;s color may be slightly different from the pictures. Please understand and please allow some differences due to manual measurement.<br/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdfa5ba3a213946e09e00443e820bfbf62.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9eb3c462e99e4a30bc1a17b980bdcb2az.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6306d060a0f941bdb3c311ef67097f5a9.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1f4dc706dc184f8daede12238746c16bG.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d7df55c1539474dafd93cfb6531495eC.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8680e9ef95934f369e517376139f2dcds.jpg\" slate-data-type=\"image\"/></p><br/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 352522,
+      "attr_name": "Feature",
+      "attr_value": "Disposable"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Range Hood Filter Paper"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product",
+      "attr_value": "Disposable Cooker Hood Filter Paper, Kitchen Range Hood Grease Filter"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Non-woven fabric, high temperature resistant flame retardant material"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature1",
+      "attr_value": "Strong oil absorption, easy to cut, disposable, no cleaning required,"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Application",
+      "attr_value": "Universal for most range hood / cooker hood in kitchen"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a745617936289609033131",
+  "_trace_id_": "0b8ded7b17936289609008654e0ed4"
+ }
+}

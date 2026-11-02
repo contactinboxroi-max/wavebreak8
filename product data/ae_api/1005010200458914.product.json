@@ -1,0 +1,236 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000639:200661029;200001034:361180#Brown",
+      "offer_sale_price": "4.19",
+      "sku_id": "12000051503639764",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.19",
+      "offer_bulk_sale_price": "4.19",
+      "sku_available_stock": 0,
+      "id": "200000639:200661029;200001034:361180#Brown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Yellow Gold Color",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdcc5c223de4c4d1db6e8471d9a8ca1ddF.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "Brown",
+         "property_value_id": 361180,
+         "sku_property_id": 200001034
+        },
+        {
+         "sku_property_value": "50cm",
+         "sku_property_name": "Length",
+         "property_value_id": 200661029,
+         "sku_property_id": 200000639
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000639:200661029;200001034:17053024#Black",
+      "offer_sale_price": "3.85",
+      "sku_id": "12000051503639765",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.85",
+      "offer_bulk_sale_price": "3.85",
+      "sku_available_stock": 5,
+      "id": "200000639:200661029;200001034:17053024#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "RED-BROWN",
+         "sku_image": "https://ae01.alicdn.com/kf/S08369c003eda42afa13fc59ee82460aeR.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 17053024,
+         "sku_property_id": 200001034
+        },
+        {
+         "sku_property_value": "50cm",
+         "sku_property_name": "Length",
+         "property_value_id": 200661029,
+         "sku_property_id": 200000639
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S5314387b54b74131a0b63da55ed57895I.jpg;https://ae01.alicdn.com/kf/Sf9edcbdf747049529ca31bad938a8b13U.jpg;https://ae01.alicdn.com/kf/S007c66d483464c0db66c8316abcc127ba.jpg;https://ae01.alicdn.com/kf/Sb9903c19983e40bf946cc959c3a2206bS.jpg;https://ae01.alicdn.com/kf/Sdc4331f8129f4282a2d5b2f757903f9fS.jpg;https://ae01.alicdn.com/kf/S74e979ee39ac44fe94d18aa961f29422T.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 18,
+    "package_height": 3,
+    "package_length": 20,
+    "gross_weight": "0.012",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010200458914,
+    "sub_product_id": "{\"US\":3256810014144162}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"------------------- PRODUCT \u00a0DETAILIS -------------------\\nCategory: Necklace\\nMaterial: Cowhide + Alloy\\nStyle: Fashion\\nSize: Approximately 50cm in circumference\\nQuantity: 1\\nIncludes: 1 * Necklace\\nNotes:\\nDue to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures. Thank you!\\n---------------------- PICTURE \u00a0SHOW----------------------\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf1c4f7a0460f4c69848af63262185cfaV.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S12527c0bb56a4309848aa94e573042c04.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S576808534680431f87cd123129933f359.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd6a8e62405fb43fd82d628742d9e99b7S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0e9114c70e194ba3984f7ba4a28a1eceU.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S49782dad6504470cbbdda30c57482165K.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S33f6078749444b2e955eca638976f7903.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S83ed0db9cefd4475b37538e22df92acc7.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb109e1923a72482bab785708b549d1dd6.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Retro Braided Cross Necklace Genuine Leather Alloy Pendant Handmade Craft Choker Vintage Patina Luxury Sheen Collar Unisex Gift",
+    "evaluation_count": "60",
+    "sales_count": "275",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000162,
+    "product_id": 1005010200458914,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><strong><span style=\"color:rgb(39, 174, 96)\"><span style=\"font-size:28px\"><span style=\"font-family:Georgia, serif\">------------------- PRODUCT \u00a0DETAILIS -------------------</span></span></span></strong><strong><br/></strong> <span style=\"font-size:22px\"><span style=\"font-family:Arial, Helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\"><strong>Category: </strong></span></span></span><span style=\"font-size:22px\"><span style=\"font-family:Arial, Helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\">Necklace<br/></span></span></span><span style=\"font-size:22px\"><span style=\"font-family:Arial, Helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\"><strong>Material:</strong></span></span></span><span style=\"font-size:22px\"><span style=\"font-family:Arial, Helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\"> Cowhide + Alloy<br/></span></span></span><span style=\"font-size:22px\"><span style=\"font-family:Arial, Helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\"><strong>Style: </strong></span></span></span><span style=\"font-size:22px\"><span style=\"font-family:Arial, Helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\">Fashion<br/></span></span></span><span style=\"font-size:22px\"><span style=\"font-family:Arial, Helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\"><strong>Size:</strong></span></span></span><span style=\"font-size:22px\"><span style=\"font-family:Arial, Helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\"> Approximately 50cm in circumference<br/></span></span></span><span style=\"font-size:22px\"><span style=\"font-family:Arial, Helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\"><strong>Quantity:</strong></span></span></span><span style=\"font-size:22px\"><span style=\"font-family:Arial, Helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\"> 1</span></span></span> <strong><br/></strong><strong><span style=\"color:rgb(243, 156, 18)\"><span style=\"font-size:28px\"><span style=\"font-family:Georgia, serif\">Includes: 1 * Necklace</span></span></span></strong><br/><span style=\"color:rgb(0, 0, 0)\"><span style=\"font-size:18px\"><span style=\"font-family:Georgia, serif\"><strong>Notes:\u00a0</strong></span></span></span><span style=\"color:rgb(0, 0, 0)\"><span style=\"font-size:18px\"><span style=\"font-family:Georgia, serif\"><br/><br/>Due to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures. Thank you!\u00a0</span></span></span> <strong><span style=\"color:rgb(39, 174, 96)\"><span style=\"font-size:28px\"><span style=\"font-family:Georgia, serif\"><br/>---------------------- PICTURE \u00a0SHOW----------------------</span></span></span></strong><img style=\"width:800px;height:800px\" width=\"800px\" height=\"800px\" src=\"https://ae01.alicdn.com/kf/Sf1c4f7a0460f4c69848af63262185cfaV.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></div><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img style=\"width:800px;height:800px\" width=\"800px\" height=\"800px\" src=\"https://ae01.alicdn.com/kf/S12527c0bb56a4309848aa94e573042c04.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"width:800px;height:800px\" width=\"800px\" height=\"800px\" src=\"https://ae01.alicdn.com/kf/S576808534680431f87cd123129933f359.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"width:800px;height:800px\" width=\"800px\" height=\"800px\" src=\"https://ae01.alicdn.com/kf/Sd6a8e62405fb43fd82d628742d9e99b7S.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></p><div><img style=\"width:800px;height:800px\" width=\"800px\" height=\"800px\" src=\"https://ae01.alicdn.com/kf/S0e9114c70e194ba3984f7ba4a28a1eceU.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"width:800px;height:800px\" width=\"800px\" height=\"800px\" src=\"https://ae01.alicdn.com/kf/S49782dad6504470cbbdda30c57482165K.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"width:800px;height:800px\" width=\"800px\" height=\"800px\" src=\"https://ae01.alicdn.com/kf/S33f6078749444b2e955eca638976f7903.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"width:800px;height:800px\" width=\"800px\" height=\"800px\" src=\"https://ae01.alicdn.com/kf/S83ed0db9cefd4475b37538e22df92acc7.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"width:800px;height:800px\" width=\"800px\" height=\"800px\" src=\"https://ae01.alicdn.com/kf/Sb109e1923a72482bab785708b549d1dd6.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 200000171,
+      "attr_value_id": 200000450,
+      "attr_name": "Chain Type",
+      "attr_value": "Link Chain"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "42291"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200572192,
+      "attr_name": "Style",
+      "attr_value": "Punk"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 400,
+      "attr_name": "Metals Type",
+      "attr_value": "Zinc Alloy"
+     },
+     {
+      "attr_name_id": 400049602,
+      "attr_value_id": 23399591357,
+      "attr_name": "Setting Material",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 361229,
+      "attr_name": "Item Type",
+      "attr_value": "NECKLACES"
+     },
+     {
+      "attr_name_id": 99,
+      "attr_value_id": 200744531,
+      "attr_name": "Compatibility",
+      "attr_value": "All Compatible"
+     },
+     {
+      "attr_name_id": 200000640,
+      "attr_value_id": -1,
+      "attr_name": "Pendant Size",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000221,
+      "attr_value_id": 100014226,
+      "attr_name": "Necklace Type",
+      "attr_value": "Pendant Necklaces"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 200000784,
+      "attr_value_id": 1533,
+      "attr_name": "Shape\\pattern",
+      "attr_value": "Cross"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104693951,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1104701922 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d42a17936302543376830",
+  "_trace_id_": "2140f89017936302543358363e0e74"
+ }
+}

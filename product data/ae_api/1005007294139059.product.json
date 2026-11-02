@@ -1,0 +1,886 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385#40-42(26cm);14:200002984#Wine red",
+      "offer_sale_price": "6.76",
+      "sku_id": "12000041767476960",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.05",
+      "offer_bulk_sale_price": "6.76",
+      "sku_available_stock": 2,
+      "id": "5:361385#40-42(26cm);14:200002984#Wine red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S2b1e2c82bc8240b5969e3c11b33c307cb.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Wine red",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "40-42(26cm)",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:4182#46-48(30cm);14:29#beige",
+      "offer_sale_price": "6.82",
+      "sku_id": "12000042079555686",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.11",
+      "offer_bulk_sale_price": "6.82",
+      "sku_available_stock": 65,
+      "id": "5:4182#46-48(30cm);14:29#beige",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc44fd13e195d439286893f51b5a7c00eO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "beige",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "46-48(30cm)",
+         "property_value_id": 4182,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014065#43-45(28cm);14:200002984#Wine red",
+      "offer_sale_price": "6.94",
+      "sku_id": "12000041767476961",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.23",
+      "offer_bulk_sale_price": "6.94",
+      "sku_available_stock": 277,
+      "id": "5:100014065#43-45(28cm);14:200002984#Wine red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S2b1e2c82bc8240b5969e3c11b33c307cb.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Wine red",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "43-45(28cm)",
+         "property_value_id": 100014065,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:4182#46-48(30cm);14:200002984#Wine red",
+      "offer_sale_price": "7.13",
+      "sku_id": "12000042079555687",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.42",
+      "offer_bulk_sale_price": "7.13",
+      "sku_available_stock": 150,
+      "id": "5:4182#46-48(30cm);14:200002984#Wine red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S2b1e2c82bc8240b5969e3c11b33c307cb.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Wine red",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "46-48(30cm)",
+         "property_value_id": 4182,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:4182#46-48(30cm);14:173#Blue",
+      "offer_sale_price": "6.95",
+      "sku_id": "12000042079555685",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.24",
+      "offer_bulk_sale_price": "6.95",
+      "sku_available_stock": 321,
+      "id": "5:4182#46-48(30cm);14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S85dd13c07cf74973ba431abfac69946ah.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "46-48(30cm)",
+         "property_value_id": 4182,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#40-42(26cm);14:173#Blue",
+      "offer_sale_price": "6.62",
+      "sku_id": "12000040093883693",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.91",
+      "offer_bulk_sale_price": "6.62",
+      "sku_available_stock": 1,
+      "id": "5:361385#40-42(26cm);14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S85dd13c07cf74973ba431abfac69946ah.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "40-42(26cm)",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#35-39(24cm);14:173#Blue",
+      "offer_sale_price": "6.51",
+      "sku_id": "12000040093883692",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.80",
+      "offer_bulk_sale_price": "6.51",
+      "sku_available_stock": 3,
+      "id": "5:361386#35-39(24cm);14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S85dd13c07cf74973ba431abfac69946ah.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "35-39(24cm)",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#35-39(24cm);14:203192887#Grey",
+      "offer_sale_price": "6.56",
+      "sku_id": "12000040093883695",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.85",
+      "offer_bulk_sale_price": "6.56",
+      "sku_available_stock": 7,
+      "id": "5:361386#35-39(24cm);14:203192887#Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "ORANGE RED",
+         "sku_image": "https://ae01.alicdn.com/kf/S050328b7c0aa49d8998a1a5928f17fb0Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Grey",
+         "property_value_id": 203192887,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "35-39(24cm)",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:4182#46-48(30cm);14:203192887#Grey",
+      "offer_sale_price": "7.19",
+      "sku_id": "12000042079555688",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.48",
+      "offer_bulk_sale_price": "7.19",
+      "sku_available_stock": 17,
+      "id": "5:4182#46-48(30cm);14:203192887#Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "ORANGE RED",
+         "sku_image": "https://ae01.alicdn.com/kf/S050328b7c0aa49d8998a1a5928f17fb0Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Grey",
+         "property_value_id": 203192887,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "46-48(30cm)",
+         "property_value_id": 4182,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014065#43-45(28cm);14:173#Blue",
+      "offer_sale_price": "6.89",
+      "sku_id": "12000040093883694",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.18",
+      "offer_bulk_sale_price": "6.89",
+      "sku_available_stock": 3,
+      "id": "5:100014065#43-45(28cm);14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S85dd13c07cf74973ba431abfac69946ah.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "43-45(28cm)",
+         "property_value_id": 100014065,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#35-39(24cm);14:29#beige",
+      "offer_sale_price": "6.60",
+      "sku_id": "12000040554899155",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.89",
+      "offer_bulk_sale_price": "6.60",
+      "sku_available_stock": 32,
+      "id": "5:361386#35-39(24cm);14:29#beige",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc44fd13e195d439286893f51b5a7c00eO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "beige",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "35-39(24cm)",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#35-39(24cm);14:193#black",
+      "offer_sale_price": "7.49",
+      "sku_id": "12000059767146163",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.78",
+      "offer_bulk_sale_price": "7.49",
+      "sku_available_stock": 24,
+      "id": "5:361386#35-39(24cm);14:193#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S4fa5c27077d141cebe971e572f06ef08v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "35-39(24cm)",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014065#43-45(28cm);14:203192887#Grey",
+      "offer_sale_price": "7.31",
+      "sku_id": "12000040093883697",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.60",
+      "offer_bulk_sale_price": "7.31",
+      "sku_available_stock": 2,
+      "id": "5:100014065#43-45(28cm);14:203192887#Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "ORANGE RED",
+         "sku_image": "https://ae01.alicdn.com/kf/S050328b7c0aa49d8998a1a5928f17fb0Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Grey",
+         "property_value_id": 203192887,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "43-45(28cm)",
+         "property_value_id": 100014065,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#35-39(24cm);14:933#brown",
+      "offer_sale_price": "7.12",
+      "sku_id": "12000059767146167",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.41",
+      "offer_bulk_sale_price": "7.12",
+      "sku_available_stock": 22,
+      "id": "5:361386#35-39(24cm);14:933#brown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Coffee",
+         "sku_image": "https://ae01.alicdn.com/kf/S8ecd9f914f7f40498bb52257f54821fdS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "brown",
+         "property_value_id": 933,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "35-39(24cm)",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#40-42(26cm);14:203192887#Grey",
+      "offer_sale_price": "6.35",
+      "sku_id": "12000040093883696",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.64",
+      "offer_bulk_sale_price": "6.35",
+      "sku_available_stock": 1,
+      "id": "5:361385#40-42(26cm);14:203192887#Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "ORANGE RED",
+         "sku_image": "https://ae01.alicdn.com/kf/S050328b7c0aa49d8998a1a5928f17fb0Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Grey",
+         "property_value_id": 203192887,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "40-42(26cm)",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#40-42(26cm);14:193#black",
+      "offer_sale_price": "7.56",
+      "sku_id": "12000059767146166",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.85",
+      "offer_bulk_sale_price": "7.56",
+      "sku_available_stock": 1,
+      "id": "5:361385#40-42(26cm);14:193#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S4fa5c27077d141cebe971e572f06ef08v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "40-42(26cm)",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014065#43-45(28cm);14:29#beige",
+      "offer_sale_price": "6.88",
+      "sku_id": "12000040554899157",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.17",
+      "offer_bulk_sale_price": "6.88",
+      "sku_available_stock": 193,
+      "id": "5:100014065#43-45(28cm);14:29#beige",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc44fd13e195d439286893f51b5a7c00eO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "beige",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "43-45(28cm)",
+         "property_value_id": 100014065,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:4182#46-48(30cm);14:193#black",
+      "offer_sale_price": "7.79",
+      "sku_id": "12000059767146165",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.08",
+      "offer_bulk_sale_price": "7.79",
+      "sku_available_stock": 3,
+      "id": "5:4182#46-48(30cm);14:193#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S4fa5c27077d141cebe971e572f06ef08v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "46-48(30cm)",
+         "property_value_id": 4182,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#40-42(26cm);14:29#beige",
+      "offer_sale_price": "6.64",
+      "sku_id": "12000040554899156",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.93",
+      "offer_bulk_sale_price": "6.64",
+      "sku_available_stock": 65,
+      "id": "5:361385#40-42(26cm);14:29#beige",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc44fd13e195d439286893f51b5a7c00eO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "beige",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "40-42(26cm)",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014065#43-45(28cm);14:193#black",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000059767146164",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.03",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 4,
+      "id": "5:100014065#43-45(28cm);14:193#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S4fa5c27077d141cebe971e572f06ef08v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "43-45(28cm)",
+         "property_value_id": 100014065,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#40-42(26cm);14:933#brown",
+      "offer_sale_price": "7.26",
+      "sku_id": "12000059767146170",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.55",
+      "offer_bulk_sale_price": "7.26",
+      "sku_available_stock": 26,
+      "id": "5:361385#40-42(26cm);14:933#brown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Coffee",
+         "sku_image": "https://ae01.alicdn.com/kf/S8ecd9f914f7f40498bb52257f54821fdS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "brown",
+         "property_value_id": 933,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "40-42(26cm)",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:4182#46-48(30cm);14:933#brown",
+      "offer_sale_price": "7.81",
+      "sku_id": "12000059767146169",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.10",
+      "offer_bulk_sale_price": "7.81",
+      "sku_available_stock": 2,
+      "id": "5:4182#46-48(30cm);14:933#brown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Coffee",
+         "sku_image": "https://ae01.alicdn.com/kf/S8ecd9f914f7f40498bb52257f54821fdS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "brown",
+         "property_value_id": 933,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "46-48(30cm)",
+         "property_value_id": 4182,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#35-39(24cm);14:200002984#Wine red",
+      "offer_sale_price": "6.60",
+      "sku_id": "12000041767476959",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.89",
+      "offer_bulk_sale_price": "6.60",
+      "sku_available_stock": 14,
+      "id": "5:361386#35-39(24cm);14:200002984#Wine red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S2b1e2c82bc8240b5969e3c11b33c307cb.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Wine red",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "35-39(24cm)",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014065#43-45(28cm);14:933#brown",
+      "offer_sale_price": "7.68",
+      "sku_id": "12000059767146168",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.97",
+      "offer_bulk_sale_price": "7.68",
+      "sku_available_stock": 25,
+      "id": "5:100014065#43-45(28cm);14:933#brown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Coffee",
+         "sku_image": "https://ae01.alicdn.com/kf/S8ecd9f914f7f40498bb52257f54821fdS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "brown",
+         "property_value_id": 933,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "43-45(28cm)",
+         "property_value_id": 100014065,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc0a16b36e08e42c4940ad6f162c2940cc.jpg;https://ae01.alicdn.com/kf/Se12fce39552d46b1924990763f21a089u.jpg;https://ae01.alicdn.com/kf/Sc9393a82521d4299ad177157a69b1f11d.jpg;https://ae01.alicdn.com/kf/S61fdcf44184849e29bb08314ea6211d67.jpg;https://ae01.alicdn.com/kf/S7513e2b3b2b34cfe88305e214cec72f4j.jpg;https://ae01.alicdn.com/kf/S378b886afd9b43d7803fcd40b421c9edb.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.140",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007294139059,
+    "sub_product_id": "{\"US\":3256807107824307}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      Product Description\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      Wrap Your Feet in Cloud-Like Warmth This Winter!\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      Say goodbye to cold floors and hello to ultimate comfort. These premium coral fleece floor socks are designed to keep your feet and toes toasty warm during chilly fall and winter mornings. Whether you are lounging on the sofa, doing morning yoga, or just relaxing at home, these cozy slippers are your perfect companion.\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Key Features:\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Ultra-Soft Coral Fleece: Made from high-quality, fluffy fleece-lined material that feels incredibly soft against the skin, providing superior heat retention without any irritation.\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Anti-Slip Safety Design: The soles are equipped with durable silicon rubber grips to prevent slipping and falling on smooth floors like hardwood, tile, or laminate. Perfect for the elderly, pregnant women, or anyone seeking safe indoor mobility.\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Stylish & Versatile: Available in a variety of fashionable colors and patterns to match any of your loungewear. They look just as good as they feel!\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Unisex & Comfortable Fit: Designed to fit both men and women comfortably, making them a great addition to any household.\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Perfect Gift Choice:\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    \u00a0\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Looking for the ideal present? These patterned winter socks make a fantastic gift for Christmas, birthdays, Mother's Day, or Valentine's Day. Surprise your girlfriend, wife, daughter, mom, or friends with the gift of warmth and coziness!\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      Product Specifications:\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Material: Premium Coral Fleece\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Gender: Unisex (Men & Women)\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Package Includes: 1 Pair of Winter Floor Socks\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    \u00a0\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Care Instructions:\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    To maintain the fluffy texture and anti-slip grips, we recommend hand washing in cold water and air drying. Please do not iron or bleach.\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    \u00a0\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Dropshipping & Wholesale Friendly:\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    High quality and large quantity in stock! We fully support dropshipping. We guarantee a smooth experience with NO invoices, NO promotional materials, and NO pricing information included in the packages.\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S55646976bd144f8b89e4a765bc21ab23S.jpg\",\"style\":{\"width\":750,\"height\":96}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sea65b59470c24436bc9bea7452601847D.jpg\",\"style\":{\"width\":750,\"height\":66}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1326236da2074ada9f84fde4c6dcb42dM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5b172a6cccfc4a189be12b368aac16d9A.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf88d806678d04f1d98a5a427500a665dI.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3482f4e161784a70bba36ed20634e91eK.jpg\",\"style\":{\"width\":1600,\"height\":1598}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7de95d87393e4df98ad177104ca18ff1W.jpg\",\"style\":{\"width\":1598,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8f610ad6ad8d41f18122038cf6f05c6bk.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb72d50a46c6949da8686218d4bbca030A.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S88198eb008144a99b9b01d70fa90d457g.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Fall Winter Non\u2011Slip Floor Socks Super Soft Warm Slipper Socks Unisex Snow Sleep Carpet Yoga Socks for Men Women Indoor House",
+    "evaluation_count": "409",
+    "sales_count": "279",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200000866,
+    "product_id": 1005007294139059,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><kse:widget data-widget-type=\"customText\" id=\"1005000014587203\" type=\"relation\"></kse:widget><br/></div><div><p><span style=\"font-size:medium;font-family:arial\"><strong>Features:</strong></span></p><ul><li><div><span style=\"font-size:11pt;font-family:arial\">Product Description</span></div><div><span style=\"font-size:11pt;font-family:arial\">Wrap Your Feet in Cloud-Like Warmth This Winter!</span></div><div><span style=\"font-size:11pt;font-family:arial\">Say goodbye to cold floors and hello to ultimate comfort. These premium coral fleece floor socks are designed to keep your feet and toes toasty warm during chilly fall and winter mornings. Whether you are lounging on the sofa, doing morning yoga, or just relaxing at home, these cozy slippers are your perfect companion.</span></div></li></ul><div><span style=\"font-size:11pt;font-family:arial\">Key Features:</span></div><div><span style=\"font-size:11pt;font-family:arial\">Ultra-Soft Coral Fleece: Made from high-quality, fluffy fleece-lined material that feels incredibly soft against the skin, providing superior heat retention without any irritation.</span></div><div><span style=\"font-size:11pt;font-family:arial\">Anti-Slip Safety Design: The soles are equipped with durable silicon rubber grips to prevent slipping and falling on smooth floors like hardwood, tile, or laminate. Perfect for the elderly, pregnant women, or anyone seeking safe indoor mobility.</span></div><div><span style=\"font-size:11pt;font-family:arial\">Stylish &amp; Versatile: Available in a variety of fashionable colors and patterns to match any of your loungewear. They look just as good as they feel!</span></div><div><span style=\"font-size:11pt;font-family:arial\">Unisex &amp; Comfortable Fit: Designed to fit both men and women comfortably, making them a great addition to any household.</span></div><div><span style=\"font-size:11pt;font-family:arial\">Perfect Gift Choice:</span></div><div>\u00a0</div><div><span style=\"font-size:11pt;font-family:arial\">Looking for the ideal present? These patterned winter socks make a fantastic gift for Christmas, birthdays, Mother&#x27;s Day, or Valentine&#x27;s Day. Surprise your girlfriend, wife, daughter, mom, or friends with the gift of warmth and coziness!</span></div><ul><li><div><span style=\"font-size:11pt;font-family:arial\">Product Specifications:</span></div></li></ul><div><span style=\"font-size:11pt;font-family:arial\">Material: Premium Coral Fleece</span></div><div><span style=\"font-size:11pt;font-family:arial\">Gender: Unisex (Men &amp; Women)</span></div><div><span style=\"font-size:11pt;font-family:arial\">Package Includes: 1 Pair of Winter Floor Socks</span></div><div>\u00a0</div><div><span style=\"font-size:11pt;font-family:arial\">Care Instructions:</span></div><div><span style=\"font-size:11pt;font-family:arial\">To maintain the fluffy texture and anti-slip grips, we recommend hand washing in cold water and air drying. Please do not iron or bleach.</span></div><div>\u00a0</div><div><span style=\"font-size:11pt;font-family:arial\">Dropshipping &amp; Wholesale Friendly:</span></div><div><span style=\"font-size:11pt;font-family:arial\">High quality and large quantity in stock! We fully support dropshipping. We guarantee a smooth experience with NO invoices, NO promotional materials, and NO pricing information included in the packages.</span></div><div><table style=\"border-collapse:collapse;width:800px\" border=\"1\"><tbody><tr><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Size</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Shoe Size</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Height</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Length</p></td></tr></tbody><tbody><tr><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>A</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>40-42</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>6cm/2.36&#x27;&#x27;</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>23cm/9.06&#x27;&#x27;</p></td></tr><tr><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>B</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>43-45</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>7cm/2.76&#x27;&#x27;</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>25cm/9.84&#x27;&#x27;</p></td></tr></tbody></table></div><div><table style=\"border-collapse:collapse;width:800px\" border=\"1\"><tbody><tr><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Size:A</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Shoe Size:40-42</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Height:6cm/2.36&#x27;&#x27;</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Length:23cm/9.06&#x27;&#x27;</p></td></tr><tr><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Size:B</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Shoe Size:43-45</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Height:7cm/2.76&#x27;&#x27;</p></td><td style=\"font-family:Arial;font-size:11pt;text-align:center;padding:5px\" align=\"center\"><p>Length:25cm/9.84&#x27;&#x27;</p></td></tr></tbody></table></div><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1326236da2074ada9f84fde4c6dcb42dM.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5b172a6cccfc4a189be12b368aac16d9A.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf88d806678d04f1d98a5a427500a665dI.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3482f4e161784a70bba36ed20634e91eK.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7de95d87393e4df98ad177104ca18ff1W.jpg\" slate-data-type=\"image\"/></p><div><br/></div><div><br/></div><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8f610ad6ad8d41f18122038cf6f05c6bk.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb72d50a46c6949da8686218d4bbca030A.jpg\" slate-data-type=\"image\"/></p><div><br/></div><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S88198eb008144a99b9b01d70fa90d457g.jpg\" slate-data-type=\"image\"/></p></div><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 247849808,
+      "attr_value_id": 44540757,
+      "attr_name": "Socks Tube Height",
+      "attr_value": "Low Cut"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015189,
+      "attr_name": "CN",
+      "attr_value": "Fujian"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 154,
+      "attr_value_id": 1014,
+      "attr_name": "Pieces",
+      "attr_value": "2pcs"
+     },
+     {
+      "attr_name_id": 200000298,
+      "attr_value_id": 200000072,
+      "attr_name": "Sock Type",
+      "attr_value": "Casual"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200001250,
+      "attr_name": "Pattern Type",
+      "attr_value": "Print"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 4388665,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Knit"
+     },
+     {
+      "attr_name_id": 200001085,
+      "attr_value_id": 200005943,
+      "attr_name": "Thickness",
+      "attr_value": "Standard"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "1"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 494,
+      "attr_name": "Gender",
+      "attr_value": "Women"
+     },
+     {
+      "attr_name_id": 200363261,
+      "attr_value_id": 349906,
+      "attr_name": "Sexually Suggestive",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000063,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "1"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001111,
+      "attr_name": "Item Type",
+      "attr_value": "sock"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1100828464,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Halloween Factory Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e87717936297116875106",
+  "_trace_id_": "2141315917936297116856442e0e37"
+ }
+}

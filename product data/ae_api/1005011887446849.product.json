@@ -1,0 +1,187 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200004050#S",
+      "offer_sale_price": "2.29",
+      "sku_id": "12000056898982705",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.29",
+      "offer_bulk_sale_price": "2.29",
+      "sku_available_stock": 2,
+      "id": "14:200004050#S",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "FROSTED",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf9637883384b4a2d864e0eb57f59b8f2I.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "S",
+         "property_value_id": 200004050,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#M",
+      "offer_sale_price": "2.32",
+      "sku_id": "12000056898982704",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.32",
+      "offer_bulk_sale_price": "2.32",
+      "sku_available_stock": 2,
+      "id": "14:29#M",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf9637883384b4a2d864e0eb57f59b8f2I.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "M",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:201448940#XS",
+      "offer_sale_price": "2.32",
+      "sku_id": "12000056898982706",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.32",
+      "offer_bulk_sale_price": "2.32",
+      "sku_available_stock": 5,
+      "id": "14:201448940#XS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Clear",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf9637883384b4a2d864e0eb57f59b8f2I.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "XS",
+         "property_value_id": 201448940,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S1561b8dad52d482f893c7f7eee550ae78.jpg;https://ae01.alicdn.com/kf/S4e67d5eda5a04787afd43672bd79e64b9.jpg;https://ae01.alicdn.com/kf/S67a9ae98421f4cedb879500807fe45f00.jpg;https://ae01.alicdn.com/kf/S70b690ecd7544f5d8c739d46d2ec5116N.jpg;https://ae01.alicdn.com/kf/S0952b6598d5443a388744778b03e7f213.jpg;https://ae01.alicdn.com/kf/S2739c22f0df04b77b3278ab60e7b6eb0k.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 1,
+    "gross_weight": "0.020",
+    "package_type": true,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011887446849,
+    "sub_product_id": "{\"US\":3256811701132097}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"10pcs Cute Lace French Bow Handmade Almond French Press on Nails Simple Nails Full Cover Wearable False Nails\\nNotes:\\n1. Please allowed 1-3mm differences due to manual measurement, thank you for your understanding!\\n2. Due to the difference between different monitors, please understand that the picture may not reflect the actual color of the item.\\n3.After receiving the nails, it is recommended to try them on. The effect picture of the hands-on effect is better than the product display picture received.\\nPackge Includes:\\n1 Set/10Pcs Nails Tips\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4e67d5eda5a04787afd43672bd79e64b9.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdcd4bc8f1bc949b0812c700a8fa59b3eq.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S67a9ae98421f4cedb879500807fe45f00.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S70b690ecd7544f5d8c739d46d2ec5116N.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0952b6598d5443a388744778b03e7f213.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2739c22f0df04b77b3278ab60e7b6eb0k.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Handmade Almond French Press on Nails Simple Nails Full Cover Wearable False Nails 10pcs Cute Lace French Bow",
+    "evaluation_count": "31",
+    "sales_count": "290",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001149,
+    "product_id": 1005011887446849,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\">10pcs Cute Lace French Bow Handmade Almond French Press on Nails Simple Nails Full Cover Wearable False Nails<br>\n<br>\nNotes:<br>\n<br>\n1. Please allowed 1-3mm differences due to manual measurement, thank you for your understanding!<br>\n<br>\n2. Due to the difference between different monitors, please understand that the picture may not reflect the actual color of the item.<br>\n<br>\n3.After receiving the nails, it is recommended to try them on. The effect picture of the hands-on effect is better than the product display picture received.<br>\n<br>\nPackge Includes:<br>\n<br>\n1 Set/10Pcs Nails Tips&nbsp;<br>\n<img cke-id=\"img39\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S4e67d5eda5a04787afd43672bd79e64b9.jpg\"> <img cke-id=\"img40\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sdcd4bc8f1bc949b0812c700a8fa59b3eq.jpg?width=800&height=800&hash=1600\"> <img cke-id=\"img41\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S67a9ae98421f4cedb879500807fe45f00.jpg\"> <img cke-id=\"img42\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S70b690ecd7544f5d8c739d46d2ec5116N.jpg\"> <img cke-id=\"img43\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S0952b6598d5443a388744778b03e7f213.jpg\"> <img cke-id=\"img44\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S2739c22f0df04b77b3278ab60e7b6eb0k.jpg\"></div>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 8615866688,
+      "attr_name": "Brand Name",
+      "attr_value": "dawndesslo"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 100009342,
+      "attr_name": "Style",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 506,
+      "attr_name": "Material",
+      "attr_value": "Resin"
+     },
+     {
+      "attr_name_id": 967,
+      "attr_value_id": -1,
+      "attr_name": "Quantity",
+      "attr_value": "10pcs"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002947,
+      "attr_name": "Item Type",
+      "attr_value": "False Nail"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101774759,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Brave Happiness Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17936291050762771",
+  "_trace_id_": "2151fca717936291050761872e0cf8"
+ }
+}

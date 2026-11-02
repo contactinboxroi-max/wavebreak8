@@ -1,0 +1,94 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "2.36",
+      "sku_id": "12000045575493407",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.37",
+      "offer_bulk_sale_price": "2.36",
+      "sku_available_stock": 196,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8386e62014d44a8d9409e4037ae32a55J.jpg;https://ae01.alicdn.com/kf/S8e29b30b062f4d04b781b4b8f106440bn.jpg;https://ae01.alicdn.com/kf/Sdf7d3ccabba94164ba77ba518f83a3dcF.jpg;https://ae01.alicdn.com/kf/S7fad9014463a444880eef8d4299a6961l.jpg;https://ae01.alicdn.com/kf/Se14db771ba174083b5d4624ac9eda5adW.jpg;https://ae01.alicdn.com/kf/Sf09840beb9274f6aa3d2ce4a5c60c4a76.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 7,
+    "package_length": 16,
+    "gross_weight": "0.059",
+    "package_type": false,
+    "product_unit": 100000000
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008529056642,
+    "sub_product_id": "{\"US\":3256808342741890}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3ed58b56205f44bea43bbf7f78595749P.png\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6dfdfaa24b044846bf804031b02a035b2.png\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9b759b0625e340ffad27583e8f499fa94.png\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0dac002f4eea41f7b253ba9eee37e0e5h.png\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4e9905ee1e294b80b390d7abf9ce5261z.png\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se459c477330b4110b735f81ac9c8c7a57.png\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "12-Pack Heavy-Duty Range Hood Filters - Oil-Absorbing Mesh Covers for Kitchen Ventilation, Easy Install",
+    "evaluation_count": "3116",
+    "sales_count": "5000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100000096,
+    "product_id": 1005008529056642,
+    "detail": "<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S3ed58b56205f44bea43bbf7f78595749P.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S6dfdfaa24b044846bf804031b02a035b2.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S9b759b0625e340ffad27583e8f499fa94.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S0dac002f4eea41f7b253ba9eee37e0e5h.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S4e9905ee1e294b80b390d7abf9ce5261z.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/Se459c477330b4110b735f81ac9c8c7a57.png\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103715278,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "HomeEssentials Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017936289516178575",
+  "_trace_id_": "2140d33617936289516168173e0c6c"
+ }
+}

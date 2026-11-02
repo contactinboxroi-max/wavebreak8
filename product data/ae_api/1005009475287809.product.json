@@ -1,0 +1,135 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#Dog",
+      "offer_sale_price": "5.15",
+      "sku_id": "12000049216272423",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.96",
+      "offer_bulk_sale_price": "5.15",
+      "sku_available_stock": 8,
+      "id": "14:200006151#Dog",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb488499d3bf442a59a6b7818e4410c8eE.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Dog",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#Cat",
+      "offer_sale_price": "5.33",
+      "sku_id": "12000049216272424",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.34",
+      "offer_bulk_sale_price": "5.33",
+      "sku_available_stock": 15,
+      "id": "14:200006152#Cat",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S6bc7e7838d2944e7be5e50b738a4a1acH.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Cat",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S525c8d005c924b959cfdb349faf20d9eJ.jpeg;https://ae01.alicdn.com/kf/Sf571af37ae9c463b81a515b786f89effA.jpeg;https://ae01.alicdn.com/kf/Sb488499d3bf442a59a6b7818e4410c8eE.jpeg;https://ae01.alicdn.com/kf/S6bc7e7838d2944e7be5e50b738a4a1acH.jpeg;https://ae01.alicdn.com/kf/Sa22bdeeacf214aeeae466686d322bb37k.jpeg;https://ae01.alicdn.com/kf/Saf8dbaaff43143ebb794d83857fd3386e.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 8,
+    "package_length": 16,
+    "gross_weight": "0.150",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009475287809,
+    "sub_product_id": "{\"US\":3256809288973057}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Resin Angel Dog Cat Statue Garden Decor Puppy Tombstone Sculpture Ornaments Gifts for Yard Home Decoration\\n Although your pet has left you, we hope that this statue can always accompany you.\\n Write the name of your pet on the statue, I believe it can find a way back to you.\\n I hope your pet who has left can be happy in heaven.\\n Color: Angel dog, Angel cat\\n Size: 12*5*6cm\\n Material: Resin\\n Package Content:\\n 1 PC\\n Kindly Tip:\\n 1. Conversion: 1 inch= 2.54cm\\n Size Approximately : These size is about Asian Size,general get one size smaller than US/EU size,Please reference to the size chart in the picture. Item Measure by hand, it could be 1-3cm different. hope you can understanding, will be sincerely appreciated.\\n 2 .Please be reminded that due lighting effects, monitor's brightness/ contrast settings etc, there could be some slight differences in the color tone of the website's photo and the actual item. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S525c8d005c924b959cfdb349faf20d9eJ.jpeg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sab3d143fa8504d10861f8162284aeb2bJ.jpeg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9c0116e0c1184ad1bc8cd221b69a2fe4N.jpeg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf571af37ae9c463b81a515b786f89effA.jpeg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb488499d3bf442a59a6b7818e4410c8eE.jpeg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6bc7e7838d2944e7be5e50b738a4a1acH.jpeg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa22bdeeacf214aeeae466686d322bb37k.jpeg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saf8dbaaff43143ebb794d83857fd3386e.jpeg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf34ec4f5d7914b3cb20176db78ec5bd7S.jpeg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd48b1ab73b214e7dac3d8edc500e4934t.jpeg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7d1df63811454fc9b979c6c8af314275F.jpeg\",\"style\":{}}}]}",
+    "subject": "Resin Angel Dog Cat Statue Garden Decor Puppy Tombstone Sculpture Ornaments Gifts For Yard Home Decoration Living Room Supplies",
+    "evaluation_count": "44",
+    "sales_count": "55",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200042147,
+    "product_id": 1005009475287809,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><span style=\"font-size:20px;\">Resin Angel Dog Cat Statue Garden Decor Puppy Tombstone Sculpture Ornaments Gifts for Yard Home Decoration</span><br>Although your pet has left you, we hope that this statue can always accompany you.<br>Write the name of your pet on the statue, I believe it can find a way back to you.<br>I hope your pet who has left can be happy in heaven.<br><br>Color: Angel dog, Angel cat<br>Size: 12*5*6cm<br>Material: Resin<br>Package Content:<br>1 PC<br><br>Kindly Tip:<br>1. Conversion: 1 inch= 2.54cm<br>Size Approximately : These size is about Asian Size,general get one size smaller than US/EU size,Please reference to the size chart in the picture. Item Measure by hand, it could be 1-3cm different. hope you can understanding, will be sincerely appreciated.<br><br>2 .Please be reminded that due lighting effects, monitor's brightness/ contrast settings etc, there could be some slight differences in the color tone of the website's photo and the actual item.<p style=\"text-align:left;margin:0;\">\t<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sd876b24d914049fba31eefbc5e029e52f.jpg?width=800&amp;height=800&amp;hash=1600\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S9e79407de3b745f68037bea9a453f55dP.jpg?width=800&amp;height=800&amp;hash=1600\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S78be05b975b84d1194b4aaa3edad05f36.jpg?width=800&amp;height=800&amp;hash=1600\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sd11ea0fb7e124344895c81c0f28d49827.jpg?width=600&amp;height=600&amp;hash=1200\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S77c130bee8c14fa4ae5c4164e361c216e.jpg?width=600&amp;height=600&amp;hash=1200\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S34291482362045dfa876ba3bb2ff6e6dp.jpg?width=600&amp;height=600&amp;hash=1200\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S1500ad2788e740c1b8d91b0ffaf20dd8R.jpg?width=800&amp;height=800&amp;hash=1600\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S2f077648286b4cdd88b24e775d1b2812j.jpg?width=800&amp;height=800&amp;hash=1600\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S193ba5762bd044b1a607be132037f7c5A.jpg?width=800&amp;height=800&amp;hash=1600\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S4733bf5d9542420cb7ad5c6981faa14db.jpg?width=800&amp;height=800&amp;hash=1600\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sff986419a1bf4d0e9b40566d95dc0afa3.jpg?width=800&amp;height=800&amp;hash=1600\"></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 506,
+      "attr_name": "Material",
+      "attr_value": "Resin"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103793091,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Lick Creative House Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e87717936301480527275",
+  "_trace_id_": "214114e317936301480524899e0fc9"
+ }
+}

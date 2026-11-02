@@ -1,0 +1,129 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:175",
+      "offer_sale_price": "7.75",
+      "sku_id": "12000050290472930",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.61",
+      "offer_bulk_sale_price": "7.75",
+      "sku_available_stock": 3,
+      "id": "200000182:175",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S2460b7275e1f48fb91a2a6677076d65dh.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_id": 175,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa2e967f696d74f64a637271a67bda9bdW.jpg",
+       "ali_member_id": 2683081014,
+       "media_id": 5000617908163,
+       "media_url": "https://video.aliexpress-media.com/play/5000617908163.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sd31d2eb0ca514d5380b7883fcabc4258P.jpg;https://ae01.alicdn.com/kf/Sd6cb345121f8434087e0f6a04025018bR.jpg;https://ae01.alicdn.com/kf/S2fefe64a6b8744e492945248ee1ba3a2z.jpg;https://ae01.alicdn.com/kf/S59a31f9dc46a4135b32403078765818fo.jpg;https://ae01.alicdn.com/kf/S3e53109f8c574f4bbc709acb5181f71ad.jpg;https://ae01.alicdn.com/kf/Sa2dfd099bac54063b30810df79389adeG.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 2,
+    "package_length": 25,
+    "gross_weight": "0.244",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009826656350,
+    "sub_product_id": "{\"US\":3256809640341598}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Name: Air Conditioning Repair Kit\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Rubber\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Green\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product size:23*16.5*2.1cm(9.06*6.50*0.83in)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weight:About 260g\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package includes: 595pcs air conditioning repair kit\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Due to the light and screen setting difference, the item's color may be slightly different from the pictures.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please allow slight dimension difference due to different manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Thank you for your attention, There are so many useful and cheap item in our store. Welcome to visit.Hope you have a nice day!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2460b7275e1f48fb91a2a6677076d65dh.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd31d2eb0ca514d5380b7883fcabc4258P.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S80c8c40991cd49f8a83d7f2baf56193ds.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se78cf21e9a864d9dbca6f5489ac4c0c7R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S59a31f9dc46a4135b32403078765818fo.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2dfd099bac54063b30810df79389adeG.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S55dab162397440d8878ed77b591e4be8g.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3e53109f8c574f4bbc709acb5181f71ad.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb5c926e28403417f90dacc6299bbd724B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7c1065f50fac4f24aaeafcfa6b0a0ea7q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2fefe64a6b8744e492945248ee1ba3a2z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S871c8f758f024bc0ab4450a4749380c1S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6c0898a0efb449e5b12946115e4c718a2.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa97c8c1d82964a8899569a86048347adZ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S98dc79feb0004b69ae526613a4986c68F.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6cb345121f8434087e0f6a04025018bR.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/See852d9574aa4e879faa00e5cd8b3a51S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se97e02cd9b4c453d8781842699bf69a8l.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7c98249ccb0d4462befbf4c560fa45b9U.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2c815df7cd804e7aab75328eca31923a4.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "595pcs Air Conditioning O Ring Kit, 36 Size Seal Rubber O-Rings Assortment Set for Compressor Automotive A/C Plumbing Repair",
+    "evaluation_count": "80",
+    "sales_count": "600+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000428,
+    "product_id": 1005009826656350,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\">Product Name: Air Conditioning Repair Kit<br/>Material: Rubber<br/>Color: Green<br/>Product size:23*16.5*2.1cm(9.06*6.50*0.83in)<br/>Weight:About 260g<br/><br/>Package includes: 595pcs air conditioning repair kit<br/><br/>Notes:<br/>Due to the light and screen setting difference, the item&#x27;s color may be slightly different from the pictures.<br/>Please allow slight dimension difference due to different manual measurement.<br/></p><div><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2460b7275e1f48fb91a2a6677076d65dh.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd31d2eb0ca514d5380b7883fcabc4258P.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S80c8c40991cd49f8a83d7f2baf56193ds.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se78cf21e9a864d9dbca6f5489ac4c0c7R.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S59a31f9dc46a4135b32403078765818fo.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2dfd099bac54063b30810df79389adeG.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S55dab162397440d8878ed77b591e4be8g.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3e53109f8c574f4bbc709acb5181f71ad.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb5c926e28403417f90dacc6299bbd724B.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7c1065f50fac4f24aaeafcfa6b0a0ea7q.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2fefe64a6b8744e492945248ee1ba3a2z.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S871c8f758f024bc0ab4450a4749380c1S.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6c0898a0efb449e5b12946115e4c718a2.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa97c8c1d82964a8899569a86048347adZ.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S98dc79feb0004b69ae526613a4986c68F.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6cb345121f8434087e0f6a04025018bR.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/See852d9574aa4e879faa00e5cd8b3a51S.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se97e02cd9b4c453d8781842699bf69a8l.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7c98249ccb0d4462befbf4c560fa45b9U.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2c815df7cd804e7aab75328eca31923a4.jpg\" slate-data-type=\"image\"/><br/></div><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\">Thank you for your attention, There are so many useful and cheap item in our store. Welcome to visit.Hope you have a nice day!</p></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400083006,
+      "attr_value_id": 1984049656,
+      "attr_name": "Is it Powered",
+      "attr_value": "Non-powered"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000630,
+      "attr_name": "Item Type",
+      "attr_value": "Air-conditioning Installation"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103728900,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1103724875 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17936292034654494",
+  "_trace_id_": "2141149b17936292034622810e0fed"
+ }
+}

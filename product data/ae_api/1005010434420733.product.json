@@ -1,0 +1,147 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#cream white",
+      "offer_sale_price": "12.69",
+      "sku_id": "12000052394804391",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.43",
+      "offer_bulk_sale_price": "12.69",
+      "sku_available_stock": 0,
+      "id": "14:29#cream white",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Scaddb0201e494c06a184a2bf957d588bT.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "cream white",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#green",
+      "offer_sale_price": "12.49",
+      "sku_id": "12000052394804392",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.02",
+      "offer_bulk_sale_price": "12.49",
+      "sku_available_stock": 3,
+      "id": "14:175#green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S8f4d73f174184645af47dd2a4deeb721y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S94dcf2399eeb40148eb02f0243cb7663o.jpg",
+       "ali_member_id": 6001106767,
+       "media_id": 5000386824887,
+       "media_url": "https://video.aliexpress-media.com/play/5000386824887.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S84a440f6179e431c88cd5b3ec84d8c2ay.jpg;https://ae01.alicdn.com/kf/S8f4d73f174184645af47dd2a4deeb721y.jpg;https://ae01.alicdn.com/kf/Sa5f04cfc0a434753ae6bfdb3973f35e9P.jpg;https://ae01.alicdn.com/kf/Sf4817334d69d40aba618e26744bfb169O.jpg;https://ae01.alicdn.com/kf/S1b3f0da02fac47fc951487449c57d014z.jpg;https://ae01.alicdn.com/kf/S9c25a918add448eda8f5f59a950b1780q.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 18,
+    "package_length": 23,
+    "gross_weight": "0.526",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010434420733,
+    "sub_product_id": "{\"US\":3256810248105981}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Remind: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Due to manual measurement, there may be errors in the dimensionsand weight. Please understand. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Colors may have color differences due to factors such as light, saturation, and pixels. We apologize for any inconvenience caused.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S84a440f6179e431c88cd5b3ec84d8c2ay.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa5f04cfc0a434753ae6bfdb3973f35e9P.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S740c67dfd84f478d8eb99db0d518831dM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8f4d73f174184645af47dd2a4deeb721y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1b3f0da02fac47fc951487449c57d014z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S657d7bc844454c7fbfb60b2b870598514.jpg\",\"style\":{\"width\":790,\"height\":1189}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9c25a918add448eda8f5f59a950b1780q.jpg\",\"style\":{\"width\":790,\"height\":1407}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se4dfe8c56e454bfc8c411df9fa2b620fn.png\",\"style\":{\"width\":788,\"height\":1051}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf6d30380b5204c27911adfeb64d8f178n.png\",\"style\":{\"width\":789,\"height\":1402}}}]}",
+    "subject": "French retro tissue box in the ancient style of advanced sense of box creative living room light luxury pumping paper box",
+    "evaluation_count": "5",
+    "sales_count": "16",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 152212,
+    "product_id": 1005010434420733,
+    "detail": "<p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">Remind:</span></p><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">Due to manual measurement, there may be errors in the dimensionsand weight. Please understand.</span></p><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">Colors may have color differences due to factors such as light, saturation, and pixels. We apologize for any inconvenience caused.</span></p><p><img src=\"https://ae01.alicdn.com/kf/S84a440f6179e431c88cd5b3ec84d8c2ay.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa5f04cfc0a434753ae6bfdb3973f35e9P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S740c67dfd84f478d8eb99db0d518831dM.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8f4d73f174184645af47dd2a4deeb721y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1b3f0da02fac47fc951487449c57d014z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S657d7bc844454c7fbfb60b2b870598514.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9c25a918add448eda8f5f59a950b1780q.jpg\" slate-data-type=\"image\"/></p><p><img width=\"788\" height=\"1051\" src=\"https://ae01.alicdn.com/kf/Se4dfe8c56e454bfc8c411df9fa2b620fn.png\" slate-data-type=\"image\"/><img width=\"789\" height=\"1402\" src=\"https://ae01.alicdn.com/kf/Sf6d30380b5204c27911adfeb64d8f178n.png\" slate-data-type=\"image\"/></p><br/><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104268871,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Six Seasons Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210142ba17936296345257093",
+  "_trace_id_": "2140d36117936296345247906e0fea"
+ }
+}

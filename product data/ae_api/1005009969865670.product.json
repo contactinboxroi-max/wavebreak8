@@ -1,0 +1,165 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151",
+      "offer_sale_price": "4.29",
+      "sku_id": "12000050721408355",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.53",
+      "offer_bulk_sale_price": "4.29",
+      "sku_available_stock": 56,
+      "id": "14:200006151",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S6d5a382203864f6088322c5a86b575ael.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S70e6fa72ce714266820f0ec87e5455f85.jpg;https://ae01.alicdn.com/kf/S6d5a382203864f6088322c5a86b575ael.jpg;https://ae01.alicdn.com/kf/S0ab7249ad9af404b8c68812c33b02c60d.jpg;https://ae01.alicdn.com/kf/Sef2a59599e164cf881015ea6909b247cE.jpg;https://ae01.alicdn.com/kf/S358a3cdfdd634ebb9f228fab48ae2ec0h.jpg;https://ae01.alicdn.com/kf/S56431ff5d4c340debc53fe7899f674b0q.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 2,
+    "package_length": 12,
+    "gross_weight": "0.067",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009969865670,
+    "sub_product_id": "{\"US\":3256809783550918}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scded984b45cd4b0d81f07fdfb5ce1edbN.jpg\",\"style\":{\"width\":790,\"height\":354}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1cbf910bd4184632beb603725f645da8x.jpg\",\"style\":{\"width\":790,\"height\":321}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S41161ac91e174ee6949f9ff5fa3697caV.jpg\",\"style\":{\"width\":790,\"height\":298}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S40af6bb1567f4a5fb43bd93854d904a68.jpg\",\"style\":{\"width\":790,\"height\":225}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S260b534e6b7b44fdb692b4014bc4d2368.jpg\",\"style\":{\"width\":790,\"height\":124}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0c664fad84784adfbc6cb595d03f4345k.jpg\",\"style\":{\"width\":790,\"height\":173}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S95d6722aa8fc4c8f99f37309ed415326f.jpg\",\"style\":{\"width\":790,\"height\":284}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se6c72ba90b694d08954b1117d74adfb6a.jpg\",\"style\":{\"width\":790,\"height\":348}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S10d15bae0bd940939d426ac0bd70cedf8.jpg\",\"style\":{\"width\":790,\"height\":302}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6ca745a0490c4cd8bcae99c1b3cb6105W.jpg\",\"style\":{\"width\":790,\"height\":259}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sec1baff1092a417781fd5acb2711d68aV.jpg\",\"style\":{\"width\":790,\"height\":313}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S85719c0c060b4abeaea9a45c38130f0aM.jpg\",\"style\":{\"width\":790,\"height\":276}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9a5db9afbcea455ca5b14f15ed7c2bdbq.jpg\",\"style\":{\"width\":790,\"height\":333}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saf37e6ac4288418b9b5d20e259ae68e0y.jpg\",\"style\":{\"width\":790,\"height\":363}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seb5af5a3d62843d98d08afc06e55b505f.jpg\",\"style\":{\"width\":790,\"height\":378}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa91ac99ff1549139cb2ee729e3f2331m.jpg\",\"style\":{\"width\":790,\"height\":272}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbec6c1a4ca3d435ebcc0a51f83536235o.jpg\",\"style\":{\"width\":790,\"height\":325}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf571c33330e149c1aa8719d4b2148293f.jpg\",\"style\":{\"width\":790,\"height\":185}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6feb4213de1549e799e1eacefcc0d5c0y.jpg\",\"style\":{\"width\":790,\"height\":182}}}]}",
+    "subject": "Antique Squirrel Ornament Solid Copper Statue Figurines Brass Squirrels Nuts Tea Pot Incense Holder Desk Decoration",
+    "evaluation_count": "8",
+    "sales_count": "163",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200042147,
+    "product_id": 1005009969865670,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\"><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scded984b45cd4b0d81f07fdfb5ce1edbN.jpg\" useMap=\"#_sdmap_2\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1cbf910bd4184632beb603725f645da8x.jpg\" useMap=\"#_sdmap_3\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S41161ac91e174ee6949f9ff5fa3697caV.jpg\" useMap=\"#_sdmap_4\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S40af6bb1567f4a5fb43bd93854d904a68.jpg\" useMap=\"#_sdmap_5\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S260b534e6b7b44fdb692b4014bc4d2368.jpg\" useMap=\"#_sdmap_6\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0c664fad84784adfbc6cb595d03f4345k.jpg\" useMap=\"#_sdmap_7\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S95d6722aa8fc4c8f99f37309ed415326f.jpg\" useMap=\"#_sdmap_8\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se6c72ba90b694d08954b1117d74adfb6a.jpg\" useMap=\"#_sdmap_9\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S10d15bae0bd940939d426ac0bd70cedf8.jpg\" useMap=\"#_sdmap_10\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6ca745a0490c4cd8bcae99c1b3cb6105W.jpg\" useMap=\"#_sdmap_11\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sec1baff1092a417781fd5acb2711d68aV.jpg\" useMap=\"#_sdmap_12\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S85719c0c060b4abeaea9a45c38130f0aM.jpg\" useMap=\"#_sdmap_13\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9a5db9afbcea455ca5b14f15ed7c2bdbq.jpg\" useMap=\"#_sdmap_14\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saf37e6ac4288418b9b5d20e259ae68e0y.jpg\" useMap=\"#_sdmap_15\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seb5af5a3d62843d98d08afc06e55b505f.jpg\" useMap=\"#_sdmap_16\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa91ac99ff1549139cb2ee729e3f2331m.jpg\" useMap=\"#_sdmap_17\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbec6c1a4ca3d435ebcc0a51f83536235o.jpg\" useMap=\"#_sdmap_18\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf571c33330e149c1aa8719d4b2148293f.jpg\" useMap=\"#_sdmap_19\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6feb4213de1549e799e1eacefcc0d5c0y.jpg\" useMap=\"#_sdmap_20\" slate-data-type=\"image\"/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 1983333406,
+      "attr_name": "Recommend Age",
+      "attr_value": "14+"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 232976045,
+      "attr_value_id": 111932795,
+      "attr_name": "Finish Type",
+      "attr_value": "Polished"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 444,
+      "attr_name": "Material",
+      "attr_value": "Copper"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 225918142,
+      "attr_value_id": 2467,
+      "attr_name": "Type of Wholesale",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 20259,
+      "attr_value_id": 31,
+      "attr_name": "Theme",
+      "attr_value": "Animal"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2467,
+      "attr_name": "Electronic",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 6816,
+      "attr_name": "Occasion",
+      "attr_value": "New Year"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102986369,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Aido Life Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140fd5217936303672133967",
+  "_trace_id_": "210152bd17936303672134882e1094"
+ }
+}

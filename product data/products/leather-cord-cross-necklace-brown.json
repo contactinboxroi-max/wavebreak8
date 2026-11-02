@@ -192,7 +192,39 @@
               "isChoice": true,
               "variantPick": "Brown",
               "cost": 2.95,
-              "note": "FTCY Jewelry Official Store (store rating 4.8 shipping 4.9 on 2026-10-28 read), 2 sales and 0 reviews. Option Brown, sku 12000060537638595, $2.95, stock 197, freight $1.99 from CN 8 to 13 days, read 2026-10-28. Photo check by Claude: a look-alike of eBay 110710026821 (solid cross, not a cut-out dog tag)."
+              "note": "FTCY Jewelry Official Store (store rating 4.8 shipping 4.9 on 2026-10-28 read), 2 sales and 0 reviews. Option Brown, sku 12000060537638595, $2.95, stock 197, freight $1.99 from CN 8 to 13 days, read 2026-10-28. Photo check by Claude: a look-alike of eBay 110710026821 (solid cross, not a cut-out dog tag).",
+              "backups": [
+                {
+                  "supplierItem": "1005012899434448",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012899434448.html",
+                  "option": {
+                    "Metal Color": "Brown"
+                  },
+                  "skuId": "12000059681528363",
+                  "cost": 1.47,
+                  "stock": 9937,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "YUNEXPRESS_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "4.43",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 15
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.57
+                  },
+                  "store": "Molly Chic Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item. Item $2.95 plus freight $1.99 = $4.94 before tax; the freight read charged shipping, so the cost carries it. Plus the buyer-state sales tax at checkout."

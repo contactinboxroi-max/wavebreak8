@@ -1,0 +1,188 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:366#Buy 3 Get 2 Free",
+      "offer_sale_price": "39.29",
+      "sku_id": "12000058509988362",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "130.97",
+      "offer_bulk_sale_price": "39.29",
+      "sku_available_stock": 9980,
+      "id": "14:366#Buy 3 Get 2 Free",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S77f43c0e54df4c6880102c546bcaf9cbe.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Buy 3 Get 2 Free",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:203603266#Buy 5 Get 5 Free",
+      "offer_sale_price": "67.59",
+      "sku_id": "12000058509988363",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "225.30",
+      "offer_bulk_sale_price": "67.59",
+      "sku_available_stock": 9710,
+      "id": "14:203603266#Buy 5 Get 5 Free",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sccfd439e22cd4537b52fa338e41fd19cO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Buy 5 Get 5 Free",
+         "property_value_id": 203603266,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366106#1PC",
+      "offer_sale_price": "12.45",
+      "sku_id": "12000058509988361",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.50",
+      "offer_bulk_sale_price": "12.45",
+      "sku_available_stock": 9283,
+      "id": "14:366106#1PC",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S2eb3afc2088d447984febb02cce7688cD.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC",
+         "property_value_id": 366106,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Buy 2 Get 1 Free",
+      "offer_sale_price": "25.89",
+      "sku_id": "12000058509988364",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "86.30",
+      "offer_bulk_sale_price": "25.89",
+      "sku_available_stock": 9815,
+      "id": "14:193#Buy 2 Get 1 Free",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S278635fec00c4056bdca5b96bc300933a.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Buy 2 Get 1 Free",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S110e7da2627b4732b52f2c54f1edb008H.jpg",
+       "ali_member_id": 2677680136,
+       "media_id": 5000530070779,
+       "media_url": "https://video.aliexpress-media.com/play/5000530070779.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sc10df9f9eee34f6a95de3340792295ddv.jpg;https://ae01.alicdn.com/kf/S968a09d7f8054826a3ab4a32f3c55d8eK.jpg;https://ae01.alicdn.com/kf/S3d786926802b44a598f4f6b683434a6an.jpg;https://ae01.alicdn.com/kf/Sf0d49a992c404647b6ee0be3361d6a55q.jpg;https://ae01.alicdn.com/kf/Sc7f1784f264d462fb36da5b5894e6ab7r.jpg;https://ae01.alicdn.com/kf/S731be906706e4769a6b6ad4f81a0eab1b.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.100",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012445176833,
+    "sub_product_id": "{\"US\":3256812258862081}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf9bf8682f93d41aa8c828878308f1a898.jpg\",\"style\":{\"width\":2048,\"height\":2048,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6b916e6158349d0a957d4db9e787413u.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S03ea7b5e6fa045388b2d36d8c4a3ab8aM.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc024fb7ce759424597d59904f871c17fv.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}}]}",
+    "subject": "Car Rust Removal Spray Iron Powder Rust Remover Auto Rust Cleaning Agent Paint Chrome Paint for Metal Surfaces Cleaning Tool",
+    "evaluation_count": "28",
+    "sales_count": "44",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201317201,
+    "product_id": 1005012445176833,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><div><div><div><div><div><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;display:block;width:100%\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf9bf8682f93d41aa8c828878308f1a898.jpg?width=2048&amp;height=2048&amp;hash=4096\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6b916e6158349d0a957d4db9e787413u.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S03ea7b5e6fa045388b2d36d8c4a3ab8aM.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc024fb7ce759424597d59904f871c17fv.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></p></div></div><br/></div></div></div></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000197,
+      "attr_value_id": -1,
+      "attr_name": "Item Volume",
+      "attr_value": "100ML"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103532045,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "Shop110353405702 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101694617936293225377692",
+  "_trace_id_": "2140d33617936293225328292e0db6"
+ }
+}

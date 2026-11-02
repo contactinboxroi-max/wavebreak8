@@ -202,7 +202,39 @@
               "isChoice": true,
               "variantPick": "Bowl with Holder",
               "cost": 4.62,
-              "note": "PawsN’Tails Pet Hub Store (store 1104976091; item as described 4.7, shipping 4.7, communication 4.7), 4000+ sold, 4.6 stars on 793 reviews. Option Bowl with Holder, sku 12000049984784664, $4.62 (list $4.62), stock 128 (161 on the card, 2026-10-15), no one-per-buyer limit, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 6 to 11 days, read 2026-10-15 and re-read 2026-10-17 before publishing, unchanged. Spec: Brand Name NONE, Material Stainless steel, Shape Rounded, Type cats, Type Single, Origin Mainland China, Choice yes."
+              "note": "PawsN’Tails Pet Hub Store (store 1104976091; item as described 4.7, shipping 4.7, communication 4.7), 4000+ sold, 4.6 stars on 793 reviews. Option Bowl with Holder, sku 12000049984784664, $4.62 (list $4.62), stock 128 (161 on the card, 2026-10-15), no one-per-buyer limit, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 6 to 11 days, read 2026-10-15 and re-read 2026-10-17 before publishing, unchanged. Spec: Brand Name NONE, Material Stainless steel, Shape Rounded, Type cats, Type Single, Origin Mainland China, Choice yes.",
+              "backups": [
+                {
+                  "supplierItem": "1005013115467224",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005013115467224.html",
+                  "option": {
+                    "Color": "1pc Bowl"
+                  },
+                  "skuId": "12000060328660735",
+                  "cost": 3.12,
+                  "stock": 4,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 13
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.96
+                  },
+                  "store": "Asia Market Choice Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One cart, one item. $4.62 is under the $10 US free-ship threshold, so the $1.99 Cainiao Fulfillment Standard freight (6 to 11 days) is paid, and the cost counts it. Plus the buyer-state sales tax at checkout."

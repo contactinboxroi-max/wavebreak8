@@ -184,7 +184,40 @@
               "isChoice": true,
               "variantPick": "Type B",
               "cost": 13.79,
-              "note": "Newshark Hand Tools Store, store rated 4.6 to 4.7, this product 5.0 from 2 reviews, 22 sold (read 2026-10-20). Option Color Type B (photo: Long 10mm, P8618), sku 12000060616444311, $13.79, stock 33, freight $1.99 from CN 8 to 13 days (card 511296af, 2026-10-20)."
+              "note": "Newshark Hand Tools Store, store rated 4.6 to 4.7, this product 5.0 from 2 reviews, 22 sold (read 2026-10-20). Option Color Type B (photo: Long 10mm, P8618), sku 12000060616444311, $13.79, stock 33, freight $1.99 from CN 8 to 13 days (card 511296af, 2026-10-20).",
+              "backups": [
+                {
+                  "supplierItem": "1005012922383166",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012922383166.html",
+                  "option": {
+                    "Color": "Long pole",
+                    "Ships From": "China Mainland"
+                  },
+                  "skuId": "12000059746221709",
+                  "cost": 35.39,
+                  "stock": 999,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": true,
+                      "shipping_fee_cent": null,
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 17
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.77
+                  },
+                  "store": "MagicProducts Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One cart, one item. The card read $1.99 freight for this option and the cost counts it, though $13.79 clears the $10 US free-ship threshold. Plus the buyer-state sales tax at checkout."

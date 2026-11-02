@@ -1,0 +1,185 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10",
+      "offer_sale_price": "3.15",
+      "sku_id": "12000060923782227",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.00",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.15",
+      "sku_available_stock": 5,
+      "id": "14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa79b4248677c42fd8d27fbbc549d16721.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Se8b61bf00c994988b76779de19be9badr.jpg;https://ae01.alicdn.com/kf/Sac64d260e88f4c5ba2260edc4ce88bf1s.jpg;https://ae01.alicdn.com/kf/Sfa7ec58d5fb24518931c486e06fec38fv.jpg;https://ae01.alicdn.com/kf/S4b71714e5c51410dab467897c6bd788dS.jpg;https://ae01.alicdn.com/kf/S8cc90efafafc4621a5c02958b882e538I.jpg;https://ae01.alicdn.com/kf/S62a5f3b32b1343e8a352a394d4d62d9aa.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 0,
+    "package_length": 23,
+    "gross_weight": "0.040",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013349530661,
+    "sub_product_id": "{\"US\":3256813163215909}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Christmas Table Runner Gingerbread Man Hot Cocoa Red Xmas Dining Table Cover Holiday Kitchen Farmhouse Party Decoration\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se8b61bf00c994988b76779de19be9badr.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sac64d260e88f4c5ba2260edc4ce88bf1s.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa7ec58d5fb24518931c486e06fec38fv.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4b71714e5c51410dab467897c6bd788dS.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8cc90efafafc4621a5c02958b882e538I.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S62a5f3b32b1343e8a352a394d4d62d9aa.jpg\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "Christmas Table Runner Gingerbread Man Hot Cocoa Red Xmas Dining Table Cover Holiday Kitchen Farmhouse Party Decoration",
+    "evaluation_count": "0",
+    "sales_count": "12",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 152213,
+    "product_id": 1005013349530661,
+    "detail": "<div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Christmas Table Runner Gingerbread Man Hot Cocoa Red Xmas Dining Table Cover Holiday Kitchen Farmhouse Party Decoration</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se8b61bf00c994988b76779de19be9badr.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sac64d260e88f4c5ba2260edc4ce88bf1s.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa7ec58d5fb24518931c486e06fec38fv.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4b71714e5c51410dab467897c6bd788dS.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8cc90efafafc4621a5c02958b882e538I.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S62a5f3b32b1343e8a352a394d4d62d9aa.jpg\" slate-data-type=\"image\"/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 393,
+      "attr_name": "Use",
+      "attr_value": "Restaurant"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 352024,
+      "attr_name": "Use",
+      "attr_value": "Bedroom"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 365457,
+      "attr_name": "Use",
+      "attr_value": "Weddings"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 84,
+      "attr_name": "Use",
+      "attr_value": "Outdoor"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 83,
+      "attr_name": "Use",
+      "attr_value": "Home"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 365483,
+      "attr_name": "Use",
+      "attr_value": "Parties"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 200,
+      "attr_name": "Use",
+      "attr_value": "Hotel"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 352026,
+      "attr_name": "Use",
+      "attr_value": "Living room"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 23399582356,
+      "attr_name": "Use",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 5920989,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Tatting"
+     },
+     {
+      "attr_name_id": 20259,
+      "attr_value_id": 544,
+      "attr_name": "Theme",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200004095,
+      "attr_name": "Pattern Type",
+      "attr_value": "Cartoon"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105435550,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1105441554 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d6a517936290817751183",
+  "_trace_id_": "2101611117936290817731063e0f41"
+ }
+}

@@ -193,7 +193,39 @@
               "isChoice": true,
               "variantPick": "Color: 270pcs green (sku 12000059142759603)",
               "cost": 5.54,
-              "note": "AE 3256812533496986, Choice item, Shop1105671455 Store (no store ratings yet), 0 reviews, 1 sale (API read 2026-10-11). 270pcs green sku 12000059142759603 $5.54, stock 300, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-11). Spec: rubber, model G358."
+              "note": "AE 3256812533496986, Choice item, Shop1105671455 Store (no store ratings yet), 0 reviews, 1 sale (API read 2026-10-11). 270pcs green sku 12000059142759603 $5.54, stock 300, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-11). Spec: rubber, model G358.",
+              "backups": [
+                {
+                  "supplierItem": "1005007791739310",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005007791739310.html",
+                  "option": {
+                    "Color Name": "270pcs green"
+                  },
+                  "skuId": "12000042215947354",
+                  "cost": 4.29,
+                  "stock": 4,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 12
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.76
+                  },
+                  "store": "Stone's Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item. $5.54 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
