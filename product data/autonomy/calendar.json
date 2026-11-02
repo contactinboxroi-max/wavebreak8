@@ -1418,6 +1418,15 @@
    "what": "Read the four brand videos (posts 162 to 165, 2026-11-04 to 2026-11-07, 15:00 UTC) and the gap filler buyer photo Reel (post 161) at 72 hours",
    "why": "Owner 'yes post the brand video' and 'yes post all three', 2026-11-02. Each is a test: Instagram reach and average watch time against the footage Reels' 109 to 124 accounts, plus clicks to eBay. Organic reach this small cannot pick a winner between near-identical versions; report it as a signal on the opening and the idea, not a product pick.",
    "then": "Tell the owner in plain words which opening held viewers longest; propose one-product cuts with 3 openings each for the highest-net products (steering wheel cover first), each linking to its own listing."
+  },
+  {
+   "id": "footage-sort-continue",
+   "due": "2026-11-03",
+   "goal": "social",
+   "what": "Continue the buyer photo sort: python footage.py sort (resumes where it stopped; saves every 20 photos)",
+   "why": "Started 2026-11-02 (owner: gather and use every real photo of our products). Each background run stops at the session's 2 hour limit; 1,027 of 3,226 photos were sorted when the second run stopped (648 marked same item, 37 with a face). About 19 seconds a photo on route.py's free and cheap models, so about 11.5 hours remain. Cost so far is cents.",
+   "then": "When it reaches 3,226, tell the owner the totals (same item, faces) in plain words, and that every photo is still looked at by eye before use (the sort called grey-eared cat bowls 'same' though ours is all silver).",
+   "repeat_days": 1
   }
  ]
 }
