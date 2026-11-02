@@ -16565,7 +16565,14 @@
      "text": "They sent me purple along with pink, which is not what I ordered.",
      "file": "footage/curtain-lights-100/review-photo_1005009559134196_A4011a2d777a34672aa480c7ef667aa59y_jpg.jpg",
      "fetched": true,
-     "watched": null
+     "watched": null,
+     "ai": {
+      "match": "different",
+      "face": false,
+      "shows": "product worn or used",
+      "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "rung": "free"
+     }
     },
     {
      "url": "https://ae-pic-a1.aliexpress-media.com/kf/A25e55a91632a4c7abe93909986386914m.jpg",
@@ -16580,7 +16587,14 @@
      "text": "The remote doesn’t work when it came in",
      "file": "footage/curtain-lights-100/review-photo_1005009559134196_A25e55a91632a4c7abe93909986386914m_jpg.jpg",
      "fetched": true,
-     "watched": null
+     "watched": null,
+     "ai": {
+      "match": "similar",
+      "face": false,
+      "shows": "product worn or used",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "rung": "free"
+     }
     },
     {
      "url": "https://ae-pic-a1.aliexpress-media.com/kf/A6a72eee5c2e141bba11158ecbeee0b8cs.jpg",
@@ -16595,7 +16609,14 @@
      "text": "It's very short.",
      "file": "footage/curtain-lights-100/review-photo_1005009559134196_A6a72eee5c2e141bba11158ecbeee0b8cs_jpg.jpg",
      "fetched": true,
-     "watched": null
+     "watched": null,
+     "ai": {
+      "match": "different",
+      "face": false,
+      "shows": "product worn or used",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "rung": "free"
+     }
     }
    ]
   },
