@@ -320,6 +320,8 @@ def sort(only=None):
                 break
             c["ai"] = dict(_answer(text), model=meta["model"], rung=meta["rung"])
             n += 1
+            if n % 20 == 0:     # a stopped run loses at most 19 answers
+                MANIFEST.write_text(json.dumps(man, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         MANIFEST.write_text(json.dumps(man, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         same = sum(1 for c in p["clips"] if (c.get("ai") or {}).get("match") == "same")
         print(f"{key}: sorted {n}, {same} marked same item", flush=True)
