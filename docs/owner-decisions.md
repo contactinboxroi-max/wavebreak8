@@ -1890,3 +1890,12 @@ visitor although 3 of the 5 gifts show 14 to 17 days on eBay (read 2026-11-02). 
 Dates shown for each gift"; each gift's own line keeps its real eBay window (the necklace and the bracelet
 still 11 to 31 days: their supplier's 14 days plus 2 to buy plus 2 spare is more than the faster policy's 17).
 Deployed and read back; `site_check.py` passes at both widths.
+
+## 2026-11-02, later: the daily supplier check watches shipping, delivery days and a $1 floor (owner: "yes")
+Asked "Wasn't the supplier check supposed to catch that?" about the heart bracelet: its item rose $2.12 to
+$2.55 and the check only counted it (alarm only below $0 a sale), its shipping rose $4.82 to $5.46 and its
+quote went from 14 to 17 days, which the check could not see; the real worst-case net was $0.16 a sale.
+`suppliers.py` now reads each live option's US shipping and delivery days in `--live` (the daily routine),
+prices each listing at today's item plus shipping (COST WATCH), and says ACTION when a listing falls under
+$1.00 net a sale at the highest US tax (`WARN_NET`), or when its supplier now quotes more days than eBay's
+shown promise covers (the same rule as `shipping_policy_apply.policy_for`). Read-only; it changes no listing.

@@ -1,32 +1,11 @@
 {
  "aliexpress_ds_freight_query_response": {
   "result": {
-   "msg": "Call succeeds",
-   "code": 200,
-   "success": true,
-   "delivery_options": {
-    "delivery_option_d_t_o": [
-     {
-      "code": "CAINIAO_FULFILLMENT_STD",
-      "shipping_fee_currency": "USD",
-      "free_shipping": false,
-      "mayHavePFS": true,
-      "guaranteed_delivery_days": "60",
-      "max_delivery_days": 15,
-      "tracking": true,
-      "shipping_fee_format": "$1.99",
-      "free_shipping_threshold": "$10.00",
-      "delivery_date_desc": "Oct 13 - 18",
-      "company": "AliExpress Selection Standard",
-      "ship_from_country": "CN",
-      "min_delivery_days": 10,
-      "available_stock": "1000",
-      "shipping_fee_cent": "1.99"
-     }
-    ]
-   }
+   "msg": "DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS",
+   "code": 505,
+   "success": false
   },
-  "request_id": "0baf014817910631426228366",
-  "_trace_id_": "2140d36217910631426204900e0ea3"
+  "request_id": "0b83fe6a17936216309247126",
+  "_trace_id_": "214114e317936216309247163e0ea7"
  }
 }

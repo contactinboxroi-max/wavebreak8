@@ -42,10 +42,11 @@ WHAT IT CANNOT SEE, stated so nobody upgrades an ALIVE into more than it is:
     check that needs the variant as data first.
   - A PAGE THAT REDIRECTS TO A DIFFERENT PRODUCT. The API reads by id. The rendered check
     (`supplier_check.py --all --backend local`, desktop) still covers that shape.
-  - PRICE, only as a candidate. The PRICE WATCH (price_rises) compares each live product file's
-    option with the cost on file and names a listing a rise takes below $0 a sale. An API price
-    is a candidate cost; the cart is the authority. The kits' parts (no product file) and a part
-    with no sku number are not compared.
+  - PRICE AND SHIPPING, only as candidates. The COST WATCH (cost_watch) prices each live product
+    file's option at today's item price plus today's US shipping (read by --live for that option),
+    and names a listing under WARN_NET ($1) a sale, or whose supplier now quotes more days than
+    eBay's promise covers. An API price is a candidate cost; the cart is the authority. The kits'
+    parts (no product file) and a part with no sku number are not compared.
 
 READ-ONLY toward AliExpress and eBay. --live writes only `product data/supplier_status.json`
 and the raw replies aliexpress_api.product() already saves under `product data/ae_api/`.
@@ -126,54 +127,124 @@ def load_state():
     return json.loads(STATE.read_text(encoding="utf-8")).get("parts", {})
 
 
-def price_rises():
-    """(rises, matched, unmatched) from the last saved read of every live product file's parts.
+WARN_NET = 1.00   # owner "yes", 2026-11-02: say so when a listing's worst-case net falls under $1 a sale
 
-    PRICE WATCH (owner "yes 4", 2026-10-18). A rise is a part whose option, named by the `sku`
-    number its record carries, reads dearer than the `cost` on file. Each rise is
-    (key, option label, cost, today, net), net being the listing's worst-case net a sale (the
-    highest US tax, list.net_at_tax, the same sum as verify.py's WORST) with every rise in that
-    option added to costBeforeTax. A part with no sku number, or the kits' parts (they have no
-    product file), is unmatched, not a pass. The API price is a candidate cost; the cart is
-    still the authority (docstring, PRICE).
-    """
-    import aliexpress_api as A
-    import charter
-    import list as L
+
+def units():
+    """(label, money, supplierMaxDays, [(canonical id, sku or None, part)]) for every live product
+    file and each of its colour options. Kits have no product file and are not here."""
     from supplier_audit import canon
-    tax = charter.limit("buyer_tax_ceiling")
-    rises, matched, unmatched = [], 0, 0
     for f in sorted((HERE / "product data" / "products").glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         if d.get("status") != "live":
             continue
-        ad = (d.get("money") or {}).get("promotedPct")
-        units = [(d["key"], d.get("money") or {}, d.get("parts") or [])]
-        units += [(f"{d['key']} / {o.get('value')}", o, o.get("parts") or [])
-                  for o in (d.get("variants") or {}).get("options", [])]
-        for label, money, prts in units:
-            up = []
+        days = (d.get("ebay") or {}).get("supplierMaxDays")
+        rows = [(d["key"], dict(d.get("money") or {}), d.get("parts") or [])]
+        rows += [(f"{d['key']} / {o.get('value')}", dict(d.get("money") or {}, **o), o.get("parts") or [])
+                 for o in (d.get("variants") or {}).get("options", [])]
+        for label, money, prts in rows:
+            out = []
             for p in prts:
                 m = re.search(r"/item/(\d+)", p.get("supplierUrl") or "")
                 s = re.search(r"sku (\d{10,})", f"{p.get('option', '')} {p.get('note', '')}")
-                raw = HERE / "product data" / "ae_api" / f"{canon(m.group(1)) if m else ''}.product.json"
-                if not (m and s and raw.exists()):
-                    unmatched += 1
-                    continue
-                prod, err = A.parse_product(m.group(1), json.loads(raw.read_text(encoding="utf-8")))
-                now = next((float(k["price"]) for k in (prod or {}).get("skus", [])
-                            if str(k["sku_id"]) == s.group(1) and k["price"]), None)
-                if now is None:   # dead or the option is gone: the liveness check reports that
-                    unmatched += 1
-                    continue
-                matched += 1
-                if now > float(p["cost"]) + 0.005:
-                    up.append((float(p["cost"]), now))
-            if up and money.get("price") and money.get("costBeforeTax") is not None:
-                cost = money["costBeforeTax"] + sum(n - c for c, n in up)
-                net = round(L.net_at_tax(money["price"], cost, tax, ad or 0), 2)
-                rises += [(label, c, n, net) for c, n in up]
-    return rises, matched, unmatched
+                out.append((canon(m.group(1)) if m else None, s.group(1) if s else None, p))
+            yield label, money, days, out
+
+
+def cost_watch():
+    """(rows, matched, unmatched) from the last saved reads: what each live product costs today.
+
+    COST WATCH (owner "yes 4", 2026-10-18, price; owner "yes", 2026-11-02, shipping, days, $1).
+    For every live product file (and colour option), each part's option, named by the `sku` number
+    its record carries, is priced at today's item price PLUS today's shipping to the US for that
+    option (the cheapest the freight read offers, which `--live` records). Today's cost replaces
+    costBeforeTax (the item plus shipping on file) and the worst-case net a sale is worked out the
+    same way as verify.py's WORST (the highest US tax, list.net_at_tax). When a part's shipping
+    was not read, only its item price moves and the row says so. A row is
+    (label, cost on file, cost today, net today, days on file, days today, shipping read for all).
+    The 2026-11-02 heart bracelet is why: the item rose $2.12 to $2.55, which this caught without
+    a word (net $0.89, above $0), and the shipping rose $4.82 to $5.46, which it could not see,
+    so the real worst-case net was $0.16; its supplier's quote also went from 14 to 17 days.
+    A part with no sku number, or no read, is unmatched, not a pass. An API price is a candidate
+    cost; the cart is still the authority (docstring, PRICE).
+    """
+    import aliexpress_api as A
+    import charter
+    import list as L
+    tax = charter.limit("buyer_tax_ceiling")
+    state = load_state()
+    rows, matched, unmatched = [], 0, 0
+    for label, money, days, prts in units():
+        if not money.get("price") or money.get("costBeforeTax") is None:
+            continue
+        item_up, ship_now, ship_ok, slowest, whole = 0.0, 0.0, True, None, True
+        for pid, sku, p in prts:
+            raw = HERE / "product data" / "ae_api" / f"{pid}.product.json"
+            if not (pid and sku and raw.exists()):
+                unmatched += 1
+                whole = False
+                continue
+            prod, err = A.parse_product(pid, json.loads(raw.read_text(encoding="utf-8")))
+            now = next((float(k["price"]) for k in (prod or {}).get("skus", [])
+                        if str(k["sku_id"]) == sku and k["price"]), None)
+            if now is None:   # dead or the option is gone: the liveness check reports that
+                unmatched += 1
+                whole = False
+                continue
+            matched += 1
+            item_up += now - float(p["cost"])
+            fr = ((state.get(pid) or {}).get("freight") or {}).get(sku) or {}
+            if fr.get("fee") is not None:
+                ship_now += fr["fee"]
+                slowest = max(slowest or 0, fr["maxDays"])
+            else:
+                ship_ok = False
+        if not prts or not whole:
+            continue
+        on_file = float(money["costBeforeTax"])
+        part_cost = sum(float(p["cost"]) for _, _, p in prts)
+        # With every part's shipping read, today's cost is items plus shipping; otherwise only the
+        # item prices move and the shipping on file (costBeforeTax minus the parts) stays.
+        today = part_cost + item_up + (ship_now if ship_ok else on_file - part_cost)
+        net = round(L.net_at_tax(money["price"], today, tax, money.get("promotedPct") or 0), 2)
+        rows.append((label, on_file, round(today, 2), net, days, slowest if ship_ok else None, ship_ok))
+    return rows, matched, unmatched
+
+
+def spare(days_on_file, days_today):
+    """Spare days left between eBay's shown latest date (for the policy the days on file pick,
+    shipping_policy_apply.SHOWN_LATEST, a reading that drifts: check_shown() reads it live) and
+    today's supplier quote plus the days to buy. None when either is unknown. Under MARGIN means
+    the store's rule is broken; under 0 means eBay promises a date the supplier cannot meet."""
+    import shipping_policy_apply as P
+    if not days_on_file or not days_today:
+        return None
+    return P.SHOWN_LATEST[P.policy_for(days_on_file)] - days_today - P.BUY_DAYS
+
+
+def promise_short(days_on_file, days_today):
+    import shipping_policy_apply as P
+    left = spare(days_on_file, days_today)
+    return left is not None and left < P.MARGIN
+
+
+def read_freight(tok, pid, sku):
+    """The cheapest US shipping option for one part's option, or an error. One retry: the API
+    answers DELIVERY_RATE_LIMIT_FOR_SINGLE_PRODUCT on a quick second read of the same product."""
+    import aliexpress_api as A
+    for attempt in (1, 2):
+        try:
+            opts, err = A.freight(pid, sku, tok)
+        except Exception as e:   # network, auth: a failed read, never a pass
+            opts, err = None, f"{type(e).__name__}: {e}"
+        if not err:
+            break
+        time.sleep(5)
+    if err or not opts:
+        return {"error": str(err or "no US shipping option")[:80]}
+    o = min(opts, key=lambda o: 0 if o.get("free_shipping") else float(o.get("shipping_fee_cent") or 0))
+    return {"fee": 0.0 if o.get("free_shipping") else float(o.get("shipping_fee_cent") or 0),
+            "maxDays": int(o["max_delivery_days"]), "code": o.get("code")}
 
 
 def read_live(ids):
@@ -182,6 +253,11 @@ def read_live(ids):
     day, src = clock.today_str()
     tok = A.token()
     state = load_state()
+    skus = {}
+    for _, _, _, prts in units():
+        for pid, sku, _ in prts:
+            if pid and sku:
+                skus.setdefault(pid, set()).add(sku)
     for i, pid in enumerate(sorted(ids), 1):
         # ONE retry on an UNREADABLE result, never on DEAD. The first routine run (2026-09-23)
         # read the whistle 3256802388918891 as UNREADABLE on a ConnectionResetError, and two
@@ -199,7 +275,15 @@ def read_live(ids):
         state[pid] = {"status": status, "reason": reason, "stock": stock,
                       "title": ((p or {}).get("title") or "")[:90], "read": day,
                       "date_source": src, "via": "aliexpress_api product.get"}
-        print(f"  [{i}/{len(ids)}] {pid}  {status}  {reason}")
+        fr = ""
+        if status == ALIVE and pid in skus:   # shipping and days for each option we buy
+            state[pid]["freight"] = {}
+            for sku in sorted(skus[pid]):
+                time.sleep(1.0)
+                state[pid]["freight"][sku] = f = read_freight(tok, pid, sku)
+                fr += (f"  shipping {f['error']}" if "error" in f
+                       else f"  shipping ${f['fee']:.2f}, up to {f['maxDays']} days")
+        print(f"  [{i}/{len(ids)}] {pid}  {status}  {reason}{fr}")
         time.sleep(0.6)  # the app is rate-limited ("ApiCallLimit ... 1 seconds")
     STATE.write_text(json.dumps({
         "_note": "WRITTEN BY suppliers.py --live, never by hand. One row per canonical "
@@ -269,17 +353,28 @@ def report(show_all=False):
         print(f"Skipped {len(ended)} fulfillment.json entr(y/ies) whose listing is not live.")
 
     try:
-        rises, matched, unmatched = price_rises()
+        rows, matched, unmatched = cost_watch()
     except (OSError, ValueError, KeyError) as e:
-        print(f"\nPRICE WATCH could not read the records: {type(e).__name__}: {e}")
-        return 1, f"price watch could not read the records: {type(e).__name__}: {e}"
-    broke = [r for r in rises if r[3] < 0]
-    print(f"\nPRICE WATCH  {matched} option(s) matched to the last read, {unmatched} not matched "
-          f"(no sku number on file, or no read; kit parts are not compared). {len(rises)} dearer than the cost on file, "
-          f"{len(broke)} of them now below $0 a sale at the highest US tax.")
-    for key, cost, now, net in sorted(rises, key=lambda r: r[3]):
-        if show_all or net < 0:
-            print(f"  {key:<44}  ${cost:.2f} on file, ${now:.2f} now, net ${net:.2f} a sale")
+        print(f"\nCOST WATCH could not read the records: {type(e).__name__}: {e}")
+        return 1, f"cost watch could not read the records: {type(e).__name__}: {e}"
+    low = [r for r in rows if r[3] < WARN_NET]
+    short = [r for r in rows if promise_short(r[4], r[5])]
+    slower = [r for r in rows if r[4] and r[5] and r[5] > r[4]]
+    noship = sum(1 for r in rows if not r[6])
+    print(f"\nCOST WATCH  {matched} option(s) matched to the last read, {unmatched} not matched (no sku "
+          f"number on file, or no read; kit parts are not compared). {len(rows)} listing(s) priced; "
+          f"shipping not read for {noship} (item price only). Under ${WARN_NET:.2f} net a sale at the "
+          f"highest US tax: {len(low)}. Supplier slower than on file: {len(slower)}, of which the spare "
+          f"days before eBay's latest date fall under the rule: {len(short)}.")
+    for label, on_file, today, net, d0, d1, ok in sorted(rows, key=lambda r: r[3]):
+        flag = [f"NET UNDER ${WARN_NET:.2f}"] if net < WARN_NET else []
+        left = spare(d0, d1)
+        flag += [("eBay PROMISES SOONER THAN THE SUPPLIER" if left < 0 else f"spare days {left} (rule: 2)")]\
+            if promise_short(d0, d1) else []
+        flag += [f"slower: {d0} -> {d1} days"] if d0 and d1 and d1 > d0 else []
+        if show_all or flag:
+            print(f"  {label:<44}  cost ${on_file:.2f} on file, ${today:.2f} today"
+                  f"{'' if ok else ' (item only)'}, net ${net:.2f}  {'; '.join(flag)}")
 
     if dead:
         line = f"ACTION: {len(dead)} DEAD part(s): " + ", ".join(
@@ -288,10 +383,15 @@ def report(show_all=False):
     if unread or stale or never:
         n = len(unread) + len(stale) + len(never)
         return 10, f"ACTION: {n} part(s) not read ALIVE in {STALE_DAYS} days, run python suppliers.py --live"
-    if broke:
-        return 10, (f"ACTION: supplier price rose under {len(broke)} listing(s), now below $0 a sale: "
-                    + ", ".join(sorted({r[0] for r in broke})) + " (python suppliers.py)")
-    return 0, f"all {len(want)} parts ALIVE, last read {last}; no supplier price puts a listing below $0"
+    if short:
+        return 10, (f"ACTION: {len(short)} listing(s) have fewer spare delivery days than the rule, at today's "
+                    "supplier quote: "
+                    + ", ".join(sorted({r[0] for r in short})) + " (python suppliers.py)")
+    if low:
+        return 10, (f"ACTION: {len(low)} listing(s) now under ${WARN_NET:.2f} net a sale at today's supplier "
+                    "cost: " + ", ".join(r[0] for r in sorted(low, key=lambda r: r[3])) + " (python suppliers.py)")
+    return 0, (f"all {len(want)} parts ALIVE, last read {last}; every listing at or above ${WARN_NET:.2f} "
+               "net and inside its delivery promise")
 
 
 def main():
