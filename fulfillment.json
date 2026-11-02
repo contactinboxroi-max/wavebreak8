@@ -1705,7 +1705,37 @@
               "isChoice": true,
               "variantPick": "Color: 304-1 set (sku 12000060286754409)",
               "cost": 5.85,
-              "note": "Shop1104752103 Store (store 1104762043), item as described 4.7, shipping 4.8, 7 sold, no reviews yet, read 2026-10-07. Option 304-1 set, sku 12000060286754409, $5.85, stock 492, freight $1.99 from CN 9 to 13 days. Spec: Brand Name NONE, Material Stainless Steel."
+              "note": "Shop1104752103 Store (store 1104762043), item as described 4.7, shipping 4.8, 7 sold, no reviews yet, read 2026-10-07. Option 304-1 set, sku 12000060286754409, $5.85, stock 492, freight $1.99 from CN 9 to 13 days. Spec: Brand Name NONE, Material Stainless Steel.",
+              "backups": [
+                {
+                  "supplierItem": "4000468394769",
+                  "supplierUrl": "https://www.aliexpress.us/item/4000468394769.html",
+                  "option": {},
+                  "skuId": "10000001886052469",
+                  "cost": 2.98,
+                  "stock": 92,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 13
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.87
+                  },
+                  "store": "Yisou Trade Co., Ltd.",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item. $5.85 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
