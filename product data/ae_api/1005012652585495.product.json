@@ -1,0 +1,170 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:618#DIY-Insect",
+      "offer_sale_price": "11.52",
+      "sku_id": "12000058997496198",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "24.51",
+      "offer_bulk_sale_price": "11.52",
+      "sku_available_stock": 18,
+      "id": "14:618#DIY-Insect",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Transparent",
+         "sku_image": "https://ae01.alicdn.com/kf/Sda5b3c9d0c0241d9808b4d95afeb5e360.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "DIY-Insect",
+         "property_value_id": 618,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365016#DIY-Dog",
+      "offer_sale_price": "10.99",
+      "sku_id": "12000058997496201",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.38",
+      "offer_bulk_sale_price": "10.99",
+      "sku_available_stock": 1,
+      "id": "14:365016#DIY-Dog",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "VIOLET/\u7d2b\u7f57\u5170",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb23db18227c34079831a70d3daa9b5edf.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "DIY-Dog",
+         "property_value_id": 365016,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:4602#DIY-Eagle",
+      "offer_sale_price": "9.45",
+      "sku_id": "12000058997496200",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.53",
+      "offer_bulk_sale_price": "9.45",
+      "sku_available_stock": 19,
+      "id": "14:4602#DIY-Eagle",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "camel",
+         "sku_image": "https://ae01.alicdn.com/kf/S70159ba187ab486e8487920dd5827e13z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "DIY-Eagle",
+         "property_value_id": 4602,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S2be4ed79295f4c438910ddce180e5549Y.jpg;https://ae01.alicdn.com/kf/S4b220548a62e42fdb792ff1a1edd1c9dN.jpg;https://ae01.alicdn.com/kf/Sb23db18227c34079831a70d3daa9b5edf.jpg;https://ae01.alicdn.com/kf/Sad1430fbf633499fb57f3b83fa09125ad.jpg;https://ae01.alicdn.com/kf/Sda5b3c9d0c0241d9808b4d95afeb5e360.jpg;https://ae01.alicdn.com/kf/S539997f3ffc247089b299941aebe2926p.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 4,
+    "package_length": 21,
+    "gross_weight": "0.360",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012652585495,
+    "sub_product_id": "{\"US\":3256812466270743}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8fc78af035564704944eff6f35ec47e5U.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S539997f3ffc247089b299941aebe2926p.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2be4ed79295f4c438910ddce180e5549Y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4b220548a62e42fdb792ff1a1edd1c9dN.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb23db18227c34079831a70d3daa9b5edf.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sad1430fbf633499fb57f3b83fa09125ad.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S073b73a9ee8c4ef6bda1853bca7d91d3t.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sda5b3c9d0c0241d9808b4d95afeb5e360.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Full complete craft supplies: This kit includes multi-color fine beads, matching tools and clear step-by-step guide, supporting you to finish 4 delicate 3D animal bead figurines without extra materials.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Ideal relaxing handmade hobby: Focusing on bead weaving effectively eases daily pressure and improves concentration, a perfect quiet leisure activity for all craft enthusiasts.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Multi-scene practical ornament & gift: The finished vivid bead animals can be used as elegant tabletop home decorations, and also serve as unique creative presents for craft lovers on holidays\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "3D Animal Beaded DIY Craft Kit,Hand Beading Supplies Set, Relaxing Adult Handmade Figurine Making Hobby, Creative Table Decor &",
+    "evaluation_count": "9",
+    "sales_count": "23",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 32899,
+    "product_id": 1005012652585495,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8fc78af035564704944eff6f35ec47e5U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S539997f3ffc247089b299941aebe2926p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2be4ed79295f4c438910ddce180e5549Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4b220548a62e42fdb792ff1a1edd1c9dN.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb23db18227c34079831a70d3daa9b5edf.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sad1430fbf633499fb57f3b83fa09125ad.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S073b73a9ee8c4ef6bda1853bca7d91d3t.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sda5b3c9d0c0241d9808b4d95afeb5e360.jpg\" slate-data-type=\"image\"/></p><p>Full complete craft supplies: This kit includes multi-color fine beads, matching tools and clear step-by-step guide, supporting you to finish 4 delicate 3D animal bead figurines without extra materials.</p><p>Ideal relaxing handmade hobby: Focusing on bead weaving effectively eases daily pressure and improves concentration, a perfect quiet leisure activity for all craft enthusiasts.</p><p>Multi-scene practical ornament &amp; gift: The finished vivid bead animals can be used as elegant tabletop home decorations, and also serve as unique creative presents for craft lovers on holidays</p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 100002046,
+      "attr_value_id": 2468,
+      "attr_name": "Set Type",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103525293,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "SUPRETTY Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b8deea517936277919553670",
+  "_trace_id_": "214114e317936277919541633e0e65"
+ }
+}

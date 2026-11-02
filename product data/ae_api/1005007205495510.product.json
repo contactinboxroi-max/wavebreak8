@@ -1,0 +1,219 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#White",
+      "offer_sale_price": "21.39",
+      "sku_id": "12000039799298441",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "61.11",
+      "offer_bulk_sale_price": "21.39",
+      "sku_available_stock": 7,
+      "id": "14:29#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd1a8e9b4c38446209f2d3d9fe3ce599au.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black",
+      "offer_sale_price": "18.75",
+      "sku_id": "12000039799298442",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "56.82",
+      "offer_bulk_sale_price": "18.75",
+      "sku_available_stock": 2,
+      "id": "14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S8cf819679ca7477aba310cefd94b7187V.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se04f0c1a27b547af87965cdc3c2e9a4dO.jpg",
+       "ali_member_id": 2674705098,
+       "media_id": 5000119806605,
+       "media_url": "https://video.aliexpress-media.com/play/5000119806605.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sd1a8e9b4c38446209f2d3d9fe3ce599au.jpg;https://ae01.alicdn.com/kf/S5b85056446ee4e51889c2665ac6d4852p.jpg;https://ae01.alicdn.com/kf/S4734ee7977d34bdb8eb53b06f8974723i.jpg;https://ae01.alicdn.com/kf/S8cf819679ca7477aba310cefd94b7187V.jpg;https://ae01.alicdn.com/kf/S1a71c015abc14405a525fdf5da96462e4.jpg;https://ae01.alicdn.com/kf/S1215787db9c94e3daed4302ac262b93bH.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 17,
+    "package_length": 38,
+    "gross_weight": "0.716",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007205495510,
+    "sub_product_id": "{\"US\":3256807019180758}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"White Black Cat Statue - Geometric Modern Room Decor Figurine Sculpture for Home Office as Table Shelf Desk Entryway Mantle Decor, Perfect for Animal & Pet Lovers, Lying Cat\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S70386d15b5534340a316bac399ad84bdC.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scd435c4e36654f2f8de6ab27c31ec0fbs.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfd6fee1f84a9481b98fb3001d8047889R.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S06a6e23d7fda472fb558900386c0fdadF.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6c8d3f596a7542eba39ad50a6849d502t.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scf3e87b814844bbaa61af4953745036eB.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S16f2860a6c7a422db308ed16428949a54.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saf3df358cfa345d4a13ba08f4d189ee5C.jpg\",\"style\":{\"width\":1340,\"height\":1785}}}]}",
+    "subject": "White Black Cat Statue - Geometric Modern Room Decor Figurine Sculpture for Home Office as Table Shelf Desk Decor  Lying Cat",
+    "evaluation_count": "45",
+    "sales_count": "199",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200042147,
+    "product_id": 1005007205495510,
+    "detail": "<p><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:17.7334px;font-family:SimHei, &quot;PingFang SC&quot;, Helvetica, Tahoma, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, SimSun, Heiti, sans-serif\">White Black Cat Statue - Geometric Modern Room Decor Figurine Sculpture for Home Office as Table Shelf Desk Entryway Mantle Decor, Perfect for Animal &amp; Pet Lovers, Lying Cat</span></p><p><img src=\"https://ae01.alicdn.com/kf/S70386d15b5534340a316bac399ad84bdC.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scd435c4e36654f2f8de6ab27c31ec0fbs.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfd6fee1f84a9481b98fb3001d8047889R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S06a6e23d7fda472fb558900386c0fdadF.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S6c8d3f596a7542eba39ad50a6849d502t.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scf3e87b814844bbaa61af4953745036eB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S16f2860a6c7a422db308ed16428949a54.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Saf3df358cfa345d4a13ba08f4d189ee5C.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984041095,
+      "attr_name": "Brand Name",
+      "attr_value": "GUGUGUHOME"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 1983333406,
+      "attr_name": "Recommend Age",
+      "attr_value": "14+"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 506,
+      "attr_name": "Material",
+      "attr_value": "Resin"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 20259,
+      "attr_value_id": 31,
+      "attr_name": "Theme",
+      "attr_value": "Animal"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2467,
+      "attr_name": "Electronic",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 544,
+      "attr_name": "Occasion",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 1743,
+      "attr_name": "Occasion",
+      "attr_value": "Valentine's Day"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 1750,
+      "attr_name": "Occasion",
+      "attr_value": "Wedding"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 6739,
+      "attr_name": "Occasion",
+      "attr_value": "Birthday"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 6816,
+      "attr_name": "Occasion",
+      "attr_value": "New Year"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 365517,
+      "attr_name": "Occasion",
+      "attr_value": "Thanksgiving"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102894079,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.8",
+    "store_name": "Golden Mango Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83c70d17936278475598908",
+  "_trace_id_": "2151fd2c17936278475594537e0fa7"
+ }
+}

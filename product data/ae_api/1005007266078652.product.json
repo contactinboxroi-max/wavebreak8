@@ -1,0 +1,264 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200004891#PURPLE",
+      "offer_sale_price": "3.79",
+      "sku_id": "12000060273373126",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.08",
+      "offer_bulk_sale_price": "3.79",
+      "sku_available_stock": 5,
+      "id": "14:200004891#PURPLE",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Lavender",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfd33f809cb5447558030464e5d8851c6z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "PURPLE",
+         "property_value_id": 200004891,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052#PINK",
+      "offer_sale_price": "3.79",
+      "sku_id": "12000060273373125",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.08",
+      "offer_bulk_sale_price": "3.79",
+      "sku_available_stock": 5,
+      "id": "14:1052#PINK",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S27e123fa26574163834a494c1635cc8aj.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "PINK",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#black",
+      "offer_sale_price": "4.25",
+      "sku_id": "12000040000678057",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.17",
+      "offer_bulk_sale_price": "4.25",
+      "sku_available_stock": 0,
+      "id": "14:193#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S7437d027c25a4bdfb9ba3f7d389f5f28d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1254#blue",
+      "offer_sale_price": "4.25",
+      "sku_id": "12000040000678058",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.17",
+      "offer_bulk_sale_price": "4.25",
+      "sku_available_stock": 0,
+      "id": "14:1254#blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S4529972b0bd440158570204b746d5d63C.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blue",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200000914#brown",
+      "offer_sale_price": "3.85",
+      "sku_id": "12000040000678059",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.26",
+      "offer_bulk_sale_price": "3.85",
+      "sku_available_stock": 7,
+      "id": "14:200000914#brown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S37aaa1ff54404350bbd78e7114fbb7a6O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "brown",
+         "property_value_id": 200000914,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S35a765ae884a42ad8e8dfa637f526984R.jpg;https://ae01.alicdn.com/kf/S551eddfa52b043d68fd10a89727dba3d7.jpg;https://ae01.alicdn.com/kf/S3c8849bf5b634c90bdb64222fb8d8724L.jpg;https://ae01.alicdn.com/kf/Sace80ff023044a5686d2ab22ddc1b8d8C.jpg;https://ae01.alicdn.com/kf/Sab62f8b8ac014b78aa786527439e81241.jpg;https://ae01.alicdn.com/kf/S2c2ae46580d247448ba41c889a414abcw.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 5,
+    "package_length": 16,
+    "gross_weight": "0.08",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007266078652,
+    "sub_product_id": "{\"US\":3256807079763900}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Heatless Curling\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Achieve beautiful curls without damaging your hair with heatless curling technology.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comfortable to Wear\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The silk material of the headband is soft and comfortable to wear, making it perfect for all-night use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Saves Hair and Sleep\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Say goodbye to hair damage caused by traditional curling irons and hello to a peaceful night's sleep with this heatless curling headband.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Unisex Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable for both men and women, this headband is perfect for anyone looking to achieve effortless curls without the hassle of traditional curling irons.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Brown Black Blue\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Style:Fashion\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Cotton\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:17*10cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Length: 90cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Number of piece: 1pcs * Headband Silk Hair Curler\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Tip:Due to different monitor and brightness, the real color of item that you receive maybe slightly different from the pictures. And a slight error of size is caused by manual measurement.Thanks!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.This curly hair ribbon provides you with a health way to achieve your favorite curly hair! It will not cause thermal damage to your hair, giving you a natural wave shape, which will attract everyone's attentions\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Easy to use: This heatless curler hair styling tool is easy to use and does not require heating. Wrap your hair with a curly band, then tie the end of your hair with a curly band, and you will have beautiful curly hair the another morning.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.Usage: This is a fast and simple curler, which is an excellent substitute for electric curlers for medium long-hair, wet hair and dry hair, thick hair and fine hair. The perfect gift for family, friends or yourself.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sedf1421f489640e4a1baf963a8b04fc35.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3ef3481108a14397ba6b625802e88ac1Q.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S07d07ba3ee9c40e8a9d0dd6f821b5b04M.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S14e5de73fff84709846f4a17f44d88b43.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4d6b72639124575a4fab4b5e4a83ae99.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sde770ac2892e4229ad3aee783d2c1c1f0.jpg\",\"style\":{\"width\":750,\"height\":887}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0ef895b725914bac9ff3131dfa01176el.jpg\",\"style\":{\"width\":750,\"height\":1280}}}]}",
+    "subject": "Heatless Curling Headband Silk Hair Curler Hair Scrunchie Without Heat Women Girl Hair Saving Sleep Curler Curling Iron",
+    "evaluation_count": "3",
+    "sales_count": "25",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201303801,
+    "product_id": 1005007266078652,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"ai-description\"><div class=\"origin-part box-sizing\"><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Heatless Curling :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Achieve beautiful curls without damaging your hair with heatless curling technology.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Comfortable to Wear :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">The silk material of the headband is soft and comfortable to wear, making it perfect for all-night use.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Saves Hair and Sleep :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Say goodbye to hair damage caused by traditional curling irons and hello to a peaceful night&#x27;s sleep with this heatless curling headband.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Unisex Design :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Suitable for both men and women, this headband is perfect for anyone looking to achieve effortless curls without the hassle of traditional curling irons.</span></p><p><br/></p></div></div><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Specification</span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Color: Brown Black Blue</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Style:Fashion</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Material: Cotton<br/></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Size:17*10cm</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Length: 90cm</span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255);color:rgb(53, 53, 53);font-size:14px;font-family:arial, helvetica, sans-serif\"><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Number of piece: 1pcs * Headband Silk Hair Curler<br/>Tip:Due to different monitor and brightness, the real color of item that you receive maybe slightly different from the pictures. And a slight error of size is caused by manual measurement.Thanks!<br/></span></span></p><p><br/></p><p><span style=\"font-size:14px\">Features:</span><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\"><br/>1.This curly hair ribbon provides you with a health way to achieve your favorite curly hair! It will not cause thermal damage to your hair, giving you a natural wave shape, which will attract everyone&#x27;s attentions</span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"left\"><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">2.Easy to use: This heatless curler hair styling tool is easy to use and does not require heating. Wrap your hair with a curly band, then tie the end of your hair with a curly band, and you will have beautiful curly hair the another morning.<br/>3.Usage: This is a fast and simple curler, which is an excellent substitute for electric curlers for medium long-hair, wet hair and dry hair, thick hair and fine hair. The perfect gift for family, friends or yourself.<br/></span></p><p><br/><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"left\"><br/><img name=\"img01\" style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" width=\"750\" height=\"750\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sedf1421f489640e4a1baf963a8b04fc35.jpg\" slate-data-type=\"image\"/><span>\u00a0</span></p><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><img name=\"img01\" style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" width=\"750\" height=\"750\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3ef3481108a14397ba6b625802e88ac1Q.jpg\" slate-data-type=\"image\"/></div><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><img width=\"750\" height=\"750\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S07d07ba3ee9c40e8a9d0dd6f821b5b04M.jpg\" slate-data-type=\"image\"/></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S14e5de73fff84709846f4a17f44d88b43.jpg\" slate-data-type=\"image\"/><img width=\"750\" height=\"750\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4d6b72639124575a4fab4b5e4a83ae99.jpg\" slate-data-type=\"image\"/></p><p><img style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:-webkit-center;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" class=\"web_desc_img\" width=\"750\" height=\"887\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sde770ac2892e4229ad3aee783d2c1c1f0.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:-webkit-center;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" class=\"web_desc_img\" width=\"750\" height=\"1280\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0ef895b725914bac9ff3131dfa01176el.jpg\" slate-data-type=\"image\"/><br/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 200000043,
+      "attr_value_id": 4100,
+      "attr_name": "Department Name",
+      "attr_value": "Adult"
+     },
+     {
+      "attr_name_id": 200006489,
+      "attr_value_id": 100006596,
+      "attr_name": "Applicable Scene",
+      "attr_value": "CASUAL"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 973,
+      "attr_value_id": 12208988521,
+      "attr_name": "Feature",
+      "attr_value": "Decorate\u00a0"
+     },
+     {
+      "attr_name_id": 200443303,
+      "attr_value_id": 200010266,
+      "attr_name": "Applicable Season",
+      "attr_value": "Four Seasons"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 63,
+      "attr_name": "Material",
+      "attr_value": "Nylon"
+     },
+     {
+      "attr_name_id": 200005985,
+      "attr_value_id": 200660004,
+      "attr_name": "Place Of Origin",
+      "attr_value": "China (mainland)"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200001248,
+      "attr_name": "Pattern Type",
+      "attr_value": "Solid"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200001278,
+      "attr_name": "Style",
+      "attr_value": "Novelty"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001570,
+      "attr_name": "Item Type",
+      "attr_value": "headwear"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103768402,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1103780370 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d42a17936278345114881",
+  "_trace_id_": "2140d36117936278345103880e0cf5"
+ }
+}

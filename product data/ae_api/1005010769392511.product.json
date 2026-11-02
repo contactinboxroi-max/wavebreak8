@@ -1,0 +1,129 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "3.49",
+      "sku_id": "12000053450227699",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.43",
+      "offer_bulk_sale_price": "3.49",
+      "sku_available_stock": 0,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S0991817c5ebb48e6b9d436218ebb147dK.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sd28cfb3205244ca48196c4cecbf45178d.jpg;https://ae01.alicdn.com/kf/Sb1c2e49bd37448699bf3384e7190c6388.jpg;https://ae01.alicdn.com/kf/Sb461fd9e47b94f9cbe842c09a99b584eo.jpg;https://ae01.alicdn.com/kf/S037669e122ae48d8a3ca0cedb331420d4.jpg;https://ae01.alicdn.com/kf/S1e1ecc5254864eb6bcc5b5bd870ba91cn.jpg;https://ae01.alicdn.com/kf/Sfef0af3b8bfc426e9259dc65cae62050V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 5,
+    "package_length": 14,
+    "gross_weight": "0.028",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010769392511,
+    "sub_product_id": "{\"US\":3256810583077759}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Warm Polar Fleece Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted from cozy polar fleece, this mask ensures maximum warmth during winter cycling, keeping you snug and protected.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Breathable Mesh Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Featuring a breathable mesh design, it allows for optimal airflow, preventing moisture buildup and ensuring a comfortable fit.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Windproof and Dustproof\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The mask's robust construction offers superior windproof and dustproof properties, maintaining your comfort in adverse weather conditions.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Half Face Coverage\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Designed with half face coverage, it provides adequate protection without compromising on visibility or mobility.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Ideal for a variety of winter sports including skiing, this mask doubles as a thermal ski face mask, enhancing its versatility.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd28cfb3205244ca48196c4cecbf45178d.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb1c2e49bd37448699bf3384e7190c6388.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb461fd9e47b94f9cbe842c09a99b584eo.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S037669e122ae48d8a3ca0cedb331420d4.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1e1ecc5254864eb6bcc5b5bd870ba91cn.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfef0af3b8bfc426e9259dc65cae62050V.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0991817c5ebb48e6b9d436218ebb147dK.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "2026 Winter Cycling Mask Warm Windproof Dustproof Motocycle Half Face Cover Breathable Mesh Polar Fleece Thermal Ski Face Mask",
+    "evaluation_count": "131",
+    "sales_count": "376",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000594,
+    "product_id": 1005010769392511,
+    "detail": "<p><strong>Warm Polar Fleece Material</strong></p><p>Crafted from cozy polar fleece, this mask ensures maximum warmth during winter cycling, keeping you snug and protected.</p><p><strong>Breathable Mesh Design</strong></p><p>Featuring a breathable mesh design, it allows for optimal airflow, preventing moisture buildup and ensuring a comfortable fit.</p><p><strong>Windproof and Dustproof</strong></p><p>The mask&#x27;s robust construction offers superior windproof and dustproof properties, maintaining your comfort in adverse weather conditions.</p><p><strong>Half Face Coverage</strong></p><p>Designed with half face coverage, it provides adequate protection without compromising on visibility or mobility.</p><p><strong>Versatile Use</strong></p><p>Ideal for a variety of winter sports including skiing, this mask doubles as a thermal ski face mask, enhancing its versatility.</p><p><img src=\"https://ae01.alicdn.com/kf/Sd28cfb3205244ca48196c4cecbf45178d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb1c2e49bd37448699bf3384e7190c6388.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb461fd9e47b94f9cbe842c09a99b584eo.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S037669e122ae48d8a3ca0cedb331420d4.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1e1ecc5254864eb6bcc5b5bd870ba91cn.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfef0af3b8bfc426e9259dc65cae62050V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0991817c5ebb48e6b9d436218ebb147dK.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015193,
+      "attr_name": "CN",
+      "attr_value": "Henan"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002195,
+      "attr_name": "Item Type",
+      "attr_value": "Gloves & Mittens"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 200000332,
+      "attr_value_id": 100016827,
+      "attr_name": "Sport Type",
+      "attr_value": "Skiing"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104553364,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Shop1104552369 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0babf45217936279193675949",
+  "_trace_id_": "2140f88817936279193662512e0cc5"
+ }
+}

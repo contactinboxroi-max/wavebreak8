@@ -1,0 +1,130 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#2pcs",
+      "offer_sale_price": "2.55",
+      "sku_id": "12000038058072190",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.10",
+      "offer_bulk_sale_price": "2.55",
+      "sku_available_stock": 2,
+      "id": "14:29#2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbeb66cc2bc6b4ceea90815970d9db41ev.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S67c01c326aa84a5ca888f5f855d13f8dX.jpg;https://ae01.alicdn.com/kf/S55ad26ff83024eb6804b5a27e7628b76P.jpg;https://ae01.alicdn.com/kf/S5dabc239d38c4eb1b812e96b136d7638a.jpg;https://ae01.alicdn.com/kf/Sc3241788a12946be82e0cf2cdbe70153x.jpg;https://ae01.alicdn.com/kf/S491f4b9380224add84d89325df636e39d.jpg;https://ae01.alicdn.com/kf/Sf5013acf9594478fb1d118dd4a12d9b58.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 3,
+    "package_length": 19,
+    "gross_weight": "0.028",
+    "package_type": true,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006705101317,
+    "sub_product_id": "{\"US\":3256806518786565}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1240d85580524c368091314a8682f6d4R.jpg\",\"style\":{\"width\":960,\"height\":60}}},{\"type\":\"text\",\"data\":{\"content\":\"Description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material:\u00a0Silica gel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:\u00a0length 4cm width 3cm height 4cm Buckle diameter 2.6cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Conversion:\u00a01inch=2.54cm,\u00a0\u00a01cm=0.393inches\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Warm\u00a0Tip\u00a0:\u00a0\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please\u00a0be\u00a0reminded\u00a0that\u00a0due\u00a0lighting\u00a0effects,\u00a0monitor's\u00a0brightness/contrast\u00a0settings\u00a0etc,\u00a0there\u00a0could\u00a0be\u00a0some\u00a0slight\u00a0differences\u00a0in\u00a0the\u00a0colour\u00a0tone\u00a0of\u00a0the\u00a0website's\u00a0photo\u00a0and\u00a0the\u00a0actual\u00a0item.\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item\u00a0Measure\u00a0by\u00a0hand,\u00a0it\u00a0could\u00a0be\u00a01cm\u00a0different,your\u00a0kind\u00a0understanding\u00a0will\u00a0be\u00a0much\u00a0appreciated.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf6d0dfcfaeed499aa4299cbc0ad3fc83Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sab29a65c5fa14cd185ac34f5113d3960e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7cb5200f89a242199f8de7f094d75b89i.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5a21036622f747dc9fabeef18ce91edfM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb2e906cc59e3470eb37529c381281c02T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8e08e87d121345d9a14ef37ed3560d73Q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se172526987844c10b4c096ed5867fc7ea.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sce6c3f972ae1462384d605e421eef9e8o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S92270a4e739a41d79b6074ada37138be6.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Plastic Clip Snorkel Mask Keeper Holder Retainer For Scuba Diving Silicone Snorkel Buckle Goggles Buckle Silicone Tube Buckle",
+    "evaluation_count": "106",
+    "sales_count": "500+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100005669,
+    "product_id": 1005006705101317,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_dynamic\"><img style=\"font-family:arial, helvetica, sans-serif;font-size:0px;color:transparent;background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;width:auto;box-sizing:content-box\" width=\"auto\" src=\"https://ae01.alicdn.com/kf/S1240d85580524c368091314a8682f6d4R.jpg\" slate-data-type=\"image\"/></div><div><br/></div><p><span style=\"font-size:18px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-family:&quot;Times New Roman&quot;\"><strong>Description:</strong></span></span></span><span style=\"font-size:18px\"><span style=\"font-family:arial, helvetica, sans-serif\"><br/><br/>M</span></span><span style=\"font-size:18px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-family:&quot;Times New Roman&quot;\">aterial:\u00a0Silica gel</span></span></span></p><p><span style=\"font-size:18px;font-family:&quot;Times New Roman&quot;\"><span style=\"font-family:&quot;Times New Roman&quot;\"><span style=\"color:rgb(255, 0, 0);font-family:&quot;Times New Roman&quot;\">Size:\u00a0length 4cm width 3cm height 4cm Buckle diameter 2.6cm</span></span></span></p><p><span style=\"font-size:18px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-family:&quot;Times New Roman&quot;\">Conversion:\u00a01inch=2.54cm,\u00a0\u00a01cm=0.393inches</span></span></span><span style=\"font-size:18px\"><span style=\"font-family:arial, helvetica, sans-serif\"><br/></span></span><span style=\"font-size:18px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-family:&quot;Times New Roman&quot;\">Warm\u00a0Tip\u00a0:\u00a0\u00a0</span></span></span></p><p><span style=\"font-size:18px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-family:&quot;Times New Roman&quot;\">Please\u00a0be\u00a0reminded\u00a0that\u00a0due\u00a0lighting\u00a0effects,\u00a0monitor&#x27;s\u00a0brightness/contrast\u00a0settings\u00a0etc,\u00a0there\u00a0could\u00a0be\u00a0some\u00a0slight\u00a0differences\u00a0in\u00a0the\u00a0colour\u00a0tone\u00a0of\u00a0the\u00a0website&#x27;s\u00a0photo\u00a0and\u00a0the\u00a0actual\u00a0item.\u00a0</span></span></span><span style=\"font-size:18px\"><span style=\"font-family:arial, helvetica, sans-serif\"><br/></span></span><span style=\"font-size:18px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-family:&quot;Times New Roman&quot;\">Item\u00a0Measure\u00a0by\u00a0hand,\u00a0it\u00a0could\u00a0be\u00a01cm\u00a0different,your\u00a0kind\u00a0understanding\u00a0will\u00a0be\u00a0much\u00a0appreciated.</span></span></span></p><div><br/><br/></div><p><img src=\"https://ae01.alicdn.com/kf/Sf6d0dfcfaeed499aa4299cbc0ad3fc83Z.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/Sab29a65c5fa14cd185ac34f5113d3960e.jpg\" slate-data-type=\"image\"/></p><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/S7cb5200f89a242199f8de7f094d75b89i.jpg\" slate-data-type=\"image\"/></p><div><br/></div><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/S5a21036622f747dc9fabeef18ce91edfM.jpg\" slate-data-type=\"image\"/></p><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/Sb2e906cc59e3470eb37529c381281c02T.jpg\" slate-data-type=\"image\"/></p><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/S8e08e87d121345d9a14ef37ed3560d73Q.jpg\" slate-data-type=\"image\"/></p><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/Se172526987844c10b4c096ed5867fc7ea.jpg\" slate-data-type=\"image\"/></p><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/Sce6c3f972ae1462384d605e421eef9e8o.jpg\" slate-data-type=\"image\"/></p><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/S92270a4e739a41d79b6074ada37138be6.jpg\" slate-data-type=\"image\"/></p><div><br/></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "diving",
+      "attr_value": "snorkel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "scuba diving equipment",
+      "attr_value": "diving equipment"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "mini scuba diving",
+      "attr_value": "breathing underwater"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103529899,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1103535933 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117936272527134003",
+  "_trace_id_": "214114e317936272527128573e1076"
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350852",
+      "offer_sale_price": "2.19",
+      "sku_id": "12000059044729204",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.37",
+      "offer_bulk_sale_price": "2.19",
+      "sku_available_stock": 8,
+      "id": "14:350852",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf813e59374694656a9292e5ea97df56ds.png",
+         "sku_property_name": "Color",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "2.00",
+      "sku_id": "12000057394343500",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.01",
+      "offer_bulk_sale_price": "2.00",
+      "sku_available_stock": 26,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S3c79bddefef34a17afeec5c14c1e4acey.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa31a8556560848868880258cc06485ea3.jpg",
+       "ali_member_id": 6004029923,
+       "media_id": 5000570360552,
+       "media_url": "https://video.aliexpress-media.com/play/5000570360552.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S3e461a5ec2c84549b1c886ca547c8869e.jpg;https://ae01.alicdn.com/kf/Sdce98af4c7c34cbab47a05fca5011cf2R.jpg;https://ae01.alicdn.com/kf/S8a57f98016a54c589415d866e3d00fa0h.jpg;https://ae01.alicdn.com/kf/Sd1b456c90fc141ddaf6847ab1f871b01Q.jpg;https://ae01.alicdn.com/kf/Sb2386a763932434690039991fd7b8d31Q.png;https://ae01.alicdn.com/kf/Sa83273ca464f4e0ebacdec5ce2608ed79.png"
+   },
+   "package_info_dto": {
+    "package_width": 23,
+    "package_height": 2,
+    "package_length": 26,
+    "gross_weight": "0.048",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012056175172,
+    "sub_product_id": "{\"US\":3256811869860420}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Universal Compatibility\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" this pouch offers universal compatibility and a secure fit for your device.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Chemical-Free\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Made without high-concerned chemicals, this phone case is safe for both your device and the environment, offering peace of mind during use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Transparent Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The transparent design allows you to use your phone's touchscreen functions without any hindrance, keeping your device accessible and functional underwater.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Underwater Protection\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This pouch serves as a reliable underwater phone protector, safeguarding your device from water damage while you enjoy your aquatic adventures.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Waterproof Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted from durable PVC, this phone case ensures complete waterproof protection for your device during swimming or underwater activities.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1b351e92ce24142919193d484857b74B.jpg\",\"style\":{\"width\":960,\"height\":1628}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5eecc33ed8cb4f4bb472547e0ee7c29dn.jpg\",\"style\":{\"width\":960,\"height\":1509}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8996b6fc732945df9958ae565d9d43f0z.jpg\",\"style\":{\"width\":960,\"height\":1443}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4c81093de9b84fd588441c2a66c97bf6P.jpg\",\"style\":{\"width\":960,\"height\":1261}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S577fc9b092e64410aeb100a67a2d4d5eg.jpg\",\"style\":{\"width\":960,\"height\":1399}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5bab76464b9a493ba80fe753710822d92.jpg\",\"style\":{\"width\":960,\"height\":1153}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S400cacf21efd46fdb0b642b968608ee47.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1b74a41492364ed1a0ac3c9443901cddI.jpg\",\"style\":{\"width\":960,\"height\":796}}}]}",
+    "subject": "Waterproof Phone Case Swimming Water Proof Bag Universal Underwater Phone Protector Pouch Cover For iPhone 11 12 13 14 15 16 Pro",
+    "evaluation_count": "315",
+    "sales_count": "2000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 202227610,
+    "product_id": 1005012056175172,
+    "detail": "<p><strong>Universal Compatibility</strong></p><p>this pouch offers universal compatibility and a secure fit for your device.</p><p><strong>Transparent Design</strong></p><p>The transparent design allows you to use your phone&#x27;s touchscreen functions without any hindrance, keeping your device accessible and functional underwater.</p><p><strong>Underwater Protection</strong></p><p>This pouch serves as a reliable underwater phone protector, safeguarding your device from water damage while you enjoy your aquatic adventures.</p><p><strong>Waterproof Material</strong></p><p>Crafted from durable PVC, this phone case ensures complete waterproof protection for your device during swimming or underwater activities.</p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"product-description\" class=\"description--product-description--Mjtql28\"><div class=\"description--origin-part--rWy05pE\"><div><br/></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1b351e92ce24142919193d484857b74B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5eecc33ed8cb4f4bb472547e0ee7c29dn.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8996b6fc732945df9958ae565d9d43f0z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa83273ca464f4e0ebacdec5ce2608ed79.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2386a763932434690039991fd7b8d31Q.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S577fc9b092e64410aeb100a67a2d4d5eg.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5bab76464b9a493ba80fe753710822d92.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1b74a41492364ed1a0ac3c9443901cddI.jpg\" slate-data-type=\"image\"/></p></div></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200389261,
+      "attr_value_id": 618,
+      "attr_name": "Design",
+      "attr_value": "Transparent"
+     },
+     {
+      "attr_name_id": 200389261,
+      "attr_value_id": 202833810,
+      "attr_name": "Design",
+      "attr_value": "Plain"
+     },
+     {
+      "attr_name_id": 20205,
+      "attr_value_id": 439,
+      "attr_name": "Main Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100002145,
+      "attr_value_id": 100007744,
+      "attr_name": "Features",
+      "attr_value": "With Lanyard"
+     },
+     {
+      "attr_name_id": 100002145,
+      "attr_value_id": 200004800,
+      "attr_name": "Features",
+      "attr_value": "Washable"
+     },
+     {
+      "attr_name_id": 100002145,
+      "attr_value_id": 201300404,
+      "attr_name": "Features",
+      "attr_value": "Water-Resistant"
+     },
+     {
+      "attr_name_id": 100002145,
+      "attr_value_id": 14946198072,
+      "attr_name": "Features",
+      "attr_value": "Waterproof/Underwater"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 200005254,
+      "attr_name": "Type",
+      "attr_value": "Pouch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105211258,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Xinrong Department Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210171a817936273413501658",
+  "_trace_id_": "2140d33617936273413494084e0eff"
+ }
+}

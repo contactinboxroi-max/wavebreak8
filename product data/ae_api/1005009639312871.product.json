@@ -1,0 +1,135 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:100013777#2PCS",
+      "offer_sale_price": "7.75",
+      "sku_id": "12000049724869258",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.85",
+      "offer_bulk_sale_price": "7.75",
+      "sku_available_stock": 8,
+      "id": "14:100013777#2PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfd92164e51444c3e9258a350a7c10dd5t.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS",
+         "property_value_id": 100013777,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200005536#1PCS",
+      "offer_sale_price": "4.45",
+      "sku_id": "12000049724869257",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.67",
+      "offer_bulk_sale_price": "4.45",
+      "sku_available_stock": 8,
+      "id": "14:200005536#1PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S8abb4c14eea54dbdb90ff825080b4affD.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PCS",
+         "property_value_id": 200005536,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sbb3277c9b0b24c35bdc8827870777919J.jpg;https://ae01.alicdn.com/kf/S517eafe8ace44c29a4947e540aac6378H.jpg;https://ae01.alicdn.com/kf/S39d338d296bb47ac9cefedc0c0dedc48d.jpg;https://ae01.alicdn.com/kf/Sb48564ca361044659c3a0ef751942a09j.jpg;https://ae01.alicdn.com/kf/Sb01b8bada0124e31bd85bc4b2ef19bd95.jpg;https://ae01.alicdn.com/kf/Sc0d4820c427746f2a7503556294c4eb5k.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 5,
+    "package_length": 22,
+    "gross_weight": "0.249",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009639312871,
+    "sub_product_id": "{\"US\":3256809452998119}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Feature:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Safety\u3011: Gain confidence with our bicycle mirror featuring an HD convex mirror and wide-angle lens that provide a clear, comprehensive view of the road behind, ensuring safer lane changes and confident traffic navigation\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010360\u00b0 Customizable Viewing\u3011: Experience complete flexibility with our bike mirrors adaptable support bar and rotatable base,\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Easy Installation and Universal Fit\u3011: Easily install our bike mirror handlebar mount without tools using the thumb screw and included rubber gaskets. Designed to securely fit handlebar diameters ranging from 0.87 to 1.26 inches.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Built to Last & Weatherproof\u3011: Crafted from premium materials including acrylic convex mirrors, aluminum poles, and durable ABS shells, our bike mirrors for ebike ensures longevity and resilience against shocks, weather, and everyday wear.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Versatile for All Bikes\u3011: Our bicycle rear view mirror boasts a versatile design suitable for various handlebar types, catering to different bike models such as road bikes, mountain bikes, electric bikes, and scooters. Elevate safety across diverse cycling scenarios.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S805b6e1a812547d399f1c26d7919e56aJ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S39d338d296bb47ac9cefedc0c0dedc48d.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8e71a4554d694ebd9e03351efdfb5e0cU.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S288a4712a4a448b591edf3a594f77781J.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb3a0901ffeb441fbb95f38ff30ee8b23q.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc0fc247c3afc43b08f8ae79bc1d2b124w.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc0d4820c427746f2a7503556294c4eb5k.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf12a100e55844b14bb98f8d036c69d33K.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "DOMEN Bicycle Rearview Handlebar Mirrors 360 Rotatable for Bike Motorcycle Bendable Hose Adjustable Wide Angle Rear View Mirror",
+    "evaluation_count": "392",
+    "sales_count": "900+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200076143,
+    "product_id": 1005009639312871,
+    "detail": "<p><strong><span style=\"font-size:18px\">Feature:</span></strong></p><p>\u3010Safety\u3011: Gain confidence with our bicycle mirror featuring an HD convex mirror and wide-angle lens that provide a clear, comprehensive view of the road behind, ensuring safer lane changes and confident traffic navigation</p><p>\u3010360\u00b0 Customizable Viewing\u3011: Experience complete flexibility with our bike mirrors adaptable support bar and rotatable base,</p><p>\u3010Easy Installation and Universal Fit\u3011: Easily install our bike mirror handlebar mount without tools using the thumb screw and included rubber gaskets. Designed to securely fit handlebar diameters ranging from 0.87 to 1.26 inches.</p><p>\u3010Built to Last &amp; Weatherproof\u3011: Crafted from premium materials including acrylic convex mirrors, aluminum poles, and durable ABS shells, our bike mirrors for ebike ensures longevity and resilience against shocks, weather, and everyday wear.</p><p>\u3010Versatile for All Bikes\u3011: Our bicycle rear view mirror boasts a versatile design suitable for various handlebar types, catering to different bike models such as road bikes, mountain bikes, electric bikes, and scooters. Elevate safety across diverse cycling scenarios.</p><p><img src=\"https://ae01.alicdn.com/kf/S805b6e1a812547d399f1c26d7919e56aJ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S39d338d296bb47ac9cefedc0c0dedc48d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8e71a4554d694ebd9e03351efdfb5e0cU.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S288a4712a4a448b591edf3a594f77781J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb3a0901ffeb441fbb95f38ff30ee8b23q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc0fc247c3afc43b08f8ae79bc1d2b124w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc0d4820c427746f2a7503556294c4eb5k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf12a100e55844b14bb98f8d036c69d33K.jpg\" slate-data-type=\"image\"/><br/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 127117276,
+      "attr_name": "Brand Name",
+      "attr_value": "DOMEN"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 353,
+      "attr_name": "Type",
+      "attr_value": "Round"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104943089,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "DOMEN Global Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17936277067286288",
+  "_trace_id_": "2102f1cd17936277067273471e0f9a"
+ }
+}

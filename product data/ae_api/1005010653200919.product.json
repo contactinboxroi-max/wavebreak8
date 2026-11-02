@@ -1,0 +1,186 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385;14:29#Three paragraphs;200007763:201336100",
+      "offer_sale_price": "3.25",
+      "sku_id": "12000053087979300",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000051419540545,
+      "sku_price": "6.50",
+      "offer_bulk_sale_price": "3.25",
+      "sku_available_stock": 968,
+      "id": "5:361385;14:29#Three paragraphs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S1330e1cf85b6443ea44fdfd9ab8512bbL.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Three paragraphs",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:10#four paragraphs;200007763:201336100",
+      "offer_sale_price": "5.79",
+      "sku_id": "12000053087979299",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000051419540544,
+      "sku_price": "11.58",
+      "offer_bulk_sale_price": "5.79",
+      "sku_available_stock": 8,
+      "id": "5:361385;14:10#four paragraphs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S826f85b552bc42a8a9db70971433fae8K.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "four paragraphs",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S4f8c33acc9d8420eac0ac1fbbd7ca38dM.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000356314353,
+       "media_url": "https://video.aliexpress-media.com/play/5000356314353.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sa59b5739d7b54ff9bf2e12ac397b0f02j.jpg;https://ae01.alicdn.com/kf/S86d86cc35d964fe3b27f5eb709215378i.jpg;https://ae01.alicdn.com/kf/S01e38c8687374ef386b39cf6ace24ef0r.jpg;https://ae01.alicdn.com/kf/S5b5299429bfe4798a9fa45348376d0aej.jpg;https://ae01.alicdn.com/kf/S2f2ecf8905154ad0a89a98e673c86a3ep.jpg;https://ae01.alicdn.com/kf/Sedd48d0a57824ef58cd6b1effdf035e6B.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 4,
+    "package_length": 19,
+    "gross_weight": "0.070",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010653200919,
+    "sub_product_id": "{\"US\":3256810466886167}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4c9228774a0b4f338e4833f5c7f7b68de.jpg\",\"style\":{\"width\":800,\"height\":1109,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4a3d3abc16ec4b17a466eef746ff3d28C.jpg\",\"style\":{\"width\":800,\"height\":992,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8d394518ad7c4e21a936b1007e5529c8G.jpg\",\"style\":{\"width\":800,\"height\":1273,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sae7f209e40e44bb994985d5420bdf2ceH.jpg\",\"style\":{\"width\":800,\"height\":1038,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S034c31948dbe4057ba682b04f8dd7fa89.jpg\",\"style\":{\"width\":800,\"height\":1250,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S369613d61b894f95a394858c732afc34r.jpg\",\"style\":{\"width\":800,\"height\":751,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa94651347a43420c9842ac6bd7f49986A.jpg\",\"style\":{\"width\":800,\"height\":1332,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S50f0bdb03dd746a6a5868d76ef5915faH.jpg\",\"style\":{\"width\":800,\"height\":1126,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S86d86cc35d964fe3b27f5eb709215378i.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa339166106db464fb850e1c758660483m.jpg\",\"style\":{\"width\":800,\"height\":2000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S54a4c01b59234b7aa42004d3ef5f6070v.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Multifunctional Kitchen Knife Sharpener 4 Segments Portable with Non-slip Base Household Essential Gadgets for Sharpening Knives\",\"style\":{\"color\":\"#ffffff\"}}}]}",
+    "subject": "Multifunctional Kitchen Knife Sharpener 4 Segments Portable with Non-slip Base Household Essential Gadgets for Sharpening Knives",
+    "evaluation_count": "197",
+    "sales_count": "254",
+    "sl_related_product_id": 1005010179294912,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 100003286,
+    "product_id": 1005010653200919,
+    "detail": "<div class=\"detailmodule_text-image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S4c9228774a0b4f338e4833f5c7f7b68de.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S4a3d3abc16ec4b17a466eef746ff3d28C.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S8d394518ad7c4e21a936b1007e5529c8G.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sae7f209e40e44bb994985d5420bdf2ceH.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S034c31948dbe4057ba682b04f8dd7fa89.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S369613d61b894f95a394858c732afc34r.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sa94651347a43420c9842ac6bd7f49986A.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S50f0bdb03dd746a6a5868d76ef5915faH.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S86d86cc35d964fe3b27f5eb709215378i.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sa339166106db464fb850e1c758660483m.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S54a4c01b59234b7aa42004d3ef5f6070v.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"color:rgb(255, 255, 255)\">Multifunctional Kitchen Knife Sharpener 4 Segments Portable with Non-slip Base Household Essential Gadgets for Sharpening Knives</p></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 747,
+      "attr_name": "Material",
+      "attr_value": "Ceramic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 20234,
+      "attr_value_id": -1,
+      "attr_name": "Metal Type",
+      "attr_value": "tungsten steel"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007479,
+      "attr_name": "Type",
+      "attr_value": "Sharpeners"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b8deea517936275551636629",
+  "_trace_id_": "2102f1cd17936275551618985e10e4"
+ }
+}
