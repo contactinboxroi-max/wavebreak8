@@ -79,8 +79,17 @@ PAGES = {"gifts-page": {
     "items": ["car_seat_gap_filler_2pc_black", "bike_mirror_2pack_black", "cat-bowl-tilted-steel-stand",
               "closet-hanger-5tier-black", "cap-carrier-case-black", "angel-wing-figurine-white"],
     "videos": ["reels/drafts-2026-11/brand.mp4"]}}
+# Three more brand videos (owner "yes post all three", 2026-11-02), each its own entry so each is checked
+# against its own listings and posts once.
+for _k, _items in {"theirs": ["manicure_set_18pc_green", "windshield_wand_4pad_blue", "knife_sharpener_4stage_red",
+                              "remote-organizer-4"],
+                   "inbox": ["windshield_wand_4pad_blue", "tool_roll_14pocket_black", "pants-hanger-multilayer-white",
+                             "door_draft_stopper_36in_black", "curtain-lights-100"],
+                   "homes": ["curtain-lights-100", "pants-hanger-multilayer-white", "remote-organizer-4",
+                             "knife_sharpener_4stage_red", "door_draft_stopper_36in_black"]}.items():
+    PAGES[f"ebay-store-{_k}"] = dict(PAGES["ebay-store"], items=_items, videos=[f"reels/drafts-2026-11/{_k}.mp4"])
 # Videos made outside compose_video.py whose voice is AI (Kokoro, 2026-11-02): they carry the AI info label too.
-AI_VOICED = {"reels/drafts-2026-11/brand.mp4"}
+AI_VOICED = {f"reels/drafts-2026-11/{v}.mp4" for v in ("brand", "theirs", "inbox", "homes")}
 GRAPH = "https://graph.facebook.com/v21.0/"
 PAGE_ID = "995117643693711"          # Wavebreak8, read 2026-09-28 (docs/marketing/meta.md)
 IG_ID = "17841445624740969"          # wavebreak8

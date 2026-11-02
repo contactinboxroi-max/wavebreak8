@@ -1879,3 +1879,7 @@ After watching the voiced cut, the owner said **"yes post the brand video"**: po
 key `ebay-store` (a new `meta_post.PAGES` entry: the six listings in the video, linking to
 ebay.com/usr/wavebreak8). The caption is checked against all six records; Meta's AI info label goes on both
 posts through `meta_post.AI_VOICED`.
+Then, after watching three more drafts (`theirs`, `inbox`, `homes`, built by `reels/drafts-2026-11/work/series.py`),
+the owner said **"yes post all three"**: posts 163 to 165, 2026-11-05 to 2026-11-07 at 15:00 UTC, keys
+`ebay-store-theirs`, `ebay-store-inbox`, `ebay-store-homes` (one `PAGES` entry each, so each caption is checked
+against its own listings), all with the AI info label. Read at 72 hours: `brand-videos-readout`, 2026-11-10.
