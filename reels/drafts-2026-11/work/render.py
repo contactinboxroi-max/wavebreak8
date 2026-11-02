@@ -30,6 +30,7 @@ W, H, FPS, BEAT = g.W, g.H, g.FPS, g.BEAT
 DEEP, SEA, SKY, SUN, GOLD, INK, SOFT, RED, WHITE = g.DEEP, g.SEA, g.SKY, g.SUN, g.GOLD, g.INK, g.SOFT, g.RED, g.WHITE
 BLACK, BOLD, SEMI = g.BLACK, g.BOLD, g.SEMI
 font, text, pill, card, photo, prog, gradient, scrim = g.font, g.text, g.pill, g.card, g.photo, g.prog, g.gradient, g.scrim
+fit, plate, safe, WIDE, NARROW = g.fit, g.plate, g.safe, g.WIDE, g.NARROW
 BUY, OURS = HERE / "buyer", HERE / "ours"
 LABEL = "A buyer of this same item at our supplier"
 LIVE = {r["key"]: r["tiers"][0]["price"] for r in
@@ -53,27 +54,37 @@ def bleed(c, f, lt, length, focus=(0.5, 0.5), zoom=0.06):
     c.paste(photo(f, (W, H), zoom=1.0 + zoom * lt / length, focus=focus))
 
 
-def label(c, lt, y=1835, at=0.5):
+def label(c, lt, y=1420, at=0.5):
     pill(c, LABEL, font(SEMI, 32), WHITE, DEEP, W / 2, y, prog(lt, at), padx=24, pady=10)
 
 
-def title(c, lt, name, price, y=150, dark=True):
+def title(c, lt, name, price, y=240, dark=True):
     a = prog(lt, 0.05)
-    text(c, name, font(BLACK, 80), DEEP if dark else WHITE, W / 2, y, a, rise=int(24 * (1 - a)))
-    pill(c, price, font(BOLD, 56), WHITE, RED, W / 2, y + 112, prog(lt, 0.3), padx=34, pady=10)
+    text(c, name, fit(name, BLACK, 80, WIDE), DEEP if dark else WHITE, W / 2, y, a, rise=int(24 * (1 - a)))
+    pill(c, price, font(BOLD, 56), WHITE, RED, W / 2, y + 100, prog(lt, 0.3), padx=34, pady=10)
+
+
+def hook_lines(c, lt, l1, l2, size=84):
+    """The opening's two lines on a dark plate, then the buyer label, all clear of Instagram's caption."""
+    a1, a2 = prog(lt, 0.1), prog(lt, 0.9)
+    f = font(BLACK, min(fit(l1, BLACK, size, NARROW).size, fit(l2, BLACK, size, NARROW).size))
+    plate(c, (60, 1120, W - 60, 1500))
+    text(c, l1, f, WHITE, W / 2, 1170, a1, rise=int(40 * (1 - a1)))
+    text(c, l2, f, (253, 230, 138), W / 2, 1170 + int(f.size * 1.3), a2, rise=int(40 * (1 - a2)))
+    label(c, lt, 1420, 1.4)
 
 
 def pair(c, lt, ours, buyer, name, price):
     """Our listing photo, then the buyer's photo of the same item slides in beside it."""
     c.paste(gradient(SUN, SKY))
     title(c, lt, name, price)
-    card(c, photo(OURS / ours, (600, 600), zoom=1.02 + 0.03 * lt / 3), (70, 420), alpha=prog(lt, 0.15))
-    pill(c, "Our photo", font(SEMI, 40), DEEP, WHITE, 370, 1050, prog(lt, 0.45), padx=26, pady=12)
+    card(c, photo(OURS / ours, (560, 560), zoom=1.02 + 0.03 * lt / 3), (70, 470), alpha=prog(lt, 0.15))
+    pill(c, "Our photo", font(SEMI, 40), DEEP, WHITE, 350, 1050, prog(lt, 0.45), padx=26, pady=12)
     p = prog(lt, 1.0, 0.45)
     if p > 0:
-        card(c, photo(BUY / buyer, (560, 700)), (460 + int(260 * (1 - p)), 960), alpha=p, r=30, angle=-4)
-        pill(c, "A buyer's photo", font(SEMI, 40), WHITE, DEEP, 740, 1700, prog(lt, 1.3), padx=26, pady=12)
-        text(c, "same item, at our supplier", font(SEMI, 32), SOFT, 740, 1790, prog(lt, 1.45))
+        card(c, photo(BUY / buyer, (470, 550)), (500 + int(260 * (1 - p)), 760), alpha=p, r=30, angle=-4)
+        pill(c, "A buyer's photo", font(SEMI, 40), WHITE, DEEP, 700, 1360, prog(lt, 1.3), padx=26, pady=12)
+        text(c, "same item, at our supplier", font(SEMI, 32), SOFT, 690, 1440, prog(lt, 1.45))
 
 
 def duo(c, lt, a, b, name, price):
@@ -83,8 +94,8 @@ def duo(c, lt, a, b, name, price):
     for i, (f, x, ang) in enumerate([(a, 60, -3), (b, 540, 3)]):
         p = prog(lt, 0.2 + i * BEAT, 0.35)
         if p > 0:
-            card(c, photo(BUY / f, (480, 820)), (x, 480 + int(60 * (1 - p))), alpha=p, r=30, angle=ang)
-    label(c, lt, 1460, 0.9)
+            card(c, photo(BUY / f, (480, 820)), (x, 470 + int(60 * (1 - p))), alpha=p, r=30, angle=ang)
+    label(c, lt, 1420, 0.9)
 
 
 # ---------------- BRAND: what wavebreak8 is, told with buyers' photos ----------------
@@ -92,10 +103,7 @@ def duo(c, lt, a, b, name, price):
 def b_hook(c, lt, t):
     bleed(c, BUY / "gap-19.jpg", lt, 2.5, focus=(0.5, 0.45))
     scrim(c, 0.4, 230)
-    a1, a2 = prog(lt, 0.1), prog(lt, 0.9)
-    text(c, "These aren't our photos.", font(BLACK, 84), WHITE, W / 2, 1360, a1, rise=int(40 * (1 - a1)))
-    text(c, "Our buyers took them.", font(BLACK, 84), (253, 230, 138), W / 2, 1480, a2, rise=int(40 * (1 - a2)))
-    label(c, lt, 1700, 1.4)
+    hook_lines(c, lt, "These aren't our photos.", "Our buyers took them.")
 
 
 def b_gap(c, lt, t):
@@ -117,13 +125,13 @@ def b_closet(c, lt, t):
 def b_more(c, lt, t):
     c.paste(gradient(SUN, SKY))
     a = prog(lt, 0.05)
-    text(c, "Real homes. Real cars.", font(BLACK, 78), DEEP, W / 2, 150, a, rise=int(24 * (1 - a)))
-    tiles = [("cap-0.jpg", 70, 380, -4), ("angel-1.jpg", 560, 380, 3), ("gap-39.jpg", 70, 1000, 3), ("mirror-11.jpg", 560, 1000, -3)]
+    text(c, "Real homes. Real cars.", font(BLACK, 78), DEEP, W / 2, 240, a, rise=int(24 * (1 - a)))
+    tiles = [("cap-0.jpg", 90, 370, -4), ("angel-1.jpg", 540, 370, 3), ("gap-39.jpg", 90, 860, 3), ("mirror-11.jpg", 540, 860, -3)]
     for i, (f, x, y, ang) in enumerate(tiles):
         p = prog(lt, 0.15 + i * BEAT / 2, 0.3)
         if p > 0:
-            card(c, photo(BUY / f, (450, 560)), (x, y + int(40 * (1 - p))), alpha=p, r=28, angle=ang)
-    label(c, lt, 1700, 1.5)
+            card(c, photo(BUY / f, (420, 460)), (x, y + int(40 * (1 - p))), alpha=p, r=28, angle=ang)
+    label(c, lt, 1420, 1.5)
 
 
 def b_honest(c, lt, t):
@@ -142,10 +150,11 @@ def b_promise(c, lt, t):
     items = ["Free US shipping", "30 day returns", "We pay the return label", "eBay Money Back Guarantee"]
     for i, s in enumerate(items):
         p = prog(lt, 0.1 + i * 0.4)
-        y, x0 = 560 + i * 210, 90 + int(-40 * (1 - p))
+        y, x0 = 470 + i * 200, 90 + int(-40 * (1 - p))
+        layer = Image.new("RGBA", c.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        safe(s, d.textbbox((90 + 116, y + 42), s, font=font(BOLD, 58), anchor="lm"))
         if p > 0:
-            layer = Image.new("RGBA", c.size, (0, 0, 0, 0))
-            d = ImageDraw.Draw(layer)
             d.ellipse((x0, y, x0 + 84, y + 84), fill=GOLD + (int(255 * p),))
             d.line((x0 + 22, y + 44, x0 + 37, y + 59, x0 + 63, y + 28), fill=DEEP + (int(255 * p),), width=10, joint="curve")
             d.text((x0 + 116, y + 42), s, font=font(BOLD, 58), fill=WHITE + (int(255 * p),), anchor="lm")
@@ -173,19 +182,16 @@ BRAND = [(0, 4, b_hook), (4, 11, b_gap), (11, 15, b_mirror), (15, 19, b_bowl), (
 def p_hook(c, lt, t):
     bleed(c, BUY / "gap-14.jpg", lt, 2.5, focus=(0.5, 0.5), zoom=0.08)
     scrim(c, 0.4, 230)
-    a1, a2 = prog(lt, 0.1), prog(lt, 0.9)
-    text(c, "Keys and coins keep", font(BLACK, 88), WHITE, W / 2, 1330, a1, rise=int(40 * (1 - a1)))
-    text(c, "falling down the gap?", font(BLACK, 88), (253, 230, 138), W / 2, 1450, a2, rise=int(40 * (1 - a2)))
-    label(c, lt, 1700, 1.4)
+    hook_lines(c, lt, "Keys and coins keep", "falling down the gap?", 88)
 
 
 def p_what(c, lt, t):
     c.paste(gradient(SUN, SKY))
-    card(c, photo(OURS / "gap.jpg", (900, 900), zoom=1.0 + 0.04 * lt / 2.5), (90, 330), alpha=prog(lt, 0.1))
-    pill(c, "Our photo", font(SEMI, 40), DEEP, WHITE, W / 2, 1270, prog(lt, 0.3), padx=26, pady=12)
+    card(c, photo(OURS / "gap.jpg", (800, 800), zoom=1.0 + 0.04 * lt / 2.5), (140, 240), alpha=prog(lt, 0.1))
+    pill(c, "Our photo", font(SEMI, 40), DEEP, WHITE, W / 2, 1010, prog(lt, 0.3), padx=26, pady=12)
     a = prog(lt, 0.6)
-    text(c, "2 strips in the pack", font(BLACK, 80), DEEP, W / 2, 1420, a, rise=int(24 * (1 - a)))
-    text(c, "40.9 cm (16.1 in) long", font(SEMI, 56), SOFT, W / 2, 1540, prog(lt, 1.1))
+    text(c, "2 strips in the pack", fit("2 strips in the pack", BLACK, 80, NARROW), DEEP, W / 2, 1180, a, rise=int(24 * (1 - a)))
+    text(c, "40.9 cm (16.1 in) long", font(SEMI, 56), SOFT, W / 2, 1300, prog(lt, 1.1))
 
 
 CARS = ["gap-13.jpg", "gap-22.jpg", "gap-39.jpg", "gap-40.jpg"]
@@ -195,19 +201,23 @@ def p_cars(c, lt, t):
     i = min(int(lt / (2 * BEAT)), len(CARS) - 1)
     bleed(c, BUY / CARS[i], lt - i * 2 * BEAT, 2 * BEAT, focus=(0.5, 0.55), zoom=0.08)
     scrim(c, 0.55, 220)
-    text(c, "Push it into the gap", font(BLACK, 80), WHITE, W / 2, 1420, prog(lt, 0.1))
-    text(c, "by hand", font(BLACK, 80), (253, 230, 138), W / 2, 1530, prog(lt, 0.4))
-    text(c, f"Buyer photo {i + 1} of {len(CARS)}", font(SEMI, 34), WHITE, W / 2, 1680, prog(lt, 0.6))
-    label(c, lt, 1760, 0.6)
+    plate(c, (60, 1080, W - 60, 1500))
+    f = fit("Push it into the gap", BLACK, 80, NARROW)
+    text(c, "Push it into the gap", f, WHITE, W / 2, 1110, prog(lt, 0.1))
+    text(c, "by hand", f, (253, 230, 138), W / 2, 1110 + int(f.size * 1.3), prog(lt, 0.4))
+    text(c, f"Buyer photo {i + 1} of {len(CARS)}", font(SEMI, 34), WHITE, W / 2, 1340, prog(lt, 0.6))
+    label(c, lt, 1420, 0.6)
 
 
 def p_slot(c, lt, t):
     bleed(c, BUY / "gap-35.jpg", lt, 2.5, focus=(0.5, 0.5))
     scrim(c, 0.5, 225)
+    plate(c, (60, 1120, W - 60, 1500))
     a = prog(lt, 0.1)
-    text(c, "Keys, coins and cards", font(BLACK, 80), WHITE, W / 2, 1400, a, rise=int(24 * (1 - a)))
-    text(c, "rest in the strip", font(BLACK, 80), (253, 230, 138), W / 2, 1510, prog(lt, 0.5))
-    label(c, lt, 1700, 0.8)
+    f = fit("Keys, coins and cards", BLACK, 80, NARROW)
+    text(c, "Keys, coins and cards", f, WHITE, W / 2, 1170, a, rise=int(24 * (1 - a)))
+    text(c, "rest in the strip", f, (253, 230, 138), W / 2, 1170 + int(f.size * 1.3), prog(lt, 0.5))
+    label(c, lt, 1420, 0.8)
 
 
 def p_honest(c, lt, t):
@@ -227,7 +237,7 @@ def p_outro(c, lt, t):
     a = prog(lt, 0.4)
     text(c, "Car seat gap filler, 2 pack", font(BLACK, 72), DEEP, W / 2, 880, a, rise=int(24 * (1 - a)))
     pill(c, price("car_seat_gap_filler_2pc_black"), font(BOLD, 84), WHITE, RED, W / 2, 1000, prog(lt, 0.6), padx=44, pady=14)
-    text(c, "Free US shipping  ·  30 day returns", font(SEMI, 46), SEA, W / 2, 1200, prog(lt, 0.9))
+    text(c, "Free US shipping  ·  30 day returns", font(SEMI, 44), SEA, W / 2, 1200, prog(lt, 0.9))
     pill(c, "On eBay: wavebreak8", font(BOLD, 58), WHITE, DEEP, W / 2, 1340, prog(lt, 1.2), padx=40, pady=22)
 
 

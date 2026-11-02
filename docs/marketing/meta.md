@@ -161,6 +161,12 @@ left out. A dropped batch post does not count as scheduled.
    `social_posts_max_per_day` a day and never past Meta's own daily limit, which is read from Meta
    and never assumed. The scheduled number is that week's work target; the daily check counts posts
    made in the last 7 days against the batch posts scheduled in them (dropped posts left out).
+4b. **Words stay where Instagram shows them.** On a phone Instagram crops about 52 px off each side
+   of a 1080x1920 Reel and covers y 1590 down (username, caption) and the right edge from y 1183
+   (like, comment, share, save). The owner found words there hard to read on post 152 (2026-11-02).
+   The page and brand videos (`reels/brag-output/work/render.py` and the drafts that reuse it) refuse
+   to draw words outside the safe area (`safe()`, the measured lines are beside it); other Reels keep
+   their words inside it by hand (`compose_video.py _full_words`).
 5. **Kits wait.** `charter.frozen(key, "SOCIAL_POST")` refuses the 15 kits while their freeze runs.
 6. **Comments.** Each reply is one yes (`COMMENT_REPLY`, ask). Never paid boosting, bought
    followers or engagement, or any incentivised review.

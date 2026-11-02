@@ -36,10 +36,7 @@ def hook(buyer, l1, l2):
     def f(c, lt, t):
         R.bleed(c, R.BUY / buyer, lt, 2.5)
         R.scrim(c, 0.4, 230)
-        a1, a2 = R.prog(lt, 0.1), R.prog(lt, 0.9)
-        R.text(c, l1, R.font(R.BLACK, 84), R.WHITE, W / 2, 1360, a1, rise=int(40 * (1 - a1)))
-        R.text(c, l2, R.font(R.BLACK, 84), (253, 230, 138), W / 2, 1480, a2, rise=int(40 * (1 - a2)))
-        R.label(c, lt, 1700, 1.4)
+        R.hook_lines(c, lt, l1, l2)
     return f
 
 
@@ -48,13 +45,14 @@ def split(short, buyer, l1, l2):
     def f(c, lt, t):
         c.paste(R.gradient(R.SUN, R.SKY))
         a, b = R.prog(lt, 0.05), R.prog(lt, 0.7)
-        R.card(c, R.photo(R.OURS / f"{short}.jpg", (900, 620), zoom=1.0 + 0.03 * lt / 2.5), (90, 80), alpha=a)
-        R.pill(c, "Our photo", R.font(R.SEMI, 40), R.DEEP, R.WHITE, W / 2, 640, a, padx=26, pady=12)
-        R.card(c, R.photo(R.BUY / buyer, (900, 620)), (90, 1080 + int(60 * (1 - b))), alpha=b)
-        R.pill(c, "A buyer's photo", R.font(R.SEMI, 40), R.WHITE, R.DEEP, W / 2, 1640, b, padx=26, pady=12)
-        R.text(c, "same item, at our supplier", R.font(R.SEMI, 32), R.SOFT, W / 2, 1720, R.prog(lt, 0.9))
-        R.text(c, l1, R.font(R.BLACK, 76), R.DEEP, W / 2, 790, a, rise=int(24 * (1 - a)))
-        R.text(c, l2, R.font(R.BLACK, 76), R.RED, W / 2, 890, b, rise=int(24 * (1 - b)))
+        R.card(c, R.photo(R.OURS / f"{short}.jpg", (900, 540), zoom=1.0 + 0.03 * lt / 2.5), (90, 40), alpha=a)
+        R.pill(c, "Our photo", R.font(R.SEMI, 40), R.DEEP, R.WHITE, W / 2, 545, a, padx=26, pady=12)
+        R.card(c, R.photo(R.BUY / buyer, (820, 480)), (130, 880 + int(60 * (1 - b))), alpha=b)
+        R.pill(c, "A buyer's photo", R.font(R.SEMI, 40), R.WHITE, R.DEEP, W / 2, 1330, b, padx=26, pady=12)
+        R.text(c, "same item, at our supplier", R.font(R.SEMI, 32), R.SOFT, W / 2, 1420, R.prog(lt, 0.9))
+        f1 = R.font(R.BLACK, min(R.fit(l1, R.BLACK, 76, R.WIDE).size, R.fit(l2, R.BLACK, 76, R.WIDE).size))
+        R.text(c, l1, f1, R.DEEP, W / 2, 660, a, rise=int(24 * (1 - a)))
+        R.text(c, l2, f1, R.RED, W / 2, 660 + int(f1.size * 1.3), b, rise=int(24 * (1 - b)))
     return f
 
 
@@ -71,12 +69,12 @@ def box(short, buyer, name, has, hasnt):
     def f(c, lt, t):
         c.paste(R.gradient(R.SUN, R.SKY))
         R.title(c, lt, name, price(short))
-        R.card(c, R.photo(R.BUY / buyer, (760, 860)), (160, 400 + int(40 * (1 - R.prog(lt, 0.1)))), alpha=R.prog(lt, 0.1))
+        R.card(c, R.photo(R.BUY / buyer, (660, 700)), (210, 450 + int(40 * (1 - R.prog(lt, 0.1)))), alpha=R.prog(lt, 0.1))
         a = R.prog(lt, 0.7)
-        R.text(c, has, R.font(R.BOLD, 58), R.DEEP, W / 2, 1330, a, rise=int(20 * (1 - a)))
+        R.text(c, has, R.fit(has, R.BOLD, 58, R.NARROW), R.DEEP, W / 2, 1180, a, rise=int(20 * (1 - a)))
         b = R.prog(lt, 1.3)
-        R.pill(c, hasnt, R.font(R.BOLD, 50), R.WHITE, R.RED, W / 2, 1440, b, padx=34, pady=14)
-        R.label(c, lt, 1700, 0.6)
+        R.pill(c, hasnt, R.fit(hasnt, R.BOLD, 50, R.NARROW - 68), R.WHITE, R.RED, W / 2, 1270, b, padx=34, pady=14)
+        R.label(c, lt, 1420, 0.6)
     return f
 
 
@@ -88,7 +86,7 @@ def lines(t1, t2, rows):
         R.text(c, t2, R.font(R.BLACK, 92), (253, 230, 138), W / 2, 480, a, rise=int(24 * (1 - a)))
         for i, s in enumerate(rows):
             p = R.prog(lt, 0.6 + i * 0.55)
-            R.text(c, s, R.font(R.BOLD, 56), R.WHITE, W / 2, 760 + i * 150, p, rise=int(24 * (1 - p)))
+            R.text(c, s, R.fit(s, R.BOLD, 56, R.WIDE), R.WHITE, W / 2, 760 + i * 150, p, rise=int(24 * (1 - p)))
     return f
 
 
