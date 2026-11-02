@@ -17,6 +17,9 @@ then the card used up. Single-option listings only.
 
     python price_set.py <key> <price>             # dry run
     python price_set.py <key> <price> --commit
+    python price_set.py <key> <price> --cost --commit   # a supplier cost rose (suppliers.py COST WATCH):
+                                                       # any live stage, its 28-day clock left alone,
+                                                       # worst case checked at today's supplier cost
     python price_set.py due [--commit]            # approved PRICING cards whose day has come
 """
 import json
@@ -32,8 +35,10 @@ def _stage(key):
     return (s["listings"].get(key) or {}).get("stage")
 
 
-def apply(key, price, commit=False):
-    """[plain lines]. Dry run unless commit."""
+def apply(key, price, commit=False, cost_rise=False):
+    """[plain lines]. Dry run unless commit. cost_rise (owner "Yes 3", 2026-11-02): a raise that
+    puts back the $1.00 floor after a supplier's cost rose, so the stage gate and the lifecycle
+    reset, which belong to an offer fix, do not apply, and the net is checked at today's cost."""
     import ad_rate
     import autonomy
     import charter
@@ -50,8 +55,11 @@ def apply(key, price, commit=False):
     old = ((off.get("pricingSummary") or {}).get("price") or {}).get("value") if ok else None
     if old is None:
         return [f"{key}: could not read its live price; nothing changed."]
-    net = L.net_at_tax(float(new), float(t["costBeforeTax"]), charter.limit("buyer_tax_ceiling"),
-                       row["promotedPct"])
+    cost = float(t["costBeforeTax"])
+    if cost_rise:   # today's item plus shipping, from the last suppliers.py --live read
+        import suppliers
+        cost = max([cost] + [r[2] for r in suppliers.cost_watch()[0] if r[0] == key])
+    net = L.net_at_tax(float(new), cost, charter.limit("buyer_tax_ceiling"), row["promotedPct"])
     head = (f"{key} offer {offer}: ${float(old):.2f} -> ${new}, worst case ${net:.2f} a sale at its "
             f"{row['promotedPct']:.0%} ad")
     if float(old) == float(new):
@@ -65,7 +73,7 @@ def apply(key, price, commit=False):
     ok, why, card = tickets.allowed("PRICING", key, price=new)
     if not ok:
         return [f"{key}: not changed. {why}"]
-    if _stage(key) not in ("TEST", "FIX DUE"):
+    if not cost_rise and _stage(key) not in ("TEST", "FIX DUE"):
         tickets.void(card["id"], f"the listing is {_stage(key)} on its day, not unsold, so the cut is not made")
         return [f"{key}: not changed, it is {_stage(key)}, not unsold; card {card['id']} voided."]
     halted, reason = autonomy.stopped()
@@ -98,7 +106,10 @@ def apply(key, price, commit=False):
     journal.record("PRICING", key, f"price {old} -> {new}", f"owner '{card.get('quote')}', card {card['id']}",
                    f"python price_set.py {key} {old} --commit (needs a new yes)",
                    before={"price": str(old)}, after={"price": new}, metric="views", window_days=28,
-                   play="PRICING/price-down")
+                   play="PRICING/cost-rise" if cost_rise else "PRICING/price-down")
+    if cost_rise:
+        tickets.redeem(card["id"])
+        return [f"Set {head}. Read back ${after} on eBay; card {card['id']} used; its stage and 28-day clock unchanged."]
     lifecycle.fixed(key, "offer", f"price {old} -> {new} (owner idea 3, card {card['id']})", clock.today()[0])
     tickets.redeem(card["id"])
     return [f"Set {head}. Read back ${after} on eBay; card {card['id']} used; its next 28 days start today."]
@@ -124,12 +135,12 @@ def due(commit=False):
 
 def main():
     a = sys.argv[1:]
-    commit = "--commit" in a
-    a = [x for x in a if x != "--commit"]
+    commit, cost_rise = "--commit" in a, "--cost" in a
+    a = [x for x in a if x not in ("--commit", "--cost")]
     if a[:1] == ["due"]:
         lines = due(commit)
     elif len(a) == 2:
-        lines = apply(a[0], a[1], commit)
+        lines = apply(a[0], a[1], commit, cost_rise)
     else:
         print(__doc__)
         return 2

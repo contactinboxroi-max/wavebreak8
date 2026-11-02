@@ -1058,3 +1058,12 @@
 {"date": "2026-11-01", "fields": {"itemId": 960081943930.0, "volume_discount": "remove"}, "id": "b0471093", "key": "laundry-clip-hanger-pink", "kind": "PRICING", "summary": "Remove from the buy 2 save 5%, 3+ save 10% volume discount 1616868090404. The guard refuses it since its ad went 2% to 12% on 2026-10-25: at 10% off for 3, unit net $0.31 for a buyer at the highest US tax, under the $0.50 minimum. Its price stays $16.94.", "type": "card"}
 {"card": "b0471093", "date": "2026-11-01", "expires": "2026-11-04", "quote": "yes remove it", "type": "approve"}
 {"card": "b0471093", "date": "2026-11-01", "type": "redeem"}
+{"date": "2026-11-02", "fields": {"price": 11.76}, "id": "b7fec402", "key": "drill-bit-size-gauge-29-hole", "kind": "PRICING", "summary": "supplier cost rose (suppliers.py COST WATCH 2026-11-02): $11.74 -> $11.76 puts the worst case back at $1.00 a sale at today's item plus shipping", "type": "card"}
+{"card": "b7fec402", "date": "2026-11-02", "expires": "2026-11-05", "quote": "Yes 3", "type": "approve"}
+{"date": "2026-11-02", "fields": {"price": 8.55}, "id": "13b695d6", "key": "remote-organizer-4", "kind": "PRICING", "summary": "supplier cost rose (suppliers.py COST WATCH 2026-11-02): $7.99 -> $8.55 puts the worst case back at $1.00 a sale at today's item plus shipping", "type": "card"}
+{"card": "13b695d6", "date": "2026-11-02", "expires": "2026-11-05", "quote": "Yes 3", "type": "approve"}
+{"date": "2026-11-02", "fields": {"price": 51.86}, "id": "7b40604a", "key": "shoe-boxes-12pk-black", "kind": "PRICING", "summary": "supplier cost rose (suppliers.py COST WATCH 2026-11-02): $50.99 -> $51.86 puts the worst case back at $1.00 a sale at today's item plus shipping", "type": "card"}
+{"card": "7b40604a", "date": "2026-11-02", "expires": "2026-11-05", "quote": "Yes 3", "type": "approve"}
+{"card": "b7fec402", "date": "2026-11-02", "type": "redeem"}
+{"card": "13b695d6", "date": "2026-11-02", "type": "redeem"}
+{"card": "7b40604a", "date": "2026-11-02", "type": "redeem"}

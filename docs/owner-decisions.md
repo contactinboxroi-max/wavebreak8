@@ -1904,3 +1904,9 @@ Then, shown the first read (4 listings under $1 net; 9 whose supplier slowed fro
 listings on their policy with 1 spare day for now (`suppliers.ACCEPTED_SPARE`; new listings keep 2), check
 the heart bracelet's backup seller in the cart (desktop job `bracelet-backup-cart-2026-11`), and propose a
 price change or an end for the other three under $1.
+The owner said **"Yes 3"** to the three price rises shown: drill bit gauge $11.74 to $11.76, remote holder
+$7.99 to $8.55, shoe boxes $50.99 to $51.86, each the price that puts the worst case back at $1.00 a sale at
+today's supplier item plus shipping. Made with the new `price_set.py --cost` (PRICING cards b7fec402, 13b695d6,
+7b40604a): any live stage, the 28-day clock left alone, read back from eBay. The two queued brand videos
+that show the remote holder (`theirs`, `homes`) were re-rendered at $8.55 and their captions corrected; the
+caption gate had passed the old $7.99 only because the knife sharpener in the same video costs $7.99.
