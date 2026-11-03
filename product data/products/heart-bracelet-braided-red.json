@@ -1,239 +1,239 @@
 {
- "_note": "Started 2026-10-04 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
- "key": "heart-bracelet-braided-red",
- "status": "live",
- "ebay": {
-  "sku": "HEART-BRACELET-RED",
-  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-  "itemId": "960011480439",
-  "offerId": "297133064011",
-  "categoryId": "261987",
-  "_categoryNote": "The leaf id, from live comps. 261987 Fashion Jewelry > Bracelets & Charms, read 2026-10-04: both copied listings (396976782525, 165667218777) sit there, and 49 of 50 results for 'heart charm bracelet braided stone beads'.",
-  "quantity": 3,
-  "_quantityNote": "Low on hand on purpose, not a typo.",
-  "supplierMaxDays": 15,
-  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
-  "_deliveryNote": "Supplier slowed: its freight read 15 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
- },
- "listing": {
-  "title": "Red Heart Charm Bracelet Braided Double Row Stone Beads Adjustable Women Gift",
-  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-  "descriptionHtml": "<h2>Red Heart Charm Bracelet, Braided Double Row of Stone Beads</h2><p>A braided bracelet with a red heart charm in a gold tone frame. The heart shows a blue-green pattern through the red. On each side, two rows of round stone beads in red, blue-green and brown are braided onto light brown cord. A sliding knot closes it: pull the cords to make it smaller, slide them back to make it larger.</p><ul><li>In the pack: 1 bracelet</li><li>Fits wrists from 16 to 26 cm around (6.3 to 10.2 in), the supplier's measurement</li><li>Closure: sliding knot with pull cords</li><li>Heart charm in a gold tone frame</li></ul><p>Stone beads vary a little in colour and pattern from one bracelet to the next. The bracelet comes on its own, with no box or bag.</p>",
-  "aspects": {
-   "Brand": [
-    "Unbranded"
-   ],
-   "Type": [
-    "Bracelet"
-   ],
-   "Style": [
-    "Beaded",
-    "Charm"
-   ],
-   "Color": [
-    "Red"
-   ],
-   "Main Stone Color": [
-    "Red"
-   ],
-   "Material": [
-    "Stone"
-   ],
-   "Closure": [
-    "Slide"
-   ],
-   "Shape": [
-    "Heart"
-   ],
-   "Charm Type": [
-    "Heart"
-   ],
-   "Department": [
-    "Women"
-   ],
-   "Item Length": [
-    "6.3-10.2 in"
-   ],
-   "Theme": [
-    "Love"
-   ],
-   "Country of Origin": [
-    "China"
-   ],
-   "MPN": [
-    "Does Not Apply"
-   ]
+  "_note": "Started 2026-10-04 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "heart-bracelet-braided-red",
+  "status": "live",
+  "ebay": {
+    "sku": "HEART-BRACELET-RED",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960011480439",
+    "offerId": "297133064011",
+    "categoryId": "261987",
+    "_categoryNote": "The leaf id, from live comps. 261987 Fashion Jewelry > Bracelets & Charms, read 2026-10-04: both copied listings (396976782525, 165667218777) sit there, and 49 of 50 results for 'heart charm bracelet braided stone beads'.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 15,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "_deliveryNote": "Supplier slowed: its freight read 15 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
   },
-  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-  "aspectsSkipped": {
-   "Materials sourced from": "the record gives where it is made (Mainland China), not where the materials come from",
-   "Main Stone Creation": "the record does not show whether the stone is natural, treated or made",
-   "Main Stone Treatment": "the record does not show any treatment or its absence",
-   "Setting Style": "fashion jewelry with no set gemstone setting named in the record",
-   "Cut Grade": "no cut grade in the record; a fashion bracelet",
-   "Metal Purity": "no precious metal in the record",
-   "Base Metal": "the record names no base metal",
-   "Metal": "the spec says Metals Type: None; the heart's frame is gold tone in the photos but its metal is not named",
-   "Main Stone": "the supplier's spec says only 'Material: Stone' and names no stone",
-   "Secondary Stone": "the supplier's spec says only 'Material: Stone' and names no stone",
-   "Number of Gemstones": "the record gives no bead count",
-   "Main Stone Shape": "the heart is the charm's shape (set in Shape); the record names no main stone"
-  },
-  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-  "gallery": [
-   {
-    "file": "kit images/heart_bracelet_hero.png",
-    "slug": "heart-bracelet-hero",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/j0sAAeSw78Vqwg0E/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/heart_bracelet_close.png",
-    "slug": "heart-bracelet-close",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~sEAAeSwAJ5qwg0F/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/heart_bracelet_value.png",
-    "slug": "heart-bracelet-value",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/fxsAAeSwvTxqwg0G/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/heart_bracelet_size.png",
-    "slug": "heart-bracelet-size",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/DFEAAeSw4dRqwg0H/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/heart_bracelet_pack.png",
-    "slug": "heart-bracelet-pack",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/nOQAAeSw~fxqwg0I/$_12.PNG?set_id=880000500F"
-   }
-  ],
-  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
- },
- "money": {
-  "price": "13.90",
-  "promotedPct": 0.12,
-  "costBeforeTax": 6.29,
-  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
- },
- "honesty": {
-  "banned": [
-   "natural",
-   "genuine",
-   "jasper",
-   "sea sediment",
-   "imperial",
-   "emperor",
-   "turquoise",
-   "healing",
-   "chakra",
-   "reiki",
-   "energy",
-   "crystal",
-   "gemstone",
-   "gift bag",
-   "gift box",
-   "pouch",
-   "stainless",
-   "sterling",
-   "silver plated",
-   "handmade",
-   "hand made",
-   "premium",
-   "high quality"
-  ],
-  "required": [
-   "in the pack: 1 bracelet",
-   "no box or bag"
-  ],
-  "negated": [],
-  "why": "The supplier's spec says only 'Material: Stone' and its description 'Perimeter: 16-26cm, Material: Stone, Packing: 1 Pc Bracelet', so no stone is named (the copied listings say natural sea sediment jasper, which the record does not show; the blue-green in the heart is described as a pattern, not as turquoise), and nothing healing or energy is claimed. The copied listing ships a gift bag; ours ships the bracelet only, so the copy says so. No bead size: the record gives none.",
-  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
- },
- "parts": [
-  {
-   "name": "Red heart braided bracelet, Style A",
-   "supplierUrl": "https://www.aliexpress.us/item/1005010420953965.html",
-   "option": "Metal Color: Style A (sku 12000052355340975)",
-   "cost": 2.08,
-   "isChoice": false,
-   "note": "SWAPPED 2026-11-02 (owner card c013b870, 'Yes c013b870') from 3256813035770923 (see `replaced`, do not re-order it). MaxRunning Store; the page now opens as item 3256810234639213, same listing. Pick Metal Color: Style A (sku 12000052355340975). Cart 2026-11-02, ship to US, quantity 1: item $2.08 + shipping $4.21 = $6.29; page fastest 6 days, API 6 to 15. Photo files differ from the old part; the Style A picture is the same by eye and the spec matches the listing (stone, 16 to 26 cm, 1 piece, brand NONE). The cart is the authority."
-  }
- ],
- "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
- "cartRule": "One cart, one item. $2.12 is under the $10 US free-ship threshold, so the supplier's $4.82 freight applies. Plus the buyer-state sales tax at checkout.",
- "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
- "supplierVideo": {
-  "urls": [
-   "https://video.aliexpress-media.com/play/5000626992151.mp4"
-  ],
-  "showsWhatShips": false,
-  "note": "Not watched frame by frame; the supplier's gallery shows nine styles, so the clip is not used. No video on this listing."
- },
- "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
- "evidence": {
-  "card": "9dfeecff",
-  "research": "product data/batch_log.md (2026-10-04, ebay-396976782525) and product data/scout/2026-10-04_070847.json",
-  "summary": "Single product from the daily feedback batch, card 9dfeecff (owner: 'Yes 1 to 5'), in the 12% arm of the ad test. Red heart charm braided bracelet, category 261987, a look-alike of 396976782525 and 165667218777 ($13.90 each, 157 and 515 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. On Standard: the owner chose Expedited (option 2), then Standard once Expedited read 16 days (2026-10-04, owner 'Yes to your recommendation')."
- },
- "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
- "registry": {
   "listing": {
-   "key": "heart-bracelet-braided-red",
-   "itemId": "960011480439",
-   "title": "Red Heart Charm Bracelet Braided Double Row Stone Beads Adjustable Women Gift",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single",
-     "price": "13.90",
-     "landed": 7.14,
-     "costBeforeTax": 6.29,
-     "skus": [
-      "HEART-BRACELET-RED"
-     ],
-     "offers": [
-      "297133064011"
-     ]
-    }
-   ],
-   "promotedPct": 0.12,
-   "_note": "LIVE 2026-10-04 (offer 297133064011). Built by products.py from product data/products/heart-bracelet-braided-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9dfeecff (owner: 'Yes 1 to 5'), in the 12% arm of the ad test. Red heart charm braided bracelet, category 261987, a look-alike of 396976782525 and 165667218777 ($13.90 each, 157 and 515 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
-  },
-  "listingsOrder": 28,
-  "fulfillment": {
-   "itemId": "960011480439",
-   "title": "Red Heart Charm Bracelet Braided Double Row Stone Beads Adjustable Women Gift",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single, $13.90, SKU HEART-BRACELET-RED (offer 297133064011)",
-     "sku": "HEART-BRACELET-RED",
-     "components": [
+    "title": "Red Heart Charm Bracelet Braided Double Row Stone Beads Adjustable Women Gift",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Red Heart Charm Bracelet, Braided Double Row of Stone Beads</h2><p>A braided bracelet with a red heart charm in a gold tone frame. The heart shows a blue-green pattern through the red. On each side, two rows of round stone beads in red, blue-green and brown are braided onto light brown cord. A sliding knot closes it: pull the cords to make it smaller, slide them back to make it larger.</p><ul><li>In the pack: 1 bracelet</li><li>Fits wrists from 16 to 26 cm around (6.3 to 10.2 in), the supplier's measurement</li><li>Closure: sliding knot with pull cords</li><li>Heart charm in a gold tone frame</li></ul><p>Stone beads vary a little in colour and pattern from one bracelet to the next. The bracelet comes on its own, with no box or bag.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Bracelet"
+      ],
+      "Style": [
+        "Beaded",
+        "Charm"
+      ],
+      "Color": [
+        "Red"
+      ],
+      "Main Stone Color": [
+        "Red"
+      ],
+      "Material": [
+        "Stone"
+      ],
+      "Closure": [
+        "Slide"
+      ],
+      "Shape": [
+        "Heart"
+      ],
+      "Charm Type": [
+        "Heart"
+      ],
+      "Department": [
+        "Women"
+      ],
+      "Item Length": [
+        "6.3-10.2 in"
+      ],
+      "Theme": [
+        "Love"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Materials sourced from": "the record gives where it is made (Mainland China), not where the materials come from",
+      "Main Stone Creation": "the record does not show whether the stone is natural, treated or made",
+      "Main Stone Treatment": "the record does not show any treatment or its absence",
+      "Setting Style": "fashion jewelry with no set gemstone setting named in the record",
+      "Cut Grade": "no cut grade in the record; a fashion bracelet",
+      "Metal Purity": "no precious metal in the record",
+      "Base Metal": "the record names no base metal",
+      "Metal": "the spec says Metals Type: None; the heart's frame is gold tone in the photos but its metal is not named",
+      "Main Stone": "the supplier's spec says only 'Material: Stone' and names no stone",
+      "Secondary Stone": "the supplier's spec says only 'Material: Stone' and names no stone",
+      "Number of Gemstones": "the record gives no bead count",
+      "Main Stone Shape": "the heart is the charm's shape (set in Shape); the record names no main stone"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
       {
-       "name": "Red heart braided bracelet, Style A",
-       "supplierUrl": "https://www.aliexpress.us/item/1005010420953965.html",
-       "isChoice": false,
-       "variantPick": "Metal Color: Style A (sku 12000052355340975)",
-       "cost": 2.08,
-       "note": "SWAPPED 2026-11-02 (owner card c013b870, 'Yes c013b870') from 3256813035770923 (see `replaced`, do not re-order it). MaxRunning Store; the page now opens as item 3256810234639213, same listing. Pick Metal Color: Style A (sku 12000052355340975). Cart 2026-11-02, ship to US, quantity 1: item $2.08 + shipping $4.21 = $6.29; page fastest 6 days, API 6 to 15. Photo files differ from the old part; the Style A picture is the same by eye and the spec matches the listing (stone, 16 to 26 cm, 1 piece, brand NONE). The cart is the authority.",
-       "backups": [],
-       "replaced": [
-        {
-         "supplierUrl": "https://www.aliexpress.us/item/3256813035770923.html",
-         "cost": 2.12,
-         "note": "El Vestido Perfecto Store (store 1101604762): a new listing with 0 sold and 0 reviews, read 2026-10-04. Option Style A, sku 12000060611128400, $2.12, stock 9999, freight $4.82 from CN 7 to 14 days. Spec: Brand Name NONE, Material Stone, Metals Type None, Origin Mainland China; description: Perimeter 16-26cm (6.30-10.24in), Material Stone, 1 Pc Bracelet.",
-         "variantPick": "Color: Style A (shown as Hot Stamping on the page; sku 12000060611128400)",
-         "isChoice": false,
-         "replaced": "2026-11-02"
-        }
-       ]
+        "file": "kit images/heart_bracelet_hero.png",
+        "slug": "heart-bracelet-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/j0sAAeSw78Vqwg0E/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heart_bracelet_close.png",
+        "slug": "heart-bracelet-close",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~sEAAeSwAJ5qwg0F/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heart_bracelet_value.png",
+        "slug": "heart-bracelet-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/fxsAAeSwvTxqwg0G/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heart_bracelet_size.png",
+        "slug": "heart-bracelet-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/DFEAAeSw4dRqwg0H/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heart_bracelet_pack.png",
+        "slug": "heart-bracelet-pack",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/nOQAAeSw~fxqwg0I/$_12.PNG?set_id=880000500F"
       }
-     ],
-     "cartRule": "One cart, one item. $2.08 is under the $10 US free-ship threshold, so the supplier's $4.21 freight applies. Plus the buyer-state sales tax at checkout. Buy the same day as each sale (owner option 2, 2026-10-04: Expedited with 1 to 2 spare days)."
-    }
-   ],
-   "_note": "LIVE 2026-10-04 (offer 297133064011). Built by products.py from product data/products/heart-bracelet-braided-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9dfeecff (owner: 'Yes 1 to 5'), in the 12% arm of the ad test. Red heart charm braided bracelet, category 261987, a look-alike of 396976782525 and 165667218777 ($13.90 each, 157 and 515 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
   },
-  "fulfillmentOrder": 29
- }
+  "money": {
+    "price": "13.90",
+    "promotedPct": 0.12,
+    "costBeforeTax": 6.29,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "natural",
+      "genuine",
+      "jasper",
+      "sea sediment",
+      "imperial",
+      "emperor",
+      "turquoise",
+      "healing",
+      "chakra",
+      "reiki",
+      "energy",
+      "crystal",
+      "gemstone",
+      "gift bag",
+      "gift box",
+      "pouch",
+      "stainless",
+      "sterling",
+      "silver plated",
+      "handmade",
+      "hand made",
+      "premium",
+      "high quality"
+    ],
+    "required": [
+      "in the pack: 1 bracelet",
+      "no box or bag"
+    ],
+    "negated": [],
+    "why": "The supplier's spec says only 'Material: Stone' and its description 'Perimeter: 16-26cm, Material: Stone, Packing: 1 Pc Bracelet', so no stone is named (the copied listings say natural sea sediment jasper, which the record does not show; the blue-green in the heart is described as a pattern, not as turquoise), and nothing healing or energy is claimed. The copied listing ships a gift bag; ours ships the bracelet only, so the copy says so. No bead size: the record gives none.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Red heart braided bracelet, Style A",
+      "supplierUrl": "https://www.aliexpress.us/item/1005010420953965.html",
+      "option": "Metal Color: Style A (sku 12000052355340975)",
+      "cost": 2.08,
+      "isChoice": false,
+      "note": "SWAPPED 2026-11-02 (owner card c013b870, 'Yes c013b870') from 3256813035770923 (see `replaced`, do not re-order it). MaxRunning Store; the page now opens as item 3256810234639213, same listing. Pick Metal Color: Style A (sku 12000052355340975). Cart 2026-11-02, ship to US, quantity 1: item $2.08 + shipping $4.21 = $6.29; page fastest 6 days, API 6 to 15. Photo files differ from the old part; the Style A picture is the same by eye and the spec matches the listing (stone, 16 to 26 cm, 1 piece, brand NONE). The cart is the authority."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $2.12 is under the $10 US free-ship threshold, so the supplier's $4.82 freight applies. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000626992151.mp4"
+    ],
+    "showsWhatShips": false,
+    "note": "Not watched frame by frame; the supplier's gallery shows nine styles, so the clip is not used. No video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "9dfeecff",
+    "research": "product data/batch_log.md (2026-10-04, ebay-396976782525) and product data/scout/2026-10-04_070847.json",
+    "summary": "Single product from the daily feedback batch, card 9dfeecff (owner: 'Yes 1 to 5'), in the 12% arm of the ad test. Red heart charm braided bracelet, category 261987, a look-alike of 396976782525 and 165667218777 ($13.90 each, 157 and 515 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. On Standard: the owner chose Expedited (option 2), then Standard once Expedited read 16 days (2026-10-04, owner 'Yes to your recommendation')."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "heart-bracelet-braided-red",
+      "itemId": "960011480439",
+      "title": "Red Heart Charm Bracelet Braided Double Row Stone Beads Adjustable Women Gift",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "13.90",
+          "landed": 7.14,
+          "costBeforeTax": 6.29,
+          "skus": [
+            "HEART-BRACELET-RED"
+          ],
+          "offers": [
+            "297133064011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-04 (offer 297133064011). Built by products.py from product data/products/heart-bracelet-braided-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9dfeecff (owner: 'Yes 1 to 5'), in the 12% arm of the ad test. Red heart charm braided bracelet, category 261987, a look-alike of 396976782525 and 165667218777 ($13.90 each, 157 and 515 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
+    },
+    "listingsOrder": 28,
+    "fulfillment": {
+      "itemId": "960011480439",
+      "title": "Red Heart Charm Bracelet Braided Double Row Stone Beads Adjustable Women Gift",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $13.90, SKU HEART-BRACELET-RED (offer 297133064011)",
+          "sku": "HEART-BRACELET-RED",
+          "components": [
+            {
+              "name": "Red heart braided bracelet, Style A",
+              "supplierUrl": "https://www.aliexpress.us/item/1005010420953965.html",
+              "isChoice": false,
+              "variantPick": "Metal Color: Style A (sku 12000052355340975)",
+              "cost": 2.08,
+              "note": "SWAPPED 2026-11-02 (owner card c013b870, 'Yes c013b870') from 3256813035770923 (see `replaced`, do not re-order it). MaxRunning Store; the page now opens as item 3256810234639213, same listing. Pick Metal Color: Style A (sku 12000052355340975). Cart 2026-11-02, ship to US, quantity 1: item $2.08 + shipping $4.21 = $6.29; page fastest 6 days, API 6 to 15. Photo files differ from the old part; the Style A picture is the same by eye and the spec matches the listing (stone, 16 to 26 cm, 1 piece, brand NONE). The cart is the authority.",
+              "backups": [],
+              "replaced": [
+                {
+                  "supplierUrl": "https://www.aliexpress.us/item/3256813035770923.html",
+                  "cost": 2.12,
+                  "note": "El Vestido Perfecto Store (store 1101604762): a new listing with 0 sold and 0 reviews, read 2026-10-04. Option Style A, sku 12000060611128400, $2.12, stock 9999, freight $4.82 from CN 7 to 14 days. Spec: Brand Name NONE, Material Stone, Metals Type None, Origin Mainland China; description: Perimeter 16-26cm (6.30-10.24in), Material Stone, 1 Pc Bracelet.",
+                  "variantPick": "Color: Style A (shown as Hot Stamping on the page; sku 12000060611128400)",
+                  "isChoice": false,
+                  "replaced": "2026-11-02"
+                }
+              ]
+            }
+          ],
+          "cartRule": "One cart, one item. $2.08 is under the $10 US free-ship threshold, so the supplier's $4.21 freight applies. Plus the buyer-state sales tax at checkout. Buy the same day as each sale (owner option 2, 2026-10-04: Expedited with 1 to 2 spare days)."
+        }
+      ],
+      "_note": "LIVE 2026-10-04 (offer 297133064011). Built by products.py from product data/products/heart-bracelet-braided-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9dfeecff (owner: 'Yes 1 to 5'), in the 12% arm of the ad test. Red heart charm braided bracelet, category 261987, a look-alike of 396976782525 and 165667218777 ($13.90 each, 157 and 515 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
+    },
+    "fulfillmentOrder": 29
+  }
 }

@@ -5,8 +5,8 @@ Hicks, youtu.be/rRRhOpw8bwo): when anyone can sell the same product, you win on 
 best marketing comes from an hour reading what real buyers say, then writing to the worries and
 beliefs they already have. The owner said yes to trying it on the five gift page products (charter
 goals 7 and 10). This file holds the findings and the rules for using them. Posts use it from
-2026-11-07 (`docs/marketing/carousel.md`, "Gift slot test"); the test is
-`gift-buyer-words-2026-11` in `product data/brand_ab.json`.
+2026-11-07 (`docs/marketing/carousel.md`, "Buyer words test"); the test is
+`buyer-words-2026-11` in `product data/brand_ab.json`.
 
 ## How it was read
 
@@ -78,7 +78,29 @@ These reviews are of other braided bracelets (ours has none), so this is the wea
 Its net is $1.38 a sale (`docs/shop.md` section 2, quote `verify.py` fresh): it is in the test
 only because it is on the gift page.
 
-## How a post uses this (gift slot, 2026-11-07 to 2026-11-21)
+## The system (owner "expand the research system wise", 2026-11-03)
+
+The hand read above became a weekly read of every live product, in `review_watch.py`:
+- **`python review_watch.py worries`** gives every saved supplier review a worry (`review_watch.WORRIES`:
+  smaller or bigger than expected, fit, color differs, not as pictured, arrived broken, poor quality,
+  hard to use, power or battery, slow or lost delivery, no worry), sorted by Jev, and writes
+  `product data/buyer_words.json`: per live product, each worry at 2 or more reviews and a tenth of its
+  reviews with words, two examples, and whether the listing copy answers it (a size in inches or cm for
+  size, the band numbers for fit, the refund line for broken, the store line for not as pictured; null
+  where words cannot tell). The weekly `python review_watch.py` run refreshes it.
+- **Jev was checked first, against a bar set before the run:** on the 75 rose reviews read by hand it
+  found 10 "smaller than expected" (bar 9 to 15, hand count 12), and Claude agreed with 29 of 30 random
+  labels (bar 24). The one miss: a parcel "not received, damaged in transport" read as broken, not lost.
+- **First full read, 2026-11-03:** 1,236 reviews with words across 81 live products; 21 products have a
+  worry buyers name; 7 worries the copy did not answer (ocean projector smaller than expected 8 of 75,
+  cat bowl arrived broken 8 of 68, tool roll not as pictured 5 of 21, fishing pliers smaller 6 of 50,
+  windshield wand fit 3 of 20, funny face balaclava fit 4 of 29, manicure set smaller 2 of 20).
+- **Where it is used:** `python lifecycle.py` prints a listing's unanswered worry beside its stage, so
+  its next copy or photo fix answers it (a selling KEEP listing is left alone); a new card's copy answers
+  `python review_watch.py item <id>` before it is built (`docs/feedback-batch.md` step 7); posts use it
+  in the buyer words test (`docs/marketing/carousel.md`).
+
+## How a post uses this (every carousel in the buyer words test, from 2026-11-07)
 
 1. **The cover names one worry from the tables above, as the buyer would say it, and slide 2
    answers it with the record's fact.** For example "How big is it, really?" then "About 8 in

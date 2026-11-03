@@ -1,0 +1,583 @@
+{
+ "_note": "WRITTEN BY review_watch.py worries. Per live product: the worries its supplier's buyers name (at least 2 reviews and 10% of those with words), and whether the listing copy answers each (true, false, or null when words cannot tell). docs/marketing/buyer-words.md.",
+ "products": {
+  "ac-service-port-caps-brass-pair": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "angel-wing-figurine-white": {
+   "reviewsWithWords": 4,
+   "worries": {
+    "not as pictured": {
+     "count": 3,
+     "examples": [
+      "The sculpture came with some flaws and is not very similar to the advertisement; the size is also a bit smaller than I expected.",
+      "I don't usually do this, but I'm giving them a negative review. It's supposed to be a resin print, but it's made with filament. And it doesn't match the model s"
+     ],
+     "share": 0.75,
+     "answered": true
+    }
+   }
+  },
+  "balaclava-hood-black": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "bike_mirror_2pack_black": {
+   "reviewsWithWords": 58,
+   "worries": {
+    "poor quality": {
+     "count": 9,
+     "examples": [
+      "Needed some electrical tape on the handlebar and over the padding strips to improve the grip and prevent it from falling down as much but otherwise it does the ",
+      "Let’s face it. These are cheap but did arrive in good condition. They are adjustable. I ended up going with the screw in type mirrors as my handlebars have limi"
+     ],
+     "share": 0.16,
+     "answered": null
+    }
+   }
+  },
+  "black-cat-head-figurine": {
+   "reviewsWithWords": 1,
+   "worries": {}
+  },
+  "blue-zirconia-halo-jewelry-set-3pc": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "brass-gentleman-dog-figurine": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "brass-squirrel-figurine": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "cap-carrier-case-black": {
+   "reviewsWithWords": 15,
+   "worries": {}
+  },
+  "car-cup-holder-door-clip-black": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "car-plastic-restorer-100ml": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "car_seat_gap_filler_2pc_black": {
+   "reviewsWithWords": 41,
+   "worries": {
+    "fit": {
+     "count": 12,
+     "examples": [
+      "Had to cram it down tightly between seats and center console, but they haven’t popped out even when seats are adjusted. They do catch crumbs, and you can rest y",
+      "It fit great, at first i doubted it bc it is a small gap in my car but once i tried it, i couldn’t believe it actually fit"
+     ],
+     "share": 0.29,
+     "answered": true
+    }
+   }
+  },
+  "cat-bowl-tilted-steel-stand": {
+   "reviewsWithWords": 68,
+   "worries": {
+    "arrived broken": {
+     "count": 8,
+     "examples": [
+      "I bought 2 and 1 arrived with a dented base, but it was still usable.",
+      "Bowl is a great size, however, i did not receive the stand."
+     ],
+     "share": 0.12,
+     "answered": false
+    }
+   }
+  },
+  "christmas-table-runner-poinsettia-150cm": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "circuit-tester-2in1-black": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "closet-hanger-5tier-black": {
+   "reviewsWithWords": 44,
+   "worries": {
+    "poor quality": {
+     "count": 5,
+     "examples": [
+      "Great quality, very useful, safes a lot of space, definitely would recommend this product, the only negative thing, it has weird unpleasant plastic smell and th",
+      "Saves space and hangers, but don't put too much weight on it."
+     ],
+     "share": 0.11,
+     "answered": null
+    }
+   }
+  },
+  "copper-magnet-bracelet-hammered": {
+   "reviewsWithWords": 6,
+   "worries": {
+    "poor quality": {
+     "count": 2,
+     "examples": [
+      "It is not genuine copper as you will see from the side the division that binds the inner and outer surfaces together. \n \n The polish isn's sophisticated as you'",
+      "Not made of copper. appears to be aluminium wuth coppwr coloured paint"
+     ],
+     "share": 0.33,
+     "answered": null
+    }
+   }
+  },
+  "cross-leather-bracelet-gold": {
+   "reviewsWithWords": 11,
+   "worries": {
+    "fit": {
+     "count": 3,
+     "examples": [
+      "I made a mistake with the order; it's too small for a man's wrist. The quality is good.",
+      "It's cool. \n It's perfect for the thickness of Japanese arms and is the best‼️"
+     ],
+     "share": 0.27,
+     "answered": true
+    }
+   }
+  },
+  "curtain-lights-100": {
+   "reviewsWithWords": 84,
+   "worries": {}
+  },
+  "daughter-love-knot-necklace-card": {
+   "reviewsWithWords": 10,
+   "worries": {}
+  },
+  "donkey-figurine-resin-black": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "door_draft_stopper_36in_black": {
+   "reviewsWithWords": 24,
+   "worries": {
+    "poor quality": {
+     "count": 8,
+     "examples": [
+      "Perfect fit. ok material. gets the job done.",
+      "Does not work as described. Will not stay under the door. Failed the first time i used it. Waste of money."
+     ],
+     "share": 0.33,
+     "answered": null
+    }
+   }
+  },
+  "drill-bit-size-gauge-29-hole": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "el-wire-3m-7-colors": {
+   "reviewsWithWords": 17,
+   "worries": {
+    "color differs": {
+     "count": 7,
+     "examples": [
+      "coloration not blue but aqua green, product refunded",
+      "The light is okay, I ordered yellow and received orange. Whether that's the case or it was packaged incorrectly, who knows... But the refund was processed witho"
+     ],
+     "share": 0.41,
+     "answered": true
+    }
+   }
+  },
+  "electric-nail-clipper-grey": {
+   "reviewsWithWords": 1,
+   "worries": {}
+  },
+  "emotional-support-turtle": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "epb-release-tool-battery-clips": {
+   "reviewsWithWords": 7,
+   "worries": {}
+  },
+  "false-nail-tips-coffin-xxl-504pc": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "fan-blade-puller-kit": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "fishing-pliers-colors": {
+   "reviewsWithWords": 50,
+   "worries": {
+    "smaller than expected": {
+     "count": 6,
+     "examples": [
+      "Small but unbeatable for the price",
+      "Very well sharpened, small and handy."
+     ],
+     "share": 0.12,
+     "answered": false
+    }
+   }
+  },
+  "fryer-basket-steel-18cm": {
+   "reviewsWithWords": 2,
+   "worries": {}
+  },
+  "funny-face-balaclava-grin": {
+   "reviewsWithWords": 29,
+   "worries": {
+    "fit": {
+     "count": 4,
+     "examples": [
+      "The print is not as bright as in the product card. The fit is strange; the eye cutout has to be stretched to align anatomically with the eyes. The material is v",
+      "The quality is good, if it were a bit tighter that would be fine."
+     ],
+     "share": 0.14,
+     "answered": false
+    }
+   }
+  },
+  "gold-oval-dainty-watch-roman": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "grease-fitting-cleaner-tool-m10": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "grip-strength-trainer-counter-red": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "heart-bracelet-braided-red": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "heated-steering-wheel-cover-12v-black": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "heating-pad-60x30-9-level-us-plug": {
+   "reviewsWithWords": 69,
+   "worries": {}
+  },
+  "heatless-curl-headband-coffee": {
+   "reviewsWithWords": 2,
+   "worries": {}
+  },
+  "heatless-curling-headband-gray": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "iron-powder-rust-remover-100ml": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "knife_sharpener_4stage_red": {
+   "reviewsWithWords": 26,
+   "worries": {
+    "poor quality": {
+     "count": 3,
+     "examples": [
+      "I have restored the sharpness of my knives; for now, they hold up well.",
+      "I sharpened 2 of our kitchen knives when we got it. i'm giving only 4 stars because it kinda made little pits in the knife blades. while it did work & definitel"
+     ],
+     "share": 0.12,
+     "answered": null
+    }
+   }
+  },
+  "laundry-clip-hanger-pink": {
+   "reviewsWithWords": 5,
+   "worries": {}
+  },
+  "leather-bracelet-braided-black-21cm": {
+   "reviewsWithWords": 7,
+   "worries": {}
+  },
+  "leather-bracelet-tiger-eye-2stone": {
+   "reviewsWithWords": 1,
+   "worries": {}
+  },
+  "leather-cord-cross-necklace-brown": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "led-rose-couple-dome": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "magnetic-cuff-bracelet-6-magnets-copper": {
+   "reviewsWithWords": 1,
+   "worries": {}
+  },
+  "manicure-kit-19pc-black": {
+   "reviewsWithWords": 24,
+   "worries": {}
+  },
+  "manicure_set_18pc_green": {
+   "reviewsWithWords": 20,
+   "worries": {
+    "smaller than expected": {
+     "count": 2,
+     "examples": [
+      "Nice but smaller than i thought",
+      "I thought  it was bigger  but i still like it.."
+     ],
+     "share": 0.1,
+     "answered": false
+    },
+    "poor quality": {
+     "count": 2,
+     "examples": [
+      "It’s ok. a little brittle but for the price can’t complain",
+      "A nice bag that keeps all the accessories organized. But the clipper is not really high quality. You have to struggle with it; it's not very effective. The twee"
+     ],
+     "share": 0.1,
+     "answered": null
+    }
+   }
+  },
+  "manual-citrus-juicer-aluminum-silver": {
+   "reviewsWithWords": 18,
+   "worries": {
+    "poor quality": {
+     "count": 5,
+     "examples": [
+      "Product works as expected for the price. Quality does not feel high grade but it does the job well.",
+      "The description is correct, but the product is very delicate. Juice can only be made from a cleaned orange/lemon or a tomato. The handle is very thin."
+     ],
+     "share": 0.28,
+     "answered": null
+    },
+    "arrived broken": {
+     "count": 3,
+     "examples": [
+      "The packaging was crushed, but the product is intact and matches the description.",
+      "The packaging was manhandled, but that was ok since it's all metal."
+     ],
+     "share": 0.17,
+     "answered": true
+    }
+   }
+  },
+  "meat-scraper-fat-trimmer-2pc": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "meatball-spoon-maker-steel": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "mens-cross-leather-bracelet-gold": {
+   "reviewsWithWords": 20,
+   "worries": {
+    "color differs": {
+     "count": 2,
+     "examples": [
+      "Received a different color"
+     ],
+     "share": 0.1,
+     "answered": true
+    },
+    "not as pictured": {
+     "count": 2,
+     "examples": [
+      "Poor quality in the photo, different from what was received.",
+      "I did not receive a bracelet, I received a necklace, I do not recommend the seller."
+     ],
+     "share": 0.1,
+     "answered": true
+    }
+   }
+  },
+  "mens-multilayer-cross-bracelet-black": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "milanese-loop-band-ultra-49mm-black": {
+   "reviewsWithWords": 1,
+   "worries": {}
+  },
+  "mop-holder-6-colors": {
+   "reviewsWithWords": 76,
+   "worries": {}
+  },
+  "nail_liner_brush_5pc_pink": {
+   "reviewsWithWords": 76,
+   "worries": {}
+  },
+  "o-ring-assortment-270pc-green": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "ocean-wave-projector-usb": {
+   "reviewsWithWords": 75,
+   "worries": {
+    "smaller than expected": {
+     "count": 8,
+     "examples": [
+      "I expect it to be a thing where it’s not gonna spread around my whole room but it did it’s a lil small and it makes a small noise but it’s definitely cool 10-10",
+      "Very small but good lighting"
+     ],
+     "share": 0.11,
+     "answered": false
+    }
+   }
+  },
+  "pants-hanger-multilayer-white": {
+   "reviewsWithWords": 35,
+   "worries": {
+    "poor quality": {
+     "count": 8,
+     "examples": [
+      "This item is great i did stick to leggings and light weight pants since the hook is plastic however if the hook was metal i would have loaded it with jeans  but",
+      "Seems like it could do the job. testing it out now to see if it can carry the weight of multiple trousers."
+     ],
+     "share": 0.23,
+     "answered": null
+    }
+   }
+  },
+  "parrot-eggs-5pc-white": {
+   "reviewsWithWords": 1,
+   "worries": {}
+  },
+  "peacock-figurine-metal": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "quick-effect-car-coating-spray-120ml": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "remote-organizer-4": {
+   "reviewsWithWords": 55,
+   "worries": {}
+  },
+  "rope-chain-3mm-gold-16in": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "shoe-boxes-12pk-black": {
+   "reviewsWithWords": 2,
+   "worries": {
+    "poor quality": {
+     "count": 2,
+     "examples": [
+      "Very weak! once your shoes are inside the box the doors won't stay",
+      "The product meets the requirements; you can store shoes up to size 11 US. \n The only hard plastic part of each box is where the shoes go in and the side opposit"
+     ],
+     "share": 1.0,
+     "answered": null
+    }
+   }
+  },
+  "slipper-socks-fuzzy-red": {
+   "reviewsWithWords": 79,
+   "worries": {
+    "fit": {
+     "count": 9,
+     "examples": [
+      "Vey soft and comfortable. Good value. Definitely size up. My feet are 25.5 cm and i bought size 28 cm and they are the right size and maybe a tiny bit small.",
+      "cute ankle boots, however for small feet, so they will be given as a gift to someone with smaller feet. It would be nice if these were available in other sizes "
+     ],
+     "share": 0.11,
+     "answered": true
+    }
+   }
+  },
+  "solar-dragon-garden-light-black": {
+   "reviewsWithWords": 3,
+   "worries": {}
+  },
+  "steam-hair-brush-3in1-beige": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "steering-wheel-cover-38cm-grey": {
+   "reviewsWithWords": 62,
+   "worries": {}
+  },
+  "stone-bead-bracelet-multicolor": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "stone-bead-bracelet-purple-braided": {
+   "reviewsWithWords": 6,
+   "worries": {}
+  },
+  "tiger-eye-bracelet-double-row": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "toilet-flapper-vormax-kit": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "tool_roll_14pocket_black": {
+   "reviewsWithWords": 21,
+   "worries": {
+    "not as pictured": {
+     "count": 5,
+     "examples": [
+      "Just wasn’t what i thought i ordered",
+      "In the marketing image it says that they are selling you the screwdrivers themselves, but only after the order it says a toolbox and not the tools themselves. \r"
+     ],
+     "share": 0.24,
+     "answered": false
+    },
+    "poor quality": {
+     "count": 3,
+     "examples": [
+      "It matches the characteristics, although the fabric is durable but not suitable for heavy use.",
+      "The quality is not good and there are many loose threads."
+     ],
+     "share": 0.14,
+     "answered": null
+    }
+   }
+  },
+  "travel-underwear-bag-yellow": {
+   "reviewsWithWords": 2,
+   "worries": {}
+  },
+  "vintage-oval-watch-gold": {
+   "reviewsWithWords": 57,
+   "worries": {}
+  },
+  "window-cleaner-magnetic-blue": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "window-squeegee-2in1-green": {
+   "reviewsWithWords": 0,
+   "worries": {}
+  },
+  "windshield_wand_4pad_blue": {
+   "reviewsWithWords": 20,
+   "worries": {
+    "poor quality": {
+     "count": 8,
+     "examples": [
+      "Only complaint is that it should be more solid! other than that it’s a great tool! saves me from grabbing a stool!",
+      "It is what you expect. it’s a plastic arm with a moving paddle to help clean your windshield. easy to assemble, compact enough to stow in the car, and reaches t"
+     ],
+     "share": 0.4,
+     "answered": null
+    },
+    "fit": {
+     "count": 3,
+     "examples": [
+      "Eager to make this work.  have some extended windshields that need this.",
+      "The blue park it a lil small and hard to get on, i haven't got the chance to use it yet"
+     ],
+     "share": 0.15,
+     "answered": false
+    }
+   }
+  }
+ }
+}

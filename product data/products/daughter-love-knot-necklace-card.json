@@ -1,251 +1,251 @@
 {
- "_note": "Started 2026-10-26 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
- "key": "daughter-love-knot-necklace-card",
- "status": "live",
- "ebay": {
-  "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-CARD",
-  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-  "itemId": "960118141830",
-  "offerId": "326628986011",
-  "categoryId": "155101",
-  "_categoryNote": "155101 Jewelry & Watches > Fashion Jewelry > Necklaces & Pendants: 10 of 12 live comps for 'To My Daughter love knot necklace message card gift from dad' (Browse then Trading GetItem PrimaryCategory, 2026-10-26).",
-  "quantity": 2,
-  "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
-  "supplierMaxDays": 17,
-  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
-  "_deliveryNote": "Supplier slowed: its freight read 17 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
- },
- "listing": {
-  "title": "To My Daughter Necklace Gift From Dad Love Knot Message Card Gift Box",
-  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-  "descriptionHtml": "<h2>A Silver Love Knot Necklace With a To My Daughter Message Card</h2><p>One silver plated love knot pendant with zircon stones on a fine chain, laid on a white message card that reads To My Daughter and ends Love, Your Dad. It comes in a gift box, ready to give for a birthday, graduation, Christmas or any day.</p><ul><li>In the pack: 1 necklace, 1 message card, 1 gift box</li><li>Colour: silver plated, white card</li><li>Pendant: love knot with zircon stones, on a chain</li></ul><p>Before you buy: the card text is printed as shown in the photo and cannot be changed. The box is the supplier's standard box; the black cards, gold chains and wooden boxes in some supplier pictures are not what ships. The pendant is small, so check the photo for scale. Colours can look a little different on your screen.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
-  "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
-  "aspects": {
-   "Brand": [
-    "Unbranded"
-   ],
-   "Type": [
-    "Necklace"
-   ],
-   "Color": [
-    "Silver"
-   ],
-   "Style": [
-    "Love Knot Necklace"
-   ],
-   "Theme": [
-    "Love",
-    "Birthday",
-    "Anniversary"
-   ],
-   "Country of Origin": [
-    "China"
-   ],
-   "Material": [
-    "Metal"
-   ],
-   "Base Metal": [
-    "Copper Alloy"
-   ],
-   "Metal": [
-    "Silver Plated"
-   ],
-   "Main Stone": [
-    "Zircon"
-   ],
-   "Pendant/Locket Type": [
-    "Pendant"
-   ],
-   "Pendant Shape": [
-    "Love Knot"
-   ]
+  "_note": "Started 2026-10-26 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "daughter-love-knot-necklace-card",
+  "status": "live",
+  "ebay": {
+    "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-CARD",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960118141830",
+    "offerId": "326628986011",
+    "categoryId": "155101",
+    "_categoryNote": "155101 Jewelry & Watches > Fashion Jewelry > Necklaces & Pendants: 10 of 12 live comps for 'To My Daughter love knot necklace message card gift from dad' (Browse then Trading GetItem PrimaryCategory, 2026-10-26).",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 17,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "_deliveryNote": "Supplier slowed: its freight read 17 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
   },
-  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-  "aspectsSkipped": {
-   "Main Stone Color": "The supplier record does not state it as a field; we do not invent a value.",
-   "Secondary Stone": "The supplier record does not state it as a field; we do not invent a value.",
-   "Main Stone Shape": "The supplier record does not state it as a field; we do not invent a value.",
-   "Main Stone Creation": "The supplier record does not state it as a field; we do not invent a value.",
-   "Metal Purity": "The supplier record does not state it as a field; we do not invent a value.",
-   "Necklace Length": "The supplier record does not state it as a field; we do not invent a value.",
-   "Setting Style": "The supplier record does not state it as a field; we do not invent a value.",
-   "Materials sourced from": "The supplier record does not state it as a field; we do not invent a value.",
-   "Main Stone Treatment": "The supplier record does not state it as a field; we do not invent a value.",
-   "Cut Grade": "The supplier record does not state it as a field; we do not invent a value."
-  },
-  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-  "gallery": [
-   {
-    "file": "kit images/daughter_neck_hero.png",
-    "slug": "hero",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/LocAAeSw0O9q30FV/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/daughter_neck_card.png",
-    "slug": "card",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/3LYAAeSwUxdq30FW/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/daughter_neck_pendant.png",
-    "slug": "pendant",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/y-oAAeSwFthq30FY/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/daughter_neck_hand.png",
-    "slug": "box",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/DUIAAeSwVmtq30Fa/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/daughter_neck_value.png",
-    "slug": "value",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/v34AAeSw2lxq30Fb/$_12.PNG?set_id=880000500F"
-   }
-  ],
-  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
- },
- "money": {
-  "price": "34.99",
-  "promotedPct": 0.12,
-  "costBeforeTax": 9.69,
-  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
- },
- "honesty": {
-  "banned": [
-   "sterling",
-   "925",
-   "14k",
-   "gold plated",
-   "real diamond",
-   "diamond",
-   "hypoallergenic",
-   "handmade",
-   "hand made",
-   "premium",
-   "high quality",
-   "quality checked",
-   "inspected",
-   "fast shipping",
-   "luxury",
-   "mahogany",
-   "led box",
-   "engraved",
-   "custom",
-   "personalized",
-   "soulmate",
-   "wife",
-   "mom",
-   "mother"
-  ],
-  "required": [
-   "in the pack: 1 necklace, 1 message card, 1 gift box",
-   "are not what ships"
-  ],
-  "negated": [],
-  "why": "The supplier's gallery shows black cards, gold chains, a lit mahogany box and French cards that do not ship; only the option photo (silver plated, white To My Daughter card, normal box, sku 12000044283028211) does. The spec gives zircon, copper alloy, silver plated, Brand NONE; it gives no chain length, no purity and no hypoallergenic claim, so none is made. The card cannot be personalised.",
-  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
- },
- "parts": [
-  {
-   "name": "love knot necklace with To My Daughter card, silver plated, normal box",
-   "supplierUrl": "https://www.aliexpress.us/item/3256806962691248.html",
-   "option": "Style2 Normal box",
-   "cost": 3.42,
-   "isChoice": false,
-   "note": "Item 3256806962691248, option Style2 Normal box (Metal Color Silver Plated), sku 12000044283028211, $3.42, stock 987, freight $6.27 CAINIAO_STANDARD from CN 7 to 14 days, read 2026-10-26. Spec: Brand NONE, zircon, copper alloy."
-  }
- ],
- "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
- "cartRule": "One cart, one item. $3.42 is under the $10 US free-ship threshold, so freight $6.27 applies. Plus the buyer-state sales tax at checkout.",
- "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
- "supplierVideo": {
-  "urls": [
-   "https://video.aliexpress-media.com/play/u/ae_sg_item/2207626875794/p/1/e/6/t/10301/5000130618489.mp4"
-  ],
-  "showsWhatShips": null,
-  "note": "Supplier page read 2026-11-02 (desktop queue, page source): the page carries a clip the saved API reply did not. Not watched yet, so no Reel until its frames show what ships. Earlier note: The listing uses no supplier clip: the clips on the item may show the black or Soulmate cards and were not watched."
- },
- "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
- "evidence": {
-  "card": "c6225144",
-  "research": "product data/batch_log.md (2026-10-26, ebay-266507725757)",
-  "summary": "Daughter version of the love knot necklace (the Soulmate card, af11a0b2, could not be sourced: the supplier card says To My Daughter). Owner 'Option 1', 2026-10-26. Going price $34.99, comps with 231 and 302 sold."
- },
- "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
- "registry": {
   "listing": {
-   "key": "daughter-love-knot-necklace-card",
-   "itemId": "960118141830",
-   "title": "To My Daughter Necklace Gift From Dad Love Knot Message Card Gift Box",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single",
-     "price": "34.99",
-     "landed": 11.0,
-     "costBeforeTax": 9.69,
-     "skus": [
-      "DAUGHTER-LOVE-KNOT-NECKLACE-CARD"
-     ],
-     "offers": [
-      "326628986011"
-     ]
-    }
-   ],
-   "promotedPct": 0.12,
-   "_note": "LIVE 2026-10-26 (offer 326628986011). Built by products.py from product data/products/daughter-love-knot-necklace-card.json, which holds the copy, the honesty bans and the evidence (Daughter version of the love knot necklace (the Soulmate card, af11a0b2, could not be sourced: the supplier card says To My Daughter). Owner 'Option 1', 2026-10-26. Going price $34.99, comps with 231 and 302 sold.)."
-  },
-  "listingsOrder": 73,
-  "fulfillment": {
-   "itemId": "960118141830",
-   "title": "To My Daughter Necklace Gift From Dad Love Knot Message Card Gift Box",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single, $34.99, SKU DAUGHTER-LOVE-KNOT-NECKLACE-CARD (offer 326628986011)",
-     "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-CARD",
-     "components": [
+    "title": "To My Daughter Necklace Gift From Dad Love Knot Message Card Gift Box",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Silver Love Knot Necklace With a To My Daughter Message Card</h2><p>One silver plated love knot pendant with zircon stones on a fine chain, laid on a white message card that reads To My Daughter and ends Love, Your Dad. It comes in a gift box, ready to give for a birthday, graduation, Christmas or any day.</p><ul><li>In the pack: 1 necklace, 1 message card, 1 gift box</li><li>Colour: silver plated, white card</li><li>Pendant: love knot with zircon stones, on a chain</li></ul><p>Before you buy: the card text is printed as shown in the photo and cannot be changed. The box is the supplier's standard box; the black cards, gold chains and wooden boxes in some supplier pictures are not what ships. The pendant is small, so check the photo for scale. Colours can look a little different on your screen.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Necklace"
+      ],
+      "Color": [
+        "Silver"
+      ],
+      "Style": [
+        "Love Knot Necklace"
+      ],
+      "Theme": [
+        "Love",
+        "Birthday",
+        "Anniversary"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Material": [
+        "Metal"
+      ],
+      "Base Metal": [
+        "Copper Alloy"
+      ],
+      "Metal": [
+        "Silver Plated"
+      ],
+      "Main Stone": [
+        "Zircon"
+      ],
+      "Pendant/Locket Type": [
+        "Pendant"
+      ],
+      "Pendant Shape": [
+        "Love Knot"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Main Stone Color": "The supplier record does not state it as a field; we do not invent a value.",
+      "Secondary Stone": "The supplier record does not state it as a field; we do not invent a value.",
+      "Main Stone Shape": "The supplier record does not state it as a field; we do not invent a value.",
+      "Main Stone Creation": "The supplier record does not state it as a field; we do not invent a value.",
+      "Metal Purity": "The supplier record does not state it as a field; we do not invent a value.",
+      "Necklace Length": "The supplier record does not state it as a field; we do not invent a value.",
+      "Setting Style": "The supplier record does not state it as a field; we do not invent a value.",
+      "Materials sourced from": "The supplier record does not state it as a field; we do not invent a value.",
+      "Main Stone Treatment": "The supplier record does not state it as a field; we do not invent a value.",
+      "Cut Grade": "The supplier record does not state it as a field; we do not invent a value."
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
       {
-       "name": "love knot necklace with To My Daughter card, silver plated, normal box",
-       "supplierUrl": "https://www.aliexpress.us/item/3256806962691248.html",
-       "isChoice": false,
-       "variantPick": "Style2 Normal box",
-       "cost": 3.42,
-       "note": "Item 3256806962691248, option Style2 Normal box (Metal Color Silver Plated), sku 12000044283028211, $3.42, stock 987, freight $6.27 CAINIAO_STANDARD from CN 7 to 14 days, read 2026-10-26. Spec: Brand NONE, zircon, copper alloy.",
-       "backups": [
-        {
-         "supplierItem": "1005007572271379",
-         "supplierUrl": "https://www.aliexpress.us/item/1005007572271379.html",
-         "option": {
-          "Metal Color": "Silver Normal box"
-         },
-         "skuId": "12000041346839349",
-         "cost": 3.42,
-         "stock": 919,
-         "photoMatch": "partial",
-         "freight": [
-          {
-           "code": "CAINIAO_STANDARD",
-           "ship_from_country": "CN",
-           "free_shipping": false,
-           "shipping_fee_cent": "6.80",
-           "free_shipping_threshold": null,
-           "min_delivery_days": 10,
-           "max_delivery_days": 17
-          }
-         ],
-         "read": "2026-11-02",
-         "via": "backups.py add (aliexpress_api product.get + freight.query)",
-         "store": "GiftPalace Store",
-         "sharesStock": false
-        }
-       ]
+        "file": "kit images/daughter_neck_hero.png",
+        "slug": "hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/LocAAeSw0O9q30FV/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/daughter_neck_card.png",
+        "slug": "card",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/3LYAAeSwUxdq30FW/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/daughter_neck_pendant.png",
+        "slug": "pendant",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/y-oAAeSwFthq30FY/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/daughter_neck_hand.png",
+        "slug": "box",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/DUIAAeSwVmtq30Fa/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/daughter_neck_value.png",
+        "slug": "value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/v34AAeSw2lxq30Fb/$_12.PNG?set_id=880000500F"
       }
-     ],
-     "cartRule": "One cart, one item. $3.42 is under the $10 US free-ship threshold, so freight $6.27 applies. Plus the buyer-state sales tax at checkout."
-    }
-   ],
-   "_note": "LIVE 2026-10-26 (offer 326628986011). Built by products.py from product data/products/daughter-love-knot-necklace-card.json, which holds the copy, the honesty bans and the evidence (Daughter version of the love knot necklace (the Soulmate card, af11a0b2, could not be sourced: the supplier card says To My Daughter). Owner 'Option 1', 2026-10-26. Going price $34.99, comps with 231 and 302 sold.)."
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
   },
-  "fulfillmentOrder": 74
- }
+  "money": {
+    "price": "34.99",
+    "promotedPct": 0.12,
+    "costBeforeTax": 9.69,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "sterling",
+      "925",
+      "14k",
+      "gold plated",
+      "real diamond",
+      "diamond",
+      "hypoallergenic",
+      "handmade",
+      "hand made",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "luxury",
+      "mahogany",
+      "led box",
+      "engraved",
+      "custom",
+      "personalized",
+      "soulmate",
+      "wife",
+      "mom",
+      "mother"
+    ],
+    "required": [
+      "in the pack: 1 necklace, 1 message card, 1 gift box",
+      "are not what ships"
+    ],
+    "negated": [],
+    "why": "The supplier's gallery shows black cards, gold chains, a lit mahogany box and French cards that do not ship; only the option photo (silver plated, white To My Daughter card, normal box, sku 12000044283028211) does. The spec gives zircon, copper alloy, silver plated, Brand NONE; it gives no chain length, no purity and no hypoallergenic claim, so none is made. The card cannot be personalised.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "love knot necklace with To My Daughter card, silver plated, normal box",
+      "supplierUrl": "https://www.aliexpress.us/item/3256806962691248.html",
+      "option": "Style2 Normal box",
+      "cost": 3.42,
+      "isChoice": false,
+      "note": "Item 3256806962691248, option Style2 Normal box (Metal Color Silver Plated), sku 12000044283028211, $3.42, stock 987, freight $6.27 CAINIAO_STANDARD from CN 7 to 14 days, read 2026-10-26. Spec: Brand NONE, zircon, copper alloy."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $3.42 is under the $10 US free-ship threshold, so freight $6.27 applies. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/u/ae_sg_item/2207626875794/p/1/e/6/t/10301/5000130618489.mp4"
+    ],
+    "showsWhatShips": null,
+    "note": "Supplier page read 2026-11-02 (desktop queue, page source): the page carries a clip the saved API reply did not. Not watched yet, so no Reel until its frames show what ships. Earlier note: The listing uses no supplier clip: the clips on the item may show the black or Soulmate cards and were not watched."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "c6225144",
+    "research": "product data/batch_log.md (2026-10-26, ebay-266507725757)",
+    "summary": "Daughter version of the love knot necklace (the Soulmate card, af11a0b2, could not be sourced: the supplier card says To My Daughter). Owner 'Option 1', 2026-10-26. Going price $34.99, comps with 231 and 302 sold."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "daughter-love-knot-necklace-card",
+      "itemId": "960118141830",
+      "title": "To My Daughter Necklace Gift From Dad Love Knot Message Card Gift Box",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "34.99",
+          "landed": 11.0,
+          "costBeforeTax": 9.69,
+          "skus": [
+            "DAUGHTER-LOVE-KNOT-NECKLACE-CARD"
+          ],
+          "offers": [
+            "326628986011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-26 (offer 326628986011). Built by products.py from product data/products/daughter-love-knot-necklace-card.json, which holds the copy, the honesty bans and the evidence (Daughter version of the love knot necklace (the Soulmate card, af11a0b2, could not be sourced: the supplier card says To My Daughter). Owner 'Option 1', 2026-10-26. Going price $34.99, comps with 231 and 302 sold.)."
+    },
+    "listingsOrder": 73,
+    "fulfillment": {
+      "itemId": "960118141830",
+      "title": "To My Daughter Necklace Gift From Dad Love Knot Message Card Gift Box",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $34.99, SKU DAUGHTER-LOVE-KNOT-NECKLACE-CARD (offer 326628986011)",
+          "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-CARD",
+          "components": [
+            {
+              "name": "love knot necklace with To My Daughter card, silver plated, normal box",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806962691248.html",
+              "isChoice": false,
+              "variantPick": "Style2 Normal box",
+              "cost": 3.42,
+              "note": "Item 3256806962691248, option Style2 Normal box (Metal Color Silver Plated), sku 12000044283028211, $3.42, stock 987, freight $6.27 CAINIAO_STANDARD from CN 7 to 14 days, read 2026-10-26. Spec: Brand NONE, zircon, copper alloy.",
+              "backups": [
+                {
+                  "supplierItem": "1005007572271379",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005007572271379.html",
+                  "option": {
+                    "Metal Color": "Silver Normal box"
+                  },
+                  "skuId": "12000041346839349",
+                  "cost": 3.42,
+                  "stock": 919,
+                  "photoMatch": "partial",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "6.80",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 17
+                    }
+                  ],
+                  "read": "2026-11-02",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "GiftPalace Store",
+                  "sharesStock": false
+                }
+              ]
+            }
+          ],
+          "cartRule": "One cart, one item. $3.42 is under the $10 US free-ship threshold, so freight $6.27 applies. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-26 (offer 326628986011). Built by products.py from product data/products/daughter-love-knot-necklace-card.json, which holds the copy, the honesty bans and the evidence (Daughter version of the love knot necklace (the Soulmate card, af11a0b2, could not be sourced: the supplier card says To My Daughter). Owner 'Option 1', 2026-10-26. Going price $34.99, comps with 231 and 302 sold.)."
+    },
+    "fulfillmentOrder": 74
+  }
 }

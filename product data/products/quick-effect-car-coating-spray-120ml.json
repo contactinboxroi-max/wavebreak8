@@ -1,193 +1,193 @@
 {
- "_note": "Started 2026-10-20 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
- "key": "quick-effect-car-coating-spray-120ml",
- "status": "live",
- "ebay": {
-  "sku": "QUICK-EFFECT-CAR-COATING-SPRAY-120ML",
-  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-  "itemId": "960091650234",
-  "offerId": "318973037011",
-  "categoryId": "180980",
-  "_categoryNote": "180980 Home & Garden > Home Improvement > Building & Hardware > Paint, Stain & Varnish > Other Paint, Stain & Varnish: the most common US-tree leaf in a live Browse search for 'car coating spray' (3 of 50) and 'ceramic car coating spray' (2 of 50), 2026-10-20. The comp 377034127152 sits in eBay Motors 179462 and 43 to 45 of 50 results in Motors 179460 Waxes & Polishes, which this tool cannot publish to (25005). Buyers browsing eBay Motors pages do not see it; keyword search does.",
-  "quantity": 2,
-  "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
-  "supplierMaxDays": 17,
-  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
-  "_deliveryNote": "Supplier slowed: its freight read 17 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
- },
- "listing": {
-  "title": "Quick Effect Car Coating Spray 120ml with Sponge and Towel",
-  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-  "descriptionHtml": "<h2>A 120 ml Car Coating Spray, With Its Own Sponge and Towel</h2><p>A spray coating for car paint. Rinse and dry the panel, spray it on, spread it with the sponge or towel, then wipe it dry. The bottle holds 120 ml (about 4 fl oz).</p><ul><li>In the pack: 1 bottle of 120 ml, 1 sponge, 1 towel</li><li>Trigger spray bottle, in its box</li><li>Bottle about 11.1 cm (4.4 in) tall</li></ul><p>Before you buy: test it on a small, hidden area of paint first. It is a coating for clean paint, not a scratch repair, and results depend on the paint's condition. The label lists isopropyl alcohol: keep it away from flame and out of reach of children.</p><p>The car in the photos is not included.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
-  "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
-  "aspects": {
-   "Brand": [
-    "Unbranded"
-   ],
-   "Type": [
-    "Paint Coating"
-   ],
-   "Manufacturer Part Number": [
-    "Does Not Apply"
-   ],
-   "Volume": [
-    "120 ml"
-   ],
-   "Country of Origin": [
-    "China"
-   ]
+  "_note": "Started 2026-10-20 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "quick-effect-car-coating-spray-120ml",
+  "status": "live",
+  "ebay": {
+    "sku": "QUICK-EFFECT-CAR-COATING-SPRAY-120ML",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960091650234",
+    "offerId": "318973037011",
+    "categoryId": "180980",
+    "_categoryNote": "180980 Home & Garden > Home Improvement > Building & Hardware > Paint, Stain & Varnish > Other Paint, Stain & Varnish: the most common US-tree leaf in a live Browse search for 'car coating spray' (3 of 50) and 'ceramic car coating spray' (2 of 50), 2026-10-20. The comp 377034127152 sits in eBay Motors 179462 and 43 to 45 of 50 results in Motors 179460 Waxes & Polishes, which this tool cannot publish to (25005). Buyers browsing eBay Motors pages do not see it; keyword search does.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 17,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "_deliveryNote": "Supplier slowed: its freight read 17 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
   },
-  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-  "aspectsSkipped": {},
-  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-  "gallery": [
-   {
-    "file": "kit images/quick_effect_car_coating_spray_120ml_hero.png",
-    "slug": "quick-effect-car-coating-spray-120ml-hero",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/vfsAAeSwQdBq10k9/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/quick_effect_car_coating_spray_120ml_value.png",
-    "slug": "quick-effect-car-coating-spray-120ml-value",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/gc0AAeSwu81q10k-/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/quick_effect_car_coating_spray_120ml_size.png",
-    "slug": "quick-effect-car-coating-spray-120ml-size",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/flMAAeSwfDBq10k~/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/quick_effect_car_coating_spray_120ml_steps.png",
-    "slug": "quick-effect-car-coating-spray-120ml-steps",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/pu4AAeSwq69q10lA/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/quick_effect_car_coating_spray_120ml_wipe.png",
-    "slug": "quick-effect-car-coating-spray-120ml-wipe",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/zQsAAeSwiHJq10lC/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/quick_effect_car_coating_spray_120ml_box.png",
-    "slug": "quick-effect-car-coating-spray-120ml-box",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/tKsAAeSwSrxq10lD/$_12.PNG?set_id=880000500F"
-   }
-  ],
-  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
- },
- "money": {
-  "price": "17.77",
-  "promotedPct": 0.12,
-  "costBeforeTax": 7.88,
-  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
- },
- "honesty": {
-  "banned": [
-   "ceramic",
-   "hydrophobic",
-   "scratch remover",
-   "removes scratches",
-   "scratch resistant",
-   "scratch-resistant",
-   "waterproof",
-   "uv",
-   "self-cleaning",
-   "long-lasting",
-   "long lasting",
-   "nano",
-   "9h",
-   "mirror",
-   "premium",
-   "high quality",
-   "professional",
-   "quality checked",
-   "inspected",
-   "fast shipping",
-   "microfiber",
-   "streak free",
-   "years"
-  ],
-  "required": [
-   "in the pack: 1 bottle of 120 ml, 1 sponge, 1 towel",
-   "results depend on the paint's condition",
-   "test it on a small, hidden area"
-  ],
-  "negated": [
-   "not a scratch repair"
-  ],
-  "why": "The supplier's spec gives Brand Name NONE, Item Volume 120 ML, Origin Mainland China; the option is 120 ML, 1 SET, whose own photo shows the bottle, its box, TOWEL*1 and SPONGE*1. Its title and bullets claim ceramic, scratch resistant, hydrophobic, self-cleaning, waterproof, UV-resistant, long-lasting and nano-coating, and its gallery claims a mirror shine and hardness; none is measured on the record, so all are banned. The towel's fabric is not stated, so microfiber is banned. Ingredients (isopropyl alcohol and others) are from the supplier's own ingredient photo."
- },
- "parts": [
-  {
-   "name": "car coating spray 120 ml with sponge and towel",
-   "supplierUrl": "https://www.aliexpress.us/item/3256812845364062.html",
-   "option": "120 ML , 1 SET",
-   "cost": 5.89,
-   "isChoice": true,
-   "note": "Hansituo AE Choice Store, store rated 4.4 to 4.7, this product 0 reviews and 0 sales (read 2026-10-20). Option Color 120 ML / Quantity 1 SET, sku 12000060098590744, $5.89, stock 50, freight $1.99 from CN 8 to 14 days (card fab32a7e, 2026-10-20). Spec: Brand Name NONE, 120 ML."
-  }
- ],
- "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
- "cartRule": "One cart, one item. $5.89 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout.",
- "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
- "supplierVideo": {
-  "urls": [],
-  "showsWhatShips": null,
-  "note": "The card read no supplier video (supplier video: none, 2026-10-20), so no Reel."
- },
- "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
- "evidence": {
-  "card": "fab32a7e",
-  "research": "product data/batch_log.md (2026-10-20, ebay-377034127152), product data/scout_eye.jsonl (2026-10-20)",
-  "summary": "Single product from the daily feedback batch, card fab32a7e (owner 'Yes 1 to 5', 2026-10-20), at a 12% ad. A 120 ml car coating spray with its sponge and towel, category 179462, a look-alike of 377034127152 (15 sold in 219 days at $17.99). The supplier product has no sales and no reviews yet."
- },
- "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
- "registry": {
   "listing": {
-   "key": "quick-effect-car-coating-spray-120ml",
-   "itemId": "960091650234",
-   "title": "Quick Effect Car Coating Spray 120ml with Sponge and Towel",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single",
-     "price": "17.77",
-     "landed": 8.94,
-     "costBeforeTax": 7.88,
-     "skus": [
-      "QUICK-EFFECT-CAR-COATING-SPRAY-120ML"
-     ],
-     "offers": [
-      "318973037011"
-     ]
-    }
-   ],
-   "promotedPct": 0.12,
-   "_note": "LIVE 2026-10-20 (offer 318973037011). Built by products.py from product data/products/quick-effect-car-coating-spray-120ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card fab32a7e (owner 'Yes 1 to 5', 2026-10-20), at a 12% ad. A 120 ml car coating spray with its sponge and towel, category 179462, a look-alike of 377034127152 (15 sold in 219 days at $17.99). The supplier product has no sales and no reviews yet.)."
-  },
-  "listingsOrder": 63,
-  "fulfillment": {
-   "itemId": "960091650234",
-   "title": "Quick Effect Car Coating Spray 120ml with Sponge and Towel",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single, $17.77, SKU QUICK-EFFECT-CAR-COATING-SPRAY-120ML (offer 318973037011)",
-     "sku": "QUICK-EFFECT-CAR-COATING-SPRAY-120ML",
-     "components": [
+    "title": "Quick Effect Car Coating Spray 120ml with Sponge and Towel",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A 120 ml Car Coating Spray, With Its Own Sponge and Towel</h2><p>A spray coating for car paint. Rinse and dry the panel, spray it on, spread it with the sponge or towel, then wipe it dry. The bottle holds 120 ml (about 4 fl oz).</p><ul><li>In the pack: 1 bottle of 120 ml, 1 sponge, 1 towel</li><li>Trigger spray bottle, in its box</li><li>Bottle about 11.1 cm (4.4 in) tall</li></ul><p>Before you buy: test it on a small, hidden area of paint first. It is a coating for clean paint, not a scratch repair, and results depend on the paint's condition. The label lists isopropyl alcohol: keep it away from flame and out of reach of children.</p><p>The car in the photos is not included.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Paint Coating"
+      ],
+      "Manufacturer Part Number": [
+        "Does Not Apply"
+      ],
+      "Volume": [
+        "120 ml"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
       {
-       "name": "car coating spray 120 ml with sponge and towel",
-       "supplierUrl": "https://www.aliexpress.us/item/3256812845364062.html",
-       "isChoice": true,
-       "variantPick": "120 ML , 1 SET",
-       "cost": 5.89,
-       "note": "Hansituo AE Choice Store, store rated 4.4 to 4.7, this product 0 reviews and 0 sales (read 2026-10-20). Option Color 120 ML / Quantity 1 SET, sku 12000060098590744, $5.89, stock 50, freight $1.99 from CN 8 to 14 days (card fab32a7e, 2026-10-20). Spec: Brand Name NONE, 120 ML."
+        "file": "kit images/quick_effect_car_coating_spray_120ml_hero.png",
+        "slug": "quick-effect-car-coating-spray-120ml-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/vfsAAeSwQdBq10k9/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/quick_effect_car_coating_spray_120ml_value.png",
+        "slug": "quick-effect-car-coating-spray-120ml-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/gc0AAeSwu81q10k-/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/quick_effect_car_coating_spray_120ml_size.png",
+        "slug": "quick-effect-car-coating-spray-120ml-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/flMAAeSwfDBq10k~/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/quick_effect_car_coating_spray_120ml_steps.png",
+        "slug": "quick-effect-car-coating-spray-120ml-steps",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/pu4AAeSwq69q10lA/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/quick_effect_car_coating_spray_120ml_wipe.png",
+        "slug": "quick-effect-car-coating-spray-120ml-wipe",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/zQsAAeSwiHJq10lC/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/quick_effect_car_coating_spray_120ml_box.png",
+        "slug": "quick-effect-car-coating-spray-120ml-box",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/tKsAAeSwSrxq10lD/$_12.PNG?set_id=880000500F"
       }
-     ],
-     "cartRule": "One cart, one item. $5.89 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout."
-    }
-   ],
-   "_note": "LIVE 2026-10-20 (offer 318973037011). Built by products.py from product data/products/quick-effect-car-coating-spray-120ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card fab32a7e (owner 'Yes 1 to 5', 2026-10-20), at a 12% ad. A 120 ml car coating spray with its sponge and towel, category 179462, a look-alike of 377034127152 (15 sold in 219 days at $17.99). The supplier product has no sales and no reviews yet.)."
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
   },
-  "fulfillmentOrder": 64
- }
+  "money": {
+    "price": "17.77",
+    "promotedPct": 0.12,
+    "costBeforeTax": 7.88,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "ceramic",
+      "hydrophobic",
+      "scratch remover",
+      "removes scratches",
+      "scratch resistant",
+      "scratch-resistant",
+      "waterproof",
+      "uv",
+      "self-cleaning",
+      "long-lasting",
+      "long lasting",
+      "nano",
+      "9h",
+      "mirror",
+      "premium",
+      "high quality",
+      "professional",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "microfiber",
+      "streak free",
+      "years"
+    ],
+    "required": [
+      "in the pack: 1 bottle of 120 ml, 1 sponge, 1 towel",
+      "results depend on the paint's condition",
+      "test it on a small, hidden area"
+    ],
+    "negated": [
+      "not a scratch repair"
+    ],
+    "why": "The supplier's spec gives Brand Name NONE, Item Volume 120 ML, Origin Mainland China; the option is 120 ML, 1 SET, whose own photo shows the bottle, its box, TOWEL*1 and SPONGE*1. Its title and bullets claim ceramic, scratch resistant, hydrophobic, self-cleaning, waterproof, UV-resistant, long-lasting and nano-coating, and its gallery claims a mirror shine and hardness; none is measured on the record, so all are banned. The towel's fabric is not stated, so microfiber is banned. Ingredients (isopropyl alcohol and others) are from the supplier's own ingredient photo."
+  },
+  "parts": [
+    {
+      "name": "car coating spray 120 ml with sponge and towel",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812845364062.html",
+      "option": "120 ML , 1 SET",
+      "cost": 5.89,
+      "isChoice": true,
+      "note": "Hansituo AE Choice Store, store rated 4.4 to 4.7, this product 0 reviews and 0 sales (read 2026-10-20). Option Color 120 ML / Quantity 1 SET, sku 12000060098590744, $5.89, stock 50, freight $1.99 from CN 8 to 14 days (card fab32a7e, 2026-10-20). Spec: Brand Name NONE, 120 ML."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $5.89 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The card read no supplier video (supplier video: none, 2026-10-20), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "fab32a7e",
+    "research": "product data/batch_log.md (2026-10-20, ebay-377034127152), product data/scout_eye.jsonl (2026-10-20)",
+    "summary": "Single product from the daily feedback batch, card fab32a7e (owner 'Yes 1 to 5', 2026-10-20), at a 12% ad. A 120 ml car coating spray with its sponge and towel, category 179462, a look-alike of 377034127152 (15 sold in 219 days at $17.99). The supplier product has no sales and no reviews yet."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "quick-effect-car-coating-spray-120ml",
+      "itemId": "960091650234",
+      "title": "Quick Effect Car Coating Spray 120ml with Sponge and Towel",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "17.77",
+          "landed": 8.94,
+          "costBeforeTax": 7.88,
+          "skus": [
+            "QUICK-EFFECT-CAR-COATING-SPRAY-120ML"
+          ],
+          "offers": [
+            "318973037011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-20 (offer 318973037011). Built by products.py from product data/products/quick-effect-car-coating-spray-120ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card fab32a7e (owner 'Yes 1 to 5', 2026-10-20), at a 12% ad. A 120 ml car coating spray with its sponge and towel, category 179462, a look-alike of 377034127152 (15 sold in 219 days at $17.99). The supplier product has no sales and no reviews yet.)."
+    },
+    "listingsOrder": 63,
+    "fulfillment": {
+      "itemId": "960091650234",
+      "title": "Quick Effect Car Coating Spray 120ml with Sponge and Towel",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $17.77, SKU QUICK-EFFECT-CAR-COATING-SPRAY-120ML (offer 318973037011)",
+          "sku": "QUICK-EFFECT-CAR-COATING-SPRAY-120ML",
+          "components": [
+            {
+              "name": "car coating spray 120 ml with sponge and towel",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812845364062.html",
+              "isChoice": true,
+              "variantPick": "120 ML , 1 SET",
+              "cost": 5.89,
+              "note": "Hansituo AE Choice Store, store rated 4.4 to 4.7, this product 0 reviews and 0 sales (read 2026-10-20). Option Color 120 ML / Quantity 1 SET, sku 12000060098590744, $5.89, stock 50, freight $1.99 from CN 8 to 14 days (card fab32a7e, 2026-10-20). Spec: Brand Name NONE, 120 ML."
+            }
+          ],
+          "cartRule": "One cart, one item. $5.89 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-20 (offer 318973037011). Built by products.py from product data/products/quick-effect-car-coating-spray-120ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card fab32a7e (owner 'Yes 1 to 5', 2026-10-20), at a 12% ad. A 120 ml car coating spray with its sponge and towel, category 179462, a look-alike of 377034127152 (15 sold in 219 days at $17.99). The supplier product has no sales and no reviews yet.)."
+    },
+    "fulfillmentOrder": 64
+  }
 }

@@ -1,209 +1,209 @@
 {
- "_note": "Started 2026-10-12 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
- "key": "iron-powder-rust-remover-100ml",
- "status": "live",
- "ebay": {
-  "sku": "IRON-REMOVER-100ML",
-  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-  "itemId": "960057014092",
-  "offerId": "309352138011",
-  "categoryId": "259621",
-  "_categoryNote": "259621 Cleaning Products, the leaf this store's car-care liquid car-plastic-restorer-100ml uses (15 of 50 Browse results there, read 2026-10-07). The comp 178155324859 sits in Motors 179460 Waxes & Polishes (Trading GetItem, 2026-10-12), and this tool cannot publish to a Motors category (25005, 2026-10-03). eBay's Browse reads were used up on 2026-10-12, so this product's own search was not tallied.",
-  "quantity": 3,
-  "_quantityNote": "Low on hand on purpose, not a typo.",
-  "supplierMaxDays": 17,
-  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
-  "_deliveryNote": "Supplier slowed: its freight read 17 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
- },
- "listing": {
-  "title": "Iron Powder Rust Remover Spray 100ml Car Wheel Rust Cleaner with Sponge & Cloth",
-  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-  "descriptionHtml": "<h2>Iron Powder Remover Spray, 100 ml, with Sponge and Towel</h2><p>A liquid iron powder and rust spot remover for car wheels and other metal parts, in a 100 ml trigger spray bottle. The supplier says it works on aluminium, stainless steel and metal lamp parts, and on marks left by metal fittings and fasteners.</p><ul><li>In the pack: 1 spray bottle (100 ml, 3.38 fl oz), 1 sponge and 1 towel</li><li>Bottle: trigger spray</li><li>How to use, from the supplier: shake the bottle, spray onto the spot, rinse with clean water and wipe dry with the towel</li><li>The retail box shown in some photos is not on the supplier's pack list</li></ul><p>Results depend on the surface and how much rust there is. Try it on a small hidden spot first. Keep it away from children and out of your eyes.</p>",
-  "aspects": {
-   "Brand": [
-    "Unbranded"
-   ],
-   "MPN": [
-    "Does Not Apply"
-   ],
-   "Type": [
-    "Rust Remover"
-   ],
-   "Form": [
-    "Liquid"
-   ],
-   "For": [
-    "Car"
-   ],
-   "Number in Pack": [
-    "1"
-   ],
-   "Capacity": [
-    "100 ml"
-   ],
-   "Country of Origin": [
-    "China"
-   ]
+  "_note": "Started 2026-10-12 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "iron-powder-rust-remover-100ml",
+  "status": "live",
+  "ebay": {
+    "sku": "IRON-REMOVER-100ML",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960057014092",
+    "offerId": "309352138011",
+    "categoryId": "259621",
+    "_categoryNote": "259621 Cleaning Products, the leaf this store's car-care liquid car-plastic-restorer-100ml uses (15 of 50 Browse results there, read 2026-10-07). The comp 178155324859 sits in Motors 179460 Waxes & Polishes (Trading GetItem, 2026-10-12), and this tool cannot publish to a Motors category (25005, 2026-10-03). eBay's Browse reads were used up on 2026-10-12, so this product's own search was not tallied.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 17,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "_deliveryNote": "Supplier slowed: its freight read 17 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
   },
-  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-  "aspectsSkipped": {
-   "Scent": "the record states no scent",
-   "Features": "the supplier's features (gentle, non-irritating, protective layer, anti-rust) are claims the record does not prove"
-  },
-  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-  "gallery": [
-   {
-    "file": "kit images/iron_remover_hero.png",
-    "slug": "iron-remover-hero",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/WA8AAeSwXKFqzMlR/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/iron_remover_value.png",
-    "slug": "iron-remover-value",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/o5wAAeSwffVqzMlS/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/iron_remover_bottle.png",
-    "slug": "iron-remover-bottle",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/EbQAAeSwET5qzMlT/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/iron_remover_wheel.png",
-    "slug": "iron-remover-wheel",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/h4sAAeSwG3dqzMlU/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/iron_remover_howto.png",
-    "slug": "iron-remover-howto",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/mbsAAeSwa3RqzMlW/$_12.PNG?set_id=880000500F"
-   }
-  ],
-  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
- },
- "money": {
-  "price": "18.49",
-  "promotedPct": 0.12,
-  "costBeforeTax": 7.32,
-  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
- },
- "honesty": {
-  "banned": [
-   "gentle",
-   "non-irritating",
-   "non irritating",
-   "mild",
-   "odor",
-   "odour",
-   "protective layer",
-   "anti-rust",
-   "antirust",
-   "prevent",
-   "paint safe",
-   "safe for paint",
-   "safe formula",
-   "acid-free",
-   "acid free",
-   "ph neutral",
-   "professional",
-   "long-lasting",
-   "long lasting",
-   "fast acting",
-   "fast-acting",
-   "effective",
-   "certified",
-   "ccc",
-   "clean as new",
-   "restore",
-   "aerosol",
-   "box included",
-   "30 ml",
-   "30ml",
-   "2 pack",
-   "3 pack",
-   "high quality",
-   "universal",
-   "brand new"
-  ],
-  "required": [
-   "in the pack: 1 spray bottle (100 ml",
-   "hidden spot"
-  ],
-  "negated": [],
-  "why": "The supplier's pack list is 1 spray, 1 sponge and 1 towel; the retail box in the photos is not on it, so the copy and the value frame say so. The 100ml option is a trigger spray bottle labelled NET 100ML/3.38FL OZ (the option photo); the 30ml option is a pump bottle, and every frame showing only it is left out (the hand-held and wheel-side shots). Spec: Brand Name NONE, Item Volume 100ML, Origin Mainland China. The description gives the use (shake, spray, wipe) and the surfaces (aluminum, stainless steel, lamp metal parts, marks from metal fittings); the how-to frame adds rinsing with water. Gentle, non-irritating, mild odour, a protective layer, anti-rust, preventing rust and 'clean as new' are the supplier's and the label's words with nothing behind them, so none is said. CCC is a Chinese certification mark, not claimed. Left out: the frames with the supplier's claim text (the blue panels and the black car).",
-  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
- },
- "parts": [
-  {
-   "name": "Iron powder remover spray, 100 ml, with sponge and towel",
-   "supplierUrl": "https://www.aliexpress.us/item/3256812257377599.html",
-   "option": "Color: 100ml (sku 12000058402434722)",
-   "cost": 5.33,
-   "isChoice": true,
-   "note": "AE 3256812257377599, Choice item, CareSelect Store (as described 4.4, communication 4.6, shipping 4.6), 0 reviews, 3 sales (API read 2026-10-12). 100ml sku 12000058402434722 $5.33, stock 997, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-12). Other options: 30ml $3.42, 2pcs $9.01, 3pcs $13.28, 5pcs $28.13. Shipment includes 1 spray, 1 sponge, 1 towel."
-  }
- ],
- "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
- "cartRule": "One Choice cart, one item. $5.33 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
- "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
- "supplierVideo": {
-  "urls": [],
-  "showsWhatShips": null,
-  "note": "The supplier has no video (ae_video_dtos empty, read 2026-10-12). No video on this listing."
- },
- "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
- "evidence": {
-  "card": "4a8e94ca",
-  "research": "product data/batch_log.md (2026-10-12, ebay-178155324859)",
-  "summary": "Single product from the 2026-10-12 daily batch, card 4a8e94ca (owner: 'yes 2' to card 21332738; title shortened to 79 characters under the 2026-10-07 decision), at a 2% ad. Iron powder remover spray, 100 ml, with sponge and towel, a look-alike of 178155324859 ($18.99, 12 in 143 days). Standard shipping by rule (supplier max 14 days)."
- },
- "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
- "registry": {
   "listing": {
-   "key": "iron-powder-rust-remover-100ml",
-   "itemId": "960057014092",
-   "title": "Iron Powder Rust Remover Spray 100ml Car Wheel Rust Cleaner with Sponge & Cloth",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single",
-     "price": "18.49",
-     "landed": 8.31,
-     "costBeforeTax": 7.32,
-     "skus": [
-      "IRON-REMOVER-100ML"
-     ],
-     "offers": [
-      "309352138011"
-     ]
-    }
-   ],
-   "promotedPct": 0.12,
-   "_note": "LIVE 2026-10-12 (offer 309352138011). Built by products.py from product data/products/iron-powder-rust-remover-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-12 daily batch, card 4a8e94ca (owner: 'yes 2' to card 21332738; title shortened to 79 characters under the 2026-10-07 decision), at a 2% ad. Iron powder remover spray, 100 ml, with sponge and towel, a look-alike of 178155324859 ($18.99, 12 in 143 days). Standard shipping by rule (supplier max 14 days).)."
-  },
-  "listingsOrder": 52,
-  "fulfillment": {
-   "itemId": "960057014092",
-   "title": "Iron Powder Rust Remover Spray 100ml Car Wheel Rust Cleaner with Sponge & Cloth",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single, $18.49, SKU IRON-REMOVER-100ML (offer 309352138011)",
-     "sku": "IRON-REMOVER-100ML",
-     "components": [
+    "title": "Iron Powder Rust Remover Spray 100ml Car Wheel Rust Cleaner with Sponge & Cloth",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Iron Powder Remover Spray, 100 ml, with Sponge and Towel</h2><p>A liquid iron powder and rust spot remover for car wheels and other metal parts, in a 100 ml trigger spray bottle. The supplier says it works on aluminium, stainless steel and metal lamp parts, and on marks left by metal fittings and fasteners.</p><ul><li>In the pack: 1 spray bottle (100 ml, 3.38 fl oz), 1 sponge and 1 towel</li><li>Bottle: trigger spray</li><li>How to use, from the supplier: shake the bottle, spray onto the spot, rinse with clean water and wipe dry with the towel</li><li>The retail box shown in some photos is not on the supplier's pack list</li></ul><p>Results depend on the surface and how much rust there is. Try it on a small hidden spot first. Keep it away from children and out of your eyes.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Type": [
+        "Rust Remover"
+      ],
+      "Form": [
+        "Liquid"
+      ],
+      "For": [
+        "Car"
+      ],
+      "Number in Pack": [
+        "1"
+      ],
+      "Capacity": [
+        "100 ml"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Scent": "the record states no scent",
+      "Features": "the supplier's features (gentle, non-irritating, protective layer, anti-rust) are claims the record does not prove"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
       {
-       "name": "Iron powder remover spray, 100 ml, with sponge and towel",
-       "supplierUrl": "https://www.aliexpress.us/item/3256812257377599.html",
-       "isChoice": true,
-       "variantPick": "Color: 100ml (sku 12000058402434722)",
-       "cost": 5.33,
-       "note": "AE 3256812257377599, Choice item, CareSelect Store (as described 4.4, communication 4.6, shipping 4.6), 0 reviews, 3 sales (API read 2026-10-12). 100ml sku 12000058402434722 $5.33, stock 997, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-12). Other options: 30ml $3.42, 2pcs $9.01, 3pcs $13.28, 5pcs $28.13. Shipment includes 1 spray, 1 sponge, 1 towel."
+        "file": "kit images/iron_remover_hero.png",
+        "slug": "iron-remover-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/WA8AAeSwXKFqzMlR/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/iron_remover_value.png",
+        "slug": "iron-remover-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/o5wAAeSwffVqzMlS/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/iron_remover_bottle.png",
+        "slug": "iron-remover-bottle",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/EbQAAeSwET5qzMlT/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/iron_remover_wheel.png",
+        "slug": "iron-remover-wheel",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/h4sAAeSwG3dqzMlU/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/iron_remover_howto.png",
+        "slug": "iron-remover-howto",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/mbsAAeSwa3RqzMlW/$_12.PNG?set_id=880000500F"
       }
-     ],
-     "cartRule": "One Choice cart, one item. $5.33 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
-    }
-   ],
-   "_note": "LIVE 2026-10-12 (offer 309352138011). Built by products.py from product data/products/iron-powder-rust-remover-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-12 daily batch, card 4a8e94ca (owner: 'yes 2' to card 21332738; title shortened to 79 characters under the 2026-10-07 decision), at a 2% ad. Iron powder remover spray, 100 ml, with sponge and towel, a look-alike of 178155324859 ($18.99, 12 in 143 days). Standard shipping by rule (supplier max 14 days).)."
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
   },
-  "fulfillmentOrder": 53
- }
+  "money": {
+    "price": "18.49",
+    "promotedPct": 0.12,
+    "costBeforeTax": 7.32,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "gentle",
+      "non-irritating",
+      "non irritating",
+      "mild",
+      "odor",
+      "odour",
+      "protective layer",
+      "anti-rust",
+      "antirust",
+      "prevent",
+      "paint safe",
+      "safe for paint",
+      "safe formula",
+      "acid-free",
+      "acid free",
+      "ph neutral",
+      "professional",
+      "long-lasting",
+      "long lasting",
+      "fast acting",
+      "fast-acting",
+      "effective",
+      "certified",
+      "ccc",
+      "clean as new",
+      "restore",
+      "aerosol",
+      "box included",
+      "30 ml",
+      "30ml",
+      "2 pack",
+      "3 pack",
+      "high quality",
+      "universal",
+      "brand new"
+    ],
+    "required": [
+      "in the pack: 1 spray bottle (100 ml",
+      "hidden spot"
+    ],
+    "negated": [],
+    "why": "The supplier's pack list is 1 spray, 1 sponge and 1 towel; the retail box in the photos is not on it, so the copy and the value frame say so. The 100ml option is a trigger spray bottle labelled NET 100ML/3.38FL OZ (the option photo); the 30ml option is a pump bottle, and every frame showing only it is left out (the hand-held and wheel-side shots). Spec: Brand Name NONE, Item Volume 100ML, Origin Mainland China. The description gives the use (shake, spray, wipe) and the surfaces (aluminum, stainless steel, lamp metal parts, marks from metal fittings); the how-to frame adds rinsing with water. Gentle, non-irritating, mild odour, a protective layer, anti-rust, preventing rust and 'clean as new' are the supplier's and the label's words with nothing behind them, so none is said. CCC is a Chinese certification mark, not claimed. Left out: the frames with the supplier's claim text (the blue panels and the black car).",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Iron powder remover spray, 100 ml, with sponge and towel",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812257377599.html",
+      "option": "Color: 100ml (sku 12000058402434722)",
+      "cost": 5.33,
+      "isChoice": true,
+      "note": "AE 3256812257377599, Choice item, CareSelect Store (as described 4.4, communication 4.6, shipping 4.6), 0 reviews, 3 sales (API read 2026-10-12). 100ml sku 12000058402434722 $5.33, stock 997, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-12). Other options: 30ml $3.42, 2pcs $9.01, 3pcs $13.28, 5pcs $28.13. Shipment includes 1 spray, 1 sponge, 1 towel."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $5.33 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no video (ae_video_dtos empty, read 2026-10-12). No video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "4a8e94ca",
+    "research": "product data/batch_log.md (2026-10-12, ebay-178155324859)",
+    "summary": "Single product from the 2026-10-12 daily batch, card 4a8e94ca (owner: 'yes 2' to card 21332738; title shortened to 79 characters under the 2026-10-07 decision), at a 2% ad. Iron powder remover spray, 100 ml, with sponge and towel, a look-alike of 178155324859 ($18.99, 12 in 143 days). Standard shipping by rule (supplier max 14 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "iron-powder-rust-remover-100ml",
+      "itemId": "960057014092",
+      "title": "Iron Powder Rust Remover Spray 100ml Car Wheel Rust Cleaner with Sponge & Cloth",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "18.49",
+          "landed": 8.31,
+          "costBeforeTax": 7.32,
+          "skus": [
+            "IRON-REMOVER-100ML"
+          ],
+          "offers": [
+            "309352138011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-12 (offer 309352138011). Built by products.py from product data/products/iron-powder-rust-remover-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-12 daily batch, card 4a8e94ca (owner: 'yes 2' to card 21332738; title shortened to 79 characters under the 2026-10-07 decision), at a 2% ad. Iron powder remover spray, 100 ml, with sponge and towel, a look-alike of 178155324859 ($18.99, 12 in 143 days). Standard shipping by rule (supplier max 14 days).)."
+    },
+    "listingsOrder": 52,
+    "fulfillment": {
+      "itemId": "960057014092",
+      "title": "Iron Powder Rust Remover Spray 100ml Car Wheel Rust Cleaner with Sponge & Cloth",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $18.49, SKU IRON-REMOVER-100ML (offer 309352138011)",
+          "sku": "IRON-REMOVER-100ML",
+          "components": [
+            {
+              "name": "Iron powder remover spray, 100 ml, with sponge and towel",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812257377599.html",
+              "isChoice": true,
+              "variantPick": "Color: 100ml (sku 12000058402434722)",
+              "cost": 5.33,
+              "note": "AE 3256812257377599, Choice item, CareSelect Store (as described 4.4, communication 4.6, shipping 4.6), 0 reviews, 3 sales (API read 2026-10-12). 100ml sku 12000058402434722 $5.33, stock 997, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-12). Other options: 30ml $3.42, 2pcs $9.01, 3pcs $13.28, 5pcs $28.13. Shipment includes 1 spray, 1 sponge, 1 towel."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $5.33 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-12 (offer 309352138011). Built by products.py from product data/products/iron-powder-rust-remover-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-12 daily batch, card 4a8e94ca (owner: 'yes 2' to card 21332738; title shortened to 79 characters under the 2026-10-07 decision), at a 2% ad. Iron powder remover spray, 100 ml, with sponge and towel, a look-alike of 178155324859 ($18.99, 12 in 143 days). Standard shipping by rule (supplier max 14 days).)."
+    },
+    "fulfillmentOrder": 53
+  }
 }

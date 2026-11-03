@@ -428,7 +428,10 @@ looks is unchanged: the 2026-10-26 order is read 2026-11-09. Read back 2026-11-0
    Publish each ONE AT A TIME as a product file, never a new builder script (owner, 2026-09-28):
    `python products.py new <key>` with the card's key (the product's own key since 2026-10-03, so
    no re-keying), fill every `REPLACE-ME` from the card and
-   the research, `python products.py build <key>` (dry run), then `--commit`. **5 to 6 photos**
+   the research, **and first run `python review_watch.py item <supplier item id>`** (owner, 2026-11-03,
+   `docs/marketing/buyer-words.md`): every worry it marks ANSWER IT is answered in the copy or a photo
+   from the record (a size in inches for "smaller than expected", the band or fit numbers for "fit"),
+   or, when the record cannot answer it, named in the card's message to the owner, `python products.py build <key>` (dry run), then `--commit`. **5 to 6 photos**
    (owner, 2026-09-30; the build refuses fewer than 5): the product photo, what is in the pack,
    size, in use, and supplier photos that pass the honesty record (no colour, part or count we
    do not ship, no watermark). **The first photo fills its square** (owner "Yes 1 to 3",

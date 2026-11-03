@@ -1,221 +1,221 @@
 {
- "_note": "Started 2026-10-05 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
- "key": "solar-dragon-garden-light-black",
- "status": "live",
- "ebay": {
-  "sku": "SOLAR-DRAGON-LIGHT-BLACK",
-  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-  "itemId": "960018673887",
-  "offerId": "299008942011",
-  "categoryId": "29511",
-  "_categoryNote": "29511 Ornaments & Statues, read 2026-10-05: 43 of 50 results for 'solar dragon garden light', and the copied listing 407207082591 sits there.",
-  "quantity": 3,
-  "_quantityNote": "Low on hand on purpose, not a typo.",
-  "supplierMaxDays": 14,
-  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
-  "_deliveryNote": "Moved from Standard 424678066022 to Expedited 5d 430167209022 on 2026-11-03 (owner 'Yes 1 and 2, and move the 21', after 'Just cut one spare day'; docs/delivery.md): buyers see a latest date 17 days out instead of 31, read back the same day. If the move came inside a 28-day step, that step's read straddles it."
- },
- "listing": {
-  "title": "Solar Dragon Garden Stake Light, Fire Breathing Dragon Outdoor Yard Decor",
-  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-  "descriptionHtml": "<h2>Solar Dragon Garden Stake Light, Fire Breathing</h2><p>A black dragon on a garden stake with a fibre optic flame that glows from its mouth. A small solar panel on its back charges it, so there is no wiring. Push the stake into a flower bed or beside a path.</p><ul><li>In the pack: 1 dragon light and its stake</li><li>Dragon size: about 15 x 15 x 9 cm (about 5.9 x 5.9 x 3.5 in), not counting the stake</li><li>Power: solar panel, no wiring</li><li>Flame: fibre optic strands</li><li>Fitting: join the pole parts, push the stake into soil</li><li>Material: plastic, the supplier's material</li></ul><p>The dragon size is approximate. The photos are the maker's images: the real dragon's finish can look more silver black, and it is a small ornament, smaller than some photos make it look.</p>",
-  "aspects": {
-   "Brand": [
-    "Unbranded"
-   ],
-   "Type": [
-    "Garden Stake"
-   ],
-   "Subject": [
-    "Dragon"
-   ],
-   "Color": [
-    "Black"
-   ],
-   "Material": [
-    "Plastic"
-   ],
-   "Power Source": [
-    "Solar"
-   ],
-   "Country of Origin": [
-    "China"
-   ],
-   "Number in Pack": [
-    "1"
-   ],
-   "Area of Use": [
-    "Garden"
-   ],
-   "Indoor/Outdoor": [
-    "Outdoor"
-   ],
-   "Theme": [
-    "Fantasy"
-   ],
-   "MPN": [
-    "Does Not Apply"
-   ],
-   "Size": [
-    "Small"
-   ]
+  "_note": "Started 2026-10-05 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "solar-dragon-garden-light-black",
+  "status": "live",
+  "ebay": {
+    "sku": "SOLAR-DRAGON-LIGHT-BLACK",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960018673887",
+    "offerId": "299008942011",
+    "categoryId": "29511",
+    "_categoryNote": "29511 Ornaments & Statues, read 2026-10-05: 43 of 50 results for 'solar dragon garden light', and the copied listing 407207082591 sits there.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "_deliveryNote": "Moved from Standard 424678066022 to Expedited 5d 430167209022 on 2026-11-03 (owner 'Yes 1 and 2, and move the 21', after 'Just cut one spare day'; docs/delivery.md): buyers see a latest date 17 days out instead of 31, read back the same day. If the move came inside a 28-day step, that step's read straddles it."
   },
-  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-  "aspectsSkipped": {
-   "Shape": "a dragon figure; the record names no shape value",
-   "Pattern": "the record names no pattern",
-   "Style": "the record names no style"
-  },
-  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-  "gallery": [
-   {
-    "file": "kit images/solar_dragon_hero.png",
-    "slug": "solar-dragon-hero",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/JXoAAeSwhp5qw7Mo/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/solar_dragon_value.png",
-    "slug": "solar-dragon-value",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/cE4AAeSwH1Fqw7Mp/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/solar_dragon_size.png",
-    "slug": "solar-dragon-size",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/cwIAAeSwueVqw7Mr/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/solar_dragon_fit.png",
-    "slug": "solar-dragon-fit",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/lB8AAeSwRWxqw7Ms/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/solar_dragon_spaces.png",
-    "slug": "solar-dragon-spaces",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ZZUAAeSwsgpqw7Mu/$_12.PNG?set_id=880000500F"
-   }
-  ],
-  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
- },
- "money": {
-  "price": "49.99",
-  "promotedPct": 0.12,
-  "costBeforeTax": 25.46,
-  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
- },
- "honesty": {
-  "banned": [
-   "waterproof",
-   "rust-resistant",
-   "rust resistant",
-   "resin",
-   "metal stake",
-   "8-10 hours",
-   "10 hours",
-   "#1",
-   "weatherproof",
-   "weather-resistant",
-   "all weather",
-   "life size",
-   "large"
-  ],
-  "required": [
-   "in the pack: 1 dragon light",
-   "about 15 x 15 x 9 cm"
-  ],
-  "negated": [
-   "not counting the stake"
-  ],
-  "why": "Our supplier (store 1105392860) states no size anywhere: not in its spec, its description (6 images, no text) or its 2 reviews; its product page answers with a bot check. The owner chose on 2026-10-05 to publish with the size ('I want to publish it with the size'), after Claude's search: 6 other AliExpress listings of this design state 15x15x9cm (5.91x5.91x3.54in) and 330 g, 5 state 11.81x7.87x5.91 in and 500 g; our supplier's package is 27x24x11 cm and 0.334 kg, which a 30x20x15 cm one-piece dragon cannot fit and a 15x15x9 cm one can. So the size is said as 'about', the dragon only, approximate. Spec: Material Plastic, so resin is never said. Gallery frames claiming waterproof, a rust-resistant metal stake, weather-resistant resin and 8-10 hours of glow are left out and the words banned. The supplier's clip shows a factory sample that looks more silver black than the renders, so the listing says the finish can differ.",
-  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
- },
- "parts": [
-  {
-   "name": "Solar dragon fire garden stake light, black",
-   "supplierUrl": "https://www.aliexpress.us/item/3256812977644950.html",
-   "option": "Color: black (the only option; sku 12000060404789775)",
-   "cost": 23.47,
-   "isChoice": true,
-   "note": "6Tenghe Boutique Store (store 1105392860), item as described 4.2, rated 4.5, 17 sold, 2 reviews (UK, no size or photo), read 2026-10-05. Choice item. Option black, sku 12000060404789775, $23.47, stock 80, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material Plastic. Package 27x24x11 cm, 0.334 kg."
-  }
- ],
- "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
- "cartRule": "One Choice cart, one item. $23.47 is over the $10 US free-ship threshold, but the card's freight read was $1.99 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout.",
- "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
- "supplierVideo": {
-  "urls": [
-   "https://video.aliexpress-media.com/play/5000618972708.mp4"
-  ],
-  "showsWhatShips": false,
-  "note": "Read 2026-10-05 (39.5 s): a man in a workshop turning a factory sample on its pole beside his face, loose fibre strands, a hand-written label on the solar box. Not the retail item as it ships, and a person's face throughout, so no video."
- },
- "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
- "evidence": {
-  "card": "25811e77",
-  "research": "product data/batch_log.md (2026-10-05, ebay-407207082591), product data/scout/2026-10-05_122101.json, and the size search in this file's honesty.why",
-  "summary": "Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures."
- },
- "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
- "registry": {
   "listing": {
-   "key": "solar-dragon-garden-light-black",
-   "itemId": "960018673887",
-   "title": "Solar Dragon Garden Stake Light, Fire Breathing Dragon Outdoor Yard Decor",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single",
-     "price": "49.99",
-     "landed": 28.9,
-     "costBeforeTax": 25.46,
-     "skus": [
-      "SOLAR-DRAGON-LIGHT-BLACK"
-     ],
-     "offers": [
-      "299008942011"
-     ]
-    }
-   ],
-   "promotedPct": 0.12,
-   "_note": "LIVE 2026-10-05 (offer 299008942011). Built by products.py from product data/products/solar-dragon-garden-light-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures.).",
-   "lifecycle": {
-    "fixes": [
-     {
-      "date": "2026-10-27",
-      "kind": "offer",
-      "what": "price 58.48 -> 49.99 (owner idea 3, card b549cda2)",
-      "before": {
-       "views": 37,
-       "impressions": 281
-      },
-      "before_window": "2026-09-29..2026-10-26"
-     }
-    ]
-   }
-  },
-  "listingsOrder": 37,
-  "fulfillment": {
-   "itemId": "960018673887",
-   "title": "Solar Dragon Garden Stake Light, Fire Breathing Dragon Outdoor Yard Decor",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single, $58.48, SKU SOLAR-DRAGON-LIGHT-BLACK (offer 299008942011)",
-     "sku": "SOLAR-DRAGON-LIGHT-BLACK",
-     "components": [
+    "title": "Solar Dragon Garden Stake Light, Fire Breathing Dragon Outdoor Yard Decor",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Solar Dragon Garden Stake Light, Fire Breathing</h2><p>A black dragon on a garden stake with a fibre optic flame that glows from its mouth. A small solar panel on its back charges it, so there is no wiring. Push the stake into a flower bed or beside a path.</p><ul><li>In the pack: 1 dragon light and its stake</li><li>Dragon size: about 15 x 15 x 9 cm (about 5.9 x 5.9 x 3.5 in), not counting the stake</li><li>Power: solar panel, no wiring</li><li>Flame: fibre optic strands</li><li>Fitting: join the pole parts, push the stake into soil</li><li>Material: plastic, the supplier's material</li></ul><p>The dragon size is approximate. The photos are the maker's images: the real dragon's finish can look more silver black, and it is a small ornament, smaller than some photos make it look.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Garden Stake"
+      ],
+      "Subject": [
+        "Dragon"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "Material": [
+        "Plastic"
+      ],
+      "Power Source": [
+        "Solar"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Number in Pack": [
+        "1"
+      ],
+      "Area of Use": [
+        "Garden"
+      ],
+      "Indoor/Outdoor": [
+        "Outdoor"
+      ],
+      "Theme": [
+        "Fantasy"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Size": [
+        "Small"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Shape": "a dragon figure; the record names no shape value",
+      "Pattern": "the record names no pattern",
+      "Style": "the record names no style"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
       {
-       "name": "Solar dragon fire garden stake light, black",
-       "supplierUrl": "https://www.aliexpress.us/item/3256812977644950.html",
-       "isChoice": true,
-       "variantPick": "Color: black (the only option; sku 12000060404789775)",
-       "cost": 23.47,
-       "note": "6Tenghe Boutique Store (store 1105392860), item as described 4.2, rated 4.5, 17 sold, 2 reviews (UK, no size or photo), read 2026-10-05. Choice item. Option black, sku 12000060404789775, $23.47, stock 80, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material Plastic. Package 27x24x11 cm, 0.334 kg."
+        "file": "kit images/solar_dragon_hero.png",
+        "slug": "solar-dragon-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/JXoAAeSwhp5qw7Mo/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/solar_dragon_value.png",
+        "slug": "solar-dragon-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/cE4AAeSwH1Fqw7Mp/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/solar_dragon_size.png",
+        "slug": "solar-dragon-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/cwIAAeSwueVqw7Mr/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/solar_dragon_fit.png",
+        "slug": "solar-dragon-fit",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/lB8AAeSwRWxqw7Ms/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/solar_dragon_spaces.png",
+        "slug": "solar-dragon-spaces",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ZZUAAeSwsgpqw7Mu/$_12.PNG?set_id=880000500F"
       }
-     ],
-     "cartRule": "One Choice cart, one item. $23.47 is over the $10 US free-ship threshold, but the card's freight read was $1.99 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout."
-    }
-   ],
-   "_note": "LIVE 2026-10-05 (offer 299008942011). Built by products.py from product data/products/solar-dragon-garden-light-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures.)."
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
   },
-  "fulfillmentOrder": 38
- }
+  "money": {
+    "price": "49.99",
+    "promotedPct": 0.12,
+    "costBeforeTax": 25.46,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "waterproof",
+      "rust-resistant",
+      "rust resistant",
+      "resin",
+      "metal stake",
+      "8-10 hours",
+      "10 hours",
+      "#1",
+      "weatherproof",
+      "weather-resistant",
+      "all weather",
+      "life size",
+      "large"
+    ],
+    "required": [
+      "in the pack: 1 dragon light",
+      "about 15 x 15 x 9 cm"
+    ],
+    "negated": [
+      "not counting the stake"
+    ],
+    "why": "Our supplier (store 1105392860) states no size anywhere: not in its spec, its description (6 images, no text) or its 2 reviews; its product page answers with a bot check. The owner chose on 2026-10-05 to publish with the size ('I want to publish it with the size'), after Claude's search: 6 other AliExpress listings of this design state 15x15x9cm (5.91x5.91x3.54in) and 330 g, 5 state 11.81x7.87x5.91 in and 500 g; our supplier's package is 27x24x11 cm and 0.334 kg, which a 30x20x15 cm one-piece dragon cannot fit and a 15x15x9 cm one can. So the size is said as 'about', the dragon only, approximate. Spec: Material Plastic, so resin is never said. Gallery frames claiming waterproof, a rust-resistant metal stake, weather-resistant resin and 8-10 hours of glow are left out and the words banned. The supplier's clip shows a factory sample that looks more silver black than the renders, so the listing says the finish can differ.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Solar dragon fire garden stake light, black",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812977644950.html",
+      "option": "Color: black (the only option; sku 12000060404789775)",
+      "cost": 23.47,
+      "isChoice": true,
+      "note": "6Tenghe Boutique Store (store 1105392860), item as described 4.2, rated 4.5, 17 sold, 2 reviews (UK, no size or photo), read 2026-10-05. Choice item. Option black, sku 12000060404789775, $23.47, stock 80, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material Plastic. Package 27x24x11 cm, 0.334 kg."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $23.47 is over the $10 US free-ship threshold, but the card's freight read was $1.99 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000618972708.mp4"
+    ],
+    "showsWhatShips": false,
+    "note": "Read 2026-10-05 (39.5 s): a man in a workshop turning a factory sample on its pole beside his face, loose fibre strands, a hand-written label on the solar box. Not the retail item as it ships, and a person's face throughout, so no video."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "25811e77",
+    "research": "product data/batch_log.md (2026-10-05, ebay-407207082591), product data/scout/2026-10-05_122101.json, and the size search in this file's honesty.why",
+    "summary": "Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "solar-dragon-garden-light-black",
+      "itemId": "960018673887",
+      "title": "Solar Dragon Garden Stake Light, Fire Breathing Dragon Outdoor Yard Decor",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "49.99",
+          "landed": 28.9,
+          "costBeforeTax": 25.46,
+          "skus": [
+            "SOLAR-DRAGON-LIGHT-BLACK"
+          ],
+          "offers": [
+            "299008942011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-05 (offer 299008942011). Built by products.py from product data/products/solar-dragon-garden-light-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-27",
+            "kind": "offer",
+            "what": "price 58.48 -> 49.99 (owner idea 3, card b549cda2)",
+            "before": {
+              "views": 37,
+              "impressions": 281
+            },
+            "before_window": "2026-09-29..2026-10-26"
+          }
+        ]
+      }
+    },
+    "listingsOrder": 37,
+    "fulfillment": {
+      "itemId": "960018673887",
+      "title": "Solar Dragon Garden Stake Light, Fire Breathing Dragon Outdoor Yard Decor",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $58.48, SKU SOLAR-DRAGON-LIGHT-BLACK (offer 299008942011)",
+          "sku": "SOLAR-DRAGON-LIGHT-BLACK",
+          "components": [
+            {
+              "name": "Solar dragon fire garden stake light, black",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812977644950.html",
+              "isChoice": true,
+              "variantPick": "Color: black (the only option; sku 12000060404789775)",
+              "cost": 23.47,
+              "note": "6Tenghe Boutique Store (store 1105392860), item as described 4.2, rated 4.5, 17 sold, 2 reviews (UK, no size or photo), read 2026-10-05. Choice item. Option black, sku 12000060404789775, $23.47, stock 80, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material Plastic. Package 27x24x11 cm, 0.334 kg."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $23.47 is over the $10 US free-ship threshold, but the card's freight read was $1.99 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-05 (offer 299008942011). Built by products.py from product data/products/solar-dragon-garden-light-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures.)."
+    },
+    "fulfillmentOrder": 38
+  }
 }

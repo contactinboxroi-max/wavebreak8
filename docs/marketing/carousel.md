@@ -41,16 +41,25 @@ carousel takes the next look in the order classic, studio, label (test `meta-car
 reads "design: <classic, studio or label>, the look of the slides against the classic look, Instagram reach,
 saves and shares per post at 72 hours (owner 'Yes 1 and two', 2026-10-25)".
 
-## Gift slot test from 2026-11-07: buyer words (owner "Yes research", 2026-11-03)
+## Buyer words test, every carousel, 2026-11-07 to 2026-11-11 (owner "Yes research", then "scale tests and make them as fast as possible", 2026-11-03)
 
-Every gift page carousel (the 17:00 UTC slot, `"via": "gifts-page"`) from 2026-11-07 17:00 to
-2026-11-21 17:00 UTC opens on one worry gift buyers name in reviews, answered on slide 2 with a
-fact from the product's record: read `docs/marketing/buyer-words.md` (that gift's table and "How a
-post uses this") before writing the job. Classic look, no `"style"`. Its "tests" field is exactly
-"buyer words: the cover names one worry buyers give in reviews and slide 2 answers it from the
-record, Facebook link clicks per post and Instagram reach, saves and shares at 72 hours, against the
-gift posts of 2026-11-02 to 2026-11-06 (owner 'Yes research', 2026-11-03)", then the gift page
-suffix. Test `gift-buyer-words-2026-11` in `product data/brand_ab.json`, read 2026-11-24.
+Every carousel (not Reels, not Etsy posts) in a slot from 2026-11-07 12:00 to 2026-11-11 23:00 UTC
+takes one arm, set by its slot: **buyer words** when the slot's UTC day of the month plus its UTC hour
+is odd, **usual** when it is even, so both arms get every slot time across the days. Classic look, no
+`"style"`, in both arms; gift page posts (17:00, `"via": "gifts-page"`) are in the test like any other.
+- **buyer words:** the cover names one worry a buyer has before buying this product, in a buyer's own
+  words, and slide 2 answers it with a fact from the product's record. The worry comes from
+  `python review_watch.py worries report` (`product data/buyer_words.json`) when it names one for the
+  product, for a gift from its table in `docs/marketing/buyer-words.md`, otherwise the size or what is
+  in the pack ("How big is it, really?", "What comes in the box?"). The rules under "How a post uses
+  this" in that file bind it: never quote a review, every answer from the record.
+- **usual:** the cover and slide 2 as "The story" below.
+
+Its "tests" field is exactly "buyer words: <buyer words or usual>, the cover names a buyer's worry and
+slide 2 answers it, against the usual problem cover; Facebook link clicks, Instagram reach, saves and
+shares per post at 72 hours (owner 'scale tests', 2026-11-03)", then the gift page suffix when it has
+`"via"`. Test `buyer-words-2026-11` in `product data/brand_ab.json`, read 2026-11-14. From 2026-11-12
+to the read, gift page posts take buyer words and every other carousel the usual story.
 
 ## The slide types (`kind` in the job file)
 

@@ -1460,11 +1460,11 @@
   },
   {
    "id": "gift-buyer-words-readout",
-   "due": "2026-11-24",
+   "due": "2026-11-14",
    "goal": "meta-clicks",
-   "what": "Read the buyer words test on the gift page carousels and tell the owner whether it leads",
-   "why": "Owner 'Yes research', 2026-11-03: test gift-buyer-words-2026-11 in product data/brand_ab.json, gift page carousels opening on a buyer worry from 2026-11-07 to 2026-11-21 (docs/marketing/buyer-words.md).",
-   "then": "After 17:05 UTC, read every gift page carousel of 2026-11-02 to 2026-11-21 (meta_batch.json entries with via gifts-page): Facebook link clicks, Instagram reach, saves and shares per post (meta_post.py per-post insights), and eBay orders of the five gifts in each window. Group into baseline and buyer words, apply the win rule in brand_ab.json, and tell the owner in plain words with the numbers and the read_note's caveats. Mark done.",
+   "what": "Read the buyer words test across all carousels and tell the owner whether it leads",
+   "why": "Owner 'Yes research', then 'scale tests and make them as fast as possible', 2026-11-03: test buyer-words-2026-11 in product data/brand_ab.json (replaced gift-buyer-words-2026-11), every carousel 2026-11-07 to 2026-11-11 in two arms by slot.",
+   "then": "After 23:05 UTC, read every carousel of 2026-11-07 12:00 to 2026-11-11 23:00 UTC whose tests field starts 'buyer words:': Facebook link clicks, Instagram reach, saves and shares per post (meta_post.py per-post insights), and the 48 hour reach where Meta reports it. Group by arm, apply the win rule in brand_ab.json, and tell the owner in plain words with the numbers and the read_note. Mark done.",
    "repeat_days": null,
    "done": false
   },

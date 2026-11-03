@@ -311,9 +311,15 @@ def report():
     rows = sorted(s["listings"].items(), key=lambda kv: (order.index(kv[1]["stage"]), kv[0]))
     counts = {k: sum(1 for _, v in rows if v["stage"] == k) for k in order}
     print(f"LIFECYCLE  read {s['read']}: " + ", ".join(f"{v} {k}" for k, v in counts.items() if v))
+    words = HERE / "product data" / "buyer_words.json"   # review_watch.py worries (owner, 2026-11-03)
+    worry = json.loads(words.read_text(encoding="utf-8"))["products"] if words.exists() else {}
     for key, v in rows:
         rk = rank_words(v.get("rank")) if v["stage"] in ("FIX DUE", "END DUE", "TEST") else ""
         print(f"  {v['stage']:<8} {key:<36} {v['words']}" + (f"; {rk}" if rk else ""))
+        open_ = [w for w, x in (worry.get(key) or {}).get("worries", {}).items() if x["answered"] is False]
+        if open_ and v["stage"] in ("FIX DUE", "FIXING", "TEST"):
+            print(f"           buyers' worry the copy does not answer: {', '.join(open_)} "
+                  f"(docs/marketing/buyer-words.md): answer it in this listing's next copy or photo fix")
     read = [v["rank"] for _, v in rows if v.get("rank")]
     if read:
         print(f"RANK  {sum(1 for x in read if not x['rank'])} of {len(read)} listings read are not in "

@@ -1,199 +1,199 @@
 {
- "_note": "Started 2026-10-05 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
- "key": "toilet-flapper-vormax-kit",
- "status": "live",
- "ebay": {
-  "sku": "TOILET-FLAPPER-VORMAX-KIT",
-  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-  "itemId": "960018601102",
-  "offerId": "298991758011",
-  "categoryId": "259860",
-  "_categoryNote": "259860 Toilet Parts & Attachments, read 2026-10-05: 37 of 50 results for 'toilet flapper american standard vormax', and the copied listing 287247792567 sits there.",
-  "quantity": 3,
-  "_quantityNote": "Low on hand on purpose, not a typo.",
-  "supplierMaxDays": 15,
-  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
-  "_deliveryNote": "Supplier slowed: its freight read 15 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
- },
- "listing": {
-  "title": "Toilet Flapper Replacement Kit for American Standard Vormax 3 Inch Toilets",
-  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-  "descriptionHtml": "<h2>Dual Flapper Replacement Kit for American Standard Vormax, 3 Inch</h2><p>A replacement dual flapper kit made to fit American Standard Vormax toilets with a 3 inch flush valve, as a replacement for the 7381657-200.0070A flapper assembly. It has a red teeter bar on a threaded post, two chains, two floats and two flappers (one black, one red), each with a silicone seal.</p><ul><li>In the pack: 1 flapper kit, as shown</li><li>Fits: American Standard Vormax, 3 inch, the supplier's fit</li><li>Replaces: 7381657-200.0070A</li><li>Seals: silicone, the supplier's material</li><li>Body: plastic</li><li>Fitting: no special tools, the supplier's word</li></ul><p>The grey flush valve parts in one photo show where the kit sits; they are not included. Please match your old part to the photos before you order.</p>",
-  "aspects": {
-   "Brand": [
-    "Unbranded"
-   ],
-   "Type": [
-    "Flapper"
-   ],
-   "Color": [
-    "Multicolor"
-   ],
-   "Material": [
-    "Plastic"
-   ],
-   "Country of Origin": [
-    "China"
-   ],
-   "Number in Pack": [
-    "1"
-   ],
-   "MPN": [
-    "Does Not Apply"
-   ],
-   "Compatible Brand": [
-    "For American Standard"
-   ],
-   "Items Included": [
-    "Flapper"
-   ],
-   "Room": [
-    "Bathroom"
-   ],
-   "Flushing Technology": [
-    "Siphon"
-   ]
+  "_note": "Started 2026-10-05 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "toilet-flapper-vormax-kit",
+  "status": "live",
+  "ebay": {
+    "sku": "TOILET-FLAPPER-VORMAX-KIT",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960018601102",
+    "offerId": "298991758011",
+    "categoryId": "259860",
+    "_categoryNote": "259860 Toilet Parts & Attachments, read 2026-10-05: 37 of 50 results for 'toilet flapper american standard vormax', and the copied listing 287247792567 sits there.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 15,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "_deliveryNote": "Supplier slowed: its freight read 15 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
   },
-  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-  "aspectsSkipped": {
-   "Suitable For": "the record names only the toilet it fits (Vormax 3 inch), set in the description and Compatible Brand",
-   "Bowl Shape": "a tank part; the record names no bowl shape",
-   "Shape": "the record names no shape for the kit"
-  },
-  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-  "gallery": [
-   {
-    "file": "kit images/toilet_flapper_hero.png",
-    "slug": "toilet-flapper-hero",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/GmYAAeSwu9pqw69Y/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/toilet_flapper_seals.png",
-    "slug": "toilet-flapper-seals",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/1dUAAeSwnpJqw69Z/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/toilet_flapper_place.png",
-    "slug": "toilet-flapper-place",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/QCEAAeSwQ6Jqw69a/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/toilet_flapper_value.png",
-    "slug": "toilet-flapper-value",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/rVQAAeSwMktqw69c/$_12.PNG?set_id=880000500F"
-   },
-   {
-    "file": "kit images/toilet_flapper_pack.png",
-    "slug": "toilet-flapper-pack",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/0t0AAeSw6clqw69d/$_12.PNG?set_id=880000500F"
-   }
-  ],
-  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
- },
- "money": {
-  "price": "22.78",
-  "promotedPct": 0.12,
-  "costBeforeTax": 11.24,
-  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
- },
- "honesty": {
-  "banned": [
-   "universal",
-   "fits all",
-   "oem",
-   "genuine american standard",
-   "original american standard",
-   "perfect seal",
-   "never leaks",
-   "leak-proof",
-   "leakproof",
-   "saves water",
-   "water saving",
-   "flush valve included",
-   "premium"
-  ],
-  "required": [
-   "in the pack: 1 flapper kit",
-   "vormax"
-  ],
-  "negated": [
-   "not included"
-  ],
-  "why": "Spec: Brand Name NONE, Material PP Plate, 'for Vormax Flapper Replacement', '3Inch Dual Flapper', 'Silicone Seals Flapper', 'for American Standard Flapper'. The description names 7381657-200.0070A and 'most Vormax models', and also says 'universal design', which is never repeated: only the Vormax 3 inch fit is said, with a line asking the buyer to match the old part. American Standard is named only as what it fits, never as the maker. The grey valves in gallery 4 do not ship; the listing says so. The supplier's package is given as 6x6x4 cm and 110 g, which looks like a placeholder for this assembly, so no package size is said. The supplier has 0 sales and no reviews on 2026-10-05.",
-  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
- },
- "parts": [
-  {
-   "name": "Dual toilet flapper kit for American Standard Vormax 3 inch",
-   "supplierUrl": "https://www.aliexpress.us/item/3256812687997580.html",
-   "option": "Color: As Shown (the only option; sku 12000059609120101)",
-   "cost": 10.08,
-   "isChoice": false,
-   "note": "Museum of life Store (store 1101397592), item as described 4.8, shipping 5.0, 0 sold, no reviews, read 2026-10-05. Option As Shown, sku 12000059609120101, $10.08, stock 3000, freight $1.16 from CN 7 to 14 days."
-  }
- ],
- "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
- "cartRule": "One cart, one item from one store. $10.08 is just over the $10 US free-ship threshold, but the card's freight read was $1.16 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout.",
- "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
- "supplierVideo": {
-  "urls": [],
-  "showsWhatShips": null,
-  "note": "The supplier has no clip. No video on this listing."
- },
- "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
- "evidence": {
-  "card": "bcf589f1",
-  "research": "product data/batch_log.md (2026-10-05, ebay-287247792567) and product data/scout/2026-10-05_122101.json",
-  "summary": "Single product from the daily feedback batch, card bcf589f1 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Dual toilet flapper kit for American Standard Vormax 3 inch, category 259860, a look-alike of 287247792567 ($23.28, 15 sold in 186 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Supplier has 0 sales."
- },
- "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
- "registry": {
   "listing": {
-   "key": "toilet-flapper-vormax-kit",
-   "itemId": "960018601102",
-   "title": "Toilet Flapper Replacement Kit for American Standard Vormax 3 Inch Toilets",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single",
-     "price": "22.78",
-     "landed": 12.76,
-     "costBeforeTax": 11.24,
-     "skus": [
-      "TOILET-FLAPPER-VORMAX-KIT"
-     ],
-     "offers": [
-      "298991758011"
-     ]
-    }
-   ],
-   "promotedPct": 0.12,
-   "_note": "LIVE 2026-10-05 (offer 298991758011). Built by products.py from product data/products/toilet-flapper-vormax-kit.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card bcf589f1 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Dual toilet flapper kit for American Standard Vormax 3 inch, category 259860, a look-alike of 287247792567 ($23.28, 15 sold in 186 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Supplier has 0 sales.)."
-  },
-  "listingsOrder": 35,
-  "fulfillment": {
-   "itemId": "960018601102",
-   "title": "Toilet Flapper Replacement Kit for American Standard Vormax 3 Inch Toilets",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single, $22.78, SKU TOILET-FLAPPER-VORMAX-KIT (offer 298991758011)",
-     "sku": "TOILET-FLAPPER-VORMAX-KIT",
-     "components": [
+    "title": "Toilet Flapper Replacement Kit for American Standard Vormax 3 Inch Toilets",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Dual Flapper Replacement Kit for American Standard Vormax, 3 Inch</h2><p>A replacement dual flapper kit made to fit American Standard Vormax toilets with a 3 inch flush valve, as a replacement for the 7381657-200.0070A flapper assembly. It has a red teeter bar on a threaded post, two chains, two floats and two flappers (one black, one red), each with a silicone seal.</p><ul><li>In the pack: 1 flapper kit, as shown</li><li>Fits: American Standard Vormax, 3 inch, the supplier's fit</li><li>Replaces: 7381657-200.0070A</li><li>Seals: silicone, the supplier's material</li><li>Body: plastic</li><li>Fitting: no special tools, the supplier's word</li></ul><p>The grey flush valve parts in one photo show where the kit sits; they are not included. Please match your old part to the photos before you order.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Flapper"
+      ],
+      "Color": [
+        "Multicolor"
+      ],
+      "Material": [
+        "Plastic"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Number in Pack": [
+        "1"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Compatible Brand": [
+        "For American Standard"
+      ],
+      "Items Included": [
+        "Flapper"
+      ],
+      "Room": [
+        "Bathroom"
+      ],
+      "Flushing Technology": [
+        "Siphon"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Suitable For": "the record names only the toilet it fits (Vormax 3 inch), set in the description and Compatible Brand",
+      "Bowl Shape": "a tank part; the record names no bowl shape",
+      "Shape": "the record names no shape for the kit"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
       {
-       "name": "Dual toilet flapper kit for American Standard Vormax 3 inch",
-       "supplierUrl": "https://www.aliexpress.us/item/3256812687997580.html",
-       "isChoice": false,
-       "variantPick": "Color: As Shown (the only option; sku 12000059609120101)",
-       "cost": 10.08,
-       "note": "Museum of life Store (store 1101397592), item as described 4.8, shipping 5.0, 0 sold, no reviews, read 2026-10-05. Option As Shown, sku 12000059609120101, $10.08, stock 3000, freight $1.16 from CN 7 to 14 days."
+        "file": "kit images/toilet_flapper_hero.png",
+        "slug": "toilet-flapper-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/GmYAAeSwu9pqw69Y/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/toilet_flapper_seals.png",
+        "slug": "toilet-flapper-seals",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/1dUAAeSwnpJqw69Z/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/toilet_flapper_place.png",
+        "slug": "toilet-flapper-place",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/QCEAAeSwQ6Jqw69a/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/toilet_flapper_value.png",
+        "slug": "toilet-flapper-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/rVQAAeSwMktqw69c/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/toilet_flapper_pack.png",
+        "slug": "toilet-flapper-pack",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/0t0AAeSw6clqw69d/$_12.PNG?set_id=880000500F"
       }
-     ],
-     "cartRule": "One cart, one item from one store. $10.08 is just over the $10 US free-ship threshold, but the card's freight read was $1.16 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout."
-    }
-   ],
-   "_note": "LIVE 2026-10-05 (offer 298991758011). Built by products.py from product data/products/toilet-flapper-vormax-kit.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card bcf589f1 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Dual toilet flapper kit for American Standard Vormax 3 inch, category 259860, a look-alike of 287247792567 ($23.28, 15 sold in 186 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Supplier has 0 sales.)."
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
   },
-  "fulfillmentOrder": 36
- }
+  "money": {
+    "price": "22.78",
+    "promotedPct": 0.12,
+    "costBeforeTax": 11.24,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "universal",
+      "fits all",
+      "oem",
+      "genuine american standard",
+      "original american standard",
+      "perfect seal",
+      "never leaks",
+      "leak-proof",
+      "leakproof",
+      "saves water",
+      "water saving",
+      "flush valve included",
+      "premium"
+    ],
+    "required": [
+      "in the pack: 1 flapper kit",
+      "vormax"
+    ],
+    "negated": [
+      "not included"
+    ],
+    "why": "Spec: Brand Name NONE, Material PP Plate, 'for Vormax Flapper Replacement', '3Inch Dual Flapper', 'Silicone Seals Flapper', 'for American Standard Flapper'. The description names 7381657-200.0070A and 'most Vormax models', and also says 'universal design', which is never repeated: only the Vormax 3 inch fit is said, with a line asking the buyer to match the old part. American Standard is named only as what it fits, never as the maker. The grey valves in gallery 4 do not ship; the listing says so. The supplier's package is given as 6x6x4 cm and 110 g, which looks like a placeholder for this assembly, so no package size is said. The supplier has 0 sales and no reviews on 2026-10-05.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Dual toilet flapper kit for American Standard Vormax 3 inch",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812687997580.html",
+      "option": "Color: As Shown (the only option; sku 12000059609120101)",
+      "cost": 10.08,
+      "isChoice": false,
+      "note": "Museum of life Store (store 1101397592), item as described 4.8, shipping 5.0, 0 sold, no reviews, read 2026-10-05. Option As Shown, sku 12000059609120101, $10.08, stock 3000, freight $1.16 from CN 7 to 14 days."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item from one store. $10.08 is just over the $10 US free-ship threshold, but the card's freight read was $1.16 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no clip. No video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "bcf589f1",
+    "research": "product data/batch_log.md (2026-10-05, ebay-287247792567) and product data/scout/2026-10-05_122101.json",
+    "summary": "Single product from the daily feedback batch, card bcf589f1 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Dual toilet flapper kit for American Standard Vormax 3 inch, category 259860, a look-alike of 287247792567 ($23.28, 15 sold in 186 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Supplier has 0 sales."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "toilet-flapper-vormax-kit",
+      "itemId": "960018601102",
+      "title": "Toilet Flapper Replacement Kit for American Standard Vormax 3 Inch Toilets",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "22.78",
+          "landed": 12.76,
+          "costBeforeTax": 11.24,
+          "skus": [
+            "TOILET-FLAPPER-VORMAX-KIT"
+          ],
+          "offers": [
+            "298991758011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-05 (offer 298991758011). Built by products.py from product data/products/toilet-flapper-vormax-kit.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card bcf589f1 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Dual toilet flapper kit for American Standard Vormax 3 inch, category 259860, a look-alike of 287247792567 ($23.28, 15 sold in 186 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Supplier has 0 sales.)."
+    },
+    "listingsOrder": 35,
+    "fulfillment": {
+      "itemId": "960018601102",
+      "title": "Toilet Flapper Replacement Kit for American Standard Vormax 3 Inch Toilets",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $22.78, SKU TOILET-FLAPPER-VORMAX-KIT (offer 298991758011)",
+          "sku": "TOILET-FLAPPER-VORMAX-KIT",
+          "components": [
+            {
+              "name": "Dual toilet flapper kit for American Standard Vormax 3 inch",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812687997580.html",
+              "isChoice": false,
+              "variantPick": "Color: As Shown (the only option; sku 12000059609120101)",
+              "cost": 10.08,
+              "note": "Museum of life Store (store 1101397592), item as described 4.8, shipping 5.0, 0 sold, no reviews, read 2026-10-05. Option As Shown, sku 12000059609120101, $10.08, stock 3000, freight $1.16 from CN 7 to 14 days."
+            }
+          ],
+          "cartRule": "One cart, one item from one store. $10.08 is just over the $10 US free-ship threshold, but the card's freight read was $1.16 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-05 (offer 298991758011). Built by products.py from product data/products/toilet-flapper-vormax-kit.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card bcf589f1 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Dual toilet flapper kit for American Standard Vormax 3 inch, category 259860, a look-alike of 287247792567 ($23.28, 15 sold in 186 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Supplier has 0 sales.)."
+    },
+    "fulfillmentOrder": 36
+  }
 }

@@ -1008,7 +1008,7 @@
   },
   {
    "id": "gift-buyer-words-2026-11",
-   "status": "OPEN",
+   "status": "REPLACED",
    "surface": "facebook and instagram",
    "registeredOn": "2026-11-03",
    "readAfter": "2026-11-24",
@@ -1030,7 +1030,34 @@
    ],
    "win_rule": "Buyer words leads only if its Facebook link clicks per post are at least twice the baseline's, or its saves plus shares per post at least twice the baseline's. Anything less is NO DIFFERENCE. If it leads, Claude proposes buyer words for every carousel; nothing changes on the read alone.",
    "read_note": "DIRECTIONAL ONLY. Before and after, not side by side: the baseline holds at most 5 posts in another week, Christmas shopping grows across the window, and the baseline posts used three looks. A lead is a reason to try it wider, never proof.",
-   "kill_condition": "Fewer than 8 buyer words posts by 2026-11-21 (routines failing, or the 7 day rule blocking the gifts): read what there is, say it is under-powered, and ask the owner."
+   "kill_condition": "Fewer than 8 buyer words posts by 2026-11-21 (routines failing, or the 7 day rule blocking the gifts): read what there is, say it is under-powered, and ask the owner.",
+   "outcome": "Replaced before it started by buyer-words-2026-11 (owner 'scale tests and make them as fast as possible', 2026-11-03): side by side across every carousel instead of before and after on the gift slot only, read 2026-11-14 instead of 2026-11-24."
+  },
+  {
+   "id": "buyer-words-2026-11",
+   "status": "OPEN",
+   "surface": "facebook and instagram",
+   "registeredOn": "2026-11-03",
+   "readAfter": "2026-11-14",
+   "readRule": "Read on 2026-11-14 after 23:05 UTC, when the last test carousel (the 2026-11-11 23:00 UTC slot) is 72 hours old. Also note each post's reach at 48 hours where Meta allows it, to learn whether later tests can read a day sooner.",
+   "question": "Does a carousel whose cover names a buyer's worry, answered on slide 2 from the record, earn more clicks, reach, saves and shares per post than the usual problem cover?",
+   "why": "Owner 'Yes research', then 'scale tests and make them as fast as possible', 2026-11-03. Findings: docs/marketing/buyer-words.md and product data/buyer_words.json (review_watch.py worries).",
+   "one_variable": "THE COVER AND SLIDE 2: a buyer's worry and its answer, against the usual problem headline. Look (classic), slide count, slots, caption rules and price line are the same in both arms.",
+   "assignment": "Every carousel in a slot from 2026-11-07 12:00 to 2026-11-11 23:00 UTC: buyer words when the slot's UTC day of the month plus its UTC hour is odd, usual when even (docs/marketing/carousel.md). Reels and Etsy posts are not in the test. Products are picked as usual (posted longest ago), so the arms hold different products: a win is a lead, not a finding.",
+   "honesty": "Every answer is a fact on the product's record and passes meta_post.carousel_problems. No review is quoted or retold.",
+   "arms": [
+    "usual",
+    "buyer words"
+   ],
+   "primary_metric": "Facebook link clicks per post (meta_post.py per-post clicks)",
+   "secondary_metrics": [
+    "Instagram reach per post at 72 hours",
+    "Instagram saves and shares per post",
+    "Instagram and Facebook views per post"
+   ],
+   "win_rule": "Buyer words leads only if its median Instagram reach per post is at least 1.5 times usual's, or its saves plus shares per post or Facebook link clicks per post at least twice usual's, with at least 8 posts in each arm. Anything less is NO DIFFERENCE. If it leads, Claude proposes buyer words for every carousel; nothing changes on the read alone.",
+   "read_note": "Side by side, so the season and the week are shared by both arms. Still directional at about 10 to 12 posts an arm.",
+   "kill_condition": "Fewer than 8 posted carousels in either arm by 2026-11-11 23:00 UTC: read what there is, say it is under-powered, and ask the owner whether to run it 3 more days."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",
