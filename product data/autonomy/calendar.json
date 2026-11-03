@@ -1494,17 +1494,17 @@
    "due": "2026-11-04",
    "goal": "profit",
    "what": "Ask the owner whether the eBay Priority (pay per click) ad on the vintage oval watch is running, and its start date",
-   "why": "Owner 'Ok. Let's advertise the watch', 2026-11-03: one eBay Priority campaign, item 960087098697 only, Smart targeting, $5 a day for 7 days ($35 at most), set up and paid by the owner in Seller Hub (Claude never pays or creates it). Chosen because it is the only live listing that nets over $15 a sale ($16.95 worst case, $18.13 typical, verify.py 2026-11-03) and the only one priced at 3 times its landed cost.",
+   "why": "Owner 'Ok. Let's advertise the watch', 2026-11-03: one eBay Priority campaign, item 960087098697 only, Smart targeting, $5 a day for 7 days ($35 at most), set up and paid by the owner in Seller Hub (Claude never pays or creates it). Chosen because it is the only live listing that nets over $15 a sale ($16.95 worst case, $18.13 typical, verify.py 2026-11-03) and the only one priced at 3 times its landed cost. Launched by the owner 2026-11-03: campaign 168027423014 'Watch test', RUNNING from 2026-11-03 13:21 UTC to 2026-11-11 08:00 UTC, Priority (cost per click), Smart targeting, $5 a day, max $0.30 a click, item 960087098697 only (read through the Marketing API the same day).",
    "then": "Ask in the daily message, once. When the owner gives the start date, set watch-ad-readout's due to the start date plus 7 days and write the date into its why. If the owner has not set it up, say so in one line and leave this open.",
    "repeat_days": null,
-   "done": false
+   "done": true
   },
   {
    "id": "watch-ad-readout",
    "due": "2026-11-11",
    "goal": "profit",
    "what": "Read the oval watch ad after 7 days: clicks, spend, sales, cost per sale against its $16.95 to $18.13 profit",
-   "why": "Owner 'Ok. Let's advertise the watch', 2026-11-03. Due date provisional: start date plus 7 days once watch-ad-start records it. The watch is inside its 28-day test step (day 13 on 2026-11-03), so that step's read straddles the ad.",
+   "why": "Owner 'Ok. Let's advertise the watch', 2026-11-03. Due date provisional: start date plus 7 days once watch-ad-start records it. The watch is inside its 28-day test step (day 13 on 2026-11-03), so that step's read straddles the ad. Campaign 168027423014 ends 2026-11-11 08:00 UTC; eBay says its numbers take up to 72 hours to settle, so read on 2026-11-11 and say the numbers may still move until 2026-11-14. eBay may spend up to twice the daily budget on a day, averaged over the month.",
    "then": "Read the Priority campaign's clicks, spend and attributed sales (the promoted listings report, POST /sell/marketing/v1/ad_report_task, as docs/traffic.md says; if it answers 35001, ask the owner for Seller Hub's numbers), and the watch's eBay orders since the start. Tell the owner in a few plain lines: spend, clicks, sales, cost per sale. Rule: cost per sale under $16.95 -> recommend keeping it and adding the daughter necklace next; no sale or a higher cost per sale -> recommend stopping. The owner decides; Claude never changes the campaign. If the watch sells down to 0 in stock, say so the same day (its ad stops showing). Mark done. Then ask the owner once whether the $29.99 cut approved 2026-10-24 (idea 3) should still happen. Then put the gift box choice to the owner (product file _giftBoxNote): add it as 'watch with gift box' at about $44.99, saying the box ships in its own parcel, or not.",
    "repeat_days": null,
    "done": false
