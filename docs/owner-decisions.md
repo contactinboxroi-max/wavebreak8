@@ -1998,3 +1998,13 @@ no longer delivers to the US counts as dead. The carousel routine names the buye
 goals that do not exist, which is what failed selfcheck.py; they now name pin-attention, meta-clicks, orders-arrive
 and no-loss.
 
+## 2026-11-03, later: an eBay pay-per-click ad on the oval watch (owner: "Ok. Let's advertise the watch")
+Asked why the necklace Meta ad was the right way to advertise, Claude said it had not been chosen on evidence and
+named its weak points (Facebook users are not shopping, the gift page adds a step before eBay's checkout, $35 is too
+small to read, a sale cannot be traced to the ad), and that by Mark's and Hormozi's own rules (price at 3 times cost;
+a customer must cost less than the profit) only one live listing is worth paying for clicks: the vintage oval watch,
+$39.49, $16.95 to $18.13 a sale (verify.py), 3.9 times its landed cost. The owner chose an eBay Priority campaign on
+it: item 960087098697 only, Smart targeting, $5 a day for 7 days, $35 at most, set up and paid by the owner in Seller
+Hub. Keep it only if a sale costs less than $16.95 in ads. Calendar watch-ad-start and watch-ad-readout. The necklace
+Meta ad is still asked on 2026-11-08.
+

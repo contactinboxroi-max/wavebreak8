@@ -1289,7 +1289,7 @@
    "due": "2026-11-08",
    "goal": "gift-page-sales",
    "what": "Decide the necklace ad test with the owner: run 2026-11-09 to 11-16, or keep the $35",
-   "why": "Owner 'Hold until 11-08, add the direct necklace link', 2026-11-01. Held a week so the free steps run first (the gift page Reel of 2026-11-02, warm outreach, a pin): a $35 test on a page with no proof would end in 0 or 1 sale and teach nothing. The ad only helps before 2026-11-21, the Christmas order-by date. Owner, 2026-11-01: \"I want to keep it no upfront cost for now\" (said of US stock). Owner, same day: the ad is EXCLUDED from that (\"no. Exclude the ad from the no money upfront\"), so the 2026-11-08 decision stands as planned.",
+   "why": "Owner 'Hold until 11-08, add the direct necklace link', 2026-11-01. Held a week so the free steps run first (the gift page Reel of 2026-11-02, warm outreach, a pin): a $35 test on a page with no proof would end in 0 or 1 sale and teach nothing. The ad only helps before 2026-11-21, the Christmas order-by date. Owner, 2026-11-01: \"I want to keep it no upfront cost for now\" (said of US stock). Owner, same day: the ad is EXCLUDED from that (\"no. Exclude the ad from the no money upfront\"), so the 2026-11-08 decision stands as planned. Owner 2026-11-03, after Claude named the Meta ad's weak points (people not shopping, an extra step, $35 too small to read, sales hard to trace): an eBay Priority ad on the oval watch instead (watch-ad-start). On 2026-11-08 still ask whether the necklace Meta ad runs too.",
    "then": "Read goal 10 (python goals.py) and the gift page Reel's clicks (meta_post / Meta statistics). Show the owner in a few lines: sales on the five gifts since 2026-11-01, clicks from the Reel and any pin, and the seller badge (Browse feedbackPercentage). Recommend run if the page shows a sale or real interest, keep the $35 if nothing. If they run it: the ad draft in docs/shop.md section 4, website URL https://wavebreak8.pages.dev/gifts/#necklace, $5 a day for 7 days, stop at $35 with 0 sales; ask once for the start date and spend.",
    "repeat_days": null,
    "done": false
@@ -1486,6 +1486,26 @@
    "then": "Run python description_apply.py windshield_wand_4pad_blue \"product data/description_drafts/returns/windshield_wand_4pad_blue.html\" --commit. If its live description changed since 2026-11-03, do not run it: rebuild the draft from the live text and ask the owner. Then copy the draft into its product file's listing.descriptionHtml, run python products.py check windshield_wand_4pad_blue, commit, mark done.",
    "repeat_days": null,
    "done": true
+  },
+  {
+   "id": "watch-ad-start",
+   "due": "2026-11-04",
+   "goal": "profit",
+   "what": "Ask the owner whether the eBay Priority (pay per click) ad on the vintage oval watch is running, and its start date",
+   "why": "Owner 'Ok. Let's advertise the watch', 2026-11-03: one eBay Priority campaign, item 960087098697 only, Smart targeting, $5 a day for 7 days ($35 at most), set up and paid by the owner in Seller Hub (Claude never pays or creates it). Chosen because it is the only live listing that nets over $15 a sale ($16.95 worst case, $18.13 typical, verify.py 2026-11-03) and the only one priced at 3 times its landed cost.",
+   "then": "Ask in the daily message, once. When the owner gives the start date, set watch-ad-readout's due to the start date plus 7 days and write the date into its why. If the owner has not set it up, say so in one line and leave this open.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "watch-ad-readout",
+   "due": "2026-11-11",
+   "goal": "profit",
+   "what": "Read the oval watch ad after 7 days: clicks, spend, sales, cost per sale against its $16.95 to $18.13 profit",
+   "why": "Owner 'Ok. Let's advertise the watch', 2026-11-03. Due date provisional: start date plus 7 days once watch-ad-start records it. The watch is inside its 28-day test step (day 13 on 2026-11-03), so that step's read straddles the ad.",
+   "then": "Read the Priority campaign's clicks, spend and attributed sales (the promoted listings report, POST /sell/marketing/v1/ad_report_task, as docs/traffic.md says; if it answers 35001, ask the owner for Seller Hub's numbers), and the watch's eBay orders since the start. Tell the owner in a few plain lines: spend, clicks, sales, cost per sale. Rule: cost per sale under $16.95 -> recommend keeping it and adding the daughter necklace next; no sale or a higher cost per sale -> recommend stopping. The owner decides; Claude never changes the campaign. If the watch sells down to 0 in stock, say so the same day (its ad stops showing). Mark done.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
