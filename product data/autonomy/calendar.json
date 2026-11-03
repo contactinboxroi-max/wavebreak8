@@ -1508,6 +1508,16 @@
    "then": "Read the Priority campaign's clicks, spend and attributed sales (the promoted listings report, POST /sell/marketing/v1/ad_report_task, as docs/traffic.md says; if it answers 35001, ask the owner for Seller Hub's numbers), and the watch's eBay orders since the start. Tell the owner in a few plain lines: spend, clicks, sales, cost per sale. Rule: cost per sale under $16.95 -> recommend keeping it and adding the daughter necklace next; no sale or a higher cost per sale -> recommend stopping. The owner decides; Claude never changes the campaign. If the watch sells down to 0 in stock, say so the same day (its ad stops showing). Mark done. Then ask the owner once whether the $29.99 cut approved 2026-10-24 (idea 3) should still happen. Then put the gift box choice to the owner (product file _giftBoxNote): add it as 'watch with gift box' at about $44.99, saying the box ships in its own parcel, or not.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "roman-watch-out-of-stock",
+   "due": "2026-11-04",
+   "goal": "gift-page-sales",
+   "what": "Roman watch: eBay's offer reads OUT_OF_STOCK while its stock reads 2 and GetItem reads Active",
+   "why": "Seen 2026-11-03 after Claude changed its condition to NEW_OTHER (inventory_item PUT echoing the live record): verify.py DRIFT, offer 329495299011 listingStatus OUT_OF_STOCK, availableQuantity 2. The oval watch, changed the same way, then re-saved by its photo change, reads ACTIVE. A clean stock re-save was blocked as a live write without the owner's yes, so it was asked.",
+   "then": "Run python verify.py. If it still reads OUT_OF_STOCK, show the owner the one-line fix (re-save the inventory item GOLD-OVAL-DAINTY-WATCH-ROMAN with quantity 2, nothing else changed) and do it only on their yes, then verify.py again. If it reads ACTIVE, mark done.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
