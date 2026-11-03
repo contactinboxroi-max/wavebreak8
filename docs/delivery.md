@@ -177,6 +177,12 @@ leather-bracelet-braided-black-21cm) stay on Expedited, with 1 spare day since t
 2026-10-07, by the owner's "no move to standard" (each product file's `_deliveryNote`). The turtle's
 exception (above) is unchanged.
 
+## ONE SPARE DAY SINCE 2026-11-03 (owner "Just cut one spare day"): 14-DAY SUPPLIERS FIT EXPEDITED 5D.
+`shipping_policy_apply.MARGIN` went from 2 to 1. Expedited 5d read 2026-11-03 (a Tuesday) on the rose and the
+Roman watch: latest 17 days, exactly 14 + 2 to buy + 1 spare. So new listings: suppliers of up to 12 days go on
+the 4-day Expedited, 13 and 14 on Expedited 5d, slower on Standard. Live listings did not move
+(`docs/owner-decisions.md`, 2026-11-03). The section below is the 2026-10-27 reading at 2 spare days.
+
 ## EXPEDITED AT 5 HANDLING DAYS, TESTED 2026-10-27: LATEST 17 DAYS. FITS 12 AND 13 DAY SUPPLIERS.
 Owner "Yes all" (item 1), then "Done items 1 to 3": the owner copied 426049561022 in Seller Hub as
 **430167209022 "WB8 Intl Expedited 5d"**; a policy GET showed it identical except the name and 5 handling

@@ -370,9 +370,10 @@ looks is unchanged: the 2026-10-26 order is read 2026-11-09. Read back 2026-11-0
    - **Delivery:** the supplier's own MAX days for the variant sold, from the freight read. It goes
      in the builder as `SUPPLIER_MAX_DAYS` and decides the shipping (since 2026-09-25, owner "build
      it"): `shipping_policy_apply.policy_for` picks Expedited, which buyers are shown as up to 15
-     days (read 2026-10-07, `SHOWN_LATEST`, `docs/delivery.md`), when max + 2 days to buy + 2 days
-     margin fits (3 until 2026-10-07, owner: "Up to 11 days (2 spare)"), so
-     a supplier of 11 days or fewer, else Standard (up to 32 days). A supplier slower than that
+     days (read 2026-10-07, `SHOWN_LATEST`, `docs/delivery.md`), when max + 2 days to buy + 1 day
+     margin fits (2 from 2026-10-07, owner: "Up to 11 days (2 spare)"; 1 since 2026-11-03, owner: "Just cut
+     one spare day"), so a supplier of 12 days or fewer; 13 or 14 days go on Expedited 5d (17 days), else
+     Standard (up to 32 days). A supplier slower than that
      fails. Write the max days in the log line.
      **SINCE 2026-10-03, AN OPTION THAT FITS EXPEDITED IS FAVOURED (owner chose "12 days or fewer"
      after

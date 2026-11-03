@@ -1955,3 +1955,17 @@ owner found them hard to read. The renderer and the five queued drafts were fixe
 (`docs/marketing/meta.md` rule 4b), but a live Reel's video cannot be swapped, so the choice was keep
 or delete and repost. The owner keeps it: no repost, its views stay. `reels/brag-output/brag.mp4` is
 now the fixed cut, for any later use.
+
+## 2026-11-03: one spare delivery day, not two (owner: "Just cut one spare day")
+Asked why the Christmas tree projector and the fertilizer injector (cards ab942b0f, c821329d, both
+14-day suppliers with one shipping method each) could not go on the faster shipping. A listing gets
+the fastest policy whose latest shown date covers the supplier's own maximum days + 2 days to buy +
+the spare days; at 2 spare days a 14-day supplier needed 18 and the 5-day Expedited policy shows 17.
+The owner cut the spare days to 1 (`shipping_policy_apply.MARGIN`, 2 since 2026-10-07). Read the same
+day, a Tuesday, on the rose and the Roman watch: Expedited 5d shows 2026-11-18 to 2026-11-20, latest
+17 days, so a 14-day supplier fits it exactly and a 12-day one fits the 4-day Expedited (15 days).
+The risk said to the owner: no slack left if buying takes the full 2 days and the supplier its full
+maximum, and a late parcel counts against seller standing (goal 4). It applies to new listings; the
+build's SHIPPING CHECK still reads the live date after each publish and stops if it is short. Live
+listings stay on their policies: moving any is a LISTING card each (30 live listings have 14-day
+suppliers, 11 have 12-day ones; product files read 2026-11-03).

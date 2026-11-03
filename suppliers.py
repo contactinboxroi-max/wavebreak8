@@ -223,7 +223,7 @@ def spare(days_on_file, days_today):
 
 
 ACCEPTED_SPARE = 1   # owner "yes", 2026-11-02: a live listing whose supplier slowed by a day may keep 1
-                     # spare day instead of moving to a slower policy; new listings keep MARGIN (2)
+                     # spare day instead of moving to a slower policy; new listings keep MARGIN (1 since 2026-11-03)
 
 
 def promise_short(days_on_file, days_today):

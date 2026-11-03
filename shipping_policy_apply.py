@@ -45,8 +45,10 @@ EXPEDITED = "426049561022"
 # WB8 Intl Expedited 5d: the same policy with 5 handling days, made by the owner in Seller Hub on
 # 2026-10-27 (owner "Yes all", item 1) so a 12 to 14 day supplier might show a latest date under
 # 20 days instead of Standard's 31. Read 2026-10-27 on heart-bracelet-braided-red: 2026-11-10 to
-# 2026-11-13, latest 17 days (4 handling days read 16 the same day), so it covers a supplier of up
-# to 13 days; the 14-day bracelet failed the bar and went straight back to Standard.
+# 2026-11-13, latest 17 days (4 handling days read 16 the same day), so at 2 spare days it covered a
+# supplier of up to 13 days; the 14-day bracelet failed that bar and went straight back to Standard.
+# Read again 2026-11-03 (a Tuesday) on the rose and the Roman watch: 2026-11-18 to 2026-11-20, latest
+# 17 days; at 1 spare day (owner, 2026-11-03) it covers a 14-day supplier exactly.
 EXPEDITED_5 = "430167209022"
 
 # The latest delivery date buyers were SHOWN, in days from the order, read live 2026-09-25
@@ -59,7 +61,7 @@ EXPEDITED_5 = "430167209022"
 # Expedited 5d read 2026-10-27 (a Tuesday): latest 17 days.
 SHOWN_LATEST = {EXPEDITED: 15, EXPEDITED_5: 17, FAST: 32}
 BUY_DAYS = 2      # sale to our order on AliExpress
-MARGIN = 2        # spare days (owner 2026-10-07: 2, was 3); the supplier's quote is an estimate: 82.8% within 12 days on a "6-11" supplier
+MARGIN = 1        # spare days (owner 2026-11-03 "Just cut one spare day": 1; 2 from 2026-10-07, 3 before); the supplier's quote is an estimate: 82.8% within 12 days on a "6-11" supplier
 
 
 def policy_for(supplier_max_days):
@@ -101,9 +103,9 @@ def check_shown(item_id, supplier_max_days, need=None):
 
 
 def selftest():
-    assert policy_for(10) == EXPEDITED and policy_for(11) == EXPEDITED
-    assert policy_for(12) == EXPEDITED_5 and policy_for(13) == EXPEDITED_5
-    assert policy_for(14) == FAST and policy_for(SHOWN_LATEST[FAST] - BUY_DAYS - MARGIN) == FAST
+    assert policy_for(10) == EXPEDITED and policy_for(12) == EXPEDITED
+    assert policy_for(13) == EXPEDITED_5 and policy_for(14) == EXPEDITED_5
+    assert policy_for(15) == FAST and policy_for(SHOWN_LATEST[FAST] - BUY_DAYS - MARGIN) == FAST
     try:
         policy_for(SHOWN_LATEST[FAST] - BUY_DAYS - MARGIN + 1)   # was a fixed 28, stale once Standard read 32
         raise AssertionError("a supplier slower than Standard's latest date must fit nothing")
