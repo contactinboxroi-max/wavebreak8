@@ -1948,3 +1948,10 @@ After the photo sort moved to Jev, the owner approved all four further uses:
    copy: the tool roll's "tools not included", the cuff's "zinc alloy, not solid copper"). Weekly: `review-watch`.
 4. **Small jobs.** `footage.py sort` uses Jev by default (`--route` keeps route.py); `footage.py thumbs` has
    Jev check each saved YouTube thumbnail, so the web video search goes from 12 to 30 products a day.
+
+## 2026-11-03: post 152 stays up as posted (owner: "leave it up")
+The gift page Reel (post 152) went out with words under Instagram's caption and off the sides; the
+owner found them hard to read. The renderer and the five queued drafts were fixed and re-rendered
+(`docs/marketing/meta.md` rule 4b), but a live Reel's video cannot be swapped, so the choice was keep
+or delete and repost. The owner keeps it: no repost, its views stay. `reels/brag-output/brag.mp4` is
+now the fixed cut, for any later use.
