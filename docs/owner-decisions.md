@@ -1975,3 +1975,7 @@ on Expedited 5d; its copy says the threads are 2 inch BSP, not US NPT. **Card ab
 was NOT published**: every supplier picture is computer-made, and the supplier's only video (11 s, real) shows a small
 dark tree head on a bendy stem projecting one Merry Christmas scene, not the lit tinsel tree and coil of the pictures
 nor 6 scenes. Held for the owner.
+**Then (owner: "List it"), after seeing the supplier's computer-made pictures beside its video:** the projector went live
+as 960148410338 under card 890fdea2, which replaced ab942b0f under the NEW_LISTING title exception ("6 Festive Scenes"
+dropped; same product, price, cost and ad). Every photo is a frame of the supplier's own video, and the copy says one
+picture is shown, the tree is about the size of the wall plug, and the plug is not included.

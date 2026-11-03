@@ -1,0 +1,227 @@
+{
+  "_note": "Started 2026-11-03 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "usb-christmas-tree-projector",
+  "status": "live",
+  "ebay": {
+    "sku": "USB-XMAS-TREE-PROJECTOR",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960148410338",
+    "offerId": "339911845011",
+    "categoryId": "20702",
+    "_categoryNote": "20702 Home & Garden > Lamps, Lighting & Ceiling Fans > Night Lights: both comps' own category, 178498991267 and 366681155677 (Trading GetItem, 2026-11-03).",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "USB Christmas Tree Projector Light Merry Christmas Ceiling Projection Decor",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Little Christmas Tree That Shines a Merry Christmas Picture on Your Ceiling</h2><p>Plug it into a USB port or a USB wall plug, bend the stem to aim the tree, and it projects a Christmas picture on the ceiling or wall. In the supplier's video it shows one picture: Merry Christmas with a reindeer, a tree and Santa.</p><ul><li>In the pack: 1 tree projector</li><li>Power: USB plug on the end of the stem</li><li>Bendy stem to aim it</li><li>Body: plastic</li></ul><p>Before you buy: the tree is small, about the size of the wall plug it sits in, in the supplier's video. The wall plug in the photos is not included. The supplier says it has more than one picture; we only show what its video shows. The supplier lists some assembly. It looks best in a dark room. Every photo here is a frame of the supplier's own video.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Projector"
+      ],
+      "Power Source": [
+        "USB"
+      ],
+      "Material": [
+        "Plastic"
+      ],
+      "Occasion": [
+        "Christmas"
+      ],
+      "Theme": [
+        "Christmas"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Installation Area": [
+        "Indoor"
+      ],
+      "Color": [
+        "Green"
+      ],
+      "Light Color": [
+        "Multicolor"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Sensor Type": "the spec names no sensor",
+      "Lighting Technology": "the spec does not name the light source (only the supplier's computer-made pictures say LED)",
+      "Character Family": "the projected picture shows Santa and a reindeer, but no licensed character family",
+      "Character": "no licensed character",
+      "Features": "the record states none of eBay's listed features",
+      "Room": "the supplier states no room",
+      "Department": "no department in the record",
+      "Finish": "the spec says Finish Type Others",
+      "Energy Star": "no Energy Star rating in the record",
+      "LED String/Strip Type": "not a string or strip light",
+      "EC Range": "no energy class in the record"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/tree_projector_hero.png",
+        "slug": "tree-projector-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/A3EAAeSw-j9q6bS5/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/tree_projector_value.png",
+        "slug": "tree-projector-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/zb0AAeSwXrNq6bS6/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/tree_projector_ceiling.png",
+        "slug": "tree-projector-ceiling",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/zqMAAeSwPZFq6bS7/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/tree_projector_room.png",
+        "slug": "tree-projector-room",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/MtUAAeSwq2dq6bS8/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/tree_projector_close.png",
+        "slug": "tree-projector-close",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/A0sAAeSwOgdq6bS9/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/tree_projector_side.png",
+        "slug": "tree-projector-side",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/2lAAAeSwhftq6bS-/$_1.PNG?set_id=8800005007"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "36.48",
+    "promotedPct": 0.12,
+    "costBeforeTax": 13.98,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "6 festive",
+      "6 scenes",
+      "6 patterns",
+      "6 pictures",
+      "six",
+      "laser",
+      "remote",
+      "timer",
+      "rotating",
+      "waterproof",
+      "outdoor",
+      "battery",
+      "rechargeable",
+      "led tree",
+      "lights up",
+      "glowing",
+      "tinsel",
+      "wreath",
+      "gift box",
+      "music",
+      "bluetooth",
+      "hd",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping"
+    ],
+    "required": [
+      "in the pack: 1 tree projector",
+      "shows one picture",
+      "the wall plug in the photos is not included"
+    ],
+    "negated": [],
+    "why": "Every supplier picture is computer-made (garbled text such as 'ONE LAMPL ENOCESS HOLIDAD'), showing a lit tinsel tree, a lit coil and 6 picture discs. The supplier's only video (5000639538316.mp4, 11 s, watched frame by frame 2026-11-03) shows a small dark tree head with yellow stars and red balls on a bendy green stem, plugged into a wall charger, projecting one Merry Christmas picture. So only video frames are used, one picture is said, and the supplier's 6+ patterns, LED tree lights, remote or rotation are never claimed. Spec: Brand Name NONE, Material Plastic, Battery Included no, Assembly Required Yes. No size in the record: the size is said only against the wall plug in the video. The charger in the frames does not ship.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "USB Christmas tree projector, Deep Sapphire option",
+      "supplierUrl": "https://www.aliexpress.us/item/3256813190499920.html",
+      "option": "Color: Deep Sapphire (sku 12000060990680135)",
+      "cost": 11.99,
+      "isChoice": true,
+      "note": "Item 3256813190499920, option Deep Sapphire (the only option), sku 12000060990680135, $11.99, stock 9988, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-11-03, one shipping method). Spec: Brand Name NONE, Material Plastic, Battery Included no, Assembly Required Yes, Choice yes."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item: $11.99 plus $1.99 freight as read 2026-11-03, plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000639538316.mp4"
+    ],
+    "showsWhatShips": true,
+    "note": "Watched 2026-11-03, a frame every second and seconds 0.5 to 10.5: the projector itself plugged into a wall charger (about 3.5 to 6.5 s) and its one Merry Christmas picture on a ceiling. The charger does not ship. The listing photos are frames of this video."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "890fdea2",
+    "research": "product data/batch_log.md (2026-11-03, ebay-178498991267)",
+    "summary": "Single product from the daily batch, card 890fdea2 (owner 'Yes 1 and 2, and move the 21', then 'List it' after seeing the computer-made pictures against the video; replaces ab942b0f with '6 Festive Scenes' dropped from the title). Priced under the comp 178498991267 ($36.98, 6 in 48 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "usb-christmas-tree-projector",
+      "itemId": "960148410338",
+      "title": "USB Christmas Tree Projector Light Merry Christmas Ceiling Projection Decor",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "36.48",
+          "landed": 15.87,
+          "costBeforeTax": 13.98,
+          "skus": [
+            "USB-XMAS-TREE-PROJECTOR"
+          ],
+          "offers": [
+            "339911845011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-11-03 (offer 339911845011). Built by products.py from product data/products/usb-christmas-tree-projector.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 890fdea2 (owner 'Yes 1 and 2, and move the 21', then 'List it' after seeing the computer-made pictures against the video; replaces ab942b0f with '6 Festive Scenes' dropped from the title). Priced under the comp 178498991267 ($36.98, 6 in 48 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14).)."
+    },
+    "listingsOrder": 85,
+    "fulfillment": {
+      "itemId": "960148410338",
+      "title": "USB Christmas Tree Projector Light Merry Christmas Ceiling Projection Decor",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $36.48, SKU USB-XMAS-TREE-PROJECTOR (offer 339911845011)",
+          "sku": "USB-XMAS-TREE-PROJECTOR",
+          "components": [
+            {
+              "name": "USB Christmas tree projector, Deep Sapphire option",
+              "supplierUrl": "https://www.aliexpress.us/item/3256813190499920.html",
+              "isChoice": true,
+              "variantPick": "Color: Deep Sapphire (sku 12000060990680135)",
+              "cost": 11.99,
+              "note": "Item 3256813190499920, option Deep Sapphire (the only option), sku 12000060990680135, $11.99, stock 9988, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-11-03, one shipping method). Spec: Brand Name NONE, Material Plastic, Battery Included no, Assembly Required Yes, Choice yes."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $11.99 plus $1.99 freight as read 2026-11-03, plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-11-03 (offer 339911845011). Built by products.py from product data/products/usb-christmas-tree-projector.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 890fdea2 (owner 'Yes 1 and 2, and move the 21', then 'List it' after seeing the computer-made pictures against the video; replaces ab942b0f with '6 Festive Scenes' dropped from the title). Priced under the comp 178498991267 ($36.98, 6 in 48 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14).)."
+    },
+    "fulfillmentOrder": 86
+  }
+}

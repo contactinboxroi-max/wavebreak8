@@ -52,5 +52,38 @@ def venturi():
     pad(src("S8795f79488394a02a4ceea6aa350c3f5N", "jpg"), "venturi_injector_filter.png")  # filter
 
 
+def frame(t):
+    """One frame of the supplier's own video (5000639538316.mp4, 11 s, 720 x 1280), the only real
+    footage of the projector: every supplier picture is computer-made, so none is used."""
+    vid = CACHE / "tree_projector_5000639538316.mp4"
+    if not vid.exists() or vid.stat().st_size == 0:
+        subprocess.run(["curl", "-sS", "--retry", "3", "-A", "Mozilla/5.0", "-o", str(vid),
+                        "https://video.aliexpress-media.com/play/5000639538316.mp4"], check=True)
+    out = CACHE / f"tree_projector_{t}.png"
+    if not out.exists():
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", str(vid), "-frames:v", "1", str(out)],
+                       check=True)
+    return Image.open(out).convert("RGB")
+
+
+def projector():
+    """Owner "List it", 2026-11-03, after seeing the computer-made pictures against the video."""
+    plugged = frame(4.6)
+    square(plugged.crop((0, 420, 720, 1140)), "tree_projector_hero.png")          # the tree in a wall charger
+    value(plugged.crop((0, 420, 720, 1140)), "tree_projector_value.png",
+          "USB TREE PROJECTOR", "Shines a Christmas picture on the ceiling", [
+              ("USB PLUG", "any USB port or USB wall plug"),
+              ("BENDY STEM", "aim it at the ceiling or wall"),
+              ("1 PICTURE SHOWN", "Merry Christmas, as in the video"),
+              ("SMALL TREE", "about the size of a wall plug"),
+          ], "In the pack: 1 tree projector",
+          note="The wall plug in the photos is not included. Photos: the supplier's video.")
+    square(frame(9.5).crop((0, 230, 720, 950)), "tree_projector_ceiling.png")     # the projected picture
+    square(frame(10.5).crop((0, 300, 720, 1020)), "tree_projector_room.png")      # in the corner of a room
+    square(frame(5.0).crop((150, 450, 510, 810)), "tree_projector_close.png")     # the tree head, closer
+    square(frame(3.6).crop((40, 640, 520, 1120)), "tree_projector_side.png")       # another angle
+
+
 if __name__ == "__main__":
     venturi()
+    projector()
