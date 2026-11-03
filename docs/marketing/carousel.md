@@ -41,6 +41,17 @@ carousel takes the next look in the order classic, studio, label (test `meta-car
 reads "design: <classic, studio or label>, the look of the slides against the classic look, Instagram reach,
 saves and shares per post at 72 hours (owner 'Yes 1 and two', 2026-10-25)".
 
+## Gift slot test from 2026-11-07: buyer words (owner "Yes research", 2026-11-03)
+
+Every gift page carousel (the 17:00 UTC slot, `"via": "gifts-page"`) from 2026-11-07 17:00 to
+2026-11-21 17:00 UTC opens on one worry gift buyers name in reviews, answered on slide 2 with a
+fact from the product's record: read `docs/marketing/buyer-words.md` (that gift's table and "How a
+post uses this") before writing the job. Classic look, no `"style"`. Its "tests" field is exactly
+"buyer words: the cover names one worry buyers give in reviews and slide 2 answers it from the
+record, Facebook link clicks per post and Instagram reach, saves and shares at 72 hours, against the
+gift posts of 2026-11-02 to 2026-11-06 (owner 'Yes research', 2026-11-03)", then the gift page
+suffix. Test `gift-buyer-words-2026-11` in `product data/brand_ab.json`, read 2026-11-24.
+
 ## The slide types (`kind` in the job file)
 
 | kind | What it is | Used for |

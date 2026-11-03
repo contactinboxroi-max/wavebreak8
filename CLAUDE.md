@@ -59,7 +59,7 @@ more easily: accuracy wins.
 | The feedback badge and seller standing | `docs/account-standing.md` |
 | Traffic, ads, delivery estimate | `docs/traffic.md`, `docs/delivery.md` |
 | Which stage a listing is in (test, fix, keep, end) | `lifecycle.py`; the rule: `docs/owner-decisions.md` TENTH amendment, fix kind as of 2026-10-28 |
-| Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)` |
+| Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)`; gift buyers' worries in their own words: `docs/marketing/buyer-words.md` |
 | Ideas from the owner's Instagram saves, and their verdicts | `docs/instagram-saves.md` |
 | Pinterest pins (goal 6) | `docs/marketing/growth_sop.md`, `docs/marketing/pinterest_pins.md`; pin search words: `Skill(pinterest-seo)` |
 | The gift page (wavebreak8.pages.dev/gifts, buttons open eBay listings): offer, money, ads | `docs/shop.md` |

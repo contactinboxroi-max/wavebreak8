@@ -1005,6 +1005,32 @@
    ],
    "win_rule": "An arm leads only if its median reach per post is at least 1.5 times classic's, or its saves plus shares per post at least twice classic's, with at least 8 posts in each arm. Anything less is NO DIFFERENCE and classic stays. If an arm leads, Claude proposes it as the default look for the owner's yes; nothing changes on the read alone.",
    "kill_condition": "Fewer than 8 posted carousels in any arm by 2026-11-06 23:00 UTC (routines failing on their usage limit, for example): read what there is, say it is under-powered, and ask the owner whether to run it another week."
+  },
+  {
+   "id": "gift-buyer-words-2026-11",
+   "status": "OPEN",
+   "surface": "facebook and instagram",
+   "registeredOn": "2026-11-03",
+   "readAfter": "2026-11-24",
+   "readRule": "Read on 2026-11-24 after 17:05 UTC, when the last test post (the 2026-11-21 17:00 UTC slot) is 72 hours old. Meta reports to date, so earlier posts will be older at the read; say so beside the numbers.",
+   "question": "Do gift page carousels that open on a worry buyers name in reviews, answered from the record, earn more clicks, saves and shares per post than the gift page carousels before them?",
+   "why": "Owner 'Yes research', 2026-11-03, after the forwarded interview youtu.be/rRRhOpw8bwo (compete on marketing built from reading what buyers say). Findings: docs/marketing/buyer-words.md.",
+   "one_variable": "THE COVER AND SLIDE 2: a buyer worry and its answer from the record, in place of the usual problem headline. Slot (17:00 UTC), gifts, link (the gift page), caption rules and price line are the same as the baseline posts. The baseline used the three design looks; the test posts are all classic.",
+   "assignment": "Every gift page carousel the daily carousels routine adds for the 17:00 UTC slots from 2026-11-07 to 2026-11-21 (docs/marketing/carousel.md, 'Gift slot test'). Baseline: the gift page carousels of 2026-11-02 to 2026-11-06 (posts 154 and 159 and those after them).",
+   "honesty": "Every answer is a fact on the product's record and passes meta_post.carousel_problems. No review is quoted or retold.",
+   "arms": [
+    "baseline 2026-11-02 to 2026-11-06",
+    "buyer words 2026-11-07 to 2026-11-21"
+   ],
+   "primary_metric": "Facebook link clicks per post (meta_post.py per-post clicks)",
+   "secondary_metrics": [
+    "Instagram reach per post at 72 hours",
+    "Instagram saves and shares per post",
+    "sales of the five gifts in each window (eBay orders)"
+   ],
+   "win_rule": "Buyer words leads only if its Facebook link clicks per post are at least twice the baseline's, or its saves plus shares per post at least twice the baseline's. Anything less is NO DIFFERENCE. If it leads, Claude proposes buyer words for every carousel; nothing changes on the read alone.",
+   "read_note": "DIRECTIONAL ONLY. Before and after, not side by side: the baseline holds at most 5 posts in another week, Christmas shopping grows across the window, and the baseline posts used three looks. A lead is a reason to try it wider, never proof.",
+   "kill_condition": "Fewer than 8 buyer words posts by 2026-11-21 (routines failing, or the 7 day rule blocking the gifts): read what there is, say it is under-powered, and ask the owner."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",
