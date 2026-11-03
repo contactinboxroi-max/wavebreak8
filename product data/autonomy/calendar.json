@@ -1476,6 +1476,16 @@
    "then": "Make a mascot video (compose_video.py reel) from the supplier clip it records, read its contact sheet, have the owner watch it, then video_upload.py <job> --stage and video_attach.py <job> --commit (docs/video.md). video_audit.py is the only proof. Mark this done.",
    "repeat_days": null,
    "goal": "orders-arrive"
+  },
+  {
+   "id": "returns-line-day2",
+   "due": "2026-11-04",
+   "goal": "feedback-runway",
+   "what": "Add the refund line to the last listing of the 2026-11-03 batch: windshield_wand_4pad_blue",
+   "why": "Owner 'Yes gift changes and yes returns line', 2026-11-03. 22 listings got it that day (COPY daily cap 25, 3 used by the gift changes); its card is approved for 2026-11-04. Plan: product data/description_drafts/returns/plan.json.",
+   "then": "Run python description_apply.py windshield_wand_4pad_blue \"product data/description_drafts/returns/windshield_wand_4pad_blue.html\" --commit. If its live description changed since 2026-11-03, do not run it: rebuild the draft from the live text and ask the owner. Then copy the draft into its product file's listing.descriptionHtml, run python products.py check windshield_wand_4pad_blue, commit, mark done.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
