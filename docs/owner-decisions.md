@@ -1979,3 +1979,22 @@ nor 6 scenes. Held for the owner.
 as 960148410338 under card 890fdea2, which replaced ab942b0f under the NEW_LISTING title exception ("6 Festive Scenes"
 dropped; same product, price, cost and ad). Every photo is a frame of the supplier's own video, and the copy says one
 picture is shown, the tree is about the size of the wall plug, and the plug is not included.
+
+## 2026-11-03, later: the refund line everywhere, the COPY cap at 75, and the routines brought up to date (owner: "Yes gift changes and yes returns line", then "Increase the limit and finish all products now", "Update stale daily routines")
+**Gift listings** (COPY cards c1b952a7, ab19eae9, 5fa7fc7d): the oval watch's warm yellow gold tone and both watches'
+band lengths moved to the first lines, inches first; the rose's heading says about 8 inches tall and its size photo
+moved second (MEDIA, auto); the gift page took the same lines. All inside their 28-day test steps, which say so.
+**The refund line** ("Not happy within 30 days? Full refund, and we cover return shipping.", true on every listing:
+all are on return policy WB8 Returns, read 2026-10-27) went onto 68 more live descriptions, each read back from eBay: 23
+as they were, and 45 whose live text failed the copy check, fixed with it (British spelling to US, back office tags
+such as "the supplier's spec" dropped from facts; 138 small edits, no fact changed). The 3 selling (KEEP) listings
+were left alone; 83 of 86 live listings now carry the line. **The COPY daily cap went from 25 to 75** (charter), so all of it went out the same day: 71 COPY
+changes that day. Drafts and the plan: `product data/description_drafts/returns/`; every old text is in
+`product data/description_backups/`. Two records' required phrases were respelled the US way (EL wire, mop holder).
+**Routines:** the daily operator gained step 9d, the diary: up to 5 of Claude's due or overdue diary items a day,
+done under THE ONE RULE, because no routine was doing them (5 were overdue that morning); its Monday report now
+counts to 20 sales by 2026-12-07, not 2026-11-15; each new card shows its supplier's buyer worries; a supplier that
+no longer delivers to the US counts as dead. The carousel routine names the buyer words test. Four diary items named
+goals that do not exist, which is what failed selfcheck.py; they now name pin-attention, meta-clicks, orders-arrive
+and no-loss.
+

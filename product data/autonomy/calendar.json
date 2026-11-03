@@ -1349,7 +1349,7 @@
   {
    "id": "listing-pins-2026-11",
    "due": "2026-11-03",
-   "goal": "pin-channel",
+   "goal": "pin-attention",
    "what": "Post the remaining 6 listing pins in product data/pins_listings_2026-11.json, 3 on 2026-11-03 and 3 on 2026-11-04 (the owner said 'go pins', 2026-11-02)",
    "why": "Owner 'Yes 1 to 3', 2026-11-01: spend the month's Metricool pins on listings that sell or draw visits from outside eBay (balaclava 52 of 165 October views from outside eBay; the steering wheel cover and manicure set sold). Pictures composed by compose_listing_pins.py from each listing's own eBay photos and live at wavebreak8.pages.dev/c/pins-2026-11/. growth_sop.md: the owner's go covers exactly the batch shown.",
    "then": "No go yet: ask once in one line. On the go: post as gift-pins-day2 does (Metricool createScheduledPost, blogId 7216209, pinterest only), each read back through the Pinterest API for board and link before the next, recorded in docs/marketing/pinterest_posted.json with style 'listing-photo'; the 2 gift pins of 2026-11-02 count toward the day's 3. Mark done when all 7 are up.",
@@ -1414,7 +1414,7 @@
   {
    "id": "brand-videos-readout",
    "due": "2026-11-10",
-   "goal": "social",
+   "goal": "meta-clicks",
    "what": "Read the four brand videos (posts 162 to 165, 2026-11-04 to 2026-11-07, 15:00 UTC) and the gap filler buyer photo Reel (post 161) at 72 hours",
    "why": "Owner 'yes post the brand video' and 'yes post all three', 2026-11-02. Each is a test: Instagram reach and average watch time against the footage Reels' 109 to 124 accounts, plus clicks to eBay. Organic reach this small cannot pick a winner between near-identical versions; report it as a signal on the opening and the idea, not a product pick.",
    "then": "Tell the owner in plain words which opening held viewers longest; propose one-product cuts with 3 openings each for the highest-net products (steering wheel cover first), each linking to its own listing."
@@ -1433,7 +1433,7 @@
   {
    "id": "review-watch",
    "due": "2026-11-09",
-   "goal": "orders-safe",
+   "goal": "orders-arrive",
    "repeat_days": 7,
    "what": "Weekly: python review_watch.py (Jev sorts our suppliers' newest buyer reviews) and tell the owner any product it flags for 'not as pictured' reviews",
    "why": "Owner 'Build all', 2026-11-02: the balaclava's reviews showed 2 of 9 option-2 buyers got the wrong face, a risk nothing else would catch before a buyer of ours complained.",
@@ -1442,7 +1442,7 @@
   {
    "id": "backups-find-weekly",
    "due": "2026-11-09",
-   "goal": "orders-safe",
+   "goal": "no-loss",
    "repeat_days": 7,
    "what": "Weekly: python backups.py find --api (AliExpress search plus Jev) for every live part without a backup, then python backups.py to list them",
    "why": "Owner 'Build all', 2026-11-02: a backup used to count only with the identical photo file; Jev now also records the same item photographed or saved differently (jevMatch). Swaps to a Jev-only match still wait for the owner's yes (the SUPPLIER_SWAP dial swaps only on the same photo files).",
@@ -1482,10 +1482,10 @@
    "due": "2026-11-04",
    "goal": "feedback-runway",
    "what": "Add the refund line to the last listing of the 2026-11-03 batch: windshield_wand_4pad_blue",
-   "why": "Owner 'Yes gift changes and yes returns line', 2026-11-03. 22 listings got it that day (COPY daily cap 25, 3 used by the gift changes); its card is approved for 2026-11-04. Plan: product data/description_drafts/returns/plan.json.",
+   "why": "Owner 'Yes gift changes and yes returns line', 2026-11-03. 22 listings got it that day (COPY daily cap 25, 3 used by the gift changes); its card is approved for 2026-11-04. Plan: product data/description_drafts/returns/plan.json. Done 2026-11-03 the same day, after the owner raised the COPY cap to 75 ('Increase the limit and finish all products now').",
    "then": "Run python description_apply.py windshield_wand_4pad_blue \"product data/description_drafts/returns/windshield_wand_4pad_blue.html\" --commit. If its live description changed since 2026-11-03, do not run it: rebuild the draft from the live text and ask the owner. Then copy the draft into its product file's listing.descriptionHtml, run python products.py check windshield_wand_4pad_blue, commit, mark done.",
    "repeat_days": null,
-   "done": false
+   "done": true
   }
  ]
 }

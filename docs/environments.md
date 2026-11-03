@@ -243,6 +243,7 @@ it expires later than its own. First save and a fresh run reading it back: 2026-
 **CCR ROUTINES, AS OF 2026-09-24 EVENING: ONE DAILY OPERATOR (efficiency item 4, owner go).** The
 live list is the routines tool's answer (`list_triggers`), never this paragraph. What was done:
 - `wavebreak8 daily operator` trig_01TM3ttuNw46bpuQhgo41Gqp, daily 08:49 UTC, push + email, default
+  (since 2026-11-03 it also works the diary, step 9d: up to 5 of Claude's due items a day; `docs/owner-decisions.md`)
   (strong) model. RECREATED 2026-09-24 the same evening: the first one (trig_01FJZmi41amV4ta2hxTvmbpC,
   the old daily listing batch updated in place) was deleted by mistake with the old reminders. It
   does the whole day
