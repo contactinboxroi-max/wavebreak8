@@ -1,194 +1,195 @@
 {
-  "_note": "Started 2026-09-30 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
-  "key": "window-cleaner-magnetic-blue",
-  "status": "live",
-  "ebay": {
-    "sku": "WINDOW-CLEANER-MAGNETIC-BLUE",
-    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": "158368606307",
-    "offerId": "287403512011",
-    "categoryId": "112579",
-    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
-    "quantity": 3,
-    "_quantityNote": "Low on hand on purpose, not a typo.",
-    "supplierMaxDays": 14,
-    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+ "_note": "Started 2026-09-30 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+ "key": "window-cleaner-magnetic-blue",
+ "status": "live",
+ "ebay": {
+  "sku": "WINDOW-CLEANER-MAGNETIC-BLUE",
+  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+  "itemId": "158368606307",
+  "offerId": "287403512011",
+  "categoryId": "112579",
+  "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
+  "quantity": 3,
+  "_quantityNote": "Low on hand on purpose, not a typo.",
+  "supplierMaxDays": 14,
+  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+  "_deliveryNote": "Moved from Standard 424678066022 to Expedited 5d 430167209022 on 2026-11-03 (owner 'Yes 1 and 2, and move the 21', after 'Just cut one spare day'; docs/delivery.md): buyers see a latest date 17 days out instead of 31, read back the same day. If the move came inside a 28-day step, that step's read straddles it."
+ },
+ "listing": {
+  "title": "Double Sided Magnetic Window Cleaner Glass Wiper for 3-8mm Single Pane Glass",
+  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+  "descriptionHtml": "<h2>Double Sided Magnetic Window Cleaner, Blue</h2><p>Clean both sides of a window at once. One half goes inside, one outside, and magnets hold them together through the glass, so you move the inside half and the outside half follows.</p><ul><li>In the pack: 1 window cleaner (two magnetic halves) with a safety rope</li><li>For single pane glass 3 to 8 mm thick</li><li>Size about 6.29 x 5.3 x 1.57 in, as the supplier measures it</li><li>Color: white and blue</li></ul><p>Not for double pane or insulated windows, or glass thicker than 8 mm: the magnets will not hold through them. Tie the safety rope to your hand when you clean the outside of an upstairs window.</p>",
+  "aspects": {
+   "Brand": [
+    "Unbranded"
+   ],
+   "Type": [
+    "Magnetic Window Cleaner"
+   ],
+   "Power Source": [
+    "Manual"
+   ],
+   "Color": [
+    "White"
+   ],
+   "Number in Pack": [
+    "1"
+   ],
+   "For": [
+    "Glass"
+   ],
+   "Material": [
+    "Plastic"
+   ],
+   "Country of Origin": [
+    "China"
+   ]
   },
-  "listing": {
-    "title": "Double Sided Magnetic Window Cleaner Glass Wiper for 3-8mm Single Pane Glass",
-    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-    "descriptionHtml": "<h2>Double Sided Magnetic Window Cleaner, Blue</h2><p>Clean both sides of a window at once. One half goes inside, one outside, and magnets hold them together through the glass, so you move the inside half and the outside half follows.</p><ul><li>In the pack: 1 window cleaner (two magnetic halves) with a safety rope</li><li>For single pane glass 3 to 8 mm thick</li><li>Size about 6.29 x 5.3 x 1.57 in, as the supplier measures it</li><li>Color: white and blue</li></ul><p>Not for double pane or insulated windows, or glass thicker than 8 mm: the magnets will not hold through them. Tie the safety rope to your hand when you clean the outside of an upstairs window.</p>",
-    "aspects": {
-      "Brand": [
-        "Unbranded"
-      ],
-      "Type": [
-        "Magnetic Window Cleaner"
-      ],
-      "Power Source": [
-        "Manual"
-      ],
-      "Color": [
-        "White"
-      ],
-      "Number in Pack": [
-        "1"
-      ],
-      "For": [
-        "Glass"
-      ],
-      "Material": [
-        "Plastic"
-      ],
-      "Country of Origin": [
-        "China"
-      ]
-    },
-    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-    "gallery": [
-      {
-        "file": "kit images/window_cleaner_hero.png",
-        "slug": "window-cleaner-hero",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/sfkAAeSwxd1qvPkr/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/window_cleaner_value.png",
-        "slug": "window-cleaner-value",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/V3kAAeSwmcFqvPks/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": null,
-        "slug": "added-after-publish-3",
-        "url": "https://i.ebayimg.com/00/s/ODAwWDgwMA==/z/ElUAAeSwAeRq30Z0/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": null,
-        "slug": "added-after-publish-4",
-        "url": "https://i.ebayimg.com/00/s/ODAwWDgwMA==/z/qlIAAeSw5Wlq30Z1/$_12.PNG?set_id=880000500F"
-      }
-    ],
-    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
-  },
-  "money": {
-    "price": "29.99",
-    "promotedPct": 0.12,
-    "costBeforeTax": 15.16,
-    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
-  },
-  "honesty": {
-    "banned": [
-      "double pane",
-      "double glazed",
-      "insulated glass",
-      "any thickness",
-      "high-rise",
-      "high quality",
-      "premium",
-      "scratch free",
-      "streak free"
-    ],
-    "required": [
-      "single pane glass 3 to 8 mm thick",
-      "glass thicker than 8 mm"
-    ],
-    "negated": [
-      "not for double pane or insulated windows"
-    ],
-    "why": "the supplier's description says 3-8mm single-layer glass; its title says 'High-Rise Window Cleaning Tool' and a frame says 'Scratch Sync', neither shown by its record. Double pane is banned except in the negated line, which the copy guard's required phrase keeps.",
-    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
-  },
-  "parts": [
-    {
-      "name": "Magnetic window cleaner, blue",
-      "supplierUrl": "https://www.aliexpress.us/item/3256807384204491.html",
-      "option": "Blue",
-      "cost": 13.17,
-      "isChoice": true,
-      "note": "Onenewgate Store (store 1103925228), item described 4.5, shipping 4.7. Choice item. Option Blue, sku 12000041336501972, $13.17 (list $36.19), stock 93, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 3 sales and 3 reviews (4.7). Photo check by Claude: the same triangle cleaner as the selling eBay listing."
-    }
+  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+  "gallery": [
+   {
+    "file": "kit images/window_cleaner_hero.png",
+    "slug": "window-cleaner-hero",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/sfkAAeSwxd1qvPkr/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/window_cleaner_value.png",
+    "slug": "window-cleaner-value",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/V3kAAeSwmcFqvPks/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": null,
+    "slug": "added-after-publish-3",
+    "url": "https://i.ebayimg.com/00/s/ODAwWDgwMA==/z/ElUAAeSwAeRq30Z0/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": null,
+    "slug": "added-after-publish-4",
+    "url": "https://i.ebayimg.com/00/s/ODAwWDgwMA==/z/qlIAAeSw5Wlq30Z1/$_12.PNG?set_id=880000500F"
+   }
   ],
-  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
-  "cartRule": "One Choice cart, one item. The freight read charged $1.99 on this $13.17 item although the store lists a $10 free-ship threshold, so the cost carries the $1.99. Plus the buyer-state sales tax at checkout.",
-  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
-  "evidence": {
-    "card": "9f58fcdf",
-    "research": "product data/batch_log.md (2026-09-30, ebay-820091163834)",
-    "summary": "Single product from the daily feedback batch, card 9f58fcdf (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A double sided magnetic window cleaner, category 112579 Squeegees & Window Cleaning, as the listing 820091163834 lists it (5 sold in 24 days at $29.99). Found by scout.py on 2026-09-30."
-  },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
-  "supplierVideo": {
-    "urls": [
-      "https://video.aliexpress-media.com/play/5000135336284.mp4"
-    ],
-    "showsWhatShips": false,
-    "note": "Filled 2026-10-01 from the saved supplier read. Clip checked 2026-09-30: it does not show exactly what ships, so no video (owner's rule 2026-10-01)."
-  },
-  "registry": {
-    "listing": {
-      "key": "window-cleaner-magnetic-blue",
-      "itemId": "158368606307",
-      "title": "Double Sided Magnetic Window Cleaner Glass Wiper for 3-8mm Single Pane Glass",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single",
-          "price": "29.99",
-          "landed": 17.21,
-          "costBeforeTax": 15.16,
-          "skus": [
-            "WINDOW-CLEANER-MAGNETIC-BLUE"
-          ],
-          "offers": [
-            "287403512011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_note": "LIVE 2026-09-30 (offer 287403512011). Built by products.py from product data/products/window-cleaner-magnetic-blue.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9f58fcdf (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A double sided magnetic window cleaner, category 112579 Squeegees & Window Cleaning, as the listing 820091163834 lists it (5 sold in 24 days at $29.99). Found by scout.py on 2026-09-30.).",
-      "lifecycle": {
-        "fixes": [
-          {
-            "date": "2026-10-26",
-            "kind": "offer",
-            "what": "photos 2 to 4, supplier photos",
-            "before": {
-              "views": 3,
-              "impressions": 330
-            },
-            "before_window": "2026-09-28..2026-10-25"
-          }
-        ]
-      }
-    },
-    "listingsOrder": 17,
-    "fulfillment": {
-      "itemId": "158368606307",
-      "title": "Double Sided Magnetic Window Cleaner Glass Wiper for 3-8mm Single Pane Glass",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single, $29.99, SKU WINDOW-CLEANER-MAGNETIC-BLUE (offer 287403512011)",
-          "sku": "WINDOW-CLEANER-MAGNETIC-BLUE",
-          "components": [
-            {
-              "name": "Magnetic window cleaner, blue",
-              "supplierUrl": "https://www.aliexpress.us/item/3256807384204491.html",
-              "isChoice": true,
-              "variantPick": "Blue",
-              "cost": 13.17,
-              "note": "Onenewgate Store (store 1103925228), item described 4.5, shipping 4.7. Choice item. Option Blue, sku 12000041336501972, $13.17 (list $36.19), stock 93, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 3 sales and 3 reviews (4.7). Photo check by Claude: the same triangle cleaner as the selling eBay listing."
-            }
-          ],
-          "cartRule": "One Choice cart, one item. The freight read charged $1.99 on this $13.17 item although the store lists a $10 free-ship threshold, so the cost carries the $1.99. Plus the buyer-state sales tax at checkout."
-        }
-      ],
-      "_note": "LIVE 2026-09-30 (offer 287403512011). Built by products.py from product data/products/window-cleaner-magnetic-blue.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9f58fcdf (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A double sided magnetic window cleaner, category 112579 Squeegees & Window Cleaning, as the listing 820091163834 lists it (5 sold in 24 days at $29.99). Found by scout.py on 2026-09-30.)."
-    },
-    "fulfillmentOrder": 18
-  },
-  "restock": {
-    "at": 1,
-    "to": 3,
-    "source": "owner, chat 2026-10-01: \"yes kits, set all at 3 with a restock at 1\", then \"all listings at 3\""
+  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+ },
+ "money": {
+  "price": "29.99",
+  "promotedPct": 0.12,
+  "costBeforeTax": 15.16,
+  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+ },
+ "honesty": {
+  "banned": [
+   "double pane",
+   "double glazed",
+   "insulated glass",
+   "any thickness",
+   "high-rise",
+   "high quality",
+   "premium",
+   "scratch free",
+   "streak free"
+  ],
+  "required": [
+   "single pane glass 3 to 8 mm thick",
+   "glass thicker than 8 mm"
+  ],
+  "negated": [
+   "not for double pane or insulated windows"
+  ],
+  "why": "the supplier's description says 3-8mm single-layer glass; its title says 'High-Rise Window Cleaning Tool' and a frame says 'Scratch Sync', neither shown by its record. Double pane is banned except in the negated line, which the copy guard's required phrase keeps.",
+  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+ },
+ "parts": [
+  {
+   "name": "Magnetic window cleaner, blue",
+   "supplierUrl": "https://www.aliexpress.us/item/3256807384204491.html",
+   "option": "Blue",
+   "cost": 13.17,
+   "isChoice": true,
+   "note": "Onenewgate Store (store 1103925228), item described 4.5, shipping 4.7. Choice item. Option Blue, sku 12000041336501972, $13.17 (list $36.19), stock 93, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 3 sales and 3 reviews (4.7). Photo check by Claude: the same triangle cleaner as the selling eBay listing."
   }
+ ],
+ "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+ "cartRule": "One Choice cart, one item. The freight read charged $1.99 on this $13.17 item although the store lists a $10 free-ship threshold, so the cost carries the $1.99. Plus the buyer-state sales tax at checkout.",
+ "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+ "evidence": {
+  "card": "9f58fcdf",
+  "research": "product data/batch_log.md (2026-09-30, ebay-820091163834)",
+  "summary": "Single product from the daily feedback batch, card 9f58fcdf (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A double sided magnetic window cleaner, category 112579 Squeegees & Window Cleaning, as the listing 820091163834 lists it (5 sold in 24 days at $29.99). Found by scout.py on 2026-09-30."
+ },
+ "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+ "supplierVideo": {
+  "urls": [
+   "https://video.aliexpress-media.com/play/5000135336284.mp4"
+  ],
+  "showsWhatShips": false,
+  "note": "Filled 2026-10-01 from the saved supplier read. Clip checked 2026-09-30: it does not show exactly what ships, so no video (owner's rule 2026-10-01)."
+ },
+ "registry": {
+  "listing": {
+   "key": "window-cleaner-magnetic-blue",
+   "itemId": "158368606307",
+   "title": "Double Sided Magnetic Window Cleaner Glass Wiper for 3-8mm Single Pane Glass",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single",
+     "price": "29.99",
+     "landed": 17.21,
+     "costBeforeTax": 15.16,
+     "skus": [
+      "WINDOW-CLEANER-MAGNETIC-BLUE"
+     ],
+     "offers": [
+      "287403512011"
+     ]
+    }
+   ],
+   "promotedPct": 0.12,
+   "_note": "LIVE 2026-09-30 (offer 287403512011). Built by products.py from product data/products/window-cleaner-magnetic-blue.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9f58fcdf (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A double sided magnetic window cleaner, category 112579 Squeegees & Window Cleaning, as the listing 820091163834 lists it (5 sold in 24 days at $29.99). Found by scout.py on 2026-09-30.).",
+   "lifecycle": {
+    "fixes": [
+     {
+      "date": "2026-10-26",
+      "kind": "offer",
+      "what": "photos 2 to 4, supplier photos",
+      "before": {
+       "views": 3,
+       "impressions": 330
+      },
+      "before_window": "2026-09-28..2026-10-25"
+     }
+    ]
+   }
+  },
+  "listingsOrder": 17,
+  "fulfillment": {
+   "itemId": "158368606307",
+   "title": "Double Sided Magnetic Window Cleaner Glass Wiper for 3-8mm Single Pane Glass",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single, $29.99, SKU WINDOW-CLEANER-MAGNETIC-BLUE (offer 287403512011)",
+     "sku": "WINDOW-CLEANER-MAGNETIC-BLUE",
+     "components": [
+      {
+       "name": "Magnetic window cleaner, blue",
+       "supplierUrl": "https://www.aliexpress.us/item/3256807384204491.html",
+       "isChoice": true,
+       "variantPick": "Blue",
+       "cost": 13.17,
+       "note": "Onenewgate Store (store 1103925228), item described 4.5, shipping 4.7. Choice item. Option Blue, sku 12000041336501972, $13.17 (list $36.19), stock 93, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 3 sales and 3 reviews (4.7). Photo check by Claude: the same triangle cleaner as the selling eBay listing."
+      }
+     ],
+     "cartRule": "One Choice cart, one item. The freight read charged $1.99 on this $13.17 item although the store lists a $10 free-ship threshold, so the cost carries the $1.99. Plus the buyer-state sales tax at checkout."
+    }
+   ],
+   "_note": "LIVE 2026-09-30 (offer 287403512011). Built by products.py from product data/products/window-cleaner-magnetic-blue.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9f58fcdf (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A double sided magnetic window cleaner, category 112579 Squeegees & Window Cleaning, as the listing 820091163834 lists it (5 sold in 24 days at $29.99). Found by scout.py on 2026-09-30.)."
+  },
+  "fulfillmentOrder": 18
+ },
+ "restock": {
+  "at": 1,
+  "to": 3,
+  "source": "owner, chat 2026-10-01: \"yes kits, set all at 3 with a restock at 1\", then \"all listings at 3\""
+ }
 }

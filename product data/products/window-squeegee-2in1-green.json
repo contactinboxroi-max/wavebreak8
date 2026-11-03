@@ -1,193 +1,194 @@
 {
-  "_note": "Started 2026-09-30 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
-  "key": "window-squeegee-2in1-green",
-  "status": "live",
-  "ebay": {
-    "sku": "WINDOW-SQUEEGEE-2IN1-GREEN",
-    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": "158368631452",
-    "offerId": "287435529011",
-    "categoryId": "112579",
-    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
-    "quantity": 3,
-    "_quantityNote": "Low on hand on purpose, not a typo.",
-    "supplierMaxDays": 14,
-    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+ "_note": "Started 2026-09-30 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+ "key": "window-squeegee-2in1-green",
+ "status": "live",
+ "ebay": {
+  "sku": "WINDOW-SQUEEGEE-2IN1-GREEN",
+  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+  "itemId": "158368631452",
+  "offerId": "287435529011",
+  "categoryId": "112579",
+  "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
+  "quantity": 3,
+  "_quantityNote": "Low on hand on purpose, not a typo.",
+  "supplierMaxDays": 14,
+  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+  "_deliveryNote": "Moved from Standard 424678066022 to Expedited 5d 430167209022 on 2026-11-03 (owner 'Yes 1 and 2, and move the 21', after 'Just cut one spare day'; docs/delivery.md): buyers see a latest date 17 days out instead of 31, read back the same day. If the move came inside a 28-day step, that step's read straddles it."
+ },
+ "listing": {
+  "title": "2 in 1 Window Squeegee and Sponge with Telescopic Pole, Glass Cleaning Tool",
+  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+  "descriptionHtml": "<h2>2 in 1 Window Squeegee, Green</h2><p>Scrub the glass with the sponge side, then turn it over and wipe it dry with the rubber blade. The pole slides out so you can reach higher glass, mirrors and shower doors.</p><ul><li>In the pack: 1 squeegee with pole</li><li>Pole adjustable from about 50 to 80 cm (about 20 to 31 in)</li><li>Head about 20 cm (about 8 in) wide</li><li>Material: PP plastic head, color green</li></ul><p>Measured by the supplier, so allow a small difference.</p>",
+  "aspects": {
+   "Brand": [
+    "Unbranded"
+   ],
+   "Blade Material": [
+    "Rubber"
+   ],
+   "Type": [
+    "Squeegee"
+   ],
+   "Power Source": [
+    "Manual"
+   ],
+   "Color": [
+    "Green"
+   ],
+   "Number in Pack": [
+    "1"
+   ],
+   "Material": [
+    "Plastic"
+   ],
+   "Country of Origin": [
+    "China"
+   ]
   },
-  "listing": {
-    "title": "2 in 1 Window Squeegee and Sponge with Telescopic Pole, Glass Cleaning Tool",
-    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-    "descriptionHtml": "<h2>2 in 1 Window Squeegee, Green</h2><p>Scrub the glass with the sponge side, then turn it over and wipe it dry with the rubber blade. The pole slides out so you can reach higher glass, mirrors and shower doors.</p><ul><li>In the pack: 1 squeegee with pole</li><li>Pole adjustable from about 50 to 80 cm (about 20 to 31 in)</li><li>Head about 20 cm (about 8 in) wide</li><li>Material: PP plastic head, color green</li></ul><p>Measured by the supplier, so allow a small difference.</p>",
-    "aspects": {
-      "Brand": [
-        "Unbranded"
-      ],
-      "Blade Material": [
-        "Rubber"
-      ],
-      "Type": [
-        "Squeegee"
-      ],
-      "Power Source": [
-        "Manual"
-      ],
-      "Color": [
-        "Green"
-      ],
-      "Number in Pack": [
-        "1"
-      ],
-      "Material": [
-        "Plastic"
-      ],
-      "Country of Origin": [
-        "China"
-      ]
-    },
-    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-    "gallery": [
-      {
-        "file": "kit images/window_squeegee_hero.png",
-        "slug": "window-squeegee-hero",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/pasAAeSwesVqvPtx/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/window_squeegee_value.png",
-        "slug": "window-squeegee-value",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/YpIAAeSwIFpqvPty/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": null,
-        "slug": "added-after-publish-3",
-        "url": "https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/SB4AAeSw~0pq30aC/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": null,
-        "slug": "added-after-publish-4",
-        "url": "https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/L48AAeSwgOtq30aE/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": null,
-        "slug": "added-after-publish-5",
-        "url": "https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/AoEAAeSwmwdq30aF/$_12.PNG?set_id=880000500F"
-      }
-    ],
-    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
-  },
-  "money": {
-    "price": "14.99",
-    "promotedPct": 0.02,
-    "costBeforeTax": 8.19,
-    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
-  },
-  "honesty": {
-    "banned": [
-      "stainless",
-      "professional",
-      "high quality",
-      "premium",
-      "heavy duty",
-      "eco-friendly",
-      "streak free"
-    ],
-    "required": [
-      "in the pack: 1 squeegee with pole",
-      "50 to 80 cm"
-    ],
-    "negated": [],
-    "why": "the supplier's record gives PP material, a 20cm head and a 50-80cm adjustable rod; the selling eBay listing is a similar blue squeegee on a stainless pole (a look-alike, the owner was told), so no stainless or 'professional' claim.",
-    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
-  },
-  "parts": [
-    {
-      "name": "2 in 1 window squeegee, green",
-      "supplierUrl": "https://www.aliexpress.us/item/3256812769494405.html",
-      "option": "green",
-      "cost": 6.2,
-      "isChoice": true,
-      "note": "NICEYARD Global Store (store 1102836057), item described 4.6, shipping 4.8. Choice item. Option green, sku 12000059883732096, $6.20 (list $12.40), stock 21, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 2 sales and 0 reviews. A look-alike of the selling eBay listing (same 2 in 1 head and pole, green not blue), approved as such."
-    }
+  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+  "gallery": [
+   {
+    "file": "kit images/window_squeegee_hero.png",
+    "slug": "window-squeegee-hero",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/pasAAeSwesVqvPtx/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/window_squeegee_value.png",
+    "slug": "window-squeegee-value",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/YpIAAeSwIFpqvPty/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": null,
+    "slug": "added-after-publish-3",
+    "url": "https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/SB4AAeSw~0pq30aC/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": null,
+    "slug": "added-after-publish-4",
+    "url": "https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/L48AAeSwgOtq30aE/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": null,
+    "slug": "added-after-publish-5",
+    "url": "https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/AoEAAeSwmwdq30aF/$_12.PNG?set_id=880000500F"
+   }
   ],
-  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
-  "cartRule": "One Choice cart, one item, $6.20 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout. Stock was 21 on 2026-09-30, so check it before each order.",
-  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
-  "evidence": {
-    "card": "740c800d",
-    "research": "product data/batch_log.md (2026-09-30, ebay-237062418795)",
-    "summary": "Single product from the daily feedback batch, card 740c800d (owner: 'Yes all 4 cards'), out of the ad test at 2%. A 2 in 1 window squeegee on an adjustable pole, category 112579 Squeegees & Window Cleaning, a look-alike of 237062418795 (4 sold in 19 days at $14.99). Found by scout.py on 2026-09-30; passed under the owner's look-alike rule of that day."
-  },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
-  "supplierVideo": {
-    "urls": [],
-    "showsWhatShips": null,
-    "note": "Filled 2026-10-01 from the saved supplier read. The supplier has no clip, so no video."
-  },
-  "registry": {
-    "listing": {
-      "key": "window-squeegee-2in1-green",
-      "itemId": "158368631452",
-      "title": "2 in 1 Window Squeegee and Sponge with Telescopic Pole, Glass Cleaning Tool",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single",
-          "price": "14.99",
-          "landed": 9.3,
-          "costBeforeTax": 8.19,
-          "skus": [
-            "WINDOW-SQUEEGEE-2IN1-GREEN"
-          ],
-          "offers": [
-            "287435529011"
-          ]
-        }
-      ],
-      "promotedPct": 0.02,
-      "_note": "LIVE 2026-09-30 (offer 287435529011). Built by products.py from product data/products/window-squeegee-2in1-green.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 740c800d (owner: 'Yes all 4 cards'), out of the ad test at 2%. A 2 in 1 window squeegee on an adjustable pole, category 112579 Squeegees & Window Cleaning, a look-alike of 237062418795 (4 sold in 19 days at $14.99). Found by scout.py on 2026-09-30; passed under the owner's look-alike rule of that day.).",
-      "lifecycle": {
-        "fixes": [
-          {
-            "date": "2026-10-26",
-            "kind": "offer",
-            "what": "photos 2 to 5, supplier photos",
-            "before": {
-              "views": 2,
-              "impressions": 25
-            },
-            "before_window": "2026-09-28..2026-10-25"
-          }
-        ]
-      }
-    },
-    "listingsOrder": 19,
-    "fulfillment": {
-      "itemId": "158368631452",
-      "title": "2 in 1 Window Squeegee and Sponge with Telescopic Pole, Glass Cleaning Tool",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single, $14.99, SKU WINDOW-SQUEEGEE-2IN1-GREEN (offer 287435529011)",
-          "sku": "WINDOW-SQUEEGEE-2IN1-GREEN",
-          "components": [
-            {
-              "name": "2 in 1 window squeegee, green",
-              "supplierUrl": "https://www.aliexpress.us/item/3256812769494405.html",
-              "isChoice": true,
-              "variantPick": "green",
-              "cost": 6.2,
-              "note": "NICEYARD Global Store (store 1102836057), item described 4.6, shipping 4.8. Choice item. Option green, sku 12000059883732096, $6.20 (list $12.40), stock 21, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 2 sales and 0 reviews. A look-alike of the selling eBay listing (same 2 in 1 head and pole, green not blue), approved as such."
-            }
-          ],
-          "cartRule": "One Choice cart, one item, $6.20 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout. Stock was 21 on 2026-09-30, so check it before each order."
-        }
-      ],
-      "_note": "LIVE 2026-09-30 (offer 287435529011). Built by products.py from product data/products/window-squeegee-2in1-green.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 740c800d (owner: 'Yes all 4 cards'), out of the ad test at 2%. A 2 in 1 window squeegee on an adjustable pole, category 112579 Squeegees & Window Cleaning, a look-alike of 237062418795 (4 sold in 19 days at $14.99). Found by scout.py on 2026-09-30; passed under the owner's look-alike rule of that day.)."
-    },
-    "fulfillmentOrder": 20
-  },
-  "restock": {
-    "at": 1,
-    "to": 3,
-    "source": "owner, chat 2026-10-01: \"yes kits, set all at 3 with a restock at 1\", then \"all listings at 3\""
+  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+ },
+ "money": {
+  "price": "14.99",
+  "promotedPct": 0.02,
+  "costBeforeTax": 8.19,
+  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+ },
+ "honesty": {
+  "banned": [
+   "stainless",
+   "professional",
+   "high quality",
+   "premium",
+   "heavy duty",
+   "eco-friendly",
+   "streak free"
+  ],
+  "required": [
+   "in the pack: 1 squeegee with pole",
+   "50 to 80 cm"
+  ],
+  "negated": [],
+  "why": "the supplier's record gives PP material, a 20cm head and a 50-80cm adjustable rod; the selling eBay listing is a similar blue squeegee on a stainless pole (a look-alike, the owner was told), so no stainless or 'professional' claim.",
+  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+ },
+ "parts": [
+  {
+   "name": "2 in 1 window squeegee, green",
+   "supplierUrl": "https://www.aliexpress.us/item/3256812769494405.html",
+   "option": "green",
+   "cost": 6.2,
+   "isChoice": true,
+   "note": "NICEYARD Global Store (store 1102836057), item described 4.6, shipping 4.8. Choice item. Option green, sku 12000059883732096, $6.20 (list $12.40), stock 21, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 2 sales and 0 reviews. A look-alike of the selling eBay listing (same 2 in 1 head and pole, green not blue), approved as such."
   }
+ ],
+ "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+ "cartRule": "One Choice cart, one item, $6.20 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout. Stock was 21 on 2026-09-30, so check it before each order.",
+ "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+ "evidence": {
+  "card": "740c800d",
+  "research": "product data/batch_log.md (2026-09-30, ebay-237062418795)",
+  "summary": "Single product from the daily feedback batch, card 740c800d (owner: 'Yes all 4 cards'), out of the ad test at 2%. A 2 in 1 window squeegee on an adjustable pole, category 112579 Squeegees & Window Cleaning, a look-alike of 237062418795 (4 sold in 19 days at $14.99). Found by scout.py on 2026-09-30; passed under the owner's look-alike rule of that day."
+ },
+ "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+ "supplierVideo": {
+  "urls": [],
+  "showsWhatShips": null,
+  "note": "Filled 2026-10-01 from the saved supplier read. The supplier has no clip, so no video."
+ },
+ "registry": {
+  "listing": {
+   "key": "window-squeegee-2in1-green",
+   "itemId": "158368631452",
+   "title": "2 in 1 Window Squeegee and Sponge with Telescopic Pole, Glass Cleaning Tool",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single",
+     "price": "14.99",
+     "landed": 9.3,
+     "costBeforeTax": 8.19,
+     "skus": [
+      "WINDOW-SQUEEGEE-2IN1-GREEN"
+     ],
+     "offers": [
+      "287435529011"
+     ]
+    }
+   ],
+   "promotedPct": 0.02,
+   "_note": "LIVE 2026-09-30 (offer 287435529011). Built by products.py from product data/products/window-squeegee-2in1-green.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 740c800d (owner: 'Yes all 4 cards'), out of the ad test at 2%. A 2 in 1 window squeegee on an adjustable pole, category 112579 Squeegees & Window Cleaning, a look-alike of 237062418795 (4 sold in 19 days at $14.99). Found by scout.py on 2026-09-30; passed under the owner's look-alike rule of that day.).",
+   "lifecycle": {
+    "fixes": [
+     {
+      "date": "2026-10-26",
+      "kind": "offer",
+      "what": "photos 2 to 5, supplier photos",
+      "before": {
+       "views": 2,
+       "impressions": 25
+      },
+      "before_window": "2026-09-28..2026-10-25"
+     }
+    ]
+   }
+  },
+  "listingsOrder": 19,
+  "fulfillment": {
+   "itemId": "158368631452",
+   "title": "2 in 1 Window Squeegee and Sponge with Telescopic Pole, Glass Cleaning Tool",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single, $14.99, SKU WINDOW-SQUEEGEE-2IN1-GREEN (offer 287435529011)",
+     "sku": "WINDOW-SQUEEGEE-2IN1-GREEN",
+     "components": [
+      {
+       "name": "2 in 1 window squeegee, green",
+       "supplierUrl": "https://www.aliexpress.us/item/3256812769494405.html",
+       "isChoice": true,
+       "variantPick": "green",
+       "cost": 6.2,
+       "note": "NICEYARD Global Store (store 1102836057), item described 4.6, shipping 4.8. Choice item. Option green, sku 12000059883732096, $6.20 (list $12.40), stock 21, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 2 sales and 0 reviews. A look-alike of the selling eBay listing (same 2 in 1 head and pole, green not blue), approved as such."
+      }
+     ],
+     "cartRule": "One Choice cart, one item, $6.20 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout. Stock was 21 on 2026-09-30, so check it before each order."
+    }
+   ],
+   "_note": "LIVE 2026-09-30 (offer 287435529011). Built by products.py from product data/products/window-squeegee-2in1-green.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 740c800d (owner: 'Yes all 4 cards'), out of the ad test at 2%. A 2 in 1 window squeegee on an adjustable pole, category 112579 Squeegees & Window Cleaning, a look-alike of 237062418795 (4 sold in 19 days at $14.99). Found by scout.py on 2026-09-30; passed under the owner's look-alike rule of that day.)."
+  },
+  "fulfillmentOrder": 20
+ },
+ "restock": {
+  "at": 1,
+  "to": 3,
+  "source": "owner, chat 2026-10-01: \"yes kits, set all at 3 with a restock at 1\", then \"all listings at 3\""
+ }
 }

@@ -1,219 +1,220 @@
 {
-  "_note": "Started 2026-10-10 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
-  "key": "christmas-table-runner-poinsettia-150cm",
-  "status": "live",
-  "ebay": {
-    "sku": "RUNNER-POINSETTIA-150CM",
-    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": "960047053951",
-    "offerId": "306836120011",
-    "categoryId": "20662",
-    "_categoryNote": "20662 Home & Garden > Kitchen, Dining & Bar > Linens & Textiles > Table Runners, the category of the comp 116890869370 (read 2026-10-10 through Browse), the listing a buyer compares against.",
-    "quantity": 3,
-    "_quantityNote": "Low on hand on purpose, not a typo.",
-    "supplierMaxDays": 14,
-    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+ "_note": "Started 2026-10-10 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+ "key": "christmas-table-runner-poinsettia-150cm",
+ "status": "live",
+ "ebay": {
+  "sku": "RUNNER-POINSETTIA-150CM",
+  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+  "itemId": "960047053951",
+  "offerId": "306836120011",
+  "categoryId": "20662",
+  "_categoryNote": "20662 Home & Garden > Kitchen, Dining & Bar > Linens & Textiles > Table Runners, the category of the comp 116890869370 (read 2026-10-10 through Browse), the listing a buyer compares against.",
+  "quantity": 3,
+  "_quantityNote": "Low on hand on purpose, not a typo.",
+  "supplierMaxDays": 14,
+  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+  "_deliveryNote": "Moved from Standard 424678066022 to Expedited 5d 430167209022 on 2026-11-03 (owner 'Yes 1 and 2, and move the 21', after 'Just cut one spare day'; docs/delivery.md): buyers see a latest date 17 days out instead of 31, read back the same day. If the move came inside a 28-day step, that step's read straddles it."
+ },
+ "listing": {
+  "title": "Christmas Table Runner Poinsettia Pinecone Rustic Dining Table Decor",
+  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+  "descriptionHtml": "<h2>Christmas Table Runner, Poinsettia and Pinecone</h2><p>A holiday runner printed with red poinsettias, pinecones and pine branches on a rustic cream background. Lay it down the middle of a dining table, a sideboard or a console for the season.</p><ul><li>In the pack: 1 table runner</li><li>Size: 150 cm x 33 cm (about 59 in x 13 in), the supplier's size for this option</li><li>Design: printed on the top side, the design shown in every photo</li><li>Material: polyester, the supplier's spec</li></ul><p>One size ships: 59 in long. Measure your table before you buy. The room photos show the design; the table in them may be a different size from yours.</p>",
+  "aspects": {
+   "Brand": [
+    "Unbranded"
+   ],
+   "Type": [
+    "Table Runner"
+   ],
+   "Pattern": [
+    "Poinsettia"
+   ],
+   "Color": [
+    "Multicolor"
+   ],
+   "Material": [
+    "Polyester"
+   ],
+   "Item Length": [
+    "59 in"
+   ],
+   "Item Width": [
+    "13 in"
+   ],
+   "Occasion": [
+    "Christmas"
+   ],
+   "Theme": [
+    "Christmas"
+   ],
+   "Shape": [
+    "Rectangular"
+   ],
+   "Unit Type": [
+    "Unit"
+   ],
+   "Unit Quantity": [
+    "1"
+   ],
+   "Personalize": [
+    "No"
+   ],
+   "Country of Origin": [
+    "China"
+   ],
+   "MPN": [
+    "Does Not Apply"
+   ]
   },
-  "listing": {
-    "title": "Christmas Table Runner Poinsettia Pinecone Rustic Dining Table Decor",
-    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-    "descriptionHtml": "<h2>Christmas Table Runner, Poinsettia and Pinecone</h2><p>A holiday runner printed with red poinsettias, pinecones and pine branches on a rustic cream background. Lay it down the middle of a dining table, a sideboard or a console for the season.</p><ul><li>In the pack: 1 table runner</li><li>Size: 150 cm x 33 cm (about 59 in x 13 in), the supplier's size for this option</li><li>Design: printed on the top side, the design shown in every photo</li><li>Material: polyester, the supplier's spec</li></ul><p>One size ships: 59 in long. Measure your table before you buy. The room photos show the design; the table in them may be a different size from yours.</p>",
-    "aspects": {
-      "Brand": [
-        "Unbranded"
-      ],
-      "Type": [
-        "Table Runner"
-      ],
-      "Pattern": [
-        "Poinsettia"
-      ],
-      "Color": [
-        "Multicolor"
-      ],
-      "Material": [
-        "Polyester"
-      ],
-      "Item Length": [
-        "59 in"
-      ],
-      "Item Width": [
-        "13 in"
-      ],
-      "Occasion": [
-        "Christmas"
-      ],
-      "Theme": [
-        "Christmas"
-      ],
-      "Shape": [
-        "Rectangular"
-      ],
-      "Unit Type": [
-        "Unit"
-      ],
-      "Unit Quantity": [
-        "1"
-      ],
-      "Personalize": [
-        "No"
-      ],
-      "Country of Origin": [
-        "China"
-      ],
-      "MPN": [
-        "Does Not Apply"
-      ]
-    },
-    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-    "aspectsSkipped": {
-      "Features": "the supplier's text claims waterproof, oil resistant and wrinkle resistant; no spec or photo shows any of them",
-      "Style": "the record names no style; the comp's 'Art Deco' is the comp's own word",
-      "Department": "a table runner; the record names no department"
-    },
-    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-    "gallery": [
-      {
-        "file": "kit images/table_runner_poinsettia_hero.png",
-        "slug": "table-runner-poinsettia-hero",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/qREAAeSwygRqyfvB/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/table_runner_poinsettia_value.png",
-        "slug": "table-runner-poinsettia-value",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~N4AAeSwfwBqyfvC/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/table_runner_poinsettia_size.png",
-        "slug": "table-runner-poinsettia-size",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/laIAAeSwfppqyfvD/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/table_runner_poinsettia_flat.png",
-        "slug": "table-runner-poinsettia-flat",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/6vIAAeSwHuNqyfvE/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/table_runner_poinsettia_dining.png",
-        "slug": "table-runner-poinsettia-dining",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/a~gAAeSwEAZqyfvG/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/table_runner_poinsettia_console.png",
-        "slug": "table-runner-poinsettia-console",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/KDgAAeSwrTNqyfvH/$_12.PNG?set_id=880000500F"
-      }
-    ],
-    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+  "aspectsSkipped": {
+   "Features": "the supplier's text claims waterproof, oil resistant and wrinkle resistant; no spec or photo shows any of them",
+   "Style": "the record names no style; the comp's 'Art Deco' is the comp's own word",
+   "Department": "a table runner; the record names no department"
   },
-  "money": {
-    "price": "13.99",
-    "promotedPct": 0.02,
-    "costBeforeTax": 8.64,
-    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
-  },
-  "honesty": {
-    "banned": [
-      "waterproof",
-      "water proof",
-      "oil resistant",
-      "oil-resistant",
-      "oil proof",
-      "wrinkle",
-      "washable",
-      "machine wash",
-      "durable",
-      "high quality",
-      "linen",
-      "embroider",
-      "double sided",
-      "double-sided",
-      "reversible",
-      "fits all",
-      "fits most",
-      "72 in",
-      "180 cm"
-    ],
-    "required": [
-      "in the pack: 1 table runner",
-      "150 cm",
-      "59 in"
-    ],
-    "negated": [],
-    "why": "The spec gives polyester only; the description calls it 'polyester linen' and claims waterproof, oil resistant, wrinkle resistant and wipe clean, with no spec or photo behind any of them, and a size picture shows a 'machine washable' icon the text does not repeat. The size chart says 2D single-sided print. The option bought is 150X33cm (59 x 13 in); the comp sells the 72 in length, so no 72 in or 180 cm may appear. One design (1-ZQ) is shown on every option."
-  },
-  "parts": [
-    {
-      "name": "Christmas table runner, poinsettia and pinecone print, 150 x 33 cm",
-      "supplierUrl": "https://www.aliexpress.us/item/3256809783632668.html",
-      "option": "Color: 1-ZQ, Size: 150X33cm (sku 12000050721903737)",
-      "cost": 6.65,
-      "isChoice": true,
-      "note": "AE 3256809783632668, Choice item, 2 reviews at 5.0, 0 sales (API read 2026-10-10). 150X33cm sku 12000050721903737 $6.65, stock 998, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-10-10). Spec: polyester, 2D single-sided print (size chart)."
-    }
+  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+  "gallery": [
+   {
+    "file": "kit images/table_runner_poinsettia_hero.png",
+    "slug": "table-runner-poinsettia-hero",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/qREAAeSwygRqyfvB/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/table_runner_poinsettia_value.png",
+    "slug": "table-runner-poinsettia-value",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~N4AAeSwfwBqyfvC/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/table_runner_poinsettia_size.png",
+    "slug": "table-runner-poinsettia-size",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/laIAAeSwfppqyfvD/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/table_runner_poinsettia_flat.png",
+    "slug": "table-runner-poinsettia-flat",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/6vIAAeSwHuNqyfvE/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/table_runner_poinsettia_dining.png",
+    "slug": "table-runner-poinsettia-dining",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/a~gAAeSwEAZqyfvG/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/table_runner_poinsettia_console.png",
+    "slug": "table-runner-poinsettia-console",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/KDgAAeSwrTNqyfvH/$_12.PNG?set_id=880000500F"
+   }
   ],
-  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
-  "cartRule": "One Choice cart, one item. $6.65 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
-  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
-  "supplierVideo": {
-    "urls": [],
-    "showsWhatShips": null,
-    "note": "The supplier has no video (ae_video_dto empty, read 2026-10-10). No video on this listing."
-  },
-  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
-  "evidence": {
-    "card": "18d69618",
-    "research": "product data/batch_log.md (2026-10-09, ebay-116890869370)",
-    "summary": "Single product from the 2026-10-09 daily batch. Card ab3d87a1 (45x30cm at $13.49) was voided: that option is placemat size while the comp 116890869370 (72 x 13 in, $13.99, 71 in 322 days) and every photo show a long runner; owner chose the 150x33cm option at $13.99 ('A', 2026-10-10), card 18d69618, 2% ad. Standard shipping by rule (supplier max 14 days)."
-  },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
-  "registry": {
-    "listing": {
-      "key": "christmas-table-runner-poinsettia-150cm",
-      "itemId": "960047053951",
-      "title": "Christmas Table Runner Poinsettia Pinecone Rustic Dining Table Decor",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single",
-          "price": "13.99",
-          "landed": 9.81,
-          "costBeforeTax": 8.64,
-          "skus": [
-            "RUNNER-POINSETTIA-150CM"
-          ],
-          "offers": [
-            "306836120011"
-          ]
-        }
-      ],
-      "promotedPct": 0.02,
-      "_note": "LIVE 2026-10-10 (offer 306836120011). Built by products.py from product data/products/christmas-table-runner-poinsettia-150cm.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-09 daily batch. Card ab3d87a1 (45x30cm at $13.49) was voided: that option is placemat size while the comp 116890869370 (72 x 13 in, $13.99, 71 in 322 days) and every photo show a long runner; owner chose the 150x33cm option at $13.99 ('A', 2026-10-10), card 18d69618, 2% ad. Standard shipping by rule (supplier max 14 days).)."
-    },
-    "listingsOrder": 47,
-    "fulfillment": {
-      "itemId": "960047053951",
-      "title": "Christmas Table Runner Poinsettia Pinecone Rustic Dining Table Decor",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single, $13.99, SKU RUNNER-POINSETTIA-150CM (offer 306836120011)",
-          "sku": "RUNNER-POINSETTIA-150CM",
-          "components": [
-            {
-              "name": "Christmas table runner, poinsettia and pinecone print, 150 x 33 cm",
-              "supplierUrl": "https://www.aliexpress.us/item/3256809783632668.html",
-              "isChoice": true,
-              "variantPick": "Color: 1-ZQ, Size: 150X33cm (sku 12000050721903737)",
-              "cost": 6.65,
-              "note": "AE 3256809783632668, Choice item, 2 reviews at 5.0, 0 sales (API read 2026-10-10). 150X33cm sku 12000050721903737 $6.65, stock 998, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-10-10). Spec: polyester, 2D single-sided print (size chart)."
-            }
-          ],
-          "cartRule": "One Choice cart, one item. $6.65 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
-        }
-      ],
-      "_note": "LIVE 2026-10-10 (offer 306836120011). Built by products.py from product data/products/christmas-table-runner-poinsettia-150cm.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-09 daily batch. Card ab3d87a1 (45x30cm at $13.49) was voided: that option is placemat size while the comp 116890869370 (72 x 13 in, $13.99, 71 in 322 days) and every photo show a long runner; owner chose the 150x33cm option at $13.99 ('A', 2026-10-10), card 18d69618, 2% ad. Standard shipping by rule (supplier max 14 days).)."
-    },
-    "fulfillmentOrder": 48
+  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+ },
+ "money": {
+  "price": "13.99",
+  "promotedPct": 0.02,
+  "costBeforeTax": 8.64,
+  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+ },
+ "honesty": {
+  "banned": [
+   "waterproof",
+   "water proof",
+   "oil resistant",
+   "oil-resistant",
+   "oil proof",
+   "wrinkle",
+   "washable",
+   "machine wash",
+   "durable",
+   "high quality",
+   "linen",
+   "embroider",
+   "double sided",
+   "double-sided",
+   "reversible",
+   "fits all",
+   "fits most",
+   "72 in",
+   "180 cm"
+  ],
+  "required": [
+   "in the pack: 1 table runner",
+   "150 cm",
+   "59 in"
+  ],
+  "negated": [],
+  "why": "The spec gives polyester only; the description calls it 'polyester linen' and claims waterproof, oil resistant, wrinkle resistant and wipe clean, with no spec or photo behind any of them, and a size picture shows a 'machine washable' icon the text does not repeat. The size chart says 2D single-sided print. The option bought is 150X33cm (59 x 13 in); the comp sells the 72 in length, so no 72 in or 180 cm may appear. One design (1-ZQ) is shown on every option."
+ },
+ "parts": [
+  {
+   "name": "Christmas table runner, poinsettia and pinecone print, 150 x 33 cm",
+   "supplierUrl": "https://www.aliexpress.us/item/3256809783632668.html",
+   "option": "Color: 1-ZQ, Size: 150X33cm (sku 12000050721903737)",
+   "cost": 6.65,
+   "isChoice": true,
+   "note": "AE 3256809783632668, Choice item, 2 reviews at 5.0, 0 sales (API read 2026-10-10). 150X33cm sku 12000050721903737 $6.65, stock 998, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-10-10). Spec: polyester, 2D single-sided print (size chart)."
   }
+ ],
+ "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+ "cartRule": "One Choice cart, one item. $6.65 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+ "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+ "supplierVideo": {
+  "urls": [],
+  "showsWhatShips": null,
+  "note": "The supplier has no video (ae_video_dto empty, read 2026-10-10). No video on this listing."
+ },
+ "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+ "evidence": {
+  "card": "18d69618",
+  "research": "product data/batch_log.md (2026-10-09, ebay-116890869370)",
+  "summary": "Single product from the 2026-10-09 daily batch. Card ab3d87a1 (45x30cm at $13.49) was voided: that option is placemat size while the comp 116890869370 (72 x 13 in, $13.99, 71 in 322 days) and every photo show a long runner; owner chose the 150x33cm option at $13.99 ('A', 2026-10-10), card 18d69618, 2% ad. Standard shipping by rule (supplier max 14 days)."
+ },
+ "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+ "registry": {
+  "listing": {
+   "key": "christmas-table-runner-poinsettia-150cm",
+   "itemId": "960047053951",
+   "title": "Christmas Table Runner Poinsettia Pinecone Rustic Dining Table Decor",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single",
+     "price": "13.99",
+     "landed": 9.81,
+     "costBeforeTax": 8.64,
+     "skus": [
+      "RUNNER-POINSETTIA-150CM"
+     ],
+     "offers": [
+      "306836120011"
+     ]
+    }
+   ],
+   "promotedPct": 0.02,
+   "_note": "LIVE 2026-10-10 (offer 306836120011). Built by products.py from product data/products/christmas-table-runner-poinsettia-150cm.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-09 daily batch. Card ab3d87a1 (45x30cm at $13.49) was voided: that option is placemat size while the comp 116890869370 (72 x 13 in, $13.99, 71 in 322 days) and every photo show a long runner; owner chose the 150x33cm option at $13.99 ('A', 2026-10-10), card 18d69618, 2% ad. Standard shipping by rule (supplier max 14 days).)."
+  },
+  "listingsOrder": 47,
+  "fulfillment": {
+   "itemId": "960047053951",
+   "title": "Christmas Table Runner Poinsettia Pinecone Rustic Dining Table Decor",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single, $13.99, SKU RUNNER-POINSETTIA-150CM (offer 306836120011)",
+     "sku": "RUNNER-POINSETTIA-150CM",
+     "components": [
+      {
+       "name": "Christmas table runner, poinsettia and pinecone print, 150 x 33 cm",
+       "supplierUrl": "https://www.aliexpress.us/item/3256809783632668.html",
+       "isChoice": true,
+       "variantPick": "Color: 1-ZQ, Size: 150X33cm (sku 12000050721903737)",
+       "cost": 6.65,
+       "note": "AE 3256809783632668, Choice item, 2 reviews at 5.0, 0 sales (API read 2026-10-10). 150X33cm sku 12000050721903737 $6.65, stock 998, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-10-10). Spec: polyester, 2D single-sided print (size chart)."
+      }
+     ],
+     "cartRule": "One Choice cart, one item. $6.65 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+    }
+   ],
+   "_note": "LIVE 2026-10-10 (offer 306836120011). Built by products.py from product data/products/christmas-table-runner-poinsettia-150cm.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-09 daily batch. Card ab3d87a1 (45x30cm at $13.49) was voided: that option is placemat size while the comp 116890869370 (72 x 13 in, $13.99, 71 in 322 days) and every photo show a long runner; owner chose the 150x33cm option at $13.99 ('A', 2026-10-10), card 18d69618, 2% ad. Standard shipping by rule (supplier max 14 days).)."
+  },
+  "fulfillmentOrder": 48
+ }
 }

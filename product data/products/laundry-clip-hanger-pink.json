@@ -1,210 +1,211 @@
 {
-  "_note": "Started 2026-10-18 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
-  "key": "laundry-clip-hanger-pink",
-  "status": "live",
-  "ebay": {
-    "sku": "LAUNDRY-CLIP-HANGER-PINK",
-    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": "960081943930",
-    "offerId": "316504563011",
-    "categoryId": "20622",
-    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403. 20622 Home & Garden > Household Supplies & Cleaning > Laundry Supplies > Clothes Drying Rack: the comp 318872080853's own category (Trading GetItem, 2026-10-18). Only 1 comp read: eBay's Browse reads for the day were used up, so no live search tally.",
-    "quantity": 2,
-    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
-    "supplierMaxDays": 14,
-    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+ "_note": "Started 2026-10-18 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+ "key": "laundry-clip-hanger-pink",
+ "status": "live",
+ "ebay": {
+  "sku": "LAUNDRY-CLIP-HANGER-PINK",
+  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+  "itemId": "960081943930",
+  "offerId": "316504563011",
+  "categoryId": "20622",
+  "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403. 20622 Home & Garden > Household Supplies & Cleaning > Laundry Supplies > Clothes Drying Rack: the comp 318872080853's own category (Trading GetItem, 2026-10-18). Only 1 comp read: eBay's Browse reads for the day were used up, so no live search tally.",
+  "quantity": 2,
+  "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+  "supplierMaxDays": 14,
+  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+  "_deliveryNote": "Moved from Standard 424678066022 to Expedited 5d 430167209022 on 2026-11-03 (owner 'Yes 1 and 2, and move the 21', after 'Just cut one spare day'; docs/delivery.md): buyers see a latest date 17 days out instead of 31, read back the same day. If the move came inside a 28-day step, that step's read straddles it."
+ },
+ "listing": {
+  "title": "Folding Laundry Drying Rack Hanging Clip Hanger for Socks and Underwear Pink",
+  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+  "descriptionHtml": "<h2>A Pink Clip Hanger That Dries a Row of Socks From One Hook</h2><p>Clips run all the way round the plastic frame, so socks, underwear and ties hang side by side from a single hook on a rail or rod. When you are done, the frame folds flat to put away.</p><ul><li>In the pack: 1 clip hanger</li><li>Size about 32 x 32 x 35 cm (12.6 x 12.6 x 13.8 in)</li><li>Weight about 0.3 kg</li><li>Material: plastic</li><li>Colour: pink</li></ul><p>Before you buy: the size is the supplier's measure. The socks in one photo are not included.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+  "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+  "aspects": {
+   "Brand": [
+    "Unbranded"
+   ],
+   "Type": [
+    "Hanging Dryer"
+   ],
+   "Material": [
+    "Plastic"
+   ],
+   "Color": [
+    "Pink"
+   ],
+   "Number of Items": [
+    "1"
+   ],
+   "MPN": [
+    "Does Not Apply"
+   ],
+   "Country/Region of Manufacture": [
+    "China"
+   ],
+   "Mounting": [
+    "Hanging"
+   ],
+   "Suitable For": [
+    "Socks",
+    "Underwear"
+   ],
+   "Features": [
+    "Foldable"
+   ],
+   "Item Length": [
+    "32 cm"
+   ]
   },
-  "listing": {
-    "title": "Folding Laundry Drying Rack Hanging Clip Hanger for Socks and Underwear Pink",
-    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-    "descriptionHtml": "<h2>A Pink Clip Hanger That Dries a Row of Socks From One Hook</h2><p>Clips run all the way round the plastic frame, so socks, underwear and ties hang side by side from a single hook on a rail or rod. When you are done, the frame folds flat to put away.</p><ul><li>In the pack: 1 clip hanger</li><li>Size about 32 x 32 x 35 cm (12.6 x 12.6 x 13.8 in)</li><li>Weight about 0.3 kg</li><li>Material: plastic</li><li>Colour: pink</li></ul><p>Before you buy: the size is the supplier's measure. The socks in one photo are not included.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
-    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
-    "aspects": {
-      "Brand": [
-        "Unbranded"
-      ],
-      "Type": [
-        "Hanging Dryer"
-      ],
-      "Material": [
-        "Plastic"
-      ],
-      "Color": [
-        "Pink"
-      ],
-      "Number of Items": [
-        "1"
-      ],
-      "MPN": [
-        "Does Not Apply"
-      ],
-      "Country/Region of Manufacture": [
-        "China"
-      ],
-      "Mounting": [
-        "Hanging"
-      ],
-      "Suitable For": [
-        "Socks",
-        "Underwear"
-      ],
-      "Features": [
-        "Foldable"
-      ],
-      "Item Length": [
-        "32 cm"
-      ]
-    },
-    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-    "aspectsSkipped": {
-      "Size": "the supplier gives only measurements (32 x 32 x 35 cm, in the description), no size name",
-      "Capacity": "no spec or description line gives a clip count or a load; the title's 36 and the comp's 32 disagree",
-      "Model": "the supplier names no model"
-    },
-    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-    "gallery": [
-      {
-        "file": "kit images/laundry_clip_hanger_pink_hero.png",
-        "slug": "laundry-clip-hanger-pink-hero",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/fxwAAeSwEJpq1FyG/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/laundry_clip_hanger_pink_value.png",
-        "slug": "laundry-clip-hanger-pink-value",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/oEwAAeSwrElq1FyH/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/laundry_clip_hanger_pink_socks.png",
-        "slug": "laundry-clip-hanger-pink-socks",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/du8AAeSwdk9q1FyI/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/laundry_clip_hanger_pink_flat.png",
-        "slug": "laundry-clip-hanger-pink-flat",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/KoIAAeSws-Jq1FyK/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/laundry_clip_hanger_pink_side.png",
-        "slug": "laundry-clip-hanger-pink-side",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ln0AAeSwrjFq1FyL/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/laundry_clip_hanger_pink_clips.png",
-        "slug": "laundry-clip-hanger-pink-clips",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/dGEAAeSwaHRq1FyM/$_12.PNG?set_id=880000500F"
-      }
-    ],
-    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+  "aspectsSkipped": {
+   "Size": "the supplier gives only measurements (32 x 32 x 35 cm, in the description), no size name",
+   "Capacity": "no spec or description line gives a clip count or a load; the title's 36 and the comp's 32 disagree",
+   "Model": "the supplier names no model"
   },
-  "money": {
-    "price": "16.94",
-    "promotedPct": 0.12,
-    "costBeforeTax": 9.06,
-    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
-  },
-  "honesty": {
-    "banned": [
-      "36",
-      "32 clip",
-      "36 clip",
-      "heavy duty",
-      "durable",
-      "sturdy",
-      "windproof",
-      "wind proof",
-      "rust",
-      "stainless",
-      "rotat",
-      "swivel",
-      "360",
-      "lingerie",
-      "baby",
-      "premium",
-      "high quality",
-      "quality checked",
-      "inspected",
-      "fast shipping"
-    ],
-    "required": [
-      "in the pack: 1 clip hanger",
-      "the socks in one photo are not included"
-    ],
-    "negated": [],
-    "why": "The supplier's spec gives Brand Name NONE, Material Plastic, Origin Mainland China, Choice yes; its description gives the use (socks, underwear, ties), the colours green, blue and pink, the size 32*32*35 cm, about 0.3 kg, plastic, and 1 piece in the package, which is all the copy claims. Its title says 36 clips and the comp's says 32; no spec or description line gives a count, so no clip count is claimed. The comp also claims rotating and collapsible; only folding is shown (two of the supplier's frames show the frame folded flat), so no swivel or rotation is claimed. Photos: only the pink option's own frames: hanging, side, the clips close up, folded flat, and one with socks cropped to the pink hanger (a blue hanger and a T-shirt cut out; the socks are named as not included). Every green and blue frame is left out.",
-    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
-  },
-  "parts": [
-    {
-      "name": "folding clip laundry hanger, pink",
-      "supplierUrl": "https://www.aliexpress.us/item/3256805874581735.html",
-      "option": "pink",
-      "cost": 7.07,
-      "isChoice": true,
-      "note": "Shop912373915 Store, 20 sold, 4.5 stars on 8 reviews. Option pink (the option property is named Size), sku 12000035550978224, $7.07 (list $7.07), stock 213, no one-per-buyer limit, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days on the card (2026-10-17), 8 to 13 days re-read 2026-10-18, price unchanged. Spec: Brand Name NONE, Material Plastic, Origin Mainland China, Choice yes. Package 30 x 30 x 5 cm, 0.27 kg."
-    }
+  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+  "gallery": [
+   {
+    "file": "kit images/laundry_clip_hanger_pink_hero.png",
+    "slug": "laundry-clip-hanger-pink-hero",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/fxwAAeSwEJpq1FyG/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/laundry_clip_hanger_pink_value.png",
+    "slug": "laundry-clip-hanger-pink-value",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/oEwAAeSwrElq1FyH/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/laundry_clip_hanger_pink_socks.png",
+    "slug": "laundry-clip-hanger-pink-socks",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/du8AAeSwdk9q1FyI/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/laundry_clip_hanger_pink_flat.png",
+    "slug": "laundry-clip-hanger-pink-flat",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/KoIAAeSws-Jq1FyK/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/laundry_clip_hanger_pink_side.png",
+    "slug": "laundry-clip-hanger-pink-side",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ln0AAeSwrjFq1FyL/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/laundry_clip_hanger_pink_clips.png",
+    "slug": "laundry-clip-hanger-pink-clips",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/dGEAAeSwaHRq1FyM/$_12.PNG?set_id=880000500F"
+   }
   ],
-  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
-  "cartRule": "One cart, one item. $7.07 is under the $10 US free-ship threshold, so the $1.99 Cainiao Fulfillment Standard freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout.",
-  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
-  "supplierVideo": {
-    "urls": [],
-    "showsWhatShips": null,
-    "note": "The supplier has no clip (product.get returns no video, read 2026-10-18), so no Reel."
-  },
-  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
-  "evidence": {
-    "card": "fe56ec72",
-    "research": "product data/batch_log.md (2026-10-17, ebay-318872080853), product data/scout/2026-10-17_210851.json",
-    "summary": "Single product from the daily feedback batch, card fe56ec72 (owner: 'yes 1 and 2', 2026-10-18), at a 2% ad. A pink folding clip hanger for socks, category 20622, a look-alike of 318872080853 (light green, 4 sold in 32 days at $17.41; its listed size 12.6 x 12.6 x 13 in and 0.27 kg match this supplier's 32 x 32 x 35 cm and 0.27 kg), priced $0.47 under it. Found by scout.py on 2026-10-17; Claude's eye check passed."
-  },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
-  "registry": {
-    "listing": {
-      "key": "laundry-clip-hanger-pink",
-      "itemId": "960081943930",
-      "title": "Folding Laundry Drying Rack Hanging Clip Hanger for Socks and Underwear Pink",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single",
-          "price": "16.94",
-          "landed": 10.28,
-          "costBeforeTax": 9.06,
-          "skus": [
-            "LAUNDRY-CLIP-HANGER-PINK"
-          ],
-          "offers": [
-            "316504563011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-18 (offer 316504563011). Built by products.py from product data/products/laundry-clip-hanger-pink.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card fe56ec72 (owner: 'yes 1 and 2', 2026-10-18), at a 2% ad. A pink folding clip hanger for socks, category 20622, a look-alike of 318872080853 (light green, 4 sold in 32 days at $17.41; its listed size 12.6 x 12.6 x 13 in and 0.27 kg match this supplier's 32 x 32 x 35 cm and 0.27 kg), priced $0.47 under it. Found by scout.py on 2026-10-17; Claude's eye check passed.)."
-    },
-    "listingsOrder": 58,
-    "fulfillment": {
-      "itemId": "960081943930",
-      "title": "Folding Laundry Drying Rack Hanging Clip Hanger for Socks and Underwear Pink",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single, $16.94, SKU LAUNDRY-CLIP-HANGER-PINK (offer 316504563011)",
-          "sku": "LAUNDRY-CLIP-HANGER-PINK",
-          "components": [
-            {
-              "name": "folding clip laundry hanger, pink",
-              "supplierUrl": "https://www.aliexpress.us/item/3256805874581735.html",
-              "isChoice": true,
-              "variantPick": "pink",
-              "cost": 7.07,
-              "note": "Shop912373915 Store, 20 sold, 4.5 stars on 8 reviews. Option pink (the option property is named Size), sku 12000035550978224, $7.07 (list $7.07), stock 213, no one-per-buyer limit, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days on the card (2026-10-17), 8 to 13 days re-read 2026-10-18, price unchanged. Spec: Brand Name NONE, Material Plastic, Origin Mainland China, Choice yes. Package 30 x 30 x 5 cm, 0.27 kg."
-            }
-          ],
-          "cartRule": "One cart, one item. $7.07 is under the $10 US free-ship threshold, so the $1.99 Cainiao Fulfillment Standard freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout."
-        }
-      ],
-      "_note": "LIVE 2026-10-18 (offer 316504563011). Built by products.py from product data/products/laundry-clip-hanger-pink.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card fe56ec72 (owner: 'yes 1 and 2', 2026-10-18), at a 2% ad. A pink folding clip hanger for socks, category 20622, a look-alike of 318872080853 (light green, 4 sold in 32 days at $17.41; its listed size 12.6 x 12.6 x 13 in and 0.27 kg match this supplier's 32 x 32 x 35 cm and 0.27 kg), priced $0.47 under it. Found by scout.py on 2026-10-17; Claude's eye check passed.)."
-    },
-    "fulfillmentOrder": 59
+  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+ },
+ "money": {
+  "price": "16.94",
+  "promotedPct": 0.12,
+  "costBeforeTax": 9.06,
+  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+ },
+ "honesty": {
+  "banned": [
+   "36",
+   "32 clip",
+   "36 clip",
+   "heavy duty",
+   "durable",
+   "sturdy",
+   "windproof",
+   "wind proof",
+   "rust",
+   "stainless",
+   "rotat",
+   "swivel",
+   "360",
+   "lingerie",
+   "baby",
+   "premium",
+   "high quality",
+   "quality checked",
+   "inspected",
+   "fast shipping"
+  ],
+  "required": [
+   "in the pack: 1 clip hanger",
+   "the socks in one photo are not included"
+  ],
+  "negated": [],
+  "why": "The supplier's spec gives Brand Name NONE, Material Plastic, Origin Mainland China, Choice yes; its description gives the use (socks, underwear, ties), the colours green, blue and pink, the size 32*32*35 cm, about 0.3 kg, plastic, and 1 piece in the package, which is all the copy claims. Its title says 36 clips and the comp's says 32; no spec or description line gives a count, so no clip count is claimed. The comp also claims rotating and collapsible; only folding is shown (two of the supplier's frames show the frame folded flat), so no swivel or rotation is claimed. Photos: only the pink option's own frames: hanging, side, the clips close up, folded flat, and one with socks cropped to the pink hanger (a blue hanger and a T-shirt cut out; the socks are named as not included). Every green and blue frame is left out.",
+  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+ },
+ "parts": [
+  {
+   "name": "folding clip laundry hanger, pink",
+   "supplierUrl": "https://www.aliexpress.us/item/3256805874581735.html",
+   "option": "pink",
+   "cost": 7.07,
+   "isChoice": true,
+   "note": "Shop912373915 Store, 20 sold, 4.5 stars on 8 reviews. Option pink (the option property is named Size), sku 12000035550978224, $7.07 (list $7.07), stock 213, no one-per-buyer limit, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days on the card (2026-10-17), 8 to 13 days re-read 2026-10-18, price unchanged. Spec: Brand Name NONE, Material Plastic, Origin Mainland China, Choice yes. Package 30 x 30 x 5 cm, 0.27 kg."
   }
+ ],
+ "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+ "cartRule": "One cart, one item. $7.07 is under the $10 US free-ship threshold, so the $1.99 Cainiao Fulfillment Standard freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout.",
+ "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+ "supplierVideo": {
+  "urls": [],
+  "showsWhatShips": null,
+  "note": "The supplier has no clip (product.get returns no video, read 2026-10-18), so no Reel."
+ },
+ "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+ "evidence": {
+  "card": "fe56ec72",
+  "research": "product data/batch_log.md (2026-10-17, ebay-318872080853), product data/scout/2026-10-17_210851.json",
+  "summary": "Single product from the daily feedback batch, card fe56ec72 (owner: 'yes 1 and 2', 2026-10-18), at a 2% ad. A pink folding clip hanger for socks, category 20622, a look-alike of 318872080853 (light green, 4 sold in 32 days at $17.41; its listed size 12.6 x 12.6 x 13 in and 0.27 kg match this supplier's 32 x 32 x 35 cm and 0.27 kg), priced $0.47 under it. Found by scout.py on 2026-10-17; Claude's eye check passed."
+ },
+ "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+ "registry": {
+  "listing": {
+   "key": "laundry-clip-hanger-pink",
+   "itemId": "960081943930",
+   "title": "Folding Laundry Drying Rack Hanging Clip Hanger for Socks and Underwear Pink",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single",
+     "price": "16.94",
+     "landed": 10.28,
+     "costBeforeTax": 9.06,
+     "skus": [
+      "LAUNDRY-CLIP-HANGER-PINK"
+     ],
+     "offers": [
+      "316504563011"
+     ]
+    }
+   ],
+   "promotedPct": 0.12,
+   "_note": "LIVE 2026-10-18 (offer 316504563011). Built by products.py from product data/products/laundry-clip-hanger-pink.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card fe56ec72 (owner: 'yes 1 and 2', 2026-10-18), at a 2% ad. A pink folding clip hanger for socks, category 20622, a look-alike of 318872080853 (light green, 4 sold in 32 days at $17.41; its listed size 12.6 x 12.6 x 13 in and 0.27 kg match this supplier's 32 x 32 x 35 cm and 0.27 kg), priced $0.47 under it. Found by scout.py on 2026-10-17; Claude's eye check passed.)."
+  },
+  "listingsOrder": 58,
+  "fulfillment": {
+   "itemId": "960081943930",
+   "title": "Folding Laundry Drying Rack Hanging Clip Hanger for Socks and Underwear Pink",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single, $16.94, SKU LAUNDRY-CLIP-HANGER-PINK (offer 316504563011)",
+     "sku": "LAUNDRY-CLIP-HANGER-PINK",
+     "components": [
+      {
+       "name": "folding clip laundry hanger, pink",
+       "supplierUrl": "https://www.aliexpress.us/item/3256805874581735.html",
+       "isChoice": true,
+       "variantPick": "pink",
+       "cost": 7.07,
+       "note": "Shop912373915 Store, 20 sold, 4.5 stars on 8 reviews. Option pink (the option property is named Size), sku 12000035550978224, $7.07 (list $7.07), stock 213, no one-per-buyer limit, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days on the card (2026-10-17), 8 to 13 days re-read 2026-10-18, price unchanged. Spec: Brand Name NONE, Material Plastic, Origin Mainland China, Choice yes. Package 30 x 30 x 5 cm, 0.27 kg."
+      }
+     ],
+     "cartRule": "One cart, one item. $7.07 is under the $10 US free-ship threshold, so the $1.99 Cainiao Fulfillment Standard freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout."
+    }
+   ],
+   "_note": "LIVE 2026-10-18 (offer 316504563011). Built by products.py from product data/products/laundry-clip-hanger-pink.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card fe56ec72 (owner: 'yes 1 and 2', 2026-10-18), at a 2% ad. A pink folding clip hanger for socks, category 20622, a look-alike of 318872080853 (light green, 4 sold in 32 days at $17.41; its listed size 12.6 x 12.6 x 13 in and 0.27 kg match this supplier's 32 x 32 x 35 cm and 0.27 kg), priced $0.47 under it. Found by scout.py on 2026-10-17; Claude's eye check passed.)."
+  },
+  "fulfillmentOrder": 59
+ }
 }

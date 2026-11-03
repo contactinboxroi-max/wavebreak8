@@ -1,249 +1,250 @@
 {
-  "_note": "Started 2026-10-05 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
-  "key": "steam-hair-brush-3in1-beige",
-  "status": "live",
-  "ebay": {
-    "sku": "STEAM-BRUSH-3IN1-BEIGE",
-    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": "960018570171",
-    "offerId": "298985475011",
-    "categoryId": "11855",
-    "_categoryNote": "11855 Brushes & Combs, read 2026-10-05: 41 of 50 results for 'electric steam hair brush', and the copied listing 407040466728 sits there.",
-    "quantity": 3,
-    "_quantityNote": "Low on hand on purpose, not a typo.",
-    "supplierMaxDays": 14,
-    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+ "_note": "Started 2026-10-05 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+ "key": "steam-hair-brush-3in1-beige",
+ "status": "live",
+ "ebay": {
+  "sku": "STEAM-BRUSH-3IN1-BEIGE",
+  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+  "itemId": "960018570171",
+  "offerId": "298985475011",
+  "categoryId": "11855",
+  "_categoryNote": "11855 Brushes & Combs, read 2026-10-05: 41 of 50 results for 'electric steam hair brush', and the copied listing 407040466728 sits there.",
+  "quantity": 3,
+  "_quantityNote": "Low on hand on purpose, not a typo.",
+  "supplierMaxDays": 14,
+  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+  "_deliveryNote": "Moved from Standard 424678066022 to Expedited 5d 430167209022 on 2026-11-03 (owner 'Yes 1 and 2, and move the 21', after 'Just cut one spare day'; docs/delivery.md): buyers see a latest date 17 days out instead of 31, read back the same day. If the move came inside a 28-day step, that step's read straddles it."
+ },
+ "listing": {
+  "title": "3 in 1 Electric Steam Hair Brush Spray Detangling Brush USB-C Rechargeable",
+  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+  "descriptionHtml": "<h2>3 in 1 Electric Steam Hair Brush, Beige</h2><p>A cordless detangling brush with a small water tank that sends a fine mist through the bristles as you brush. Press the power button for a gentle vibration while you brush, and press the self-cleaning plate to push the bristles back and lift out the hair caught in them.</p><ul><li>In the pack: 1 brush, beige, in its box</li><li>Mist spray: fill the tank with water</li><li>Vibration massage: one button</li><li>Self-cleaning: one click retracts the bristles</li><li>Charging: USB-C port, rechargeable</li><li>Size: 21.7 x 7.8 x 6.2 cm (about 8.5 x 3.1 x 2.4 in)</li><li>Weight: 138 g (about 4.9 oz)</li><li>Material: ABS plastic, the supplier's material</li></ul><p>Use water in the tank. Do not pour essential oil straight into the tank. The mist is not heated.</p>",
+  "aspects": {
+   "Brand": [
+    "Unbranded"
+   ],
+   "Type": [
+    "Detangling Brush"
+   ],
+   "Color": [
+    "Beige"
+   ],
+   "Material": [
+    "ABS Plastic"
+   ],
+   "Features": [
+    "Cordless",
+    "Rechargeable",
+    "Self-Cleaning"
+   ],
+   "Power Source": [
+    "Rechargeable Battery"
+   ],
+   "Country of Origin": [
+    "China"
+   ],
+   "Number in Pack": [
+    "1"
+   ],
+   "Item Length": [
+    "8.5 in"
+   ],
+   "Item Width": [
+    "3.1 in"
+   ],
+   "MPN": [
+    "Does Not Apply"
+   ],
+   "Hair Type": [
+    "Dry"
+   ]
   },
-  "listing": {
-    "title": "3 in 1 Electric Steam Hair Brush Spray Detangling Brush USB-C Rechargeable",
-    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-    "descriptionHtml": "<h2>3 in 1 Electric Steam Hair Brush, Beige</h2><p>A cordless detangling brush with a small water tank that sends a fine mist through the bristles as you brush. Press the power button for a gentle vibration while you brush, and press the self-cleaning plate to push the bristles back and lift out the hair caught in them.</p><ul><li>In the pack: 1 brush, beige, in its box</li><li>Mist spray: fill the tank with water</li><li>Vibration massage: one button</li><li>Self-cleaning: one click retracts the bristles</li><li>Charging: USB-C port, rechargeable</li><li>Size: 21.7 x 7.8 x 6.2 cm (about 8.5 x 3.1 x 2.4 in)</li><li>Weight: 138 g (about 4.9 oz)</li><li>Material: ABS plastic, the supplier's material</li></ul><p>Use water in the tank. Do not pour essential oil straight into the tank. The mist is not heated.</p>",
-    "aspects": {
-      "Brand": [
-        "Unbranded"
-      ],
-      "Type": [
-        "Detangling Brush"
-      ],
-      "Color": [
-        "Beige"
-      ],
-      "Material": [
-        "ABS Plastic"
-      ],
-      "Features": [
-        "Cordless",
-        "Rechargeable",
-        "Self-Cleaning"
-      ],
-      "Power Source": [
-        "Rechargeable Battery"
-      ],
-      "Country of Origin": [
-        "China"
-      ],
-      "Number in Pack": [
-        "1"
-      ],
-      "Item Length": [
-        "8.5 in"
-      ],
-      "Item Width": [
-        "3.1 in"
-      ],
-      "MPN": [
-        "Does Not Apply"
-      ],
-      "Hair Type": [
-        "Dry"
-      ]
-    },
-    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-    "aspectsSkipped": {
-      "Suitable For": "the record names no user group beyond the supplier title's 'for Women', which the photos do not limit",
-      "Manufacturer Warranty": "the record states no warranty"
-    },
-    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-    "gallery": [
-      {
-        "file": "kit images/steam_brush_hero.png",
-        "slug": "steam-brush-hero",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/XxMAAeSwzJpqw62Z/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/steam_brush_retract.png",
-        "slug": "steam-brush-retract",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/bTQAAeSwAJ5qw62a/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/steam_brush_clean.png",
-        "slug": "steam-brush-clean",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/46AAAeSw9nRqw62c/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/steam_brush_tank.png",
-        "slug": "steam-brush-tank",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/pG0AAeSw1uFqw62d/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/steam_brush_value.png",
-        "slug": "steam-brush-value",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/jEUAAeSwpG5qw62e/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/steam_brush_size.png",
-        "slug": "steam-brush-size",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/CGoAAeSw3P1qw62h/$_12.PNG?set_id=880000500F"
-      }
-    ],
-    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+  "aspectsSkipped": {
+   "Suitable For": "the record names no user group beyond the supplier title's 'for Women', which the photos do not limit",
+   "Manufacturer Warranty": "the record states no warranty"
   },
-  "money": {
-    "price": "39.99",
-    "promotedPct": 0.12,
-    "costBeforeTax": 16.63,
-    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
-  },
-  "honesty": {
-    "banned": [
-      "red light",
-      "ionic",
-      "negative ion",
-      "heated",
-      "hot steam",
-      "heat",
-      "infrared",
-      "usb cable",
-      "charging cable",
-      "5 in 1",
-      "4 in 1",
-      "purple",
-      "pink",
-      "waterproof",
-      "professional"
-    ],
-    "required": [
-      "in the pack: 1 brush",
-      "usb-c"
-    ],
-    "negated": [
-      "not heated"
-    ],
-    "why": "Spec: Brand Name NONE, Material ABS, Size 7.8x21.7cm; the description gives 21.7*7.8*6.2cm, 138 g, and the steps: fill the tank, press power for vibration, toggle the mist, press the self-cleaning plate. Those three functions are the '3 in 1'; the supplier's own text says 5-in-1 without naming five, so no higher count is said. The copied eBay listing shows a red light and the supplier's clip shows a red light on other brushes; nothing in the record says the beige option has one, so red light is banned. 'Steam' is the product's common name; the mist is not heated, so heat is never claimed. A USB-C port is in the supplier's title; no frame or text says a cable is in the box, so no cable is promised. Gallery frame 4 says not to pour essential oil straight into the tank, so the description says the same.",
-    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
-  },
-  "parts": [
-    {
-      "name": "3 in 1 electric steam hair brush, beige",
-      "supplierUrl": "https://www.aliexpress.us/item/3256812406345776.html",
-      "option": "Color: With Box  Beige (two spaces on the page; sku 12000058797160174)",
-      "cost": 14.64,
-      "isChoice": true,
-      "note": "Field makeup Store (store 1101803060), item as described 4.7, rated 5.0, 10 sold, 2 reviews, read 2026-10-05. Choice item. Option With Box Beige, sku 12000058797160174, $14.64, stock 144, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material ABS, Model CHU6263, Size 7.8x21.7cm."
-    }
+  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+  "gallery": [
+   {
+    "file": "kit images/steam_brush_hero.png",
+    "slug": "steam-brush-hero",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/XxMAAeSwzJpqw62Z/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/steam_brush_retract.png",
+    "slug": "steam-brush-retract",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/bTQAAeSwAJ5qw62a/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/steam_brush_clean.png",
+    "slug": "steam-brush-clean",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/46AAAeSw9nRqw62c/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/steam_brush_tank.png",
+    "slug": "steam-brush-tank",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/pG0AAeSw1uFqw62d/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/steam_brush_value.png",
+    "slug": "steam-brush-value",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/jEUAAeSwpG5qw62e/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/steam_brush_size.png",
+    "slug": "steam-brush-size",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/CGoAAeSw3P1qw62h/$_12.PNG?set_id=880000500F"
+   }
   ],
-  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
-  "cartRule": "One Choice cart, one item. $14.64 is over the $10 US free-ship threshold, but the card's freight read was $1.99 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout.",
-  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
-  "supplierVideo": {
-    "urls": [
-      "https://video.aliexpress-media.com/play/5000544756874.mp4"
-    ],
-    "showsWhatShips": false,
-    "note": "Read 2026-10-05 (26 s, frame every second): 0 to 6 s a purple brush with a red light and the supplier's caption; 7 to 26 s salon use with white and blue brushes showing a red light. None of it is the beige option, so no video."
-  },
-  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
-  "evidence": {
-    "card": "b5582461",
-    "research": "product data/batch_log.md (2026-10-05, ebay-407040466728) and product data/scout/2026-10-05_122101.json",
-    "summary": "Single product from the daily feedback batch, card b5582461 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. 3 in 1 electric steam hair brush, beige, category 11855, a look-alike of 407040466728 ($50.00, 24 sold in 96 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days)."
-  },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
-  "registry": {
-    "listing": {
-      "key": "steam-hair-brush-3in1-beige",
-      "itemId": "960018570171",
-      "title": "3 in 1 Electric Steam Hair Brush Spray Detangling Brush USB-C Rechargeable",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single",
-          "price": "39.99",
-          "landed": 18.88,
-          "costBeforeTax": 16.63,
-          "skus": [
-            "STEAM-BRUSH-3IN1-BEIGE"
-          ],
-          "offers": [
-            "298985475011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-05 (offer 298985475011). Built by products.py from product data/products/steam-hair-brush-3in1-beige.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card b5582461 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. 3 in 1 electric steam hair brush, beige, category 11855, a look-alike of 407040466728 ($50.00, 24 sold in 96 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days).).",
-      "lifecycle": {
-        "fixes": [
-          {
-            "date": "2026-10-27",
-            "kind": "offer",
-            "what": "price 49.5 -> 39.99 (owner idea 3, card 4f1132b0)",
-            "before": {
-              "views": 2,
-              "impressions": 19
-            },
-            "before_window": "2026-09-29..2026-10-26"
-          }
-        ]
-      }
-    },
-    "listingsOrder": 34,
-    "fulfillment": {
-      "itemId": "960018570171",
-      "title": "3 in 1 Electric Steam Hair Brush Spray Detangling Brush USB-C Rechargeable",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single, $49.50, SKU STEAM-BRUSH-3IN1-BEIGE (offer 298985475011)",
-          "sku": "STEAM-BRUSH-3IN1-BEIGE",
-          "components": [
-            {
-              "name": "3 in 1 electric steam hair brush, beige",
-              "supplierUrl": "https://www.aliexpress.us/item/3256812406345776.html",
-              "isChoice": true,
-              "variantPick": "Color: With Box  Beige (two spaces on the page; sku 12000058797160174)",
-              "cost": 14.64,
-              "note": "Field makeup Store (store 1101803060), item as described 4.7, rated 5.0, 10 sold, 2 reviews, read 2026-10-05. Choice item. Option With Box Beige, sku 12000058797160174, $14.64, stock 144, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material ABS, Model CHU6263, Size 7.8x21.7cm.",
-              "backups": [
-                {
-                  "supplierItem": "1005012517771274",
-                  "supplierUrl": "https://www.aliexpress.us/item/1005012517771274.html",
-                  "option": {
-                    "Color": "white"
-                  },
-                  "skuId": "12000058587683075",
-                  "cost": 12.79,
-                  "stock": 3,
-                  "photoMatch": "different",
-                  "freight": {
-                    "error": "508: DELIVERY_RATE_LIMIT_FOR_SINGLE_PRODUCT"
-                  },
-                  "read": "2026-11-02",
-                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
-                  "jevMatch": {
-                    "choice": "same",
-                    "confidence": 0.77
-                  },
-                  "store": "Kaza Factory Store",
-                  "sharesStock": false
-                }
-              ]
-            }
-          ],
-          "cartRule": "One Choice cart, one item. $14.64 is over the $10 US free-ship threshold, but the card's freight read was $1.99 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout."
-        }
-      ],
-      "_note": "LIVE 2026-10-05 (offer 298985475011). Built by products.py from product data/products/steam-hair-brush-3in1-beige.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card b5582461 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. 3 in 1 electric steam hair brush, beige, category 11855, a look-alike of 407040466728 ($50.00, 24 sold in 96 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days).)."
-    },
-    "fulfillmentOrder": 35
+  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+ },
+ "money": {
+  "price": "39.99",
+  "promotedPct": 0.12,
+  "costBeforeTax": 16.63,
+  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+ },
+ "honesty": {
+  "banned": [
+   "red light",
+   "ionic",
+   "negative ion",
+   "heated",
+   "hot steam",
+   "heat",
+   "infrared",
+   "usb cable",
+   "charging cable",
+   "5 in 1",
+   "4 in 1",
+   "purple",
+   "pink",
+   "waterproof",
+   "professional"
+  ],
+  "required": [
+   "in the pack: 1 brush",
+   "usb-c"
+  ],
+  "negated": [
+   "not heated"
+  ],
+  "why": "Spec: Brand Name NONE, Material ABS, Size 7.8x21.7cm; the description gives 21.7*7.8*6.2cm, 138 g, and the steps: fill the tank, press power for vibration, toggle the mist, press the self-cleaning plate. Those three functions are the '3 in 1'; the supplier's own text says 5-in-1 without naming five, so no higher count is said. The copied eBay listing shows a red light and the supplier's clip shows a red light on other brushes; nothing in the record says the beige option has one, so red light is banned. 'Steam' is the product's common name; the mist is not heated, so heat is never claimed. A USB-C port is in the supplier's title; no frame or text says a cable is in the box, so no cable is promised. Gallery frame 4 says not to pour essential oil straight into the tank, so the description says the same.",
+  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+ },
+ "parts": [
+  {
+   "name": "3 in 1 electric steam hair brush, beige",
+   "supplierUrl": "https://www.aliexpress.us/item/3256812406345776.html",
+   "option": "Color: With Box  Beige (two spaces on the page; sku 12000058797160174)",
+   "cost": 14.64,
+   "isChoice": true,
+   "note": "Field makeup Store (store 1101803060), item as described 4.7, rated 5.0, 10 sold, 2 reviews, read 2026-10-05. Choice item. Option With Box Beige, sku 12000058797160174, $14.64, stock 144, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material ABS, Model CHU6263, Size 7.8x21.7cm."
   }
+ ],
+ "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+ "cartRule": "One Choice cart, one item. $14.64 is over the $10 US free-ship threshold, but the card's freight read was $1.99 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout.",
+ "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+ "supplierVideo": {
+  "urls": [
+   "https://video.aliexpress-media.com/play/5000544756874.mp4"
+  ],
+  "showsWhatShips": false,
+  "note": "Read 2026-10-05 (26 s, frame every second): 0 to 6 s a purple brush with a red light and the supplier's caption; 7 to 26 s salon use with white and blue brushes showing a red light. None of it is the beige option, so no video."
+ },
+ "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+ "evidence": {
+  "card": "b5582461",
+  "research": "product data/batch_log.md (2026-10-05, ebay-407040466728) and product data/scout/2026-10-05_122101.json",
+  "summary": "Single product from the daily feedback batch, card b5582461 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. 3 in 1 electric steam hair brush, beige, category 11855, a look-alike of 407040466728 ($50.00, 24 sold in 96 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days)."
+ },
+ "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+ "registry": {
+  "listing": {
+   "key": "steam-hair-brush-3in1-beige",
+   "itemId": "960018570171",
+   "title": "3 in 1 Electric Steam Hair Brush Spray Detangling Brush USB-C Rechargeable",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single",
+     "price": "39.99",
+     "landed": 18.88,
+     "costBeforeTax": 16.63,
+     "skus": [
+      "STEAM-BRUSH-3IN1-BEIGE"
+     ],
+     "offers": [
+      "298985475011"
+     ]
+    }
+   ],
+   "promotedPct": 0.12,
+   "_note": "LIVE 2026-10-05 (offer 298985475011). Built by products.py from product data/products/steam-hair-brush-3in1-beige.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card b5582461 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. 3 in 1 electric steam hair brush, beige, category 11855, a look-alike of 407040466728 ($50.00, 24 sold in 96 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days).).",
+   "lifecycle": {
+    "fixes": [
+     {
+      "date": "2026-10-27",
+      "kind": "offer",
+      "what": "price 49.5 -> 39.99 (owner idea 3, card 4f1132b0)",
+      "before": {
+       "views": 2,
+       "impressions": 19
+      },
+      "before_window": "2026-09-29..2026-10-26"
+     }
+    ]
+   }
+  },
+  "listingsOrder": 34,
+  "fulfillment": {
+   "itemId": "960018570171",
+   "title": "3 in 1 Electric Steam Hair Brush Spray Detangling Brush USB-C Rechargeable",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single, $49.50, SKU STEAM-BRUSH-3IN1-BEIGE (offer 298985475011)",
+     "sku": "STEAM-BRUSH-3IN1-BEIGE",
+     "components": [
+      {
+       "name": "3 in 1 electric steam hair brush, beige",
+       "supplierUrl": "https://www.aliexpress.us/item/3256812406345776.html",
+       "isChoice": true,
+       "variantPick": "Color: With Box  Beige (two spaces on the page; sku 12000058797160174)",
+       "cost": 14.64,
+       "note": "Field makeup Store (store 1101803060), item as described 4.7, rated 5.0, 10 sold, 2 reviews, read 2026-10-05. Choice item. Option With Box Beige, sku 12000058797160174, $14.64, stock 144, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material ABS, Model CHU6263, Size 7.8x21.7cm.",
+       "backups": [
+        {
+         "supplierItem": "1005012517771274",
+         "supplierUrl": "https://www.aliexpress.us/item/1005012517771274.html",
+         "option": {
+          "Color": "white"
+         },
+         "skuId": "12000058587683075",
+         "cost": 12.79,
+         "stock": 3,
+         "photoMatch": "different",
+         "freight": {
+          "error": "508: DELIVERY_RATE_LIMIT_FOR_SINGLE_PRODUCT"
+         },
+         "read": "2026-11-02",
+         "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+         "jevMatch": {
+          "choice": "same",
+          "confidence": 0.77
+         },
+         "store": "Kaza Factory Store",
+         "sharesStock": false
+        }
+       ]
+      }
+     ],
+     "cartRule": "One Choice cart, one item. $14.64 is over the $10 US free-ship threshold, but the card's freight read was $1.99 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout."
+    }
+   ],
+   "_note": "LIVE 2026-10-05 (offer 298985475011). Built by products.py from product data/products/steam-hair-brush-3in1-beige.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card b5582461 (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. 3 in 1 electric steam hair brush, beige, category 11855, a look-alike of 407040466728 ($50.00, 24 sold in 96 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days).)."
+  },
+  "fulfillmentOrder": 35
+ }
 }

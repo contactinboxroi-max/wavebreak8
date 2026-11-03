@@ -1,0 +1,200 @@
+{
+  "_note": "Started 2026-11-03 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "venturi-fertilizer-injector-2in",
+  "status": "live",
+  "ebay": {
+    "sku": "VENTURI-INJECTOR-2IN",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960148387388",
+    "offerId": "339898462011",
+    "categoryId": "75672",
+    "_categoryNote": "75672 Home & Garden > Yard, Garden & Outdoor Living > Watering Equipment > Watering Timers & Controllers: the comp 366644684542's own category (Trading GetItem, 2026-11-03).",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Venturi Fertilizer Injector Mixer with Check Valve and Filter, Irrigation",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A 2 Inch Venturi Fertilizer Injector With Check Valve and Filter</h2><p>Fit it in your irrigation line: water running through it draws liquid fertilizer from an open bucket into the line through a suction hose. The supplier gives a water flow of 11.58 to 20 cubic meters an hour (about 51 to 88 US gallons a minute) at 0.7 to 9.5 bar (about 10 to 138 psi).</p><ul><li>In the pack: 1 injector, 1 check valve, 1 filter, 1 hose barb</li><li>Both ends: 2 inch BSP male thread</li><li>Body about 11.6 in (29.5 cm) long</li><li>Material: POM plastic</li></ul><p>Before you buy: the threads are BSP, not US NPT, so check your fittings or plan on adapters. The suction hose and the bucket are not included. Sizes are the supplier's figures.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Fertilizer Injector"
+      ],
+      "Material": [
+        "Plastic"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Set Includes": [
+        "Injector",
+        "Check Valve",
+        "Filter",
+        "Hose Barb"
+      ],
+      "Threaded Connection": [
+        "2 in BSP"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Number of Zones": "an inline injector, not a timer or controller: it has no zones",
+      "Number of Watering Programs": "no programs: it has no electronics",
+      "Number of Outlets": "one line through, one suction port; eBay's outlets field is for timers",
+      "Model": "unbranded; the supplier gives no model",
+      "Features": "the record states none of eBay's listed features",
+      "Manufacturer Warranty": "no warranty in the record",
+      "Watering Duration": "no timer: it runs while water flows",
+      "Watering Frequency": "no timer: it runs while water flows"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/venturi_injector_hero.png",
+        "slug": "venturi-injector-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ticAAeSwbNxq6bEy/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/venturi_injector_value.png",
+        "slug": "venturi-injector-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/t54AAeSw1WFq6bEz/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/venturi_injector_set.png",
+        "slug": "venturi-injector-set",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/DIoAAeSwtAlq6bEz/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/venturi_injector_size.png",
+        "slug": "venturi-injector-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/tx8AAeSwHIdq6bE0/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/venturi_injector_valve.png",
+        "slug": "venturi-injector-valve",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/uI4AAeSwC81q6bE1/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/venturi_injector_filter.png",
+        "slug": "venturi-injector-filter",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/33gAAeSw2VFq6bE2/$_1.PNG?set_id=8800005007"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "41.86",
+    "promotedPct": 0.02,
+    "costBeforeTax": 25.68,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "npt thread",
+      "stainless",
+      "brass",
+      "metal body",
+      "pump",
+      "automatic",
+      "uv resistant",
+      "hose included",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "dn50"
+    ],
+    "required": [
+      "in the pack: 1 injector, 1 check valve, 1 filter, 1 hose barb",
+      "not us npt",
+      "suction hose and the bucket are not included"
+    ],
+    "negated": [],
+    "why": "The supplier's spec gives Brand Name NONE, Type Sprinklers; its description gives POM, 2 inch male thread in and out (2'' BSP), flow 11.58 to 20 m3/h, work pressure 0.7 to 9.5 bar, self priming 110 to 1200 L/h, Package 1 Pcs, size as picture (29.5 cm long). The 1set option photo (sku 12000051330349449) shows the injector with a check valve, a filter and a hose barb, so those four are the pack. BSP is not US NPT, so the copy says so. No hose or bucket ships. The supplier title's DN50 is left out (a metric size name US buyers do not use).",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "2 inch Venturi fertilizer injector set (injector, check valve, filter, hose barb)",
+      "supplierUrl": "https://www.aliexpress.us/item/3256809964353989.html",
+      "option": "Color: 1set (sku 12000051330349449)",
+      "cost": 23.69,
+      "isChoice": true,
+      "note": "Item 3256809964353989, option 1set, sku 12000051330349449, $23.69, stock 96, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 10 to 14 days (read 2026-11-03, one shipping method). Spec: Brand Name NONE, Choice yes. No supplier video."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item: $23.69 plus $1.99 freight as read 2026-11-03, plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": false,
+    "note": "The supplier has no video (product.get, read 2026-11-03)."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "c821329d",
+    "research": "product data/batch_log.md (2026-11-03, ebay-366644684542)",
+    "summary": "Single product from the daily batch, card c821329d (owner: 'Yes 1 and 2, and move the 21', 2026-11-03), at a 2% ad. Priced under the comp 366644684542 ($42.36, 6 in 61 days), category 75672. Expedited 5d by rule (supplier max 14, one spare day since 2026-11-03)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "venturi-fertilizer-injector-2in",
+      "itemId": "960148387388",
+      "title": "Venturi Fertilizer Injector Mixer with Check Valve and Filter, Irrigation",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "41.86",
+          "landed": 29.15,
+          "costBeforeTax": 25.68,
+          "skus": [
+            "VENTURI-INJECTOR-2IN"
+          ],
+          "offers": [
+            "339898462011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-11-03 (offer 339898462011). Built by products.py from product data/products/venturi-fertilizer-injector-2in.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card c821329d (owner: 'Yes 1 and 2, and move the 21', 2026-11-03), at a 2% ad. Priced under the comp 366644684542 ($42.36, 6 in 61 days), category 75672. Expedited 5d by rule (supplier max 14, one spare day since 2026-11-03).)."
+    },
+    "listingsOrder": 84,
+    "fulfillment": {
+      "itemId": "960148387388",
+      "title": "Venturi Fertilizer Injector Mixer with Check Valve and Filter, Irrigation",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $41.86, SKU VENTURI-INJECTOR-2IN (offer 339898462011)",
+          "sku": "VENTURI-INJECTOR-2IN",
+          "components": [
+            {
+              "name": "2 inch Venturi fertilizer injector set (injector, check valve, filter, hose barb)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809964353989.html",
+              "isChoice": true,
+              "variantPick": "Color: 1set (sku 12000051330349449)",
+              "cost": 23.69,
+              "note": "Item 3256809964353989, option 1set, sku 12000051330349449, $23.69, stock 96, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 10 to 14 days (read 2026-11-03, one shipping method). Spec: Brand Name NONE, Choice yes. No supplier video."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $23.69 plus $1.99 freight as read 2026-11-03, plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-11-03 (offer 339898462011). Built by products.py from product data/products/venturi-fertilizer-injector-2in.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card c821329d (owner: 'Yes 1 and 2, and move the 21', 2026-11-03), at a 2% ad. Priced under the comp 366644684542 ($42.36, 6 in 61 days), category 75672. Expedited 5d by rule (supplier max 14, one spare day since 2026-11-03).)."
+    },
+    "fulfillmentOrder": 85
+  }
+}

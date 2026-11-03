@@ -1,185 +1,186 @@
 {
-  "_note": "Started 2026-10-07 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
-  "key": "car-plastic-restorer-100ml",
-  "status": "live",
-  "ebay": {
-    "sku": "CAR-PLASTIC-RESTORER-100ML",
-    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": "960029044717",
-    "offerId": "303134945011",
-    "categoryId": "259621",
-    "_categoryNote": "259621 Cleaning Products, read 2026-10-07: 15 of 50 results for 'car plastic restorer black lotion'. The comp 178167151235 sits in Motors 179462 Other Automotive Care Supplies, but this tool cannot publish to a Motors category (25005, 2026-10-03).",
-    "quantity": 3,
-    "_quantityNote": "Low on hand on purpose, not a typo.",
-    "supplierMaxDays": 14,
-    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+ "_note": "Started 2026-10-07 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+ "key": "car-plastic-restorer-100ml",
+ "status": "live",
+ "ebay": {
+  "sku": "CAR-PLASTIC-RESTORER-100ML",
+  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+  "itemId": "960029044717",
+  "offerId": "303134945011",
+  "categoryId": "259621",
+  "_categoryNote": "259621 Cleaning Products, read 2026-10-07: 15 of 50 results for 'car plastic restorer black lotion'. The comp 178167151235 sits in Motors 179462 Other Automotive Care Supplies, but this tool cannot publish to a Motors category (25005, 2026-10-03).",
+  "quantity": 3,
+  "_quantityNote": "Low on hand on purpose, not a typo.",
+  "supplierMaxDays": 17,
+  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+  "_deliveryNote": "Supplier slowed: its freight read 17 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
+ },
+ "listing": {
+  "title": "Car Plastic Restorer Black Lotion 100 ml with Sponge for Faded Trim Dashboard",
+  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+  "descriptionHtml": "<h2>Car Plastic Restorer, Black Lotion, 100 ml</h2><p>A black lotion for faded car plastics: dashboards, door trim, bumpers and other black plastic parts. Put a small amount on the sponge and spread it evenly over clean, dry plastic.</p><ul><li>In the pack: 1 bottle (100 ml, 3.38 fl oz) and 1 applicator sponge</li><li>Sponge: about 7 x 3 x 1.5 cm (2.8 x 1.2 x 0.6 in)</li><li>Water based, the supplier's description</li><li>For: dashboards, door trim, bumpers and other black plastic parts</li><li>Store in a cool, dry place</li></ul><p>Results depend on how faded the plastic is. Try it on a small hidden spot first. Not for paint, glass or fabric.</p>",
+  "aspects": {
+   "Brand": [
+    "Unbranded"
+   ],
+   "Type": [
+    "Plastic Restorer"
+   ],
+   "Country of Origin": [
+    "China"
+   ],
+   "MPN": [
+    "Does Not Apply"
+   ],
+   "For": [
+    "Car"
+   ],
+   "Number in Pack": [
+    "1"
+   ],
+   "Capacity": [
+    "100 ml"
+   ]
   },
-  "listing": {
-    "title": "Car Plastic Restorer Black Lotion 100 ml with Sponge for Faded Trim Dashboard",
-    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-    "descriptionHtml": "<h2>Car Plastic Restorer, Black Lotion, 100 ml</h2><p>A black lotion for faded car plastics: dashboards, door trim, bumpers and other black plastic parts. Put a small amount on the sponge and spread it evenly over clean, dry plastic.</p><ul><li>In the pack: 1 bottle (100 ml, 3.38 fl oz) and 1 applicator sponge</li><li>Sponge: about 7 x 3 x 1.5 cm (2.8 x 1.2 x 0.6 in)</li><li>Water based, the supplier's description</li><li>For: dashboards, door trim, bumpers and other black plastic parts</li><li>Store in a cool, dry place</li></ul><p>Results depend on how faded the plastic is. Try it on a small hidden spot first. Not for paint, glass or fabric.</p>",
-    "aspects": {
-      "Brand": [
-        "Unbranded"
-      ],
-      "Type": [
-        "Plastic Restorer"
-      ],
-      "Country of Origin": [
-        "China"
-      ],
-      "MPN": [
-        "Does Not Apply"
-      ],
-      "For": [
-        "Car"
-      ],
-      "Number in Pack": [
-        "1"
-      ],
-      "Capacity": [
-        "100 ml"
-      ]
-    },
-    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-    "aspectsSkipped": {
-      "Form": "the record gives 'lotion' in its name only, no form value eBay lists",
-      "Scent": "the record states no scent",
-      "Features": "the supplier's features (long-lasting, UV, safe formula) are claims the record does not prove"
-    },
-    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-    "gallery": [
-      {
-        "file": "kit images/plastic_restorer_hero.png",
-        "slug": "plastic-restorer-hero",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/IiMAAeSwWAZqxfvN/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/plastic_restorer_value.png",
-        "slug": "plastic-restorer-value",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/Ko8AAeSwyIdqxfvO/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/plastic_restorer_pack.png",
-        "slug": "plastic-restorer-pack",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ZKYAAeSw8tlqxfvQ/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/plastic_restorer_door.png",
-        "slug": "plastic-restorer-door",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/lgIAAeSw0VpqxfvR/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/plastic_restorer_mirror.png",
-        "slug": "plastic-restorer-mirror",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/gNMAAeSwmGtqxfvS/$_12.PNG?set_id=880000500F"
-      }
-    ],
-    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+  "aspectsSkipped": {
+   "Form": "the record gives 'lotion' in its name only, no form value eBay lists",
+   "Scent": "the record states no scent",
+   "Features": "the supplier's features (long-lasting, UV, safe formula) are claims the record does not prove"
   },
-  "money": {
-    "price": "18.49",
-    "promotedPct": 0.12,
-    "costBeforeTax": 6.58,
-    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
-  },
-  "honesty": {
-    "banned": [
-      "uv",
-      "long-lasting",
-      "long lasting",
-      "permanent",
-      "ceramic",
-      "safe formula",
-      "professional",
-      "waterproof",
-      "years",
-      "original color",
-      "restore the original",
-      "homonth"
-    ],
-    "required": [
-      "in the pack: 1 bottle (100 ml",
-      "sponge"
-    ],
-    "negated": [],
-    "why": "The spec gives only Brand Name NONE. The label and the supplier's spec frame give 100 ml (3.38 fl oz), 120 g and the sponge's size (3 x 7 x 1.5 cm). The description says water based and how to apply it; it also claims resistance to sun exposure, and the frames claim long-lasting protection, a safe formula, restoring original colour and a 3 year shelf life. None of that is tested or proven by the record, so none is said, and the title drops the comp's 'UV Protection'. One supplier frame carries a 'Homonth' logo; the option photo and every frame used show no brand, so Brand is Unbranded as the spec says and that frame is left out. The supplier's clip is an animated slideshow of these claims, so no video. A weak store: 4 sold, no reviews, item as described 4.3 (2026-10-07).",
-    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
-  },
-  "parts": [
-    {
-      "name": "Car plastic restorer black lotion, 100 ml, with sponge",
-      "supplierUrl": "https://www.aliexpress.us/item/3256812443291400.html",
-      "option": "Color: 1PCS (sku 12000058900532625) (NOT 2PCS)",
-      "cost": 4.59,
-      "isChoice": true,
-      "note": "TechMaster Store (store 1105261068), item as described 4.3, shipping 4.6, 4 sold, no reviews yet, read 2026-10-07. Option 1PCS, sku 12000058900532625, $4.59, stock 27, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE."
-    }
+  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+  "gallery": [
+   {
+    "file": "kit images/plastic_restorer_hero.png",
+    "slug": "plastic-restorer-hero",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/IiMAAeSwWAZqxfvN/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/plastic_restorer_value.png",
+    "slug": "plastic-restorer-value",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/Ko8AAeSwyIdqxfvO/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/plastic_restorer_pack.png",
+    "slug": "plastic-restorer-pack",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ZKYAAeSw8tlqxfvQ/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/plastic_restorer_door.png",
+    "slug": "plastic-restorer-door",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/lgIAAeSw0VpqxfvR/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/plastic_restorer_mirror.png",
+    "slug": "plastic-restorer-mirror",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/gNMAAeSwmGtqxfvS/$_12.PNG?set_id=880000500F"
+   }
   ],
-  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
-  "cartRule": "One Choice cart, one item. $4.59 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
-  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
-  "supplierVideo": {
-    "urls": [
-      "https://video.aliexpress-media.com/play/5000549390305.mp4"
-    ],
-    "showsWhatShips": false,
-    "note": "Watched 2026-10-07 (compose_video.py sheet, 12.5 s): an animated slideshow of the box and bottle under claim text (long-lasting protection, safe formula, restore the original colour), no real use. Not true to the record, so no video."
-  },
-  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
-  "evidence": {
-    "card": "38ae5a4a",
-    "research": "product data/batch_log.md (2026-10-07, ebay-178167151235) and product data/scout/2026-10-06_234720.json",
-    "summary": "Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days)."
-  },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
-  "registry": {
-    "listing": {
-      "key": "car-plastic-restorer-100ml",
-      "itemId": "960029044717",
-      "title": "Car Plastic Restorer Black Lotion 100 ml with Sponge for Faded Trim Dashboard",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single",
-          "price": "18.49",
-          "landed": 7.47,
-          "costBeforeTax": 6.58,
-          "skus": [
-            "CAR-PLASTIC-RESTORER-100ML"
-          ],
-          "offers": [
-            "303134945011"
-          ]
-        }
-      ],
-      "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-07 (offer 303134945011). Built by products.py from product data/products/car-plastic-restorer-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days).)."
-    },
-    "listingsOrder": 40,
-    "fulfillment": {
-      "itemId": "960029044717",
-      "title": "Car Plastic Restorer Black Lotion 100 ml with Sponge for Faded Trim Dashboard",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single, $18.49, SKU CAR-PLASTIC-RESTORER-100ML (offer 303134945011)",
-          "sku": "CAR-PLASTIC-RESTORER-100ML",
-          "components": [
-            {
-              "name": "Car plastic restorer black lotion, 100 ml, with sponge",
-              "supplierUrl": "https://www.aliexpress.us/item/3256812443291400.html",
-              "isChoice": true,
-              "variantPick": "Color: 1PCS (sku 12000058900532625) (NOT 2PCS)",
-              "cost": 4.59,
-              "note": "TechMaster Store (store 1105261068), item as described 4.3, shipping 4.6, 4 sold, no reviews yet, read 2026-10-07. Option 1PCS, sku 12000058900532625, $4.59, stock 27, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE."
-            }
-          ],
-          "cartRule": "One Choice cart, one item. $4.59 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
-        }
-      ],
-      "_note": "LIVE 2026-10-07 (offer 303134945011). Built by products.py from product data/products/car-plastic-restorer-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days).)."
-    },
-    "fulfillmentOrder": 41
+  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+ },
+ "money": {
+  "price": "18.49",
+  "promotedPct": 0.12,
+  "costBeforeTax": 6.58,
+  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+ },
+ "honesty": {
+  "banned": [
+   "uv",
+   "long-lasting",
+   "long lasting",
+   "permanent",
+   "ceramic",
+   "safe formula",
+   "professional",
+   "waterproof",
+   "years",
+   "original color",
+   "restore the original",
+   "homonth"
+  ],
+  "required": [
+   "in the pack: 1 bottle (100 ml",
+   "sponge"
+  ],
+  "negated": [],
+  "why": "The spec gives only Brand Name NONE. The label and the supplier's spec frame give 100 ml (3.38 fl oz), 120 g and the sponge's size (3 x 7 x 1.5 cm). The description says water based and how to apply it; it also claims resistance to sun exposure, and the frames claim long-lasting protection, a safe formula, restoring original colour and a 3 year shelf life. None of that is tested or proven by the record, so none is said, and the title drops the comp's 'UV Protection'. One supplier frame carries a 'Homonth' logo; the option photo and every frame used show no brand, so Brand is Unbranded as the spec says and that frame is left out. The supplier's clip is an animated slideshow of these claims, so no video. A weak store: 4 sold, no reviews, item as described 4.3 (2026-10-07).",
+  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+ },
+ "parts": [
+  {
+   "name": "Car plastic restorer black lotion, 100 ml, with sponge",
+   "supplierUrl": "https://www.aliexpress.us/item/3256812443291400.html",
+   "option": "Color: 1PCS (sku 12000058900532625) (NOT 2PCS)",
+   "cost": 4.59,
+   "isChoice": true,
+   "note": "TechMaster Store (store 1105261068), item as described 4.3, shipping 4.6, 4 sold, no reviews yet, read 2026-10-07. Option 1PCS, sku 12000058900532625, $4.59, stock 27, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE."
   }
+ ],
+ "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+ "cartRule": "One Choice cart, one item. $4.59 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+ "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+ "supplierVideo": {
+  "urls": [
+   "https://video.aliexpress-media.com/play/5000549390305.mp4"
+  ],
+  "showsWhatShips": false,
+  "note": "Watched 2026-10-07 (compose_video.py sheet, 12.5 s): an animated slideshow of the box and bottle under claim text (long-lasting protection, safe formula, restore the original colour), no real use. Not true to the record, so no video."
+ },
+ "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+ "evidence": {
+  "card": "38ae5a4a",
+  "research": "product data/batch_log.md (2026-10-07, ebay-178167151235) and product data/scout/2026-10-06_234720.json",
+  "summary": "Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days)."
+ },
+ "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+ "registry": {
+  "listing": {
+   "key": "car-plastic-restorer-100ml",
+   "itemId": "960029044717",
+   "title": "Car Plastic Restorer Black Lotion 100 ml with Sponge for Faded Trim Dashboard",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single",
+     "price": "18.49",
+     "landed": 7.47,
+     "costBeforeTax": 6.58,
+     "skus": [
+      "CAR-PLASTIC-RESTORER-100ML"
+     ],
+     "offers": [
+      "303134945011"
+     ]
+    }
+   ],
+   "promotedPct": 0.12,
+   "_note": "LIVE 2026-10-07 (offer 303134945011). Built by products.py from product data/products/car-plastic-restorer-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days).)."
+  },
+  "listingsOrder": 40,
+  "fulfillment": {
+   "itemId": "960029044717",
+   "title": "Car Plastic Restorer Black Lotion 100 ml with Sponge for Faded Trim Dashboard",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single, $18.49, SKU CAR-PLASTIC-RESTORER-100ML (offer 303134945011)",
+     "sku": "CAR-PLASTIC-RESTORER-100ML",
+     "components": [
+      {
+       "name": "Car plastic restorer black lotion, 100 ml, with sponge",
+       "supplierUrl": "https://www.aliexpress.us/item/3256812443291400.html",
+       "isChoice": true,
+       "variantPick": "Color: 1PCS (sku 12000058900532625) (NOT 2PCS)",
+       "cost": 4.59,
+       "note": "TechMaster Store (store 1105261068), item as described 4.3, shipping 4.6, 4 sold, no reviews yet, read 2026-10-07. Option 1PCS, sku 12000058900532625, $4.59, stock 27, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE."
+      }
+     ],
+     "cartRule": "One Choice cart, one item. $4.59 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+    }
+   ],
+   "_note": "LIVE 2026-10-07 (offer 303134945011). Built by products.py from product data/products/car-plastic-restorer-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days).)."
+  },
+  "fulfillmentOrder": 41
+ }
 }

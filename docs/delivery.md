@@ -182,6 +182,17 @@ exception (above) is unchanged.
 Roman watch: latest 17 days, exactly 14 + 2 to buy + 1 spare. So new listings: suppliers of up to 12 days go on
 the 4-day Expedited, 13 and 14 on Expedited 5d, slower on Standard. Live listings did not move
 (`docs/owner-decisions.md`, 2026-11-03). The section below is the 2026-10-27 reading at 2 spare days.
+**THE 21 MOVED THE SAME DAY (owner "Yes 1 and 2, and move the 21").** Every live Standard single whose supplier
+freight read 14 days or less that day, one at a time, each a LISTING card, each offer GET-verified on 430167209022 and
+its Browse dates read back (all 2026-11-18 to 2026-11-20, latest 17 days): christmas-table-runner-poinsettia-150cm,
+brass-squirrel-figurine, black-cat-head-figurine, stone-bead-bracelet-multicolor, stone-bead-bracelet-purple-braided,
+leather-bracelet-tiger-eye-2stone, heated-steering-wheel-cover-12v-black, balaclava-hood-black,
+heatless-curling-headband-gray, heatless-curl-headband-coffee, steam-hair-brush-3in1-beige,
+false-nail-tips-coffin-xxl-504pc, car-cup-holder-door-clip-black, drill-bit-size-gauge-29-hole, laundry-clip-hanger-pink,
+meat-scraper-fat-trimmer-2pc, o-ring-assortment-270pc-green, solar-dragon-garden-light-black,
+grip-strength-trainer-counter-red, window-cleaner-magnetic-blue, window-squeegee-2in1-green. None reverted. Left on
+Standard: 8 whose suppliers now read 15 to 17 days (their files corrected the same day), and the 12-day suppliers on
+Expedited 5d were not moved to the 4-day policy (2 days sooner, no spare; Claude's advice, the owner did not ask).
 
 ## EXPEDITED AT 5 HANDLING DAYS, TESTED 2026-10-27: LATEST 17 DAYS. FITS 12 AND 13 DAY SUPPLIERS.
 Owner "Yes all" (item 1), then "Done items 1 to 3": the owner copied 426049561022 in Seller Hub as

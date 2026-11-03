@@ -1969,3 +1969,9 @@ maximum, and a late parcel counts against seller standing (goal 4). It applies t
 build's SHIPPING CHECK still reads the live date after each publish and stops if it is short. Live
 listings stay on their policies: moving any is a LISTING card each (30 live listings have 14-day
 suppliers, 11 have 12-day ones; product files read 2026-11-03).
+**Then (owner: "Yes 1 and 2, and move the 21"):** the 21 live listings moved to Expedited 5d, one at a time,
+each verified, none reverted (`docs/delivery.md`). Card c821329d went live as 960148387388, the fertilizer injector,
+on Expedited 5d; its copy says the threads are 2 inch BSP, not US NPT. **Card ab942b0f, the Christmas tree projector,
+was NOT published**: every supplier picture is computer-made, and the supplier's only video (11 s, real) shows a small
+dark tree head on a bendy stem projecting one Merry Christmas scene, not the lit tinsel tree and coil of the pictures
+nor 6 scenes. Held for the owner.
