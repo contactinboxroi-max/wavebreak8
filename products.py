@@ -270,7 +270,7 @@ def inventory_item(r, urls):
     return {"product": {"title": r["listing"]["title"],
                         "description": r["listing"]["descriptionHtml"],
                         "aspects": r["listing"]["aspects"], "imageUrls": urls},
-            "condition": "NEW",
+            "condition": r["ebay"].get("condition", "NEW"),   # NEW_OTHER = "New without box/tags" (owner, 2026-11-03)
             "availability": {"shipToLocationAvailability": {"quantity": r["ebay"]["quantity"]}}}
 
 
@@ -678,7 +678,7 @@ def put_item(L, token, r):
     want = inventory_item(r, [g["url"] for g in r["listing"]["gallery"]])
     ok, cur = L.api("GET", f"/sell/inventory/v1/inventory_item/{e['sku']}", token)
     qty = lambda it: ((it.get("availability") or {}).get("shipToLocationAvailability") or {}).get("quantity")
-    if ok and cur.get("condition") == "NEW" and qty(cur) == e["quantity"] and \
+    if ok and cur.get("condition") == want["condition"] and qty(cur) == e["quantity"] and \
             all((cur.get("product") or {}).get(k) == v for k, v in want["product"].items()):
         print(f"ITEM   {e['sku']} already matches, PUT skipped")
         return

@@ -12,7 +12,8 @@
     "quantity": 2,
     "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
     "supplierMaxDays": 10,
-    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "condition": "NEW_OTHER"
   },
   "listing": {
     "title": "Women's Vintage Style Gold Tone Oval Dial Quartz Wrist Watch Flower Link Band",
@@ -101,33 +102,34 @@
     "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
     "gallery": [
       {
-        "file": "kit images/vintage_oval_watch_gold_hero.png",
-        "slug": "vintage-oval-watch-gold-hero",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/E7AAAeSwLkBq1eQs/$_12.PNG?set_id=880000500F"
+        "file": "kit images/vintage_oval_watch_gold_hero_wrist.png",
+        "slug": "vintage-oval-watch-gold-hero-wrist",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/m4QAAeSw5gdq6dGT/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/vintage_oval_watch_gold_value.png",
         "slug": "vintage-oval-watch-gold-value",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/LtkAAeSwfxhq1eQt/$_12.PNG?set_id=880000500F"
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/B5AAAeSwJINq6dGU/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/vintage_oval_watch_gold_wrist.png",
         "slug": "vintage-oval-watch-gold-wrist",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/HtIAAeSwRshq1eQu/$_12.PNG?set_id=880000500F"
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/9hgAAeSwwYNq6dGV/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/vintage_oval_watch_gold_flat.png",
         "slug": "vintage-oval-watch-gold-flat",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/HnMAAeSwwbFq1eQv/$_12.PNG?set_id=880000500F"
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/LYcAAeSwOPNq6dGX/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/vintage_oval_watch_gold_dial.png",
         "slug": "vintage-oval-watch-gold-dial",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/OQAAAeSwp2Jq1eQw/$_12.PNG?set_id=880000500F"
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/8xgAAeSwFmFq6dGY/$_1.PNG?set_id=8800005007"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here.",
-    "_copyNote": "2026-11-03 (owner 'Yes gift changes', COPY card): description rewritten from docs/marketing/buyer-words.md, inside the 28-day test step, so that step's read straddles the change."
+    "_copyNote": "2026-11-03 (owner 'Yes gift changes', COPY card): description rewritten from docs/marketing/buyer-words.md, inside the 28-day test step, so that step's read straddles the change.",
+    "_galleryChangeNote": "2026-11-03 (owner 'yes fix the watches'): first photo is now the supplier's wrist photo (Sd246b7fb6c9c45dc835fd90fb7d95038w) cropped to fill the square; the old first photo, padded with black bars, was dropped. Done before the eBay pay-per-click ad, inside the 28-day test step."
   },
   "money": {
     "price": "39.49",

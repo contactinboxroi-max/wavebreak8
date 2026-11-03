@@ -12,7 +12,9 @@
     "quantity": 2,
     "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
     "supplierMaxDays": "REPLACE-ME",
-    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "condition": "NEW",
+    "_conditionNote": "NEW shows on eBay as the category's first condition, which in many categories is a promise: New with tags (clothing, bracelets), New with box (beauty), New with box and papers (watches). Use NEW only when that label is true for what ships; otherwise NEW_OTHER, which shows as New without tags, box or papers (owner, 2026-11-03: both watches showed New with box and papers but ship no box, and 26 more live listings showed tags, a box or packaging, each checked against its record)."
   },
   "listing": {
     "title": "REPLACE-ME",
