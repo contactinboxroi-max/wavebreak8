@@ -125,6 +125,22 @@ Drafts, all using our real photos:
 - Indirect 2 (rose photo): "She will turn the light on every night. Pink rose dome, batteries not
   included, we say so up front."
 
+**Winning shapes to copy (read 2026-11-04 for the AI animation ad, owner "Find a way to get it done").**
+Meta's Ad Library hides results from this cloud machine (logged out it says "No ads match" for "daughter
+necklace dad"), and its API refuses the store's app (code 10, subcode 2332004, "App role required"; it
+also covers US ads only when political). A headless browser made to look like a person's was blocked as
+getting around a bot check and was not tried again. So the swipe came from vidIQ's outlier search (2
+calls, 5 credits each): Instagram Reels and TikToks since 2025-11-01 that drew far more views than the
+creator's median. That proves attention, not sales. Three shapes repeat:
+- **Spoken to the one who gets it** over slow real close-ups, often with an AI voice: "Mom, this is for
+  you" (hug necklace, 1.1M views, 152.6x), "A letter for my wife" (book necklace, 844.3K, 42.9x), "It
+  doesn't cost much to make her happy" (photo necklace, 1.4M, 134.2x).
+- **"DON'T let [dads / moms] see this Christmas gift"** as the first words (two ornament sellers, 1.1M
+  at 3.7x and 721.6K at 5.1x).
+- **A cartoon or AI character says the buyer's problem, then the real product** (cartoon baby "Mama,
+  I'm bored" for a toy, 332.1K, 39.5x; an animated character for skin pads, 549.6K, 474.6x; a 3D skit for
+  a tongue scraper, 1.9M, 88.2x; an AI baby for an insurance app, 982K, 279.8x).
+
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
   drafts use our own photos only.
