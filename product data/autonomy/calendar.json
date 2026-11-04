@@ -1549,9 +1549,9 @@
    "why": "Owner 'Try it', 2026-11-04: vidIQ charged 100 credits for one 5 second clip (balance 10 to 2026-12-03). The free LTX-Video demo (Lightricks/ltx-video-distilled, zero-a10g, via gradio_client) refused this machine's shared anonymous quota ('120s requested vs. -60s left'). Wan 2.x is Apache 2.0; LTX-Video's licence allows commercial use under $10M a year.",
    "then": "Run the same cloud-over-a-closed-gift prompt (docs/shop.md, the two ads) at height 896, width 512, 5 s, text-to-video, with Client(..., hf_token=os.environ['HF_TOKEN']); compare with reels/ads/necklace-ai-cloud-clip-wan3-2026-11-04.mp4 and tell the owner in plain words whether free clips are good enough and how many a day the quota allows. If HF_TOKEN is still missing, tell the owner once.",
    "repeat_days": null,
-   "done": true,
    "last_read": "2026-11-04",
-   "outcome": "2026-11-04, a child session with HF_TOKEN set: the free LTX-Video demo (Lightricks/ltx-video-distilled) made the clip (512x896, 5.1 s), so a free account works. First try weaker than the vidIQ clip: one big question mark in a white thought bubble, cut off at the left edge, almost no motion; box closed, no people, jewelry or text. The demo reported no quota numbers. The clip stayed in that session: its permission check refused add_repo and a clone had no credentials, so nothing was saved here. Owner told the same day; reels/ads/make_code_scene.py remains the free option that is saved."
+   "outcome": "PAID 2026-11-04, a day early. The free LTX-Video demo worked with HF_TOKEN (gradio_client 2.x takes token=, not hf_token=): reels/ads/necklace-ai-cloud-clip-ltx-free-2026-11-04.mp4, 512x896, 30 fps, 5.1 s, cost 0. Box stays closed, no people, no jewelry, no text beyond the question mark. NOT as good as the 100 credit vidIQ clip: one plain white thought bubble with a single big question mark, cut off at the left edge, almost no motion and no push-in, a beige lid, and a flat backdrop with no living room. The demo reported no ZeroGPU quota used or left, so the free clips a day are unknown; this machine's anonymous quota had earlier refused a 120 s request. The wan3 clip stays in the ad.",
+   "done": true
   }
  ]
 }

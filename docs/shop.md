@@ -172,6 +172,13 @@ A no-AI version the same day (owner "Can you make the code version"):
 (the mascot looks up at a worried cloud raining question marks over a closed gift box), then the same real
 shots (`make_ai_ad.py <scene> <out> drawn`). Free, about 2 minutes to render, no AI label needed.
 
+**Free AI clip test, 2026-11-04:** the same prompt on the free Hugging Face LTX-Video demo with the
+owner's HF_TOKEN made `reels/ads/necklace-ai-cloud-clip-ltx-free-2026-11-04.mp4` (512x896, 5 s, cost
+0). The box stays closed, with no people, jewelry or text, but it is clearly weaker than the vidIQ
+clip: one white thought bubble cut off at the edge, almost no motion, a beige lid and no living room.
+The demo showed no quota numbers, so how many free clips a day it allows is unknown. The vidIQ clip
+stays in the ad.
+
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
   drafts use our own photos only.
