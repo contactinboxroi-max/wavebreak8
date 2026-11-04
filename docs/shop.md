@@ -97,7 +97,7 @@ review"; calendar `cold-email-plan-review`).** Nothing in it runs before the own
 - **Timing:** Christmas guides were mostly written September to October, so now only "last minute" guides and
   updates (watches and rose order by December 7, necklace and bracelet by November 21). Valentine's Day is the
   bigger window: start about December 20 with the necklace, the rose and the watches.
-- **The email:** under about 120 words, one real line from the writer's own guide, ONE gift matched to it, the
+- **The email:** about 60 words (owner "The email is too long", 2026-11-04; shape in docs/marketing/outreach-routine.md step 7), was under about 120 words, one real line from the writer's own guide, ONE gift matched to it, the
   price, the order-by date, the 30 day refund, the gift page link, no attachments; for creators, that eBay's
   own affiliate program (eBay Partner Network) can pay them on sales at no cost to the owner. Ends: "If it's
   not a fit, just say so and I won't write again." No free samples unless the owner decides (the owner's money).

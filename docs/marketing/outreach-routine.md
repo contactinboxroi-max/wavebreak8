@@ -38,21 +38,35 @@ The routine's prompt, as the owner pastes it:
    XOR the first). Never guess an address, never buy or scrape a list, never email a shopper or an eBay
    buyer, never an address already in `outreach.json`. Read the actual guide before writing. Too high end
    for gifts of $13.90 to $39.49 (most picks over $75): skip and note it.
-7. **Each email:**
-   - under about 120 words; one true line about their own guide (a phrase they wrote, or a pick they made);
-   - ONE gift matched to that guide, or all five for a general guide;
-   - its live price (`python verify.py` or `listings.json`, never prose) and free tracked US shipping;
-   - delivery and order-by date read today:
-     `python -c "import shipping_policy_apply as S; print(S.rendered('ITEMID'))"`; the order-by date is the
-     last day whose latest delivery still lands by December 24 (Valentine's: February 14);
-   - the 30 day full refund with return shipping paid, and eBay's Money Back Guarantee;
+7. **Each email: about 60 words, no more than 70** (owner "The email is too long", 2026-11-04, after the
+   first 9 went out at about 150). The shape, exactly:
+
+   > Hi NAME,
+   >
+   > I loved "A PHRASE THEY WROTE" in your GUIDE. I run Wavebreak8, a small eBay shop, and our GIFT might
+   > fit: $PRICE, free US shipping, 30 day full refund. ONE HONEST LIMIT. It ships from China, so order by
+   > DATE for Christmas.
+   >
+   > wavebreak8.pages.dev/gifts
+   >
+   > Not a fit? Just say so and I won't write again.
+   >
+   > Liron, Wavebreak8
+
+   - the opening line is true: a phrase they wrote, or a pick they made, from the guide you read;
+   - ONE gift matched to that guide ("five gifts for her, $13.90 to $39.49" for a general guide);
+   - the price is live (`python verify.py` or `listings.json`, never prose);
+   - ONE HONEST LIMIT is the gift's main one: rose "Batteries (3 AAA) not included."; oval watch "Splash
+     resistant only, not for swimming."; Roman watch "Keep it dry."; necklace and bracelet: none needed;
+   - the order-by date is read today, `python -c "import shipping_policy_apply as S; print(S.rendered('ITEMID'))"`:
+     the last order day whose latest delivery still lands by December 24 (Valentine's: February 14);
    - only claims the product file allows (`python products.py show KEY`, its `honesty` block): no banned word;
    - no em or en dashes; no free samples or offers of products;
-   - the link as an HTML anchor to `https://wavebreak8.pages.dev/gifts/#ANCHOR` with the visible text
+   - the link is an HTML anchor to `https://wavebreak8.pages.dev/gifts/#ANCHOR` with the visible text
      `wavebreak8.pages.dev/gifts` (the Gmail connector wraps every link in a google.com redirect; this is the
-     best it allows);
-   - the line "If it's not a fit, just say so and I won't write again.";
-   - signed "Liron" and "Wavebreak8".
+     best it allows).
+   - Reminders (step 3) are 2 sentences: "Just checking you saw this, in case GIFT fits a December update.
+     Not a fit? Just say so and I won't write again."
 
    | Gift | Item | Anchor | Product file key |
    |---|---|---|---|
