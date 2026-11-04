@@ -141,6 +141,15 @@ creator's median. That proves attention, not sales. Three shapes repeat:
   I'm bored" for a toy, 332.1K, 39.5x; an animated character for skin pads, 549.6K, 474.6x; a 3D skit for
   a tongue scraper, 1.9M, 88.2x; an AI baby for an insurance app, 982K, 279.8x).
 
+**Proven to sell, the closest proof outside eBay (owner "Copy ads proven to sell", 2026-11-04).** Oak and
+Luna's "FATHER'S DAY GIFT? You're welcome." (runneth.com, 5 versions) was dropped: the owner's phone,
+logged in, showed Oak and Luna runs no ads in the United States. admakeai.com/top-ads/jewelry-watches
+lists jewelry ads by how long the brand kept paying (from Meta's library). The pick is Rellery's two
+ads, about 7 months each to June 2026 (Meta ids 2968282460045345 and 677038638794445): one big promise
+line over a close photo, then a strip of three facts ("waterproof - tarnish free - lifetime
+guarantee"). Ours keeps the shape with facts the necklace record backs. How long an ad runs is a sign
+it pays, not proof: no one outside sees another seller's sales.
+
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
   drafts use our own photos only.
