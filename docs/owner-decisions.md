@@ -2026,3 +2026,12 @@ readout, so there is no second listing of nearly the same item under eBay's dupl
 advertised listing does not change during its ad test. Not yet checked: whether eBay lets a live single listing gain
 options; if it does not, that means ending and relisting the watch, which is put to the owner first. Calendar
 watch-ad-readout. The draft (copy, photos, costs) is in git commit b226751.
+
+## 2026-11-04: cold emails to gift writers go automatic, 10 a day (owner: "Yes automatic")
+The owner first asked for 100 cold emails a day to likely buyers; Claude advised against it (Israel's anti-spam law
+requires consent before advertising email, with damages of up to NIS 1,000 a message without proof of harm; Gmail
+suspension; eBay's off-platform rule) and the owner moved to emails to people who publish gift lists. After asking
+that every day reach 10, the owner said "Yes automatic": new charter dial OUTREACH_EMAIL, auto, at most 10 new emails
+a day, sent from the owner's Gmail by a daily routine without a yes (rules in the dial and in docs/shop.md section
+4). This goes ahead past goal 3's hold on new channels to 2026-11-15, and without the lawyer check Claude
+recommended, both at the owner's choice and risk. The first 10 (product data/outreach.json) were sent the same day.
