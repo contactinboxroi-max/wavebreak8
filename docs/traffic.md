@@ -136,3 +136,19 @@ COST_PER_SALE and costs nothing until something sells, and because the click evi
 right way. It is NOT the lever that reaches goal 3, and no further ad test should be proposed off
 these numbers: `brand_ab.json`'s `_power_rule` bars an eBay design test at any sample size, and
 this is a selection effect, not an arm.
+
+## THE AD REPORT FOR 2026-10-22 TO 2026-11-03, PULLED 2026-11-04 ON THE OWNER'S ASK
+`product data/pl_report_20261022_20261103.tsv`, report task 332854770014, campaign 92119803014,
+with the new metric `sale_amount` added. Split by `listings.json` `promotedPct`:
+
+| Ad rate | Listings | Impressions | Clicks | CTR | Sales | Ad fees |
+|---|---|---|---|---|---|---|
+| 12% | 54 | 19,996 | 59 | 0.30% | 1 | $2.29 |
+| 2% | 29 | 2,473 | 2 | 0.08% | 0 | $0.00 |
+| not in listings.json | 1 | 19 | 0 | 0% | 0 | $0.00 |
+
+The one sale is the funny face balaclava 960018509670: sale amount $19.08 against its $18.00
+price, ad fee $2.29, which is 12.0% of $19.08. So this store's own report shows the ad fee is
+charged on the tax-inclusive amount (12% of $18.00 would be $2.16), as eBay's help says. The
+balaclava took 26 of the 59 clicks at 12%. The five gift page listings drew 811 ad impressions and 0
+clicks. Ad fees since the 12% default began (2026-10-13): $6.35 on 2 sales.
