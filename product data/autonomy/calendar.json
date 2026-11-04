@@ -1530,6 +1530,16 @@
    "then": "Show the plan in a few plain lines. On yes: first a lawyer's check of Israel's anti-spam law (the owner arranges it; Claude never pays), then 10 a day as the plan says. On no: mark done. Never send any email without the owner's yes for that day's batch.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "outreach-routine-setup",
+   "due": "2026-11-05",
+   "goal": "gift-page-sales",
+   "what": "OWNER: create the daily email routine on claude.ai with Gmail switched on",
+   "why": "Owner 'Yes automatic', 2026-11-04 (charter dial OUTREACH_EMAIL). A routine made from a chat cannot carry the Gmail connector (create_trigger refused connectors for this organization), so the first try, trig_01Xp8k926KDz6RtzYoMZqZtD, was deleted the same day before it ran. Steps for the owner: claude.ai/code/routines, New routine, daily at 13:17 New York time, this environment, Gmail on, prompt: 'Attach the repository contactinboxroi-max/wavebreak8 with the add_repo tool if it is not in this session, clone it, check out master, then follow docs/marketing/outreach-routine.md exactly.'",
+   "then": "Remind the owner in one line until it exists (list_triggers shows a routine whose prompt names docs/marketing/outreach-routine.md). Then mark done.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

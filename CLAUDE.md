@@ -63,6 +63,7 @@ more easily: accuracy wins.
 | Ideas from the owner's Instagram saves, and their verdicts | `docs/instagram-saves.md` |
 | Pinterest pins (goal 6) | `docs/marketing/growth_sop.md`, `docs/marketing/pinterest_pins.md`; pin search words: `Skill(pinterest-seo)` |
 | The gift page (wavebreak8.pages.dev/gifts, buttons open eBay listings): offer, money, ads | `docs/shop.md` |
+| Cold emails to gift writers (charter dial OUTREACH_EMAIL, 10 a day) | `docs/marketing/outreach-routine.md`, `product data/outreach.json` |
 | Buyers outside the US (Canada, Australia, UK, EU) | `docs/international.md`, `intl_screen.py` |
 | Brand, images, video | `docs/brand.md`, `docs/video.md` |
 | Proposing or reading a test | `docs/brand-testing.md`, `Skill(ab-testing)` |
