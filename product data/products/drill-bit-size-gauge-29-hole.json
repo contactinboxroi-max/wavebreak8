@@ -176,7 +176,21 @@
         }
       ],
       "promotedPct": 0.02,
-      "_note": "LIVE 2026-10-11 (offer 308092245011). Built by products.py from product data/products/drill-bit-size-gauge-29-hole.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-11 daily batch, card 906fb1e3 (owner: 'Yes 1 to 5'), at a 2% ad. 29 hole fractional drill gauge, silver, a look-alike of 351312507778 ($12.04, 1672 in 4259 days) and 336643267388 ($19.96, 8 in 116 days). Standard shipping by rule (supplier max 14 days).)."
+      "_note": "LIVE 2026-10-11 (offer 308092245011). Built by products.py from product data/products/drill-bit-size-gauge-29-hole.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-11 daily batch, card 906fb1e3 (owner: 'Yes 1 to 5'), at a 2% ad. 29 hole fractional drill gauge, silver, a look-alike of 351312507778 ($12.04, 1672 in 4259 days) and 336643267388 ($19.96, 8 in 116 days). Standard shipping by rule (supplier max 14 days).).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-04",
+            "kind": "offer",
+            "what": "detected by lifecycle.py --live: price '11.74' -> '11.76'",
+            "before": {
+              "views": 0,
+              "impressions": 33
+            },
+            "before_window": "the 28 days to yesterday"
+          }
+        ]
+      }
     },
     "listingsOrder": 51,
     "fulfillment": {

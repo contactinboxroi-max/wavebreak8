@@ -218,7 +218,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-19 (offer 317546171011). Built by products.py from product data/products/vintage-oval-watch-gold.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch (Christmas gift read), card 4654e1a4 (owner 'yes 1 to 5', 2026-10-19), at a 12% ad. A women's gold tone oval watch, category 31387, photo-matched to 296876883329 (279 sold in 675 days at $39.99).)."
+      "_note": "LIVE 2026-10-19 (offer 317546171011). Built by products.py from product data/products/vintage-oval-watch-gold.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch (Christmas gift read), card 4654e1a4 (owner 'yes 1 to 5', 2026-10-19), at a 12% ad. A women's gold tone oval watch, category 31387, photo-matched to 296876883329 (279 sold in 675 days at $39.99).).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-04",
+            "kind": "offer",
+            "what": "detected by lifecycle.py --live: first photo replaced",
+            "before": {
+              "views": 48,
+              "impressions": 4901
+            },
+            "before_window": "the 28 days to yesterday"
+          }
+        ]
+      }
     },
     "listingsOrder": 59,
     "fulfillment": {

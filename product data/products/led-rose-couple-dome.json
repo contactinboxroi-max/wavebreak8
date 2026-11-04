@@ -169,7 +169,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-26 (offer 326612543011). Built by products.py from product data/products/led-rose-couple-dome.json, which holds the copy, the honesty bans and the evidence (Light up rose in a dome with a kissing couple, pink option, card 9ed869b5 (owner 'Yes cards', 2026-10-26). Look-alike of eBay comp 387859573372 (42 sold at $27.99), 12% ad.)."
+      "_note": "LIVE 2026-10-26 (offer 326612543011). Built by products.py from product data/products/led-rose-couple-dome.json, which holds the copy, the honesty bans and the evidence (Light up rose in a dome with a kissing couple, pink option, card 9ed869b5 (owner 'Yes cards', 2026-10-26). Look-alike of eBay comp 387859573372 (42 sold at $27.99), 12% ad.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-04",
+            "kind": "offer",
+            "what": "detected by lifecycle.py --live: first photo replaced",
+            "before": {
+              "views": 0,
+              "impressions": 16
+            },
+            "before_window": "the 28 days to yesterday"
+          }
+        ]
+      }
     },
     "listingsOrder": 72,
     "fulfillment": {
