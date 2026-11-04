@@ -214,7 +214,7 @@ def _chromium_exe():
     `playwright install`, which this environment explicitly says not to do. Point at
     the binary instead. Returns None when the default resolver is fine.
     """
-    for pat in ("chromium-*/chrome-linux/chrome", "chromium/chrome-linux/chrome"):
+    for pat in ("chromium-*/chrome-linux*/chrome", "chromium/chrome-linux*/chrome"):
         hits = sorted(Path("/opt/pw-browsers").glob(pat))
         if hits:
             return str(hits[-1])
