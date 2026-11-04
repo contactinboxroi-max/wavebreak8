@@ -1,0 +1,16 @@
+{
+ "job": "leather-bracelet-1",
+ "key": "leather-bracelet-braided-black-21cm",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "style": "label",
+ "slides": [
+  {"kind": "cover", "photo": "kit images/leather_wristband_angle.png", "crop": [0.0, 0.1, 1.0, 0.95],
+   "title": "Plain black, easy to wear", "say": "Swipe, I'll show you the clasp."},
+  {"kind": "statement", "title": "Looking for a simple gift?", "lines": ["A flat braided leather band.", "A black magnetic clasp closes it."]},
+  {"kind": "photo", "photo": "kit images/leather_wristband_clasp.png", "crop": [0.1, 0.1, 0.9, 0.9], "fit": "cover",
+   "title": "How it closes", "steps": ["Wrap the band around your wrist", "Bring the two clasp ends together", "The magnets pull them shut"]},
+  {"kind": "photo", "photo": "kit images/leather_wristband_upright.png", "crop": [0.1, 0.1, 0.9, 0.9], "fit": "contain",
+   "title": "Size and pack", "lines": ["In the pack: 1 bracelet", "21 cm (about 8.3 in) long", "Leather band, zinc alloy clasp", "One length, not adjustable. No box or bag."]},
+  {"kind": "end", "title": "Want one?", "price": "8.90", "say": "Tap the link in our bio."}
+ ]
+}

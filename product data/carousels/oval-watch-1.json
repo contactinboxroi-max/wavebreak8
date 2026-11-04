@@ -1,0 +1,68 @@
+{
+ "job": "oval-watch-1",
+ "key": "vintage-oval-watch-gold",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/vintage_oval_watch_gold_hero_wrist.png",
+   "crop": [
+    0.0,
+    0.1,
+    1.0,
+    0.9
+   ],
+   "title": "A small watch for a small wrist",
+   "say": "Swipe, I'll show you the size."
+  },
+  {
+   "kind": "statement",
+   "title": "Want a small watch?",
+   "lines": [
+    "A 20 mm oval dial on a gold tone link band.",
+    "A small flower sits between the links."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/vintage_oval_watch_gold_flat.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "What it is",
+   "steps": [
+    "Quartz movement, battery included",
+    "Oval dial about 20 mm, case about 7 mm thick",
+    "Hook clasp closes the band"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/vintage_oval_watch_gold_wrist.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 watch",
+    "Band about 7.9 in (20 cm) long, 6 mm wide",
+    "Gold tone, warm, on the yellow side",
+    "Splash only, not for swimming or bathing"
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "39.49",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "job": "donkey-1",
+ "key": "donkey-figurine-resin-black",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "style": "label",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/donkey_figurine_hero.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "A donkey for your shelf",
+   "say": "Swipe, I'll show you how big."
+  },
+  {
+   "kind": "statement",
+   "title": "A bare shelf?",
+   "lines": [
+    "One black donkey with a cream distressed finish.",
+    "One ear up, one ear down."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/donkey_figurine_face.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "What it is",
+   "steps": [
+    "Made of resin",
+    "Black with a cream distressed finish",
+    "Stands on four black hooves"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/donkey_figurine_size.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 donkey figurine",
+    "5.9 x 5.67 x 3.39 in (15 x 14.4 x 8.6 cm)",
+    "A small piece, about 6 in long",
+    "The vase, books and plant in the room photo are not included"
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "29.13",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
