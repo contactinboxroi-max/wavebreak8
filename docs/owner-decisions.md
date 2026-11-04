@@ -2018,3 +2018,11 @@ shopping, the gift page adds a step before eBay, and a necklace sale could not b
 ad's cost per sale is under $16.95, Claude recommends an eBay Priority ad on the necklace (item 960118141830) before
 the 2026-11-21 order-by date, kept only while a sale costs less than its $12.91 net; if not, no necklace ad. The
 owner decides then; the Meta ad draft stays on file.
+
+## 2026-11-04: the gift box waits, as an option on the watch listing (owner: "Wait")
+Card 3aee39ea (a second listing, the oval watch with Stone's Store's red velvet watch box, $44.99, netting $14.86 to
+$18.40) is voided. The owner chose to add the box as an option on the existing watch listing after the 2026-11-11 ad
+readout, so there is no second listing of nearly the same item under eBay's duplicate listings policy, and the
+advertised listing does not change during its ad test. Not yet checked: whether eBay lets a live single listing gain
+options; if it does not, that means ending and relisting the watch, which is put to the owner first. Calendar
+watch-ad-readout. The draft (copy, photos, costs) is in git commit b226751.
