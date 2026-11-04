@@ -148,7 +148,14 @@ lists jewelry ads by how long the brand kept paying (from Meta's library). The p
 ads, about 7 months each to June 2026 (Meta ids 2968282460045345 and 677038638794445): one big promise
 line over a close photo, then a strip of three facts ("waterproof - tarnish free - lifetime
 guarantee"). Ours keeps the shape with facts the necklace record backs. How long an ad runs is a sign
-it pays, not proof: no one outside sees another seller's sales.
+it pays, not proof: no one outside sees another seller's sales. The still made from it (2026-11-04,
+owner "yes picture and find AI"): "To My Daughter. Love, Your Dad." in black bands, the listing's card
+photo, "Card + gift box included - Free US shipping - 30 day full refund" (free shipping: policy
+424678066022, `docs/delivery.md`). A proven AI ad, same day: PetLab Co.'s "The unexpected signs your
+dog's gut is in trouble... and the chew that helps" (Meta id 1442193653953183, 227 days to October, 21
+versions on admakeai.com): a real dog with glowing animated germs drawn over its belly. The animated
+ads runneth.com lists ("I'm yeast", "I'm your dog's bad breath") all draw a hidden problem; none sells a
+gift.
 
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
