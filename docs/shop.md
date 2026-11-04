@@ -219,8 +219,10 @@ FULLY BUILT and all PAUSED: campaign, ad set and both ads (the ads were added th
 published the Meta app).**
 - Campaign 120252098000960383 "Necklace drop-off test 2026-11", OUTCOME_TRAFFIC, special_ad_categories [].
   Read back: status PAUSED, effective_status PAUSED.
-- Ad set 120252098001670383 "Necklace drop-off test 2026-11 US 25-65+": 2026-11-12 00:00 to 2026-11-18 23:59
-  New York time (Meta shows it as 2026-11-12 07:00 to 2026-11-19 06:59 Israel time, the account's zone), 7 days;
+- Ad set 120252098001670383 "Necklace drop-off test 2026-11 US 25-65+": 2026-11-05 00:00 to 2026-11-11 23:59
+  New York time (Meta shows it as 2026-11-05 07:00 to 2026-11-12 06:59 Israel time, the account's zone), 7 days.
+  Built for 2026-11-12 to 11-18; moved earlier the same night (owner "Run now", about 00:10 Israel time on
+  2026-11-05, overriding the hold to 11-11): same 7 days, same budget, read back with everything still PAUSED;
   LINK_CLICKS, billed on IMPRESSIONS, lowest cost with no cap, website destination, United States, ages 25 to 65+,
   Advantage audience off, automatic placements. Read back: status PAUSED, effective_status PAUSED.
 - Budget: the ad account bills in Israeli shekels (ILS), not dollars, so 500 would have meant 5.00 shekels
