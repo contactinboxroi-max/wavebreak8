@@ -178,6 +178,8 @@ owner's HF_TOKEN made `reels/ads/necklace-ai-cloud-clip-ltx-free-2026-11-04.mp4`
 clip: one white thought bubble cut off at the edge, almost no motion, a beige lid and no living room.
 The demo showed no quota numbers, so how many free clips a day it allows is unknown. The vidIQ clip
 stays in the ad.
+Owner's verdict after watching both side by side: the free clip is "complete slop", only the vidIQ one
+looks normal. Free AI clips are not used.
 
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
