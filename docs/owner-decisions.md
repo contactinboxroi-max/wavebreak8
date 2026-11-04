@@ -2035,3 +2035,13 @@ that every day reach 10, the owner said "Yes automatic": new charter dial OUTREA
 a day, sent from the owner's Gmail by a daily routine without a yes (rules in the dial and in docs/shop.md section
 4). This goes ahead past goal 3's hold on new channels to 2026-11-15, and without the lawyer check Claude
 recommended, both at the owner's choice and risk. The first 10 (product data/outreach.json) were sent the same day.
+
+## 2026-11-04: Claude builds the Meta ad paused, the owner turns it on (owner: "Yes rule")
+Goal 10's paid test said Claude never pays, creates or changes the ad. The owner asked whether Claude could run it
+with more permissions; Claude answered that paying stays the owner's (PURCHASE never) and proposed: "Claude may build
+a Meta ad paused, read its results, and pause it at the stop rule. Only the owner starts it or raises its budget."
+The owner said "Yes rule". New charter dial META_AD, auto: build the gift page ad in Ads Manager with status PAUSED,
+read results daily, pause at the stop rule ($35 with 0 sales, or a sale costing more than the gift's net); never turn
+it on, raise a budget, extend dates or add a payment method. Goal 10's text changed to match. It waits on the owner
+giving the Meta key ads_management; the visit and tap counter waits on "Workers KV Storage: Edit" on the Cloudflare
+key (docs/shop.md, the drop-off test). The 2026-11-11 decision on whether to run the ad at all stands.
