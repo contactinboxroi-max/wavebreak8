@@ -2058,3 +2058,13 @@ or reviews, never in eBay listings or the gift page's photos, and every post tha
 conversation proposed the Higgsfield API (about $0.08 a second for Kling 3.0 by third-party reads in October, a
 prepaid balance the owner loads); that is not yet decided, and Higgsfield stays held to 2026-11-15 until the owner
 says otherwise.
+
+## 2026-11-04: the necklace Meta ad runs now, not after the watch readout (owner: "Run now")
+Earlier the same day the owner held the Meta ad to the oval watch ad readout on 2026-11-11 ("Hold the Meta ad, wait
+for the watch"). After the ad was built paused (campaign 120252098000960383, ad set 120252098001670383, ads
+120252098102980383 and 120252098103420383; docs/shop.md), the owner said "Run now": the ad set's dates move to
+2026-11-05 to 2026-11-11 New York time, the same 7 days at about $5 a day (15.81 shekels), $35 in all, which leaves
+more selling days before the necklace's 2026-11-21 order-by date. The owner switches it on in Ads Manager, after
+turning on "AI info" on the video ad; Claude never turns it on (dial META_AD). Stop rule unchanged: $35 spent with
+0 sales, or a sale costing more than the necklace's $12.91 net. The watch readout on 2026-11-11 still happens, and
+the eBay Priority ad question for the necklace is decided then with both results in hand.
