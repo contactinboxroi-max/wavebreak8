@@ -115,6 +115,14 @@ it here. Have: the store already has it.
 | 57 | 2026-10-30 | `itstundeanthony`, [reel](https://www.instagram.com/reel/DfIM7fyIZXI/) | Watched ("fact or hype"): Handy, a free open-source speech-to-text app, a free version of the paid Wispr Flow (vidIQ heard "Whisperflow"); shown with 34.5K GitHub stars; he had Claude install it on a Mac, it typed what he said at once, and it spelled his mother's name right where Wispr Flow did not; he called it "fact" | Owner's choice | Not for the store: it runs on a person's own computer, not this cloud machine. It may suit the owner, who could speak messages to Claude instead of typing them. The test was one name, his own; the star count is not checked. Installing it is the owner's call on the owner's computer. |
 | 58 | 2026-10-30 | `kem_glitch`, [reel](https://www.instagram.com/reel/DeRkynPNA6l/) | Not watched. Caption: what no one says about Haiku 5.5 | Have | Which model does which job is `route.py`'s question. |
 
+## Sent in chat
+
+Links the owner pastes into a session, one at a time, read the day they arrive.
+
+| # | Sent | Creator, link | What it says | Pile | Verdict |
+|---|---|---|---|---|---|
+| 59 | 2026-11-04 | creator not shown by vidIQ, [reel](https://www.instagram.com/reel/DfSlroqRKgl/) | Watched (2:54; vidIQ balance 130 to 120, 10 a reel): AI animation ads "that print". Contrast, not realism, makes people click; an animated character explains how the product works (his example: a purple creature saying "I'm Hashimoto's, I've been attacking your thyroid"). Six steps: research the buyer, copy a competitor's ad proven to scale, have Claude rewrite it with the research, storyboard it with his Claude skill (DM "skill" for it), make images with Nano Banana Pro and clips with Kling 3.0 Omni in Higgsfield, 9:16, then edit lightly. A Shopify screen shows $42,690.95, not tied to any ad | C | Rows 21 and 32 again, as video: paid ads, which goal 7 does not run (no paid boosting; the Meta ad is held), made in Higgsfield, which is not adopted and held to 2026-11-15 (`docs/marketing/meta.md`). An animated character standing in for a product is what the "only real footage" rule rules out (row 41), and the store's items are gifts, jewellery and tools with no hidden mechanism to explain. The $42,690.95 is a screen, not a result shown to come from these ads. |
+
 ## What the lists say as a whole
 
 - First export: 11 of the 16 are about AI tools, all of them Claude add-ons; 3 are about growing on
