@@ -1517,7 +1517,9 @@
    "why": "Seen 2026-11-03 after Claude changed its condition to NEW_OTHER (inventory_item PUT echoing the live record): verify.py DRIFT, offer 329495299011 listingStatus OUT_OF_STOCK, availableQuantity 2. The oval watch, changed the same way, then re-saved by its photo change, reads ACTIVE. A clean stock re-save was blocked as a live write without the owner's yes, so it was asked. Owner 'yes fix the Roman watch', same day: the stock was re-saved as 2 (card 6f100f67); the offer still read OUT_OF_STOCK 6 minutes later, while GetItem read Active, quantity 2, sold 0, OutOfStockControl true. Browse (what buyers see) could not be read: eBay's daily limit.",
    "then": "Read what buyers see: python -c \"import shipping_policy_apply as S; print(S.rendered('960125990065'))\" (a 404 or no answer means hidden) and python verify.py. If Browse shows the item, eBay's offer summary is only stale: say so to the owner in one line and mark done. If Browse cannot find it, tell the owner the listing is hidden and propose the next fix (an offer re-save with the same content, which republishes the listing), for their yes.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-11-04",
+   "outcome": "2026-11-04: buyers see it. Browse reads IN_STOCK, 2 available, $24.49, Expedited, delivery 2026-11-18 to 2026-11-20. Only eBay's offer summary still reads OUT_OF_STOCK, so verify.py keeps flagging it; nothing for the owner to do."
   }
  ]
 }

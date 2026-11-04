@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-10-20 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "mens-multilayer-cross-bracelet-black",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "MENS-MULTILAYER-CROSS-BRACELET-BLACK",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -213,5 +213,6 @@
       "_note": "LIVE 2026-10-20 (offer 319021767011). Built by products.py from product data/products/mens-multilayer-cross-bracelet-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 50938152 (re-filed from 45f1578f without the leather and stainless steel claims; owner 'Yes both', 2026-10-20), at a 2% ad. A black faux leather multilayer bracelet with a silver tone cross, category 261987, a look-alike of 227073495548 (29 sold in 341 days at $12.99). The supplier product has no sales and no reviews yet.)."
     },
     "fulfillmentOrder": 68
-  }
+  },
+  "_endedNote": "Ended 2026-11-04: ended on eBay 2026-11-04 10:15 UTC outside this repo's tools (no tool record; owner asked the same day), 0 sold; its supplier part read DEAD in the daily check of 2026-11-04"
 }
