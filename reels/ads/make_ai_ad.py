@@ -1,4 +1,5 @@
-"""Indirect necklace ad (third argument "drawn": the code-drawn opening, full frame, no AI note), PetLab's shape: the hidden problem drawn (AI clip, no product), then the real
+"""Indirect necklace ad (third argument "drawn": the code-drawn opening, full frame, no AI note;
+"full": an AI clip shown full frame, with the AI note), PetLab's shape: the hidden problem drawn (AI clip, no product), then the real
 product. 1080x1920, silent, about 14 s.  usage: make_ai_ad.py <ai_clip.mp4> <out.mp4>"""
 import subprocess
 import sys
@@ -12,6 +13,7 @@ TMP = Path("/tmp/ai_ad_parts")
 TMP.mkdir(exist_ok=True)
 clip, out = sys.argv[1], sys.argv[2]
 DRAWN = sys.argv[3:] == ["drawn"]
+FULL = DRAWN or sys.argv[3:] == ["full"]  # "full": an AI clip that already leaves room for the words at the top
 INK, PAPER = (26, 26, 26), (246, 243, 238)
 
 
@@ -74,7 +76,7 @@ strip(d, 1515)
 band(d, ["Order by Nov 21"], 1600, font("Inter-SemiBold.otf", 40), INK, (255, 214, 102))
 f3.save(TMP / "f3.png")
 
-first = (f"[0:v]fps=30,setsar=1,scale={W}:{H}[a];" if DRAWN else
+first = (f"[0:v]fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[a];" if FULL else
          f"[0:v]fps=30,setsar=1,split[s1][s2];[s1]scale={W}:{H},boxblur=30:2,eq=brightness=-0.12[bg];"
          f"[s2]scale=864:1536[fg];[bg][fg]overlay=108:384[a];")
 vf_ai = (first +

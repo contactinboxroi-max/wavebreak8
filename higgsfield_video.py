@@ -5,11 +5,13 @@ checked frame by frame against its record. Every clip is billed to the prepaid b
 run asks Higgsfield's free estimate first and stops above --max-usd. The key is read at run time
 and never printed.
 
-python higgsfield_video.py t2v "<prompt>" out.mp4 [--aspect 9:16] [--seconds 5] [--res 720p] [--max-usd 1.5]
-python higgsfield_video.py i2v "<prompt>" out.mp4 --image photo.jpg [...]
-python higgsfield_video.py estimate t2v "<prompt>"    (free, prints the price only)
+python higgsfield_video.py estimate <model> '<json args>'            (free, prints the price only)
+python higgsfield_video.py run <model> '<json args>' out [--image photo.jpg] [--max-usd 1.0]
+Prices read 2026-11-04 (docs/shop.md): kling-video/v3.0/pro/image-to-video $0.56 for 5 s with
+"sound": "off"; higgsfield-ai/soul/standard about $0.09 a picture; Seedance 2.5 $2.31 at 720p.
 """
 import argparse
+import json
 import math
 import os
 import re
@@ -17,7 +19,6 @@ import sys
 
 import requests
 
-MODELS = {"t2v": "bytedance/seedance-2.5/text-to-video", "i2v": "bytedance/seedance-2.5/image-to-video"}
 
 
 def _key():
@@ -54,25 +55,24 @@ def estimate(model, args, aspect="9:16"):
     return math.ceil(w * h * args["duration"] * 24 / 1024) * rate / 1000
 
 
-def generate(kind, prompt, out, image=None, aspect="9:16", seconds=5, res="720p", max_usd=1.5, audio=False):
+def run(model, args, out, image=None, max_usd=1.0, aspect="9:16"):
+    """One paid request: upload `image` as image_url if given, price it, stop above max_usd, wait,
+    then save the picture or video to `out`. Failed and moderated requests are refunded."""
     _key()
     import higgsfield_client as hf
 
-    model = MODELS[kind]
-    args = {"prompt": prompt, "duration": seconds, "resolution": res, "generate_audio": audio}
-    if kind == "t2v":
-        args["aspect_ratio"] = aspect
-    else:
+    args = dict(args)
+    if image:
         args["image_url"] = hf.upload_file(image)
-    usd = estimate(model, args, aspect if kind == "t2v" else "1:1")
-    print(f"price: {'$%.3f' % usd if usd is not None else 'not given'} ({model}, {seconds} s, {res})")
+    usd = estimate(model, args, aspect)
+    print(f"price: {'$%.3f' % usd if usd is not None else 'not given'} ({model})")
     if usd is None or usd > max_usd:
         sys.exit(f"stopped before paying: the price is above --max-usd {max_usd} or Higgsfield gave none")
     result = hf.subscribe(model, arguments=args)
     status = result.get("status")
-    url = (result.get("video") or {}).get("url")
+    url = (result.get("video") or {}).get("url") or ((result.get("images") or [{}])[0]).get("url")
     if status != "completed" or not url:
-        sys.exit(f"no video: status {status!r} (failed and moderated requests are refunded), request {result.get('request_id')}")
+        sys.exit(f"nothing made: status {status!r} (failed and moderated requests are refunded), request {result.get('request_id')}")
     data = requests.get(url, timeout=120).content
     with open(out, "wb") as f:
         f.write(data)
@@ -81,24 +81,20 @@ def generate(kind, prompt, out, image=None, aspect="9:16", seconds=5, res="720p"
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("kind", choices=["t2v", "i2v", "estimate"])
-    ap.add_argument("rest", nargs="+")
-    ap.add_argument("--image")
-    ap.add_argument("--aspect", default="9:16")
-    ap.add_argument("--seconds", type=int, default=5)
-    ap.add_argument("--res", default="720p")
-    ap.add_argument("--max-usd", type=float, default=1.5)
-    ap.add_argument("--audio", action="store_true")
+    ap.add_argument("action", choices=["run", "estimate"])
+    ap.add_argument("model", help="e.g. kling-video/v3.0/pro/image-to-video, higgsfield-ai/soul/standard")
+    ap.add_argument("args", help='the request as JSON, e.g. \'{"prompt": "...", "duration": 5, "sound": "off"}\'')
+    ap.add_argument("out", nargs="?")
+    ap.add_argument("--image", help="a local picture, uploaded and sent as image_url")
+    ap.add_argument("--aspect", default="9:16", help="only used to work out a per-token price")
+    ap.add_argument("--max-usd", type=float, default=1.0)
     a = ap.parse_args()
-    if a.kind == "estimate":
-        kind, prompt = a.rest[0], a.rest[1]
-        args = {"prompt": prompt, "duration": a.seconds, "resolution": a.res, "generate_audio": a.audio}
-        if kind == "t2v":
-            args["aspect_ratio"] = a.aspect
-        usd = estimate(MODELS[kind], args, a.aspect)
-        print("price: not given" if usd is None else f"price: ${usd:.2f}")
+    args = json.loads(a.args)
+    if a.action == "estimate":
+        usd = estimate(a.model, args, a.aspect)
+        print("price: not given" if usd is None else f"price: ${usd:.3f}")
         return
-    generate(a.kind, a.rest[0], a.rest[1], a.image, a.aspect, a.seconds, a.res, a.max_usd, a.audio)
+    run(a.model, args, a.out, a.image, a.max_usd, a.aspect)
 
 
 if __name__ == "__main__":

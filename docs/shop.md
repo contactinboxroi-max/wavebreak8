@@ -203,6 +203,11 @@ $0.84 with sound on; Kling 2.6 Pro $0.70; Kling 2.5 Turbo Pro $0.35, Standard $0
 message named Seedance 2.5; Claude first quoted about $0.42 for Kling 3.0 from a third-party site, and the live
 estimate is $0.56. Picture first, then animate (the method in row 59 of docs/instagram-saves.md, which also fits
 the products: a product clip must start from its own real listing photo).
+The first paid Higgsfield run (owner "yes Kling", 2026-11-04): a picture from `higgsfield-ai/soul/standard`
+($0.094, `reels/ads/necklace-ai-cloud-still-soul-2026-11-04.png`, a worried cloud this time), animated with Kling 3.0
+Pro, sound off ($0.560, `reels/ads/necklace-ai-cloud-clip-kling3-2026-11-04.mp4`); $0.654 of the $10 balance. Checked
+frame by frame: the box stays closed, no people, no jewelry, no text. The ad built from it, full frame:
+`reels/ads/necklace-ai-indirect-kling-2026-11-04.mp4` (`make_ai_ad.py <clip> <out> full`).
 
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
