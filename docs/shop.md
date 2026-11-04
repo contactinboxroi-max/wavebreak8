@@ -208,6 +208,8 @@ The first paid Higgsfield run (owner "yes Kling", 2026-11-04): a picture from `h
 Pro, sound off ($0.560, `reels/ads/necklace-ai-cloud-clip-kling3-2026-11-04.mp4`); $0.654 of the $10 balance. Checked
 frame by frame: the box stays closed, no people, no jewelry, no text. The ad built from it, full frame:
 `reels/ads/necklace-ai-indirect-kling-2026-11-04.mp4` (`make_ai_ad.py <clip> <out> full`).
+The owner approved it the same day ("Ok. Approved"): the drop-off test runs the still
+(`necklace-still-direct-2026-11-04.jpg`) and this Kling video; the vidIQ and code-drawn versions stay on file unused.
 
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
