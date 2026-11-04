@@ -181,6 +181,16 @@ stays in the ad.
 Owner's verdict after watching both side by side: the free clip is "complete slop", only the vidIQ one
 looks normal. Free AI clips are not used.
 
+**The drop-off test (owner "Yes", 2026-11-04):** the picture ad and the AI video, $5 a day for 7 days, owner-run
+in Meta, ending before 2026-11-21; it reads where people drop off (ad clicks, gift page visits, taps on "See it on
+eBay", eBay views, sales), not which ad sells. The owner asked whether Claude can run the ad: no (goal 10, Claude
+never pays, creates or changes the ad; PURCHASE never). The visit and tap counter is blocked: the Cloudflare key in the
+environment can deploy Pages but gets "Authentication error [code: 10000]" on Workers KV and "not authorized" on
+Analytics reads. Adding storage through a wrangler.toml would also replace the dashboard's plain-text
+VERIFICATION_TOKEN that the eBay deletion endpoint needs, so a KV namespace must be bound through the Pages project API
+instead. The owner adds "Workers KV Storage: Edit" to the existing key (same key, no new value); until then the
+read is Meta's link clicks against the necklace's eBay views on normal days.
+
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
   drafts use our own photos only.
