@@ -1558,8 +1558,8 @@
    "due": "2026-11-11",
    "goal": "gift-page-sales",
    "what": "OWNER: decide and switch on the paused Meta necklace ad in Ads Manager",
-   "why": "Built PAUSED by Claude 2026-11-04 (dial META_AD; docs/shop.md section 4, 'Built in Meta, PAUSED'): campaign 120252098000960383, ad set 120252098001670383 (both PAUSED, read back 2026-11-04). Runs 2026-11-12 to 2026-11-18 New York time at 15.81 shekels a day (the account bills in ILS; $5.00 at 3.1633), about $35 in all. The two ads are NOT built yet: Meta refused the creative because the Meta app is in development mode (error_subcode 1885183). Decided with the oval watch ad readout (docs/owner-decisions.md 2026-11-04).",
-   "then": "First the ads must exist: the owner switches the Meta app to Live and Claude builds Ad 1 'Direct still' and Ad 2 'Indirect Kling video' into ad set 120252098001670383 PAUSED (texts and media IDs in docs/shop.md), or the owner builds them by hand there. Then the owner turns on 'AI info' for Ad 2, and, if the answer is yes, switches on the campaign, the ad set and both ads in Ads Manager. Claude never switches anything on. If the answer is no, mark done with the owner's words.",
+   "why": "Built PAUSED by Claude 2026-11-04 (dial META_AD; docs/shop.md section 4, 'Built in Meta, PAUSED'): campaign 120252098000960383, ad set 120252098001670383, Ad 1 'Direct still' 120252098102980383, Ad 2 'Indirect Kling video' 120252098103420383 (all PAUSED, read back 2026-11-04). Runs 2026-11-12 to 2026-11-18 New York time at 15.81 shekels a day (the account bills in ILS; $5.00 at 3.1633), about $35 in all. Decided with the oval watch ad readout (docs/owner-decisions.md 2026-11-04).",
+   "then": "The owner turns on 'AI info' for Ad 2 (Indirect Kling video) in Ads Manager (no API field for it was found), then, if the answer is yes, switches on the campaign, the ad set and both ads. Claude never switches anything on. If the answer is no, mark done with the owner's words.",
    "repeat_days": null,
    "done": false
   },
@@ -1568,7 +1568,7 @@
    "due": "2026-11-12",
    "goal": "gift-page-sales",
    "what": "Read the Meta necklace ad's results every day while it runs",
-   "why": "Charter dial META_AD: Claude reads results daily and pauses at the stop rule ($35 spent with 0 sales, or a sale costing more than the necklace's net, $12.91 in docs/shop.md). campaign 120252098000960383, ad set 120252098001670383 (both PAUSED, read back 2026-11-04).",
+   "why": "Charter dial META_AD: Claude reads results daily and pauses at the stop rule ($35 spent with 0 sales, or a sale costing more than the necklace's net, $12.91 in docs/shop.md). campaign 120252098000960383, ad set 120252098001670383, Ad 1 'Direct still' 120252098102980383, Ad 2 'Indirect Kling video' 120252098103420383 (all PAUSED, read back 2026-11-04).",
    "then": "Only once the owner has switched it on: run `python gift_counts.py` (src=meta visits and taps) and read the insights of campaign 120252098000960383 (spend in shekels, impressions, link clicks, per ad), plus eBay orders of 960118141830. Report in plain words. At the stop rule, pause the campaign and say so; never turn anything on, raise the budget or extend the dates. Stop repeating after the last day, 2026-11-18, with a final read on 2026-11-19, then mark done.",
    "repeat_days": 1,
    "done": false

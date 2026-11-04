@@ -215,7 +215,8 @@ The owner asked about adding the vidIQ video as a third ad and raising the test 
 keep it": two ads, $35, stop rule unchanged.
 
 **Built in Meta, PAUSED, 2026-11-04 (dial META_AD; Marketing API v23.0, ad account act_ from META_AD_ACCOUNT_ID).
-HALF BUILT: Meta refused the ads, see the error below.**
+FULLY BUILT and all PAUSED: campaign, ad set and both ads (the ads were added the same evening, once the owner
+published the Meta app).**
 - Campaign 120252098000960383 "Necklace drop-off test 2026-11", OUTCOME_TRAFFIC, special_ad_categories [].
   Read back: status PAUSED, effective_status PAUSED.
 - Ad set 120252098001670383 "Necklace drop-off test 2026-11 US 25-65+": 2026-11-12 00:00 to 2026-11-18 23:59
@@ -229,21 +230,21 @@ HALF BUILT: Meta refused the ads, see the error below.**
 - Uploaded to the ad account: the still `necklace-still-direct-2026-11-04.jpg` (image hash
   5dd6dc032497dce4b49ecc8b1788cc8c), the Kling video (video 2527630987729020, ready) and its thumbnail, the frame
   at second 11 (the real photo end card, image hash bda317ef8efb93b78547c38869373a39).
-- NOT BUILT: both ads. Creating the first ad creative (Direct still) failed with Meta's exact error:
-  `(#100) Invalid parameter, error_subcode 1885183, "Ads creative post was created by an app that is in
-  development mode. It must be in public to create this ad."` The Meta app behind META_ADS_TOKEN is in
-  Development mode. Per the task, no workaround was tried. Read back: the campaign has 0 ads, and no creative
-  was made. Fix (owner): switch the app to Live in developers.facebook.com (App settings, app mode), then Claude
-  builds the two ads into ad set 120252098001670383; or build the two ads by hand in Ads Manager inside that
-  ad set with the texts below.
-- Ready for the two ads (both: link https://wavebreak8.pages.dev/gifts/?src=meta#necklace, SHOP_NOW, Page
+- First try at the ads failed with Meta's exact error: `(#100) Invalid parameter, error_subcode 1885183, "Ads
+  creative post was created by an app that is in development mode. It must be in public to create this ad."` The
+  owner published the Meta app "Wavebreak8 Posting" (2026-11-04, about 23:59 Israel time) and the ads were built.
+- Ad 1 "Direct still": ad 120252098102980383, creative 1158701519838602. Ad 2 "Indirect Kling video": ad
+  120252098103420383, creative 2686157908533455 (video 2527630987729020, thumbnail the frame at second 11). Both went
+  IN_PROCESS, then PENDING_REVIEW (Meta's review), then PAUSED.
+- Read back 2026-11-04: campaign, ad set, Ad 1 and Ad 2 all status PAUSED and effective_status PAUSED. Nothing ACTIVE.
+  On both creatives every Meta automatic creative feature reads OPT_OUT (none opted in), so Meta cannot alter the
+  product photo or the texts.
+- The two ads (both: link https://wavebreak8.pages.dev/gifts/?src=meta#necklace, SHOP_NOW, Page
   Wavebreak8 995117643693711, Instagram wavebreak8 17841445624740969, headline "To My Daughter Necklace"):
   Ad 1 "Direct still": "To My Daughter, Love, Your Dad. A love knot necklace on its card, in its box. $34.99,
   free US shipping. Order by Nov 21." ($34.99 is the live eBay price of 960118141830, `verify.py --full`
   2026-11-04.) Ad 2 "Indirect Kling video": "Last year's gift looked nothing like the photo. This year, every
   gift says exactly what is in the box." All three texts pass the necklace's honesty bans, no em or en dashes.
-  Meta's automatic creative changes (image touch-ups, expansion, templates, animation, text changes, text
-  overlay, crop) are to be opted out, so Meta cannot alter the product photo.
 - AI label: no Marketing API field for Meta's AI disclosure was found, so the owner turns on "AI info" for
   Ad 2 in Ads Manager (its first 5 seconds are AI-made).
 
