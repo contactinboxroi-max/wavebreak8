@@ -647,7 +647,7 @@ def stats(since, until):
     2026-10-02), so it is skipped and counted here, never guessed."""
     def one(h):
         """(Facebook link clicks, Facebook views, Instagram views) for one post."""
-        fb_clicks = fb_views = ig_views = 0
+        fb_clicks = fb_views = ig_views = fb_gone = 0
         if h.get("deleted"):
             pass
         elif "/reel/" in h["facebook"].get("url", ""):
@@ -657,22 +657,34 @@ def stats(since, until):
                 "GET", f"{h['facebook']['id']}/video_insights")["data"]}
             fb_views += int(fb.get("fb_reels_total_plays") or 0)
         else:
-            fb = {x["name"]: x["values"][0]["value"] for x in call(
-                "GET", f"{h['facebook']['id']}/insights",
-                metric="post_clicks_by_type,post_media_view")["data"]}
+            try:
+                fb = {x["name"]: x["values"][0]["value"] for x in call(
+                    "GET", f"{h['facebook']['id']}/insights",
+                    metric="post_clicks_by_type,post_media_view")["data"]}
+            except RuntimeError:
+                # Removed outside meta_post.py (post 122, 2026-11-04: by hand or by Facebook),
+                # so no `deleted` mark. Gone only if the Page's own list for that hour lacks
+                # it; a post still listed re-raises, so a lost permission is never read as gone.
+                at = int(dt.datetime.fromisoformat(h["at"]).timestamp())
+                listed = call("GET", f"{PAGE_ID}/posts", fields="id", limit=100,
+                              since=at - 3600, until=at + 3600).get("data") or []
+                if h["facebook"]["id"] in {x["id"] for x in listed}:
+                    raise
+                fb, fb_gone = {}, 1
             fb_clicks += int((fb.get("post_clicks_by_type") or {}).get("link clicks") or 0)
             fb_views += int(fb.get("post_media_view") or 0)
         if not h.get("instagram_gone"):
             ig = call("GET", f"{h['instagram']['id']}/insights", metric="views")["data"]
             ig_views += int(ig[0]["values"][0]["value"] or 0)
-        return fb_clicks, fb_views, ig_views
+        return fb_clicks, fb_views, ig_views, fb_gone
 
     hs = [h for h in posted() if since <= dt.datetime.fromisoformat(h["at"]).date() < until]
     n, gone = len(hs), sum(bool(h.get("deleted")) + bool(h.get("instagram_gone")) for h in hs)
     # 8 posts side by side: one at a time this was about a minute of the daily message (2026-10-17).
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(8) as pool:
-        fb_clicks, fb_views, ig_views = (sum(c) for c in zip((0, 0, 0), *pool.map(one, hs)))
+        fb_clicks, fb_views, ig_views, found = (sum(c) for c in zip((0, 0, 0, 0), *pool.map(one, hs)))
+    gone += found
     bio, day = 0, since
     while day < until:          # Meta reads at most 30 days per call
         end = min(day + dt.timedelta(days=30), until)
@@ -911,6 +923,26 @@ def selftest():
     want("a removed post's numbers are never asked for, and the total says it is left out",
          "ig7/insights" not in asked and "fb8/insights" not in asked and s["gone"] == 2
          and (s["fb_views"], s["ig_views"]) == (4, 5) and "2 removed posts not counted" in gone_note(s))
+    lost = [{"at": "2026-10-27T12:20:39+00:00", "facebook": {"id": "fb9", "url": "p"}, "instagram": {"id": "ig9"}}]
+
+    def meta3(listed):
+        def f(method, path, **k):
+            if path == "fb9/insights":
+                raise RuntimeError("Meta GET fb9/insights: Unsupported get request.")
+            if path == f"{PAGE_ID}/posts":
+                return {"data": [{"id": "fb9"}] if listed else []}
+            return meta(method, path, **k)
+        return f
+    with um.patch.object(me, "posted", return_value=lost), um.patch.object(me, "call", side_effect=meta3(False)):
+        s = stats(dt.date(2026, 10, 27), dt.date(2026, 10, 28))
+    want("a Facebook post removed outside this tool is counted as removed, its Instagram views kept",
+         s["gone"] == 1 and s["ig_views"] == 5)
+    try:
+        with um.patch.object(me, "posted", return_value=lost), um.patch.object(me, "call", side_effect=meta3(True)):
+            stats(dt.date(2026, 10, 27), dt.date(2026, 10, 28))
+        want("a post the Page still lists is never read as removed", False)
+    except RuntimeError:
+        want("a post the Page still lists is never read as removed", True)
     import compose_video
     sent = []
 
