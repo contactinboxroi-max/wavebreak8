@@ -2045,3 +2045,16 @@ read results daily, pause at the stop rule ($35 with 0 sales, or a sale costing 
 it on, raise a budget, extend dates or add a payment method. Goal 10's text changed to match. It waits on the owner
 giving the Meta key ads_management; the visit and tap counter waits on "Workers KV Storage: Edit" on the Cloudflare
 key (docs/shop.md, the drop-off test). The 2026-11-11 decision on whether to run the ad at all stands.
+
+## 2026-11-04: AI may animate a product's own real photo (owner: "yes rule")
+Charter goal 7's AI footage rule of 2026-11-02 allowed AI only for scenes without a product. The owner asked why
+not show the product in AI as well as real photos; Claude gave the risk (buyers' first worry is "it looked nothing
+like the photo", AI changes size, shine, stones and colour, and Meta can reject a misleading ad) and proposed the
+middle way, which the owner accepted: AI may show a product only by animating that product's own real listing
+photo (a camera move, light on it, a lid closing), matching it exactly in size, colour, parts and printed words,
+never anything that does not ship; Claude checks every frame against the product record and drops any clip that
+changes something. Unchanged: never a product invented by AI, never people wearing or using a product, never buyers
+or reviews, never in eBay listings or the gift page's photos, and every post that uses AI is labelled. The same
+conversation proposed the Higgsfield API (about $0.08 a second for Kling 3.0 by third-party reads in October, a
+prepaid balance the owner loads); that is not yet decided, and Higgsfield stays held to 2026-11-15 until the owner
+says otherwise.
