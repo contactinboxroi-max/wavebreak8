@@ -195,6 +195,15 @@ The ad links to https://wavebreak8.pages.dev/gifts/?src=meta#necklace so its vis
 third-party gateway, and Shopify Payments does not appear to serve stores based in Israel, so it waits on a
 business registration, as PayPal did; Claude advised testing on eBay first.
 
+**Higgsfield prices, read 2026-11-04 from its free estimate endpoint with the owner's key (`higgsfield_video.py`;
+5 second clips, before any discount):** Seedance 2.5 $1.03 at 480p, $2.31 at 720p, $5.69 at 1080p (9:16, worked from
+its per-token rate); Kling 3.0 Pro (`kling-video/v3.0/pro/image-to-video` or `/text-to-video`) $0.56 with sound off,
+$0.84 with sound on; Kling 2.6 Pro $0.70; Kling 2.5 Turbo Pro $0.35, Standard $0.21; Higgsfield's own picture model
+`higgsfield-ai/soul/standard` $0.094 a picture. Nano Banana Pro was not found under the IDs tried. The pasted setup
+message named Seedance 2.5; Claude first quoted about $0.42 for Kling 3.0 from a third-party site, and the live
+estimate is $0.56. Picture first, then animate (the method in row 59 of docs/instagram-saves.md, which also fits
+the products: a product clip must start from its own real listing photo).
+
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
   drafts use our own photos only.
