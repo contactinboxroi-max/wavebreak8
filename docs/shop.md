@@ -214,6 +214,39 @@ The owner asked about adding the vidIQ video as a third ad and raising the test 
 (about 11 clicks an ad would name no winner, and it adds nothing to the drop-off question), and the owner said "Ok
 keep it": two ads, $35, stop rule unchanged.
 
+**Built in Meta, PAUSED, 2026-11-04 (dial META_AD; Marketing API v23.0, ad account act_ from META_AD_ACCOUNT_ID).
+HALF BUILT: Meta refused the ads, see the error below.**
+- Campaign 120252098000960383 "Necklace drop-off test 2026-11", OUTCOME_TRAFFIC, special_ad_categories [].
+  Read back: status PAUSED, effective_status PAUSED.
+- Ad set 120252098001670383 "Necklace drop-off test 2026-11 US 25-65+": 2026-11-12 00:00 to 2026-11-18 23:59
+  New York time (Meta shows it as 2026-11-12 07:00 to 2026-11-19 06:59 Israel time, the account's zone), 7 days;
+  LINK_CLICKS, billed on IMPRESSIONS, lowest cost with no cap, website destination, United States, ages 25 to 65+,
+  Advantage audience off, automatic placements. Read back: status PAUSED, effective_status PAUSED.
+- Budget: the ad account bills in Israeli shekels (ILS), not dollars, so 500 would have meant 5.00 shekels
+  (about $1.58). The daily budget is 15.81 shekels (1581 agorot): $5.00 at 3.1633 shekels a dollar
+  (frankfurter.dev 2026-11-04; open.er-api.com read 3.1641), rounded down so it never passes $5 a day.
+  7 days is 110.67 shekels, about $34.99. Meta charges in shekels, so the dollar figure moves with the rate.
+- Uploaded to the ad account: the still `necklace-still-direct-2026-11-04.jpg` (image hash
+  5dd6dc032497dce4b49ecc8b1788cc8c), the Kling video (video 2527630987729020, ready) and its thumbnail, the frame
+  at second 11 (the real photo end card, image hash bda317ef8efb93b78547c38869373a39).
+- NOT BUILT: both ads. Creating the first ad creative (Direct still) failed with Meta's exact error:
+  `(#100) Invalid parameter, error_subcode 1885183, "Ads creative post was created by an app that is in
+  development mode. It must be in public to create this ad."` The Meta app behind META_ADS_TOKEN is in
+  Development mode. Per the task, no workaround was tried. Read back: the campaign has 0 ads, and no creative
+  was made. Fix (owner): switch the app to Live in developers.facebook.com (App settings, app mode), then Claude
+  builds the two ads into ad set 120252098001670383; or build the two ads by hand in Ads Manager inside that
+  ad set with the texts below.
+- Ready for the two ads (both: link https://wavebreak8.pages.dev/gifts/?src=meta#necklace, SHOP_NOW, Page
+  Wavebreak8 995117643693711, Instagram wavebreak8 17841445624740969, headline "To My Daughter Necklace"):
+  Ad 1 "Direct still": "To My Daughter, Love, Your Dad. A love knot necklace on its card, in its box. $34.99,
+  free US shipping. Order by Nov 21." ($34.99 is the live eBay price of 960118141830, `verify.py --full`
+  2026-11-04.) Ad 2 "Indirect Kling video": "Last year's gift looked nothing like the photo. This year, every
+  gift says exactly what is in the box." All three texts pass the necklace's honesty bans, no em or en dashes.
+  Meta's automatic creative changes (image touch-ups, expansion, templates, animation, text changes, text
+  overlay, crop) are to be opted out, so Meta cannot alter the product photo.
+- AI label: no Marketing API field for Meta's AI disclosure was found, so the owner turns on "AI info" for
+  Ad 2 in Ads Manager (its first 5 seconds are AI-made).
+
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
   drafts use our own photos only.
