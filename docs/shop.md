@@ -157,6 +157,17 @@ versions on admakeai.com): a real dog with glowing animated germs drawn over its
 ads runneth.com lists ("I'm yeast", "I'm your dog's bad breath") all draw a hidden problem; none sells a
 gift.
 
+**The two ads, made 2026-11-04 (owner "yes"), for the paid test decided 2026-11-11:** Direct is the still,
+`reels/ads/necklace-still-direct-2026-11-04.jpg`. Indirect copies PetLab's shape, 14 s, silent:
+`reels/ads/necklace-ai-indirect-2026-11-04.mp4`. 0 to 5 s an AI scene (a closed red gift box, a cartoon
+cloud with question marks, no product, no people; marked "AI-made scene" on screen) under "The sign a gift
+will disappoint: the photo shows more than the box holds."; 5 to 10 s the listing's card photo, "Ours ships
+exactly what is in this photo."; 10 to 14 s the still as an end card with "Order by Nov 21". Rebuild with
+`reels/ads/make_still.py` and `make_ai_ad.py`. The AI clip (`necklace-ai-cloud-clip-wan3-2026-11-04.mp4`)
+cost 100 vidIQ credits for 5 seconds of wan-3 at 720p, charged on submit before the price shows (20 a
+second; balance 110 to 10, renews 2026-12-03); the owner had been told it would stop above 40. In Ads
+Manager the owner turns on Meta's AI label for the video.
+
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
   drafts use our own photos only.
