@@ -210,6 +210,9 @@ frame by frame: the box stays closed, no people, no jewelry, no text. The ad bui
 `reels/ads/necklace-ai-indirect-kling-2026-11-04.mp4` (`make_ai_ad.py <clip> <out> full`).
 The owner approved it the same day ("Ok. Approved"): the drop-off test runs the still
 (`necklace-still-direct-2026-11-04.jpg`) and this Kling video; the vidIQ and code-drawn versions stay on file unused.
+The owner asked about adding the vidIQ video as a third ad and raising the test to $50; Claude advised against
+(about 11 clicks an ad would name no winner, and it adds nothing to the drop-off question), and the owner said "Ok
+keep it": two ads, $35, stop rule unchanged.
 
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
