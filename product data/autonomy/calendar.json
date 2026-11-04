@@ -1540,6 +1540,15 @@
    "then": "Remind the owner in one line until it exists (list_triggers shows a routine whose prompt names docs/marketing/outreach-routine.md). Then mark done.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "hf-free-video-test",
+   "due": "2026-11-05",
+   "goal": "meta-clicks",
+   "what": "Test free AI video on Hugging Face with the owner's HF_TOKEN (saved in the environment 2026-11-04; a new session picks it up)",
+   "why": "Owner 'Try it', 2026-11-04: vidIQ charged 100 credits for one 5 second clip (balance 10 to 2026-12-03). The free LTX-Video demo (Lightricks/ltx-video-distilled, zero-a10g, via gradio_client) refused this machine's shared anonymous quota ('120s requested vs. -60s left'). Wan 2.x is Apache 2.0; LTX-Video's licence allows commercial use under $10M a year.",
+   "then": "Run the same cloud-over-a-closed-gift prompt (docs/shop.md, the two ads) at height 896, width 512, 5 s, text-to-video, with Client(..., hf_token=os.environ['HF_TOKEN']); compare with reels/ads/necklace-ai-cloud-clip-wan3-2026-11-04.mp4 and tell the owner in plain words whether free clips are good enough and how many a day the quota allows. If HF_TOKEN is still missing, tell the owner once.",
+   "repeat_days": null
   }
  ]
 }
