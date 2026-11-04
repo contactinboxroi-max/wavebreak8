@@ -1520,6 +1520,16 @@
    "done": true,
    "last_read": "2026-11-04",
    "outcome": "2026-11-04: buyers see it. Browse reads IN_STOCK, 2 available, $24.49, Expedited, delivery 2026-11-18 to 2026-11-20. Only eBay's offer summary still reads OUT_OF_STOCK, so verify.py keeps flagging it; nothing for the owner to do."
+  },
+  {
+   "id": "cold-email-plan-review",
+   "due": "2026-11-15",
+   "goal": "gift-page-sales",
+   "what": "Put the cold email plan to the owner at the 2026-11-15 review: yes, no or change",
+   "why": "Owner 'Yes, save it for the review', 2026-11-04. The plan is docs/shop.md section 4, 'Cold email plan'. Held under goal 3's rule that a new channel waits for 2026-11-15 unless the owner says go ahead. The 3 gift guide drafts in Gmail (gift-guide-replies) are separate: the owner said 'No' to sending them on 2026-11-04 and they stay unsent.",
+   "then": "Show the plan in a few plain lines. On yes: first a lawyer's check of Israel's anti-spam law (the owner arranges it; Claude never pays), then 10 a day as the plan says. On no: mark done. Never send any email without the owner's yes for that day's batch.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

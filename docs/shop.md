@@ -86,6 +86,30 @@ cold outreach, paid ads.
    "gifts for her" in November.
 3. Cold: gift guide writers, one personal email each, owner-sent.
 
+**Cold email plan, proposed 2026-11-04, held for the owner's 2026-11-15 review (owner "save it for the
+review"; calendar `cold-email-plan-review`).** Nothing in it runs before the owner's yes then.
+- **Who:** people who publish to an audience: gift guide bloggers, small Instagram and TikTok gift creators
+  (the email in their bio), gift newsletter writers, writers of guides that fit one gift ("gifts for daughter
+  from dad" for the necklace). Never shoppers, never eBay buyers (eBay's off-platform rule), never bought or
+  scraped lists. Owner asked 2026-11-04 for 100 emails a day to likely buyers; Claude advised against it
+  (Israel's anti-spam law needs the recipient's consent before advertising, with damages of up to NIS 1,000 a
+  message without proof of harm; Gmail suspension; eBay's rule) and the owner moved to this plan.
+- **Timing:** Christmas guides were mostly written September to October, so now only "last minute" guides and
+  updates (watches and rose order by December 7, necklace and bracelet by November 21). Valentine's Day is the
+  bigger window: start about December 20 with the necklace, the rose and the watches.
+- **The email:** under about 120 words, one real line from the writer's own guide, ONE gift matched to it, the
+  price, the order-by date, the 30 day refund, the gift page link, no attachments; for creators, that eBay's
+  own affiliate program (eBay Partner Network) can pay them on sales at no cost to the owner. Ends: "If it's
+  not a fit, just say so and I won't write again." No free samples unless the owner decides (the owner's money).
+- **Follow-up:** one reminder after 7 days, then stop.
+- **Pace:** 10 a day, up to 20 to 30 if replies come; Claude writes each, the owner approves each day's batch in
+  one word (owner "I want no manual work", 2026-11-04). Gmail's own cap is 500 a day; 20 to 30 for a new cold
+  sender is common advice, not a Google rule. The Gmail connector wraps every link in a google.com/url redirect.
+- **Measure:** a list of who got which gift and who replied. The gift page counts nothing, so a mention shows
+  only as eBay sales or the writer saying so.
+- **Stop rule:** 30 emails with no reply changes the email; 30 more with none stops it.
+- **First step if approved:** a lawyer's check of Israel's anti-spam law for personal emails to businesses.
+
 **Markbuildsbrands' method (rows 21, 32, 33 of `docs/instagram-saves.md`):** write the research,
 buyer, offer and beliefs documents first (sections 1 and 4 here), then run two kinds of Meta ads:
 "direct" (the product and the offer) and "indirect" (a small story). His emotion is the one the buyer
