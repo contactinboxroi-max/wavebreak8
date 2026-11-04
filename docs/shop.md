@@ -184,12 +184,16 @@ looks normal. Free AI clips are not used.
 **The drop-off test (owner "Yes", 2026-11-04):** the picture ad and the AI video, $5 a day for 7 days, owner-run
 in Meta, ending before 2026-11-21; it reads where people drop off (ad clicks, gift page visits, taps on "See it on
 eBay", eBay views, sales), not which ad sells. The owner asked whether Claude can run the ad: no (goal 10, Claude
-never pays, creates or changes the ad; PURCHASE never). The visit and tap counter is blocked: the Cloudflare key in the
-environment can deploy Pages but gets "Authentication error [code: 10000]" on Workers KV and "not authorized" on
-Analytics reads. Adding storage through a wrangler.toml would also replace the dashboard's plain-text
-VERIFICATION_TOKEN that the eBay deletion endpoint needs, so a KV namespace must be bound through the Pages project API
-instead. The owner adds "Workers KV Storage: Edit" to the existing key (same key, no new value); until then the
-read is Meta's link clicks against the necklace's eBay views on normal days.
+never pays, creates or changes the ad; PURCHASE never). The visit and tap counter is LIVE since 2026-11-04 (owner "Deploy", deployment 5da54951): the page beacons
+POST /count (`cloudflare/pages/functions/count.js`) on each visit and each tap on "Buy now on eBay" or "See it on
+eBay", and a plain daily total is kept in KV namespace wb8-gift-counts (7f4b570e7a3d4dae8679252da058839b), bound as
+COUNTS through the Pages project API, not a wrangler.toml, so the plain-text VERIFICATION_TOKEN that the eBay deletion
+endpoint needs is untouched (read back the same, and the endpoint answered its challenge after the deploy). No IP,
+cookie or identifier; the privacy page says so. The owner added "Workers KV Storage: Edit" to the Cloudflare key.
+The ad links to https://wavebreak8.pages.dev/gifts/?src=meta#necklace so its visits count apart. Read:
+`python gift_counts.py`. Shopify was asked about the same day: about $5 a month on Starter plus 5% a sale with a
+third-party gateway, and Shopify Payments does not appear to serve stores based in Israel, so it waits on a
+business registration, as PayPal did; Claude advised testing on eBay first.
 
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
