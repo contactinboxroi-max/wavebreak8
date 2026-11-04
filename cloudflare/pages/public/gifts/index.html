@@ -251,6 +251,16 @@ document.querySelectorAll(".gift").forEach(g => {
   pick(1);
 });
 
+// Plain daily totals for the drop-off test (docs/shop.md): visits, and taps on the two eBay
+// buttons. No cookie, no identifier; the links work the same if the count fails.
+const SRC = new URLSearchParams(location.search).get("src") === "meta" ? "meta" : "";
+const tally = (e, g) => { try { navigator.sendBeacon("/count?e=" + e + "&g=" + (g || "") + "&src=" + SRC); } catch (_) {} };
+tally("visit", "");
+document.querySelectorAll(".gift").forEach(g => {
+  g.querySelector(".add").addEventListener("click", () => tally("buy", g.id));
+  g.querySelector(".see").addEventListener("click", () => tally("see", g.id));
+});
+
 const left = d => Math.ceil((d - new Date()) / 86400000), n = d => d + (d === 1 ? " day" : " days");
 const days = left(ORDER_BY), fast = left(ORDER_BY_FAST);
 if (days > 0) {
