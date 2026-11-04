@@ -1,4 +1,4 @@
-"""Indirect necklace ad, PetLab's shape: the hidden problem drawn (AI clip, no product), then the real
+"""Indirect necklace ad (third argument "drawn": the code-drawn opening, full frame, no AI note), PetLab's shape: the hidden problem drawn (AI clip, no product), then the real
 product. 1080x1920, silent, about 14 s.  usage: make_ai_ad.py <ai_clip.mp4> <out.mp4>"""
 import subprocess
 import sys
@@ -11,6 +11,7 @@ W, H = 1080, 1920
 TMP = Path("/tmp/ai_ad_parts")
 TMP.mkdir(exist_ok=True)
 clip, out = sys.argv[1], sys.argv[2]
+DRAWN = sys.argv[3:] == ["drawn"]
 INK, PAPER = (26, 26, 26), (246, 243, 238)
 
 
@@ -48,7 +49,8 @@ d = ImageDraw.Draw(ov)
 y = band(d, ["The sign a gift", "will disappoint:"], 150, font("DMSerifDisplay-Regular.ttf", 70))
 band(d, ["the photo shows more than the box holds."], y + 12, font("DMSerifDisplay-Regular.ttf", 44), INK, PAPER)
 note = font("Inter-Regular.otf", 26)
-d.text((40, H - 330), "AI-made scene", font=note, fill=(255, 255, 255, 200))
+if not DRAWN:
+    d.text((40, H - 330), "AI-made scene", font=note, fill=(255, 255, 255, 200))
 ov.save(TMP / "ov1.png")
 
 # Real shot: the listing's card photo on a blurred real ground, line on top.
@@ -72,8 +74,10 @@ strip(d, 1515)
 band(d, ["Order by Nov 21"], 1600, font("Inter-SemiBold.otf", 40), INK, (255, 214, 102))
 f3.save(TMP / "f3.png")
 
-vf_ai = (f"[0:v]fps=30,setsar=1,split[s1][s2];[s1]scale={W}:{H},boxblur=30:2,eq=brightness=-0.12[bg];"
-         f"[s2]scale=864:1536[fg];[bg][fg]overlay=108:384[a];"
+first = (f"[0:v]fps=30,setsar=1,scale={W}:{H}[a];" if DRAWN else
+         f"[0:v]fps=30,setsar=1,split[s1][s2];[s1]scale={W}:{H},boxblur=30:2,eq=brightness=-0.12[bg];"
+         f"[s2]scale=864:1536[fg];[bg][fg]overlay=108:384[a];")
+vf_ai = (first +
          f"[a][1:v]overlay=0:0,trim=duration=5,setpts=PTS-STARTPTS[v0];"
          f"[2:v]scale=8*{W}:-1,zoompan=z='min(zoom+0.0009,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=150:s={W}x{H}:fps=30,setsar=1[v1];"
          f"[3:v]scale={W}:{H},fps=30,setsar=1,trim=duration=4,setpts=PTS-STARTPTS[v2];"

@@ -167,6 +167,10 @@ exactly what is in this photo."; 10 to 14 s the still as an end card with "Order
 cost 100 vidIQ credits for 5 seconds of wan-3 at 720p, charged on submit before the price shows (20 a
 second; balance 110 to 10, renews 2026-12-03); the owner had been told it would stop above 40. In Ads
 Manager the owner turns on Meta's AI label for the video.
+A no-AI version the same day (owner "Can you make the code version"):
+`reels/ads/necklace-drawn-indirect-2026-11-04.mp4`, the opening drawn in code by `reels/ads/make_code_scene.py`
+(the mascot looks up at a worried cloud raining question marks over a closed gift box), then the same real
+shots (`make_ai_ad.py <scene> <out> drawn`). Free, about 2 minutes to render, no AI label needed.
 
 **Where his method breaks the owner's own rules, and what the drafts do instead:**
 - AI made product pictures break "only real footage of what actually ships" (principle 10). The
