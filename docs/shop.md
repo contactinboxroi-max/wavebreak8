@@ -110,7 +110,7 @@ Drafts, all using our real photos:
   bar. The drafts promise only what the product file shows.
 
 **The paid test, approved 2026-11-01 (owner "Yes both"); the owner sets it up and pays in Meta Ads
-Manager, Claude never does.** Held to a decision on 2026-11-08 (owner "Hold until 11-08", same day):
+Manager, Claude never does.** Held again on 2026-11-04 (owner "Hold the Meta ad, wait for the watch"): decided with the oval watch ad readout on 2026-11-11, see `docs/owner-decisions.md` 2026-11-04. First held to 2026-11-08 (owner "Hold until 11-08", same day):
 the free steps run first, and the ad, if it runs, goes 2026-11-09 to 11-16, before the 2026-11-21
 order-by date. Its website URL is `https://wavebreak8.pages.dev/gifts/#necklace`, which opens the
 page at the necklace (the article's `id="necklace"`), so the ad lands on the gift it shows. Live

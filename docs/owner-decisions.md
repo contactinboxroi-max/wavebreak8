@@ -2008,3 +2008,13 @@ it: item 960087098697 only, Smart targeting, $5 a day for 7 days, $35 at most, s
 Hub. Keep it only if a sale costs less than $16.95 in ads. Calendar watch-ad-start and watch-ad-readout. The necklace
 Meta ad is still asked on 2026-11-08.
 
+
+## 2026-11-04: the necklace Meta ad is held, the watch ad decides (owner: "Hold the Meta ad, wait for the watch")
+The 2026-11-08 decision on the necklace Meta ad ($5 a day for 7 days, docs/shop.md section 4) is not taken on that
+date. It moves to the oval watch ad readout on 2026-11-11 (calendar gift-ad-test-decide, read with
+watch-ad-readout). Claude's reasons, as given: a Meta click costs about $1.50 at Mark's US average against $0.23 on
+the watch's eBay Priority ad (its first 11 hours, 2026-11-03: 20 clicks, $4.54, 0 sales), Facebook users are not
+shopping, the gift page adds a step before eBay, and a necklace sale could not be traced to the Meta ad. If the watch
+ad's cost per sale is under $16.95, Claude recommends an eBay Priority ad on the necklace (item 960118141830) before
+the 2026-11-21 order-by date, kept only while a sale costs less than its $12.91 net; if not, no necklace ad. The
+owner decides then; the Meta ad draft stays on file.
