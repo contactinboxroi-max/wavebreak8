@@ -16,7 +16,7 @@
     "_deliveryNote": "Moved from Standard 424678066022 to Expedited 5d 430167209022 on 2026-11-03 (owner 'Yes 1 and 2, and move the 21', after 'Just cut one spare day'; docs/delivery.md): buyers see a latest date 17 days out instead of 31, read back the same day. If the move came inside a 28-day step, that step's read straddles it."
   },
   "listing": {
-    "title": "Black Leather Bracelet Men Tiger Eye Stone 3 Layer Braided Magnetic Clasp 8.5in",
+    "title": "Tiger Eye Black Leather Bracelet Men Stone 3 Layer Braided Magnetic Clasp 8.5in",
     "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
     "descriptionHtml": "<h2>Black Leather Bracelet with Two Tiger Eye Stones, 3 Layers, 8.5 in</h2><p>Three bands of black leather, two braided and one flat, held together by gunmetal tone end caps. Two rectangular brown tiger eye stones sit on the middle band with small dark beads and bars between them. A plain black magnetic clasp closes it.</p><ul><li>In the pack: 1 bracelet</li><li>Length: 8.5 in (about 21.6 cm), one length, not adjustable</li><li>Stones: 2, tiger eye, as the supplier names them</li><li>Bands: leather</li><li>Clasp: magnetic</li></ul><p>The stones vary a little in color and pattern from one bracelet to the next. The bracelet comes on its own, with no box or bag.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p>",
     "aspects": {
@@ -177,7 +177,7 @@
     "listing": {
       "key": "leather-bracelet-tiger-eye-2stone",
       "itemId": "960011522479",
-      "title": "Black Leather Bracelet Men Tiger Eye Stone 3 Layer Braided Magnetic Clasp 8.5in",
+      "title": "Tiger Eye Black Leather Bracelet Men Stone 3 Layer Braided Magnetic Clasp 8.5in",
       "groupKey": "",
       "tiers": [
         {
@@ -194,9 +194,23 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-04 (offer 297157543011). Built by products.py from product data/products/leather-bracelet-tiger-eye-2stone.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card c4f49ba5 (owner: 'Yes 1 to 5'), in the 12% arm of the ad test. Black three-layer leather bracelet with two tiger eye stones, 8.5 in, category 261987, a look-alike of 297209005410 ($15.90, 345 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers; Style 1 B picked by hand (the scout passed only one-stone styles). Expedited after publish by the owner's choice (option 2).)."
+      "_note": "LIVE 2026-10-04 (offer 297157543011). Built by products.py from product data/products/leather-bracelet-tiger-eye-2stone.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card c4f49ba5 (owner: 'Yes 1 to 5'), in the 12% arm of the ad test. Black three-layer leather bracelet with two tiger eye stones, 8.5 in, category 261987, a look-alike of 297209005410 ($15.90, 345 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers; Style 1 B picked by hand (the scout passed only one-stone styles). Expedited after publish by the owner's choice (option 2).).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-05",
+            "kind": "visibility",
+            "what": "title to the selling twin's search words (card 75d0c769): 'Tiger Eye Black Leather Bracelet Men Stone 3 Layer Braided Magnetic Clasp 8.5in'",
+            "before": {
+              "views": 1,
+              "impressions": 20
+            },
+            "before_window": "2026-10-08..2026-11-04"
+          }
+        ]
+      }
     },
-    "listingsOrder": 31,
+    "listingsOrder": 29,
     "fulfillment": {
       "itemId": "960011522479",
       "title": "Black Leather Bracelet Men Tiger Eye Stone 3 Layer Braided Magnetic Clasp 8.5in",
@@ -220,6 +234,6 @@
       ],
       "_note": "LIVE 2026-10-04 (offer 297157543011). Built by products.py from product data/products/leather-bracelet-tiger-eye-2stone.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card c4f49ba5 (owner: 'Yes 1 to 5'), in the 12% arm of the ad test. Black three-layer leather bracelet with two tiger eye stones, 8.5 in, category 261987, a look-alike of 297209005410 ($15.90, 345 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers; Style 1 B picked by hand (the scout passed only one-stone styles). Expedited after publish by the owner's choice (option 2).)."
     },
-    "fulfillmentOrder": 32
+    "fulfillmentOrder": 30
   }
 }

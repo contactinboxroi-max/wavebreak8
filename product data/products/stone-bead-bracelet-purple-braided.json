@@ -102,6 +102,11 @@
         "file": "kit images/purple_bracelet_pack.png",
         "slug": "purple-bracelet-pack",
         "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/fTQAAeSwHVJqwg8Z/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/stone-bead-bracelet-purple-braided_supplier_2.png",
+        "slug": "stone-bead-bracelet-purple-braided-supplier-2",
+        "url": "https://i.ebayimg.com/00/s/ODAwWDgwMA==/z/O7AAAeSwfLBq7JLg/$_1.PNG?set_id=8800005007"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -192,9 +197,23 @@
         }
       ],
       "promotedPct": 0.02,
-      "_note": "LIVE 2026-10-04 (offer 297154350011). Built by products.py from product data/products/stone-bead-bracelet-purple-braided.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 7ae73f86 (owner: 'Yes 1 to 5'), out of the ad test at 2% ($0.12 worst case at 12%). Purple double row braided stone bead bracelet, category 261987, a look-alike of 306516318540 ($12.51, 70 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
+      "_note": "LIVE 2026-10-04 (offer 297154350011). Built by products.py from product data/products/stone-bead-bracelet-purple-braided.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 7ae73f86 (owner: 'Yes 1 to 5'), out of the ad test at 2% ($0.12 worst case at 12%). Purple double row braided stone bead bracelet, category 261987, a look-alike of 306516318540 ($12.51, 70 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-05",
+            "kind": "offer",
+            "what": "photo 6, the supplier's photo of the bracelet on a tube (owner: new photos where possible)",
+            "before": {
+              "views": 2,
+              "impressions": 16
+            },
+            "before_window": "2026-10-08..2026-11-04"
+          }
+        ]
+      }
     },
-    "listingsOrder": 30,
+    "listingsOrder": 28,
     "fulfillment": {
       "itemId": "960011520781",
       "title": "Purple Stone Bead Bracelet Double Row Braided 4mm Beads Adjustable Women Gift",
@@ -218,6 +237,6 @@
       ],
       "_note": "LIVE 2026-10-04 (offer 297154350011). Built by products.py from product data/products/stone-bead-bracelet-purple-braided.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 7ae73f86 (owner: 'Yes 1 to 5'), out of the ad test at 2% ($0.12 worst case at 12%). Purple double row braided stone bead bracelet, category 261987, a look-alike of 306516318540 ($12.51, 70 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
     },
-    "fulfillmentOrder": 31
+    "fulfillmentOrder": 29
   }
 }

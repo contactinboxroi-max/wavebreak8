@@ -16,7 +16,7 @@
     "_deliveryNote": "Moved from Standard 424678066022 to Expedited 5d 430167209022 on 2026-11-03 (owner 'Yes 1 and 2, and move the 21', after 'Just cut one spare day'; docs/delivery.md): buyers see a latest date 17 days out instead of 31, read back the same day. If the move came inside a 28-day step, that step's read straddles it."
   },
   "listing": {
-    "title": "Multicolor Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Unisex",
+    "title": "Colorful Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Women Men",
     "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
     "descriptionHtml": "<h2>Multicolor Stone Bead Bracelet, 4 mm Beads, Gold Tone Spacers</h2><p>A single strand of small stone beads in mixed colors (blue, green, red, brown and purple tones), with gold tone spacer beads between them. It closes with a sliding knot on brown cord: pull the cords to tighten, slide them back to loosen.</p><ul><li>In the pack: 1 bracelet</li><li>Beads: 4 mm</li><li>Fits about 16 to 26 cm around (6.3 to 10.2 in), the size the supplier's photo gives</li><li>Closure: sliding knot with pull cords</li><li>For men and women</li></ul><p>Stone beads vary a little in color and pattern from one bracelet to the next. The bracelet comes on its own, with no box or bag.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p>",
     "aspects": {
@@ -173,7 +173,7 @@
     "listing": {
       "key": "stone-bead-bracelet-multicolor",
       "itemId": "960011518873",
-      "title": "Multicolor Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Unisex",
+      "title": "Colorful Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Women Men",
       "groupKey": "",
       "tiers": [
         {
@@ -190,9 +190,23 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-04 (offer 297151235011). Built by products.py from product data/products/stone-bead-bracelet-multicolor.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card d6c12c1a (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Multicolor stone bead bracelet with gold tone spacers, category 261987, a look-alike of 167017035125 ($12.98, 276 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
+      "_note": "LIVE 2026-10-04 (offer 297151235011). Built by products.py from product data/products/stone-bead-bracelet-multicolor.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card d6c12c1a (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Multicolor stone bead bracelet with gold tone spacers, category 261987, a look-alike of 167017035125 ($12.98, 276 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-05",
+            "kind": "visibility",
+            "what": "title to the selling twin's search words (card cda4b9ec): 'Colorful Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Women Men'",
+            "before": {
+              "views": 1,
+              "impressions": 12
+            },
+            "before_window": "2026-10-08..2026-11-04"
+          }
+        ]
+      }
     },
-    "listingsOrder": 29,
+    "listingsOrder": 27,
     "fulfillment": {
       "itemId": "960011518873",
       "title": "Multicolor Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Unisex",
@@ -216,6 +230,6 @@
       ],
       "_note": "LIVE 2026-10-04 (offer 297151235011). Built by products.py from product data/products/stone-bead-bracelet-multicolor.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card d6c12c1a (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Multicolor stone bead bracelet with gold tone spacers, category 261987, a look-alike of 167017035125 ($12.98, 276 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
     },
-    "fulfillmentOrder": 30
+    "fulfillmentOrder": 28
   }
 }

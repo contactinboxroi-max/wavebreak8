@@ -41,6 +41,11 @@
     "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
     "gallery": [
       {
+        "file": "kit images/fryer-basket-steel-18cm_supplier_2.png",
+        "slug": "fryer-basket-steel-18cm-supplier-2",
+        "url": "https://i.ebayimg.com/00/s/ODAwWDgwMA==/z/F1gAAeSwE95q7JLM/$_1.PNG?set_id=8800005007"
+      },
+      {
         "file": "kit images/fryer_basket_hero.png",
         "slug": "fryer-basket-hero",
         "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/DQAAAeSwoyJqxfVf/$_12.PNG?set_id=880000500F"
@@ -140,9 +145,23 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-07 (offer 303064801011). Built by products.py from product data/products/fryer-basket-steel-18cm.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card f8b1bf78 (owner: 'yes 1 to 5'; it took the place of the voided knife sharpener card 02929248), at a 2% ad. Stainless steel fryer basket, 18 cm, look-alike of 407257719068 ($15.29, 2 in 6 days), category 258599 Deep Fryer Parts & Accessories. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
+      "_note": "LIVE 2026-10-07 (offer 303064801011). Built by products.py from product data/products/fryer-basket-steel-18cm.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card f8b1bf78 (owner: 'yes 1 to 5'; it took the place of the voided knife sharpener card 02929248), at a 2% ad. Stainless steel fryer basket, 18 cm, look-alike of 407257719068 ($15.29, 2 in 6 days), category 258599 Deep Fryer Parts & Accessories. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-05",
+            "kind": "offer",
+            "what": "first photo: the supplier's in-use photo, basket lifting noodles over a pot (supplier gallery 3), the old first photo moved to 2",
+            "before": {
+              "views": 6,
+              "impressions": 129
+            },
+            "before_window": "2026-10-08..2026-11-04"
+          }
+        ]
+      }
     },
-    "listingsOrder": 39,
+    "listingsOrder": 37,
     "fulfillment": {
       "itemId": "960028963995",
       "title": "Stainless Steel Fryer Basket with Handle 18 cm Round Mesh Frying Strainer",
@@ -166,6 +185,6 @@
       ],
       "_note": "LIVE 2026-10-07 (offer 303064801011). Built by products.py from product data/products/fryer-basket-steel-18cm.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card f8b1bf78 (owner: 'yes 1 to 5'; it took the place of the voided knife sharpener card 02929248), at a 2% ad. Stainless steel fryer basket, 18 cm, look-alike of 407257719068 ($15.29, 2 in 6 days), category 258599 Deep Fryer Parts & Accessories. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
     },
-    "fulfillmentOrder": 40
+    "fulfillmentOrder": 38
   }
 }

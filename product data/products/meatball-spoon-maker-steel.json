@@ -16,7 +16,7 @@
     "_deliveryNote": "Moved from Standard 424678066022 to Expedited 5d 430167209022 on 2026-10-27 (owner 'Yes 1 to 3', 'go all today'; docs/delivery.md): buyers see a latest date about 17 days out instead of 31. The move came inside its 28-day step, so that step's read straddles the change."
   },
   "listing": {
-    "title": "Stainless Steel Meatball Maker Spoon Set with Scoop Kitchen Tool",
+    "title": "Stainless Steel Meatball Spoon Maker Set with Scoop Kitchen Tool",
     "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
     "descriptionHtml": "<h2>Stainless Steel Meatball Maker Spoon Set</h2><p>A two piece set for shaping meatballs without rolling them by hand. Scoop the mixture onto the large spoon, press it through the oval hole to shape a ball, then lift it off with the small scoop. Works for meatballs, fish balls and other balls of soft mixture.</p><ul><li>In the pack: 1 meatball spoon and 1 scoop</li><li>Meatball spoon: about 26 cm (10.2 in) long, bowl about 6 cm (2.4 in) wide, with an oval hole</li><li>Scoop: about 14 cm (5.5 in) long, about 4.5 cm (1.8 in) wide</li><li>Material: stainless steel</li><li>Hanging loop on the end of the meatball spoon's handle</li></ul><p>Utensils only: no bowl, meat or cutting board. Sizes are approximate and can differ slightly.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p>",
     "aspects": {
@@ -141,7 +141,7 @@
     "listing": {
       "key": "meatball-spoon-maker-steel",
       "itemId": "960028931158",
-      "title": "Stainless Steel Meatball Maker Spoon Set with Scoop Kitchen Tool",
+      "title": "Stainless Steel Meatball Spoon Maker Set with Scoop Kitchen Tool",
       "groupKey": "",
       "tiers": [
         {
@@ -158,9 +158,23 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-07 (offer 303049479011). Built by products.py from product data/products/meatball-spoon-maker-steel.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 4d83ceb6 (owner: 'yes 1 to 5'), at a 2% ad. Stainless steel meatball spoon with scoop, look-alike of 178455605851 ($16.99, 3 in 36 days), category 20649 Cooking Utensils. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
+      "_note": "LIVE 2026-10-07 (offer 303049479011). Built by products.py from product data/products/meatball-spoon-maker-steel.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 4d83ceb6 (owner: 'yes 1 to 5'), at a 2% ad. Stainless steel meatball spoon with scoop, look-alike of 178455605851 ($16.99, 3 in 36 days), category 20649 Cooking Utensils. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-05",
+            "kind": "visibility",
+            "what": "title to the selling twin's search words (card bf5feb0f): 'Stainless Steel Meatball Spoon Maker Set with Scoop Kitchen Tool'",
+            "before": {
+              "views": 5,
+              "impressions": 87
+            },
+            "before_window": "2026-10-08..2026-11-04"
+          }
+        ]
+      }
     },
-    "listingsOrder": 38,
+    "listingsOrder": 36,
     "fulfillment": {
       "itemId": "960028931158",
       "title": "Stainless Steel Meatball Maker Spoon Set with Scoop Kitchen Tool",
@@ -214,6 +228,6 @@
       ],
       "_note": "LIVE 2026-10-07 (offer 303049479011). Built by products.py from product data/products/meatball-spoon-maker-steel.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 4d83ceb6 (owner: 'yes 1 to 5'), at a 2% ad. Stainless steel meatball spoon with scoop, look-alike of 178455605851 ($16.99, 3 in 36 days), category 20649 Cooking Utensils. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
     },
-    "fulfillmentOrder": 39
+    "fulfillmentOrder": 37
   }
 }

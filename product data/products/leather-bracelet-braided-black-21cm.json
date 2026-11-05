@@ -103,6 +103,11 @@
         "file": "kit images/leather_wristband_value.png",
         "slug": "leather-wristband-value",
         "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ljsAAeSwmGtqwg~B/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/leather-bracelet-braided-black-21cm_supplier_2.png",
+        "slug": "leather-bracelet-braided-black-21cm-supplier-2",
+        "url": "https://i.ebayimg.com/00/s/ODAwWDgwMA==/z/8YgAAeSwD4pq7JL0/$_1.PNG?set_id=8800005007"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -189,9 +194,23 @@
         }
       ],
       "promotedPct": 0.02,
-      "_note": "LIVE 2026-10-04 (offer 297160908011). Built by products.py from product data/products/leather-bracelet-braided-black-21cm.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card f7a401fe (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Black braided leather wristband with a magnetic clasp, 21 cm, category 261999, a look-alike of 177365664918 ($8.90, 80 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited by rule (supplier max 12 days).)."
+      "_note": "LIVE 2026-10-04 (offer 297160908011). Built by products.py from product data/products/leather-bracelet-braided-black-21cm.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card f7a401fe (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Black braided leather wristband with a magnetic clasp, 21 cm, category 261999, a look-alike of 177365664918 ($8.90, 80 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited by rule (supplier max 12 days).).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-05",
+            "kind": "offer",
+            "what": "photo 6, the supplier's photo on a wooden block (owner: new photos where possible)",
+            "before": {
+              "views": 1,
+              "impressions": 36
+            },
+            "before_window": "2026-10-08..2026-11-04"
+          }
+        ]
+      }
     },
-    "listingsOrder": 32,
+    "listingsOrder": 30,
     "fulfillment": {
       "itemId": "960011525302",
       "title": "Black Braided Leather Bracelet Men Magnetic Clasp Wristband 21cm 8.3in Gift",
@@ -244,6 +263,6 @@
       ],
       "_note": "LIVE 2026-10-04 (offer 297160908011). Built by products.py from product data/products/leather-bracelet-braided-black-21cm.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card f7a401fe (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Black braided leather wristband with a magnetic clasp, 21 cm, category 261999, a look-alike of 177365664918 ($8.90, 80 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited by rule (supplier max 12 days).)."
     },
-    "fulfillmentOrder": 33
+    "fulfillmentOrder": 31
   }
 }

@@ -51,6 +51,11 @@
     "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
     "gallery": [
       {
+        "file": "kit images/car-plastic-restorer-100ml_supplier_9.png",
+        "slug": "car-plastic-restorer-100ml-supplier-9",
+        "url": "https://i.ebayimg.com/00/s/MTAwMVgxMDAx/z/mpYAAeSwaYxq7JKu/$_1.PNG?set_id=8800005007"
+      },
+      {
         "file": "kit images/plastic_restorer_hero.png",
         "slug": "plastic-restorer-hero",
         "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/IiMAAeSwWAZqxfvN/$_12.PNG?set_id=880000500F"
@@ -155,9 +160,23 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-07 (offer 303134945011). Built by products.py from product data/products/car-plastic-restorer-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days).)."
+      "_note": "LIVE 2026-10-07 (offer 303134945011). Built by products.py from product data/products/car-plastic-restorer-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days).).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-05",
+            "kind": "offer",
+            "what": "first photo: the supplier's photo of the box, bottle and sponge in a car (supplier description 4), the old first photo moved to 2",
+            "before": {
+              "views": 18,
+              "impressions": 211
+            },
+            "before_window": "2026-10-08..2026-11-04"
+          }
+        ]
+      }
     },
-    "listingsOrder": 40,
+    "listingsOrder": 38,
     "fulfillment": {
       "itemId": "960029044717",
       "title": "Car Plastic Restorer Black Lotion 100 ml with Sponge for Faded Trim Dashboard",
@@ -181,6 +200,6 @@
       ],
       "_note": "LIVE 2026-10-07 (offer 303134945011). Built by products.py from product data/products/car-plastic-restorer-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days).)."
     },
-    "fulfillmentOrder": 41
+    "fulfillmentOrder": 39
   }
 }
