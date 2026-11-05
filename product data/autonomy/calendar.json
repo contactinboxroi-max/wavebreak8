@@ -809,9 +809,10 @@
    "why": "Goal 3's rule fired on 2026-10-18 (8 of 233 passed, 1 in 29) and the owner said go to three changes rather than a lower floor. They only pay off if they are read: the codes say whether the failures are still the match rather than the money, the same-photo split (2 of 3 against 3 of 57 at the time, far too few) says whether a look-alike is worth the eye's time, and a replay says whether a cheaper or later eye agrees with the record before it judges a live product. The supplier-brand rule was loosened the same day (owner \"Yes 3\") and carries a stop rule, so it is read here rather than in a diary item of its own.",
    "then": "python scout.py reasons 14, then python scout.py replay 20 in a session that has NOT read product data/scout_eye.jsonl, judge each sheet, and python scout.py replay-score <key>=PASS ... --judge <model or session>. Report to the owner: the codes by count, the same-photo split, the agreement, and what it would change. THE BRAND RULE: count the options whose log line carries a \"spec brand\" name, how many of them passed, and how many the eye then failed as [brand]. Put scout.brand_risk back to a blanket fail on any non-empty spec brand if the eye failed more than half of them, or if 20 or more got through and not one passed. The 152 in product data/candidates/recheck.json count here too; once scout.logged says every one of them is logged, delete that file and the RECHECK lines in scout.py. Mark this done.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
-   "goal": "feedback-runway"
+   "last_read": "2026-11-05",
+   "outcome": "2026-11-05: scout.py reasons 14 (2026-10-21 to 11-05): 561 checked, 22 passed (1 in 26). Fails by code: net 155, item 150, brand 66, pack 42, stock 32, freight 20, material 17, promo 14, unshown 13, size 12, policy 9, nosupplier 4, message 3, delivery 2. Eye record, 460 decided: with a same-photo candidate 25, 7 passed; look-alikes only 435, 24 passed. Replay: 20 sheets judged blind by this session (scout_eye.jsonl not read first), 18 of 20 agree with the record; both misses were judged PASS on item alone where the record failed them on more than the item (ebay-196244991777 the collar engraves the buyer's pet name and phone; ebay-366678439134 a brand on the label and 3 bottles against 1). BRAND RULE: 337 options since 2026-10-19 carried a spec brand; 8 passed, the eye failed 53 as [brand] (16% of 337; 49 of the 201 lines the eye judged, 24%). Not more than half, and 8 passed, so scout.brand_risk stays loosened. recheck.json: 159 of 159 logged, so the file and its RECHECK lines in scout.py were deleted.",
+   "goal": "feedback-runway",
+   "done": true
   },
   {
    "id": "held-kits-watchers-2026-11-03",
@@ -830,7 +831,10 @@
    "goal": "profit",
    "what": "Read the $25 to $50 first order of the daily search (scout.PRICE_FIRST, owner \"Yes\" 2026-10-20)",
    "why": "On 2026-10-20 the $30 to $50 band found the most profit a sale per 100 products checked (about $30, against about $20 at $10 to $15), but on only 12 passes, and pricier rows pass less often, so the change may cost cards and goal 3's count. It is kept only if it finds profit, which this read decides.",
-   "then": "From product data/batch_log.md lines dated 2026-10-21 or later, priced by their 'at $X' figure: products checked and passed at $25 to $50 and at every other price, the average worst-case profit of the passes in each, and cards published a day against the 7 days before 2026-10-21. STOP RULE: if the $25 to $50 rows pass under 1 in 40, set scout.PRICE_FIRST so it selects nothing (or remove it) and tell the owner. Otherwise report the numbers to the owner with a keep or change recommendation."
+   "then": "From product data/batch_log.md lines dated 2026-10-21 or later, priced by their 'at $X' figure: products checked and passed at $25 to $50 and at every other price, the average worst-case profit of the passes in each, and cards published a day against the 7 days before 2026-10-21. STOP RULE: if the $25 to $50 rows pass under 1 in 40, set scout.PRICE_FIRST so it selects nothing (or remove it) and tell the owner. Otherwise report the numbers to the owner with a keep or change recommendation.",
+   "done": true,
+   "last_read": "2026-11-05",
+   "outcome": "2026-11-05, batch_log.md 2026-10-21 to 11-04 (15 days) against 2026-10-14 to 10-20 (7 days): checked 547 (36.5 a day) against 523 (74.7), passed 22 (1 in 24.9) against 17 (1 in 30.8), published 18 (1.20 a day) against 13 (1.86). At $25 to $50: 170 checked, 9 passed (1 in 18.9), worst-case profit of the passes $6.43 on average (the lower end at the lower of the two ad rates shown). Every other price: 363 checked, 12 passed (1 in 30.2), $2.96 on average. 14 rows had no price. Stop rule (under 1 in 40) not met: KEEP. Checks a day fell by about half, so fewer cards a day despite the better rate."
   },
   {
    "id": "christmas-off-check-2026-10-22",
@@ -861,7 +865,10 @@
    "goal": "feedback-runway",
    "what": "Read the search without eBay Motors and without the Christmas file (owner \"Yes proposal\" 2026-10-21)",
    "why": "The proposal expected more products to reach a verdict each day (55 on 2026-10-21 against 141 and 194 the two days before), not a much higher pass rate. It holds only if the eBay best-seller list, given the whole read budget, still finds products.",
-   "then": "From product data/batch_log.md, 2026-10-22 to 2026-11-01: products checked and passed a day (goals.batch_day), and the pass rate; cards that reached a live listing. STOP RULE: if those days pass under 1 in 40, the problem is not where the search looks: say so to the owner and propose something else, never a lower floor. Otherwise report the numbers with a keep or change recommendation."
+   "then": "From product data/batch_log.md, 2026-10-22 to 2026-11-01: products checked and passed a day (goals.batch_day), and the pass rate; cards that reached a live listing. STOP RULE: if those days pass under 1 in 40, the problem is not where the search looks: say so to the owner and propose something else, never a lower floor. Otherwise report the numbers with a keep or change recommendation.",
+   "done": true,
+   "last_read": "2026-11-05",
+   "outcome": "2026-11-05, batch_log.md 2026-10-22 to 11-01 (11 days) against 2026-10-15 to 10-21 (7 days): checked 457 (41.5 a day) against 538 (76.9), passed 18 (1 in 25.4, 1.64 a day) against 17 (1 in 31.6, 2.43 a day), published 16 (1.45 a day) against 11 (1.57). Stop rule (under 1 in 40) not met: KEEP. The pass rate rose but checks a day fell, so passes a day fell; that is the first thing to look at, not where the search looks."
   },
   {
    "id": "etsy-app-approval",

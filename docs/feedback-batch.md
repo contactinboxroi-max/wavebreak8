@@ -152,9 +152,9 @@ looks is unchanged: the 2026-10-26 order is read 2026-11-09. Read back 2026-11-0
    one of them passes.
    **THE ONES ALREADY REJECTED ARE RE-CHECKED FIRST (owner "Yes check them first", 2026-10-19).**
    152 logged products had failed only on a supplier-spec brand that the new rule no longer stops
-   (34 more still stop on the name). They are in `product data/candidates/recheck.json`, which
-   `scout.py daily` reads before any other source, and each has a "re-check after 2026-10-20" line
-   in the batch log. They count toward the `[brand]` stop rule like any other.
+   (34 more still stop on the name). All of them (159 by then) were checked and logged by 2026-11-05,
+   so their file `product data/candidates/recheck.json` and the code that read it first were deleted
+   that day. They counted toward the `[brand]` stop rule like any other.
    **SINCE 2026-10-25 LOOKS AND GIFT CATEGORIES ARE READ FIRST, HOUSEHOLD UTILITY LAST (owner "Yes 1 to 7
    plus drafts", 2026-10-24, idea 2, also the change goal 3's rule asked for: 17 of 542 passed in the 7
    days to 2026-10-23).** Passing the checks is not selling, and `cat_scores` reads only the first. Read
