@@ -1320,10 +1320,10 @@
   },
   {
    "id": "gsc-request-indexing-retry",
-   "due": "2026-11-02",
+   "due": "2026-11-06",
    "goal": "gift-page-sales",
    "what": "OWNER: in Search Console, URL Inspection on https://wavebreak8.pages.dev/gifts/ and click Request indexing",
-   "why": "Owner tried 2026-11-01 and Google answered 'Quota exceeded' (the daily cap on indexing requests was already used that day). The page reads 'URL is not on Google', referring page none detected.",
+   "why": "Owner tried 2026-11-01 and Google answered 'Quota exceeded' (the daily cap on indexing requests was already used that day). The page reads 'URL is not on Google', referring page none detected. Owner tried again 2026-11-05 15:34 Israel time (screenshot): 'Quota exceeded' again, 'try submitting this again tomorrow'; the page still reads 'URL is not on Google', no referring sitemaps detected. gsc.py the same day: sitemap.xml (it lists /gifts/) submitted, last read 'not yet', 0 errors, so Google has not fetched the sitemap either.",
    "then": "Remind the owner in one line. gsc.py cannot do it (read-only robot). Mark done when the owner says it went through.",
    "repeat_days": null,
    "done": false
