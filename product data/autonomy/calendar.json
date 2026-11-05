@@ -1574,7 +1574,8 @@
    "why": "Built PAUSED by Claude 2026-11-04 (dial META_AD; docs/shop.md section 4, 'Built in Meta, PAUSED'): campaign 120252098000960383, ad set 120252098001670383, Ad 1 'Direct still' 120252098102980383, Ad 2 'Indirect Kling video' 120252098103420383 (all PAUSED, read back 2026-11-04). Runs 2026-11-05 to 2026-11-11 New York time at 15.81 shekels a day (the account bills in ILS; $5.00 at 3.1633), about $35 in all. Owner \"Run now\" (about 00:10 Israel time, 2026-11-05) overrode the hold to 2026-11-11, and the dates were moved to start 2026-11-05.",
    "then": "The owner turns on 'AI info' for Ad 2 (Indirect Kling video) in Ads Manager (no API field for it was found), then switches on the campaign, the ad set and both ads. Claude never switches anything on. Mark done once insights show delivery. 2026-11-05 about 15:40 Israel time: the owner, away from the computer, chose to wait and do it at home on the computer (AI info first, then switch everything on), not to start Ad 1 alone from the phone. Everything stays paused until then; the end date stays 2026-11-11, so each day waited is one fewer day of the 7.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "outcome": "Switched on by the owner 2026-11-05 (Thu, 05 Nov 2026 15:06:26 GMT\r): campaign, ad set and both ads ACTIVE, read back by the API. Ad 1 'Direct still' ACTIVE (approved), Ad 2 'Indirect Kling video' still IN_PROCESS (Meta's review). No spend yet. AI info ticked by the owner on Ad 2. Necklace restock rule added the same day (back to 2 at 1). Mark done once insights show delivery."
   },
   {
    "id": "meta-necklace-ad-daily-read",
