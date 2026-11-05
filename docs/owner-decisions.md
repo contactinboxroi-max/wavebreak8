@@ -2068,3 +2068,11 @@ more selling days before the necklace's 2026-11-21 order-by date. The owner swit
 turning on "AI info" on the video ad; Claude never turns it on (dial META_AD). Stop rule unchanged: $35 spent with
 0 sales, or a sale costing more than the necklace's $12.91 net. The watch readout on 2026-11-11 still happens, and
 the eBay Priority ad question for the necklace is decided then with both results in hand.
+
+## 2026-11-05: the last two held kits ended; no weekly Instagram bio links (owner: "Yes end both", "I don't want to put the links")
+scuba-mesh-gear-bag-kit (158125441569) and snorkel-care-kit (158086617150) had no sale since 2026-10-20 (no order on
+either in 90 days), 1 watcher each. Under the owner's "A" of 2026-10-20 and a fresh "Yes end both", each was ended on
+its own card (36e474d0, 461e2f59), one at a time; GetItem reads Ended. All 14 kits of 2026-10-20 are now ended;
+pro-dive-kit stays live. The weekly list of three Reel products for the Instagram bio (calendar
+`instagram-bio-reel-links`, from "Yes all" 2026-10-27) is stopped: the owner does not want to add the links. The
+bio stays as the owner set it.

@@ -823,7 +823,10 @@
    "then": "python sales_report.py for each itemId (scuba-mesh-gear-bag-kit 158125441569, snorkel-care-kit 158086617150). Any that sold: KEEP and tell the owner. Each one unsold: python tickets.py propose LISTING <key> action=end itemId=<id> --summary \"...\", approve with the owner's quote \"A\" (2026-10-20), then python end_listing.py <key> --commit, one at a time, reading each back. Report what ended in the owner's message.",
    "endedChecked": [
     "dive-nav-kit"
-   ]
+   ],
+   "done": true,
+   "last_read": "2026-11-05",
+   "outcome": "2026-11-05: neither had sold (sales_report.py, 90 days: no order on 158125441569 or 158086617150), 1 watcher each. Owner 'Yes end both'. Ended one at a time on cards 36e474d0 and 461e2f59: scuba-mesh-gear-bag-kit, then snorkel-care-kit (GetItem Ended, 2026-11-05T13:58:23Z). 14 of the 14 are ended; pro-dive-kit stays."
   },
   {
    "id": "price-first-readout",
@@ -1185,7 +1188,10 @@
    "what": "Tell the owner which three Reel products to put in the Instagram bio links this week",
    "why": "Owner 'Yes all' then 'Done items 1 to 3', 2026-10-27: the bio carries the eBay shop, the Etsy shop and three of the week's Reel products, so 'Link in bio' lands on the thing just watched. Instagram's API cannot edit a bio.",
    "then": "From product data/meta_batch.json, the Reel products in the 7 days from today. Same three as the bio already holds (docs/marketing/meta.md 'Links that work'): say nothing. Different: give the owner the item names and https://www.ebay.com/itm/<itemId> links in one message, then update that section.",
-   "repeat_days": 7
+   "repeat_days": null,
+   "done": true,
+   "last_read": "2026-11-05",
+   "outcome": "2026-11-05: no product Reel is scheduled 2026-11-05 to 11-11 (only the brand videos, posts 163 to 165). Claude offered the three newest product Reels (steering wheel cover, travel underwear bag, car seat gap filler); the owner: 'I don't want to put the links'. Stopped: no weekly bio link list from now on."
   },
   {
    "id": "expedited-5day-rollout",
