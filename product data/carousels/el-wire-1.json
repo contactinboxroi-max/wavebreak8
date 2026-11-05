@@ -1,0 +1,69 @@
+{
+ "job": "el-wire-1",
+ "key": "el-wire-3m-7-colors",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/el_colors_hero.png",
+   "crop": [
+    0.0,
+    0.2,
+    1.0,
+    0.8
+   ],
+   "title": "Outline anything in light",
+   "say": "Swipe, I'll show you the wire."
+  },
+  {
+   "kind": "statement",
+   "title": "Want a glow with no wall outlet?",
+   "lines": [
+    "A thin wire glows along its whole length.",
+    "It runs from a small battery box."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/el_wire_box.png",
+   "crop": [
+    0.2,
+    0.28,
+    0.54,
+    0.62
+   ],
+   "fit": "cover",
+   "title": "How it runs",
+   "steps": [
+    "Put 2 AA batteries in the battery box",
+    "Connect the wire to the box",
+    "Switch on: steady, slow flash or fast flash"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/el_colors_pack.png",
+   "crop": [
+    0.03,
+    0.25,
+    0.5,
+    0.6
+   ],
+   "fit": "cover",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 EL wire, 3 m (9.8 ft), and 1 battery box",
+    "Wire about 2.3 mm thick",
+    "Pick one of 7 colors: one wire in one color",
+    "2 AA batteries are not included."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "12.99",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "label"
+}

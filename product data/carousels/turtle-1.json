@@ -1,0 +1,68 @@
+{
+ "job": "turtle-1",
+ "key": "emotional-support-turtle",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/turtle_hero.png",
+   "crop": [
+    0.05,
+    0.1,
+    0.95,
+    0.9
+   ],
+   "title": "A small gift for a hard week",
+   "say": "Swipe, I'll show you the card."
+  },
+  {
+   "kind": "statement",
+   "title": "Know someone having a hard week?",
+   "lines": [
+    "A small green turtle comes with a printed card.",
+    "The card ends: Slow down, you matter."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/turtle_hero.png",
+   "crop": [
+    0.05,
+    0.25,
+    0.5,
+    0.9
+   ],
+   "fit": "cover",
+   "title": "How it gives",
+   "steps": [
+    "Pick it for a friend or coworker",
+    "Hand over the turtle with its card",
+    "It sits on a desk, shelf or nightstand"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/turtle_card.png",
+   "crop": [
+    0.28,
+    0.14,
+    0.72,
+    0.8
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 resin turtle figurine and 1 printed card",
+    "Pack about 13 x 12 cm (5.1 x 4.7 in)",
+    "Arrives in a clear bag with paper filling",
+    "The figurine itself is resin."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "16.19",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

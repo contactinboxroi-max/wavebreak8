@@ -1,0 +1,69 @@
+{
+ "job": "heart-bracelet-3",
+ "key": "heart-bracelet-braided-red",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/heart_bracelet_hero.png",
+   "crop": [
+    0.05,
+    0.2,
+    0.95,
+    0.8
+   ],
+   "title": "A small gift with a heart on it",
+   "say": "Swipe, I'll show you how it fits."
+  },
+  {
+   "kind": "statement",
+   "title": "No wrist size needed",
+   "lines": [
+    "A sliding knot closes it.",
+    "It fits wrists from 6.3 to 10.2 in around."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/heart_bracelet_close.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.8
+   ],
+   "fit": "cover",
+   "title": "How to fit it",
+   "steps": [
+    "Slide the knot back to open it",
+    "Put it on the wrist",
+    "Pull the cords to make it smaller"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/heart_bracelet_hero.png",
+   "crop": [
+    0.1,
+    0.25,
+    0.9,
+    0.85
+   ],
+   "fit": "cover",
+   "title": "What you get",
+   "lines": [
+    "In the pack: 1 bracelet",
+    "Red heart charm in a gold tone frame",
+    "Two rows of stone beads on light brown cord",
+    "Beads vary a little in color and pattern",
+    "No box or bag."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "13.90",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

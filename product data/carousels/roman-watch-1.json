@@ -1,0 +1,70 @@
+{
+ "job": "roman-watch-1",
+ "key": "gold-oval-dainty-watch-roman",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/gold_oval_dainty_watch_roman_flat.png",
+   "crop": [
+    0.05,
+    0.1,
+    0.95,
+    0.9
+   ],
+   "title": "A small oval watch, 19 mm",
+   "say": "Swipe, I'll show you the size.",
+   "kicker": "Small watch"
+  },
+  {
+   "kind": "statement",
+   "title": "Looking for a small, simple watch?",
+   "lines": [
+    "A 19 mm oval dial on a gold tone link band.",
+    "Roman numerals, quartz, battery included."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/gold_oval_dainty_watch_roman_hero.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.9
+   ],
+   "fit": "cover",
+   "title": "Check the fit",
+   "steps": [
+    "Measure her wrist, or a bracelet that fits her",
+    "Compare it with the band: about 7.5 in (19 cm) around",
+    "The battery is included, so it is ready to wear"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/gold_oval_dainty_watch_roman_size.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 watch",
+    "Dial 19 mm, case 9 mm thick",
+    "Keep it dry.",
+    "Pearls and stand in photos: not included."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "24.49",
+   "say": "Tap the link in our bio."
+  }
+ ],
+ "style": "studio"
+}
