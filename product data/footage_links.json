@@ -1,6 +1,6 @@
 {
  "_note": "Videos of our products found on the open web (owner, 2026-11-02: find real footage without vidIQ). Found by web search. Not downloaded: YouTube and TikTok terms forbid downloading by script, and using a creator's video needs that creator's permission. 'match' says how far it is checked: 'title only' means nobody has compared it with what we ship yet. Most results on 2026-11-02 were other sellers' ads or look-alikes, not buyers.",
- "searched": "2026-11-02",
+ "searched": "2026-11-05",
  "products": {
   "solar-dragon-garden-light-black": [
    {
@@ -37,7 +37,12 @@
     "url": "https://www.youtube.com/shorts/NSIM-PNadYE",
     "title": "Daughter Believe In Yourself, Love Knot Necklace, Gift For Daughter From Dad",
     "kind": "short, a seller's ad",
-    "match": "thumbnail checked 2026-11-02: the same To My Daughter card text, but in a red velvet box, not the box that ships; a seller's ad"
+    "match": "thumbnail checked 2026-11-02: the same To My Daughter card text, but in a red velvet box, not the box that ships; a seller's ad",
+    "jev": {
+     "choice": "same",
+     "confidence": 0.65,
+     "date": "2026-11-05"
+    }
    },
    {
     "url": "https://www.youtube.com/shorts/WtkP0VkSV7s",
@@ -119,6 +124,54 @@
     "title": "Lazada product video, ocean wave projector",
     "kind": "marketplace video",
     "match": "title only"
+   }
+  ],
+  "ac-service-port-caps-brass-pair": [],
+  "black-cat-head-figurine": [],
+  "angel-wing-figurine-white": [
+   {
+    "url": "https://www.youtube.com/watch?v=XqRS80vb0u8",
+    "title": "Retro Resin Angel Wing Figurine Vivid Statue Living Room Tabletop Decor",
+    "kind": "video, likely a seller's ad",
+    "match": "title only"
+   }
+  ],
+  "bike_mirror_2pack_black": [
+   {
+    "url": "https://www.youtube.com/watch?v=1t-0Eui8XjE",
+    "title": "2PC Bike Mirror 360 Degree Adjustable Rotatable Handlebar Mirr...",
+    "kind": "video, likely a seller's ad",
+    "match": "thumbnail checked 2026-11-05: different. Ours is a small round mirror on a long bendable arm; the video shows a large oval mirror on a short swivel mount. Do not use.",
+    "jev": {
+     "choice": "same",
+     "confidence": 0.48,
+     "date": "2026-11-05"
+    }
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=cJ1tCUk-Jag",
+    "title": "2PCS Bicycle Rearview Mirror 360 Degree Adjustable Rotatable Universal Cycling Handlebar Rear View M",
+    "kind": "video, likely a seller's ad",
+    "match": "title only"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WFEJcE054ns",
+    "title": "New Arrival 2PCS Bicycle Rearview Mirror 360 Degree Adjustable Rotatable Universal Cycling Handleba",
+    "kind": "video, likely a seller's ad",
+    "match": "title only"
+   }
+  ],
+  "balaclava-hood-black": [
+   {
+    "url": "https://www.youtube.com/watch?v=DxOb6kEa4lA",
+    "title": "Thermal Fleece Balaclava Winter Ski Outdoor Sports Face Neck Mask Hat Cap Black",
+    "kind": "video, likely a seller's ad",
+    "match": "title only; Jev 'similar' 2026-11-05 (not looked at: only a 'same' is checked by eye)",
+    "jev": {
+     "choice": "similar",
+     "confidence": 0.32,
+     "date": "2026-11-05"
+    }
    }
   ]
  },
