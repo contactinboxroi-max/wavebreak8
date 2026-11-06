@@ -1574,12 +1574,12 @@
    "why": "Built PAUSED by Claude 2026-11-04 (dial META_AD; docs/shop.md section 4, 'Built in Meta, PAUSED'): campaign 120252098000960383, ad set 120252098001670383, Ad 1 'Direct still' 120252098102980383, Ad 2 'Indirect Kling video' 120252098103420383 (all PAUSED, read back 2026-11-04). Runs 2026-11-05 to 2026-11-11 New York time at 15.81 shekels a day (the account bills in ILS; $5.00 at 3.1633), about $35 in all. Owner \"Run now\" (about 00:10 Israel time, 2026-11-05) overrode the hold to 2026-11-11, and the dates were moved to start 2026-11-05.",
    "then": "The owner turns on 'AI info' for Ad 2 (Indirect Kling video) in Ads Manager (no API field for it was found), then switches on the campaign, the ad set and both ads. Claude never switches anything on. Mark done once insights show delivery. 2026-11-05 about 15:40 Israel time: the owner, away from the computer, chose to wait and do it at home on the computer (AI info first, then switch everything on), not to start Ad 1 alone from the phone. Everything stays paused until then; the end date stays 2026-11-11, so each day waited is one fewer day of the 7.",
    "repeat_days": null,
-   "done": false,
-   "outcome": "Switched on by the owner 2026-11-05 (Thu, 05 Nov 2026 15:06:26 GMT\r): campaign, ad set and both ads ACTIVE, read back by the API. Ad 1 'Direct still' ACTIVE (approved), Ad 2 'Indirect Kling video' still IN_PROCESS (Meta's review). No spend yet. AI info ticked by the owner on Ad 2. Necklace restock rule added the same day (back to 2 at 1). Mark done once insights show delivery."
+   "done": true,
+   "outcome": "Switched on by the owner 2026-11-05 (Thu, 05 Nov 2026 15:06:26 GMT\r): campaign, ad set and both ads ACTIVE, read back by the API. Ad 1 'Direct still' ACTIVE (approved), Ad 2 'Indirect Kling video' still IN_PROCESS (Meta's review). No spend yet. AI info ticked by the owner on Ad 2. Necklace restock rule added the same day (back to 2 at 1). Mark done once insights show delivery. Done 2026-11-06: insights show delivery (Ad 1 70 link clicks, Ad 2 6 impressions by 17:10 UTC)."
   },
   {
    "id": "meta-necklace-ad-daily-read",
-   "due": "2026-11-05",
+   "due": "2026-11-07",
    "goal": "gift-page-sales",
    "what": "Read the Meta necklace ad's results every day while it runs",
    "why": "Charter dial META_AD: Claude reads results daily and pauses at the stop rule ($35 spent with 0 sales, or a sale costing more than the necklace's net, $12.91 in docs/shop.md). campaign 120252098000960383, ad set 120252098001670383, Ad 1 'Direct still' 120252098102980383, Ad 2 'Indirect Kling video' 120252098103420383 (all PAUSED, read back 2026-11-04).",
@@ -1587,7 +1587,7 @@
    "repeat_days": 1,
    "done": false,
    "last_read": "2026-11-06",
-   "outcome": "2026-11-06 15:40 UTC: Ad 1 Direct still 20.03 shekels, 830 impressions, 64 link clicks, 55 landing views; Ad 2 Indirect Kling video 0.24 shekels, 6 impressions, 0 clicks. Gift page from meta: 25 visits 2026-11-05, 57 on 2026-11-06, 0 taps to eBay. 0 sales. Under the stop rule; nothing changed. Then, owner 'Yes, point it at the eBay listing': Ad 1 links to https://www.ebay.com/itm/960118141830 (creative 1501697121774663, in Meta's review at 15:45 UTC). From now read eBay orders and views of 960118141830 beside the ad's link clicks; gift page taps no longer apply to Ad 1."
+   "outcome": "2026-11-06 15:40 UTC: Ad 1 Direct still 20.03 shekels, 830 impressions, 64 link clicks, 55 landing views; Ad 2 Indirect Kling video 0.24 shekels, 6 impressions, 0 clicks. Gift page from meta: 25 visits 2026-11-05, 57 on 2026-11-06, 0 taps to eBay. 0 sales. Under the stop rule; nothing changed. Then, owner 'Yes, point it at the eBay listing': Ad 1 links to https://www.ebay.com/itm/960118141830 (creative 1501697121774663, in Meta's review at 15:45 UTC). From now read eBay orders and views of 960118141830 beside the ad's link clicks; gift page taps no longer apply to Ad 1. 2026-11-06 17:10 UTC read (eBay clock), read-only: Ad 1 Direct still ACTIVE, no review issue, link reads https://www.ebay.com/itm/960118141830, last changed 15:54 UTC. Totals since 2026-11-05: Ad 1 21.05 shekels, 862 impressions, 70 link clicks at 0.30 shekels (about 9.4 cents at 3.199); Ad 2 0.24 shekels, 6 impressions, 0 clicks. Ad 1 link clicks by who: women 41, men 29; age 65+ 47, 55-64 12, 45-54 6, 35-44 3, 25-34 2; men 35-64 only 14 of 70 (men 35-54: 7). Placement: Facebook feed 34, Facebook Reels 24, Facebook Stories 9, Threads 3, Instagram 0 of 15 impressions. Since the 15:40 read: Meta +6 link clicks, gift page +4 Meta visits (61 on 2026-11-06), eBay 960118141830 2026-11-06 (day not closed) 5 views, 4 from outside eBay, 0 sales; 2026-11-01 to 11-05 0 views. Orders 2026-10-27 to 11-06: 0. The 2026-11-06 spend (16.55 shekels) is past the 15.81 daily budget, so delivery has nearly stopped until the account day ends. Under the stop rule; nothing changed."
   },
   {
    "id": "floor-7-switch-check",
