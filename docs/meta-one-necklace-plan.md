@@ -1,4 +1,4 @@
-# One necklace, one dad, Meta ads: the plan (2026-11-06)
+# One necklace, one dad, Meta ads: the plan (2026-11-06, revised after the research the same day)
 
 Asked for by the owner on 2026-11-06: a clear path for selling 1 product to 1 buyer type on 1 channel, based
 on proof. **Proposed, not started.** Nothing below runs without the owner's yes. Facts were read on 2026-11-06.
@@ -6,96 +6,117 @@ Re-read any live number before quoting it. Reel notes behind this: `docs/instagr
 read, and the hidden reels watched".
 
 ## The answer
-- **Product:** the To My Daughter love knot necklace, eBay item 960118141830, $34.99, which makes $12.91 to
-  $13.95 a sale (`verify.py`, at a 12% eBay ad fee, highest US sales tax for the lower figure).
-- **Buyer:** a US dad with a grown daughter, buying a Christmas gift because the card says what he does not say
-  out loud. His age is a guess until the ad's age breakdown is read (step 1).
-- **Channel:** Meta ads, straight to the eBay listing, no page in between.
-- **Honest odds:** this is a capped bet, not a sure thing. There is strong proof people buy this gift and strong
-  signs that Meta ads sell it, but **nobody I could find sells it through Meta to an eBay listing**, and the store's
-  profit per sale is far thinner than theirs. Total risk: about $69.98 (the running $34.99 plus a new $34.99).
+- **Product:** a To My Daughter love knot necklace with its message card, **moved to a faster, cheaper supplier and a
+  black card**. $34.99. It makes $16.44 a sale at worst, up from $12.91, and the last order date for Christmas moves from
+  about Nov 21 to about Dec 7.
+- **Buyer:** a US dad with a grown daughter. On the best public data, men aged 35 to 54.
+- **Channel:** Meta ads straight to the eBay listing, no page in between.
+- **Honest odds:** a capped bet, not a sure thing. Sellers do run Meta ads to eBay, and others have paid Meta for over a year
+  to sell this gift to this buyer, but nobody I found does both, and the two suppliers below have very few sales.
+- **Money at risk:** $34.99 already running, plus a new $34.99, about $69.98. If it sells, about $95 more could run from Nov 19 to Dec 7 at the same $5 a day, only on the owner's yes.
 
-## What is proven and what is not
-| Question | What the proof says | How strong |
-|---|---|---|
-| Do people buy this exact gift at this price, these weeks? | eBay's sold data for last year, 2025-11-16 to 2025-12-05: 11 To My Daughter necklace listings, 204 sold, average $33.72 (`product data/sold_scout.json`; only listings those searches surfaced, so a floor) | Strong, for eBay shoppers. Says nothing about Meta |
-| Do sellers keep paying Meta to reach this buyer? | Read by eye in Meta's Ad Library: Bencartz since 2025-08-13 (450 days, 8 copies of one ad), Krestella since 2025-10-31 (371 days), Tophstore since 2025-11-14 (357 days), Family & Gifts since 2026-08-10 (88 days), Treasured Expressions since 2026-10-19 (18 days) | A strong sign it pays them, not proof. No outsider sees their sales |
-| Does their math work for us? | Krestella charges $59.95 on its own store, no eBay fee. We net $12.91 at worst | **No proof.** Their room to pay for a customer is far larger |
-| Are clicks cheap enough? | The running ad: 64 link clicks for 20.03 shekels, about 10 cents each (read 2026-11-06 15:40 UTC). So $12.91 pays for about 130 clicks, and we break even if about 0.77% of clickers buy | Measured, but 2 days old |
-| Was the gift page the block? | 85 visits from Meta on 2026-11-05 and 11-06, 0 taps to eBay (`gift_counts.py`, read 2026-11-06). Mark's funnel reel: a direct ad goes to a product page | Our own number, and it agrees with the reel. Fixed today by the owner's yes |
-| Are those clicks real buyers? | Unknown. 64 link clicks from 830 showings is 7.7%, which looks high, and nobody tapped through. Meta was told to find clickers | **Open, and the biggest risk.** Step 1 tests it |
-| Can Meta be told to find buyers instead of clickers? | No. eBay's pages cannot carry Meta's tracking code, and Meta's own help page says an ad set settles after about 50 results a week, which $5 a day of sales could never reach | Firm. So the ad's words and picture are the only way to pick the buyer |
-| Do Meta's systems read the ad to choose viewers? | Three saved reels say so. Andromeda and Lattice are real Meta systems, but the parts of Meta's own posts I read do not say this. The claim that one creator trained Meta's AI is unchecked | Unconfirmed. Used because it costs nothing to follow |
+## What the research found
+**1. A faster supplier exists.** 52 AliExpress listings read, photos of 5 viewed.
+| Supplier | Item plus shipping | Delivery | Sold | Notes | Worst case a sale |
+|---|---|---|---|---|---|
+| Now: white card (3256806962691248) | $3.42 + $6.27 = $9.69 | 10 to 17 days | | Reads 17 days, so it stays on the slow eBay option | $12.91 |
+| **Pick: Aoyou Jewelry Store (1005013097806077)** | $4.59 + $1.99 = $6.58 | 9 to 14 days | 3, one 5 star rating | One option, so no wrong pick. Copper and zircon. Real hand-held photos. Black card, gold edge. Store rated 4.6 as described, 4.7 shipping | $16.44 |
+| Backup: Shop1105184472 (1005010453067119, Silver black box) | $4.75 + $1.99 = $6.74 | 9 to 14 days | 12, one 5 star rating | Stainless steel. Its one buyer says they bought it for the words. Store 4.5 and 4.7 | $16.26 |
+| Most sales: 1005008263704301 | $2.46 + $10.87 = $13.33 | 6 to 14 days | 80, 21 of 23 reviews 5 star | Too costly unless the others fail | $8.78 |
 
-**What hurts on our landing page and cannot be fixed by an ad:** seller score 77.8% positive from 25 (read live
-today), located in Israel, delivery shown as 2026-11-19 to 2026-12-09 for an order today, against 2026-11-11 to
-11-14 on Krestella's page. A phone visitor also has to get through eBay's sign-in or guest checkout inside
-Facebook's browser, and eBay showed me its bot check page for a few seconds on first load.
+14 days fits eBay's Expedited 5d option exactly (14 + 2 to buy + 1 spare = 17, the latest date it shows). Buyers then see about a 2 day
+window instead of today's Nov 19 to Dec 9, and the Christmas date becomes about Dec 7. Last year's 204 sales fell in Nov 16 to Dec 5, and 14 of those 20 days are after
+Nov 21. **Risks:** only 1 spare day (accepted by the owner 2026-11-03), and very few sales at either store. The black card is also what the competitors below show.
 
-**A sale can be traced without tracking code:** the necklace had 1 page view and 5 search showings in the 28 days to
-2026-11-05, so almost any view or sale during the test comes from the ad.
+**2. Sellers do advertise on Meta straight to eBay.** Ad library, exact phrase ebay.com, 428 of about 590 ads read: 117 are eBay's own, 311 come from 162 other sellers. Leaving
+out 14 promoting eBay Live, 148 remain: 49 have an ad 90 days or older, 34 have one 180 days or older, 18 have one a year or older (the oldest from 2020). **Limits:** a long run is a sign, not proof; an ad can simply be left on.
+They are mostly parts and collectibles, most link to a store rather than one listing, most of those I checked use plain photos, and none sells a gift necklace. Closest: Sophie's Corner for Jewelry (71 days), Metallusion (113 days).
+Seller forums gave no measured results (eBay Community threads, no numbers).
+
+**3. The buyer is men, on the best public data.** Meta shows who saw an ad in Europe. All four ads below were set to all genders, ages 18 to 65+:
+| Advertiser, ad | Reach | Men | Ages 35 to 54 |
+|---|---|---|---|
+| CM Retail Store 1055754946683133 | 838,463 | 88.8% | 62.2% |
+| CM Retail Store 1259246751748052 | 321,000 | 82.8% | 61.3% |
+| Family & Gifts 1164769302432724 | 1,287,463 | 95.7% | 73.8% |
+| Tophstore 2342623496186844 | 292,946 | 95.8% | 66.0% |
+
+Together about 92% men and about 68% aged 35 to 54 (worked from the rounded shares). **Limits:** Europe, not the US; who saw it, not who bought; their campaign goal is unknown. Krestella and Bencartz show no such data.
+Reviews cannot settle it: 358 reviews on 16 similar necklaces, 101 with words, 12 say it was for their daughter, and none says who the buyer is. Where a reason is given, it is the message.
+**Our running ad is set to both genders, 25 to 65+, and Meta looks for clickers,** which may explain 0 taps from 85 visits. Unproven until its age and gender split is read.
+
+**4. How the long-running ads open.** 25 videos from 15 advertisers, viewed at 0.6 and 2.4 seconds. Length 32 to 81 seconds, middle 46. 18 of the 25 video files are 300 days or older.
+- 24 of 25 open on people, usually a crying or hugging daughter or a gift being handed over, with a white caption box. The other is the oldest of all (611 days): a hand holding the open box with the card inside, the shot our supplier's photo can give.
+- 0 of 25 show a price, a discount or product features in those frames. 0 of 25 open on our Ad 2's idea, that a gift may not match its photo.
+- The captions speak to the dad: a promise of a daughter's tears, the dad admitting he is imperfect, what every daughter wishes he would say, a daughter in hard times, or a call-out to girl dads.
+- One crying clip runs on 5 stores, so these are often not their own customers. We do not copy that.
+- No sound was checked, so whether they use voice or music is unknown.
+
+**5. Profit and price.** eBay's own page: its 12% ad fee applies only if some buyer clicked our eBay ad on that item in the last 30 days. A Meta click is not an eBay ad click, so a Meta sale may pay no fee.
+Worst case a sale at $34.99: **$16.44 with the fee, $21.20 without.** At 10 cents a click that pays for about 166 or 214 clicks, so we break even if 0.60% or 0.47% of clickers buy (it was 0.77%). Plans use the $16.44. Narrowing to men may raise the click price; not yet known.
+**Keep $34.99 for now.** Last year's sold data, Nov 16 to Dec 5: $30 to $34.99 sold 83 on 3 listings, $35 to $39.99 sold 21 on 3, $40 to $59.99 sold 6 on 1. Krestella and Sugar Spring charge $59.95 on their own stores, so a price test is worth doing after a first sale, not during this one ($39.99 would make $19.91 at worst, one variable at a time).
+
+**6. The other live products.** 75 of 85 make under $7 at worst. The other 10:
+| Listing | Worst case | eBay sold proof | Meta ads, oldest same product | Clear single buyer | Verdict |
+|---|---|---|---|---|---|
+| **This necklace** | $16.44 on the new supplier | 204 in the window | 450 days, 15 advertisers | Yes, it is printed on the card | **Pick** |
+| Oval watch | $16.95 | 279 in 675 days | None found | No | Runner up; 86 views, 0 sales |
+| Roman watch | $7.49 | 5 | None found | No | No |
+| Milanese band | $12.32 | 5 | 59 days, not clearly the same item | No | No |
+| Grease fitting tool | $10.51 | 4 | 80 days, 10 advertisers | Yes, not a gift | No |
+| Tree projector | $9.07 | none recorded | 57 days, 30 advertisers | No | Seasonal, photos are computer-made |
+| Tiger eye bracelet | $8.80 | 45 | 228 days, other stones | No | No |
+| Rose dome | $8.66 | 42 | 9 days | No | No |
+| Steam hair brush | $8.51 | 24 | no clear match | No | No |
+| Steering wheel cover | $8.03 | 11, and 1 of our sales | 158 days, custom covers | No | No |
 
 ## The buyer (Mark's "foundation", written before any picture)
-- **Who:** a dad, United States, with a grown daughter. He is not a jewelry person and wants it to be right.
-- **What he wants:** to tell her something he struggles to say. Buyers' own reviews of this item at the supplier:
-  8 of 24 talk about the reaction or say they bought it for the message (`docs/marketing/buyer-words.md`; only 24
-  reviews, so a lead). The text of all five advertisers' ads sells the words and the bond, not the metal.
+- **Who:** a US dad, about 35 to 54, with a daughter. Not a jewelry person.
+- **What he wants:** to tell her what he struggles to say out loud. He is buying the words.
 - **What he fears:** it looks cheap, it looks nothing like the photo, it arrives late.
-- **What we can truly say:** 1 necklace, 1 printed message card, 1 gift box. Silver plated on copper alloy, zircon.
-  The card is printed and cannot be changed. Free US shipping, 30 day full refund, order by Nov 21 for Christmas.
-- **What we never say or copy:** anything on the product's banned list (`product data/products/daughter-love-knot-necklace-card.json`);
-  fake discounts (they show 45% to 70% off); invented review counts; "made my daughter cry" as if it were our
-  customer; a reaction filmed to look like a buyer; the wooden box or black card, which do not ship.
+- **What we can truly say:** only what the new product file records from the supplier: necklace, printed message card, box. The card is printed and cannot be changed. Free US shipping, 30 day full refund, order by the date eBay really shows.
+- **What we never say or copy:** fake discounts (they show 45% to 70% off); invented review counts; a reaction that looks like our customer; a wooden box or anything that does not ship.
 
 ## The steps
 | # | When | Who | Exactly what | Done when |
 |---|---|---|---|---|
-| 1 | Today | **Owner**, 2 minutes | Ads Manager, Ads tab: is "Direct still" active or in review? Meta's public library showed only the video ad this afternoon, after the photo ad's link changed at about 15:46 UTC. That may only be Meta's review, but until it clears, money may flow to the video and the gift page | Photo ad reads Active. If rejected, tell Claude |
-| 2 | Daily to Nov 11 | Claude, in a session with the Meta key (the key is not on the owner's computer) | Read spend, link clicks and cost per click for each ad, split by age, gender and placement. Read eBay's views from outside eBay, watchers and orders for the necklace. **Change nothing** (Meta's help page: edits restart its learning) | A line a day in the daily message |
-| 3 | Nov 7 to 8 | Claude | Register the test first (`product data/brand_ab.json`, `docs/brand-testing.md` section 5). Write the opening with `Skill(hooksmith)` | Registered before any data |
-| 4 | Nov 7 to 8 | Claude | Make one new ad, "the card's words". Silent, big captions, 35 to 40 seconds (the five advertisers' videos run 37 seconds to 1 minute by the library's player). The captions are the card's own printed words, in order. Pictures: the listing's real photos, moved slowly by AI (Kling from the real photo, allowed since 2026-11-04, $0.56 for each 5 seconds, up to 4 clips, $2.24, AI label on), plus an AI wrapped box scene with no product. Ends on the real photo, $34.99, free US shipping, 30 day refund, order by Nov 21. Every frame checked against the product file. **The supplier's clip cannot be used: it shows a wooden box and a black card that do not ship** | Owner has it to watch |
-| 5 | Nov 8 | **Owner** | Watch it, then say yes or no | Yes |
-| 6 | Nov 8 | Claude | Build it paused in its **own ad set**, so Meta cannot starve it as it starved the video (20.03 shekels to the photo, 0.24 to the video). Link: the eBay listing. Traffic goal, link clicks, 15.81 shekels a day (about $5), 7 days, about $34.99. United States. Age and gender from step 2's data; if clicks skew to people unlikely to be him, narrow it. Drop any placement step 2 shows as empty clicks | Read back paused |
-| 7 | Nov 9 | **Owner** | Turn on Meta's AI label on the ad, then switch it on. Only the owner pays and switches on (charter dial META_AD) | Running Nov 9 to Nov 15 |
-| 8 | Nov 11 | Claude, automatic | The photo ad ends. Read it: any sale? cost per sale? how many clicks became eBay views? Also the oval watch's eBay ad, already due that day | Read reported |
-| 9 | Nov 16 | Claude, then owner | Read the new ad and apply the rules below | Owner's decision |
-| 10 | Nov 19 | Claude | Re-read eBay's shown date. eBay counts business days, so "order by Nov 21" may need to move | Date confirmed or corrected |
-| 11 | Nov 21 | Claude, then owner | The Christmas date passes for this necklace. Stop any ad that says Christmas. Only if it sold: a new version with no Christmas line (Bencartz and Tophstore also sell birthdays and graduations) | No ad promises a date we cannot keep |
+| 1 | Today | **Owner**, 2 minutes | Ads Manager, Ads tab: is "Direct still" active or in review? Meta's public library showed only the video ad this afternoon. Good sign: the gift page gained only 1 visit in the half hour after 16:00 UTC, so money is not flowing there | Photo ad reads Active |
+| 2 | Daily to Nov 11 | Claude, in a session with the Meta key (none on this computer) | Read spend, clicks and cost for each ad, by age, gender and placement. Read eBay's outside views, watchers and orders. **Change nothing** (Meta's help page: edits restart its learning) | A line a day in the daily message |
+| 3 | Nov 7 to 8 | Claude | `python products.py new` for the black card necklace. Read the supplier again (price, stock, days), write its honesty bans from its own spec, check the exact card words and photos, confirm the shipping policy. Record the backup. Show as a card | Owner has the card |
+| 4 | Nov 7 to 8 | Claude | Register the test (`product data/brand_ab.json`). Make one video ad, 35 to 45 seconds. First 2 seconds: the real hand-held photo with a white caption in the dad's voice, written with `Skill(hooksmith)`. Then the card's own words as captions. End: real photo, $34.99, free US shipping, 30 day refund, order-by date. AI only moves the real photo (allowed since 2026-11-04, $0.56 for 5 seconds, up to 4 clips, $2.24, AI label on). No people. Every frame checked against the product file | Owner has it to watch |
+| 5 | By Nov 11 | **Owner** | Yes or no to the card, and watch the ad | Yes |
+| 6 | Nov 12 | Claude | The photo ad has ended (Nov 11 New York time). End the white listing, then publish the black one, on two cards, one at a time. Read back the date a buyer sees. **Not sooner:** two near-identical listings could break eBay's duplicate rule and a policy hit is terminal here, and the running test stays untouched | New listing live, date read back |
+| 7 | Nov 12 | Claude | Build the ad paused in its **own ad set**, so Meta cannot starve it as it did the video (20.03 shekels against 0.24). Link: the new listing. Traffic goal, link clicks, 15.81 shekels a day (about $5), 7 days. United States, **men, 35 to 64**, unless step 2's data says otherwise. Drop any placement step 2 shows as empty clicks | Read back paused |
+| 8 | Nov 12 | **Owner** | Turn on Meta's AI label, then switch it on. Only the owner pays and switches on (dial META_AD) | Running Nov 12 to 18 |
+| 9 | Nov 19 | Claude, then owner | Read it and apply the rules below | Owner's decision |
+| 10 | Weekly, last on Dec 4 | Claude | Re-read eBay's shown date, since it counts business days | Date confirmed or corrected |
+| 11 | Dec 7 | Claude | The Christmas date passes. Stop any ad that says Christmas | No ad promises a date we cannot keep |
 
-**Orders during the test:** the usual path (`order_prep.py`, tracking on eBay, supplier paid within 24 hours). 2 on
-hand, restocked to 2 when it falls to 1 (owner, 2026-11-05). The supplier read ALIVE today, 10 to 17 days, $6.27 shipping.
+**Orders during the test:** the usual path (`order_prep.py`, tracking on eBay, supplier paid within 24 hours). **Optional:** the owner buys 1 sample from the picked supplier, about 2 weeks to arrive. It does not hold up the plan, but would catch a bad item before most sales, and the seller score is fragile. Paying is the owner's.
 
 ## The rules for each read
 Written now so a result cannot be argued with later.
-- **The stop rule stays:** $35 spent with 0 sales, or a sale costing more than $12.91 in ads. Claude pauses it (dial META_AD).
-- **What the photo ad can tell us:** about 280 more clicks are left if the price holds. If 0.77% of clickers really
-  bought, that means about 2 sales, and 0 sales would happen only about 12% of the time. So 0 sales is a fair sign
-  the clicks do not pay, though not proof. At $34.99 each ad also meets the $25.82 to $38.73 that `DfXrim6xnyH`
-  asks for before judging an angle.
-- **Clicks that do not arrive:** if eBay's outside views are under half of Meta's link clicks, the clicks are junk or
-  are being lost on the way. Read the placement split before spending more.
-- **A sale at under $12.91 in ads:** that is the proof asked for. Keep it running to Nov 21 at the same budget. Any
-  raise is the owner's, one step at a time, and only while each sale still costs under $12.91.
-- **0 sales on both, Nov 16:** Meta to eBay did not work for this necklace at this budget. Stop. Options then: (a)
-  eBay's own paid ad on the necklace, where the buyers in the sold data already are, due for decision Nov 11 anyway;
-  (b) a one-gift page we own, carrying Meta's tracking code, so Meta can learn who taps through, which needs a
-  privacy page change, the owner's yes and more money; (c) stop paying for ads.
-- **Directional is the honest word.** One sale is a good sign, not proof of a machine that scales.
+- **Stop:** $35 spent with 0 sales, or a sale costing more than the listing's worst case ($12.91 white, $16.44 black) in ads. Claude pauses it (dial META_AD).
+- **What 0 sales would mean:** at 10 cents, $34.99 buys about 354 clicks. At break-even that is about 2 sales, and 0 would happen about 12% of the time. A fair sign, not proof. If clicks cost more, the read is weaker, and the report says so.
+- **Clicks that do not arrive:** if eBay's outside views are under half of Meta's link clicks, the clicks are junk or lost. Read the placement split before spending more.
+- **A sale under the worst case in ads:** the proof asked for. Keep running to Dec 7 at the same budget. Any raise is the owner's, one step at a time.
+- **Tracing a sale:** the white listing had 1 page view and 5 search showings in the 28 days to Nov 5, so almost any sale during the test comes from the ad.
+- **0 sales on both, Nov 19:** stop. Options then: eBay's own ad on the necklace, where the buyers in the sold data already are; a one-gift page with Meta's tracking code, which needs a privacy change, the owner's yes and more money; or no paid ads.
+- **Directional is the honest word.** One sale is a good sign, not a machine that scales.
+
+## What hurts and cannot be fixed by an ad
+Seller score 77.8% positive from 25, located in Israel, eBay's sign-in or guest checkout inside Facebook's browser, and a bot check page I saw for a few seconds on first load. eBay also shows a shorter delivery window only once the new policy is live.
 
 ## Not checked or not possible
-- No sound: I watched hidden reels and competitor ads as pictures and on-screen words. The owner should hear
-  `DfVBBrVxhQQ` (46 seconds) and `DcwPrU-RNCJ` (127 seconds) if they want the spoken part checked.
-- Live Meta spend and the age split: no Meta key on this computer. Those numbers are the 15:40 UTC read.
-- I read the listing from Israel, so its page says delivery varies. The dates above come from eBay's own read for a US buyer.
-- Meta library search for the oval watch returned nothing to read, twice, so the watch has no equal comparison. It stays the
-  runner up: $16.95 a sale and a later date (Dec 7), but no clear buyer type and 86 page views with 0 sales from its eBay ad.
-- People: both competitor ads I watched (Krestella, Bencartz, frames of the first half) show a daughter, a dad or a reaction, and Tophstore's headline promises one. Ours will not, for now. AI people are
-  against the rule, and free stock footage must not imply the people endorse a product and has no guaranteed model
-  release (Pexels' own rule). So a failure would mean our version failed, not that the shape did.
+- No sound on hidden reels or competitor ads. To check the spoken part, hear `DfVBBrVxhQQ` (46 seconds) and `DcwPrU-RNCJ` (127 seconds).
+- Live Meta spend and the age split: no Meta key on this computer. Ad numbers are the 15:40 UTC read.
+- Neither new supplier has been cart-tested or order-tested. Their prices are API reads, and the cart is the authority.
+- People: 24 of 25 competitor videos open on people. Ours will not, for now: AI people break the rule, and free stock footage must not imply the people endorse a product and has no guaranteed model release. A real dad and daughter, filmed with a sample, is the way to match it later. So a failure would mean our version failed, not this kind of ad.
 
 ## Sources
-- Meta's [learning phase help page](https://www.facebook.com/business/help/112167992830700) (read directly).
+- Meta [learning phase help page](https://www.facebook.com/business/help/112167992830700); [eBay ad attribution](https://pages.ebay.com/sell/pl/attribution.html).
 - Meta [Andromeda](https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/) and [Lattice](https://ai.meta.com/blog/ai-ads-performance-efficiency-meta-lattice/) posts.
-- Traffic against sales goals: [Jon Loomer](https://www.jonloomer.com/?p=43411), [Influee](https://influee.co/blog/meta-campaign-objectives) (secondary sources).
-- [Pexels' rules](https://help.pexels.com/hc/en-us/articles/360042332714-What-are-the-rules-for-using-Pexels-photos-or-videos).
-- Meta Ad Library ids: Krestella 25725940487007909, 801917625885099; Bencartz 1319394236560848; Tophstore 2342623496186844; Family & Gifts 3029547913917276; Treasured Expressions 1357319159623450.
+- Traffic against sales goals, secondary sources: [Jon Loomer](https://www.jonloomer.com/?p=43411), [Influee](https://influee.co/blog/meta-campaign-objectives).
+- [Pexels' rules](https://help.pexels.com/hc/en-us/articles/360042332714-What-are-the-rules-for-using-Pexels-photos-or-videos). Seller threads: [eBay Community](https://community.ebay.com/t5/Selling/Finally-Started-Using-Social-Media-Advertising/m-p/27010254).
+- Sold data: `product data/sold_scout.json`. Prices read on the sellers' own pages: [Krestella](https://krestella.com/products/daughter-necklace-dad), [Sugar Spring](https://sugarspring.co/daughter622).
+- Meta Ad Library ids: Krestella 25725940487007909, 801917625885099; Bencartz 1319394236560848; Tophstore 2342623496186844; Family & Gifts 3029547913917276, 1164769302432724; CM Retail Store 1055754946683133, 1259246751748052; That Certain Gift 2332451224167644.

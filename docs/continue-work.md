@@ -23,8 +23,9 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
 - `META_PAGE_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` are set in the cloud environment.
 
 ## Open with the owner (no answer yet)
-0. **FIRST: the one necklace, one dad, Meta ads plan** (owner asked 2026-11-06; `docs/meta-one-necklace-plan.md`). Presented, waiting
-   on the owner's yes. Its step 1 is today's: is the photo ad live?
+0. **FIRST: the one necklace, one dad, Meta ads plan** (owner asked 2026-11-06; `docs/meta-one-necklace-plan.md`, revised the same day
+   after the owner's "Yes, all six" research: black card supplier, men 35 to 54, new ad opening). Presented, waiting on the owner's yes.
+   Its step 1 is today's: is the photo ad live?
 1. **Which of findings items 2 to 6 to do** (`docs/reels-findings-2026-11-06.md`; calendar
    `reels-findings-choice`, due 2026-11-07). Start none without a yes. What was shown:
    - 2: for 28 days (2026-11-09 to 2026-12-06), three products get daily posts and the Reel slots
