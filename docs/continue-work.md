@@ -6,6 +6,10 @@ close and push each stage to master. When nothing open is left, delete this file
 `CLAUDE.md` and `AGENTS.md`. Facts below are as read on 2026-11-06. Re-read any live number before
 quoting it.
 
+**Without the store's keys** (eBay, Meta, Cloudflare; `inbox.py` exits 1): use `python due.py`, ask the
+owner the open choices below, and do only repo work: draft posts, pins and rules for the owner's yes.
+Say plainly that posting, eBay changes and Meta numbers wait for a machine that has the keys.
+
 ## Done in that session (nothing to redo)
 - `order_path_audit.py` on both 2026-11-06 listings, `vegetable-peeler-2in1` (960161271669) and
   `uv-blacklight-lamp-torch` (960161273881): all clear, by SKU and with a blank SKU. Not covered:
