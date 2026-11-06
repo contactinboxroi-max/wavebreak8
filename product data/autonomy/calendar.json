@@ -1630,6 +1630,76 @@
    "done": true,
    "last_read": "2026-11-06",
    "outcome": "Done 2026-11-06 after the owner's plan upgrade: docs/instagram-saves.md, 'Second look at the set-aside saves'. The owner's choice follows (reels-findings-choice)."
+  },
+  {
+   "id": "black-card-product-card",
+   "due": "2026-11-08",
+   "goal": "feedback-runway",
+   "what": "Plan step 3: product file for the black card To My Daughter necklace, shown to the owner as a card",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD).",
+   "then": "python products.py new <key>. Re-read Aoyou Jewelry Store 1005013097806077 (price, stock, delivery days; the plan read $4.59 + $1.99, 9 to 14 days) and the backup Shop1105184472 1005010453067119. Write the honesty bans from its own spec, check the exact card words and the photos, confirm the shipping policy (14 days fits Expedited 5d). Show the card; publish nothing before 2026-11-12. Mark done when the owner has the card.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "black-card-video-ad",
+   "due": "2026-11-08",
+   "goal": "feedback-runway",
+   "what": "Plan step 4: register the test and make one video ad, 35 to 45 seconds, for the owner to watch",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD).",
+   "then": "Register in product data/brand_ab.json. First 2 seconds: the real hand-held photo with a white caption in the dad's voice (Skill hooksmith). Then the card's own words as captions. End: real photo, $34.99, free US shipping, 30 day refund, order-by date. AI only moves the real photo (Kling 3.0 Pro, $0.56 for 5 seconds, up to 4 clips, $2.24; check HIGGSFIELD_API_KEY works first). No people. Every frame checked against the product file. Mark done when the owner has it to watch.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "black-card-listing-swap",
+   "due": "2026-11-12",
+   "goal": "feedback-runway",
+   "what": "Plan step 6: end the white card necklace listing 960118141830, then publish the black card one, each on its own card, one at a time",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). Not before the running test ends (2026-11-11 New York time): two near-identical listings could break eBay's duplicate rule.",
+   "then": "Only once the owner said yes to the product card (step 5). Card 1: end 960118141830 (dial LISTING). Card 2: products.py build <key> --commit. Read back the delivery date a buyer sees. Update the gift page necklace button to the new item only with the owner's yes (docs/shop.md). Mark done when the new listing is live and its date is read back.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "black-card-ad-set",
+   "due": "2026-11-12",
+   "goal": "feedback-runway",
+   "what": "Plan step 7: build the black card ad PAUSED in its own ad set; the owner turns on AI info and switches it on (step 8)",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). Own ad set so Meta cannot starve it (the video got 0.24 shekels against 20.03).",
+   "then": "Link: the new listing. Traffic, link clicks, 15.81 shekels a day, 7 days (2026-11-12 to 11-18). United States, men 35 to 64 (backed by the 2026-11-06 read: 14 of 70 clickers were men 35 to 64, 47 were 65+). Drop any placement the final read of the running test shows as empty clicks. Read back PAUSED, then tell the owner. Mark done when read back paused.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "black-card-ad-read",
+   "due": "2026-11-19",
+   "goal": "feedback-runway",
+   "what": "Plan step 9: read the black card ad and apply the plan's rules for each read",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD).",
+   "then": "Stop rule: $35 spent with 0 sales, or a sale costing more than $16.44 in ads: pause it and say so. Compare eBay outside views with Meta link clicks (under half means junk clicks). A sale under $16.44 in ads: keep to 2026-12-07 at the same budget, any raise the owner's. 0 sales on both ads: stop, and give the owner the plan's three options. Mark done when the owner has decided.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "black-card-delivery-date",
+   "due": "2026-11-19",
+   "goal": "orders-arrive",
+   "what": "Plan step 10: re-read the delivery date eBay shows a buyer on the black card listing, weekly, last on 2026-12-04",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). eBay counts business days, so the order-by date in the ad can drift.",
+   "then": "Read the date a US buyer sees; if it moved, correct any ad or post that names an order-by date (each change on its own card). Move due on 7 days; mark done after the 2026-12-04 read.",
+   "repeat_days": 7,
+   "done": false
+  },
+  {
+   "id": "black-card-christmas-stop",
+   "due": "2026-12-07",
+   "goal": "orders-arrive",
+   "what": "Plan step 11: the Christmas order-by date passes; stop any ad or post that says Christmas or Order by",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD).",
+   "then": "Pause any running ad that names Christmas or an order-by date (dial META_AD allows pausing) and say so; no ad may promise a date we cannot keep. Mark done.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

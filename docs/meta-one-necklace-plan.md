@@ -1,7 +1,7 @@
 # One necklace, one dad, Meta ads: the plan (2026-11-06, revised after the research the same day)
 
 Asked for by the owner on 2026-11-06: a clear path for selling 1 product to 1 buyer type on 1 channel, based
-on proof. **Proposed, not started.** Nothing below runs without the owner's yes. Facts were read on 2026-11-06.
+on proof. **Approved 2026-11-06 (owner "Yes, start it", `docs/owner-decisions.md`).** Each live step still needs its own yes: the card, the ad, the end and publish cards, and only the owner switches on and pays. Facts were read on 2026-11-06.
 Re-read any live number before quoting it. Reel notes behind this: `docs/instagram-saves.md`, "Every transcript
 read, and the hidden reels watched".
 
@@ -80,7 +80,7 @@ Worst case a sale at $34.99: **$16.44 with the fee, $21.20 without.** At 10 cent
 ## The steps
 | # | When | Who | Exactly what | Done when |
 |---|---|---|---|---|
-| 1 | Today | **Owner**, 2 minutes | Ads Manager, Ads tab: is "Direct still" active or in review? Meta's public library showed only the video ad this afternoon. Good sign: the gift page gained only 1 visit in the half hour after 16:00 UTC, so money is not flowing there | Photo ad reads Active |
+| 1 | DONE 2026-11-06 | Claude read it through the API about 17:10 UTC: ACTIVE, link is the eBay listing | Ads Manager, Ads tab: is "Direct still" active or in review? Meta's public library showed only the video ad this afternoon. Good sign: the gift page gained only 1 visit in the half hour after 16:00 UTC, so money is not flowing there | Photo ad reads Active |
 | 2 | Daily to Nov 11 | Claude, in a session with the Meta key (none on this computer) | Read spend, clicks and cost for each ad, by age, gender and placement. Read eBay's outside views, watchers and orders. **Change nothing** (Meta's help page: edits restart its learning) | A line a day in the daily message |
 | 3 | Nov 7 to 8 | Claude | `python products.py new` for the black card necklace. Read the supplier again (price, stock, days), write its honesty bans from its own spec, check the exact card words and photos, confirm the shipping policy. Record the backup. Show as a card | Owner has the card |
 | 4 | Nov 7 to 8 | Claude | Register the test (`product data/brand_ab.json`). Make one video ad, 35 to 45 seconds. First 2 seconds: the real hand-held photo with a white caption in the dad's voice, written with `Skill(hooksmith)`. Then the card's own words as captions. End: real photo, $34.99, free US shipping, 30 day refund, order-by date. AI only moves the real photo (allowed since 2026-11-04, $0.56 for 5 seconds, up to 4 clips, $2.24, AI label on). No people. Every frame checked against the product file | Owner has it to watch |

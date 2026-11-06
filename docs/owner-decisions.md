@@ -2103,3 +2103,19 @@ back; Meta reviews it again first). Ad 2 "Indirect Kling video" is unchanged: a 
 "AI info" label the owner set by hand, and it had 6 impressions. Budget and end date (2026-11-11) unchanged. Card 788de7de,
 journal 2a641274aa03 (its undo is the previous creative). From now the ad's sales show as necklace orders on eBay, not as
 gift page taps.
+
+## 2026-11-06: the one necklace, one dad, Meta ads plan starts (owner: "Yes, start it")
+`docs/meta-one-necklace-plan.md`, revised the same day, is approved. Asked with the first read-only read of the running test
+in hand (2026-11-06 about 17:10 UTC): Ad 1 "Direct still" ACTIVE on the eBay link, 70 link clicks at 0.30 shekels (about 9.4
+cents at 3.199), but only 14 of the 70 clickers were men 35 to 64 (47 were 65+, 41 were women), and 0 sales. What the yes covers:
+1. Steps 3 and 4 by 2026-11-08: a product file for the black card necklace (Aoyou Jewelry Store, 1005013097806077, re-read
+   before quoting) shown as a card, and one video ad for the owner to watch (AI only moves the real photo, up to 4 Kling clips,
+   $2.24, AI label on).
+2. Steps 6 and 7 on 2026-11-12, after the running test ends on 2026-11-11: end the white listing, then publish the black one,
+   each on its own card, one at a time; then the new ad in its own ad set, built PAUSED: United States, men 35 to 64, link
+   clicks, 15.81 shekels a day for 7 days. The age and gender read above backs the narrowing: left open, Meta sent the clicks
+   to older women.
+3. Follow-ups go in `product data/autonomy/calendar.json`.
+Not covered, each still needs its own yes: the product card, the ad itself, the end and the publish cards, and the switch-on
+and payment, which stay the owner's (dial META_AD). The running test and the oval watch eBay ad stay untouched before their
+2026-11-11 read, except a pause at the stop rule. Money at risk as shown: about $69.98 in all (this test's $34.99 plus a new $34.99).
