@@ -51,6 +51,7 @@ Reviews cannot settle it: 358 reviews on 16 similar necklaces, 101 with words, 1
 - The captions speak to the dad: a promise of a daughter's tears, the dad admitting he is imperfect, what every daughter wishes he would say, a daughter in hard times, or a call-out to girl dads.
 - One crying clip runs on 5 stores, so these are often not their own customers. We do not copy that.
 - No sound was checked, so whether they use voice or music is unknown.
+- 6 of these ads broken down to the end, with sound: [necklace-ad-breakdowns.md](necklace-ad-breakdowns.md).
 
 **5. Profit and price.** eBay's own page: its 12% ad fee applies only if some buyer clicked our eBay ad on that item in the last 30 days. A Meta click is not an eBay ad click, so a Meta sale may pay no fee.
 Worst case a sale at $34.99: **$16.44 with the fee, $21.20 without.** At 10 cents a click that pays for about 166 or 214 clicks, so we break even if 0.60% or 0.47% of clickers buy (it was 0.77%). Plans use the $16.44. Narrowing to men may raise the click price; not yet known.
