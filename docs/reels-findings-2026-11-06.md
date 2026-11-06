@@ -58,6 +58,15 @@ to 5.8 seconds; the longest, 5.8, is the one opening that named the buyer ("Fish
 group's 5.3 to 18.3 seconds come from 3 to 17 viewers each, too few to compare. 0 shares on any Reel, 3
 saves in all. A thin base, so a hypothesis: a Reel reaches about 110 accounts when it is one product, with
 no AI voice. The AI label itself is never dropped: every AI-made post carries it (charter goal 7).
+Corrected the same day, after the owner pushed back: only ONE product Reel had an AI voice (116, 17
+accounts); 162 and 163 are also about the store, so the voice is not shown to hurt. These are unpaid
+posts; nothing here speaks to paid AI ads.
+
+**Missed by this list (owner, 2026-11-06):** Mark's AI ad method (saves rows 21, 32, 59: AI image and
+video ads, an animated character that explains the product, direct and indirect angles) was never
+weighed. Those rows read "C, the store runs no paid ads", which stopped being true on 2026-11-01 and
+2026-11-03, and the "only real footage" rule was loosened on 2026-11-04 (animating a product's own
+listing photo). Their verdicts need a fresh read against today's rules.
 
 **4. The paid test cannot find a winner, and the page is not as told. Doing it, not as told.**
 `DfXrim6xnyH`: each angle gets its own ad set with 3 to 5 versions and 2 to 3 times the target cost before judging. For the

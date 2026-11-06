@@ -48,9 +48,9 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
    owner was asked "Should I start step 1 now?":
    - Step 1: DONE 2026-11-06 on the owner's "continue work". Result under item 3 of the findings
      file: high reach goes to one-product Reels with no AI voice; all 3 AI-voiced ones stayed under
-     18 accounts. Asked the owner whether to drop post 165 (`ebay-store-homes`, a fourth AI-voiced
-     brand video, due 2026-11-07 15:00 UTC); dropping means a `dropped` reason on its entry in
-     `product data/meta_batch.json`, only on the owner's word. Calendar `brand-videos-readout`
+     18 accounts. The owner pushed back and was right: only one product Reel had an AI voice, so the
+     voice is not shown to hurt. The suggestion to drop post 165 was withdrawn; it goes out as
+     approved so the brand video test can read. Calendar `brand-videos-readout`
      (2026-11-10) reads posts 162 to 165. The original ask: our last 12 Reels drew 5, 119, 114, 12, 9, 113, 5, 118, 22, 117, 8 and 124
      views. Find what the 109 to 124 group did differently from the 5 to 22 group (product, opening,
      length, words on screen, hour, test label). Sources: `python meta_post.py stats`,
@@ -64,6 +64,13 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
      average watch time (`docs/brand-testing.md`, `product data/brand_ab.json`).
    - Limits: only 4 products have usable supplier video; AI may not show people using a product; a
      voice needs the owner's yes.
+2b. **Re-read the saves the gap list set aside on reasons no longer true** (owner: "there's so much
+   in the reels you're not mentioning", "Mark says differently"). First Mark's AI ad rows 21, 32, 59
+   and 77, then every row whose verdict rests on "no paid ads" or "only real footage". For each:
+   what it says, what today's rules allow, and what it would take here. Full transcripts are only on
+   the owner's computer (`footage/saved_reels/`); in the cloud, work from `docs/instagram-saves.md`.
+   The owner also said they do not know what good looks like: give each idea its own number for
+   good (for an ad, a sale that costs less than that gift's profit).
 3. **Dead supplier part**: Anti-fog spray 20ml in `pro-dive-kit` (daily message, goal 2). Offered,
    no answer. Path: `backups.py` for a backup; if none keeps the kit honest and over the floor, the
    LISTING_END_DEAD_SUPPLIER dial (auto) ends it and the owner is told.
