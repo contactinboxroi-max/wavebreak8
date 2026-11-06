@@ -1639,7 +1639,8 @@
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD).",
    "then": "python products.py new <key>. Re-read Aoyou Jewelry Store 1005013097806077 (price, stock, delivery days; the plan read $4.59 + $1.99, 9 to 14 days) and the backup Shop1105184472 1005010453067119. Write the honesty bans from its own spec, check the exact card words and the photos, confirm the shipping policy (14 days fits Expedited 5d). Show the card; publish nothing before 2026-11-12. Mark done when the owner has the card.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-06: product file daughter-love-knot-necklace-black-card written and dry-run clean (net $16.44 to $18.60 at 12%, guard clean, 5 photos from compose_black_card_necklace_images.py). Aoyou re-read the same day: $4.59 + $1.99, 9 to 14 days, stock 4997. Cards shown to the owner: bdd0ea23 (NEW_LISTING, planned 2026-11-12) and 7f308732 (end 960118141830, planned 2026-11-12)."
   },
   {
    "id": "black-card-video-ad",
@@ -1657,7 +1658,7 @@
    "goal": "feedback-runway",
    "what": "Plan step 6: end the white card necklace listing 960118141830, then publish the black card one, each on its own card, one at a time",
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). Not before the running test ends (2026-11-11 New York time): two near-identical listings could break eBay's duplicate rule.",
-   "then": "Only once the owner said yes to the product card (step 5). Card 1: end 960118141830 (dial LISTING). Card 2: products.py build <key> --commit. Read back the delivery date a buyer sees. Update the gift page necklace button to the new item only with the owner's yes (docs/shop.md). Mark done when the new listing is live and its date is read back.",
+   "then": "Only once the owner said yes to cards 7f308732 (end) and bdd0ea23 (publish), both planned 2026-11-12. Card 1: end 960118141830 (dial LISTING). Card 2: products.py build <key> --commit. Read back the delivery date a buyer sees. Update the gift page necklace button to the new item only with the owner's yes (docs/shop.md). Mark done when the new listing is live and its date is read back.",
    "repeat_days": null,
    "done": false
   },
