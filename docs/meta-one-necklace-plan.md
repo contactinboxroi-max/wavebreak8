@@ -92,7 +92,7 @@ Worst case a sale at $34.99: **$16.44 with the fee, $21.20 without.** At 10 cent
 | 10 | Weekly, last on Dec 4 | Claude | Re-read eBay's shown date, since it counts business days | Date confirmed or corrected |
 | 11 | Dec 7 | Claude | The Christmas date passes. Stop any ad that says Christmas | No ad promises a date we cannot keep |
 
-**Orders during the test:** the usual path (`order_prep.py`, tracking on eBay, supplier paid within 24 hours). **Optional:** the owner buys 1 sample from the picked supplier, about 2 weeks to arrive. It does not hold up the plan, but would catch a bad item before most sales, and the seller score is fragile. Paying is the owner's.
+**Orders during the test:** the usual path (`order_prep.py`, tracking on eBay, supplier paid within 24 hours). **Declined by the owner 2026-11-06 ("I don't want to buy a sample to film"); the AI movement of the real photo is chosen over code-made movement.** Was optional: the owner buys 1 sample from the picked supplier, about 2 weeks to arrive. It does not hold up the plan, but would catch a bad item before most sales, and the seller score is fragile. Paying is the owner's.
 
 ## The rules for each read
 Written now so a result cannot be argued with later.
