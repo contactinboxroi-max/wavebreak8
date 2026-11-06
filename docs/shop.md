@@ -247,6 +247,8 @@ published the Meta app).**
   free US shipping. Order by Nov 21." ($34.99 is the live eBay price of 960118141830, `verify.py --full`
   2026-11-04.) Ad 2 "Indirect Kling video": "Last year's gift looked nothing like the photo. This year, every
   gift says exactly what is in the box." All three texts pass the necklace's honesty bans, no em or en dashes.
+- **2026-11-06 (owner "Yes, point it at the eBay listing"): Ad 1 now links to https://www.ebay.com/itm/960118141830**
+  (creative 1501697121774663), after the gift page passed 0 of 82 Meta visits to eBay. Ad 2 unchanged. `docs/owner-decisions.md`.
 - AI label: no Marketing API field for Meta's AI disclosure was found, so the owner turns on "AI info" for
   Ad 2 in Ads Manager (its first 5 seconds are AI-made).
 

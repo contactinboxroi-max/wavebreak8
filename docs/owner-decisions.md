@@ -2094,3 +2094,12 @@ products have not yet been shown to sell; and it pulls against 20 sales by 2026-
 reads of 2026-11-08 and 11-09 count passes, and a higher floor would make the search look worse than it is. T1 and T2 (read
 2026-11-10) are untouched: their publishing windows closed by 2026-10-27. The charter switches by date (`charter.limit`'s `from`
 step), so no session has to remember. The tests were checked at both dates. Read at 28 days: calendar `floor-7-readout`.
+
+## 2026-11-06: the necklace Meta ad goes straight to eBay (owner: "Yes, point it at the eBay listing")
+The first read of the ad (2026-11-06 15:40 UTC): the photo ad drew 64 link clicks at 0.31 shekels each (about 10 cents), and
+the gift page passed 0 of 82 visits from Meta to eBay. So Ad 1 "Direct still" (120252098102980383) now links to
+https://www.ebay.com/itm/960118141830, same image and words (creative 1158701519838602 replaced by 1501697121774663, read
+back; Meta reviews it again first). Ad 2 "Indirect Kling video" is unchanged: a new creative through the API would drop the
+"AI info" label the owner set by hand, and it had 6 impressions. Budget and end date (2026-11-11) unchanged. Card 788de7de,
+journal 2a641274aa03 (its undo is the previous creative). From now the ad's sales show as necklace orders on eBay, not as
+gift page taps.
