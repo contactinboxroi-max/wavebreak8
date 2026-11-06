@@ -1,5 +1,11 @@
 # The gift page: wavebreak8.pages.dev/gifts (drafted 2026-10-31, eBay checkout 2026-11-01)
 
+**No longer a sales path from 2026-11-06 (owner "1").** Goal 10 ended: 0 taps to eBay from 92 visits after
+2026-11-04 (97 from the Meta ad, 6 from elsewhere; the 3 taps of 2026-11-04 came before the ad spent anything). Gift posts
+and any new pins link straight to the eBay listings, and the Meta ads go straight to eBay (`docs/meta-one-necklace-plan.md`).
+The page stays online only so the old gift pins and the gift guide emails already sent still open; on 2026-11-12 its
+necklace buttons move to the black card listing (calendar `black-card-listing-swap`). Everything below is history.
+
 The owner asked for an own online shop, free, without Shopify (2026-10-31), then said "Go ahead
 anyway" past the goal 3 hold on new channels, and asked for it built and advertised the way Alex
 Hormozi and Markbuildsbrands would. PayPal's business signup asked for a business registration

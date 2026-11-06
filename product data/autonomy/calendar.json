@@ -1302,7 +1302,7 @@
   {
    "id": "gift-ad-test-decide",
    "due": "2026-11-11",
-   "goal": "gift-page-sales",
+   "goal": "feedback-runway",
    "what": "Decide the eBay Priority ad on the necklace with the owner after the watch ad readout (the Meta ad is no longer held: owner \"Run now\", 2026-11-04, it runs 2026-11-05 to 11-11)",
    "why": "Owner 'Hold until 11-08, add the direct necklace link', 2026-11-01. Held a week so the free steps run first (the gift page Reel of 2026-11-02, warm outreach, a pin): a $35 test on a page with no proof would end in 0 or 1 sale and teach nothing. The ad only helps before 2026-11-21, the Christmas order-by date. Owner, 2026-11-01: \"I want to keep it no upfront cost for now\" (said of US stock). Owner, same day: the ad is EXCLUDED from that (\"no. Exclude the ad from the no money upfront\"), so the 2026-11-08 decision stands as planned. Owner 2026-11-03, after Claude named the Meta ad's weak points (people not shopping, an extra step, $35 too small to read, sales hard to trace): an eBay Priority ad on the oval watch instead (watch-ad-start). On 2026-11-08 still ask whether the necklace Meta ad runs too. Owner 2026-11-04, \"Hold the Meta ad, wait for the watch\": the 2026-11-08 Meta decision is replaced by this one, read with watch-ad-readout. Why: Meta clicks run about $1.50 against the watch ad's $0.23 (first 11 hours, 2026-11-03), Facebook users are not shopping, and a sale cannot be traced to the ad.",
    "then": "Read with watch-ad-readout on 2026-11-11. Watch ad cost per sale under $16.95: recommend an eBay Priority ad on the daughter necklace (item 960118141830), set up and paid by the owner in Seller Hub, about 2026-11-11 to 11-18, before the 2026-11-21 order-by date; keep it only if a sale costs less than the necklace's $12.91 net. No watch sale or a higher cost: recommend no necklace ad, Meta included. The owner decides; the Meta draft in docs/shop.md section 4 stays on file. Mark done.",
@@ -1334,17 +1334,18 @@
   {
    "id": "gsc-request-indexing-retry",
    "due": "2026-11-06",
-   "goal": "gift-page-sales",
+   "goal": "feedback-runway",
    "what": "OWNER: in Search Console, URL Inspection on https://wavebreak8.pages.dev/gifts/ and click Request indexing",
    "why": "Owner tried 2026-11-01 and Google answered 'Quota exceeded' (the daily cap on indexing requests was already used that day). The page reads 'URL is not on Google', referring page none detected. Owner tried again 2026-11-05 15:34 Israel time (screenshot): 'Quota exceeded' again, 'try submitting this again tomorrow'; the page still reads 'URL is not on Google', no referring sitemaps detected. gsc.py the same day: sitemap.xml (it lists /gifts/) submitted, last read 'not yet', 0 errors, so Google has not fetched the sitemap either.",
    "then": "Remind the owner in one line. gsc.py cannot do it (read-only robot). Mark done when the owner says it went through.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "Dropped 2026-11-06: the gift page stopped being a sales path (owner \"1\"); it stays online only so old pins and the sent gift guide emails still open."
   },
   {
    "id": "gift-guide-replies",
    "due": "2026-11-08",
-   "goal": "gift-page-sales",
+   "goal": "feedback-runway",
    "what": "Read the owner's Gmail for answers from the gift guide writers",
    "why": "Owner 'yes go ahead with 3, 4 and 5', 2026-11-01: six Gmail drafts made, not sent (to hello@thenorthernprepster.com, athoughtfulplaceblog@gmail.com, hello@thegritandpolish.com, plus templates A, B and C with no recipient). The owner sends them. Most bloggers' 2026 pitch windows ran mid September to October, so expect little. 2026-11-04 (owner 'fix the dates and links but I want no manual work'): Claude updated the three addressed drafts in Gmail: a real line from each writer's own guide (Cathy: thegritandpolish.com/blog/gifts-for-50-and-under, 2025-11-25; Courtney: athoughtfulplaceblog.com/gift-guide-under-fifty-dollars, 2024-11-13, as her 2019 'for her under 50' guide was too old; Jayme: thenorthernprepster.com/2026/10/best-christmas-gifts-for-her-2026), signed Liron, delivery from Browse that day (watches and rose 2026-11-18 to 11-20, order by December 7; necklace and bracelet 2026-11-17 to 12-07, order by November 21), and 'send anything you need' narrowed to 'photos or any details' (no samples). The Gmail connector wraps EVERY link it saves in a google.com/url redirect (plain https, a bare domain, an HTML anchor and an entity-escaped address were all tried and all wrapped), so each draft shows the clean address as the link text and the click goes through Google's redirect. Not sent as of 2026-11-04.",
    "then": "Search Gmail for replies from those three addresses and any the owner added. Tell the owner in one line who answered. Never reply for the owner, never offer a free sample (the owner's money). Mark done.",
@@ -1354,10 +1355,10 @@
   {
    "id": "gift-pins-round2",
    "due": "2026-11-09",
-   "goal": "gift-page-sales",
+   "goal": "feedback-runway",
    "what": "Read clicks on the five gift page pins and propose a second round of new pins for the ones that drew clicks",
    "why": "Owner 'yes go ahead with 3, 4 and 5', 2026-11-01. Pinterest favours fresh pins over repeats, and the order by date is 2026-11-21, so a second round has to go out by about 2026-11-12 to matter.",
-   "then": "Read each pin in docs/marketing/pinterest_posted.json with style 'gift-page' through pinterest_metrics.py (impressions, outbound clicks, saves since posting). Propose to the owner, one line each: a new pin (different photo from the product's own images, new title, same gift page anchor link) for every gift with an outbound click; none for gifts with 0. At most 3 pins a day (docs/marketing/growth_sop.md). On a yes, post as gift-pins-day2 did and record it. Mark done.",
+   "then": "Gift page no longer a sales path (owner \"1\", 2026-11-06): read the five gift pins' clicks as before and tell the owner, but any new pin links straight to the gift's eBay listing, never the gift page. Read each pin in docs/marketing/pinterest_posted.json with style 'gift-page' through pinterest_metrics.py (impressions, outbound clicks, saves since posting). Propose to the owner, one line each: a new pin (different photo from the product's own images, new title, same gift page anchor link) for every gift with an outbound click; none for gifts with 0. At most 3 pins a day (docs/marketing/growth_sop.md). On a yes, post as gift-pins-day2 did and record it. Mark done.",
    "repeat_days": null,
    "done": false
   },
@@ -1537,7 +1538,7 @@
   {
    "id": "cold-email-plan-review",
    "due": "2026-11-15",
-   "goal": "gift-page-sales",
+   "goal": "feedback-runway",
    "what": "Put the cold email plan to the owner at the 2026-11-15 review: yes, no or change",
    "why": "Owner 'Yes, save it for the review', 2026-11-04. The plan is docs/shop.md section 4, 'Cold email plan'. Held under goal 3's rule that a new channel waits for 2026-11-15 unless the owner says go ahead. The 3 gift guide drafts in Gmail (gift-guide-replies) are separate: the owner said 'No' to sending them on 2026-11-04 and they stay unsent.",
    "then": "Show the plan in a few plain lines. On yes: first a lawyer's check of Israel's anti-spam law (the owner arranges it; Claude never pays), then 10 a day as the plan says. On no: mark done. Never send any email without the owner's yes for that day's batch.",
@@ -1547,7 +1548,7 @@
   {
    "id": "outreach-routine-setup",
    "due": "2026-11-05",
-   "goal": "gift-page-sales",
+   "goal": "feedback-runway",
    "what": "OWNER: create the daily email routine on claude.ai with Gmail switched on",
    "why": "Owner 'Yes automatic', 2026-11-04 (charter dial OUTREACH_EMAIL). A routine made from a chat cannot carry the Gmail connector (create_trigger refused connectors for this organization), so the first try, trig_01Xp8k926KDz6RtzYoMZqZtD, was deleted the same day before it ran. Steps for the owner: claude.ai/code/routines, New routine, daily at 13:17 New York time, this environment, Gmail on, prompt: 'Attach the repository contactinboxroi-max/wavebreak8 with the add_repo tool if it is not in this session, clone it, check out master, then follow docs/marketing/outreach-routine.md exactly.'",
    "then": "Remind the owner in one line until it exists (list_triggers shows a routine whose prompt names docs/marketing/outreach-routine.md). Then mark done.",
@@ -1580,7 +1581,7 @@
   {
    "id": "meta-necklace-ad-daily-read",
    "due": "2026-11-07",
-   "goal": "gift-page-sales",
+   "goal": "feedback-runway",
    "what": "Read the Meta necklace ad's results every day while it runs",
    "why": "Charter dial META_AD: Claude reads results daily and pauses at the stop rule ($35 spent with 0 sales, or a sale costing more than the necklace's net, $12.91 in docs/shop.md). campaign 120252098000960383, ad set 120252098001670383, Ad 1 'Direct still' 120252098102980383, Ad 2 'Indirect Kling video' 120252098103420383 (all PAUSED, read back 2026-11-04).",
    "then": "Only once the owner has switched it on: run `python gift_counts.py` (src=meta visits and taps) and read the insights of campaign 120252098000960383 (spend in shekels, impressions, link clicks, per ad), plus eBay orders of 960118141830. Report in plain words. At the stop rule, pause the campaign and say so; never turn anything on, raise the budget or extend the dates. Stop repeating after the last day, 2026-11-11, with a final read on 2026-11-12, then mark done.",
@@ -1659,7 +1660,7 @@
    "goal": "feedback-runway",
    "what": "Plan step 6: end the white card necklace listing 960118141830, then publish the black card one, each on its own card, one at a time",
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). Not before the running test ends (2026-11-11 New York time): two near-identical listings could break eBay's duplicate rule.",
-   "then": "Only once the owner said yes to cards 7f308732 (end) and bdd0ea23 (publish), both planned 2026-11-12. Card 1: end 960118141830 (dial LISTING). Card 2: products.py build <key> --commit. Read back the delivery date a buyer sees. Update the gift page necklace button to the new item only with the owner's yes (docs/shop.md). Mark done when the new listing is live and its date is read back.",
+   "then": "Only once the owner said yes to cards 7f308732 (end) and bdd0ea23 (publish), both planned 2026-11-12. Card 1: end 960118141830 (dial LISTING). Card 2: products.py build <key> --commit. Read back the delivery date a buyer sees. Update the gift page necklace button to the new item only with the owner's yes (docs/shop.md). Mark done when the new listing is live and its date is read back. Same day, approved with the owner's \"1\" (2026-11-06): move the gift page's necklace buttons (Buy now and See it on eBay, cloudflare/pages/public/gifts/index.html) to the new item number, so old pins and the gift guide emails never open an ended listing.",
    "repeat_days": null,
    "done": false,
    "outcome": "2026-11-06: owner approved both cards (\"Leave it out. yes bdd0ea23 and 7f308732\"), planned 2026-11-12, yes lasts to 2026-11-13. Order: end 960118141830 first (end_listing.py), then products.py build daughter-love-knot-necklace-black-card --commit. The worn photo stays out by the owner's word. Owner asked 2026-11-06 whether to swap at once; shown that it would pause the running test (about 350 clicks by 2026-11-11 at that day's pace, about $25 unspent), and chose \"Wait until Nov 12\"."

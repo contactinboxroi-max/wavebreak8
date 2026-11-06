@@ -2131,3 +2131,17 @@ rule allowed AI to show a product only by moving its real photo, never people. S
 Written into charter goal 7. In the same conversation the owner chose AI movement over code-made movement (free, but the
 slow zoom photo Reel of 2026-11-02 was called slop) and declined buying a sample to film. The necklace ad stays on hold
 ("don't make the ad yet"); copying follows Mark's method, so the 611-day ad is read in full first.
+
+## 2026-11-06: the gift page stops being a sales path (owner: "1")
+Asked "Do we need the gift page at all?". Shown: since its counter started (2026-11-04), 103 visits, 97 from the Meta ad;
+3 taps to eBay, all on 2026-11-04 before the ad spent anything; 0 taps since and 0 sales; the caveat that most ad visitors
+were women 65+, so the 0 is partly the audience. Choice 1, approved:
+1. Goal 10 (5 gift page sales by 2026-12-24) ends and leaves the charter.
+2. Goal 7's daily gift post (to 2026-11-21) links to that gift's eBay listing, not the gift page. New pins link to eBay too.
+3. The page stays online only so the old gift pins and the 10 gift guide emails already sent still open. On 2026-11-12 its
+   necklace buttons move to the black card listing, with the swap.
+Made with it, so the approved plan stays covered: the META_AD dial now reads "the store's Meta ads (the necklace test of
+2026-11-05, then the ads of docs/meta-one-necklace-plan.md)", not "the gift page's Meta ad", and its stop rule names the
+listing's worst-case net. Nothing else about the dial changed: Claude builds paused, reads and pauses at the stop rule; only
+the owner switches on and pays. Calendar items tagged goal 10 now read goal 3; the Search Console indexing ask is dropped.
+The cold email plan (gift guide writers, pitched on the page) is unchanged and still comes to the owner on 2026-11-15.

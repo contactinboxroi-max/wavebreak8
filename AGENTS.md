@@ -63,7 +63,7 @@ more easily: accuracy wins.
 | Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)`; gift buyers' worries in their own words: `docs/marketing/buyer-words.md` |
 | Ideas from the owner's Instagram saves, and their verdicts | `docs/instagram-saves.md` |
 | Pinterest pins (goal 6) | `docs/marketing/growth_sop.md`, `docs/marketing/pinterest_pins.md`; pin search words: `Skill(pinterest-seo)` |
-| The gift page (wavebreak8.pages.dev/gifts, buttons open eBay listings): offer, money, ads | `docs/shop.md` |
+| The gift page (wavebreak8.pages.dev/gifts): no longer a sales path since 2026-11-06; its history and the first Meta ad | `docs/shop.md` |
 | Cold emails to gift writers (charter dial OUTREACH_EMAIL, 10 a day) | `docs/marketing/outreach-routine.md`, `product data/outreach.json` |
 | Buyers outside the US (Canada, Australia, UK, EU) | `docs/international.md`, `intl_screen.py` |
 | Brand, images, video | `docs/brand.md`, `docs/video.md` |

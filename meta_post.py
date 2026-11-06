@@ -74,7 +74,9 @@ PAGES = {"gifts-page": {
     "anchors": {"daughter-love-knot-necklace-card": "necklace", "led-rose-couple-dome": "rose",
                 "vintage-oval-watch-gold": "oval-watch", "gold-oval-dainty-watch-roman": "roman-watch",
                 "heart-bracelet-braided-red": "heart-bracelet"},
-    "via_until": "2026-11-21"},
+    # Ended 2026-11-06, not 2026-11-21 (owner "1"): the page passed 0 of 92 visits to eBay, so gift posts
+    # link to the gift's own listing again (docs/owner-decisions.md).
+    "via_until": "2026-11-06"},
     # The brand video (owner "yes post the brand video", 2026-11-02): buyers' photos of six live listings,
     # pointing at the whole eBay shop. Its caption is checked against all six.
     "ebay-store": {
