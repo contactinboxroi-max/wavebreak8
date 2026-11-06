@@ -73,6 +73,13 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
    the owner's computer (`footage/saved_reels/`); in the cloud, work from `docs/instagram-saves.md`.
    The owner also said they do not know what good looks like: give each idea its own number for
    good (for an ad, a sale that costs less than that gift's profit).
+2c. **Read every saved reel in full, on the owner's computer** (owner "Yes, request the connection",
+   2026-11-06; the cloud session could not reach the computer: no folder was shared). The cloud
+   re-read worked from one-line notes only. In `footage/saved_reels/` read all 55 transcripts against
+   the gaps list (`docs/reels-findings-2026-11-06.md`) and the second look in `docs/instagram-saves.md`:
+   what each says that the notes missed, and whether it changes a gap, its order or its fix. List the 9
+   that could not be heard (they need a login) so the owner can watch them. Notes go in the repo,
+   never the transcripts. Short, plain words, then the owner's choice.
 3. **Dead supplier part**: Anti-fog spray 20ml in `pro-dive-kit` (daily message, goal 2). Offered,
    no answer. Path: `backups.py` for a backup; if none keeps the kit honest and over the floor, the
    LISTING_END_DEAD_SUPPLIER dial (auto) ends it and the owner is told.
