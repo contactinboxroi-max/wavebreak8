@@ -78,6 +78,8 @@ hit is terminal (`docs/account-standing.md`). Linking from the page to eBay is f
 
 ## 4. Advertising
 
+**Proposed 2026-11-06, waiting on the owner's yes: one necklace, one dad, Meta ads straight to eBay: `docs/meta-one-necklace-plan.md`.**
+
 **Hormozi's order: free first, paid only once it converts.** His Core Four: warm outreach, content,
 cold outreach, paid ads.
 1. Warm: the owner messages people they know who have family or friends in the US, with the link.

@@ -121,7 +121,7 @@ it here. Have: the store already has it.
 four, 17 of them only in the collections "After 27/10", "After 10/10" and "After 3/10". vidIQ held 0 credits (renews
 2026-12-03) and the owner said not to use it, so every reel was heard locally: `python -I reels_watch.py <unpacked
 export>` (yt-dlp with no cookies, faster-whisper, audio deleted; the owner's yes of 2026-11-06, with the terms risk of row
-11 stated, covers this export only). 55 of 64 were heard; the 9 that failed hide from logged-out viewers. Text stays in
+11 stated, covers this export only). 53 of 62 were heard (corrected 2026-11-06, was "55 of 64"; see "Every transcript read" below); of the 9 that failed, 7 hide from logged-out viewers. Text stays in
 `footage/saved_reels/`, out of git. Judged by Claude, not `route.py`: each is a judgment with no checkable right answer. The
 ranked result is `docs/reels-findings-2026-11-06.md`.
 
@@ -178,6 +178,58 @@ At 10 cents a click the necklace's $12.91 pays for about 130 clicks a sale.
 
 Unchanged: rows 9, 31, 47 (unreviewed code beside the keys), 16, 26, 49 (new tooling held to 2026-11-15), 30 (a
 business on the owner's own name), 78 (simulated buyers are not evidence).
+
+## Every transcript read, and the hidden reels watched (2026-11-06, owner "Yes, request the connection", "Watch the rest of the reels")
+
+Read on the owner's computer by Claude, not `route.py` (judgment, no checkable right answer). Hidden reels were watched
+by eye in a signed-in browser, pictures and on-screen words only, no sound and no download. Findings, not authorization.
+
+**The count was wrong.** `footage/saved_reels/` holds 55 files, but 2 are housekeeping (`failed.txt`, `meta.txt`): 53
+transcripts plus 9 failures is 62 tried, not 55 of 64 (the 64 could not be traced). One ad is there twice (`DfNAU-zFM8B`,
+`DfSsNg7GSeo`), so 52 different videos. 3 hold almost no speech: `Dezzyo3tUHZ`, `Dad5GH3vi8y`, `DfIyn6xCsUH`. 26 of the 53 are
+about AI tools and change nothing here. Only 4 different videos sell a physical product, and none is on eBay.
+
+**The 9 that failed.** Not all need a login: 7 read "empty media response", `Dd6izTYiln1` is limited by audience, and
+`DfXii-mD8kS` has no video format. 6 of the 9 are Mark's, so his method was the part hardest to check.
+| Row | Reel | State now |
+|---|---|---|
+| 77 | `DfVBBrVxhQQ`, Mark, 46 s | **Watched 2026-11-06.** Labels on screen pair a direct ad with a product page, and an indirect ad with a listicle, advertorial or quiz |
+| 33 | `DcwPrU-RNCJ`, Mark, 127 s | **Watched to about 95 s.** Finds winning ads, writes research and buyer documents first ("foundation"), breaks a winner down, then generates. Same method as 21 and 32 |
+| 36 | `DeiSjYyI5Tf`, Mark, 84 s | Caption only: keep going when nothing works. Not needed |
+| 21, 32, 59 | Mark | Watched earlier with vidIQ; notes stand |
+| 9 | `Dd6izTYiln1` | Watched earlier; note stands |
+| 65, 76 | `DfW-bEBxlGk`, `DfXii-mD8kS` | Not opened: an AI store builder and Claude video plugins, no bearing on the Meta plan |
+
+**What the notes missed, by findings item** (`docs/reels-findings-2026-11-06.md`):
+- **Item 3, openings. The fix changes.** `Dekxh3PAGCI` does not say to name the buyer in words: it credits the setting in the
+  first shot for picking out the buyer, and its spoken opening names the product's idea. `Dezzyo3tUHZ`, the closest save, was
+  watched: real footage, no voice, the on-screen words "The problem" over a dog on a dark road, then "The solution" (13.6K likes
+  and 9,252 sends read today). So the voice matters less than thought: of the 4 product videos 3 are spoken, and the one with
+  by far the most likes is nearly silent. "Six saves agree on narrow" is really 4, and all 4 are about ads
+  (`DfQb8EWzK8E`, `DfXrim6xnyH`, `DdJ7QxRyHGs`, `Dekxh3PAGCI`). The 2 about unpaid hooks (`De_5mQ0R8PE`, `DfXQp-_sNoz`) ask for context
+  and pain at once, not a named buyer. So step 2's rule should read: make clear in 2 seconds what this is about and whose
+  problem, by setting and words on screen, naming the buyer where it helps. `DfXQp-_sNoz`'s proof line must come from the
+  product record; its "my team told me not to share this" is invented suspense, never copied.
+- **Item 2, spread thin. Its proof from videos was thinner than stated.** In `DaYca3Aj4U7` doubling down is step 3, after a first
+  viral video; we have none, so its own order is borrowed hooks first. `Ddpqq7dJhQw` is one line in ten life lessons. The missed one
+  is `DfFZ_AYIMTO`: pick one channel, one offer, one buyer, and ignore the rest. That is about channels, and it is what the owner
+  asked for on 2026-11-06 (`docs/meta-one-necklace-plan.md`). Item 2's real support is the store's own numbers.
+- **Item 4, paid test.** `DfXrim6xnyH` says Meta spends on only a few ads in a shared ad set; our ad read shows it (20.03 shekels
+  against 0.24), which for our size settles its disagreement with `DdJ7QxRyHGs`. Also missed: a new hook on the same pitch is a new ad
+  but the same angle, and it expects most angles to fail. `DUPYKArCPpN`: one promise, a picture that proves it, a button that says
+  what you get, and a longer page usually converts less. The gift page, 5 gifts and an FAQ, is the opposite (85 Meta visits, 0 taps).
+- **Item 5, Black Friday.** `DfPKbUqOjz3`'s "bad news" format fits our real order-by dates and costs nothing; its handwritten one would
+  need the owner's own hand. It speaks of ads, not unpaid posts, and shows no results. `DfNAU-zFM8B` gives reasons to own several
+  (bag, bedroom, car), which could pair with the 5% off 2 (our idea, untested). A deal across different gifts needs a paid eBay Store, but
+  one listing holding two gifts would not (also our idea; it needs a card and must clear the floor).
+- **Item 6.** `Dcf-XBpEf77` is about long teaching videos on YouTube, and its second speaker corrects the first: only a bad call to
+  action hurts. `Dekxh3PAGCI` praises a buy line at the end of a 15 second product video. The warning is weak for product Reels.
+- **Row 78.** `DfU4a07t00W` itself calls fake customers a stand-in for real data and uses them to find confusion. Still not
+  evidence, but usable as a checklist read before paying for a test. **Row 67:** the transcript heard one line; the problem and solution
+  are in the picture and on-screen words, now seen.
+
+**Do not copy:** `DfFZ_AYIMTO`'s help people free and collect testimonials (breaks the feedback rule); `DfSsvgERAs_`'s cart timer unless a
+real date; `DeON0MOB5oi` and `DeqOspGMGVA`, reverse engineering.
 
 ## Sent in chat
 

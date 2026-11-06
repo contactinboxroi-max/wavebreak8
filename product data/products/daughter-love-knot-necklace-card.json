@@ -161,8 +161,8 @@
     "urls": [
       "https://video.aliexpress-media.com/play/u/ae_sg_item/2207626875794/p/1/e/6/t/10301/5000130618489.mp4"
     ],
-    "showsWhatShips": null,
-    "note": "Supplier page read 2026-11-02 (desktop queue, page source): the page carries a clip the saved API reply did not. Not watched yet, so no Reel until its frames show what ships. Earlier note: The listing uses no supplier clip: the clips on the item may show the black or Soulmate cards and were not watched."
+    "showsWhatShips": false,
+    "note": "Supplier page read 2026-11-02 (desktop queue, page source): the page carries a clip the saved API reply did not. Watched 2026-11-06 frame by frame: all 12.3 seconds show a wooden box and a dark card, neither of which ships, so no second is usable. Earlier note: The listing uses no supplier clip: the clips on the item may show the black or Soulmate cards and were not watched."
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {

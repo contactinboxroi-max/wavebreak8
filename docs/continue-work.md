@@ -23,6 +23,8 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
 - `META_PAGE_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` are set in the cloud environment.
 
 ## Open with the owner (no answer yet)
+0. **FIRST: the one necklace, one dad, Meta ads plan** (owner asked 2026-11-06; `docs/meta-one-necklace-plan.md`). Presented, waiting
+   on the owner's yes. Its step 1 is today's: is the photo ad live?
 1. **Which of findings items 2 to 6 to do** (`docs/reels-findings-2026-11-06.md`; calendar
    `reels-findings-choice`, due 2026-11-07). Start none without a yes. What was shown:
    - 2: for 28 days (2026-11-09 to 2026-12-06), three products get daily posts and the Reel slots
@@ -73,13 +75,8 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
    the owner's computer (`footage/saved_reels/`); in the cloud, work from `docs/instagram-saves.md`.
    The owner also said they do not know what good looks like: give each idea its own number for
    good (for an ad, a sale that costs less than that gift's profit).
-2c. **Read every saved reel in full, on the owner's computer** (owner "Yes, request the connection",
-   2026-11-06; the cloud session could not reach the computer: no folder was shared). The cloud
-   re-read worked from one-line notes only. In `footage/saved_reels/` read all 55 transcripts against
-   the gaps list (`docs/reels-findings-2026-11-06.md`) and the second look in `docs/instagram-saves.md`:
-   what each says that the notes missed, and whether it changes a gap, its order or its fix. List the 9
-   that could not be heard (they need a login) so the owner can watch them. Notes go in the repo,
-   never the transcripts. Short, plain words, then the owner's choice.
+2c. DONE 2026-11-06 on the owner's computer: `docs/instagram-saves.md`, "Every transcript read, and the hidden
+   reels watched". 53 transcripts, not 55; the order of the gaps stands, item 3's fix changes.
 3. **Dead supplier part**: Anti-fog spray 20ml in `pro-dive-kit` (daily message, goal 2). Offered,
    no answer. Path: `backups.py` for a backup; if none keeps the kit honest and over the floor, the
    LISTING_END_DEAD_SUPPLIER dial (auto) ends it and the owner is told.

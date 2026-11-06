@@ -4,9 +4,12 @@ The owner asked for hypotheses from the saved videos and a list, in order, of wh
 are doing not as told. These are findings, not authorization: each fix needs its own yes. Read the
 verdicts for each save in `docs/instagram-saves.md`, rows 60 to 80.
 
-**How far this can be trusted.** 55 of the 64 video saves tried were heard (`reels_watch.py`, local
-transcripts in `footage/saved_reels/`, not in git). The other 9 hide from logged-out viewers, Mark's funnel
-reel among them: that one was read from frames and its caption only. Every view, spend and revenue number
+**Corrected 2026-11-06 after reading every transcript in full:** `docs/instagram-saves.md`, "Every transcript read". It changes the
+fix for item 3, weakens the video support for item 2, and leaves the order standing. Owner's new direction: `docs/meta-one-necklace-plan.md`.
+
+**How far this can be trusted.** 53 of the 62 video saves tried were heard (`reels_watch.py`, local
+transcripts in `footage/saved_reels/`, not in git; this line first said 55 of 64). Of the other 9, 7 hide from logged-out viewers,
+Mark's funnel reel among them: since watched by eye, without sound. Every view, spend and revenue number
 in a video is the creator's own, and most of them sell a course or a service. Each item below is a hypothesis.
 The store's numbers are facts, read 2026-11-06 unless a date is given.
 
@@ -44,8 +47,9 @@ post (`docs/marketing/meta.md` rule 7g). That proves nothing, and row 48's next 
 ran. Row 7's borrowed hooks have no record of running either (searched `docs/owner-decisions.md` and `brand_ab.json`).
 Viewers leave after 3.2 to 4.6 seconds of 20 to 23 (2026-10-25). The last 12 Reels drew 5, 119, 114, 12, 9, 113, 5, 118, 22,
 117, 8 and 124 views: two groups with nothing between, which may mean Instagram tries each on a small test audience and
-stops; that reading is not proven. The newest, about the store rather than a buyer's problem, has 5. Most selling
-reels here are spoken; ours are silent but for one voiced cut. Smallest fix: one test on the next cuts, read by
+stops; that reading is not proven. The newest, about the store rather than a buyer's problem, has 5. Of the 4 product
+videos saved, 3 are spoken, but the one with by far the most likes is nearly silent (corrected 2026-11-06, was "most selling reels here are
+spoken"); ours are silent but for one voiced cut. Smallest fix: one test on the next cuts, read by
 average watch time, with openings that name a buyer and a problem, under Row 7's method. A spoken one needs the owner's yes.
 
 *Read 2026-11-06 15:10 UTC (Instagram insights, every Reel since 2026-10-16 but post 164, minutes old,
