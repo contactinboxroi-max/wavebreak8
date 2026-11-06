@@ -1646,11 +1646,12 @@
    "id": "black-card-video-ad",
    "due": "2026-11-08",
    "goal": "feedback-runway",
-   "what": "Plan step 4: register the test and make one video ad, 35 to 45 seconds, for the owner to watch",
+   "what": "ON HOLD (owner: \"don't make the ad yet\", 2026-11-06). Plan step 4: register the test and make one video ad, 35 to 45 seconds, for the owner to watch",
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD).",
    "then": "Register in product data/brand_ab.json. First 2 seconds: the real hand-held photo with a white caption in the dad's voice (Skill hooksmith). Then the card's own words as captions. End: real photo, $34.99, free US shipping, 30 day refund, order-by date. AI only moves the real photo (Kling 3.0 Pro, $0.56 for 5 seconds, up to 4 clips, $2.24; check HIGGSFIELD_API_KEY works first). No people. Every frame checked against the product file. Mark done when the owner has it to watch.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "outcome": "2026-11-06: owner said don't make the ad yet. Open with the owner: whether to copy the 611-day box-in-hand ad (a paste for the local session was given to find its advertiser, Library ID, length, filmed or photo, sound; check docs/meta-one-necklace-plan.md research item 4 for it), and whether to use code-made movement (free, but the slow zoom photo Reel of 2026-11-02 was called slop) or Kling ($0.56 a clip, up to $2.24). Choices shown: photo video on Nov 12; also buy a sample to film a real version (about $6.58, 9 to 14 days); or find the copied ad first. Make nothing until the owner says go."
   },
   {
    "id": "black-card-listing-swap",
