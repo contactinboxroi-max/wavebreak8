@@ -67,7 +67,7 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
      seconds. For a carousel: the first slide is the problem, not the product.
    - Step 3 (needs a yes): next week's Reels split between the new style and today's, read by
      average watch time (`docs/brand-testing.md`, `product data/brand_ab.json`).
-   - Limits: only 4 products have usable supplier video; AI may not show people using a product; a
+   - Limits: only 4 products have usable supplier video; AI may show people since 2026-11-06 (charter goal 7), never as real buyers or reviews; a
      voice needs the owner's yes.
 2b. DONE 2026-11-06: `docs/instagram-saves.md`, "Second look at the set-aside saves", with the Meta ad read
    (cheap clicks, 0 taps from the gift page to eBay). Next: the owner's choice. The original ask:

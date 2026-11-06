@@ -2119,3 +2119,15 @@ cents at 3.199), but only 14 of the 70 clickers were men 35 to 64 (47 were 65+, 
 Not covered, each still needs its own yes: the product card, the ad itself, the end and the publish cards, and the switch-on
 and payment, which stay the owner's (dial META_AD). The running test and the oval watch eBay ad stay untouched before their
 2026-11-11 read, except a pause at the stop rule. Money at risk as shown: about $69.98 in all (this test's $34.99 plus a new $34.99).
+
+## 2026-11-06: AI may show people, in ads and posts (owner: "I allow AI people", then "Yes, ads and posts")
+Asked while planning the black card necklace ad: 24 of the 25 long-running competitor videos open on people, and the
+rule allowed AI to show a product only by moving its real photo, never people. Shown in plain words and approved:
+1. AI may show people in Meta ads and in the daily Facebook and Instagram posts (a dad handing over a gift, a daughter
+   opening it). They may hold or wear the product only where it and any printed words match its real listing photo
+   exactly, checked frame by frame; a clip that changes it is dropped.
+2. Unchanged: never a product invented by AI; never people presented as real buyers, reviews or reactions of our
+   customers; never in eBay listings or the gift page's product photos; the AI label on every ad and post that uses it.
+Written into charter goal 7. In the same conversation the owner chose AI movement over code-made movement (free, but the
+slow zoom photo Reel of 2026-11-02 was called slop) and declined buying a sample to film. The necklace ad stays on hold
+("don't make the ad yet"); copying follows Mark's method, so the 611-day ad is read in full first.

@@ -111,7 +111,7 @@ Seller score 77.8% positive from 25, located in Israel, eBay's sign-in or guest 
 - No sound on hidden reels or competitor ads. To check the spoken part, hear `DfVBBrVxhQQ` (46 seconds) and `DcwPrU-RNCJ` (127 seconds).
 - Live Meta spend and the age split: no Meta key on this computer. Ad numbers are the 15:40 UTC read.
 - Neither new supplier has been cart-tested or order-tested. Their prices are API reads, and the cart is the authority.
-- People: 24 of 25 competitor videos open on people. Ours will not, for now: AI people break the rule, and free stock footage must not imply the people endorse a product and has no guaranteed model release. A real dad and daughter, filmed with a sample, is the way to match it later. So a failure would mean our version failed, not this kind of ad.
+- People: 24 of 25 competitor videos open on people. **Since 2026-11-06 AI people are allowed (owner "I allow AI people", "Yes, ads and posts"; charter goal 7), so the ad may open on people too; never as real buyers or reactions of our customers.** Before that: ours would not, as AI people broke the rule, and free stock footage must not imply the people endorse a product and has no guaranteed model release. A real dad and daughter, filmed with a sample, is the way to match it later. So a failure would mean our version failed, not this kind of ad.
 
 ## Sources
 - Meta [learning phase help page](https://www.facebook.com/business/help/112167992830700); [eBay ad attribution](https://pages.ebay.com/sell/pl/attribution.html).
