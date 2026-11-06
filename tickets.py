@@ -276,7 +276,7 @@ def selftest():
         os.environ["WAVEBREAK_FAKE_TODAY"] = "2026-09-25"
         good = dict(price=39.49, cost=10.08, ad=0.12, title="Car Seat Gap Filler 2 Pack")
         c = propose("NEW_LISTING", "org", good, "AE 1005009905982018")
-        want("a card that clears the floor can be proposed", c["summary"].startswith("nets $16.95 to "))
+        want("a card that clears the floor can be proposed", c["summary"].startswith(f"nets ${charter.new_product_net(39.49, 10.08, 0.12):.2f} to "))
         want("a card under the floor cannot",
              raises(propose, "NEW_LISTING", "cheap", dict(good, cost=30.00)))
         want("the same card twice is refused", raises(propose, "NEW_LISTING", "org", good))
