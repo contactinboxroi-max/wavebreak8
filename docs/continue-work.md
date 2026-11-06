@@ -46,7 +46,12 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
 2. **The owner's point: no finding covers how we make content or what good content looks like.**
    Agreed: item 3 covers only the opening seconds. Proposed to widen item 3 into three steps; the
    owner was asked "Should I start step 1 now?":
-   - Step 1 (read-only): our last 12 Reels drew 5, 119, 114, 12, 9, 113, 5, 118, 22, 117, 8 and 124
+   - Step 1: DONE 2026-11-06 on the owner's "continue work". Result under item 3 of the findings
+     file: high reach goes to one-product Reels with no AI voice; all 3 AI-voiced ones stayed under
+     18 accounts. Asked the owner whether to drop post 165 (`ebay-store-homes`, a fourth AI-voiced
+     brand video, due 2026-11-07 15:00 UTC); dropping means a `dropped` reason on its entry in
+     `product data/meta_batch.json`, only on the owner's word. Calendar `brand-videos-readout`
+     (2026-11-10) reads posts 162 to 165. The original ask: our last 12 Reels drew 5, 119, 114, 12, 9, 113, 5, 118, 22, 117, 8 and 124
      views. Find what the 109 to 124 group did differently from the 5 to 22 group (product, opening,
      length, words on screen, hour, test label). Sources: `python meta_post.py stats`,
      `product data/meta_posted.json`, `product data/meta_batch.json`, the jobs in `compose_video.py`.

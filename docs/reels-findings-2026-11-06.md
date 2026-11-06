@@ -48,6 +48,17 @@ stops; that reading is not proven. The newest, about the store rather than a buy
 reels here are spoken; ours are silent but for one voiced cut. Smallest fix: one test on the next cuts, read by
 average watch time, with openings that name a buyer and a problem, under Row 7's method. A spoken one needs the owner's yes.
 
+*Read 2026-11-06 15:10 UTC (Instagram insights, every Reel since 2026-10-16 but post 164, minutes old,
+so 15 Reels).* Reach splits 101 to 117 accounts (8 Reels) or 3 to 17 (7), nothing between. All 8 high
+ones show one product in real footage or buyer photos with no voice. The 7 low ones: all 3 with an AI
+voice and the AI label (116, 162, 163; voice and label cannot be told apart, as every voiced one carries
+the label), all 3 about the store or a page rather than one product (152, 162, 163), and 2 of 4 repeat
+cuts of the same footage (114, 135; 115 and 136 reached 108 and 110). In the high group viewers stay 3.2
+to 5.8 seconds; the longest, 5.8, is the one opening that named the buyer ("Fishing?", post 117). The low
+group's 5.3 to 18.3 seconds come from 3 to 17 viewers each, too few to compare. 0 shares on any Reel, 3
+saves in all. A thin base, so a hypothesis: a Reel reaches about 110 accounts when it is one product, with
+no AI voice. The AI label itself is never dropped: every AI-made post carries it (charter goal 7).
+
 **4. The paid test cannot find a winner, and the page is not as told. Doing it, not as told.**
 `DfXrim6xnyH`: each angle gets its own ad set with 3 to 5 versions and 2 to 3 times the target cost before judging. For the
 necklace ($12.91) that is $25.82 to $38.73 an angle. We run 2 angles, 1 version each, in 1 ad set, on $35. `DdJ7QxRyHGs`
