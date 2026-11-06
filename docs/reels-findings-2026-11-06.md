@@ -76,7 +76,9 @@ this is not a fault in that test, but it cannot name a winner. `DUPYKArCPpN` and
 one thing to do; the ad opens a page of 5 gifts and a FAQ, then eBay. Mark's caption (`DfVBBrVxhQQ`, not heard): ad and funnel
 must match. **The larger problem is money:** at the $1.50 click recorded 2026-11-04, the necklace breaks even only at 11.6% of
 visitors buying, against 0.92% here; `DfSsvgERAs_` shows off 7% as a strong store. At the watch's eBay click ($0.23 over its
-first 11 hours) break-even is 1.36%. Change nothing inside the tests. At the 2026-11-11 read, if paid goes on, favour eBay's
+first 11 hours) break-even is 1.36%. *Corrected 2026-11-06 15:40 UTC by the ad's own read:* the still costs
+0.31 shekels a link click (about 10 cents), not $1.50, so the necklace breaks even at about 1 sale in 130 clicks;
+the loss is the gift page, 82 visits from Meta and 0 taps to eBay (`docs/instagram-saves.md`, second look). Change nothing inside the tests. At the 2026-11-11 read, if paid goes on, favour eBay's
 ad, and give any Meta ad a page for that one gift, with `DecLfuoMoLq` and `DfNAU-zFM8B` as the next angles (our indirect line
 already blames the category, which is the first one's idea).
 

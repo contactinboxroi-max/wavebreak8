@@ -1585,7 +1585,9 @@
    "why": "Charter dial META_AD: Claude reads results daily and pauses at the stop rule ($35 spent with 0 sales, or a sale costing more than the necklace's net, $12.91 in docs/shop.md). campaign 120252098000960383, ad set 120252098001670383, Ad 1 'Direct still' 120252098102980383, Ad 2 'Indirect Kling video' 120252098103420383 (all PAUSED, read back 2026-11-04).",
    "then": "Only once the owner has switched it on: run `python gift_counts.py` (src=meta visits and taps) and read the insights of campaign 120252098000960383 (spend in shekels, impressions, link clicks, per ad), plus eBay orders of 960118141830. Report in plain words. At the stop rule, pause the campaign and say so; never turn anything on, raise the budget or extend the dates. Stop repeating after the last day, 2026-11-11, with a final read on 2026-11-12, then mark done.",
    "repeat_days": 1,
-   "done": false
+   "done": false,
+   "last_read": "2026-11-06",
+   "outcome": "2026-11-06 15:40 UTC: Ad 1 Direct still 20.03 shekels, 830 impressions, 64 link clicks, 55 landing views; Ad 2 Indirect Kling video 0.24 shekels, 6 impressions, 0 clicks. Gift page from meta: 25 visits 2026-11-05, 57 on 2026-11-06, 0 taps to eBay. 0 sales. Under the stop rule; nothing changed."
   },
   {
    "id": "floor-7-switch-check",
@@ -1625,7 +1627,9 @@
    "why": "Owner \"Ok\", 2026-11-06, after pointing out that the gap list skipped Mark's AI ads and much of the saves. Verdicts resting on \"no paid ads\" (untrue since 2026-11-01) or \"only real footage\" (loosened 2026-11-04) are out of date. Start after the weekly usage reset, 2026-11-07 19:00 UTC.",
    "then": "Brief in docs/continue-work.md item 2b. For each save: what it says, whether today's rules allow it, what it would take here, and its number for good. Short, plain words. Then ask the owner to choose from the full list (reels-findings-choice).",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-11-06",
+   "outcome": "Done 2026-11-06 after the owner's plan upgrade: docs/instagram-saves.md, 'Second look at the set-aside saves'. The owner's choice follows (reels-findings-choice)."
   }
  ]
 }

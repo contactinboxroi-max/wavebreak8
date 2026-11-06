@@ -64,7 +64,9 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
      average watch time (`docs/brand-testing.md`, `product data/brand_ab.json`).
    - Limits: only 4 products have usable supplier video; AI may not show people using a product; a
      voice needs the owner's yes.
-2b. **Re-read the saves the gap list set aside on reasons no longer true** (owner: "there's so much
+2b. DONE 2026-11-06: `docs/instagram-saves.md`, "Second look at the set-aside saves", with the Meta ad read
+   (cheap clicks, 0 taps from the gift page to eBay). Next: the owner's choice. The original ask:
+   **Re-read the saves the gap list set aside on reasons no longer true** (owner: "there's so much
    in the reels you're not mentioning", "Mark says differently"). First Mark's AI ad rows 21, 32, 59
    and 77, then every row whose verdict rests on "no paid ads" or "only real footage". For each:
    what it says, what today's rules allow, and what it would take here. Full transcripts are only on

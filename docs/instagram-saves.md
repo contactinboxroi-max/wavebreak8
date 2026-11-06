@@ -154,6 +154,31 @@ Row 59's creator is `markbuildsbrands`. Rows 3 and 54 are not only a lead form: 
 urgency, bonus, a guarantee with an "or else"), `DUPYKArCPpN` a landing page checklist, `DfFZ_AYIMTO` the rule behind item 1.
 Rows 21, 32 and 59 read "C, the store runs no paid ads", which stopped being true on 2026-11-01 and 2026-11-03.
 
+## Second look at the set-aside saves (2026-11-06, owner "Ok")
+
+The owner said the gap list skipped much of the saves, Mark's AI ads first. Every row set aside on a reason that
+has since changed, judged against today's rules, with a number for good. Findings, not authorization.
+
+**The Meta necklace ad, read 2026-11-06 15:40 UTC** (campaign 120252098000960383, on since 2026-11-05 15:06 UTC;
+spend in shekels, the account's currency): Ad 1 "Direct still" 20.03 shekels, 830 impressions, 727 people, 64 link
+clicks (0.31 shekels a click, about 10 cents at the budget's 3.1633 rate), 55 landing page views. Ad 2 "Indirect
+Kling video" 0.24 shekels, 6 impressions, 0 clicks: Meta put the money on the still, so the AI video has had no
+test. Gift page (`gift_counts.py`, src=meta): 25 visits on 2026-11-05 and 57 on 2026-11-06, 0 taps to eBay.
+So clicks cost about a fifteenth of the $1.50 findings item 4 assumed, and the loss is on the page, not the ad.
+At 10 cents a click the necklace's $12.91 pays for about 130 clicks a sale.
+
+| Rows | What changed | What today's rules allow | What it would take | Good looks like |
+|---|---|---|---|---|
+| 21, 32, 33, 59 (Mark, AI ads), 80, 77 | Paid ads run since 2026-11-05 (owner pays). The test already splits Mark's direct and indirect angles. | AI may animate a product's own listing photo, labelled (goal 7, 2026-11-04); never an invented product, people using it, or a claim the record lacks. Row 59's animated character standing in for a product is outside today's rule: the owner's call. | After the 2026-11-11 read: each angle in its own ad set so Meta cannot starve one (row 80), 3 to 5 versions each; the landing step fixed first (below). Money and switching on stay the owner's. | A sale costs less than the gift's net (necklace $12.91). Before sales: taps from the page to eBay above 0. |
+| 72, 77 (one job, ad matches page) | The ad read above: 82 visits, 0 taps. | A page change is shown to the owner first (goal 10); the ad is not changed before its 2026-11-11 read. | A page for the one gift, or the ad straight to the eBay listing, for the next test. | Taps to eBay per visit above 0. |
+| 6, 10, 41 (animation, animated text) | "Only real footage" loosened 2026-11-04 to animating a product's real photo. | That animation, labelled. Animated text about the store reached 3 to 7 people (posts 152, 162, 163). | One-product Reels from the animated listing photo, for products with no footage (all three of item 2's). | Reach above 110, watched above 6 seconds. |
+| 28, 46, 48 (voice) | A voice is no longer ruled out: AI voices have run since 2026-10-25 with the owner's yes. | AI voice with the AI label; the owner's own recorded voice needs no label. Cloning the owner's voice is still AI, so labelled. | 3 one-product Reels with a voice against the same products' silent cuts. Only 1 product Reel has had one (116, 17 people). | The same: above 110 people, above 6 seconds. |
+| 7, 18, 51 (agreed, never run) | Nothing changed; they were simply not done. | Allowed. | Openings borrowed from Reels over 1 million views (7); find the second most viewers leave at and fix only that (18); trial Reels shown to non-followers first, if the API allows (51, not checked). | Watched above 6 seconds. |
+| 1, 38 (search for a site you own) | The gift page, wavebreak8.pages.dev, is a site the owner owns since 2026-11-01, verified in Search Console. | New channel work is held to 2026-11-15 (goal 3). | After 2026-11-15: pages that answer gift buyers' questions, linking to the listings. Ranks slowly, so for after Christmas. | Search Console impressions and clicks (owner's browser only). |
+
+Unchanged: rows 9, 31, 47 (unreviewed code beside the keys), 16, 26, 49 (new tooling held to 2026-11-15), 30 (a
+business on the owner's own name), 78 (simulated buyers are not evidence).
+
 ## Sent in chat
 
 Links the owner pastes into a session, one at a time, read the day they arrive.
