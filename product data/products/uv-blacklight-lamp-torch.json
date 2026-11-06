@@ -1,0 +1,208 @@
+{
+  "_note": "Started 2026-11-06 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "uv-blacklight-lamp-torch",
+  "status": "live",
+  "ebay": {
+    "sku": "UV-BLACKLIGHT-TORCH-AA",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960161273881",
+    "offerId": "345650600011",
+    "categoryId": "159092",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "condition": "NEW",
+    "_conditionNote": "NEW shows on eBay as the category's first condition, which in many categories is a promise: New with tags (clothing, bracelets), New with box (beauty), New with box and papers (watches). Use NEW only when that label is true for what ships; otherwise NEW_OTHER, which shows as New without tags, box or papers (owner, 2026-11-03: both watches showed New with box and papers but ship no box, and 26 more live listings showed tags, a box or packaging, each checked against its record)."
+  },
+  "listing": {
+    "title": "Handheld UV Blacklight Lamp with LED Torch Portable Money Watermark Checker",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Check Watermarks and Security Strips With a Handheld UV Blacklight and LED Torch</h2><p>Switch on the UV tube and hold it over bills or documents to check watermarks and security strips, or switch to the small LED at the end to use it as a torch. It runs on 4 AA batteries.</p><ul><li>In the pack: 1 UV lamp</li><li>About 6.5 in (16.5 cm) long, the supplier's figure</li><li>Body: plastic</li></ul><p>Before you buy: 4 AA batteries are not included. The supplier does not state the tube's wavelength, so this listing promises no particular wavelength. Do not look into the lit tube or shine it on skin. The supplier's photos show a wrist strap attached.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Flashlight"
+      ],
+      "Material": [
+        "Plastic"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "Power Source": [
+        "Battery"
+      ],
+      "Battery Type": [
+        "AA"
+      ],
+      "Number of Batteries": [
+        "4"
+      ],
+      "Bulb Type": [
+        "UV-Light"
+      ],
+      "Features": [
+        "UV"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/uv_blacklight_hero.png",
+        "slug": "uv-blacklight-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/VZMAAeSw2Stq7aFD/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/uv_blacklight_value.png",
+        "slug": "uv-blacklight-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/EE8AAeSwFdJq7aFF/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/uv_blacklight_lit.png",
+        "slug": "uv-blacklight-lit",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/tXYAAeSwiQZq7aFH/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/uv_blacklight_switch.png",
+        "slug": "uv-blacklight-switch",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/EXUAAeSwVh9q7aFJ/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/uv_blacklight_size.png",
+        "slug": "uv-blacklight-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/IbsAAeSwLwpq7aFK/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/uv_blacklight_glow.png",
+        "slug": "uv-blacklight-glow",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~9UAAeSw6INq7aFM/$_1.PNG?set_id=8800005007"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "18.89",
+    "promotedPct": 0.12,
+    "costBeforeTax": 8.54,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "254",
+      "365",
+      "shortwave",
+      "short wave",
+      "longwave",
+      "uvc",
+      "uv-c",
+      "germ",
+      "steriliz",
+      "disinfect",
+      "sanitiz",
+      "stamp",
+      "guarantee",
+      "counterfeit",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping"
+    ],
+    "required": [
+      "in the pack: 1 uv lamp",
+      "batteries are not included",
+      "promises no particular wavelength",
+      "do not look into the lit tube"
+    ],
+    "negated": [],
+    "why": "Supplier 3256813069226340: 'Portable Handheld Ultraviolet Lamp ... Violet Light Detector Blacklight with LED'. Its text: plastic, 16.5 cm long, requires 4 AA batteries not included, DC 6V, checks watermarks and security strips, package 1 x lamp. No wavelength is stated anywhere, and the comp's 254nm is the comp's own claim, so no wavelength, shortwave or germ-killing claim is made. Wattage is left out: the option says 1w and the text says 4W max. The supplier's picture gives a width of 5.6 cm and its size photo 4.5 cm, so no width is claimed.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Handheld UV blacklight lamp with LED torch",
+      "supplierUrl": "https://www.aliexpress.us/item/3256813069226340.html",
+      "option": "Wattage: 1w (sku 12000060650445953, the only option)",
+      "cost": 6.55,
+      "isChoice": true,
+      "note": "Item 3256813069226340, option 1w, sku 12000060650445953, $6.55, stock 499, freight $1.99 from CN 9 to 14 days (read 2026-11-06). Choice yes. No buyer reviews in the feed."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item: $6.55 plus $1.99 freight as read 2026-11-06, plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": false,
+    "note": "The supplier has no video (product.get, read 2026-11-06)."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "d4e35dcf",
+    "research": "product data/batch_log.md (2026-11-06, ebay-227516834419)",
+    "summary": "Single product from the daily batch, card d4e35dcf (owner: 'yes 339382a3', 2026-11-06, title fixed), at a 12% ad. Priced under the look-alike comp 227516834419 ($19.39, 10 in 55 days), category 159092. Expedited 5d by rule (supplier max 14)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "uv-blacklight-lamp-torch",
+      "itemId": "960161273881",
+      "title": "Handheld UV Blacklight Lamp with LED Torch Portable Money Watermark Checker",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "18.89",
+          "landed": 9.69,
+          "costBeforeTax": 8.54,
+          "skus": [
+            "UV-BLACKLIGHT-TORCH-AA"
+          ],
+          "offers": [
+            "345650600011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-11-06 (offer 345650600011). Built by products.py from product data/products/uv-blacklight-lamp-torch.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card d4e35dcf (owner: 'yes 339382a3', 2026-11-06, title fixed), at a 12% ad. Priced under the look-alike comp 227516834419 ($19.39, 10 in 55 days), category 159092. Expedited 5d by rule (supplier max 14).)."
+    },
+    "listingsOrder": 84,
+    "fulfillment": {
+      "itemId": "960161273881",
+      "title": "Handheld UV Blacklight Lamp with LED Torch Portable Money Watermark Checker",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $18.89, SKU UV-BLACKLIGHT-TORCH-AA (offer 345650600011)",
+          "sku": "UV-BLACKLIGHT-TORCH-AA",
+          "components": [
+            {
+              "name": "Handheld UV blacklight lamp with LED torch",
+              "supplierUrl": "https://www.aliexpress.us/item/3256813069226340.html",
+              "isChoice": true,
+              "variantPick": "Wattage: 1w (sku 12000060650445953, the only option)",
+              "cost": 6.55,
+              "note": "Item 3256813069226340, option 1w, sku 12000060650445953, $6.55, stock 499, freight $1.99 from CN 9 to 14 days (read 2026-11-06). Choice yes. No buyer reviews in the feed."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $6.55 plus $1.99 freight as read 2026-11-06, plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-11-06 (offer 345650600011). Built by products.py from product data/products/uv-blacklight-lamp-torch.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card d4e35dcf (owner: 'yes 339382a3', 2026-11-06, title fixed), at a 12% ad. Priced under the look-alike comp 227516834419 ($19.39, 10 in 55 days), category 159092. Expedited 5d by rule (supplier max 14).)."
+    },
+    "fulfillmentOrder": 85
+  }
+}

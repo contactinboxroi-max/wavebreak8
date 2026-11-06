@@ -1,0 +1,203 @@
+{
+  "_note": "Started 2026-11-06 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "vegetable-peeler-2in1",
+  "status": "live",
+  "ebay": {
+    "sku": "VEG-PEELER-2IN1-BROWN",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960161271669",
+    "offerId": "345648305011",
+    "categoryId": "20641",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "condition": "NEW",
+    "_conditionNote": "NEW shows on eBay as the category's first condition, which in many categories is a promise: New with tags (clothing, bracelets), New with box (beauty), New with box and papers (watches). Use NEW only when that label is true for what ships; otherwise NEW_OTHER, which shows as New without tags, box or papers (owner, 2026-11-03: both watches showed New with box and papers but ship no box, and 26 more live listings showed tags, a box or packaging, each checked against its record)."
+  },
+  "listing": {
+    "title": "2-in-1 Multifunctional Vegetable Peeler Kitchen Fruit Veggie Peeler Brown Handle",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Peel a Potato and Cut Thin Vegetable Strips With One Brown Handled Tool</h2><p>Pull the slotted blade along a potato or carrot to peel it, or drag the comb edge through vegetables for thin strips. A notch in the head opens bottles.</p><ul><li>In the pack: 1 peeler</li><li>About 7.5 in (19 cm) long, the supplier's figure</li><li>Blade: stainless steel, the supplier's spec</li><li>Handle: wood, brown</li></ul><p>Before you buy: this is one peeler. The blade is sharp, and no blade cover is promised. The vegetables, hands and bottle in the photos do not ship.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Peeler"
+      ],
+      "Material": [
+        "Stainless Steel"
+      ],
+      "Color": [
+        "Brown"
+      ],
+      "Handle Material": [
+        "Wood"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Set Includes": [
+        "Peeler"
+      ],
+      "Number of Items in Set": [
+        "1"
+      ],
+      "Food Compatibility": [
+        "Vegetables",
+        "Fruit"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/vegetable_peeler_hero.png",
+        "slug": "vegetable-peeler-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/K0cAAeSw6MNq7aCo/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/vegetable_peeler_value.png",
+        "slug": "vegetable-peeler-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/L64AAeSwCb5q7aCq/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/vegetable_peeler_potato.png",
+        "slug": "vegetable-peeler-potato",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/U9YAAeSw5ONq7aCt/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/vegetable_peeler_leek.png",
+        "slug": "vegetable-peeler-leek",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/pZkAAeSw3mdq7aCw/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/vegetable_peeler_strips.png",
+        "slug": "vegetable-peeler-strips",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/LacAAeSwXhVq7aCz/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/vegetable_peeler_rinse.png",
+        "slug": "vegetable-peeler-rinse",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/L-sAAeSwCb5q7aC1/$_1.PNG?set_id=8800005007"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "16.49",
+    "promotedPct": 0.12,
+    "costBeforeTax": 5.54,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "rust",
+      "dishwasher",
+      "restaurant",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "lifetime",
+      "professional",
+      "2 pack",
+      "set of 2",
+      "cover included",
+      "ceramic",
+      "fda",
+      "lfgb"
+    ],
+    "required": [
+      "in the pack: 1 peeler",
+      "about 7.5 in",
+      "no blade cover is promised",
+      "do not ship"
+    ],
+    "negated": [],
+    "why": "Supplier 3256812068187599: 'Wooden Handle Vegetable Peeler with Bottle Opener', spec Blade Material and Material Stainless Steel, Brand NONE, model XPD-QX-01. Its size photo gives 19 cm / 7.48 in long; its width label disagrees with itself (3.5 cm / 1.8 in), so no width is claimed. Option Color 1 (system name Light Grey) is 1 peeler; options 2 and 3 are packs of 2 and 3, not sold here. Its photos claim non-rusting and restaurant quality with no proof, and show a clear blade cover in one frame the record does not list: none of those are claimed.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "2-in-1 vegetable peeler, brown handle, 1 piece",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812068187599.html",
+      "option": "Color: 1 (sku 12000057887804284, the 1 piece option)",
+      "cost": 3.55,
+      "isChoice": true,
+      "note": "Item 3256812068187599, option 1, sku 12000057887804284, $3.55, stock 997, freight $1.99 from CN 9 to 14 days (read 2026-11-06). Choice yes. 1 buyer review read: 2 stars, Brazil, 2026-06-02, low quality and a loose part."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item: $3.55 plus $1.99 freight as read 2026-11-06, plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": false,
+    "note": "The supplier has no video (product.get, read 2026-11-06)."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "640dc330",
+    "research": "product data/batch_log.md (2026-11-06, ebay-198322854562)",
+    "summary": "Single product from the daily batch, card 640dc330 (owner: 'yes 640dc330', 2026-11-06), at a 12% ad. Priced under the same-photo comp 198322854562 ($16.99, 21 in 188 days). Expedited 5d by rule (supplier max 14)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "vegetable-peeler-2in1",
+      "itemId": "960161271669",
+      "title": "2-in-1 Multifunctional Vegetable Peeler Kitchen Fruit Veggie Peeler Brown Handle",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "16.49",
+          "landed": 6.29,
+          "costBeforeTax": 5.54,
+          "skus": [
+            "VEG-PEELER-2IN1-BROWN"
+          ],
+          "offers": [
+            "345648305011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-11-06 (offer 345648305011). Built by products.py from product data/products/vegetable-peeler-2in1.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 640dc330 (owner: 'yes 640dc330', 2026-11-06), at a 12% ad. Priced under the same-photo comp 198322854562 ($16.99, 21 in 188 days). Expedited 5d by rule (supplier max 14).)."
+    },
+    "listingsOrder": 83,
+    "fulfillment": {
+      "itemId": "960161271669",
+      "title": "2-in-1 Multifunctional Vegetable Peeler Kitchen Fruit Veggie Peeler Brown Handle",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $16.49, SKU VEG-PEELER-2IN1-BROWN (offer 345648305011)",
+          "sku": "VEG-PEELER-2IN1-BROWN",
+          "components": [
+            {
+              "name": "2-in-1 vegetable peeler, brown handle, 1 piece",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812068187599.html",
+              "isChoice": true,
+              "variantPick": "Color: 1 (sku 12000057887804284, the 1 piece option)",
+              "cost": 3.55,
+              "note": "Item 3256812068187599, option 1, sku 12000057887804284, $3.55, stock 997, freight $1.99 from CN 9 to 14 days (read 2026-11-06). Choice yes. 1 buyer review read: 2 stars, Brazil, 2026-06-02, low quality and a loose part."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $3.55 plus $1.99 freight as read 2026-11-06, plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-11-06 (offer 345648305011). Built by products.py from product data/products/vegetable-peeler-2in1.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 640dc330 (owner: 'yes 640dc330', 2026-11-06), at a 12% ad. Priced under the same-photo comp 198322854562 ($16.99, 21 in 188 days). Expedited 5d by rule (supplier max 14).)."
+    },
+    "fulfillmentOrder": 84
+  }
+}
