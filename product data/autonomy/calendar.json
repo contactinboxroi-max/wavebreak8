@@ -1660,7 +1660,8 @@
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). Not before the running test ends (2026-11-11 New York time): two near-identical listings could break eBay's duplicate rule.",
    "then": "Only once the owner said yes to cards 7f308732 (end) and bdd0ea23 (publish), both planned 2026-11-12. Card 1: end 960118141830 (dial LISTING). Card 2: products.py build <key> --commit. Read back the delivery date a buyer sees. Update the gift page necklace button to the new item only with the owner's yes (docs/shop.md). Mark done when the new listing is live and its date is read back.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "outcome": "2026-11-06: owner approved both cards (\"Leave it out. yes bdd0ea23 and 7f308732\"), planned 2026-11-12, yes lasts to 2026-11-13. Order: end 960118141830 first (end_listing.py), then products.py build daughter-love-knot-necklace-black-card --commit. The worn photo stays out by the owner's word."
   },
   {
    "id": "black-card-ad-set",
