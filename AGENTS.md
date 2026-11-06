@@ -49,6 +49,7 @@ more easily: accuracy wins.
 ## Where to go
 | For | Read first |
 |---|---|
+| The owner says "continue work" | `docs/continue-work.md`, the whole brief of where the last session stopped |
 | Building, repricing or publishing a listing, any eBay error | `docs/ebay-api.md`, `docs/building-kits.md`; a new product starts as a product file: `python products.py new <key>` (`product data/products/CONTEXT.md`) |
 | The daily new-product batch (the sales goal) | `docs/feedback-batch.md`, then `scout.py` and `tickets.py` |
 | Orders, carts, suppliers | `docs/fulfillment.md`; `order_path_audit.py`, `order_guard.py`, `suppliers.py`, `backups.py` |
@@ -59,10 +60,11 @@ more easily: accuracy wins.
 | The feedback badge and seller standing | `docs/account-standing.md` |
 | Traffic, ads, delivery estimate | `docs/traffic.md`, `docs/delivery.md` |
 | Which stage a listing is in (test, fix, keep, end) | `lifecycle.py`; the rule: `docs/owner-decisions.md` TENTH amendment, fix kind as of 2026-10-28 |
-| Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)` |
+| Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)`; gift buyers' worries in their own words: `docs/marketing/buyer-words.md` |
 | Ideas from the owner's Instagram saves, and their verdicts | `docs/instagram-saves.md` |
 | Pinterest pins (goal 6) | `docs/marketing/growth_sop.md`, `docs/marketing/pinterest_pins.md`; pin search words: `Skill(pinterest-seo)` |
 | The gift page (wavebreak8.pages.dev/gifts, buttons open eBay listings): offer, money, ads | `docs/shop.md` |
+| Cold emails to gift writers (charter dial OUTREACH_EMAIL, 10 a day) | `docs/marketing/outreach-routine.md`, `product data/outreach.json` |
 | Buyers outside the US (Canada, Australia, UK, EU) | `docs/international.md`, `intl_screen.py` |
 | Brand, images, video | `docs/brand.md`, `docs/video.md` |
 | Proposing or reading a test | `docs/brand-testing.md`, `Skill(ab-testing)` |

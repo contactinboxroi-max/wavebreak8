@@ -49,6 +49,7 @@ more easily: accuracy wins.
 ## Where to go
 | For | Read first |
 |---|---|
+| The owner says "continue work" | `docs/continue-work.md`, the whole brief of where the last session stopped |
 | Building, repricing or publishing a listing, any eBay error | `docs/ebay-api.md`, `docs/building-kits.md`; a new product starts as a product file: `python products.py new <key>` (`product data/products/CONTEXT.md`) |
 | The daily new-product batch (the sales goal) | `docs/feedback-batch.md`, then `scout.py` and `tickets.py` |
 | Orders, carts, suppliers | `docs/fulfillment.md`; `order_path_audit.py`, `order_guard.py`, `suppliers.py`, `backups.py` |

@@ -1,0 +1,69 @@
+# Continue work: where the 2026-11-06 session stopped
+
+If the owner says "continue work", this file is the whole brief. First `git pull origin master`, then
+`python inbox.py` as `AGENTS.md` says. Then pick up under "Open with the owner". Tick items here as they
+close and push each stage to master. When nothing open is left, delete this file and its row in
+`CLAUDE.md` and `AGENTS.md`. Facts below are as read on 2026-11-06. Re-read any live number before
+quoting it.
+
+## Done in that session (nothing to redo)
+- `order_path_audit.py` on both 2026-11-06 listings, `vegetable-peeler-2in1` (960161271669) and
+  `uv-blacklight-lamp-torch` (960161273881): all clear, by SKU and with a blank SKU. Not covered:
+  whether the supplier pages are alive (`supplier_check.py --checklist`).
+- `coverage_audit.py`: 85 active on eBay, 85 tracked, 0 untracked, 0 tracked but not live.
+- Volume discount 1616868090404: both listings added on the retry under cards a3202da1 and
+  22ccb920 (VOLUME_JOIN auto), read back at 75 enrolled. Commit c624da6.
+- The Roman watch DRIFT in `verify.py` (offer 329495299011 reads OUT_OF_STOCK) is eBay's stale
+  summary: buyers saw it on 2026-11-06 (Expedited, delivery 2026-11-20 to 2026-11-24). Calendar item
+  `roman-watch-out-of-stock` has the history. Nothing to do.
+- `META_PAGE_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` are set in the cloud environment.
+
+## Open with the owner (no answer yet)
+1. **Which of findings items 2 to 6 to do** (`docs/reels-findings-2026-11-06.md`; calendar
+   `reels-findings-choice`, due 2026-11-07). Start none without a yes. What was shown:
+   - 2: for 28 days (2026-11-09 to 2026-12-06), three products get daily posts and the Reel slots
+     first; every other listing stays at once in 7 days; still 6 posts a day. Needs a charter change
+     to goal 7. Suggested: `vintage-oval-watch-gold`, `funny-face-balaclava-grin`,
+     `steering-wheel-cover-38cm-grey` (28 days to 2026-11-05: 86 views with its ad, 131 views and 1
+     sale, 23 views and 1 sale; worst case $16.95, $3.81, $8.03). The balaclava is titled as a
+     Halloween costume, so its pull may fade. None has supplier video, so Reels would animate the
+     real listing photo (allowed since 2026-11-04).
+   - 3: see item 2 below, which widens it.
+   - 4: nothing before the 2026-11-11 ad read. After it, if paid goes on: eBay's ad first; any Meta
+     ad gets a one-gift page, shown to the owner before it goes live.
+   - 5 (clock: Black Friday 2026-11-27): "last chance" posts and pins on the real order-by dates,
+     inside the 6 a day: necklace and bracelet on 2026-11-19 to 11-21 ("Order by Nov 21"); both
+     watches and the rose on 2026-11-27, 2026-11-30 and 2026-12-05 to 12-07 ("Order by Dec 7").
+     Charter change: gift-page links run to 2026-12-07 for the watches and the rose (now ends
+     2026-11-21). Pins within Metricool's 20 a month (count what is left first). Optional: one sale
+     price on one gift, the owner's call; show its exact profit (`price_set.py`) before any change.
+   - 6: read-only check of whether Meta's API allows an automatic reply to a comment word.
+   - Recommended to the owner: 5 and 3.
+2. **The owner's point: no finding covers how we make content or what good content looks like.**
+   Agreed: item 3 covers only the opening seconds. Proposed to widen item 3 into three steps; the
+   owner was asked "Should I start step 1 now?":
+   - Step 1 (read-only): our last 12 Reels drew 5, 119, 114, 12, 9, 113, 5, 118, 22, 117, 8 and 124
+     views. Find what the 109 to 124 group did differently from the 5 to 22 group (product, opening,
+     length, words on screen, hour, test label). Sources: `python meta_post.py stats`,
+     `product data/meta_posted.json`, `product data/meta_batch.json`, the jobs in `compose_video.py`.
+     Report in plain words, with the caveat that 12 posts is a thin base.
+   - Step 2 (needs a yes): a short "good post" rule in `docs/marketing/meta.md` "How a post is
+     made". For a Reel: name a buyer and their problem in the first 2 seconds, show the problem or a
+     failed fix, then the product doing the job in real footage, end on the result, under 15
+     seconds. For a carousel: the first slide is the problem, not the product.
+   - Step 3 (needs a yes): next week's Reels split between the new style and today's, read by
+     average watch time (`docs/brand-testing.md`, `product data/brand_ab.json`).
+   - Limits: only 4 products have usable supplier video; AI may not show people using a product; a
+     voice needs the owner's yes.
+3. **Dead supplier part**: Anti-fog spray 20ml in `pro-dive-kit` (daily message, goal 2). Offered,
+   no answer. Path: `backups.py` for a backup; if none keeps the kit honest and over the floor, the
+   LISTING_END_DEAD_SUPPLIER dial (auto) ends it and the owner is told.
+4. **Owner only**: remove Pinterest pin 1124774075719155231 by hand.
+
+## Standing limits from that session
+- Do not change the Meta necklace ad or the oval watch eBay ad before their 2026-11-11 read.
+- vidIQ is off by the owner's word (0 credits until 2026-12-03).
+- Reel transcripts are only on the owner's computer in `footage/saved_reels/` (ignored by git). The
+  yes for scripted Instagram audio downloads covered that one export and never allows cookies.
+- The owner asked for short answers twice: lead with the answer, keep every number and caveat.
+- No em or en dashes anywhere.
