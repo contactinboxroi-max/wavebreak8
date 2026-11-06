@@ -2076,3 +2076,21 @@ its own card (36e474d0, 461e2f59), one at a time; GetItem reads Ended. All 14 ki
 pro-dive-kit stays live. The weekly list of three Reel products for the Instagram bio (calendar
 `instagram-bio-reel-links`, from "Yes all" 2026-10-27) is stopped: the owner does not want to add the links. The
 bio stays as the owner set it.
+
+## 2026-11-06: new cards must make $7.00 a sale from 2026-11-10, not $3.00 (owner: "Yes, $7, Nov 10")
+From the saved reels review (`docs/reels-findings-2026-11-06.md`, item 1) the owner chose "Raise profit floor". Claude read
+the 42 products that passed 2026-10-13 to 2026-11-06, 25 days, at the 12% ad for a buyer at the highest US tax: $3 keeps 26
+(about 7.3 a week), $5 keeps 13 (3.6), $7 keeps 10 (2.8), $8 keeps 9 (2.5), $10 keeps 6 (1.7). Nothing falls between $5.93 and
+$7.49, so $7 is the highest floor before products start dropping out. If every sale made exactly the floor, $250 a month
+takes 35.7 sales at $7 against 83.3 at $3. Shown to the owner and approved:
+1. **The floor** (`new_product_min_net_usd`) is $7.00 from 2026-11-10. New cards only: live listings and Amazon's $1.00 are unchanged.
+2. **No 2% ad fallback** from the same date (new limit `new_product_fallback_ad`): a product that misses the floor at 12% fails.
+   2% listings drew 2 clicks from 2,473 showings against 59 from 19,996 at 12% (2026-10-22 to 11-03, `docs/traffic.md`).
+3. **Goal 3's alert** is "fewer than 1 product passes in 7 days", not "fewer than 1 in 20", which would stay on permanently.
+   This one applies at once, since it has no bearing on what is carded.
+Risks told to the owner: 3 of the last 4 orders in 90 days made under $7 worst case (balaclava twice at $3.81, manicure set at
+$2.33; only the steering wheel cover cleared it, at $8.03), the oval watch has 86 page views and no sale, so higher-profit
+products have not yet been shown to sell; and it pulls against 20 sales by 2026-12-07. It starts 2026-11-10 because the three
+reads of 2026-11-08 and 11-09 count passes, and a higher floor would make the search look worse than it is. T1 and T2 (read
+2026-11-10) are untouched: their publishing windows closed by 2026-10-27. The charter switches by date (`charter.limit`'s `from`
+step), so no session has to remember. The tests were checked at both dates. Read at 28 days: calendar `floor-7-readout`.

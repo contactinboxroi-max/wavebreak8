@@ -4,7 +4,7 @@
 owner "Yes", with the target left at 20; `docs/owner-decisions.md`), because 8 of the 10 supporting
 positives age out between 2026-11-27 and 2026-12-30 and only about half of buyers leave feedback
 (29 feedbacks on 56 items sold), so 20 sales is roughly the 10 new positives the badge needs. `python scorecard.py` tracks it. The rules come from the FIFTH amendment (`docs/owner-decisions.md`; live values in the charter):
-**$3.00 net per sale or more (the charter's `new_product_min_net_usd`; $1.00 until owner "yes 3$", 2026-10-13), up to 5 new listings a day, the owner approves the batch in one
+**$7.00 net per sale or more at the 12% ad from 2026-11-10 (the charter's `new_product_min_net_usd`, owner "Yes, $7, Nov 10"; $3.00 until then, $1.00 until owner "yes 3$", 2026-10-13), up to 5 new listings a day, the owner approves the batch in one
 reply, Claude publishes them one at a time.** Every other guardrail still binds.
 **The daily work behind it** (TWELFTH amendment, 2026-09-28) is in the charter, goal 3's `work`:
 a minimum of products checked a day, and a pass rate that, if it stays low for a week, means
@@ -294,7 +294,7 @@ looks is unchanged: the 2026-10-26 order is read 2026-11-09. Read back 2026-11-0
      stops landing before Christmas.
    - **Group C, next, everything else,** in the old order: the 2026-09-24 near-misses in
      `docs/lanes.md` that failed 20% but might clear the floor (judged then against $1 at a 2% ad;
-     the floor is the charter's `new_product_min_net_usd`, $3.00 since 2026-10-13); winners in
+     the floor is the charter's `new_product_min_net_usd`); winners in
      `product data/demand_scan_2026-09-24.json` not yet in the log; new eBay categories not yet
      read (`demand_scan.py`).
    - **Group A, last since 2026-10-02 (owner "yes, all three", `docs/owner-decisions.md`):** a

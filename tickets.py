@@ -274,11 +274,11 @@ def selftest():
     with tempfile.TemporaryDirectory() as td:
         os.environ["WAVEBREAK_TICKETS"] = str(Path(td) / "t.jsonl")
         os.environ["WAVEBREAK_FAKE_TODAY"] = "2026-09-25"
-        good = dict(price=12.99, cost=5.93, ad=0.02, title="Car Seat Gap Filler 2 Pack")
+        good = dict(price=39.49, cost=10.08, ad=0.12, title="Car Seat Gap Filler 2 Pack")
         c = propose("NEW_LISTING", "org", good, "AE 1005009905982018")
-        want("a card that clears the $3.00 floor can be proposed", c["summary"].startswith("nets $3.37 to $4.46"))
-        want("a card under the $3.00 floor cannot",
-             raises(propose, "NEW_LISTING", "cheap", dict(good, cost=6.50)))
+        want("a card that clears the floor can be proposed", c["summary"].startswith("nets $16.95 to "))
+        want("a card under the floor cannot",
+             raises(propose, "NEW_LISTING", "cheap", dict(good, cost=30.00)))
         want("the same card twice is refused", raises(propose, "NEW_LISTING", "org", good))
         want("a title over eBay's 80 characters is refused",
              raises(propose, "NEW_LISTING", "long", dict(good, title="x" * 81)))

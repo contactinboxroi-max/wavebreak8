@@ -28,12 +28,12 @@
    "id": "feedback-runway",
    "rank": 3,
    "name": "20 sales by 2026-12-07",
-   "plain": "20 sales by 2026-12-07, counted from 2026-09-24, so new feedback lands as the old positives age out. A sale on any listing counts. The daily work behind it: at least 40 products checked each day, and every product that passes offered as a card, up to 5 a day. The daily check reports yesterday's products checked, passed and published beside the sales count. If fewer than 1 in 20 checked products pass over 7 days in a row, Claude proposes a change to where products are looked for, never a lower profit floor. Until 2026-11-15, a new sales channel or marketplace idea (a new platform, a website, a new kind of ad) is answered in one line and held for that date, unless the owner says to go ahead anyway. Facebook, Instagram and Pinterest carry on as they are.",
+   "plain": "20 sales by 2026-12-07, counted from 2026-09-24, so new feedback lands as the old positives age out. A sale on any listing counts. The daily work behind it: at least 40 products checked each day, and every product that passes offered as a card, up to 5 a day. The daily check reports yesterday's products checked, passed and published beside the sales count. If fewer than 1 checked product passes over 7 days in a row, Claude proposes a change to where products are looked for, never a lower profit floor. Until 2026-11-15, a new sales channel or marketplace idea (a new platform, a website, a new kind of ad) is answered in one line and held for that date, unless the owner says to go ahead anyway. Facebook, Instagram and Pinterest carry on as they are.",
    "gauge": "sales",
    "target": 20,
    "since": "2026-09-24",
    "by": "2026-12-07",
-   "work": {"checked_per_day": 40, "pass_rate_floor": 0.05, "pass_rate_days": 7},
+   "work": {"checked_per_day": 40, "pass_min": 1, "pass_rate_days": 7},
    "why": "8 of the 10 supporting positives age out between 2026-11-27 and 2026-12-30, and only about half of buyers leave feedback (29 feedbacks on 56 items sold). The work target measures what goes in as well as what comes out, so a day with too little searching shows the next morning instead of as a missing sale weeks later. 40 is under every full day logged before it (48, 48 and 83 checked on 2026-09-25 to 27) and under eBay's 5,000-call daily search limit, which the batch hit on 2026-09-24 (batch_log.md). THE DATE MOVED FROM 2026-11-15 TO 2026-12-07 ON 2026-10-19 (owner \"Yes\"), AND THE TARGET OF 20 DID NOT, because 20 is what the badge needs: at about half of buyers leaving feedback it is roughly 10 new positives, which turns the January window from 2 positives against 2 negatives (about 50%) into about 86%. A lower target buys a worse badge. The old date could not be reached: measured on 2026-10-19, 3 sales over 1,225 listing-days is one sale per 408, and 67 listings were published in 25 days (2.68 a day, but 1.38 a day over the last 8 as the pass rate fell), so the trend gives about 9 or 10 sales by 2026-11-15 and reaches 20 on 2026-12-17 at the recent pace or 2026-12-07 at the average pace. 2026-12-07 is therefore only reachable if publishing returns to a pace the store has already held for three weeks, which is the stretch, and it still lands while the old positives age out (2026-11-27 to 2026-12-30). Checkpoint on the calendar as sales-pace-check, due 2026-11-15: under 10 by then means the publishing pace is the problem and it is said that day, not in December.",
    "playbook": "docs/feedback-batch.md",
    "source": "docs/owner-decisions.md FIFTH amendment, 2026-09-24; order confirmed by the owner 2026-09-24; daily work target: TWELFTH amendment, owner 'yes', 2026-09-28; new channel ideas held to 2026-11-15: owner 'yes 2', chat 2026-10-03; date moved to 2026-12-07 with the target left at 20: owner 'Yes', chat 2026-10-19 (docs/owner-decisions.md)",
@@ -149,9 +149,10 @@
  "limits": {
   "new_product_min_net_usd": {
    "value": 3.0,
-   "plain": "A new single product must make at least $3.00 net per sale at the price that actually sells, even for a buyer at the highest US sales tax (buyer_tax_ceiling). That tax is added to the supplier's item and shipping AND to eBay's fee basis, and the ad is included. It applies to new cards only: live listings are not judged by it. On Amazon a $1.00 floor holds (set 2026-09-30, not part of the 2026-10-13 raise), with Amazon's fees ($0.99 per item on the Individual plan plus the category referral fee) in place of eBay's.",
-   "source": "owner \"yes 3$\", chat 2026-10-13, after Claude's read of the batch log: 30 of the 58 products that passed 2026-09-25 to 2026-10-13 make $3.00 or more at a 2% ad (docs/owner-decisions.md, 2026-10-13). Was 1.0: docs/owner-decisions.md FIFTH amendment rule 1, 2026-09-24; worst-case tax added by owner go 2026-09-24; Amazon: owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries)",
-   "review_on": "2026-11-15"
+   "from": {"date": "2026-11-10", "value": 7.0},
+   "plain": "From 2026-11-10 a new single product must make at least $7.00 net per sale (until then $3.00) at the price that actually sells, with the ad included, even for a buyer at the highest US sales tax (buyer_tax_ceiling). That tax is added to the supplier's item and shipping AND to eBay's fee basis. It applies to new cards only: live listings are not judged by it. On Amazon a $1.00 floor holds (set 2026-09-30, not part of the 2026-10-13 or 2026-11-06 raise), with Amazon's fees ($0.99 per item on the Individual plan plus the category referral fee) in place of eBay's.",
+   "source": "owner \"Yes, $7, Nov 10\", chat 2026-11-06, after a read of the 42 products that passed 2026-10-13 to 2026-11-06 (docs/owner-decisions.md, 2026-11-06). Was 3.0 from owner \"yes 3$\", chat 2026-10-13, after Claude's read of the batch log: 30 of the 58 products that passed 2026-09-25 to 2026-10-13 make $3.00 or more at a 2% ad (docs/owner-decisions.md, 2026-10-13). Was 1.0: docs/owner-decisions.md FIFTH amendment rule 1, 2026-09-24; worst-case tax added by owner go 2026-09-24; Amazon: owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries)",
+   "review_on": "2026-12-08"
   },
   "buyer_tax_ceiling": {
    "value": 0.135,
@@ -161,9 +162,16 @@
   },
   "new_product_default_ad": {
    "value": 0.12,
-   "plain": "The ad rate a new single product's card goes out at wherever it still nets the new-product floor (new_product_min_net_usd) for a buyer at the highest US tax; a card that does not goes out at 2%. Cards show profit at both.",
+   "plain": "The ad rate a new single product's card goes out at wherever it still nets the new-product floor (new_product_min_net_usd) for a buyer at the highest US tax; until 2026-11-10 a card that does not goes out at 2% (new_product_fallback_ad). Cards show profit at both.",
    "source": "owner \"go 12%\", 2026-10-13, after 12% won the ad test read that day (ebay-ad-rate-new-singles-2026-09: 2.9401 times the 2% arm's search impressions per listing-day), under decision 2 of \"Yes 1 to 6\", 2026-10-12. Was 0.02 (docs/feedback-batch.md, owner decision 2026-09-24)",
    "review_on": "2026-11-15"
+  },
+  "new_product_fallback_ad": {
+   "value": 0.02,
+   "from": {"date": "2026-11-10", "value": 0.12},
+   "plain": "The ad a card goes out at when it misses the floor at new_product_default_ad. From 2026-11-10 it equals that default, so there is no 2% fallback: a product that misses the floor at 12% fails.",
+   "source": "owner \"Yes, $7, Nov 10\", chat 2026-11-06, after a read of the 42 products that passed 2026-10-13 to 2026-11-06 (docs/owner-decisions.md, 2026-11-06); 2% listings drew 2 clicks from 2,473 showings against 59 from 19,996 at 12%, 2026-10-22 to 2026-11-03 (docs/traffic.md)",
+   "review_on": "2026-12-08"
   },
   "new_listings_per_day": {
    "value": 5,

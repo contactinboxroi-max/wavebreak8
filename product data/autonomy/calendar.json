@@ -1586,6 +1586,26 @@
    "then": "Only once the owner has switched it on: run `python gift_counts.py` (src=meta visits and taps) and read the insights of campaign 120252098000960383 (spend in shekels, impressions, link clicks, per ad), plus eBay orders of 960118141830. Report in plain words. At the stop rule, pause the campaign and say so; never turn anything on, raise the budget or extend the dates. Stop repeating after the last day, 2026-11-11, with a final read on 2026-11-12, then mark done.",
    "repeat_days": 1,
    "done": false
+  },
+  {
+   "id": "floor-7-switch-check",
+   "due": "2026-11-10",
+   "goal": "profit",
+   "what": "Confirm the new-card floor switched to $7.00 and the 2% ad fallback ended",
+   "why": "Owner \"Yes, $7, Nov 10\", 2026-11-06 (docs/owner-decisions.md). The charter switches by date.",
+   "then": "Run python charter.py: new_product_min_net_usd must read 7.0 and new_product_fallback_ad 0.12. Tell the owner in one line. Then, only if the 2026-11-09 search read does not say otherwise, tell the owner that rows under about $20 rarely reach $7 (scout.PRICE_BAND starts at $10; the lowest price among the 10 that clear it is $22.40) and propose moving the band, for a yes.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "floor-7-readout",
+   "due": "2026-12-08",
+   "goal": "profit",
+   "what": "Read 28 days of the $7.00 floor: cards, sales and profit, against 2.8 cards a week",
+   "why": "Owner \"Yes, $7, Nov 10\", 2026-11-06. Higher-profit products have not yet been shown to sell, and the floor pulls against 20 sales by 2026-12-07.",
+   "then": "From batch_log.md, tickets.jsonl and sales_report.py: passes a week, cards published, their sales and net, against the same 28 days of $3 listings before it. Say plainly whether higher-profit listings sell. The owner decides keep, raise or lower; lowering is the owner's word only. Also the charter's review of both limits.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

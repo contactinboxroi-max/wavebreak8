@@ -52,7 +52,7 @@ OUT_DIR = HERE / "product data" / "shortlist"
 SLACK = W.STAGE_B_SLACK
 PER_LANE = 3          # as-is reads per lane, cheapest distinct products first
 STOP_AFTER = 4        # runs in a row with no new pass (docs/sourcing-system.md section 6)
-CARD_AD_LOW = 0.02    # the lowest ad a new card goes at (owner "go 12%", 2026-10-13: 12% where it nets the floor, else 2%)
+CARD_AD_LOW = charter.limit("new_product_fallback_ad")    # the lowest ad a new card goes at
 COLOURS = {"black", "white", "blue", "red", "green", "pink", "grey", "gray", "brown", "purple",
            "yellow", "orange", "beige", "silver", "gold", "navy", "multicolor", "khaki"}
 
@@ -178,7 +178,7 @@ def near_miss(j):
 
 def clears_new_floor(j):
     """Fails ONLY the pre-registered 20% test, yet makes the owner's new-product floor
-    (new_product_min_net_usd, $3.00 since 2026-10-13) at the lowest card ad. A feedback-product candidate, not a pass:
+    (new_product_min_net_usd) at the lowest card ad. A feedback-product candidate, not a pass:
     the 20% rule stays the rule for this shortlist."""
     if "tests" not in j or j["pass"] or not j.get("typical"):
         return False
@@ -260,10 +260,10 @@ def main():
 
 def selftest():
     tests = {"20% at typical": False, "profit at leader": True, "in season": True, "20+ US units": True}
-    j = dict(tests=tests, typical=12.99, landed=5.93)
+    j = dict(tests=tests, typical=39.49, landed=10.08)
     for label, cond in (
-            ("a 20%-only miss that nets $3.37 at 2% (worst-case tax) is a feedback candidate", clears_new_floor(dict(j, **{"pass": False}))),
-            ("the same product at a $7.50 landed is not", not clears_new_floor(dict(j, landed=7.50, **{"pass": False}))),
+            ("a 20%-only miss that clears the floor (worst-case tax) is a feedback candidate", clears_new_floor(dict(j, **{"pass": False}))),
+            ("the same product at a $30.00 landed is not", not clears_new_floor(dict(j, landed=30.00, **{"pass": False}))),
             ("a product failing another test too is not",
              not clears_new_floor(dict(j, tests=dict(tests, **{"in season": False}), **{"pass": False})))):
         print(f"  {label} {'OK' if cond else 'FAIL'}")

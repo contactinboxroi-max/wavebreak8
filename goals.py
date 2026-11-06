@@ -199,11 +199,11 @@ def g_work(goal, today, lines=None, cards=None):
     if logged and logged[0] <= start.isoformat():
         days = [batch_day(lines, (start + dt.timedelta(days=i)).isoformat()) for i in range(n)]
         c, p = sum(d[0] for d in days), sum(d[1] for d in days)
-        if c and p / c < w["pass_rate_floor"]:
+        if c and p < w["pass_min"]:
             state = BEHIND
-            words += (f". Only {p} of {c} passed in the {n} days to {day}, under 1 in "
-                      f"{round(1 / w['pass_rate_floor'])}: Claude proposes a change to where "
-                      f"products are looked for, never a lower profit floor")
+            words += (f". Only {p} of {c} passed in the {n} days to {day}, under {w['pass_min']}: "
+                      f"Claude proposes a change to where products are looked for, never a lower "
+                      f"profit floor")
     return state, words
 
 
@@ -652,7 +652,7 @@ def selftest():
     want("a day's count skips its VERDICT line, a void and a product never judged",
          batch_day(log, "2026-09-26") == (2, 1))
     want("a product listed the same day (LIVE) counts as passed", batch_day(log, "2026-09-24") == (1, 1))
-    wg = {"work": {"checked_per_day": 40, "pass_rate_floor": 0.05, "pass_rate_days": 7}}
+    wg = {"work": {"checked_per_day": 40, "pass_min": 1, "pass_rate_days": 7}}
     card = {"kind": "NEW_LISTING", "state": "redeemed", "closed": "2026-09-26"}
     st, words = g_work(wg, d(2026, 9, 27), log, [card, dict(card, kind="COPY")])
     want(f"2 checked against a target of 40 is behind, one listing published ({words})",
@@ -661,11 +661,11 @@ def selftest():
     def week(passes):     # 41 checked a day, 2026-09-24 to 09-30, `passes` of them PASS each day
         return [f"2026-09-{n} | p{n}-{i} | AE | $9 | $5 | $1.10 | {'PASS' if i < passes else 'FAIL'}, x"
                 for n in range(24, 31) for i in range(41)]
-    st, words = g_work(wg, d(2026, 10, 1), week(0) + [week(1)[-41]], [])
-    want(f"target met but 1 of 288 passing over 7 days is behind ({words[-120:]})",
-         st == BEHIND and "Only 1 of 288 passed in the 7 days to 2026-09-30" in words
+    st, words = g_work(wg, d(2026, 10, 1), week(0), [])
+    want(f"target met but 0 of 287 passing over 7 days is behind ({words[-120:]})",
+         st == BEHIND and "Only 0 of 287 passed in the 7 days to 2026-09-30" in words
          and "never a lower profit floor" in words)
-    want("3 of 41 passing a day is over 1 in 20 and on track",
+    want("passes in the 7 days are on track",
          g_work(wg, d(2026, 10, 1), week(3), []) == (OK, "Work yesterday (2026-09-30): 41 products "
                                                      "checked (target 40), 3 passed, 0 published"))
     want("the pass-rate test waits until the log covers all 7 days",

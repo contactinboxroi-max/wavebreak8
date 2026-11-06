@@ -24,6 +24,7 @@ A FREEZE BEATS A DIAL: a frozen listing is refused for the frozen kinds whatever
     python charter.py --selftest
 """
 import datetime as dt
+import functools
 import json
 import os
 import re
@@ -38,7 +39,7 @@ OWNER_ONLY = ("PURCHASE", "TERMS", "CREDENTIAL", "ACCOUNT")
 GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation", "pin_metrics", "meta_metrics", "profit", "etsy_sales", "listing_sales")
 # The fields of a goal's `work`, by gauge, and what each must be.
 WORK = {"orders": {"pay_within_hours": "count"},
-        "sales": {"checked_per_day": "count", "pass_rate_days": "count", "pass_rate_floor": "share"},
+        "sales": {"checked_per_day": "count", "pass_rate_days": "count", "pass_min": "count"},
         "pin_metrics": {"pins_per_day": "count", "waits_on": "text"}}
 
 # Names that USED to hold a charter value in code. A literal re-definition of any of them is a
@@ -109,6 +110,10 @@ def check(c):
                 out.append(f"limit {name} has no {f}")
         if lim.get("review_on") and not _date(lim["review_on"]):
             out.append(f"limit {name} review_on is not a date")
+        step = lim.get("from")
+        if step is not None and not (isinstance(step, dict) and isinstance(step.get("value"), (int, float))
+                                     and step.get("date") and _date(step["date"])):
+            out.append(f"limit {name} from needs a date and a numeric value")
     for fz in c.get("freezes") or []:
         for f in ("id", "plain", "keys", "classes", "until", "source"):
             if not fz.get(f):
@@ -155,6 +160,12 @@ def _today(today=None):
     return day
 
 
+@functools.lru_cache(maxsize=1)
+def _today_once():
+    """The date, read once a run: limit() is called inside the batch's loops."""
+    return _today()
+
+
 def goals():
     return sorted(load()["goals"], key=lambda g: g["rank"])
 
@@ -163,11 +174,19 @@ def goal(gid):
     return next((g for g in load()["goals"] if g["id"] == gid), None)
 
 
-def limit(name):
+def limit(name, today=None):
+    """A limit's value today. One with a `from` step {"date", "value"} reads the step's value from
+    that date on, and also when the date cannot be read: the raise is the owner's newer word."""
     try:
-        return load()["limits"][name]["value"]
+        lim = load()["limits"][name]
     except KeyError:
         raise CharterError(f"no limit named {name!r} in the charter")
+    step = lim.get("from")
+    if step:
+        day = _today(today) if today else _today_once()
+        if day is None or day >= _date(step["date"]):
+            return step["value"]
+    return lim["value"]
 
 
 def daily_cap(kind):
@@ -280,7 +299,7 @@ def describe(today=None):
         lines.append(f"  {g['rank']}. {g['plain']}")
     lines += ["", "LIMITS"]
     for name, lim in c["limits"].items():
-        lines.append(f"  {name} = {lim['value']}: {lim['plain']}")
+        lines.append(f"  {name} = {limit(name, today)}: {lim['plain']}")
     lines += ["", "FREEZES"]
     for fz in c.get("freezes") or []:
         state = "ENDED" if day and day > _date(fz["until"]) else "in force"
@@ -328,15 +347,22 @@ def selftest():
     bad = json.loads(json.dumps(real))
     bad["dials"]["PRICING"]["dial"] = "sometimes"
     want("a dial outside auto/batch/ask/never is refused", bool(check(bad)))
-    want("the sales goal carries its daily work target: 40 checked, 1 in 20 over 7 days",
-         goal("feedback-runway")["work"] == {"checked_per_day": 40, "pass_rate_floor": 0.05,
-                                             "pass_rate_days": 7})
+    want("the sales goal carries its daily work target: 40 checked, 1 pass over 7 days",
+         goal("feedback-runway")["work"] == {"checked_per_day": 40, "pass_min": 1, "pass_rate_days": 7})
+    want("the new-card floor is $3.00 through 2026-11-09 and $7.00 from 2026-11-10",
+         limit("new_product_min_net_usd", "2026-11-09") == 3.0
+         and limit("new_product_min_net_usd", "2026-11-10") == 7.0)
+    want("the 2% ad fallback ends on 2026-11-10", limit("new_product_fallback_ad", "2026-11-09") == 0.02
+         and limit("new_product_fallback_ad", "2026-11-10") == 0.12)
+    bad = json.loads(json.dumps(real))
+    bad["limits"]["new_product_min_net_usd"]["from"] = {"date": "soon", "value": 7.0}
+    want("a limit step with no real date is refused", bool(check(bad)))
     bad = json.loads(json.dumps(real))
     next(g for g in bad["goals"] if g["id"] == "feedback-runway").pop("work")
     want("a sales goal with no work target is refused", any("needs work" in p for p in check(bad)))
     bad = json.loads(json.dumps(real))
-    next(g for g in bad["goals"] if g["id"] == "feedback-runway")["work"]["pass_rate_floor"] = 5
-    want("a pass-rate floor written as 5 rather than 0.05 is refused", bool(check(bad)))
+    next(g for g in bad["goals"] if g["id"] == "feedback-runway")["work"]["pass_min"] = 0.5
+    want("a minimum passes count that is not a whole number is refused", bool(check(bad)))
     want("orders carry a 24-hour pay limit, pins 2 a day",
          goal("orders-arrive")["work"]["pay_within_hours"] == 24
          and goal("pin-attention")["work"]["pins_per_day"] == 2)

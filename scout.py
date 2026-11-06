@@ -441,16 +441,17 @@ def delivery(opts):
 
 # ---------- the checks ----------
 
-FALLBACK_AD = 0.02   # owner "go 12%", 2026-10-13: the charter's ad where it nets the floor, else 2%
+LOW_AD = 0.02   # only shown on a card beside its 12% figure
 
 
 def card_ad(price, cost):
-    """The ad a card goes out at: the charter's default where the worst case still nets the
-    floor at `price`, else FALLBACK_AD (decision 2 of 2026-10-12, applied 2026-10-13)."""
+    """The ad a card goes out at: the charter's default where the worst case still nets the floor
+    at `price`, else the charter's fallback. From 2026-11-10 the two are equal, so a product that
+    misses the floor at 12% fails rather than going out at 2% (owner "Yes, $7, Nov 10")."""
     ad = charter.limit("new_product_default_ad")
     if charter.new_product_net(price, cost, ad) >= charter.limit("new_product_min_net_usd"):
         return ad
-    return min(ad, FALLBACK_AD)
+    return min(ad, charter.limit("new_product_fallback_ad"))
 
 
 def nets(price, cost, ad=None):
@@ -458,7 +459,7 @@ def nets(price, cost, ad=None):
     ad = card_ad(price, cost) if ad is None else ad
     f = lambda a, tax: round(charter.new_product_net(price, cost, a, tax=tax), 2)
     return {"worst": f(ad, None), "best": f(ad, 0), "worst12": f(PROMO_AD, None), "best12": f(PROMO_AD, 0),
-            "worst2": f(FALLBACK_AD, None), "best2": f(FALLBACK_AD, 0), "ad": ad}
+            "worst2": f(LOW_AD, None), "best2": f(LOW_AD, 0), "ad": ad}
 
 
 def compact(rows):
@@ -876,7 +877,7 @@ def line(o, verdict=None, day=None):
     cost = f"${b.get('cost', b.get('price', 0)):.2f} before tax" + ("" if "cost" in b else " (item only)") if b else "-"
     n = b.get("nets")
     if n:   # the card's ad first, then the other rate (a 12% card shows 2%, a 2% card shows 12%)
-        alt = ((FALLBACK_AD, n.get("worst2"), n.get("best2")) if n["ad"] == PROMO_AD and "worst2" in n
+        alt = ((LOW_AD, n.get("worst2"), n.get("best2")) if n["ad"] == PROMO_AD and "worst2" in n
                else (PROMO_AD, n["worst12"], n["best12"]))
         profit = (f"{money(n['worst'])} to {money(n['best'])} at {n['ad']:.0%}, {money(alt[1])} to "
                   f"{money(alt[2])} at {alt[0]:.0%}, at ${b['sells']:.2f}")
@@ -1732,6 +1733,11 @@ def recount(key, pick=1):
 
 def selftest():
     ok = True
+    # These fixtures were built on the $3.00 floor and the 2% fallback, and test the logic, not the
+    # owner's numbers, so those two stay pinned here. The charter's own test covers their values.
+    real_limit = charter.limit
+    charter.limit = lambda name, today=None: {"new_product_min_net_usd": 3.0, "new_product_fallback_ad": 0.02}.get(
+        name, real_limit(name, today))
 
     def want(label, cond):
         nonlocal ok
@@ -1786,8 +1792,9 @@ def selftest():
     want("its net is the worst case, at the highest tax", rows["ok"]["nets"]["worst"] ==
          round(charter.new_product_net(12.99, 4.99, card_ad(12.99, 4.99)), 2))
     # The circuit tester, 2026-10-13: -$2.10 at 12% but $2.58 at 2%, so its card goes at 2%.
-    want("a card that misses the floor at the charter's ad goes at 2%", card_ad(41.30, 26.78) == FALLBACK_AD
-         and nets(41.30, 26.78)["worst"] == 2.58)
+    want("a card that misses the floor at the charter's ad goes at the charter's fallback",
+         card_ad(41.30, 26.78) == charter.limit("new_product_fallback_ad")
+         and nets(41.30, 26.78, 0.02)["worst"] == 2.58)
     # Review of 2026-10-13: a $7.00 option that clears only at 2% outranked a $6.00 one that clears at 12%.
     two = lambda c: dict(fails=[], photo="photo-matched", policy=None, video=[], us=False, cost=c, nets=nets(12.99, c))
     want("options rank by profit at one rate, not each at its own ad",
