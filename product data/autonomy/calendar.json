@@ -1704,6 +1704,16 @@
    "then": "Pause any running ad that names Christmas or an order-by date (dial META_AD allows pausing) and say so; no ad may promise a date we cannot keep. Mark done.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "white-necklace-post-removal",
+   "due": "2026-11-12",
+   "goal": "meta-clicks",
+   "what": "Remove post 154 (the white card necklace carousel of 2026-11-02, linking to the gift page at the necklace) once the white listing has ended",
+   "why": "Owner \"Remove it on Nov 12\", 2026-11-06: after the swap the gift page's necklace button opens the black card listing, so a post showing a white card and saying silver plated would lead to a different necklace. Meta keeps no numbers for a removed post, so it drops out of the post counts and the slide design test (told to the owner).",
+   "then": "After the white listing has ended on 2026-11-12: python meta_post.py delete 154 (Facebook, dial SOCIAL_POST). Instagram has no API delete: ask the owner to remove https://www.instagram.com/p/DfP4AX5mJdS/ by hand, then mark done once both are gone.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
