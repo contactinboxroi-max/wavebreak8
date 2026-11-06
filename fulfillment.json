@@ -53,18 +53,14 @@
                       "free_shipping": false,
                       "shipping_fee_cent": "1.99",
                       "free_shipping_threshold": null,
-                      "min_delivery_days": 10,
-                      "max_delivery_days": 16
+                      "min_delivery_days": 9,
+                      "max_delivery_days": 15
                     }
                   ],
-                  "read": "2026-11-02",
-                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
-                  "jevMatch": {
-                    "choice": "same",
-                    "confidence": 0.99
-                  },
+                  "read": "2026-11-06",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
                   "store": "Ali Global Choice Store",
-                  "sharesStock": true
+                  "sharesStock": false
                 }
               ]
             },
