@@ -1,0 +1,68 @@
+{
+ "job": "stone-bracelet-1",
+ "key": "stone-bead-bracelet-multicolor",
+ "framework": "product story, buyer words arm (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/multicolor_bracelet_hero.png",
+   "crop": [
+    0.0,
+    0.15,
+    1.0,
+    0.85
+   ],
+   "title": "Will it fit my wrist?",
+   "say": "Swipe, I'll tell you the size."
+  },
+  {
+   "kind": "statement",
+   "title": "It fits about 6.3 to 10.2 in around.",
+   "lines": [
+    "A sliding knot on the cord does the sizing.",
+    "Pull the cords to tighten, slide them back to loosen."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/multicolor_bracelet_flat.png",
+   "crop": [
+    0.1,
+    0.05,
+    0.9,
+    0.95
+   ],
+   "fit": "cover",
+   "title": "How it sizes",
+   "steps": [
+    "Slide the cords apart and put it on",
+    "Pull both cords until it is snug",
+    "Slide them back to take it off"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/multicolor_bracelet_value.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 bracelet",
+    "4 mm beads with gold tone spacers",
+    "Fits 16 to 26 cm (6.3 to 10.2 in) around",
+    "No box or bag. Bead colors vary a little."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "12.98",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

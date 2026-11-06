@@ -1,0 +1,68 @@
+{
+ "job": "tree-projector-1",
+ "key": "usb-christmas-tree-projector",
+ "framework": "product story, buyer words arm (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/tree_projector_close.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "How big is it, really?",
+   "say": "Swipe, I'll show you the size."
+  },
+  {
+   "kind": "statement",
+   "title": "A small tree, about the size of the plug it sits in.",
+   "lines": [
+    "That is how it looks next to a wall plug.",
+    "The wall plug is not included."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/tree_projector_ceiling.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "How it works",
+   "steps": [
+    "Plug it into a USB port or USB wall plug",
+    "Bend the stem to aim the tree",
+    "Merry Christmas shines on the ceiling"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/tree_projector_hero.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "What is in the box",
+   "lines": [
+    "In the pack: 1 tree projector",
+    "USB plug on the end of the stem",
+    "Shows one picture: Merry Christmas",
+    "The wall plug in the photos is not included."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "36.48",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

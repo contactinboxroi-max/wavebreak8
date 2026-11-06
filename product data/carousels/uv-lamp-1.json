@@ -1,0 +1,68 @@
+{
+ "job": "uv-lamp-1",
+ "key": "uv-blacklight-lamp-torch",
+ "framework": "product story, usual arm (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/uv_blacklight_lit.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "Checking a bill's watermark?",
+   "say": "Swipe, I'll show you the lamp."
+  },
+  {
+   "kind": "statement",
+   "title": "A pocket blacklight with a torch.",
+   "lines": [
+    "Hold it over bills or documents to check watermarks and security strips.",
+    "Flip the switch and it is a torch."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/uv_blacklight_switch.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "How it works",
+   "steps": [
+    "Load 4 AA batteries",
+    "Slide the switch to UV or to torch",
+    "Hold the lit tube over a bill or document"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/uv_blacklight_size.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 UV lamp",
+    "About 6.5 in (16.5 cm) long",
+    "Batteries are not included. Do not look into the lit tube.",
+    "It promises no particular wavelength."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "18.89",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

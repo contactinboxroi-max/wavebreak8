@@ -1,0 +1,68 @@
+{
+ "job": "veg-peeler-1",
+ "key": "vegetable-peeler-2in1",
+ "framework": "product story, usual arm (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/vegetable_peeler_potato.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "title": "One more tool in the drawer?",
+   "say": "Swipe, I'll show you what it does."
+  },
+  {
+   "kind": "statement",
+   "title": "A peeler and a strip cutter in one.",
+   "lines": [
+    "A slotted blade peels a potato or carrot.",
+    "A comb edge cuts thin vegetable strips."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/vegetable_peeler_strips.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "cover",
+   "title": "How it works",
+   "steps": [
+    "Pull the slotted blade along to peel",
+    "Drag the comb edge through it for thin strips",
+    "Use the notch in the head to open a bottle"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/vegetable_peeler_value.png",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 peeler",
+    "About 7.5 in (19 cm) long",
+    "The blade is sharp and no blade cover is promised.",
+    "Vegetables, hands and bottle in the photos do not ship."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "16.49",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
