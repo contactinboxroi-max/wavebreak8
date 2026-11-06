@@ -1532,7 +1532,7 @@
    "repeat_days": null,
    "done": true,
    "last_read": "2026-11-04",
-   "outcome": "2026-11-04: buyers see it. Browse reads IN_STOCK, 2 available, $24.49, Expedited, delivery 2026-11-18 to 2026-11-20. Only eBay's offer summary still reads OUT_OF_STOCK, so verify.py keeps flagging it; nothing for the owner to do."
+   "outcome": "Read 2026-11-06: eBay's Browse answers for 960125990065 with a delivery estimate (Expedited, 2026-11-20 to 2026-11-24), and analytics shows 131 showings and 11 views in 28 days, so buyers can see it. eBay's offer summary is only stale. verify.py still prints the DRIFT line."
   },
   {
    "id": "cold-email-plan-review",

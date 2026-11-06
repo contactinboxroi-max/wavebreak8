@@ -60,7 +60,6 @@ more easily: accuracy wins.
 | Traffic, ads, delivery estimate | `docs/traffic.md`, `docs/delivery.md` |
 | Which stage a listing is in (test, fix, keep, end) | `lifecycle.py`; the rule: `docs/owner-decisions.md` TENTH amendment, fix kind as of 2026-10-28 |
 | Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)` |
-| The owner says "Continue reels" | `docs/reels-handoff.md` |
 | Ideas from the owner's Instagram saves, and their verdicts | `docs/instagram-saves.md` |
 | Pinterest pins (goal 6) | `docs/marketing/growth_sop.md`, `docs/marketing/pinterest_pins.md`; pin search words: `Skill(pinterest-seo)` |
 | The gift page (wavebreak8.pages.dev/gifts, buttons open eBay listings): offer, money, ads | `docs/shop.md` |

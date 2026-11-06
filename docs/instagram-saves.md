@@ -115,6 +115,45 @@ it here. Have: the store already has it.
 | 57 | 2026-10-30 | `itstundeanthony`, [reel](https://www.instagram.com/reel/DfIM7fyIZXI/) | Watched ("fact or hype"): Handy, a free open-source speech-to-text app, a free version of the paid Wispr Flow (vidIQ heard "Whisperflow"); shown with 34.5K GitHub stars; he had Claude install it on a Mac, it typed what he said at once, and it spelled his mother's name right where Wispr Flow did not; he called it "fact" | Owner's choice | Not for the store: it runs on a person's own computer, not this cloud machine. It may suit the owner, who could speak messages to Claude instead of typing them. The test was one name, his own; the star count is not checked. Installing it is the owner's call on the owner's computer. |
 | 58 | 2026-10-30 | `kem_glitch`, [reel](https://www.instagram.com/reel/DeRkynPNA6l/) | Not watched. Caption: what no one says about Haiku 5.5 | Have | Which model does which job is `route.py`'s question. |
 
+## The fifth export (read 2026-11-06)
+
+`saved_posts.html` and `saved_collections.html`, generated 2026-11-06 01:07 UTC, not kept. 21 saves not in the first
+four, 17 of them only in the collections "After 27/10", "After 10/10" and "After 3/10". vidIQ held 0 credits (renews
+2026-12-03) and the owner said not to use it, so every reel was heard locally: `python -I reels_watch.py <unpacked
+export>` (yt-dlp with no cookies, faster-whisper, audio deleted; the owner's yes of 2026-11-06, with the terms risk of row
+11 stated, covers this export only). 55 of 64 were heard; the 9 that failed hide from logged-out viewers. Text stays in
+`footage/saved_reels/`, out of git. Judged by Claude, not `route.py`: each is a judgment with no checkable right answer. The
+ranked result is `docs/reels-findings-2026-11-06.md`.
+
+| # | Creator, link | What it says | Pile | Verdict |
+|---|---|---|---|---|
+| 60 | `nicktheriot_`, [post](https://www.instagram.com/p/DfSsNg7GSeo/) | Same ad as row 62 | Have | See row 62. |
+| 61 | `realskytan`, [post](https://www.instagram.com/p/DfIyn6xCsUH/) | One line heard, on grip strength; the caption points to a video tool | C | Nothing to act on. |
+| 62 | `nicktheriot_`, [reel](https://www.instagram.com/reel/DfNAU-zFM8B/) | An ad said to have spent $54,658 in 30 days: an embarrassing moment, three failed fixes, why they fail, the product, a vivid ending | A | A next angle. Its FDA and 99% claims are never copied. |
+| 63 | `imangadzhi`, [post](https://www.instagram.com/p/DfFP5cKA1-d/) | Ad for a free 5 day challenge on building an AI business | C | Goal 3's hold on new channels. |
+| 64 | `kallawaymarketing`, [reel](https://www.instagram.com/reel/De_5mQ0R8PE/) | A hook: context at once, a reason to lean in, then a turn the other way | A | Findings item 3. |
+| 65 | `devmatshop`, [reel](https://www.instagram.com/reel/DfW-bEBxlGk/) | Not heard. Caption: an AI store builder | C | An own store waits on a business registration (`docs/shop.md`). |
+| 66 | `jospoulakis`, [reel](https://www.instagram.com/reel/DfSsvgERAs_/) | A store page said to convert at 7%: sale code, reviews, bundle, upsell, cart timer; sells a page builder | A, small | Bundles fit item 5; a countdown is used only on a real date. |
+| 67 | `lumawalk.us`, [reel](https://www.instagram.com/reel/Dezzyo3tUHZ/) | A real seller: 14 seconds of real footage, problem then solution, comment for the link; 13.5K likes, 9,161 shares | A | Closest save to our Reels. Items 3 and 6. |
+| 68 | `creativewithchris`, [reel](https://www.instagram.com/reel/DfQb8EWzK8E/) | Three jobs: a niche pain story, creators who look like the buyer, then an offer or bundle | A | Items 3 and 5. |
+| 69 | `ai.nxtlvl`, [reel](https://www.instagram.com/reel/DfU2nIgt8XK/) | 9 free GitHub versions of paid apps | C | Same as row 55. |
+| 70 | `iamchrischung`, [reel](https://www.instagram.com/reel/DfXQp-_sNoz/) | A hook: pain first, then proof, then curiosity | A | Item 3. |
+| 71 | `johnroas`, [reel](https://www.instagram.com/reel/DfYIHB5gEW8/) | An unofficial concept ad: a tired mother's story, the product last, buy two get one | A, small | Story shape only; no results shown. |
+| 72 | `marketingby_ola`, [reel](https://www.instagram.com/reel/De0pMKdy7cZ/) | Give the page one job and nothing else to do | A, small | Item 4. |
+| 73 | `brookesheltonofficial`, [reel](https://www.instagram.com/reel/DdJ7QxRyHGs/) | Many specific ads, ugly can win, count every funnel step; sells a course; her Meta history is not checked | A, small | Item 3; the counter is live. |
+| 74 | `dusan_here`, [reel](https://www.instagram.com/reel/DfPKbUqOjz3/) | Black Friday ads: bad news, handwritten, checkout look, last chance | A | Item 5. |
+| 75 | `ericdoesecom`, [reel](https://www.instagram.com/reel/DcbThtxRJCa/) | Six brands' Meta ad libraries to copy from | A, small | Only by hand: the library hides results from this machine (`docs/shop.md`). |
+| 76 | `okaashish`, [post](https://www.instagram.com/p/DfXii-mD8kS/) | Not read. Caption: Claude video plugins | Unknown | Any repository gets a review first. |
+| 77 | `markbuildsbrands`, [reel](https://www.instagram.com/reel/DfVBBrVxhQQ/) | Not heard, frames and caption only: how to pick a funnel; the ad and the funnel must match | A | Item 4. Re-read by ear if it opens. |
+| 78 | `angus.sewell`, [reel](https://www.instagram.com/reel/DfU4a07t00W/) | Predict sales with an army of AI "fake customers" | C | A simulated buyer is not evidence, as with MiroFish (`docs/vendor.md`). |
+| 79 | `marketingmeii`, [reel](https://www.instagram.com/reel/DecLfuoMoLq/) | Make the category the villain, with a real argument behind it; strong for cold traffic | A | Our indirect line already does this. A next angle. |
+| 80 | `dakota.hermes`, [reel](https://www.instagram.com/reel/DfXrim6xnyH/) | Eight desires by five stages of awareness make 40 angles; each gets its own ad set, 3 to 5 versions, and 2 to 3 times the target cost | A | Item 4. |
+
+Hearing older saves changed these: row 51 (`angus.sewell`) reads retention by phrase and posts two trial Reels, A small, item 3.
+Row 59's creator is `markbuildsbrands`. Rows 3 and 54 are not only a lead form: `DaJxCAgOFrj` is an offer checklist (scarcity,
+urgency, bonus, a guarantee with an "or else"), `DUPYKArCPpN` a landing page checklist, `DfFZ_AYIMTO` the rule behind item 1.
+Rows 21, 32 and 59 read "C, the store runs no paid ads", which stopped being true on 2026-11-01 and 2026-11-03.
+
 ## Sent in chat
 
 Links the owner pastes into a session, one at a time, read the day they arrive.
