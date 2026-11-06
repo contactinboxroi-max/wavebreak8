@@ -1609,11 +1609,21 @@
   },
   {
    "id": "reels-findings-choice",
-   "due": "2026-11-07",
+   "due": "2026-11-08",
    "goal": "profit",
    "what": "Get the owner's choice of reels findings items 2 to 6 (docs/reels-findings-2026-11-06.md); item 1 is done",
-   "why": "Asked 2026-11-06 with exact changes shown for each. Item 5 has a clock: Black Friday is 2026-11-27, and the necklace and bracelet's order-by date, 2026-11-21, comes first. No item starts without the owner's yes.",
+   "why": "Asked 2026-11-06 with exact changes shown for each. Item 5 has a clock: Black Friday is 2026-11-27, and the necklace and bracelet's order-by date, 2026-11-21, comes first. No item starts without the owner's yes. 2026-11-06: the owner asked to see the set-aside saves first (saves-reread), so the choice waits for that.",
    "then": "If no answer yet, ask again in one line, item 5 first. On a yes: carry out exactly the change shown, charter changes committed to master the same day, and add each item's read date here. Mark done when the owner has answered, whatever the answer.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "saves-reread",
+   "due": "2026-11-07",
+   "goal": "profit",
+   "what": "Re-read every Instagram save set aside on a reason no longer true, Mark's AI ad rows first (21, 32, 59, 77)",
+   "why": "Owner \"Ok\", 2026-11-06, after pointing out that the gap list skipped Mark's AI ads and much of the saves. Verdicts resting on \"no paid ads\" (untrue since 2026-11-01) or \"only real footage\" (loosened 2026-11-04) are out of date. Start after the weekly usage reset, 2026-11-07 19:00 UTC.",
+   "then": "Brief in docs/continue-work.md item 2b. For each save: what it says, whether today's rules allow it, what it would take here, and its number for good. Short, plain words. Then ask the owner to choose from the full list (reels-findings-choice).",
    "repeat_days": null,
    "done": false
   }
