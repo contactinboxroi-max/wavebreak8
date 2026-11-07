@@ -1,301 +1,310 @@
 {
-  "posted": {
-    "snorkel-care-kit": {
-      "pinId": "1124774075719155231",
-      "board": "Snorkel and Dive Gear",
-      "ts": null,
-      "via": "ui",
-      "verified": "reconciled from pinterest_audit.py, which READS each pin page",
-      "removed": "2026-11-07"
-    },
-    "pro-dive-kit": {
-      "pinId": "1124774075719154924",
-      "board": "Snorkel and Dive Gear",
-      "ts": null,
-      "via": "ui",
-      "verified": "reconciled from pinterest_audit.py, which READS each pin page"
-    },
-    "kids-snorkel-set": {
-      "pinId": "1124774075719155288",
-      "board": "Family Beach and Pool",
-      "ts": null,
-      "via": "ui",
-      "verified": "reconciled from pinterest_audit.py, which READS each pin page",
-      "removed": "2026-10-20"
-    },
-    "cruise-kit": {
-      "pinId": "1124774075719157287",
-      "board": "Dry Bags and Water Carry",
-      "ts": null,
-      "via": "ui",
-      "verified": "reconciled from pinterest_audit.py, which READS each pin page",
-      "duplicates": [
-        {
-          "pinId": "1124774075719157864",
-          "board": "Cruise and Travel"
-        }
-      ],
-      "removed": "2026-10-22"
-    },
-    "kayak-seat-kit": {
-      "pinId": "1124774075719155440",
-      "board": "Dry Bags and Water Carry",
-      "ts": null,
-      "via": "ui",
-      "verified": "reconciled from pinterest_audit.py, which READS each pin page",
-      "removed": "2026-10-01"
-    },
-    "remote-organizer-4::PHA": {
-      "pinId": "1124774075719922243",
-      "board": "Home Organization",
-      "style": "PHA",
-      "ts": 1790534288,
-      "via": "hand",
-      "verified": "API GET /v5/pins read board and link 2026-09-27",
-      "note": "NO TITLE on the pin (owner may add it)"
-    },
-    "mop-holder-6::PHB": {
-      "pinId": "1124774075719922372",
-      "board": "Home Organization",
-      "style": "PHB",
-      "ts": 1790534382,
-      "via": "hand",
-      "verified": "API GET /v5/pins read board and link 2026-09-27",
-      "removed": "2026-10-01"
-    },
-    "car_seat_gap_filler_2pc_black::PHA": {
-      "pinId": "1124774075719922473",
-      "board": "Car Organization and Care",
-      "style": "PHA",
-      "ts": 1790534449,
-      "via": "hand",
-      "verified": "API GET /v5/pins read board and link 2026-09-27"
-    },
-    "closet-hanger-5tier-black::value": {
-      "pinId": "1124774075720396688",
-      "board": "Home Organization",
-      "style": "value",
-      "ts": 1791016340,
-      "via": "metricool",
-      "verified": "API GET /v5/pins read board and link 2026-10-03",
-      "note": "Metricool post 387201390 (owner 'yes post it'); the listing's own explainer card, square; words from Pinterest Trends via the API"
-    },
-    "pants-hanger-multilayer-white::value": {
-      "pinId": "1124774075720397500",
-      "board": "Home Organization",
-      "style": "value",
-      "ts": 1791017420,
-      "via": "metricool",
-      "verified": "API GET /v5/pins read board and link 2026-10-03",
-      "note": "Metricool post 387207788 (owner 'yes to all 4'); weekly batch 1 of 4; search words: closet organization hacks"
-    },
-    "mop-holder-6-colors::value": {
-      "pinId": "1124774075720397739",
-      "board": "Home Organization",
-      "style": "value",
-      "ts": 1791017779,
-      "via": "metricool",
-      "verified": "API GET /v5/pins read board and link 2026-10-03",
-      "note": "Metricool post 387209038 (owner 'yes to all 4'); weekly batch 2 of 4; search words: mop and broom storage ideas"
-    },
-    "heatless-curl-headband-coffee::value": {
-      "pinId": "1124774075720839513",
-      "board": "Self Care and Gift Ideas",
-      "style": "value",
-      "ts": 1791444600,
-      "via": "metricool",
-      "verified": "API GET /v5/pins read board and link 2026-10-08",
-      "note": "Metricool post 390935563 (owner 'Yes', 2026-10-08, batch of 3); search words: heatless curls overnight"
-    },
-    "shoe-boxes-12pk-black::value": {
-      "pinId": "1124774075720841745",
-      "board": "Home Organization",
-      "style": "value",
-      "ts": 1791447840,
-      "via": "metricool",
-      "verified": "API GET /v5/pins read board and link 2026-10-08",
-      "note": "Metricool post 390968414 (owner 'Yes', 2026-10-08, batch of 3); search words: shoe storage ideas closet"
-    },
-    "curtain-lights-100::value": {
-      "pinId": "1124774075720842184",
-      "board": "Indoor Christmas Lights Ideas",
-      "style": "value",
-      "ts": 1791448200,
-      "via": "metricool",
-      "verified": "API GET /v5/pins read board and link 2026-10-08",
-      "note": "Metricool post 390971592 (owner 'Yes', 2026-10-08, batch of 3); search words: fairy lights bedroom ideas; the size card, not the hero photo, whose remote shows a TIMER button the record does not back"
-    },
-    "heart-bracelet-braided-red::value": {
-      "pinId": "1124774075721391805",
-      "board": "Bracelet Gift Ideas",
-      "style": "value",
-      "ts": 1791980963,
-      "via": "metricool",
-      "verified": "API GET /v5/pins read board and link 2026-10-14",
-      "note": "Metricool post 395835659 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 1 of 4"
-    },
-    "stone-bead-bracelet-multicolor::value": {
-      "pinId": "1124774075721392056",
-      "board": "Bracelet Gift Ideas",
-      "style": "value",
-      "ts": 1791981203,
-      "via": "metricool",
-      "verified": "API GET /v5/pins read board and link 2026-10-14",
-      "note": "Metricool post 395840550 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 2 of 4"
-    },
-    "leather-bracelet-tiger-eye-2stone::value": {
-      "pinId": "1124774075721392296",
-      "board": "Bracelet Gift Ideas",
-      "style": "value",
-      "ts": 1791981503,
-      "via": "metricool",
-      "verified": "API GET /v5/pins read board and link 2026-10-14",
-      "note": "Metricool post 395843443 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 3 of 4"
-    },
-    "leather-bracelet-braided-black-21cm::value": {
-      "pinId": "1124774075721493374",
-      "board": "Bracelet Gift Ideas",
-      "style": "value",
-      "ts": 1792076760,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377530312/pins read board and link 2026-10-17",
-      "note": "Metricool post 395847699 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 4 of 4"
-    },
-    "etsy-ivory-navy-star::value": {
-      "pinId": "1124774075722556582",
-      "board": "Hanukkah Printables",
-      "style": "value",
-      "ts": 1793027103,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
-      "note": "Metricool post 405491049; Etsy listing 4601985234"
-    },
-    "etsy-eight-nights-navy::value": {
-      "pinId": "1124774075722565759",
-      "board": "Hanukkah Printables",
-      "style": "value",
-      "ts": 1793034298,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
-      "note": "Metricool post 405491153; Etsy listing 4602251618"
-    },
-    "etsy-hanukkah-bingo-navy::value": {
-      "pinId": "1124774075722575419",
-      "board": "Hanukkah Printables",
-      "style": "value",
-      "ts": 1793041466,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
-      "note": "Metricool post 405491206; Etsy listing 4602243560"
-    },
-    "etsy-blessings-navy::value": {
-      "pinId": "1124774075722644220",
-      "board": "Hanukkah Printables",
-      "style": "value",
-      "ts": 1793113754,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
-      "note": "Metricool post 406697068; Etsy listing 4602235547"
-    },
-    "etsy-hanukkah-table::value": {
-      "pinId": "1124774075722653189",
-      "board": "Hanukkah Printables",
-      "style": "value",
-      "ts": 1793120716,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
-      "note": "Metricool post 406697102; Etsy listing 4602261854"
-    },
-    "etsy-ivory-gold-gift::value": {
-      "pinId": "1124774075722664023",
-      "board": "Hanukkah Printables",
-      "style": "value",
-      "ts": 1793127932,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
-      "note": "Metricool post 405491366; Etsy listing 4601960917"
-    },
-    "daughter-love-knot-necklace-card::gift-page": {
-      "pinId": "1124774075723087528",
-      "board": "Self Care and Gift Ideas",
-      "style": "gift-page",
-      "ts": 1793529066,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377503185/pins then /v5/pins read board and link 2026-11-01",
-      "note": "Metricool post 412800401; link https://wavebreak8.pages.dev/gifts/#necklace; gift pin 1 of 5 (owner 'Yes 2-5', 'Use existing boards')"
-    },
-    "led-rose-couple-dome::gift-page": {
-      "pinId": "1124774075723089043",
-      "board": "Self Care and Gift Ideas",
-      "style": "gift-page",
-      "ts": 1793531316,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377503185/pins then /v5/pins read board and link 2026-11-01",
-      "note": "Metricool post 412820622; link https://wavebreak8.pages.dev/gifts/#rose; gift pin 2 of 5 (owner 'Yes 2-5', 'Use existing boards')"
-    },
-    "heart-bracelet-braided-red::gift-page": {
-      "pinId": "1124774075723089641",
-      "board": "Bracelet Gift Ideas",
-      "style": "gift-page",
-      "ts": 1793531752,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377530312/pins then /v5/pins read board and link 2026-11-01",
-      "note": "Metricool post 412826924; link https://wavebreak8.pages.dev/gifts/#heart-bracelet; gift pin 3 of 5 (owner 'Yes 2-5', 'Use existing boards')"
-    },
-    "vintage-oval-watch-gold::gift-page": {
-      "pinId": "1124774075723172054",
-      "board": "Self Care and Gift Ideas",
-      "style": "gift-page",
-      "ts": 1793604739,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/<board>/pins read board and link 2026-11-02",
-      "note": "Metricool post 413628819; link https://wavebreak8.pages.dev/gifts/#oval-watch; gift pin 4 of 5 (owner 'Yes 2-5', 'Use existing boards')"
-    },
-    "gold-oval-dainty-watch-roman::gift-page": {
-      "pinId": "1124774075723172317",
-      "board": "Self Care and Gift Ideas",
-      "style": "gift-page",
-      "ts": 1793605039,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/<board>/pins read board and link 2026-11-02",
-      "note": "Metricool post 413635015; link https://wavebreak8.pages.dev/gifts/#roman-watch; gift pin 5 of 5 (owner 'Yes 2-5', 'Use existing boards')"
-    },
-    "funny-face-balaclava-grin::listing-photo-1": {
-      "pinId": "1124774075723172649",
-      "board": "Snow Travel and Gear",
-      "style": "listing-photo",
-      "ts": 1793605399,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/<board>/pins read board and link 2026-11-02",
-      "note": "Metricool post 413638329; link https://www.ebay.com/itm/960018509670; listing pin 1 of 7 (owner 'go pins', 2026-11-02; product data/pins_listings_2026-11.json)"
-    },
-    "funny-face-balaclava-grin::listing-photo-2": {
-      "pinId": "1124774075723454295",
-      "board": "Snow Travel and Gear",
-      "style": "listing-photo",
-      "ts": 1793886633,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377465215/pins read board and link 2026-11-05",
-      "note": "Metricool post 417753685; link https://www.ebay.com/itm/960018509670; listing pin 2 of 7 (owner 'go pins', 2026-11-02, and 'Yes', 2026-11-05; product data/pins_listings_2026-11.json)"
-    },
-    "manicure_set_18pc_green::listing-photo-1": {
-      "pinId": "1124774075723455386",
-      "board": "Self Care and Gift Ideas",
-      "style": "listing-photo",
-      "ts": 1793887563,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377503185/pins read board and link 2026-11-05",
-      "note": "Metricool post 417762404; link https://www.ebay.com/itm/158343614922; listing pin 3 of 7 (owner 'go pins', 2026-11-02, and 'Yes', 2026-11-05; product data/pins_listings_2026-11.json)"
-    },
-    "steering-wheel-cover-38cm-grey::listing-photo-1": {
-      "pinId": "1124774075723455364",
-      "board": "Car Organization and Care",
-      "style": "listing-photo",
-      "ts": 1793887550,
-      "via": "metricool",
-      "verified": "API GET /v5/boards/1124774144377503184/pins read board and link 2026-11-05",
-      "note": "Metricool post 417772238; link https://www.ebay.com/itm/960007583822; listing pin 4 of 7 (owner 'go pins', 2026-11-02, and 'Yes', 2026-11-05; product data/pins_listings_2026-11.json)"
-    }
+ "posted": {
+  "snorkel-care-kit": {
+   "pinId": "1124774075719155231",
+   "board": "Snorkel and Dive Gear",
+   "ts": null,
+   "via": "ui",
+   "verified": "reconciled from pinterest_audit.py, which READS each pin page",
+   "removed": "2026-11-07"
   },
-  "_note": "RECONCILED FROM THE BOARDS, NOT FROM THIS FILE'S OWN HISTORY. A crash truncated this file on 2026-09-19 and a live pin read as pinId null, so it is rebuilt by reading each pin page with pinterest_audit.py. Two known defects are NOT recorded here because they are not useful pins: an ORPHAN with no destination (1124774075719156653) and a cruise-kit pin on the WRONG BOARD (1124774075719157287, on Dry Bags and Water Carry instead of Cruise and Travel). Board URL format is /hugiliron/<board-slug>/: the handle is hugiliron, NOT wavebreak8, which is only the display name."
+  "pro-dive-kit": {
+   "pinId": "1124774075719154924",
+   "board": "Snorkel and Dive Gear",
+   "ts": null,
+   "via": "ui",
+   "verified": "reconciled from pinterest_audit.py, which READS each pin page"
+  },
+  "kids-snorkel-set": {
+   "pinId": "1124774075719155288",
+   "board": "Family Beach and Pool",
+   "ts": null,
+   "via": "ui",
+   "verified": "reconciled from pinterest_audit.py, which READS each pin page",
+   "removed": "2026-10-20"
+  },
+  "cruise-kit": {
+   "pinId": "1124774075719157287",
+   "board": "Dry Bags and Water Carry",
+   "ts": null,
+   "via": "ui",
+   "verified": "reconciled from pinterest_audit.py, which READS each pin page",
+   "duplicates": [
+    {
+     "pinId": "1124774075719157864",
+     "board": "Cruise and Travel"
+    }
+   ],
+   "removed": "2026-10-22"
+  },
+  "kayak-seat-kit": {
+   "pinId": "1124774075719155440",
+   "board": "Dry Bags and Water Carry",
+   "ts": null,
+   "via": "ui",
+   "verified": "reconciled from pinterest_audit.py, which READS each pin page",
+   "removed": "2026-10-01"
+  },
+  "remote-organizer-4::PHA": {
+   "pinId": "1124774075719922243",
+   "board": "Home Organization",
+   "style": "PHA",
+   "ts": 1790534288,
+   "via": "hand",
+   "verified": "API GET /v5/pins read board and link 2026-09-27",
+   "note": "NO TITLE on the pin (owner may add it)"
+  },
+  "mop-holder-6::PHB": {
+   "pinId": "1124774075719922372",
+   "board": "Home Organization",
+   "style": "PHB",
+   "ts": 1790534382,
+   "via": "hand",
+   "verified": "API GET /v5/pins read board and link 2026-09-27",
+   "removed": "2026-10-01"
+  },
+  "car_seat_gap_filler_2pc_black::PHA": {
+   "pinId": "1124774075719922473",
+   "board": "Car Organization and Care",
+   "style": "PHA",
+   "ts": 1790534449,
+   "via": "hand",
+   "verified": "API GET /v5/pins read board and link 2026-09-27"
+  },
+  "closet-hanger-5tier-black::value": {
+   "pinId": "1124774075720396688",
+   "board": "Home Organization",
+   "style": "value",
+   "ts": 1791016340,
+   "via": "metricool",
+   "verified": "API GET /v5/pins read board and link 2026-10-03",
+   "note": "Metricool post 387201390 (owner 'yes post it'); the listing's own explainer card, square; words from Pinterest Trends via the API"
+  },
+  "pants-hanger-multilayer-white::value": {
+   "pinId": "1124774075720397500",
+   "board": "Home Organization",
+   "style": "value",
+   "ts": 1791017420,
+   "via": "metricool",
+   "verified": "API GET /v5/pins read board and link 2026-10-03",
+   "note": "Metricool post 387207788 (owner 'yes to all 4'); weekly batch 1 of 4; search words: closet organization hacks"
+  },
+  "mop-holder-6-colors::value": {
+   "pinId": "1124774075720397739",
+   "board": "Home Organization",
+   "style": "value",
+   "ts": 1791017779,
+   "via": "metricool",
+   "verified": "API GET /v5/pins read board and link 2026-10-03",
+   "note": "Metricool post 387209038 (owner 'yes to all 4'); weekly batch 2 of 4; search words: mop and broom storage ideas"
+  },
+  "heatless-curl-headband-coffee::value": {
+   "pinId": "1124774075720839513",
+   "board": "Self Care and Gift Ideas",
+   "style": "value",
+   "ts": 1791444600,
+   "via": "metricool",
+   "verified": "API GET /v5/pins read board and link 2026-10-08",
+   "note": "Metricool post 390935563 (owner 'Yes', 2026-10-08, batch of 3); search words: heatless curls overnight"
+  },
+  "shoe-boxes-12pk-black::value": {
+   "pinId": "1124774075720841745",
+   "board": "Home Organization",
+   "style": "value",
+   "ts": 1791447840,
+   "via": "metricool",
+   "verified": "API GET /v5/pins read board and link 2026-10-08",
+   "note": "Metricool post 390968414 (owner 'Yes', 2026-10-08, batch of 3); search words: shoe storage ideas closet"
+  },
+  "curtain-lights-100::value": {
+   "pinId": "1124774075720842184",
+   "board": "Indoor Christmas Lights Ideas",
+   "style": "value",
+   "ts": 1791448200,
+   "via": "metricool",
+   "verified": "API GET /v5/pins read board and link 2026-10-08",
+   "note": "Metricool post 390971592 (owner 'Yes', 2026-10-08, batch of 3); search words: fairy lights bedroom ideas; the size card, not the hero photo, whose remote shows a TIMER button the record does not back"
+  },
+  "heart-bracelet-braided-red::value": {
+   "pinId": "1124774075721391805",
+   "board": "Bracelet Gift Ideas",
+   "style": "value",
+   "ts": 1791980963,
+   "via": "metricool",
+   "verified": "API GET /v5/pins read board and link 2026-10-14",
+   "note": "Metricool post 395835659 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 1 of 4"
+  },
+  "stone-bead-bracelet-multicolor::value": {
+   "pinId": "1124774075721392056",
+   "board": "Bracelet Gift Ideas",
+   "style": "value",
+   "ts": 1791981203,
+   "via": "metricool",
+   "verified": "API GET /v5/pins read board and link 2026-10-14",
+   "note": "Metricool post 395840550 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 2 of 4"
+  },
+  "leather-bracelet-tiger-eye-2stone::value": {
+   "pinId": "1124774075721392296",
+   "board": "Bracelet Gift Ideas",
+   "style": "value",
+   "ts": 1791981503,
+   "via": "metricool",
+   "verified": "API GET /v5/pins read board and link 2026-10-14",
+   "note": "Metricool post 395843443 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 3 of 4"
+  },
+  "leather-bracelet-braided-black-21cm::value": {
+   "pinId": "1124774075721493374",
+   "board": "Bracelet Gift Ideas",
+   "style": "value",
+   "ts": 1792076760,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377530312/pins read board and link 2026-10-17",
+   "note": "Metricool post 395847699 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 4 of 4"
+  },
+  "etsy-ivory-navy-star::value": {
+   "pinId": "1124774075722556582",
+   "board": "Hanukkah Printables",
+   "style": "value",
+   "ts": 1793027103,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+   "note": "Metricool post 405491049; Etsy listing 4601985234"
+  },
+  "etsy-eight-nights-navy::value": {
+   "pinId": "1124774075722565759",
+   "board": "Hanukkah Printables",
+   "style": "value",
+   "ts": 1793034298,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+   "note": "Metricool post 405491153; Etsy listing 4602251618"
+  },
+  "etsy-hanukkah-bingo-navy::value": {
+   "pinId": "1124774075722575419",
+   "board": "Hanukkah Printables",
+   "style": "value",
+   "ts": 1793041466,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+   "note": "Metricool post 405491206; Etsy listing 4602243560"
+  },
+  "etsy-blessings-navy::value": {
+   "pinId": "1124774075722644220",
+   "board": "Hanukkah Printables",
+   "style": "value",
+   "ts": 1793113754,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+   "note": "Metricool post 406697068; Etsy listing 4602235547"
+  },
+  "etsy-hanukkah-table::value": {
+   "pinId": "1124774075722653189",
+   "board": "Hanukkah Printables",
+   "style": "value",
+   "ts": 1793120716,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+   "note": "Metricool post 406697102; Etsy listing 4602261854"
+  },
+  "etsy-ivory-gold-gift::value": {
+   "pinId": "1124774075722664023",
+   "board": "Hanukkah Printables",
+   "style": "value",
+   "ts": 1793127932,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377619221/pins read board and link 2026-10-28",
+   "note": "Metricool post 405491366; Etsy listing 4601960917"
+  },
+  "daughter-love-knot-necklace-card::gift-page": {
+   "pinId": "1124774075723087528",
+   "board": "Self Care and Gift Ideas",
+   "style": "gift-page",
+   "ts": 1793529066,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377503185/pins then /v5/pins read board and link 2026-11-01",
+   "note": "Metricool post 412800401; link https://wavebreak8.pages.dev/gifts/#necklace; gift pin 1 of 5 (owner 'Yes 2-5', 'Use existing boards')"
+  },
+  "led-rose-couple-dome::gift-page": {
+   "pinId": "1124774075723089043",
+   "board": "Self Care and Gift Ideas",
+   "style": "gift-page",
+   "ts": 1793531316,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377503185/pins then /v5/pins read board and link 2026-11-01",
+   "note": "Metricool post 412820622; link https://wavebreak8.pages.dev/gifts/#rose; gift pin 2 of 5 (owner 'Yes 2-5', 'Use existing boards')"
+  },
+  "heart-bracelet-braided-red::gift-page": {
+   "pinId": "1124774075723089641",
+   "board": "Bracelet Gift Ideas",
+   "style": "gift-page",
+   "ts": 1793531752,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377530312/pins then /v5/pins read board and link 2026-11-01",
+   "note": "Metricool post 412826924; link https://wavebreak8.pages.dev/gifts/#heart-bracelet; gift pin 3 of 5 (owner 'Yes 2-5', 'Use existing boards')"
+  },
+  "vintage-oval-watch-gold::gift-page": {
+   "pinId": "1124774075723172054",
+   "board": "Self Care and Gift Ideas",
+   "style": "gift-page",
+   "ts": 1793604739,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/<board>/pins read board and link 2026-11-02",
+   "note": "Metricool post 413628819; link https://wavebreak8.pages.dev/gifts/#oval-watch; gift pin 4 of 5 (owner 'Yes 2-5', 'Use existing boards')"
+  },
+  "gold-oval-dainty-watch-roman::gift-page": {
+   "pinId": "1124774075723172317",
+   "board": "Self Care and Gift Ideas",
+   "style": "gift-page",
+   "ts": 1793605039,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/<board>/pins read board and link 2026-11-02",
+   "note": "Metricool post 413635015; link https://wavebreak8.pages.dev/gifts/#roman-watch; gift pin 5 of 5 (owner 'Yes 2-5', 'Use existing boards')"
+  },
+  "funny-face-balaclava-grin::listing-photo-1": {
+   "pinId": "1124774075723172649",
+   "board": "Snow Travel and Gear",
+   "style": "listing-photo",
+   "ts": 1793605399,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/<board>/pins read board and link 2026-11-02",
+   "note": "Metricool post 413638329; link https://www.ebay.com/itm/960018509670; listing pin 1 of 7 (owner 'go pins', 2026-11-02; product data/pins_listings_2026-11.json)"
+  },
+  "funny-face-balaclava-grin::listing-photo-2": {
+   "pinId": "1124774075723454295",
+   "board": "Snow Travel and Gear",
+   "style": "listing-photo",
+   "ts": 1793886633,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377465215/pins read board and link 2026-11-05",
+   "note": "Metricool post 417753685; link https://www.ebay.com/itm/960018509670; listing pin 2 of 7 (owner 'go pins', 2026-11-02, and 'Yes', 2026-11-05; product data/pins_listings_2026-11.json)"
+  },
+  "manicure_set_18pc_green::listing-photo-1": {
+   "pinId": "1124774075723455386",
+   "board": "Self Care and Gift Ideas",
+   "style": "listing-photo",
+   "ts": 1793887563,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377503185/pins read board and link 2026-11-05",
+   "note": "Metricool post 417762404; link https://www.ebay.com/itm/158343614922; listing pin 3 of 7 (owner 'go pins', 2026-11-02, and 'Yes', 2026-11-05; product data/pins_listings_2026-11.json)"
+  },
+  "steering-wheel-cover-38cm-grey::listing-photo-1": {
+   "pinId": "1124774075723455364",
+   "board": "Car Organization and Care",
+   "style": "listing-photo",
+   "ts": 1793887550,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377503184/pins read board and link 2026-11-05",
+   "note": "Metricool post 417772238; link https://www.ebay.com/itm/960007583822; listing pin 4 of 7 (owner 'go pins', 2026-11-02, and 'Yes', 2026-11-05; product data/pins_listings_2026-11.json)"
+  },
+  "steering-wheel-cover-38cm-grey::listing-photo-2": {
+   "pinId": "1124774075723616729",
+   "board": "Car Organization and Care",
+   "style": "listing-photo",
+   "ts": 1794048327,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377503184/pins read board and link 2026-11-07",
+   "note": "Metricool post 419836742; link https://www.ebay.com/itm/960007583822; listing pin 5 of 7 (owner 'go pins', 2026-11-07; product data/pins_listings_2026-11.json steering-grey-2)"
+  }
+ },
+ "_note": "RECONCILED FROM THE BOARDS, NOT FROM THIS FILE'S OWN HISTORY. A crash truncated this file on 2026-09-19 and a live pin read as pinId null, so it is rebuilt by reading each pin page with pinterest_audit.py. Two known defects are NOT recorded here because they are not useful pins: an ORPHAN with no destination (1124774075719156653) and a cruise-kit pin on the WRONG BOARD (1124774075719157287, on Dry Bags and Water Carry instead of Cruise and Travel). Board URL format is /hugiliron/<board-slug>/: the handle is hugiliron, NOT wavebreak8, which is only the display name."
 }
