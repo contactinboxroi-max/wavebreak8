@@ -1787,6 +1787,17 @@
    "why": "The 2026-11-07 creative swap (meta_ad.py revideo, owner \"Change to Dec 5\") made new creatives; the label is set by hand in Ads Manager and has no API field to read. Owner: \"I'll have to check when I'm back home\".",
    "then": "Remind the owner in one line until they say it is on for both, then mark done.",
    "repeat_days": null,
+   "done": true,
+   "outcome": "Owner 2026-11-07 about 18:20 UTC: \"It wasn't on for some reason. It is now.\" The owner's Ads Manager screenshot then showed both ads switched on and In review. Off since the 10:44 UTC video swap, about 7.5 hours; the ad text said \"Scenes with people are AI-made\" throughout. meta_ad.py revideo now warns."
+  },
+  {
+   "id": "black-card-review-check",
+   "due": "2026-11-08",
+   "goal": "meta-clicks",
+   "what": "Check both black card necklace ads came out of Meta's review after the owner re-ticked the AI label",
+   "why": "Both went In review on 2026-11-07 about 18:20 UTC. Their first review took about 13 minutes (10:00 to 10:13 UTC), but they may not spend while in review (the public Ad Library stopped listing them), and the Nov 10 budget move compares what they spent.",
+   "then": "Read Meta's Ad Library for the page (view_all_page_id=995117643693711, country US, active ads), or python meta_ad.py status where the key exists. Library IDs may have changed from 2243053789590351 and 2231171171159047. Both active: mark done. Not active: tell the owner in one line; only the owner can act in Ads Manager, and no edit is made while in review.",
+   "repeat_days": null,
    "done": false
   },
   {

@@ -265,6 +265,10 @@ tracking. Tap the link below."
    Reel (Meta added it in June 2026 for every API version, so v21.0 needs no upgrade), and Instagram's own
    read-back must show the label on, or the run stops. ElevenLabs' free plan carries no commercial
    licence, so a voice made on it is for watching only; posting one needs a paid plan, the owner's to buy.
+   Paid ads differ: the Marketing API has no AI info field, so the owner ticks it in Ads Manager, and a new
+   creative loses it. `meta_ad.py revideo` for the Dec 5 date on 2026-11-07 left both running necklace ads
+   without the label for about 7.5 hours (10:44 to about 18:20 UTC); the ad text kept saying "Scenes with people
+   are AI-made". Ticking it and publishing again sent both back to "In review". So tell the owner before any swap on a live ad.
    The first voiced cuts (owner "All three", 2026-10-25) were Jessica, Liam and Matilda; the owner chose
    Liam, so `bag_yellow_voice_liam` (18.9 s) is the one kept in `compose_video.py`: one line per beat
    (`BAG_VOICE`), fetched once with `python compose_video.py voice <job>` into `reels/voice/`, then

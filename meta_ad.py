@@ -184,12 +184,15 @@ def move_budget(spec_path, commit=False, min_spend=10.0, ratio=2.0):
 
 def revideo(spec_path):
     """Re-upload every ad's video (after a re-render) and swap it into the same ad, keeping ad sets and ads. The
-    replaced ids are kept in the spec under "replaced"."""
+    replaced ids are kept in the spec under "replaced". A new creative loses Meta's AI info label, which has no API
+    field (2026-11-07: off for about 7.5 hours on two running ads), so the owner must tick it again straight away."""
     s = json.loads(Path(spec_path).read_text())
     for a in s["ads"]:
         a.setdefault("replaced", []).append({k: a.pop(k) for k in ("video_id", "image_hash", "creative_id") if k in a})
     Path(spec_path).write_text(json.dumps(s, indent=1) + "\n")
     build(spec_path)
+    print("OWNER NOW: these new creatives have lost Meta's AI info label. Tick it on every ad above in Ads Manager and "
+          "publish again; that sends each ad back to Meta's review. Tell the owner before running this on a live ad.")
 
 
 if __name__ == "__main__":
