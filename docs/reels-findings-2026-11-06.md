@@ -70,7 +70,7 @@ posts; nothing here speaks to paid AI ads.
 video ads, an animated character that explains the product, direct and indirect angles) was never
 weighed. Those rows read "C, the store runs no paid ads", which stopped being true on 2026-11-01 and
 2026-11-03, and the "only real footage" rule was loosened on 2026-11-04 (animating a product's own
-listing photo). Their verdicts need a fresh read against today's rules.
+listing photo). Their verdicts need a fresh read against today's rules. Weighed 2026-11-07: `docs/mark-videos-findings-2026-11-07.md`.
 
 **4. The paid test cannot find a winner, and the page is not as told. Doing it, not as told.**
 `DfXrim6xnyH`: each angle gets its own ad set with 3 to 5 versions and 2 to 3 times the target cost before judging. For the
