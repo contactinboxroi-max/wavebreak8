@@ -1058,6 +1058,23 @@
    "win_rule": "Buyer words leads only if its median Instagram reach per post is at least 1.5 times usual's, or its saves plus shares per post or Facebook link clicks per post at least twice usual's, with at least 8 posts in each arm. Anything less is NO DIFFERENCE. If it leads, Claude proposes buyer words for every carousel; nothing changes on the read alone.",
    "read_note": "Side by side, so the season and the week are shared by both arms. Still directional at about 10 to 12 posts an arm.",
    "kill_condition": "Fewer than 8 posted carousels in either arm by 2026-11-11 23:00 UTC: read what there is, say it is under-powered, and ask the owner whether to run it 3 more days."
+  },
+  {
+   "id": "black-card-meta-ad-2026-11",
+   "status": "PLANNED",
+   "surface": "Meta ads (Facebook and Instagram placements) to eBay",
+   "registeredOn": "2026-11-07",
+   "readAfter": "2026-11-19",
+   "readRule": "Read on 2026-11-19 by docs/meta-one-necklace-plan.md 'The rules for each read': Meta spend, link clicks and cost per click by age, gender and placement; eBay outside views and orders of the black card listing.",
+   "question": "Does one video ad in the shape of the long-running competitor ads (AI people open it, a voice reads the card, $34.99 plainly at the end), shown to US men 35 to 64, sell the black card necklace at an ad cost per sale under its $16.44 worst-case net?",
+   "why": "Owner 'Yes, start it' (2026-11-06) and 'Go with the people ad and a voice' (2026-11-07). Shape from docs/necklace-ad-breakdowns.md; audience from the 2026-11-06 read (only 14 of 70 clickers were men 35 to 64).",
+   "one_variable": "None: a single arm with a stop rule, not an A/B. The running test (2026-11-05 to 11-11, white card, all adults 25 to 65+, a still) is a different product, audience and ad, so nothing is compared to it as a finding.",
+   "assignment": "Its own ad set, 15.81 shekels a day for 7 days (2026-11-12 to 11-18), link clicks, United States, men 35 to 64. Built paused; the owner turns on Meta's AI info and switches it on.",
+   "honesty": "AI people never touch or wear the product and carry an 'AI-made scene' note; the product is only the supplier's real photos (Kling camera moves checked frame by frame); no discount; no caption says a real daughter cried. Asset: reels/ads/make_black_card_ad.py.",
+   "arms": [
+    "people ad"
+   ],
+   "stop": "$35 spent with 0 sales, or a sale costing more than $16.44 in ads: Claude pauses it (dial META_AD)."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",

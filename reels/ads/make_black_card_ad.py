@@ -1,0 +1,233 @@
+"""The black card necklace ad (docs/meta-one-necklace-plan.md step 4; owner "Go with the people ad and a voice",
+2026-11-07). The shape of the long-running competitor ads (docs/necklace-ad-breakdowns.md): AI people open it with a
+caption in the dad's voice, a voice reads the whole card over the real box and card photos, $34.99 plainly at the end.
+AI people never touch or wear the product (the AI wearing shot failed the match twice and was dropped); the product is
+only ever the supplier's real photos, moved by Kling and checked frame by frame. Every AI people shot says so on screen.
+
+Inputs in reels/ads/black-card/ (Higgsfield, 2026-11-07). The voice is ElevenLabs Liam through compose_video.make_voice;
+with no voice on file it renders a silent draft timed from word counts.
+
+    python reels/ads/make_black_card_ad.py [out.mp4]
+"""
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+REPO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO))
+import compose_video as C  # noqa: E402
+
+D = REPO / "reels" / "ads" / "black-card"
+TMP = D / "_parts"
+TMP.mkdir(exist_ok=True)
+F = REPO / "brand" / "fonts"
+W, H, FPS, SR = 1080, 1920, 24, 44100
+ORDER_BY = "Dec 7"   # re-read on eBay on 2026-11-12 (calendar black-card-delivery-date) before the ad runs
+
+LINES = ["I never know how to say it out loud.", "So I let this say it for me.", "To my daughter.",
+         "Never forget that I love you forever. I hope you believe in yourself as much as I believe in you.",
+         "Remember whose daughter you are. When life tries to knock you down, I will always have your back, no matter what.",
+         "You are braver than you believe, stronger than you seem, smarter than you think, and loved more than you know.",
+         "I can't promise to be here for the rest of your life, but I can promise to love you for the rest of mine.",
+         "Love, Dad."]
+JOB = {"voice": {"id": C.VOICES["liam"], "lines": LINES}}
+# Per voice line: the shots under it, as (clip, from second, to second, AI people or not), sharing the line's time.
+# k1 stops at 2.5 s: an AI necklace appears on her at about 2.9 s. k3 stops at 3.5 s, where her face turns sad.
+SHOTS = [[("k1_daughter", 0, 2.5, True)], [("k2_hug", 0, 3.0, True)], [("k5_box_real", 0, 1.6, False)],
+         [("k5_box_real", 1.6, 5.0, False)], [("k3_moved", 0, 3.5, True), ("k6_card_real", 0, 5.0, False)],
+         [("k4_dad", 0, 3.4, True), ("k2_hug", 3.0, 5.0, True)], [("k5_box_real", 0, 5.0, False)],
+         [("k4_dad", 3.4, 5.0, True)]]
+GAP = 0.35
+END = 4.0
+
+
+def font(name, size):
+    return ImageFont.truetype(str(F / name), size)
+
+
+def wrap(d, text, fnt, width):
+    out, line = [], ""
+    for w in text.split():
+        t = (line + " " + w).strip()
+        if d.textlength(t, font=fnt) > width and line:
+            out.append(line)
+            line = w
+        else:
+            line = t
+    return out + [line]
+
+
+def overlay(path, top=None, sub=None, ai=False, end=False):
+    """One transparent 1080x1920 layer: the dad's caption in a white box at the top, the card's words as subtitles
+    low in the frame, and the AI note on every AI people shot."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    if top:
+        f = font("Inter-SemiBold.otf", 62)
+        lines = wrap(d, top, f, W - 220)
+        y = 250
+        for ln in lines:
+            x0, y0, x1, y1 = d.textbbox((0, 0), ln, font=f)
+            d.rounded_rectangle(((W - (x1 - x0)) // 2 - 34, y - 18, (W + (x1 - x0)) // 2 + 34, y + (y1 - y0) + 30), 18,
+                                fill=(255, 255, 255, 242))
+            d.text(((W - (x1 - x0)) // 2 - x0, y - y0 + 6), ln, font=f, fill=(20, 20, 20, 255))
+            y += (y1 - y0) + 58
+    if sub:
+        f = font("Inter-SemiBold.otf", 56)
+        lines = wrap(d, sub, f, W - 160)
+        y = 1390 - 36 * (len(lines) - 1)
+        for ln in lines:
+            x0, y0, x1, y1 = d.textbbox((0, 0), ln, font=f)
+            x = (W - (x1 - x0)) // 2 - x0
+            for dx, dy in [(-3, 0), (3, 0), (0, -3), (0, 3), (-2, -2), (2, 2), (-2, 2), (2, -2)]:
+                d.text((x + dx, y + dy), ln, font=f, fill=(0, 0, 0, 230))
+            d.text((x, y), ln, font=f, fill=(255, 255, 255, 255))
+            y += 74
+    if ai:
+        d.text((44, H - 300), "AI-made scene", font=font("Inter-SemiBold.otf", 34), fill=(255, 255, 255, 215))
+    if end:
+        d.rectangle((0, 1180, W, H), fill=(14, 14, 14, 235))
+        y = 1240
+        for text, size, col in [("To My Daughter necklace", 64, (255, 255, 255)), ("$34.99", 96, (231, 196, 108)),
+                                ("Free US shipping", 50, (255, 255, 255)), ("30 day full refund", 50, (255, 255, 255)),
+                                (f"Order by {ORDER_BY} for Christmas", 50, (255, 255, 255)),
+                                ("Shop now on eBay", 46, (200, 200, 200))]:
+            f = font("Inter-SemiBold.otf", size)
+            x0, y0, x1, y1 = d.textbbox((0, 0), text, font=f)
+            d.text(((W - (x1 - x0)) // 2 - x0, y - y0), text, font=f, fill=col + (255,))
+            y += (y1 - y0) + 34
+    im.save(path)
+
+
+def halves(text):
+    """A long card line shown in two parts, split at the sentence or the comma nearest the middle."""
+    if len(text.split()) < 12:
+        return [text]
+    cuts = [i + 1 for i, ch in enumerate(text) if ch in ".,"][:-1]
+    i = min(cuts, key=lambda c: abs(c - len(text) / 2))
+    return [text[:i].strip(), text[i:].strip()]
+
+
+def voice_lengths():
+    """Seconds per line, from the voice files when all are on file, else from word counts (a silent draft)."""
+    files = [C._voice_file(JOB, i) for i in range(len(LINES))]
+    if all(os.path.exists(p) for p in files):
+        out = []
+        for p in files:
+            raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", p, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                                 capture_output=True, check=True).stdout
+            x = np.frombuffer(raw, np.float32).astype(float)
+            on = np.where(np.abs(x) > 0.02 * np.abs(x).max())[0]
+            out.append(x[on[0]:on[-1]])
+        return [len(x) / SR for x in out], out
+    return [max(1.0, len(t.split()) / 2.6) for t in LINES], None
+
+
+def shot(src, a, b, dur, layer, out):
+    """One shot: the clip's a to b seconds stretched or cut to dur, framed 1080x1920 (a square real photo sits on a
+    blurred copy of itself), the layer on top."""
+    take = b - a
+    speed = take / dur
+    fill = f"trim={a}:{b},setpts=PTS-STARTPTS,setpts=PTS/{speed:.4f}" if speed < 1 else f"trim={a}:{a + dur},setpts=PTS-STARTPTS"
+    p = D / f"{src}.mp4"
+    w, h = map(int, subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height", "-of", "csv=p=0",
+                                    str(p)], capture_output=True, text=True).stdout.split()[0].split(","))
+    if w == h:
+        g = (f"[0:v]{fill},split[a][b];[a]scale={H}:{H},crop={W}:{H},boxblur=30:3,eq=brightness=-0.12[bg];"
+             f"[b]scale={W}:{W}[fg];[bg][fg]overlay=0:{(H - W) // 2 - 180}[v];[v][1:v]overlay=0:0,fps={FPS}")
+    else:
+        g = f"[0:v]{fill},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}[v];[v][1:v]overlay=0:0,fps={FPS}"
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(p), "-i", str(layer), "-filter_complex", g,
+                    "-t", f"{dur:.3f}", "-an", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", str(out)], check=True)
+
+
+def music(seconds):
+    """Slow, soft piano and pad, composed here (no licensed audio): Am F C G at 66 bpm, quiet under the voice."""
+    n = int(SR * seconds)
+    out = np.zeros(n + 4 * SR)
+    hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+    beat = 60 / 66
+    t0, bar = 0.0, 0
+    for ch in [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)] * 99:
+        if t0 >= seconds:
+            break
+        tt = np.arange(int(SR * beat * 4)) / SR
+        env = np.minimum(1, tt / 1.2) * np.minimum(1, (tt[-1] - tt) / 0.8 + 0.1)
+        pad = sum(np.sin(2 * np.pi * hz(m - 12) * dd * tt) for m in ch for dd in (0.998, 1.002))
+        i = int(t0 * SR)
+        out[i:i + len(tt)] += 0.02 * pad * env
+        for k, m in enumerate([ch[0], ch[2], ch[1] + 12, ch[2]]):
+            t = np.arange(int(SR * 2.0)) / SR
+            note = np.sin(2 * np.pi * hz(m) * t) * np.exp(-t * 2.2) + 0.25 * np.sin(4 * np.pi * hz(m) * t) * np.exp(-t * 5)
+            j = int((t0 + k * beat) * SR)
+            out[j:j + len(note)] += 0.05 * note
+        t0 += 4 * beat
+        bar += 1
+    out = out[:n]
+    fade = np.minimum(1, np.arange(n) / (SR * 1.5)) * np.minimum(1, (n - np.arange(n)) / (SR * 2.0))
+    return out * fade * 0.14 / (np.abs(out).max() + 1e-9)
+
+
+def main(out):
+    secs, voice = voice_lengths()
+    parts, t, starts, k = [], 0.0, [], 0
+    for i, line in enumerate(LINES):
+        dur = secs[i] + GAP + (0.25 if i == 0 else 0)
+        starts.append(t + (0.25 if i == 0 else 0))
+        subs = halves(line) if i >= 2 else [None]
+        shots = SHOTS[i]
+        # The line's time is shared by its shots, and its subtitle halves change at the middle.
+        cuts = np.linspace(0, dur, len(shots) + 1)
+        for s, (src, a, b, ai) in enumerate(shots):
+            mid = (cuts[s] + cuts[s + 1]) / 2
+            sub = subs[0] if len(subs) == 1 else (subs[0] if mid < dur / 2 else subs[1])
+            if len(subs) == 2 and len(shots) == 1:   # one shot, two halves: split the shot at the middle
+                for h, piece in enumerate(subs):
+                    layer = TMP / f"l{k}.png"
+                    overlay(layer, sub=piece, ai=ai)
+                    seg = TMP / f"s{k}.mp4"
+                    aa = a + (b - a) * h / 2
+                    shot(src, aa, aa + (b - a) / 2, dur / 2, layer, seg)
+                    parts.append(seg)
+                    k += 1
+                continue
+            layer = TMP / f"l{k}.png"
+            overlay(layer, top=line if i < 2 else None, sub=sub, ai=ai)
+            seg = TMP / f"s{k}.mp4"
+            shot(src, a, b, cuts[s + 1] - cuts[s], layer, seg)
+            parts.append(seg)
+            k += 1
+        t += dur
+    layer = TMP / "end.png"
+    overlay(layer, end=True)
+    seg = TMP / "end.mp4"
+    shot("k6_card_real", 0, 5.0, END, layer, seg)
+    parts.append(seg)
+    total = t + END
+    (TMP / "list.txt").write_text("".join(f"file '{p}'\n" for p in parts))
+    vid = TMP / "video.mp4"
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(TMP / "list.txt"),
+                    "-c", "copy", str(vid)], check=True)
+    n = int(total * SR)
+    audio = music(total)[:n]
+    if voice:
+        vo = np.zeros(n)
+        for at, x in zip(starts, voice):
+            x = x * 0.75 / (np.abs(x).max() + 1e-9)
+            a0 = int(at * SR)
+            vo[a0:a0 + len(x)] += x[:n - a0]
+        audio = audio * 0.6 + vo
+    audio = np.clip(audio, -1, 1)
+    wav = TMP / "audio.f32"
+    wav.write_bytes(audio.astype(np.float32).tobytes())
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(vid), "-f", "f32le", "-ar", str(SR), "-ac", "1",
+                    "-i", str(wav), "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", str(out)], check=True)
+    print(f"{out}: {total:.1f} s, {'with the voice' if voice else 'SILENT DRAFT, no voice on file'}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else str(D / "black-card-ad-draft.mp4"))
