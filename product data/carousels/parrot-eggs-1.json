@@ -1,0 +1,67 @@
+{
+ "job": "parrot-eggs-1",
+ "key": "parrot-eggs-5pc-white",
+ "framework": "product story, buyer words arm (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/parrot_eggs_hand.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "title": "How big, really?",
+   "say": "Swipe, I'll show you."
+  },
+  {
+   "kind": "statement",
+   "title": "About 1.4 x 1 in each.",
+   "lines": [
+    "That is 3.5 x 2.5 cm.",
+    "Five white plastic eggs in the pack."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/parrot_eggs_ring.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "fit": "cover",
+   "title": "How to use",
+   "steps": [
+    "Choose a nest box or nesting basket",
+    "Set the dummy eggs inside"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/parrot_eggs_value.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 5 artificial eggs",
+    "White plastic, about 1.4 x 1 in (3.5 x 2.5 cm) each",
+    "Not food.",
+    "These are not real or fertile eggs."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "17.50",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

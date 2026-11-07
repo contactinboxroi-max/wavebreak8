@@ -1,0 +1,67 @@
+{
+ "job": "car-coating-1",
+ "key": "quick-effect-car-coating-spray-120ml",
+ "framework": "product story, usual arm (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/quick_effect_car_coating_spray_120ml_hero.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "title": "Washed the car. Now what?",
+   "say": "Swipe, I'll show you the steps."
+  },
+  {
+   "kind": "statement",
+   "title": "Spray it on, wipe it dry.",
+   "lines": [
+    "A 120 ml spray coating for clean car paint.",
+    "It comes with its own sponge and towel."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/quick_effect_car_coating_spray_120ml_steps.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "fit": "cover",
+   "title": "How it works",
+   "steps": [
+    "Rinse and dry the panel",
+    "Spray it on and spread it with the sponge or towel",
+    "Wipe it dry"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/quick_effect_car_coating_spray_120ml_size.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 bottle of 120 ml, 1 sponge, 1 towel",
+    "Test it on a small, hidden area of paint first.",
+    "A coating for clean paint, not a scratch repair. Results depend on the paint's condition."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "17.77",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

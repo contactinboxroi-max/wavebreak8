@@ -1,0 +1,68 @@
+{
+ "job": "steam-brush-1",
+ "key": "steam-hair-brush-3in1-beige",
+ "framework": "product story, buyer words arm (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/steam_brush_hero.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "title": "How big is it, really?",
+   "say": "Swipe, I'll show you."
+  },
+  {
+   "kind": "statement",
+   "title": "About 8.5 in (21.7 cm) long.",
+   "lines": [
+    "The head is about 3.1 in (7.8 cm) wide.",
+    "It weighs about 4.9 oz (138 g)."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/steam_brush_clean.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "fit": "cover",
+   "title": "How it works",
+   "steps": [
+    "Fill the tank with water",
+    "Press power for a gentle vibration",
+    "Press the self-cleaning plate to lift out caught hair"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/steam_brush_size.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 brush, beige, in its box",
+    "Charges by USB-C port, cordless",
+    "Water only in the tank: no essential oil poured in",
+    "Size 8.5 x 3.1 x 2.4 in (21.7 x 7.8 x 6.2 cm)"
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "39.99",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "job": "venturi-injector-1",
+ "key": "venturi-fertilizer-injector-2in",
+ "framework": "product story, buyer words arm (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/venturi_injector_hero.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "title": "Will it fit my pipe?",
+   "say": "Swipe, I'll show you the threads."
+  },
+  {
+   "kind": "statement",
+   "title": "2 in BSP male thread, both ends.",
+   "lines": [
+    "Not US NPT, so check your fittings.",
+    "Or plan on adapters."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/venturi_injector_set.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "fit": "contain",
+   "title": "How it works",
+   "steps": [
+    "Fit it in your irrigation line",
+    "Water running through it draws liquid fertilizer from an open bucket",
+    "The fertilizer enters through a suction hose (not included)"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/venturi_injector_size.png",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 injector, 1 check valve, 1 filter, 1 hose barb",
+    "Body about 11.6 in (29.5 cm) long",
+    "The suction hose and the bucket are not included."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "41.86",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
