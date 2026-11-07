@@ -45,6 +45,13 @@ SHOTS = [[("k1_daughter", 0, 2.5, True)], [("k2_hug", 0, 3.0, True)], [("k5_box_
          [("k4_dad", 0, 3.4, True), ("k2_hug", 3.0, 5.0, True)], [("k5_box_real", 0, 5.0, False)],
          [("k4_dad", 3.4, 5.0, True)]]
 GAP = 0.5
+# Where text is never covered (owner's Ads Manager warning and preview, 2026-11-07: the opening caption was cut in the
+# feed). Feeds show a 9:16 video cropped to 4:5, cutting about 285 px off the top and bottom of 1920; Reels and Stories
+# lay the account name over the top 14% and the caption and Shop now button over the bottom 35%. So every word sits
+# between these two lines.
+SAFE_TOP, SAFE_BOTTOM = 300, 1240
+PHOTO, PHOTO_TOP = 760, 290        # a square real photo on a 9:16 frame, inside the safe area
+END_PHOTO, END_TOP = 600, 400      # the end card's smaller photo, between its name and its price
 CARTOON = {"k1_daughter": "ck1_daughter", "k2_hug": "ck2_hug", "k3_moved": "ck3_moved", "k4_dad": "ck4_dad"}
 # Shortest time on screen per line: the opening captions must read on mute, and the sign-off should land.
 MIN = [2.8, 2.6, 1.6, 0, 0, 0, 0, 2.2]
@@ -75,7 +82,7 @@ def overlay(path, top=None, sub=None, ai=False, end=False):
     if top:
         f = font("Inter-SemiBold.otf", 62)
         lines = wrap(d, top, f, W - 220)
-        y = 250
+        y = SAFE_TOP + 70
         for ln in lines:
             x0, y0, x1, y1 = d.textbbox((0, 0), ln, font=f)
             d.rounded_rectangle(((W - (x1 - x0)) // 2 - 34, y - 18, (W + (x1 - x0)) // 2 + 34, y + (y1 - y0) + 30), 18,
@@ -83,29 +90,29 @@ def overlay(path, top=None, sub=None, ai=False, end=False):
             d.text(((W - (x1 - x0)) // 2 - x0, y - y0 + 6), ln, font=f, fill=(20, 20, 20, 255))
             y += (y1 - y0) + 58
     if sub:
-        f = font("Inter-SemiBold.otf", 56)
+        f = font("Inter-SemiBold.otf", 52)
         lines = wrap(d, sub, f, W - 160)
-        y = 1390 - 36 * (len(lines) - 1)
+        y = SAFE_BOTTOM - 66 * len(lines)
         for ln in lines:
             x0, y0, x1, y1 = d.textbbox((0, 0), ln, font=f)
             x = (W - (x1 - x0)) // 2 - x0
             for dx, dy in [(-3, 0), (3, 0), (0, -3), (0, 3), (-2, -2), (2, 2), (-2, 2), (2, -2)]:
                 d.text((x + dx, y + dy), ln, font=f, fill=(0, 0, 0, 230))
             d.text((x, y), ln, font=f, fill=(255, 255, 255, 255))
-            y += 74
+            y += 66
     if ai:
-        d.text((44, H - 300), "AI-made scene", font=font("Inter-SemiBold.otf", 34), fill=(255, 255, 255, 215))
+        d.text((44, SAFE_TOP), "AI-made scene", font=font("Inter-SemiBold.otf", 32), fill=(255, 255, 255, 215))
     if end:
-        d.rectangle((0, 1180, W, H), fill=(14, 14, 14, 235))
-        y = 1240
-        for text, size, col in [("To My Daughter necklace", 64, (255, 255, 255)), ("$34.99", 96, (231, 196, 108)),
-                                ("Free US shipping", 50, (255, 255, 255)), ("30 day full refund", 50, (255, 255, 255)),
-                                (f"Order by {ORDER_BY} for Christmas", 50, (255, 255, 255)),
-                                ("Shop now on eBay", 46, (200, 200, 200))]:
+        # The end card: the name above the photo (END_PHOTO), the price and terms under it, all inside the safe area.
+        d.rectangle((0, SAFE_TOP - 10, W, END_TOP - 12), fill=(14, 14, 14, 225))
+        d.rectangle((0, END_TOP + END_PHOTO + 8, W, SAFE_BOTTOM + 14), fill=(14, 14, 14, 225))
+        for text, size, col, y in [("To My Daughter necklace", 54, (255, 255, 255), SAFE_TOP + 8),
+                                   ("$34.99", 84, (231, 196, 108), END_TOP + END_PHOTO + 22),
+                                   ("Free US shipping. 30 day full refund.", 40, (255, 255, 255), END_TOP + END_PHOTO + 124),
+                                   (f"Order by {ORDER_BY} for Christmas", 40, (255, 255, 255), END_TOP + END_PHOTO + 178)]:
             f = font("Inter-SemiBold.otf", size)
             x0, y0, x1, y1 = d.textbbox((0, 0), text, font=f)
             d.text(((W - (x1 - x0)) // 2 - x0, y - y0), text, font=f, fill=col + (255,))
-            y += (y1 - y0) + 34
     im.save(path)
 
 
@@ -133,7 +140,7 @@ def voice_lengths():
     return [max(1.0, len(t.split()) / 2.6) for t in LINES], None
 
 
-def shot(src, a, b, dur, layer, out):
+def shot(src, a, b, dur, layer, out, size=PHOTO, top=PHOTO_TOP):
     """One shot: the clip's a to b seconds stretched or cut to dur, framed 1080x1920 (a square real photo sits on a
     blurred copy of itself), the layer on top."""
     take = b - a
@@ -144,7 +151,7 @@ def shot(src, a, b, dur, layer, out):
                                     str(p)], capture_output=True, text=True).stdout.split()[0].split(","))
     if w == h:
         g = (f"[0:v]{fill},split[a][b];[a]scale={H}:{H},crop={W}:{H},boxblur=30:3,eq=brightness=-0.12[bg];"
-             f"[b]scale={W}:{W}[fg];[bg][fg]overlay=0:{(H - W) // 2 - 180}[v];[v][1:v]overlay=0:0,fps={FPS}")
+             f"[b]scale={size}:{size}[fg];[bg][fg]overlay={(W - size) // 2}:{top}[v];[v][1:v]overlay=0:0,fps={FPS}")
     else:
         g = f"[0:v]{fill},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}[v];[v][1:v]overlay=0:0,fps={FPS}"
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(p), "-i", str(layer), "-filter_complex", g,
@@ -220,7 +227,7 @@ def main(out):
     layer = TMP / "end.png"
     overlay(layer, end=True)
     seg = TMP / "end.mp4"
-    shot("k6_card_real", 0, 5.0, END, layer, seg)
+    shot("k6_card_real", 0, 5.0, END, layer, seg, END_PHOTO, END_TOP)
     parts.append(seg)
     total = t + END
     (TMP / "list.txt").write_text("".join(f"file '{p}'\n" for p in parts))
