@@ -304,6 +304,15 @@
    "via": "metricool",
    "verified": "API GET /v5/boards/1124774144377503184/pins read board and link 2026-11-07",
    "note": "Metricool post 419836742; link https://www.ebay.com/itm/960007583822; listing pin 5 of 7 (owner 'go pins', 2026-11-07; product data/pins_listings_2026-11.json steering-grey-2)"
+  },
+  "steering-wheel-cover-38cm-grey::listing-photo-3": {
+   "pinId": "1124774075723617171",
+   "board": "Car Organization and Care",
+   "style": "listing-photo",
+   "ts": 1794048742,
+   "via": "metricool",
+   "verified": "API GET /v5/boards/1124774144377503184/pins read board and link 2026-11-07",
+   "note": "Metricool post 419840549; link https://www.ebay.com/itm/960007583822; listing pin 6 of 7 (owner 'go pins', 2026-11-07; product data/pins_listings_2026-11.json steering-grey-3)"
   }
  },
  "_note": "RECONCILED FROM THE BOARDS, NOT FROM THIS FILE'S OWN HISTORY. A crash truncated this file on 2026-09-19 and a live pin read as pinId null, so it is rebuilt by reading each pin page with pinterest_audit.py. Two known defects are NOT recorded here because they are not useful pins: an ORPHAN with no destination (1124774075719156653) and a cruise-kit pin on the WRONG BOARD (1124774075719157287, on Dry Bags and Water Carry instead of Cruise and Travel). Board URL format is /hugiliron/<board-slug>/: the handle is hugiliron, NOT wavebreak8, which is only the display name."
