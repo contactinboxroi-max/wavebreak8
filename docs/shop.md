@@ -5,6 +5,7 @@
 and any new pins link straight to the eBay listings, and the Meta ads go straight to eBay (`docs/meta-one-necklace-plan.md`).
 The page stays online only so the old gift pins and the gift guide emails already sent still open; on 2026-11-12 its
 necklace buttons move to the black card listing (calendar `black-card-listing-swap`). Everything below is history.
+**2026-11-07 (owner "Update the gift page to the black card", then "Put it live"): deployed (wrangler deployment f28651ed).** The necklace section shows the black card listing's own photos (hand-held box, the card, the in-the-pack card), wording from its record, about 13 to 17 days and Order by Dec 7, buttons to 960165860072; the old supplier's buyer photo and quote are gone. The banner and countdown put the necklace with the Dec 7 gifts; the bracelet stays at Nov 21. Read back live: 3 links to 960165860072, none to 960118141830, the new photo byte for byte.
 
 The owner asked for an own online shop, free, without Shopify (2026-10-31), then said "Go ahead
 anyway" past the goal 3 hold on new channels, and asked for it built and advertised the way Alex
