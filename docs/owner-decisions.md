@@ -2159,3 +2159,9 @@ kind and had not shown a sample frame first. Shown and approved:
    voice and real product shots, each at 15.81 shekels a day for 7 days from 2026-11-12: $69.98 new, about $104.97 with
    the running test. Registered as brand_ab `black-card-meta-ad-2026-11`, one variable: the style of the people scenes.
 Claude shows one cartoon sample picture before making the rest.
+
+## 2026-11-07: the free ElevenLabs voice in paid ads (owner: "I accept the risk.")
+Both black card necklace ads (`reels/ads/black-card/black-card-ad.mp4` and `-cartoon.mp4`, 36.9 s) carry Liam's voice from
+an ElevenLabs account on the free plan (read 2026-11-07: 4,612 of 10,000 characters), which has no commercial licence.
+Told: a paid plan removes that risk; the owner chose to run the ads with the free plan's audio and accepts the risk, as
+on 2026-10-25 for post 116. The ads stay at 36.9 s (owner "No, keep it", shown that the winners run 38 to 60 s).
