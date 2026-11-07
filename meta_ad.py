@@ -10,6 +10,8 @@ pays or raises a budget. Nothing here sets a status to ACTIVE. The account bills
     python meta_ad.py build <spec.json>           one campaign, then per ad: its own ad set, video, thumbnail,
                                                   creative and ad, all PAUSED, read back (spec: see build())
     python meta_ad.py revideo <spec.json>         after a re-render: new video and creative into the same ads
+    python meta_ad.py move-budget <spec.json> [--commit]   the owner's approved budget move (card a1fbdbdb,
+                                                  2026-11-10): dry run by default, --commit applies it
 """
 import json
 import os
@@ -139,6 +141,47 @@ def build(spec_path):
     status(s["campaign_id"], *[a["adset_id"] for a in s["ads"]], *[a["ad_id"] for a in s["ads"]])
 
 
+def move_budget(spec_path, commit=False, min_spend=10.0, ratio=2.0):
+    """The one budget move the owner approved in advance (\"Approve 2\", 2026-11-07, card a1fbdbdb): if both ad sets
+    have spent at least min_spend shekels and one's cost per link click is at least ratio times the other's, pause the
+    weaker and give the stronger both daily budgets, so the total never grows. Run only after checking that the
+    listing has no order since the ads started (an eBay sale cannot be told apart by ad, so a sale means no move)."""
+    import journal
+    import tickets
+    s = json.loads(Path(spec_path).read_text())
+    rows = []
+    for a in s["ads"]:
+        d = (get(f"{a['adset_id']}/insights", date_preset="maximum", fields="spend,inline_link_clicks").get("data") or [{}])[0]
+        spend, clicks = float(d.get("spend", 0)), int(d.get("inline_link_clicks", 0))
+        rows.append((a, spend, clicks, spend / clicks if clicks else float("inf")))
+        print(f"{a['name']}: spend {spend:.2f} shekels, {clicks} link clicks, per click "
+              f"{'none' if not clicks else f'{spend / clicks:.3f}'}")
+    if any(r[1] < min_spend for r in rows):
+        return print(f"NO MOVE: an ad set has spent under {min_spend} shekels, too little to compare.")
+    (weak, *_), (strong, *_) = sorted(rows, key=lambda r: -r[3])[0], sorted(rows, key=lambda r: r[3])[0]
+    hi, lo = max(r[3] for r in rows), min(r[3] for r in rows)
+    if lo == float("inf"):
+        return print("NO MOVE: neither ad set has a link click yet.")
+    if hi < ratio * lo:
+        return print(f"NO MOVE: the dearer clicks cost {hi / lo:.2f} times the cheaper, under {ratio}.")
+    budget = sum(int(get(r[0]["adset_id"], fields="daily_budget")["daily_budget"]) for r in rows)
+    print(f"MOVE: pause '{weak['name']}' ({weak['adset_id']}), '{strong['name']}' ({strong['adset_id']}) to {budget} agorot a day.")
+    if not commit:
+        return print("DRY RUN. --commit applies it under the owner's card.")
+    ok, why, card = tickets.allowed("META_AD", "daughter-love-knot-necklace-black-card", action="move-budget", total_agorot=22134)
+    if not ok:
+        sys.exit(f"Stopped: {why}")
+    post(weak["adset_id"], status="PAUSED")
+    post(strong["adset_id"], daily_budget=budget)
+    tickets.redeem(card["id"])
+    journal.record("META_AD", "daughter-love-knot-necklace-black-card",
+                   f"budget moved: ad set {weak['adset_id']} paused, {strong['adset_id']} to {budget} agorot a day",
+                   f"owner 'Approve 2', 2026-11-07, card {card['id']}: the paused one's clicks cost {hi / lo:.2f} times the other's",
+                   f"POST {strong['adset_id']} daily_budget=1581 and POST {weak['adset_id']} status=ACTIVE (owner only)",
+                   after={"paused": weak["adset_id"], "daily_budget": {strong["adset_id"]: budget}})
+    status(weak["adset_id"], strong["adset_id"])
+
+
 def revideo(spec_path):
     """Re-upload every ad's video (after a re-render) and swap it into the same ad, keeping ad sets and ads. The
     replaced ids are kept in the spec under "replaced"."""
@@ -154,4 +197,5 @@ if __name__ == "__main__":
     if not a:
         sys.exit(__doc__)
     {"read": lambda: read(a[1]), "status": lambda: status(*a[1:]), "pause": lambda: pause(a[1]),
-     "build": lambda: build(a[1]), "revideo": lambda: revideo(a[1])}[a[0]]()
+     "build": lambda: build(a[1]), "revideo": lambda: revideo(a[1]),
+     "move-budget": lambda: move_budget(a[1], "--commit" in a)}[a[0]]()

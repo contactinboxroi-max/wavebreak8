@@ -1788,6 +1788,16 @@
    "then": "Remind the owner in one line until they say it is on for both, then mark done.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "black-card-budget-move",
+   "due": "2026-11-10",
+   "goal": "feedback-runway",
+   "what": "Apply the owner's approved budget move between the two black card necklace ads, if its condition holds",
+   "why": "Owner \"Approve 2\", 2026-11-07, card a1fbdbdb (planned 2026-11-10, yes lasts to 2026-11-11): move the money to the ad whose clicks cost half or less, same total.",
+   "then": "First: python sales_report.py --days 4; if 960165860072 has any order since 2026-11-07, make no move (an eBay sale cannot be told apart by ad) and say so. Else: python meta_ad.py move-budget reels/ads/black-card/meta_spec.json (dry run), then the same with --commit only if it prints MOVE. Tell the owner in one line what moved or why nothing did. Mark done; if not applied by 2026-11-11 the card expires and it needs a new yes.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

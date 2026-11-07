@@ -2193,3 +2193,11 @@ Nov 27, Nov 30 and Dec 3 to 5, each date read live at send time by meta_post.py'
 problem, tested against today's openings by average watch time; no voice without a yes. Calendar items last-chance-*,
 reels-named-buyer-test. Found the same day: the new necklace ads and the gift page say "Order by Dec 7", while the store's
 rule gives Dec 5 for the necklace and both watches; put to the owner.
+
+## 2026-11-07: one budget move approved in advance (owner: "Approve 2")
+To raise the odds that an ad buys a sale for less than it earns: on 2026-11-10, if both black card ad sets have spent at
+least 10 shekels and one's cost per link click is at least twice the other's, the weaker is paused and the stronger gets both
+daily budgets (3162 agorot), so the total never passes 221.34 shekels (about $69.98). No move if the listing has any order
+by then, since an eBay sale cannot be told apart by ad. Card a1fbdbdb (planned 2026-11-10), `meta_ad.py move-budget`,
+calendar `black-card-budget-move`. Not approved: making the hand-held photo the listing's first photo (the owner asked for
+its logic and proof; there is none for this store, only Mark's "ad and page must match" and a general rule of thumb).
