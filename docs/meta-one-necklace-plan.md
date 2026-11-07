@@ -78,6 +78,20 @@ Worst case a sale at $34.99: **$16.44 with the fee, $21.20 without.** At 10 cent
 - **What we can truly say:** only what the new product file records from the supplier: necklace, printed message card, box. The card is printed and cannot be changed. Free US shipping, 30 day full refund, order by the date eBay really shows.
 - **What we never say or copy:** fake discounts (they show 45% to 70% off); invented review counts; a reaction that looks like our customer; a wooden box or anything that does not ship.
 
+## What he must believe before he buys (DRAFT 2026-11-07, Mark's fourth document, for the ads after the Nov 19 read)
+Not for the running ads: an edit sends them back to review. No dad was asked. **B** is backed by reviews or sold data, **G** is Claude's guess.
+| # | He must believe | Basis | What we can truly say |
+|---|---|---|---|
+| 1 | My words are what she wants, and they matter more than the jewelry | B: "bought it for the message", 8 of 24 reviews on the reaction; reviews rarely say who bought | The card's own words, ending Love, Dad |
+| 2 | Printed words can still come from me | G | It says what he struggles to say. The card is printed and cannot be changed: never call it personal or custom |
+| 3 | I do not need to know jewelry | G | No size to choose: adjustable chain, about 18 to 20 in. Arrives ready to give, in its box |
+| 4 | It will not look cheap | B, thin: 1 of 24 reviews; his fear in this plan | Real hand-held photo, pendant about 0.62 in. Materials only as the product file allows |
+| 5 | What arrives matches the photo | B: the one worry across all five gifts | 1 necklace, 1 card, 1 box. The listing names what a photo shows and does not ship |
+| 6 | It arrives before Christmas | B: 2 buyers with a damaged box and no time left | Order by the date the store's rule gives, Dec 5 today. Re-read before use |
+| 7 | I can trust a seller I do not know | B: our 77.8% from 25 against 99.2% to 100% from the eBay leaders | 30 day full refund, we cover return shipping. An ad cannot fix the score |
+
+**Order, on Mark's feel, then think, then act (his model, unproven here):** open on 1, then 2 and 3, close on 4 to 7. The running ads' text covers 5 to 7 in one line, its opening words touch 1, and nothing in it speaks to 2 or 3; the videos were not re-watched for this.
+
 ## The steps
 | # | When | Who | Exactly what | Done when |
 |---|---|---|---|---|
