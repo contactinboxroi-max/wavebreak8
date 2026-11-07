@@ -43,6 +43,7 @@ package options carry different galleries, which the whole-listing path rightly 
     python reskin_apply.py pro-dive-kit --tier "Complete Pro Dive Kit" --images hero.png
     python reskin_apply.py <key> --insert --images hero.png     # new first photo, keep the rest
     python reskin_apply.py <key> --insert --at 1 --images b.png # new second photo, keep the rest
+    python reskin_apply.py <key> --at 2 --images c.png          # replace only the third photo
     python reskin_apply.py <key> --tier "<tier>" --restore --commit
 Each tier keeps its own snapshot (<key>.<tier-slug>.json). After a day-28 fix, still run
 `lifecycle.py fixed <key> offer "<what>"` and update the product file's gallery.
@@ -379,7 +380,7 @@ def already_done(key):
 
 
 def do_reskin(key, images, commit, force=False, tier=None, insert=False, at=0):
-    """Replace positions 0..n-1 with `images`, or with `insert` put them at position `at` (0 is
+    """Replace positions at..at+n-1 with `images`, or with `insert` put them at position `at` (0 is
     in front) and keep every live frame (a day-28 first-photo fix that keeps the old first photo,
     2026-10-24; `at` added 2026-11-07 so a new frame can go second without touching the first)."""
     group_key, skus, item_id = target(key, tier)
@@ -450,14 +451,15 @@ def do_reskin(key, images, commit, force=False, tier=None, insert=False, at=0):
         for i, u in enumerate(gallery[at:], start=at):
             print(f"  [{i + n}] was [{i}] {u[:64]}")
     else:
-        if n > len(gallery):
-            sys.exit(f"{n} replacement images but the live gallery is only {len(gallery)}. "
-                     f"A gallery can grow, but do that deliberately (--insert or --append).")
-        print(f"\nreplacing positions 0-{n - 1} with {n} new frame(s), keeping "
+        if at + n > len(gallery):
+            sys.exit(f"{n} replacement images from position {at} but the live gallery is only "
+                     f"{len(gallery)}. A gallery can grow, but do that deliberately (--insert or --append).")
+        print(f"\nreplacing positions {at}-{at + n - 1} with {n} new frame(s), keeping "
               f"{len(gallery) - n}:")
         for i, u in enumerate(gallery):
-            mark = "REPLACE" if i < n else "keep   "
-            new = Path(images[i]).name if i < n else ""
+            hit = at <= i < at + n
+            mark = "REPLACE" if hit else "keep   "
+            new = Path(images[i - at]).name if hit else ""
             print(f"  [{i}] {mark} {new or u[:64]}")
 
     restore_path = RESTORE_DIR / f"{snap}.json"
@@ -500,7 +502,7 @@ def do_reskin(key, images, commit, force=False, tier=None, insert=False, at=0):
 
     with write_gate.acting("MEDIA", key,
                            action=(f"insert {n} frame(s) at position {at}" if insert
-                                   else f"replace gallery positions 0-{n - 1}")
+                                   else f"replace gallery positions {at}-{at + n - 1}")
                                   + (f", tier {tier}" if tier else ""),
                            reason="photo change (first-photo fix or re-skin)",
                            reversal=reversal,
@@ -513,7 +515,7 @@ def do_reskin(key, images, commit, force=False, tier=None, insert=False, at=0):
             print(f"  OK  {Path(p).name:<34} -> {url}")
             new_urls.append(url)
 
-        final = gallery[:at] + new_urls + gallery[at:] if insert else new_urls + gallery[n:]
+        final = gallery[:at] + new_urls + (gallery[at:] if insert else gallery[at + n:])
         print("\nwriting:")
         if not apply_gallery(group_key, skus, items, grp, final, mirrors, token):
             return
@@ -690,7 +692,8 @@ def main():
     ap.add_argument("--insert", action="store_true",
                     help="put --images IN FRONT of the live gallery, keeping every frame")
     ap.add_argument("--at", type=int, default=0,
-                    help="with --insert: the position to insert at (0 is in front, 1 is second)")
+                    help="the position to insert at (--insert) or to replace from (0 is the first "
+                         "photo, 1 the second)")
     ap.add_argument("--commit", action="store_true", help="actually write")
     ap.add_argument("--status", action="store_true", help="what is done, what is left")
     a = ap.parse_args()
@@ -702,8 +705,8 @@ def main():
         ap.error("pass a listing key, or --status")
     if a.insert and (a.append or a.restore):
         ap.error("--insert is its own change: not with --append or --restore")
-    if a.at and not a.insert:
-        ap.error("--at goes with --insert only")
+    if a.at and (a.append or a.restore):
+        ap.error("--at is not used with --append or --restore")
     if a.restore:
         do_restore(a.key, a.commit, append=a.append, tier=a.tier)
     elif a.append:

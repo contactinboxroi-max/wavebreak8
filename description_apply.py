@@ -103,9 +103,15 @@ def main(argv):
         sys.exit(f"{key}: could not read the live listing; nothing changed.")
     old = (grp or {}).get("description") if grp else off.get("listingDescription", "")
     BACKUPS.mkdir(parents=True, exist_ok=True)
+    # One backup per write: a second write the same day gets _2, _3, so each undo puts back the text
+    # just before ITS write (2026-11-07: the second write reused the first's file, so its undo would
+    # have also removed the first change).
     backup = BACKUPS / f"{key}_{dt.date.today().isoformat()}.html"
-    if not backup.exists():
-        backup.write_text(old or "", encoding="utf-8")
+    n = 2
+    while backup.exists():
+        backup = BACKUPS / f"{key}_{dt.date.today().isoformat()}_{n}.html"
+        n += 1
+    backup.write_text(old or "", encoding="utf-8")
     if grp:
         grp["description"] = new
         ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item_group/{lst['groupKey']}", token, grp)

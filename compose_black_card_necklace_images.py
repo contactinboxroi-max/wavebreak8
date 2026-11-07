@@ -39,7 +39,7 @@ if __name__ == "__main__":
     square(src(CARD), "black_card_neck_hero.png")
     square(src(HAND), "black_card_neck_hand.png")
     cards.value(str(OUT_DIR / "black_card_neck_hand.png"), "TO MY DAUGHTER",
-                ["Love, Dad", "Black card", "18 to 20 in chain"],
+                ["Free shipping", "30 day full refund"],   # owner "yes both", 2026-11-07; was Love, Dad / Black card / 18 to 20 in chain
                 "In the pack: 1 necklace, 1 card, 1 box", str(OUT_DIR / "black_card_neck_value.png"))
     square(src(PENDANT), "black_card_neck_pendant.png")
     square(src(SIZE), "black_card_neck_size.png")

@@ -2221,3 +2221,17 @@ needs a sample. The owner chose the supplier photo, reversing "Leave it out" (20
 Risk told before the yes: a buyer who expects the gold chain may return it or claim "not as described". Title unchanged.
 Shown and not yet answered: a second photo with "Free shipping / 30 day full refund" and the headline "Words She Can
 Keep, Signed Love, Dad, on a Love Knot Necklace".
+
+## 2026-11-07: the necklace's value photo and description headline (owner: "yes both")
+On 960165860072, both exactly as shown:
+1. The value photo (now third, after the card and the worn photo) reads "Free shipping" and "30 day full refund", was
+   "Love, Dad", "Black card", "18 to 20 in chain" (the chain length stays on the size photo). Free shipping is true
+   everywhere the listing ships: the US and Canada, both $0.00 (Browse read 2026-11-07). `reskin_apply.py --at 2`,
+   journal d9227b79bac9.
+2. The description headline is "Words She Can Keep, Signed Love, Dad, on a Love Knot Necklace", was "A Love Knot
+   Necklace on a Black To My Daughter Card, Signed Love, Dad", and its first sentence is "It arrives ready to give: the
+   necklace on its black To My Daughter card with a gold edge, in its gift box.", was "One silver colored love knot
+   pendant with clear zircon stones on a fine chain, set on a black message card with a gold edge." The rest unchanged.
+   Card 6356ff3e, read back. Its undo is `description_backups/daughter-love-knot-necklace-black-card_2026-11-07_2.html`,
+   NOT the `_2026-11-07.html` the journal names: that file holds the text from before the chain line, so restoring it
+   would also remove the line the worn photo needs. `description_apply.py` now keeps one backup per write.
