@@ -7,7 +7,10 @@ only ever the supplier's real photos, moved by Kling and checked frame by frame.
 Inputs in reels/ads/black-card/ (Higgsfield, 2026-11-07). The voice is ElevenLabs Liam through compose_video.make_voice;
 with no voice on file it renders a silent draft timed from word counts.
 
-    python reels/ads/make_black_card_ad.py [out.mp4]
+    python reels/ads/make_black_card_ad.py [out.mp4] [--cartoon]
+
+--cartoon swaps the four AI people clips for their 3D cartoon versions (ck1 to ck4; owner "Make both and compare",
+2026-11-07), everything else the same, so the two ads differ only in the style of the people scenes.
 """
 import os
 import subprocess
@@ -42,6 +45,7 @@ SHOTS = [[("k1_daughter", 0, 2.5, True)], [("k2_hug", 0, 3.0, True)], [("k5_box_
          [("k4_dad", 0, 3.4, True), ("k2_hug", 3.0, 5.0, True)], [("k5_box_real", 0, 5.0, False)],
          [("k4_dad", 3.4, 5.0, True)]]
 GAP = 0.5
+CARTOON = {"k1_daughter": "ck1_daughter", "k2_hug": "ck2_hug", "k3_moved": "ck3_moved", "k4_dad": "ck4_dad"}
 # Shortest time on screen per line: the opening captions must read on mute, and the sign-off should land.
 MIN = [2.8, 2.6, 1.6, 0, 0, 0, 0, 2.2]
 END = 4.0
@@ -135,7 +139,7 @@ def shot(src, a, b, dur, layer, out):
     take = b - a
     speed = take / dur
     fill = f"trim={a}:{b},setpts=PTS-STARTPTS,setpts=PTS/{speed:.4f}" if speed < 1 else f"trim={a}:{a + dur},setpts=PTS-STARTPTS"
-    p = D / f"{src}.mp4"
+    p = D / f"{CARTOON.get(src, src) if '--cartoon' in sys.argv else src}.mp4"
     w, h = map(int, subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height", "-of", "csv=p=0",
                                     str(p)], capture_output=True, text=True).stdout.split()[0].split(","))
     if w == h:
@@ -232,4 +236,5 @@ def main(out):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else str(D / "black-card-ad-draft.mp4"))
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    main(args[0] if args else str(D / "black-card-ad-draft.mp4"))
