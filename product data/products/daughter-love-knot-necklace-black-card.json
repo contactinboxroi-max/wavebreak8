@@ -1,12 +1,12 @@
 {
  "_note": "Started 2026-11-06 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
  "key": "daughter-love-knot-necklace-black-card",
- "status": "draft",
+ "status": "live",
  "ebay": {
   "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD",
   "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-  "itemId": null,
-  "offerId": null,
+  "itemId": "960165860072",
+  "offerId": "347668673011",
   "categoryId": "155101",
   "_categoryNote": "155101 Jewelry & Watches > Fashion Jewelry > Necklaces & Pendants, the same leaf as the white card listing it replaces (10 of 12 live comps there, 2026-10-26).",
   "quantity": 2,
@@ -90,27 +90,27 @@
    {
     "file": "kit images/black_card_neck_hero.png",
     "slug": "black-card-neck-hero",
-    "url": null
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/cCsAAeSwYAZq7u16/$_1.PNG?set_id=8800005007"
    },
    {
     "file": "kit images/black_card_neck_value.png",
     "slug": "black-card-neck-value",
-    "url": null
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/3i0AAeSwnq1q7u17/$_1.PNG?set_id=8800005007"
    },
    {
     "file": "kit images/black_card_neck_hand.png",
     "slug": "black-card-neck-hand",
-    "url": null
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/2zgAAeSwZ5hq7u18/$_1.PNG?set_id=8800005007"
    },
    {
     "file": "kit images/black_card_neck_pendant.png",
     "slug": "black-card-neck-pendant",
-    "url": null
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/PKYAAeSwPWJq7u19/$_1.PNG?set_id=8800005007"
    },
    {
     "file": "kit images/black_card_neck_size.png",
     "slug": "black-card-neck-size",
-    "url": null
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ekYAAeSwVh9q7u1~/$_1.PNG?set_id=8800005007"
    }
   ],
   "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here.",
@@ -202,22 +202,81 @@
   "summary": "Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06."
  },
  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
- "backupsToRecord": [
-  {
-   "supplierItem": "1005010453067119",
-   "supplierUrl": "https://www.aliexpress.us/item/1005010453067119.html",
-   "option": {
-    "Metal color": "Silver black box"
-   },
-   "skuId": "12000052461635458",
-   "cost": 4.75,
-   "stock": 996,
-   "photoMatch": "partial",
-   "freight": "$1.99 CAINIAO_FULFILLMENT_STD from CN, 9 to 14 days",
-   "read": "2026-11-06",
-   "store": "Shop1105184472 Store",
-   "why": "Same love knot on a black card in a black box, but other card words (Whenever you feel overwhelmed ... straighten your crown, LOVE, DAD) and Stainless Steel. A switch to it needs new photos and copy on its own card. Store 4.5 as described, 4.7 shipping; 12 sold, 1 rating at 5.0."
-  }
- ],
- "_backupsToRecordNote": "products.py does not write backups. Once the listing is live, record this one with backups.py add (it lands in the registry's fulfillment row)."
+ "registry": {
+  "listing": {
+   "key": "daughter-love-knot-necklace-black-card",
+   "itemId": "960165860072",
+   "title": "To My Daughter Necklace Gift From Dad Love Knot Black Message Card Gift Box",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single",
+     "price": "34.99",
+     "landed": 7.47,
+     "costBeforeTax": 6.58,
+     "skus": [
+      "DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD"
+     ],
+     "offers": [
+      "347668673011"
+     ]
+    }
+   ],
+   "promotedPct": 0.12,
+   "_note": "LIVE 2026-11-07 (offer 347668673011). Built by products.py from product data/products/daughter-love-knot-necklace-black-card.json, which holds the copy, the honesty bans and the evidence (Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06.)."
+  },
+  "listingsOrder": 84,
+  "fulfillment": {
+   "itemId": "960165860072",
+   "title": "To My Daughter Necklace Gift From Dad Love Knot Black Message Card Gift Box",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single, $34.99, SKU DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD (offer 347668673011)",
+     "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD",
+     "components": [
+      {
+       "name": "love knot necklace on a black To My Daughter card, gold edge, Silvery, gift box",
+       "supplierUrl": "https://www.aliexpress.us/item/1005013097806077.html",
+       "isChoice": true,
+       "variantPick": "Silvery",
+       "cost": 4.59,
+       "note": "Item 1005013097806077, Aoyou Jewelry Store (store 1103028188; ratings 4.6 as described, 4.7 shipping, 4.6 communication), one option Metal Color Silvery, sku 12000060266032169, $4.59 (list $9.98), stock 4997, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 9 to 14 days, read 2026-11-06. 3 sold, 1 rating at 5.0. Spec: Brand Name Filolando (seller mark), Copper, Zircon, lobster claw clasp, Choice yes. Not cart-tested or order-tested: the cart is the authority on the landed cost.",
+       "backups": [
+        {
+         "supplierItem": "1005010453067119",
+         "supplierUrl": "https://www.aliexpress.us/item/1005010453067119.html",
+         "option": {
+          "Metal color": "Silver black box"
+         },
+         "skuId": "12000052461635458",
+         "cost": 4.75,
+         "stock": 996,
+         "photoMatch": "different",
+         "freight": [
+          {
+           "code": "CAINIAO_FULFILLMENT_STD",
+           "ship_from_country": "CN",
+           "free_shipping": false,
+           "shipping_fee_cent": "1.99",
+           "free_shipping_threshold": null,
+           "min_delivery_days": 7,
+           "max_delivery_days": 12
+          }
+         ],
+         "read": "2026-11-07",
+         "via": "backups.py add (aliexpress_api product.get + freight.query)",
+         "store": "Shop1105184472 Store",
+         "sharesStock": false
+        }
+       ]
+      }
+     ],
+     "cartRule": "One cart, one item. $4.59 is under the $10 US free-ship threshold, so freight $1.99 applies. Plus the buyer-state sales tax at checkout."
+    }
+   ],
+   "_note": "LIVE 2026-11-07 (offer 347668673011). Built by products.py from product data/products/daughter-love-knot-necklace-black-card.json, which holds the copy, the honesty bans and the evidence (Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06.)."
+  },
+  "fulfillmentOrder": 85
+ }
 }

@@ -2538,57 +2538,6 @@
       "_note": "LIVE 2026-10-26 (offer 326612543011). Built by products.py from product data/products/led-rose-couple-dome.json, which holds the copy, the honesty bans and the evidence (Light up rose in a dome with a kissing couple, pink option, card 9ed869b5 (owner 'Yes cards', 2026-10-26). Look-alike of eBay comp 387859573372 (42 sold at $27.99), 12% ad.)."
     },
     {
-      "itemId": "960118141830",
-      "title": "To My Daughter Necklace Gift From Dad Love Knot Message Card Gift Box",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single, $34.99, SKU DAUGHTER-LOVE-KNOT-NECKLACE-CARD (offer 326628986011)",
-          "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-CARD",
-          "components": [
-            {
-              "name": "love knot necklace with To My Daughter card, silver plated, normal box",
-              "supplierUrl": "https://www.aliexpress.us/item/3256806962691248.html",
-              "isChoice": false,
-              "variantPick": "Style2 Normal box",
-              "cost": 3.42,
-              "note": "Item 3256806962691248, option Style2 Normal box (Metal Color Silver Plated), sku 12000044283028211, $3.42, stock 987, freight $6.27 CAINIAO_STANDARD from CN 7 to 14 days, read 2026-10-26. Spec: Brand NONE, zircon, copper alloy.",
-              "backups": [
-                {
-                  "supplierItem": "1005007572271379",
-                  "supplierUrl": "https://www.aliexpress.us/item/1005007572271379.html",
-                  "option": {
-                    "Metal Color": "Silver Normal box"
-                  },
-                  "skuId": "12000041346839349",
-                  "cost": 3.42,
-                  "stock": 919,
-                  "photoMatch": "partial",
-                  "freight": [
-                    {
-                      "code": "CAINIAO_STANDARD",
-                      "ship_from_country": "CN",
-                      "free_shipping": false,
-                      "shipping_fee_cent": "6.80",
-                      "free_shipping_threshold": null,
-                      "min_delivery_days": 10,
-                      "max_delivery_days": 17
-                    }
-                  ],
-                  "read": "2026-11-02",
-                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
-                  "store": "GiftPalace Store",
-                  "sharesStock": false
-                }
-              ]
-            }
-          ],
-          "cartRule": "One cart, one item. $3.42 is under the $10 US free-ship threshold, so freight $6.27 applies. Plus the buyer-state sales tax at checkout."
-        }
-      ],
-      "_note": "LIVE 2026-10-26 (offer 326628986011). Built by products.py from product data/products/daughter-love-knot-necklace-card.json, which holds the copy, the honesty bans and the evidence (Daughter version of the love knot necklace (the Soulmate card, af11a0b2, could not be sourced: the supplier card says To My Daughter). Owner 'Option 1', 2026-10-26. Going price $34.99, comps with 231 and 302 sold.)."
-    },
-    {
       "itemId": "960122054863",
       "title": "Copper Tone Magnetic Cuff Bracelet Hammered 6 Magnets Adjustable Women Men",
       "groupKey": "",
@@ -2941,6 +2890,57 @@
         }
       ],
       "_note": "LIVE 2026-11-06 (offer 345650600011). Built by products.py from product data/products/uv-blacklight-lamp-torch.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card d4e35dcf (owner: 'yes 339382a3', 2026-11-06, title fixed), at a 12% ad. Priced under the look-alike comp 227516834419 ($19.39, 10 in 55 days), category 159092. Expedited 5d by rule (supplier max 14).)."
+    },
+    {
+      "itemId": "960165860072",
+      "title": "To My Daughter Necklace Gift From Dad Love Knot Black Message Card Gift Box",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $34.99, SKU DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD (offer 347668673011)",
+          "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD",
+          "components": [
+            {
+              "name": "love knot necklace on a black To My Daughter card, gold edge, Silvery, gift box",
+              "supplierUrl": "https://www.aliexpress.us/item/1005013097806077.html",
+              "isChoice": true,
+              "variantPick": "Silvery",
+              "cost": 4.59,
+              "note": "Item 1005013097806077, Aoyou Jewelry Store (store 1103028188; ratings 4.6 as described, 4.7 shipping, 4.6 communication), one option Metal Color Silvery, sku 12000060266032169, $4.59 (list $9.98), stock 4997, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 9 to 14 days, read 2026-11-06. 3 sold, 1 rating at 5.0. Spec: Brand Name Filolando (seller mark), Copper, Zircon, lobster claw clasp, Choice yes. Not cart-tested or order-tested: the cart is the authority on the landed cost.",
+              "backups": [
+                {
+                  "supplierItem": "1005010453067119",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005010453067119.html",
+                  "option": {
+                    "Metal color": "Silver black box"
+                  },
+                  "skuId": "12000052461635458",
+                  "cost": 4.75,
+                  "stock": 996,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 12
+                    }
+                  ],
+                  "read": "2026-11-07",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "Shop1105184472 Store",
+                  "sharesStock": false
+                }
+              ]
+            }
+          ],
+          "cartRule": "One cart, one item. $4.59 is under the $10 US free-ship threshold, so freight $1.99 applies. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-11-07 (offer 347668673011). Built by products.py from product data/products/daughter-love-knot-necklace-black-card.json, which holds the copy, the honesty bans and the evidence (Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06.)."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-10-26 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "daughter-love-knot-necklace-card",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-CARD",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -252,5 +252,6 @@
     "at": 1,
     "to": 2,
     "source": "owner, chat 2026-11-05: \"restock necklace\" (the Meta ad runs to 2026-11-11; 2 on hand, so a sale must not leave the ad pointing at a sold-out listing)"
-  }
+  },
+  "_endedNote": "Ended 2026-11-07: ended"
 }
