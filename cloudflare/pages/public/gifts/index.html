@@ -71,7 +71,7 @@
 </head>
 <body>
 
-<div class="bar">Free tracked US shipping. <b id="barline">For Christmas: the watches and the rose by Dec 7, the necklace and the bracelet by Nov 21.</b></div>
+<div class="bar">Free tracked US shipping. <b id="barline">For Christmas: the watches, the rose and the necklace by Dec 7, the bracelet by Nov 21.</b></div>
 
 <header>
   <div class="wrap">
@@ -93,25 +93,24 @@
 
   <div class="gifts">
 
-    <article class="gift" id="necklace" data-key="daughter-love-knot-necklace-card"data-name="Love Knot Necklace, To My Daughter card" data-price="34.99">
-      <div class="shots"><img class="on" src="img/necklace-1.jpg" alt="Silver love knot necklace on a To My Daughter card held in a hand"><img src="img/necklace-2.jpg" alt="The To My Daughter card with the necklace"><img src="img/necklace-3.jpg" alt="What is in the pack: 1 necklace, 1 card, 1 box"></div>
+    <article class="gift" id="necklace" data-key="daughter-love-knot-necklace-black-card" data-name="Love Knot Necklace, To My Daughter black card" data-price="34.99">
+      <div class="shots"><img class="on" src="img/necklace-1.jpg" alt="Love knot necklace on a black To My Daughter card, held in two hands"><img src="img/necklace-2.jpg" alt="The black To My Daughter card with the necklace, ending Love, Dad"><img src="img/necklace-3.jpg" alt="What is in the pack: 1 necklace, 1 card, 1 box"></div>
       <div class="body">
         <div class="for">For a daughter, from Dad</div>
-        <h3>Love Knot Necklace on a "To My Daughter" Card</h3>
+        <h3>Love Knot Necklace on a Black "To My Daughter" Card</h3>
         <div class="price">$34.99</div>
-        <div class="ship">Arrives in 11 to 31 days (eBay's estimate), tracked. <b>Order by Nov 21</b> for Christmas.</div>
-        <p>Silver plated pendant on a printed card ending "Love, Your Dad". Gift box included.</p>
-        <figure class="review"><div class="thumbs"><a href="img/review-necklace.jpg" target="_blank"><img src="img/review-necklace.jpg" alt="A buyer's photo of the necklace on its card in the box" loading="lazy"></a></div><blockquote>"Beautiful thanks!"</blockquote><figcaption>A buyer of this same necklace at our supplier, US, Sep 2026. 4.5 stars from 24 ratings there (Nov 1, 2026).</figcaption></figure>
+        <div class="ship">Arrives in about 13 to 17 days (eBay's estimate), tracked. <b>Order by Dec 7</b> for Christmas.</div>
+        <p>Silver colored love knot pendant with zircon stones, on a black card with a gold edge ending "Love, Dad". Gift box included.</p>
         <details><summary>What ships</summary><ul>
           <li>In the pack: 1 necklace, 1 message card, 1 gift box.</li>
           <li>The card text is printed as shown and cannot be changed.</li>
-          <li>Black cards, gold chains and wooden boxes in some supplier pictures are not what ships.</li>
-          <li>The pendant is small, so check the photo for scale.</li>
+          <li>The pink ribbon and the flowers in one photo are not included.</li>
+          <li>Pendant about 0.62 in, chain about 18 to 20 in (the supplier's figures).</li>
         </ul></details>
         <div class="qty" role="group" aria-label="How many"><button type="button" data-q="1" class="on">1</button><button type="button" data-q="2">2 <small>save 5%</small></button></div>
         <div class="sum"></div>
-        <a class="add" data-item="960118141830" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960118141830&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
-        <a class="see" href="https://www.ebay.com/itm/960118141830" target="_blank" rel="noopener">See it on eBay</a>
+        <a class="add" data-item="960165860072" href="https://pay.ebay.com/rxo?action=create&amp;rypsvc=true&amp;pagename=ryp&amp;item=960165860072&amp;TransactionId=-1&amp;quantity=1" target="_blank" rel="noopener">Buy now on eBay</a>
+        <a class="see" href="https://www.ebay.com/itm/960165860072" target="_blank" rel="noopener">See it on eBay</a>
       </div>
     </article>
 
@@ -205,7 +204,7 @@
   <section class="faq">
     <h2>Questions</h2>
     <h3>When will it arrive?</h3>
-    <p>The two watches and the rose: about 12 to 17 days. The necklace and the bracelet: 11 to 31 days. These are eBay's estimates, and eBay shows the dates for your address before you pay. Tracked; it ships from our supplier in China.</p>
+    <p>The two watches, the rose and the necklace: about 12 to 17 days. The bracelet: 11 to 31 days. These are eBay's estimates, and eBay shows the dates for your address before you pay. Tracked; it ships from our supplier in China.</p>
     <h3>Not happy?</h3>
     <p>Full refund within 30 days. We pay return shipping.</p>
     <h3>Several different gifts?</h3>
@@ -221,8 +220,8 @@
 </footer>
 
 <script>
-const ORDER_BY = new Date("2026-11-21T23:59:00-08:00");      // the necklace and the bracelet
-const ORDER_BY_FAST = new Date("2026-12-07T23:59:00-08:00"); // the two watches and the rose
+const ORDER_BY = new Date("2026-11-21T23:59:00-08:00");      // the bracelet
+const ORDER_BY_FAST = new Date("2026-12-07T23:59:00-08:00"); // the two watches, the rose and the necklace
 
 document.querySelectorAll(".gift").forEach(g => {
   const imgs = g.querySelectorAll(".shots img");
@@ -264,10 +263,10 @@ document.querySelectorAll(".gift").forEach(g => {
 const left = d => Math.ceil((d - new Date()) / 86400000), n = d => d + (d === 1 ? " day" : " days");
 const days = left(ORDER_BY), fast = left(ORDER_BY_FAST);
 if (days > 0) {
-  document.getElementById("clock").innerHTML = "<b>" + n(days) + " left</b> to order the necklace or the bracelet for Christmas, <b>" + n(fast) + "</b> for the watches and the rose.";
+  document.getElementById("clock").innerHTML = "<b>" + n(days) + " left</b> to order the bracelet for Christmas, <b>" + n(fast) + "</b> for the watches, the rose and the necklace.";
 } else if (fast > 0) {
-  document.getElementById("clock").innerHTML = "<b>" + n(fast) + " left</b> to order the watches or the rose for Christmas.";
-  document.getElementById("barline").textContent = "The watches and the rose: order by Dec 7 for Christmas. The necklace and the bracelet may now arrive after it.";
+  document.getElementById("clock").innerHTML = "<b>" + n(fast) + " left</b> to order the watches, the rose or the necklace for Christmas.";
+  document.getElementById("barline").textContent = "The watches, the rose and the necklace: order by Dec 7 for Christmas. The bracelet may now arrive after it.";
 } else {
   document.getElementById("barline").textContent = "Ordered now, a gift may arrive after Christmas.";
 }

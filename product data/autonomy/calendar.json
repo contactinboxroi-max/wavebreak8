@@ -1714,8 +1714,8 @@
    "why": "Owner \"Remove it on Nov 12\", 2026-11-06: after the swap the gift page's necklace button opens the black card listing, so a post showing a white card and saying silver plated would lead to a different necklace. Meta keeps no numbers for a removed post, so it drops out of the post counts and the slide design test (told to the owner).",
    "then": "After the white listing has ended on 2026-11-12: python meta_post.py delete 154 (Facebook, dial SOCIAL_POST). Instagram has no API delete: ask the owner to remove https://www.instagram.com/p/DfP4AX5mJdS/ by hand, then mark done once both are gone.",
    "repeat_days": null,
-   "done": false,
-   "outcome": "Facebook post 154 deleted 2026-11-07 09:20 UTC by end_listing.py's sync, with post 152 (the gift page Reel, which shows the white necklace among the five gifts). Instagram has no API delete: the owner removes https://www.instagram.com/p/DfP4AX5mJdS/ (154) and https://www.instagram.com/reel/DfPoX2FjJJg/ (152) by hand. Mark done when the owner says both are gone."
+   "done": true,
+   "outcome": "Facebook post 154 deleted 2026-11-07 09:20 UTC by end_listing.py's sync, with post 152 (the gift page Reel, which shows the white necklace among the five gifts). Instagram has no API delete: the owner removes https://www.instagram.com/p/DfP4AX5mJdS/ (154) and https://www.instagram.com/reel/DfPoX2FjJJg/ (152) by hand. Mark done when the owner says both are gone. Owner: \"Insta posts removed\" (2026-11-07); both marked instagram_gone in meta_posted.json."
   },
   {
    "id": "black-card-faster-shipping",
