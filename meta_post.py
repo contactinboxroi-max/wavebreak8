@@ -21,7 +21,8 @@ versions), and Instagram's own read-back must say the label is on (owner, 2026-1
     python meta_post.py due              # DRY RUN: the post that would go out now, if any
     python meta_post.py due --commit     # posts at most ONE approved post whose time has come
     python meta_post.py delete <n>       # deletes post n on Facebook; Instagram has no API delete
-    python meta_post.py stats [YYYY-MM-DD]  # read-only: clicks and views since that day (default: first post)
+    python meta_post.py stats [YYYY-MM-DD] [--by-format]  # read-only: clicks and views since that day
+                                            # (default: first post); --by-format splits Reels from feed posts
     python meta_post.py claims <key> ...    # read-only: the delivery record and holiday deadline lines today
     python meta_post.py --selftest
 
@@ -638,8 +639,13 @@ def _utc(d):
     return int(dt.datetime(d.year, d.month, d.day, tzinfo=dt.timezone.utc).timestamp())
 
 
-def stats(since, until):
-    """Clicks and views for the UTC days since <= day < until, read live from Meta.
+def is_reel(h):
+    return "/reel/" in h["facebook"].get("url", "")
+
+
+def stats(since, until, keep=None):
+    """Clicks and views for the UTC days since <= day < until, read live from Meta. keep(h), if
+    given, limits the posts read (bio taps stay account-wide: Instagram never ties them to a post).
     clicks: link clicks on the Facebook posts made in those days, plus the Instagram bio link
     taps in those days (Instagram captions carry no link, so the bio is its only click).
     views: each of those posts' own views, Facebook and Instagram. A Facebook post's clicks are
@@ -652,7 +658,7 @@ def stats(since, until):
         fb_clicks = fb_views = ig_views = fb_gone = 0
         if h.get("deleted"):
             pass
-        elif "/reel/" in h["facebook"].get("url", ""):
+        elif is_reel(h):
             # A Facebook Reel is a video object: its numbers are video_insights, and a Reel
             # carries no link to click (2026-10-01: /insights on it read "(#100) nonexisting field").
             fb = {x["name"]: x["values"][0]["value"] for x in call(
@@ -680,7 +686,8 @@ def stats(since, until):
             ig_views += int(ig[0]["values"][0]["value"] or 0)
         return fb_clicks, fb_views, ig_views, fb_gone
 
-    hs = [h for h in posted() if since <= dt.datetime.fromisoformat(h["at"]).date() < until]
+    hs = [h for h in posted() if since <= dt.datetime.fromisoformat(h["at"]).date() < until
+          and (keep is None or keep(h))]
     n, gone = len(hs), sum(bool(h.get("deleted")) + bool(h.get("instagram_gone")) for h in hs)
     # 8 posts side by side: one at a time this was about a minute of the daily message (2026-10-17).
     from concurrent.futures import ThreadPoolExecutor
@@ -713,15 +720,22 @@ def first_post():
 
 # -------------------------------------------------------------------------- commands
 
-def cmd_stats(since=None):
+def cmd_stats(since=None, by_format=False):
     since = dt.date.fromisoformat(since) if since else first_post()
     if not since:
         print("No post yet.")
         return 0
-    s = stats(since, dt.datetime.now(dt.timezone.utc).date() + dt.timedelta(days=1))
+    until = dt.datetime.now(dt.timezone.utc).date() + dt.timedelta(days=1)
+    s = stats(since, until)
     print(f"Since {since}, {s['posts']} post(s): {s['clicks']} clicks ({s['fb_clicks']} Facebook "
           f"link, {s['bio_taps']} Instagram bio link), {s['views']} views ({s['fb_views']} "
           f"Facebook, {s['ig_views']} Instagram){gone_note(s)}")
+    if by_format:   # owner "Yes, start it", 2026-11-07: should posts lean toward Facebook's one-tap link?
+        for name, keep in (("Reels", is_reel), ("Feed posts (carousels and photos)", lambda h: not is_reel(h))):
+            f = stats(since, until, keep)
+            print(f"  {name}: {f['posts']} post(s), {f['fb_clicks']} Facebook link clicks, {f['fb_views']} "
+                  f"Facebook views, {f['ig_views']} Instagram views{gone_note(f)}")
+        print("  Instagram bio taps are counted for the whole account, never per post or format.")
     return 0
 
 
@@ -922,6 +936,8 @@ def selftest():
     me = sys.modules[__name__]
     with um.patch.object(me, "posted", return_value=recs), um.patch.object(me, "call", side_effect=meta):
         s = stats(dt.date(2026, 10, 2), dt.date(2026, 10, 3))
+        reels = stats(dt.date(2026, 10, 2), dt.date(2026, 10, 3), keep=is_reel)
+    want("a format filter leaves out posts of the other format", (reels["posts"], reels["gone"]) == (0, 0))
     want("a removed post's numbers are never asked for, and the total says it is left out",
          "ig7/insights" not in asked and "fb8/insights" not in asked and s["gone"] == 2
          and (s["fb_views"], s["ig_views"]) == (4, 5) and "2 removed posts not counted" in gone_note(s))
@@ -1031,7 +1047,7 @@ def main():
         if a[:1] == ["due"]:
             return cmd_due("--commit" in a)
         if a[:1] == ["stats"]:
-            return cmd_stats(a[1] if len(a) > 1 else None)
+            return cmd_stats(next((x for x in a[1:] if not x.startswith("--")), None), "--by-format" in a)
         if a[:1] == ["delete"] and len(a) > 1:
             return cmd_delete(a[1])
         if a[:1] == ["claims"]:   # read-only: the two claim lines as they read today, per product

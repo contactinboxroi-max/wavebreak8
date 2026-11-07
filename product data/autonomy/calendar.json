@@ -1801,6 +1801,16 @@
    "done": false
   },
   {
+   "id": "meta-facebook-split-read",
+   "due": "2026-11-08",
+   "goal": "meta-clicks",
+   "what": "Read Facebook against Instagram by format since the last split (post research step 1)",
+   "why": "Owner \"Yes, start it\", 2026-11-07: should posts lean toward Facebook, where a feed post's link is one tap to the listing? The last split on record is 2026-10-13 (18 clicks from 38 posts, all Instagram bio taps, 0 Facebook link clicks). This computer has no Meta key, so a run that has META_PAGE_TOKEN does the read.",
+   "then": "Where META_PAGE_TOKEN exists: python meta_post.py stats 2026-10-14 --by-format. Write the numbers, per post as well as in total, under 'Facebook against Instagram' in docs/marketing/organic-research-2026-11.md, and tell the owner in plain words: Facebook link clicks against Instagram bio taps, and views on each platform for Reels and for feed posts. Facebook Reels have no link click Meta counts, and bio taps are account wide, never per post: say both. Read only, change nothing. Mark done.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
    "id": "black-card-budget-move",
    "due": "2026-11-10",
    "goal": "feedback-runway",
