@@ -2184,3 +2184,12 @@ The owner had chosen "Wait until Nov 12" the day before; with these numbers, "Sw
    https://www.ebay.com/itm/960165860072. The owner turns on AI info and switches them on.
 5. Not done: the gift page necklace buttons. Its necklace section shows white card photos and white card dates, so moving
    only the buttons would show one necklace and sell another; the owner is asked first.
+
+## 2026-11-07: reels findings items 5 and 3 (owner: "Reels ideas 5 and 3")
+Item 5, "last chance" posts and pins on the real order-by dates, now linking to eBay listings (the gift page is no longer a
+sales path, so its charter change is moot): the bracelet on Nov 18 to 20, the necklace, both watches and the rose on
+Nov 27, Nov 30 and Dec 3 to 5, each date read live at send time by meta_post.py's deadline rule (2 spare days). Pins wait on
+"go pins". The optional sale price stays the owner's call. Item 3: the next weekly Reel cuts open on a named buyer and a
+problem, tested against today's openings by average watch time; no voice without a yes. Calendar items last-chance-*,
+reels-named-buyer-test. Found the same day: the new necklace ads and the gift page say "Order by Dec 7", while the store's
+rule gives Dec 5 for the necklace and both watches; put to the owner.

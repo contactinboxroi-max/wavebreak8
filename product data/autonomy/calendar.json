@@ -1618,7 +1618,8 @@
    "why": "Asked 2026-11-06 with exact changes shown for each. Item 5 has a clock: Black Friday is 2026-11-27, and the necklace and bracelet's order-by date, 2026-11-21, comes first. No item starts without the owner's yes. 2026-11-06: the owner asked to see the set-aside saves first (saves-reread), so the choice waits for that.",
    "then": "If no answer yet, ask again in one line, item 5 first. On a yes: carry out exactly the change shown, charter changes committed to master the same day, and add each item's read date here. Mark done when the owner has answered, whatever the answer.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-07: owner chose items 5 and 3 (\"Reels ideas 5 and 3\"). Item 4 was overtaken by the necklace plan; 2 and 6 not chosen."
   },
   {
    "id": "saves-reread",
@@ -1737,6 +1738,46 @@
    "repeat_days": 1,
    "done": false,
    "outcome": "2026-11-07: switched on by the owner (campaign 120252146124420383, both ad sets and ads ACTIVE; ads IN_PROCESS and PENDING_REVIEW at about 10:10 UTC). Published creatives 1095036903373624 (real-looking) and 1387662773442688 (cartoon) carry the re-cut videos 1631992341739610 and 2166278277294577, link 960165860072, every enhancement OPT_OUT. AI info: on for both ads, confirmed by the owner (\"Yes, AI label is on both\", 2026-11-07); no API field to read it back. An empty 'New Awareness Ad' draft appeared in the UI (not in the API): the owner was told not to switch it on and to delete it. Approved by Meta: campaign, both ad sets and both ads ACTIVE on 2026-11-07 (read back); no spend yet at that read."
+  },
+  {
+   "id": "last-chance-posts-bracelet",
+   "due": "2026-11-14",
+   "goal": "meta-clicks",
+   "what": "Idea 5: draft three 'last chance' posts for the red heart bracelet (960011480439) on 2026-11-18, 11-19 and 11-20, linking to its eBay listing",
+   "why": "Owner \"Reels ideas 5 and 3\", 2026-11-07 (docs/reels-findings-2026-11-06.md items 5 and 3). Its eBay latest date read 32 days on 2026-11-07, so by the store's deadline rule (meta_post DEADLINE_SPARE 2) its Christmas order-by is about Nov 20.",
+   "then": "Add the posts to product data/meta_batch.json inside the 6 a day, each with the [deadline Christmas] token so the date is read live at send time (meta_post.py fill), no fake discount, one test label each; run python meta_post.py plan. If the token reads no date, the post is dropped, never typed by hand. Mark done when plan passes.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "last-chance-posts-december",
+   "due": "2026-11-21",
+   "goal": "meta-clicks",
+   "what": "Idea 5: draft 'last chance' posts for the black card necklace, the vintage oval watch, the gold oval Roman watch and the LED rose dome on 2026-11-27 (Black Friday), 11-30 (Cyber Monday) and 12-03 to 12-05",
+   "why": "Owner \"Reels ideas 5 and 3\", 2026-11-07 (docs/reels-findings-2026-11-06.md items 5 and 3). Read 2026-11-07: the necklace and both watches show a latest date 17 days out, the rose 16, so the store's rule gives Dec 5 (rose Dec 6).",
+   "then": "As last-chance-posts-bracelet: [deadline Christmas] token, links to each eBay listing, inside the 6 a day, python meta_post.py plan. The owner's optional sale price on one gift stays the owner's call: show its exact profit with price_set.py first. Mark done when plan passes.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "last-chance-pins",
+   "due": "2026-11-14",
+   "goal": "pin-attention",
+   "what": "Idea 5: propose last chance pins for the same five gifts on the same dates, within Metricool's 20 a month",
+   "why": "Owner \"Reels ideas 5 and 3\", 2026-11-07 (docs/reels-findings-2026-11-06.md items 5 and 3).",
+   "then": "Count the Metricool pins already used this month, then show the owner the pins (image, title, date, eBay link) and wait for 'go pins'. Mark done when the owner has answered.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "reels-named-buyer-test",
+   "due": "2026-11-09",
+   "goal": "meta-clicks",
+   "what": "Idea 3: the next weekly Reel cuts open on a named buyer and a problem in the first 2 seconds, tested against today's openings by average watch time",
+   "why": "Owner \"Reels ideas 5 and 3\", 2026-11-07 (docs/reels-findings-2026-11-06.md items 5 and 3). Six saves agree on a narrow opening; the earlier test could not read (1 to 4 accounts a post). Viewers leave after 3.2 to 4.6 seconds.",
+   "then": "Register the test in product data/brand_ab.json (one variable: the opening; arms: named buyer and problem against today's opening; read by average watch time and reach, 7 days after the last test Reel). Cut the week's Reels for products with usable supplier footage, half each way, words inside the safe area (docs/marketing/meta.md 4b), no voice unless the owner says yes. The owner watches the cuts first. Mark done when the cuts are in the batch.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
