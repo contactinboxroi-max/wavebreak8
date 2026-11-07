@@ -2199,5 +2199,6 @@ To raise the odds that an ad buys a sale for less than it earns: on 2026-11-10, 
 least 10 shekels and one's cost per link click is at least twice the other's, the weaker is paused and the stronger gets both
 daily budgets (3162 agorot), so the total never passes 221.34 shekels (about $69.98). No move if the listing has any order
 by then, since an eBay sale cannot be told apart by ad. Card a1fbdbdb (planned 2026-11-10), `meta_ad.py move-budget`,
-calendar `black-card-budget-move`. Not approved: making the hand-held photo the listing's first photo (the owner asked for
-its logic and proof; there is none for this store, only Mark's "ad and page must match" and a general rule of thumb).
+calendar `black-card-budget-move`. Skipped (owner: "Skip idea 1"): making the hand-held photo the listing's first photo. Asked for its logic and proof:
+there is none for this store, only Mark's "ad and page must match" and a general rule of thumb, and the first photo also
+drives eBay search clicks either way.
