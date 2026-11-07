@@ -41,7 +41,9 @@ SHOTS = [[("k1_daughter", 0, 2.5, True)], [("k2_hug", 0, 3.0, True)], [("k5_box_
          [("k5_box_real", 1.6, 5.0, False)], [("k3_moved", 0, 3.5, True), ("k6_card_real", 0, 5.0, False)],
          [("k4_dad", 0, 3.4, True), ("k2_hug", 3.0, 5.0, True)], [("k5_box_real", 0, 5.0, False)],
          [("k4_dad", 3.4, 5.0, True)]]
-GAP = 0.35
+GAP = 0.5
+# Shortest time on screen per line: the opening captions must read on mute, and the sign-off should land.
+MIN = [2.8, 2.6, 1.6, 0, 0, 0, 0, 2.2]
 END = 4.0
 
 
@@ -176,7 +178,7 @@ def main(out):
     secs, voice = voice_lengths()
     parts, t, starts, k = [], 0.0, [], 0
     for i, line in enumerate(LINES):
-        dur = secs[i] + GAP + (0.25 if i == 0 else 0)
+        dur = max(MIN[i], secs[i] + GAP + (0.25 if i == 0 else 0))
         starts.append(t + (0.25 if i == 0 else 0))
         subs = halves(line) if i >= 2 else [None]
         shots = SHOTS[i]
