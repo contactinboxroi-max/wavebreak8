@@ -1305,7 +1305,7 @@
    "goal": "feedback-runway",
    "what": "Decide the eBay Priority ad on the necklace with the owner after the watch ad readout (the Meta ad is no longer held: owner \"Run now\", 2026-11-04, it runs 2026-11-05 to 11-11)",
    "why": "Owner 'Hold until 11-08, add the direct necklace link', 2026-11-01. Held a week so the free steps run first (the gift page Reel of 2026-11-02, warm outreach, a pin): a $35 test on a page with no proof would end in 0 or 1 sale and teach nothing. The ad only helps before 2026-11-21, the Christmas order-by date. Owner, 2026-11-01: \"I want to keep it no upfront cost for now\" (said of US stock). Owner, same day: the ad is EXCLUDED from that (\"no. Exclude the ad from the no money upfront\"), so the 2026-11-08 decision stands as planned. Owner 2026-11-03, after Claude named the Meta ad's weak points (people not shopping, an extra step, $35 too small to read, sales hard to trace): an eBay Priority ad on the oval watch instead (watch-ad-start). On 2026-11-08 still ask whether the necklace Meta ad runs too. Owner 2026-11-04, \"Hold the Meta ad, wait for the watch\": the 2026-11-08 Meta decision is replaced by this one, read with watch-ad-readout. Why: Meta clicks run about $1.50 against the watch ad's $0.23 (first 11 hours, 2026-11-03), Facebook users are not shopping, and a sale cannot be traced to the ad.",
-   "then": "Read with watch-ad-readout on 2026-11-11. Watch ad cost per sale under $16.95: recommend an eBay Priority ad on the daughter necklace (item 960118141830), set up and paid by the owner in Seller Hub, about 2026-11-11 to 11-18, before the 2026-11-21 order-by date; keep it only if a sale costs less than the necklace's $12.91 net. No watch sale or a higher cost: recommend no necklace ad, Meta included. The owner decides; the Meta draft in docs/shop.md section 4 stays on file. Mark done.",
+   "then": "The necklace is now 960165860072 (black card, 12% Standard ad); 960118141830 ended 2026-11-07. Read with watch-ad-readout on 2026-11-11. Watch ad cost per sale under $16.95: recommend an eBay Priority ad on the daughter necklace (item 960118141830), set up and paid by the owner in Seller Hub, about 2026-11-11 to 11-18, before the 2026-11-21 order-by date; keep it only if a sale costs less than the necklace's $12.91 net. No watch sale or a higher cost: recommend no necklace ad, Meta included. The owner decides; the Meta draft in docs/shop.md section 4 stays on file. Mark done.",
    "repeat_days": null,
    "done": false
   },
@@ -1586,9 +1586,9 @@
    "why": "Charter dial META_AD: Claude reads results daily and pauses at the stop rule ($35 spent with 0 sales, or a sale costing more than the necklace's net, $12.91 in docs/shop.md). campaign 120252098000960383, ad set 120252098001670383, Ad 1 'Direct still' 120252098102980383, Ad 2 'Indirect Kling video' 120252098103420383 (all PAUSED, read back 2026-11-04).",
    "then": "Only once the owner has switched it on: run `python gift_counts.py` (src=meta visits and taps) and read the insights of campaign 120252098000960383 (spend in shekels, impressions, link clicks, per ad), plus eBay orders of 960118141830. Report in plain words. At the stop rule, pause the campaign and say so; never turn anything on, raise the budget or extend the dates. Stop repeating after the last day, 2026-11-11, with a final read on 2026-11-12, then mark done.",
    "repeat_days": 1,
-   "done": false,
+   "done": true,
    "last_read": "2026-11-06",
-   "outcome": "2026-11-06 15:40 UTC: Ad 1 Direct still 20.03 shekels, 830 impressions, 64 link clicks, 55 landing views; Ad 2 Indirect Kling video 0.24 shekels, 6 impressions, 0 clicks. Gift page from meta: 25 visits 2026-11-05, 57 on 2026-11-06, 0 taps to eBay. 0 sales. Under the stop rule; nothing changed. Then, owner 'Yes, point it at the eBay listing': Ad 1 links to https://www.ebay.com/itm/960118141830 (creative 1501697121774663, in Meta's review at 15:45 UTC). From now read eBay orders and views of 960118141830 beside the ad's link clicks; gift page taps no longer apply to Ad 1. 2026-11-06 17:10 UTC read (eBay clock), read-only: Ad 1 Direct still ACTIVE, no review issue, link reads https://www.ebay.com/itm/960118141830, last changed 15:54 UTC. Totals since 2026-11-05: Ad 1 21.05 shekels, 862 impressions, 70 link clicks at 0.30 shekels (about 9.4 cents at 3.199); Ad 2 0.24 shekels, 6 impressions, 0 clicks. Ad 1 link clicks by who: women 41, men 29; age 65+ 47, 55-64 12, 45-54 6, 35-44 3, 25-34 2; men 35-64 only 14 of 70 (men 35-54: 7). Placement: Facebook feed 34, Facebook Reels 24, Facebook Stories 9, Threads 3, Instagram 0 of 15 impressions. Since the 15:40 read: Meta +6 link clicks, gift page +4 Meta visits (61 on 2026-11-06), eBay 960118141830 2026-11-06 (day not closed) 5 views, 4 from outside eBay, 0 sales; 2026-11-01 to 11-05 0 views. Orders 2026-10-27 to 11-06: 0. The 2026-11-06 spend (16.55 shekels) is past the 15.81 daily budget, so delivery has nearly stopped until the account day ends. Under the stop rule; nothing changed."
+   "outcome": "2026-11-06 15:40 UTC: Ad 1 Direct still 20.03 shekels, 830 impressions, 64 link clicks, 55 landing views; Ad 2 Indirect Kling video 0.24 shekels, 6 impressions, 0 clicks. Gift page from meta: 25 visits 2026-11-05, 57 on 2026-11-06, 0 taps to eBay. 0 sales. Under the stop rule; nothing changed. Then, owner 'Yes, point it at the eBay listing': Ad 1 links to https://www.ebay.com/itm/960118141830 (creative 1501697121774663, in Meta's review at 15:45 UTC). From now read eBay orders and views of 960118141830 beside the ad's link clicks; gift page taps no longer apply to Ad 1. 2026-11-06 17:10 UTC read (eBay clock), read-only: Ad 1 Direct still ACTIVE, no review issue, link reads https://www.ebay.com/itm/960118141830, last changed 15:54 UTC. Totals since 2026-11-05: Ad 1 21.05 shekels, 862 impressions, 70 link clicks at 0.30 shekels (about 9.4 cents at 3.199); Ad 2 0.24 shekels, 6 impressions, 0 clicks. Ad 1 link clicks by who: women 41, men 29; age 65+ 47, 55-64 12, 45-54 6, 35-44 3, 25-34 2; men 35-64 only 14 of 70 (men 35-54: 7). Placement: Facebook feed 34, Facebook Reels 24, Facebook Stories 9, Threads 3, Instagram 0 of 15 impressions. Since the 15:40 read: Meta +6 link clicks, gift page +4 Meta visits (61 on 2026-11-06), eBay 960118141830 2026-11-06 (day not closed) 5 views, 4 from outside eBay, 0 sales; 2026-11-01 to 11-05 0 views. Orders 2026-10-27 to 11-06: 0. The 2026-11-06 spend (16.55 shekels) is past the 15.81 daily budget, so delivery has nearly stopped until the account day ends. Under the stop rule; nothing changed. FINAL 2026-11-07 about 09:15 UTC, then paused on the owner's \"Swap now\": Direct still 31.85 shekels (4.50 + 20.15 + 7.20), 93 link clicks, 17 from men 35 to 64; Indirect Kling video 0.35 shekels, 9 impressions, 0 clicks; 0 sales. eBay 2026-11-06 to 11-07: 32 views, 27 from outside eBay. Campaign 120252098000960383 PAUSED."
   },
   {
    "id": "floor-7-switch-check",
@@ -1656,32 +1656,33 @@
   },
   {
    "id": "black-card-listing-swap",
-   "due": "2026-11-12",
+   "due": "2026-11-07",
    "goal": "feedback-runway",
    "what": "Plan step 6: end the white card necklace listing 960118141830, then publish the black card one, each on its own card, one at a time",
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). Not before the running test ends (2026-11-11 New York time): two near-identical listings could break eBay's duplicate rule.",
    "then": "Only once the owner said yes to cards 7f308732 (end) and bdd0ea23 (publish), both planned 2026-11-12. Card 1: end 960118141830 (dial LISTING). Card 2: products.py build <key> --commit. Read back the delivery date a buyer sees. Update the gift page necklace button to the new item only with the owner's yes (docs/shop.md). Mark done when the new listing is live and its date is read back. Same day, approved with the owner's \"1\" (2026-11-06): move the gift page's necklace buttons (Buy now and See it on eBay, cloudflare/pages/public/gifts/index.html) to the new item number, so old pins and the gift guide emails never open an ended listing.",
    "repeat_days": null,
-   "done": false,
-   "outcome": "2026-11-06: owner approved both cards (\"Leave it out. yes bdd0ea23 and 7f308732\"), planned 2026-11-12, yes lasts to 2026-11-13. Order: end 960118141830 first (end_listing.py), then products.py build daughter-love-knot-necklace-black-card --commit. The worn photo stays out by the owner's word. Owner asked 2026-11-06 whether to swap at once; shown that it would pause the running test (about 350 clicks by 2026-11-11 at that day's pace, about $25 unspent), and chose \"Wait until Nov 12\"."
+   "done": true,
+   "outcome": "2026-11-06: owner approved both cards (\"Leave it out. yes bdd0ea23 and 7f308732\"), planned 2026-11-12, yes lasts to 2026-11-13. Order: end 960118141830 first (end_listing.py), then products.py build daughter-love-knot-necklace-black-card --commit. The worn photo stays out by the owner's word. Owner asked 2026-11-06 whether to swap at once; shown that it would pause the running test (about 350 clicks by 2026-11-11 at that day's pace, about $25 unspent), and chose \"Wait until Nov 12\". DONE 2026-11-07 (owner \"Swap now\"): Meta test campaign 120252098000960383 paused, 960118141830 ended (09:19 UTC), black card live as 960165860072 (offer 347668673011, 12% ad 4506196270014), buyers see 2026-11-20 to 11-24 (latest 17 days). end_listing removed Facebook posts 152 (the gift page Reel) and 154. Gift page buttons NOT moved: the section shows white card photos and white card shipping dates, so the owner is asked first (update the section or take the necklace off)."
   },
   {
    "id": "black-card-ad-set",
-   "due": "2026-11-12",
+   "due": "2026-11-07",
    "goal": "feedback-runway",
    "what": "Plan step 7: build TWO black card ads PAUSED, each in its own ad set (the real-looking people ad and the cartoon one, owner \"Make both and compare\" and \"Double: $69.98\", 2026-11-07); the owner turns on AI info and switches them on (step 8)",
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). Own ad set so Meta cannot starve it (the video got 0.24 shekels against 20.03).",
    "then": "Link: the new listing. Traffic, link clicks, 15.81 shekels a day, 7 days (2026-11-12 to 11-18). United States, men 35 to 64 (backed by the 2026-11-06 read: 14 of 70 clickers were men 35 to 64, 47 were 65+). Drop any placement the final read of the running test shows as empty clicks. Read back PAUSED, then tell the owner. Mark done when read back paused. The video: reels/ads/black-card/black-card-ad.mp4 (owner watched it first). Voice licence settled: the owner accepts the risk of the free ElevenLabs plan's audio in paid ads (\"I accept the risk.\", 2026-11-07). Two ad sets, identical in everything but the video: same link, goal, 15.81 shekels a day each, dates and audience. Videos: reels/ads/black-card/black-card-ad.mp4 (real-looking) and the cartoon cut (see black-card-video-ad).",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "Built PAUSED 2026-11-07 with meta_ad.py build reels/ads/black-card/meta_spec.json: campaign 120252146124420383; real-looking: ad set 120252146124480383, ad 120252146126610383; cartoon: ad set 120252146126750383, ad 120252146128650383. US men 35 to 64, 15.81 shekels a day each, 2026-11-07 09:35 to 11-14 09:35 UTC, automatic placements (the test's placement data was too thin to drop any: Instagram 0 clicks from about 18 impressions), every creative feature OPT_OUT, link https://www.ebay.com/itm/960165860072. Waiting on the owner: AI info on both ads, then switch on (step 8)."
   },
   {
    "id": "black-card-ad-read",
-   "due": "2026-11-19",
+   "due": "2026-11-15",
    "goal": "feedback-runway",
    "what": "Plan step 9: read the black card ad and apply the plan's rules for each read",
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD).",
-   "then": "Stop rule: $35 spent with 0 sales, or a sale costing more than $16.44 in ads: pause it and say so. Compare eBay outside views with Meta link clicks (under half means junk clicks). A sale under $16.44 in ads: keep to 2026-12-07 at the same budget, any raise the owner's. 0 sales on both ads: stop, and give the owner the plan's three options. Mark done when the owner has decided. Two ads from 2026-11-07: apply the stop rule to each ad set on its own; compare cost per link click and sales, and say plainly that 7 days at $5 a day can name a winner only if the gap is large (brand_ab black-card-meta-ad-2026-11).",
+   "then": "Ads: campaign 120252146124420383; real-looking: ad set 120252146124480383, ad 120252146126610383; cartoon: ad set 120252146126750383, ad 120252146128650383 (python meta_ad.py read 120252146124420383). Stop rule: $35 spent with 0 sales, or a sale costing more than $16.44 in ads: pause it and say so. Compare eBay outside views with Meta link clicks (under half means junk clicks). A sale under $16.44 in ads: keep to 2026-12-07 at the same budget, any raise the owner's. 0 sales on both ads: stop, and give the owner the plan's three options. Mark done when the owner has decided. Two ads from 2026-11-07: apply the stop rule to each ad set on its own; compare cost per link click and sales, and say plainly that 7 days at $5 a day can name a winner only if the gap is large (brand_ab black-card-meta-ad-2026-11).",
    "repeat_days": null,
    "done": false
   },
@@ -1707,13 +1708,14 @@
   },
   {
    "id": "white-necklace-post-removal",
-   "due": "2026-11-12",
+   "due": "2026-11-07",
    "goal": "meta-clicks",
    "what": "Remove post 154 (the white card necklace carousel of 2026-11-02, linking to the gift page at the necklace) once the white listing has ended",
    "why": "Owner \"Remove it on Nov 12\", 2026-11-06: after the swap the gift page's necklace button opens the black card listing, so a post showing a white card and saying silver plated would lead to a different necklace. Meta keeps no numbers for a removed post, so it drops out of the post counts and the slide design test (told to the owner).",
    "then": "After the white listing has ended on 2026-11-12: python meta_post.py delete 154 (Facebook, dial SOCIAL_POST). Instagram has no API delete: ask the owner to remove https://www.instagram.com/p/DfP4AX5mJdS/ by hand, then mark done once both are gone.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "outcome": "Facebook post 154 deleted 2026-11-07 09:20 UTC by end_listing.py's sync, with post 152 (the gift page Reel, which shows the white necklace among the five gifts). Instagram has no API delete: the owner removes https://www.instagram.com/p/DfP4AX5mJdS/ (154) and https://www.instagram.com/reel/DfPoX2FjJJg/ (152) by hand. Mark done when the owner says both are gone."
   },
   {
    "id": "black-card-faster-shipping",
@@ -1723,6 +1725,16 @@
    "why": "Owner \"Start at 17 days\", 2026-11-07: Aoyou quoted 7 to 12 days on 2026-11-07 but 9 to 14 the day before, and on another supplier 17.2% of parcels arrived after its quoted maximum (shipping_policy_apply MARGIN note), so the listing starts at supplierMaxDays 14.",
    "then": "Count black card orders delivered (order_prep / delivery check) and whether each arrived by eBay's latest date. If at least 3 arrived on time and freight.query still reads a 12-day maximum or less, propose the switch to the owner as a card (supplierMaxDays 12 picks Expedited). Not before 3 on-time deliveries; if none yet, move due 7 days and say so. Mark done when the owner has decided.",
    "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "black-card-meta-daily-read",
+   "due": "2026-11-08",
+   "goal": "feedback-runway",
+   "what": "Read the two black card Meta ads every day once the owner has switched them on",
+   "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $16.44 in ads).",
+   "then": "python meta_ad.py status 120252146126610383 120252146128650383; once ACTIVE, python meta_ad.py read 120252146124420383, plus eBay views and orders of 960165860072 (analytics_report.py, sales_report.py). One plain line for the owner. At the stop rule, python meta_ad.py pause <ad set id> and say so. Never switch on, raise or extend. Move due 1 day; last read 2026-11-15, then mark done.",
+   "repeat_days": 1,
    "done": false
   }
  ]

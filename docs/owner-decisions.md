@@ -2165,3 +2165,22 @@ Both black card necklace ads (`reels/ads/black-card/black-card-ad.mp4` and `-car
 an ElevenLabs account on the free plan (read 2026-11-07: 4,612 of 10,000 characters), which has no commercial licence.
 Told: a paid plan removes that risk; the owner chose to run the ads with the free plan's audio and accepts the risk, as
 on 2026-10-25 for post 116. The ads stay at 36.9 s (owner "No, keep it", shown that the winners run 38 to 60 s).
+
+## 2026-11-07: the necklace swap and the two new ads, five days early (owner: "Swap now")
+Asked "Can we run the ad now?". Shown first: the new ads must link to the black card listing, so running them means swapping
+now; the running test had 93 link clicks (17 from men 35 to 64), about $10.07 spent (32.2 shekels), 0 sales, and its clicks
+were reaching eBay (27 outside views against about 29 clicks after the link change), so its answer said little about dads.
+The owner had chosen "Wait until Nov 12" the day before; with these numbers, "Swap now". Done the same morning:
+1. Meta test campaign 120252098000960383 paused (journal), about $25 of its budget unspent.
+2. 960118141830 (white card) ended at 09:19 UTC under card 7f308732; 960165860072 (black card) published under card
+   bdd0ea23, both planned for 2026-11-12 and used on the owner's word. Buyers see 2026-11-20 to 11-24 (latest 17 days), so
+   "Order by Dec 7" in the videos stands. 12% Standard ad on. Backup 1005010453067119 recorded (photos different).
+3. end_listing.py's sync deleted Facebook posts 154 (planned) and 152, the gift page Reel, which shows the white necklace
+   among the five gifts. 152 was not discussed with the owner; it follows the SOCIAL_POST rule that no post stays up about a
+   listing no longer live. Both Instagram copies need the owner's hands (no API delete).
+4. Two ads built PAUSED with the new meta_ad.py: campaign 120252146124420383, real-looking (ad set 120252146124480383,
+   ad 120252146126610383) and cartoon (ad set 120252146126750383, ad 120252146128650383). US men 35 to 64, 15.81
+   shekels a day each, 2026-11-07 09:35 to 11-14 09:35 UTC, automatic placements, every Meta creative feature opted out, link
+   https://www.ebay.com/itm/960165860072. The owner turns on AI info and switches them on.
+5. Not done: the gift page necklace buttons. Its necklace section shows white card photos and white card dates, so moving
+   only the buttons would show one necklace and sell another; the owner is asked first.

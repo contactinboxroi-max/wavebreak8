@@ -27,7 +27,7 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
    after the owner's "Yes, all six" research: black card supplier, men 35 to 54, new ad opening). **APPROVED 2026-11-06**
    (owner "Yes, start it"). Step 1 done: Ad 1 ACTIVE on the eBay link. First read: 70 link clicks at 0.30 shekels, only 14 from
    men 35 to 64 (47 from people 65+), 0 sales (calendar `meta-necklace-ad-daily-read`). Next: steps 3 and 4 (product file
-   card, then the video ad for the owner to watch), then the 2026-11-12 swap. Calendar items `black-card-*`.
+   card, then the video ad for the owner to watch), then the 2026-11-12 swap. Calendar items `black-card-*`. **2026-11-07 (owner "Swap now"): swap done, black card live as 960165860072, both ads built PAUSED (campaign 120252146124420383, `meta_ad.py`). Waiting on the owner: AI info and switch-on, the two Instagram posts by hand, and the gift page necklace section (update it or take it off).**
 1. **Which of findings items 2 to 6 to do** (`docs/reels-findings-2026-11-06.md`; calendar
    `reels-findings-choice`, due 2026-11-07). Start none without a yes. What was shown:
    - 2: for 28 days (2026-11-09 to 2026-12-06), three products get daily posts and the Reel slots
