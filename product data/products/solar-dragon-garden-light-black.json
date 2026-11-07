@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-10-05 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "solar-dragon-garden-light-black",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "SOLAR-DRAGON-LIGHT-BLACK",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -217,5 +217,6 @@
       "_note": "LIVE 2026-10-05 (offer 299008942011). Built by products.py from product data/products/solar-dragon-garden-light-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures.)."
     },
     "fulfillmentOrder": 36
-  }
+  },
+  "_endedNote": "Ended 2026-11-07: the supplier is dead and no backup exists"
 }

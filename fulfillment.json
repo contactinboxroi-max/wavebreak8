@@ -416,7 +416,39 @@
               "isChoice": true,
               "variantPick": "black",
               "cost": 2.31,
-              "note": "Shop1105002131 Store, 10,000+ sold, rating 4.2 of 5. Choice item. Stock 137 on 2026-09-27."
+              "note": "Shop1105002131 Store, 10,000+ sold, rating 4.2 of 5. Choice item. Stock 137 on 2026-09-27.",
+              "backups": [
+                {
+                  "supplierItem": "1005012099696388",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012099696388.html",
+                  "option": {
+                    "Color": "black"
+                  },
+                  "skuId": "12000057499325706",
+                  "cost": 2.46,
+                  "stock": 23,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-11-07",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.96
+                  },
+                  "store": "Stone's Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $2.31 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
@@ -1481,29 +1513,6 @@
         }
       ],
       "_note": "LIVE 2026-10-05 (offer 298999660011). Built by products.py from product data/products/travel-underwear-bag-yellow.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 0c8a2aeb (owner: 'Yes 1 to 5'), out of the ad test (under $1.00 at 12%), at 2%. 3 in 1 travel underwear bag, lemon yellow, category 43504, a look-alike of 188971815994 ($12.99, 2 in 12 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 13 days).)."
-    },
-    {
-      "itemId": "960018673887",
-      "title": "Solar Dragon Garden Stake Light, Fire Breathing Dragon Outdoor Yard Decor",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single, $58.48, SKU SOLAR-DRAGON-LIGHT-BLACK (offer 299008942011)",
-          "sku": "SOLAR-DRAGON-LIGHT-BLACK",
-          "components": [
-            {
-              "name": "Solar dragon fire garden stake light, black",
-              "supplierUrl": "https://www.aliexpress.us/item/3256812977644950.html",
-              "isChoice": true,
-              "variantPick": "Color: black (the only option; sku 12000060404789775)",
-              "cost": 23.47,
-              "note": "6Tenghe Boutique Store (store 1105392860), item as described 4.2, rated 4.5, 17 sold, 2 reviews (UK, no size or photo), read 2026-10-05. Choice item. Option black, sku 12000060404789775, $23.47, stock 80, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Material Plastic. Package 27x24x11 cm, 0.334 kg."
-            }
-          ],
-          "cartRule": "One Choice cart, one item. $23.47 is over the $10 US free-ship threshold, but the card's freight read was $1.99 and the cost keeps it, so the cost is never understated. Plus the buyer-state sales tax at checkout."
-        }
-      ],
-      "_note": "LIVE 2026-10-05 (offer 299008942011). Built by products.py from product data/products/solar-dragon-garden-light-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 25811e77 (owner: 'Yes 1 to 5', then 'publish it with the size'), at 2% as the card showed. Solar dragon garden stake light, black, category 29511, a look-alike of 407207082591 ($58.98, 2 in 24 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days). Size about 15x15x9 cm, the owner's decision on other sellers' figures.)."
     },
     {
       "itemId": "960028931158",
