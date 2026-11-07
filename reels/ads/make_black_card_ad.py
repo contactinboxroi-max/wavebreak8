@@ -152,30 +152,39 @@ def shot(src, a, b, dur, layer, out):
 
 
 def music(seconds):
-    """Slow, soft piano and pad, composed here (no licensed audio): Am F C G at 66 bpm, quiet under the voice."""
+    """Slow, soft piano with a string pad, composed here (no licensed audio): Am F C G at 66 bpm. The first cut was
+    inaudible on a phone (owner: "I hear no piano", 2026-11-07): about 15 dB under the voice and mostly below 220 Hz,
+    which phone speakers barely play. Now an octave higher, with piano-like overtones, loud enough to hear on its own;
+    main() dips it under the voice."""
     n = int(SR * seconds)
-    out = np.zeros(n + 4 * SR)
+    out = np.zeros(n + 8 * SR)   # room for the last bar's notes to ring past the end
     hz = lambda m: 440 * 2 ** ((m - 69) / 12)
     beat = 60 / 66
-    t0, bar = 0.0, 0
-    for ch in [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)] * 99:
+
+    def piano(f, dur=2.6):
+        t = np.arange(int(SR * dur)) / SR
+        tone = sum(a * np.sin(2 * np.pi * f * h * t) * np.exp(-t * (1.8 + 1.6 * h))
+                   for h, a in [(1, 1.0), (2, 0.45), (3, 0.22), (4, 0.12), (5, 0.06)])
+        return tone * np.minimum(1, t / 0.004)
+
+    t0 = 0.0
+    for ch in [(69, 72, 76), (65, 69, 72), (60, 64, 67), (67, 71, 74)] * 99:
         if t0 >= seconds:
             break
         tt = np.arange(int(SR * beat * 4)) / SR
-        env = np.minimum(1, tt / 1.2) * np.minimum(1, (tt[-1] - tt) / 0.8 + 0.1)
-        pad = sum(np.sin(2 * np.pi * hz(m - 12) * dd * tt) for m in ch for dd in (0.998, 1.002))
+        env = np.minimum(1, tt / 1.0) * np.minimum(1, (tt[-1] - tt) / 0.8 + 0.1)
+        pad = sum(np.sin(2 * np.pi * hz(m) * dd * tt) + 0.3 * np.sin(4 * np.pi * hz(m) * dd * tt)
+                  for m in ch for dd in (0.997, 1.003))
         i = int(t0 * SR)
-        out[i:i + len(tt)] += 0.02 * pad * env
-        for k, m in enumerate([ch[0], ch[2], ch[1] + 12, ch[2]]):
-            t = np.arange(int(SR * 2.0)) / SR
-            note = np.sin(2 * np.pi * hz(m) * t) * np.exp(-t * 2.2) + 0.25 * np.sin(4 * np.pi * hz(m) * t) * np.exp(-t * 5)
+        out[i:i + len(tt)] += 0.012 * pad * env
+        for k, m in enumerate([ch[0] - 12, ch[2], ch[1] + 12, ch[2]]):
+            note = piano(hz(m))
             j = int((t0 + k * beat) * SR)
-            out[j:j + len(note)] += 0.05 * note
+            out[j:j + len(note)] += (0.11 if k == 0 else 0.08) * note
         t0 += 4 * beat
-        bar += 1
     out = out[:n]
     fade = np.minimum(1, np.arange(n) / (SR * 1.5)) * np.minimum(1, (n - np.arange(n)) / (SR * 2.0))
-    return out * fade * 0.14 / (np.abs(out).max() + 1e-9)
+    return out * fade * 0.32 / (np.abs(out).max() + 1e-9)
 
 
 def main(out):
@@ -226,7 +235,10 @@ def main(out):
             x = x * 0.75 / (np.abs(x).max() + 1e-9)
             a0 = int(at * SR)
             vo[a0:a0 + len(x)] += x[:n - a0]
-        audio = audio * 0.6 + vo
+        # The music dips to about half while the voice speaks and comes back up between lines and at the end.
+        w = np.hanning(int(SR * 0.4))
+        talking = np.clip(np.convolve((np.abs(vo) > 0.01).astype(float), w / w.sum(), "same") * 3, 0, 1)
+        audio = audio * (1 - 0.5 * talking) + vo
     audio = np.clip(audio, -1, 1)
     wav = TMP / "audio.f32"
     wav.write_bytes(audio.astype(np.float32).tobytes())
