@@ -1,282 +1,287 @@
 {
- "_note": "Started 2026-11-06 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
- "key": "daughter-love-knot-necklace-black-card",
- "status": "live",
- "ebay": {
-  "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD",
-  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-  "itemId": "960165860072",
-  "offerId": "347668673011",
-  "categoryId": "155101",
-  "_categoryNote": "155101 Jewelry & Watches > Fashion Jewelry > Necklaces & Pendants, the same leaf as the white card listing it replaces (10 of 12 live comps there, 2026-10-26).",
-  "quantity": 2,
-  "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
-  "supplierMaxDays": 14,
-  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
-  "condition": "NEW_OTHER",
-  "_conditionNote": "NEW shows on eBay as the category's first condition, which in many categories is a promise: New with tags (clothing, bracelets), New with box (beauty), New with box and papers (watches). Use NEW only when that label is true for what ships; otherwise NEW_OTHER, which shows as New without tags, box or papers (owner, 2026-11-03: both watches showed New with box and papers but ship no box, and 26 more live listings showed tags, a box or packaging, each checked against its record).",
-  "_deliveryNote": "Aoyou's freight read 2026-11-06: CAINIAO_FULFILLMENT_STD from CN, 9 to 14 days, $1.99. 14 + 2 to buy + 1 spare = 17, which Expedited 5d (430167209022) covers exactly (docs/meta-one-necklace-plan.md).",
-  "_conditionChoice": "eBay's first condition in 155101 is 'New with tags' (metadata read 2026-11-06); no supplier photo or spec shows a tag, so New without tags."
- },
- "listing": {
-  "title": "To My Daughter Necklace Gift From Dad Love Knot Black Message Card Gift Box",
-  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-  "descriptionHtml": "<h2>A Love Knot Necklace on a Black To My Daughter Card, Signed Love, Dad</h2><p>One silver colored love knot pendant with clear zircon stones on a fine chain, set on a black message card with a gold edge. The card ends: I can't promise to be here for the rest of your life, but I can promise to love you for the rest of mine. Love, Dad.</p><ul><li>In the pack: 1 necklace, 1 message card, 1 gift box</li><li>Pendant: love knot, about 0.62 in (15.7 mm), zircon stones</li><li>Chain: adjustable, about 18 to 20 in, lobster clasp (the supplier's figures)</li></ul><p>Before you buy: the card text is printed as shown in the photo and cannot be changed. The pink ribbon and the flowers in one photo are not included. Colors can look a little different on your screen.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
-  "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
-  "aspects": {
-   "Brand": [
-    "Unbranded"
-   ],
-   "Type": [
-    "Necklace"
-   ],
-   "Color": [
-    "Silver"
-   ],
-   "Style": [
-    "Love Knot Necklace"
-   ],
-   "Theme": [
-    "Love",
-    "Birthday",
-    "Family & Friends"
-   ],
-   "Country of Origin": [
-    "China"
-   ],
-   "Material": [
-    "Metal"
-   ],
-   "Base Metal": [
-    "Copper"
-   ],
-   "Main Stone": [
-    "Cubic Zirconia"
-   ],
-   "Pendant/Locket Type": [
-    "Pendant"
-   ],
-   "Pendant Shape": [
-    "Love Knot"
-   ],
-   "Closure": [
-    "Lobster"
-   ],
-   "Department": [
-    "Women"
-   ],
-   "Necklace Length": [
-    "20 in"
-   ],
-   "Chain Type": [
-    "Cable"
-   ]
+  "_note": "Started 2026-11-06 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "daughter-love-knot-necklace-black-card",
+  "status": "live",
+  "ebay": {
+    "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960165860072",
+    "offerId": "347668673011",
+    "categoryId": "155101",
+    "_categoryNote": "155101 Jewelry & Watches > Fashion Jewelry > Necklaces & Pendants, the same leaf as the white card listing it replaces (10 of 12 live comps there, 2026-10-26).",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "condition": "NEW_OTHER",
+    "_conditionNote": "NEW shows on eBay as the category's first condition, which in many categories is a promise: New with tags (clothing, bracelets), New with box (beauty), New with box and papers (watches). Use NEW only when that label is true for what ships; otherwise NEW_OTHER, which shows as New without tags, box or papers (owner, 2026-11-03: both watches showed New with box and papers but ship no box, and 26 more live listings showed tags, a box or packaging, each checked against its record).",
+    "_deliveryNote": "Aoyou's freight read 2026-11-06: CAINIAO_FULFILLMENT_STD from CN, 9 to 14 days, $1.99. 14 + 2 to buy + 1 spare = 17, which Expedited 5d (430167209022) covers exactly (docs/meta-one-necklace-plan.md).",
+    "_conditionChoice": "eBay's first condition in 155101 is 'New with tags' (metadata read 2026-11-06); no supplier photo or spec shows a tag, so New without tags."
   },
-  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-  "aspectsSkipped": {
-   "Metal": "The spec gives Metals Type Copper and the colour Silvery, no plating, so no silver plated claim.",
-   "Metal Purity": "The supplier record does not state it; we do not invent a value.",
-   "Main Stone Color": "The supplier record does not state it as a field; we do not invent a value.",
-   "Main Stone Shape": "The supplier record does not state it as a field; we do not invent a value.",
-   "Main Stone Creation": "The supplier record does not state it as a field; we do not invent a value.",
-   "Secondary Stone": "The supplier record does not state it as a field; we do not invent a value.",
-   "Setting Style": "The supplier record does not state it as a field; we do not invent a value.",
-   "Cut Grade": "The supplier record does not state it as a field; we do not invent a value.",
-   "Main Stone Treatment": "The supplier record does not state it as a field; we do not invent a value.",
-   "Materials sourced from": "The supplier record does not state it as a field; we do not invent a value."
-  },
-  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-  "gallery": [
-   {
-    "file": "kit images/black_card_neck_hero.png",
-    "slug": "black-card-neck-hero",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/cCsAAeSwYAZq7u16/$_1.PNG?set_id=8800005007"
-   },
-   {
-    "file": "kit images/black_card_neck_value.png",
-    "slug": "black-card-neck-value",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/3i0AAeSwnq1q7u17/$_1.PNG?set_id=8800005007"
-   },
-   {
-    "file": "kit images/black_card_neck_hand.png",
-    "slug": "black-card-neck-hand",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/2zgAAeSwZ5hq7u18/$_1.PNG?set_id=8800005007"
-   },
-   {
-    "file": "kit images/black_card_neck_pendant.png",
-    "slug": "black-card-neck-pendant",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/PKYAAeSwPWJq7u19/$_1.PNG?set_id=8800005007"
-   },
-   {
-    "file": "kit images/black_card_neck_size.png",
-    "slug": "black-card-neck-size",
-    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ekYAAeSwVh9q7u1~/$_1.PNG?set_id=8800005007"
-   }
-  ],
-  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here.",
-  "_aspectsChoice": "From Aoyou's spec read 2026-11-06: Metals Type Copper, Setting Material Zircon, Clasp Type Lobster claw clasp, Gender Women, Origin Mainland China, option Metal Color Silvery; its size photo says 6mm Center Cubic Zirconia. Brand Name reads Filolando, an AliExpress seller mark not printed on anything in the photos (scout.brand_risk passes it), so Unbranded as on every listing here. Necklace Length (one value allowed: 20 in, its longest setting; the description gives 18 to 20) and Chain Type come from its size photo: Adjustable Cable Chain (18 to 20 in) 45 to 50 cm."
- },
- "money": {
-  "price": "34.99",
-  "promotedPct": 0.12,
-  "costBeforeTax": 6.58,
-  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
- },
- "honesty": {
-  "banned": [
-   "sterling",
-   "925",
-   "14k",
-   "18k",
-   "white gold",
-   "rose gold",
-   "gold chain",
-   "gold tone",
-   "plated",
-   "rhodium",
-   "platinum",
-   "stainless",
-   "diamond",
-   "hypoallergenic",
-   "nickel free",
-   "tarnish",
-   "waterproof",
-   "handmade",
-   "hand made",
-   "premium",
-   "high quality",
-   "quality checked",
-   "inspected",
-   "fast shipping",
-   "luxury",
-   "mahogany",
-   "wooden",
-   "wood box",
-   "led box",
-   "light up",
-   "engraved",
-   "custom",
-   "personalized",
-   "personalised",
-   "soulmate",
-   "wife",
-   "mom",
-   "mother",
-   "ribbon",
-   "flowers",
-   "straighten your crown"
-  ],
-  "required": [
-   "in the pack: 1 necklace, 1 message card, 1 gift box",
-   "printed as shown in the photo and cannot be changed",
-   "in one photo are not included"
-  ],
-  "negated": [
-   "The pink ribbon and the flowers"
-  ],
-  "why": "Read 2026-11-06 from Aoyou's own record: option Silvery, Metals Type Copper, Setting Material Zircon, lobster clasp; its photos show the black card with a gold edge (words readable on the first photo) and its size photo gives the 0.62 in pendant, the 6mm center cubic zirconia and an 18 to 20 in adjustable chain. It gives no plating, purity or hypoallergenic claim, so none is made. Its photo of a woman wearing it shows a gold toned chain and is left out (owner: \"Leave it out\", 2026-11-06); the hand photo has a pink ribbon and flowers that do not ship, said in the description. The backup's card has other words (straighten your crown) and a steel chain, so its words are banned here. The card cannot be personalised.",
-  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
- },
- "parts": [
-  {
-   "name": "love knot necklace on a black To My Daughter card, gold edge, Silvery, gift box",
-   "supplierUrl": "https://www.aliexpress.us/item/1005013097806077.html",
-   "option": "Silvery",
-   "cost": 4.59,
-   "isChoice": true,
-   "note": "Item 1005013097806077, Aoyou Jewelry Store (store 1103028188; ratings 4.6 as described, 4.7 shipping, 4.6 communication), one option Metal Color Silvery, sku 12000060266032169, $4.59 (list $9.98), stock 4997, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 9 to 14 days, read 2026-11-06. 3 sold, 1 rating at 5.0. Spec: Brand Name Filolando (seller mark), Copper, Zircon, lobster claw clasp, Choice yes. Not cart-tested or order-tested: the cart is the authority on the landed cost."
-  }
- ],
- "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
- "cartRule": "One cart, one item. $4.59 is under the $10 US free-ship threshold, so freight $1.99 applies. Plus the buyer-state sales tax at checkout.",
- "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
- "supplierVideo": {
-  "urls": [],
-  "showsWhatShips": null,
-  "note": "The 2026-11-06 product.get reply carries no video. The supplier page itself was not read for one."
- },
- "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
- "evidence": {
-  "card": "bdd0ea23",
-  "research": "docs/meta-one-necklace-plan.md (2026-11-06, research item 1)",
-  "summary": "Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06."
- },
- "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
- "registry": {
   "listing": {
-   "key": "daughter-love-knot-necklace-black-card",
-   "itemId": "960165860072",
-   "title": "To My Daughter Necklace Gift From Dad Love Knot Black Message Card Gift Box",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single",
-     "price": "34.99",
-     "landed": 7.47,
-     "costBeforeTax": 6.58,
-     "skus": [
-      "DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD"
-     ],
-     "offers": [
-      "347668673011"
-     ]
-    }
-   ],
-   "promotedPct": 0.12,
-   "_note": "LIVE 2026-11-07 (offer 347668673011). Built by products.py from product data/products/daughter-love-knot-necklace-black-card.json, which holds the copy, the honesty bans and the evidence (Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06.)."
-  },
-  "listingsOrder": 84,
-  "fulfillment": {
-   "itemId": "960165860072",
-   "title": "To My Daughter Necklace Gift From Dad Love Knot Black Message Card Gift Box",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "Single, $34.99, SKU DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD (offer 347668673011)",
-     "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD",
-     "components": [
+    "title": "To My Daughter Necklace Gift From Dad Love Knot Black Message Card Gift Box",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Love Knot Necklace on a Black To My Daughter Card, Signed Love, Dad</h2><p>One silver colored love knot pendant with clear zircon stones on a fine chain, set on a black message card with a gold edge. The card ends: I can't promise to be here for the rest of your life, but I can promise to love you for the rest of mine. Love, Dad.</p><ul><li>In the pack: 1 necklace, 1 message card, 1 gift box</li><li>Pendant: love knot, about 0.62 in (15.7 mm), zircon stones</li><li>Chain: adjustable, about 18 to 20 in, lobster clasp (the supplier's figures)</li></ul><p>Before you buy: the card text is printed as shown in the photo and cannot be changed. The pink ribbon and the flowers in one photo are not included. In the photo of the necklace being worn, the chain looks gold colored: the chain that ships is silver colored, as in the other photos. Colors can look a little different on your screen.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Pendant Shape": [
+        "Love Knot"
+      ],
+      "Closure": [
+        "Lobster"
+      ],
+      "Color": [
+        "Silver"
+      ],
+      "Material": [
+        "Metal"
+      ],
+      "Necklace Length": [
+        "20 in"
+      ],
+      "Main Stone": [
+        "Cubic Zirconia"
+      ],
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Necklace"
+      ],
+      "Department": [
+        "Women"
+      ],
+      "Pendant/Locket Type": [
+        "Pendant"
+      ],
+      "Style": [
+        "Love Knot Necklace"
+      ],
+      "Theme": [
+        "Love",
+        "Birthday",
+        "Family & Friends"
+      ],
+      "Base Metal": [
+        "Copper"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Chain Type": [
+        "Cable"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Metal": "The spec gives Metals Type Copper and the colour Silvery, no plating, so no silver plated claim.",
+      "Metal Purity": "The supplier record does not state it; we do not invent a value.",
+      "Main Stone Color": "The supplier record does not state it as a field; we do not invent a value.",
+      "Main Stone Shape": "The supplier record does not state it as a field; we do not invent a value.",
+      "Main Stone Creation": "The supplier record does not state it as a field; we do not invent a value.",
+      "Secondary Stone": "The supplier record does not state it as a field; we do not invent a value.",
+      "Setting Style": "The supplier record does not state it as a field; we do not invent a value.",
+      "Cut Grade": "The supplier record does not state it as a field; we do not invent a value.",
+      "Main Stone Treatment": "The supplier record does not state it as a field; we do not invent a value.",
+      "Materials sourced from": "The supplier record does not state it as a field; we do not invent a value."
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
       {
-       "name": "love knot necklace on a black To My Daughter card, gold edge, Silvery, gift box",
-       "supplierUrl": "https://www.aliexpress.us/item/1005013097806077.html",
-       "isChoice": true,
-       "variantPick": "Silvery",
-       "cost": 4.59,
-       "note": "Item 1005013097806077, Aoyou Jewelry Store (store 1103028188; ratings 4.6 as described, 4.7 shipping, 4.6 communication), one option Metal Color Silvery, sku 12000060266032169, $4.59 (list $9.98), stock 4997, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 9 to 14 days, read 2026-11-06. 3 sold, 1 rating at 5.0. Spec: Brand Name Filolando (seller mark), Copper, Zircon, lobster claw clasp, Choice yes. Not cart-tested or order-tested: the cart is the authority on the landed cost.",
-       "backups": [
-        {
-         "supplierItem": "1005010453067119",
-         "supplierUrl": "https://www.aliexpress.us/item/1005010453067119.html",
-         "option": {
-          "Metal color": "Silver black box"
-         },
-         "skuId": "12000052461635458",
-         "cost": 4.75,
-         "stock": 996,
-         "photoMatch": "different",
-         "freight": [
-          {
-           "code": "CAINIAO_FULFILLMENT_STD",
-           "ship_from_country": "CN",
-           "free_shipping": false,
-           "shipping_fee_cent": "1.99",
-           "free_shipping_threshold": null,
-           "min_delivery_days": 7,
-           "max_delivery_days": 12
-          }
-         ],
-         "read": "2026-11-07",
-         "via": "backups.py add (aliexpress_api product.get + freight.query)",
-         "store": "Shop1105184472 Store",
-         "sharesStock": false
-        }
-       ]
+        "file": "kit images/black_card_neck_hero.png",
+        "slug": "black-card-neck-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/cCsAAeSwYAZq7u16/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/black_card_neck_worn.png",
+        "slug": "black-card-neck-worn",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/S9AAAeSwZ5hq71S~/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/black_card_neck_value.png",
+        "slug": "black-card-neck-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/3i0AAeSwnq1q7u17/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/black_card_neck_hand.png",
+        "slug": "black-card-neck-hand",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/2zgAAeSwZ5hq7u18/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/black_card_neck_pendant.png",
+        "slug": "black-card-neck-pendant",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/PKYAAeSwPWJq7u19/$_1.PNG?set_id=8800005007"
+      },
+      {
+        "file": "kit images/black_card_neck_size.png",
+        "slug": "black-card-neck-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ekYAAeSwVh9q7u1~/$_1.PNG?set_id=8800005007"
       }
-     ],
-     "cartRule": "One cart, one item. $4.59 is under the $10 US free-ship threshold, so freight $1.99 applies. Plus the buyer-state sales tax at checkout."
-    }
-   ],
-   "_note": "LIVE 2026-11-07 (offer 347668673011). Built by products.py from product data/products/daughter-love-knot-necklace-black-card.json, which holds the copy, the honesty bans and the evidence (Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06.)."
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here.",
+    "_aspectsChoice": "From Aoyou's spec read 2026-11-06: Metals Type Copper, Setting Material Zircon, Clasp Type Lobster claw clasp, Gender Women, Origin Mainland China, option Metal Color Silvery; its size photo says 6mm Center Cubic Zirconia. Brand Name reads Filolando, an AliExpress seller mark not printed on anything in the photos (scout.brand_risk passes it), so Unbranded as on every listing here. Necklace Length (one value allowed: 20 in, its longest setting; the description gives 18 to 20) and Chain Type come from its size photo: Adjustable Cable Chain (18 to 20 in) 45 to 50 cm."
   },
-  "fulfillmentOrder": 85
- }
+  "money": {
+    "price": "34.99",
+    "promotedPct": 0.12,
+    "costBeforeTax": 6.58,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "sterling",
+      "925",
+      "14k",
+      "18k",
+      "white gold",
+      "rose gold",
+      "gold chain",
+      "gold tone",
+      "plated",
+      "rhodium",
+      "platinum",
+      "stainless",
+      "diamond",
+      "hypoallergenic",
+      "nickel free",
+      "tarnish",
+      "waterproof",
+      "handmade",
+      "hand made",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping",
+      "luxury",
+      "mahogany",
+      "wooden",
+      "wood box",
+      "led box",
+      "light up",
+      "engraved",
+      "custom",
+      "personalized",
+      "personalised",
+      "soulmate",
+      "wife",
+      "mom",
+      "mother",
+      "ribbon",
+      "flowers",
+      "straighten your crown"
+    ],
+    "required": [
+      "in the pack: 1 necklace, 1 message card, 1 gift box",
+      "printed as shown in the photo and cannot be changed",
+      "in one photo are not included"
+    ],
+    "negated": [
+      "The pink ribbon and the flowers"
+    ],
+    "why": "Read 2026-11-06 from Aoyou's own record: option Silvery, Metals Type Copper, Setting Material Zircon, lobster clasp; its photos show the black card with a gold edge (words readable on the first photo) and its size photo gives the 0.62 in pendant, the 6mm center cubic zirconia and an 18 to 20 in adjustable chain. It gives no plating, purity or hypoallergenic claim, so none is made. Its photo of a woman wearing it shows a gold colored chain; it was left out (owner: \"Leave it out\", 2026-11-06), then used as the second photo (owner: \"The supplier photo is fine. Use that\", then \"yes\", 2026-11-07), with a description line saying the chain that ships is silver colored; the hand photo has a pink ribbon and flowers that do not ship, said in the description. The backup's card has other words (straighten your crown) and a steel chain, so its words are banned here. The card cannot be personalised.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "love knot necklace on a black To My Daughter card, gold edge, Silvery, gift box",
+      "supplierUrl": "https://www.aliexpress.us/item/1005013097806077.html",
+      "option": "Silvery",
+      "cost": 4.59,
+      "isChoice": true,
+      "note": "Item 1005013097806077, Aoyou Jewelry Store (store 1103028188; ratings 4.6 as described, 4.7 shipping, 4.6 communication), one option Metal Color Silvery, sku 12000060266032169, $4.59 (list $9.98), stock 4997, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 9 to 14 days, read 2026-11-06. 3 sold, 1 rating at 5.0. Spec: Brand Name Filolando (seller mark), Copper, Zircon, lobster claw clasp, Choice yes. Not cart-tested or order-tested: the cart is the authority on the landed cost."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $4.59 is under the $10 US free-ship threshold, so freight $1.99 applies. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The 2026-11-06 product.get reply carries no video. The supplier page itself was not read for one."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "bdd0ea23",
+    "research": "docs/meta-one-necklace-plan.md (2026-11-06, research item 1)",
+    "summary": "Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "daughter-love-knot-necklace-black-card",
+      "itemId": "960165860072",
+      "title": "To My Daughter Necklace Gift From Dad Love Knot Black Message Card Gift Box",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "34.99",
+          "landed": 7.47,
+          "costBeforeTax": 6.58,
+          "skus": [
+            "DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD"
+          ],
+          "offers": [
+            "347668673011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-11-07 (offer 347668673011). Built by products.py from product data/products/daughter-love-knot-necklace-black-card.json, which holds the copy, the honesty bans and the evidence (Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06.)."
+    },
+    "listingsOrder": 84,
+    "fulfillment": {
+      "itemId": "960165860072",
+      "title": "To My Daughter Necklace Gift From Dad Love Knot Black Message Card Gift Box",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $34.99, SKU DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD (offer 347668673011)",
+          "sku": "DAUGHTER-LOVE-KNOT-NECKLACE-BLACK-CARD",
+          "components": [
+            {
+              "name": "love knot necklace on a black To My Daughter card, gold edge, Silvery, gift box",
+              "supplierUrl": "https://www.aliexpress.us/item/1005013097806077.html",
+              "isChoice": true,
+              "variantPick": "Silvery",
+              "cost": 4.59,
+              "note": "Item 1005013097806077, Aoyou Jewelry Store (store 1103028188; ratings 4.6 as described, 4.7 shipping, 4.6 communication), one option Metal Color Silvery, sku 12000060266032169, $4.59 (list $9.98), stock 4997, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 9 to 14 days, read 2026-11-06. 3 sold, 1 rating at 5.0. Spec: Brand Name Filolando (seller mark), Copper, Zircon, lobster claw clasp, Choice yes. Not cart-tested or order-tested: the cart is the authority on the landed cost.",
+              "backups": [
+                {
+                  "supplierItem": "1005010453067119",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005010453067119.html",
+                  "option": {
+                    "Metal color": "Silver black box"
+                  },
+                  "skuId": "12000052461635458",
+                  "cost": 4.75,
+                  "stock": 996,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 12
+                    }
+                  ],
+                  "read": "2026-11-07",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "Shop1105184472 Store",
+                  "sharesStock": false
+                }
+              ]
+            }
+          ],
+          "cartRule": "One cart, one item. $4.59 is under the $10 US free-ship threshold, so freight $1.99 applies. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-11-07 (offer 347668673011). Built by products.py from product data/products/daughter-love-knot-necklace-black-card.json, which holds the copy, the honesty bans and the evidence (Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06.)."
+    },
+    "fulfillmentOrder": 85
+  }
 }

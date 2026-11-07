@@ -2202,3 +2202,22 @@ by then, since an eBay sale cannot be told apart by ad. Card a1fbdbdb (planned 2
 calendar `black-card-budget-move`. Skipped (owner: "Skip idea 1"): making the hand-held photo the listing's first photo. Asked for its logic and proof:
 there is none for this store, only Mark's "ad and page must match" and a general rule of thumb, and the first photo also
 drives eBay search clicks either way.
+
+## 2026-11-07: the worn photo goes on the black card necklace (owner: "The supplier photo is fine. Use that", then "yes")
+Asked how our landing page's value equation compares with the sellers who sell this gift (eBay: 364580446193 235 sold,
+294500983323 303 sold, 145266583753 347 sold across two options; own stores: Krestella, Sugar Spring, Bencartz). Found:
+the photos are about level; the gaps are trust (99.2% to 100% from 812 to 2,828 ratings against our 77.8% from 25, 0
+sold, shipping from Israel) and speed (Nov 10 to 17 against Nov 20 to 24); price and box are alike; our refund is better
+(we pay return shipping, 2 of the 3 eBay leaders do not). Asked why we cannot show a girl wearing it: the supplier's only
+worn photo shows a gold colored chain against our silver, AI people are not allowed on eBay listings, and a real photo
+needs a sample. The owner chose the supplier photo, reversing "Leave it out" (2026-11-06):
+1. 960165860072 gains it as the second photo (`kit images/black_card_neck_worn.png`, `reskin_apply.py --insert --at 1`,
+   journal d76f8ff80abb, undo `python reskin_apply.py daughter-love-knot-necklace-black-card --restore --commit`). The
+   first photo is unchanged.
+2. The description gains, before the photo went up, under Before you buy: "In the photo of the necklace being worn, the
+   chain looks gold colored: the chain that ships is silver colored, as in the other photos." (card d5294fab, read back;
+   backup `product data/description_backups/daughter-love-knot-necklace-black-card_2026-11-07.html`). Without it the
+   page's own line "If a photo shows something that does not ship, we say so." would be false.
+Risk told before the yes: a buyer who expects the gold chain may return it or claim "not as described". Title unchanged.
+Shown and not yet answered: a second photo with "Free shipping / 30 day full refund" and the headline "Words She Can
+Keep, Signed Love, Dad, on a Love Knot Necklace".
