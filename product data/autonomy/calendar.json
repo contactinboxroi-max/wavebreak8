@@ -1714,6 +1714,16 @@
    "then": "After the white listing has ended on 2026-11-12: python meta_post.py delete 154 (Facebook, dial SOCIAL_POST). Instagram has no API delete: ask the owner to remove https://www.instagram.com/p/DfP4AX5mJdS/ by hand, then mark done once both are gone.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "black-card-faster-shipping",
+   "due": "2026-11-26",
+   "goal": "orders-arrive",
+   "what": "Black card necklace: propose moving from Expedited 5d (about 17 days shown) to Expedited (about 15) once its first orders arrived on time",
+   "why": "Owner \"Start at 17 days\", 2026-11-07: Aoyou quoted 7 to 12 days on 2026-11-07 but 9 to 14 the day before, and on another supplier 17.2% of parcels arrived after its quoted maximum (shipping_policy_apply MARGIN note), so the listing starts at supplierMaxDays 14.",
+   "then": "Count black card orders delivered (order_prep / delivery check) and whether each arrived by eBay's latest date. If at least 3 arrived on time and freight.query still reads a 12-day maximum or less, propose the switch to the owner as a card (supplierMaxDays 12 picks Expedited). Not before 3 on-time deliveries; if none yet, move due 7 days and say so. Mark done when the owner has decided.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
