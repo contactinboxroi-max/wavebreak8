@@ -2145,3 +2145,17 @@ Made with it, so the approved plan stays covered: the META_AD dial now reads "th
 listing's worst-case net. Nothing else about the dial changed: Claude builds paused, reads and pauses at the stop rule; only
 the owner switches on and pays. Calendar items tagged goal 10 now read goal 3; the Search Console indexing ask is dropped.
 The cold email plan (gift guide writers, pitched on the page) is unchanged and still comes to the owner on 2026-11-15.
+
+## 2026-11-07: AI may make products, with limits; two necklace ads tested (owner: "Make both and compare but allow ai made necklace and products in general", then "Yes, with your limits" and "Double: $69.98")
+The owner expected an animated ad and got a real-looking one; Claude had read "Go with the people ad" as the real-looking
+kind and had not shown a sample frame first. Shown and approved:
+1. **Charter goal 7:** AI may make the product itself, for any product, in ads and posts, and people may hold or wear it,
+   within limits: it looks like the real product at a glance (same kind, colour and metal or material look, nothing it
+   does not have such as gold, extra parts or a different box); printed words only from the real photo, never AI-written;
+   every ad or post that shows an AI-made product ends on its real photo; never on eBay listings; the AI label on.
+   Risk told: a product that arrives looking different means returns and "not as described" claims on a 77.8% (25)
+   feedback score, and Meta bans misleading ads.
+2. **Two ads, two ad sets:** the real-looking people ad (made 2026-11-07) and a cartoon version with the same script,
+   voice and real product shots, each at 15.81 shekels a day for 7 days from 2026-11-12: $69.98 new, about $104.97 with
+   the running test. Registered as brand_ab `black-card-meta-ad-2026-11`, one variable: the style of the people scenes.
+Claude shows one cartoon sample picture before making the rest.

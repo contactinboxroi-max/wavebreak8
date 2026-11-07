@@ -1669,9 +1669,9 @@
    "id": "black-card-ad-set",
    "due": "2026-11-12",
    "goal": "feedback-runway",
-   "what": "Plan step 7: build the black card ad PAUSED in its own ad set; the owner turns on AI info and switches it on (step 8)",
+   "what": "Plan step 7: build TWO black card ads PAUSED, each in its own ad set (the real-looking people ad and the cartoon one, owner \"Make both and compare\" and \"Double: $69.98\", 2026-11-07); the owner turns on AI info and switches them on (step 8)",
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). Own ad set so Meta cannot starve it (the video got 0.24 shekels against 20.03).",
-   "then": "Link: the new listing. Traffic, link clicks, 15.81 shekels a day, 7 days (2026-11-12 to 11-18). United States, men 35 to 64 (backed by the 2026-11-06 read: 14 of 70 clickers were men 35 to 64, 47 were 65+). Drop any placement the final read of the running test shows as empty clicks. Read back PAUSED, then tell the owner. Mark done when read back paused. The video: reels/ads/black-card/black-card-ad.mp4 (owner watched it first). Ask the owner about the ElevenLabs paid plan before switch-on.",
+   "then": "Link: the new listing. Traffic, link clicks, 15.81 shekels a day, 7 days (2026-11-12 to 11-18). United States, men 35 to 64 (backed by the 2026-11-06 read: 14 of 70 clickers were men 35 to 64, 47 were 65+). Drop any placement the final read of the running test shows as empty clicks. Read back PAUSED, then tell the owner. Mark done when read back paused. The video: reels/ads/black-card/black-card-ad.mp4 (owner watched it first). Ask the owner about the ElevenLabs paid plan before switch-on. Two ad sets, identical in everything but the video: same link, goal, 15.81 shekels a day each, dates and audience. Videos: reels/ads/black-card/black-card-ad.mp4 (real-looking) and the cartoon cut (see black-card-video-ad).",
    "repeat_days": null,
    "done": false
   },
@@ -1681,7 +1681,7 @@
    "goal": "feedback-runway",
    "what": "Plan step 9: read the black card ad and apply the plan's rules for each read",
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD).",
-   "then": "Stop rule: $35 spent with 0 sales, or a sale costing more than $16.44 in ads: pause it and say so. Compare eBay outside views with Meta link clicks (under half means junk clicks). A sale under $16.44 in ads: keep to 2026-12-07 at the same budget, any raise the owner's. 0 sales on both ads: stop, and give the owner the plan's three options. Mark done when the owner has decided.",
+   "then": "Stop rule: $35 spent with 0 sales, or a sale costing more than $16.44 in ads: pause it and say so. Compare eBay outside views with Meta link clicks (under half means junk clicks). A sale under $16.44 in ads: keep to 2026-12-07 at the same budget, any raise the owner's. 0 sales on both ads: stop, and give the owner the plan's three options. Mark done when the owner has decided. Two ads from 2026-11-07: apply the stop rule to each ad set on its own; compare cost per link click and sales, and say plainly that 7 days at $5 a day can name a winner only if the gap is large (brand_ab black-card-meta-ad-2026-11).",
    "repeat_days": null,
    "done": false
   },

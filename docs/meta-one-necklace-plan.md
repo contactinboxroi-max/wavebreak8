@@ -13,7 +13,7 @@ read, and the hidden reels watched".
 - **Channel:** Meta ads straight to the eBay listing, no page in between.
 - **Honest odds:** a capped bet, not a sure thing. Sellers do run Meta ads to eBay, and others have paid Meta for over a year
   to sell this gift to this buyer, but nobody I found does both, and the two suppliers below have very few sales.
-- **Money at risk:** $34.99 already running, plus a new $34.99, about $69.98. If it sells, about $95 more could run from Nov 19 to Dec 7 at the same $5 a day, only on the owner's yes.
+- **Money at risk:** $34.99 already running, plus a new $34.99, about $69.98. **Raised 2026-11-07 (owner "Double: $69.98"):** two new ads, the real-looking people ad and a cartoon one, each in its own ad set at 15.81 shekels a day for 7 days, so $69.98 new and about $104.97 in all. If it sells, about $95 more could run from Nov 19 to Dec 7 at the same $5 a day, only on the owner's yes.
 
 ## What the research found
 **1. A faster supplier exists.** 52 AliExpress listings read, photos of 5 viewed.

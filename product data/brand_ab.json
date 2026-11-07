@@ -1068,13 +1068,14 @@
    "readRule": "Read on 2026-11-19 by docs/meta-one-necklace-plan.md 'The rules for each read': Meta spend, link clicks and cost per click by age, gender and placement; eBay outside views and orders of the black card listing.",
    "question": "Does one video ad in the shape of the long-running competitor ads (AI people open it, a voice reads the card, $34.99 plainly at the end), shown to US men 35 to 64, sell the black card necklace at an ad cost per sale under its $16.44 worst-case net?",
    "why": "Owner 'Yes, start it' (2026-11-06) and 'Go with the people ad and a voice' (2026-11-07). Shape from docs/necklace-ad-breakdowns.md; audience from the 2026-11-06 read (only 14 of 70 clickers were men 35 to 64).",
-   "one_variable": "None: a single arm with a stop rule, not an A/B. The running test (2026-11-05 to 11-11, white card, all adults 25 to 65+, a still) is a different product, audience and ad, so nothing is compared to it as a finding.",
-   "assignment": "Its own ad set, 15.81 shekels a day for 7 days (2026-11-12 to 11-18), link clicks, United States, men 35 to 64. Built paused; the owner turns on Meta's AI info and switches it on.",
+   "one_variable": "THE STYLE OF THE AI PEOPLE SCENES: real-looking against cartoon (owner \"Make both and compare\", 2026-11-07). Script, voice, real product shots, end card, link, audience, budget and dates are the same; each ad has its own ad set so Meta cannot starve one. With about $35 each, a winner is named only on a large gap; otherwise it is a lead.",
+   "assignment": "Two ad sets, 15.81 shekels a day each for 7 days (2026-11-12 to 11-18), link clicks, United States, men 35 to 64. Built paused; the owner turns on Meta's AI info and switches them on. $69.98 in all (owner \"Double: $69.98\").",
    "honesty": "AI people never touch or wear the product and carry an 'AI-made scene' note; the product is only the supplier's real photos (Kling camera moves checked frame by frame); no discount; no caption says a real daughter cried. Asset: reels/ads/make_black_card_ad.py.",
    "arms": [
-    "people ad"
+    "real-looking people",
+    "cartoon people"
    ],
-   "stop": "$35 spent with 0 sales, or a sale costing more than $16.44 in ads: Claude pauses it (dial META_AD)."
+   "stop": "Per ad set: $35 spent with 0 sales, or a sale costing more than $16.44 in ads: Claude pauses that ad set (dial META_AD)."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",
