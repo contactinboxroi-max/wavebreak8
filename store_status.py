@@ -111,22 +111,29 @@ def check_drift():
 
 
 def check_messages():
-    """Buyer messages awaiting reply. eBay's own notices are not buyer mail."""
+    """Buyer messages awaiting reply. eBay's own notices are not buyer mail, and neither is a seller writing
+    about something this account bought (owner's purchases of 2026-11-07 drew stock replies counted as buyers)."""
     try:
         import list as L
         import active_listings as A
-        xml = A.trading("GetMyMessages", L.mint_access_token(),
-                        "<DetailLevel>ReturnHeaders</DetailLevel>")
+        token = L.mint_access_token()
+        xml = A.trading("GetMyMessages", token, "<DetailLevel>ReturnHeaders</DetailLevel>")
         if "<Ack>" not in xml:
             return f"MESSAGES   {FAIL}: no Ack in response (edge-blocked?)", False, False
         blocks = re.findall(r"<Message>(.*?)</Message>", xml, re.S)
-        buyer = []
+        waiting = []
         for b in blocks:
             snd = re.search(r"<Sender>(.*?)</Sender>", b)
             rep = re.search(r"<Replied>(.*?)</Replied>", b)
+            item = re.search(r"<ItemID>(.*?)</ItemID>", b)
             if snd and snd.group(1).strip().lower() != "ebay":
                 if not rep or rep.group(1).strip().lower() != "true":
-                    buyer.append(snd.group(1).strip())
+                    waiting.append((snd.group(1).strip(), item.group(1) if item else ""))
+        buyer = [s for s, _ in waiting]
+        if waiting:   # an unreadable purchase list leaves every message counted, the safe way round
+            bought = set(re.findall(r"<ItemID>(\d+)</ItemID>", A.trading(
+                "GetOrders", token, "<NumberOfDays>30</NumberOfDays><OrderRole>Buyer</OrderRole><OrderStatus>All</OrderStatus>")))
+            buyer = [s for s, i in waiting if i not in bought]
         if buyer:
             return (f"MESSAGES   ACTION: {len(buyer)} unanswered from {', '.join(buyer[:3])}",
                     True, True)
