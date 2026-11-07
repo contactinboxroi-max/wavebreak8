@@ -46,12 +46,12 @@ Reviews cannot settle it: 358 reviews on 16 similar necklaces, 101 with words, 1
 **Our running ad is set to both genders, 25 to 65+, and Meta looks for clickers,** which may explain 0 taps from 85 visits. Unproven until its age and gender split is read.
 
 **4. How the long-running ads open.** 25 videos from 15 advertisers, viewed at 0.6 and 2.4 seconds. Length 32 to 81 seconds, middle 46. 18 of the 25 video files are 300 days or older.
-- 24 of 25 open on people, usually a crying or hugging daughter or a gift being handed over, with a white caption box. The other is the oldest of all (611 days): a hand holding the open box with the card inside, the shot our supplier's photo can give.
+- 24 of 25 open on people, usually a crying or hugging daughter or a gift being handed over, with a white caption box. The other opens on a hand holding the open box with the card inside, the shot our supplier's photo can give. **Corrected 2026-11-07:** its 611 days was the video file's age, not the ad's run. That ad started Aug 31, 2026 (67 days when read on 2026-11-06) and sells a bracelet at $89.95 (regular $129.95), not a necklace. It is the only one of 58 clips compared that opens on a box in hand, so no necklace ad found proves that opening.
 - 0 of 25 show a price, a discount or product features in those frames. 0 of 25 open on our Ad 2's idea, that a gift may not match its photo.
 - The captions speak to the dad: a promise of a daughter's tears, the dad admitting he is imperfect, what every daughter wishes he would say, a daughter in hard times, or a call-out to girl dads.
 - One crying clip runs on 5 stores, so these are often not their own customers. We do not copy that.
-- No sound was checked, so whether they use voice or music is unknown.
-- 6 of these ads broken down to the end, with sound: [necklace-ad-breakdowns.md](necklace-ad-breakdowns.md).
+- **Sound, corrected 2026-11-07:** the sound of 6 ads was transcribed by software to the end, and all 6 have a voice reading the card aloud. Whether any voice is AI is unknown. Other ads were not checked.
+- The 6 ads broken down to the end, with sound: [necklace-ad-breakdowns.md](necklace-ad-breakdowns.md).
 
 **5. Profit and price.** eBay's own page: its 12% ad fee applies only if some buyer clicked our eBay ad on that item in the last 30 days. A Meta click is not an eBay ad click, so a Meta sale may pay no fee.
 Worst case a sale at $34.99: **$16.44 with the fee, $21.20 without.** At 10 cents a click that pays for about 166 or 214 clicks, so we break even if 0.60% or 0.47% of clickers buy (it was 0.77%). Plans use the $16.44. Narrowing to men may raise the click price; not yet known.
