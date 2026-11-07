@@ -112,9 +112,9 @@ stays off (owner, credits back 2026-12-03).
   footage; the ones about the store or a page reached 3 to 17
   (`docs/reels-findings-2026-11-06.md` item 3). Our Reels still end on a price and an end card,
   which the high ones never do.
-- **APPROVED 2026-11-07, after the 2026-11-09 Reel test** (one variable at a time): the same Reel
-  with and without the price line and sales end card in the video, the caption unchanged.
-  Calendar `reels-no-pitch-test` (2026-11-16).
+- **APPROVED 2026-11-07, then moved up (owner "run both"):** the Reel with and without the price
+  line and sales end card in the video, the caption unchanged, on the same 2026-11-09 cuts as the
+  named buyer test, each Reel carrying one arm of each. Calendar `reels-no-pitch-test`.
 - **The necklace's version is the card's words revealed in a hand,** like the book and envelope
   videos. No sample for now (owner, 2026-11-07): scenes are copied as ideas or made with code or
   AI. So an AI-made hand may open the box, but the card's printed words come only from its real

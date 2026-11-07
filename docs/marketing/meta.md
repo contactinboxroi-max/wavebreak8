@@ -156,6 +156,9 @@ left out. A dropped batch post does not count as scheduled.
 3. **One test per post.** Label every post with the one thing it tests (the opening seconds,
    in-use against on its own, length, time of day). Register the test the way the pin tests are
    (`docs/brand-testing.md`, `product data/brand_ab.json`) and read it by the same rules.
+   One exception (owner "run both", 2026-11-07): the Reels cut from 2026-11-09 carry two tests at
+   once, the opening (named buyer) and the ending (no pitch), rotated so each test has half the
+   Reels each way; the tests field names both (calendar `reels-named-buyer-test`, `reels-no-pitch-test`).
 4. **The weekly batch.** Claude plans every post (picture or Reel, caption, which account, when);
    the owner watches each new Reel cut first, since Claude checks video as still frames only (the
    contact sheet `compose_video.py` writes beside every render, `docs/video.md` step 3). The

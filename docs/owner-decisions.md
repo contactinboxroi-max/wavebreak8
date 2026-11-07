@@ -2248,3 +2248,7 @@ most views show the real product in hands, and a real one would need a sample. T
    come only from the real photo, it ends on the real photo, and the AI label is on.
 3. Yes to a no-pitch Reel test after the 2026-11-09 named buyer test: the video's ending with and without the price line
    and sales end card, captions unchanged. Calendar `reels-no-pitch-test` (2026-11-16).
+4. Then (owner "run both", asked "Why not start the test now?"): the no-pitch test starts with the 2026-11-09 cuts,
+   together with the named buyer test. Every Reel carries one opening arm and one ending arm, rotated so each test has
+   half the Reels each way. The one exception to `docs/marketing/meta.md` rule 3 (one test per post). Risk told: if
+   openings and endings affect each other the reads blur; small, since most viewers leave at 3.2 to 4.6 seconds.
