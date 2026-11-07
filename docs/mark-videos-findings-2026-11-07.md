@@ -25,7 +25,7 @@ The owner asked Claude to study the channel (youtube.com/@markbuildsbrands). The
 ## What we should do, in order
 **1. Read hook rate on both black card ads. Not doing it.** Nothing in the store's code reads 3 second views. It costs nothing and changes nothing live. It separates "the first 3 seconds failed" from "the page failed", which clicks alone cannot do. His 50% comes from purchase-goal ads, so treat it as a comparison between our two ads and not a pass mark. Needs a session with the Meta key (not this computer).
 
-**2. Walk the path on a phone, soon. No record of it being done.** Both black card ads have been running since 2026-11-07, so each day without this is money spent on an untested path. The plan lists eBay's sign-in inside Facebook's browser and a bot check page as problems, and nobody has measured them. The last test had 93 link clicks, 0 sales. Only the owner can do this: open the ad in the Facebook app, tap through to the listing, go as far as the last step before paying, and stop there. Tapping your own running ad costs a click or so.
+**2. Walk the path on a phone. DONE 2026-11-07.** The owner walked it and saw nothing out of the ordinary (one walk from Israel; `docs/meta-one-necklace-plan.md`, "What hurts"). It does not show what a signed-out US buyer sees.
 
 **3. Write the fourth document: what the dad must believe before he buys. Partly done.** The plan's buyer section records his fears (looks cheap, not like the photo, late). A list of beliefs to install or remove does not exist yet. Claude can draft it from `docs/marketing/buyer-words.md` and `docs/necklace-ad-breakdowns.md`. Nothing live changes.
 

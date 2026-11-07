@@ -122,6 +122,8 @@ Written now so a result cannot be argued with later.
 ## What hurts and cannot be fixed by an ad
 Seller score 77.8% positive from 25, located in Israel, eBay's sign-in or guest checkout inside Facebook's browser, and a bot check page I saw for a few seconds on first load. eBay also shows a shorter delivery window only once the new policy is live.
 
+**Walked 2026-11-07 (owner, on a phone): nothing out of the ordinary from the ad through the eBay path.** One walk, by the seller, in Israel, on the ad as it was before the AI label went back on (same link). It does not show what a signed-out US buyer sees. So 0 sales from the last test's 93 clicks has no visibly broken path behind it. What is left to explain it: who clicked (17 of 93 were men 35 to 64), the seller score, and the slower delivery.
+
 ## Not checked or not possible
 - No sound on hidden reels, or on competitor ads other than the 6 in [necklace-ad-breakdowns.md](necklace-ad-breakdowns.md). To check the spoken part of the reels, hear `DfVBBrVxhQQ` (46 seconds) and `DcwPrU-RNCJ` (127 seconds).
 - Live Meta spend and the age split: no Meta key on this computer. Ad numbers are the 15:40 UTC read.
