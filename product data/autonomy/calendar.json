@@ -1735,7 +1735,8 @@
    "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $16.44 in ads).",
    "then": "python meta_ad.py status 120252146126610383 120252146128650383; once ACTIVE, python meta_ad.py read 120252146124420383, plus eBay views and orders of 960165860072 (analytics_report.py, sales_report.py). One plain line for the owner. At the stop rule, python meta_ad.py pause <ad set id> and say so. Never switch on, raise or extend. Move due 1 day; last read 2026-11-15, then mark done.",
    "repeat_days": 1,
-   "done": false
+   "done": false,
+   "outcome": "2026-11-07: switched on by the owner (campaign 120252146124420383, both ad sets and ads ACTIVE; ads IN_PROCESS and PENDING_REVIEW at about 10:10 UTC). Published creatives 1095036903373624 (real-looking) and 1387662773442688 (cartoon) carry the re-cut videos 1631992341739610 and 2166278277294577, link 960165860072, every enhancement OPT_OUT. AI info: set by the owner in Ads Manager, no API field to read it back. An empty 'New Awareness Ad' draft appeared in the UI (not in the API): the owner was told not to switch it on and to delete it."
   }
  ]
 }
