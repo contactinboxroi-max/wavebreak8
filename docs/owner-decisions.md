@@ -2235,3 +2235,16 @@ On 960165860072, both exactly as shown:
    Card 6356ff3e, read back. Its undo is `description_backups/daughter-love-knot-necklace-black-card_2026-11-07_2.html`,
    NOT the `_2026-11-07.html` the journal names: that file holds the text from before the chain line, so restoring it
    would also remove the line the worn photo needs. `description_apply.py` now keeps one backup per write.
+
+## 2026-11-07: no samples for now; scenes are copied or made, and a no-pitch Reel test (owner: "Yes, but I'm not buying samples for now. Scenes should be either copied, or created (code or gen AI)")
+Asked after the first organic research (`docs/marketing/organic-research-2026-11.md`): the unpaid necklace videos with the
+most views show the real product in hands, and a real one would need a sample. The owner:
+1. No sample is bought for now (as on 2026-11-06).
+2. A scene in a post or ad is either copied or made with code or generative AI. Read by Claude as: "copied" means a scene
+   idea or layout taken from a video that worked (a hand opening a pendant, a charm game), or the supplier's own photos and
+   footage of exactly what ships; never another seller's or creator's actual video or photo reposted (their copyright, and
+   Instagram keeps accounts that mostly repost others' content out of recommendations, `docs/marketing/meta.md` rule 7).
+   The charter's limits on AI-made products still bind (goal 7): it looks like the real product at a glance, printed words
+   come only from the real photo, it ends on the real photo, and the AI label is on.
+3. Yes to a no-pitch Reel test after the 2026-11-09 named buyer test: the video's ending with and without the price line
+   and sales end card, captions unchanged. Calendar `reels-no-pitch-test` (2026-11-16).

@@ -112,13 +112,13 @@ stays off (owner, credits back 2026-12-03).
   footage; the ones about the store or a page reached 3 to 17
   (`docs/reels-findings-2026-11-06.md` item 3). Our Reels still end on a price and an end card,
   which the high ones never do.
-- **A test this supports, after the approved 2026-11-09 Reel test** (one variable at a time): the
-  same Reel with and without the price line and sales end card in the video, the caption
-  unchanged.
-- **The necklace's version would be the card's words revealed in a hand,** like the book and
-  envelope videos. The card's printed words may only come from the real photo (charter goal 7), so
-  it needs real footage; the owner declined a sample on 2026-11-06, and that stands unless the
-  owner reopens it.
+- **APPROVED 2026-11-07, after the 2026-11-09 Reel test** (one variable at a time): the same Reel
+  with and without the price line and sales end card in the video, the caption unchanged.
+  Calendar `reels-no-pitch-test` (2026-11-16).
+- **The necklace's version is the card's words revealed in a hand,** like the book and envelope
+  videos. No sample for now (owner, 2026-11-07): scenes are copied as ideas or made with code or
+  AI. So an AI-made hand may open the box, but the card's printed words come only from its real
+  photo (charter goal 7), for example a slow camera move on that photo, and the video ends on it.
 - **A tag line fit for this gift,** such as a daughter tagging her dad, is Claude's idea; none was
   seen in this sample.
 

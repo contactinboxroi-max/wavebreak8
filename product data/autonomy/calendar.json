@@ -1811,6 +1811,16 @@
    "done": false
   },
   {
+   "id": "reels-no-pitch-test",
+   "due": "2026-11-16",
+   "goal": "meta-clicks",
+   "what": "Test Reels with no price line or sales end card in the video against today's ending",
+   "why": "Owner \"Yes, but I'm not buying samples for now. Scenes should be either copied, or created (code or gen AI)\", 2026-11-07, after docs/marketing/organic-research-2026-11.md: the 5 high view unpaid necklace Shorts show no price, discount or end card; the 2 low ones end on a pitch. Runs after reels-named-buyer-test so one variable is read at a time.",
+   "then": "Register the test in product data/brand_ab.json (one variable: the video's ending; arms: today's ending with the price line and sales end card, against no price and no sales end card; today's opening on both, since the named buyer test is not read yet; captions unchanged, claims on both arms per meta.md rule 7k). Cut the week's Reels half each way from supplier footage that shows what ships, or scenes made with code or AI within charter goal 7 (an AI-made product ends on its real photo, with no price on it). Copy a scene's idea from a video that worked, never another seller's or creator's footage (docs/owner-decisions.md, 2026-11-07). The owner watches the cuts first. Read 7 days after the last test Reel: average watch time and reach, and outside-eBay views of each listing in the 3 days after its Reel (analytics_report.py). Mark done when the cuts are in the batch.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
    "id": "black-card-budget-move",
    "due": "2026-11-10",
    "goal": "feedback-runway",
