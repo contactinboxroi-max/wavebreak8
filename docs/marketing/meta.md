@@ -1,5 +1,8 @@
 # Facebook and Instagram (charter goal 7, `meta-clicks`)
 
+Research on what unpaid posts should be and how to judge them (2026-11-07, owner "Yes, start it"):
+`docs/marketing/organic-research-2026-11.md`.
+
 Written 2026-09-28. The goal, its dials and its stated cost live in the charter and in the
 EIGHTH amendment of `docs/owner-decisions.md`. This file is the playbook: what exists, what is
 built, and how a post gets from an idea to Meta.
