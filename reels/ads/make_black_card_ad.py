@@ -29,7 +29,7 @@ TMP = D / "_parts"
 TMP.mkdir(exist_ok=True)
 F = REPO / "brand" / "fonts"
 W, H, FPS, SR = 1080, 1920, 24, 44100
-ORDER_BY = "Dec 7"   # re-read on eBay on 2026-11-12 (calendar black-card-delivery-date) before the ad runs
+ORDER_BY = "Dec 5"   # the store's deadline rule, 2 spare days (meta_post.order_by); owner "Change to Dec 5", 2026-11-07
 
 LINES = ["I never know how to say it out loud.", "So I let this say it for me.", "To my daughter.",
          "Never forget that I love you forever. I hope you believe in yourself as much as I believe in you.",

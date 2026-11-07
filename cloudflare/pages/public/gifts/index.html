@@ -71,7 +71,7 @@
 </head>
 <body>
 
-<div class="bar">Free tracked US shipping. <b id="barline">For Christmas: the watches, the rose and the necklace by Dec 7, the bracelet by Nov 21.</b></div>
+<div class="bar">Free tracked US shipping. <b id="barline">For Christmas: the watches, the rose and the necklace by Dec 5, the bracelet by Nov 20.</b></div>
 
 <header>
   <div class="wrap">
@@ -99,7 +99,7 @@
         <div class="for">For a daughter, from Dad</div>
         <h3>Love Knot Necklace on a Black "To My Daughter" Card</h3>
         <div class="price">$34.99</div>
-        <div class="ship">Arrives in about 13 to 17 days (eBay's estimate), tracked. <b>Order by Dec 7</b> for Christmas.</div>
+        <div class="ship">Arrives in about 13 to 17 days (eBay's estimate), tracked. <b>Order by Dec 5</b> for Christmas.</div>
         <p>Silver colored love knot pendant with zircon stones, on a black card with a gold edge ending "Love, Dad". Gift box included.</p>
         <details><summary>What ships</summary><ul>
           <li>In the pack: 1 necklace, 1 message card, 1 gift box.</li>
@@ -120,7 +120,7 @@
         <div class="for">For a partner, an anniversary</div>
         <h3>Pink Light Up Rose in a Dome, With a Kissing Couple</h3>
         <div class="price">$27.49</div>
-        <div class="ship">Arrives in about 15 to 17 days (eBay's estimate), tracked. <b>Order by Dec 7</b> for Christmas.</div>
+        <div class="ship">Arrives in about 15 to 17 days (eBay's estimate), tracked. <b>Order by Dec 5</b> for Christmas.</div>
         <p>Lights up, in a clear dome. About 8 in tall.</p>
         <details><summary>What ships</summary><ul>
           <li>In the pack: 1 rose dome, pink rose, black base.</li>
@@ -141,7 +141,7 @@
         <div class="for">For her, everyday wear</div>
         <h3>Small Gold Tone Watch, Oval Face, Flower Link Band</h3>
         <div class="price">$39.49</div>
-        <div class="ship">Arrives in about 12 to 16 days (eBay's estimate), tracked. <b>Order by Dec 7</b> for Christmas.</div>
+        <div class="ship">Arrives in about 12 to 16 days (eBay's estimate), tracked. <b>Order by Dec 5</b> for Christmas.</div>
         <p>20 mm oval dial, flower link band. Battery included.</p>
         <figure class="review"><div class="thumbs"><a href="img/review-watch-1.jpg" target="_blank"><img src="img/review-watch-1.jpg" alt="A buyer's photo of the watch on their wrist" loading="lazy"></a><a href="img/review-watch-2.jpg" target="_blank"><img src="img/review-watch-2.jpg" alt="Another buyer's photo of the watch on their wrist" loading="lazy"></a></div><blockquote>"Lightweight and fits my wrist perfectly. Will enjoy if your wrist is smaller."</blockquote><figcaption>Buyers of this same watch at our supplier (US, Feb 2026; Brazil, Sep 2026). 4.9 stars from 66 ratings there (Nov 1, 2026).</figcaption></figure>
         <details><summary>What ships</summary><ul>
@@ -164,7 +164,7 @@
         <div class="for">For her, a classic look</div>
         <h3>Small Gold Tone Oval Watch With Roman Numerals</h3>
         <div class="price">$24.49</div>
-        <div class="ship">Arrives in about 15 to 17 days (eBay's estimate), tracked. <b>Order by Dec 7</b> for Christmas.</div>
+        <div class="ship">Arrives in about 15 to 17 days (eBay's estimate), tracked. <b>Order by Dec 5</b> for Christmas.</div>
         <p>19 mm oval dial, Roman numerals. Battery included.</p>
         <details><summary>What ships</summary><ul>
           <li>In the pack: 1 watch. The pearls, glassware and metal stand in the photos are not included: 1 watch ships.</li>
@@ -185,7 +185,7 @@
         <div class="for">For her, a stocking gift</div>
         <h3>Red Heart Charm Bracelet, Braided Stone Beads</h3>
         <div class="price">$13.90</div>
-        <div class="ship">Arrives in 11 to 31 days (eBay's estimate), tracked. <b>Order by Nov 21</b> for Christmas.</div>
+        <div class="ship">Arrives in 11 to 31 days (eBay's estimate), tracked. <b>Order by Nov 20</b> for Christmas.</div>
         <p>Braided stone beads, sliding knot. Fits 6.3 to 10.2 in wrists.</p>
         <details><summary>What ships</summary><ul>
           <li>In the pack: 1 bracelet. The bracelet comes on its own, with no box or bag.</li>
@@ -220,8 +220,8 @@
 </footer>
 
 <script>
-const ORDER_BY = new Date("2026-11-21T23:59:00-08:00");      // the bracelet
-const ORDER_BY_FAST = new Date("2026-12-07T23:59:00-08:00"); // the two watches, the rose and the necklace
+const ORDER_BY = new Date("2026-11-20T23:59:00-08:00");      // the bracelet
+const ORDER_BY_FAST = new Date("2026-12-05T23:59:00-08:00"); // the two watches, the rose and the necklace
 
 document.querySelectorAll(".gift").forEach(g => {
   const imgs = g.querySelectorAll(".shots img");
@@ -266,7 +266,7 @@ if (days > 0) {
   document.getElementById("clock").innerHTML = "<b>" + n(days) + " left</b> to order the bracelet for Christmas, <b>" + n(fast) + "</b> for the watches, the rose and the necklace.";
 } else if (fast > 0) {
   document.getElementById("clock").innerHTML = "<b>" + n(fast) + " left</b> to order the watches, the rose or the necklace for Christmas.";
-  document.getElementById("barline").textContent = "The watches, the rose and the necklace: order by Dec 7 for Christmas. The bracelet may now arrive after it.";
+  document.getElementById("barline").textContent = "The watches, the rose and the necklace: order by Dec 5 for Christmas. The bracelet may now arrive after it.";
 } else {
   document.getElementById("barline").textContent = "Ordered now, a gift may arrive after Christmas.";
 }
