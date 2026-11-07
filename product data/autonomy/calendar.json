@@ -1778,6 +1778,16 @@
    "then": "Register the test in product data/brand_ab.json (one variable: the opening; arms: named buyer and problem against today's opening; read by average watch time and reach, 7 days after the last test Reel). Cut the week's Reels for products with usable supplier footage, half each way, words inside the safe area (docs/marketing/meta.md 4b), no voice unless the owner says yes. The owner watches the cuts first. Mark done when the cuts are in the batch.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "owner-ai-label-check",
+   "due": "2026-11-07",
+   "goal": "meta-clicks",
+   "what": "OWNER: check that Meta's AI label is still on both black card necklace ads after the Dec 5 video swap, and turn it back on if not",
+   "why": "The 2026-11-07 creative swap (meta_ad.py revideo, owner \"Change to Dec 5\") made new creatives; the label is set by hand in Ads Manager and has no API field to read. Owner: \"I'll have to check when I'm back home\".",
+   "then": "Remind the owner in one line until they say it is on for both, then mark done.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
