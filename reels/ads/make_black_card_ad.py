@@ -231,7 +231,8 @@ def main(out):
     wav = TMP / "audio.f32"
     wav.write_bytes(audio.astype(np.float32).tobytes())
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(vid), "-f", "f32le", "-ar", str(SR), "-ac", "1",
-                    "-i", str(wav), "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", str(out)], check=True)
+                    "-i", str(wav), "-c:v", "copy", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-ar", "48000",
+                    "-movflags", "+faststart", "-shortest", str(out)], check=True)   # stereo 48 kHz: what Meta asks for
     print(f"{out}: {total:.1f} s, {'with the voice' if voice else 'SILENT DRAFT, no voice on file'}")
 
 
