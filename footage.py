@@ -181,7 +181,8 @@ def gather(prod, tok, tw, old):
     sv = prod.get("supplierVideo") or {}
     first = ae_id((prod.get("parts") or [{}])[0].get("supplierUrl"))
     for url in sv.get("urls") or []:   # clips read off the supplier's page by hand, already in the product file
-        clips.append(dict(known.get(url, {}), url=url, source="supplier", aeId=first, part="(product file)",
+        # A clip from another seller says so in the product file (source, aeId); it is never labelled our supplier's.
+        clips.append(dict(known.get(url, {}), url=url, source=sv.get("source", "supplier"), aeId=sv.get("aeId", first), part="(product file)",
                           watched=known.get(url, {}).get("watched") or (sv.get("note") if sv.get("showsWhatShips") is not None else None),
                           showsWhatShips=sv.get("showsWhatShips")))
     for part in prod.get("parts") or []:
@@ -336,7 +337,7 @@ def summary(man):
     for key, p in sorted(man.get("products", {}).items()):
         c = p["clips"]
         n = lambda s: sum(1 for x in c if x["source"] == s and x.get("fetched"))
-        rows.append((key, n("supplier"), n("twin"), n("review-video"), n("review-photo")))
+        rows.append((key, n("supplier"), n("twin") + n("other-seller"), n("review-video"), n("review-photo")))
     print(f"{'product':44} supplier  twin  buyer-video  buyer-photo")
     for r in rows:
         print(f"{r[0][:44]:44} {r[1]:8} {r[2]:5} {r[3]:12} {r[4]:12}")

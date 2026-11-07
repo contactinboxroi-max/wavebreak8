@@ -196,9 +196,13 @@
   "cartRule": "One cart, one item. $4.59 is under the $10 US free-ship threshold, so freight $1.99 applies. Plus the buyer-state sales tax at checkout.",
   "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
   "supplierVideo": {
-    "urls": [],
+    "urls": [
+      "https://video.aliexpress-media.com/play/u/ae_sg_item/2215897780116/p/1/e/6/t/10301/1100152740089.mp4"
+    ],
+    "source": "other-seller",
+    "aeId": "1005005628383920",
     "showsWhatShips": null,
-    "note": "The 2026-11-06 product.get reply carries no video. The supplier page itself was not read for one."
+    "note": "On the listing since 2026-11-07 by the owner's yes (\"Yes, attach it\"), unedited, videoId b732f84b1a10acf31546a8c8fffea110. Our supplier has no video (product.get 2026-11-06, page read 2026-11-07). This clip is from another seller, 1005005628383920: 15.0 s, silent, a hand holding a love knot pendant on a silver colored chain against black. Watched at one frame a second: no card, no box, no words, no watermark. showsWhatShips stays null, not true: the pendant matches ours by eye only and the same factory is not proven, so the yes covers this listing, not Meta Reels or any other use. 8 AliExpress text searches, 55 other listings' main photos compared by eye: no seller shows our exact card. Nearest sellers 1005008263704301, 1005010453067119 and 1005007572271379 have other card words and no video. AliExpress photo search not run."
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {

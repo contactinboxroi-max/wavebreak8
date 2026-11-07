@@ -85,6 +85,11 @@ VIDEO_MAP = {
     # ADDED 2026-10-28: the closet hanger's supplier-clip Reel, approved by the owner 2026-09-30 (diary video-closet-hanger-5tier-black).
     "closet_black": {"mp4": "../reels/closet_black_reel.mp4", "key": "closet-hanger-5tier-black",
                      "title": "Closet Hanger 5 Tier Black"},
+    # ADDED 2026-11-07: a real 15 s silent clip of the love knot pendant in a hand, unedited, from another
+    # AliExpress seller (1005005628383920), our supplier has none. Owner watched it: "Yes, attach it".
+    "daughter_black_card": {"mp4": "../footage/daughter-love-knot-necklace-black-card/other-seller_1005005628383920_1100152740089_mp4.mp4",
+                            "key": "daughter-love-knot-necklace-black-card",
+                            "title": "To My Daughter Love Knot Necklace"},
 }
 
 

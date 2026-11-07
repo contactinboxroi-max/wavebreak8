@@ -1798,6 +1798,15 @@
    "then": "First: python sales_report.py --days 4; if 960165860072 has any order since 2026-11-07, make no move (an eBay sale cannot be told apart by ad) and say so. Else: python meta_ad.py move-budget reels/ads/black-card/meta_spec.json (dry run), then the same with --commit only if it prints MOVE. Tell the owner in one line what moved or why nothing did. Mark done; if not applied by 2026-11-11 the card expires and it needs a new yes.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "necklace-video-moderation-check",
+   "due": "2026-11-08",
+   "what": "Check the black card necklace's video is still on its listing (960165860072)",
+   "why": "Attached 2026-11-07 (videoId b732f84b1a10acf31546a8c8fffea110). The clip is another seller's, and eBay's moderation silently removed 6 of 8 supplier-footage videos within about a day in July (docs/video.md).",
+   "then": "python video_audit.py and read the row for 960165860072. Still there: mark this done. Gone: tell the owner in one line and do not re-attach without a yes.",
+   "repeat_days": null,
+   "goal": "orders-arrive"
   }
  ]
 }

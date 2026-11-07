@@ -265,3 +265,19 @@ fishing-pliers-colors 158373481301 as f6c2cec01a00ab8e4243137affff50aa after the
 and the mop holder's video was replaced by its eBay copy (`mop_grey_ebay`: "Pick a colour" instead
 of "Link in bio") as f6cc59cf1a00a64d5dc4b0a7ffff4ca8, `video_attach.py --replace`. Both
 GetItem-confirmed. A Reel for an eBay listing sets the end beat's `cta`; "Link in bio" is for Meta.
+
+## FIRST PLAIN CLIP FROM ANOTHER SELLER, 2026-11-07
+Black card necklace 960165860072 carries `daughter_black_card` (b732f84b1a10acf31546a8c8fffea110), LIVE
+in 4 polls, GetItem-confirmed. The owner asked for a real demonstration video, was told it comes from
+another seller, shows the pendant and chain only and is not a mascot Reel, and said "Yes, attach it".
+That is a yes for this listing, not a change to the rule at the top of this file.
+Finding a clip when the supplier has none:
+- **A same-origin `fetch('/item/<id>.html')` proves nothing.** It returns a 75k shell with no video even
+  on a page that has one. Navigate, wait about 6 seconds, then read `JSON.stringify(window._d_c_)` for
+  `productVideo` and the page for `.mp4`. A control on a page with a known clip passed; run one if unsure.
+- The saved API reply and `footage.py` do not see these clips, so a seller with the same pendant under
+  a different card is only found by opening its page: 1 of the 7 opened this way had a clip.
+- `https://www.bing.com/images/search?view=detailv2&iss=sbi&form=SBIIDP&q=imgurl:<photo url>` is a
+  reverse image search that needs no login; its "Pages with this image" tab lists exact matches.
+A clip like this goes in the product file with `source: other-seller` and `aeId`, so `footage.py` keeps
+it and does not label it the supplier's. `showsWhatShips` stays null unless the same pendant is proven.
