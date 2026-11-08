@@ -23,7 +23,7 @@ The owner asked Claude to study the channel (youtube.com/@markbuildsbrands). The
 8. **The page multiplies every ad.** If ad numbers are good and sales are not, find the exact step that loses people. Try to break the path before launch.
 
 ## What we should do, in order
-**1. Read hook rate on both black card ads. Not doing it.** Nothing in the store's code reads 3 second views. It costs nothing and changes nothing live. It separates "the first 3 seconds failed" from "the page failed", which clicks alone cannot do. His 50% comes from purchase-goal ads, so treat it as a comparison between our two ads and not a pass mark. Needs a session with the Meta key (not this computer).
+**1. Read hook rate on both black card ads. DONE 2026-11-08 (owner "Yes, add it"):** `python meta_ad.py read <campaign>` now prints each video ad's hook (3 second views as a share of impressions), hold (watched to the end as a share of 3 second viewers), average watch and clicks per 100 three-second viewers. First read, in `docs/reels-findings-2026-11-08.md`: real-looking 32.1% and 7.0%, cartoon 26.0% and 15.7%. As first written: nothing in the store's code read 3 second views. It costs nothing and changes nothing live. It separates "the first 3 seconds failed" from "the page failed", which clicks alone cannot do. His 50% comes from purchase-goal ads, so treat it as a comparison between our two ads and not a pass mark. Needs a session with the Meta key (not this computer).
 
 **2. Walk the path on a phone. DONE 2026-11-07.** The owner walked it and saw nothing out of the ordinary (one walk from Israel; `docs/meta-one-necklace-plan.md`, "What hurts"). It does not show what a signed-out US buyer sees.
 

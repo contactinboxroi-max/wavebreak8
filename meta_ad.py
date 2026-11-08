@@ -3,8 +3,11 @@
 Charter dial META_AD: Claude builds ads PAUSED, reads them and pauses at the stop rule; only the owner switches on,
 pays or raises a budget. Nothing here sets a status to ACTIVE. The account bills in Israeli shekels.
 
-    python meta_ad.py read <campaign_id>          spend, impressions, link clicks, cost per click per ad, then by
-                                                  age and gender and by placement (read-only)
+    python meta_ad.py read <campaign_id>          spend, impressions, link clicks, cost per click per ad, with the
+                                                  video's hook (watched 3 s, share of impressions), hold (watched
+                                                  to the end, share of 3 s viewers), average watch and clicks per
+                                                  100 three-second viewers; then by age and gender and by
+                                                  placement (read-only)
     python meta_ad.py status <id> [<id> ...]      status and effective status of campaigns, ad sets or ads
     python meta_ad.py pause <id>                  pause one campaign, ad set or ad (the stop rule; owner's word)
     python meta_ad.py build <spec.json>           one campaign, then per ad: its own ad set, video, thumbnail,
@@ -61,13 +64,25 @@ def pause(i):
     print(post(i, status="PAUSED"), get(i, fields="name,status,effective_status"))
 
 
+def _views(r, field):
+    """Meta's video counts come as a list of {action_type, value}; the video one is 'video_view'."""
+    return next((float(x["value"]) for x in r.get(field) or [] if x.get("action_type") == "video_view"), 0.0)
+
+
 def read(campaign):
     base = dict(level="ad", date_preset="maximum", limit=500,
                 fields="ad_name,spend,impressions,inline_link_clicks,cost_per_inline_link_click,account_currency")
+    video = "actions,video_thruplay_watched_actions,video_avg_time_watched_actions"  # 'actions' holds the 3 s views
     print("PER AD (shekels)")
-    for r in get(f"{campaign}/insights", **base).get("data", []):
+    for r in get(f"{campaign}/insights", **{**base, "fields": base["fields"] + "," + video}).get("data", []):
         print(f"  {r['ad_name']}: spend {r['spend']}, impressions {r['impressions']}, link clicks "
               f"{r.get('inline_link_clicks', '0')}, per click {r.get('cost_per_inline_link_click', '-')}")
+        imp, v3 = float(r["impressions"] or 0), _views(r, "actions")
+        end, clicks = _views(r, "video_thruplay_watched_actions"), float(r.get("inline_link_clicks") or 0)
+        if v3:  # a video ad: the first 3 seconds and the text sell, so these steer a new version (2026-11-08)
+            print(f"    watched 3 s {v3:.0f} (hook {v3 / imp * 100:.1f}% of impressions), to the end {end:.0f} "
+                  f"(hold {end / v3 * 100:.1f}% of 3 s viewers), average {_views(r, 'video_avg_time_watched_actions'):.1f} s, "
+                  f"clicks per 100 three-second viewers {clicks / v3 * 100:.1f}")
     for bd in ("age,gender", "publisher_platform,platform_position"):
         print(f"BY {bd.upper()}")
         for r in get(f"{campaign}/insights", breakdowns=bd, **base).get("data", []):

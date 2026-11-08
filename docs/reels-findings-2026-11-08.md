@@ -60,8 +60,9 @@ yes. The row by row verdicts are in `docs/instagram-saves.md`, "The sixth export
 What it says: the cartoon holds and converts attention about twice as well; the real-looking one wins
 only on raw 3 second views. Mark's 50% hook rate is for purchase-goal ads and is a comparison, not a pass
 mark. Both ads lose nine in ten viewers before the card's words are read aloud. Neither number is a sale,
-and 0 sales so far proves nothing at this spend (the plan's own rule). This read is free, costs no change
-to the ads, and nothing in the store's code reads it yet (`docs/mark-videos-findings-2026-11-07.md`, item 1).
+and 0 sales so far proves nothing at this spend (the plan's own rule). This read is free and costs no change
+to the ads. Since the same day (owner "Yes, add it") `python meta_ad.py read <campaign>` prints it under each
+ad, so the daily ad read carries it (`docs/mark-videos-findings-2026-11-07.md`, item 1).
 
 ### Our Reels since 2026-10-16 (Instagram insights per post, 14 readable)
 | Reach tier | Posts | Average watch | Shares | Saves |
