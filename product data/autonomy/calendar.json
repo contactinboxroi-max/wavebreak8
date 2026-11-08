@@ -1730,14 +1730,15 @@
   },
   {
    "id": "black-card-meta-daily-read",
-   "due": "2026-11-08",
+   "due": "2026-11-09",
    "goal": "feedback-runway",
    "what": "Read the two black card Meta ads every day once the owner has switched them on",
    "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $16.44 in ads).",
    "then": "python meta_ad.py status 120252146126610383 120252146128650383; once ACTIVE, python meta_ad.py read 120252146124420383, plus eBay views and orders of 960165860072 (analytics_report.py, sales_report.py). One plain line for the owner. At the stop rule, python meta_ad.py pause <ad set id> and say so. Never switch on, raise or extend. Move due 1 day; last read 2026-11-15, then mark done.",
    "repeat_days": 1,
    "done": false,
-   "outcome": "2026-11-07: switched on by the owner (campaign 120252146124420383, both ad sets and ads ACTIVE; ads IN_PROCESS and PENDING_REVIEW at about 10:10 UTC). Published creatives 1095036903373624 (real-looking) and 1387662773442688 (cartoon) carry the re-cut videos 1631992341739610 and 2166278277294577, link 960165860072, every enhancement OPT_OUT. AI info: on for both ads, confirmed by the owner (\"Yes, AI label is on both\", 2026-11-07); no API field to read it back. An empty 'New Awareness Ad' draft appeared in the UI (not in the API): the owner was told not to switch it on and to delete it. Approved by Meta: campaign, both ad sets and both ads ACTIVE on 2026-11-07 (read back); no spend yet at that read."
+   "outcome": "2026-11-07: switched on by the owner (campaign 120252146124420383, both ad sets and ads ACTIVE; ads IN_PROCESS and PENDING_REVIEW at about 10:10 UTC). Published creatives 1095036903373624 (real-looking) and 1387662773442688 (cartoon) carry the re-cut videos 1631992341739610 and 2166278277294577, link 960165860072, every enhancement OPT_OUT. AI info: on for both ads, confirmed by the owner (\"Yes, AI label is on both\", 2026-11-07); no API field to read it back. An empty 'New Awareness Ad' draft appeared in the UI (not in the API): the owner was told not to switch it on and to delete it. Approved by Meta: campaign, both ad sets and both ads ACTIVE on 2026-11-07 (read back); no spend yet at that read. 2026-11-08 07:30 UTC (first read from the Windows box, keys now in .env): real-looking 15.96 shekels, 475 impressions, 30 link clicks, 0.532 a click; cartoon 17.80 shekels, 387 impressions, 37 link clicks, 0.481 a click. All 67 clicks from men 35 to 64: 11 aged 35-44, 19 aged 45-54, 37 aged 55-64. Placements mostly Facebook feed (41 of 67). eBay 960165860072 on 2026-11-07: 110 views, 106 from outside eBay, 2 search impressions, 0 sales, against Meta's 38 link clicks that day, so the clicks arrive (more outside views than clicks, cause not known). No order. Under the stop rule; nothing changed. Nov 10 budget move at this read: the dearer clicks cost 1.11 times the cheaper, under 2, so no move.",
+   "last_read": "2026-11-08"
   },
   {
    "id": "last-chance-posts-bracelet",
@@ -1798,7 +1799,8 @@
    "why": "Both went In review on 2026-11-07 about 18:20 UTC. Their first review took about 13 minutes (10:00 to 10:13 UTC), but they may not spend while in review (the public Ad Library stopped listing them), and the Nov 10 budget move compares what they spent.",
    "then": "Read Meta's Ad Library for the page (view_all_page_id=995117643693711, country US, active ads), or python meta_ad.py status where the key exists. Library IDs may have changed from 2243053789590351 and 2231171171159047. Both active: mark done. Not active: tell the owner in one line; only the owner can act in Ads Manager, and no edit is made while in review.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-08 07:30 UTC, python meta_ad.py status: campaign, both ad sets and both ads ACTIVE, and both spending since 2026-11-07."
   },
   {
    "id": "meta-facebook-split-read",

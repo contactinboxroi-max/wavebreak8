@@ -49,7 +49,11 @@ import sys
 import time
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 import charter
+
+load_dotenv(Path(__file__).with_name(".env"))   # the Windows box keeps the keys here; real env vars (cloud) win
 
 HERE = Path(__file__).parent
 BATCH = HERE / "product data" / "meta_batch.json"
@@ -655,7 +659,7 @@ def stats(since, until, keep=None):
     2026-10-02), so it is skipped and counted here, never guessed."""
     def one(h):
         """(Facebook link clicks, Facebook views, Instagram views) for one post."""
-        fb_clicks = fb_views = ig_views = fb_gone = 0
+        fb_clicks = fb_views = ig_views = lost = 0
         if h.get("deleted"):
             pass
         elif is_reel(h):
@@ -678,13 +682,24 @@ def stats(since, until, keep=None):
                               since=at - 3600, until=at + 3600).get("data") or []
                 if h["facebook"]["id"] in {x["id"] for x in listed}:
                     raise
-                fb, fb_gone = {}, 1
+                fb, lost = {}, 1
             fb_clicks += int((fb.get("post_clicks_by_type") or {}).get("link clicks") or 0)
             fb_views += int(fb.get("post_media_view") or 0)
         if not h.get("instagram_gone"):
-            ig = call("GET", f"{h['instagram']['id']}/insights", metric="views")["data"]
-            ig_views += int(ig[0]["values"][0]["value"] or 0)
-        return fb_clicks, fb_views, ig_views, fb_gone
+            try:
+                ig = call("GET", f"{h['instagram']['id']}/insights", metric="views")["data"]
+                ig_views += int(ig[0]["values"][0]["value"] or 0)
+            except RuntimeError:
+                # Removed by hand (post 151, 2026-11-08: its listing was live again, so social_sync
+                # never marked it). Same test as Facebook: gone only if the account's own list for
+                # that hour lacks it.
+                at = int(dt.datetime.fromisoformat(h["at"]).timestamp())
+                listed = call("GET", f"{IG_ID}/media", fields="id", limit=100,
+                              since=at - 3600, until=at + 3600).get("data") or []
+                if h["instagram"]["id"] in {x["id"] for x in listed}:
+                    raise
+                lost += 1
+        return fb_clicks, fb_views, ig_views, lost
 
     hs = [h for h in posted() if since <= dt.datetime.fromisoformat(h["at"]).date() < until
           and (keep is None or keep(h))]
@@ -961,6 +976,25 @@ def selftest():
         want("a post the Page still lists is never read as removed", False)
     except RuntimeError:
         want("a post the Page still lists is never read as removed", True)
+
+    def meta4(listed):
+        def f(method, path, **k):
+            if path == "ig9/insights":
+                raise RuntimeError("Meta GET ig9/insights: Unsupported get request.")
+            if path == f"{IG_ID}/media":
+                return {"data": [{"id": "ig9"}] if listed else []}
+            return meta(method, path, **k)
+        return f
+    with um.patch.object(me, "posted", return_value=lost), um.patch.object(me, "call", side_effect=meta4(False)):
+        s = stats(dt.date(2026, 10, 27), dt.date(2026, 10, 28))
+    want("an Instagram post removed by hand is counted as removed, its Facebook views kept",
+         s["gone"] == 1 and s["fb_views"] == 4)
+    try:
+        with um.patch.object(me, "posted", return_value=lost), um.patch.object(me, "call", side_effect=meta4(True)):
+            stats(dt.date(2026, 10, 27), dt.date(2026, 10, 28))
+        want("an Instagram post the account still lists is never read as removed", False)
+    except RuntimeError:
+        want("an Instagram post the account still lists is never read as removed", True)
     import compose_video
     sent = []
 

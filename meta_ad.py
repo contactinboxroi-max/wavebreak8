@@ -21,8 +21,11 @@ import time
 from pathlib import Path
 
 import requests
+from dotenv import load_dotenv
 
-V = "https://graph.facebook.com/v23.0/"
+load_dotenv(Path(__file__).with_name(".env"))   # the Windows box keeps the keys here; real env vars (cloud) win
+
+V ="https://graph.facebook.com/v23.0/"
 
 
 def _tok():
