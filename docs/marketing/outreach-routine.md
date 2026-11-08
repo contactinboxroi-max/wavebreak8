@@ -23,6 +23,8 @@ The routine's prompt, as the owner pastes it:
 2. **Replies.** Search Gmail for messages from every address in `outreach.json`. Record each reply in its row
    (date and one line of what they said). Anyone who says no, unsubscribe or not interested: set `reply` to
    `"no"`, never email them again. Never reply for the owner: name who answered so the owner can decide.
+   A bounce (Gmail's Mail Delivery Subsystem, "address not found") sets `bounced` and `followUp` to "none: the
+   address bounced", so no reminder goes to it (first seen 2026-11-08: press@kendieveryday.com).
 3. **Reminders.** For each row sent 7 or more days ago with no reply and no `followUp`: ONE reminder in the same
    thread (`send_message` with `replyThreadId` = its `threadId`), 2 or 3 sentences, with the same "I won't
    write again" line. Record `followUp`. Never a second reminder. Reminders do not count toward the 10.

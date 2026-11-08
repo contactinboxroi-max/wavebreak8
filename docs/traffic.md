@@ -237,3 +237,18 @@ source: search results 215, other eBay pages 261 (ad placements and similar-item
 **The seller record and the missing sold count heal only with sales** (`docs/account-standing.md`), so this hole feeds
 back into being shown. What this does NOT prove: that photos or item details move buying here; only that the gap
 exists and that eBay's Best Match help names listing completeness.
+
+## BUYERS FROM OUTSIDE eBAY: ATTENTION, NO TRACED SALE, MEASURED 2026-11-08 (owner: "start on the next hole")
+| Channel | Since | Put in | Came out | Sales traced |
+|---|---|---|---|---|
+| Facebook and Instagram posts | 2026-09-29 | 147 posts (6 a day now), weekly owner approval | 3,034 views (416 Facebook, 2,618 Instagram); 18 clicks, all Instagram bio taps; **0 Facebook link clicks** (`meta_post.py stats 2026-09-29 --by-format`; 13 removed posts carry no numbers) | 0 |
+| Meta ad, black card necklace | 2026-11-07 | 38.04 shekels (about $12.03 at the plan's 221.34 = $69.98) | 982 impressions, 77 link clicks (`meta_ad.py read 120252146124420383`); 106 eBay views from outside eBay on that listing | 0 |
+| Pinterest (Metricool, 20 a month) | 2026-09-26 | pins as approved | 304 views, 3 clicks (goal 6) | 0 |
+| Cold emails to gift writers | 2026-11-04 | 9 sent | 1 bounced (press@kendieveryday.com, 550 5.1.1), 0 replies from the other 8 by 2026-11-08 (Gmail) | 0 |
+| Etsy printables | 2026-10-24 | 18 listings, 20 to 60 owner minutes a week | 0 sales, 0 reviews (`etsy.py shop`); views not read | 0 |
+| eBay itself | | listings, 12% pay-per-sale ad | 14,140 search impressions, 783 views (2026-09-24 to 11-07) | 4 |
+**The arithmetic that decides it:** at the store's 0.51% buying rate one sale needs about 196 visits. Instagram and
+Pinterest together brought 21 clicks in about 6 weeks, so at today's rates they would bring one sale in roughly a
+year. The necklace ad's 106 eBay views make about 0.54 sales expected at 0.51%, so its 0 so far proves nothing
+yet (its stop rules decide it, read 2026-11-10). What this does NOT say: that a sale cannot come from these channels
+(eBay does not say where a buyer came from), nor what Instagram's account-level taps did beyond the 18.
