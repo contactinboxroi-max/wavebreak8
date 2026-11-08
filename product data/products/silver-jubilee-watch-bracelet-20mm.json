@@ -14,7 +14,9 @@
     "supplierMaxDays": 14,
     "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
     "condition": "NEW_OTHER",
-    "_conditionNote": "NEW shows on eBay as the category's first condition, which in many categories is a promise: New with tags (clothing, bracelets), New with box (beauty), New with box and papers (watches). Use NEW only when that label is true for what ships; otherwise NEW_OTHER, which shows as New without tags, box or papers (owner, 2026-11-03: both watches showed New with box and papers but ship no box, and 26 more live listings showed tags, a box or packaging, each checked against its record)."
+    "_conditionNote": "NEW shows on eBay as the category's first condition, which in many categories is a promise: New with tags (clothing, bracelets), New with box (beauty), New with box and papers (watches). Use NEW only when that label is true for what ships; otherwise NEW_OTHER, which shows as New without tags, box or papers (owner, 2026-11-03: both watches showed New with box and papers but ship no box, and 26 more live listings showed tags, a box or packaging, each checked against its record).",
+    "minLatestDays": 16,
+    "_deliveryNote": "Owner 2026-11-08, 'Keep it': stays on Expedited 5d 430167209022, which showed buyers 2026-11-20 to 11-24, latest 16 days, on Sunday 2026-11-08 (the black card necklace on the same policy read 17 on Saturday with the same end date), against the store rule's 17 (supplier 14 + buy 2 + margin 1). Paid within 24 hours of the sale (goal 1), a 14-day supplier still leaves 1 spare day. products.py check accepts it and flags only a latest date under minLatestDays, 16."
   },
   "listing": {
     "title": "Stainless Steel Jubilee Watch Band Bracelet 20mm Silver Folding Clasp Strap",

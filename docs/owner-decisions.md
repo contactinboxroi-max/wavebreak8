@@ -2252,3 +2252,18 @@ most views show the real product in hands, and a real one would need a sample. T
    together with the named buyer test. Every Reel carries one opening arm and one ending arm, rotated so each test has
    half the Reels each way. The one exception to `docs/marketing/meta.md` rule 3 (one test per post). Risk told: if
    openings and endings affect each other the reads blur; small, since most viewers leave at 3.2 to 4.6 seconds.
+
+## 2026-11-08: the 20mm band published, the hand grip dropped, the band kept on Expedited 5d (owner: "Band only", then "Keep it")
+Asked "yes 1c27765a" and "yes 7fb601ba" (the daily scout's two cards). Before publishing, Claude found:
+1. Band 1c27765a: its summary named the 22mm option (sku 12000061355855636) under a 20mm title. Voided unused;
+   corrected as 0c6c227d with the 20mm option (sku 12000061355855635, same $2.27 + $5.27) and "Solid Link" dropped
+   (the record does not say solid; the end links look folded). Owner "Band only": live as 960169820321, $34.12, 12% ad.
+2. Hand grip 7fb601ba: "Counting" not backed ("Countless" is the no-counter version; a comp lists "Count Red"), fixed
+   under the title exception as 17d92264, then held: every photo of the red option is computer-made, and the only real
+   footage shows a black version (the 2026-10-18 rule, "yes 8b"). One buyer of that option: weaker than 165 kg, squeaks.
+   Owner "Band only": dropped, both cards voided.
+3. The band's SHIPPING CHECK read 16 days on Expedited 5d against 17 needed, on a Sunday (the black card necklace read
+   the same; it read 17 on Saturday with the same end date). Told: paid within 24 hours (goal 1), a 14-day supplier
+   still has 1 spare day; Standard would show buyers about Dec 9. Owner "Keep it": the band's file carries
+   minLatestDays 16. The necklace has no exception; calendar `band-sunday-shipping-read` re-reads both on a weekday.
+Also found: the daily scout picked the 22mm option for a comp that names 20mm. Not fixed yet.

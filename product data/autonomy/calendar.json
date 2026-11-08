@@ -1848,8 +1848,8 @@
    "due": "2026-11-09",
    "goal": "delivery",
    "what": "Re-read the delivery dates buyers see on the 20mm band (960169820321) and the black card necklace (960165860072) on a weekday",
-   "why": "2026-11-08 (a Sunday): both on Expedited 5d (430167209022) with 14-day suppliers read 2026-11-20 to 11-24, latest 16 days, against 17 needed (14 + 2 to buy + 1 spare). The necklace read 17 on 2026-11-07 with the same Nov 24 end date, so eBay's business-day count drops a day on Sundays. Owner asked whether to move the band to Standard.",
-   "then": "python -c \"import shipping_policy_apply as S; print(S.check_shown('960169820321', 14), S.check_shown('960165860072', 14))\". Both 17 or more on a weekday: tell the owner in one line and mark done. Still 16: tell the owner it is not only Sundays, and recommend Standard for the band (a LISTING move, owner's yes).",
+   "why": "2026-11-08 (a Sunday): both on Expedited 5d (430167209022) with 14-day suppliers read 2026-11-20 to 11-24, latest 16 days, against 17 needed (14 + 2 to buy + 1 spare). The necklace read 17 on 2026-11-07 with the same Nov 24 end date, so eBay's business-day count drops a day on Sundays. Owner asked whether to move the band to Standard. Owner 'Keep it' (2026-11-08): the band stays on Expedited 5d (its file's minLatestDays 16).",
+   "then": "python -c \"import shipping_policy_apply as S; print(S.check_shown('960169820321', 14), S.check_shown('960165860072', 14))\". Both 17 or more on a weekday: mark done. Still 16 on a weekday: tell the owner in one line that it is not only Sundays; the band stays by their 'Keep it', and the necklace (no exception on its file) has the same reading, so ask about it.",
    "repeat_days": null,
    "done": false
   }
