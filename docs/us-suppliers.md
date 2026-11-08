@@ -170,6 +170,8 @@ remover paste). Read-only: eBay's own export pages and search results, no API wr
   `us-stock-reinvest-hold`.
 
 
+- **ANSWERED 2026-11-08 by eBay's support chat (its AI assistant, after 'Message support'; the owner's screenshot):** "To apply for approval to list items located in the US under the overseas warehouse block policy, you need to submit documentation to eBay demonstrating you meet the requirements. You can request approval and send your documentation through this link: send us documentation. Be sure to include your eBay username and specify the type of product you wish to sell in the comments section. Items stored in overseas warehouses require pre-approval, and you must comply with any regulatory requirements, including shipment domestically from the approved warehouse." So the route is an upload form, not an email. The link's address, what documents it wants and how long a review takes are not read yet (calendar `ebay-warehouse-approval-ask`). An AI assistant's answer, not a policy page: confirm on the form itself.
+
 ## 7. PAPER COSTING, 2026-11-08 (owner "yes 1, 2 and 3", fix 3). ONLY THE WATCH WORKS.
 Full working, every input with its source: `product data/diagnosis/2026-11-08/us_stock_costing.md`. Read only, no
 money, no contact. Route: buy the same AliExpress item shipped to a US 3PL ($1.99 an order at 20 or 50 units, about
