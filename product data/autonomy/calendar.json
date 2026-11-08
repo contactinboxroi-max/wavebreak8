@@ -1889,12 +1889,12 @@
   {
    "id": "ebay-warehouse-approval-ask",
    "due": "2026-11-12",
-   "what": "OWNER: open eBay's 'send us documentation' link from the support chat and tell Claude what the form asks for (do not submit: no warehouse is chosen)",
+   "what": "OWNER: on eBay's 'Send us documentation' page, tap 'Select document type' and send Claude the list (do not submit: no warehouse is chosen)",
    "why": "Owner 'yes 1, 2 and 3', 2026-11-08, fix 2. An Israel-registered account needs eBay's approval before it may list stock held outside Israel (docs/us-suppliers.md section 6). It is the gate for US stock (fix 3). The route is unconfirmed: a community post names whappeals@ebay.com, eBay's own pages name none. China is not asked for: the store has no warehouse there (it buys from AliExpress after a sale), so the application would not be true. Community reports say reviews can take 30 days or more, which is why the question goes first.",
-   "then": "When the owner reports eBay's answer: record it in docs/us-suppliers.md section 6 (where to apply, what eBay asks for, how long), then draft the application text for the owner to send once a warehouse is chosen from the paper costing (us-stock-reinvest-hold). Applying, and every message to eBay, stays the owner's.",
+   "then": "When the owner sends the document types: add them to docs/us-suppliers.md section 6 and mark this done. The application itself waits for the 2026-11-15 decision on a US stock test (us-stock-reinvest-hold). If yes: the owner opens a warehouse account (their terms, their yes), Claude drafts the comment (username wavebreak8, product type, warehouse address) and lists the documents to upload; the owner sends it; no stock is bought before eBay approves.",
    "repeat_days": null,
    "last_read": "2026-11-08",
-   "outcome": "2026-11-08: eBay's support chat answered: apply by uploading documentation through its 'send us documentation' link, with the eBay username and the product type in the comments; pre-approval is required and US orders must ship domestically from the approved warehouse (docs/us-suppliers.md section 6).",
+   "outcome": "2026-11-08: eBay's support chat answered: apply by uploading documentation through its 'send us documentation' link, with the eBay username and the product type in the comments; pre-approval is required and US orders must ship domestically from the approved warehouse (docs/us-suppliers.md section 6). The form (owner's screenshot): a general upload page asking for proof of identity, address or ownership of the items; up to 10 files, a 1,000-character comment. Its document types are not read yet.",
    "goal": "feedback-runway"
   },
   {
