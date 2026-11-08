@@ -110,7 +110,12 @@ lever left on the badge is new positives from new sales.
 
 -> The bundle thesis failing its first direct test, and the six paired lane comparisons: **`docs/lanes.md`**.
 
-## THE BADGE READS 77.8% ON THE LISTINGS, READ 2026-10-27.
+## THE BADGE READS 85.7% ON THE LISTINGS, READ 2026-11-08.
+The same Browse read on 960165860072 and 960011480439 returns **85.7%, feedback score 30**. It now matches the
+plain 12-month count (`scorecard.py`: 12 positive, 2 negative = 85.7%). The owner gave the 85.7% first; Claude had
+quoted the 77.8% below from the necklace plan. The 2026-10-27 read is kept as history.
+
+## THE BADGE READ 77.8% ON THE LISTINGS, READ 2026-10-27.
 eBay's Browse item read (`seller.feedbackPercentage`, the figure buyers see beside each listing) returns
 **77.8%, feedback score 24**, the same on all four listings read (960018509670, 960007583822, 158343614922,
 960109459034). The last BADGE read above was 81.8% on 2026-09-19. 77.8% is what 7 positives and 2

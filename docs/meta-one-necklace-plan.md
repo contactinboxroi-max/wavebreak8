@@ -88,7 +88,7 @@ Not for the running ads: an edit sends them back to review. No dad was asked. **
 | 4 | It will not look cheap | B, thin: 1 of 24 reviews; his fear in this plan | Real hand-held photo, pendant about 0.62 in. Materials only as the product file allows |
 | 5 | What arrives matches the photo | B: the one worry across all five gifts | 1 necklace, 1 card, 1 box. The listing names what a photo shows and does not ship |
 | 6 | It arrives before Christmas | B: 2 buyers with a damaged box and no time left | Order by the date the store's rule gives, Dec 5 today. Re-read before use |
-| 7 | I can trust a seller I do not know | B: our 77.8% from 25 against 99.2% to 100% from the eBay leaders | 30 day full refund, we cover return shipping. An ad cannot fix the score |
+| 7 | I can trust a seller I do not know | B: our 85.7%, feedback score 30 (read 2026-11-08; 77.8% from 25 when written) against 99.2% to 100% from the eBay leaders | 30 day full refund, we cover return shipping. An ad cannot fix the score |
 
 **Order, on Mark's feel, then think, then act (his model, unproven here):** open on 1, then 2 and 3, close on 4 to 7. The running ads' text covers 5 to 7 in one line, its opening words touch 1, and nothing in it speaks to 2 or 3; the videos were not re-watched for this.
 
@@ -120,7 +120,7 @@ Written now so a result cannot be argued with later.
 - **Directional is the honest word.** One sale is a good sign, not a machine that scales.
 
 ## What hurts and cannot be fixed by an ad
-Seller score 77.8% positive from 25, located in Israel, eBay's sign-in or guest checkout inside Facebook's browser, and a bot check page I saw for a few seconds on first load. eBay also shows a shorter delivery window only once the new policy is live.
+Seller score 85.7% positive, feedback score 30 (Browse read 2026-11-08; 77.8% from 25 when written), located in Israel, eBay's sign-in or guest checkout inside Facebook's browser, and a bot check page I saw for a few seconds on first load. eBay also shows a shorter delivery window only once the new policy is live.
 
 **Walked 2026-11-07 (owner, on a phone): nothing out of the ordinary from the ad through the eBay path.** One walk, by the seller, in Israel, on the ad as it was before the AI label went back on (same link). It does not show what a signed-out US buyer sees. So 0 sales from the last test's 93 clicks has no visibly broken path behind it. What is left to explain it: who clicked (17 of 93 were men 35 to 64), the seller score, and the slower delivery.
 
