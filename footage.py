@@ -193,15 +193,18 @@ def gather(prod, tok, tw, old):
             for i in ids:
                 for url in product_videos(i, tok):
                     clips.append(dict(known.get(url, {}), url=url, source=kind, aeId=i, part=part.get("name")))
-        for rv in reviews(pid):
-            for n, url in enumerate(rv["photos"]):
-                clips.append(dict(known.get(url, {}), url=url, source="review-photo", aeId=pid, part=part.get("name"),
-                                  review=rv["review"], country=rv["country"], date=rv["date"], stars=rv["stars"],
-                                  option=rv["option"], text=rv["text"]))
-            for url in rv["videos"]:
-                clips.append(dict(known.get(url, {}), url=url, source="review-video", aeId=pid, part=part.get("name"),
-                                  review=rv["review"], country=rv["country"], date=rv["date"], stars=rv["stars"],
-                                  option=rv["option"], text=rv["text"]))
+        # Buyers of the same item at a same-photo twin count too (owner "Route 2", 2026-11-08): aeId says which
+        # seller, so the on-screen label can name it ("a buyer of this same item at another seller").
+        for i in [pid] + [t for t in tw.get(pid, []) if t != pid]:
+            for rv in reviews(i):
+                for n, url in enumerate(rv["photos"]):
+                    clips.append(dict(known.get(url, {}), url=url, source="review-photo", aeId=i, part=part.get("name"),
+                                      review=rv["review"], country=rv["country"], date=rv["date"], stars=rv["stars"],
+                                      option=rv["option"], text=rv["text"]))
+                for url in rv["videos"]:
+                    clips.append(dict(known.get(url, {}), url=url, source="review-video", aeId=i, part=part.get("name"),
+                                      review=rv["review"], country=rv["country"], date=rv["date"], stars=rv["stars"],
+                                      option=rv["option"], text=rv["text"]))
     seen, out = set(), []
     for c in clips:
         if c["url"] in seen:

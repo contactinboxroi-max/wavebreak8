@@ -199,7 +199,11 @@ def find_api(only=None, per=6):
     print(f"FIND (API + Jev)  {len(todo)} part(s) without a backup.\n")
     tok = A.token()
     out = HERE / "product data" / "backup_search.json"
-    report = {"read": day, "via": "backups.py find --api", "parts": {}}
+    # Merge into the file, never replace it: footage.py reads its same-photo twins as a library, and a run with
+    # nothing to do used to erase every earlier part (2026-11-08).
+    report = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
+    report.update(read=day, via="backups.py find --api")
+    report.setdefault("parts", {})
     recorded = 0
     for i, (pid, c) in enumerate(todo.items(), 1):
         title = state.get(pid, {}).get("title") or c["name"]
@@ -357,7 +361,10 @@ def find(only=None, per=6):
     tok = A.token()
     pw, ctx = SS.open_ctx(True)
     page = ctx.pages[0] if ctx.pages else ctx.new_page()
-    report = {"read": day, "parts": {}}
+    out = HERE / "product data" / "backup_search.json"   # merged, never replaced (see find_api)
+    report = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
+    report.update(read=day)
+    report.setdefault("parts", {})
     try:
         for i, (pid, c) in enumerate(todo.items(), 1):
             title = state.get(pid, {}).get("title") or c["name"]
