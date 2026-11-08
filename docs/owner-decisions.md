@@ -2336,3 +2336,16 @@ new limit offer_max_pct 0.10. Built: `watchers_send.py --eligible [--commit]` (e
 margin-safe depth at or under the cap, the daily cap less today's journal sends, a freeze wins, each send journaled);
 `watchers_prep.cap_for()` and the category fee in both tools. At 10%: the watch $35.54, worst case $13.65; the
 balaclava $16.20, $2.56. Calendar `watcher-offers-daily` runs it each day.
+
+## 2026-11-08: Facebook and Instagram cut from 6 posts a day to 2 (owner: "yes 1")
+The fourth hole (docs/traffic.md, "BUYERS FROM OUTSIDE eBAY"): 147 posts from 2026-09-29 brought 3,034 views and 18
+clicks, all Instagram bio taps, 0 Facebook link clicks and no traced sale; at the store's 0.51% buying rate one sale
+needs about 196 visits. Proposed: 2 posts a day, videos first, until the eBay listings sell to at least 1 visitor in
+100, the saved work going to the eBay fixes; cold emails, Pinterest, Etsy and the Meta ad's stop rules left to the
+2026-11-15 review. Owner: "yes 1". Charter: social_posts_max_per_day 6 to 2 (the Etsy post at 01:00 UTC, one eBay
+post at 15:00 UTC, a Reel on a day one is due), goal 7's text and the SOCIAL_POST dial to match. Two posts had already
+gone out on 2026-11-08 (184, 185), so the rest of that day (186 to 189) and 2026-11-09's 12:00, 17:00, 20:00 and 23:00
+posts (191, 193, 194, 195) are marked dropped in meta_batch.json; 190 (Etsy) and 192 (the black card necklace) stay.
+The buyer words carousel test (read 2026-11-14) loses those posts from both arms. Also found, not changed: post 165
+(ebay-store-homes, 2026-11-07) is live on Meta with no record in meta_posted.json, so `meta_post.py plan` lists it as
+refused.
