@@ -1918,7 +1918,7 @@
    "id": "page-gaps-fill-a",
    "due": "2026-11-16",
    "goal": "feedback-runway",
-   "what": "Test t5: fill the photo and item-detail gaps on arm A's 32 listings (brand_ab.json t5-page-gaps-2026-11), after showing the owner every change",
+   "what": "Test t5: fill the photo and item-detail gaps on arm A's 31 listings (brand_ab.json t5-page-gaps-2026-11), after showing the owner every change",
    "why": "Owner 'yes 1', 2026-11-08: fill the gaps against the listing that sells the same item, half the listings first, at random, so eBay's showings can tell whether it helps.",
    "then": "For each arm A listing: the twin's photo count and item details (python twin_gap.py), the supplier's gallery and description photos, and eBay's recommended item details for the category (products.py lists them). Add only photos that show what ships (docs/strategy.md image-integrity rule) and only details the supplier record proves. Show the owner one list (listing, photos added, details added) and wait for the yes: the owner's 'yes 1' approved the plan, and one yes covers one action exactly as shown. Then apply one listing at a time within the MEDIA and COPY daily caps, record each with python lifecycle.py fixed <key> offer \"<photos and details added>\", re-read with verify.py. Touch nothing in arm B. If a listing cannot be done on 2026-11-16, note it in the test record.",
    "repeat_days": null,

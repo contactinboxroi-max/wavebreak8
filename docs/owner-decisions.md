@@ -2360,3 +2360,12 @@ its recorded backup (1005008672913420) had 1 in stock. Found and recorded 100500
 records only, nothing on eBay; Complete tier costBeforeTax $33.30 to $32.85. The swap set landed $35.65 to $35.17,
 3 cents under the parts' sum ($35.20), which verify.py flagged UNDER-BOM; set to $35.20 by hand (the parts' sum, as
 before the swap, the higher cost). verify.py IN SYNC after.
+
+## 2026-11-08: the 12 pack shoe boxes ended (owner: "end it")
+The full supplier re-read (`suppliers.py --live`, 2026-11-08) found all 87 parts behind live listings alive; the one
+DEAD item, 1005013115467224, was the cat bowl's backup, not its part. Goal 2 then flagged shoe-boxes-12pk-black
+(960007837634): the supplier now quotes up to 13 days, 0 spare delivery days against the rule's 2, and its cost rose
+from $33.23 to $35.59, a worst case of $1.12 a sale; 0 sold in 35 days, 39 showings and 0 views in 30 days. Shown with
+the alternative (slower shipping, about 4 to 5 weeks shown to buyers). Owner: "end it". Card a5ae9566; `end_listing.py
+--commit`; eBay reads Ended 2026-11-08 14:36 UTC. Its follow-ups: Facebook post 123 removed; VOLUME_JOIN (auto) added
+157159947957 and 960169820321 to the volume discount. Test t5's arm A is 31 (amended before any change or read).

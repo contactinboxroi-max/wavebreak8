@@ -1061,52 +1061,6 @@
       "_note": "LIVE 2026-10-03 (offer 295035347011). Built by products.py from product data/products/steering-wheel-cover-38cm-grey.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 3e28849c (owner: 'Yes'; cards b11b0301, d9ec3630 and 7ca23fc4 were voided: a trademark and 'Universal' in the title, then the colour, since the supplier's O Shape Black cover is dark grey suede, owner 'Yes 1'), in the 12% arm of the ad test. Suede steering wheel cover, round, 38 cm, dark grey, category 74723 Automobilia Steering Wheels & Knobs (owner 'Yes 1': eBay refused its Motors category 180120 from this tool), a look-alike of the listing 147274009312 (11 sold in 162 days at $31.59). Found by scout.py on 2026-10-03.)."
     },
     {
-      "key": "shoe-boxes-12pk-black",
-      "itemId": "960007837634",
-      "title": "12 Pack Clear Stackable Shoe Storage Boxes with Front Door, Fits Up to Men's 11",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single",
-          "price": "51.86",
-          "landed": 37.72,
-          "costBeforeTax": 33.23,
-          "skus": [
-            "SHOE-BOXES-12PK-BLACK"
-          ],
-          "offers": [
-            "295232472011"
-          ]
-        }
-      ],
-      "promotedPct": 0.02,
-      "_note": "LIVE 2026-10-03 (offer 295232472011). Built by products.py from product data/products/shoe-boxes-12pk-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 6e326999 (owner: 'Yes 2'; card 2029fa4e voided only to re-key it), out of the ad test at 2%. 12 clear stackable shoe boxes with a front door, black frame, from an AliExpress US warehouse, a look-alike of the listing 377520889065 (2 sold in 8 days at $48.99). Found by scout.py on 2026-10-03.).",
-      "lifecycle": {
-        "fixes": [
-          {
-            "date": "2026-10-29",
-            "kind": "offer",
-            "what": "price 48.99 -> 50.99 (owner idea 3, card 99d9c969)",
-            "before": {
-              "views": 1,
-              "impressions": 62
-            },
-            "before_window": "2026-10-01..2026-10-28"
-          },
-          {
-            "date": "2026-11-04",
-            "kind": "offer",
-            "what": "detected by lifecycle.py --live: price '50.99' -> '51.86'",
-            "before": {
-              "views": 0,
-              "impressions": 42
-            },
-            "before_window": "the 28 days to yesterday"
-          }
-        ]
-      }
-    },
-    {
       "key": "el-wire-3m-7-colors",
       "itemId": "960009429264",
       "title": "Neon Light Glow EL Wire String Strip Decor Car Party 3m 9.8ft + Battery Box",

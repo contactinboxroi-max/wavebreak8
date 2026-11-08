@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-10-03 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "shoe-boxes-12pk-black",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "SHOE-BOXES-12PK-BLACK",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -235,5 +235,6 @@
       "_note": "LIVE 2026-10-03 (offer 295232472011). Built by products.py from product data/products/shoe-boxes-12pk-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 6e326999 (owner: 'Yes 2'; card 2029fa4e voided only to re-key it), out of the ad test at 2%. 12 clear stackable shoe boxes with a front door, black frame, from an AliExpress US warehouse, a look-alike of the listing 377520889065 (2 sold in 8 days at $48.99). Found by scout.py on 2026-10-03.)."
     },
     "fulfillmentOrder": 25
-  }
+  },
+  "_endedNote": "Ended 2026-11-08: owner 'end it', 2026-11-08: supplier up to 13 days left 0 spare delivery days (rule 2), worst case 1.12 a sale, 0 sold in 35 days"
 }
