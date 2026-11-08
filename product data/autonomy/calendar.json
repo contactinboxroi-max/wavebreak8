@@ -1305,7 +1305,7 @@
    "goal": "feedback-runway",
    "what": "Decide the eBay Priority ad on the necklace with the owner after the watch ad readout (the Meta ad is no longer held: owner \"Run now\", 2026-11-04, it runs 2026-11-05 to 11-11)",
    "why": "Owner 'Hold until 11-08, add the direct necklace link', 2026-11-01. Held a week so the free steps run first (the gift page Reel of 2026-11-02, warm outreach, a pin): a $35 test on a page with no proof would end in 0 or 1 sale and teach nothing. The ad only helps before 2026-11-21, the Christmas order-by date. Owner, 2026-11-01: \"I want to keep it no upfront cost for now\" (said of US stock). Owner, same day: the ad is EXCLUDED from that (\"no. Exclude the ad from the no money upfront\"), so the 2026-11-08 decision stands as planned. Owner 2026-11-03, after Claude named the Meta ad's weak points (people not shopping, an extra step, $35 too small to read, sales hard to trace): an eBay Priority ad on the oval watch instead (watch-ad-start). On 2026-11-08 still ask whether the necklace Meta ad runs too. Owner 2026-11-04, \"Hold the Meta ad, wait for the watch\": the 2026-11-08 Meta decision is replaced by this one, read with watch-ad-readout. Why: Meta clicks run about $1.50 against the watch ad's $0.23 (first 11 hours, 2026-11-03), Facebook users are not shopping, and a sale cannot be traced to the ad.",
-   "then": "The necklace is now 960165860072 (black card, 12% Standard ad); 960118141830 ended 2026-11-07. Read with watch-ad-readout on 2026-11-11. Watch ad cost per sale under $16.95: recommend an eBay Priority ad on the daughter necklace (item 960118141830), set up and paid by the owner in Seller Hub, about 2026-11-11 to 11-18, before the 2026-11-21 order-by date; keep it only if a sale costs less than the necklace's $12.91 net. No watch sale or a higher cost: recommend no necklace ad, Meta included. The owner decides; the Meta draft in docs/shop.md section 4 stays on file. Mark done.",
+   "then": "The necklace is now 960165860072 (black card, 12% Standard ad); 960118141830 ended 2026-11-07. Read with watch-ad-readout on 2026-11-11. Watch ad cost per sale under $16.95: recommend an eBay Priority ad on the daughter necklace (item 960165860072, the black card; 960118141830 ended 2026-11-07), set up and paid by the owner in Seller Hub, about 2026-11-11 to 11-18, before the 2026-11-21 order-by date; keep it only if a sale costs less than the necklace's $16.44 worst-case net (verify.py 2026-11-08). No watch sale or a higher cost: recommend no necklace ad, Meta included. The owner decides; the Meta draft in docs/shop.md section 4 stays on file. Mark done.",
    "repeat_days": null,
    "done": false,
    "outcome": "2026-11-08: the owner asked whether to move the eBay ad from the watch to the necklace now. Recommended: let the watch ad end by itself on 2026-11-11 and start a necklace Priority ad on 2026-11-14, when the two Meta ads end, so a sale during the Meta test can still be traced. Told that this rule's own wording (no watch sale -> no necklace ad) points the other way, and that 74 clicks without a sale is weak evidence. Owner's decision pending."
@@ -1842,6 +1842,16 @@
    "then": "python video_audit.py and read the row for 960165860072. Still there: mark this done. Gone: tell the owner in one line and do not re-attach without a yes.",
    "repeat_days": null,
    "goal": "orders-arrive"
+  },
+  {
+   "id": "band-sunday-shipping-read",
+   "due": "2026-11-09",
+   "goal": "delivery",
+   "what": "Re-read the delivery dates buyers see on the 20mm band (960169820321) and the black card necklace (960165860072) on a weekday",
+   "why": "2026-11-08 (a Sunday): both on Expedited 5d (430167209022) with 14-day suppliers read 2026-11-20 to 11-24, latest 16 days, against 17 needed (14 + 2 to buy + 1 spare). The necklace read 17 on 2026-11-07 with the same Nov 24 end date, so eBay's business-day count drops a day on Sundays. Owner asked whether to move the band to Standard.",
+   "then": "python -c \"import shipping_policy_apply as S; print(S.check_shown('960169820321', 14), S.check_shown('960165860072', 14))\". Both 17 or more on a weekday: tell the owner in one line and mark done. Still 16: tell the owner it is not only Sundays, and recommend Standard for the band (a LISTING move, owner's yes).",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
