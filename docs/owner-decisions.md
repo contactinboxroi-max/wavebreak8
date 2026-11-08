@@ -2310,3 +2310,17 @@ Taxonomy), `list.fees_basis(cat)` and `list.category_of()`, the category passed 
 product search's cards (the price-setting listing's category; a card carries it as field `cat`). The necklace's ad
 stop lines moved to $15.88 (calendar and brand_ab.json), as the META_AD dial ties them to its worst-case net. Not
 changed: verify.py's NET column, an average-buyer model (fvfPct 15.54% on price), stays one rate.
+
+## 2026-11-08: the second hole measured; page gaps filled by random halves, the necklace click ad cancelled (owner: "yes 1, cancel 2")
+Shown (docs/traffic.md, "WHY BUYERS WHO OPEN A LISTING RARELY BUY"): 783 views, 4 sales (0.51%) in 2026-09-24 to
+11-07, all on 3 listings; beside the listing that sells the same item, price and returns are not the gap, the seller
+line (85.7%, 30) and the missing sold count are, and we carry fewer photos in 54 of 71 pairs and fewer item details
+in 40; buying cannot be tested at this traffic, so page changes are judged on showings. Proposed: (1) fill the photo
+and item-detail gaps, a random half from 2026-11-16 and the other half 14 days later, the first half to be shown at
+least 1.3 times as often; (2) not start the necklace's pay-per-click ad on 2026-11-14 (owner's "Nov 14"), since at
+0.51% a sale costs about $32.67 in clicks against $15.88. Owner: "yes 1, cancel 2".
+Registered before any change: brand_ab.json `t5-page-gaps-2026-11` (65 listings, 32 and 33, seed 20261108; each
+listing judged against its own two weeks before, as the halves' medians differ). Three left out: the black card
+necklace (Meta ads to 11-14), the vintage oval watch (its click ad ends 11-11) and the dainty oval watch (out of stock
+on eBay today). Every change is shown to the owner before it is made (calendar `page-gaps-fill-a`). The necklace click
+ad was never created; its two calendar items are closed.
