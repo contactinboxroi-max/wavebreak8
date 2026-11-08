@@ -1,0 +1,67 @@
+{
+  "job": "daughter-necklace-black-1",
+  "key": "daughter-love-knot-necklace-black-card",
+  "framework": "usual story",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/black_card_neck_hand.png",
+      "crop": [
+        0.18,
+        0.12,
+        1.0,
+        0.88
+      ],
+      "title": "What do you give a daughter who has everything?",
+      "say": "Swipe, I'll show you the card."
+    },
+    {
+      "kind": "statement",
+      "title": "A necklace with words she can keep.",
+      "lines": [
+        "A love knot pendant on a black To My Daughter card.",
+        "The card ends: Love, Dad."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/black_card_neck_pendant.png",
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "fit": "cover",
+      "title": "The pendant",
+      "steps": [
+        "A love knot with zircon stones",
+        "Pendant about 0.62 in (15.7 mm)",
+        "Chain closes with a lobster clasp"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/black_card_neck_size.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "fit": "contain",
+      "title": "Size and pack",
+      "lines": [
+        "In the pack: 1 necklace, 1 message card, 1 gift box",
+        "The card text is printed as shown in the photo and cannot be changed.",
+        "The extras around the card in one photo are not included."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "34.99",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}

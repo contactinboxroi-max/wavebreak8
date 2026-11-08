@@ -1,0 +1,67 @@
+{
+  "job": "cross-necklace-1",
+  "key": "leather-cord-cross-necklace-brown",
+  "framework": "usual story",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/leather-cord-cross-necklace-brown_hand.png",
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "title": "A simple cross, nothing loud",
+      "say": "Swipe, I'll show you the cord."
+    },
+    {
+      "kind": "statement",
+      "title": "An aged silver tone cross on a brown cord.",
+      "lines": [
+        "The cord is knotted by the pendant.",
+        "A retro look you can wear every day."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/leather-cord-cross-necklace-brown_detail.png",
+      "crop": [
+        0.05,
+        0.05,
+        0.95,
+        0.95
+      ],
+      "fit": "cover",
+      "title": "The look",
+      "steps": [
+        "Solid cross pendant, aged finish",
+        "Brown knotted cord",
+        "Silver tone metal alloy"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/leather-cord-cross-necklace-brown_value.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "fit": "contain",
+      "title": "What is in the pack",
+      "lines": [
+        "In the pack: 1 cross pendant necklace on a brown cord",
+        "No pendant size or cord length is given.",
+        "A cord in another color shown in some supplier photos is not included."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "12.97",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}

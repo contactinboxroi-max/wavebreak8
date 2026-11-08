@@ -1,0 +1,68 @@
+{
+  "job": "wheel-cover-1",
+  "key": "heated-steering-wheel-cover-12v-black",
+  "framework": "usual story",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/heated_wheel_cover_dash.png",
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "title": "Cold wheel on a winter morning?",
+      "say": "Swipe, I'll show you how it plugs in."
+    },
+    {
+      "kind": "statement",
+      "title": "A wheel cover that warms up.",
+      "lines": [
+        "A heating wire inside a plush cover.",
+        "It plugs into your car's 12 V socket."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/heated_wheel_cover_pack.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "fit": "contain",
+      "title": "How it works",
+      "steps": [
+        "Fit the cover on the wheel",
+        "Plug the cable into the 12 V socket",
+        "Unplug it when you leave the car"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/heated_wheel_cover_size.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "fit": "contain",
+      "title": "Size and pack",
+      "lines": [
+        "In the pack: 1 heated steering wheel cover, with its cable and 12 V plug",
+        "For wheels 14.5 to 15 in across",
+        "Cable about 59 in (1.5 m)",
+        "Needs a 12 V socket."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "24.49",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}

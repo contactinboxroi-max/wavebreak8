@@ -1,0 +1,68 @@
+{
+  "job": "tiger-bracelet-3",
+  "key": "leather-bracelet-tiger-eye-2stone",
+  "framework": "buyer words arm (docs/marketing/carousel.md): worry = size",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/leather_tiger_bracelet_angle.png",
+      "crop": [
+        0.12,
+        0.12,
+        0.88,
+        0.82
+      ],
+      "title": "Will it fit his wrist?",
+      "say": "Swipe, I'll show you the size."
+    },
+    {
+      "kind": "statement",
+      "title": "One length: 8.5 in (21.6 cm).",
+      "lines": [
+        "It is not adjustable, so measure his wrist first.",
+        "Add about 1 in to his wrist size."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/leather_tiger_bracelet_hero.png",
+      "crop": [
+        0.05,
+        0.05,
+        0.95,
+        0.9
+      ],
+      "fit": "cover",
+      "title": "Before you buy",
+      "steps": [
+        "Measure his wrist",
+        "Check it against 8.5 in (21.6 cm)",
+        "Close the magnetic clasp"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/leather_tiger_bracelet_value.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "fit": "contain",
+      "title": "What is in the pack",
+      "lines": [
+        "In the pack: 1 bracelet, no box or bag",
+        "3 layers of black leather, 2 braided and 1 flat",
+        "2 tiger eye stones, as the supplier names them",
+        "Stones vary a little in color."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "15.90",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}

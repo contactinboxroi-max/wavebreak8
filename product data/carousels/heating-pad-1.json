@@ -1,0 +1,67 @@
+{
+  "job": "heating-pad-1",
+  "key": "heating-pad-60x30-9-level-us-plug",
+  "framework": "buyer words arm: worry = size",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/heating_pad_9lvl_use.png",
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "title": "How big is it, really?",
+      "say": "Swipe, I'll show you the size."
+    },
+    {
+      "kind": "statement",
+      "title": "23.6 x 11.8 in (60 x 30 cm).",
+      "lines": [
+        "It lies flat across a back or a lap.",
+        "Soft plush on both sides."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/heating_pad_9lvl_value.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "fit": "contain",
+      "title": "How it works",
+      "steps": [
+        "Plug the controller into a US outlet",
+        "Pick one of 9 heat levels",
+        "Pick a timer: 30, 60, 90 or 120 minutes"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/heating_pad_9lvl_hero.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "fit": "contain",
+      "title": "Size and pack",
+      "lines": [
+        "In the pack: 1 heating pad, 1 controller with a US plug, 1 instruction sheet",
+        "60 x 30 cm, grey plush, 75 W, 100 to 130 V",
+        "Not a medical device. Unplug the controller before you wash it."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "32.45",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}
