@@ -98,6 +98,10 @@ Guy by hand; posts judged on sends and saves, the channel on outside eBay views;
 before the read", so the owner's call), and making today's read-only hook and hold read a command. Read the same
 day: both ads' hook (32.1%, 26.0%), hold (7.0%, 15.7%) and clicks per 100 three-second viewers (18.9, 39.1).
 Meta's Ad Library reads from this computer logged out (`docs/environments.md`).
+**Later that day (owner "ok. agreed.", `docs/owner-decisions.md`):** nothing New until the 2026-11-15 review (no new
+channel, tool, format, AI model, sample or supplier message); the eBay fixes and the ads run as approved; the owner
+asks eBay support about the US warehouse approval and reads the ads on 11-14; the extra questions went onto the
+11-15 page's calendar item (`nov15-decision-page`). The 7 beliefs above are no longer open asks: they wait for that page.
 
 ## Standing limits from that session
 - Do not change the Meta necklace ad or the oval watch eBay ad before their 2026-11-11 read.

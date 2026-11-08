@@ -2369,3 +2369,24 @@ from $33.23 to $35.59, a worst case of $1.12 a sale; 0 sold in 35 days, 39 showi
 the alternative (slower shipping, about 4 to 5 weeks shown to buyers). Owner: "end it". Card a5ae9566; `end_listing.py
 --commit`; eBay reads Ended 2026-11-08 14:36 UTC. Its follow-ups: Facebook post 123 removed; VOLUME_JOIN (auto) added
 157159947957 and 960169820321 to the volume discount. Test t5's arm A is 31 (amended before any change or read).
+
+## 2026-11-08: the sixth saves export read; More before New, held to the 2026-11-15 review (owner: "ok. agreed.")
+The owner sent the sixth Instagram saves export (50 new saves) and asked for each video broken down, the saved ads
+checked, the beliefs in our system that do harm, and what "better" means in More, Better, New. Read the same day
+on the owner's computer: `docs/reels-findings-2026-11-08.md` and `docs/instagram-saves.md` rows 81 to 130. Shown:
+both necklace ads lose 9 in 10 viewers in the first seconds (hook 32.1% and 26.0%, hold 7.0% and 15.7%, read for
+the first time; `meta_ad.py read` now prints it, owner "Yes, add it"); the videos that spread are a real product in a
+real hand with "The problem / The solution" on screen; the store has been adding New (Etsy, the gift page, cold
+emails, two ad rounds, Amazon due) while the one thing that sold (eBay listings) and the one format that reaches
+(one-product Reels) got no more attention than the rest; seven rules now do more harm than good. The owner asked
+whether a product video is needed and how a photo set helps the bottleneck; told: not for sales, the bottleneck is
+being shown in eBay search (delivery dates from Israel, the 85.7% seller line, no sold count), and photos move
+none of it. Route 2 for a free real photo (same-photo twins' buyer media) was run and found nothing: 53 results,
+0 same photos, the look-alikes carry a different card.
+**Agreed:** keep the eBay fixes already running (US-priced skip, $7.00 floor from 11-10, watcher offers, the two
+ads to 11-14 with their stop rules); the owner asks eBay support about the US warehouse approval and reads the
+ads on 11-14; **nothing New until the 2026-11-15 review**: no new channel, tool, format or AI model, no sample, no
+supplier message. The 11-15 page (calendar `nov15-decision-page`) adds: Etsy, Pinterest and cold emails keep or
+stop; the three post rules that cost nothing (no standing rule from a test on under 100 viewers; the one eBay post
+a day to 3 named products for 28 days; posts judged on sends and saves, the channel on eBay visits); and the
+sample and supplier video only if Instagram stays. Nothing live changed by this decision.
