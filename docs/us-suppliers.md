@@ -169,3 +169,24 @@ remover paste). Read-only: eBay's own export pages and search results, no API wr
   the owner's, and money spent on US stock before approval could not be listed. Calendar:
   `us-stock-reinvest-hold`.
 
+
+## 7. PAPER COSTING, 2026-11-08 (owner "yes 1, 2 and 3", fix 3). ONLY THE WATCH WORKS.
+Full working, every input with its source: `product data/diagnosis/2026-11-08/us_stock_costing.md`. Read only, no
+money, no contact. Route: buy the same AliExpress item shipped to a US 3PL ($1.99 an order at 20 or 50 units, about
+7.5% sales tax; duty assumed inside the price, not verified at this size). Factory bulk plus express plus duty cost
+more at 20 to 50 units. Nets at the 12% ad; "cash" is a 20-unit test.
+- **Fuse kit 300** (ended 2026-10-25): landed $8.73; net -$6.39 to -$8.97 at $15.99. Never breaks even; needs $26.03 to
+  $27.88 to break even. The lane fell meanwhile: top seller $25.98 to $12.99 since 2026-09-25.
+- **Vintage oval watch** (live, $39.49): landed $7.08; net $8.38 to $13.02 at $39.49, $6.28 to $10.80 at the US twin's
+  $36.39; cash $171.51 with Wasabi (pallet minimum $30 a month assumed) or $136.51 in stock with Amazon MCF; break
+  even 3 to 5 sales a month with Wasabi, about 1 with MCF. Today's China route nets $16.33 worst case at $39.49 (at a
+  15% fee), so US stock earns less per sale and pays only if US delivery makes it sell. It has sold 0 in 30 days on
+  93 views (6,697 showings, mostly its pay-per-click ad).
+- **Rope chain 3 mm 16 in** (live, $10.49): landed $2.75; net -$3.17 to -$6.98. Never breaks even; needs $15.75 to
+  $19.73. Its twin's "80 a month" spans 56 options; ours (3 mm, 16 in, gold) sold 207 in 2,113 days, about 2.98 a month.
+**What decides it:** US postage. USPS Notice 123 (from 2026-10-04) Ground Advantage Commercial is $7.33 to $8.95 at
+every weight under 1 lb, an upper bound (platform rates below it exist, unread). Amazon MCF is $7.79 to $9.20 all in.
+Duty from 2026-07-24 includes a new Section 301 12.5% on products of China (CSMS #69326983) on top of the old lists:
+fuses 40.2%, chain 31%, the watch $2.34 each. **Rule of thumb from this:** US stock does not work under about $26 a
+sale. **Not established:** a real bulk price, a 3PL's actual postage, Wasabi's location, quotes from eFulfillment
+Service and ShipMonk, returns cost, whether the owner's Amazon account is usable for MCF, and eBay's approval route.

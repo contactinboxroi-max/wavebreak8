@@ -209,13 +209,15 @@
   },
   {
    "id": "us-stock-reinvest-hold",
-   "due": "2026-11-09",
+   "due": "2026-11-15",
    "what": "Paper costing of US stock, owner yes 2026-11-08 ('yes 1, 2 and 3', fix 3): fuse-kit-300, vintage-oval-watch-gold and rope-chain-3mm-gold-16in, landed cost per unit, net per sale, cash for a 20-unit test, break-even sales a month. No money moves and nothing is listed.",
    "why": "Owner, 2026-09-26: 'hold for when reinvesting profits into the business is possible' (same call as 2026-09-25, docs/us-suppliers.md section 5). The higher-leverage move after the draft stopper price cut: both products have proven US demand (fuse kit sellers of the identical box at 176 in 71 days, 109 in 141, 41 in 34, 36 in 16; rust paste lane 169 a month in the sample) and lose today on cost, speed or supplier stock. eBay check done 2026-09-26: an Israel-registered account needs eBay's approval to list US-warehouse stock (docs/us-suppliers.md section 6). Owner, 2026-11-01: \"I want to keep it no upfront cost for now\" (said of US stock, after the core problem was named: 13 to 33 day delivery and US sellers cheaper). Owner, 2026-11-08: yes to costing US stock on paper for products in lanes US sellers win, after the distribution diagnosis (docs/traffic.md, 2026-11-08): our listings priced against a US seller are shown about half as often.",
-   "then": "Show the owner the costing in plain words, per product, with every input's source and date, and ask whether to spend and how much. Buying stock or opening a warehouse account stays the owner's, after eBay's approval (ebay-warehouse-approval-ask).",
+   "then": "Nothing is bought before eBay's approval (ebay-warehouse-approval-ask). At the 2026-11-15 review, with eBay's answer in hand, ask the owner one question: run a 20-unit US stock test of the vintage oval watch, yes or no, and with which warehouse. Never buy, sign up or pay: the owner's.",
    "repeat_days": null,
    "done": false,
-   "goal": "feedback-runway"
+   "goal": "feedback-runway",
+   "last_read": "2026-11-08",
+   "outcome": "Costed 2026-11-08 (docs/us-suppliers.md section 7): fuse kit and rope chain never break even (US postage $7.33 to $8.95); the vintage oval watch nets $8.38 to $13.02 at $39.49 with a 20-unit test of $171.51 (Wasabi) or $136.51 in stock (Amazon MCF), against $16.33 worst case on today's China route."
   },
   {
    "id": "pinterest-standard-access-check",
@@ -1894,6 +1896,17 @@
    "last_read": null,
    "outcome": null,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "jewelry-fee-rate",
+   "due": "2026-11-10",
+   "what": "OWNER DECISION: make the profit math use eBay's 15% fee for Jewelry & Watches listings (today one 13.6% rate for every category)",
+   "why": "Found 2026-11-08 by the US stock costing: list.fees_basis() uses a 13.6% final value fee in every category; eBay's fee page gives Jewelry & Watches 15%. 18 live listings sit there; at 15% each one's worst-case net falls by $0.14 to $0.65 a sale and none goes below $0.00 (product data/diagnosis/2026-11-08/jewelry_fee_15pct.txt). The black card necklace's worst case is $15.88, not the $16.44 its ad stop lines use. The $7.00 new-card floor starts 2026-11-10, so a jewelry card could pass at 13.6% and miss at 15%. The 4 real orders measured so far are none of them jewelry, so verify.py's fee check could not catch it.",
+   "then": "On the owner's yes: give fees_basis() a per-category rate for the Jewelry & Watches tree (15%), re-run verify.py --full and the necklace's stop lines, and tell the owner which numbers moved. On no: mark done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "no-loss"
   }
  ]
 }
