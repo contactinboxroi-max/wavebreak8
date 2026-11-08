@@ -466,6 +466,7 @@ def compact(rows):
     """The eBay listings a price rests on, cheapest first, as the log line and the card show them."""
     return [dict(legacyId=r["legacyId"], title=r["title"][:90], total=round(r["total"], 2), sold=r["sold"],
                  age=r["age"], options=r.get("options"), image=(r["imageUrls"] or [None])[0],
+                 country=r.get("country"),
                  brand="" if (r.get("brand") or "").strip().lower() in NO_BRAND else r["brand"].strip())
             for r in sorted(rows, key=lambda r: r["total"])]
 
@@ -680,6 +681,11 @@ def follow(anchor, lane_rows, text_ids, seed_ids=()):
     same.update({r["legacyId"]: r for r in details(found)})
     sellers = [anchor] + sorted(same.values(), key=lambda r: r["total"])
     fast = [r for r in sellers if r.get("fast")]
+    if us := us_priced(fast):
+        return dict(anchor=anchor, price=None, sellers=sellers, options=[],
+                    usLane=f"the listing its price rests on ({us['legacyId']}, ${us['total']:.2f}) ships from "
+                           "the US, where buyers see 4 to 6 day delivery against our 11 to 16, so eBay shows "
+                           "ours about half as often (docs/traffic.md, 2026-11-08)")
     price, evidence = round(min(r["total"] for r in fast), 2), compact(fast)
     # Suppliers: any given first, then by the seller's photo, then the keyword search.
     by_photo, ae_err = ae_photo_search(hero)
@@ -700,6 +706,16 @@ def follow(anchor, lane_rows, text_ids, seed_ids=()):
     rows.sort(key=rank)
     return dict(anchor=anchor, price=price, sellers=sellers, products=products, options=rows,
                 aeError=ae_err)
+
+
+def us_priced(fast):
+    """The listing a product's price rests on (the cheapest selling 2 or more a month) when it ships
+    from the US, else None. Owner "yes 1, 2 and 3", 2026-11-08: such a product is skipped before any
+    supplier read. Same calendar weeks, our listings priced against a US seller were shown a median
+    6.67 times a week against 14.0 against a China or Hong Kong one (29 and 22 listings, p 0.011,
+    docs/traffic.md). The twin is one listing standing for its lane."""
+    low = min(fast, key=lambda r: r["total"])
+    return low if low.get("country") == "US" else None
 
 
 def lane_rows(c):
@@ -798,6 +814,8 @@ def decide(out, t0):
                          for f in out["followed"] if f.get("error") or f.get("aeError"))
         if errs:
             return done(out, t0, "NOT EVALUATED", errs)
+        if lanes := [f["usLane"] for f in out["followed"] if f.get("usLane")]:
+            return done(out, t0, "SKIPPED", "[uslane] " + lanes[0])
         return done(out, t0, "FAIL", "[nosupplier] no supplier found by photo or keyword search")
     # A look-alike is not tied to any one listing, so it gets the lowest price that sells among
     # every listing followed (2026-09-28: a single peeler priced against a $13.45 2-pack that
@@ -1390,6 +1408,7 @@ def demand_items():
             rows.setdefault(str(r["itemId"]), r)
     rows = [r for i, r in rows.items()
             if r["cat"] not in GATED_CATS and not skipped(r["title"]) and in_band(r)
+            and r.get("country") != "US"     # us_priced(): US rows from scans before 2026-10-03
             and not dead(score.get(r["cat"])) and i not in text and f"ebay-{i}" not in seen]
     print(f"  categories with 0 passes in {DEAD_CHECKS}+ checks, not read: "
           f"{sum(1 for s in score.values() if dead(s))}")
@@ -1870,6 +1889,14 @@ def selftest():
         {"price": 6.99, "sellers": [seller], "options": []}]), time.time())
     want("a look-alike is judged at the lowest price any followed listing sells at",
          o["verdict"] == "FAIL" and o["best"]["sells"] == 6.99 and "net" in [f[0] for f in o["best"]["fails"]])
+    # 2026-11-08 (owner "yes 1, 2 and 3"): a product priced against a US seller is skipped, not failed.
+    us, cn = dict(seller, country="US"), dict(seller, legacyId="3", total=7.49, country="CN")
+    want("the cheapest selling listing decides the lane", us_priced([cn, us]) is us and
+         us_priced([dict(us, total=8.0), cn]) is None)
+    o = decide(dict(key="u", name="us lane", group="C", followed=[
+        {"price": None, "sellers": [us], "options": [], "usLane": "ships from the US"}]), time.time())
+    want("a US-priced product is skipped before any supplier read",
+         o["verdict"] == "SKIPPED" and o["reason"].startswith("[uslane]"))
     # No survivor without a freight read: an option re-priced clean in decide() is costed there.
     bare = dict(opt("look-alike", 19.99, [], 5.0), price=3.0, stock=50)
     bare.pop("cost", None)

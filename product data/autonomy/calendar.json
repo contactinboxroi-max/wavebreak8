@@ -209,10 +209,10 @@
   },
   {
    "id": "us-stock-reinvest-hold",
-   "due": "2026-11-15",
-   "what": "HELD by the owner until profits can be reinvested: cost US stock on paper for 2 or 3 proven-demand products (first the 300 pc car fuse kit and the car rust remover paste): bulk price, US import duty, a US warehouse quote, US postage, against the $1.00 floor Read docs/expansion-review-2026-10-12.md first: every channel beyond eBay was reviewed for this date.",
-   "why": "Owner, 2026-09-26: 'hold for when reinvesting profits into the business is possible' (same call as 2026-09-25, docs/us-suppliers.md section 5). The higher-leverage move after the draft stopper price cut: both products have proven US demand (fuse kit sellers of the identical box at 176 in 71 days, 109 in 141, 41 in 34, 36 in 16; rust paste lane 169 a month in the sample) and lose today on cost, speed or supplier stock. eBay check done 2026-09-26: an Israel-registered account needs eBay's approval to list US-warehouse stock (docs/us-suppliers.md section 6). Owner, 2026-11-01: \"I want to keep it no upfront cost for now\" (said of US stock, after the core problem was named: 13 to 33 day delivery and US sellers cheaper).",
-   "then": "Ask the owner whether reinvesting is possible yet (profit to date from scorecard.py and the orders). No: move due 30 days on, say nothing else. Yes: step zero is eBay's overseas-warehouse approval (owner applies; confirm the address in Seller Hub first), then the paper costing. No money moves and nothing is listed before both.",
+   "due": "2026-11-09",
+   "what": "Paper costing of US stock, owner yes 2026-11-08 ('yes 1, 2 and 3', fix 3): fuse-kit-300, vintage-oval-watch-gold and rope-chain-3mm-gold-16in, landed cost per unit, net per sale, cash for a 20-unit test, break-even sales a month. No money moves and nothing is listed.",
+   "why": "Owner, 2026-09-26: 'hold for when reinvesting profits into the business is possible' (same call as 2026-09-25, docs/us-suppliers.md section 5). The higher-leverage move after the draft stopper price cut: both products have proven US demand (fuse kit sellers of the identical box at 176 in 71 days, 109 in 141, 41 in 34, 36 in 16; rust paste lane 169 a month in the sample) and lose today on cost, speed or supplier stock. eBay check done 2026-09-26: an Israel-registered account needs eBay's approval to list US-warehouse stock (docs/us-suppliers.md section 6). Owner, 2026-11-01: \"I want to keep it no upfront cost for now\" (said of US stock, after the core problem was named: 13 to 33 day delivery and US sellers cheaper). Owner, 2026-11-08: yes to costing US stock on paper for products in lanes US sellers win, after the distribution diagnosis (docs/traffic.md, 2026-11-08): our listings priced against a US seller are shown about half as often.",
+   "then": "Show the owner the costing in plain words, per product, with every input's source and date, and ask whether to spend and how much. Buying stock or opening a warehouse account stays the owner's, after eBay's approval (ebay-warehouse-approval-ask).",
    "repeat_days": null,
    "done": false,
    "goal": "feedback-runway"
@@ -1872,6 +1872,28 @@
    "then": "The pay-per-click report (docs/traffic.md, 'Priority ads'): POST /sell/marketing/v1/ad_report_task, LISTING_PERFORMANCE_REPORT, fundingModels COST_PER_CLICK, dimensions listing_id, ad_group_id and campaign_id, cpc_* metrics; numbers settle within 72 hours. Plus eBay orders of 960165860072. One plain line to the owner. At the stop line, recommend stopping; only the owner changes or ends the campaign. Move due 3 days; last read 2026-12-06, then mark done.",
    "repeat_days": 3,
    "done": false
+  },
+  {
+   "id": "uslane-readout",
+   "due": "2026-11-23",
+   "what": "Read the US-lane skip (scout.us_priced, owner 'yes 1, 2 and 3', 2026-11-08): how many products it skipped, the cards a day before and after, and how often eBay shows the listings published since",
+   "why": "Built 2026-11-08 on a retrospective read: same calendar weeks, listings priced against a US seller were shown a median 6.67 times a week after their first week, against 14.0 for China or Hong Kong (29 and 22 listings, p 0.011, docs/traffic.md). Only 1 of 19 listings published 2026-10-25 to 11-08 was US-priced, so the skip should cost few cards; this checks both.",
+   "then": "Count [uslane] SKIPPED lines in product data/batch_log.md since 2026-11-09 (python scout.py reasons 14). Cards a day for 2026-11-09 to 11-22 against 2026-10-26 to 11-08 (tickets.jsonl NEW_LISTING cards). Then python twin_gap.py and the weekly traffic read (docs/traffic.md, 2026-11-08 method) for listings published from 2026-11-09: median showings a week after week 1 against 14.0. Stop rule, set before the data: if cards a day fell under half of the 14 days before, tell the owner and propose lifting the skip. Tell the owner the numbers in plain words. Full read again at 28 days, 2026-12-07.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "feedback-runway"
+  },
+  {
+   "id": "ebay-warehouse-approval-ask",
+   "due": "2026-11-12",
+   "what": "OWNER: ask eBay support how to apply, under the Overseas Warehouse Block Policy, to list items located in a US fulfilment warehouse (a US warehouse only, never China), and tell Claude the answer",
+   "why": "Owner 'yes 1, 2 and 3', 2026-11-08, fix 2. An Israel-registered account needs eBay's approval before it may list stock held outside Israel (docs/us-suppliers.md section 6). It is the gate for US stock (fix 3). The route is unconfirmed: a community post names whappeals@ebay.com, eBay's own pages name none. China is not asked for: the store has no warehouse there (it buys from AliExpress after a sale), so the application would not be true. Community reports say reviews can take 30 days or more, which is why the question goes first.",
+   "then": "When the owner reports eBay's answer: record it in docs/us-suppliers.md section 6 (where to apply, what eBay asks for, how long), then draft the application text for the owner to send once a warehouse is chosen from the paper costing (us-stock-reinvest-hold). Applying, and every message to eBay, stays the owner's.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "feedback-runway"
   }
  ]
 }

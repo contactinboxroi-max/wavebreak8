@@ -2276,3 +2276,25 @@ that starting before the two Meta ads end would blur which ad made a sale. Told 
 ad starts 2026-11-14 regardless of the watch readout; the watch ad ends by itself 2026-11-11. Setup as for the
 watch (item 960165860072 only, Smart targeting, $5 a day, max $0.30 a click), set up and paid by the owner in
 Seller Hub. Stop line: $16.44 spent with no sale. Calendar `necklace-priority-ad-start`, `necklace-priority-ad-read`.
+
+## 2026-11-08: the first hole is being shown in eBay search; three fixes started (owner: "yes 1, 2 and 3")
+The owner asked to isolate each hole in the business, prove what works and why, and start with the one that would
+make the others matter less. Claude picked being shown in eBay search and measured it (`docs/traffic.md`, "WHY eBAY
+SHOWS OUR LISTINGS SO RARELY"; raw reads in `product data/diagnosis/2026-11-08`). Shown: price is not the gap; the
+delivery dates buyers see are a gap against US-stock sellers only; a sale did not lift showings; the seller record
+gap cannot be tested inside the store. Proposed, each with its prediction: (1) skip products priced against a US
+seller, (2) the owner applies for eBay's approval to stock goods outside Israel, (3) cost US stock on paper for 1 or
+2 products in lanes US sellers win. Owner: "yes 1, 2 and 3".
+**Found while building (1), told to the owner:** the search already moved to China and Hong Kong sellers on
+2026-10-03 (`demand_scan.LOCATIONS`), but a product was still priced against its cheapest same-photo copy, which
+shipped from the US for 31 of 71 live listings (1 of 19 published in the last 14 days, 20 of 33 older than 28).
+The prediction was checked on data already in hand: same calendar weeks, after each listing's first week, listings
+priced against a US seller were shown a median 6.67 times a week against 14.0 (29 and 22 listings, permutation p
+0.011). Built: `scout.us_priced()` skips such a product before any supplier read ([uslane], a SKIPPED line, so it
+never counts toward the 40 checked), and `demand_items()` drops US rows left in scans from before 2026-10-03.
+**(2), stated carefully:** apply for a US warehouse only. A China application would describe a warehouse the store
+does not have (it buys from AliExpress after a sale, the accepted policy risk in `docs/us-suppliers.md` section 2).
+The route is not confirmed: a community post names whappeals@ebay.com, eBay's own pages name none. The owner asks
+eBay support first (calendar `ebay-warehouse-approval-ask`).
+**(3)** a paper costing (fuse kit, vintage oval watch, 3mm rope chain) runs with no money moved; the owner decides
+on spending after it. Calendar `us-stock-reinvest-hold` updated.

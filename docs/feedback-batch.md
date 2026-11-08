@@ -66,6 +66,13 @@ looks is unchanged: the 2026-10-26 order is read 2026-11-09. Read back 2026-11-0
 `lookalike-cap-40-readout`): the 26th to 40th look-alikes of each day (in `scout_eye.jsonl` order) back to
 25 if they pass under 1 in 30.
 
+**Changed 2026-11-08 (owner "yes 1, 2 and 3").** A product whose price rests on a listing that ships
+from the US is SKIPPED before any supplier read (`scout.us_priced`, reason code [uslane]), and
+best-seller rows located in the US (left in scans from before 2026-10-03) are not read. Same
+calendar weeks, our listings priced against a US seller were shown a median 6.67 times a week
+against 14.0 for China or Hong Kong (`docs/traffic.md`, 2026-11-08). A skip never counts toward the
+40 checked. Read back: calendar `uslane-readout`.
+
 ## Each run
 
 0. `python inbox.py` (since 2026-09-24 the one start command: store health, the goals, any card
