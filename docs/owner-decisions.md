@@ -2321,8 +2321,8 @@ least 1.3 times as often; (2) not start the necklace's pay-per-click ad on 2026-
 0.51% a sale costs about $32.67 in clicks against $15.88. Owner: "yes 1, cancel 2".
 Registered before any change: brand_ab.json `t5-page-gaps-2026-11` (65 listings, 32 and 33, seed 20261108; each
 listing judged against its own two weeks before, as the halves' medians differ). Three left out: the black card
-necklace (Meta ads to 11-14), the vintage oval watch (its click ad ends 11-11) and the dainty oval watch (out of stock
-on eBay today). Every change is shown to the owner before it is made (calendar `page-gaps-fill-a`). The necklace click
+necklace (Meta ads to 11-14), the vintage oval watch (its click ad ends 11-11) and the dainty oval watch (its eBay offer
+summary read out of stock; later that day Trading and Browse showed it buyable, an eBay-side mismatch). Every change is shown to the owner before it is made (calendar `page-gaps-fill-a`). The necklace click
 ad was never created; its two calendar items are closed.
 
 ## 2026-11-08: offers to watchers go automatic, up to 5 a day, at most 10% off (owner: "yes but I allow 10% at most, not 5%")

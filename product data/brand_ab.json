@@ -1168,7 +1168,7 @@
      "window-cleaner-magnetic-blue"
     ]
    },
-   "listing_set_note": "65 live singles with a twin and a photo or item-detail gap, split at random (Python random.Random(20261108).shuffle on the sorted keys). Left out: daughter-love-knot-necklace-black-card (its Meta ads run to 2026-11-14); vintage-oval-watch-gold (its pay-per-click ad ends 2026-11-11, so its showings fall anyway); gold-oval-dainty-watch-roman (out of stock on eBay on 2026-11-08 (verify.py)). The 12 September listings without a recorded twin have no gap to measure. Saved: product data/diagnosis/2026-11-08/page_gap_split.json.",
+   "listing_set_note": "65 live singles with a twin and a photo or item-detail gap, split at random (Python random.Random(20261108).shuffle on the sorted keys). Left out: daughter-love-knot-necklace-black-card (its Meta ads run to 2026-11-14); vintage-oval-watch-gold (its pay-per-click ad ends 2026-11-11, so its showings fall anyway); gold-oval-dainty-watch-roman (verify.py read OUT_OF_STOCK in its offer summary when the split was drawn; later the same day Trading (Active, 2 left) and Browse (IN_STOCK, 2) showed it buyable, an eBay-side mismatch since 2026-11-03. Kept out: its record was in doubt at the draw). The 12 September listings without a recorded twin have no gap to measure. Saved: product data/diagnosis/2026-11-08/page_gap_split.json.",
    "results": null
   }
  ],

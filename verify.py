@@ -107,6 +107,18 @@ def live_title(item_id, token, retry=True):
     return (html.unescape(t) if t else None), "Success"
 
 
+def trading_available(item_id, token):
+    """Units left on a listing Trading reads as Active, else 0 (also on a failed read, so a
+    doubt stays drift). The second opinion when the offer summary says OUT_OF_STOCK."""
+    try:
+        x = trading("GetItem", token, f"<ItemID>{item_id}</ItemID>")
+        if tag(x, "ListingStatus") != "Active":
+            return 0
+        return max(0, int(tag(x, "Quantity") or 0) - int(tag(x, "QuantitySold") or 0))
+    except Exception:
+        return 0
+
+
 def live_offer(oid, token, tries=4):
     """The offer GET, re-read before a failure is believed. Returns (body or None, err).
 
@@ -711,7 +723,13 @@ def _run():
                 # listing whose inventory records still resolve on GET, so every other check
                 # reads green). Catch it here rather than the next time a script writes to it.
                 lstat = off.get("listing", {}).get("listingStatus")
-                if lstat and lstat != "ACTIVE":
+                if lstat == "OUT_OF_STOCK" and (left := trading_available(lst["itemId"], token)):
+                    # The offer summary can read OUT_OF_STOCK while the listing sells: 2026-11-03 to
+                    # 11-08 on 960125990065, Trading Active with 2 left and Browse IN_STOCK 2. Named,
+                    # not drift, only when Trading itself says Active with stock (owner, 2026-11-08).
+                    rows.append((f"{label} [{oid}] listingStatus", "ACTIVE",
+                                 f"OUT_OF_STOCK in the offer, Active with {left} in Trading", "INV-STALE"))
+                elif lstat and lstat != "ACTIVE":
                     rows.append((f"{label} [{oid}] listingStatus", "ACTIVE", lstat, "NOT-ACTIVE"))
                     drift += 1
                 # listingId should match the listing's itemId (single) or be the

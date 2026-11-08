@@ -112,6 +112,32 @@
                   "via": "backups.py add (aliexpress_api product.get + freight.query)",
                   "store": "Ali Global Choice Store",
                   "sharesStock": false
+                },
+                {
+                  "supplierItem": "1005008672845736",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008672845736.html",
+                  "option": {
+                    "Color": "20ml"
+                  },
+                  "skuId": "12000046182672206",
+                  "cost": 1.97,
+                  "stock": 21,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD_PRE_SG",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 9,
+                      "max_delivery_days": 14
+                    }
+                  ],
+                  "read": "2026-11-08",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "Ali Global Selection Store",
+                  "sharesStock": false
                 }
               ]
             },
