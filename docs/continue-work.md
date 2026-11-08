@@ -46,7 +46,11 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
      Charter change: gift-page links run to 2026-12-07 for the watches and the rose (now ends
      2026-11-21). Pins within Metricool's 20 a month (count what is left first). Optional: one sale
      price on one gift, the owner's call; show its exact profit (`price_set.py`) before any change.
-   - 6: read-only check of whether Meta's API allows an automatic reply to a comment word.
+   - 6: read-only check of whether Meta's API allows an automatic reply to a comment word. **DONE 2026-11-08:**
+     yes, one private reply per commenter within 7 days, on Instagram (`/<PAGE_ID>/messages` with the comment id;
+     `instagram_manage_comments` and `pages_messaging`, the Human Agent feature, Advanced Access) and on Facebook
+     (`pages_messaging`). The store's app holds no messaging permission, so it is new access and probably App Review.
+     `docs/reels-findings-2026-11-08.md`, belief 4.
    - Recommended to the owner: 5 and 3.
 2. **The owner's point: no finding covers how we make content or what good content looks like.**
    Agreed: item 3 covers only the opening seconds. Proposed to widen item 3 into three steps; the
@@ -85,10 +89,21 @@ Say plainly that posting, eBay changes and Meta numbers wait for a machine that 
    LISTING_END_DEAD_SUPPLIER dial (auto) ends it and the owner is told.
 4. **Owner only**: remove Pinterest pin 1124774075719155231 by hand.
 
+## Added 2026-11-08 (the owner's computer): the sixth saves export, read
+`docs/reels-findings-2026-11-08.md` and `docs/instagram-saves.md` rows 81 to 130. Read that day and not yet acted
+on, each needing its own yes: the 7 limiting beliefs and their smallest changes (a test only where it can read; one
+eBay post a day to 3 named products; one sample of the necklace for real-hands footage; a comment word answered by
+Guy by hand; posts judged on sends and saves, the channel on outside eBay views; a New moratorium at the
+2026-11-15 review), the 2 day hook-and-hold loop on the two necklace ads (it changes the plan's "change nothing
+before the read", so the owner's call), and making today's read-only hook and hold read a command. Read the same
+day: both ads' hook (32.1%, 26.0%), hold (7.0%, 15.7%) and clicks per 100 three-second viewers (18.9, 39.1).
+Meta's Ad Library reads from this computer logged out (`docs/environments.md`).
+
 ## Standing limits from that session
 - Do not change the Meta necklace ad or the oval watch eBay ad before their 2026-11-11 read.
 - vidIQ is off by the owner's word (0 credits until 2026-12-03).
 - Reel transcripts are only on the owner's computer in `footage/saved_reels/` (ignored by git). The
-  yes for scripted Instagram audio downloads covered that one export and never allows cookies.
+  yes for scripted Instagram audio downloads covered that one export and never allows cookies; the
+  owner's 2026-11-08 "Study the videos from my saved reels" covered the sixth export the same way.
 - The owner asked for short answers twice: lead with the answer, keep every number and caveat.
 - No em or en dashes anywhere.

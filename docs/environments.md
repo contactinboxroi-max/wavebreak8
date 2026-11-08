@@ -44,6 +44,12 @@ unused, and the standing "do NOT re-propose it" instruction is UNCHANGED.
 **Before recommending ANY action, ask which environment it needs.** The repo's prose will happily
 send you the wrong way, and it has now done so twice, once in each direction.
 
+**The Windows box's built-in browser (the Claude desktop app's pane) reads Meta's Ad Library logged out
+and is signed in to the owner's Instagram (found 2026-11-08).** The cloud machine gets "No ads match" from the
+Ad Library (`docs/shop.md`); here a keyword search returns its "~N results" line and each ad's text, start date and
+clip length, and a reel Instagram hides from logged-out readers plays with its like, comment, repost and send counts.
+Reading only: no posting, no download, and the Instagram sign-in is the owner's.
+
 ## Running from a CLOUD session, not just the Windows box (added 2026-08-04)
 **Credentials now come from EITHER `.env` OR real environment variables.** `list.py` and `oauth.py`
 built config from `dotenv_values()` alone, so they could only ever see a file on disk. A cloud
