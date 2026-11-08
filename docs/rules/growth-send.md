@@ -37,3 +37,5 @@ Read `every-write.md` first. The margin floor's live value is in the charter (`o
      BLOCKED. Also UNCHECK "Send automated offer" in the modal (ON by default, 7 days): it turns
      one approved send into a standing auto-offer rule, which a per-send confirm does NOT cover.
   If any guardrail cannot be evaluated (missing landed cost, unclear tier pricing), STOP and hand off.
+
+**Superseded 2026-11-08 for the dial and the depth:** the GROWTH dial is auto, up to 5 a day, and the ceiling is the charter limit offer_max_pct (10%), owner chat 2026-11-08 (docs/owner-decisions.md). The 6% margin floor and the one-call-one-offer rule here still hold.

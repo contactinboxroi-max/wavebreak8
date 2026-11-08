@@ -351,7 +351,10 @@ def check_journal_integrity(f):
             continue
         if e.get("class") not in autonomy.CLASSES and e.get("class") not in dials:
             bad_class.append(e.get("id"))
-        if not e.get("reversal") and (dials.get(e.get("class")) or {}).get("dial") != "ask":
+        # A dial may state why its actions have no undo ("noUndo", owner-set: an eBay offer
+        # cannot be withdrawn, only expire); that reason stands in for the reversal.
+        dial = dials.get(e.get("class")) or {}
+        if not e.get("reversal") and dial.get("dial") != "ask" and not dial.get("noUndo"):
             no_undo.append(e.get("id"))
     if bad_class:
         f.add(FAIL, "journal",

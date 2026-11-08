@@ -1946,6 +1946,17 @@
    "repeat_days": null,
    "last_read": null,
    "outcome": null
+  },
+  {
+   "id": "watcher-offers-daily",
+   "due": "2026-11-09",
+   "goal": "feedback-runway",
+   "what": "Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
+   "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3.",
+   "then": "Run it once a day. It sends nothing when eBay lists nothing, and logs each offer in the journal, so the daily message reports it. Each offer's result (a sale of that listing within 7 days) is read by test t4 (brand_ab.json). Mark the day read; never send outside it.",
+   "repeat_days": 1,
+   "last_read": null,
+   "outcome": null
   }
  ]
 }

@@ -60,6 +60,15 @@ BUYER_TAX = charter.limit("buyer_tax_ceiling")
 # owner's charter (limit offer_min_margin), so it has one home.
 MARGIN_FLOOR = charter.limit("offer_min_margin")
 
+# The owner's ceiling on any offer (charter limit offer_max_pct, 10% from 2026-11-08). A listing
+# not named below gets this cap; one named below gets the lower of the two.
+OFFER_MAX = charter.limit("offer_max_pct")
+
+
+def cap_for(key):
+    return min(OFFER_CAP.get(key, OFFER_MAX), OFFER_MAX)
+
+
 # Max offer % per listing - SOURCE: docs/marketing/growth_sop.md section 1.
 # Keep in sync if that table changes. Protects >=20% net at 12% promoted.
 OFFER_CAP = {
@@ -118,6 +127,7 @@ def load_listings():
             "title": ls.get("title", ""),
             "price": float(t0["price"]),
             "promotedPct": float(ls.get("promotedPct", 0.0)),
+            "cat": L.category_of(ls["key"]),     # its fee rate (list.fees_basis)
             "tiers": [{"tier": t.get("tier", ""),
                        "price": float(t["price"]),
                        "cost": float(t["costBeforeTax"])} for t in ls["tiers"]],
@@ -125,14 +135,14 @@ def load_listings():
     return out
 
 
-def net_at(price, cost, promoted_pct, disc):
+def net_at(price, cost, promoted_pct, disc, cat=None):
     """Post-discount net dollars and margin for ONE tier, for a buyer at the highest US tax.
 
     An offer discounts EVERY variation tier, not just the one you had in mind,
-    so callers must run this over all tiers and take the worst.
+    so callers must run this over all tiers and take the worst. cat: the eBay category id.
     """
     buyer = price * (1 - disc)
-    net = L.net_at_tax(buyer, cost, BUYER_TAX, promoted_pct)
+    net = L.net_at_tax(buyer, cost, BUYER_TAX, promoted_pct, cat=cat)
     return buyer, net, (net / buyer if buyer else 0.0)
 
 
@@ -146,13 +156,13 @@ def safe_max_discount(ls, price_cap):
     best = 0
     for pct in range(int(price_cap * 100), -1, -1):
         d = pct / 100.0
-        if all(net_at(t["price"], t["cost"], ls["promotedPct"], d)[2] >= MARGIN_FLOOR
+        if all(net_at(t["price"], t["cost"], ls["promotedPct"], d, ls.get("cat"))[2] >= MARGIN_FLOOR
                for t in ls["tiers"]):
             best = pct
             break
     rows = []
     for t in ls["tiers"]:
-        buyer, net, margin = net_at(t["price"], t["cost"], ls["promotedPct"], best / 100.0)
+        buyer, net, margin = net_at(t["price"], t["cost"], ls["promotedPct"], best / 100.0, ls.get("cat"))
         rows.append({"tier": t["tier"], "buyer": round(buyer, 2),
                      "net": round(net, 2), "margin": round(margin, 4)})
     return best, rows
@@ -224,7 +234,7 @@ def main():
         days_since_sale = (now - last).days if last else None
         if days_since_sale is not None and days_since_sale < stale_days:
             continue  # sold recently, leave it alone
-        cap = OFFER_CAP.get(ls["key"], 0.05)
+        cap = cap_for(ls["key"])
         floor = round(ls["price"] * (1 - cap), 2)
         safe_pct, tier_rows = safe_max_discount(ls, cap)
         candidates.append({

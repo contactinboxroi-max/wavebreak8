@@ -37,6 +37,9 @@ import sys
 
 import requests
 
+import charter
+import clock
+import journal
 import list as L
 import watchers_prep as W
 
@@ -88,11 +91,7 @@ def resolve(key_arg, listings):
 
 def plan_for(ls, want_pct=None):
     """Margin-checked depth for one listing. Returns (pct, rows) or exits."""
-    cap = W.OFFER_CAP.get(ls["key"])
-    if cap is None:
-        sys.exit(f"No OFFER_CAP for '{ls['key']}'. Add it to watchers_prep.OFFER_CAP "
-                 f"from docs/marketing/growth_sop.md before offering on it. "
-                 f"Refusing to invent a cap.")
+    cap = W.cap_for(ls["key"])      # the charter's offer_max_pct, or a lower per-listing cap
     safe_pct, rows = W.safe_max_discount(ls, cap)
     if want_pct is None:
         return safe_pct, rows
@@ -102,7 +101,7 @@ def plan_for(ls, want_pct=None):
     bad = []
     for t in ls["tiers"]:
         buyer, net, margin = W.net_at(t["price"], t["cost"], ls["promotedPct"],
-                                      want_pct / 100.0)
+                                      want_pct / 100.0, ls.get("cat"))
         if margin < W.MARGIN_FLOOR:
             bad.append((t["tier"], buyer, net, margin))
     if bad:
@@ -115,7 +114,7 @@ def plan_for(ls, want_pct=None):
     rows = []
     for t in ls["tiers"]:
         buyer, net, margin = W.net_at(t["price"], t["cost"], ls["promotedPct"],
-                                      want_pct / 100.0)
+                                      want_pct / 100.0, ls.get("cat"))
         rows.append({"tier": t["tier"], "buyer": buyer, "net": net, "margin": margin})
     return want_pct, rows
 
@@ -141,6 +140,8 @@ def main():
     ap.add_argument("key", nargs="?", help="listing key or ItemID from listings.json")
     ap.add_argument("--pct", type=int, default=None, help="offer depth in whole percent")
     ap.add_argument("--commit", action="store_true", help="actually send (default is dry-run)")
+    ap.add_argument("--eligible", action="store_true",
+                    help="every listing eBay lists as eligible, up to the GROWTH dial's daily cap")
     a = ap.parse_args()
 
     tok = L.mint_access_token()
@@ -157,6 +158,9 @@ def main():
         print("   (204 no eligible items. Watched multi-variation listings are")
         print("    ineligible, and a listing with no watchers has nobody to offer.)")
     print()
+
+    if a.eligible:
+        return send_eligible(tok, listings, eligible, a.commit)
 
     if not a.key:
         print("No listing named. Re-run with a key to plan one, e.g.:")
@@ -189,14 +193,61 @@ def main():
         print("Cadence guard (rehab): at most 2 to 3 growth actions store-wide per day.")
         return 0
 
+    return send_and_log(tok, ls, pct, rows)
+
+
+def send_and_log(tok, ls, pct, rows):
+    """Send one offer and record it in the journal, so the daily message reports it."""
     r = send_offer(tok, ls["itemId"], pct, W.OFFER_MESSAGE)
     if r.status_code in (200, 201):
         print(f"SENT. HTTP {r.status_code}")
         print(r.text[:400])
+        worst = min(rows, key=lambda x: x["net"])
+        journal.record("GROWTH", ls["key"], f"offer {pct}% off sent to the watchers of {ls['itemId']}",
+                       f"charter GROWTH dial; worst case ${worst['net']:.2f} ({worst['margin']:.1%}) "
+                       f"at ${worst['buyer']:.2f}", None, metric="txn", window_days=7,
+                       play="watcher-offer")
         return 0
     print(f"FAILED. HTTP {r.status_code}")
     print(r.text[:600])
     return 1
+
+
+def send_eligible(tok, listings, eligible, commit):
+    """Every listing eBay lists as eligible, deepest margin-safe depth, up to the GROWTH dial's
+    daily cap less what the journal shows already sent today. Owner, 2026-11-08: auto, 5 a day,
+    10% at most (charter GROWTH and offer_max_pct). A freeze still wins."""
+    dial, _ = charter.dial("GROWTH")
+    if commit and dial != "auto":
+        sys.exit(f"The charter's GROWTH dial reads {dial!r}: an offer needs the owner's yes.")
+    today, _ = clock.today_str()
+    sent = sum(1 for e in journal.actions() if e.get("class") == "GROWTH" and e.get("date") == today)
+    room = max(0, (charter.daily_cap("GROWTH") or 0) - sent)
+    by_id = {str(ls["itemId"]): ls for ls in listings}
+    print(f"GROWTH dial {dial}, {sent} sent today, room for {room}.")
+    rc = 0
+    for e in eligible:
+        ls = by_id.get(str(e.get("listingId")))
+        if not ls:
+            print(f"   {e.get('listingId')}: not in listings.json, skipped")
+            continue
+        if charter.frozen(ls["key"], "GROWTH"):
+            print(f"   {ls['key']}: frozen, skipped")
+            continue
+        pct, rows = plan_for(ls)
+        if pct == 0:
+            print(f"   {ls['key']}: no depth keeps every option at the margin floor, skipped")
+            continue
+        if room <= 0:
+            print(f"   {ls['key']}: {pct}% would clear, but today's cap is used")
+            continue
+        print(f"   {ls['key']}: {pct}% off")
+        if commit:
+            rc |= send_and_log(tok, ls, pct, rows)
+            room -= 1
+    if not commit:
+        print("DRY RUN. Nothing sent. --eligible --commit sends them.")
+    return rc
 
 
 if __name__ == "__main__":

@@ -2324,3 +2324,15 @@ listing judged against its own two weeks before, as the halves' medians differ).
 necklace (Meta ads to 11-14), the vintage oval watch (its click ad ends 11-11) and the dainty oval watch (out of stock
 on eBay today). Every change is shown to the owner before it is made (calendar `page-gaps-fill-a`). The necklace click
 ad was never created; its two calendar items are closed.
+
+## 2026-11-08: offers to watchers go automatic, up to 5 a day, at most 10% off (owner: "yes but I allow 10% at most, not 5%")
+The third hole (docs/strategy.md, "AFTER THE SALE"): 0 repeat buyers of 15, the volume discount unused, one watcher
+offer ever proposed. Owner "yes 1" to one-time 5% offers to the watchers of the vintage oval watch and the funny face
+balaclava, then "I permit you to send offers" and "I permit you to send more than 1-a-day". eBay's own list of
+listings that can take an offer was empty that day (find_eligible_items 204), so nothing was sent. Shown the rule in
+plain words (auto, up to 5 a day, eBay-eligible listings only, at most 5% off, every sale kept at 6% or more, reported
+after, review 2026-12-08); owner: "yes but I allow 10% at most, not 5%". Charter: GROWTH ask/1 a day to auto/5 a day,
+new limit offer_max_pct 0.10. Built: `watchers_send.py --eligible [--commit]` (eBay's eligible list, the deepest
+margin-safe depth at or under the cap, the daily cap less today's journal sends, a freeze wins, each send journaled);
+`watchers_prep.cap_for()` and the category fee in both tools. At 10%: the watch $35.54, worst case $13.65; the
+balaclava $16.20, $2.56. Calendar `watcher-offers-daily` runs it each day.
