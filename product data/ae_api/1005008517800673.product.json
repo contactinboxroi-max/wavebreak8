@@ -1,0 +1,177 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "2.29",
+      "sku_id": "12000045524521760",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.32",
+      "offer_bulk_sale_price": "2.29",
+      "sku_available_stock": 879,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S20a91e24834645468e74ff8c6014bc8ae.jpg;https://ae01.alicdn.com/kf/Sb638b2b690dd440e939c6a1a1cff6c8dP.jpg;https://ae01.alicdn.com/kf/S50deee1e0d8742568dadaa6137a4b8bdo.jpg;https://ae01.alicdn.com/kf/Sb4b073c7b2da4afabb7cc35d884abf40P.jpg;https://ae01.alicdn.com/kf/S56f39a01c5d7496f9d15eca1489c02c3V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 1,
+    "package_length": 10,
+    "gross_weight": "0.015",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008517800673,
+    "sub_product_id": "{\"US\":3256808331485921}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb638b2b690dd440e939c6a1a1cff6c8dP.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb4b073c7b2da4afabb7cc35d884abf40P.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S50deee1e0d8742568dadaa6137a4b8bdo.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S20a91e24834645468e74ff8c6014bc8ae.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S56f39a01c5d7496f9d15eca1489c02c3V.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"About Shipping\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"A. We usually ship within three business days after receipt of your payment. We usually ship by the method you choose in the order.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"B. We provide customization, but the MOQ is 500packs. If you need it, please leave us message to inform us the size and styles that you want, we will send goods by your details, or we will send by random.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"C. Please send complete correct address & phone number and we will be willing to calculate shipping cost for you. Mixed colors and models are both welcomed in our store. We will do combined shipping for you.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"D. We are not responsible for any custom duty or import tax.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"All emails will be answered within 1 business day. If you do not receive our reply, please kindly re-send your email and we will reply to you asap. Serious Buyer Only! Please place bid only if you agree with all the terms.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Return & Refund\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"A. The buyer should offer the evidence of the problem in items.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"B. If you are not satisfied with your purchase, you can exchange the item. The buyer is responsible for all further shipping charge.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"C. The buyer must contact us within 3 days of delivery if they wish to exchange defective or incorrectly shipped items.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"About Feedback\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Your satisfaction is our target! Giving negative or neutral feedback is very serious attitude and we make sure that we CAN solve your problem before leaving negative feedback. We sincerely hope you like our items and enjoy our service. We are looking forward your POSITIVE FEEDBACK.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "New I LOVE YOU FOREVER Heart Shaped Colored Imitation Diamond Engraved Necklace Dad and Daughter Jewelry Holiday Romantic Gifts",
+    "evaluation_count": "34",
+    "sales_count": "16",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000162,
+    "product_id": 1005008517800673,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;display:block;width:100%\"><img src=\"https://ae01.alicdn.com/kf/Sb638b2b690dd440e939c6a1a1cff6c8dP.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb4b073c7b2da4afabb7cc35d884abf40P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S50deee1e0d8742568dadaa6137a4b8bdo.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S20a91e24834645468e74ff8c6014bc8ae.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S56f39a01c5d7496f9d15eca1489c02c3V.jpg\" slate-data-type=\"image\"/></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">About Shipping</span></span></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">A. We usually ship within three business days after receipt of your payment. We usually ship by the method you choose in the order.</span></span></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">B. We provide customization, but the MOQ is 500packs. If you need it, please leave us message to inform us the size and styles that you want, we will send goods by your details, or we will send by random.</span></span></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">C. Please send complete correct address &amp; phone number and we will be willing to calculate shipping cost for you. Mixed colors and models are both welcomed in our store. We will do combined shipping for you.</span></span></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">D. We are not responsible for any custom duty or import tax.</span></span></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">All emails will be answered within 1 business day. If you do not receive our reply, please kindly re-send your email and we will reply to you asap. Serious Buyer Only! Please place bid only if you agree with all the terms.</span></span></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">Return &amp; Refund</span></span></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">A. The buyer should offer the evidence of the problem in items.</span></span></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">B. If you are not satisfied with your purchase, you can exchange the item. The buyer is responsible for all further shipping charge.</span></span></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">C. The buyer must contact us within 3 days of delivery if they wish to exchange defective or incorrectly shipped items.</span></span></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">About Feedback</span></span></p><p><span style=\"font-size:10.5pt\"><span style=\"font-family:\u5b8b\u4f53\">Your satisfaction is our target! Giving negative or neutral feedback is very serious attitude and we make sure that we CAN solve your problem before leaving negative feedback. We sincerely hope you like our items and enjoy our service. We are looking forward your POSITIVE FEEDBACK.</span></span></p></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400049602,
+      "attr_value_id": 23399591357,
+      "attr_name": "Setting Material",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 350525,
+      "attr_name": "Metals Type",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015188,
+      "attr_name": "CN",
+      "attr_value": "Anhui"
+     },
+     {
+      "attr_name_id": 200000221,
+      "attr_value_id": 100014226,
+      "attr_name": "Necklace Type",
+      "attr_value": "Pendant Necklaces"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006040,
+      "attr_name": "Gender",
+      "attr_value": "Women"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "TQ-15011"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200003768,
+      "attr_name": "Style",
+      "attr_value": "TRENDY"
+     },
+     {
+      "attr_name_id": 200000784,
+      "attr_value_id": 1534,
+      "attr_name": "Shape\\pattern",
+      "attr_value": "Heart"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 200000171,
+      "attr_value_id": 200000450,
+      "attr_name": "Chain Type",
+      "attr_value": "Link Chain"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 361229,
+      "attr_name": "Item Type",
+      "attr_value": "NECKLACES"
+     },
+     {
+      "attr_name_id": 99,
+      "attr_value_id": 200744531,
+      "attr_name": "Compatibility",
+      "attr_value": "All Compatible"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104192454,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.5",
+    "store_name": "Congmu 10-7 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017939830781408925",
+  "_trace_id_": "2140da8b17939830781386088e0edd"
+ }
+}

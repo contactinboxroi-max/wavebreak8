@@ -1,0 +1,232 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000226:5260#1 Carat;200000639:200661028;200001034:173#PT950 Platinum",
+      "offer_sale_price": "76.99",
+      "sku_id": "12000049023523660",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "962.37",
+      "offer_bulk_sale_price": "76.99",
+      "sku_available_stock": 995,
+      "id": "200000226:5260#1 Carat;200000639:200661028;200001034:173#PT950 Platinum",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Mint",
+         "sku_property_name": "Gem Color",
+         "property_value_definition_name": "1 Carat",
+         "property_value_id": 5260,
+         "sku_property_id": 200000226
+        },
+        {
+         "sku_property_value": "45cm",
+         "sku_property_name": "Length",
+         "property_value_id": 200661028,
+         "sku_property_id": 200000639
+        },
+        {
+         "sku_property_value": "Blue",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "PT950 Platinum",
+         "property_value_id": 173,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000226:5260#1 Carat;200000639:200661028;200001034:365462#18K White Gold",
+      "offer_sale_price": "70.69",
+      "sku_id": "12000049023523659",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "883.63",
+      "offer_bulk_sale_price": "70.69",
+      "sku_available_stock": 993,
+      "id": "200000226:5260#1 Carat;200000639:200661028;200001034:365462#18K White Gold",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Mint",
+         "sku_property_name": "Gem Color",
+         "property_value_definition_name": "1 Carat",
+         "property_value_id": 5260,
+         "sku_property_id": 200000226
+        },
+        {
+         "sku_property_value": "RED",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "18K White Gold",
+         "property_value_id": 365462,
+         "sku_property_id": 200001034
+        },
+        {
+         "sku_property_value": "45cm",
+         "sku_property_name": "Length",
+         "property_value_id": 200661028,
+         "sku_property_id": 200000639
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7714cbc76ba3401e9f112cd4298817e70.jpg",
+       "ali_member_id": 2680491562,
+       "media_id": 4000290170879,
+       "media_url": "https://video.aliexpress-media.com/play/4000290170879.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sbc2638f1946740af8c2702fa97a624213.jpg;https://ae01.alicdn.com/kf/S3bad917246f443589dcc87b65203f937b.jpg;https://ae01.alicdn.com/kf/Sce8fa4966ac3462b8288ad41cb95dd73d.jpg;https://ae01.alicdn.com/kf/Se15bd7be9b5c49b8a92ec5872ad5d9caB.jpg;https://ae01.alicdn.com/kf/S17773682bfbc440d94e87700d23d2666u.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 1,
+    "gross_weight": "0.010",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009413802232,
+    "sub_product_id": "{\"US\":3256809227487480}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd0530254a6714cc6a54912cc06bd0e84A.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S55f293cb1ab44c96b91aff68123858fcX.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa2b0d855060243c3ba84b3c385087af6o.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5bea10e1b7854229a7ecfd8effd8faa6d.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S76c45dd9b32d4c5cbce7dda353686acby.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S66f04fb6259d46528b78d505f06dd204g.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S41e871eac1a24a89838e2c249c3c97c5t.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1741b892144947c9b2ac2679278418b5Q.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7df71188a9d14b1ba8ef96a96bcf88f5c.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se3d527574b7d4518bc5fdc7c06eac408h.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa6cea6b1243c458bac12a53cdd0565b4A.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S980e94d04686494dbc1f4e9ade53f1c7C.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "Daughter Birthday Gift 18K White Gold Girl Valentine's Day Necklaces 1CT Moissanite Diamond Women Wedding PT950 Platinum Jewelry",
+    "evaluation_count": "1",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001699,
+    "product_id": 1005009413802232,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"display:mangofig\">\n <div style=\"height:0;overflow:hidden;\">\n  modname=ckeditor\n </div>\n <div>\n  <div style=\"display:mangofig\">\n   <div style=\"height:0;overflow:hidden;\">\n    modname=ckeditor\n   </div>\n   <div>\n    <div style=\"display:mangofig\">\n     <div style=\"height:0;overflow:hidden;\">\n      modname=ckeditor\n     </div>\n     <div>\n      <div id=\"offer-template-0\">\n       <div id=\"offer-template-0\">\n        <img src=\"https://ae01.alicdn.com/kf/S21a1d63f573f45b4b4efda4afac26497Y.jpg\"> <img src=\"https://ae01.alicdn.com/kf/S3bad917246f443589dcc87b65203f937b.jpg\"><img src=\"https://ae01.alicdn.com/kf/S4783940b6bbc44d99645ed29bce36c561.jpg\"><img src=\"https://ae01.alicdn.com/kf/Se15bd7be9b5c49b8a92ec5872ad5d9caB.jpg\"><img src=\"https://ae01.alicdn.com/kf/Sce8fa4966ac3462b8288ad41cb95dd73d.jpg\"> <img src=\"https://ae01.alicdn.com/kf/S66f04fb6259d46528b78d505f06dd204g.jpg\"><img src=\"https://ae01.alicdn.com/kf/S8bceea46ace545b990c88204da70768fc.jpg\"><img src=\"https://ae01.alicdn.com/kf/S63adaf01888b4f539358c96a99db3e53O.jpg\"> <img src=\"https://ae01.alicdn.com/kf/S277f93f514b54fe396d024f86ce9a727i.jpg\"> <img src=\"https://ae01.alicdn.com/kf/Se33f1c86a1f546488a0e8d3ffe591ceff.jpg\"> <img src=\"https://ae01.alicdn.com/kf/S77e70bd2cbcb4a5086bc7c4e7f74c696D.jpg\"> <img src=\"https://ae01.alicdn.com/kf/Sa3dff3ca185d40fb9b9f98ee96433391v.jpg\">\n       </div>\n      </div>\n     </div>\n    </div>\n   </div>\n  </div>\n </div>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1981177058,
+      "attr_name": "Brand Name",
+      "attr_value": "LILACHOMEL"
+     },
+     {
+      "attr_name_id": 200000085,
+      "attr_value_id": 200000164,
+      "attr_name": "Certificate Type",
+      "attr_value": "GIA"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 920,
+      "attr_value_id": 2468,
+      "attr_name": "Certificate",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "About 2g"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 20252,
+      "attr_value_id": 361066,
+      "attr_name": "Main Stone",
+      "attr_value": "Moissanite"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 1541,
+      "attr_name": "Metals Type",
+      "attr_value": "Platinum"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006040,
+      "attr_name": "Gender",
+      "attr_value": "Women"
+     },
+     {
+      "attr_name_id": 200000221,
+      "attr_value_id": 100014226,
+      "attr_name": "Necklace Type",
+      "attr_value": "Pendant Necklaces"
+     },
+     {
+      "attr_name_id": 1186,
+      "attr_value_id": 6739,
+      "attr_name": "Occasion",
+      "attr_value": "Birthday"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 361229,
+      "attr_name": "Item Type",
+      "attr_value": "NECKLACES"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200003768,
+      "attr_name": "Style",
+      "attr_value": "TRENDY"
+     },
+     {
+      "attr_name_id": 200000087,
+      "attr_value_id": -1,
+      "attr_name": "Certificate Number",
+      "attr_value": "GRA Certified"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003777,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "Fine"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103529690,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.5",
+    "store_name": "LILACHOMEL JEWELRY Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21410da317939836860611336",
+  "_trace_id_": "212a7b8d17939836860607989e0ea2"
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#1 pair",
+      "offer_sale_price": "13.18",
+      "sku_id": "12000061062274706",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.30",
+      "offer_bulk_sale_price": "13.18",
+      "sku_available_stock": 98,
+      "id": "14:193#1 pair",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfc84b0dce5df4e3a8464dc88bd4fdf71v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 pair",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdd9752f2df204f80b6333bbd72003b67w.jpg",
+       "ali_member_id": 231903780,
+       "media_id": 5000642642408,
+       "media_url": "https://video.aliexpress-media.com/play/5000642642408.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S1730fe45e91a4311aec5fd1e8bb5e27at.jpg;https://ae01.alicdn.com/kf/Safb0fb1e5c8546f39e9458cb1b8ded34Y.jpg;https://ae01.alicdn.com/kf/S3af5d1569eaf41078a591577bf483272j.jpg;https://ae01.alicdn.com/kf/Sbcfb684119e8428d9432846e357377c3r.jpg;https://ae01.alicdn.com/kf/S606facbb5e9c4718b84f72ad7c4c944dD.jpg;https://ae01.alicdn.com/kf/S8af1c8bdd6b84a7d9fca1218ad06acb6G.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.180",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013388913130,
+    "sub_product_id": "{\"US\":3256813202598378}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S62171750bd18422f95e0f0c6a0008138j.jpg\",\"style\":{\"width\":800,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Our fingerless heating gloves feature a smart temperature control system that allows you to easily adjust between three heat settings (45\u00b0C, 50\u00b0C and 55\u00b0C). \\n\\n2. These electric heated gloves are engineered with an upgraded 360\u00b0 3D heating system that ensures even and rapid warmth, with high-efficiency heating panels covering both the palm and the back of the hand.\\n\\n3. The winter hand warmer is powered by a built-in 1800mAh polymer battery, ensuring safe and efficient operation with overheat protection and an anti-explosion and leak-proof design for long-lasting, worry-free use.\\n\\n4. Designed for durability and comfort, these rechargeable gloves feature high-strength, wear-resistant fabric that molds to the shape of your hands, making them ideal for everyday wear or rugged outdoor activities.\\n\\n5. making them suitable for various scenarios, including home use, outdoor activities, cycling and office work, and giving you complete freedom of movement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se444148bf45f4e329bed0dfba7c634d6R.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1730fe45e91a4311aec5fd1e8bb5e27at.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Safb0fb1e5c8546f39e9458cb1b8ded34Y.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3af5d1569eaf41078a591577bf483272j.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbcfb684119e8428d9432846e357377c3r.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S606facbb5e9c4718b84f72ad7c4c944dD.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8af1c8bdd6b84a7d9fca1218ad06acb6G.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdfdfa43ffd08447c80f4dc1709e58678y.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S80e6d5b92563458e8781370e25498cadr.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2ed18d2b16d447228e330022db6b8f92B.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Name: Ear Suction Device\\nProduct Model: 508A\\nMaterial: ABS + PC\\nSuction Power: 3 Levels\\nInput Voltage/Current: 5V/1A\\nRated Power: 3W\\nBattery Type: Lithium-polymer battery\\nBattery Capacity: 400mAh\\nCharging Interface: Type-C\\nUse Time of Fully Charge: Approximately 45 minutes\\nCharging Indicator Light: Yes (red light flashes)\\nCan It Be Turned On While Charging: No\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S720b36d521af486e9a445adf16e29afaE.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se271cc8da9cb42e9998ff5eb9b837b85v.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3c89341f1f3f4a758e2528e6ca15827dU.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*3-Speed Handheld Electric Ear Suction Device\\n1*Silicone Tube\\n3pcs*Suction Tips\\n3pcs*Filter Cottons\\n2pcs*Silicone Ear Spoons\\n1*Type-C Charging Cable\\n1*English Instruction Manual\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfc84b0dce5df4e3a8464dc88bd4fdf71v.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}}]}",
+    "subject": "Unisex Rechargeable Electric Heated Winter Gloves Half Finger Touchscreen Compatible Warm Outdoor Mitten for Hiking And Sports",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200001427,
+    "product_id": 3256813202598378,
+    "detail": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S62171750bd18422f95e0f0c6a0008138j.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Features:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1. Our fingerless heating gloves feature a smart temperature control system that allows you to easily adjust between three heat settings (45\u00b0C, 50\u00b0C and 55\u00b0C). <br/><br/>2. These electric heated gloves are engineered with an upgraded 360\u00b0 3D heating system that ensures even and rapid warmth, with high-efficiency heating panels covering both the palm and the back of the hand.<br/><br/>3. The winter hand warmer is powered by a built-in 1800mAh polymer battery, ensuring safe and efficient operation with overheat protection and an anti-explosion and leak-proof design for long-lasting, worry-free use.<br/><br/>4. Designed for durability and comfort, these rechargeable gloves feature high-strength, wear-resistant fabric that molds to the shape of your hands, making them ideal for everyday wear or rugged outdoor activities.<br/><br/>5. making them suitable for various scenarios, including home use, outdoor activities, cycling and office work, and giving you complete freedom of movement.</p><div><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se444148bf45f4e329bed0dfba7c634d6R.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1730fe45e91a4311aec5fd1e8bb5e27at.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Safb0fb1e5c8546f39e9458cb1b8ded34Y.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3af5d1569eaf41078a591577bf483272j.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbcfb684119e8428d9432846e357377c3r.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S606facbb5e9c4718b84f72ad7c4c944dD.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8af1c8bdd6b84a7d9fca1218ad06acb6G.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdfdfa43ffd08447c80f4dc1709e58678y.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S80e6d5b92563458e8781370e25498cadr.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2ed18d2b16d447228e330022db6b8f92B.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Specifications:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Product Name: Ear Suction Device<br/>Product Model: 508A<br/>Material: ABS + PC<br/>Suction Power: 3 Levels<br/>Input Voltage/Current: 5V/1A<br/>Rated Power: 3W<br/>Battery Type: Lithium-polymer battery<br/>Battery Capacity: 400mAh<br/>Charging Interface: Type-C<br/>Use Time of Fully Charge: Approximately 45 minutes<br/>Charging Indicator Light: Yes (red light flashes)<br/>Can It Be Turned On While Charging: No</p><div><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S720b36d521af486e9a445adf16e29afaE.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se271cc8da9cb42e9998ff5eb9b837b85v.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3c89341f1f3f4a758e2528e6ca15827dU.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Packing List:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1*3-Speed Handheld Electric Ear Suction Device<br/>1*Silicone Tube<br/>3pcs*Suction Tips<br/>3pcs*Filter Cottons<br/>2pcs*Silicone Ear Spoons<br/>1*Type-C Charging Cable<br/>1*English Instruction Manual</p><div><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfc84b0dce5df4e3a8464dc88bd4fdf71v.jpg\" slate-data-type=\"image\"/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 3242151230,
+      "attr_name": "Brand Name",
+      "attr_value": "Hailicare"
+     },
+     {
+      "attr_name_id": 200000914,
+      "attr_value_id": 353078,
+      "attr_name": "Power Source",
+      "attr_value": "Battery powered"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 352833,
+      "attr_name": "Application",
+      "attr_value": "Hand"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200003425,
+      "attr_name": "Item Type",
+      "attr_value": "Braces & Supports"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101312637,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "HiHealth Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140fd5217935625748712428",
+  "_trace_id_": "2140d36117935625748706775e106f"
+ }
+}

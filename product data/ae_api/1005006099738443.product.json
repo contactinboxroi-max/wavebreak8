@@ -1,0 +1,376 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200001034:361180#N1113",
+      "offer_sale_price": "2.23",
+      "sku_id": "12000035738164087",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "10",
+         "wholesale_price": "2.16",
+         "discount": 0.59
+        },
+        {
+         "min_quantity": "5",
+         "wholesale_price": "2.18",
+         "discount": 0.59
+        },
+        {
+         "min_quantity": "3",
+         "wholesale_price": "2.21",
+         "discount": 0.58
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.36",
+      "offer_bulk_sale_price": "2.23",
+      "sku_available_stock": 9992,
+      "id": "200001034:361180#N1113",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Yellow Gold Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S286d1b17c31943e287063cf22718be889.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "N1113",
+         "property_value_id": 361180,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001034:201447815#N1115",
+      "offer_sale_price": "2.23",
+      "sku_id": "12000035738164089",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "10",
+         "wholesale_price": "2.16",
+         "discount": 0.59
+        },
+        {
+         "min_quantity": "5",
+         "wholesale_price": "2.18",
+         "discount": 0.59
+        },
+        {
+         "min_quantity": "3",
+         "wholesale_price": "2.21",
+         "discount": 0.58
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.36",
+      "offer_bulk_sale_price": "2.23",
+      "sku_available_stock": 9999,
+      "id": "200001034:201447815#N1115",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Steel color",
+         "sku_image": "https://ae01.alicdn.com/kf/S50978428f0b4467e9bb825135edbefe82.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "N1115",
+         "property_value_id": 201447815,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001034:17053024#N1114",
+      "offer_sale_price": "2.23",
+      "sku_id": "12000035738164088",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "10",
+         "wholesale_price": "2.16",
+         "discount": 0.59
+        },
+        {
+         "min_quantity": "5",
+         "wholesale_price": "2.18",
+         "discount": 0.59
+        },
+        {
+         "min_quantity": "3",
+         "wholesale_price": "2.21",
+         "discount": 0.58
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.36",
+      "offer_bulk_sale_price": "2.23",
+      "sku_available_stock": 9982,
+      "id": "200001034:17053024#N1114",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "RED-BROWN",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb5908ca4c4d94c20bf458459c4af4712r.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "N1114",
+         "property_value_id": 17053024,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S52cdd7b0ca2f448a9f178f12d63dc7e01.jpg;https://ae01.alicdn.com/kf/Sd8c6d46cdb79459d98de2e4ab15bac340.jpg;https://ae01.alicdn.com/kf/Sbde4a947326242f0add59672dffaec9e7.jpg;https://ae01.alicdn.com/kf/S483c98ef2e644ddb8c801c78bb1ba169J.jpg;https://ae01.alicdn.com/kf/S6b7f8c808f514b35ae351793dd351a28O.jpg;https://ae01.alicdn.com/kf/Sdeb7071e7efe4588a878429e447ab9703.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 1,
+    "package_length": 10,
+    "gross_weight": "0.011",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 5,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006099738443,
+    "sub_product_id": "{\"US\":3256805913423691}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Welcome To Our Shop\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"If mix orde\u200b\u200b\u200b\u200br more than $220, free shipping: DHL,Aramex, Fedex or EMS\\n \\nName:  Chain Link  CZ Necklace Women Pendant     \\n \\nMaterial:   Copper,AAA Cubic Zircon\\n \\nQuality:  100% Brand New High Quality\\n \\nColor Choose: Gold\\n \\nSize :    Adjust Size 45+5 cm\\n \\nPlating:    3 Times Fine Polishing Mirror Finish Plated , not easy to fade\\n \\n\u200bOrder more than 2 pieces, Discount  3% off \\n \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2a5b56f21fc1469697a4d33770299183V.jpg\",\"style\":{\"width\":900,\"height\":674,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sde362826cd5e41d9a5ea39d2a7edc81bt.jpg\",\"style\":{\"width\":900,\"height\":698,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S10f65ae341fc4c4f9bf8e29cfa935b11O.jpg\",\"style\":{\"width\":900,\"height\":678,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4079654b905b4111a61bcb4e2ced46dde.jpg\",\"style\":{\"width\":900,\"height\":664,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S555de5e8d0c5445c93c7bc275addade6N.jpg\",\"style\":{\"width\":900,\"height\":681,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1ae3082592e84d24847091eb90022321X.jpg\",\"style\":{\"width\":900,\"height\":674,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2ec741862c064f5baae6eb0bb481b7c3V.jpg\",\"style\":{\"width\":900,\"height\":762,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff5c817788ca4d6aa034967b9e36adf6x.jpg\",\"style\":{\"width\":900,\"height\":734,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9815d8efd5af474a9aa6f0a2cd5697da2.jpg\",\"style\":{\"width\":900,\"height\":664,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1c681cf5fcd449a0ab8194723f813a4aJ.jpg\",\"style\":{\"width\":900,\"height\":700,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9b3bc6bfb10c4511ae87d0214376b7cbZ.jpg\",\"style\":{\"width\":900,\"height\":684,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb59f42300aab4a0991a38dc364c27d52d.jpg\",\"style\":{\"width\":900,\"height\":690,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9e451f8aa66e446c80d053cc88dd4723L.jpg\",\"style\":{\"width\":900,\"height\":681,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd774ae83502140598308191eccbd6770b.jpg\",\"style\":{\"width\":900,\"height\":707,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4d428e1147243a7a28dd9ccd92517ead.jpg\",\"style\":{\"width\":900,\"height\":684,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbfee0758a1a94861a57b3ddb4d99b1c83.jpg\",\"style\":{\"width\":900,\"height\":722,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc72fcce6292f458ea61fcfca5d19bd7bl.jpg\",\"style\":{\"width\":900,\"height\":665,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4172c8863a2c4a04a026188e5a8471e3e.jpg\",\"style\":{\"width\":900,\"height\":688,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S48b898521d3f4583a4550ad576d5d349m.jpg\",\"style\":{\"width\":900,\"height\":667,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S881c09aa3ad640e28b9efea6a2fa7d65V.jpg\",\"style\":{\"width\":900,\"height\":659,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3c4d72e83a754a0395b86b2886c99404A.jpg\",\"style\":{\"width\":900,\"height\":721,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6b3f4c3e9a11426788210756d749d11f8.jpg\",\"style\":{\"width\":900,\"height\":687,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S94d2d5c308de4400b01c44b72cbbc84d7.jpg\",\"style\":{\"width\":900,\"height\":706,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/Hea75dabe9e8941cbb92f904853deed960.jpg\",\"style\":{\"width\":930,\"height\":1094,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/H2339eed582384e778b51609bf21592daD.jpg\",\"style\":{\"width\":930,\"height\":920,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"FAQ&RETURNS\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Q: When can order be sent out and how can I get it ?\\n \\nA: The order can be sent out within 1-3 days .Delivery time need about 12-35 days working \\n    days from China Air Mail and aroud 3-5 working days   from DHL / FeDex / UPS / EMS.\\n \\nQ: Why your goods are much good fro the good market ,is quality guaranteed ?\\n \\nA: Because we have own factory ,quality control is very strict ,direct selling and wholeasale \\n    goods online ,so our quality and price are very good .\\n \\nQ: I want to sort different styles ,wholeasale can stir together ?\\n \\nA: Yes ,sure .You could use trolley and select the designs that are   intersted ,and they'll order\\n    it together .\\n    Thank you for your time !\\n \\n \\nWe guarabtee your zero-risk purchase experience here.We offer full refund to you ,\\nif the product has any quality problem.\\n \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"FEEDBACK\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. when you receive our goods ,if satisfied ,please give us a good rating(5 stars).It is very important\\nfor us .   We will constandtly improve the best service for each customer!\\n \\n \\n \\n2. If you have any questions about our goods ,without having to contact us ,do not give us a\\nnegative    rating ,   tell us what is the reason ,we will use the best service to give a satisfactory answer!\\n\\nMultiple Colors Available\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/H11d097a06446427a83cfd88fb64fa98cq.jpg\",\"style\":{\"width\":930,\"height\":315,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/Hea2f45d37d18430aa37507fce32fd2d1L.jpg\",\"style\":{\"width\":930,\"height\":351,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Packaging Details\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Unit Type: piece\\nPackage  Weight: 0.01kg  \\nSize: 10cm x 10cm x 1cm \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Nidin Hot Sale Family Love Mom Dad Son Daughter Necklace Girl Boy Heart Pendant Cubic Zirconia Couples Jewelry Gift Wholesale",
+    "evaluation_count": "16",
+    "sales_count": "88",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200000162,
+    "product_id": 1005006099738443,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Welcome To Our Shop</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">If mix order more than $220, free shipping: DHL,Aramex, Fedex or EMS<br/> <br/>Name:  Chain Link  CZ Necklace Women Pendant<br/> <br/>Material:   Copper,AAA Cubic Zircon<br/> <br/>Quality:  100% Brand New High Quality<br/> <br/>Color Choose: Gold<br/> <br/>Size :    Adjust Size 45+5 cm<br/> <br/>Plating:    3 Times Fine Polishing Mirror Finish Plated , not easy to fade<br/> <br/>Order more than 2 pieces, Discount  3% off</p></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2a5b56f21fc1469697a4d33770299183V.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sde362826cd5e41d9a5ea39d2a7edc81bt.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S10f65ae341fc4c4f9bf8e29cfa935b11O.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4079654b905b4111a61bcb4e2ced46dde.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S555de5e8d0c5445c93c7bc275addade6N.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1ae3082592e84d24847091eb90022321X.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2ec741862c064f5baae6eb0bb481b7c3V.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sff5c817788ca4d6aa034967b9e36adf6x.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9815d8efd5af474a9aa6f0a2cd5697da2.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1c681cf5fcd449a0ab8194723f813a4aJ.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9b3bc6bfb10c4511ae87d0214376b7cbZ.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb59f42300aab4a0991a38dc364c27d52d.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9e451f8aa66e446c80d053cc88dd4723L.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd774ae83502140598308191eccbd6770b.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4d428e1147243a7a28dd9ccd92517ead.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbfee0758a1a94861a57b3ddb4d99b1c83.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc72fcce6292f458ea61fcfca5d19bd7bl.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4172c8863a2c4a04a026188e5a8471e3e.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S48b898521d3f4583a4550ad576d5d349m.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S881c09aa3ad640e28b9efea6a2fa7d65V.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3c4d72e83a754a0395b86b2886c99404A.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6b3f4c3e9a11426788210756d749d11f8.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S94d2d5c308de4400b01c44b72cbbc84d7.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hea75dabe9e8941cbb92f904853deed960.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H2339eed582384e778b51609bf21592daD.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">FAQ&amp;RETURNS</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Q: When can order be sent out and how can I get it ?<br/> <br/>A: The order can be sent out within 1-3 days .Delivery time need about 12-35 days working <br/>days from China Air Mail and aroud 3-5 working days   from DHL / FeDex / UPS / EMS.<br/> <br/>Q: Why your goods are much good fro the good market ,is quality guaranteed ?<br/> <br/>A: Because we have own factory ,quality control is very strict ,direct selling and wholeasale <br/>goods online ,so our quality and price are very good .<br/> <br/>Q: I want to sort different styles ,wholeasale can stir together ?<br/> <br/>A: Yes ,sure .You could use trolley and select the designs that are   intersted ,and they&#x27;ll order<br/>it together .<br/>Thank you for your time !<br/> <br/> <br/>We guarabtee your zero-risk purchase experience here.We offer full refund to you ,<br/>if the product has any quality problem.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">FEEDBACK</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1. when you receive our goods ,if satisfied ,please give us a good rating(5 stars).It is very important<br/>for us .   We will constandtly improve the best service for each customer!<br/> <br/> <br/> <br/>2. If you have any questions about our goods ,without having to contact us ,do not give us a<br/>negative    rating ,   tell us what is the reason ,we will use the best service to give a satisfactory answer!<br/><br/>Multiple Colors Available</p></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H11d097a06446427a83cfd88fb64fa98cq.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hea2f45d37d18430aa37507fce32fd2d1L.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Packaging Details</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Unit Type: piece<br/>Package  Weight: 0.01kg<br/>Size: 10cm x 10cm x 1cm</p></div><p><br/></p>"
+   },
+   "has_whole_sale": true,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201648016,
+      "attr_name": "Brand Name",
+      "attr_value": "NIDIN"
+     },
+     {
+      "attr_name_id": 400049602,
+      "attr_value_id": 12486376,
+      "attr_name": "Setting Material",
+      "attr_value": "Zircon"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 444,
+      "attr_name": "Metals Type",
+      "attr_value": "Copper"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 200000053,
+      "attr_value_id": 200000088,
+      "attr_name": "Clasp Type",
+      "attr_value": "Lobster claw clasp"
+     },
+     {
+      "attr_name_id": 200000221,
+      "attr_value_id": 100014226,
+      "attr_name": "Necklace Type",
+      "attr_value": "Pendant Necklaces"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 823,
+      "attr_name": "Material",
+      "attr_value": "Cubic zirconia"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006040,
+      "attr_name": "Gender",
+      "attr_value": "Women"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 200744535,
+      "attr_name": "Function",
+      "attr_value": "Mood Tracker"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "N1114"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200003768,
+      "attr_name": "Style",
+      "attr_value": "TRENDY"
+     },
+     {
+      "attr_name_id": 200000784,
+      "attr_value_id": 200001255,
+      "attr_name": "Shape\\pattern",
+      "attr_value": "Geometric"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 1186,
+      "attr_value_id": 6739,
+      "attr_name": "Occasion",
+      "attr_value": "Birthday"
+     },
+     {
+      "attr_name_id": 276376858,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "0.010"
+     },
+     {
+      "attr_name_id": 200000171,
+      "attr_value_id": 200000450,
+      "attr_name": "Chain Type",
+      "attr_value": "Link Chain"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 361229,
+      "attr_name": "Item Type",
+      "attr_value": "NECKLACES"
+     },
+     {
+      "attr_name_id": 99,
+      "attr_value_id": 200744531,
+      "attr_name": "Compatibility",
+      "attr_value": "All Compatible"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Style",
+      "attr_value": "Women Men Star Pendant Necklace"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Name",
+      "attr_value": "AAA Cubic Zircon Chain Link Necklace"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Fashion",
+      "attr_value": "Best Gift"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "4 Color Plating",
+      "attr_value": "3 Times Fine Polishing Finish Plating , Not Easy to Fade"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Weight",
+      "attr_value": "10 g"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Gold"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Adjust Size",
+      "attr_value": "45+5 cm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Shape",
+      "attr_value": "Geometric"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Dropshipping",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Support wholesale",
+      "attr_value": "Big wholesale, contact us"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1100452027,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "NIDIN Factory Online Store Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17939834656934820",
+  "_trace_id_": "2151fca717939834656921440e0ea7"
+ }
+}

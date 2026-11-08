@@ -1,0 +1,218 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:202520811#Black;200000287:361385",
+      "offer_sale_price": "4.05",
+      "sku_id": "12000058686751841",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.64",
+      "offer_bulk_sale_price": "4.05",
+      "sku_available_stock": 30,
+      "id": "14:202520811#Black;200000287:361385",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Mint",
+         "sku_image": "https://ae01.alicdn.com/kf/S364d96d24aa44ce69359fe8f23f61decu.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 202520811,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Gloves Size",
+         "property_value_id": 361385,
+         "sku_property_id": 200000287
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202520811#Black;200000287:361386",
+      "offer_sale_price": "4.05",
+      "sku_id": "12000058686751840",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.64",
+      "offer_bulk_sale_price": "4.05",
+      "sku_available_stock": 1,
+      "id": "14:202520811#Black;200000287:361386",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Mint",
+         "sku_image": "https://ae01.alicdn.com/kf/S364d96d24aa44ce69359fe8f23f61decu.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 202520811,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Gloves Size",
+         "property_value_id": 361386,
+         "sku_property_id": 200000287
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202520811#Black;200000287:100014065",
+      "offer_sale_price": "3.89",
+      "sku_id": "12000058686751842",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.26",
+      "offer_bulk_sale_price": "3.89",
+      "sku_available_stock": 4,
+      "id": "14:202520811#Black;200000287:100014065",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Mint",
+         "sku_image": "https://ae01.alicdn.com/kf/S364d96d24aa44ce69359fe8f23f61decu.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 202520811,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Gloves Size",
+         "property_value_id": 100014065,
+         "sku_property_id": 200000287
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc6a45b4fc33d45b4a879e2b5261fe378x.jpg;https://ae01.alicdn.com/kf/Sbdbf0069e5d44bc29103b40525ac29c8G.jpg;https://ae01.alicdn.com/kf/Se84ab6e495a147389ec03d8d34d82b971.jpg;https://ae01.alicdn.com/kf/Sc3cb402494de4897a2ac7c6f9632253eC.jpg;https://ae01.alicdn.com/kf/S01bd3cdeca9449a6a385df9151cf08c50.jpg;https://ae01.alicdn.com/kf/S89f12f828675435c94b8ab360482af52X.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 3,
+    "package_length": 23,
+    "gross_weight": "0.080",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012559334667,
+    "sub_product_id": "{\"US\":3256812373019915}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbdbf0069e5d44bc29103b40525ac29c8G.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3a55ac245f3b44e086ec847e9db33d58y.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S73550ba6c92b4b4e8be815d29f4b58e1w.jpg\",\"style\":{\"width\":1340,\"height\":1340,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S579a891e336f443787858091547841a5V.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S34d75bfcc8704b45bc5e1ff2847fe316H.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3cb402494de4897a2ac7c6f9632253eC.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}}]}",
+    "subject": "Winter Gloves for Men Women Anti-Slip Palm Warm Thermal Glove for Running Cycling Motorcycle Hiking Ski Driving Work",
+    "evaluation_count": "9",
+    "sales_count": "101",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000394,
+    "product_id": 3256812373019915,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbdbf0069e5d44bc29103b40525ac29c8G.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3a55ac245f3b44e086ec847e9db33d58y.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S73550ba6c92b4b4e8be815d29f4b58e1w.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S579a891e336f443787858091547841a5V.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S34d75bfcc8704b45bc5e1ff2847fe316H.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3cb402494de4897a2ac7c6f9632253eC.jpg\" slate-data-type=\"image\"/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 5920989,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Tatting"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 200000043,
+      "attr_value_id": 4100,
+      "attr_name": "Department Name",
+      "attr_value": "Adult"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 1983330062,
+      "attr_name": "Use",
+      "attr_value": "For Sports"
+     },
+     {
+      "attr_name_id": 400052602,
+      "attr_value_id": 1983329854,
+      "attr_name": "Types of Glove",
+      "attr_value": "With Fourchettes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002195,
+      "attr_name": "Item Type",
+      "attr_value": "Gloves & Mittens"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105642082,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Speedy Bloom Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2154147317935625492422044",
+  "_trace_id_": "2140da8b17935625492423887e0f40"
+ }
+}

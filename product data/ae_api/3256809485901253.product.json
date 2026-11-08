@@ -1,0 +1,210 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200211869#Black;200007763:201336100",
+      "offer_sale_price": "14.34",
+      "sku_id": "12000052063347146",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.87",
+      "offer_bulk_sale_price": "14.34",
+      "sku_available_stock": 881,
+      "id": "14:200211869#Black;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rose Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S08ac047bbb7048d9b7f2291c47bbca6bL.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 200211869,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7321fcbe2a254583b3285d4f43b73138Q.jpg",
+       "ali_member_id": 956254592,
+       "media_id": 5000640532921,
+       "media_url": "https://video.aliexpress-media.com/play/5000640532921.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se3771a0908ed4e64b7de658263d3e3ecX.jpg;https://ae01.alicdn.com/kf/S4f06f275e6ba4c408f4fa75e6266d580L.jpg;https://ae01.alicdn.com/kf/S523036d44e9441c4bd204fc7ee938070S.jpg;https://ae01.alicdn.com/kf/S4d92903ec317469982c3298830dc6c0bx.jpg;https://ae01.alicdn.com/kf/S3a6161c05fc74703852d0e9f123ffc23C.jpg;https://ae01.alicdn.com/kf/Sa00cf5d247ea46b8a4d58da4edcb1879B.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.183",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009672216005,
+    "sub_product_id": "{\"US\":3256809485901253}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfc5996b57e6d494688c2b2285da4a18dR.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se3771a0908ed4e64b7de658263d3e3ecX.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4f06f275e6ba4c408f4fa75e6266d580L.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S523036d44e9441c4bd204fc7ee938070S.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4d92903ec317469982c3298830dc6c0bx.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3a6161c05fc74703852d0e9f123ffc23C.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa00cf5d247ea46b8a4d58da4edcb1879B.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9f77bbd661594e63a75a41be0e3e742bx.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6b788e59a6284322a10ca10c15f0b777P.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfc749f4bbbf040e7ae3eb2b9ff39989f7.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Electric Heated Gloves Rechargeable USB Reusable 3 Levels Adjustmentable Heating Fingerless Gloves for Outdoor Hiking Cycling",
+    "evaluation_count": "23",
+    "sales_count": "32",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200001427,
+    "product_id": 3256809485901253,
+    "detail": "<p><kse:widget data-widget-type=\"customText\" id=\"1000000266731\" type=\"custom\"></kse:widget></p><h1>Electric Heated Gloves Rechargeable USB Reusable 3 Levels Adjustmentable Heating Fingerless Gloves for Outdoor Hiking Cycling<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfc5996b57e6d494688c2b2285da4a18dR.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se3771a0908ed4e64b7de658263d3e3ecX.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4f06f275e6ba4c408f4fa75e6266d580L.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S523036d44e9441c4bd204fc7ee938070S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4d92903ec317469982c3298830dc6c0bx.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3a6161c05fc74703852d0e9f123ffc23C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa00cf5d247ea46b8a4d58da4edcb1879B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9f77bbd661594e63a75a41be0e3e742bx.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6b788e59a6284322a10ca10c15f0b777P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfc749f4bbbf040e7ae3eb2b9ff39989f7.jpg\" slate-data-type=\"image\"/></h1><p><br/></p>"
+   },
+   "has_whole_sale": true,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 6226512119,
+      "attr_name": "Brand Name",
+      "attr_value": "PASTSKY"
+     },
+     {
+      "attr_name_id": 200000914,
+      "attr_value_id": 353078,
+      "attr_name": "Power Source",
+      "attr_value": "Battery powered"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200054262,
+      "attr_value_id": 201724844,
+      "attr_name": "Effect",
+      "attr_value": "Bone Care"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 351785,
+      "attr_name": "Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 352833,
+      "attr_name": "Application",
+      "attr_value": "Hand"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200003425,
+      "attr_name": "Item Type",
+      "attr_value": "Braces & Supports"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 1",
+      "attr_value": "Electric Heated Gloves Rechargeable USB Reusable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 2",
+      "attr_value": "3 Levels Adjustmentable Heating Fingerless Gloves for Outdoor Hiking Cycling"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 3",
+      "attr_value": "Electric Heated Gloves Hand Warmers Mittens Heater Rechargeable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 4",
+      "attr_value": "USB Reusable Winter Warm Heating for Sports Skiing Gloves"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 5",
+      "attr_value": "Touchscreen Heating Gloves USB Rechargeable Winter Warm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 6",
+      "attr_value": "Electric Heated Gloves Fingerless Hand Warmer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 7",
+      "attr_value": "Thermal Warmer Mitten for Outdoor Hiking Cycling Typing"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 8",
+      "attr_value": "Rechargeable Electric Heated Gloves 360 Degree Heating Thermal Heated Gloves"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 9",
+      "attr_value": "Windproof Touchscreen for Outdoor Hiking Cycling"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101453604,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Pastsky Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140f54817935625035053730",
+  "_trace_id_": "2140f89017935625035043810e0e95"
+ }
+}
