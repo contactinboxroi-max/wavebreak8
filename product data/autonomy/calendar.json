@@ -1687,7 +1687,7 @@
    "goal": "feedback-runway",
    "what": "Plan step 9: read the black card ad and apply the plan's rules for each read",
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD).",
-   "then": "Ads: campaign 120252146124420383; real-looking: ad set 120252146124480383, ad 120252146126610383; cartoon: ad set 120252146126750383, ad 120252146128650383 (python meta_ad.py read 120252146124420383). Stop rule: $35 spent with 0 sales, or a sale costing more than $16.44 in ads: pause it and say so. Compare eBay outside views with Meta link clicks (under half means junk clicks). A sale under $16.44 in ads: keep to 2026-12-07 at the same budget, any raise the owner's. 0 sales on both ads: stop, and give the owner the plan's three options. Mark done when the owner has decided. Two ads from 2026-11-07: apply the stop rule to each ad set on its own; compare cost per link click and sales, and say plainly that 7 days at $5 a day can name a winner only if the gap is large (brand_ab black-card-meta-ad-2026-11).",
+   "then": "Ads: campaign 120252146124420383; real-looking: ad set 120252146124480383, ad 120252146126610383; cartoon: ad set 120252146126750383, ad 120252146128650383 (python meta_ad.py read 120252146124420383). Stop rule: $35 spent with 0 sales, or a sale costing more than $15.88 in ads: pause it and say so. Compare eBay outside views with Meta link clicks (under half means junk clicks). A sale under $15.88 in ads: keep to 2026-12-07 at the same budget, any raise the owner's. 0 sales on both ads: stop, and give the owner the plan's three options. Mark done when the owner has decided. Two ads from 2026-11-07: apply the stop rule to each ad set on its own; compare cost per link click and sales, and say plainly that 7 days at $5 a day can name a winner only if the gap is large (brand_ab black-card-meta-ad-2026-11). (Stop line $15.88 from 2026-11-08: the necklace's worst case at eBay's 15% jewelry fee; it read $16.44 at the 13.6% fee, owner 'yes' to the fee fix.)",
    "repeat_days": null,
    "done": false
   },
@@ -1737,8 +1737,8 @@
    "due": "2026-11-09",
    "goal": "feedback-runway",
    "what": "Read the two black card Meta ads every day once the owner has switched them on",
-   "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $16.44 in ads).",
-   "then": "python meta_ad.py status 120252146126610383 120252146128650383; once ACTIVE, python meta_ad.py read 120252146124420383, plus eBay views and orders of 960165860072 (analytics_report.py, sales_report.py). One plain line for the owner. At the stop rule, python meta_ad.py pause <ad set id> and say so. Never switch on, raise or extend. Move due 1 day; last read 2026-11-15, then mark done.",
+   "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $15.88 in ads).",
+   "then": "python meta_ad.py status 120252146126610383 120252146128650383; once ACTIVE, python meta_ad.py read 120252146124420383, plus eBay views and orders of 960165860072 (analytics_report.py, sales_report.py). One plain line for the owner. At the stop rule, python meta_ad.py pause <ad set id> and say so. Never switch on, raise or extend. Move due 1 day; last read 2026-11-15, then mark done. (Stop line $15.88 from 2026-11-08: the necklace's worst case at eBay's 15% jewelry fee; it read $16.44 at the 13.6% fee, owner 'yes' to the fee fix.)",
    "repeat_days": 1,
    "done": false,
    "outcome": "2026-11-07: switched on by the owner (campaign 120252146124420383, both ad sets and ads ACTIVE; ads IN_PROCESS and PENDING_REVIEW at about 10:10 UTC). Published creatives 1095036903373624 (real-looking) and 1387662773442688 (cartoon) carry the re-cut videos 1631992341739610 and 2166278277294577, link 960165860072, every enhancement OPT_OUT. AI info: on for both ads, confirmed by the owner (\"Yes, AI label is on both\", 2026-11-07); no API field to read it back. An empty 'New Awareness Ad' draft appeared in the UI (not in the API): the owner was told not to switch it on and to delete it. Approved by Meta: campaign, both ad sets and both ads ACTIVE on 2026-11-07 (read back); no spend yet at that read. 2026-11-08 07:30 UTC (first read from the Windows box, keys now in .env): real-looking 15.96 shekels, 475 impressions, 30 link clicks, 0.532 a click; cartoon 17.80 shekels, 387 impressions, 37 link clicks, 0.481 a click. All 67 clicks from men 35 to 64: 11 aged 35-44, 19 aged 45-54, 37 aged 55-64. Placements mostly Facebook feed (41 of 67). eBay 960165860072 on 2026-11-07: 110 views, 106 from outside eBay, 2 search impressions, 0 sales, against Meta's 38 link clicks that day, so the clicks arrive (more outside views than clicks, cause not known). No order. Under the stop rule; nothing changed. Nov 10 budget move at this read: the dearer clicks cost 1.11 times the cheaper, under 2, so no move.",
@@ -1861,7 +1861,7 @@
    "goal": "feedback-runway",
    "what": "Remind the owner to start the eBay Priority ad on the black card necklace (960165860072) today",
    "why": "Owner 'Nov 14' (2026-11-08): the necklace gets an eBay Priority (pay per click) ad from 2026-11-14, after the two Meta ads end (2026-11-14 09:35 UTC), so the Meta test is read on its own. Set up and paid by the owner in Seller Hub; Claude never creates, changes or pays for it.",
-   "then": "First: python meta_ad.py status 120252146126610383 120252146128650383 (both should read ended or paused after 09:35 UTC; say so if not). Then one line to the owner with the setup, as for the watch: Priority campaign, item 960165860072 only, Smart targeting, $5 a day, max $0.30 a click, end 2026-12-05 (the necklace's order-by date by the store's rule; re-read it). Stop line told up front: $16.44 spent with no sale (the necklace's worst-case net, verify.py 2026-11-08). When the owner says it is running, read its campaign id through GET /sell/marketing/v1/ad_campaign and write it into necklace-priority-ad-read. Mark done.",
+   "then": "First: python meta_ad.py status 120252146126610383 120252146128650383 (both should read ended or paused after 09:35 UTC; say so if not). Then one line to the owner with the setup, as for the watch: Priority campaign, item 960165860072 only, Smart targeting, $5 a day, max $0.30 a click, end 2026-12-05 (the necklace's order-by date by the store's rule; re-read it). Stop line told up front: $15.88 spent with no sale (the necklace's worst-case net, verify.py 2026-11-08). When the owner says it is running, read its campaign id through GET /sell/marketing/v1/ad_campaign and write it into necklace-priority-ad-read. Mark done. (Stop line $15.88 from 2026-11-08: the necklace's worst case at eBay's 15% jewelry fee; it read $16.44 at the 13.6% fee, owner 'yes' to the fee fix.)",
    "repeat_days": null,
    "done": false
   },
@@ -1869,9 +1869,9 @@
    "id": "necklace-priority-ad-read",
    "due": "2026-11-17",
    "goal": "feedback-runway",
-   "what": "Read the necklace's eBay Priority ad: clicks, spend, sales, against the $16.44 stop line",
-   "why": "Owner 'Nov 14' (2026-11-08). Stop rule set before it runs: $16.44 spent with no sale, or a sale costing more than $16.44 in ad clicks.",
-   "then": "The pay-per-click report (docs/traffic.md, 'Priority ads'): POST /sell/marketing/v1/ad_report_task, LISTING_PERFORMANCE_REPORT, fundingModels COST_PER_CLICK, dimensions listing_id, ad_group_id and campaign_id, cpc_* metrics; numbers settle within 72 hours. Plus eBay orders of 960165860072. One plain line to the owner. At the stop line, recommend stopping; only the owner changes or ends the campaign. Move due 3 days; last read 2026-12-06, then mark done.",
+   "what": "Read the necklace's eBay Priority ad: clicks, spend, sales, against the $15.88 stop line",
+   "why": "Owner 'Nov 14' (2026-11-08). Stop rule set before it runs: $15.88 spent with no sale, or a sale costing more than $15.88 in ad clicks.",
+   "then": "The pay-per-click report (docs/traffic.md, 'Priority ads'): POST /sell/marketing/v1/ad_report_task, LISTING_PERFORMANCE_REPORT, fundingModels COST_PER_CLICK, dimensions listing_id, ad_group_id and campaign_id, cpc_* metrics; numbers settle within 72 hours. Plus eBay orders of 960165860072. One plain line to the owner. At the stop line, recommend stopping; only the owner changes or ends the campaign. Move due 3 days; last read 2026-12-06, then mark done. (Stop line $15.88 from 2026-11-08: the necklace's worst case at eBay's 15% jewelry fee; it read $16.44 at the 13.6% fee, owner 'yes' to the fee fix.)",
    "repeat_days": 3,
    "done": false
   },
@@ -1904,9 +1904,10 @@
    "why": "Found 2026-11-08 by the US stock costing: list.fees_basis() uses a 13.6% final value fee in every category; eBay's fee page gives Jewelry & Watches 15%. 18 live listings sit there; at 15% each one's worst-case net falls by $0.14 to $0.65 a sale and none goes below $0.00 (product data/diagnosis/2026-11-08/jewelry_fee_15pct.txt). The black card necklace's worst case is $15.88, not the $16.44 its ad stop lines use. The $7.00 new-card floor starts 2026-11-10, so a jewelry card could pass at 13.6% and miss at 15%. The 4 real orders measured so far are none of them jewelry, so verify.py's fee check could not catch it.",
    "then": "On the owner's yes: give fees_basis() a per-category rate for the Jewelry & Watches tree (15%), re-run verify.py --full and the necklace's stop lines, and tell the owner which numbers moved. On no: mark done.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
-   "goal": "no-loss"
+   "last_read": "2026-11-08",
+   "outcome": "Owner 'yes' 2026-11-08. feesModel.categoryFvf (registry_head.json, 119 Jewelry & Watches category ids from Taxonomy, tree 134) gives those listings 15%; list.fees_basis(cat), list.category_of(key), and every worst-case caller passes the category (verify, goals, products build, price_set, autopilot, suppliers, volume pricing, order_prep, tickets, scout cards). Necklace worst case $15.88; its ad stop lines moved from $16.44 to $15.88.",
+   "goal": "no-loss",
+   "done": true
   }
  ]
 }

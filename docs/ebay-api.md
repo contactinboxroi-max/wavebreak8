@@ -126,6 +126,10 @@ username is kept: a change that saves one makes that page false.
   (`list.app_token()`), HTTP 200 for category 116743; `products.py` uses it to list eBay's
   RECOMMENDED item specifics before a new listing builds. The category SUGGESTION path is what
   stays blocked.
+- WORKS, read 2026-11-08: Taxonomy `get_category_subtree` with the application token (200, tree
+  version 134, category 281 gave 119 ids). Trading GetCategories answers **410 Gone** on that day,
+  so the subtree call is the way to list a branch (the Jewelry & Watches fee ids in
+  `feesModel.categoryFvf` came from it).
 - BLOCKED: the Taxonomy category SUGGESTION path, 403 (no commerce.taxonomy scope;
   `get_item_aspects_for_category` works, see above); Trading GetSuggestedCategories + GetCategories
   edge-blocked ("Service Unavailable - Zero size object"); Fulfillment API 403 (no

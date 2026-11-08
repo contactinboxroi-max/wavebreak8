@@ -105,12 +105,12 @@ DEEPEST_Q = int(TIERS[-1][0])
 DEEPEST_PCT = max(int(p) for _, p in TIERS) / 100.0
 
 
-def order_net(price, cost, disc, qty, tax, promo):
+def order_net(price, cost, disc, qty, tax, promo, cat=None):
     """Net dollars on ONE order of `qty` units at `disc` off, for a buyer paying `tax`. The
     fixed fee is charged once per ORDER, which is the whole reason a multi-unit order can beat
     a single sale even at a thinner headline percentage. cost is before tax (costBeforeTax);
     list.net_at_tax puts the tax on the supplier charge and on eBay's fee basis."""
-    return L.net_at_tax(price * (1 - disc), cost, tax, promo, qty)
+    return L.net_at_tax(price * (1 - disc), cost, tax, promo, qty, cat=cat)
 
 
 def wanted_ids(verbose=True):
@@ -144,8 +144,9 @@ def wanted_ids(verbose=True):
         reason = None
         for t in tiers:
             price, cost = float(t["price"]), float(t["costBeforeTax"])
-            deep = order_net(price, cost, DEEPEST_PCT, DEEPEST_Q, tax, promo)
-            single = order_net(price, cost, 0.0, 1, tax, promo)
+            cat = L.category_of(key) if key else None
+            deep = order_net(price, cost, DEEPEST_PCT, DEEPEST_Q, tax, promo, cat)
+            single = order_net(price, cost, 0.0, 1, tax, promo, cat)
             # Per unit WITHOUT the per-order fee, as before 2026-09-24: that fee is charged
             # once per order, so it is not a unit's cost. Only the tax basis changed here.
             _, _, small, fixed, small_max = L.fees_basis()

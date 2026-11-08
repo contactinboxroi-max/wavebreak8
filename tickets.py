@@ -123,8 +123,8 @@ def propose(kind, key, fields, summary="", day=None):
         # 6 of the 47 voided cards to 2026-10-27 were over eBay's 80, most after the owner's yes.
         if len(fields["title"]) > 80:
             raise TicketError(f"the title is {len(fields['title'])} characters, over eBay's 80")
-        net =charter.new_product_net(fields["price"], fields["cost"], fields["ad"])
-        best = charter.new_product_net(fields["price"], fields["cost"], fields["ad"], tax=0)
+        net = charter.new_product_net(fields["price"], fields["cost"], fields["ad"], cat=fields.get("cat"))
+        best = charter.new_product_net(fields["price"], fields["cost"], fields["ad"], tax=0, cat=fields.get("cat"))
         floor = charter.limit("new_product_min_net_usd")
         if net < floor:
             raise TicketError(f"{key} nets ${net:.2f} a sale at a {fields['ad']:.0%} ad for a buyer at the "

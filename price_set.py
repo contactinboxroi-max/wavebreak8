@@ -59,7 +59,7 @@ def apply(key, price, commit=False, cost_rise=False):
     if cost_rise:   # today's item plus shipping, from the last suppliers.py --live read
         import suppliers
         cost = max([cost] + [r[2] for r in suppliers.cost_watch()[0] if r[0] == key])
-    net = L.net_at_tax(float(new), cost, charter.limit("buyer_tax_ceiling"), row["promotedPct"])
+    net = L.net_at_tax(float(new), cost, charter.limit("buyer_tax_ceiling"), row["promotedPct"], cat=L.category_of(key))
     head = (f"{key} offer {offer}: ${float(old):.2f} -> ${new}, worst case ${net:.2f} a sale at its "
             f"{row['promotedPct']:.0%} ad")
     if float(old) == float(new):

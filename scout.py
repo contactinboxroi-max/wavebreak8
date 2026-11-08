@@ -295,7 +295,8 @@ def speed(row, d):
     """Fold a detail read into a search row, with the speed filter's 30-day figure."""
     age, sold = d["ageDays"] or 1, d["sold"] or 0
     row.update(sold=sold, age=age, per30=round(sold if age <= 30 else sold * 30 / age, 1),
-               shipDays=d["shipDays"], brand=d["brand"], country=d["country"] or row["country"])
+               shipDays=d["shipDays"], brand=d["brand"], country=d["country"] or row["country"],
+               categoryId=d.get("categoryId") or row.get("categoryId"))
     row["fast"] = row["per30"] >= MIN_SALES_30D
     return row
 
@@ -444,20 +445,21 @@ def delivery(opts):
 LOW_AD = 0.02   # only shown on a card beside its 12% figure
 
 
-def card_ad(price, cost):
+def card_ad(price, cost, cat=None):
     """The ad a card goes out at: the charter's default where the worst case still nets the floor
     at `price`, else the charter's fallback. From 2026-11-10 the two are equal, so a product that
-    misses the floor at 12% fails rather than going out at 2% (owner "Yes, $7, Nov 10")."""
+    misses the floor at 12% fails rather than going out at 2% (owner "Yes, $7, Nov 10"). cat: the
+    eBay category its price rests on, for that category's fee (list.fees_basis)."""
     ad = charter.limit("new_product_default_ad")
-    if charter.new_product_net(price, cost, ad) >= charter.limit("new_product_min_net_usd"):
+    if charter.new_product_net(price, cost, ad, cat=cat) >= charter.limit("new_product_min_net_usd"):
         return ad
     return min(ad, charter.limit("new_product_fallback_ad"))
 
 
-def nets(price, cost, ad=None):
+def nets(price, cost, ad=None, cat=None):
     """Profit at the card's ad (card_ad unless given), plus at 12% and at 2% so a line can show both."""
-    ad = card_ad(price, cost) if ad is None else ad
-    f = lambda a, tax: round(charter.new_product_net(price, cost, a, tax=tax), 2)
+    ad = card_ad(price, cost, cat) if ad is None else ad
+    f = lambda a, tax: round(charter.new_product_net(price, cost, a, tax=tax, cat=cat), 2)
     return {"worst": f(ad, None), "best": f(ad, 0), "worst12": f(PROMO_AD, None), "best12": f(PROMO_AD, 0),
             "worst2": f(LOW_AD, None), "best2": f(LOW_AD, 0), "ad": ad}
 
@@ -497,7 +499,7 @@ def reprice(r, price, evidence, floor):
     any earlier judgment of both. A pack check only ever fails an option: on 2026-09-28 the
     listing sold 12 clips, or a boxed pair of dispensers, and the option was one."""
     r["fails"] = [f for f in r["fails"] if f[0] not in ("net", "pack", "length", "size")]
-    r.update(sells=price, evidence=evidence, nets=nets(price, r.get("cost", r["price"])))
+    r.update(sells=price, evidence=evidence, nets=nets(price, r.get("cost", r["price"]), cat=r.get("cat")))
     if r["nets"]["worst"] < floor:
         r["fails"].append(["net", f"nets {money(r['nets']['worst'])} at ${price:.2f}"
                            + (" with freight" if "cost" in r else " before freight")])
@@ -555,7 +557,7 @@ def brand_risk(name, evidence=()):
     return ""
 
 
-def judge(prod, price, evidence, anchor_fps, prod_dist):
+def judge(prod, price, evidence, anchor_fps, prod_dist, cat=None):
     """Every option of one supplier product against the price that sells. Returns option rows,
     each with every check it fails ([] = clears them all). Freight is read only for options
     whose other failures are at most stock, cheapest and photo-matched first, FREIGHT_READS each."""
@@ -573,7 +575,7 @@ def judge(prod, price, evidence, anchor_fps, prod_dist):
                    brand=prod["brand"],
                    aeTitle=prod.get("title", ""), video=prod.get("video") or [],
                    photo="photo-matched" if dist <= SAME else "look-alike",
-                   us="united states" in str(s["ships_from"] or "").lower(), fails=[])
+                   us="united states" in str(s["ships_from"] or "").lower(), fails=[], cat=cat)
         if A.one_per_buyer(s):
             row["fails"].append(["promo", f"a one-per-buyer promo price (limit {s['promo_limit']})"])
         if stock < MIN_STOCK:
@@ -687,6 +689,7 @@ def follow(anchor, lane_rows, text_ids, seed_ids=()):
                            "the US, where buyers see 4 to 6 day delivery against our 11 to 16, so eBay shows "
                            "ours about half as often (docs/traffic.md, 2026-11-08)")
     price, evidence = round(min(r["total"] for r in fast), 2), compact(fast)
+    cat = min(fast, key=lambda r: r["total"]).get("categoryId")   # its fee rate (list.fees_basis)
     # Suppliers: any given first, then by the seller's photo, then the keyword search.
     by_photo, ae_err = ae_photo_search(hero)
     ids = list(dict.fromkeys(list(seed_ids) + by_photo + list(text_ids)))
@@ -702,7 +705,7 @@ def follow(anchor, lane_rows, text_ids, seed_ids=()):
         prod.update(dist=prod_dist, via="given" if pid in seed_ids else
                     ("keyword search" if pid in text_ids else "photo search"))
         products.append({k: v for k, v in prod.items() if k != "skus"})
-        rows += judge(prod, price, evidence, anchor_fps, prod_dist)
+        rows += judge(prod, price, evidence, anchor_fps, prod_dist, cat)
     rows.sort(key=rank)
     return dict(anchor=anchor, price=price, sellers=sellers, products=products, options=rows,
                 aeError=ae_err)
@@ -1514,14 +1517,14 @@ def last_survivor(key):
 UNDERCUT = 0.50   # owner "Yes 1 and 2", 2026-10-04: price just under the cheapest identical listing
 
 
-def undercut(sells, cost, ad):
+def undercut(sells, cost, ad, cat=None):
     """The card's price: UNDERCUT under the cheapest identical listing's price, raised back toward
     it only as far as the worst-case floor needs, never above it (owner, 2026-10-04). A
     product that does not clear the floor at the competitor's own price already failed."""
     floor = charter.limit("new_product_min_net_usd")
     cents = round(sells * 100)
     for c in range(max(cents - round(UNDERCUT * 100), 1), cents + 1):
-        if charter.new_product_net(c / 100, cost, ad) >= floor:
+        if charter.new_product_net(c / 100, cost, ad, cat=cat) >= floor:
             return c / 100
     return sells
 
@@ -1566,18 +1569,21 @@ def confirm(key, title, name, price=None, ad=None, pick=1):
                          "'look' or 'PU' where the title only names a look")
     if ad is None:
         top = charter.limit("new_product_default_ad")
-        ad = card_ad(price or undercut(b["sells"], b["cost"], top), b["cost"])
+        ad = card_ad(price or undercut(b["sells"], b["cost"], top, b.get("cat")), b["cost"], b.get("cat"))
     ad = float(ad)
-    price = float(price or undercut(b["sells"], b["cost"], ad))
+    price = float(price or undercut(b["sells"], b["cost"], ad, b.get("cat")))
     ev = b["evidence"][0]
     summary = (f"AE {b['pid']} {', '.join(map(str, b['props'].values())) or 'one option'} sku {b['sku']} "
                f"${b['price']:.2f} + ${b['ship']:.2f} from {b['shipFrom']}, {b['days']} days (policy "
                f"{b['policy']}), stock {b['stock']}, {b['photo']}; sells at ${b['sells']:.2f} "
                f"({ev['legacyId']}, {ev['sold']} in {ev['age']} days); supplier video: "
                + (", ".join(b.get("video") or []) or "none"))
-    card = tickets.propose("NEW_LISTING", name, {"price": price, "cost": b["cost"], "ad": ad, "title": title},
+    fields = {"price": price, "cost": b["cost"], "ad": ad, "title": title}
+    if b.get("cat"):
+        fields["cat"] = b["cat"]     # the fee's category (list.fees_basis); tickets.py nets the card with it
+    card = tickets.propose("NEW_LISTING", name, fields,
                            summary=f"from {key}. {summary}")
-    b["sells"], b["nets"] = price, nets(price, b["cost"], ad)
+    b["sells"], b["nets"] = price, nets(price, b["cost"], ad, b.get("cat"))
     append_log(line(o, verdict=f"PASS, card {card['id']} ({name}), photos checked by Claude"))
     eye_record(o, "PASS", f"survivor {pick}, card {card['id']} ({name})")
     print(f"card {card['id']} proposed under {name}; PASS line written")
@@ -1889,6 +1895,11 @@ def selftest():
         {"price": 6.99, "sellers": [seller], "options": []}]), time.time())
     want("a look-alike is judged at the lowest price any followed listing sells at",
          o["verdict"] == "FAIL" and o["best"]["sells"] == 6.99 and "net" in [f[0] for f in o["best"]["fails"]])
+    # 2026-11-08 (owner "yes"): a Jewelry & Watches category nets at eBay's 15% fee, not 13.6%.
+    tax = charter.limit("buyer_tax_ceiling")
+    gap = nets(34.99, 6.58, 0.12)["worst"] - nets(34.99, 6.58, 0.12, cat="155101")["worst"]
+    want("a jewelry card nets at the 15% fee", abs(gap - 0.014 * 34.99 * (1 + tax)) < 0.011
+         and nets(34.99, 6.58, 0.12, cat="74723")["worst"] == nets(34.99, 6.58, 0.12)["worst"])
     # 2026-11-08 (owner "yes 1, 2 and 3"): a product priced against a US seller is skipped, not failed.
     us, cn = dict(seller, country="US"), dict(seller, legacyId="3", total=7.49, country="CN")
     want("the cheapest selling listing decides the lane", us_priced([cn, us]) is us and

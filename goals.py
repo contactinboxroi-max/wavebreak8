@@ -110,7 +110,7 @@ def losing_tiers(listings, tax):
         promo = float(ls.get("promotedPct") or 0)
         for t in ls.get("tiers") or []:
             price = float(t["price"])
-            net = L.net_at_tax(price, float(t["costBeforeTax"]), tax, promo)
+            net = L.net_at_tax(price, float(t["costBeforeTax"]), tax, promo, cat=L.category_of(ls["key"]))
             if net < 0:
                 out.append(f"{ls['key']} ${price:.2f} nets ${net:.2f}")
     return out

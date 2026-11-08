@@ -114,7 +114,7 @@ def registry():
     return json.loads((HERE / "listings.json").read_text(encoding="utf-8"))
 
 
-def net_margin(price, cost, promoted_pct):
+def net_margin(price, cost, promoted_pct, cat=None):
     """Net and margin for a buyer at the charter's highest US tax (the worst case, since
     2026-09-24, owner go). cost is the tier's costBeforeTax; the tax lands on it and on
     eBay's fee basis (list.net_at_tax). Reproduces verify.py's WORST column exactly
@@ -122,7 +122,7 @@ def net_margin(price, cost, promoted_pct):
     hard-exits rather than defaulting: a silent fallback to a wrong fee rate is the failure
     that made every margin in this repo 2 points optimistic for months."""
     price = float(price)
-    net = L.net_at_tax(price, float(cost), charter.limit("buyer_tax_ceiling"), float(promoted_pct or 0))
+    net = L.net_at_tax(price, float(cost), charter.limit("buyer_tax_ceiling"), float(promoted_pct or 0), cat=cat)
     return net, (net / price if price else 0.0)
 
 
@@ -287,7 +287,7 @@ def propose(state):
         margins = []
         for tr in tiers:
             try:
-                _n, m = net_margin(tr["price"], tr["costBeforeTax"], promo)
+                _n, m = net_margin(tr["price"], tr["costBeforeTax"], promo, cat=L.category_of(ls["key"]))
                 margins.append(m)
             except (KeyError, TypeError, ValueError):
                 pass

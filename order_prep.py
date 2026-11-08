@@ -189,7 +189,7 @@ def order_money(order, cart, ad_pct):
     from AliExpress. eBay charges its fee and any ad fee on price plus the buyer's tax. Whether
     the ad fee applies is only known later (it needs an ad click), so both results are shown.
     """
-    fvf, intl, small, fixed, small_max = L.fees_basis()
+    fvf, intl, small, fixed, small_max = L.fees_basis(L.category_of(order["lines"][0]["itemId"]))
     price = round(sum(l["price"] * l["qty"] for l in order["lines"]), 2)
     tax = round(sum(l["tax"] for l in order["lines"]), 2)
     basis = price + tax

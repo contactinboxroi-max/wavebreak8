@@ -2298,3 +2298,15 @@ The route is not confirmed: a community post names whappeals@ebay.com, eBay's ow
 eBay support first (calendar `ebay-warehouse-approval-ask`).
 **(3)** a paper costing (fuse kit, vintage oval watch, 3mm rope chain) runs with no money moved; the owner decides
 on spending after it. Calendar `us-stock-reinvest-hold` updated.
+
+## 2026-11-08: jewelry and watches are costed at eBay's 15% fee (owner: "yes")
+Found by the US stock costing: the profit math used one 13.6% final value fee in every category, while eBay's fee
+table (as quoted by third-party fee guides, 2026-11-08) gives Jewelry & Watches 15%. Shown: 18 live listings sit
+there; their worst case falls $0.14 to $0.65 a sale and none goes below $0.00; the black card necklace makes $15.88
+at worst, not $16.44; the $7.00 new-card floor from 2026-11-10 could pass a jewelry card at 13.6% that misses at 15%.
+The owner asked what 15% meant and what the point was; told: so a jewelry product that only looks profitable is not
+approved. Owner: "yes". Built: `feesModel.categoryFvf` (registry_head.json, the 119 category ids under 281 from
+Taxonomy), `list.fees_basis(cat)` and `list.category_of()`, the category passed by every worst-case caller and by the
+product search's cards (the price-setting listing's category; a card carries it as field `cat`). The necklace's ad
+stop lines moved to $15.88 (calendar and brand_ab.json), as the META_AD dial ties them to its worst-case net. Not
+changed: verify.py's NET column, an average-buyer model (fvfPct 15.54% on price), stays one rate.

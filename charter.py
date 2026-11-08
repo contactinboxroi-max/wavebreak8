@@ -247,16 +247,17 @@ def due_for_review(today=None):
     return out
 
 
-def new_product_net(price, cost, ad=None, tax=None):
+def new_product_net(price, cost, ad=None, tax=None, cat=None):
     """Net per sale for a new single product. cost is the supplier's item plus shipping BEFORE
     sales tax. tax defaults to buyer_tax_ceiling, the worst case, which is what the floor is
-    judged at; pass tax=0 for the best case. list.net_at_tax() has the arithmetic."""
+    judged at; pass tax=0 for the best case. cat: the eBay category id, for its fee rate
+    (list.fees_basis). list.net_at_tax() has the arithmetic."""
     import list as L
     if ad is None:
         ad = limit("new_product_default_ad")
     if tax is None:
         tax = limit("buyer_tax_ceiling")
-    return L.net_at_tax(price, cost, tax, ad)
+    return L.net_at_tax(price, cost, tax, ad, cat=cat)
 
 
 def duplicates(root=HERE):

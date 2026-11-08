@@ -206,7 +206,8 @@ def cost_watch():
         # With every part's shipping read, today's cost is items plus shipping; otherwise only the
         # item prices move and the shipping on file (costBeforeTax minus the parts) stays.
         today = part_cost + item_up + (ship_now if ship_ok else on_file - part_cost)
-        net = round(L.net_at_tax(money["price"], today, tax, money.get("promotedPct") or 0), 2)
+        net = round(L.net_at_tax(money["price"], today, tax, money.get("promotedPct") or 0,
+                                cat=L.category_of(label.split(" / ")[0])), 2)
         rows.append((label, on_file, round(today, 2), net, days, slowest if ship_ok else None, ship_ok))
     return rows, matched, unmatched
 

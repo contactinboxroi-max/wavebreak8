@@ -732,7 +732,7 @@ def _run():
             net = round(price - t["landed"] - fees(price, m, pp), 2)
             # The same sale for a buyer at the charter's highest US tax, from the before-tax
             # cost: that tax lands on the supplier's charge AND on eBay's fee basis.
-            worst = (round(L.net_at_tax(price, t["costBeforeTax"], ceil, pp), 2)
+            worst = (round(L.net_at_tax(price, t["costBeforeTax"], ceil, pp, cat=L.category_of(lst["key"])), 2)
                      if t.get("costBeforeTax") is not None else "-")
             profit.append((label, want, t["landed"], net, round(100 * net / price, 1), round(100 * pp), worst))
 

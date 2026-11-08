@@ -188,24 +188,45 @@ def fees_model():
         sys.exit(f"Cannot read feesModel from {p}: {e}. Refusing to guess a fee rate.")
 
 
-def fees_basis():
+def fees_basis(cat=None):
     """(fvf, intl, fixed_small, fixed, small_max) on eBay's TAX-INCLUSIVE fee basis.
 
     fees_model() folds one past average buyer tax (5.04%) into a rate on price. That is fine for
     a total, but it cannot say what ONE buyer costs, and a buyer's tax moves two things at once:
     the supplier's charge and eBay's fee basis. These are the unaveraged rates. Hard-exits
     rather than defaulting, for the same reason fees_model() does.
+
+    cat: the listing's eBay category id. A category in feesModel.categoryFvf takes that rate
+    instead of fvfBasisPct (Jewelry & Watches 15%, owner "yes" 2026-11-08). None gives the
+    general rate, so a caller that cannot name the category reads the lower fee: pass it.
     """
     p = Path(__file__).with_name("listings.json")
     try:
         m = json.loads(p.read_text(encoding="utf-8"))["feesModel"]
-        return (float(m["fvfBasisPct"]), float(m["intlFeeBasisPct"]), float(m["fvfFixedSmall"]),
+        fvf = float(m["fvfBasisPct"])
+        for c in m.get("categoryFvf") or []:
+            if cat is not None and str(cat) in c["ids"]:
+                fvf = float(c["fvfBasisPct"])
+        return (fvf, float(m["intlFeeBasisPct"]), float(m["fvfFixedSmall"]),
                 float(m["fvfFixed"]), float(m["smallOrderMax"]))
     except (OSError, ValueError, KeyError, TypeError) as e:
         sys.exit(f"Cannot read the fee basis from {p}: {e}. Refusing to guess a fee rate.")
 
 
-def net_at_tax(price, cost, tax, ad, qty=1):
+def category_of(key_or_item):
+    """A listing's eBay category id from its product file, by product key or eBay item id; None
+    when no product file names one (the kits). For fees_basis(cat)."""
+    d = Path(__file__).parent / "product data" / "products"
+    p = d / f"{key_or_item}.json"
+    files = [p] if p.exists() else sorted(d.glob("*.json"))
+    for f in files:
+        e = json.loads(f.read_text(encoding="utf-8")).get("ebay") or {}
+        if f == p or str(e.get("itemId")) == str(key_or_item):
+            return e.get("categoryId")
+    return None
+
+
+def net_at_tax(price, cost, tax, ad, qty=1, cat=None):
     """Net on ONE order of `qty` units at `price` each, when this buyer pays sales tax at `tax`
     (0.07 = 7%).
 
@@ -213,9 +234,9 @@ def net_at_tax(price, cost, tax, ad, qty=1):
     added to it (AliExpress taxes the parcel by where it goes, and it goes to the buyer) and to
     eBay's fee basis, which is the order total plus that tax; the ad fee is charged on the same
     basis. The per-order fee is charged once per order. Every listing here ships free, so price
-    is the whole sale.
+    is the whole sale. cat: the eBay category id (fees_basis).
     """
-    fvf, intl, small, fixed, small_max = fees_basis()
+    fvf, intl, small, fixed, small_max = fees_basis(cat)
     sale = float(price) * qty
     basis = sale * (1 + tax)
     per_order = small if basis <= small_max else fixed

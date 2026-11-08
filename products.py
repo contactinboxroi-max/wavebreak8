@@ -738,8 +738,8 @@ def do_build_group(key, r, stage, commit, reupload):
     print(f"TITLE  ({len(r['listing']['title'])}) {r['listing']['title']}")
     for x in o:
         price, cost = float(x["price"]), x["costBeforeTax"]
-        worst = charter.new_product_net(price, cost, m["promotedPct"])
-        best = charter.new_product_net(price, cost, m["promotedPct"], tax=0)
+        worst = charter.new_product_net(price, cost, m["promotedPct"], cat=e["categoryId"])
+        best = charter.new_product_net(price, cost, m["promotedPct"], tax=0, cat=e["categoryId"])
         print(f"OPTION {x['value']:<8} SKU {x['sku']}  qty {x['quantity']}  ${x['price']}  cost ${cost} "
               f"(landed ${landed(cost)})  net ${worst:.2f} ({worst / price * 100:.1f}%) to ${best:.2f}  "
               f"photos {len(x.get('gallery') or [])} own + {len(r['listing']['gallery'])} shared")
@@ -899,8 +899,8 @@ def do_build(key, stage, commit, reupload):
             if not g.get("url") and not (g.get("file") and (HERE / g["file"]).exists()):
                 sys.exit(f"Missing {g.get('file')}. Compose the gallery first.")
     price, cost = float(m["price"]), m["costBeforeTax"]
-    worst = charter.new_product_net(price, cost, m["promotedPct"])
-    best = charter.new_product_net(price, cost, m["promotedPct"], tax=0)
+    worst = charter.new_product_net(price, cost, m["promotedPct"], cat=e["categoryId"])
+    best = charter.new_product_net(price, cost, m["promotedPct"], tax=0, cat=e["categoryId"])
     mode = "COMMIT (publish LIVE)" if commit else ("STAGE (draft)" if stage else "DRY-RUN")
     print(f"ENV    {L.env_name()}  mode={mode}  record product data/products/{key}.json")
     print(f"SKU    {e['sku']}   CAT {e['categoryId']}   qty {e['quantity']}")

@@ -246,6 +246,7 @@ def detail(tok, item_id):
         "shipDays": ship_days,
         "returns": (d.get("returnTerms") or {}).get("returnsAccepted"),
         "country": (d.get("itemLocation") or {}).get("country", ""),
+        "categoryId": d.get("categoryId"),
         "descLen": len(d.get("description") or ""),
         "brand": (d.get("brand") or "").strip(),
         "price": float(((d.get("price") or {}).get("value")) or 0),
