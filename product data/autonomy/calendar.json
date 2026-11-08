@@ -1307,8 +1307,8 @@
    "why": "Owner 'Hold until 11-08, add the direct necklace link', 2026-11-01. Held a week so the free steps run first (the gift page Reel of 2026-11-02, warm outreach, a pin): a $35 test on a page with no proof would end in 0 or 1 sale and teach nothing. The ad only helps before 2026-11-21, the Christmas order-by date. Owner, 2026-11-01: \"I want to keep it no upfront cost for now\" (said of US stock). Owner, same day: the ad is EXCLUDED from that (\"no. Exclude the ad from the no money upfront\"), so the 2026-11-08 decision stands as planned. Owner 2026-11-03, after Claude named the Meta ad's weak points (people not shopping, an extra step, $35 too small to read, sales hard to trace): an eBay Priority ad on the oval watch instead (watch-ad-start). On 2026-11-08 still ask whether the necklace Meta ad runs too. Owner 2026-11-04, \"Hold the Meta ad, wait for the watch\": the 2026-11-08 Meta decision is replaced by this one, read with watch-ad-readout. Why: Meta clicks run about $1.50 against the watch ad's $0.23 (first 11 hours, 2026-11-03), Facebook users are not shopping, and a sale cannot be traced to the ad.",
    "then": "The necklace is now 960165860072 (black card, 12% Standard ad); 960118141830 ended 2026-11-07. Read with watch-ad-readout on 2026-11-11. Watch ad cost per sale under $16.95: recommend an eBay Priority ad on the daughter necklace (item 960165860072, the black card; 960118141830 ended 2026-11-07), set up and paid by the owner in Seller Hub, about 2026-11-11 to 11-18, before the 2026-11-21 order-by date; keep it only if a sale costs less than the necklace's $16.44 worst-case net (verify.py 2026-11-08). No watch sale or a higher cost: recommend no necklace ad, Meta included. The owner decides; the Meta draft in docs/shop.md section 4 stays on file. Mark done.",
    "repeat_days": null,
-   "done": false,
-   "outcome": "2026-11-08: the owner asked whether to move the eBay ad from the watch to the necklace now. Recommended: let the watch ad end by itself on 2026-11-11 and start a necklace Priority ad on 2026-11-14, when the two Meta ads end, so a sale during the Meta test can still be traced. Told that this rule's own wording (no watch sale -> no necklace ad) points the other way, and that 74 clicks without a sale is weak evidence. Owner's decision pending."
+   "done": true,
+   "outcome": "2026-11-08: the owner asked whether to move the eBay ad from the watch to the necklace now. Recommended: let the watch ad end by itself on 2026-11-11 and start a necklace Priority ad on 2026-11-14, when the two Meta ads end, so a sale during the Meta test can still be traced. Told that this rule's own wording (no watch sale -> no necklace ad) points the other way, and that 74 clicks without a sale is weak evidence. Owner's decision pending. Owner 'Nov 14' (2026-11-08): a necklace Priority ad starts 2026-11-14, when the two Meta ads end, whatever the watch readout says (the owner set aside this item's 'no watch sale, no necklace ad' rule). Calendar necklace-priority-ad-start and necklace-priority-ad-read."
   },
   {
    "id": "gift-pins-day2",
@@ -1851,6 +1851,26 @@
    "why": "2026-11-08 (a Sunday): both on Expedited 5d (430167209022) with 14-day suppliers read 2026-11-20 to 11-24, latest 16 days, against 17 needed (14 + 2 to buy + 1 spare). The necklace read 17 on 2026-11-07 with the same Nov 24 end date, so eBay's business-day count drops a day on Sundays. Owner asked whether to move the band to Standard. Owner 'Keep it' (2026-11-08): the band stays on Expedited 5d (its file's minLatestDays 16).",
    "then": "python -c \"import shipping_policy_apply as S; print(S.check_shown('960169820321', 14), S.check_shown('960165860072', 14))\". Both 17 or more on a weekday: mark done. Still 16 on a weekday: tell the owner in one line that it is not only Sundays; the band stays by their 'Keep it', and the necklace (no exception on its file) has the same reading, so ask about it.",
    "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "necklace-priority-ad-start",
+   "due": "2026-11-14",
+   "goal": "feedback-runway",
+   "what": "Remind the owner to start the eBay Priority ad on the black card necklace (960165860072) today",
+   "why": "Owner 'Nov 14' (2026-11-08): the necklace gets an eBay Priority (pay per click) ad from 2026-11-14, after the two Meta ads end (2026-11-14 09:35 UTC), so the Meta test is read on its own. Set up and paid by the owner in Seller Hub; Claude never creates, changes or pays for it.",
+   "then": "First: python meta_ad.py status 120252146126610383 120252146128650383 (both should read ended or paused after 09:35 UTC; say so if not). Then one line to the owner with the setup, as for the watch: Priority campaign, item 960165860072 only, Smart targeting, $5 a day, max $0.30 a click, end 2026-12-05 (the necklace's order-by date by the store's rule; re-read it). Stop line told up front: $16.44 spent with no sale (the necklace's worst-case net, verify.py 2026-11-08). When the owner says it is running, read its campaign id through GET /sell/marketing/v1/ad_campaign and write it into necklace-priority-ad-read. Mark done.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "necklace-priority-ad-read",
+   "due": "2026-11-17",
+   "goal": "feedback-runway",
+   "what": "Read the necklace's eBay Priority ad: clicks, spend, sales, against the $16.44 stop line",
+   "why": "Owner 'Nov 14' (2026-11-08). Stop rule set before it runs: $16.44 spent with no sale, or a sale costing more than $16.44 in ad clicks.",
+   "then": "The pay-per-click report (docs/traffic.md, 'Priority ads'): POST /sell/marketing/v1/ad_report_task, LISTING_PERFORMANCE_REPORT, fundingModels COST_PER_CLICK, dimensions listing_id, ad_group_id and campaign_id, cpc_* metrics; numbers settle within 72 hours. Plus eBay orders of 960165860072. One plain line to the owner. At the stop line, recommend stopping; only the owner changes or ends the campaign. Move due 3 days; last read 2026-12-06, then mark done.",
+   "repeat_days": 3,
    "done": false
   }
  ]

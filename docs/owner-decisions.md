@@ -2267,3 +2267,12 @@ Asked "yes 1c27765a" and "yes 7fb601ba" (the daily scout's two cards). Before pu
    still has 1 spare day; Standard would show buyers about Dec 9. Owner "Keep it": the band's file carries
    minLatestDays 16. The necklace has no exception; calendar `band-sunday-shipping-read` re-reads both on a weekday.
 Also found: the daily scout picked the 22mm option for a comp that names 20mm. Not fixed yet.
+
+## 2026-11-08: an eBay Priority ad on the black card necklace from Nov 14 (owner: "Nov 14")
+Asked whether to move the eBay Priority ad from the oval watch to the necklace. Shown: the watch ad's first read
+(74 clicks, 0 sales, $12.33, $0.17 a click, 2026-11-03 to 11-07), that 74 clicks is weak evidence either way, and
+that starting before the two Meta ads end would blur which ad made a sale. Told that the rule written on 2026-11-04
+(`gift-ad-test-decide`: no watch sale, no necklace ad) points the other way. Owner "Nov 14": the necklace's Priority
+ad starts 2026-11-14 regardless of the watch readout; the watch ad ends by itself 2026-11-11. Setup as for the
+watch (item 960165860072 only, Smart targeting, $5 a day, max $0.30 a click), set up and paid by the owner in
+Seller Hub. Stop line: $16.44 spent with no sale. Calendar `necklace-priority-ad-start`, `necklace-priority-ad-read`.

@@ -152,3 +152,13 @@ price, ad fee $2.29, which is 12.0% of $19.08. So this store's own report shows 
 charged on the tax-inclusive amount (12% of $18.00 would be $2.16), as eBay's help says. The
 balaclava took 26 of the 59 clicks at 12%. The five gift page listings drew 811 ad impressions and 0
 clicks. Ad fees since the 12% default began (2026-10-13): $6.35 on 2 sales.
+
+## PRIORITY ADS (PAY PER CLICK) NEED THEIR OWN REPORT, FOUND 2026-11-08
+The usual `LISTING_PERFORMANCE_REPORT` returns only the cost-per-sale campaign (92119803014): the oval watch's
+Priority campaign 168027423014 was simply missing from it. The pay-per-click read is the same report type with
+`fundingModels: ["COST_PER_CLICK"]`, dimensions `listing_id`, `ad_group_id` AND `campaign_id` (35119 without
+`ad_group_id`), and `cpc_*` metric keys: `cpc_impressions`, `cpc_clicks`, `cpc_ctr`, `cpc_attributed_sales`,
+`cpc_sale_amount_listingsite_currency`, `cpc_ad_fees_listingsite_currency`, `cost_per_click`. Report task
+334127363014: the watch, 2026-11-03 to 11-07, 42,693 impressions, 74 clicks, 0 sales, $12.33, $0.17 a click.
+Owner "Nov 14" (2026-11-08): the black card necklace gets its own Priority ad from 2026-11-14 (calendar
+`necklace-priority-ad-start`, `necklace-priority-ad-read`).
