@@ -124,3 +124,19 @@ the two differ is not known. If it is 9: one new positive makes 80.0%, one new n
 climbing back from 70.0% to 77.8% takes 4 positives. It is falling sooner than the 2026-09-16 dates
 predicted. Re-read it the same way (Browse `get_item_by_legacy_id`, any live listing) rather than
 quoting this number later.
+
+## THE SELLER RECORD'S PATH TO 2027, READ 2026-11-08 (owner: "start on the next hole")
+Trading GetFeedback, ratings received as seller in the 12 months to 2026-11-08: **12 positive, 2 negative, 85.7%**
+(the figure Browse shows buyers). Expiry dates, one year after each rating: positives 2026-11-27, 12-01, 12-02 (two),
+12-17, 12-21, 12-30 (two), 2027-01-20, 03-23, 10-21, 10-27; negatives 2027-01-16 and 04-27. **With no new rating:**
+84.6% on 2026-11-27, 80.0% on 12-02, 75.0% on 12-21, **66.7% from 12-30**, 80.0% when the January negative ages out
+on 2027-01-16, 75.0% from 01-20. Holding 85% through 12-30 takes 8 new positives, about 16 sales at the rate seen.
+**What already runs:** the store leaves every buyer a positive at payment (FeedbackLeft: 4 of 4 buyers since
+2026-09-24); requests go out by Seller Hub message (`feedback_prep.py`, `product data/feedback_requests.json`): 3 of
+4 buyers asked, 2 rated (manicure set 2026-10-27 after the ask, balaclava 2026-10-21 before it), the steering wheel
+cover buyer asked 2026-10-27 and not yet rated, the second balaclava buyer (order 26-15309-89861, trhump-14) arrived
+2026-11-07 and was not yet asked. **Projection, not a measurement:** at 4 sales in 45 days and 2 in 3 buyers rating,
+2026-12-30 lands at about 77.8% (7 positives, 2 negatives) to 81.8% (9, if both waiting buyers rate). **Not a lever:**
+a higher ad rate (tested on the kits, `docs/strategy.md`; "no further ad test should be proposed off these numbers",
+`docs/traffic.md`); anything that buys or rewards a rating. **Not affected:** the seller level (goal 4) is measured on
+defects, late shipments and cases, not on this percentage.
