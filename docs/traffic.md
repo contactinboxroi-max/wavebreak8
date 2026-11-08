@@ -211,3 +211,29 @@ shipping; twins: 30 of 71 the same, 9 no returns, 61 free shipping.
 listings); the twin is one listing, not the lane; eBay does not publish Best Match weights, and
 no official source names item location or shipping speed as an input (third-party guides name
 handling time). Read with that.
+
+## WHY BUYERS WHO OPEN A LISTING RARELY BUY, MEASURED 2026-11-08 (owner: "start on the next hole")
+eBay traffic report 2026-09-24 to 2026-11-07, 84 live listings
+(`product data/diagnosis/2026-11-08/traffic_sources_20260924_20261107.json`): **783 views, 4 sales, 0.51%.** Views by
+source: search results 215, other eBay pages 261 (ad placements and similar-item slots), off eBay 207, direct 68, store 7.
+1. **Sales sit on 3 listings.** Balaclava 182 views, 2 sales; manicure set 61, 1; steering wheel cover 28, 1. The other 81:
+   512 views, 0 sales, of which 110 are the black card necklace (106 off eBay, its Meta ads) and 93 the oval watch (50
+   from search, mostly its pay-per-click ad: 74 clicks, $12.33, 2026-11-03 to 11-07, docs/owner-decisions.md). Picking
+   the 3 that sold and quoting their rate would be circular; the store rate is 0.51%.
+2. **Watchers: 15 in the whole store** (6 on the oval watch, 4 on the balaclava), so watcher offers (test t4) have little to
+   work with.
+3. **What a buyer sees beside the listing that sells the same item** (`twins.json`, 71 pairs): our price is lower or equal
+   in 52; our returns and free shipping equal or better; the seller line is 85.7% and 30 feedback against a median 99.5%
+   and 2,475 (35 Top Rated); the twin shows a sold count of 10 or more in 43 and 100 or more in 13, ours shows none;
+   delivery is slower against US twins (the 2026-11-08 section above); **we carry fewer photos in 54 (median 4 fewer)
+   and fewer item details in 40.**
+4. **Buying cannot be tested at this traffic.** To see 0.51% become 1.02% (95%, 80% power) takes about 4,573 views a
+   group: 17.5 months for a split, 8.8 for one before-and-after at 783 views in 45 days. Showings (14,140 search
+   impressions in the same 45 days) are the measurable outcome; a page change is judged on them, and on sales only
+   pooled over months.
+5. **Paid clicks lose money at this rate.** At $0.17 a click (the oval watch's Priority ad) and 0.51%, a sale costs about
+   $32.67 in clicks; the necklace makes $15.88 at worst, so clicks pay only above about 1.05% buying ($0.17) or 1.89%
+   ($0.30, its planned maximum). Arithmetic on a 4-sale rate, not a measured click-to-sale figure.
+**The seller record and the missing sold count heal only with sales** (`docs/account-standing.md`), so this hole feeds
+back into being shown. What this does NOT prove: that photos or item details move buying here; only that the gap
+exists and that eBay's Best Match help names listing completeness.
