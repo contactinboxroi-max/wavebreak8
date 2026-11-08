@@ -475,6 +475,7 @@ PACK = re.compile(r"\b(?:set|pack|lot|box) of (\d{1,3})\b|\b(\d{1,3}) ?-?(?:pack
 
 
 LENGTH = re.compile(r"(\d+(?:\.\d+)?) ?(ft|feet|foot|m|meters?|metres?)\b", re.I)
+SIZE = re.compile(r"(\d+(?:\.\d+)?) ?(mm|cm)\b", re.I)
 
 
 def meters(text):
@@ -494,7 +495,7 @@ def reprice(r, price, evidence, floor):
     """Judge one option's profit and pack size against the listing a price rests on, replacing
     any earlier judgment of both. A pack check only ever fails an option: on 2026-09-28 the
     listing sold 12 clips, or a boxed pair of dispensers, and the option was one."""
-    r["fails"] = [f for f in r["fails"] if f[0] not in ("net", "pack", "length")]
+    r["fails"] = [f for f in r["fails"] if f[0] not in ("net", "pack", "length", "size")]
     r.update(sells=price, evidence=evidence, nets=nets(price, r.get("cost", r["price"])))
     if r["nets"]["worst"] < floor:
         r["fails"].append(["net", f"nets {money(r['nets']['worst'])} at ${price:.2f}"
@@ -507,6 +508,17 @@ def reprice(r, price, evidence, floor):
     long, mine = meters((evidence[0] if evidence else {}).get("title")), meters(" ".join(map(str, (r.get("props") or {}).values())))
     if long and mine and mine < 0.9 * long:
         r["fails"].append(["length", f"the listing sells {long} m, this option is {mine} m"])
+    # And a size in mm or cm (2026-11-08: a 22mm watch band carded for a listing that sells 20mm). The
+    # option fails when the listing names a size in the same unit and never says the option's number,
+    # so "18 19 20 22 MM" lets a 20mm option through.
+    # ponytail: any bare number in the title counts ("Mako 40" passes a 40mm option); unit-aware if it bites.
+    title = (evidence[0] if evidence else {}).get("title") or ""
+    said, units = set(re.findall(r"\d+(?:\.\d+)?", title)), {u.lower() for _, u in SIZE.findall(title)}
+    for n, u in SIZE.findall(" ".join(map(str, (r.get("props") or {}).values()))):
+        if u.lower() in units and n not in said:
+            r["fails"].append(["size", f"the listing names {', '.join(a + b for a, b in SIZE.findall(title))}, "
+                                       f"this option is {n}{u}"])
+            break
 
 
 @functools.cache
@@ -1924,6 +1936,20 @@ def selftest():
     r = dict(props={"Color": "WHITE", "Length": "6m"}, price=7.09, fails=[])
     reprice(r, 14.98, [{"title": "19.7FT D-Shape Door Seal Strip"}], 1.0)
     want("the 6 m option does not", "length" not in [f[0] for f in r["fails"]])
+    band = [{"title": "For ORIENT Mako 40 Solid End 20mm Silver Steel Juiblee Watchband Bracelet Strap"}]
+    sized = {}
+    for w in ("22mm", "20mm", "12mm"):
+        r = dict(props={"Band Color": "Silver", "Band Width": w}, price=2.27, fails=[])
+        reprice(r, 34.12, band, 1.0)
+        sized[w] = "size" in [f[0] for f in r["fails"]]
+    want("a 22mm or 12mm band against a 20mm listing fails on size, the 20mm one does not (2026-11-08)",
+         sized == {"22mm": True, "20mm": False, "12mm": True})
+    r = dict(props={"Size": "20mm"}, price=2.27, fails=[])
+    reprice(r, 21.99, [{"title": "18 19 20 21 22 23 24 26 MM Replacement Watch Band"}], 1.0)
+    want("a listing naming several sizes lets each of them through", "size" not in [f[0] for f in r["fails"]])
+    r = dict(props={"Color": "Red", "Length": "21cm"}, price=2.0, fails=[])
+    reprice(r, 15.0, [{"title": "Braided Leather Bracelet"}], 1.0)
+    want("a listing naming no size leaves the option to the eye", "size" not in [f[0] for f in r["fails"]])
     # Side by side, AliExpress calls still start one gap apart.
     global AE_GAP
     gap, AE_GAP = AE_GAP, 0.05
