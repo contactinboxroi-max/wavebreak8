@@ -1,0 +1,93 @@
+ENV production  traffic report 20261008..20261107
+  GET /sell/analytics/v1/traffic_report?dimension=LISTING&filter=marketplace_ids:{EBAY_US},date_range:[20261008..20261107],listing_ids:{157159947957|158334005127|158336408318|158343217704|158343288196|158343614922|158343684528|158348214966|158348238944|158349639998|158349689008|158360250116|158362504757|158362741590|158362744091|158368606307|158368615328|158368631452|158368670254|158370028128|158373481301|960003223263|960003421015|960007583822|960007837634|960009429264|960011480439|960011518873|960011520781|960011522479|960011525302|960018509670|960018570171|960018601102|960018643329|960028931158|960028963995|960029044717|960029050979|960036783926|960036805175|960036817228|960041332498|960041344764|960047053951|960047658881|960052237088|960052254421|960052287605|960057014092|960061297270|960063207679|960066229923|960066232518|960080344477|960081943930|960087098697|960087110107|960087130010|960087166772|960091650234|960091661971|960091701745|960091795702|960104779022|960109459034|960117961496|960117963195|960118070398|960122054863|960125985599|960125990065|960125991774|960128247430|960128254996|960132667856|960136263732|960136287531|960140161345|960148387388|960148410338|960161271669|960161273881|960165860072|960169820321}&metric=LISTING_IMPRESSION_TOTAL,LISTING_VIEWS_TOTAL,LISTING_VIEWS_SOURCE_OFF_EBAY,CLICK_THROUGH_RATE,SALES_CONVERSION_RATE,TRANSACTION&sort=LISTING_VIEWS_TOTAL -> 200
+
+LISTING                                   VIEWS  OFFEB    IMPR    CTR%    CVR%  TXN
+slipper-socks-fuzzy-red / Single              0      0      28     0.0     0.0    0
+fishing-pliers-colors / Black                 0      0      36     0.0     0.0    0
+grip-strength-trainer-counter-red / Si        0      0      15     0.0     0.0    0
+pants-hanger-multilayer-white / Single        0      0      12     0.0     0.0    0
+parrot-eggs-5pc-white / Single                0      0      73     0.0     0.0    0
+drill-bit-size-gauge-29-hole / Single         0      0      36     0.0     0.0    0
+closet-hanger-5tier-black / Single            0      0      20     0.0     0.0    0
+heating-pad-60x30-9-level-us-plug / Si        0      0      16     0.0     0.0    0
+vegetable-peeler-2in1 / Single                0      0       0     0.0     0.0    0
+window-cleaner-magnetic-blue / Single         0      0     163     0.0     0.0    0
+quick-effect-car-coating-spray-120ml /        0      0       9     0.0     0.0    0
+shoe-boxes-12pk-black / Single                0      0      39     0.0     0.0    0
+o-ring-assortment-270pc-green / Single        0      0       9     0.0     0.0    0
+uv-blacklight-lamp-torch / Single             0      0       3     0.0     0.0    0
+christmas-table-runner-poinsettia-150c        0      0      28     0.0     0.0    0
+tiger-eye-bracelet-double-row / Single        0      0       3     0.0     0.0    0
+window-squeegee-2in1-green / Single           0      0      21     0.0     0.0    0
+rope-chain-3mm-gold-16in / Single             1      0      18     0.0     0.0    0
+steam-hair-brush-3in1-beige / Single          1      0      41     0.0     0.0    0
+leather-cord-cross-necklace-brown / Si        1      0      29     0.0     0.0    0
+blue-zirconia-halo-jewelry-set-3pc / S        1      0       3     0.0     0.0    0
+false-nail-tips-coffin-xxl-504pc / Sin        1      0       4     0.0     0.0    0
+leather-bracelet-tiger-eye-2stone / Si        1      0      21     0.0     0.0    0
+stone-bead-bracelet-multicolor / Singl        1      0      12     0.0     0.0    0
+brass-gentleman-dog-figurine / Single         1      0      19     0.0     0.0    0
+leather-bracelet-braided-black-21cm /         1      0      39     0.0     0.0    0
+knife_sharpener_4stage_red / Single           1      0      67     0.0     0.0    0
+manual-citrus-juicer-aluminum-silver /        1      0       7     0.0     0.0    0
+venturi-fertilizer-injector-2in / Sing        1      0       6     0.0     0.0    0
+brass-squirrel-figurine / Single              1      0       5     0.0     0.0    0
+remote-organizer-4 / Single                   1      0      39     0.0     0.0    0
+curtain-lights-100 / Single                   1      0      91     0.0     0.0    0
+milanese-loop-band-ultra-49mm-black /         1      0      71     0.0     0.0    0
+mens-cross-leather-bracelet-gold / Sin        1      0      23     0.0     0.0    0
+car-cup-holder-door-clip-black / Singl        1      0      13     0.0     0.0    0
+magnetic-cuff-bracelet-6-magnets-coppe        1      0      13     0.0     0.0    0
+toilet-flapper-vormax-kit / Single            1      0      64     0.0     0.0    0
+angel-wing-figurine-white / Single            1      0      20     0.0     0.0    0
+led-rose-couple-dome / Single                 1      1      16     0.0     0.0    0
+ac-service-port-caps-brass-pair / Sing        2      1      38     0.0     0.0    0
+door_draft_stopper_36in_black / Single        2      0      57     0.0     0.0    0
+stone-bead-bracelet-purple-braided / S        2      0      17     0.0     0.0    0
+laundry-clip-hanger-pink / Single             2      2      22     0.0     0.0    0
+copper-magnet-bracelet-hammered / Sing        2      0      35     0.0     0.0    0
+cross-leather-bracelet-gold / Single          2      0      28     0.0     0.0    0
+electric-nail-clipper-grey / Single           2      0      13     0.0     0.0    0
+heatless-curling-headband-gray / Singl        2      1      45     0.0     0.0    0
+mop-holder-6-colors / White                   2      0      19    0.05     0.0    0
+peacock-figurine-metal / Single               3      0      98     0.0     0.0    0
+heated-steering-wheel-cover-12v-black         3      0     168     0.0     0.0    0
+usb-christmas-tree-projector / Single         3      0      23    0.09     0.0    0
+bike_mirror_2pack_black / Single              3      0      34     0.0     0.0    0
+car_seat_gap_filler_2pc_black / Single        3      0      55    0.04     0.0    0
+heart-bracelet-braided-red / Single           3      1      16     0.0     0.0    0
+balaclava-hood-black / Single                 3      0      37     0.0     0.0    0
+travel-underwear-bag-yellow / Single          3      1      56    0.02     0.0    0
+cap-carrier-case-black / Single               4      0     121     0.0     0.0    0
+tool_roll_14pocket_black / Single             4      0     208    0.01     0.0    0
+iron-powder-rust-remover-100ml / Singl        4      0      55    0.05     0.0    0
+cat-bowl-tilted-steel-stand / Single          4      0      25    0.04     0.0    0
+black-cat-head-figurine / Single              4      0      34     0.0     0.0    0
+pro-dive-kit / Complete Pro Dive Kit          4      2     112    0.01     0.0    0
+ocean-wave-projector-usb / Single             4      0      90     0.0     0.0    0
+emotional-support-turtle / Single             5      2      34    0.09     0.0    0
+meatball-spoon-maker-steel / Single           5      0      83     0.0     0.0    0
+windshield_wand_4pad_blue / Single            5      0      90    0.02     0.0    0
+fryer-basket-steel-18cm / Single              6      0     142    0.01     0.0    0
+donkey-figurine-resin-black / Single          6      0     156    0.01     0.0    0
+grease-fitting-cleaner-tool-m10 / Sing        6      0     122    0.03     0.0    0
+meat-scraper-fat-trimmer-2pc / Single         6      0     153    0.02     0.0    0
+nail_liner_brush_5pc_pink / Single            7      0      58    0.05     0.0    0
+epb-release-tool-battery-clips / Singl        8      0     167    0.02     0.0    0
+el-wire-3m-7-colors / Blue                    9      0      38     0.0     0.0    0
+circuit-tester-2in1-black / Single            9      1     174    0.02     0.0    0
+fan-blade-puller-kit / Single                 9      0      69    0.03     0.0    0
+heatless-curl-headband-coffee / Single       10      1      54    0.09     0.0    0
+manicure-kit-19pc-black / Single             10      0     184    0.04     0.0    0
+gold-oval-dainty-watch-roman / Single        14      1     225    0.04     0.0    0
+car-plastic-restorer-100ml / Single          20      0     217    0.02     0.0    0
+steering-wheel-cover-38cm-grey / Singl       23      0     205    0.03    0.04    1
+manicure_set_18pc_green / Single             34      1     339    0.04     0.0    0
+vintage-oval-watch-gold / Single             93      4    6697    0.01     0.0    0
+daughter-love-knot-necklace-black-card      110    106       2     0.0     0.0    0
+funny-face-balaclava-grin / Single          161     61     735    0.05     0.0    1
+silver-jubilee-watch-bracelet-20mm / S        0      0       0     0.0     0.0    0
+
+OFFEB = views from outside eBay (Instagram, Facebook, Pinterest, Google and the like).
+CTR = impressions->click. CVR = sales conversion rate (sales / listing page views), eBay definition.
+Low-traffic rows are noisy; need ~100+ views before CVR means much.

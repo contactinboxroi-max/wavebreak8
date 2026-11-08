@@ -63,6 +63,7 @@ Citations: `verify.py:78`, `verify.py:94`, `verify.py:199`, `verify.py:115`, `ve
 | `verify.py`, `coverage_audit.py`, `video_audit.py` | read |
 | `analytics_report.py` (`analytics_report.py:144`) | read, traffic per listing |
 | `ctr_scout.py` (`ctr_scout.py:144`) | read, why impressions do not click |
+| `twin_gap.py` (`twin_gap.py:27`) | read, each listing against the eBay listing it copied (Trading GetItem) |
 | `*_apply.py` | write |
 
 ## See

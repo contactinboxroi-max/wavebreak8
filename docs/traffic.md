@@ -162,3 +162,52 @@ Priority campaign 168027423014 was simply missing from it. The pay-per-click rea
 334127363014: the watch, 2026-11-03 to 11-07, 42,693 impressions, 74 clicks, 0 sales, $12.33, $0.17 a click.
 Owner "Nov 14" (2026-11-08): the black card necklace gets its own Priority ad from 2026-11-14 (calendar
 `necklace-priority-ad-start`, `necklace-priority-ad-read`).
+
+## WHY eBAY SHOWS OUR LISTINGS SO RARELY, MEASURED 2026-11-08 (owner: "start with the one hole that if fixed would make all the others less relevant")
+**The hole picked first is being shown in eBay search.** eBay's traffic report for 2026-10-08 to
+2026-11-07 (`product data/diagnosis/2026-11-08/traffic_20261008_20261107.txt`): 85 listings, 12,482
+showings, of which 6,697 are the oval watch's pay-per-click ad. Without it: 5,785 showings and 373
+on-eBay views on 84 listings, median 36 showings a listing in 30 days (1.5 a day), 51 of 85 at 50 or
+fewer, 20 with no on-eBay view. Note: the Promoted Listings report counts ad impressions its own way
+(22,488 in 2026-10-22 to 11-03 alone), so never mix the two sources in one ratio.
+**Method.** `twin_gap.py` (Trading GetItem only) read every live listing and the eBay listing it
+copied, its twin, parsed from the NEW_LISTING card ("sells at $X (itemId, N in D days)"): 72 of 84
+have one (the 12 without are the pre-scout September listings), 71 readable
+(`product data/diagnosis/2026-11-08/twins.json`). 40 Browse reads (the day's last 60) read the
+delivery dates buyers see, zip 60601, on 20 pairs (`delivery_sample.json`). Weekly showings per
+listing for 2026-09-27 to 11-07 from the traffic report (`weekly.json`; dimension=DAY is ignored
+when listing_ids is set, so weeks are separate LISTING reads).
+**Findings, each with its strength:**
+1. **Price is NOT the gap.** Against the twin, price plus shipping: 41 of 71 cheaper (median -$0.50),
+   11 equal, 19 dearer. Cheaper ones were shown a little more: median 1.87 a day against 1.20 for
+   dearer (n 39 and 18). Weak effect.
+2. **Delivery shown to buyers IS a gap, but only against US-stock sellers.** GetItem shipping tables
+   say we are faster (handling plus max ship days, median 9 against 12) and THAT IS WRONG for what
+   buyers see: eBay renders our dates from the declared Israel location (see `docs/delivery.md`).
+   Browse, 20 pairs: earliest date median 12 days out for ours against 5 for the twins; twin in the
+   US (10): theirs 4 to 6 or 5 to 9, ours 11 to 16; twin in CN or HK (10): theirs latest median 19,
+   ours 16. Twins: 33 CN, 31 US, 7 HK. **Our showings follow it:** twin in CN, median 2.22 a day
+   (mean 4.20, n 32); HK 1.77 (n 6); US 1.20 (mean 1.68, n 30). Both sales with a known twin
+   (balaclava, steering wheel cover) are in CN-twin lanes. Caveat: one twin is a proxy for its
+   lane's mix, not a lane measure. Buyers can also filter item location "US Only" and lock it in
+   the app (eBay help id=4006), which hides every listing that says Israel.
+3. **Seller record is a big gap and cannot be tested inside the store.** Ours 30 feedback, 85.7%,
+   not Top Rated; twins median 2,475 at 99.5%, 35 of 71 Top Rated Sellers. eBay's own Best Match help
+   (id=4166) names the seller's track record. It only moves with sales and time; never bought.
+4. **A sale did NOT lift showings.** Weekly showings after each sale: manicure set (sold 09-30)
+   139, 111, 71, 47, 122, 49; balaclava (10-07 and 10-25; a Halloween item) 0, 411, 249, 116, 106,
+   50; steering wheel cover (10-17) 9, 66, 0, 56, 59, 44. So "seed a first sale to earn rank" is not
+   supported at this sample (3 listings).
+5. **New listings get a small first-week burst.** By week since publishing (76, 63, 54, 47, 30
+   listings): median 11.5, 8, 9, 9, 9.5 showings a week; mean 26.7, 17.6, 15.1, 13.9, 16.0. Five new a
+   day harvests this; each listing then settles near 9 a week.
+6. **Listing completeness: we carry less, no sign it matters here.** Photos median 5 against 8,
+   item details 9 against 11, listings with options 1 against 16 twins. Ours with 6 or more photos
+   were shown less, not more (1.28 against 1.83 a day). Different category from the twin on 19 of
+   71, no clear effect.
+**Returns and shipping cost are not gaps:** all 71 of ours offer 30-day free returns and free
+shipping; twins: 30 of 71 the same, 9 no returns, 61 free shipping.
+**What this does NOT prove.** n is small (30 and 32 per lane group, 20 delivery pairs, 3 sold
+listings); the twin is one listing, not the lane; eBay does not publish Best Match weights, and
+no official source names item location or shipping speed as an input (third-party guides name
+handling time). Read with that.
