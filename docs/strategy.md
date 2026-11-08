@@ -1430,3 +1430,16 @@ docs/video.md). Return policy 417870064022 = 30-day MONEY_BACK, seller pays retu
 - **Handling time 4->2 days (2026-07-26)** LIVE all 7 via shared policy "WB8 Intl Free" 417882274022
   (handling_time_apply.py). Cassini + trust signal + faster stated delivery. NOTE: 2-day handling =
   must order AliExpress within 2 business days per sale or late-ship defect.
+
+## AFTER THE SALE: EACH BUYER BUYS ONCE, MEASURED 2026-11-08 (owner: "start on the next hole")
+Read on 2026-11-08: Trading GetFeedback (15 buyer feedbacks, 15 distinct buyers, **0 repeat buyers**); the 4 orders
+since 2026-09-24 (`product data/order_actuals.jsonl`): **one unit each**, $21.145 average, $23.04 profit with the ad,
+$5.76 an order; the volume discount "WB8 Volume Pricing - buy more save more" (1616868090404@EBAY_US) RUNNING on **74
+listings with no multi-unit order**; **one** watcher offer ever proposed (peacock, 2026-11-01); `watchers_prep.py` finds 2
+sendable at 5% (vintage oval watch, 5 watchers, $37.52; funny face balaclava, 3 watchers, $17.10) and pro-dive (15
+watchers) blocked because offers do not support listings with options. Worst-case net at full price across 85
+listings: median $2.58; at 5% off 82 still net $0.50 or more, at 10% off 69.
+**Why it is weak:** eBay lets a seller reach past buyers only inside the transaction, so no repeat channel; the store
+sells unrelated items, so no natural second purchase; thin margins make a second-item discount cost most of the
+profit. **Why it is not the constraint now:** at 4 orders in 45 days, raising order value by half adds about $11.52
+over 45 days. It matters once orders come in volume or traffic is bought per click.
