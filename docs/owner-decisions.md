@@ -2349,3 +2349,14 @@ posts (191, 193, 194, 195) are marked dropped in meta_batch.json; 190 (Etsy) and
 The buyer words carousel test (read 2026-11-14) loses those posts from both arms. Also found, not changed: post 165
 (ebay-store-homes, 2026-11-07) is live on Meta with no record in meta_posted.json, so `meta_post.py plan` lists it as
 refused.
+
+## 2026-11-08: the Pro Dive kit's dead anti-fog spray swapped to a same-photo backup (owner: "yes swap")
+Goal 2 read behind on two flags. (1) gold-oval-dainty-watch-roman: the offer summary reads OUT_OF_STOCK since 2026-11-03
+while Trading reads Active with 2 left and Browse IN_STOCK 2, so buyers can buy it; verify.py now names that INV-STALE,
+not drift, only when Trading confirms stock. (2) The Complete tier's anti-fog spray (3256808266481523) read stock 0;
+its recorded backup (1005008672913420) had 1 in stock. Found and recorded 1005008672845736 (Ali Global Selection Store,
+20ml, $1.97, 21 in stock, 9 to 14 days, the hero image identical by fingerprint though the files differ, so
+`backups.py` calls it "photos different" and it needed a yes). Owner: "yes swap". `backups.py swap --commit`:
+records only, nothing on eBay; Complete tier costBeforeTax $33.30 to $32.85. The swap set landed $35.65 to $35.17,
+3 cents under the parts' sum ($35.20), which verify.py flagged UNDER-BOM; set to $35.20 by hand (the parts' sum, as
+before the swap, the higher cost). verify.py IN SYNC after.

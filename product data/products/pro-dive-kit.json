@@ -13,8 +13,8 @@
         {
           "tier": "Complete Pro Dive Kit",
           "price": "54.99",
-          "landed": 35.65,
-          "costBeforeTax": 33.3,
+          "landed": 35.2,
+          "costBeforeTax": 32.85,
           "skus": [
             "dive-mask-and-snorkel-set-with-v05",
             "dive-mask-and-snorkel-set-with-v06",
@@ -82,10 +82,10 @@
             },
             {
               "name": "Anti-fog spray 20ml",
-              "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
-              "cost": 2.42,
-              "isChoice": true,
-              "note": "20ml. Landed in >$10 Choice cart = item 2.25 + tax 0.17, ship FREE. (Alone = $4.52 w/ 1.99 ship.)",
+              "supplierUrl": "https://www.aliexpress.us/item/1005008672845736.html",
+              "cost": 1.97,
+              "isChoice": null,
+              "note": "SWAPPED 2026-11-08 by backups.py from 3256808266481523 (see `replaced`, do not re-order it). Pick Color: 20ml (sku 12000046182672206). Backup read 2026-11-08: $1.97, stock 21, photos different. Choice not read; the cart is the authority.",
               "backups": [
                 {
                   "supplierItem": "1005008672913420",
@@ -112,34 +112,19 @@
                   "via": "backups.py add (aliexpress_api product.get + freight.query)",
                   "store": "Ali Global Choice Store",
                   "sharesStock": false
-                },
-                {
-                  "supplierItem": "1005008672845736",
-                  "supplierUrl": "https://www.aliexpress.us/item/1005008672845736.html",
-                  "option": {
-                    "Color": "20ml"
-                  },
-                  "skuId": "12000046182672206",
-                  "cost": 1.97,
-                  "stock": 21,
-                  "photoMatch": "different",
-                  "freight": [
-                    {
-                      "code": "CAINIAO_FULFILLMENT_STD_PRE_SG",
-                      "ship_from_country": "CN",
-                      "free_shipping": false,
-                      "shipping_fee_cent": "1.99",
-                      "free_shipping_threshold": null,
-                      "min_delivery_days": 9,
-                      "max_delivery_days": 14
-                    }
-                  ],
-                  "read": "2026-11-08",
-                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
-                  "store": "Ali Global Selection Store",
-                  "sharesStock": false
                 }
-              ]
+              ],
+              "replaced": [
+                {
+                  "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
+                  "cost": 2.42,
+                  "note": "20ml. Landed in >$10 Choice cart = item 2.25 + tax 0.17, ship FREE. (Alone = $4.52 w/ 1.99 ship.)",
+                  "variantPick": null,
+                  "isChoice": true,
+                  "replaced": "2026-11-08"
+                }
+              ],
+              "variantPick": "Color: 20ml (sku 12000046182672206)"
             },
             {
               "name": "Mesh quick-dry carry/drain bag",
