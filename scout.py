@@ -112,9 +112,11 @@ EYE_CODES = {
     "stock": "not enough stock on the matching option",
     "duplicate": "the same item, print or design as a listing the store already has live",
 }
-# Last year's Christmas jewellery and gift sellers, the owner's desktop read (owner "Yes", 2026-10-21).
+# Last year's Christmas gift sellers, the owner's desktop read: 8 gift-for-a-person words (owner
+# "yes", 2026-11-09). It replaced christmas_2025_jewellery.json (owner "Yes", 2026-10-21), whose 540
+# rows were all in the batch log by then.
 # Read by `daily` whenever it exists, to XMAS_END, so it never waits on the routine passing a flag.
-XMAS = DATA / "candidates" / "christmas_2025_jewellery.json"
+XMAS = DATA / "candidates" / "christmas_2025_gifts2.json"
 XMAS_END = "2026-12-05"
 SEEN = DATA / "scout_seen.jsonl"   # one line per product read: a cloud session starts fresh, so
                                    # this, not the run files, is what stops a re-read within 14 days

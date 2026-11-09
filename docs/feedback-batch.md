@@ -90,6 +90,27 @@ gave 39 to 63 rows a day that first sell 2 a month at $10 to $50 from China or H
 needs more places to look. That is a separate proposal to the owner. Each category's skipped count
 is in its scan file as `remembered`. Read back: calendar `scan-memory-readout`.
 
+**Changed 2026-11-09, the gift words (owner "yes").** A one-time fourth read of last year's eBay sales,
+for 8 gift-for-a-person words: gifts for wife, gifts for girlfriend, gifts for boyfriend, gifts for
+daughter, gifts for son, gifts for grandma, gifts for sister and anniversary gift, over one window,
+2025-11-10 to 2025-12-10 (the weeks now ahead). `scout.XMAS` points at
+`product data/candidates/christmas_2025_gifts2.json`, which `daily` reads first to 2026-12-05;
+`christmas_2025_jewellery.json` was used up (all 540 rows in the batch log). Filed: 214 listings, none in
+the batch log or an older Christmas file (wife 13, girlfriend 21, boyfriend 36, daughter 17, son 16,
+grandma 48, sister 41, anniversary gift 22), from 371 sold rows and 6,065 units; 8 of 8 reads returned
+rows on the window asked for. Why: counting the products that passed and clear $7.00 at a 12% ad for a
+buyer at the highest tax, the jewellery file gave 2 of 94 verdicts, `christmas_2025.json` 3 of 332, and
+the daily list 5 of 764 (the list since 2026-10-14). All 5 Christmas ones came from three words: "gifts
+for husband" (2 of 7 verdicts), "womens bracelet gift" (2 of 21) and "gifts for dad" (1 of 17). A lead,
+not proof: 5 products. Left out: "gifts for mom" (0 of 14) and "gifts for teens" (0 of 19). More
+jewellery and watch categories were looked at the same day and not proposed: 12 are already on the
+list, and what eBay has left is fine, vintage, handmade or repair parts. The standing rule holds: from
+2026-11-20 a product from this file passes only on Expedited (a supplier of 12 days or fewer). Stop
+rule, told to the owner: this is a one-time read, and if none of its products clears $7.00 no more gift
+words are proposed. Read back: calendar `gift-words-2-readout` (2026-12-06). On this Windows computer
+the read of "gifts for boyfriend" stopped once on a title's characters (`sold_scout.py` printing through
+cp1252) and ran clean with `PYTHONUTF8=1` set.
+
 ## Each run
 
 0. `python inbox.py` (since 2026-09-24 the one start command: store health, the goals, any card

@@ -1976,6 +1976,17 @@
    "last_read": null,
    "outcome": null,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "gift-words-2-readout",
+   "due": "2026-12-06",
+   "what": "Read the second gift-word list (product data/candidates/christmas_2025_gifts2.json, owner 'yes', 2026-11-09): its verdicts, passes, and passes that clear $7.00",
+   "why": "A one-time read of last year's eBay sales (2025-11-10 to 2025-12-10) for 8 gift-for-a-person words, because since 2026-10-14 the products that passed and clear $7.00 at a 12% ad, worst case, were 2 of 94 verdicts from christmas_2025_jewellery.json and 3 of 332 from christmas_2025.json against 5 of 764 from the daily list. A lead, not proof (docs/feedback-batch.md, 'Changed 2026-11-09, the gift words'). scout.py stops reading the file on 2026-12-05 (XMAS_END).",
+   "then": "From product data/batch_log.md, for the keys in the file: rows with any line, rows with a PASS or FAIL verdict, passes, and passes whose charter.new_product_net(price, cost, 0.12) is $7.00 or more; the same by search word (the row's 'why'). Say how many failed only on delivery after 2026-11-20 (a Christmas-file product then passes only on Expedited). Stop rule, told to the owner on 2026-11-09: this was a one-time read; if none of its products clears $7.00, no more gift words are proposed, and say so. Tell the owner the numbers in plain words. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "feedback-runway"
   }
  ]
 }

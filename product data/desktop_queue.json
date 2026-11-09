@@ -164,5 +164,27 @@
   ],
   "read": "2026-11-02",
   "result": "Same hour, ship to US, quantity 1, Style A on both. Backup (MaxRunning Store, page opens as 3256810234639213): item $2.08 + shipping $4.21 = $6.29 in the cart, page 'Fastest delivery in 6 days'. Current (El Vestido Perfecto Store, 3256813035770923): item $2.55 + shipping $5.46 = $8.01 in the cart, delivery Nov 12 to 19 (82.2% within 14 days). Cart summary for both: items $4.63, shipping $9.67, estimated $14.30. Both removed; cart empty after. Written to the backup row's eyeCheck in the product file and fulfillment.json. The swap waits for the owner's yes."
+ },
+ {
+  "id": "terapeak-christmas-2025-gifts2",
+  "name": "last year's Christmas gift sales on eBay's research tool, fourth read: 8 gift-for-a-person words (start Claude on your computer, signed in to eBay)",
+  "added": "2026-11-09",
+  "why": "Owner \"yes\", 2026-11-09, to a one-time read. Since 2026-10-14 the products that passed and clear $7.00 at a 12% ad, worst case, were 2 of 94 verdicts from christmas_2025_jewellery.json and 3 of 332 from christmas_2025.json against 5 of 764 from the daily list, and all 5 came from gifts for husband, womens bracelet gift and gifts for dad. Both files were used up. Terapeak reads only from a signed-in computer.",
+  "questions": [
+   "For each keyword, one dated read into the NEW file: python sold_scout.py \"<keyword>\" --from 2025-11-10 --to 2025-12-10 --candidates \"product data/candidates/christmas_2025_gifts2.json\" --no-jev --headless",
+   "Keywords: gifts for wife; gifts for girlfriend; gifts for boyfriend; gifts for daughter; gifts for son; gifts for grandma; gifts for sister; anniversary gift.",
+   "On Windows set PYTHONUTF8=1 first: a title with characters outside cp1252 stops the print before the candidates are filed.",
+   "scout.py daily reads this file by itself to 2026-12-05 (scout.XMAS, changed the same day). From 2026-11-20 its products pass only on Expedited."
+  ],
+  "status": "read",
+  "read": "2026-11-09",
+  "result": {
+   "by": "this computer, signed-in chromium profile, sold_scout.py dated read",
+   "reads": "8 of 8 returned rows, each on the window asked for (Nov 10, 2025 to Dec 10, 2025). gifts for boyfriend read its rows and then stopped on a UnicodeEncodeError before filing; run again with PYTHONUTF8=1 it filed",
+   "filed": "214 NEW listings filed as group B candidates in product data/candidates/christmas_2025_gifts2.json: gifts for wife 13, gifts for girlfriend 21, gifts for boyfriend 36, gifts for daughter 17, gifts for son 16, gifts for grandma 48, gifts for sister 41, anniversary gift 22. No key repeats, none named in the batch log, none in christmas_2025.json or christmas_2025_jewellery.json",
+   "units": "6,065 units sold across the window (sum of Total sold over the rows each read returned): anniversary gift 2,060, gifts for wife 1,033, gifts for daughter 958, gifts for son 655, gifts for girlfriend 625, gifts for sister 265, gifts for boyfriend 261, gifts for grandma 208",
+   "rows": "371 sold rows after the title filters (45, 43, 47, 46, 47, 49, 48, 46 in the keyword order above); a row with no item link, or one already filed by an earlier keyword, is not filed again",
+   "price": "median sold price by keyword between $13.15 (gifts for son) and $19.57 (anniversary gift); gifts for wife $16.68, gifts for daughter $16.67, gifts for grandma $15.03, gifts for sister $14.68, gifts for girlfriend $14.21, gifts for boyfriend $13.36"
+  }
  }
 ]

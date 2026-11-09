@@ -2419,3 +2419,18 @@ one-time exception (`meta_post.REPEAT_EXCEPTIONS`, post 198 only; the fresh-word
 leather bracelet) moved to 2026-11-11 15:00 UTC. "Order by Dec 5" was left out of the caption because the check could
 not read the listing's live delivery dates that day; the video's end card keeps the Dec 5 the owner set on 2026-11-07.
 The 72-hour read is on the calendar (`dropoff-reel-72h`, 2026-11-13).
+
+## 2026-11-09: a one-time read of last year's gift sales, 8 new search words (owner: "yes")
+Claude's proposal under goal 3's rule, after the $7.00 floor (from 2026-11-10) was measured against the record:
+since 2026-10-14 the products that passed and clear $7.00 at a 12% ad, worst case, were 2 of 94 verdicts from
+`christmas_2025_jewellery.json`, 3 of 332 from `christmas_2025.json` and 5 of 764 from the daily list. All 5
+Christmas ones came from "gifts for husband" (2 of 7), "womens bracelet gift" (2 of 21) and "gifts for dad" (1 of
+17); both files were used up. A lead, not proof. The 8 words: gifts for wife, gifts for girlfriend, gifts for
+boyfriend, gifts for daughter, gifts for son, gifts for grandma, gifts for sister, anniversary gift; sales window
+2025-11-10 to 2025-12-10. Left out: "gifts for mom" (0 of 14) and "gifts for teens" (0 of 19). Read the same day on
+the owner's computer: 214 new listings filed in `product data/candidates/christmas_2025_gifts2.json`, which
+`scout.py daily` reads first to 2026-12-05 (`scout.XMAS`). Told to the owner before the yes: about 2 products
+clearing $7.00 expected, possibly 0, on "about 520 listings"; the read gave 214, so expect fewer. Stop rule: one
+time only, and if none of its products clears $7.00 no more gift words are proposed. Read back 2026-12-06
+(calendar `gift-words-2-readout`). The same day the owner said "Yes, build it" to the list refill's memory
+(`demand_scan.pointless`, `docs/feedback-batch.md`). Nothing live changed by either.
