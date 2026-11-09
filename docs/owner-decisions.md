@@ -2443,3 +2443,6 @@ Found the same day: 62 more live product files had no rule, because `_templates/
 the file's own starting stock}: 27 at 3, 35 at 2. Claude first showed the owner "to 3" for all; 35 files carry 2 on purpose
 (2026-10-12, decision 4, the monthly selling limit), so each tops up to its own number, never above it. The dry run changed
 no stock that day. `listing_events.py` now reports any live listing with no rule.
+The same day (owner: "Yes"): the balaclava's cost on file moved from $7.31 to $7.61 before tax (item $2.91 to $2.99, freight
+$4.40 to $4.62, read 2026-11-09 20:14 UTC; the paid cart for order 05-15418-14919, $7.89 with tax, matches). `verify.py
+--full` the same evening: net $4.00 a sale, $3.47 worst case, was $4.34 and $3.81. Price unchanged at $18.00.
