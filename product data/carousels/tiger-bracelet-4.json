@@ -1,0 +1,68 @@
+{
+  "job": "tiger-bracelet-4",
+  "key": "leather-bracelet-tiger-eye-2stone",
+  "framework": "buyer words arm (docs/marketing/carousel.md): worry = what is in the pack",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/leather_tiger_bracelet_angle.png",
+      "crop": [
+        0.15,
+        0.08,
+        0.9,
+        0.75
+      ],
+      "title": "What is in the pack, exactly?",
+      "say": "Swipe, I'll show you."
+    },
+    {
+      "kind": "statement",
+      "title": "One bracelet.",
+      "lines": [
+        "No box or bag, it comes on its own.",
+        "Three layers of black leather."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/leather_tiger_bracelet_hero.png",
+      "crop": [
+        0.05,
+        0.05,
+        0.95,
+        0.9
+      ],
+      "fit": "cover",
+      "title": "Look closer",
+      "steps": [
+        "Two braided bands and one flat",
+        "Two brown tiger eye stones, as the supplier names them",
+        "A plain black magnetic clasp"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/leather_tiger_bracelet_wrist.png",
+      "crop": [
+        0.1,
+        0.05,
+        0.95,
+        0.85
+      ],
+      "fit": "cover",
+      "title": "The size",
+      "lines": [
+        "8.5 in (21.6 cm) end to end",
+        "One length, not adjustable",
+        "Measure your wrist first",
+        "Stones vary a little in color."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "15.90",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}
