@@ -2457,3 +2457,7 @@ face (toothless grin, moustache, cigarette), from the current supplier. Card c84
 tax, 12% ad, worst case $11.82. Told to the owner: a buyer who wants one mask can only get the grin; a cart with
 three different faces, eBay sales of a three pack, and eBay's duplicate rule for a pack beside the single were not
 checked (`docs/balaclava-three-faces-2026-11-09.md`). Nothing live changed by preparing it.
+The same evening (owner: "Yes card"): card c84c47df used. The three pack is live as 960176041695 (offer 351622304011,
+published 2026-11-09 about 22:01 UTC), 12% ad on (adId 4511811243014). Read back: `verify.py` in sync, `products.py
+check` 0 differences, buyers see Standard Shipping 2026-11-20 to 2026-12-10. The volume discount had not joined yet;
+the next sync retries it. First read on the calendar for 2026-11-17 (`balaclava-3pack-first-read`).

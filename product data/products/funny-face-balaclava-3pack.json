@@ -1,12 +1,12 @@
 {
   "_note": "Started 2026-11-09 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "funny-face-balaclava-3pack",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "BALACLAVA-FACES-3PACK",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
-    "offerId": null,
+    "itemId": "960176041695",
+    "offerId": "351622304011",
     "categoryId": "62175",
     "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
     "quantity": 2,
@@ -75,32 +75,32 @@
       {
         "file": "kit images/balaclava_3pack_hero.png",
         "slug": "balaclava-3pack-hero",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/jQIAAeSwlHlq8kJ6/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/balaclava_3pack_value.png",
         "slug": "balaclava-3pack-value",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/NjUAAeSwCq9q8kJ8/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/balaclava_3pack_grin.png",
         "slug": "balaclava-3pack-grin",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/EKMAAeSwA7Bq8kJ-/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/balaclava_3pack_moustache.png",
         "slug": "balaclava-3pack-moustache",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/Uq4AAeSwqxRq8kKB/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/balaclava_3pack_cigarette.png",
         "slug": "balaclava-3pack-cigarette",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/FaEAAeSw1Rlq8kKD/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/balaclava_3pack_pack.png",
         "slug": "balaclava-3pack-pack",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/On4AAeSwRVZq8kKF/$_1.PNG?set_id=8800005007"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -171,7 +171,7 @@
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {
-    "card": "",
+    "card": "c84c47df",
     "research": "docs/balaclava-three-faces-2026-11-09.md and docs/balaclava-ad-research-2026-11-09.md",
     "summary": "Three pack of the funny face balaclavas, one of each of the three faces every competitor shows together (owner \"Pack only\", 2026-11-09). The single grin mask 960018509670 stays live beside it. Evidence is the ad market's bundles (3 for $49.98 to $57.90 on store sites), not eBay sales of a three pack, which were not read."
   },
@@ -181,5 +181,70 @@
     "to": 2,
     "source": "owner, chat 2026-10-01: \"same rule for all\"; in the template since 2026-11-09 (owner: \"Yes, add to all\")"
   },
-  "_restockNote": "When a sale lowers eBay stock to `at`, listing_events.py sets it back to `to` under the RESTOCK dial. `to` equals ebay.quantity: change both together. 62 live files went without this rule until 2026-11-09 because the template lacked it, and the balaclava sold out."
+  "_restockNote": "When a sale lowers eBay stock to `at`, listing_events.py sets it back to `to` under the RESTOCK dial. `to` equals ebay.quantity: change both together. 62 live files went without this rule until 2026-11-09 because the template lacked it, and the balaclava sold out.",
+  "registry": {
+    "listing": {
+      "key": "funny-face-balaclava-3pack",
+      "itemId": "960176041695",
+      "title": "Funny Old Man Ski Mask 3 Pack Realistic Face Balaclava Set 3 Faces Full Face",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "39.99",
+          "landed": 15.56,
+          "costBeforeTax": 13.71,
+          "skus": [
+            "BALACLAVA-FACES-3PACK"
+          ],
+          "offers": [
+            "351622304011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-11-10 (offer 351622304011). Built by products.py from product data/products/funny-face-balaclava-3pack.json, which holds the copy, the honesty bans and the evidence (Three pack of the funny face balaclavas, one of each of the three faces every competitor shows together (owner \"Pack only\", 2026-11-09). The single grin mask 960018509670 stays live beside it. Evidence is the ad market's bundles (3 for $49.98 to $57.90 on store sites), not eBay sales of a three pack, which were not read.)."
+    },
+    "listingsOrder": 85,
+    "fulfillment": {
+      "itemId": "960176041695",
+      "title": "Funny Old Man Ski Mask 3 Pack Realistic Face Balaclava Set 3 Faces Full Face",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $39.99, SKU BALACLAVA-FACES-3PACK (offer 351622304011)",
+          "sku": "BALACLAVA-FACES-3PACK",
+          "components": [
+            {
+              "name": "Funny face balaclava, toothless grin",
+              "supplierUrl": "https://www.aliexpress.us/item/3256813129266143.html",
+              "isChoice": false,
+              "variantPick": "Color: 2 (the toothless grin face; sku 12000060836292657)",
+              "cost": 2.99,
+              "note": "Nice Attire Store (store 1105587119), item as described 4.4, 221 reviews averaging 4.6, 3000+ sold, read 2026-11-09. PICK BY THE SKU NUMBER AND THE TILE'S PHOTO: the page labels repeat across 121 faces (15 different faces are labelled 'Color 2'). Message the seller with the order: 'Three masks, one of each: sku 12000060836292657 toothless grin, sku 12000060836292656 moustache, sku 12000061066096355 cigarette with the white eye panel. Please check before shipping.' Freight $4.62 from CN, 6 to 14 days, read 2026-11-09. Spec: Material POLYESTER. This face: $2.99, stock 8425."
+            },
+            {
+              "name": "Funny face balaclava, moustache",
+              "supplierUrl": "https://www.aliexpress.us/item/3256813129266143.html",
+              "isChoice": false,
+              "variantPick": "Color: 1 (the white moustache face; sku 12000060836292656)",
+              "cost": 2.95,
+              "note": "Nice Attire Store (store 1105587119), item as described 4.4, 221 reviews averaging 4.6, 3000+ sold, read 2026-11-09. PICK BY THE SKU NUMBER AND THE TILE'S PHOTO: the page labels repeat across 121 faces (15 different faces are labelled 'Color 2'). Message the seller with the order: 'Three masks, one of each: sku 12000060836292657 toothless grin, sku 12000060836292656 moustache, sku 12000061066096355 cigarette with the white eye panel. Please check before shipping.' Freight $4.62 from CN, 6 to 14 days, read 2026-11-09. Spec: Material POLYESTER. This face: $2.95, stock 9618."
+            },
+            {
+              "name": "Funny face balaclava, cigarette",
+              "supplierUrl": "https://www.aliexpress.us/item/3256813129266143.html",
+              "isChoice": false,
+              "variantPick": "Color: 10 (the cigarette face with the white eye panel; sku 12000061066096355)",
+              "cost": 3.15,
+              "note": "Nice Attire Store (store 1105587119), item as described 4.4, 221 reviews averaging 4.6, 3000+ sold, read 2026-11-09. PICK BY THE SKU NUMBER AND THE TILE'S PHOTO: the page labels repeat across 121 faces (15 different faces are labelled 'Color 2'). Message the seller with the order: 'Three masks, one of each: sku 12000060836292657 toothless grin, sku 12000060836292656 moustache, sku 12000061066096355 cigarette with the white eye panel. Please check before shipping.' Freight $4.62 from CN, 6 to 14 days, read 2026-11-09. Spec: Material POLYESTER. This face: $3.15, stock 9978."
+            }
+          ],
+          "cartRule": "One cart, three items from one store: one of each sku. The subtotal, $9.09, is under the $10 US free-ship threshold, so the supplier's $4.62 freight applies once (read 2026-11-09 for 2, 3 and 4 masks of one face; three different faces in one cart were not read: check the cart before paying). Plus the buyer-state sales tax."
+        }
+      ],
+      "_note": "LIVE 2026-11-10 (offer 351622304011). Built by products.py from product data/products/funny-face-balaclava-3pack.json, which holds the copy, the honesty bans and the evidence (Three pack of the funny face balaclavas, one of each of the three faces every competitor shows together (owner \"Pack only\", 2026-11-09). The single grin mask 960018509670 stays live beside it. Evidence is the ad market's bundles (3 for $49.98 to $57.90 on store sites), not eBay sales of a three pack, which were not read.)."
+    },
+    "fulfillmentOrder": 86
+  }
 }
