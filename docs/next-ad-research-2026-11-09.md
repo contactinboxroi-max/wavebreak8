@@ -135,3 +135,27 @@ no render cost, and it finds the winning line before any video is paid for.
   and the single-ad pages of the other 5 did not load. No score was given, so there is no result, good or bad.
   A better test uses our own 148 Facebook and Instagram posts, whose watch numbers Meta measured: score them blind,
   then read the numbers.
+
+## Second try, same day (owner: "yes hearing tool", "try again", "find a way")
+- **Corrected:** "none exist online" claimed more than was checked (a few searches, not the internet).
+- **The closed box the owner saw** is Tophstore's copy of the Bencartz 59 s ad (Library ID 2342623496186844): the lid
+  of a dark wooden light-up box closes at 52.3 s. Not ours: our supplier's record gives the package as 19 x 16 x 3 cm
+  and 30 g gross with the necklace inside, a thin paper box. No footage of our box was found in the ads read; how its
+  lid looks is still unknown.
+- **Hearing: `hear.py`** (LAION CLAP, laion/clap-htsat-unfused, downloaded with the owner's yes, plus faster-whisper),
+  local and free. First reading: our narrator (ElevenLabs Liam) scores about half "flat robotic text-to-speech" and
+  half "warm, calm male voice" in both the new and the running ad, 85% robotic in the new ad's first 4 s; the composed
+  piano is heard as "upbeat pop music", never "soft piano". CLAP compares phrases against each other and has not been
+  checked against a known human voice yet, so this is a lead for the owner's ear, not a verdict.
+- **The ad-library API** answered "Application does not have permission" (code 10, subcode 2332002): it needs the
+  account owner's identity check at facebook.com/ads/library/api. Logged out, the library ignores the "fewest
+  impressions" sort, so short-lived rival ads could not be collected.
+- **Grader test, done on our own 20 Instagram Reels** (Meta's own numbers). The numbers were saved to a sealed file,
+  all 20 were scored on the 7-point checklist used for the new ads (words by 1 s, product by 2.5 s, motion from the
+  first frame, one look, readable, 20 s or less, ends on product or offer), the scores were saved (15:29 UTC), then
+  the numbers were opened. **The checklist did not predict watching:** rank correlation 0.088 with the share of the
+  reel watched (a shuffle does as well 36% of the time), -0.258 with seconds watched, 0.078 with views. Reels scored 6
+  or 7 were watched 27.7% on average (12 reels), reels scored 2 to 5 31.8% (8 reels). Keeping only the 15 reels with 30
+  or more views (chosen after seeing the result) gives 0.146. Limits: 20 organic posts, 6 to 127 views each, not
+  paid ads. **So "passes my checklist" is not evidence that the 6 new ads are good.** The market test, and people's
+  eyes and ears, are the only checks so far.
