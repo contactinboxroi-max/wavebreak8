@@ -22,7 +22,7 @@ REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
 sys.path.insert(0, str(Path(__file__).parent))
 import compose_video as C  # noqa: E402
-import make_black_card_ad as M  # noqa: E402   the card voice files, the music and the deadline
+import make_black_card_ad as M  # noqa: E402   the card's lines and the deadline
 
 D = REPO / "reels" / "ads" / "black-card-v2"
 W, H, FPS, SR = 1080, 1350, 24, 44100
@@ -111,6 +111,25 @@ def voice(path):
     return x[on[0]:on[-1]]
 
 
+MUSIC = REPO / "reels" / "music" / "mixkit-wedding-01-657.mp3"   # owner "Wedding 01"; licence: reels/music/README.md
+
+
+def music(seconds):
+    """The track's first `seconds`, at the level the composed piano had, faded in and out. The composed piano scored
+    84% "flat robotic" on hear.py and pulled Roger down in the mix; this track scores 97% "soft piano"."""
+    x = voice_raw(MUSIC)[:int(seconds * SR)]
+    x = np.pad(x, (0, max(0, int(seconds * SR) - len(x))))
+    n = len(x)
+    fade = np.minimum(1, np.arange(n) / (SR * 0.5)) * np.minimum(1, (n - np.arange(n)) / (SR * 2.0))
+    return x * fade * 0.32 / (np.abs(x).max() + 1e-9)
+
+
+def voice_raw(path):
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32).astype(float)
+
+
 def video(k, take, t0):
     opening = voice(C._voice_file(OPEN_JOB, k))
     card = [voice(C._voice_file(CARD_JOB, j)) for j in range(len(CARD))]
@@ -143,7 +162,7 @@ def video(k, take, t0):
         vo[a0:a0 + len(x)] += x[:n - a0]
     w = np.hanning(int(SR * 0.4))
     talking = np.clip(np.convolve((np.abs(vo) > 0.01).astype(float), w / w.sum(), "same") * 3, 0, 1)
-    audio = np.clip(M.music(total)[:n] * (1 - 0.5 * talking) + vo, -1, 1)
+    audio = np.clip(music(total)[:n] * (1 - 0.5 * talking) + vo, -1, 1)
     wav = D / "_audio.f32"
     wav.write_bytes(audio.astype(np.float32).tobytes())
     out = D / f"black-card-v2-{NAMES[k]}.mp4"
