@@ -12,7 +12,8 @@ Listing 960018509670, `product data/products/funny-face-balaclava-grin.json`. Ju
 - **Price is not the problem.** The same face sells at $11.95 to $19.99, and the best seller of it is the dearest.
 - **"Gag gift" and "white elephant" words are not supported.** eBay suggests nothing for them with ski mask.
   Claude raised them earlier the same day; the evidence does not back them.
-- **A cheaper supplier of the same face exists** (found by today's scout), not yet checked.
+- **The cheaper supplier of the same face is not usable now**: our face read 0 in stock there the same evening,
+  and its photo differs from ours at the eyes (see the last section).
 
 ## Our own numbers (`analytics_report.py`, read 2026-11-09)
 | Week | Views | From outside eBay | Showings on eBay | Sales |
@@ -72,8 +73,13 @@ New: `Funny Old Man Ski Mask Realistic Face Balaclava Toothless Grin Full Face W
 ## Not done yet
 - **The US view.** eBay's Browse reads were at 0 for the day, so our rank for these searches and the twins' recent
   sales pace as US buyers see them were not read. Next read after the daily reset.
-- **The cheaper supplier.** AE 3256813186222034, option A One size, sku 12000060977238044: $2.75 plus $1.99
-  shipping, $4.74 before tax against our $7.61, 7 to 12 days, stock 41, photo judged look-alike, not the same
-  file (`product data/batch_log.md`, 2026-11-09). Unchecked: whether it ships this exact face, its reviews, and
-  whether 41 in stock is enough.
+- **The cheaper supplier: checked the same evening, not usable now** (owner "Yes check it"; AliExpress API, about
+  21:20 UTC). AE 3256813186222034, One Cart Market Store: item as described 4.6 (ours 4.4), 19 reviews averaging
+  4.9, 600+ sold. It sells 3 faces. Option A (sku 12000060977238044) is our toothless grin, and it read **0 in
+  stock** (41 that morning), price $2.95, and the shipping read answered "delivery not available". Option B is
+  the moustache face our record bans (123 in stock, $2.89); option C is a grey face with a cigarette (164,
+  $2.85); both ship for $1.99 in 7 to 12 days. Two more differences from what we show: option A's photo has an
+  open eye slot where our photos and description show a light fabric panel over the eyes, and the supplier
+  calls the fabric "ice silk" where our record says polyester. So even back in stock it is not a straight swap:
+  the photos and the description would have to be checked against it first. Review texts were not read.
 - **Season.** No search-trend source was read for when funny ski mask demand peaks.
