@@ -1965,6 +1965,17 @@
    "what": "Read the drop-off Reel (post 198, 2026-11-10 15:00 UTC) at 72 hours: python meta_post.py stats 2026-11-10 --by-format, its Instagram reach and average watch time against post 165, and every comment word for word",
    "why": "Owner 'Yes, post as Reel' and 'Exception, post tomorrow', 2026-11-09: the AI real-people Reel goes out as a normal post before any ad money (docs/black-card-two-scripts-2026-11-09.md).",
    "then": "Report the numbers and every comment to the owner in plain words. Owner 'Wait for Nov 13', 2026-11-09: the running real-people ad is not swapped mid-test; if the Reel is received well, build the drop-off as a new PAUSED ad on 2026-11-14, after the current test ends at 09:35 UTC, for the owner to switch on. Whether it runs is the owner's call."
+  },
+  {
+   "id": "scan-memory-readout",
+   "due": "2026-11-16",
+   "what": "Read the list refill's memory (demand_scan.pointless, owner 'Yes, build it', 2026-11-09): eBay reads it saved, products checked a day, and whether fresh rows fell",
+   "why": "Built 2026-11-09: the refills spent about 4,270 of eBay's 5,000 daily reads re-reading 87 categories, leaving 14 to 23 products checked a day against a target of 40. Replayed on 2026-11-05 to 11-09 the rule skips 2,296 of 4,022 reads a day and is late on 0 rows that first sell 2 a month (docs/feedback-batch.md, 'Changed 2026-11-09'). The $7.00 floor starts 2026-11-10, so cards a day cannot judge this; checks and fresh rows can.",
+   "then": "For 2026-11-10 to 11-15, from product data/demand_scan_<day>*.json: the sum of 'remembered' and of 'read' a day, and the rows a day that first sell 2 a month at $10 to $50 from CN or HK (not at 2 a month in any earlier file); baseline 61, 53, 63, 59, 39, mean 55.0. From product data/batch_log.md: lines a day; baseline 14, 21, 23, 18, 19. Stop rule, set before the data: if fresh rows a day average under 27.5 (half the baseline), tell the owner and propose removing the memory. If checks a day did not rise, say so plainly and say what the day ran out of (reads, or rows to check). Tell the owner the numbers in plain words. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "feedback-runway"
   }
  ]
 }

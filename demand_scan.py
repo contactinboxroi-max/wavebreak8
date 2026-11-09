@@ -98,15 +98,51 @@ LOOKS_NEW = {
 ALL_CATS = {**CATS, **NEW_CATS, **LOOKS_NEW}
 
 
-def scan(tok, cat, per_cat, where=LOCATIONS):
+# Since 2026-11-09 (owner "Yes, build it"): a listing read in the last REMEMBER_DAYS days is not read
+# again when its last reading makes a new one pointless: it already sold LISTED a month (so it is on
+# scout.py's list from that file), or it sold under SLOW a month on a listing OLD days old or more.
+# New listings and near misses are still read every day. Why: scout.py's refills re-read the same 87
+# categories daily and left too few of eBay's 5,000 reads for checking products (14 to 23 checked a
+# day, 2026-11-05 to 11-09, target 40). Measured on those 5 days: of about 4,022 listings read a
+# day, 3,035 had been read within 7 days. This rule skips 2,296 and was late on 0 rows that first
+# sell 2 a month; skipping every repeat would be late on 11.4 a day (49 of those 57 were listings
+# under 30 days old). A longer memory gains little: 60 days skips 110 more than 7.
+# Read back: calendar `scan-memory-readout`.
+REMEMBER_DAYS, LISTED, SLOW, OLD = 7, 2.0, 1.5, 30
+
+
+def pointless(row):
+    """True when a stored reading says a fresh one would tell us nothing (the note above)."""
+    per_mo = row.get("perMo") or 0
+    return per_mo >= LISTED or (per_mo < SLOW and (row.get("ageDays") or 0) >= OLD)
+
+
+def remembered(today=None, folder=None):
+    """{itemId: its latest stored row} from the scan files of the last REMEMBER_DAYS days."""
+    today, out = today or dt.date.today(), {}
+    for p in sorted((folder or HERE / "product data").glob("demand_scan_*.json")):
+        try:
+            age = (today - dt.date.fromisoformat(p.name[12:22])).days
+        except ValueError:
+            continue
+        if 0 <= age <= REMEMBER_DAYS:
+            for c in json.loads(p.read_text(encoding="utf-8")):
+                out.update((str(r["itemId"]), r) for r in c["rows"])
+    return out
+
+
+def scan(tok, cat, per_cat, where=LOCATIONS, known=None):
     total, rows, seen = 0, [], set()
     for loc in where:
         n, got = CS.search(tok, cat=cat, limit=100, location=loc)
         total += n or 0
         rows += [r for r in got if r["legacyId"] not in seen and not seen.add(r["legacyId"])]
     band = [r for r in rows if LO <= r["price"] <= HI]
-    out, groups = [], 0
+    out, groups, kept = [], 0, 0
     for r in band[:per_cat]:
+        if pointless((known or {}).get(str(r["legacyId"]), {})):
+            kept += 1            # its stored row stays in the earlier file, where scout.py reads it
+            continue
         d = LD.detail(tok, r["itemId"])
         if d in (None, "SKIPPED") or not d.get("price"):
             groups += 1          # item groups (multi-variation) and unreadable rows land here
@@ -120,7 +156,29 @@ def scan(tok, cat, per_cat, where=LOCATIONS):
                         ageDays=d["ageDays"], perMo=per_mo, images=d["images"],
                         returns=d["returns"], promoted=d["promoted"]))
     return dict(cat=cat, name=ALL_CATS[cat], active=total, head=len(rows), inBand=len(band),
-                read=len(out), skipped=groups, rows=out)
+                read=len(out), skipped=groups, remembered=kept, rows=out)
+
+
+def selftest():
+    import tempfile
+    import scout
+    assert LISTED == scout.MIN_SALES_30D, "LISTED must be the rate that puts a row on scout.py's list"
+    assert pointless({"perMo": 2.0, "ageDays": 3})            # already on the list
+    assert pointless({"perMo": 0.0, "ageDays": 30})           # old and slow
+    assert not pointless({"perMo": 0.0, "ageDays": 29})       # a new listing is read again
+    assert not pointless({"perMo": 1.5, "ageDays": 400})      # a near miss is read again
+    assert not pointless({"perMo": 0.0, "ageDays": None})     # age unknown: read again
+    assert not pointless({})                                  # never read
+    with tempfile.TemporaryDirectory() as t:
+        day = dt.date(2026, 11, 9)
+        for name, per_mo in (("2026-11-01", 9), ("2026-11-02", 1), ("2026-11-09", 3), ("2026-11-09a", 4)):
+            (Path(t) / f"demand_scan_{name}.json").write_text(json.dumps(
+                [{"rows": [{"itemId": "1", "perMo": per_mo}, {"itemId": name, "perMo": per_mo}]}]))
+        got = remembered(day, Path(t))
+        assert "2026-11-01" not in got and "2026-11-02" in got, "the window is REMEMBER_DAYS days"
+        assert got["1"]["perMo"] == 4, "the latest reading wins"
+    print("demand_scan selftest passes")
+    return True
 
 
 def main():
@@ -129,12 +187,16 @@ def main():
     ap.add_argument("--per-cat", type=int, default=25)
     ap.add_argument("--new", action="store_true", help="read NEW_CATS instead of CATS")
     ap.add_argument("--anywhere", action="store_true", help="sellers in every country, not LOCATIONS")
+    ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
-    tok = CS.token()
+    if a.selftest:
+        return 0 if selftest() else 1
+    tok, known = CS.token(), remembered()
     def one(c):
-        r = scan(tok, c, a.per_cat, (None,) if a.anywhere else LOCATIONS)
+        r = scan(tok, c, a.per_cat, (None,) if a.anywhere else LOCATIONS, known)
         best = max((x["perMo"] for x in r["rows"]), default=0)
-        print(f"{c:>7} {r['name']:26} read {r['read']:2} skipped {r['skipped']:2}  best {best}/mo", flush=True)
+        print(f"{c:>7} {r['name']:26} read {r['read']:2} skipped {r['skipped']:2} "
+              f"remembered {r['remembered']:2}  best {best}/mo", flush=True)
         return r
     with ThreadPoolExecutor(6) as pool:      # 6 categories at once
         res = list(pool.map(one, a.cats or list(NEW_CATS if a.new else CATS)))

@@ -74,6 +74,22 @@ calendar weeks, our listings priced against a US seller were shown a median 6.67
 against 14.0 for China or Hong Kong (`docs/traffic.md`, 2026-11-08). A skip never counts toward the
 40 checked. Read back: calendar `uslane-readout`.
 
+**Changed 2026-11-09 (owner "Yes, build it").** The list refill no longer reads a listing again when
+its last reading, 7 days old or less, makes a new one pointless (`demand_scan.pointless`): it
+already sold 2 a month (so it is on the list from that earlier file), or it sold under 1.5 a month
+on a listing 30 days old or more. New listings and near misses are still read every day. Why: the
+day's refills (20, 20, 20, 15, 6, 4 and 2 categories, 87 in all) spent about 4,270 of eBay's 5,000
+reads re-reading the same categories, and the day ended at 14, 21, 23, 18 and 19 products checked
+(2026-11-05 to 11-09) with the reads at 0. Replayed on those 5 days with the shipped code: of about
+4,022 listings read a day it skips 2,296, and it was late on 0 rows that first sell 2 a month (3.2
+a day of the skipped rows cross 2 a month again, and are already on the list from an older file).
+Skipping every repeat would save 3,035 but be late on 11.4 a day, 49 of 57 of them listings under
+30 days old; a 60-day memory saves 110 more than 7 days. **What it does not fix:** these categories
+gave 39 to 63 rows a day that first sell 2 a month at $10 to $50 from China or Hong Kong (mean
+55.0), and about a third of those are skipped before a verdict, so 40 counted checks a day also
+needs more places to look. That is a separate proposal to the owner. Each category's skipped count
+is in its scan file as `remembered`. Read back: calendar `scan-memory-readout`.
+
 ## Each run
 
 0. `python inbox.py` (since 2026-09-24 the one start command: store health, the goals, any card
