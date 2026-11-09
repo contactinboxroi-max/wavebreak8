@@ -1358,7 +1358,8 @@ def make_voice(job):
                           headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]},
                           json={"text": text, "model_id": VOICE_MODEL,
                                 "previous_text": " ".join(lines[:i]) or None,
-                                "next_text": " ".join(lines[i + 1:]) or None})
+                                "next_text": " ".join(lines[i + 1:]) or None,
+                                "voice_settings": job["voice"].get("settings")})
         if r.status_code != 200 or not r.headers.get("content-type", "").startswith("audio"):
             sys.exit(f"ElevenLabs line {i}: HTTP {r.status_code} {r.text[:300]}")
         os.makedirs(os.path.dirname(p), exist_ok=True)

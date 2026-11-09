@@ -2399,3 +2399,12 @@ good. Agreed in principle: 6 ads, one variable per kind (the opening line), the 
 hand-held listing photo (`kit images/black_card_neck_hand.png`), not the other seller's listing video, which was
 cleared for the listing only (2026-11-07). The ads are built paused; the build itself still needs the owner's go.
 Turning them on, the budget and the timing against the 2026-11-15 review stay the owner's. Nothing live changed.
+
+## 2026-11-09: the new necklace ads' voice is ElevenLabs Roger (owner: "Roger")
+Asked for a warmer voice after `hear.py` rated Liam, the first ads' voice (listed by ElevenLabs as a young social
+media voice), about half "flat robotic". Five samples of the same two lines were sent (Liam, Roger, Bill, Brian, Chris);
+the tool scored Roger 78% warm and 21% robotic, Liam 58% and 40%. The owner picked Roger by ear. The 3 new videos were
+rebuilt with him (21.6, 21.0 and 21.0 s; 987 characters spent on samples and lines, free plan, the risk accepted on
+2026-11-07) and their ad text now says "a product photo" instead of "our real photo". Not yet uploaded: Roger alone
+scores 73 to 86% warm, but our composed piano alone scores 84% robotic and pulls the mix down, so the music is the
+open question. The paused Meta ads still hold the Liam versions.

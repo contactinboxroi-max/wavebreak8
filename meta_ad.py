@@ -214,7 +214,8 @@ def revideo(spec_path):
     field (2026-11-07: off for about 7.5 hours on two running ads), so the owner must tick it again straight away."""
     s = json.loads(Path(spec_path).read_text())
     for a in s["ads"]:
-        a.setdefault("replaced", []).append({k: a.pop(k) for k in ("video_id", "image_hash", "creative_id") if k in a})
+        if a.get("video"):   # still picture ads keep their creative
+            a.setdefault("replaced", []).append({k: a.pop(k) for k in ("video_id", "image_hash", "creative_id") if k in a})
     Path(spec_path).write_text(json.dumps(s, indent=1) + "\n")
     build(spec_path)
     print("OWNER NOW: these new creatives have lost Meta's AI info label. Tick it on every ad above in Ads Manager and "

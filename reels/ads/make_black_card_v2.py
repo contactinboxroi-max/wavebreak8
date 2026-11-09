@@ -6,7 +6,8 @@
 (start_4x5.png: cropped to 1440 wide and 200 px of its own plain marble mirrored on top, no AI). The first
 seconds are that photo animated by Kling (Higgsfield), checked frame by frame; the card is then read from the
 real photo itself by a moving crop, so every printed word on screen is the real one (charter goal 7).
-The voice is ElevenLabs Liam: the card lines are the files the first ad already paid for, the 3 openings new.
+The voice is ElevenLabs Roger (owner "Roger", 2026-11-09, picked by ear from 5 samples; Liam, the first ads' voice, is
+listed as a young social media voice and the hearing tool rated him 40% robotic against Roger's 21%).
 
     python reels/ads/make_black_card_v2.py <take.mp4> [from_second]   all 3 videos and all 3 stills
 """
@@ -32,7 +33,9 @@ OPEN = ["Girl dads: the words you never say out loud.", "A letter to my daughter
 NAMES = ["girl-dads", "letter", "not-good"]
 BREAKS = {OPEN[0]: ["Girl dads:", "the words you never", "say out loud."], OPEN[1]: ["A letter to my daughter,", "in a box."],
           OPEN[2]: ["I'm not good at saying it.", "So I put it on a card."]}   # break at the sense, not the width
-OPEN_JOB = {"voice": {"id": C.VOICES["liam"], "lines": OPEN}}
+VOICE = {"id": "CwhRBWXzGAHq8TQ4Fs17", "settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.25,
+                                                      "use_speaker_boost": True}}   # Roger, as in the sample heard
+OPEN_JOB = {"voice": {**VOICE, "lines": OPEN}}
 # The card lines read, from the first ad's paid voice files (make_black_card_ad.LINES): To my daughter; braver,
 # stronger, smarter; the promise; Love, Dad. Two lines are left out to keep the ad near 20 s; every word read is on
 # the card. Each line has the crop it is read over, in start_4x5 pixels (centre x, centre y, width), by eye 2026-11-09.
@@ -41,6 +44,7 @@ OPEN_JOB = {"voice": {"id": C.VOICES["liam"], "lines": OPEN}}
 # The paragraph's lines run 415 to 1113 px wide, so its crops stay 730 or wider: no word read is ever cut.
 CARD = [(2, (668, 700, 600), (668, 690, 520)), (5, (764, 1120, 800), (764, 1080, 730)),
         (6, (764, 1150, 730), (764, 1185, 800)), (7, (830, 1230, 520), (830, 1232, 420))]
+CARD_JOB = {"voice": {**VOICE, "lines": [M.LINES[i] for i, _, _ in CARD]}}
 FULL = (START.width / 2, START.height / 2, START.width)
 GAP = 0.3
 END = 2.8
@@ -109,7 +113,7 @@ def voice(path):
 
 def video(k, take, t0):
     opening = voice(C._voice_file(OPEN_JOB, k))
-    card = [voice(C._voice_file(M.JOB, i)) for i, _, _ in CARD]
+    card = [voice(C._voice_file(CARD_JOB, j)) for j in range(len(CARD))]
     t_open = max(3.0, len(opening) / SR + 0.6)
     frames, cues = [], [(0.25, opening)]
     # 1. The animated photo under the opening line, with the AI note.
@@ -163,6 +167,9 @@ def still(k):
 
 
 if __name__ == "__main__":
+    from dotenv import load_dotenv
+    load_dotenv(REPO / ".env")
+    print(f"voice: {C.make_voice(OPEN_JOB) + C.make_voice(CARD_JOB)} ElevenLabs characters spent")
     for k in range(3):
         still(k)
         video(k, sys.argv[1], float(sys.argv[2]) if len(sys.argv) > 2 else 0.0)
