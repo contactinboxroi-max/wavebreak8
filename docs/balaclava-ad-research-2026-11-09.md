@@ -17,8 +17,9 @@ any ad, any new listing and any spend each need the owner's yes. Judged by Claud
   worth advertising and one face against their 3 or 4.
 - **What this points to, before any ad:** a listing with several faces to choose from (the owner's idea, and
   what the winning eBay listing of our face has), since the proven ad idea needs it.
-- **Not done yet, and it matters:** none of their videos was watched. So how the ads open, what is shown and
-  said, is still unknown. The necklace research had that.
+- **Five ads were watched to the end, with sound, the same evening** (section "The five ads, watched"). They
+  are 3 ideas, not 5: two pairs of advertisers run near copies of each other. The mask is on screen in the
+  first frame of all five, none shows a price in the video, and four show three faces, not one.
 
 ## How far this can be trusted
 - Meta Ad Library, United States, active ads, keyword "funny ski mask", sorted by total impressions, read logged
@@ -33,31 +34,119 @@ any ad, any new listing and any spend each need the owner's yes. Judged by Claud
 - Two advertisers' own product pages were read for prices. Their review counts are their own claims.
 
 ## Who advertises (first 63 cards)
-| Advertiser | Ad cards, ads | Oldest start | What they sell | Words they open with |
+| Advertiser | Ad cards, ads | Oldest start | What they sell | What the ad text opens on (in my words) |
 |---|---|---|---|---|
-| Pawfect House Global | 14 cards, 72 ads | Sep 24 | Custom ski masks with the buyer's own picture | "Custom funny ski mask made for ski lovers" |
-| Bamaxisboon_hhh and at least 7 look-alike pages (zenblux, rowgins, colaborateam, aerominto, nookvely) | 19 cards, 694 ads | Oct 22 | "Funny 3d Grumpy Old Man Ski Mask" | "Group photo on the slope? Everyone wore these. Looked like a retirement home field trip." |
-| LuxArmy World | 3 cards, 4 ads | Oct 7 | "Grandpa Face Ski Mask", 3 faces: Gap-Tooth Gary (our face), Mustache Manny, Grandpa Gordon | "Gap-Tooth Gary has entered the chat.." and "POV: you bought the best ski mask ever" |
-| Coparim Gift | 2 cards, 4 ads | Oct 12 | Realistic grandpa balaclava; a yellow knit one | "I wore this ... the reactions on the ski lift were unhinged" and "If you buy one, I'll buy one..." |
-| Lavioxen | 3 cards | Oct 22 | Realistic funny face mask | "You Found the Gift Nobody Expected." |
-| Subsistenceed, Filamniceent | 2 cards | Oct 29 | Funny Old Man Face Ski Mask | "Great idea for Christmas gifts ... for the guy who loves fishing" |
-| TyiiMax Online | 1 | Oct 14 | Realistic old man mask | "Imagine turning around and revealing THIS face." |
-| Rippl | 1 card, 2 ads | Nov 3 | Funny Face Balaclavas, several faces, fleece | "Dude... WHAT are you wearing?!" |
-| Rodent Lab | 1 | Nov 5 | Knit "toy head" balaclava, 4 faces | "Black Friday: sort the whole ski crew in one order." |
-| Dodoradoya, Cycleap, Partyxmas, Viqzen, Ascribeavail and others | 1 to 2 each | Oct 18 to Nov 6 | Old man ski masks | Feature lists, "grumpiest old man on the slopes" |
+| Pawfect House Global | 14 cards, 72 ads | Sep 24 | Custom ski masks with the buyer's own picture | A custom mask for people who love skiing |
+| Bamaxisboon_hhh and at least 7 look-alike pages (zenblux, rowgins, colaborateam, aerominto, nookvely) | 19 cards, 694 ads | Oct 22 | "Funny 3d Grumpy Old Man Ski Mask" | A group photo on the slope where everyone wore one and looked like a pensioners' outing |
+| LuxArmy World | 3 cards, 4 ads | Oct 7 | "Grandpa Face Ski Mask", 3 faces, each with a name: Gap-Tooth Gary (our face), Mustache Manny, Grandpa Gordon | The named face arriving as a character; a second ad opens on having bought the best ski mask ever |
+| Coparim Gift | 2 cards, 4 ads | Oct 12 | Realistic grandpa balaclava; a yellow knit one | Strangers' wild reactions on the ski lift; a friend promising to buy one if you do |
+| Lavioxen | 3 cards | Oct 22 | Realistic funny face mask | The gift nobody expected |
+| Subsistenceed, Filamniceent | 2 cards | Oct 29 | Funny Old Man Face Ski Mask | A Christmas gift idea for a man who loves fishing |
+| TyiiMax Online | 1 | Oct 14 | Realistic old man mask | Turning around and showing this face |
+| Rippl | 1 card, 2 ads | Nov 3 | Funny Face Balaclavas, several faces, fleece | A friend asking what on earth you are wearing |
+| Rodent Lab | 1 | Nov 5 | Knit "toy head" balaclava, 4 faces | Black Friday: kit out the whole ski crew in one order |
+| Dodoradoya, Cycleap, Partyxmas, Viqzen, Ascribeavail and others | 1 to 2 each | Oct 18 to Nov 6 | Old man ski masks | Feature lists; being the grumpiest old man on the slopes |
+
+The ad texts are described in my own words, not quoted; open an ad by its Library ID (Sources) to read the original.
 
 One ad of the Bamaxisboon network (102 copies, Oct 25 to Nov 7) reads "run by an account or Page we later
 disabled for not following our Advertising Standards". That network is a copy-paste operation: the same words on
 many throwaway pages. We do not copy it.
 
 ## The ideas their ads lean on
-1. **The group photo.** A whole crew in old man faces. The most copied line by far.
+1. **The group photo.** A whole crew in old man faces. The most copied idea by far.
 2. **The reveal and the reaction.** Someone turns around wearing it; strangers on the ski lift react.
-3. **A face with a name.** Gap-Tooth Gary, Mustache Manny, Grandpa Gordon: the mask becomes a character.
-4. **A gift nobody expects.** Christmas gift for a man with a hobby (skiing, fishing).
-5. **"If you buy one, I'll buy one."** A friend talks a friend into it, which sells two or more.
+3. **A face with a name.** The mask becomes a character with a first name.
+4. **A gift nobody expects.** A Christmas gift for a man with a hobby (skiing, fishing).
+5. **One friend talks another into it,** which sells two or more.
 Our own earlier guess, "gag gift" as a search word, found no support on eBay; as an ad idea, number 4 is its
 version and two advertisers use it.
+
+## The five ads, watched (2026-11-09, owner "Yes watch them")
+**How:** the video files were saved from the Ad Library, cut into frames (4 a second for the first 5 seconds, 2 a
+second after, 300 pixels wide), the sound transcribed by software (faster-whisper), then every file was deleted.
+Spoken words are given in my own words. Sung words are not given. "Looks AI-made" is my judgment from small
+frames, not proof. Picked by Meta's impression order among the ads that are not custom masks, plus one long one.
+
+| # | Advertiser, Library ID | Length | Started | One line |
+|---|---|---|---|---|
+| 1 | LuxArmy 4497224837199816 (our face) | 11.1 s | Oct 13 | A hand finds the mask on a shop shelf and pokes it |
+| 2 | Subsistenceed 1135247129463722 | 12.5 s | Oct 29 | A skit: the perfect gift for a fisherman |
+| 3 | Lavioxen 1056898680729762 | 13.8 s | Oct 22 | The same skit, shot for shot, for a skier |
+| 4 | Dodoradoya 960027043845827 | 27.7 s | Oct 20 | A spoken review over many people pulling it on |
+| 5 | Cycleap 1142922871516261 | 28.1 s | Oct 31 | The same spoken review, said by a snow plough crew |
+
+**1. LuxArmy, the shop shelf.** One phone shot, no cut, no caption, no price, no logo. From the first frame our
+toothless grin mask sits on a head form on top of its box in a clothing shop, with the cigarette face lying
+beside it. At 3 seconds a hand comes in, pats the cheek, pokes the teeth, and at 8 seconds pulls the mouth so the
+fabric stretches, then lets go. A calm voice says one sentence in the first 7 seconds: look at this funny face
+balaclava, soft stretchy fabric, good for winter. Nothing else. No person's face is shown.
+
+**2 and 3. The gift skit (Subsistenceed and Lavioxen).** The same film twice: one in a fishing shop, one in a ski
+shop, with the same people doing the same moves at the same seconds. One caption sits on screen from start to
+end; the ski one reads "POV: The perfect gift for a skier doesn't exi-", the fishing one swaps in the fisherman.
+- 0 to 1.25 s: a man in the shop pulls the moustache mask over his head. It is on by 1.25 seconds.
+- 1.5 to 2.25 s: his friend behind him doubles up laughing.
+- 2.5 to 4.25 s: a woman lifts a boxed mask off a big stack and drops it in the shopping cart, laughing, a man
+  beside her. The transcribing software heard a voice say they are getting one.
+- 4.5 to 6 s: outdoors, hands open the box and pull the mask out.
+- 6.5 to 9.5 s: a man pulls it on and adds sunglasses or ski goggles over it.
+- 10 to 12.5 s: two masked friends in a boat or a gondola, then three at a table with bottles, three faces.
+- last second: a selfie in our toothless grin face with goggles.
+A pop song with singing runs under all of it; no narrator. No price, no end card. Both look AI-made: identical
+choreography in two "places" is hard to explain otherwise. The ski version shows a real outdoor retailer's sign
+on the shop wall, which suggests the mask is sold there. We must never do that.
+
+**4 and 5. The spoken review (Dodoradoya and Cycleap).** One script, word for word in both, about 28 seconds, a
+calm male voice: his face was freezing so he became a grandpa; soft fabric with stretch; covers head, ears, face
+and neck; the neck tucks into the jacket against wind; three faces; look at the printed wrinkles, teeth and
+cigarette; the eye opening stays clear; one piece down to the neck; here is the inside, soft with neat
+stitching; link below, pick your face. Their script says "thermal", a word our record bans.
+- Dodoradoya puts it over many short clips: the two masks on head forms in a snowy street (our face first, from
+  frame one), a hand pinching the fabric, unbagging in a gym, then six different people pulling it on or adding
+  goggles, two of them women. A red sale banner and the product name sit at the top the whole time, small word
+  captions at the bottom, and a shop now line appears for the last 1.5 seconds.
+- Cycleap has three snow plough workers, each in a different face, the front one "speaking" through the mask
+  while the two behind laugh; then a close selfie pointing at the wrinkles and the cigarette; at 21.5 seconds he
+  pulls it off, shows the fleece-like inside and the stitching, and holds the mask flat to the camera. No caption,
+  no banner, no price.
+- The man showing the inside is the same clip in both ads, and the Cycleap sound has a TikTok tag near the end.
+  So this footage came from TikTok and is shared or copied between stores.
+
+**The most copied ad is not a video.** The Bamaxisboon network's ad (694 copies) is one plain picture: the three
+standard faces (moustache, toothless grin, cigarette) on white with a half price tag.
+
+### What the five have in common
+| | How many of 5 |
+|---|---|
+| The mask is visible in the very first frame | 5 (on a head form in 2, in hands about to go on in 2, worn in 1) |
+| Somebody pulls the mask on, on camera | 4 |
+| A hand touches or stretches the fabric | 3 |
+| Three different faces shown, not one | 4 |
+| Goggles or sunglasses go over it | 3 |
+| Other people laughing at the wearer | 3 |
+| A price or discount inside the video | 0 (one has a sale banner with no number) |
+| A spoken voice | 3; the other 2 run on a song |
+| A call to act inside the video | 2, in the last 2 seconds |
+| Looks AI-made in part or whole | at least 2, probably 3 |
+Lengths: 11 to 14 seconds for three, 28 for two. The necklace's winners ran 32 to 81 seconds.
+
+### What this means for an ad of ours (proposals, each needs the owner's yes)
+1. **Open on the mask itself, in the first frame, big.** No lead-in. Every one of the five does.
+2. **Show it going onto a head within about 2 seconds, then someone laughing.** That is the product's whole point
+   and 4 of 5 show it.
+3. **Show a hand stretching the fabric.** It answers the buyer's doubt that it is a real, wearable thing. It is
+   also the one honest "quality" shot we can back: stretchy polyester, one piece.
+4. **Short: 11 to 14 seconds.** Not the necklace's 37.
+5. **Three faces.** We sell one. Either the listing gets more faces first, or our ad shows only the toothless
+   grin and gives up the idea 4 of 5 lean on.
+6. **Say only what our record backs.** Not thermal, not fleece, not windproof. The competitors' inside shot shows
+   a fleece-like lining; whether our supplier's mask has one is not known. No real shop's sign, no sale tag.
+7. **Who buys:** the skit shows a woman putting it in the cart for a man. A second buyer to test beside the ski
+   crew: the partner buying a joke gift.
+We have no footage and no sample (the owner declined samples on 2026-11-07), so every one of these shots would
+be AI-made under the charter's limits (it must look like the real mask, end on the real photo, carry the AI
+label). The shelf shot is the cheapest to try: one shot, no faces, 11 seconds.
 
 ## What they charge (their own pages, read 2026-11-09)
 | Store | One mask | Bundle | Notes |
@@ -98,9 +187,6 @@ Their struck-through prices are the fake-discount pattern the necklace plan alre
   proposing.
 
 ## Not done yet
-- **Watch the ads.** No video was played. Needed: the first 3 seconds of the top ads frame by frame, the rest at
-  2 frames a second, with sound. That means saving the ad videos to this computer (deleted after), which needs
-  the owner's yes.
 - **Who sees them:** Meta's Europe age and gender data, tried twice, not read.
 - **Free videos that spread:** funny mask clips on TikTok, Reels and Shorts were not searched. For a product
   whose whole point is the reaction, this may matter more than the paid ads.
