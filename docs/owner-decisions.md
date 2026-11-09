@@ -2408,3 +2408,13 @@ rebuilt with him (21.6, 21.0 and 21.0 s; 987 characters spent on samples and lin
 2026-11-07) and their ad text now says "a product photo" instead of "our real photo". Not yet uploaded: Roger alone
 scores 73 to 86% warm, but our composed piano alone scores 84% robotic and pulls the mix down, so the music is the
 open question. The paused Meta ads still hold the Liam versions.
+
+## 2026-11-09: the drop-off Reel posts a day after the necklace's last post (owner: "Yes, post as Reel", then "Exception, post tomorrow")
+The owner watched "The drop-off" (`reels/ads/dropoff/`, AI people, the card read on the real photo) and said to post it
+as a normal Reel before any ad money. It goes out as post 198 on 2026-11-10 at 15:00 UTC, the "Girl dads" version,
+with Meta's AI info label (`meta_post.AI_VOICED`) and the caption saying the people and scenes are AI-made. The
+necklace was posted on 2026-11-09 at 15:09 UTC (post 192), so the 7-day rule (2026-10-25) blocked it; the owner chose a
+one-time exception (`meta_post.REPEAT_EXCEPTIONS`, post 198 only; the fresh-words check still runs). Post 197 (the
+leather bracelet) moved to 2026-11-11 15:00 UTC. "Order by Dec 5" was left out of the caption because the check could
+not read the listing's live delivery dates that day; the video's end card keeps the Dec 5 the owner set on 2026-11-07.
+The 72-hour read is on the calendar (`dropoff-reel-72h`, 2026-11-13).

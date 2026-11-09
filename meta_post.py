@@ -115,6 +115,7 @@ for _k in [k for k in PAGES if k.startswith("ebay-store")]:
     PAGES[_k]["names"] = {i: CAPTION_NAMES[i] for i in PAGES[_k]["items"]}
 # Videos made outside compose_video.py whose voice is AI (Kokoro, 2026-11-02): they carry the AI info label too.
 AI_VOICED = {f"reels/drafts-2026-11/{v}.mp4" for v in ("brand", "theirs", "inbox", "homes")}
+AI_VOICED.add("reels/ads/dropoff/dropoff-girl-dads.mp4")   # AI people and AI voices: the AI info label goes on
 GRAPH = "https://graph.facebook.com/v21.0/"
 PAGE_ID = "995117643693711"          # Wavebreak8, read 2026-09-28 (docs/marketing/meta.md)
 IG_ID = "17841445624740969"          # wavebreak8
@@ -352,6 +353,8 @@ def price(p):
 # Videos the owner watched and allowed one by one for one product, outside the footage-only Reel rule
 # (goal 7). Each is a photo video, so each needs its own yes; the rule itself stays as it is.
 OWNER_VIDEOS = {"reels/drafts-2026-11/gap.mp4": "car_seat_gap_filler_2pc_black"}   # "yes second video", 2026-11-02
+# "The drop-off", AI people and the real card photo (owner watched it and said "Yes, post as Reel", 2026-11-09)
+OWNER_VIDEOS["reels/ads/dropoff/dropoff-girl-dads.mp4"] = "daughter-love-knot-necklace-black-card"
 
 
 def reel_problems(post):
@@ -438,6 +441,8 @@ def schedule_problems(at, history, gap_min, per_day):
 
 REPEAT_DAYS = 7      # one product at most once a week, in fresh words (audit 2026-10-25, owner "Yes all")
 REPEAT_RATIO = 0.6   # past captions of one product measured 0.09 to 0.92 alike, median 0.32
+# One-off exceptions to the 7-day rule, by post number, each with the owner's words. The fresh-words check still runs.
+REPEAT_EXCEPTIONS = {198: 'the drop-off Reel a day after post 192 (owner "Exception, post tomorrow", 2026-11-09)'}
 
 
 def repeat_problems(post, at, history):
@@ -445,7 +450,7 @@ def repeat_problems(post, at, history):
     import difflib
     mine = [h for h in history if h.get("key") == post["key"] and when(h["at"]) <= at]
     out = []
-    if mine and at - max(when(h["at"]) for h in mine) < dt.timedelta(days=REPEAT_DAYS):
+    if mine and post.get("n") not in REPEAT_EXCEPTIONS and at - max(when(h["at"]) for h in mine) < dt.timedelta(days=REPEAT_DAYS):
         out.append(f"{post['key']} was posted under {REPEAT_DAYS} days before")
     done = {h.get("n") for h in mine}
     olds = [x["caption"] for x in load(BATCH, {"posts": []})["posts"] if x["n"] in done and x["n"] != post["n"]]

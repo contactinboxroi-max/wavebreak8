@@ -1957,6 +1957,14 @@
    "repeat_days": 1,
    "last_read": null,
    "outcome": null
+  },
+  {
+   "id": "dropoff-reel-72h",
+   "due": "2026-11-13",
+   "goal": "meta-posts",
+   "what": "Read the drop-off Reel (post 198, 2026-11-10 15:00 UTC) at 72 hours: python meta_post.py stats 2026-11-10 --by-format, its Instagram reach and average watch time against post 165, and every comment word for word",
+   "why": "Owner 'Yes, post as Reel' and 'Exception, post tomorrow', 2026-11-09: the AI real-people Reel goes out as a normal post before any ad money (docs/black-card-two-scripts-2026-11-09.md).",
+   "then": "Report the numbers and the comments to the owner in plain words; whether it becomes an ad is the owner's call."
   }
  ]
 }
