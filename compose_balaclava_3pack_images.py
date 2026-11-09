@@ -45,5 +45,20 @@ def main():
     ], "3 balaclavas, one of each face")
 
 
+def lifestyle():
+    """CANDIDATES, not in any gallery yet (owner to choose, 2026-11-10): the masks worn on a ski slope, cut from our
+    own supplier's pictures (same item 3256813129266143) clear of the supplier's headline text and inset circles, so
+    nothing is added and nothing is painted over. The supplier's pictures look computer-made; they are its
+    advertising for the item. Each crop is 430 to 650 pixels wide before it is enlarged, so it is softer than the
+    studio photos."""
+    for name, box, out in [
+        ("S634968aa94e043b694e87d1ef76857466", (0, 320, 650, 970), "balaclava_life_grin_ski.png"),          # D5
+        ("S4a28f87d3cd14c6a852639df3299e7b5O", (560, 290, 1000, 730), "balaclava_life_grin_thumbs.png"),    # G2
+        ("S8838bf652ca943ff9b064bd2029af6bbH", (440, 270, 1000, 830), "balaclava_life_moustache_ski.png"),  # D10
+    ]:
+        square(src(name).crop(box), out)
+
+
 if __name__ == "__main__":
     main()
+    lifestyle()

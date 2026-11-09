@@ -186,12 +186,28 @@ Their struck-through prices are the fake-discount pattern the necklace plan alre
 - A several-face listing is a new listing, not an edit of the live one, as far as Claude knows. To check before
   proposing.
 
-## Not done yet
-- **Who sees them:** Meta's Europe age and gender data, tried twice, not read.
-- **Free videos that spread:** funny mask clips on TikTok, Reels and Shorts were not searched. For a product
-  whose whole point is the reaction, this may matter more than the paid ads.
-- **US buyer words:** reviews from US buyers (Amazon, the eBay twins) were not read.
-- **Other search words** in the Ad Library ("old man ski mask", "funny balaclava", "grandpa mask") were not run.
+## Finished 2026-11-10 (owner: "Finish the ad research and the research Markbuildbrands tells how to do")
+- **Mark's four documents** (research, buyer, offer, beliefs) and the direct and indirect ad drafts:
+  `docs/balaclava-foundation-2026-11-10.md`.
+- **Other search words.** "old man ski mask", active US ads: about 3,100 results. In the first 24 cards LuxArmy
+  alone has 17 (24 ads), its oldest from Sep 27, 2026. Nothing older than late September under either search, so
+  "new this season" stands.
+- **Who sees the ads: men aged 35 to 64.** Two ads set to all genders and ages reached, in Europe: the skier skit
+  44,710 people, 94.8% men, 85.0% aged 35 to 64; the fisherman skit 143,688 people, 85.9% men, 69.3% aged 35 to
+  64. In both the biggest group is 45 to 54. Europe, not the US, and who saw it, not who bought.
+- **Free videos that spread: not answered.** The store's video search has 0 credits until 2026-12-03, and a web
+  search found no usable source. Signs only: one ad's sound carries a TikTok tag, and a supplier clip on eBay is
+  captioned as a "POV" video.
+- **US buyer words: not found.** The winning eBay listing shows its seller's feedback for other products; a web
+  search found no review page for these masks. Our supplier's 100 reviews (mostly from Russia) stay the only
+  buyer words on file.
+- **Footage:** `docs/balaclava-footage-2026-11-10.md`. **What a winning eBay listing looks like:**
+  `docs/ebay-winning-listing-2026-11-10.md`.
+
+## Still open
+- Free videos that spread, and US buyers' own words (above).
+- LuxArmy's first ad (1475021564472071) and TyiiMax's reveal ad were not watched.
+- No ad of ours exists. The drafts are in the foundation file; making one needs the owner's yes.
 
 ## Sources
 - Meta Ad Library ids: LuxArmy 4497224837199816, 1475021564472071, 1643486287326440; Bamaxisboon 4540012342980330,
