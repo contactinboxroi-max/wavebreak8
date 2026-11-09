@@ -366,3 +366,5 @@ clips of both necklace ads on 2026-11-07. What a clip may show is charter goal 7
 rights: `docs/history.md`.
 What makes an AI ad look professional and sell, and what is wrong with our two necklace ads (read
 2026-11-09): `docs/ai-ads-findings-2026-11-09.md`.
+Which ad to make next (one hand-on-box body, 3 openings by angle, read 2026-11-09):
+`docs/next-ad-research-2026-11-09.md`.
