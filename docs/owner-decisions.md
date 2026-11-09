@@ -2446,3 +2446,14 @@ no stock that day. `listing_events.py` now reports any live listing with no rule
 The same day (owner: "Yes"): the balaclava's cost on file moved from $7.31 to $7.61 before tax (item $2.91 to $2.99, freight
 $4.40 to $4.62, read 2026-11-09 20:14 UTC; the paid cart for order 05-15418-14919, $7.89 with tax, matches). `verify.py
 --full` the same evening: net $4.00 a sale, $3.47 worst case, was $4.34 and $3.81. Price unchanged at $18.00.
+
+## 2026-11-09: a three pack of the funny face balaclavas prepared as a card (owner: "Pack only")
+After the ad research (`docs/balaclava-ad-research-2026-11-09.md`: the market sells three faces and bundles) Claude
+proposed one listing with a face to pick at $18.00 plus a pack, and the owner said "Yes, prepare card". Claude then
+found that the $7.00 new-card floor from 2026-11-10 refuses a single mask at $18.00 (worst case $3.47) and stopped
+before building it; a card rushed in on 2026-11-09 under the $3.00 floor would have dodged the owner's rule. The
+owner chose "Pack only": the live single 960018509670 stays untouched, and a new listing sells 3 masks, one of each
+face (toothless grin, moustache, cigarette), from the current supplier. Card c84c47df: $39.99, cost $13.71 before
+tax, 12% ad, worst case $11.82. Told to the owner: a buyer who wants one mask can only get the grin; a cart with
+three different faces, eBay sales of a three pack, and eBay's duplicate rule for a pack beside the single were not
+checked (`docs/balaclava-three-faces-2026-11-09.md`). Nothing live changed by preparing it.
