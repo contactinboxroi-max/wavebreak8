@@ -1,6 +1,8 @@
 <!-- Moved out of the root CLAUDE.md on 2026-09-22 by the ICM restructure, VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
 
 ## THE DEFAULT IS STILL AN iPAD AND A PHONE, BUT A DESKTOP WITH SUPPLIER ACCESS EXISTS NOW. (updated 2026-09-17)
+**2026-11-09 note: the owner's Windows box is in daily use for sessions, the built-in browser and media work; the
+cloud routines still run the posting and carousels. Read the dated lines below with that in mind.**
 **THIS SECTION HAS BEEN WRONG IN BOTH DIRECTIONS, SO READ THE DATE ON EVERY CLAIM HERE.** Until
 2026-08-16 the repo assumed a Windows box ("Python + Pillow + ffmpeg, Chrome MCP logged into
 AliExpress as liron") and routed dozens of instructions through an "owner runs it locally" step.
@@ -219,8 +221,8 @@ by default, owner runs --commit). Growth detectors (read-only themselves, run by
 operator): `feedback_prep.py` (orders ripe for a feedback request; eBay has no feedback API and no
 Request feedback button, so the owner sends its paste message by hand, 2026-10-13),
 `watchers_prep.py` (listings ripe for Send-Offer-to-watchers; Claude may drive that send only under
-docs/rules/growth-send.md and the charter's GROWTH dial: 6% net-margin floor, per-send chat confirm,
-cadence cap, eligibility check). watchers_prep REWRITTEN 2026-07-28: marks multi-variation listings
+docs/rules/growth-send.md and the charter's GROWTH dial: 6% net-margin floor, cadence cap, eligibility check;
+since 2026-11-08 the dial is auto, up to 5 a day at most 10% off, with no per-send confirm (`python charter.py`)). watchers_prep REWRITTEN 2026-07-28: marks multi-variation listings
 BLOCKED (eBay refuses offers on them) and prints a margin-checked depth instead of the bare price
 cap. Which listings are ripe today is its answer, not this line.
 **WHO WATCHES THE ROUTINES (2026-10-18, owner):** GitHub Actions `.github/workflows/jobs-watch.yml`,

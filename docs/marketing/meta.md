@@ -110,7 +110,7 @@ the daily message must say plainly when a read fails rather than go quiet.
   needed and every other gate still runs; an approved card, if one exists, is still used up.
 - `due --commit` posts at most ONE approved post whose time has come, to both accounts, after
   every gate (card, freeze, the product's own bans, price on file, no dashes, the 60-minute gap,
-  the 3-a-day cap, Instagram's own quota read from Meta), reads both back, then records
+  the daily cap from the charter, `social_posts_max_per_day`, 2 since 2026-11-08, Instagram's own quota read from Meta), reads both back, then records
   `product data/meta_posted.json`, the journal and the card. A routine runs it at each slot.
 - Undo: `delete <n>` removes the Facebook post; Instagram has no API delete, so the owner
   removes that one by hand.
@@ -147,7 +147,8 @@ left out. A dropped batch post does not count as scheduled.
 
 ## How a post is made
 
-1. **Only real footage.** The listing-video rule applies: a Reel shows the real products, ideally
+1. **Real footage first; AI only within charter goal 7** (AI scenes from 2026-11-04, AI people from 2026-11-06, an AI-made
+   product within its limits from 2026-11-07, always labelled; read the goal for the current rule). The listing-video rule applies: a Reel shows the real products, ideally
    in motion, never a slideshow of marketing cards. A product with no such footage gets a carousel
    (rule 7c, `docs/marketing/carousel.md`). One exception, owner 2026-11-01: the gift page video
    `reels/brag-output/brag.mp4` (`docs/owner-decisions.md`).

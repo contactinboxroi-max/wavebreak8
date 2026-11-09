@@ -144,7 +144,8 @@ outlived the replacement by a day.
    `python order_prep.py x --place` is a dry run built from live AliExpress reads (the exact
    option, stock, price, the shipping option inside the listing's promise, the buyer's address
    with its second line folded into the street line) and proposes a SUPPLIER_ORDER card. On the
-   owner's yes: `python tickets.py approve <card> --quote "..."`, then
+   charter's SUPPLIER_ORDER dial (auto since it was set; read `python charter.py`; when it reads ask, first
+   `python tickets.py approve <card> --quote "..."`), then
    `python order_prep.py x --place --commit` creates the order UNPAID through
    `aliexpress.ds.order.create` and links it to the eBay order. **The owner pays it in AliExpress
    (Orders, Awaiting payment).** Nothing here can pay. It refuses an order already linked, one

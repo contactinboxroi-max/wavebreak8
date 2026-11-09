@@ -3,8 +3,8 @@
 **No longer a sales path from 2026-11-06 (owner "1").** Goal 10 ended: 0 taps to eBay from 92 visits after
 2026-11-04 (97 from the Meta ad, 6 from elsewhere; the 3 taps of 2026-11-04 came before the ad spent anything). Gift posts
 and any new pins link straight to the eBay listings, and the Meta ads go straight to eBay (`docs/meta-one-necklace-plan.md`).
-The page stays online only so the old gift pins and the gift guide emails already sent still open; on 2026-11-12 its
-necklace buttons move to the black card listing (calendar `black-card-listing-swap`). Everything below is history.
+The page stays online only so the old gift pins and the gift guide emails already sent still open; its necklace buttons
+moved to the black card listing on 2026-11-07, five days ahead of the planned 2026-11-12 (see below). Everything below is history.
 **2026-11-07 (owner "Update the gift page to the black card", then "Put it live"): deployed (wrangler deployment f28651ed).** The necklace section shows the black card listing's own photos (hand-held box, the card, the in-the-pack card), wording from its record, about 13 to 17 days and Order by Dec 7, buttons to 960165860072; the old supplier's buyer photo and quote are gone. The banner and countdown put the necklace with the Dec 7 gifts; the bracelet stays at Nov 21. Read back live: 3 links to 960165860072, none to 960118141830, the new photo byte for byte.
 **2026-11-07, later (owner "Change to Dec 5", then "Yes" to the page): deployed (wrangler deployment 8b18ec9d).** Every order-by date now follows the store's deadline rule (meta_post.order_by, 2 spare days): the necklace, both watches and the rose Dec 5 (the rose's rule date is Dec 6; Dec 5 is the safe side), the bracelet Nov 20. Read back live: 6 x Dec 5, no Dec 7 or Nov 21.
 

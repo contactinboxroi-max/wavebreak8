@@ -13,7 +13,8 @@ Read before ANY write to the live store, then the file for that action (`CONTEXT
 - **VELOCITY STAYS SLOW, AND THE REASON WAS CORRECTED 2026-09-19.** No bulk-publish, no
   automated product selection, no mass-revise. One listing at a time, deliberate. **(New
   feedback-product listings: an owner-approved daily batch of up to 5, published one at a time,
-  per the FIFTH amendment, 2026-09-24.)** **The label
+  per the FIFTH amendment, 2026-09-24; `scout.py` picks the candidates automatically, but every card still needs
+  the owner's yes under the charter's NEW_LISTING dial, so selection is automated and approval is not.)** **The label
   "rehab account" is NOT supported by eBay's own measure and is retired here.** Re-read
   2026-09-21 off `sellerstandards.ebay.com/dashboard`: **ABOVE STANDARD** on the past evaluation
   (stamped 2026-08-20), the current period (stamped 2026-09-20) AND "if evaluated today", with

@@ -1,8 +1,9 @@
 # The daily feedback-product batch (owner decision 2026-09-24)
 
 **What it is for.** About 20 sales by 2026-12-07 (the date moved from 2026-11-15 on 2026-10-19,
-owner "Yes", with the target left at 20; `docs/owner-decisions.md`), because 8 of the 10 supporting
-positives age out between 2026-11-27 and 2026-12-30 and only about half of buyers leave feedback
+owner "Yes", with the target left at 20; `docs/owner-decisions.md`), because the supporting
+positives age out between 2026-11-27 and 2026-12-30 (count and dates as of now: `docs/account-standing.md`; the "8 of
+the 10" of 2026-10-19 is old arithmetic) and only about half of buyers leave feedback
 (29 feedbacks on 56 items sold), so 20 sales is roughly the 10 new positives the badge needs. `python scorecard.py` tracks it. The rules come from the FIFTH amendment (`docs/owner-decisions.md`; live values in the charter):
 **$7.00 net per sale or more at the 12% ad from 2026-11-10 (the charter's `new_product_min_net_usd`, owner "Yes, $7, Nov 10"; $3.00 until then, $1.00 until owner "yes 3$", 2026-10-13), up to 5 new listings a day, the owner approves the batch in one
 reply, Claude publishes them one at a time.** Every other guardrail still binds.

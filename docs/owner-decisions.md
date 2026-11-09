@@ -2034,7 +2034,8 @@ suspension; eBay's off-platform rule) and the owner moved to emails to people wh
 that every day reach 10, the owner said "Yes automatic": new charter dial OUTREACH_EMAIL, auto, at most 10 new emails
 a day, sent from the owner's Gmail by a daily routine without a yes (rules in the dial and in docs/shop.md section
 4). This goes ahead past goal 3's hold on new channels to 2026-11-15, and without the lawyer check Claude
-recommended, both at the owner's choice and risk. The first 10 (product data/outreach.json) were sent the same day.
+recommended, both at the owner's choice and risk. The first 10 (product data/outreach.json) were sent the same day. **Corrected 2026-11-09 (memory test): 9 of the 10 were
+sent; The Mom Edit draft was left unsent when the send was refused by a safety check (commit 5113d51f).**
 
 ## 2026-11-04: Claude builds the Meta ad paused, the owner turns it on (owner: "Yes rule")
 Goal 10's paid test said Claude never pays, creates or changes the ad. The owner asked whether Claude could run it

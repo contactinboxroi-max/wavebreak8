@@ -1,5 +1,9 @@
 # One necklace, one dad, Meta ads: the plan (2026-11-06, revised after the research the same day)
 
+**Updated 2026-11-09 (memory test): two figures below are out of date. The worst case a sale is now $15.88 (the 15% fee
+model of 2026-11-08, `docs/owner-decisions.md`), not $16.44, and the Christmas order-by date in the ads is Dec 5 (owner "Change
+to Dec 5", 2026-11-07), not about Dec 7. Quote prices and margins from `verify.py`, never from this file.**
+
 Asked for by the owner on 2026-11-06: a clear path for selling 1 product to 1 buyer type on 1 channel, based
 on proof. **Approved 2026-11-06 (owner "Yes, start it", `docs/owner-decisions.md`).** Each live step still needs its own yes: the card, the ad, the end and publish cards, and only the owner switches on and pays. Facts were read on 2026-11-06.
 Re-read any live number before quoting it. Reel notes behind this: `docs/instagram-saves.md`, "Every transcript
