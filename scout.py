@@ -110,6 +110,7 @@ EYE_CODES = {
     "policy": "eBay restricts it, or it cannot ship as ordinary mail",
     "net": "the matching option is under the floor",
     "stock": "not enough stock on the matching option",
+    "duplicate": "the same item, print or design as a listing the store already has live",
 }
 # Last year's Christmas jewellery and gift sellers, the owner's desktop read (owner "Yes", 2026-10-21).
 # Read by `daily` whenever it exists, to XMAS_END, so it never waits on the routine passing a flag.
@@ -531,6 +532,55 @@ def live_parts():
     red, 2026-10-17); never list a product already live."""
     import suppliers
     return frozenset(suppliers.parts()[0])
+
+
+# Words too common to say two titles sell the same thing.
+LOOK_STOP = set("for with and the of in to on set pack pcs piece pieces men women mens womens adult adults kids "
+                "gift gifts new style one size black white red blue green pink gold silver grey gray small large "
+                "mini cute funny portable".split())
+
+
+def _words(title):
+    return {w for w in re.findall(r"[a-z]{3,}", title.lower()) if w not in LOOK_STOP}
+
+
+def live_lookalikes(*titles):
+    """Live listings (listings.json) whose title shares 4 or more words, and most of the shorter
+    title's words, with any of these titles: [(key, title, shared words)]. Owner "Yes, fix it",
+    2026-11-09: card 3958b965 was the toothless grin balaclava we already sell at $18.00, from
+    another supplier, so the supplier-id check (live_parts) missed it, and photo fingerprints do not
+    catch it either (the two supplier renders scored 88 of 256 against our photo). A title match
+    finds it; the eye then decides on the photos."""
+    reg = json.loads((HERE / "listings.json").read_text(encoding="utf-8"))["listings"]
+    found = []
+    for r in reg:
+        lw = _words(r.get("title") or "")
+        best = max(((w & lw) for w in map(_words, titles)), key=len, default=set())
+        if len(best) >= 4 and len(best) >= 0.6 * min(len(lw), *(len(_words(t)) for t in titles)):
+            found.append((r["key"], r["title"], sorted(best)))
+    return found
+
+
+def live_sheet(key, best, looks):
+    """The candidate's eBay and option photos beside each look-alike live listing's first photo."""
+    from PIL import ImageDraw
+    out = Image.new("RGB", (400 * (2 + len(looks)), 440), "white")
+    d = ImageDraw.Draw(out)
+    pics = [("candidate eBay", fetch(best["evidence"][0]["image"])),
+            ("candidate option", fetch(best.get("image") or best["gallery0"]))]
+    for k, _, _ in looks:
+        f = HERE / "product data" / "products" / f"{k}.json"
+        g = (json.loads(f.read_text(encoding="utf-8")).get("listing", {}).get("gallery") or [{}])[0] if f.exists() else {}
+        loc = HERE / g.get("file", "") if g.get("file") else None
+        pics.append((f"LIVE {k}", loc.read_bytes() if loc and loc.is_file() else fetch(g.get("url"))))
+    for i, (label, raw) in enumerate(pics):
+        if raw:
+            out.paste(Image.open(io.BytesIO(raw)).convert("RGB").resize((396, 396)), (400 * i, 0))
+        d.text((400 * i + 4, 404), label, fill="black")
+    path = RUNS / "eye" / f"{key}_live.jpg"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    out.save(path, quality=85)
+    return path
 
 
 def brand_risk(name, evidence=()):
@@ -1529,7 +1579,7 @@ def undercut(sells, cost, ad, cat=None):
     return sells
 
 
-def confirm(key, title, name, price=None, ad=None, pick=1):
+def confirm(key, title, name, price=None, ad=None, pick=1, differs=None):
     """After the eye check: survivor number `pick` on the sheet becomes a card and a PASS line.
     The price defaults to undercut(): $0.50 under the price that sells, or as close under it as the
     floor allows; tickets.propose refuses one under the floor.
@@ -1537,7 +1587,11 @@ def confirm(key, title, name, price=None, ad=None, pick=1):
     The card is filed under `name`, the product's own key (owner, 2026-10-03), because that is the
     key products.py publishes under: a card filed under the competitor's eBay id had to be voided
     and re-proposed with the owner's yes copied over, four times. It is refused while any supplier
-    picture on the all-pictures sheet did not load: every picture is seen before a card."""
+    picture on the all-pictures sheet did not load: every picture is seen before a card.
+
+    It is also refused while the card's or the eBay listing's title looks like a live listing's
+    (live_lookalikes) until the eye has seen both photos and says why they differ (`differs`),
+    which goes into the card the owner reads."""
     import tickets
     o = last_survivor(key)
     pic = o.get("pictures") or {}
@@ -1556,6 +1610,13 @@ def confirm(key, title, name, price=None, ad=None, pick=1):
     if m := skipped(title):
         raise SystemExit(f"--title names the brand {m.group(0)!r}: a card's title carries no brand")
     b = o["best"] = o["survivors"][pick - 1]
+    looks = live_lookalikes(title, b["evidence"][0].get("title") or "")
+    if looks and not differs:
+        path = live_sheet(key, b, looks)
+        names = "; ".join(f"{k} ({', '.join(w)})" for k, _, w in looks)
+        raise SystemExit(f"{key}: the title looks like live {names}. Open {path}. The same item, print or "
+                         f"design: python scout.py reject {key} duplicate \"<why>\". Different: run confirm "
+                         f"again with --differs \"<what differs, as seen>\"")
     raw = A.RAW_DIR / f"{b['pid']}.product.json"
     if not raw.exists():
         ae_read(b["pid"])
@@ -1581,6 +1642,8 @@ def confirm(key, title, name, price=None, ad=None, pick=1):
     fields = {"price": price, "cost": b["cost"], "ad": ad, "title": title}
     if b.get("cat"):
         fields["cat"] = b["cat"]     # the fee's category (list.fees_basis); tickets.py nets the card with it
+    if looks:
+        summary += f"; looks like live {', '.join(k for k, _, _ in looks)}, differs: {differs}"
     card = tickets.propose("NEW_LISTING", name, fields,
                            summary=f"from {key}. {summary}")
     b["sells"], b["nets"] = price, nets(price, b["cost"], ad, b.get("cat"))
@@ -1784,6 +1847,12 @@ def selftest():
     # The speed filter: a young listing's count is its 30 days, an old one's is its average.
     r = lambda sold, age: speed({"country": "US"}, {"sold": sold, "ageDays": age, "shipDays": 8,
                                                     "brand": "", "country": "US"})
+    # Look-alikes of live listings (owner "Yes, fix it", 2026-11-09): card 3958b965 must be caught.
+    keys = lambda *t: [k for k, _, _ in live_lookalikes(*t)]
+    want("the 3958b965 balaclava looks like the live grin balaclava",
+         "funny-face-balaclava-grin" in keys("Funny Face Balaclava Ski Mask Realistic Print Full Face Cover"))
+    want("an unrelated title looks like nothing live",
+         not keys("Stainless Steel Garlic Press Crusher Kitchen Tool"))
     want("2 sales in 20 days passes", r(2, 20)["fast"])
     want("1 sale in 10 days is skipped", not r(1, 10)["fast"])
     want("24 sales in 400 days (1.8 a month) is skipped", not r(24, 400)["fast"])
@@ -2104,6 +2173,7 @@ def main():
     ap.add_argument("--price", type=float)
     ap.add_argument("--ad", type=float)
     ap.add_argument("--pick", type=int, default=1, help="confirm: survivor number on the eye sheet")
+    ap.add_argument("--differs", help="confirm: why this differs from the live look-alike, as seen on its sheet")
     ap.add_argument("--workers", type=int, default=3, help="products read side by side")
     ap.add_argument("--judge", default="session", help="replay-score: whose eye judged, for the log")
     ap.add_argument("--selftest", action="store_true")
@@ -2119,7 +2189,7 @@ def main():
     if a.cmd == "confirm":
         if not a.title:
             raise SystemExit("confirm needs --title (the listing title the card shows the owner)")
-        return confirm(a.args[0], a.title, a.name, a.price, a.ad, a.pick)
+        return confirm(a.args[0], a.title, a.name, a.price, a.ad, a.pick, a.differs)
     if a.cmd == "reasons":
         return reasons(int(a.args[0]) if a.args else 7)
     if a.cmd == "replay":

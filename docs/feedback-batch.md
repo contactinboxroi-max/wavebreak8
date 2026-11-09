@@ -413,7 +413,13 @@ against 14.0 for China or Hong Kong (`docs/traffic.md`, 2026-11-08). A skip neve
    and a sixth card in one day, both read from the charter, and a title over eBay's 80
    characters. `scout.py confirm` also refuses a title with a brand, or a material the
    supplier's spec and description do not show (owner "Yes 1 to 3", 2026-10-28: 47 of 127 cards
-   had been voided, 33 after the yes). **Show up to 5 passes in ONE message**:
+   had been voided, 33 after the yes). **`scout.py confirm` also stops a card whose title, or the eBay
+   listing's, looks like a live listing's** (owner "Yes, fix it", 2026-11-09, after card 3958b965 was the
+   toothless grin balaclava we already sell, from another supplier; the gold French watch of 2026-10-19
+   was the same miss). It writes `product data/scout/eye/<key>_live.jpg` with both photos side by side.
+   The same item, print or design: `python scout.py reject <key> duplicate "<why>"`. Different: run
+   confirm again with `--differs "<what differs, as seen>"`, which goes into the card the owner reads.
+   **Show up to 5 passes in ONE message**:
    since 2026-09-24 that message is `python inbox.py --owner`, sent unchanged, which already
    numbers the cards and prints each one's title, price, cost, ad and net. Add after it, per card,
    what it cannot know: the supplier's option photo, the
