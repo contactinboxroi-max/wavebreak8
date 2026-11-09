@@ -112,3 +112,26 @@ no render cost, and it finds the winning line before any video is paid for.
 - **Stills**: the real photo, the opening line on top, a bar with $34.99, free US shipping and the 30 day refund. No AI.
 - **Before switching on:** Meta asked for its AI label to be ticked again after a new creative on 2026-11-07 (a 7.5
   hour gap); the 3 videos likely need it. Reading the result is `python meta_ad.py read 120252181065820383`.
+
+## Owner asked (2026-11-09): a tool to hear, footage of the closed box, test the grader first
+- **The hand-held photo is a shop template, not a photo of our box.** The same two hands, pink ribbon and marble,
+  with another card dropped in, sell a "Husband to Wife" necklace in YouTube video 82ppPzlK-EY (a shop page
+  screen recording). So `kit images/black_card_neck_hand.png`, the start of all 6 new ads, is a mockup the supplier
+  shares with other sellers. The card's words are the card the supplier sells; whether the box that ships looks
+  like the mockup's box is not known. The 3 videos' ad text says "our real photo": that wording is wrong before
+  switch-on and needs a new creative (the ads are paused, nothing ran).
+- **Closed box footage: none of ours found.** The supplier's 5 photos all show the box open (4 mockups and a
+  pendant in fingers). Web search found listings, no unboxing; 30 YouTube results read by title, 8 by thumbnail:
+  other print-on-demand boxes (a two-piece box whose lid lifts off), none with our card.
+- **Hearing, GitHub read the same day:** words are already covered (faster-whisper on this computer transcribed
+  the new ad exactly). For tone, music and mood the light option that fits this computer (GTX 1050 Ti, 4 GB; 16 GB
+  RAM) is LAION-AI/CLAP (2,338 stars, CC0): it scores how well a clip matches phrases such as "warm calm male voice"
+  or "soft piano". About a 600 MB model download from Hugging Face, which needs the owner's yes. The audio chat
+  models (Qwen2-Audio 2,102 stars, NVIDIA audio-flamingo 1,220, SALMONN 1,571, Xiaomi dasheng-lm 451) need about
+  16 GB of graphics memory, so not on this computer; Gemini through OpenRouter (key on file) listens for cents.
+- **Grader test, not finished.** Plan: score rival ads with our checklist with their run dates hidden, then
+  compare with how long they ran. Logged out, the Ad Library shows about 30 ads per search, mostly not jewelry;
+  6 were found (3 stopped within 11 days, 3 run 70 days or more), the first turned out to be a drama app's ad,
+  and the single-ad pages of the other 5 did not load. No score was given, so there is no result, good or bad.
+  A better test uses our own 148 Facebook and Instagram posts, whose watch numbers Meta measured: score them blind,
+  then read the numbers.
