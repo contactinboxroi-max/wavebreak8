@@ -362,3 +362,5 @@ the rest) stay unconnected.
 
 Read 2026-09-29, revisited 2026-10-13 (not worth a test now), held to 2026-11-15
 (`docs/owner-decisions.md`, 2026-10-13). The full read, prices and rights: `docs/history.md`.
+What makes an AI ad look professional and sell, and what is wrong with our two necklace ads (read
+2026-11-09): `docs/ai-ads-findings-2026-11-09.md`.
