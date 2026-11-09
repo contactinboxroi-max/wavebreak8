@@ -2390,3 +2390,12 @@ supplier message. The 11-15 page (calendar `nov15-decision-page`) adds: Etsy, Pi
 stop; the three post rules that cost nothing (no standing rule from a test on under 100 viewers; the one eBay post
 a day to 3 named products for 28 days; posts judged on sends and saves, the channel on eBay visits); and the
 sample and supplier video only if Instagram stays. Nothing live changed by this decision.
+
+## 2026-11-09: the next necklace ad's 3 opening lines, tested as video and as still pictures (owner: "yes 3 lines")
+From `docs/next-ad-research-2026-11-09.md`. The owner approved the 3 opening lines word for word: "Girl dads: the
+words you never say out loud.", "A letter to my daughter, in a box." and "I'm not good at saying it. So I put it on
+a card." The owner asked to test both a video and still pictures, and will turn the ads on only once they judge them
+good. Agreed in principle: 6 ads, one variable per kind (the opening line), the video body made from the real
+hand-held listing photo (`kit images/black_card_neck_hand.png`), not the other seller's listing video, which was
+cleared for the listing only (2026-11-07). The ads are built paused; the build itself still needs the owner's go.
+Turning them on, the budget and the timing against the 2026-11-15 review stay the owner's. Nothing live changed.

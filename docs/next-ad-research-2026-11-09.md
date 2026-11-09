@@ -77,6 +77,21 @@ owner's yes:
 **Cheaper version of the same test:** 3 static image ads with the same 3 lines over the real box photo. No AI and
 no render cost, and it finds the winning line before any video is paid for.
 
+## Owner's answer (2026-11-09)
+- **"yes 3 lines"**: the 3 example lines above are approved word for word (`docs/owner-decisions.md`).
+- **Test both**: 3 videos and 3 still pictures, the same 3 lines. Each kind is read on its own (which line wins),
+  then the two kinds against each other on clicks per shekel.
+- **The listing video does not fit the body.** It is another seller's 15 s silent clip of the pendant on a palm
+  against black: no box, no card, no words, and its yes covers the eBay listing only. The body starts instead from
+  our own listing photo `kit images/black_card_neck_hand.png` (two hands, pink ribbon, the box open, the card fully
+  readable), animated by Higgsfield. The 2026-11-04 rule allows animating a product's own photo.
+- **Not a cartoon.** Real looking hands and box only.
+- **Higgsfield's free estimate, read 2026-11-09:** Kling 3 Pro image to video, $0.560 for 5 s and $1.120 for 10 s.
+  Takes are cut to the best seconds, so about 6 takes of 5 s is $3.36, 10 takes $5.60, from the $10 prepaid.
+- **What a test would cost at today's prices** (`meta_ad.py read`, about 07:15 UTC): 500 impressions cost 15.89
+  shekels on the real-looking ad's rate and 24.06 on the cartoon's, so 6 ads at 500 each is about 95.36 to 144.39
+  shekels. Still pictures may cost less or more; not measured.
+
 ## What this needs before it can start
 1. The owner's yes to the 3 lines (or other lines).
 2. A free Higgsfield price estimate (`higgsfield_video.py`) before any paid run; not run yet.
