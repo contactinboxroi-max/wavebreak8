@@ -80,3 +80,18 @@ tension and an open loop from the first frame; ordinary faces and rooms; close-u
 2. For the cartoon: felt bears (as written) or felt people.
 3. For the real-people version: whether to top up Higgsfield (the owner pays), or make it shorter (about 25 s, no
    dialogue) to fit the $8.88 left.
+
+## Script 2 built (owner: "Topped up on higgsfield. Real people first", cast "Dad 4, Daughter 2", 2026-11-09)
+- `reels/ads/dropoff/`: `make_frames.py` (start pictures), `make_shots.py` (animation), `make_dropoff.py` (assembly).
+  Videos: `dropoff-girl-dads.mp4`, `dropoff-letter.mp4`, `dropoff-not-good.mp4`, 4:5, 39.2 s each, one per approved
+  opening line. Not posted, not uploaded to Meta.
+- Casting: Soul 2 text-to-image, 12 options at $0.004. Character sheets: Soul 2's image-to-image changed the faces,
+  Grok Imagine 2 kept them ($0.07). Given both sheets, Grok put both people in every shot, so one-person shots get one
+  sheet. Shots: Kling 3 Pro for the 4 silent ones ($0.476 each), Seedance 2.5 at 720p for the 3 spoken ones ($2.311
+  each). Higgsfield spent on this build: about $10.77.
+- Checked: the same two faces in every shot; the lines heard word for word by the transcriber in the finished mix
+  ("Dad, I've got it." / "Call if you need anything." / "I'll be fine, Dad." / "Hey, kiddo."); the first cut clipped
+  "kiddo" (spoken at 4.40 to 4.78 s, cut at 4.5 s) and the Seedance speech was quieter than Roger, both fixed; every
+  AI shot labelled "AI-made scene"; the card read only on the real photo; the AI box small, plain and black.
+- Not yet: the owner's eye and ear; then a normal Reel for 2 to 3 days before any ad money.
+
