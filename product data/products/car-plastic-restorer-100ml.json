@@ -201,5 +201,10 @@
       "_note": "LIVE 2026-10-07 (offer 303134945011). Built by products.py from product data/products/car-plastic-restorer-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days).)."
     },
     "fulfillmentOrder": 38
+  },
+  "restock": {
+    "at": 1,
+    "to": 3,
+    "source": "owner, chat 2026-11-09: \"Yes, add to all\". Tops up to this file's own starting stock, never above it (2 for files started since 2026-10-12, decision 4, the monthly selling limit; 3 before)"
   }
 }

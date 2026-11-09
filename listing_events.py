@@ -180,6 +180,10 @@ def restock(commit=True):
     import registry
     import tickets
     out, token = [], None
+    # 62 live files had no rule until 2026-11-09 (the template lacked it) and the balaclava sold out unseen.
+    bare = sorted(k for k, r in registry.records().items() if r.get("status") == "live" and not r.get("restock"))
+    if bare:
+        out.append(f"Restock: {len(bare)} live listing(s) have no restock rule and will sell out unseen: {', '.join(bare)}")
     for key, r in sorted(registry.records().items()):
         rule = r.get("restock")
         if r.get("status") != "live" or not rule:

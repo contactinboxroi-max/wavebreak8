@@ -2434,3 +2434,12 @@ clearing $7.00 expected, possibly 0, on "about 520 listings"; the read gave 214,
 time only, and if none of its products clears $7.00 no more gift words are proposed. Read back 2026-12-06
 (calendar `gift-words-2-readout`). The same day the owner said "Yes, build it" to the list refill's memory
 (`demand_scan.pointless`, `docs/feedback-batch.md`). Nothing live changed by either.
+
+## 2026-11-09: the balaclava restocked; every live listing gets the restock rule (owner: "yes 0c3d6437", then "Yes, add to all")
+The funny face balaclava 960018509670 sold its third unit of 3 (order 05-15418-14919) and read OUT_OF_STOCK: its product
+file had no `restock` rule, so nothing topped it up. Card 0c3d6437: stock set from 0 to 3, read back 3, ACTIVE, $18.00.
+Found the same day: 62 more live product files had no rule, because `_templates/product.json` never carried it (the
+2026-10-01 rule was written into the 21 files live that day only). All 62 and the template now carry `restock` {at 1, to
+the file's own starting stock}: 27 at 3, 35 at 2. Claude first showed the owner "to 3" for all; 35 files carry 2 on purpose
+(2026-10-12, decision 4, the monthly selling limit), so each tops up to its own number, never above it. The dry run changed
+no stock that day. `listing_events.py` now reports any live listing with no rule.

@@ -70,5 +70,7 @@
     "research": "product data/kits/REPLACE-ME.json",
     "summary": "REPLACE-ME"
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "restock": {"at": 1, "to": 2, "source": "owner, chat 2026-10-01: \"same rule for all\"; in the template since 2026-11-09 (owner: \"Yes, add to all\")"},
+  "_restockNote": "When a sale lowers eBay stock to `at`, listing_events.py sets it back to `to` under the RESTOCK dial. `to` equals ebay.quantity: change both together. 62 live files went without this rule until 2026-11-09 because the template lacked it, and the balaclava sold out."
 }

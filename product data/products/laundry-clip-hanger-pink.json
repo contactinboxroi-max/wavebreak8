@@ -207,5 +207,10 @@
       "_note": "LIVE 2026-10-18 (offer 316504563011). Built by products.py from product data/products/laundry-clip-hanger-pink.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card fe56ec72 (owner: 'yes 1 and 2', 2026-10-18), at a 2% ad. A pink folding clip hanger for socks, category 20622, a look-alike of 318872080853 (light green, 4 sold in 32 days at $17.41; its listed size 12.6 x 12.6 x 13 in and 0.27 kg match this supplier's 32 x 32 x 35 cm and 0.27 kg), priced $0.47 under it. Found by scout.py on 2026-10-17; Claude's eye check passed.)."
     },
     "fulfillmentOrder": 56
+  },
+  "restock": {
+    "at": 1,
+    "to": 2,
+    "source": "owner, chat 2026-11-09: \"Yes, add to all\". Tops up to this file's own starting stock, never above it (2 for files started since 2026-10-12, decision 4, the monthly selling limit; 3 before)"
   }
 }

@@ -203,5 +203,10 @@
       "_note": "LIVE 2026-10-29 (offer 331702253011). Built by products.py from product data/products/brass-squirrel-figurine.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 1fdab228 (owner: 'Yes cards', 2026-10-29). A standing squirrel figurine with a branch, a look-alike of eBay 178096749161 (21 sold in 180 days at $14.49), category 36025. Found by scout.py on 2026-10-29; eye check passed.)."
     },
     "fulfillmentOrder": 74
+  },
+  "restock": {
+    "at": 1,
+    "to": 2,
+    "source": "owner, chat 2026-11-09: \"Yes, add to all\". Tops up to this file's own starting stock, never above it (2 for files started since 2026-10-12, decision 4, the monthly selling limit; 3 before)"
   }
 }

@@ -575,5 +575,10 @@
       ]
     },
     "fulfillmentOrder": 26
+  },
+  "restock": {
+    "at": 1,
+    "to": 3,
+    "source": "owner, chat 2026-11-09: \"Yes, add to all\". Tops up to this file's own starting stock, never above it (2 for files started since 2026-10-12, decision 4, the monthly selling limit; 3 before)"
   }
 }
