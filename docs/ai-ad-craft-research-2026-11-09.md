@@ -86,3 +86,31 @@ Sources: YouTube ttgNFJ25xfU, oAzBPEH8Zrk (PJ Ace); aVfawxDj6uw (Curious Refuge)
 zYPgz6sOy74, 3rDs6FhFoUQ (Higgsfield); 0B_xyflXrwc (Dan Kieft); kvf2lRSGixg (Kristian Jennings); d9HkwDQNofA (Justin
 Bellman); oZGYU0CcfbY (SamDoesArts). Instagram: DfSD2RDjyBp (Strathberry), DfQEx1ktN_R (tapewarp.ai), Dfg9r7JCCnL
 (nathan.perdriau), DfhFfO2zLmy (leoxmoore), DfaFR7cCTfa (nicktheriot_).
+
+## Second round, same day (owner: "Research more first")
+Watched or read: the praised ads themselves (Kalshi "YOLO" and "Puppramin" by PJ Ace, muted, words from captions);
+Franky Shaw's own method (2 long videos with captions; 2 more had none); the Menerals ads in the Ad Library; and 4
+more posts from the owner's feed, frame by frame (thecroctheory, HILLS eyewear, Higgsfield "Inside AI"), muted. Their
+sound was not downloaded (the yes covered the first 6 reels). Detailed notes are in the session scratchpad.
+- **A handwritten note is the payoff in three of the strongest pieces:** Strathberry's dog writes "Join me in
+  Edinburgh this Christmas, Love Dog"; Higgsfield's "Inside AI" ends on a handwritten note asking a girl out; Franky
+  Shaw says his ending that works "incredibly well" is a handwritten note beside the product. Our product is a card from
+  a dad. The note is our strongest proven beat, and it is real: the card's words come from the real photo.
+- **AI is accepted when the idea makes it obvious and fun:** Kalshi puts betting odds on famous history (a crucifixion,
+  Paul Revere, Spartans), one 5 to 6 s scene each; Puppramin parodies a TV drug ad, played straight with ordinary faces
+  in cluttered rooms. A familiar format plus a twist, in both.
+- **A loved AI cartoon (thecroctheory, 76.9K likes, labelled AI):** flat 2D comic animals in a realistic office, one
+  caption ("POV: You're a Gen Z working from home"), a joke about the viewer's own life, the same characters and
+  clothes in every scene. Illustrated 2D, not glossy 3D.
+- **A liked AI brand campaign (HILLS eyewear, 16.5K likes, "Powered by Higgsfield"):** realistic AI people on a 1970s
+  film look, the glasses worn and shown in extreme close-up, each scene entered through a reflection in a lens.
+- **The drama ad is not proven by run length:** all 40 Menerals ads read started between Oct 27 and Nov 6, 2026
+  (about 110 live), so it is mass testing, not a long winner.
+- **Franky Shaw's order:** curiosity first, story second, product last; one character identical throughout;
+  "imperfect ads done well"; progress over time instead of split-screen before and after.
+
+## What changes in the proposals
+Both versions should end on the real card being read, the one proven beat we can show honestly, and open on a
+situation a dad recognises. Cartoon: an illustrated 2D or handmade look (felt, paper), never glossy 3D. Real people:
+ordinary faces and rooms in close-ups, a film look with grain, the necklace shown on the real photo.
+
