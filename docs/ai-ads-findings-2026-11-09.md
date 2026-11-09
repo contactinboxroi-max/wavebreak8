@@ -96,11 +96,13 @@ running time, and the card's words are too small to read at feed size. The peopl
 real life (or Pixar style); the product shots are a flat e-commerce image. Two looks in one ad (point 4),
 and a near still image (point 5). This is the one thing that most makes the ads look unprofessional.
 
-**3. The people and the product never meet, so the story has no link.** Our rule (2026-11-04) bans AI
-people touching or wearing the product, rightly: the AI wearing shot failed the match twice. But all 6
-long-running competitor ads show a real hand opening the real box. Without that, the girl is reacting to
-nothing we can see. The honest way to close the gap is real hands on a real sample (belief 3 of
-`docs/reels-findings-2026-11-08.md`: a black card necklace sample is $6.58 and 9 to 14 days away).
+**3. The people and the product never meet, so the story has no link.** All 6 long-running competitor
+ads show a hand opening the box. Ours never does: the ad's maker chose to keep AI people off the product
+after the AI wearing shot failed the match twice (`make_black_card_ad.py`). **Corrected the same day (owner):
+this was a choice, not a rule.** Charter goal 7 has allowed AI people to hold or wear a product since
+2026-11-07 (owner "Yes, with your limits"): it must look like the real product at a glance, printed words come
+only from the real photo, and the ad ends on the real photo. So the fix is an AI hand opening the box, held
+to those limits, or real hands on a real sample ($6.58, 9 to 14 days).
 
 **4. The cartoon ad is a skin, not a format.** It is the same script, the same shot list and the same
 narrator as the real-looking ad, with the four people clips drawn in 3D (`make_black_card_ad.py --cartoon`).
@@ -133,24 +135,22 @@ re-ticked (the 7.5 hour gap of 2026-11-07).
 3. **A real cartoon ad: the old gift confesses, then the card speaks** (Cool Breath's shape, saves row 85,
    already rated A). For example a store greeting card admits it says "Happy birthday" and gets thrown out by
    Tuesday, a gift card admits it means "I didn't know what to get you", then the black card reads its own
-   words, Love, Dad. Talking objects, not people, so no AI person touches the product, and nothing claimed
-   that the record does not show. Script and characters need the owner's yes.
+   words, Love, Dad. Nothing claimed that the record does not show. Script and characters need the owner's yes.
 4. **Three static image ads to find the message first**: the card's own words, the "girl dad" call-out, and
    the Christmas date with the refund. Mark's and Sugden's cheapest test, and our photo ad drew clicks at
    about 10 cents before (`docs/mark-videos-findings-2026-11-07.md`).
-5. **Real hands on a real sample**, the one fix no AI can give (point 3). Needs the owner's money ($6.58)
-   and hands.
+5. **A hand opening the box**, AI within goal 7's limits or real hands on a $6.58 sample (point 3).
 
 ## Higgsfield itself
-Every craft point above works the same with the tools the store already used for these ads (Higgsfield
-was used for the 2026-11-07 inputs, Kling for motion, ElevenLabs for the voice). Higgsfield as a paid,
-adopted tool and its API stay held to the 2026-11-15 review (`docs/marketing/meta.md`). Nothing in these
-videos is a reason to change that hold: the gap is direction and editing, not the model.
+**Corrected the same day (owner):** Higgsfield is in use. Its API has run since 2026-11-04 (owner "Done", $10
+prepaid, `higgsfield_video.py`), and it made the people clips of both running ads on 2026-11-07. The "held to
+2026-11-15" line in `docs/marketing/meta.md` was stale and is fixed. Every craft point above can be done in it;
+the gap is direction and editing, not the model.
 
 ## Do not copy
 - Fake testimonials and "my boyfriend has used it for 2 weeks" hooks (Speel's hooks 1 to 3 as AI people
   speaking as buyers): AI as a real buyer is banned (goal 7).
-- AI people holding or wearing the necklace, or an AI-drawn necklace: banned unless it is the real photo,
-  moved, matching exactly.
+- An AI necklace that differs from the real one (gold, extra stones, another box) or AI-written card
+  words: goal 7 allows AI people holding or wearing it only within its limits.
 - Invented counts ("trusted by 50,000"), fake discounts, "selling out" with no date, a fake doctor or expert.
 - Pushing a buyer into grief on purpose to sell to him (Mark findings, "Not for us").

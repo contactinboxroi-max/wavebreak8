@@ -358,9 +358,11 @@ nothing: the charter dials, the honesty bar and the freezes bind anything made w
 plugins' connectors to services the store does not use (HubSpot, Klaviyo, Intercom, Ahrefs and
 the rest) stay unconnected.
 
-## Higgsfield (AI video from a photo): NOT adopted
+## Higgsfield (AI pictures and video): in use through its API since 2026-11-04
 
-Read 2026-09-29, revisited 2026-10-13 (not worth a test now), held to 2026-11-15
-(`docs/owner-decisions.md`, 2026-10-13). The full read, prices and rights: `docs/history.md`.
+Read 2026-09-29, revisited 2026-10-13 (not worth a test then). The owner loaded $10 prepaid on 2026-11-04
+(owner "Done"); `higgsfield_video.py` checks the free price estimate before every paid run. It made the people
+clips of both necklace ads on 2026-11-07. What a clip may show is charter goal 7. The old read, prices and
+rights: `docs/history.md`.
 What makes an AI ad look professional and sell, and what is wrong with our two necklace ads (read
 2026-11-09): `docs/ai-ads-findings-2026-11-09.md`.
