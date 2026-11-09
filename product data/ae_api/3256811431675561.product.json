@@ -5,12 +5,12 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:350853#red",
-      "offer_sale_price": "8.95",
+      "offer_sale_price": "8.89",
       "sku_id": "12000056067391992",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "18.65",
-      "offer_bulk_sale_price": "8.95",
+      "sku_price": "18.52",
+      "offer_bulk_sale_price": "8.89",
       "sku_available_stock": 97,
       "id": "14:350853#red",
       "ae_sku_property_dtos": {
@@ -55,7 +55,7 @@
       "sku_id": "12000056067391987",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "14.49",
+      "sku_price": "14.48",
       "offer_bulk_sale_price": "6.95",
       "sku_available_stock": 100,
       "id": "14:771#purple",
@@ -147,7 +147,7 @@
       "sku_id": "12000056067391991",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "18.43",
+      "sku_price": "18.44",
       "offer_bulk_sale_price": "8.85",
       "sku_available_stock": 107,
       "id": "14:10#bule",
@@ -167,18 +167,6 @@
     ]
    },
    "ae_multimedia_info_dto": {
-    "ae_video_dtos": {
-     "ae_video_d_t_o": [
-      {
-       "media_status": "approved",
-       "media_type": "video",
-       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S8b7dd50ea9e24fdf837df80587cb3041c.jpg",
-       "ali_member_id": 2677803200,
-       "media_id": 5000433850269,
-       "media_url": "https://video.aliexpress-media.com/play/5000433850269.mp4"
-      }
-     ]
-    },
     "image_urls": "https://ae01.alicdn.com/kf/Sa3d4ad08b803418b9cc729b41f7f3badN.jpg;https://ae01.alicdn.com/kf/Sf1fce7c2b59d4403bc6da7f5c2b95e6dX.jpg;https://ae01.alicdn.com/kf/S46cd0c3c3d614b4cb3e58e41f92efa547.jpg;https://ae01.alicdn.com/kf/S34f007e8ff3c40ecaf89e5fe77c5e219h.jpg;https://ae01.alicdn.com/kf/S099f4a628c694918b92c28c1b56d9f6fJ.jpg;https://ae01.alicdn.com/kf/Sbf40b1118c63455593b65110f94bd003R.jpg"
    },
    "package_info_dto": {
@@ -340,7 +328,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "212a6b7f17941480345005020",
-  "_trace_id_": "2141149b17941480344981272e0e62"
+  "request_id": "21410da317942060438365806",
+  "_trace_id_": "2151fd2c17942060438361398e0f22"
  }
 }
