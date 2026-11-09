@@ -119,7 +119,8 @@ def build(spec_path):
     """spec: {"campaign": name, "link": url, "page_id", "instagram_user_id", "message", "title",
     "daily_budget": agorot, "start_time", "end_time", "targeting": {...},
     "opt_out_from_creative": an existing creative id whose degrees_of_freedom_spec is copied (every feature OPT_OUT),
-    "ads": [{"name", "video", "thumb_second"}]}. Writes the ids back into the spec as it goes."""
+    "ads": [{"name", "video", "thumb_second"} or {"name", "image"}, each may carry its own "message"]}.
+    An "image" ad is a still picture ad (owner "Yes, build them", 2026-11-09). Writes the ids back as it goes."""
     s = json.loads(Path(spec_path).read_text())
     dof = get(s["opt_out_from_creative"], fields="degrees_of_freedom_spec")["degrees_of_freedom_spec"]
     if not s.get("campaign_id"):
@@ -136,7 +137,9 @@ def build(spec_path):
                                  optimization_goal="LINK_CLICKS", bid_strategy="LOWEST_COST_WITHOUT_CAP",
                                  destination_type="WEBSITE", targeting=s["targeting"], start_time=s["start_time"],
                                  end_time=s["end_time"], status="PAUSED")["id"]
-        if not a.get("video_id"):
+        if a.get("image") and not a.get("image_hash"):
+            a["image_hash"] = upload_image(a["image"])
+        if a.get("video") and not a.get("video_id"):
             a["video_id"] = upload_video(a["video"], a["name"])
         if not a.get("image_hash"):
             thumb = Path(a["video"]).with_suffix(".thumb.jpg")
@@ -144,10 +147,15 @@ def build(spec_path):
             a["image_hash"] = upload_image(thumb)
         Path(spec_path).write_text(json.dumps(s, indent=1) + "\n")
         if not a.get("creative_id"):
-            story = {"page_id": s["page_id"], "instagram_user_id": s["instagram_user_id"],
-                     "video_data": {"video_id": a["video_id"], "image_hash": a["image_hash"], "title": s["title"],
-                                    "message": s["message"],
-                                    "call_to_action": {"type": "SHOP_NOW", "value": {"link": s["link"]}}}}
+            cta = {"type": "SHOP_NOW", "value": {"link": s["link"]}}
+            msg = a.get("message", s["message"])
+            story = {"page_id": s["page_id"], "instagram_user_id": s["instagram_user_id"]}
+            if a.get("image"):
+                story["link_data"] = {"image_hash": a["image_hash"], "link": s["link"], "name": s["title"],
+                                      "message": msg, "call_to_action": cta}
+            else:
+                story["video_data"] = {"video_id": a["video_id"], "image_hash": a["image_hash"], "title": s["title"],
+                                       "message": msg, "call_to_action": cta}
             a["creative_id"] = post(f"{act()}/adcreatives", name=a["name"], object_story_spec=story,
                                     degrees_of_freedom_spec=dof)["id"]
         if a.get("ad_id"):   # a new video for an existing ad: swap its creative, status untouched

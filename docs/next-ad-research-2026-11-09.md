@@ -97,3 +97,18 @@ no render cost, and it finds the winning line before any video is paid for.
 2. A free Higgsfield price estimate (`higgsfield_video.py`) before any paid run; not run yet.
 3. The Nov 10 read of the running ads, in case one sells.
 4. A new ad goes back to Meta review and needs the AI label ticked again (the 7.5 hour gap of 2026-11-07).
+
+## Built, paused (owner "Yes, build them", 2026-11-09)
+- **Campaign 120252181065820383, "Black card necklace, 3 openings 2026-11"**, 6 ads, each in its own ad set, all
+  PAUSED (`reels/ads/black-card-v2/meta_spec.json` holds every id). Same audience as the first test: US men 35 to
+  64. As built: 15.81 shekels a day per ad set, 2026-11-14 09:35 to 2026-11-16 09:35 UTC, so all 6 for the full 2
+  days would be at most 189.72 shekels. The owner switches on and may change the budget and the dates.
+- **Videos** (`make_black_card_v2.py`): 4:5, 19.9 s (girl dads), 19.4 s (a letter), 19.4 s (not good at saying it).
+  About 3 s of the real hand-held photo animated by Kling 3 Pro (take 2 of 2, $1.12 for both; frames checked: the card's
+  words unchanged, natural hands), the opening line in a white box on top and spoken, "AI-animated photo" on screen;
+  then 4 card lines read by the voice over moving crops of the real photo (To my daughter; braver, stronger, smarter;
+  the promise; Love, Dad: 2 card lines left out to stay under 20 s); then the real photo with $34.99, free US
+  shipping, the 30 day full refund and the Dec 5 date. The ad text says the first seconds are AI-animated.
+- **Stills**: the real photo, the opening line on top, a bar with $34.99, free US shipping and the 30 day refund. No AI.
+- **Before switching on:** Meta asked for its AI label to be ticked again after a new creative on 2026-11-07 (a 7.5
+  hour gap); the 3 videos likely need it. Reading the result is `python meta_ad.py read 120252181065820383`.
