@@ -114,3 +114,18 @@ Both versions should end on the real card being read, the one proven beat we can
 situation a dad recognises. Cartoon: an illustrated 2D or handmade look (felt, paper), never glossy 3D. Real people:
 ordinary faces and rooms in close-ups, a film look with grain, the necklace shown on the real photo.
 
+## Third pass, same day (owner: "Download sound")
+Sound of thecroctheory, Higgsfield "Inside AI" and an e.l.f. post downloaded with the owner's yes, transcribed and
+deleted; HILLS's sound was refused by Instagram to a logged-out download and cookies were not used. The e.l.f. post and
+the song ad's pictures were watched (muted).
+- **Two big brands chose handmade stop-motion for Christmas 2026:** Strathberry (felt) and e.l.f. (puppets, 56.6K likes
+  on the behind-the-scenes). e.l.f.'s director: "both they and us really wanted to use their actual makeup on the
+  puppets". The real product inside the handmade film is the model for a cartoon that keeps our real necklace real.
+- **Showing the human craft is itself content people like** (e.l.f.'s behind-the-scenes), the opposite of Coca-Cola's
+  faked AI behind-the-scenes.
+- **The loved AI cartoon is a voiced skit:** distinct voices per character, a conflict, a twist, a short lesson at the end.
+- **"Inside AI" jokes about AI's own flaws** ("six fingers", "Absolute slop"); owning the AI instead of hiding it.
+- **`hear.py` calibration:** a real human voice (e.l.f.'s director) scored 53% "flat robotic text-to-speech" in one
+  6 s slice. Its robotic label is not reliable on its own; the 2026-11-09 Roger versus Liam scores are weak evidence.
+  The owner picked Roger by ear, which stands.
+
