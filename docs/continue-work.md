@@ -23,6 +23,14 @@ machine that has the keys.
 - Frames of a reel can be read in the built-in browser without a download: pause the video, seek it by script and
   draw six frames to a sheet, then take a picture of the sheet (the ORO study did 140 frames this way).
 
+- The same day the owner approved two of its cards. Card 1: goal 5 is judged on kept profit (eBay profit minus
+  Meta ads and the rows in `product data/outside_spend.json`; add a row the day a session spends money on a tool).
+  Card 2 ("Yes, stop all four"): Etsy work, Pinterest pins, cold emails and Amazon are stopped; 1 post a day, the
+  eBay post at 15:00 UTC. Five cards remain for the 2026-11-15 page.
+- Found and not fixed: `python meta_post.py --selftest` fails since the white necklace listing ended on 2026-11-07
+  ("daughter-love-knot-necklace-card is not live"), because the gift page's list still names it. The live gift page
+  may still link to that ended listing; a page change is shown to the owner first.
+
 ## Where the 2026-11-09 session stopped
 - **The drop-off Reel** (AI real people, the card read on the real photo; `reels/ads/dropoff/`,
   `docs/black-card-two-scripts-2026-11-09.md`) posts as post 198 on 2026-11-10 at 15:00 UTC with Meta's AI info
@@ -46,10 +54,10 @@ machine that has the keys.
 ## Waiting on the owner
 - The 2026-11-15 review (calendar `nov15-decision-page`): nothing New until then except what the owner approves
   by name (the 2026-11-09 ads and Reel were approved that way).
-- Charter questions found by the memory test: goal 9 says Etsy designs are priced $6 to $10, but live listings sell
-  at $5 and $14; goal 6 gives the pins no deadline, while `goals.py` and the dashboard measure them by 2026-11-15.
-- Owner only: remove Pinterest pin 1124774075719155231 by hand; create the daily cold-email routine
-  (calendar `outreach-routine-setup`); record the third Pinterest demo video (`docs/marketing/pinterest_demo_3.md`).
+- Owner only: remove Pinterest pin 1124774075719155231 by hand; if Etsy's auto-renew is on, switch it off (the 18
+  listings expire about 2027-02-23 and a renewal costs $0.20 each). The cold-email routine and the third Pinterest
+  demo video are no longer asked for (stopped 2026-11-10), and the two charter questions about goals 6 and 9 are
+  moot for the same reason.
 
 ## Standing limits
 - The oval watch eBay ad is read on 2026-11-11 (calendar `watch-ad-readout`); do not change it before.

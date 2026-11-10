@@ -226,11 +226,11 @@
    "why": "Owner, 2026-09-26: no pins by hand, posting waits for approval. Until then pins go out only through Metricool, at most 20 a month (owner 2026-10-03), and goal 6's 2-a-day count waits.",
    "then": "Read the owner's Gmail for Pinterest's answer. Not submitted yet: remind the owner of the third demo video (docs/marketing/pinterest_demo_3.md) in one line and move due 7 days on. Submitted, no answer: move due 7 days on, say nothing else. Granted: show the owner (1) creating the 5 new boards through marketing_pins_post.py --create-board, one yes, and (2) the first dry-run batch of 2 to 3 singles; post only on the owner's go, per docs/marketing/growth_sop.md.",
    "repeat_days": 7,
-   "done": false,
+   "done": true,
    "goal": "pin-attention",
    "last_result": "2026-10-05: REJECTED a second time (email from pinbot and Pinterest support). The demo showed the sign-in but not the app using Pinterest. Next: the owner records the third demo (docs/marketing/pinterest_demo_3.md) and resubmits; check for the answer after that.",
    "last_read": "2026-11-10",
-   "outcome": "2026-11-10: nothing from Pinterest since the 2026-10-05 decline (only the October newsletter, 2026-10-15). Owner reminded of the third demo video."
+   "outcome": "CLOSED 2026-11-10. Owner 'Yes, stop all four', 2026-11-10 (card 2 of docs/structure-audit-2026-11-10.md; docs/owner-decisions.md): Pinterest pins stopped, so the access request is no longer followed up. Not granted when last read."
   },
   {
    "id": "canada-test-policy-check",
@@ -297,8 +297,10 @@
    "why": "Owner, 2026-09-30: registration paused at the deposit step while Payoneer approves a USD receiving account (up to 3 business days); Payoneer approved the same day. 2026-10-01: Amazon emailed that the proof of address (a Hebrew bank statement) is not in a supported language; a different document must be uploaded in Seller Central within 10 days, so by 2026-10-11. Tried: the Interactive Brokers statement (no address on it) and First International's English account letter (branch address only). Left: a written request to the bank through its app or site for an English letter with the home address, or a notarized English translation of the Hebrew statement (notary fee, the owner's call). The due date is a check-in, not a deadline the owner set. 2026-10-03: goal 8 parked to 2026-11-15 (owner chose 'Park Amazon to Nov 15'); finishing the paperwork before then is the owner's choice, and no Amazon listing is prepared until the owner says Amazon starts.",
    "then": "On 2026-11-15: show the owner goal 3's result and ask in one reply whether Amazon starts. Not starting: mark this done and propose dropping goal 8. Starting but the account is not approved: ask the owner where it is stuck (Payoneer, the identity check or the video call) and move due 7 days on. Starting and approved: mark this done, check 2-step codes moved to the owner's authenticator app, then prepare the first Amazon listing from a live non-kit single that clears $1.00 with Amazon's fees, for the owner's yes (AMAZON dial, ask). Build it ONLY from the supplier record (AliExpress cost, options, stock, delivery, the supplier's photos and video), our own work (our copy, our image files in kit images/, item specific values the supplier record proves) and Amazon's own data (Amazon search, Amazon's fees and category rules). Never from eBay API data: not the eBay price (it was set from other sellers' eBay prices and sales counts), not the product file's evidence block, not eBay sales counts, other sellers' listings or eBay's category data, and not the eBay-hosted copies of our photos. The eBay API License Agreement forbids using eBay content to build or augment a service competitive to eBay (owner asked for this check, 2026-10-02).",
    "repeat_days": null,
-   "done": false,
-   "goal": "amazon-first-sale"
+   "done": true,
+   "goal": "amazon-first-sale",
+   "last_read": "2026-11-10",
+   "outcome": "CLOSED 2026-11-10. Owner 'Yes, stop all four', 2026-11-10 (card 2 of docs/structure-audit-2026-11-10.md; docs/owner-decisions.md): the answer is that Amazon does not start. Goal 8 left the charter."
   },
   {
    "id": "two-photo-listings-photo-fix",
@@ -765,7 +767,7 @@
    "due": "2026-11-14",
    "what": "Prepare one page for the owner's 2026-11-15 decisions, with every result beside each decision",
    "why": "Promised to the owner 2026-10-18: everything that lands on 2026-11-15 on one page so it can be answered in one reply. Includes the bundle question the owner asked about 2026-10-18 to 10-19 ('should I?'): Claude advised waiting, because an add-on raises order value, not the sales count goal 3 needs, and the only listings that sell are the wrong place to experiment before that date.",
-   "then": "One page, plain words: goal results (sales, pins, Facebook and Instagram); the 15 kits (reprice to what each category sells at, turn the best into an option on a single, or end), with their clicks, views and sales since 2026-09-16; Amazon start or not; channel ideas held to that date (docs/expansion-review-2026-10-12.md, the Mark Builds Brands guide weighed 2026-10-18 in docs/owner-decisions.md); a bundle offered as a second option on a single that has sold (first candidate manicure_set_18pc_green if it is still KEEP, an add-on from the same supplier, priced from verify.py), with the price and profit it would carry; US stock for 2 or 3 proven products; the MEDIA dial and the build pause that end that day; the charter entries due for review. Link the store-flow page the owner asked for on 2026-11-08 (Hormozi's value equation, Core Four and money model applied to the store, with his lens on each 2026-11-15 decision): https://claude.ai/artifact/3YKc9U7smVDFyKHehbPDc2. Read it with the Artifact tool, refresh every number from the sources in its footer, and republish it to the same link before the owner reads it. Added 2026-11-08 (owner 'ok. agreed.', docs/owner-decisions.md): Etsy, Pinterest and the cold emails, keep or stop, each with its put-in and came-out numbers (docs/traffic.md, outside eBay); the three post rules from docs/reels-findings-2026-11-08.md (no standing rule from a test on under 100 viewers, which strikes rule 7g's standing; the one eBay post a day to 3 named products for 28 days; posts judged on sends and saves per 100 reached, the channel on outside eBay views in 3 days); and the black card necklace sample and supplier video, asked only if Instagram stays. Ask for one reply. Mark this done.",
+   "then": "One page, plain words: goal results (sales, pins, Facebook and Instagram); the 15 kits (reprice to what each category sells at, turn the best into an option on a single, or end), with their clicks, views and sales since 2026-09-16; Amazon start or not; channel ideas held to that date (docs/expansion-review-2026-10-12.md, the Mark Builds Brands guide weighed 2026-10-18 in docs/owner-decisions.md); a bundle offered as a second option on a single that has sold (first candidate manicure_set_18pc_green if it is still KEEP, an add-on from the same supplier, priced from verify.py), with the price and profit it would carry; US stock for 2 or 3 proven products; the MEDIA dial and the build pause that end that day; the charter entries due for review. Link the store-flow page the owner asked for on 2026-11-08 (Hormozi's value equation, Core Four and money model applied to the store, with his lens on each 2026-11-15 decision): https://claude.ai/artifact/3YKc9U7smVDFyKHehbPDc2. Read it with the Artifact tool, refresh every number from the sources in its footer, and republish it to the same link before the owner reads it. Added 2026-11-08 (owner 'ok. agreed.', docs/owner-decisions.md): Etsy, Pinterest and the cold emails, keep or stop, each with its put-in and came-out numbers (docs/traffic.md, outside eBay); the three post rules from docs/reels-findings-2026-11-08.md (no standing rule from a test on under 100 viewers, which strikes rule 7g's standing; the one eBay post a day to 3 named products for 28 days; posts judged on sends and saves per 100 reached, the channel on outside eBay views in 3 days); and the black card necklace sample and supplier video, asked only if Instagram stays. Ask for one reply. Mark this done. Decided early on 2026-11-10 (owner 'Yes, stop all four', docs/owner-decisions.md), so leave them off the page except as one line: Etsy work, Pinterest pins, the cold emails and Amazon are stopped; goal 5 is judged on kept profit (owner 'Yes, as shown').",
    "repeat_days": null,
    "last_read": null,
    "outcome": null,
@@ -942,7 +944,9 @@
    "why": "The demand-led half of the burst. In the Jewish holiday printables niche, games and activities show the strongest view counts measured on 2026-10-24: a Hanukkah bingo listing at 2,671 views, a Rosh Hashanah kids craft at 5,963. The ten kits on day 1 are the design-led bet; these ten test whether format beats design.",
    "then": "Build ten games and activity printables (bingo sets, memory match, dreidel scorecards, colouring and activity packs) in the same design system, show them in one reply with prices, and on the owner's yes publish them one at a time and add their ids to product data/etsy/listings.json. Stop at ten for the day.",
    "repeat_days": null,
-   "outcome": "Held 2026-10-25 by the owner ('Hold burst'), on Claude's advice: 18 live Etsy listings had about 10 views between them, so covers, not count, hold the line back. Comes back once the owner's own photos are on the covers (etsy-own-photos); ask the owner again then, do not build before. 2026-11-01: still held, no owner photos yet (etsy-own-photos); due moved to 2026-11-07 to sit with the photo check. 2026-11-10: still held, no owner photos yet; due moved to 2026-11-17 with the photo check."
+   "outcome": "CLOSED 2026-11-10. Owner 'Yes, stop all four', 2026-11-10 (card 2 of docs/structure-audit-2026-11-10.md; docs/owner-decisions.md): new Etsy designs stopped, so the ten Hanukkah games are not made or published.",
+   "done": true,
+   "last_read": "2026-11-10"
   },
   {
    "id": "etsy-burst-day3",
@@ -964,7 +968,8 @@
    "then": "Read each listing id in product data/etsy/listings.json and print views and favourites. Classify each: invisible (no views) gets new tags and a new cover, seen but ignored (views, no favourites) gets a new price or cover, wanted (favourites) gets a clearer description and file list. Change one element only, retire a design after two failed changes, and write the outcome in the journal so the next design starts from it. Record the total attention spent on the owner that week against the 60 minute cap.",
    "repeat_days": 7,
    "last_read": "2026-11-10",
-   "outcome": "2026-11-10: 18 listings, 24 views (20 on 2026-11-01; +4, all on blessings-navy), 0 favourites, 0 sales; 8 with no views, 10 seen with no favourite. No change made: covers wait for the owner's photos, tags and prices need the owner's yes and the desktop (no Etsy write key in the cloud)."
+   "outcome": "CLOSED 2026-11-10. Owner 'Yes, stop all four', 2026-11-10 (card 2 of docs/structure-audit-2026-11-10.md; docs/owner-decisions.md): Etsy work stopped, so no weekly change is made. Read 2026-11-10: 18 listings, 24 views, 0 favourites, 0 sales, 8 listings with 0 views.",
+   "done": true
   },
   {
    "id": "wb8-mod-loads-check-2026-10-25",
@@ -1025,7 +1030,10 @@
    "what": "Hanukkah starts the evening of 2026-12-04: let the Etsy posts and pins of 2026-12-01 to 2026-12-12 say a download can be printed the same evening",
    "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 7: a download has no shipping cutoff, so Etsy sells to the last day. Hanukkah 2026 runs from the evening of 2026-12-04 to 2026-12-12 (web read 2026-10-25, Hebrew calendar listings).",
    "then": "Add one line to docs/marketing/meta.md rule 7h for those dates: an Etsy caption may say \"Print it tonight.\" (true for every design: Etsy delivers the files at purchase). Commit to master. Change no live listing.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "last_read": "2026-11-10",
+   "outcome": "CLOSED 2026-11-10. Owner 'Yes, stop all four', 2026-11-10 (card 2 of docs/structure-audit-2026-11-10.md; docs/owner-decisions.md): Etsy posts and pins stopped, so there is no caption to change."
   },
   {
    "id": "etsy-last-minute-2026-12-08",
@@ -1034,7 +1042,10 @@
    "what": "Propose to the owner: from 2026-12-10 to 2026-12-24, lean the posts and pins on Etsy downloads, because an eBay gift ordered after about 2026-12-10 no longer lands before Christmas",
    "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 7. Expedited shows buyers up to 15 days (shipping_policy_apply.SHOWN_LATEST), and from 2026-11-20 a Christmas product passes only on Expedited (scout.CHRISTMAS_FAST_FROM). A download arrives at purchase.",
    "then": "Re-read SHOWN_LATEST and the Etsy views and favourites. Show the owner in one line which daily post slots and how many pins would move to Etsy designs from 2026-12-10, and which Christmas designs are live by then. Change nothing before the owner's yes.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "last_read": "2026-11-10",
+   "outcome": "CLOSED 2026-11-10. Owner 'Yes, stop all four', 2026-11-10 (card 2 of docs/structure-audit-2026-11-10.md; docs/owner-decisions.md): Etsy posts and pins stopped, so nothing is proposed."
   },
   {
    "id": "etsy-pins-readback-2026-10-28",
@@ -1080,7 +1091,8 @@
    "then": "If no photos have arrived, remind the owner in one line of the shot list given 2026-10-25. When they arrive: crop to 2000 x 2000 for the cover, keep the design in focus, no faces, and put each on its listing as the new first photo with etsy_publish.replace on the desktop. Record the change for the weekly read.",
    "repeat_days": null,
    "last_read": "2026-11-10",
-   "outcome": "2026-11-10: no photos yet; owner reminded."
+   "outcome": "CLOSED 2026-11-10. Owner 'Yes, stop all four', 2026-11-10 (card 2 of docs/structure-audit-2026-11-10.md; docs/owner-decisions.md): Etsy work stopped, so the owner is not asked for photos.",
+   "done": true
   },
   {
    "id": "meta-ads-question-2026-11-15",
@@ -1571,7 +1583,9 @@
    "why": "Owner 'Yes, save it for the review', 2026-11-04. The plan is docs/shop.md section 4, 'Cold email plan'. Held under goal 3's rule that a new channel waits for 2026-11-15 unless the owner says go ahead. The 3 gift guide drafts in Gmail (gift-guide-replies) are separate: the owner said 'No' to sending them on 2026-11-04 and they stay unsent.",
    "then": "Show the plan in a few plain lines. On yes: first a lawyer's check of Israel's anti-spam law (the owner arranges it; Claude never pays), then 10 a day as the plan says. On no: mark done. Never send any email without the owner's yes for that day's batch.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-11-10",
+   "outcome": "CLOSED 2026-11-10. Owner 'Yes, stop all four', 2026-11-10 (card 2 of docs/structure-audit-2026-11-10.md; docs/owner-decisions.md): decided early: cold emails stopped, the OUTREACH_EMAIL dial reads never. 9 sent on 2026-11-04, 1 bounced, 0 replies on file (Gmail not re-read 2026-11-10)."
   },
   {
    "id": "outreach-routine-setup",
@@ -1581,9 +1595,9 @@
    "why": "Owner 'Yes automatic', 2026-11-04 (charter dial OUTREACH_EMAIL). A routine made from a chat cannot carry the Gmail connector (create_trigger refused connectors for this organization), so the first try, trig_01Xp8k926KDz6RtzYoMZqZtD, was deleted the same day before it ran. Steps for the owner: claude.ai/code/routines, New routine, daily at 13:17 New York time, this environment, Gmail on, prompt: 'Attach the repository contactinboxroi-max/wavebreak8 with the add_repo tool if it is not in this session, clone it, check out master, then follow docs/marketing/outreach-routine.md exactly.'",
    "then": "Remind the owner in one line until it exists (list_triggers shows a routine whose prompt names docs/marketing/outreach-routine.md). Then mark done.",
    "repeat_days": null,
-   "done": false,
+   "done": true,
    "last_read": "2026-11-10",
-   "outcome": "2026-11-10: no routine naming outreach-routine.md exists (list_triggers); owner reminded."
+   "outcome": "CLOSED 2026-11-10. Owner 'Yes, stop all four', 2026-11-10 (card 2 of docs/structure-audit-2026-11-10.md; docs/owner-decisions.md): cold emails stopped, so the owner does not create the routine. No reminder goes to the 8 writers."
   },
   {
    "id": "hf-free-video-test",
@@ -1799,7 +1813,9 @@
    "why": "Owner \"Reels ideas 5 and 3\", 2026-11-07 (docs/reels-findings-2026-11-06.md items 5 and 3).",
    "then": "Count the Metricool pins already used this month, then show the owner the pins (image, title, date, eBay link) and wait for 'go pins'. Mark done when the owner has answered.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-11-10",
+   "outcome": "CLOSED 2026-11-10. Owner 'Yes, stop all four', 2026-11-10 (card 2 of docs/structure-audit-2026-11-10.md; docs/owner-decisions.md): Pinterest pins stopped, so no last chance pins are proposed."
   },
   {
    "id": "reels-named-buyer-test",
@@ -2076,9 +2092,9 @@
    "id": "structure-audit-cards",
    "due": "2026-11-14",
    "goal": "profit",
-   "what": "Put the six open owner cards of the 2026-11-10 structure audit on the 2026-11-15 decision page (card 1 was approved and done 2026-11-10)",
+   "what": "Put the five open owner cards of the 2026-11-10 structure audit on the 2026-11-15 decision page (cards 1 and 2 were approved and done 2026-11-10)",
    "why": "Owner asked 2026-11-10 for the store's structure and workflows to be checked against the profit goal with Hormozi's ideas (docs/structure-audit-2026-11-10.md). Its cards change the charter, money or the account, so each needs the owner's yes.",
-   "then": "On the nov15-decision-page, beside each matching decision: card 2 (stop Etsy, Pinterest, cold emails and Amazon), card 3 (28 days of listing work on the balaclava family and rivals that ship from China), card 4 (US stock, costed at the US rivals' price), card 5 (eBay selling limit or fewer units a listing), card 6 (no necklace Priority ad on 2026-11-14 unless a necklace sold), card 7 (the cold email routine's Gmail access). Re-read every number first. Mark done when the owner has answered.",
+   "then": "On the nov15-decision-page, beside each matching decision: card 3 (28 days of listing work on the balaclava family and rivals that ship from China), card 4 (US stock, costed at the US rivals' price), card 5 (eBay selling limit or fewer units a listing), card 6 (no necklace Priority ad on 2026-11-14 unless a necklace sold), card 7 (the cold email routine's Gmail access). Re-read every number first. Mark done when the owner has answered.",
    "repeat_days": null,
    "done": false
   }

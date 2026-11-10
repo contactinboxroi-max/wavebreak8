@@ -99,7 +99,8 @@ makes. That is "better", not "more of everything".
    far: Meta ads 146.66 shekels on the necklace across both rounds (about $46.37 at the plan's rate; 342 clicks,
    0 necklace orders) and about $10.77 of AI video. Proposed: the daily reading gains one line, "spent outside
    eBay this month", from a small ledger file. Needs a yes because it changes goal 5's wording.
-2. **One channel until it pays.** The 2026-11-15 page already asks keep or stop for Etsy (18 listings, 0 sales),
+2. **DONE 2026-11-10 (owner "Yes, stop all four"; `docs/owner-decisions.md`): one channel until it pays.** As first
+   written: the 2026-11-15 page already asks keep or stop for Etsy (18 listings, 0 sales),
    Pinterest (306 views, 3 clicks), cold emails (9 sent, 0 replies on 2026-11-08) and Amazon. Hormozi's answer to
    an owner in the same spot was to stop the three weak ones and put everything on the one that carries the rest,
    and that deciding to stop is "some of the best money you ever spend". Recommendation: stop all four, and keep

@@ -1,5 +1,9 @@
 # wavebreak8 growth SOP - free levers (offers to watchers + feedback + cadence)
 
+**PINTEREST PINS STOPPED 2026-11-10 (owner "Yes, stop all four", 2026-11-10; `docs/owner-decisions.md`).** No new pins, by API, by Metricool or by hand; the
+access request is no longer followed up; goal 6 left the charter (306 views and 3 clicks since 2026-09-26). The pin
+sections below are the record. Offers to watchers and feedback requests carry on.
+
 Standing playbook for the FREE, repeatable growth moves that do NOT need a script. Every action
 here is buyer-visible or account-level, so the OWNER runs it. Claude prepares copy and reminders;
 owner clicks. No em dashes (project rule). No paid spend beyond the Promoted Listings already live.

@@ -331,10 +331,10 @@ def selftest():
 
     real = load()
     want("the real charter loads and obeys its own rules", not check(real))
-    want("the owner's goal order holds: orders, no-loss, sales, standing, profit, pins, meta, amazon, etsy",
+    want("the owner's goal order holds: orders, no-loss, sales, standing, profit, meta, etsy "
+         "(pins and Amazon left the charter 2026-11-10, owner 'Yes, stop all four')",
          [g["id"] for g in goals()] == ["orders-arrive", "no-loss", "feedback-runway",
-                                        "standing", "profit", "pin-attention",
-                                        "meta-clicks", "amazon-first-sale", "etsy-first-sale"])
+                                        "standing", "profit", "meta-clicks", "etsy-first-sale"])
     want("the kits freeze is lifted (owner, 2026-10-20), so it no longer holds pro-dive-kit",
          frozen("pro-dive-kit", "LISTING", "2026-10-20") is None)
 
@@ -363,12 +363,10 @@ def selftest():
     bad = json.loads(json.dumps(real))
     next(g for g in bad["goals"] if g["id"] == "feedback-runway")["work"]["pass_min"] = 0.5
     want("a minimum passes count that is not a whole number is refused", bool(check(bad)))
-    want("orders carry a 24-hour pay limit, pins 2 a day",
-         goal("orders-arrive")["work"]["pay_within_hours"] == 24
-         and goal("pin-attention")["work"]["pins_per_day"] == 2)
-    bad = json.loads(json.dumps(real))
-    next(g for g in bad["goals"] if g["id"] == "pin-attention")["work"]["pins_per_day"] = 2.5
-    want("half a pin a day is refused", any("pins_per_day" in p for p in check(bad)))
+    want("orders carry a 24-hour pay limit", goal("orders-arrive")["work"]["pay_within_hours"] == 24)
+    want("cold emails are stopped and Etsy work is marked stopped (owner 'Yes, stop all four', 2026-11-10)",
+         dial("OUTREACH_EMAIL")[0] == "never" and goal("etsy-first-sale").get("stopped") == "2026-11-10"
+         and limit("social_posts_max_per_day") == 1)
 
     # The real charter holds no freeze since 2026-10-20, so these read a test freeze.
     fake = json.loads(json.dumps(real))

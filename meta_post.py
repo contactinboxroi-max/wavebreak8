@@ -467,6 +467,8 @@ def gates(post, now, history, need_card=True):
         problems.append(f"{post['key']} is frozen for SOCIAL_POST")
     if charter.dial("SOCIAL_POST")[0] == "never":
         problems.append("the SOCIAL_POST dial reads never")
+    if p.get("etsy") and charter.goal("etsy-first-sale").get("stopped"):
+        problems.append("Etsy posts stopped on " + charter.goal("etsy-first-sale")["stopped"] + " (charter goal 9)")
     if p.get("page"):
         problems += page_problems(post, p)
     elif post.get("video"):

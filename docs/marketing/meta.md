@@ -242,7 +242,10 @@ tracking. Tap the link below."
    ends after the 2026-10-25 20:00 UTC slot, and carousels go back to the broad opening unless the owner
    approves the named one at the read. **ENDED, read 2026-10-30:** broad led by the rule (median reach 3
    against 2, 8 posts per arm, on 1 to 4 accounts per post), so the broad opening stays.
-7h. **Since 2026-10-25 (owner "Yes 1 to 7 plus drafts", 2026-10-24, idea 6): the 01:00 UTC slot is an Etsy
+7h. **STOPPED 2026-11-10 (owner "Yes, stop all four", 2026-11-10; `docs/owner-decisions.md`): no Etsy design post, and the 01:00 UTC slot stays empty.**
+   The carousel routine does not fill it, `meta_post.py` refuses any `etsy-` post (charter goal 9 `stopped`), and
+   the day's limit is 1 post, the eBay post at 15:00 UTC. As it ran until then:
+   **Since 2026-10-25 (owner "Yes 1 to 7 plus drafts", 2026-10-24, idea 6): the 01:00 UTC slot is an Etsy
    design.** One of the 3 daily posts is a single photo post of one Etsy design (key `etsy-<slug>` from
    `product data/etsy/listings.json`): its picture one of that listing's own Etsy images, its Facebook link
    the Etsy listing, its Instagram caption ending "On Etsy: search Wavebreak8." (the bio link opens the eBay

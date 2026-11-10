@@ -1,5 +1,9 @@
 # The daily gift writer email routine
 
+**STOPPED 2026-11-10 (owner "Yes, stop all four", 2026-11-10; `docs/owner-decisions.md`).** The `OUTREACH_EMAIL` dial reads `never`: no email, no reminder,
+and the owner does not create the routine. 9 were sent on 2026-11-04 (1 bounced, 0 replies on file). Nobody in
+`product data/outreach.json` is emailed again. Everything below is the record of how it ran.
+
 What the routine does, step by step. The owner approved it on 2026-11-04 ("Yes automatic"): charter dial
 `OUTREACH_EMAIL`, auto, at most 10 new emails a day, sent from the owner's Gmail without asking. The plan
 and its reasons are `docs/shop.md` section 4, "Cold email plan"; the list of everyone contacted is

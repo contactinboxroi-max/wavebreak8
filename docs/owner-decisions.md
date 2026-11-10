@@ -2525,3 +2525,30 @@ targets did not change ($250 a month by 2027-04-30, $1,000 by 2027-10-31).
   (`PREMIUM_AD_FEES`, $6.33 in November so far), so November had read plus $3.66.
 - **Cost of the change:** on a computer without the Meta key goal 5 reads unknown, never an old number. Tool rows
   depend on a session or the owner entering them.
+
+## 2026-11-10: Etsy work, Pinterest pins, cold emails and Amazon stopped (owner: "Yes, card 2", then "Yes, stop all four")
+
+Card 2 of the structure audit (`docs/structure-audit-2026-11-10.md`), decided five days before the 2026-11-15 review
+that was to ask the same four questions. The owner was shown the numbers, what stops, what stays, the case against,
+and the other choice ("All but Etsy": let Etsy run as planned to 2026-12-31), and chose to stop all four.
+- **Read that day:** Etsy, 18 listings since 2026-10-23, $3.60 of fees, 24 views, 0 favourites, 0 sales, 8 listings
+  with 0 views. Pinterest, 306 views and 3 clicks since 2026-09-26 against 5,000 and 50. Cold emails, 9 sent on
+  2026-11-04, 1 bounced, 0 replies on file (Gmail not re-read that day). Amazon never started. eBay: 5 sales.
+- **Told to the owner before the yes:** none of the three was proven to fail. The Etsy designs are for Hanukkah
+  (2026-12-04), 9 emails is far under the plan's own stop rule of 60, and Pinterest never got full access. This is
+  a decision about focus (Hormozi: one channel until it pays), not a verdict on the channels.
+- **Etsy (goal 9):** no new designs (the 2026-11-17 burst of ten is dropped), no weekly changes, no Etsy posts or
+  pins. The 18 listings stay live until they expire, about 2027-02-23, and the daily check still counts a sale.
+  Goal 9 carries `stopped: 2026-11-10`; `meta_post.py` refuses any Etsy post while it does. Post 199 (Etsy,
+  2026-11-11 01:00 UTC) was dropped from the queue before it went out.
+- **Posts (goal 7):** 1 a day from today, the eBay post at 15:00 UTC (`social_posts_max_per_day` 2 to 1).
+- **Pinterest (goal 6):** left the charter. No new pins (none were scheduled in Metricool), the access request is
+  no longer followed up, the third demo video is no longer asked of the owner. Existing pins stay up.
+- **Cold emails:** the `OUTREACH_EMAIL` dial reads never. No routine, no reminder to the 8 writers; nobody on the
+  list is emailed again.
+- **Amazon (goal 8):** does not start, and left the charter.
+- **Diary:** 10 open items closed with this decision as their outcome.
+- **Coming back:** only on the owner's word. Claude raises them again only after a full month in which kept profit
+  (goal 5) is on its line.
+- **Left to the owner:** if Etsy's auto-renew is on, switch it off (a renewal is $0.20 a listing).
+- **Not changed:** the Etsy listings themselves, existing pins and posts, Facebook and Instagram, the Meta ads.

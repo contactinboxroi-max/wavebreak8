@@ -1,5 +1,10 @@
 # Etsy: gift stationery, digital downloads
 
+**STOPPED 2026-11-10 (owner "Yes, stop all four", 2026-11-10; `docs/owner-decisions.md`).** No new designs, no weekly changes, no Etsy posts or pins, and
+nothing is asked of the owner. The 18 listings stay live until they expire, about 2027-02-23, and the daily check
+still counts a sale (charter goal 9). Read that day: 24 views, 0 favourites, 0 sales. Everything below is how the
+line ran until then, kept as the record. It comes back only on the owner's word.
+
 Written 2026-10-24, the day the line entered the charter. The goal, the gauge, the price band and
 the stop rule live in `product data/autonomy/charter.json` (goal 9, `etsy-first-sale`). This file
 holds how the work is done and what was read from Etsy, and nothing that the charter already says.
