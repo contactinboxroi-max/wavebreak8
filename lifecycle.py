@@ -43,11 +43,18 @@ and keeps its place in the first 200 results under `rank` in the status file. In
 them: a listing not in the first 200 for its own words is a visibility problem whatever its photo.
 Best Match without a buyer's sign-in is the organic skeleton of the page, not a screenshot of it.
 
+WHAT ITS RIVALS' TITLES SAY (owner "Yes, build it", 2026-11-10). With that rank read, a listing shown
+under 100 times in 28 days gets one more search: the words at least half of its rivals' titles carry
+and its own title lacks (rival_gap), kept under `rank.gap` and printed beside a due fix. It is what
+a title fix starts from. A lead for the eye, never a check: see GAP_Q below for its one known limit.
+
 READ-ONLY toward eBay. --live writes only `product data/lifecycle_status.json`.
 Exit codes: 0 nothing due, 10 a fix or an end is due, 1 could not check.
 """
 import argparse
+import collections
 import datetime as dt
+import html
 import json
 import re
 import sys
@@ -86,7 +93,7 @@ def fix_kind(shown):
 def main_words(title, n=4):
     """The first n words of a title a buyer would type: no numbers, sizes, colours or filler.
     Short on purpose: Browse ANDs every word, and a six-word query once matched nothing."""
-    import html   # eBay's GetItem sends Men&apos;s, which read as "Men apos s" (2026-10-28)
+    # html.unescape: eBay's GetItem sends Men&apos;s, which read as "Men apos s" (2026-10-28)
     return " ".join([w for w in re.findall(r"[A-Za-z][A-Za-z'-]*", html.unescape(title or ""))
                      if w.lower() not in NOT_SEARCHED and len(w) > 1][:n])
 
@@ -103,7 +110,55 @@ def rank_words(rk):
     if not rk:
         return ""
     where = f"#{rk['rank']}" if rk["rank"] else f"not in the first {RANK_DEPTH}"
-    return f"ranks {where} of {rk['total']} for {rk['q']!r} ({rk['date']})"
+    g = rk.get("gap") or {}
+    lacks = (f"; of {g['of']} rival titles for {g['q']!r} most say "
+             + ", ".join(f"{w} ({c})" for w, c in g["lacks"][:6]) + ", this title does not") if g.get("lacks") else ""
+    return f"ranks {where} of {rk['total']} for {rk['q']!r} ({rk['date']}){lacks}"
+
+
+# THE TITLE WORDS CHECK (owner "Yes, build it", 2026-11-10). The balaclava's title lacked "Old Man"
+# and "Realistic", which most rival titles carry (docs/balaclava-research-2026-11-09.md), and nothing
+# compared a title with its rivals'. The numbers below were set on that one listing, read 2026-11-10:
+# eBay's first 60 results for its first 3 main words ("Funny Face Balaclava") were 27 different titles,
+# of which 17 say realistic, 16 old, 16 man and 14 winter. Its first 4 words (the rank query) gave 29
+# different titles and none of those words reached half, and 200 results deep none did either, which
+# is why the query is 3 words and 60 deep. A lead from one listing, never a check: only words that are
+# true of the item and that its record backs go into a title.
+GAP_Q, GAP_TOP, GAP_MIN, GAP_SHARE = 3, 60, 10, 0.5
+
+
+def _stems(title):
+    """{stem: word} for the words of a title a buyer could search by; a plural counts as its singular."""
+    ws = re.findall(r"[a-z][a-z'-]+", html.unescape(title or "").lower())
+    return {w[:-1] if len(w) > 3 and w.endswith("s") else w: w for w in ws if w not in NOT_SEARCHED}
+
+
+def title_gap(title, rivals):
+    """([(word, titles carrying it)], different rival titles): the words at least GAP_SHARE of the
+    rival titles carry and `title` lacks, most used first. A title repeated word for word counts
+    once (a listing with options comes back once per option). Under GAP_MIN titles it says nothing."""
+    rivals = list(dict.fromkeys(t.strip().lower() for t in rivals if t))
+    if len(rivals) < GAP_MIN:
+        return [], len(rivals)
+    ours, n, shown = _stems(title), collections.Counter(), {}
+    for t in rivals:
+        for s, w in _stems(t).items():
+            n[s] += 1
+            shown.setdefault(s, w)
+    return [(shown[s], c) for s, c in n.most_common()
+            if c >= GAP_SHARE * len(rivals) and s not in ours], len(rivals)
+
+
+def rival_gap(tok, title, like=None, own=None):
+    """{q, lacks, of}: title_gap against eBay's first GAP_TOP Best Match results for the first GAP_Q
+    main words of `like` (the listing a new card is priced on) or of the title itself. One Browse read.
+    ponytail: the rivals are whoever eBay ranks for those 3 words, so a title whose first words are
+    the wrong ones is compared with the wrong rivals; a hand-picked search is the upgrade."""
+    import ctr_scout as C
+    q = main_words(like or title, GAP_Q)
+    _, rows = C.search(tok, q, limit=GAP_TOP)
+    lacks, of = title_gap(title, [r["title"] for r in rows if str(r["itemId"]).split("|")[1:2] != [str(own)]])
+    return {"q": q, "lacks": lacks, "of": of}
 
 
 def doubled(before, after, factor):
@@ -288,6 +343,9 @@ def read_live(today):
             try:
                 btok = btok or L.app_token()
                 rk = rank_read(btok, iid, snap["title"], today)
+                if room > 0 and fix_kind(last28[iid]["impressions"]) == "visibility":
+                    room -= 1     # rarely shown: one more read, for the words its rivals' titles carry
+                    rk["gap"] = rival_gap(btok, snap["title"], own=iid)
             except (Exception, SystemExit) as e:   # a failed search keeps the last read, says so
                 problems.append(f"{key}: the rank search failed ({type(e).__name__}: {str(e)[:80]})")
         rows[key] = {"itemId": iid, "stage": st, "words": words, "age": age, "rank": rk,
@@ -389,6 +447,9 @@ def selftest():
         ("an escaped apostrophe and a lone x are read right", main_words("Men&apos;s Heating Pad 60x30 cm"), "Heating Pad"),
         ("main words keep at most 4", main_words("Fishing Pliers Stainless Steel Split Ring Hook Remover"), "Fishing Pliers Stainless Steel"),
         ("an unranked read says so", rank_words({"date": "2026-11-01", "q": "q", "total": 900, "rank": None})[:26], "ranks not in the first 200"),
+        ("words most rival titles carry are named", title_gap("Funny Face Mask", [f"Old Man Masks {i}" for i in "abcdef"] + [f"Face Mask {i}" for i in "ghij"])[0], [("old", 6), ("man", 6)]),
+        ("a repeated title counts once, and too few say nothing", title_gap("Mask", ["Old Man Mask"] * 30), ([], 1)),
+        ("the daily line names them", rank_words({"date": "d", "q": "q", "total": 9, "rank": 1, "gap": {"q": "g", "lacks": [["old", 6]], "of": 10}}).endswith("; of 10 rival titles for 'g' most say old (6), this title does not"), True),
         ("title change -> visibility fix", detected_fix(changes(_s(), _s(title="New")), T, z)["kind"], "visibility"),
         ("no change, no fix", changes(_s(), _s()), []),
         ("half-read snapshot never compared", changes(_s(), _s(photo=None)), []),

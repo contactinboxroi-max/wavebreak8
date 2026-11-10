@@ -2061,6 +2061,16 @@
    "then": "Per post 200 to 203: Instagram average watch time and reach (meta_post.py per-post insights), and views from outside eBay of each listing in the 3 days after its Reel (analytics_report.py). Apply each test's win_rule in product data/brand_ab.json; read the no pitch arm's watch time also as a share of the cut's length (18.1, 11.6, 13.3 and 12.1 s). Tell the owner in plain words, close both tests, mark done.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "title-words-readout",
+   "due": "2026-12-08",
+   "goal": "feedback-runway",
+   "what": "Read the title words check (lifecycle.rival_gap, owner 'Yes, build it', 2026-11-10): were the words it named true of the item, and were retitled listings shown more",
+   "why": "Built 2026-11-10 on one listing: the balaclava's title lacked old, man and realistic, which 16 to 17 of the 27 different titles in eBay's first 60 results for 'Funny Face Balaclava' carry. Tried the same day on 4 more live titles: car (steering wheel cover) and tools (manicure set) read true, nothing for the peacock, and for the closet hanger it named shoe and organizer, which are another product's words, because its first main words are 'Tier Space Saving'. So it is a lead the eye judges, never a check.",
+   "then": "From product data/lifecycle_status.json: every listing whose rank carries a gap, the words named, and for each word whether it is true of the item (by eye, against the product file). From listings.json lifecycle.fixes: each visibility fix made since 2026-11-10 that added a named word, and times shown in the 28 days before against the days since (python lifecycle.py). Count the cards scout.py confirm stopped only if a record exists; none is kept. Stop rule, set before the data: if under half of the named words are true of their item, take the stop out of scout.py confirm (keep the daily line) and tell the owner. Tell the owner the numbers in plain words. Mark this done.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

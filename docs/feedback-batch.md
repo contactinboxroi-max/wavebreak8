@@ -457,6 +457,19 @@ cp1252) and ran clean with `PYTHONUTF8=1` set.
    was the same miss). It writes `product data/scout/eye/<key>_live.jpg` with both photos side by side.
    The same item, print or design: `python scout.py reject <key> duplicate "<why>"`. Different: run
    confirm again with `--differs "<what differs, as seen>"`, which goes into the card the owner reads.
+   **`scout.py confirm` also stops once when the title lacks a word that at least half of the rival
+   titles carry** (owner "Yes, build it", 2026-11-10; `lifecycle.rival_gap`). It reads eBay's first 60
+   results for the first 3 main words of the listing the price rests on (one eBay read), counts each
+   different title once, and names the words with their counts. Add the ones that are true of this item
+   and that the supplier record backs, and run confirm again; to keep the title, add `--title-ok` and
+   name the words left out in the card's message to the owner. A preference, never a check: if the
+   search fails it says so and goes on. Why: the balaclava's title lacked "old", "man" and "realistic",
+   which 16 to 17 of 27 different rival titles carry (`docs/balaclava-research-2026-11-09.md`), and
+   nothing compared a title with its rivals'. Its limit, seen the same day: the rivals are whoever eBay
+   ranks for those 3 words, so the closet hanger ("Tier Space Saving") was told "shoe" and "organizer",
+   another product's words. The same reading is kept each week for every live listing shown under 100
+   times in 28 days, and `python lifecycle.py` prints it beside a listing whose title fix is due.
+   Read back: calendar `title-words-readout` (2026-12-08).
    **Show up to 5 passes in ONE message**:
    since 2026-09-24 that message is `python inbox.py --owner`, sent unchanged, which already
    numbers the cards and prints each one's title, price, cost, ad and net. Add after it, per card,

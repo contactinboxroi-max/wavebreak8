@@ -59,6 +59,7 @@ has nothing to do here; copy and money never go to it anyway.
                                                    # any read: --workers N products side by side (default 3)
     python scout.py watch                          # near misses, one read each
     python scout.py confirm <key> --name <product-key> --title "..." [--pick N] [--price P] [--ad 0.02]
+                                                   # --title-ok keeps a title that lacks rival titles' words
     python scout.py reject <key> "what the eye saw"
     python scout.py --selftest                     # offline
 """
@@ -1581,7 +1582,7 @@ def undercut(sells, cost, ad, cat=None):
     return sells
 
 
-def confirm(key, title, name, price=None, ad=None, pick=1, differs=None):
+def confirm(key, title, name, price=None, ad=None, pick=1, differs=None, title_ok=False):
     """After the eye check: survivor number `pick` on the sheet becomes a card and a PASS line.
     The price defaults to undercut(): $0.50 under the price that sells, or as close under it as the
     floor allows; tickets.propose refuses one under the floor.
@@ -1593,7 +1594,12 @@ def confirm(key, title, name, price=None, ad=None, pick=1, differs=None):
 
     It is also refused while the card's or the eBay listing's title looks like a live listing's
     (live_lookalikes) until the eye has seen both photos and says why they differ (`differs`),
-    which goes into the card the owner reads."""
+    which goes into the card the owner reads.
+
+    And once while the title lacks a word that at least half of the rival titles carry
+    (lifecycle.rival_gap, owner "Yes, build it", 2026-11-10: one eBay search for the first 3 main
+    words of the listing the price rests on). Add the words that are true of this item, or run
+    again with `title_ok`. A preference, never a check: a failed search is said and passed over."""
     import tickets
     o = last_survivor(key)
     pic = o.get("pictures") or {}
@@ -1630,6 +1636,18 @@ def confirm(key, title, name, price=None, ad=None, pick=1, differs=None):
         raise SystemExit(f"--title claims {', '.join(gaps)}, which the supplier's spec and description "
                          f"(AE {b['pid']}) do not show. Use the record's words, or 'tone', 'colour', "
                          "'look' or 'PU' where the title only names a look")
+    if not title_ok:
+        import lifecycle
+        try:
+            g = lifecycle.rival_gap(ebay_tok(), title, like=b["evidence"][0].get("title"))
+        except requests.RequestException as e:
+            g = print(f"title words not checked: the eBay search failed ({type(e).__name__})") or {}
+        if g.get("lacks"):
+            raise SystemExit(f"{key}: of the first {g['of']} different titles eBay shows for {g['q']!r}, at least "
+                             f"half carry words this title lacks: "
+                             + ", ".join(f"{w} ({c})" for w, c in g["lacks"][:8])
+                             + ". Add the ones that are true of this item and that the supplier record backs, "
+                             "then run confirm again; to keep the title as it is, add --title-ok")
     if ad is None:
         top = charter.limit("new_product_default_ad")
         ad = card_ad(price or undercut(b["sells"], b["cost"], top, b.get("cat")), b["cost"], b.get("cat"))
@@ -2176,6 +2194,7 @@ def main():
     ap.add_argument("--ad", type=float)
     ap.add_argument("--pick", type=int, default=1, help="confirm: survivor number on the eye sheet")
     ap.add_argument("--differs", help="confirm: why this differs from the live look-alike, as seen on its sheet")
+    ap.add_argument("--title-ok", action="store_true", help="confirm: keep the title though rival titles carry words it lacks")
     ap.add_argument("--workers", type=int, default=3, help="products read side by side")
     ap.add_argument("--judge", default="session", help="replay-score: whose eye judged, for the log")
     ap.add_argument("--selftest", action="store_true")
@@ -2191,7 +2210,7 @@ def main():
     if a.cmd == "confirm":
         if not a.title:
             raise SystemExit("confirm needs --title (the listing title the card shows the owner)")
-        return confirm(a.args[0], a.title, a.name, a.price, a.ad, a.pick, a.differs)
+        return confirm(a.args[0], a.title, a.name, a.price, a.ad, a.pick, a.differs, a.title_ok)
     if a.cmd == "reasons":
         return reasons(int(a.args[0]) if a.args else 7)
     if a.cmd == "replay":
