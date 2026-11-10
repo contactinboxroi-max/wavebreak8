@@ -502,7 +502,7 @@
   },
   {
    "id": "t1-five-a-day-2026-10",
-   "status": "REGISTERED",
+   "status": "CLOSED",
    "surface": "ebay",
    "registeredOn": "2026-10-12",
    "type": "dated measurement (no comparison group; several things change at once)",
@@ -554,7 +554,28 @@
    },
    "win_rule": "PASS only if all three: at least 42 new singles published 2026-10-14 to 2026-10-27; they average at least 5.0 showings per listing-day; the older 26 average at least 3.4921 (half of 6.9842). Then keep up to 5 a day to 2026-11-15 and bring the pace to the 2026-11-15 review. A pass is a lead, not proof.",
    "kill_condition": "2026-10-31: singles published 2026-10-14 to 2026-10-17 under 2.8595 showings per listing-day (half of 5.719) -> the reruns stop, one search a day. 2026-11-10: the older 26 under 3.4921 -> Claude proposes one run a day. Fewer than 28 published by 2026-10-27 -> NOT ENOUGH LISTINGS. Room under eBay's $13,000 monthly selling limit under $568.20 -> publishing pauses until the owner decides.",
-   "listing_set": [],
+   "listing_set": [
+    "manicure-kit-19pc-black",
+    "electric-nail-clipper-grey",
+    "cat-bowl-tilted-steel-stand",
+    "laundry-clip-hanger-pink",
+    "vintage-oval-watch-gold",
+    "tiger-eye-bracelet-double-row",
+    "slipper-socks-fuzzy-red",
+    "rope-chain-3mm-gold-16in",
+    "quick-effect-car-coating-spray-120ml",
+    "epb-release-tool-battery-clips",
+    "grease-fitting-cleaner-tool-m10",
+    "mens-cross-leather-bracelet-gold",
+    "mens-multilayer-cross-bracelet-black",
+    "heatless-curling-headband-gray",
+    "heating-pad-60x30-9-level-us-plug",
+    "brass-gentleman-dog-figurine",
+    "angel-wing-figurine-white",
+    "led-rose-couple-dome",
+    "daughter-love-knot-necklace-card",
+    "copper-magnet-bracelet-hammered"
+   ],
    "listing_set_note": "Filled from tickets.jsonl at the read: every NEW_LISTING card redeemed 2026-10-14 to 2026-10-27.",
    "results": null,
    "earlyCheck": {
@@ -584,11 +605,12 @@
     "bar": 2.8595,
     "verdict": "above the bar: the reruns continue",
     "note": "Published 2026-10-14 to 2026-10-17 by eBay's own start date (age in the live read); the registry notes put circuit tester and donkey on 2026-10-13 (Israel time). Only 4 singles went live in those 4 days, not up to 20. Not a comparison: several things changed at once (one_variable)."
-   }
+   },
+   "outcome": "READ 2026-11-10 from product data/lifecycle_status.json (lifecycle.py live read 2026-11-10): NOT ENOUGH LISTINGS, and the older-26 kill condition is met. 20 new singles were published 2026-10-14 to 2026-10-27 (tickets.jsonl), under the 28 the test needs and the 42 a pass needs; 2 have since ended (mens-multilayer-cross-bracelet-black on a dead supplier, daughter-love-knot-necklace-card swapped for the black card). The 18 still live: 7517 showings over 350 listing-days = 21.4771 a day, but 6715 of those are the oval watch's pay-per-click ad (on since 2026-11-03); without it, 17 listings, 802 over 329 = 2.4377 a day, under the 5.0 a pass needs. Views 153 (41 without the watch); sales 0. The older 26 (25 still in the read; solar-dragon-garden-light-black is not): 1459 showings over 700 listing-days = 2.0843 a day, under the bar of 3.4921 (6.9842 on 2026-10-12), so by the test's own rule Claude proposes one search run a day. Not a finding about cause: the test says itself that it is not one variable, and docs/traffic.md (2026-11-08, finding 5) shows every listing settles near 9 showings a week after its first week, so the older listings' fall may be their age and not the new listings."
   },
   {
    "id": "t2-sold-groups-first-2026-10",
-   "status": "REGISTERED",
+   "status": "CLOSED",
    "surface": "ebay",
    "registeredOn": "2026-10-12",
    "type": "dated measurement with a decision rule (brand_ab not_testable: markets are measured, not tested)",
@@ -612,9 +634,29 @@
    ],
    "win_rule": "Group A's pooled showings per listing-day at least 1.5 times Group B's, with at least 5 listings in Group A (the store's own 1.5 bar, as in ebay-ad-rate-new-singles-2026-09). Then Claude proposes checking these groups first every day from 2026-11-11, for one yes.",
    "kill_condition": "Fewer than 5 Group A listings published by 2026-10-27 -> NOT ENOUGH LISTINGS, no winner (likely: 3 of 26 earlier such rows passed). If the batch's pass rate falls under 1 in 20 over 7 days (it read 25 of 238, 10.5%, 2026-10-06 to 2026-10-12), stop checking these groups first that day. The $1.00 floor and the photo check are never loosened to fill Group A.",
-   "listing_set": [],
+   "listing_set": [
+    "manicure-kit-19pc-black",
+    "electric-nail-clipper-grey",
+    "cat-bowl-tilted-steel-stand",
+    "laundry-clip-hanger-pink",
+    "vintage-oval-watch-gold",
+    "tiger-eye-bracelet-double-row",
+    "slipper-socks-fuzzy-red",
+    "rope-chain-3mm-gold-16in",
+    "quick-effect-car-coating-spray-120ml",
+    "epb-release-tool-battery-clips",
+    "grease-fitting-cleaner-tool-m10",
+    "mens-cross-leather-bracelet-gold",
+    "heatless-curling-headband-gray",
+    "heating-pad-60x30-9-level-us-plug",
+    "brass-gentleman-dog-figurine",
+    "angel-wing-figurine-white",
+    "led-rose-couple-dome",
+    "copper-magnet-bracelet-hammered"
+   ],
    "listing_set_note": "Filled at the read from T1's listings by title words.",
-   "results": null
+   "results": null,
+   "outcome": "READ 2026-11-10 from the same live read: NOT ENOUGH LISTINGS, no winner. Group A (title names balaclava, ski mask, manicure, pedicure or nail) has 2 listings published 2026-10-14 to 2026-10-27, under the 5 the test needs: manicure-kit-19pc-black (186 showings, 10 views, 26 days) and electric-nail-clipper-grey (14, 2, 26 days): 200 over 52 listing-days = 3.8462 a day. Group B, 16 listings: 7317 over 298 = 24.5537, or 2.1733 without the oval watch's pay-per-click ad (15 listings, 602 over 277). No sale in either group. Checking the two groups first every morning from 2026-10-12 produced 2 listings in 14 days, so the groups as defined (whole eBay categories) are too thin a source; no rule follows from this read."
   },
   {
    "id": "t3-day28-fix-copy-twin-2026-10",
