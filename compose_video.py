@@ -1068,6 +1068,27 @@ REEL_JOBS = {
              "look": (540, 900), "rock": True, "cta": "Pick a colour"},
         ],
     },
+    # USB Christmas tree projector (2026-11-10). Clip windows read off a 0.5 s sheet: 0-1.2 s and
+    # 8.5-11.2 s the one Merry Christmas picture on a ceiling; 3.5-5.5 s the tree in a wall plug.
+    # The wall plug does not ship (end card says so). Never claims more than one picture.
+    "tree_projector": {
+        "src": "_reel_usb-projector.mp4", "out": "tree_projector_reel.mp4",
+        "record": "usb-christmas-tree-projector", "steps": 0, "hero": "tree_projector_hero.png",
+        "beats": [
+            {"dur": 2.6, "clip": (8.5, 10.4), "say": "Christmas on your ceiling?", "sfx": "pop",
+             "at": (250, 1405), "look": (540, 700)},
+            {"dur": 2.8, "clip": (3.6, 5.4), "say": "A tiny tree. Plug it in!", "sfx": "glide",
+             "at": (830, 1405), "look": (400, 800)},
+            {"dur": 2.8, "clip": (0.0, 1.2), "say": "Merry Christmas, overhead!", "sfx": "glide",
+             "at": (260, 1425), "look": (540, 500)},
+            {"dur": 2.6, "clip": (9.4, 11.2), "say": "Best in a dark room!", "sfx": "pling",
+             "at": (250, 1410), "look": (540, 750), "hops": 3},
+            {"dur": 4.0, "end": ["1 tree projector.", "One Merry Christmas picture."],
+             "small": "Wall plug not included.",
+             "say": "Get it on eBay!", "sfx": "pling", "at": (250, 1410),
+             "look": (540, 900), "rock": True, "cta": "See it on eBay"},
+        ],
+    },
     "mop_grey": {
         "src": "_reel_mop-holder.mp4", "out": "mop_grey_reel.mp4",
         "record": "mop-holder-6-colors", "steps": 5, "hero": "mop_colors_hero.png",
