@@ -2167,6 +2167,16 @@
    "then": "Ask the owner whether it was sent and what came back. Sent, no answer yet: move due 7 days on. Answered: file the answer word for word in docs/us-suppliers.md section 6 with its date and whether a person or the assistant wrote it, say which of the five questions it left open, and update step 3 of docs/trust-delivery-plan-2026-11.md section 4. Never send it for the owner, and never upload a document: an application is account policy. Mark done once the answer is filed.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "routines-first-run-check",
+   "due": "2026-11-11",
+   "goal": "orders-arrive",
+   "what": "Read the first runs of the three cloud routines under the instructions corrected on 2026-11-10: the daily operator (08:49 UTC), the carousels (10:41) and the posting routine (15:05)",
+   "why": "docs/workflow-trace-2026-11.md (2026-11-10): the three instructions were rewritten to the owner's decisions of that day and each was read back from the routines tool, but none had run yet. A changed instruction is only proven by a run.",
+   "then": "After 15:30 UTC on 2026-11-11, with the routines tool (list_runs, then get_run_log) and git log on master: (1) the operator ran the product search ONCE, its message does not start 'TODAY'S RECORDS ARE NOT ON MASTER', its commits are on master, and product data/ebay_reads.jsonl has a 'scout daily' line for the day; (2) the carousel routine stopped at 'Every slot is filled.' or filled only a 15:00 UTC slot, with no Etsy or gift page post; (3) post 197 went out at about 15:05 UTC and any later run that day said 'Nothing due.'; (4) python jobs_watch.py reads all 4 on time. If a routine read a sentence another way, fix that sentence in the routine, say what changed in docs/workflow-trace-2026-11.md, and tell the owner in one line. Mark done.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
