@@ -317,5 +317,108 @@ def main():
               "before concluding, but do not re-PUT.")
 
 
+def selftest():
+    """What an attach may never do, pinned with fixtures. Nothing reaches eBay: the listing read, the
+    library read, the record read and the write are all stand-ins."""
+    import contextlib
+    import io
+    import unittest.mock as um
+    import tickets
+    me = sys.modules[__name__]
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    class Ans:
+        def __init__(self, code, body=None):
+            self.status_code, self._b, self.text = code, body, json.dumps(body or {})
+
+        def json(self):
+            return self._b
+    item = {"sku": "S1", "condition": "NEW", "availability": {"q": 2},
+            "packageWeightAndSize": {"weight": {"value": 0.0, "unit": "POUND"}},
+            "product": {"title": "T", "imageUrls": ["a", "b", "c"], "aspects": {"Brand": ["Unbranded"]}}}
+    group = {"inventoryItemGroupKey": "G1", "title": "T", "imageUrls": ["a", "b"], "aspects": {"Color": ["Blue"]},
+             "variantSKUs": ["S1", "S2"], "variesBy": {"specs": 1}}
+
+    def run(args, live=None, skus=("S1",), lib="LIVE", record=None, get_code=200, group_key=None,
+            allowed=(True, "charter dial MEDIA=auto", {"id": "c1"}), after="NEWVID"):
+        puts, redeemed, asked = [], [], []
+        row = {"key": "fixture-listing", "itemId": "111", "groupKey": group_key}
+        reads = iter([(live, list(skus)), (after, list(skus))])
+        body = record if record is not None else (group if group_key else item)
+
+        def put(url, **k):
+            puts.append((url, json.loads(k["data"])))
+            return Ans(204)
+        buf = io.StringIO()
+        with um.patch.object(sys, "argv", ["video_attach.py", *args]), \
+                um.patch.object(me, "resolve", lambda name: ("fixture", {"itemId": "111", "videoId": "NEWVID"}, row)), \
+                um.patch.object(L, "mint_access_token", lambda: "t"), \
+                um.patch.object(me, "media_status", lambda vid, tok: (lib, "title")), \
+                um.patch.object(me, "item_facts", lambda iid, tok: next(reads)), \
+                um.patch.object(requests, "get", lambda url, **k: Ans(get_code, json.loads(json.dumps(body)))), \
+                um.patch.object(requests, "put", put), \
+                um.patch.object(tickets, "allowed", lambda kind, key, **f: asked.append((kind, key, f)) or allowed), \
+                um.patch.object(tickets, "redeem", lambda cid: redeemed.append(cid)), \
+                contextlib.redirect_stdout(buf):
+            try:
+                main()
+                stopped = None
+            except SystemExit as e:
+                stopped = str(e.code)
+        return puts, redeemed, asked, stopped, buf.getvalue()
+
+    puts, _, asked, _, out = run(["fixture"])
+    want("without --commit nothing is written and the charter is not even asked",
+         puts == [] and asked == [] and "DRY RUN" in out)
+    puts, redeemed, asked, _, _ = run(["fixture", "--commit"])
+    sent = puts[0][1] if puts else {}
+    want("an attach asks the charter for exactly this listing and this video",
+         asked == [("MEDIA", "fixture-listing", {"video": "NEWVID", "itemId": "111"})] and redeemed == ["c1"])
+    want("the write goes to the listing's own inventory item and changes one thing: the video",
+         len(puts) == 1 and puts[0][0].endswith("/inventory_item/S1")
+         and sent["product"]["videoIds"] == ["NEWVID"] and "sku" not in sent)
+    want("a full replace carries every photo, item detail, condition and stock number through",
+         sent["product"]["imageUrls"] == ["a", "b", "c"] and sent["product"]["aspects"] == item["product"]["aspects"]
+         and sent["product"]["title"] == "T" and sent["condition"] == "NEW" and sent["availability"] == {"q": 2})
+    puts, _, _, stopped, _ = run(["fixture", "--commit"], allowed=(False, "FROZEN until 2026-11-30", None))
+    want("a refusal from the charter (a freeze, a dial that asks) writes nothing",
+         puts == [] and "Not attached" in (stopped or ""))
+    puts, _, _, stopped, _ = run(["fixture", "--commit"], lib="PROCESSING")
+    want("a video eBay has not finished processing is never attached", puts == [] and "not LIVE" in (stopped or ""))
+    puts, _, _, stopped, _ = run(["fixture", "--commit"], get_code=500)
+    want("if the live record cannot be read, nothing is written (a guessed body erases photos)",
+         puts == [] and "Refusing to PUT" in (stopped or ""))
+    puts, _, _, _, out = run(["fixture", "--commit"], live="OLDVID")
+    want("a listing that carries another video is left alone unless that video is named",
+         puts == [] and "DIFFERENT video" in out)
+    want("naming the wrong old video still writes nothing",
+         run(["fixture", "--commit", "--replace", "WRONG"], live="OLDVID")[0] == [])
+    want("naming exactly the live video allows the replace",
+         len(run(["fixture", "--commit", "--replace", "OLDVID"], live="OLDVID")[0]) == 1)
+    with_vid = json.loads(json.dumps(item))
+    with_vid["product"]["videoIds"] = ["NEWVID"]
+    puts, _, _, _, out = run(["fixture", "--commit"], live="NEWVID", record=with_vid)
+    want("a video already on the listing and on its record is not written again", puts == [] and "Durable" in out)
+    want("a video on the listing but missing from its record is written to the record",
+         len(run(["fixture", "--commit"], live="NEWVID")[0]) == 1)
+    puts, _, _, _, _ = run(["fixture", "--commit"], skus=("G1", "S1", "S2"), group_key="G1")
+    gsent = puts[0][1] if puts else {}
+    want("a listing with options is written at its group, keeping its options, photos and details",
+         len(puts) == 1 and puts[0][0].endswith("/inventory_item_group/G1") and gsent["videoIds"] == ["NEWVID"]
+         and gsent["variantSKUs"] == ["S1", "S2"] and gsent["imageUrls"] == ["a", "b"]
+         and gsent["aspects"] == group["aspects"] and "inventoryItemGroupKey" not in gsent)
+    puts, _, _, stopped, _ = run(["fixture", "--commit"], skus=("S1", "S2"))
+    want("several SKUs and no group on file: it refuses to guess where the video goes",
+         puts == [] and "Refusing to guess" in (stopped or ""))
+    return ok
+
+
 if __name__ == "__main__":
+    if "--selftest" in sys.argv[1:]:
+        sys.exit(0 if selftest() else 1)
     main()

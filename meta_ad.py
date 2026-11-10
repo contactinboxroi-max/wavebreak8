@@ -15,6 +15,9 @@ pays or raises a budget. Nothing here sets a status to ACTIVE. The account bills
     python meta_ad.py revideo <spec.json>         after a re-render: new video and creative into the same ads
     python meta_ad.py move-budget <spec.json> [--commit]   the owner's approved budget move (card a1fbdbdb,
                                                   2026-11-10): dry run by default, --commit applies it
+    python meta_ad.py stop-check <spec.json>      each ad set's spend in dollars against the stop rule ($35 with
+                                                  no sale); read-only, it names what is due and pauses nothing
+    python meta_ad.py --selftest
 """
 import json
 import os
@@ -222,10 +225,146 @@ def revideo(spec_path):
           "publish again; that sends each ad back to Meta's review. Tell the owner before running this on a live ad.")
 
 
+STOP_USD = 35.0   # the stop rule's spend for ONE ad set with no sale (charter dial META_AD; the test
+#                   black-card-meta-ad-2026-11 in product data/brand_ab.json)
+
+
+def stop_due(spend_shekels, ils_per_usd, limit_usd=STOP_USD):
+    """True when an ad set has spent the stop rule's limit. The account bills in shekels and the rule
+    is in dollars, so the rate is the one goal 5 uses (product data/outside_spend.json)."""
+    return spend_shekels / ils_per_usd >= limit_usd
+
+
+def stop_check(spec_path):
+    """Each ad set's spend against the stop rule, by arithmetic and not by a session's eye. It
+    pauses nothing: whether the listing has sold since the ads started is read from eBay, which
+    cannot say which ad a sale came from, so the pause stays a deliberate step
+    (python meta_ad.py pause <ad set>)."""
+    rate = float(json.loads((Path(__file__).parent / "product data" / "outside_spend.json")
+                            .read_text(encoding="utf-8"))["ils_per_usd"])
+    due = []
+    for a in json.loads(Path(spec_path).read_text())["ads"]:
+        d = (get(f"{a['adset_id']}/insights", date_preset="maximum", fields="spend").get("data") or [{}])[0]
+        spend = float(d.get("spend", 0))
+        hit = stop_due(spend, rate)
+        due += [a["adset_id"]] if hit else []
+        print(f"{a['name']}: spent {spend:.2f} shekels = ${spend / rate:.2f} of ${STOP_USD:.2f} at {rate} shekels "
+              f"a dollar" + (f": STOP DUE unless the listing has sold since the ads started "
+                             f"(python meta_ad.py pause {a['adset_id']})" if hit else ""))
+    print(f"{len(due)} ad set(s) at the stop rule." if due else "No ad set is at the stop rule.")
+    return due
+
+
+def selftest():
+    """What this tool may never do, pinned with fixtures. Nothing reaches Meta."""
+    import contextlib
+    import io
+    import tempfile
+    import unittest.mock as um
+    import journal
+    import tickets
+    me = sys.modules[__name__]
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    def quiet(fn, *a, **k):
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            try:
+                r = fn(*a, **k)
+            except SystemExit as e:
+                r = ("exit", str(e.code))
+        return r, buf.getvalue()
+
+    src = Path(__file__).read_text(encoding="utf-8")
+    code = src[:src.index("def selftest():")]
+    want("nothing in the tool sets a status to ACTIVE", 'status="ACTIVE"' not in code and "status='ACTIVE'" not in code)
+
+    # build(): a campaign, an ad set and an ad for a video ad and a still ad, every one PAUSED.
+    posts, n = [], [0]
+
+    def fake_post(path, files=None, **p):
+        posts.append((path, p))
+        n[0] += 1
+        return {"id": f"id{n[0]}", "images": {"x": {"hash": f"h{n[0]}"}}}
+    spec = {"campaign": "c", "link": "https://www.ebay.com/itm/1", "page_id": "p", "instagram_user_id": "i",
+            "message": "m", "title": "t", "daily_budget": 1581, "start_time": "s", "end_time": "e", "targeting": {},
+            "opt_out_from_creative": "cr0",
+            "ads": [{"name": "video ad", "video": "v.mp4"}, {"name": "still ad", "image": "s.jpg"}]}
+    with tempfile.TemporaryDirectory() as td:
+        sp = Path(td) / "spec.json"
+        sp.write_text(json.dumps(spec))
+        with um.patch.object(me, "post", fake_post), um.patch.object(me, "act", lambda: "act_1"), \
+                um.patch.object(me, "get", lambda path, **p: {"degrees_of_freedom_spec": {}}), \
+                um.patch.object(me, "upload_video", lambda path, name: "vid1"), \
+                um.patch.object(me, "upload_image", lambda path: "hash1"), \
+                um.patch.object(me, "frame", lambda *a: None), um.patch.object(me, "status", lambda *a: None):
+            quiet(build, sp)
+        built = json.loads(sp.read_text())
+    made = [(path.split("/")[-1], p.get("status")) for path, p in posts if path.split("/")[-1] in ("campaigns", "adsets", "ads")]
+    want("a build makes 1 campaign, 2 ad sets and 2 ads, each PAUSED",
+         sorted(made) == sorted([("campaigns", "PAUSED")] + [("adsets", "PAUSED")] * 2 + [("ads", "PAUSED")] * 2))
+    want("no call in a build carries any status but PAUSED", {p["status"] for _, p in posts if "status" in p} == {"PAUSED"})
+    want("each ad gets its own ad set at the spec's budget, and the ids are written back",
+         [p["daily_budget"] for path, p in posts if path.endswith("adsets")] == [1581, 1581]
+         and all(a.get("adset_id") and a.get("ad_id") and a.get("creative_id") for a in built["ads"])
+         and len({a["adset_id"] for a in built["ads"]}) == 2)
+
+    # move_budget(): the one move approved in advance, and only inside its conditions.
+    def move(a_spend, a_clicks, b_spend, b_clicks, commit=False, allowed=(True, "card", {"id": "c1"})):
+        calls, redeemed = [], []
+        nums = {"A": (a_spend, a_clicks), "B": (b_spend, b_clicks)}
+
+        def fake_get(path, **p):
+            if path.endswith("/insights"):
+                s, c = nums[path.split("/")[0]]
+                return {"data": [{"spend": str(s), "inline_link_clicks": str(c)}]}
+            return {"daily_budget": "1581"}
+        with tempfile.TemporaryDirectory() as td:
+            sp = Path(td) / "s.json"
+            sp.write_text(json.dumps({"ads": [{"name": "a", "adset_id": "A"}, {"name": "b", "adset_id": "B"}]}))
+            with um.patch.object(me, "get", fake_get), um.patch.object(me, "status", lambda *a: None), \
+                    um.patch.object(me, "post", lambda path, files=None, **p: calls.append((path, p)) or {}), \
+                    um.patch.object(tickets, "allowed", lambda *a, **k: allowed), \
+                    um.patch.object(tickets, "redeem", lambda cid: redeemed.append(cid)), \
+                    um.patch.object(journal, "record", lambda *a, **k: None):
+                r, out = quiet(move_budget, sp, commit)
+        return calls, redeemed, out, r
+    want("an ad set under 10 shekels of spend is too little to compare: no move",
+         move(9.99, 5, 30, 5, commit=True)[0] == [] and "NO MOVE" in move(9.99, 5, 30, 5)[2])
+    want("no link click on either ad set: no move", move(20, 0, 20, 0, commit=True)[0] == [])
+    want("clicks costing under twice the other's: no move", move(20, 10, 20, 19, commit=True)[0] == [])
+    want("a dry run changes nothing even when the move is due", move(20, 5, 20, 20)[0] == [] and "MOVE:" in move(20, 5, 20, 20)[2])
+    calls, redeemed, _, _ = move(20, 5, 20, 20, commit=True)
+    want("the move pauses the dearer ad set and gives the other both budgets, so the total never grows",
+         calls == [("A", {"status": "PAUSED"}), ("B", {"daily_budget": 3162})] and redeemed == ["c1"])
+    calls, _, _, r = move(20, 5, 20, 20, commit=True, allowed=(False, "no card", None))
+    want("without the owner's card the move stops before any change", calls == [] and r[0] == "exit")
+
+    want("the stop rule is $35 an ad set at the rate on file: 110.70 shekels is under, 110.71 is at it",
+         not stop_due(110.70, 3.1629) and stop_due(110.71, 3.1629) and stop_due(221.34, 3.1629))
+    with tempfile.TemporaryDirectory() as td:
+        sp = Path(td) / "s.json"
+        sp.write_text(json.dumps({"ads": [{"name": "a", "adset_id": "A"}, {"name": "b", "adset_id": "B"}]}))
+        changed = []
+        with um.patch.object(me, "get", lambda path, **p: {"data": [{"spend": "120.00" if path.startswith("A") else "52.35"}]}), \
+                um.patch.object(me, "post", lambda *a, **k: changed.append(a) or {}):
+            due, out = quiet(stop_check, sp)
+    want("the stop check names the ad set at the rule and pauses nothing itself",
+         due == ["A"] and "STOP DUE" in out and "pause A" in out and changed == [])
+    return ok
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if not a:
         sys.exit(__doc__)
+    if a[0] == "--selftest":
+        sys.exit(0 if selftest() else 1)
     {"read": lambda: read(a[1]), "status": lambda: status(*a[1:]), "pause": lambda: pause(a[1]),
-     "build": lambda: build(a[1]), "revideo": lambda: revideo(a[1]),
+     "build": lambda: build(a[1]), "revideo": lambda: revideo(a[1]), "stop-check": lambda: stop_check(a[1]),
      "move-budget": lambda: move_budget(a[1], "--commit" in a)}[a[0]]()

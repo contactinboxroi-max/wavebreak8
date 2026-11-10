@@ -26,7 +26,7 @@ A second session did what the first structure audit left out. Read these two fil
     is empty; `plan` refuses any other hour. The posting routine runs at 15:05, 17:05 and 20:05 UTC.
   - Three cloud routines had their instructions corrected on 2026-11-10 (operator, carousels, posting). The
     live text is the routines tool's answer; what changed and why is in the trace, sections 1, 4 and 5.
-  - `python selfcheck.py` runs every tool's test (39) and must read 0 failures, 0 warnings. A new tool that
+  - `python selfcheck.py` runs every tool's test (43) and must read 0 failures, 0 warnings. A new tool that
     writes under an auto dial with no selftest fails it.
   - Where eBay's reads go: `python scout.py reads`. `python products.py check all` and `reconcile.py` each
     spend about 84 of the day's 5,000; do not run them late in the day for curiosity (it spent the last 60 on
@@ -40,8 +40,11 @@ A second session did what the first structure audit left out. Read these two fil
   (agree the gate for US stock, or test 20 oval watches now), and three things to know: the dead supplier rule
   got stricter, the side branch `claude/funny-gauss-sw3bhx` can be deleted (its records are on master), and no
   paid clicks are advised from 2026-12-17 to 2027-01-16.
-- **Not done, in the diary:** tests for the four untested tools that act without a yes (2026-11-24), the rule
-  files' history moved out (2026-11-24), a week of the reads file read (2026-11-17), the runway read
+- **Done later that evening (owner "Yes, write them"):** tests for the four tools that act without a yes
+  (`backups.py`, `watchers_send.py`, `video_attach.py`, `meta_ad.py`, 58 cases). One named watcher offer
+  (`python watchers_send.py <key> --commit`) now asks the charter and the day's cap; before, `--commit` alone sent
+  it. `python meta_ad.py stop-check <spec.json>` reads each ad set's spend against the $35 stop rule.
+- **Not done, in the diary:** the rule files' history moved out (2026-11-24), a week of the reads file read (2026-11-17), the runway read
   (2026-12-02).
 - **Research:** eleven of the twelve listed videos and Jake's three READMEs were read; what changed is in
   `docs/structure-audit-2026-11-10.md`, "Added the same day by a second session".

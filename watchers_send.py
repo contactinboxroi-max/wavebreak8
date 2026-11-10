@@ -190,10 +190,39 @@ def main():
 
     if not a.commit:
         print("DRY RUN. Nothing sent. Re-run with --commit to send this ONE offer.")
-        print("Cadence guard (rehab): at most 2 to 3 growth actions store-wide per day.")
+        print(f"The charter decides the send: its GROWTH dial, a freeze, and at most "
+              f"{charter.daily_cap('GROWTH')} offers a day.")
         return 0
 
-    return send_and_log(tok, ls, pct, rows)
+    ok, why, card = may_send_one(ls, pct)
+    if not ok:
+        print(f"NOT SENT: {why}")
+        return 1
+    print(f"allowed: {why}")
+    rc = send_and_log(tok, ls, pct, rows)
+    if rc == 0 and card:
+        import tickets
+        tickets.redeem(card["id"])
+    return rc
+
+
+def sent_today():
+    """Offers the journal shows sent today, against the GROWTH dial's daily cap."""
+    today, _ = clock.today_str()
+    return sum(1 for e in journal.actions() if e.get("class") == "GROWTH" and e.get("date") == today)
+
+
+def may_send_one(ls, pct):
+    """(ok, why, card): may ONE named listing's offer go out now? Until 2026-11-10 this path sent on
+    --commit alone: no dial, no freeze, no daily cap, while the routine's rule says every --commit
+    asks the charter. Now the day's cap is checked here and tickets.allowed decides the rest: an
+    auto dial passes and leaves a card as the trail, an ask dial needs the owner's yes on a card
+    for exactly this depth, and a freeze or a 'never' refuses."""
+    import tickets
+    cap, n = charter.daily_cap("GROWTH") or 0, sent_today()
+    if n >= cap:
+        return False, f"today's {cap} offers are used ({n} sent)", None
+    return tickets.allowed("GROWTH", ls["key"], pct=pct, itemId=str(ls["itemId"]))
 
 
 def send_and_log(tok, ls, pct, rows):
@@ -220,8 +249,7 @@ def send_eligible(tok, listings, eligible, commit):
     dial, _ = charter.dial("GROWTH")
     if commit and dial != "auto":
         sys.exit(f"The charter's GROWTH dial reads {dial!r}: an offer needs the owner's yes.")
-    today, _ = clock.today_str()
-    sent = sum(1 for e in journal.actions() if e.get("class") == "GROWTH" and e.get("date") == today)
+    sent = sent_today()
     room = max(0, (charter.daily_cap("GROWTH") or 0) - sent)
     by_id = {str(ls["itemId"]): ls for ls in listings}
     print(f"GROWTH dial {dial}, {sent} sent today, room for {room}.")
@@ -250,5 +278,130 @@ def send_eligible(tok, listings, eligible, commit):
     return rc
 
 
+def selftest():
+    """The rules an offer must pass, pinned with fixtures. No call leaves this computer."""
+    import contextlib
+    import io
+    import unittest.mock as um
+    import tickets
+    me = sys.modules[__name__]
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    def quiet(fn, *a, **k):
+        """(result or 'exit', what it printed)"""
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            try:
+                r = fn(*a, **k)
+            except SystemExit as e:
+                r = ("exit", e.code)
+        return r, buf.getvalue()
+
+    rich = {"key": "fixture-rich", "itemId": "111", "promotedPct": 0.02, "cat": None,
+            "tiers": [{"tier": "Single", "price": 40.0, "cost": 8.0}]}
+    thin = {"key": "fixture-thin", "itemId": "222", "promotedPct": 0.12, "cat": None,
+            "tiers": [{"tier": "Single", "price": 10.0, "cost": 9.5}]}
+    two = {"key": "fixture-two", "itemId": "333", "promotedPct": 0.02, "cat": None,
+           "tiers": [{"tier": "A", "price": 40.0, "cost": 8.0}, {"tier": "B", "price": 12.0, "cost": 7.0}]}
+    # The fixtures test the logic, so the owner's three numbers are pinned here as they stood on
+    # 2026-11-10 (6% floor, 10% ceiling, 13.5% tax): a charter change must not break this test.
+    for name, value in (("MARGIN_FLOOR", 0.06), ("OFFER_MAX", 0.10), ("BUYER_TAX", 0.135)):
+        pin = um.patch.object(W, name, value)
+        pin.start()
+    try:
+        return _selftest_body(want, quiet, rich, thin, two, me, tickets, um, lambda: ok)
+    finally:
+        um.patch.stopall()
+
+
+def _selftest_body(want, quiet, rich, thin, two, me, tickets, um, result):
+    cap = int(W.OFFER_MAX * 100)
+    pct, rows = plan_for(rich)
+    want("the depth offered never passes the owner's ceiling, and every option keeps the margin floor",
+         0 < pct <= cap and all(r["margin"] >= W.MARGIN_FLOOR for r in rows))
+    want("a listing with no room gets no offer", plan_for(thin)[0] == 0)
+    want("one thin option holds the whole listing back", plan_for(two)[0] < plan_for(rich)[0]
+         and all(r["margin"] >= W.MARGIN_FLOOR for r in plan_for(two)[1]))
+    want("a depth over the ceiling is refused", quiet(plan_for, rich, cap + 1)[0][0] == "exit")
+    want("a named depth that breaks the floor on any option is refused",
+         quiet(plan_for, thin, 1)[0][0] == "exit")
+
+    sent = []
+
+    class Ans:
+        status_code, text = 200, "ok"
+    with um.patch.object(requests, "post", lambda url, **k: sent.append((url, json.loads(k["data"]))) or Ans()):
+        send_offer("t", 111, 7.0, "m")
+    body = sent[0][1]
+    want("one call is one offer: no counteroffer, one unit, 2 days, the depth as a whole number",
+         body["allowCounterOffer"] is False and body["offeredItems"] == [
+             {"listingId": "111", "discountPercentage": "7", "quantity": 1}]
+         and body["offerDuration"] == {"unit": "DAY", "value": 2} and "auto" not in json.dumps(body).lower())
+
+    def eligible_run(dial="auto", sent_n=0, cap_n=5, frozen=(), commit=True, items=("111", "999", "222")):
+        calls = []
+        with um.patch.object(charter, "dial", lambda k: (dial, {})), \
+                um.patch.object(charter, "daily_cap", lambda k: cap_n), \
+                um.patch.object(charter, "frozen", lambda key, cls: key in frozen), \
+                um.patch.object(me, "sent_today", lambda: sent_n), \
+                um.patch.object(me, "send_and_log", lambda tok, ls, pct, rows: calls.append(ls["key"]) or 0):
+            r, out = quiet(send_eligible, "t", [rich, thin], [{"listingId": i} for i in items], commit)
+        return r, calls, out
+    r, calls, out = eligible_run()
+    want("the eligible run sends only listings on file that have room, and skips the rest",
+         calls == ["fixture-rich"] and "not in listings.json" in out and "no depth keeps" in out)
+    want("a dry run sends nothing", eligible_run(commit=False)[1] == [])
+    want("a dial that is not auto stops the eligible run before any send",
+         eligible_run(dial="ask")[0][0] == "exit" and eligible_run(dial="ask")[1] == [])
+    want("a frozen listing is skipped", eligible_run(frozen=("fixture-rich",))[1] == [])
+    want("the day's cap counts what was already sent", eligible_run(sent_n=5)[1] == []
+         and eligible_run(sent_n=4)[1] == ["fixture-rich"])
+
+    def one(cap_n=5, sent_n=0, allowed=(True, "an approved card covers it", {"id": "c1"})):
+        asked = []
+        with um.patch.object(charter, "daily_cap", lambda k: cap_n), um.patch.object(me, "sent_today", lambda: sent_n), \
+                um.patch.object(tickets, "allowed", lambda kind, key, **f: asked.append((kind, key, f)) or allowed):
+            return may_send_one(rich, 7), asked
+    got, asked = one()
+    want("one named offer asks the charter for exactly this listing and depth",
+         got[0] is True and asked == [("GROWTH", "fixture-rich", {"pct": 7, "itemId": "111"})])
+    want("one named offer is refused when the day's cap is used, before the charter is asked",
+         one(sent_n=5)[0][0] is False and one(sent_n=5)[1] == [])
+    want("a refusal from the charter (an ask dial, a freeze) stops it",
+         one(allowed=(False, "needs the owner's yes", None))[0][0] is False)
+
+    def cli(args, elig, gate=(True, "ok", {"id": "c1"})):
+        calls, redeemed = [], []
+        with um.patch.object(sys, "argv", ["watchers_send.py", *args]), \
+                um.patch.object(L, "mint_access_token", lambda: "t"), um.patch.object(L, "env_name", lambda: "test"), \
+                um.patch.object(W, "load_listings", lambda: [rich, thin]), \
+                um.patch.object(me, "find_eligible", lambda tok: [{"listingId": i} for i in elig]), \
+                um.patch.object(me, "may_send_one", lambda ls, pct: gate), \
+                um.patch.object(tickets, "redeem", lambda cid: redeemed.append(cid)), \
+                um.patch.object(me, "send_and_log", lambda tok, ls, pct, rows: calls.append((ls["key"], pct)) or 0):
+            r, out = quiet(main)
+        return r, calls, redeemed, out
+    r, calls, _, out = cli(["fixture-rich", "--commit"], elig=[])
+    want("a listing eBay does not list as eligible is never sent, even with --commit",
+         r == 1 and calls == [] and "NOT SENDABLE" in out)
+    r, calls, _, _ = cli(["fixture-rich"], elig=["111"])
+    want("without --commit nothing is sent", r == 0 and calls == [])
+    r, calls, redeemed, _ = cli(["fixture-rich", "--commit"], elig=["111"])
+    want("an eligible listing the charter allows is sent once and its card is used up",
+         r == 0 and len(calls) == 1 and redeemed == ["c1"])
+    r, calls, _, out = cli(["fixture-rich", "--commit"], elig=["111"], gate=(False, "FROZEN", None))
+    want("an eligible listing the charter refuses is not sent", r == 1 and calls == [] and "NOT SENT" in out)
+    want("a name that matches no listing stops, it never falls back to another",
+         cli(["no-such-listing", "--commit"], elig=["111"])[0][0] == "exit")
+    return result()
+
+
 if __name__ == "__main__":
+    if "--selftest" in sys.argv[1:]:
+        sys.exit(0 if selftest() else 1)
     sys.exit(main())

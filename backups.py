@@ -629,6 +629,25 @@ def margins_after(part, b):
     return out
 
 
+def ready_backups(info, state, today):
+    """The backups of one part that an unattended swap may use, cheapest first: the SAME photo
+    files (so the listing's gallery and copy stay true), read ALIVE, and read within
+    suppliers.STALE_DAYS. Anything else is a proposal for the owner, never a swap."""
+    import suppliers as S
+    from datetime import date
+    from supplier_audit import canon
+
+    def fresh(b):
+        row = state.get(canon(b["supplierItem"])) or {}
+        try:
+            age = (today - date.fromisoformat(row["read"])).days
+        except (KeyError, ValueError, TypeError):
+            return False
+        return row.get("status") == S.ALIVE and 0 <= age <= S.STALE_DAYS
+    return sorted((b for b in info["backups"].values() if b["photoMatch"] == "same" and fresh(b)),
+                  key=lambda b: b["cost"])
+
+
 def auto():
     """Swap every DEAD part whose same-photo backup is ALIVE, through the autonomy gate.
 
@@ -647,11 +666,7 @@ def auto():
     for pid, info in sorted(S.parts()[0].items()):
         if state.get(pid, {}).get("status") != S.DEAD:
             continue
-        ready = sorted((b for b in info["backups"].values()
-                        if b["photoMatch"] == "same"
-                        and state.get(canon(b["supplierItem"]), {}).get("status") == S.ALIVE
-                        and (today - date.fromisoformat(state[canon(b["supplierItem"])]["read"]))
-                        .days <= S.STALE_DAYS), key=lambda b: b["cost"])
+        ready = ready_backups(info, state, today)
         print(f"DEAD {pid}  {info['name'][:50]}")
         if not ready:
             print("   PROPOSAL ONLY: no same-photo backup read ALIVE in the last "
@@ -738,5 +753,104 @@ def main():
     return show()
 
 
+def selftest():
+    """The rules an unattended supplier swap must pass, pinned with fixtures. Nothing is read from
+    AliExpress and no record is written."""
+    import contextlib
+    import io
+    import unittest.mock as um
+    from datetime import date
+    import autonomy
+    import clock
+    import journal
+    import suppliers as S
+    me = sys.modules[__name__]
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    day = date(2026, 11, 10)
+    bk = lambda item, cost, photo="same": {"supplierItem": item, "cost": cost, "photoMatch": photo}
+    alive = lambda read: {"status": S.ALIVE, "read": read}
+    info = {"name": "part", "kits": {"k"}, "backups": {"201": bk("201", 5.0), "202": bk("202", 4.0),
+                                                       "203": bk("203", 1.0, "similar"), "204": bk("204", 2.0),
+                                                       "205": bk("205", 3.0), "206": bk("206", 0.5)}}
+    state = {"201": alive("2026-11-10"), "202": alive("2026-11-01"), "203": alive("2026-11-10"),
+             "204": {"status": S.DEAD, "read": "2026-11-10"}, "205": alive("2026-10-20"), "206": alive("not a date")}
+    got = [b["supplierItem"] for b in ready_backups(info, state, day)]
+    want("only same-photo backups read ALIVE within 14 days may be swapped in, cheapest first",
+         got == ["202", "201"])
+    want("a look-alike, a dead one, a stale read and an unreadable date are all left out",
+         not {"203", "204", "205", "206"} & set(got))
+
+    prod = {"tiers": [{"tier": "Single", "sku": "S1"}]}
+    listing = {"tiers": [{"tier": "Single", "skus": ["S1"]}]}
+    want("an order tier is tied to its one listing tier",
+         tier_map(prod, listing) == {"Single": listing["tiers"][0]})
+    want("two order tiers on one listing tier map to nothing, so its cost is never guessed",
+         tier_map({"tiers": [{"tier": "Single", "sku": "S1"}, {"tier": "Single blue", "sku": "S1"}]}, listing) is None)
+    want("an order tier with no listing tier maps to nothing",
+         tier_map({"tiers": [{"tier": "Other", "sku": "Z9"}]}, listing) is None)
+
+    lst = {"feesModel": {"feePct": 0.1554, "fixedFee": 0.40, "promotedPct": 0.02},
+           "listings": [{"itemId": "1", "key": "k", "promotedPct": 0.02,
+                         "tiers": [{"tier": "Single", "skus": ["S1"], "price": "20.00",
+                                    "costBeforeTax": 8.0, "landed": 9.0}]}]}
+    ful = {"products": [{"itemId": "1", "tiers": [{"tier": "Single", "sku": "S1", "components": [
+        {"supplierUrl": "https://www.aliexpress.us/item/100.html", "cost": 6.0}]}]}]}
+    import verify as V
+    with um.patch.object(me, "load", lambda path: lst if path == LISTINGS else ful), \
+            um.patch.object(V, "fees", lambda price, m, promo=None: 4.0):
+        same = margins_after("100", {"cost": 6.0})
+        dearer = margins_after("100", {"cost": 8.0})
+    want("the margin after a swap moves by the cost difference, tax carried in proportion",
+         abs(same["k"] - (20 - 9.0 - 4.0) / 20) < 1e-9 and abs(dearer["k"] - (20 - 10.0 * 9.0 / 8.0 - 4.0) / 20) < 1e-9)
+
+    def run(part_state, backups, margins, decision_ok=True):
+        swaps, records, asked = [], [], []
+
+        class D:
+            ok, reason = decision_ok, "margin under the floor"
+        parts = {"100": {"name": "dead part", "kits": {"k"}, "backups": backups}}
+        st = {"100": part_state, "201": alive("2026-11-10")}
+        buf = io.StringIO()
+        with um.patch.object(S, "load_state", lambda: st), um.patch.object(S, "parts", lambda: (parts, set())), \
+                um.patch.object(clock, "today", lambda: (day, "test")), \
+                um.patch.object(me, "margins_after", lambda pid, b: margins), \
+                um.patch.object(autonomy, "authorize", lambda cls, key, action, **k: asked.append((cls, key, k)) or D()), \
+                um.patch.object(me, "swap", lambda part, backup, commit: swaps.append((part, backup, commit)) or 0), \
+                um.patch.object(journal, "record", lambda *a, **k: records.append(a[:2])), \
+                contextlib.redirect_stdout(buf):
+            auto()
+        return swaps, records, asked, buf.getvalue()
+    dead = {"status": S.DEAD, "reason": "item not found (605)", "read": "2026-11-10"}
+    good = {"201": bk("201", 5.0)}
+    swaps, records, asked, _ = run(dead, good, {"k": 0.30})
+    want("a dead part with a same-photo live backup is swapped, written to the journal, and can be undone",
+         swaps == [("100", "201", True)] and records == [("SUPPLIER_SWAP", "k")]
+         and asked[0][0] == "SUPPLIER_SWAP" and asked[0][2]["margin_after"] == 0.30
+         and asked[0][2]["reversal"] == "python backups.py undo 201")
+    swaps, records, _, out = run(dead, good, {"k": 0.05}, decision_ok=False)
+    want("a refusal from the autonomy gate (the margin floor) leaves a proposal and swaps nothing",
+         swaps == [] and records == [] and "PROPOSAL ONLY" in out)
+    swaps, _, asked, out = run(dead, good, {"k": None})
+    want("a listing whose tiers do not map one to one is never swapped unattended",
+         swaps == [] and asked == [] and "do not map one to one" in out)
+    swaps, _, _, out = run(dead, {"203": bk("203", 1.0, "similar")}, {"k": 0.30})
+    want("a backup that only looks alike is proposed, never swapped", swaps == [] and "PROPOSAL ONLY" in out)
+    want("a part that is not dead is left alone", run(alive("2026-11-10"), good, {"k": 0.30})[0] == [])
+    want("a part that only failed to read is left alone",
+         run({"status": S.UNREADABLE, "read": "2026-11-10"}, good, {"k": 0.30})[0] == [])
+    low = autonomy.authorize("SUPPLIER_SWAP", "fixture-key", "selftest", margin_after=0.01,
+                             reversal="python backups.py undo x", journal_refusal=False)
+    want("the real gate refuses a swap that would leave a 1% margin", low.ok is False)
+    return ok
+
+
 if __name__ == "__main__":
+    if "--selftest" in sys.argv[1:]:
+        sys.exit(0 if selftest() else 1)
     sys.exit(main())

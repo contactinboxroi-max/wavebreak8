@@ -45,9 +45,11 @@ SKIP_DIRS = {".git", "__pycache__", ".claude", "node_modules", "firebase", "bran
 OK, WARN, FAIL = "ok", "WARN", "FAIL"
 # listings.json fields verified outside verify.py: field -> (file, the function that checks it).
 CHECKED_ELSEWHERE = {"lifecycle": ("lifecycle.py", "def check(listing)")}
-# Tools that write to the live store under an auto dial (no yes) and still have no selftest, found
-# 2026-11-10. A ratchet: a NEW untested auto-writer fails at once; these warn from KNOWN_UNTESTED_BY.
-KNOWN_UNTESTED = {"backups.py", "meta_ad.py", "video_attach.py", "watchers_send.py"}
+# Tools that write to the live store under an auto dial (no yes) and have no selftest. A ratchet: a
+# NEW untested auto-writer fails at once; one named here warns from KNOWN_UNTESTED_BY. Four were found
+# on 2026-11-10 (backups.py, meta_ad.py, video_attach.py, watchers_send.py) and tested the same day,
+# so the list is empty: keep it that way.
+KNOWN_UNTESTED = set()
 KNOWN_UNTESTED_BY = "2026-11-24"
 SELFTEST_WORKERS = 4
 
@@ -492,17 +494,19 @@ def auto_writers():
     return out
 
 
-def check_auto_writers_have_selftests(f, today=None):
+def check_auto_writers_have_selftests(f, today=None, tested=None, known=None):
     """A tool that changes the live store with no yes must be able to prove its rules still hold.
-    Kem's rule made a check: a task the model hands to code is only safe if a test decides it."""
+    Kem's rule made a check: a task the model hands to code is only safe if a test decides it.
+    `tested` and `known` are passed by the selftest, so it tests this rule and not today's repo."""
     import clock
-    tested = set(tools_with_selftests())
+    tested = set(tools_with_selftests()) if tested is None else tested
+    known = KNOWN_UNTESTED if known is None else known
     # end_listing.py's dead-supplier decision is suppliers.dead_proof, tested in suppliers.py.
     covered_by = {"end_listing.py": "suppliers.py"}
     writers = auto_writers()
     bare = sorted(t for t in writers if t not in tested and covered_by.get(t) not in tested)
-    new = [t for t in bare if t not in KNOWN_UNTESTED]
-    old = [t for t in bare if t in KNOWN_UNTESTED]
+    new = [t for t in bare if t not in known]
+    old = [t for t in bare if t in known]
     if new:
         f.add(FAIL, "auto-writers", "tool(s) that write live under an auto dial with no selftest: "
               + ", ".join(f"{t} ({', '.join(writers[t])})" for t in new),
@@ -511,7 +515,7 @@ def check_auto_writers_have_selftests(f, today=None):
     if old and day > KNOWN_UNTESTED_BY:
         f.add(WARN, "auto-writers", f"still no selftest after {KNOWN_UNTESTED_BY}: " + ", ".join(old),
               "write the tests, or turn the dial back to ask")
-    gone = sorted(KNOWN_UNTESTED - set(bare))
+    gone = sorted(set(known) - set(bare))
     if gone:
         f.add(WARN, "auto-writers", f"now tested or no longer auto, take out of KNOWN_UNTESTED: {', '.join(gone)}",
               "edit selfcheck.KNOWN_UNTESTED")
@@ -624,20 +628,24 @@ def selftest():
          and _a_fail_line("  x OK\n  price FAIL got 1 want 2") == "price FAIL got 1 want 2")
     want("meta_post.py, due.py, jobs_watch.py and suppliers.py are among the selftests that run",
          {"meta_post.py", "due.py", "jobs_watch.py", "suppliers.py", "scout.py"} <= set(tools_with_selftests()))
-    global KNOWN_UNTESTED
-    saved_known, KNOWN_UNTESTED = KNOWN_UNTESTED, set()
+    without = set(tools_with_selftests()) - {"watchers_send.py"}   # as if its test were deleted
     f7 = Findings()
-    check_auto_writers_have_selftests(f7)
-    KNOWN_UNTESTED = saved_known
+    check_auto_writers_have_selftests(f7, tested=without, known=set())
     want("an untested auto-writer that is not on the known list fails",
          any("watchers_send.py" in r["msg"] for r in f7.failed()))
     f8 = Findings()
-    check_auto_writers_have_selftests(f8, today="2026-11-11")
-    want("the known untested ones pass until their date, then warn",
-         not f8.failed() and not f8.warned())
+    check_auto_writers_have_selftests(f8, today="2026-11-11", tested=without, known={"watchers_send.py"})
+    want("a known untested one passes until its date", not f8.failed() and not f8.warned())
     f9 = Findings()
-    check_auto_writers_have_selftests(f9, today="2026-11-25")
-    want("after the date they warn", any("still no selftest" in r["msg"] for r in f9.warned()))
+    check_auto_writers_have_selftests(f9, today="2026-11-25", tested=without, known={"watchers_send.py"})
+    want("after the date it warns", any("still no selftest" in r["msg"] for r in f9.warned()))
+    f13 = Findings()
+    check_auto_writers_have_selftests(f13, known={"watchers_send.py"})
+    want("a tool left on the known list after it got its test is flagged",
+         any("take out of KNOWN_UNTESTED" in r["msg"] for r in f13.warned()))
+    f14 = Findings()
+    check_auto_writers_have_selftests(f14)
+    want("today every tool that acts without a yes has a selftest", not f14.failed() and not f14.warned())
     f10 = Findings()
     check_folders_have_contracts(f10)
     want("every tracked folder has a contract, caches and ignored folders are not counted",

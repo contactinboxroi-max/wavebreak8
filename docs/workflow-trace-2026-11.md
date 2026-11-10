@@ -15,7 +15,9 @@ cloud routines had their instructions corrected to match decisions the owner had
   product search, all three against the owner's decisions of 2026-11-10.
 - **The self-check now runs every tool's test** (39 tools, 18 seconds) and reads 0 failures, 0 warnings. Before,
   it ran 12 of them and carried 3 warnings every day, which is how a failing test stood for three days unseen.
-- **Not fixed, with a date:** four tools that act without a yes still have no test (section 8).
+- **The four tools that acted without a yes and had no test were tested later the same day** (owner "Yes, write
+  them"): 58 cases. Writing them found one more fault, fixed: a single watcher offer went out on `--commit` alone,
+  with no check of the dial, a freeze or the day's cap (section 8).
 
 ## 1. Finding products
 | | |
@@ -127,8 +129,8 @@ stopped quoting US freight is no longer ended without a yes. The routine's instr
 4. The jobs watch read "carousels 32 hours overdue" on a day the routine ran twice: it watched a folder the
    routine often has no reason to touch.
 5. The posting routine ran 6 times a day for 1 post.
-6. `meta_ad.py` has no test, and its stop rule ($35 an ad set with no sale) is applied by a session reading the
-   numbers, not by code. The running ads end by their own dates on 2026-11-14 inside the $69.98 budget.
+6. `meta_ad.py` had no test (it has 12 cases since that evening), and its stop rule ($35 an ad set with no sale)
+   was applied by a session reading the numbers; `stop-check` now does the arithmetic and a person still pauses. The running ads end by their own dates on 2026-11-14 inside the $69.98 budget.
 
 **Fixed.** The item list names the live listing. `meta_post.SLOTS_UTC` is the one home of "one post a day at
 15:00 UTC", tested against the charter; `python meta_post.py slots` tells the carousel routine whether there is
@@ -170,7 +172,7 @@ points at exists (66 do). The four lapsed notes are re-dated to the day after th
 | Posting | 15:05, 17:05, 20:05 | `meta_posted.json` changes within 26 hours; the tool reads the post back | none found |
 | AliExpress key renewal | Mondays 06:00 | Nothing direct. A failure shows a day later as a stale supplier read | Indirect only |
 | Jobs watch on GitHub | 13:07, 22:07 | Nothing watches the watcher | Accepted: it exists to be outside the Claude account |
-| Tracking upload, supplier order, supplier swap, restock, watcher offers, volume discount, dead supplier end | inside the operator | Each tool's rule in code; 8 of 12 tools tested | 4 untested (section 8) |
+| Tracking upload, supplier order, supplier swap, restock, watcher offers, volume discount, dead supplier end | inside the operator | Each tool's rule in code; all 12 tools tested since the evening of 2026-11-10 | none found |
 
 **Numbers the owner steers by, and their tests.** Profit and kept profit: tested, both ad fee kinds
 (`goals.py`). Sales count, orders, the "checked yesterday" line: tested. Feedback percentage and its path:
@@ -195,12 +197,12 @@ and his drawing scripts (nothing here needs them). Our vendored copy stays as it
 routines read only this repo and send only through gates in code. The daily operator reads supplier titles
 and buyer reviews, which are strangers' text, and can act without a yes through seven dials; what stops a bad
 instruction in that text is that each of those actions is decided by code. That is the right shape, and it is
-exactly why the four untested ones matter.
+exactly why the four untested ones mattered; they are tested now (section 8).
 
 ## 8. Not done, each with its date in the diary
 | What | Why it matters | When |
 |---|---|---|
-| Tests for `backups.py` (supplier swap), `watchers_send.py` (offers), `video_attach.py`, `meta_ad.py` | They act without a yes and nothing proves their rules hold. A new untested one now fails the self-check; these four warn from 2026-11-24 | `untested-auto-writers`, 2026-11-24 |
+| DONE 2026-11-10: tests for `backups.py` (13 cases), `watchers_send.py` (19), `video_attach.py` (14), `meta_ad.py` (12) | They act without a yes. A new untested one fails the self-check. Found while writing them: `python watchers_send.py <key> --commit` sent one offer with no check at all; it now asks the charter (`tickets.allowed`) and the day's cap. Added `python meta_ad.py stop-check <spec.json>`: each ad set's spend against the $35 stop rule by arithmetic (read that evening: $16.81 and $19.81 on the two running ad sets) | done |
 | Move the history out of `docs/feedback-batch.md` and `docs/marketing/meta.md`, so a routine reads only today's rule | An old rule beside a new one is how the routines went stale | `rule-files-history-split`, 2026-11-24 |
 | Read a week of `ebay_reads.jsonl` | Whether the search now checks 40 products a day | `ebay-reads-ledger-read`, 2026-11-17 |
 | `autopilot.py`, `learn.py`, `metrics.py`: keep or remove | A planner that has not run in seven weeks is checked every day | the 2026-11-15 page, as a question |

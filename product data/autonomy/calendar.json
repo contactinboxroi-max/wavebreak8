@@ -2146,7 +2146,9 @@
    "why": "docs/workflow-trace-2026-11.md, sections 7 and 8 (2026-11-10). selfcheck.py fails any NEW tool that writes under an auto dial without a selftest; these four are on its known list (selfcheck.KNOWN_UNTESTED) and warn every day from 2026-11-24.",
    "then": "For each tool, pin the rule it enforces in a --selftest with fixtures, no live call: backups.py auto swap (same photo files, ALIVE within 14 days, every tier keeps the charter's autonomous_min_margin), watchers_send.py (only listings eBay lists as eligible, at most offer_max_pct, every option keeps offer_min_margin, a freeze wins), video_attach.py (the card, the kits freeze), meta_ad.py (ads are built PAUSED; move-budget only under its conditions; add a stop-rule check in code if ads run again). Take each name out of selfcheck.KNOWN_UNTESTED as its test lands. Mark done when python selfcheck.py shows 0 known untested.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-11-10",
+   "outcome": "Done 2026-11-10 (owner 'Yes, write them'): watchers_send.py 19 cases, meta_ad.py 12, backups.py 13, video_attach.py 14, all passing; selfcheck.KNOWN_UNTESTED is empty and python selfcheck.py reads 0 known untested. Found while testing: one named offer (python watchers_send.py <key> --commit) was sent on --commit alone, with no dial, freeze or daily cap; it now asks the charter (tickets.allowed) and the day's cap. Added: python meta_ad.py stop-check <spec.json>, the stop rule's spend by arithmetic (read that day: $16.81 and $19.81 of $35.00 on the two running ad sets)."
   },
   {
    "id": "rule-files-history-split",
