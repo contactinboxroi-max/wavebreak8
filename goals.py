@@ -23,6 +23,7 @@ Then one FRESHNESS line, which should read all zeros:
 Exit 0 all ok, 10 something is behind or stale, 1 something could not be read.
 """
 import datetime as dt
+import functools
 import json
 import re
 import subprocess
@@ -516,7 +517,7 @@ def g_meta_metrics(goal, today, read=None, posted=None, batch=None):
     days = sorted(dt.datetime.fromisoformat(h["at"]).date() for h in posted)
     if not days:
         return OK, "no post yet"
-    first, read = days[0], read or MP.stats
+    first, read = days[0], read or functools.partial(MP.stats, memo={})   # each post read once
     day = (today - first).days
     r, w = goal["rule"]["clicks"], goal["rule"]["days"]
     try:
@@ -561,18 +562,32 @@ GAUGES = {"orders": g_orders, "no_loss": g_no_loss, "sales": g_sales,
           "etsy_sales": g_etsy_sales, "listing_sales": g_listing_sales}
 
 
+ASIDE = {"meta_metrics", "etsy_sales"}   # gauges that read Meta or Etsy only and print nothing
+
+
 def read(today=None):
-    """[(goal, state, words)] in the owner's order. A gauge that raises reads UNKNOWN."""
+    """[(goal, state, words)] in the owner's order. A gauge that raises reads UNKNOWN.
+
+    The ASIDE gauges run beside the eBay ones (2026-11-10): profiled on the Windows computer, one
+    reading took 181 s, 95 of them the Meta post numbers, waiting behind 80 s of eBay reads that
+    use a different service. The eBay gauges stay one after another in this thread, because the
+    store check captures what verify.py prints and a second printer beside it would land in that
+    capture. Same gauges, same calls, same words; only the waiting overlaps."""
     if today is None:
         today, _ = clock.today()
-    out = []
-    for g in charter.goals():
+
+    def one(g):
         try:
-            state, words = GAUGES[g["gauge"]](g, today)
+            return GAUGES[g["gauge"]](g, today)
         except Exception as e:
-            state, words = UNKNOWN, f"gauge failed: {type(e).__name__}: {e}"
-        out.append((g, state, words))
-    return out
+            return UNKNOWN, f"gauge failed: {type(e).__name__}: {e}"
+    goals = charter.goals()
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(2) as pool:
+        aside = {g["id"]: pool.submit(one, g) for g in goals if g["gauge"] in ASIDE}
+        got = {g["id"]: one(g) for g in goals if g["gauge"] not in ASIDE}
+        got.update({i: f.result() for i, f in aside.items()})
+    return [(g, *got[g["id"]]) for g in goals]
 
 
 # ----------------------------------------------------------------------- freshness
@@ -659,6 +674,28 @@ def main():
     if any(state == UNKNOWN for _, state, _ in results):
         return 1
     return 10 if items or any(state == BEHIND for _, state, _ in results) else 0
+
+
+def _read_selftest():
+    """read(): the owner's order is kept, an ASIDE gauge runs beside the others, a crash is UNKNOWN."""
+    import threading
+    import unittest.mock as um
+    seen = {}
+
+    def gauge(name, boom=False):
+        def g(goal, today):
+            seen[name] = threading.current_thread() is threading.main_thread()
+            if boom:
+                raise RuntimeError("x")
+            return OK, name
+        return g
+    fake = [{"id": "a", "gauge": "orders"}, {"id": "b", "gauge": "meta_metrics"}, {"id": "c", "gauge": "profit"}]
+    with um.patch.object(charter, "goals", lambda: fake), um.patch.dict(
+            GAUGES, {"orders": gauge("orders"), "meta_metrics": gauge("meta"), "profit": gauge("profit", True)}):
+        r = read(dt.date(2026, 11, 10))
+    return ([g["id"] for g, _, _ in r] == ["a", "b", "c"] and r[1][1:] == (OK, "meta")
+            and r[2][1] == UNKNOWN and "RuntimeError" in r[2][2]
+            and seen == {"orders": True, "meta": False, "profit": True})
 
 
 def selftest():
@@ -885,6 +922,8 @@ def selftest():
         want("the other gauges still read", all(r[1] == OK for r in res[1:]))
     finally:
         GAUGES.update(saved)
+    want("the daily reading keeps the owner's order, runs Meta beside eBay, and a crash reads unknown",
+         _read_selftest())
     return ok
 
 

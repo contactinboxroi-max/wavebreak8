@@ -22,6 +22,7 @@ It reports and never acts. Every obligation names its own next step; run that.
 
     python due.py            # what is overdue or close
     python due.py --all      # every obligation, including the ones already paid
+    python due.py --selftest
 """
 import argparse
 import datetime as dt
@@ -79,10 +80,78 @@ def experiments():
     return d.get("experiments", d if isinstance(d, list) else [])
 
 
+RUNNING = ("REGISTERED", "OPEN")
+
+
+def _test_keys(e):
+    """Every listing key a test names, whatever shape its listing_set has (arms or rows)."""
+    ls = e.get("listing_set") or []
+    rows = [x for arm in ls.values() for x in arm] if isinstance(ls, dict) else ls
+    return {x["key"] if isinstance(x, dict) else x for x in rows}
+
+
+def test_hold(key, cls=None, now=None, tests=None):
+    """The running test that holds this listing today, else None: {"id", "until", "classes", "plain"}.
+
+    WHY: on 2026-11-10 lifecycle.py printed 13 fixes as due and card 3 ordered them, while 11 of
+    the 13 sat in test t5, which is judged on showings: a title, price or ad change would have
+    changed the number the test reads. Nothing in code said so. A test now carries its own hold
+    (`holds` in product data/brand_ab.json: until, classes, plain), tickets.py refuses a card of a
+    held class, and lifecycle.py prints the hold beside a due fix. With cls None any held class
+    counts. With no readable date a hold is assumed to still stand (fails closed, as a freeze)."""
+    now = now or today()[0]
+    for e in (experiments() if tests is None else tests):
+        h = e.get("holds")
+        if not h or str(e.get("status", "")).upper() not in RUNNING or key not in _test_keys(e):
+            continue
+        if cls is not None and cls not in h["classes"]:
+            continue
+        try:
+            over = now > dt.date.fromisoformat(h["until"])
+        except (TypeError, ValueError):
+            over = False
+        if not over:
+            return {"id": e.get("id", "?"), "until": h["until"], "classes": h["classes"], "plain": h["plain"]}
+    return None
+
+
+def selftest():
+    t = [{"id": "t", "status": "REGISTERED", "listing_set": {"A": ["a"], "B": ["b"]},
+          "holds": {"until": "2026-11-30", "classes": ["COPY", "PRICING"], "plain": "p"}},
+         {"id": "rows", "status": "OPEN", "listing_set": [{"key": "r"}],
+          "holds": {"until": "not a date", "classes": ["COPY"], "plain": "p"}},
+         {"id": "closed", "status": "CLOSED", "listing_set": ["c"],
+          "holds": {"until": "2026-11-30", "classes": ["COPY"], "plain": "p"}},
+         {"id": "nohold", "status": "REGISTERED", "listing_set": ["n"]}]
+    d = dt.date(2026, 11, 10)
+    cases = [
+        ("a listing in a running test is held", (test_hold("a", "COPY", d, t) or {}).get("id"), "t"),
+        ("both arms are held", (test_hold("b", "PRICING", d, t) or {}).get("id"), "t"),
+        ("a class the test does not name is free", test_hold("a", "MEDIA", d, t), None),
+        ("with no class, any hold counts", (test_hold("a", None, d, t) or {}).get("id"), "t"),
+        ("the hold ends after its date", test_hold("a", "COPY", dt.date(2026, 12, 1), t), None),
+        ("it still holds on its last day", (test_hold("a", "COPY", dt.date(2026, 11, 30), t) or {}).get("id"), "t"),
+        ("a listing outside the test is free", test_hold("z", "COPY", d, t), None),
+        ("an unreadable end date still holds", (test_hold("r", "COPY", d, t) or {}).get("id"), "rows"),
+        ("a closed test holds nothing", test_hold("c", "COPY", d, t), None),
+        ("a test with no hold holds nothing", test_hold("n", "COPY", d, t), None),
+        ("every hold in the real file is well formed", all(
+            isinstance(e["holds"].get("classes"), list) and bool(e["holds"].get("until"))
+            and bool(e["holds"].get("plain")) and bool(_test_keys(e))
+            for e in experiments() if e.get("holds")), True),
+    ]
+    for n, got, want in cases:
+        print(f"  {n} {'OK' if got == want else f'FAIL got {got!r} want {want!r}'}")
+    return all(got == want for _, got, want in cases)
+
+
 def main():
     ap = argparse.ArgumentParser(description="What does the store owe today")
+    ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--all", action="store_true", help="include obligations already paid")
     a = ap.parse_args()
+    if a.selftest:
+        return 0 if selftest() else 1
     now, source = today()
 
     rows = []

@@ -108,6 +108,15 @@ def cards(today=None):
     return list(out.values())
 
 
+def _held(key, kind):
+    """Words for a refusal when a running test holds this listing for this kind of action, else
+    None (due.test_hold; 2026-11-10: 11 of 13 due fixes sat in test t5 and nothing said so)."""
+    import due
+    h = due.test_hold(key, kind)
+    return h and (f"HELD until {h['until']} by the running test {h['id']}: {h['plain']} "
+                  f"To change this listing sooner the owner takes it out of the test.")
+
+
 def propose(kind, key, fields, summary="", day=None):
     """day: the date the action is planned for, when it is not today. Its yes then lasts to the
     day after it (owner \"Yes 6\", 2026-10-18), at most PLANNED_DAYS ahead."""
@@ -116,6 +125,9 @@ def propose(kind, key, fields, summary="", day=None):
         raise TicketError(f"{kind} is owner-only: its dial reads 'never' and no card can ask for it")
     fields = {k: _norm(v) for k, v in fields.items()}
     today = _today()
+    hold = _held(key, kind)
+    if hold:
+        raise TicketError(hold)
     if kind == "NEW_LISTING":
         missing = [f for f in NEW_LISTING_FIELDS if f not in fields]
         if missing:
@@ -205,6 +217,9 @@ def allowed(kind, key, **fields):
         return False, f"{kind} is the owner's alone (charter dial 'never')", None
     if fz:
         return False, f"FROZEN until {fz['until']} by the owner ({fz['id']}): {fz['plain']}", None
+    hold = _held(key, kind)
+    if hold:
+        return False, hold, None
     try:
         return True, "an approved card covers it", check(kind, key, **fields)
     except TicketError:

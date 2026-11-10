@@ -310,6 +310,8 @@ def details(rows):
     tok = ebay_tok()
 
     def one(r):
+        if "_detail" in r:           # item_row already holds this listing's whole answer
+            return r.pop("_detail")
         try:
             return CS.detail(tok, r["itemId"])
         except requests.RequestException:
@@ -347,13 +349,41 @@ def item_row(legacy):
     base, h = f"{L.base_url()}/buy/browse/v1/item", CS._hdr(ebay_tok())
     r = requests.get(f"{base}/get_item_by_legacy_id", params={"legacy_item_id": legacy}, headers=h, timeout=40)
     if r.status_code == 200:
-        return CS.summary_row(r.json())
+        return _with_detail(r.json())
+    if r.status_code == 429 or r.status_code >= 500:
+        r.raise_for_status()
+    if _gone(r):
+        return None
     g = requests.get(f"{base}/get_items_by_item_group", params={"item_group_id": legacy}, headers=h, timeout=40)
-    for x in (r, g):
-        if x.status_code == 429 or x.status_code >= 500:
-            x.raise_for_status()
+    if g.status_code == 429 or g.status_code >= 500:
+        g.raise_for_status()
     items = g.json().get("items") if g.status_code == 200 else None
-    return dict(CS.summary_row(items[0]), options=True) if items else None
+    return dict(_with_detail(items[0]), options=True) if items else None
+
+
+GONE_CODES = {11003, 11004}   # eBay's own table for getItemByLegacyId, read 2026-11-10: 11003 "The
+#   specified legacy item ID was not found", 11004 "The item is not available for purchase"; a listing
+#   with options answers 11006 "Use {itemGroupHref} to get the item group details".
+
+
+def _gone(r):
+    """True when eBay's answer says only that the listing is not there or not for sale, so the item
+    group read would be a wasted read. On 2026-11-10, 116 ended listings of last year's Christmas file
+    cost 2 reads each. Any other answer (11006, or one this cannot parse) still tries the group."""
+    try:
+        codes = {int(e.get("errorId")) for e in r.json().get("errors") or []}
+    except (ValueError, TypeError, AttributeError):
+        return False
+    return bool(codes) and codes <= GONE_CODES
+
+
+def _with_detail(item):
+    """The search row of one Item answer, carrying its sold count, age and delivery under "_detail"
+    so details() does not read the same listing again (1 eBay read saved per listing read by number)."""
+    row = CS.summary_row(item)
+    if row:
+        row["_detail"] = CS.detail_from(item)
+    return row
 
 
 # ---------- AliExpress ----------
@@ -1221,6 +1251,47 @@ class Run:
         return counted
 
 
+READS = DATA / "ebay_reads.jsonl"   # one line per run: where each day's 5,000 eBay reads went
+
+
+def reads_ledger(tool, start, end, path=None, **more):
+    """Append what one run spent of eBay's daily Browse reads: the count left before and after, from
+    eBay's own rate-limit answer (quota(), which costs no read). WHY: until 2026-11-10 nothing kept
+    this, so "the search checked 18 of 40" could not be traced to a spender; the refill's 4,000 reads
+    a day were found only by counting scan files (demand_scan.pointless). A run that crosses eBay's
+    07:00 UTC reset shows more left after than before: the line keeps both numbers as read.
+    Read it with `python scout.py reads`. Says nothing when eBay gave no count."""
+    if start is None or end is None:
+        return None
+    row = {"date": today(), "utc": time.strftime("%H:%M", time.gmtime()), "tool": tool,
+           "before": start, "after": end, "used": start - end, **more}
+    with (path or READS).open("a", encoding="utf-8") as f:
+        f.write(json.dumps(row) + "\n")
+    return row
+
+
+def reads_report(days=7, path=None):
+    """Per day and tool: runs, reads used, products counted. Lines that crossed the reset are named."""
+    p = path or READS
+    rows = [json.loads(l) for l in p.read_text(encoding="utf-8").splitlines() if l.strip()] if p.exists() else []
+    cut = (dt.date.fromisoformat(today()) - dt.timedelta(days=days)).isoformat()
+    by = {}
+    for r in rows:
+        if r["date"] > cut:
+            b = by.setdefault((r["date"], r["tool"]), [0, 0, 0, 0])
+            b[0] += 1
+            b[1] += max(r["used"], 0)
+            b[2] += r.get("counted") or 0
+            b[3] += r["used"] < 0
+    if not by:
+        print(f"No eBay read lines in the last {days} days ({p.name}).")
+    for (day, tool), (n, used, counted, crossed) in sorted(by.items()):
+        print(f"{day}  {tool:<18} {n} run(s), {used} eBay reads"
+              + (f", {counted} products counted, {used / counted:.0f} reads a product" if counted else "")
+              + (f" ({crossed} run(s) crossed eBay's daily reset and are not in the count)" if crossed else ""))
+    return 0
+
+
 def floor():
     """QUOTA_FLOOR plus the reads the calendar's due checks still need (due.reads_owed)."""
     import due
@@ -1874,6 +1945,66 @@ def selftest():
     want("an unrelated title looks like nothing live",
          not keys("Stainless Steel Garlic Press Crusher Kitchen Tool"))
     want("2 sales in 20 days passes", r(2, 20)["fast"])
+    # eBay reads: a listing read by its number costs 1 read, an ended one 1, one with options 2.
+    import unittest.mock as um
+
+    class Ans:
+        def __init__(self, code, body):
+            self.status_code, self._b = code, body
+
+        def json(self):
+            return self._b
+
+        def raise_for_status(self):
+            raise requests.HTTPError(str(self.status_code))
+    item = {"itemId": "v1|1|0", "legacyItemId": "1", "title": "T", "price": {"value": "9.99"},
+            "image": {"imageUrl": "u"}, "itemCreationDate": "2026-10-01T00:00:00.000Z",
+            "estimatedAvailabilities": [{"estimatedSoldQuantity": 7}], "itemLocation": {"country": "CN"}}
+    err = lambda code, eid: Ans(code, {"errors": [{"errorId": eid}]})
+
+    def reads(first, second=None):
+        calls = []
+
+        def get(url, **k):
+            calls.append(url.rsplit("/", 1)[-1])
+            return first if len(calls) == 1 else second
+        with um.patch.object(requests, "get", get), um.patch.object(sys.modules[__name__], "ebay_tok", lambda: "t"), \
+                um.patch.object(CS.requests, "get", get):
+            try:
+                row = item_row("1")
+                got = details([row]) if row else []
+            except requests.HTTPError:
+                return calls, "raised"
+        return calls, got
+    calls, got = reads(Ans(200, item))
+    want("a listing read by its number costs one eBay read, not two",
+         calls == ["get_item_by_legacy_id"] and got and got[0]["sold"] == 7 and "_detail" not in got[0])
+    calls, got = reads(err(404, 11003))
+    want("an ended listing (11003, not found) costs one read", calls == ["get_item_by_legacy_id"] and got == [])
+    calls, got = reads(err(409, 11004))
+    want("a listing not for sale (11004) costs one read", calls == ["get_item_by_legacy_id"] and got == [])
+    calls, got = reads(err(400, 11006), Ans(200, {"items": [item]}))
+    want("a listing with options (11006) is still read by its group",
+         calls == ["get_item_by_legacy_id", "get_items_by_item_group"] and got and got[0]["options"] is True)
+    calls, got = reads(Ans(400, {"unexpected": 1}), Ans(200, {"items": [item]}))
+    want("an answer with no error code still tries the group", len(calls) == 2 and bool(got))
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        lp = Path(td) / "r.jsonl"
+        reads_ledger("scout daily", 4000, 2500, lp, counted=30)
+        reads_ledger("scout daily", 60, 4990, lp, counted=2)
+        want("a run's eBay reads are kept as before, after and used",
+             json.loads(lp.read_text().splitlines()[0])["used"] == 1500)
+        want("no count from eBay writes no line", reads_ledger("x", None, 5, lp) is None
+             and len(lp.read_text().splitlines()) == 2)
+        import contextlib
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            reads_report(7, lp)
+        want("the report totals a day and names a run that crossed the reset",
+             "1500 eBay reads" in buf.getvalue() and "crossed" in buf.getvalue())
+    calls, got = reads(Ans(429, {}))
+    want("the daily limit raises, it is never read as an ended listing", got == "raised" and len(calls) == 1)
     want("1 sale in 10 days is skipped", not r(1, 10)["fast"])
     want("24 sales in 400 days (1.8 a month) is skipped", not r(24, 400)["fast"])
     want("30 sales in 300 days (3 a month) passes", r(30, 300)["fast"])
@@ -2221,10 +2352,13 @@ def main():
         return reject(a.args[0], a.args[1], " ".join(a.args[2:]))
     if a.cmd == "recount":
         return recount(a.args[0], a.pick)
+    if a.cmd == "reads":
+        return reads_report(int(a.args[0]) if a.args else 7)
     if a.cmd not in ("lanes", "item", "feed", "daily"):
         return ap.print_help()
     run = Run(a.log)
-    print(f"eBay reads left today: {check_quota()}")
+    left0 = check_quota()
+    print(f"eBay reads left today: {left0}")
     if a.cmd == "lanes":
         sources = [("file", load_candidates(a.args[0], set(a.args[1:])))]
     elif a.cmd == "item":
@@ -2314,7 +2448,14 @@ def main():
             sources = [("C", items)]
     for f in futs:
         f.result()                   # a crash in any product is shown, never swallowed
-    run.summary()
+    counted = run.summary()
+    if a.log:                        # the day's reads, kept with the batch log (feedback-batch.md step 6)
+        try:
+            row = reads_ledger(f"scout {a.cmd}", left0, quota(), counted=counted, read=len(run.rows))
+            if row:
+                print(f"eBay reads used by this run: {row['used']} ({row['after']} left). python scout.py reads")
+        except Exception as e:       # noqa: BLE001, the ledger never fails a run
+            print(f"eBay reads used by this run: not recorded ({type(e).__name__})")
 
 if __name__ == "__main__":
     main()

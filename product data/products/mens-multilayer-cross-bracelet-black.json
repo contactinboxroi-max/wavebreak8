@@ -214,5 +214,5 @@
     },
     "fulfillmentOrder": 68
   },
-  "_endedNote": "Ended 2026-11-04: ended on eBay 2026-11-04 10:15 UTC outside this repo's tools (no tool record; owner asked the same day), 0 sold; its supplier part read DEAD in the daily check of 2026-11-04"
+  "_endedNote": "Ended 2026-11-04: ended on eBay 2026-11-04 10:15 UTC by the daily operator's end_listing.py under the LISTING_END_DEAD_SUPPLIER dial (card 00c86747), 0 sold; its supplier part read DEAD in the daily check of 2026-11-04 and no backup was found. Until 2026-11-10 this note said 'outside this repo's tools (no tool record)': the record existed, but that day's operator session saved its work to the branch claude/funny-gauss-sw3bhx and never to master (docs/workflow-trace-2026-11.md)"
 }

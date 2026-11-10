@@ -70,13 +70,13 @@ ETSY_BANS = ["editable", "personalized", "personalised", "custom", "free shippin
 # (docs/owner-decisions.md 2026-11-01); its items must all be live listings.
 PAGES = {"gifts-page": {
     "url": "https://wavebreak8.pages.dev/gifts", "name": "our Christmas gift page",
-    "items": ["daughter-love-knot-necklace-card", "led-rose-couple-dome", "vintage-oval-watch-gold",
+    "items": ["daughter-love-knot-necklace-black-card", "led-rose-couple-dome", "vintage-oval-watch-gold",
               "gold-oval-dainty-watch-roman", "heart-bracelet-braided-red"],
     "videos": ["reels/brag-output/brag.mp4"],
     # Each gift's place on the page (its article id), so a post about one gift opens the page at it
     # (owner "Yes 2-5", 2026-11-01). A post about one gift with "via": "gifts-page" is an ordinary
     # photo or carousel post of that gift, every gate unchanged, whose link is the page at the gift.
-    "anchors": {"daughter-love-knot-necklace-card": "necklace", "led-rose-couple-dome": "rose",
+    "anchors": {"daughter-love-knot-necklace-black-card": "necklace", "led-rose-couple-dome": "rose",
                 "vintage-oval-watch-gold": "oval-watch", "gold-oval-dainty-watch-roman": "roman-watch",
                 "heart-bracelet-braided-red": "heart-bracelet"},
     # Ended 2026-11-06, not 2026-11-21 (owner "1"): the page passed 0 of 92 visits to eBay, so gift posts
@@ -654,7 +654,7 @@ def is_reel(h):
     return "/reel/" in h["facebook"].get("url", "")
 
 
-def stats(since, until, keep=None):
+def stats(since, until, keep=None, memo=None):
     """Clicks and views for the UTC days since <= day < until, read live from Meta. keep(h), if
     given, limits the posts read (bio taps stay account-wide: Instagram never ties them to a post).
     clicks: link clicks on the Facebook posts made in those days, plus the Instagram bio link
@@ -665,7 +665,19 @@ def stats(since, until, keep=None):
     no numbers for a removed post, and one read of it made goal 7 unreadable (Instagram post 7,
     2026-10-02), so it is skipped and counted here, never guessed."""
     def one(h):
-        """(Facebook link clicks, Facebook views, Instagram views) for one post."""
+        """(Facebook link clicks, Facebook views, Instagram views) for one post. With a memo, a
+        post already read in this reading is not read again: goal 7 asks for the total and then for
+        two 28-day stretches of the same posts, which read every early post twice (2026-11-10: 95 s
+        of the daily message)."""
+        if memo is None:
+            return read_one(h)
+        key = ((h.get("facebook") or {}).get("id"), (h.get("instagram") or {}).get("id"),
+               bool(h.get("deleted")), bool(h.get("instagram_gone")))
+        if key not in memo:
+            memo[key] = read_one(h)
+        return memo[key]
+
+    def read_one(h):
         fb_clicks = fb_views = ig_views = lost = 0
         if h.get("deleted"):
             pass
@@ -1066,10 +1078,10 @@ def selftest():
          and page_problems({"key": "gifts-page", "image": "x"}, gp) != [])
     gift = {"ebay": {"itemId": "1"}, "honesty": {"banned": []}}
     want("a gift post via the page links to the page at that gift",
-         via_problems({"key": "daughter-love-knot-necklace-card", "via": "gifts-page", "when": "2026-11-05T12:00:00Z"}, gift) == []
+         via_problems({"key": "daughter-love-knot-necklace-black-card", "via": "gifts-page", "when": "2026-11-05T12:00:00Z"}, gift) == []
          and link(gift) == "https://wavebreak8.pages.dev/gifts/#necklace" and where(gift) == "our Christmas gift page")
     want("a post via the page is refused after its end date and for a product not on it",
-         via_problems({"key": "daughter-love-knot-necklace-card", "via": "gifts-page", "when": "2026-11-22T12:00:00Z"},
+         via_problems({"key": "daughter-love-knot-necklace-black-card", "via": "gifts-page", "when": "2026-11-22T12:00:00Z"},
                       {"ebay": {"itemId": "1"}}) != []
          and via_problems({"key": "mop-holder-6-colors", "via": "gifts-page", "when": "2026-11-05T12:00:00Z"},
                           {"ebay": {"itemId": "1"}}) != [])

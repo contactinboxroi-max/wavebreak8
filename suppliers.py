@@ -398,11 +398,87 @@ def report(show_all=False):
                "net and inside its delivery promise")
 
 
+PROOF_DAYS = 1   # a DEAD read older than yesterday is not proof about today
+
+
+def dead_proof(key, today=None, want=None, state=None):
+    """(ok, words): do the RECORDS show what `end_listing.py --dead-supplier` claims for this listing?
+
+    WHY (2026-11-10): the LISTING_END_DEAD_SUPPLIER dial reads auto, and ending is irreversible, yet the
+    tool took the routine's word for "dead, no backup": the flag alone chose the dial. Now code decides.
+    True only when a part this live listing uses reads DEAD in a read made today or yesterday, and no
+    backup recorded for that part reads ALIVE. Anything else (ALIVE, UNREADABLE, a stale read, a backup
+    ready, a supplier that is only slower or stopped quoting freight) is False: that end goes to the
+    owner under the LISTING dial, with the reason said."""
+    if want is None:
+        want, _ = parts()
+    state = load_state() if state is None else state
+    if today is None:
+        import clock
+        today = clock.today()[0] or date.today()
+    mine = {pid: info for pid, info in want.items() if key in info["kits"]}
+    if not mine:
+        return False, f"no supplier part of a live listing named {key} is on record"
+    why = []
+    for pid, info in sorted(mine.items()):
+        row = state.get(pid) or {}
+        if row.get("status") != DEAD:
+            why.append(f"part {pid} reads {row.get('status') or 'never read'}")
+            continue
+        try:
+            age = (today - date.fromisoformat(row["read"])).days
+        except (KeyError, ValueError, TypeError):
+            age = None
+        if age is None or age > PROOF_DAYS or age < 0:
+            why.append(f"part {pid} read DEAD on {row.get('read')}, too old to act on: run python suppliers.py --live")
+            continue
+        ready = [b for b in info["backups"] if (state.get(b) or {}).get("status") == ALIVE]
+        if ready:
+            why.append(f"part {pid} is DEAD but backup {ready[0]} reads ALIVE: python backups.py swap {pid} {ready[0]}")
+            continue
+        return True, f"part {pid} read DEAD on {row['read']} ({row.get('reason')}), and no backup on record reads ALIVE"
+    return False, "; ".join(why)
+
+
+def selftest():
+    d = date(2026, 11, 10)
+    want = {"1": {"name": "a", "kits": {"k"}, "backups": {}},
+            "2": {"name": "b", "kits": {"k2"}, "backups": {"9": {}}},
+            "3": {"name": "c", "kits": {"k3"}, "backups": {}}}
+    dead = lambda day: {"status": DEAD, "reason": "item not found (605)", "read": day}
+    cases = [
+        ("a part read DEAD today with no backup is proof", dead_proof("k", d, want, {"1": dead("2026-11-10")})[0], True),
+        ("yesterday's read still counts", dead_proof("k", d, want, {"1": dead("2026-11-09")})[0], True),
+        ("a DEAD read two days old is not proof", dead_proof("k", d, want, {"1": dead("2026-11-08")})[0], False),
+        ("a read dated in the future is not proof", dead_proof("k", d, want, {"1": dead("2026-11-12")})[0], False),
+        ("an ALIVE part is not proof", dead_proof("k", d, want, {"1": {"status": ALIVE, "read": "2026-11-10"}})[0], False),
+        ("an UNREADABLE part is not proof", dead_proof("k", d, want, {"1": {"status": UNREADABLE, "read": "2026-11-10"}})[0], False),
+        ("a part never read is not proof", dead_proof("k", d, want, {})[0], False),
+        ("a DEAD part with an ALIVE backup is not proof, and names the swap",
+         "backups.py swap 2 9" in dead_proof("k2", d, want, {"2": dead("2026-11-10"), "9": {"status": ALIVE}})[1], True),
+        ("a DEAD part whose backup is also dead is proof",
+         dead_proof("k2", d, want, {"2": dead("2026-11-10"), "9": {"status": DEAD}})[0], True),
+        ("a listing with no part on record is not proof", dead_proof("nope", d, want, {})[0], False),
+        ("another listing's dead part proves nothing here", dead_proof("k3", d, want, {"1": dead("2026-11-10")})[0], False),
+        ("605, 604 and 482 read DEAD; any other error is UNREADABLE, never a pass",
+         [verdict(None, e)[0] for e in ("605: x", "604: x", "482: x", "500: x")], [DEAD, DEAD, DEAD, UNREADABLE]),
+        ("every option at stock 0 is DEAD, stock on one option is ALIVE",
+         [verdict({"skus": [{"stock": "0"}, {"stock": "0"}]}, None)[0], verdict({"skus": [{"stock": "0"}, {"stock": "3"}]}, None)[0]],
+         [DEAD, ALIVE]),
+    ]
+    for n, got, wanted in cases:
+        print(f"  {n} {'OK' if got == wanted else f'FAIL got {got!r} want {wanted!r}'}")
+    return all(got == wanted for _, got, wanted in cases)
+
+
 def main():
     ap = argparse.ArgumentParser(description="Which suppliers are dead right now")
     ap.add_argument("--live", action="store_true", help="re-read every part through the API")
     ap.add_argument("--all", action="store_true", help="also list the parts that are fine")
+    ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
+    if a.selftest:
+        return 0 if selftest() else 1
     if a.live:
         want, _ = parts()
         spare = {b for info in want.values() for b in info["backups"]} - set(want)

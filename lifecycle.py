@@ -16,6 +16,9 @@ live in the charter (lifecycle_* limits), not here:
          visibility fix; a count of 0 is treated as 1, so 0 -> 2 counts, 0 -> 1 does not).
          An improving listing gets another fix step instead. Ending asks the owner (LISTING
          dial), and so does every fix (PRICING, COPY, MEDIA dials). A freeze beats all of it.
+  HELD   a due fix on a listing inside a running test that holds it (due.test_hold, the test's
+         `holds` in product data/brand_ab.json). The report says so under the line and
+         tickets.py refuses its card: on 2026-11-10, 11 of 13 due fixes sat in test t5 unseen.
 
     python lifecycle.py              # OFFLINE: the last recorded read
     python lifecycle.py --live       # read eBay (orders, views, times shown, watchers), record
@@ -354,6 +357,10 @@ def read_live(today):
     if found:
         __import__("registry").save_listings(data)   # rows live in the product files
         print(f"Recorded a fix found by comparing with the last read: {', '.join(found)}")
+    try:                               # where the day's eBay reads went (scout.reads_ledger)
+        scout.reads_ledger("lifecycle --live", left, scout.quota())
+    except Exception:                  # noqa: BLE001, the ledger never fails a read
+        pass
     STATE.write_text(json.dumps({
         "_note": "WRITTEN BY lifecycle.py --live, never by hand. Read it with python lifecycle.py.",
         "read": str(today), "listings": rows, "problems": problems}, indent=1) + "\n",
@@ -368,12 +375,17 @@ def report():
     order = ["END DUE", "FIX DUE", "FIXING", "TEST", "KEEP", "FROZEN"]
     rows = sorted(s["listings"].items(), key=lambda kv: (order.index(kv[1]["stage"]), kv[0]))
     counts = {k: sum(1 for _, v in rows if v["stage"] == k) for k in order}
-    print(f"LIFECYCLE  read {s['read']}: " + ", ".join(f"{v} {k}" for k, v in counts.items() if v))
+    import due
+    held = {k: h for k, v in rows if v["stage"] in ("FIX DUE", "END DUE") for h in [due.test_hold(k)] if h}
+    print(f"LIFECYCLE  read {s['read']}: " + ", ".join(f"{v} {k}" for k, v in counts.items() if v)
+          + (f". {len(held)} of the due are HELD by a running test: do not fix those yet" if held else ""))
     words = HERE / "product data" / "buyer_words.json"   # review_watch.py worries (owner, 2026-11-03)
     worry = json.loads(words.read_text(encoding="utf-8"))["products"] if words.exists() else {}
     for key, v in rows:
         rk = rank_words(v.get("rank")) if v["stage"] in ("FIX DUE", "END DUE", "TEST") else ""
         print(f"  {v['stage']:<8} {key:<36} {v['words']}" + (f"; {rk}" if rk else ""))
+        if key in held:
+            print(f"           HELD until {held[key]['until']} by test {held[key]['id']}: {held[key]['plain']}")
         open_ = [w for w, x in (worry.get(key) or {}).get("worries", {}).items() if x["answered"] is False]
         if open_ and v["stage"] in ("FIX DUE", "FIXING", "TEST"):
             print(f"           buyers' worry the copy does not answer: {', '.join(open_)} "
@@ -386,7 +398,7 @@ def report():
         print(f"  PROBLEM  {p}")
     if counts["FIX DUE"] or counts["END DUE"]:
         print("\nAfter making a fix: python lifecycle.py fixed <key> <offer|visibility> \"<what>\"")
-    return 1 if s.get("problems") else (10 if counts["FIX DUE"] or counts["END DUE"] else 0)
+    return 1 if s.get("problems") else (10 if counts["FIX DUE"] + counts["END DUE"] > len(held) else 0)
 
 
 def fixed(key, kind, what, today):

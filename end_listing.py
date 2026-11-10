@@ -18,6 +18,10 @@ would have deleted the NECK FAN's ad instead. See CLAUDE.md.
 
     python end_listing.py kayak-seat-kit            # dry run
     python end_listing.py kayak-seat-kit --commit   # LIVE, irreversible
+    python end_listing.py <key> --dead-supplier --commit
+        # the auto dial LISTING_END_DEAD_SUPPLIER, only when suppliers.dead_proof shows a part read
+        # DEAD today or yesterday with no ALIVE backup; otherwise it refuses and the owner is asked.
+        # Tested in `python suppliers.py --selftest`.
 """
 import argparse
 import sys
@@ -90,6 +94,17 @@ def main():
     if tag(xml, "ListingStatus") in ENDED:
         print("\nAlready ended. Nothing to do.")
         return
+
+    # The dead-supplier dial is auto and an end cannot be undone, so the records must show it:
+    # the flag alone never chooses the dial (suppliers.dead_proof, 2026-11-10).
+    if a.dead_supplier:
+        import suppliers
+        proven, proof = suppliers.dead_proof(a.key)
+        print(f"dead-supplier proof: {'YES' if proven else 'NO'}, {proof}")
+        if not proven and a.commit:
+            sys.exit("Not ended: the supplier records do not show a dead part with no backup, so the "
+                     "dead-supplier dial does not apply. If the listing should still end, show the owner "
+                     "why and run it without --dead-supplier (the LISTING dial asks for a yes).")
 
     if not a.commit:
         print(f"\nDRY RUN. Nothing sent. Would POST {withdraw[0]}"

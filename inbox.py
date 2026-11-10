@@ -107,9 +107,11 @@ def coming_due(today, full=False):
         age = (today - dt.date.fromisoformat(lc["read"])).days
         due = {k: [n for n, v in lc["listings"].items() if v["stage"] == k]
                for k in ("FIX DUE", "END DUE")}
+        held = [n for n in due["FIX DUE"] + due["END DUE"] if D.test_hold(n, now=today)]
         if due["FIX DUE"] or due["END DUE"]:
             out.append(f"Life cycle: {len(due['FIX DUE'])} fix(es) and {len(due['END DUE'])} "
-                       f"end(s) due: python lifecycle.py")
+                       f"end(s) due" + (f", {len(held)} of them held by a running test"
+                                        if held else "") + ": python lifecycle.py")
         if age > 7:
             out.append(f"Life cycle read is {age} days old: python lifecycle.py --live")
     except (OSError, ValueError, KeyError):

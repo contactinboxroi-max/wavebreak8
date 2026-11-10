@@ -213,7 +213,12 @@ def detail(tok, item_id):
                      headers=_hdr(tok), timeout=40)
     if r.status_code != 200:
         return None
-    d = r.json()
+    return detail_from(r.json())
+
+
+def detail_from(d):
+    """detail()'s fields from an Item answer already in hand (get_item, get_item_by_legacy_id and
+    get_items_by_item_group all answer the same Item), so scout.py does not read a listing twice."""
     av = (d.get("estimatedAvailabilities") or [{}])[0]
     ship_days = None
     for so in d.get("shippingOptions") or []:

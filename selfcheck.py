@@ -43,6 +43,13 @@ HERE = Path(__file__).parent
 SKIP_DIRS = {".git", "__pycache__", ".claude", "node_modules", "firebase", "brand", ".ae_profile"}
 
 OK, WARN, FAIL = "ok", "WARN", "FAIL"
+# listings.json fields verified outside verify.py: field -> (file, the function that checks it).
+CHECKED_ELSEWHERE = {"lifecycle": ("lifecycle.py", "def check(listing)")}
+# Tools that write to the live store under an auto dial (no yes) and still have no selftest, found
+# 2026-11-10. A ratchet: a NEW untested auto-writer fails at once; these warn from KNOWN_UNTESTED_BY.
+KNOWN_UNTESTED = {"backups.py", "meta_ad.py", "video_attach.py", "watchers_send.py"}
+KNOWN_UNTESTED_BY = "2026-11-24"
+SELFTEST_WORKERS = 4
 
 
 class Findings:
@@ -200,6 +207,13 @@ def check_registry_fields_have_a_checker(f):
         # (listings.json _note, feesModel _note). Prose is not a field to verify.
         if bare.startswith("_"):
             continue
+        # A field whose checker lives beside its writer: the named function must still exist.
+        # (`lifecycle` warned here every day from 2026-09-28 though lifecycle.check reads every row.)
+        if bare in CHECKED_ELSEWHERE:
+            path, needle = CHECKED_ELSEWHERE[bare]
+            if needle not in _read(path):
+                unchecked.append(f"{name} (its checker {needle!r} is gone from {path})")
+            continue
         if not re.search(rf'["\']{re.escape(bare)}["\']', verify_src):
             unchecked.append(name)
     if unchecked:
@@ -263,12 +277,23 @@ def check_decisions_are_fresh(f):
 
 def check_folders_have_contracts(f):
     """The ICM convention this repo adopted: every folder states what it is for."""
+    # Only folders git tracks (2026-11-10): walking the disk counted 275 npm cache folders, the
+    # gitignored footage and Python libraries, so this warned about 456 folders every day and the 9
+    # real ones (cloudflare, reels) were never seen. A README.md is a contract too (plugins/wb8).
+    try:
+        out = subprocess.run(["git", "ls-files", "-z"], cwd=HERE, capture_output=True, text=True,
+                             encoding="utf-8", timeout=60, check=True).stdout
+    except (OSError, subprocess.SubprocessError) as e:
+        f.add(WARN, "contracts", f"could not list the tracked files ({type(e).__name__}); folders not checked",
+              "run inside the git checkout")
+        return
+    tracked = sorted({HERE / Path(x).parent for x in out.split("\0") if x and Path(x).parent != Path(".")})
     missing = []
-    for p in sorted(HERE.rglob("*")):
+    for p in tracked:
         if not p.is_dir():
             continue
-        parts = set(p.relative_to(HERE).parts)
-        if parts & SKIP_DIRS or p.name.startswith("."):
+        parts = p.relative_to(HERE).parts
+        if set(parts) & SKIP_DIRS or any(x.startswith(".") for x in parts):
             continue
         # An ancestor's contract covers its subtree. That is how ICM nesting works:
         # "Aliexpress suppliers/CONTEXT.md" describes the whole photo tree beneath it,
@@ -276,11 +301,11 @@ def check_folders_have_contracts(f):
         # ignore this check, which is worse than not having it.
         covered, probe = False, p
         while probe != HERE:
-            if (probe / "CONTEXT.md").exists() or (probe / "CLAUDE.md").exists():
+            if any((probe / n).exists() for n in ("CONTEXT.md", "CLAUDE.md", "README.md")):
                 covered = True
                 break
             probe = probe.parent
-        if not covered and any(x.is_file() for x in p.iterdir()):
+        if not covered:
             missing.append(str(p.relative_to(HERE)))
     if missing:
         f.add(WARN, "contracts",
@@ -379,27 +404,91 @@ def check_gate_is_wired(f):
         f.add(OK, "gate", "write gate is wired into list.api()")
 
 
+def tools_with_selftests():
+    """Every top-level tool that answers --selftest (not the _probe and _test scratch files)."""
+    return [p.name for p in _py_files() if not p.name.startswith("_")
+            and re.search(r'def selftest\(|["\']--selftest["\']', p.read_text(encoding="utf-8", errors="replace"))]
+
+
+def _a_fail_line(out):
+    """The first line of a selftest's output that reports a failure: one that ends in FAIL or says
+    "FAIL got ...". A label or a printed example may itself say FAIL ("a FAIL line counts as checked
+    OK", "judged PASS, the record says FAIL (a different item)" in scout.py); those are not failures."""
+    return next((l.strip() for l in out.splitlines() if re.search(r"\bFAIL(?: got\b.*)?\s*$", l)), None)
+
+
 def check_spine_selftests_pass(f, run=True):
-    """Actually run them. A selftest that exists but fails is worse than none."""
+    """Actually run them: EVERY tool's selftest, not only the autonomy spine's twelve (2026-11-10:
+    meta_post.py's selftest had failed for three days, since a listing on the gift page ended, and
+    nothing ran it). SELFTEST_WORKERS at a time, each its own process. A selftest that exists but
+    fails is worse than none."""
     if not run:
         return
-    spine = ["clock.py", "journal.py", "autonomy.py", "write_gate.py", "metrics.py",
-             "learn.py", "autopilot.py", "selfcheck.py", "charter.py", "goals.py",
-             "tickets.py", "inbox.py"]
-    for name in spine:
+
+    def one(name):
         try:
-            r = subprocess.run([sys.executable, str(HERE / name), "--selftest"],
-                               capture_output=True, text=True, timeout=180, cwd=str(HERE))
-            if r.returncode != 0 or "FAIL" in r.stdout:
-                bad = [l.strip() for l in r.stdout.splitlines() if "FAIL" in l]
-                f.add(FAIL, "selftest-run", f"{name} selftest FAILED: "
-                      f"{bad[0] if bad else 'exit ' + str(r.returncode)}", None)
-            else:
-                f.add(OK, "selftest-run", f"{name} selftest passes")
+            r = subprocess.run([sys.executable, str(HERE / name), "--selftest"], capture_output=True,
+                               text=True, timeout=240, cwd=str(HERE), encoding="utf-8", errors="replace")
         except subprocess.TimeoutExpired:
-            f.add(WARN, "selftest-run", f"{name} selftest timed out", None)
+            return name, WARN, "selftest timed out"
         except Exception as e:
-            f.add(WARN, "selftest-run", f"{name} selftest could not run: {e}", None)
+            return name, WARN, f"selftest could not run: {e}"
+        bad = _a_fail_line(r.stdout or "")
+        if r.returncode != 0 or bad:
+            return name, FAIL, f"selftest FAILED: {bad or 'exit ' + str(r.returncode)}"
+        return name, OK, "selftest passes"
+    from concurrent.futures import ThreadPoolExecutor
+    names = tools_with_selftests()
+    with ThreadPoolExecutor(SELFTEST_WORKERS) as pool:
+        rows = list(pool.map(one, names))
+    for name, level, msg in rows:
+        if level != OK:
+            f.add(level, "selftest-run", f"{name} {msg}", f"python {name} --selftest")
+    f.add(OK, "selftest-run", f"{sum(1 for r in rows if r[1] == OK)} of {len(rows)} tool selftests pass")
+
+
+def auto_writers():
+    """{tool: [auto dial kinds it writes under]} read from the code: a tool that asks tickets for,
+    or journals, a kind whose charter dial reads auto. end_listing.py picks its kind at run time."""
+    import charter
+    auto = {k for k, d in charter.load()["dials"].items() if d.get("dial") == "auto"}
+    out = {}
+    for p in _py_files():
+        if p.name.startswith("_") or p.name in ("tickets.py", "selfcheck.py", "charter.py"):
+            continue
+        src = p.read_text(encoding="utf-8", errors="replace")
+        kinds = set(re.findall(r'(?:tickets\.(?:allowed|check|propose)|journal\.record)\(\s*"([A-Z_]+)"', src))
+        kinds |= {k for k in auto if re.search(rf'kind = "{k}"', src)}
+        if kinds & auto:
+            out[p.name] = sorted(kinds & auto)
+    return out
+
+
+def check_auto_writers_have_selftests(f, today=None):
+    """A tool that changes the live store with no yes must be able to prove its rules still hold.
+    Kem's rule made a check: a task the model hands to code is only safe if a test decides it."""
+    import clock
+    tested = set(tools_with_selftests())
+    # end_listing.py's dead-supplier decision is suppliers.dead_proof, tested in suppliers.py.
+    covered_by = {"end_listing.py": "suppliers.py"}
+    writers = auto_writers()
+    bare = sorted(t for t in writers if t not in tested and covered_by.get(t) not in tested)
+    new = [t for t in bare if t not in KNOWN_UNTESTED]
+    old = [t for t in bare if t in KNOWN_UNTESTED]
+    if new:
+        f.add(FAIL, "auto-writers", "tool(s) that write live under an auto dial with no selftest: "
+              + ", ".join(f"{t} ({', '.join(writers[t])})" for t in new),
+              "add a --selftest that pins the rule it enforces, before it runs unattended")
+    day = today or (clock.today_str()[0] or "")
+    if old and day > KNOWN_UNTESTED_BY:
+        f.add(WARN, "auto-writers", f"still no selftest after {KNOWN_UNTESTED_BY}: " + ", ".join(old),
+              "write the tests, or turn the dial back to ask")
+    gone = sorted(KNOWN_UNTESTED - set(bare))
+    if gone:
+        f.add(WARN, "auto-writers", f"now tested or no longer auto, take out of KNOWN_UNTESTED: {', '.join(gone)}",
+              "edit selfcheck.KNOWN_UNTESTED")
+    f.add(OK, "auto-writers", f"{len(writers)} tools write under an auto dial; {len(writers) - len(bare)} tested, "
+          f"{len(old)} known untested (due {KNOWN_UNTESTED_BY}): {', '.join(old) or 'none'}")
 
 
 CHECKS = [
@@ -414,6 +503,7 @@ CHECKS = [
     check_routing_layer,
     check_new_modules_have_selftests,
     check_journal_integrity,
+    check_auto_writers_have_selftests,
 ]
 
 
@@ -498,6 +588,31 @@ def selftest():
     f6 = Findings()
     check_charter(f6)
     want("the real charter passes", not f6.failed())
+
+    want("a selftest label that says FAIL but ends OK is a pass, a real FAIL line is caught",
+         _a_fail_line("  a FAIL line counts as checked OK\n  k1: the record says FAIL (a different item)") is None
+         and _a_fail_line("  the charter passes FAIL") == "the charter passes FAIL"
+         and _a_fail_line("  x OK\n  price FAIL got 1 want 2") == "price FAIL got 1 want 2")
+    want("meta_post.py, due.py, jobs_watch.py and suppliers.py are among the selftests that run",
+         {"meta_post.py", "due.py", "jobs_watch.py", "suppliers.py", "scout.py"} <= set(tools_with_selftests()))
+    global KNOWN_UNTESTED
+    saved_known, KNOWN_UNTESTED = KNOWN_UNTESTED, set()
+    f7 = Findings()
+    check_auto_writers_have_selftests(f7)
+    KNOWN_UNTESTED = saved_known
+    want("an untested auto-writer that is not on the known list fails",
+         any("watchers_send.py" in r["msg"] for r in f7.failed()))
+    f8 = Findings()
+    check_auto_writers_have_selftests(f8, today="2026-11-11")
+    want("the known untested ones pass until their date, then warn",
+         not f8.failed() and not f8.warned())
+    f9 = Findings()
+    check_auto_writers_have_selftests(f9, today="2026-11-25")
+    want("after the date they warn", any("still no selftest" in r["msg"] for r in f9.warned()))
+    f10 = Findings()
+    check_folders_have_contracts(f10)
+    want("every tracked folder has a contract, caches and ignored folders are not counted",
+         not f10.warned() and not f10.failed())
 
     f4 = Findings()
     check_honesty_claims_absent_from_live_copy(f4)
