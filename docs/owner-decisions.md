@@ -2576,3 +2576,15 @@ Card 3 of the structure audit (`docs/structure-audit-2026-11-10.md`). For 2026-1
 - **Where it lives:** `docs/feedback-batch.md` ("CARD 3"), `product data/brand_ab.json`
   (`c3-siblings-first-2026-11`, read 2026-12-08 with the $7.00 floor read), calendar `card3-fix-order`.
 - **Not changed:** the charter. Goal 3 still asks for at least 40 products checked a day and up to 5 cards.
+The same day (owner: "Start the fixes", then "Yes, hold them"): no fix was made. When the fixes were started, 11 of
+the 13 listings due turned out to be in test t5 (`t5-page-gaps-2026-11`, 64 listings, judged on showings before
+2026-11-16 and after, to 2026-11-30): all 7 whose rival ships from China or Hong Kong and 4 of the 5 with a US rival.
+A title, photo or price fix on them would change the number that test reads. Claude had not checked this before
+writing part 3 of card 3. The owner was shown two choices, hold the 11 to the 2026-12-01 read or take the 7 China
+and Hong Kong listings out of the test (64 down to 57), and chose to hold. The fix order of card 3 applies from the
+read on (calendar `card3-fix-order`, now due 2026-12-01). The two listings outside t5, the door draft stopper and the
+ocean wave projector, get title cards once eBay's search reads are back (60 were left that day, the reserve;
+calendar `card3-free-fixes`). Also told to the owner: copying the selling rival's search words, the usual title fix,
+read 0.77 times the showings on 10 listings that day (T3's title half), so a title fix now starts from the words at
+least half the rivals' titles carry (`lifecycle.rival_gap`, built the same day, no result yet). Parts 1 and 2 of
+card 3 are not affected.

@@ -338,11 +338,11 @@ cp1252) and ran clean with `PYTHONUTF8=1` set.
       instead.
    5. **No sibling after about 15 minutes of looking:** write "no sibling today" with the seller's key in
       `product data/batch_log.md` and go on to the normal run. Some days there is none.
-   **HOLD ON THE FIXES, found 2026-11-10:** 11 of the 13 listings due are in test t5
-   (`t5-page-gaps-2026-11`), which is judged on showings to 2026-11-30, so no fix goes on a t5 listing until
-   the owner has chosen between holding them to the 2026-12-01 read and taking the China and Hong Kong ones
-   out of the test (calendar `card3-fix-order` names them). Only `door_draft_stopper_36in_black` and
-   `ocean-wave-projector-usb` are outside t5.
+   **THE FIXES ARE HELD TO 2026-12-01 (owner "Yes, hold them", 2026-11-10):** 11 of the 13 listings due are
+   in test t5 (`t5-page-gaps-2026-11`), which is judged on showings to 2026-11-30, so no title, photo or price
+   fix goes on a t5 listing before its read (calendar `card3-fix-order`, due that day, names them in order).
+   Only `door_draft_stopper_36in_black` and `ocean-wave-projector-usb` are outside t5; their title cards are
+   calendar `card3-free-fixes`. The order below applies from the read on.
    **Fixes, the same 28 days:** a listing whose selling rival ships from China or Hong Kong gets its fix step
    before one whose rival ships from the United States (rival's country: `t.country` in
    `product data/diagnosis/2026-11-08/twins.json`, or `python twin_gap.py` for a newer listing). The 13 due on
