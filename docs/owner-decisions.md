@@ -2461,3 +2461,13 @@ The same evening (owner: "Yes card"): card c84c47df used. The three pack is live
 published 2026-11-09 about 22:01 UTC), 12% ad on (adId 4511811243014). Read back: `verify.py` in sync, `products.py
 check` 0 differences, buyers see Standard Shipping 2026-11-20 to 2026-12-10. The volume discount had not joined yet;
 the next sync retries it. First read on the calendar for 2026-11-17 (`balaclava-3pack-first-read`).
+
+## 2026-11-10: tracking for order 05-15418-14919, and the store pane's eBay calls (owner: "update tracking number", "Fix 3")
+Tracking YT2631421606009784 (YunExpress Standard Shipping) went onto eBay order 05-15418-14919 at 08:05 UTC under the
+FULFILMENT dial, verified by a re-read; ship-by was 2026-11-11. It could not be sent at 05:35 UTC because eBay's
+Trading calls read 0 of 5,000 left. Measured cause: one goals reading of the store pane (`mod_status.py --goals`)
+makes 93 Trading calls (86 GetItem, 5 GetOrders, 1 GetMyMessages, 1 GetMyeBaySelling) and the pane asked every 30
+minutes in each open session, 4,464 a day from one session. Fix: `mod_status.goals` reuses a reading for 3 hours
+across every session on the computer (8 readings, 744 calls a day). Cost: a goal line in the pane can be up to 3
+hours old, and the pane does not show the goals' own reading time; `inbox.py` still reads fresh. Not changed: the
+order alert (1 call every 5 minutes per session) and the pane's own code.

@@ -5,7 +5,9 @@ READ-ONLY. Each part is read on its own; a part that cannot be read carries {"er
 never shown as fine (the same rule as inbox.py exit 1).
 
     python mod_status.py            # quick: Browse reads left, scheduled jobs, open cards, orders
-    python mod_status.py --goals    # also each goal's state (slower: reads eBay, Meta, Pinterest)
+    python mod_status.py --goals    # also each goal's state (slower: reads eBay, Meta, Pinterest;
+                                    # re-read at most every 3 hours, see goals())
+    python mod_status.py --selftest
     python mod_status.py --guard < command.txt   # the mod's rule guard: {"deny": why or null}
 
 THE GUARD. A shell command that runs a live writer with --commit needs what the charter says:
@@ -19,7 +21,9 @@ checkout reads them stale (jobs_watch.py reads HEAD).
 import json
 import subprocess
 import sys
+import tempfile
 import time
+from pathlib import Path
 
 
 def part(fn):
@@ -76,12 +80,49 @@ def orders():
     return out
 
 
-def goals():
+GOALS_TTL = 3 * 3600   # seconds a goals reading is reused, by every session on this computer
+GOALS_CACHE = Path(tempfile.gettempdir()) / "wb8_mod_goals.json"
+
+
+def goals(now=None, cache=GOALS_CACHE, read=None):
+    """Each goal's state, re-read at most once per GOALS_TTL. One reading costs 93 eBay Trading
+    calls (86 GetItem for the drift check, measured 2026-11-10) and the pane asks every 30 minutes
+    in every open session: 4,464 of eBay's 5,000 a day from one session, which locked the store out
+    of order calls on 2026-11-10. Reused readings keep that to 8 a day (744 calls) however many
+    sessions are open. So a goal line in the pane can be up to 3 hours old; inbox.py reads fresh."""
+    now = time.time() if now is None else now
+    try:
+        kept = json.loads(cache.read_text(encoding="utf-8"))
+        if 0 <= now - kept["at"] < GOALS_TTL:
+            return kept["goals"]
+    except (OSError, ValueError, KeyError, TypeError):
+        pass   # no reading kept, or an unreadable one: read fresh
+    rows = (read or _read_goals)()
+    cache.write_text(json.dumps({"at": now, "goals": rows}), encoding="utf-8")
+    return rows
+
+
+def _read_goals():
     import clock
     import goals as G
     today, _ = clock.today()
     return [{"rank": g.get("rank"), "name": g["name"], "state": state, "text": str(text)[:240]}
             for g, state, text in G.read(today)]
+
+
+def selftest():
+    with tempfile.TemporaryDirectory() as d:
+        f, n = Path(d) / "g.json", []
+        read = lambda: n.append(1) or [{"rank": 1, "name": "x", "state": "ok", "text": ""}]
+        a = goals(1000, f, read)
+        assert goals(1000 + GOALS_TTL - 1, f, read) == a and len(n) == 1, "a fresh reading must be reused"
+        goals(1000 + GOALS_TTL, f, read)
+        assert len(n) == 2, "an old reading must be read again"
+        f.write_text("not json", encoding="utf-8")
+        goals(1000 + GOALS_TTL, f, read)
+        assert len(n) == 3, "an unreadable kept reading must be read again"
+    print("mod_status selftest: ok")
+    return 0
 
 
 # live writer -> the charter dial its --commit falls under
@@ -120,6 +161,8 @@ def guard(cmd):
 
 
 def main():
+    if "--selftest" in sys.argv[1:]:
+        return selftest()
     if "--guard" in sys.argv[1:]:
         try:
             why = guard(sys.stdin.read())

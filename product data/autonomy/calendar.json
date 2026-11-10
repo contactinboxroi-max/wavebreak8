@@ -2013,7 +2013,10 @@
    "why": "Goal 1: tracking on eBay before the ship-by date. The ship-by date could not be read on 2026-11-10.",
    "then": "Draft the tracking-day note card (python order_guard.py note 05-15418-14919 --thing balaclava). Re-read the 3 pack 960176041695: nine photos on the live listing (the store record took them, the live page was not readable), then verify.py. Find what used 5,000 Trading calls in a day: the store pane reading goals every 30 minutes is the likely cause, not proven.",
    "repeat_days": null,
-   "goal": "orders"
+   "goal": "orders",
+   "done": true,
+   "last_read": "2026-11-10",
+   "outcome": "PAID 2026-11-10. Tracking YT2631421606009784 uploaded 08:05 UTC (owner: \"update tracking number\"), CompleteSale Success and eBay's order re-read shows it; ship-by was 2026-11-11. Note card 023f30cf drafted, waiting for the owner's yes. The 3 pack shows nine photos on the live listing; verify.py IN SYNC. The 5,000 calls: the store pane's goals reading costs 93 Trading calls and ran every 30 minutes (4,464 a day from one session); mod_status.goals now reuses a reading for 3 hours (owner: \"Fix 3\")."
   }
  ]
 }
