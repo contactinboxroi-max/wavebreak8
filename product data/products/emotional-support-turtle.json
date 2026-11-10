@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-09-29 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "emotional-support-turtle",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "TURTLE-RESIN-CARD",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -205,5 +205,6 @@
     "at": 1,
     "to": 3,
     "source": "owner, chat 2026-10-01: \"yes kits, set all at 3 with a restock at 1\", then \"all listings at 3\""
-  }
+  },
+  "_endedNote": "Ended 2026-11-10: the supplier is dead and no backup exists"
 }

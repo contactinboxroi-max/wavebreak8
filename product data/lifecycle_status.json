@@ -1,177 +1,2117 @@
 {
  "_note": "WRITTEN BY lifecycle.py --live, never by hand. Read it with python lifecycle.py.",
  "read": "2026-11-10",
- "listings": {},
- "problems": [
-  "pro-dive-kit: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "pro-dive-kit: 157159947957 is not among the active listings eBay returned",
-  "remote-organizer-4: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "remote-organizer-4: 158334005127 is not among the active listings eBay returned",
-  "curtain-lights-100: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "curtain-lights-100: 158336408318 is not among the active listings eBay returned",
-  "car_seat_gap_filler_2pc_black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "car_seat_gap_filler_2pc_black: 158343217704 is not among the active listings eBay returned",
-  "door_draft_stopper_36in_black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "door_draft_stopper_36in_black: 158343288196 is not among the active listings eBay returned",
-  "manicure_set_18pc_green: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "manicure_set_18pc_green: 158343614922 is not among the active listings eBay returned",
-  "knife_sharpener_4stage_red: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "knife_sharpener_4stage_red: 158343684528 is not among the active listings eBay returned",
-  "tool_roll_14pocket_black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "tool_roll_14pocket_black: 158348214966 is not among the active listings eBay returned",
-  "windshield_wand_4pad_blue: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "windshield_wand_4pad_blue: 158348238944 is not among the active listings eBay returned",
-  "bike_mirror_2pack_black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "bike_mirror_2pack_black: 158349639998 is not among the active listings eBay returned",
-  "nail_liner_brush_5pc_pink: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "nail_liner_brush_5pc_pink: 158349689008 is not among the active listings eBay returned",
-  "emotional-support-turtle: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "emotional-support-turtle: 158360250116 is not among the active listings eBay returned",
-  "heatless-curl-headband-coffee: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "heatless-curl-headband-coffee: 158362504757 is not among the active listings eBay returned",
-  "black-cat-head-figurine: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "black-cat-head-figurine: 158362741590 is not among the active listings eBay returned",
-  "balaclava-hood-black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "balaclava-hood-black: 158362744091 is not among the active listings eBay returned",
-  "window-cleaner-magnetic-blue: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "window-cleaner-magnetic-blue: 158368606307 is not among the active listings eBay returned",
-  "closet-hanger-5tier-black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "closet-hanger-5tier-black: 158368615328 is not among the active listings eBay returned",
-  "window-squeegee-2in1-green: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "window-squeegee-2in1-green: 158368631452 is not among the active listings eBay returned",
-  "pants-hanger-multilayer-white: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "pants-hanger-multilayer-white: 158368670254 is not among the active listings eBay returned",
-  "mop-holder-6-colors: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "mop-holder-6-colors: 158370028128 is not among the active listings eBay returned",
-  "fishing-pliers-colors: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "fishing-pliers-colors: 158373481301 is not among the active listings eBay returned",
-  "peacock-figurine-metal: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "peacock-figurine-metal: 960003223263 is not among the active listings eBay returned",
-  "parrot-eggs-5pc-white: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "parrot-eggs-5pc-white: 960003421015 is not among the active listings eBay returned",
-  "steering-wheel-cover-38cm-grey: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "steering-wheel-cover-38cm-grey: 960007583822 is not among the active listings eBay returned",
-  "el-wire-3m-7-colors: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "el-wire-3m-7-colors: 960009429264 is not among the active listings eBay returned",
-  "heart-bracelet-braided-red: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "heart-bracelet-braided-red: 960011480439 is not among the active listings eBay returned",
-  "stone-bead-bracelet-multicolor: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "stone-bead-bracelet-multicolor: 960011518873 is not among the active listings eBay returned",
-  "stone-bead-bracelet-purple-braided: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "stone-bead-bracelet-purple-braided: 960011520781 is not among the active listings eBay returned",
-  "leather-bracelet-tiger-eye-2stone: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "leather-bracelet-tiger-eye-2stone: 960011522479 is not among the active listings eBay returned",
-  "leather-bracelet-braided-black-21cm: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "leather-bracelet-braided-black-21cm: 960011525302 is not among the active listings eBay returned",
-  "funny-face-balaclava-grin: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "funny-face-balaclava-grin: 960018509670 is not among the active listings eBay returned",
-  "steam-hair-brush-3in1-beige: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "steam-hair-brush-3in1-beige: 960018570171 is not among the active listings eBay returned",
-  "toilet-flapper-vormax-kit: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "toilet-flapper-vormax-kit: 960018601102 is not among the active listings eBay returned",
-  "travel-underwear-bag-yellow: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "travel-underwear-bag-yellow: 960018643329 is not among the active listings eBay returned",
-  "meatball-spoon-maker-steel: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "meatball-spoon-maker-steel: 960028931158 is not among the active listings eBay returned",
-  "fryer-basket-steel-18cm: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "fryer-basket-steel-18cm: 960028963995 is not among the active listings eBay returned",
-  "car-plastic-restorer-100ml: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "car-plastic-restorer-100ml: 960029044717 is not among the active listings eBay returned",
-  "cap-carrier-case-black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "cap-carrier-case-black: 960029050979 is not among the active listings eBay returned",
-  "cross-leather-bracelet-gold: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "cross-leather-bracelet-gold: 960036783926 is not among the active listings eBay returned",
-  "ocean-wave-projector-usb: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "ocean-wave-projector-usb: 960036805175 is not among the active listings eBay returned",
-  "fan-blade-puller-kit: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "fan-blade-puller-kit: 960036817228 is not among the active listings eBay returned",
-  "ac-service-port-caps-brass-pair: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "ac-service-port-caps-brass-pair: 960041332498 is not among the active listings eBay returned",
-  "heated-steering-wheel-cover-12v-black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "heated-steering-wheel-cover-12v-black: 960041344764 is not among the active listings eBay returned",
-  "christmas-table-runner-poinsettia-150cm: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "christmas-table-runner-poinsettia-150cm: 960047053951 is not among the active listings eBay returned",
-  "false-nail-tips-coffin-xxl-504pc: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "false-nail-tips-coffin-xxl-504pc: 960047658881 is not among the active listings eBay returned",
-  "meat-scraper-fat-trimmer-2pc: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "meat-scraper-fat-trimmer-2pc: 960052237088 is not among the active listings eBay returned",
-  "o-ring-assortment-270pc-green: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "o-ring-assortment-270pc-green: 960052254421 is not among the active listings eBay returned",
-  "drill-bit-size-gauge-29-hole: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "drill-bit-size-gauge-29-hole: 960052287605 is not among the active listings eBay returned",
-  "iron-powder-rust-remover-100ml: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "iron-powder-rust-remover-100ml: 960057014092 is not among the active listings eBay returned",
-  "circuit-tester-2in1-black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "circuit-tester-2in1-black: 960061297270 is not among the active listings eBay returned",
-  "donkey-figurine-resin-black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "donkey-figurine-resin-black: 960063207679 is not among the active listings eBay returned",
-  "manicure-kit-19pc-black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "manicure-kit-19pc-black: 960066229923 is not among the active listings eBay returned",
-  "electric-nail-clipper-grey: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "electric-nail-clipper-grey: 960066232518 is not among the active listings eBay returned",
-  "cat-bowl-tilted-steel-stand: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "cat-bowl-tilted-steel-stand: 960080344477 is not among the active listings eBay returned",
-  "laundry-clip-hanger-pink: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "laundry-clip-hanger-pink: 960081943930 is not among the active listings eBay returned",
-  "vintage-oval-watch-gold: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "vintage-oval-watch-gold: 960087098697 is not among the active listings eBay returned",
-  "tiger-eye-bracelet-double-row: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "tiger-eye-bracelet-double-row: 960087110107 is not among the active listings eBay returned",
-  "slipper-socks-fuzzy-red: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "slipper-socks-fuzzy-red: 960087130010 is not among the active listings eBay returned",
-  "rope-chain-3mm-gold-16in: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "rope-chain-3mm-gold-16in: 960087166772 is not among the active listings eBay returned",
-  "quick-effect-car-coating-spray-120ml: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "quick-effect-car-coating-spray-120ml: 960091650234 is not among the active listings eBay returned",
-  "epb-release-tool-battery-clips: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "epb-release-tool-battery-clips: 960091661971 is not among the active listings eBay returned",
-  "grease-fitting-cleaner-tool-m10: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "grease-fitting-cleaner-tool-m10: 960091701745 is not among the active listings eBay returned",
-  "mens-cross-leather-bracelet-gold: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "mens-cross-leather-bracelet-gold: 960091795702 is not among the active listings eBay returned",
-  "heatless-curling-headband-gray: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "heatless-curling-headband-gray: 960104779022 is not among the active listings eBay returned",
-  "heating-pad-60x30-9-level-us-plug: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "heating-pad-60x30-9-level-us-plug: 960109459034 is not among the active listings eBay returned",
-  "brass-gentleman-dog-figurine: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "brass-gentleman-dog-figurine: 960117961496 is not among the active listings eBay returned",
-  "angel-wing-figurine-white: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "angel-wing-figurine-white: 960117963195 is not among the active listings eBay returned",
-  "led-rose-couple-dome: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "led-rose-couple-dome: 960118070398 is not among the active listings eBay returned",
-  "copper-magnet-bracelet-hammered: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "copper-magnet-bracelet-hammered: 960122054863 is not among the active listings eBay returned",
-  "leather-cord-cross-necklace-brown: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "leather-cord-cross-necklace-brown: 960125985599 is not among the active listings eBay returned",
-  "gold-oval-dainty-watch-roman: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "gold-oval-dainty-watch-roman: 960125990065 is not among the active listings eBay returned",
-  "milanese-loop-band-ultra-49mm-black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "milanese-loop-band-ultra-49mm-black: 960125991774 is not among the active listings eBay returned",
-  "brass-squirrel-figurine: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "brass-squirrel-figurine: 960128247430 is not among the active listings eBay returned",
-  "grip-strength-trainer-counter-red: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "grip-strength-trainer-counter-red: 960128254996 is not among the active listings eBay returned",
-  "blue-zirconia-halo-jewelry-set-3pc: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "blue-zirconia-halo-jewelry-set-3pc: 960132667856 is not among the active listings eBay returned",
-  "car-cup-holder-door-clip-black: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "car-cup-holder-door-clip-black: 960136263732 is not among the active listings eBay returned",
-  "manual-citrus-juicer-aluminum-silver: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "manual-citrus-juicer-aluminum-silver: 960136287531 is not among the active listings eBay returned",
-  "magnetic-cuff-bracelet-6-magnets-copper: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "magnetic-cuff-bracelet-6-magnets-copper: 960140161345 is not among the active listings eBay returned",
-  "venturi-fertilizer-injector-2in: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "venturi-fertilizer-injector-2in: 960148387388 is not among the active listings eBay returned",
-  "usb-christmas-tree-projector: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "usb-christmas-tree-projector: 960148410338 is not among the active listings eBay returned",
-  "vegetable-peeler-2in1: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "vegetable-peeler-2in1: 960161271669 is not among the active listings eBay returned",
-  "uv-blacklight-lamp-torch: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "uv-blacklight-lamp-torch: 960161273881 is not among the active listings eBay returned",
-  "daughter-love-knot-necklace-black-card: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "daughter-love-knot-necklace-black-card: 960165860072 is not among the active listings eBay returned",
-  "silver-jubilee-watch-bracelet-20mm: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "silver-jubilee-watch-bracelet-20mm: 960169820321 is not among the active listings eBay returned",
-  "funny-face-balaclava-3pack: could not read ['price', 'title', 'category', 'photo'] from eBay, so a change to it would go unseen",
-  "funny-face-balaclava-3pack: 960176041695 is not among the active listings eBay returned"
- ]
+ "listings": {
+  "pro-dive-kit": {
+   "itemId": "157159947957",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 17 of 28: offer fix, first photo: clean square crop of the supplier's black set photo (was the PRO DIVE KIT banner, product about a sixth of the frame); banner moved to photo 2, its yellow copy dropped; Complete tier only",
+   "age": 488,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Adult Snorkel Diving Mask",
+    "total": 3387,
+    "rank": 163
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 3,
+    "impressions": 79
+   },
+   "watchers": 15,
+   "fixes": 1,
+   "snap": {
+    "price": "36.99 / 54.99",
+    "title": "Adult Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog Mesh Bag Kit",
+    "category": "71161",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/0PgAAeSw2hFq3Q0T/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "remote-organizer-4": {
+   "itemId": "158334005127",
+   "stage": "FIXING",
+   "words": "step 2 of 3, day 6 of 28: offer fix, detected by lifecycle.py --live: price '7.99' -> '8.55'",
+   "age": 46,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Remote Control Holder Compartment",
+    "total": 1494,
+    "rank": 65
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 25
+   },
+   "watchers": 0,
+   "fixes": 2,
+   "snap": {
+    "price": "8.55",
+    "title": "Remote Control Holder 4 Compartment Desk Organizer Ivory Plastic TV Remote Stand",
+    "category": "159897",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~kUAAeSw4xxq3Qvv/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "curtain-lights-100": {
+   "itemId": "158336408318",
+   "stage": "FIXING",
+   "words": "step 2 of 3, day 5 of 28: offer fix, photo 4, the supplier's photo of what ships: strings, remote and USB plug (owner: new photos where possible)",
+   "age": 45,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "LED Curtain Fairy String",
+    "total": 5798,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 62
+   },
+   "watchers": 0,
+   "fixes": 2,
+   "snap": {
+    "price": "8.99",
+    "title": "100 LED Curtain Fairy String Lights USB Remote 8 Modes Warm White 9.8 x 3.3 ft",
+    "category": "116022",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/CskAAeSwSEpqxK9A/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "car_seat_gap_filler_2pc_black": {
+   "itemId": "158343217704",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 13 of 28: visibility fix, title to the selling twin's search words (card 0d005e12): '2 Pack Car Seat Gap Filler Organizer Universal Seat Gap Storage Strip Black'",
+   "age": 44,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Car Seat Gap Filler",
+    "total": 8036,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 3,
+    "impressions": 48
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "12.99",
+    "title": "2 Pack Car Seat Gap Filler Organizer Universal Seat Gap Storage Strip Black",
+    "category": "66693",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/tHkAAeSwFEdqt8WU/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "door_draft_stopper_36in_black": {
+   "itemId": "158343288196",
+   "stage": "FIX DUE",
+   "words": "step 2 of 3: visibility fix (2 views, shown 35 times, 0 watcher(s) in 28 days)",
+   "age": 44,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Under Door Draft Stopper",
+    "total": 5014,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 35
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "8.98",
+    "title": "Under Door Draft Stopper 36.6 in Fabric Draft and Light Blocker Black",
+    "category": "36022",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/l4wAAeSwrABqt8kC/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "manicure_set_18pc_green": {
+   "itemId": "158343614922",
+   "stage": "KEEP",
+   "words": "sold 2026-09-30, within 56 days",
+   "age": 44,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Manicure Pedicure Stainless Steel",
+    "total": 54567,
+    "rank": 60
+   },
+   "last_sale": "2026-09-30",
+   "last28": {
+    "views": 31,
+    "impressions": 310
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "18.49",
+    "title": "18 Piece Manicure Pedicure Set Stainless Steel Nail Clippers Kit Green Case",
+    "category": "11872",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/hOcAAeSw8D1qt9YU/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "knife_sharpener_4stage_red": {
+   "itemId": "158343684528",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 14 of 28: offer fix, photo 6, the supplier's hand-held photo (photos 4 and 5 were added 2026-10-26)",
+   "age": 44,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Stage Kitchen Knife Sharpener",
+    "total": 2264,
+    "rank": 106
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 3,
+    "impressions": 55
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "7.99",
+    "title": "4 Stage Kitchen Knife Sharpener Handheld Non Slip Base Red and Black",
+    "category": "116005",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/u1AAAeSwGB1qt9fR/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "tool_roll_14pocket_black": {
+   "itemId": "158348214966",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 14 of 28: offer fix, price 9.69 -> 9.19 (owner idea 3, card 3f2627af)",
+   "age": 43,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Pocket Wrench Roll Organizer",
+    "total": 2884,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 178
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "9.19",
+    "title": "14 Pocket Wrench Roll Organizer Bag, Roll Up Tool Storage, Tools Not Included",
+    "category": "42362",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/kFkAAeSwIRlquQ41/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "windshield_wand_4pad_blue": {
+   "itemId": "158348238944",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 14 of 28: offer fix, price 9.99 -> 9.94 (owner idea 3, card fdec228b)",
+   "age": 43,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Car Windshield Cleaning Tool",
+    "total": 3537,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 53
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "9.94",
+    "title": "Car Windshield Cleaning Tool with Long Handle and 4 Cleaning Pads, Inside Glass",
+    "category": "259621",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/GW0AAeSwSL1quQ73/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "bike_mirror_2pack_black": {
+   "itemId": "158349639998",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 16 of 28: visibility fix, title to the selling twin's search words (T3 title half, card fa449a77): 'Bike Handlebar Mirror 2 Pack Rotatable Adjustable Rear View Bendable Arm Black'",
+   "age": 43,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Bike Handlebar Mirror Rotatable",
+    "total": 2075,
+    "rank": 94
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 4,
+    "impressions": 27
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "13.99",
+    "title": "Bike Handlebar Mirror 2 Pack Rotatable Adjustable Rear View Bendable Arm Black",
+    "category": "111264",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/P6IAAeSwh-dquT9O/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "nail_liner_brush_5pc_pink": {
+   "itemId": "158349689008",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 13 of 28: visibility fix, title to the selling twin's search words (card ebed1c6a): '5pcs Nail Art Liner Brushes Set Gel Striping Detailing Drawing Brushes Pink'",
+   "age": 43,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Nail Art Liner Brushes",
+    "total": 3601,
+    "rank": 112
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 6,
+    "impressions": 44
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "7.49",
+    "title": "5pcs Nail Art Liner Brushes Set Gel Striping Detailing Drawing Brushes Pink",
+    "category": "107876",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/6ZwAAeSwrABquUAR/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "emotional-support-turtle": {
+   "itemId": "158360250116",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 12 of 28: visibility fix, title to the selling twin's search words (card 61fb79fc): 'Emotional Support Turtle Resin Figurine Green Turtle Desk Decor with Card Gift'",
+   "age": 42,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Emotional Support Turtle Resin",
+    "total": 36,
+    "rank": 2
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 5,
+    "impressions": 28
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "16.19",
+    "title": "Emotional Support Turtle Resin Figurine Green Turtle Desk Decor with Card Gift",
+    "category": "36025",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/AJYAAeSwPjJqu2k-/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "heatless-curl-headband-coffee": {
+   "itemId": "158362504757",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 15 of 28: offer fix, photos 2 to 4, supplier photos",
+   "age": 41,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Heatless Curling Headband Overnight",
+    "total": 386,
+    "rank": 3
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 9,
+    "impressions": 69
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "17.99",
+    "title": "Heatless Curling Headband Overnight No Heat Hair Curler Long Ribbon Coffee",
+    "category": "82591",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/0f4AAeSw8tlqu7OZ/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "black-cat-head-figurine": {
+   "itemId": "158362741590",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 15 of 28: offer fix, photos 2 to 5, supplier photos",
+   "age": 41,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Cat Head Figurine Resin",
+    "total": 223,
+    "rank": 38
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 4,
+    "impressions": 27
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "15.99",
+    "title": "Black Cat Head Figurine Resin Marble Look Cat Statue Office Desk Decor Cat Gift",
+    "category": "29511",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/OsgAAeSwp~tqu8bl/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "balaclava-hood-black": {
+   "itemId": "158362744091",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 15 of 28: offer fix, photos 2 to 4, supplier photos",
+   "age": 41,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Balaclava Hood Full Face",
+    "total": 3680,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 25
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "12.99",
+    "title": "Balaclava Hood Full Face Ski Mask Winter Warm Neck Cap for Men Women Black",
+    "category": "62175",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/dfgAAeSwKTNqu8cf/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "window-cleaner-magnetic-blue": {
+   "itemId": "158368606307",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 15 of 28: offer fix, photos 2 to 4, supplier photos",
+   "age": 40,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Double Sided Magnetic Window",
+    "total": 1058,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 94
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "29.99",
+    "title": "Double Sided Magnetic Window Cleaner Glass Wiper for 3-8mm Single Pane Glass",
+    "category": "112579",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/sfkAAeSwxd1qvPkr/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "closet-hanger-5tier-black": {
+   "itemId": "158368615328",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 15 of 28: offer fix, photos 2 to 5, supplier photos",
+   "age": 40,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Tier Space Saving Closet",
+    "total": 3441,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 16
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "18.75",
+    "title": "5 Tier Space Saving Closet Hanger Rack with Hook, 5 Hangers for Shirts Coats",
+    "category": "116743",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/1tgAAeSw5AlqvPoe/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "window-squeegee-2in1-green": {
+   "itemId": "158368631452",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 15 of 28: offer fix, photos 2 to 5, supplier photos",
+   "age": 40,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Window Squeegee Sponge Telescopic",
+    "total": 345,
+    "rank": 91
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 13
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "14.99",
+    "title": "2 in 1 Window Squeegee and Sponge with Telescopic Pole, Glass Cleaning Tool",
+    "category": "112579",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/pasAAeSwesVqvPtx/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "pants-hanger-multilayer-white": {
+   "itemId": "158368670254",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 15 of 28: offer fix, photos 2 to 4, supplier photos",
+   "age": 40,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Multi Layer Folding Pants",
+    "total": 123,
+    "rank": 103
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 11
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "12.05",
+    "title": "Multi Layer Folding Pants Hanger, Space Saving Closet Trouser Rack, White",
+    "category": "116743",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/8GkAAeSwmE1qvPyF/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "mop-holder-6-colors": {
+   "itemId": "158370028128",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 12 of 28: visibility fix, title to the selling twin's search words (card 4c708028): '6 Pack Broom Holder Wall Mount Mop Gripper Self Adhesive No Drill White Grey'",
+   "age": 40,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Broom Holder Wall Mount",
+    "total": 11182,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 15
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "11.99",
+    "title": "6 Pack Broom Holder Wall Mount Mop Gripper Self Adhesive No Drill White Grey",
+    "category": "36024",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/GVsAAeSwiWpqvSXM/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "fishing-pliers-colors": {
+   "itemId": "158373481301",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 13 of 28: visibility fix, title and item details: Stainless Steel removed, Material ABS, Corrosion Resistant removed (supplier record, owner Yes 2026-10-28)",
+   "age": 40,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Fishing Pliers Split Ring",
+    "total": 2984,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 29
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "14.99",
+    "title": "Fishing Pliers Split Ring Hook Remover Line Cutter Braid Tool Black or Blue",
+    "category": "179997",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/sX4AAeSw~C5qvhaY/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "peacock-figurine-metal": {
+   "itemId": "960003223263",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 10 of 28: offer fix, price 25.5 -> 19.99 (owner idea 3, card a2d369da)",
+   "age": 38,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Metal Peacock Figurine Antique",
+    "total": 105,
+    "rank": 1
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 3,
+    "impressions": 84
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "19.99",
+    "title": "Metal Peacock Figurine Antique Bronze Color Bird Statue Desk Decor 4.4 in",
+    "category": "36025",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/odMAAeSw9x1qv7Jo/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "parrot-eggs-5pc-white": {
+   "itemId": "960003421015",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 9 of 28: visibility fix, title to the selling twin's search words (card 8e3d93ea): 'Fake Parrot Eggs 5 Pcs Dummy Bird Eggs Plastic Artificial Nest Egg White 35x25mm'",
+   "age": 38,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Fake Parrot Eggs Dummy",
+    "total": 83,
+    "rank": 7
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 55
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "17.5",
+    "title": "Fake Parrot Eggs 5 Pcs Dummy Bird Eggs Plastic Artificial Nest Egg White 35x25mm",
+    "category": "3211",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/w80AAeSwn2Nqv7vv/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "steering-wheel-cover-38cm-grey": {
+   "itemId": "960007583822",
+   "stage": "KEEP",
+   "words": "sold 2026-10-17, within 56 days",
+   "age": 37,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Steering Wheel Cover Dark",
+    "total": 19751,
+    "rank": 4
+   },
+   "last_sale": "2026-10-17",
+   "last28": {
+    "views": 25,
+    "impressions": 182
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "31.59",
+    "title": "Steering Wheel Cover Dark Grey Suede Leather 38cm Non-slip Fits 37-38cm Wheels",
+    "category": "74723",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/FWQAAeSw8pNqwOkY/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "el-wire-3m-7-colors": {
+   "itemId": "960009429264",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 9 of 28: visibility fix, title to the selling twin's search words (card c67b659c): 'Neon Light Glow EL Wire String Strip Decor Car Party 3m 9.8ft + Battery Box'",
+   "age": 37,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Neon Light Glow EL",
+    "total": 835,
+    "rank": 200
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 9,
+    "impressions": 33
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "12.99",
+    "title": "Neon Light Glow EL Wire String Strip Decor Car Party 3m 9.8ft + Battery Box",
+    "category": "116022",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/JiMAAeSwp1NqwXSq/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "heart-bracelet-braided-red": {
+   "itemId": "960011480439",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 3 views, shown 6 times, 0 watcher(s) in 28 days)",
+   "age": 37,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Heart Charm Bracelet Braided",
+    "total": 1601,
+    "rank": 39
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 3,
+    "impressions": 6
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "13.9",
+    "title": "Red Heart Charm Bracelet Braided Double Row Stone Beads Adjustable Women Gift",
+    "category": "261987",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/j0sAAeSw78Vqwg0E/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "stone-bead-bracelet-multicolor": {
+   "itemId": "960011518873",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 5 of 28: visibility fix, title to the selling twin's search words (card cda4b9ec): 'Colorful Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Women Men'",
+   "age": 37,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Colorful Stone Bead Bracelet",
+    "total": 23508,
+    "rank": 94
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 6
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "12.98",
+    "title": "Colorful Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Women Men",
+    "category": "261987",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/PMQAAeSw-ndqwg7G/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "stone-bead-bracelet-purple-braided": {
+   "itemId": "960011520781",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 5 of 28: offer fix, photo 6, the supplier's photo of the bracelet on a tube (owner: new photos where possible)",
+   "age": 37,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Stone Bead Bracelet Double",
+    "total": 4005,
+    "rank": 52
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 11
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "12.51",
+    "title": "Purple Stone Bead Bracelet Double Row Braided 4mm Beads Adjustable Women Gift",
+    "category": "261987",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/j9UAAeSwgwVqwg8V/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "leather-bracelet-tiger-eye-2stone": {
+   "itemId": "960011522479",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 5 of 28: visibility fix, title to the selling twin's search words (card 75d0c769): 'Tiger Eye Black Leather Bracelet Men Stone 3 Layer Braided Magnetic Clasp 8.5in'",
+   "age": 37,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Tiger Eye Leather Bracelet",
+    "total": 1354,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 13
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "15.9",
+    "title": "Tiger Eye Black Leather Bracelet Men Stone 3 Layer Braided Magnetic Clasp 8.5in",
+    "category": "261987",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/8BgAAeSwiGpqwg9n/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "leather-bracelet-braided-black-21cm": {
+   "itemId": "960011525302",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 5 of 28: offer fix, photo 6, the supplier's photo on a wooden block (owner: new photos where possible)",
+   "age": 37,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Braided Leather Bracelet Men",
+    "total": 7874,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 31
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "8.9",
+    "title": "Black Braided Leather Bracelet Men Magnetic Clasp Wristband 21cm 8.3in Gift",
+    "category": "261999",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/2sUAAeSw9Vhqwg-8/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "funny-face-balaclava-grin": {
+   "itemId": "960018509670",
+   "stage": "KEEP",
+   "words": "sold 2026-11-09, within 56 days",
+   "age": 35,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Funny Face Balaclava Toothless",
+    "total": 73,
+    "rank": 1
+   },
+   "last_sale": "2026-11-09",
+   "last28": {
+    "views": 95,
+    "impressions": 448
+   },
+   "watchers": 3,
+   "fixes": 0,
+   "snap": {
+    "price": "18.0",
+    "title": "Funny Face Balaclava Toothless Grin Ski Mask Full Face Halloween Costume Adult",
+    "category": "62175",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/PA8AAeSwtupqw6qr/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "steam-hair-brush-3in1-beige": {
+   "itemId": "960018570171",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 14 of 28: offer fix, price 49.5 -> 39.99 (owner idea 3, card 4f1132b0)",
+   "age": 35,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Electric Steam Hair Brush",
+    "total": 1175,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 31
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "39.99",
+    "title": "3 in 1 Electric Steam Hair Brush Spray Detangling Brush USB-C Rechargeable",
+    "category": "11855",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/XxMAAeSwzJpqw62Z/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "toilet-flapper-vormax-kit": {
+   "itemId": "960018601102",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 5 of 28: visibility fix, title to the selling twin's search words (card acfaa7e9): 'Toilet Flapper Replacement for American Standard 7381657-200.0070A Vormax 3 Inch'",
+   "age": 35,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Toilet Flapper Replacement American",
+    "total": 652,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 48
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "22.78",
+    "title": "Toilet Flapper Replacement for American Standard 7381657-200.0070A Vormax 3 Inch",
+    "category": "259860",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/GmYAAeSwu9pqw69Y/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "travel-underwear-bag-yellow": {
+   "itemId": "960018643329",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 2 views, shown 43 times, 0 watcher(s) in 28 days)",
+   "age": 35,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Travel Underwear Storage Bag",
+    "total": 800,
+    "rank": 45
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 43
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "12.49",
+    "title": "3 in 1 Travel Underwear Storage Bag Bra Sock Panties Organizer Pouch Yellow",
+    "category": "43504",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/iPkAAeSwjjpqw7F4/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "meatball-spoon-maker-steel": {
+   "itemId": "960028931158",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 5 of 28: visibility fix, title to the selling twin's search words (card bf5feb0f): 'Stainless Steel Meatball Spoon Maker Set with Scoop Kitchen Tool'",
+   "age": 34,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Stainless Steel Meatball Spoon",
+    "total": 646,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 4,
+    "impressions": 63
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "16.49",
+    "title": "Stainless Steel Meatball Spoon Maker Set with Scoop Kitchen Tool",
+    "category": "20651",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/31cAAeSwjvhqxfQY/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "fryer-basket-steel-18cm": {
+   "itemId": "960028963995",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 5 of 28: offer fix, first photo: the supplier's in-use photo, basket lifting noodles over a pot (supplier gallery 3), the old first photo moved to 2",
+   "age": 34,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Stainless Steel Fryer Basket",
+    "total": 16004,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 4,
+    "impressions": 110
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "14.79",
+    "title": "Stainless Steel Fryer Basket with Handle 18 cm Round Mesh Frying Strainer",
+    "category": "258599",
+    "photo": "https://i.ebayimg.com/00/s/ODAwWDgwMA==/z/F1gAAeSwE95q7JLM/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "car-plastic-restorer-100ml": {
+   "itemId": "960029044717",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 5 of 28: offer fix, first photo: the supplier's photo of the box, bottle and sponge in a car (supplier description 4), the old first photo moved to 2",
+   "age": 34,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Car Plastic Restorer Lotion",
+    "total": 199,
+    "rank": 17
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 14,
+    "impressions": 198
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "18.49",
+    "title": "Car Plastic Restorer Black Lotion 100 ml with Sponge for Faded Trim Dashboard",
+    "category": "259621",
+    "photo": "https://i.ebayimg.com/00/s/MTAwMVgxMDAx/z/mpYAAeSwaYxq7JKu/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "cap-carrier-case-black": {
+   "itemId": "960029050979",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 22 of 28: offer fix, detected by lifecycle.py --live: price '18.99' -> '20.99'",
+   "age": 34,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Baseball Cap Carrier Hard",
+    "total": 190,
+    "rank": 20
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 73
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "20.99",
+    "title": "Baseball Cap Carrier Hard Shell Hat Travel Case Storage Box Organizer Black",
+    "category": "14062",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ZdIAAeSwRWxqxfx2/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "cross-leather-bracelet-gold": {
+   "itemId": "960036783926",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 23 times, 0 watcher(s) in 28 days)",
+   "age": 32,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Braided Leather Cross Bracelet",
+    "total": 1316,
+    "rank": 137
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 23
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "12.4",
+    "title": "Men&apos;s Braided Leather Cross Bracelet Gold Tone Stainless Steel Wristband 21.5 cm",
+    "category": "261987",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/BIoAAeSw87lqx4yP/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "ocean-wave-projector-usb": {
+   "itemId": "960036805175",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 2 views, shown 61 times, 0 watcher(s) in 28 days)",
+   "age": 32,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Ocean Wave Night Light",
+    "total": 1675,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 61
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "11.99",
+    "title": "Ocean Wave Night Light Projector USB with Remote Rotating Color Changing Lamp",
+    "category": "20702",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/y6cAAeSwm7Rqx40V/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "fan-blade-puller-kit": {
+   "itemId": "960036817228",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 2 views, shown 41 times, 0 watcher(s) in 28 days)",
+   "age": 32,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Fan Blade Puller Range",
+    "total": 40,
+    "rank": 7
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 41
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "18.45",
+    "title": "Fan Blade Puller Kit Range Hood Impeller Wheel Removal Tool with Hex Wrench",
+    "category": "303",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/RooAAeSw6HJqx42A/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "ac-service-port-caps-brass-pair": {
+   "itemId": "960041332498",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 29 times, 0 watcher(s) in 28 days)",
+   "age": 31,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Brass AC Service Port",
+    "total": 385,
+    "rank": 18
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 29
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "11.56",
+    "title": "Brass AC Service Port Caps High and Low Side with O-Rings Pair",
+    "category": "42912",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ZhoAAeSwjJ1qyMnI/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "heated-steering-wheel-cover-12v-black": {
+   "itemId": "960041344764",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: offer fix (no sale in its first 28 days; 7 views, shown 151 times, 0 watcher(s) in 28 days)",
+   "age": 31,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Heated Steering Wheel Cover",
+    "total": 2545,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 7,
+    "impressions": 151
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "24.49",
+    "title": "Heated Steering Wheel Cover 12V Car Cigarette Lighter Plug Winter Warmer",
+    "category": "74723",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/aX8AAeSwrCBqyMoy/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "christmas-table-runner-poinsettia-150cm": {
+   "itemId": "960047053951",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 0 views, shown 19 times, 0 watcher(s) in 28 days)",
+   "age": 30,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Christmas Table Runner Poinsettia",
+    "total": 1711,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 19
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "13.99",
+    "title": "Christmas Table Runner Poinsettia Pinecone Rustic Dining Table Decor",
+    "category": "20662",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/qREAAeSwygRqyfvB/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "false-nail-tips-coffin-xxl-504pc": {
+   "itemId": "960047658881",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 1 times, 0 watcher(s) in 28 days)",
+   "age": 30,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "False Nail Tips XXL",
+    "total": 172,
+    "rank": 17
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 1
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "12.99",
+    "title": "504pcs False Nail Tips XXL Coffin Extra Long Half Cover Fake Nails Natural",
+    "category": "112562",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/E4YAAeSwVT5qyidH/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "meat-scraper-fat-trimmer-2pc": {
+   "itemId": "960052237088",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: offer fix (no sale in its first 28 days; 7 views, shown 149 times, 0 watcher(s) in 28 days)",
+   "age": 29,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Handheld Meat Scraper Fat",
+    "total": 35,
+    "rank": 2
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 7,
+    "impressions": 149
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "15.51",
+    "title": "Handheld Meat Scraper Fat Trimmer Pork Skin Hair Remover Tool 2 Piece Set",
+    "category": "20641",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/M54AAeSwlMpqy2sb/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "o-ring-assortment-270pc-green": {
+   "itemId": "960052254421",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 9 times, 0 watcher(s) in 28 days)",
+   "age": 29,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "O-Ring Assortment Sizes Seal",
+    "total": 2431,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 9
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "13.49",
+    "title": "270 Piece Green O-Ring Assortment Kit 18 Sizes Seal Washer Set with Case",
+    "category": "259667",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/KIEAAeSw0u1qy22n/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "drill-bit-size-gauge-29-hole": {
+   "itemId": "960052287605",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 6 of 28: offer fix, detected by lifecycle.py --live: price '11.74' -> '11.76'",
+   "age": 29,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Hole Drill Bit Size",
+    "total": 3127,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 31
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "11.76",
+    "title": "29 Hole Drill Bit Size Gauge 1/16 to 1/2 Inch Fractional Index Plate Silver",
+    "category": "50382",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/kuQAAeSwiiZqy2-O/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "iron-powder-rust-remover-100ml": {
+   "itemId": "960057014092",
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 3 views, shown 52 times, 0 watcher(s) in 28 days)",
+   "age": 28,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Iron Powder Rust Remover",
+    "total": 412,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 3,
+    "impressions": 52
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "18.49",
+    "title": "Iron Powder Rust Remover Spray 100ml Car Wheel Rust Cleaner with Sponge &amp; Cloth",
+    "category": "259621",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/WA8AAeSwXKFqzMlR/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "circuit-tester-2in1-black": {
+   "itemId": "960061297270",
+   "stage": "TEST",
+   "words": "day 27 of 28",
+   "age": 27,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Automotive Circuit Tester Relay",
+    "total": 1826,
+    "rank": 125
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 11,
+    "impressions": 199
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "41.3",
+    "title": "2in1 Automotive Circuit Tester Relay Tester Display Universal 12V 24V Black",
+    "category": "126406",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/iZoAAeSwtEVqzf0e/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "donkey-figurine-resin-black": {
+   "itemId": "960063207679",
+   "stage": "TEST",
+   "words": "day 27 of 28",
+   "age": 27,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Donkey Figurine Resin Statue",
+    "total": 264,
+    "rank": 2
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 6,
+    "impressions": 163
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "29.13",
+    "title": "Donkey Figurine Resin Statue Rustic Farmhouse Farm Animal Ornament Black Decor",
+    "category": "36025",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/WQoAAeSwRypqzoRO/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "manicure-kit-19pc-black": {
+   "itemId": "960066229923",
+   "stage": "TEST",
+   "words": "day 26 of 28",
+   "age": 26,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Manicure Pedicure Stainless Steel",
+    "total": 54588,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 10,
+    "impressions": 186
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "18.49",
+    "title": "Mens 19 Piece Manicure Pedicure Kit Stainless Steel Nail Clippers Travel Case",
+    "category": "11872",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/k8MAAeSwhLpqz23S/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "electric-nail-clipper-grey": {
+   "itemId": "960066232518",
+   "stage": "TEST",
+   "words": "day 26 of 28",
+   "age": 26,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Electric Nail Clipper Grinder",
+    "total": 2619,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 14
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "26.49",
+    "title": "Electric Nail Clipper and Grinder 2 in 1 USB C Rechargeable Nail Trimmer Grey",
+    "category": "11872",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/IO4AAeSwNgZqz250/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "cat-bowl-tilted-steel-stand": {
+   "itemId": "960080344477",
+   "stage": "TEST",
+   "words": "day 23 of 28",
+   "age": 23,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Raised Cat Bowl Stainless",
+    "total": 2534,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 4,
+    "impressions": 26
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "13.8",
+    "title": "Raised Cat Bowl Stainless Steel 15 Degree Tilted Elevated Feeder With Stand",
+    "category": "177784",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/nn8AAeSwSA9q09DW/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "laundry-clip-hanger-pink": {
+   "itemId": "960081943930",
+   "stage": "TEST",
+   "words": "day 23 of 28",
+   "age": 23,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Folding Laundry Drying Rack",
+    "total": 6955,
+    "rank": 104
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 3,
+    "impressions": 26
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "16.94",
+    "title": "Folding Laundry Drying Rack Hanging Clip Hanger for Socks and Underwear Pink",
+    "category": "20622",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/fxwAAeSwEJpq1FyG/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "vintage-oval-watch-gold": {
+   "itemId": "960087098697",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 6 of 28: offer fix, detected by lifecycle.py --live: first photo replaced",
+   "age": 21,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Vintage Style Oval Dial",
+    "total": 108,
+    "rank": 3
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 112,
+    "impressions": 6715
+   },
+   "watchers": 7,
+   "fixes": 1,
+   "snap": {
+    "price": "39.49",
+    "title": "Women&apos;s Vintage Style Gold Tone Oval Dial Quartz Wrist Watch Flower Link Band",
+    "category": "31387",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/m4QAAeSw5gdq6dGT/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "tiger-eye-bracelet-double-row": {
+   "itemId": "960087110107",
+   "stage": "TEST",
+   "words": "day 21 of 28",
+   "age": 21,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Tiger's Eye Bead Bracelet",
+    "total": 25065,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 4
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "22.4",
+    "title": "Tiger&apos;s Eye Bead Bracelet Double Row Black Stone Spacer Bars Adjustable Unisex",
+    "category": "261987",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/TfsAAeSwUKZq1eVo/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "slipper-socks-fuzzy-red": {
+   "itemId": "960087130010",
+   "stage": "TEST",
+   "words": "day 21 of 28",
+   "age": 21,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Fuzzy Lined Slipper Socks",
+    "total": 1428,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 30
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "15.36",
+    "title": "Women&apos;s Fuzzy Lined Slipper Socks Non Slip Grip Knit Winter House Socks Red",
+    "category": "163588",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/pJQAAeSw3NZq1eaC/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "rope-chain-3mm-gold-16in": {
+   "itemId": "960087166772",
+   "stage": "TEST",
+   "words": "day 21 of 28",
+   "age": 21,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Rope Chain Necklace Inch",
+    "total": 98979,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 19
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "10.49",
+    "title": "Gold Tone Rope Chain Necklace 3mm 16 Inch Twisted Link Chain Men Women",
+    "category": "137839",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ufIAAeSwAAdq1ef0/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "quick-effect-car-coating-spray-120ml": {
+   "itemId": "960091650234",
+   "stage": "TEST",
+   "words": "day 20 of 28",
+   "age": 20,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Quick Effect Car Coating",
+    "total": 1098,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 9
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "17.77",
+    "title": "Quick Effect Car Coating Spray 120ml with Sponge and Towel",
+    "category": "180980",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/vfsAAeSwQdBq10k9/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "epb-release-tool-battery-clips": {
+   "itemId": "960091661971",
+   "stage": "TEST",
+   "words": "day 20 of 28",
+   "age": 20,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "EPB Release Tool Electronic",
+    "total": 452,
+    "rank": 29
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 8,
+    "impressions": 173
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "25.47",
+    "title": "EPB Release Tool Electronic Parking Brake Reset with Battery Clips",
+    "category": "1498",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/15YAAeSwUfJq10q-/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "grease-fitting-cleaner-tool-m10": {
+   "itemId": "960091701745",
+   "stage": "TEST",
+   "words": "day 20 of 28",
+   "age": 20,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Grease Fitting Cleaner Tool",
+    "total": 954,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 6,
+    "impressions": 130
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "41.49",
+    "title": "Grease Fitting Cleaner Tool M10 Nipple Unclogger Grease Gun Repair",
+    "category": "303",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/CJsAAeSwaThq10x7/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "mens-cross-leather-bracelet-gold": {
+   "itemId": "960091795702",
+   "stage": "TEST",
+   "words": "day 20 of 28",
+   "age": 20,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Cross Braided Leather Bracelet",
+    "total": 1285,
+    "rank": 143
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 24
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "12.3",
+    "title": "Men&apos;s Cross Braided Leather Bracelet Magnetic Clasp Gold Tone Cross 21cm Black",
+    "category": "261987",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/NhkAAeSwk1Jq11Ng/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "heatless-curling-headband-gray": {
+   "itemId": "960104779022",
+   "stage": "TEST",
+   "words": "day 17 of 28",
+   "age": 17,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Heatless Curling Headband Overnight",
+    "total": 386,
+    "rank": 13
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 51
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "14.62",
+    "title": "Heatless Curling Headband Overnight Hair Curler Wrap Soft Stretch Gray",
+    "category": "82591",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/YREAAeSw08Zq20NW/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "heating-pad-60x30-9-level-us-plug": {
+   "itemId": "960109459034",
+   "stage": "TEST",
+   "words": "day 16 of 28",
+   "age": 16,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Electric Heating Pad Heat",
+    "total": 34889,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 17
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "32.45",
+    "title": "Electric Heating Pad 60x30cm 9 Heat Levels Timer Washable US Plug",
+    "category": "180953",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/5n4AAeSwQa9q3Kvv/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "brass-gentleman-dog-figurine": {
+   "itemId": "960117961496",
+   "stage": "TEST",
+   "words": "day 14 of 28",
+   "age": 14,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Brass Gentleman Dog Figurine",
+    "total": 17,
+    "rank": 5
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 20
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "11.99",
+    "title": "Brass Gentleman Dog Figurine Mini Statue Desk Decoration 4.5cm",
+    "category": "261628",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/Qc4AAeSw4OJq3zQU/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "angel-wing-figurine-white": {
+   "itemId": "960117963195",
+   "stage": "TEST",
+   "words": "day 14 of 28",
+   "age": 14,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Angel Wing Figurine Resin",
+    "total": 1040,
+    "rank": 19
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 20
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "15.1",
+    "title": "3D Angel Wing Figurine White Resin Sculpture Home Decor Statue 16cm",
+    "category": "36025",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/33cAAeSwSMRq3zRZ/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "led-rose-couple-dome": {
+   "itemId": "960118070398",
+   "stage": "FIXING",
+   "words": "step 1 of 3, day 6 of 28: offer fix, detected by lifecycle.py --live: first photo replaced",
+   "age": 14,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "LED Galaxy Rose Glass",
+    "total": 294,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 18
+   },
+   "watchers": 0,
+   "fixes": 1,
+   "snap": {
+    "price": "27.49",
+    "title": "LED Galaxy Rose in Glass Dome with Kissing Couple Figures Anniversary Gift",
+    "category": "4959",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/JU4AAeSwl8pq6bnr/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "copper-magnet-bracelet-hammered": {
+   "itemId": "960122054863",
+   "stage": "TEST",
+   "words": "day 13 of 28",
+   "age": 13,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Copper Magnetic Cuff Bracelet",
+    "total": 3987,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 2,
+    "impressions": 35
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "17.49",
+    "title": "Copper Tone Magnetic Cuff Bracelet Hammered 6 Magnets Adjustable Women Men",
+    "category": "261987",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/uAYAAeSwlZtq4IhA/$_12.PNG?set_id=880000500F"
+   }
+  },
+  "leather-cord-cross-necklace-brown": {
+   "itemId": "960125985599",
+   "stage": "TEST",
+   "words": "day 12 of 28",
+   "age": 12,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Retro Cross Pendant Necklace",
+    "total": 9832,
+    "rank": 32
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 30
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "12.97",
+    "title": "Men&apos;s Retro Cross Pendant Necklace Adjustable Brown Cord Surfer Choker",
+    "category": "137839",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/D~cAAeSwJXJq4cj7/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "gold-oval-dainty-watch-roman": {
+   "itemId": "960125990065",
+   "stage": "TEST",
+   "words": "day 12 of 28",
+   "age": 12,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Oval Dainty Wrist Watch",
+    "total": 163,
+    "rank": 6
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 16,
+    "impressions": 263
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "24.49",
+    "title": "Gold Oval Dainty Women&apos;s Wrist Watch Roman Numeral Quartz Vintage Style Gift",
+    "category": "31387",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/hqcAAeSwK~xq4cmV/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "milanese-loop-band-ultra-49mm-black": {
+   "itemId": "960125991774",
+   "stage": "TEST",
+   "words": "day 12 of 28",
+   "age": 12,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Milanese Loop Mesh Band",
+    "total": 1197,
+    "rank": 181
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 79
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "41.2",
+    "title": "Milanese Loop Mesh Band Strap for Apple Watch Ultra 49mm Black",
+    "category": "98624",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/PJ4AAeSwaK9q4cnf/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "brass-squirrel-figurine": {
+   "itemId": "960128247430",
+   "stage": "TEST",
+   "words": "day 11 of 28",
+   "age": 11,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Brass Squirrel Figurine Miniature",
+    "total": 123,
+    "rank": 6
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 7
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "13.99",
+    "title": "Brass Squirrel Figurine Miniature Animal Statue Desk Home Decoration",
+    "category": "36025",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/75oAAeSwL6tq4xVE/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "grip-strength-trainer-counter-red": {
+   "itemId": "960128254996",
+   "stage": "TEST",
+   "words": "day 11 of 28",
+   "age": 11,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Hand Grip Strength Trainer",
+    "total": 6802,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 15
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "27.49",
+    "title": "Hand Grip Strength Trainer Adjustable Hand Gripper Strengthener with Counter Red",
+    "category": "137862",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/RNEAAeSw919q4xbj/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "blue-zirconia-halo-jewelry-set-3pc": {
+   "itemId": "960132667856",
+   "stage": "TEST",
+   "words": "day 10 of 28",
+   "age": 10,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Zirconia Halo Jewelry Necklace",
+    "total": 13482,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 4
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "18.41",
+    "title": "Blue Zirconia Halo Jewelry Set Necklace Drop Earrings Ring 3 Piece Set",
+    "category": "50692",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/UuIAAeSwcPVq5IOE/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "car-cup-holder-door-clip-black": {
+   "itemId": "960136263732",
+   "stage": "TEST",
+   "words": "day 9 of 28",
+   "age": 9,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Universal Car Truck Door",
+    "total": 17505,
+    "rank": 165
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 14
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "11.67",
+    "title": "Universal Car Truck Door Cup Holder Clip-On Drink Bottle Stand",
+    "category": "35190",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/wC4AAeSwo25q5bRi/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "manual-citrus-juicer-aluminum-silver": {
+   "itemId": "960136287531",
+   "stage": "TEST",
+   "words": "day 9 of 28",
+   "age": 9,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Manual Citrus Juicer Aluminum",
+    "total": 1840,
+    "rank": 81
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 9
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "18.49",
+    "title": "Manual Citrus Juicer Aluminum Squeezer Heavy Duty Fruit Press",
+    "category": "20677",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/noQAAeSwyPFq5bS9/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "magnetic-cuff-bracelet-6-magnets-copper": {
+   "itemId": "960140161345",
+   "stage": "TEST",
+   "words": "day 8 of 28",
+   "age": 8,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Magnetic Cuff Bracelet Women",
+    "total": 3138,
+    "rank": 74
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 13
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "16.49",
+    "title": "Magnetic Cuff Bracelet for Women Men 6 Magnets Adjustable Bangle",
+    "category": "261987",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~z8AAeSw~nNq5whJ/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "venturi-fertilizer-injector-2in": {
+   "itemId": "960148387388",
+   "stage": "TEST",
+   "words": "day 6 of 28",
+   "age": 6,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Venturi Fertilizer Injector Mixer",
+    "total": 183,
+    "rank": 13
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 7
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "41.86",
+    "title": "Venturi Fertilizer Injector Mixer with Check Valve and Filter, Irrigation",
+    "category": "75672",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ticAAeSwbNxq6bEy/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "usb-christmas-tree-projector": {
+   "itemId": "960148410338",
+   "stage": "TEST",
+   "words": "day 6 of 28",
+   "age": 6,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "USB Christmas Tree Projector",
+    "total": 295,
+    "rank": 76
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 3,
+    "impressions": 32
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "36.48",
+    "title": "USB Christmas Tree Projector Light Merry Christmas Ceiling Projection Decor",
+    "category": "20702",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/A3EAAeSw-j9q6bS5/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "vegetable-peeler-2in1": {
+   "itemId": "960161271669",
+   "stage": "TEST",
+   "words": "day 3 of 28",
+   "age": 3,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "in- Multifunctional Vegetable Peeler",
+    "total": 4260,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 1,
+    "impressions": 1
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "16.49",
+    "title": "2-in-1 Multifunctional Vegetable Peeler Kitchen Fruit Veggie Peeler Brown Handle",
+    "category": "20641",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/K0cAAeSw6MNq7aCo/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "uv-blacklight-lamp-torch": {
+   "itemId": "960161273881",
+   "stage": "TEST",
+   "words": "day 3 of 28",
+   "age": 3,
+   "rank": {
+    "date": "2026-11-10",
+    "q": "Handheld UV Blacklight Lamp",
+    "total": 1082,
+    "rank": null
+   },
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 4
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "18.89",
+    "title": "Handheld UV Blacklight Lamp with LED Torch Portable Money Watermark Checker",
+    "category": "159092",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/VZMAAeSw2Stq7aFD/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "daughter-love-knot-necklace-black-card": {
+   "itemId": "960165860072",
+   "stage": "TEST",
+   "words": "day 2 of 28",
+   "age": 2,
+   "rank": null,
+   "last_sale": null,
+   "last28": {
+    "views": 318,
+    "impressions": 31
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "34.99",
+    "title": "To My Daughter Necklace Gift From Dad Love Knot Black Message Card Gift Box",
+    "category": "155101",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/cCsAAeSwYAZq7u16/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "silver-jubilee-watch-bracelet-20mm": {
+   "itemId": "960169820321",
+   "stage": "TEST",
+   "words": "day 1 of 28",
+   "age": 1,
+   "rank": null,
+   "last_sale": null,
+   "last28": {
+    "views": 0,
+    "impressions": 10
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "34.12",
+    "title": "Stainless Steel Jubilee Watch Band Bracelet 20mm Silver Folding Clasp Strap",
+    "category": "98624",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/QMoAAeSw3pNq8EQI/$_1.PNG?set_id=8800005007"
+   }
+  },
+  "funny-face-balaclava-3pack": {
+   "itemId": "960176041695",
+   "stage": "TEST",
+   "words": "day 0 of 28",
+   "age": 0,
+   "rank": null,
+   "last_sale": null,
+   "last28": {
+    "views": 5,
+    "impressions": 24
+   },
+   "watchers": 0,
+   "fixes": 0,
+   "snap": {
+    "price": "39.99",
+    "title": "Funny Old Man Ski Mask 3 Pack Realistic Face Balaclava Set 3 Faces Full Face",
+    "category": "62175",
+    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/jQIAAeSwlHlq8kJ6/$_1.PNG?set_id=8800005007"
+   }
+  }
+ },
+ "problems": []
 }

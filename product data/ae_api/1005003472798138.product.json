@@ -1,0 +1,105 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "3.98",
+      "sku_id": "12000025943323858",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.98",
+      "offer_bulk_sale_price": "3.98",
+      "sku_available_stock": 15,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S094b0d9eda2c4f239996883106fca6d66.jpg;https://ae01.alicdn.com/kf/S7348645e38c84d67ba89ac3cd8ae55c3C.jpg;https://ae01.alicdn.com/kf/S336eea5803534f92b6ff9a4ff7d3cf2ee.jpg;https://ae01.alicdn.com/kf/S45fd253a6edf42c7bb4e345f15283369C.jpg;https://ae01.alicdn.com/kf/S1968c6765c884eb182fe6afd6e97b30e6.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.055",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005003472798138,
+    "sub_product_id": "{\"US\":3256803286483386}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae03.alicdn.com/kf/Sb9fda248a2fd415cb9b9f488271ee5e9j.jpg\",\"style\":{\"width\":500,\"height\":250,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005003477478144.html\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae03.alicdn.com/kf/S2b9a152607474e68a6322b9389687d3dL.jpg\",\"style\":{\"width\":500,\"height\":250,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005003472472052.html\"}},{\"type\":\"text\",\"data\":{\"content\":\"Descriptions:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item: Vintage Brass Miniatures Figurines\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Type: Home Decorations Accessories\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Copper\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 3*1.8cm (Length*Height)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Net Weight: About 60g\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing]: 1pcs OPP package\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Condition: Fine workmanship, attractive appearance\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note: Due to the difference between different monitors, the picture may not reflect the actual color of the item. We guarantee the style is the same as shown in the pictures. Thank you!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H5aa65fc448da4945bdc65e281e2dcf3eo.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H04fce86a687a4604bf436c8c05e4b14aG.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hba05b4f0ce404754b497f23261b903c7w.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hea79c806e248499f8b6b9786ce0d39e9E.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hcc0dcaa185d245cc9f7c02291f1b3246V.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Brass Feng Shui Turtle Figurine Tortoise Statue Home Desktop Ornament Office Decor",
+    "evaluation_count": "33",
+    "sales_count": "163",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200042147,
+    "product_id": 1005003472798138,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"margin:10px auto 0px;margin-bottom:0px;margin-top:10px;margin-left:auto;margin-right:auto;display:inline-block;max-width:100%\"><div><img style=\"width:932px\" width=\"932px\" src=\"https://ae03.alicdn.com/kf/S17b189c414a249a8b848c61dcf263047D.jpg\" slate-data-type=\"image\"/></div><div style=\"margin-top:-66.95%\"><div style=\"margin-top:0%;margin-left:0%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005003487705420.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:312px\" width=\"233px\" height=\"312px\" src=\"https://ae01.alicdn.com/kf/H7016209f3e0f4a19a66f149a7a948fb2V.jpg?width=233&amp;height=312&amp;hash=545\" slate-data-type=\"image\"/></a></div><div style=\"margin-top:-33.48%;margin-left:25%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005003477478144.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:312px\" width=\"233px\" height=\"312px\" src=\"https://ae01.alicdn.com/kf/H7016209f3e0f4a19a66f149a7a948fb2V.jpg?width=233&amp;height=312&amp;hash=545\" slate-data-type=\"image\"/></a></div><div style=\"margin-top:-33.48%;margin-left:50%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005003474971055.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:312px\" width=\"233px\" height=\"312px\" src=\"https://ae01.alicdn.com/kf/H7016209f3e0f4a19a66f149a7a948fb2V.jpg?width=233&amp;height=312&amp;hash=545\" slate-data-type=\"image\"/></a></div><div style=\"margin-top:-33.48%;margin-left:75%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005003474822705.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:312px\" width=\"233px\" height=\"312px\" src=\"https://ae01.alicdn.com/kf/H7016209f3e0f4a19a66f149a7a948fb2V.jpg?width=233&amp;height=312&amp;hash=545\" slate-data-type=\"image\"/></a></div><div style=\"margin-top:0%;margin-left:0%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005003473159153.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:312px\" width=\"233px\" height=\"312px\" src=\"https://ae01.alicdn.com/kf/H7016209f3e0f4a19a66f149a7a948fb2V.jpg?width=233&amp;height=312&amp;hash=545\" slate-data-type=\"image\"/></a></div><div style=\"margin-top:-33.48%;margin-left:25%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005003471861523.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:312px\" width=\"233px\" height=\"312px\" src=\"https://ae01.alicdn.com/kf/H7016209f3e0f4a19a66f149a7a948fb2V.jpg?width=233&amp;height=312&amp;hash=545\" slate-data-type=\"image\"/></a></div><div style=\"margin-top:-33.48%;margin-left:50%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005003398733369.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:312px\" width=\"233px\" height=\"312px\" src=\"https://ae01.alicdn.com/kf/H7016209f3e0f4a19a66f149a7a948fb2V.jpg?width=233&amp;height=312&amp;hash=545\" slate-data-type=\"image\"/></a></div><div style=\"margin-top:-33.48%;margin-left:75%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005003398621590.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:312px\" width=\"233px\" height=\"312px\" src=\"https://ae01.alicdn.com/kf/H7016209f3e0f4a19a66f149a7a948fb2V.jpg?width=233&amp;height=312&amp;hash=545\" slate-data-type=\"image\"/></a></div></div></div><div><div><kse:widget data-widget-type=\"customText\" id=\"1005000000822136\" type=\"relation\"></kse:widget></div></div><p><br/>Descriptions:<br/>Item: Vintage Brass Miniatures Figurines<br/>Type: Home Decorations Accessories<br/>Material: Copper<br/>Size: 3*1.8cm (Length*Height)<br/>Net Weight: About 60g<br/>Packing]: 1pcs OPP package<br/>Condition: Fine workmanship, attractive appearance<br/><br/>Note: Due to the difference between different monitors, the picture may not reflect the actual color of the item. We guarantee the style is the same as shown in the pictures. Thank you!<br/><img src=\"https://ae01.alicdn.com/kf/H5aa65fc448da4945bdc65e281e2dcf3eo.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/H04fce86a687a4604bf436c8c05e4b14aG.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Hba05b4f0ce404754b497f23261b903c7w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Hea79c806e248499f8b6b9786ce0d39e9E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Hcc0dcaa185d245cc9f7c02291f1b3246V.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 444,
+      "attr_name": "Material",
+      "attr_value": "Copper"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101856935,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop912373915 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017942997872424075",
+  "_trace_id_": "2140f88817942997872417709e0d6a"
+ }
+}

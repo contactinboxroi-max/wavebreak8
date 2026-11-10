@@ -2475,3 +2475,19 @@ The same day (owner: "Yes note"): card 023f30cf used, the shipped note went to t
 answered Success). And (owner: "Can you make it read it even less frequently? I'm honestly not using the pane almost
 at all"): the pane's goals reading is now reused for 24 hours, one reading and 93 calls a day; a goal line in the pane
 can be up to a day old. The order alert still checks every 5 minutes.
+
+## 2026-11-10: the emotional support turtle ended on a dead supplier (owner: "check turtle")
+
+The daily supplier check read part 3256812809067402 as DEAD: every option unsaleable to the US (604), read again
+fresh the same day with the same answer. No backup: `backups.py find --api` found no same item among 6, and Claude
+looked by eye at the main picture of about 30 results from five more searches (emotional support turtle, mason jar
+turtle, glass turtle with card, resin turtle); none is the see-through green turtle with the "I used to be a mason
+jar" card the listing shows. The listing (158360250116, $16.19, live since 2026-09-29, 0 sales in 60 days, 0
+watchers, step 1 of 3 fixes) was ended with `end_listing.py emotional-support-turtle --dead-supplier --commit` under
+the LISTING_END_DEAD_SUPPLIER dial at 2026-11-10 08:44 UTC; GetItem reads Completed, `verify.py` IN SYNC. Facebook
+post 178 was removed by the tool; Instagram post 178 and Pinterest pin 1124774075723617631 are the owner's to remove.
+Same day (owner: "posts removed"): pin 1124774075720841745 marked removed, Instagram post 123 read as gone. Upkeep
+(owner: "fix upkeep items"): diary items `band-sunday-shipping-read` and `dropoff-reel-72h` named goals that are not
+in the charter (`delivery`, `meta-posts`), which also failed autopilot's selftest; now `orders-arrive` and
+`meta-clicks`. The stage file read 170 problems from a read taken while eBay's call limit was spent; a fresh
+`lifecycle.py --live` reads 0.

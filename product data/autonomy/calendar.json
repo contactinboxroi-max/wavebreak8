@@ -1602,7 +1602,8 @@
    "why": "Owner \"Yes, $7, Nov 10\", 2026-11-06 (docs/owner-decisions.md). The charter switches by date.",
    "then": "Run python charter.py: new_product_min_net_usd must read 7.0 and new_product_fallback_ad 0.12. Tell the owner in one line. Then, only if the 2026-11-09 search read does not say otherwise, tell the owner that rows under about $20 rarely reach $7 (scout.PRICE_BAND starts at $10; the lowest price among the 10 that clear it is $22.40) and propose moving the band, for a yes.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-10: charter.py reads new_product_min_net_usd 7.0 and new_product_fallback_ad 0.12. Owner told the same day."
   },
   {
    "id": "floor-7-readout",
@@ -1834,7 +1835,8 @@
    "why": "Owner \"Approve 2\", 2026-11-07, card a1fbdbdb (planned 2026-11-10, yes lasts to 2026-11-11): move the money to the ad whose clicks cost half or less, same total.",
    "then": "First: python sales_report.py --days 4; if 960165860072 has any order since 2026-11-07, make no move (an eBay sale cannot be told apart by ad) and say so. Else: python meta_ad.py move-budget reels/ads/black-card/meta_spec.json (dry run), then the same with --commit only if it prints MOVE. Tell the owner in one line what moved or why nothing did. Mark done; if not applied by 2026-11-11 the card expires and it needs a new yes.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-10: NO MOVE, nothing changed. Real-looking 46.42 shekels, 90 link clicks, 0.516 a click; cartoon 56.38 shekels, 135 link clicks, 0.418 a click; 1.24 times, under the 2.0 the owner's rule needs. sales_report --days 4 shows no order on 960165860072."
   },
   {
    "id": "necklace-video-moderation-check",
@@ -1848,12 +1850,13 @@
   {
    "id": "band-sunday-shipping-read",
    "due": "2026-11-09",
-   "goal": "delivery",
+   "goal": "orders-arrive",
    "what": "Re-read the delivery dates buyers see on the 20mm band (960169820321) and the black card necklace (960165860072) on a weekday",
    "why": "2026-11-08 (a Sunday): both on Expedited 5d (430167209022) with 14-day suppliers read 2026-11-20 to 11-24, latest 16 days, against 17 needed (14 + 2 to buy + 1 spare). The necklace read 17 on 2026-11-07 with the same Nov 24 end date, so eBay's business-day count drops a day on Sundays. Owner asked whether to move the band to Standard. Owner 'Keep it' (2026-11-08): the band stays on Expedited 5d (its file's minLatestDays 16).",
    "then": "python -c \"import shipping_policy_apply as S; print(S.check_shown('960169820321', 14), S.check_shown('960165860072', 14))\". Both 17 or more on a weekday: mark done. Still 16 on a weekday: tell the owner in one line that it is not only Sundays; the band stays by their 'Keep it', and the necklace (no exception on its file) has the same reading, so ask about it.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-10 (a Tuesday): both read 17 days at the latest (2026-11-24 to 2026-11-27), 17 needed. The 16 was a Sunday effect."
   },
   {
    "id": "necklace-priority-ad-start",
@@ -1961,7 +1964,7 @@
   {
    "id": "dropoff-reel-72h",
    "due": "2026-11-13",
-   "goal": "meta-posts",
+   "goal": "meta-clicks",
    "what": "Read the drop-off Reel (post 198, 2026-11-10 15:00 UTC) at 72 hours: python meta_post.py stats 2026-11-10 --by-format, its Instagram reach and average watch time against post 165, and every comment word for word",
    "why": "Owner 'Yes, post as Reel' and 'Exception, post tomorrow', 2026-11-09: the AI real-people Reel goes out as a normal post before any ad money (docs/black-card-two-scripts-2026-11-09.md).",
    "then": "Report the numbers and every comment to the owner in plain words. Owner 'Wait for Nov 13', 2026-11-09: the running real-people ad is not swapped mid-test; if the Reel is received well, build the drop-off as a new PAUSED ad on 2026-11-14, after the current test ends at 09:35 UTC, for the owner to switch on. Whether it runs is the owner's call."
