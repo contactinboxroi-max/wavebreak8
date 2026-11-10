@@ -2157,6 +2157,16 @@
    "then": "Show the owner the plan first if any rule's meaning would change; a move that changes no rule needs no yes. Keep in each file only the rule as it stands today, with the owner's words and date beside it; move every 'as it ran until then' passage word for word to a history file beside it; point at the history file once. Then run the daily search's and the carousel routine's steps by hand against the new file to confirm nothing a tool or routine reads is gone. Mark done.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "ebay-warehouse-approval-answer",
+   "due": "2026-11-15",
+   "goal": "feedback-runway",
+   "what": "OWNER: send eBay the drafted question on what its approval for a US warehouse takes, then pass the answer to Claude (card A of docs/trust-delivery-plan-2026-11.md)",
+   "why": "Owner 'Yes, draft it', 2026-11-10. The draft (956 characters) is in docs/us-suppliers.md section 6. It asks five things and commits to nothing. The answer is one of the two conditions for any US stock (us-stock-reinvest-hold), so it is asked before a warehouse or stock is chosen.",
+   "then": "Ask the owner whether it was sent and what came back. Sent, no answer yet: move due 7 days on. Answered: file the answer word for word in docs/us-suppliers.md section 6 with its date and whether a person or the assistant wrote it, say which of the five questions it left open, and update step 3 of docs/trust-delivery-plan-2026-11.md section 4. Never send it for the owner, and never upload a document: an application is account policy. Mark done once the answer is filed.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
