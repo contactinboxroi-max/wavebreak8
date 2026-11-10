@@ -1465,3 +1465,16 @@
 {"ts": "2026-11-02T13:34:07.872430+00:00", "task": "bulk", "rung": "cheap", "model": "openai/gpt-6-luna", "ms": 9402, "cost": 0.000523925, "chars": 3, "rejected": false, "tried": ["free:HTTPError"]}
 {"ts": "2026-11-02T13:34:21.864223+00:00", "task": "bulk", "rung": "cheap", "model": "openai/gpt-6-luna", "ms": 13033, "cost": 0.000586425, "chars": 3, "rejected": false, "tried": ["free:HTTPError"]}
 {"ts": "2026-11-02T13:34:33.674167+00:00", "task": "bulk", "rung": "cheap", "model": "openai/gpt-6-luna", "ms": 10927, "cost": 0.000568175, "chars": 3, "rejected": false, "tried": ["free:HTTPError"]}
+{"ts": "2026-11-09T16:40:37.639511+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 33484, "cost": 0.00399951, "chars": 17780, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:41:26.893578+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 49203, "cost": 0.003549375, "chars": 32599, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:41:56.683886+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 29735, "cost": 0.00815938, "chars": 6671, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:42:43.009085+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 46281, "cost": 0.00655092, "chars": 8141, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:43:51.690157+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 68640, "cost": 0.003025078, "chars": 20096, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:44:58.242972+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 66500, "cost": 0.003211395, "chars": 14698, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:45:39.208391+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 40938, "cost": 0.0036814, "chars": 40655, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:46:10.623512+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 31359, "cost": 0.002075475, "chars": 44102, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:46:48.754999+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 38093, "cost": 0.003715768, "chars": 13053, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:47:34.562478+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 45781, "cost": 0.002618834, "chars": 22174, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:48:25.717476+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 51109, "cost": 0.005845329, "chars": 12667, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:58:11.044671+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 48641, "cost": 0.003033942, "chars": 16968, "rejected": false, "tried": []}
+{"ts": "2026-11-09T16:59:17.416016+00:00", "task": "reason", "rung": "cheap", "model": "deepseek/deepseek-v4.1-flash-1017", "ms": 66313, "cost": 0.00568458, "chars": 22057, "rejected": false, "tried": []}

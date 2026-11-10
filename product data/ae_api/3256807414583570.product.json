@@ -1,0 +1,154 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:94#Black Cordless",
+      "offer_sale_price": "23.59",
+      "sku_id": "12000041459808096",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "51.28",
+      "offer_bulk_sale_price": "23.59",
+      "sku_available_stock": 1,
+      "id": "14:94#Black Cordless",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S63a89949f5bb4a8788208f51960c333eB.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black Cordless",
+         "property_value_id": 94,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf95f694b8a724e80bd53e6355b2f7a146.jpg",
+       "ali_member_id": 2671776041,
+       "media_id": 5000120018248,
+       "media_url": "https://video.aliexpress-media.com/play/5000120018248.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sbc81e1a01b424844b01b4f244643b1db5.jpg;https://ae01.alicdn.com/kf/Sabb43d46e537439690c5df093ce6807aW.jpg;https://ae01.alicdn.com/kf/Sdf001b40b6d6429bba917a1f8539ae89d.jpg;https://ae01.alicdn.com/kf/Sb6b4034f71b644898ed8baaf872d4c4dJ.jpg;https://ae01.alicdn.com/kf/Sf32b2d92fd164d8cb15ca92fde5b98a86.png;https://ae01.alicdn.com/kf/S70555ac87d1b42138bdc344c2334f70ao.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 8,
+    "package_length": 18,
+    "gross_weight": "0.506",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007600898322,
+    "sub_product_id": "{\"US\":3256807414583570}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"media\",\"data\":{\"mediaId\":5000451366813,\"previewImage\":\"https://ae01.alicdn.com/kf/S501b1e6f0a3a4f7fb473153923c35a78B.jpg\"}},{\"type\":\"text\",\"data\":{\"content\":\"Tip: Please charge the product before use ,The product cannot function while charging. If you have used it for more than 10 minutes, please cool down the inflator before reuse. This will extend the lifespan of the inflator.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Cordless digital display:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Voltage: 7.4V\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Battery capacity: 2000mah*2 batteries\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Charging time: 3-4h\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Battery \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"life: 15-25 minutes\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1* Rechargeable Wireless Car Air Pump\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3* Gas nozzle\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1* Air Tube\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1* USB charging cable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1* User Manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Power: 120W\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Air pressure range: 3~150psi\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Function: inflatable / pressure measurement / lighting / automatic charging and stopping / five inflatable modes\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Trachea length: 15cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Gas flow: 40L/min\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: ABS+electronic components\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product size: 13*9.5*6cm 0.5kg\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Applicable: car/motorcycle/bike/ball/inflatable toys\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Button Introduction: The middle button is the start button, press and hold for 3 seconds to turn on the device+ The button increases tire pressure, the button decreases tire pressure, the middle button is the start button, the bottom button is the mode switch button, and the SOS is the indicator button\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suggested tire pressure: 2.5 bar for cars, 2.2 bar for motorcycles, 2.1 bar for bicycles, and 0.6 bar for balls\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Full charge can charge approximately 2 195mm/15 inch tires\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"In order to extend the lifespan of the product, it is recommended to stop using it for more than 10 minutes after every 10 minutes of use and then use it again. This will allow the pump to have sufficient cooling time, and the lifespan of the inflatable pump will also be longer.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5c439b046dc2496397859bc666d08192Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc3a6bfed735c4d9685a894e187661b421.png\",\"style\":{\"width\":800,\"height\":1296}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S194e1aeac11c4c508fd5f15c79ec614eY.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sce9d640340d144ea925f8db1b2cb89ccZ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf52fd419edac464b8e2e97d80d6a8c4c2.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf32b2d92fd164d8cb15ca92fde5b98a86.png\",\"style\":{\"width\":800,\"height\":1276}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sabb43d46e537439690c5df093ce6807aW.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S021a4e815f074124b249533def84353ff.png\",\"style\":{\"width\":800,\"height\":1003}}},{\"type\":\"text\",\"data\":{\"content\":\"About the product:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0 1. Except holidays, we guarantee delivery within 12 to 36 hours after payment is confirmed.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0 2. If you still have not received the goods within the commitment period, please contact us in time and we will try our best to solve the problem.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Regarding after-sales service:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0 If you have any quality problems after you receive the goods, please contact us, and we will properly handle your feedback as soon as possible.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"You agree to all the above policies, I wish you a happy order! We maintain high standards of excellent quality and strive for 100% customer satisfaction! Feedback is very important. We ask you to contact us immediately before giving us neutral or negative feedback so that we can satisfy your concerns. If we do not understand these problems, it is impossible to solve these problems!\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H52204930c8674a029e90b9e80e3c21fd7.jpg\",\"style\":{\"width\":800,\"height\":240}}}]}",
+    "subject": "Car Tire Inflator Mini Air Compressor 12V 150PSI Portable Electric Air Pump  For Motorcycle Bicycle Tire Air Filling Pump \ufeff",
+    "evaluation_count": "191",
+    "sales_count": "214",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201255903,
+    "product_id": 3256807414583570,
+    "detail": "<p><br/></p><h2><div class=\"detailmodule_media\"><div class=\"video-container-5000451366813\"><div class=\"detail-video\" id=\"5000451366813\" data-previewurl=\"https://ae01.alicdn.com/kf/S501b1e6f0a3a4f7fb473153923c35a78B.jpg\"></div></div></div></h2><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><h2><span style=\"color:rgb(192, 57, 43)\"><strong><span>Tip: Please charge the product before use ,The product cannot function while charging. If you have used it for more than 10 minutes, please cool down the inflator before reuse. This will extend the lifespan of the inflator.</span></strong></span></h2></div></div><h2><span style=\"font-size:18px\">Cordless digital display:</span></h2><h2><span style=\"font-size:18px\">Voltage: 7.4V</span></h2><h2><span style=\"font-size:18px\">Battery capacity: 2000mah*2 batteries</span></h2><h2><span style=\"font-size:18px\">Charging time: 3-4h<br/>Battery </span></h2><h2><span style=\"font-size:18px\">life: 15-25 minutes</span></h2><h2><span style=\"font-size:18px\">Package Included:</span></h2><h2><span style=\"font-size:18px\">1* Rechargeable Wireless Car Air Pump</span></h2><h2><span style=\"font-size:18px\">3* Gas nozzle</span></h2><h2><span style=\"font-size:18px\">1* Air Tube</span></h2><h2><span style=\"font-size:18px\">1* USB charging cable</span></h2><h2><span style=\"font-size:18px\">1* User Manual</span></h2><h2><span style=\"font-size:18px\">Power: 120W</span></h2><h2><span style=\"font-size:18px\">Air pressure range: 3~150psi</span></h2><h2><span style=\"font-size:18px\">Function: inflatable / pressure measurement / lighting / automatic charging and stopping / five inflatable modes</span></h2><h2><span style=\"font-size:18px\">Trachea length: 15cm</span></h2><h2><span style=\"font-size:18px\">Gas flow: 40L/min</span></h2><h2><span style=\"font-size:18px\">Material: ABS+electronic components</span></h2><h2><span style=\"font-size:18px\">Product size: 13*9.5*6cm 0.5kg</span></h2><h2><span style=\"font-size:18px\">Applicable: car/motorcycle/bike/ball/inflatable toys</span></h2><h2><span style=\"font-size:18px\">Button Introduction: The middle button is the start button, press and hold for 3 seconds to turn on the device+ The button increases tire pressure, the button decreases tire pressure, the middle button is the start button, the bottom button is the mode switch button, and the SOS is the indicator button</span></h2><h2><span style=\"font-size:18px\">Suggested tire pressure: 2.5 bar for cars, 2.2 bar for motorcycles, 2.1 bar for bicycles, and 0.6 bar for balls</span></h2><h2></h2><h2><span style=\"font-size:18px\">Full charge can charge approximately 2 195mm/15 inch tires<br/>In order to extend the lifespan of the product, it is recommended to stop using it for more than 10 minutes after every 10 minutes of use and then use it again. This will allow the pump to have sufficient cooling time, and the lifespan of the inflatable pump will also be longer.</span></h2><p><img src=\"https://ae01.alicdn.com/kf/S5c439b046dc2496397859bc666d08192Z.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/Sc3a6bfed735c4d9685a894e187661b421.png\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S194e1aeac11c4c508fd5f15c79ec614eY.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/Sce9d640340d144ea925f8db1b2cb89ccZ.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/Sf52fd419edac464b8e2e97d80d6a8c4c2.jpg\" slate-data-type=\"image\"/></p><p><br/></p><p><img src=\"https://ae01.alicdn.com/kf/Sf32b2d92fd164d8cb15ca92fde5b98a86.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sabb43d46e537439690c5df093ce6807aW.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S021a4e815f074124b249533def84353ff.png\" slate-data-type=\"image\"/></p><div style=\"font-family:-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;;font-size:12px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.6);background-color:rgb(255, 255, 255)\" align=\"start\"><div><div><div><div><div><div><div><div><div style=\"font-family:&quot;open sans&quot;, roboto, arial, helvetica, sans-serif, simsun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><h2 style=\"padding-left:3em\"><span style=\"font-size:22px\">About the product:</span></h2></div><div style=\"font-family:&quot;open sans&quot;, roboto, arial, helvetica, sans-serif, simsun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><h2 style=\"padding-left:3em\"><span style=\"font-size:22px\">\u00a0 1. Except holidays, we guarantee delivery within 12 to 36 hours after payment is confirmed.</span></h2></div><div style=\"font-family:&quot;open sans&quot;, roboto, arial, helvetica, sans-serif, simsun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><h2 style=\"padding-left:3em\"><span style=\"font-size:22px\">\u00a0 2. If you still have not received the goods within the commitment period, please contact us in time and we will try our best to solve the problem.</span></h2></div><div style=\"font-family:&quot;open sans&quot;, roboto, arial, helvetica, sans-serif, simsun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><h2 style=\"padding-left:3em\"><span style=\"font-size:22px\">Regarding after-sales service:</span></h2></div><div style=\"font-family:&quot;open sans&quot;, roboto, arial, helvetica, sans-serif, simsun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><h2 style=\"padding-left:3em\"><span style=\"font-size:22px\">\u00a0 If you have any quality problems after you receive the goods, please contact us, and we will properly handle your feedback as soon as possible.</span></h2></div><div style=\"font-family:&quot;open sans&quot;, roboto, arial, helvetica, sans-serif, simsun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><h2 style=\"padding-left:3em\"><span style=\"font-size:22px\">You agree to all the above policies, I wish you a happy order! We maintain high standards of excellent quality and strive for 100% customer satisfaction! Feedback is very important. We ask you to contact us immediately before giving us neutral or negative feedback so that we can satisfy your concerns. If we do not understand these problems, it is impossible to solve these problems!</span></h2><h2><br/></h2></div><h2 style=\"font-family:&quot;open sans&quot;, roboto, arial, helvetica, sans-serif, simsun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/H52204930c8674a029e90b9e80e3c21fd7.jpg\" slate-data-type=\"image\"/></h2><div><br/></div></div></div></div></div></div></div></div></div><div><br/></div></div><p><br/></p><p><br/></p><p><br/></p><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 22219018530,
+      "attr_name": "Brand Name",
+      "attr_value": "DY&LM"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400086806,
+      "attr_value_id": 24097551176,
+      "attr_name": "Handheld",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 360500,
+      "attr_name": "Power Source",
+      "attr_value": "Electric"
+     },
+     {
+      "attr_name_id": 400086002,
+      "attr_value_id": 24097551176,
+      "attr_name": "Movable",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 20660,
+      "attr_value_id": 365750,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 20687,
+      "attr_value_id": 360500,
+      "attr_name": "Power Type",
+      "attr_value": "Electric"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102659474,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Shop1102175717 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17941512883642445",
+  "_trace_id_": "214114e317941512883646125e0f4c"
+ }
+}

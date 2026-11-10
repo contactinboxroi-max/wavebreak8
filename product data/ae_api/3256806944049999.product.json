@@ -1,0 +1,171 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200002984#Green",
+      "offer_sale_price": "32.79",
+      "sku_id": "12000057252746552",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "65.58",
+      "offer_bulk_sale_price": "32.79",
+      "sku_available_stock": 0,
+      "id": "14:200002984#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/Se8aa38d62c404d04b4b165bcff9e5359e.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:496#Grey",
+      "offer_sale_price": "26.59",
+      "sku_id": "12000057252746553",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "53.18",
+      "offer_bulk_sale_price": "26.59",
+      "sku_available_stock": 5,
+      "id": "14:496#Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/S656a30f970854d69a859a2c30880fc6db.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Grey",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S352be07c464c45b5b72dd98684777f1eE.jpg;https://ae01.alicdn.com/kf/S13b7ffd18bad49f69fd17161e29758150.jpg;https://ae01.alicdn.com/kf/Sc3ab0a2f961a44f0b14e7a5b42cf2508L.jpg;https://ae01.alicdn.com/kf/S4662f1dee8794ba286f19b032324d2f07.jpg;https://ae01.alicdn.com/kf/S1761709639814d98b97f785dfd097b324.jpg;https://ae01.alicdn.com/kf/S03ed6e9d7c954d1ca319111871ab3b05a.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 22,
+    "package_height": 13,
+    "package_length": 48,
+    "gross_weight": "0.696",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007130364751,
+    "sub_product_id": "{\"US\":3256806944049999}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S761f0292d0314897895c99d62e097bffK.jpg\",\"style\":{\"width\":1000,\"height\":62}}},{\"type\":\"text\",\"data\":{\"content\":\"SUP Paddle Board Seat Adjustable Stand Up Paddle Board Seat Padded Canoe Backrest Seat with Detachable Storage Bag for Kayaking Canoeing Rafting Fishing\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Feature:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Premium Material: Our kayak seat is crafted from durable UV-resistant chloroprene rubber + 600D polyester, providing superior cushioning with EVA foam + PE board. It offers excellent waterproofing and a non-slip wave-patterned surface for added comfort and safety.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" 2.Optimal Ergonomics: Designed with your comfort in mind, the fishing seat features an 18-inch high backrest that perfectly conforms to your body. This ergonomic design provides maximum support and unparalleled comfort, allowing you to enjoy your kayaking experience to the fullest.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" 3.Adjustable Straps: The SUP paddle board seat features four adjustable front and rear straps with marine-grade brass connection buckles. These sturdy and rust-resistant straps ensure quick and secure attachment to your kayak.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" 4.Easy Installation: Our canoe backrest seat is easy to install and remove, thanks to the upgraded widened fixing straps. This ensures a secure fit and prevents seat slippage. It is suitable for kayaks, canoes, and inflatable kayaks.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" 5.Comfort and Durability: With its padded design and high-quality materials, our stand up paddle board seat offers exceptional comfort and durability. It enhances your kayaking experience, providing a comfortable and enjoyable time on the water.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\\n      \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Origin: Mainland China\\n      \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Material: EVA+600D Oxford cloth\\n      \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Size: 750mm*500mm*360mm/29.5in*19.7in*14.2in\\n      \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Net weight: 1000g\\n      \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Due to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures. Thank you!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Please allow 1-2cm measuring deviation due to manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0cd0fa97929844f1b906deb37efce49bf.jpg\",\"style\":{\"width\":1000,\"height\":62}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    1 x\u00a0Kayak Seat\\n   \",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1445f8bd0ed445418b9aaf66c0438bbb4.jpg\",\"style\":{\"width\":1000,\"height\":62}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfe8aa9c75e10429280c4ac0c45bb1893I.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S133ad8ac7b3e4d50ae2b7f96e04d4864E.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd5cd33497fbd4d919a2c5cf3f2442f39b.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1761709639814d98b97f785dfd097b324.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4662f1dee8794ba286f19b032324d2f07.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S03ed6e9d7c954d1ca319111871ab3b05a.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S26ab35b253ef435fb844ab80e7247bf7l.jpg\",\"style\":{\"width\":1000,\"height\":62}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S49ec5a7cc6c54d97a5a534ce601c969f9.jpg\",\"style\":{\"width\":1000,\"height\":609}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8954cc2986be4fafabe1809c331ca30c0.jpg\",\"style\":{\"width\":1000,\"height\":609}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb62b8871b01148e1a147b68070fba7832.jpg\",\"style\":{\"width\":1000,\"height\":609}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7e3ae70f7faa4d79814d19a8018ffe68w.jpg\",\"style\":{\"width\":1000,\"height\":609}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S66f8615995814f89bfb813c02092f90eC.jpg\",\"style\":{\"width\":1000,\"height\":775}}}]}",
+    "subject": "Kayak Paddle Board Seat Adjustable Stand Up Backrest Seat with Storage Bag Non-Slip Backrest Seat for Rowboats Fishing Canoeing",
+    "evaluation_count": "38",
+    "sales_count": "56",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 2049,
+    "product_id": 3256806944049999,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n <div>\n  <div style=\"text-align:left\" align=\"left\"></div>\n  <div style=\"text-align:left\" align=\"left\">\n   <img src=\"https://ae01.alicdn.com/kf/S761f0292d0314897895c99d62e097bffK.jpg\" slate-data-type=\"image\" />\n   <br />\n  </div>\n </div>\n <div style=\"border:1px solid rgb(174, 174, 174);padding:15px;padding-bottom:15px;padding-top:15px;padding-left:15px;padding-right:15px\">\n  <div style=\"text-align:left\" align=\"left\">\n   <p>SUP Paddle Board Seat Adjustable Stand Up Paddle Board Seat Padded Canoe Backrest Seat with Detachable Storage Bag for Kayaking Canoeing Rafting Fishing</p>\n   <p><strong>Feature:</strong></p>\n   <p><strong>1.Premium Material: </strong>Our kayak seat is crafted from durable UV-resistant chloroprene rubber + 600D polyester, providing superior cushioning with EVA foam + PE board. It offers excellent waterproofing and a non-slip wave-patterned surface for added comfort and safety.<br /> <strong>2.</strong><span style=\"color:rgb(0, 0, 0)\"><strong><span>Optimal Ergonomics:&nbsp;</span></strong></span><span><span style=\"color:rgb(0, 0, 0)\">Designed with your comfort in mind, the fishing seat features an 18-inch high backrest that perfectly conforms to your body. This ergonomic design provides maximum support and unparalleled comfort, allowing you to enjoy your kayaking experience to the fullest.</span></span><br /> <strong>3.Adjustable Straps: </strong>The SUP paddle board seat features four adjustable front and rear straps with marine-grade brass connection buckles. These sturdy and rust-resistant straps ensure quick and secure attachment to your kayak.<br /> <strong>4.Easy Installation: </strong>Our canoe backrest seat is easy to install and remove, thanks to the upgraded widened fixing straps. This ensures a secure fit and prevents seat slippage. It is suitable for kayaks, canoes, and inflatable kayaks.<br /> <strong>5.Comfort and Durability: </strong>With its padded design and high-quality materials, our stand up paddle board seat offers exceptional comfort and durability. It enhances your kayaking experience, providing a comfortable and enjoyable time on the water.</p>\n   <div>\n    <br />\n    <br />\n    <span><strong>Specification:</strong></span>\n    <br />\n    <span>Origin: Mainland China</span>\n    <br /> Material: EVA+600D Oxford cloth\n    <br /> Size: 750mm*500mm*360mm/29.5in*19.7in*14.2in\n    <br /> Net weight: 1000g\n    <br />\n    <br />\n   </div>\n   <p><strong>Note:</strong><br /> Due to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures. Thank you!<br /> Please allow 1-2cm measuring deviation due to manual measurement.</p>\n   <div>\n    <br />\n   </div>\n  </div>\n  <div style=\"text-align:left\" align=\"left\"></div>\n </div>\n <div style=\"text-align:left\" align=\"left\">\n  <img src=\"https://ae01.alicdn.com/kf/S0cd0fa97929844f1b906deb37efce49bf.jpg\" slate-data-type=\"image\" />\n  <br />\n </div>\n</div><div style=\"border:1px solid rgb(174, 174, 174);padding:15px;padding-bottom:15px;padding-top:15px;padding-left:15px;padding-right:15px\">\n <div style=\"text-align:left\" align=\"left\">\n  1 x&nbsp;Kayak Seat\n </div>\n <div style=\"text-align:left\" align=\"left\"></div>\n</div><div style=\"text-align:left\" align=\"left\">\n <img src=\"https://ae01.alicdn.com/kf/S1445f8bd0ed445418b9aaf66c0438bbb4.jpg\" slate-data-type=\"image\" />\n <br />\n</div><div style=\"text-align:left\" align=\"left\">\n <img width=\"798px\" src=\"https://ae01.alicdn.com/kf/Sfe8aa9c75e10429280c4ac0c45bb1893I.jpg\" slate-data-type=\"image\" />\n <img width=\"798px\" src=\"https://ae01.alicdn.com/kf/S133ad8ac7b3e4d50ae2b7f96e04d4864E.jpg\" slate-data-type=\"image\" />\n <img width=\"798px\" src=\"https://ae01.alicdn.com/kf/Sd5cd33497fbd4d919a2c5cf3f2442f39b.jpg\" slate-data-type=\"image\" />\n <img width=\"798px\" src=\"https://ae01.alicdn.com/kf/S1761709639814d98b97f785dfd097b324.jpg\" slate-data-type=\"image\" />\n <img width=\"798px\" src=\"https://ae01.alicdn.com/kf/S4662f1dee8794ba286f19b032324d2f07.jpg\" slate-data-type=\"image\" />\n <img width=\"798px\" src=\"https://ae01.alicdn.com/kf/S03ed6e9d7c954d1ca319111871ab3b05a.jpg\" slate-data-type=\"image\" />\n</div><div>\n <p style=\"text-align:left\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/S26ab35b253ef435fb844ab80e7247bf7l.jpg\" slate-data-type=\"image\" /></p>\n</div><div style=\"text-align:left;border:1px solid rgb(174, 174, 174);padding:15px;padding-bottom:15px;padding-top:15px;padding-left:15px;padding-right:15px\" align=\"left\">\n <br />\n</div><p style=\"text-align:left\" align=\"left\"><br /></p><p style=\"text-align:left\" align=\"left\"><br /></p><p style=\"text-align:left\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/S49ec5a7cc6c54d97a5a534ce601c969f9.jpg\" slate-data-type=\"image\" /></p><p style=\"text-align:left\" align=\"left\"><br /></p><p style=\"text-align:left\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/S8954cc2986be4fafabe1809c331ca30c0.jpg\" slate-data-type=\"image\" /></p><p style=\"text-align:left\" align=\"left\"><br /></p><p style=\"text-align:left\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/Sb62b8871b01148e1a147b68070fba7832.jpg\" slate-data-type=\"image\" /></p><p style=\"text-align:left\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/S7e3ae70f7faa4d79814d19a8018ffe68w.jpg\" slate-data-type=\"image\" /></p><p style=\"text-align:left\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/S66f8615995814f89bfb813c02092f90eC.jpg\" slate-data-type=\"image\" /></p><p><br /></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201666994,
+      "attr_name": "Brand Name",
+      "attr_value": "alloet"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Fishing Seat",
+      "attr_value": "SUP Paddle Board Seat"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Paddle Board Seat",
+      "attr_value": "Kayak Seat"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Stand Up Paddle Board Seat",
+      "attr_value": "Canoe Backrest Seat"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Kayak Padded Seat",
+      "attr_value": "Kayak Accessories"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Boat Accessories",
+      "attr_value": "Inflatable Paddle Board Backrest"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Soft Non-Slip Base Adjustable Backrest",
+      "attr_value": "Backrest Seat For Surfing Board"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Inflatable Kayak Surfboard Boat",
+      "attr_value": "Non-Slip Stand Up Backrest Seat"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103484461,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Keep Chasing Dream Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e59e617941512989102811",
+  "_trace_id_": "212a7b8d17941512989072026e0ddc"
+ }
+}

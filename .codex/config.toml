@@ -1,0 +1,9 @@
+[mcp_servers.youtube-transcript]
+command = "uvx"
+args = [
+    "--from",
+    "mcp-youtube-transcript==0.3.5",
+    "--with",
+    "mcp==1.30.0",
+    "mcp-youtube-transcript",
+]
