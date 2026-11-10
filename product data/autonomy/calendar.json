@@ -2005,6 +2005,15 @@
    "then": "Read its showings, views and sales (analytics_report.py) beside the single's, confirm the volume discount joined (the publish said eBay had not added it yet) and that eBay sent no notice about it. Tell the owner in plain words. If it has an order before then: check the cart with the three skus before the owner pays, and write the real cart cost into the product file. The ad research's open steps and the held title change for the single are in docs/balaclava-ad-research-2026-11-09.md and calendar item balaclava-us-view-read.",
    "repeat_days": null,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "balaclava-order-tracking",
+   "due": "2026-11-10",
+   "what": "Confirm tracking is on eBay for the balaclava order 05-15418-14919 (owner, 2026-11-10: \"the unshipped balaclava order has shipped. update it on ebay\"). The supplier issued YT2631421606009784, YunExpress Standard Shipping (AliExpress 1123759844806963, read 2026-11-10 05:35 UTC). It could not be uploaded then: eBay's Trading calls were at 0 of 5,000 left until 2026-11-10 08:00 UTC, and the store's token is refused (403) on eBay's other order service. The daily operator (08:49 UTC) uploads it under the FULFILMENT dial; if it has not, run: python order_guard.py upload 05-15418-14919 --commit",
+   "why": "Goal 1: tracking on eBay before the ship-by date. The ship-by date could not be read on 2026-11-10.",
+   "then": "Draft the tracking-day note card (python order_guard.py note 05-15418-14919 --thing balaclava). Re-read the 3 pack 960176041695: nine photos on the live listing (the store record took them, the live page was not readable), then verify.py. Find what used 5,000 Trading calls in a day: the store pane reading goals every 30 minutes is the likely cause, not proven.",
+   "repeat_days": null,
+   "goal": "orders"
   }
  ]
 }
