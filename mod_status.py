@@ -6,7 +6,7 @@ never shown as fine (the same rule as inbox.py exit 1).
 
     python mod_status.py            # quick: Browse reads left, scheduled jobs, open cards, orders
     python mod_status.py --goals    # also each goal's state (slower: reads eBay, Meta, Pinterest;
-                                    # re-read at most every 3 hours, see goals())
+                                    # re-read at most once a day, see goals())
     python mod_status.py --selftest
     python mod_status.py --guard < command.txt   # the mod's rule guard: {"deny": why or null}
 
@@ -80,7 +80,7 @@ def orders():
     return out
 
 
-GOALS_TTL = 3 * 3600   # seconds a goals reading is reused, by every session on this computer
+GOALS_TTL = 24 * 3600   # seconds a goals reading is reused, by every session on this computer
 GOALS_CACHE = Path(tempfile.gettempdir()) / "wb8_mod_goals.json"
 
 
@@ -88,8 +88,9 @@ def goals(now=None, cache=GOALS_CACHE, read=None):
     """Each goal's state, re-read at most once per GOALS_TTL. One reading costs 93 eBay Trading
     calls (86 GetItem for the drift check, measured 2026-11-10) and the pane asks every 30 minutes
     in every open session: 4,464 of eBay's 5,000 a day from one session, which locked the store out
-    of order calls on 2026-11-10. Reused readings keep that to 8 a day (744 calls) however many
-    sessions are open. So a goal line in the pane can be up to 3 hours old; inbox.py reads fresh."""
+    of order calls on 2026-11-10. A reused reading keeps that to one a day (93 calls) however many
+    sessions are open (owner, 2026-11-10: "I'm honestly not using the pane almost at all"). So a goal
+    line in the pane can be up to a day old; inbox.py reads fresh."""
     now = time.time() if now is None else now
     try:
         kept = json.loads(cache.read_text(encoding="utf-8"))

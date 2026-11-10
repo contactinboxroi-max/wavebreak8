@@ -8,8 +8,8 @@ Every reading comes from the repo's `mod_status.py`, so the session must start i
    `--commit` when the charter dial reads ask or batch and no approved card names the listing.
 2. **Store pane** (`/store`; where the app shows no side pane, the same reading prints in the chat): goals, eBay Browse reads left, scheduled jobs, open cards and
    unshipped orders. Quick parts refresh every 5 minutes. Goals are asked for every 30
-   minutes but re-read from eBay at most every 3 hours (`mod_status.goals`: one reading costs 93 of eBay's
-   5,000 daily order-service calls), so a goal line can be up to 3 hours old; `/store-daily` reads fresh. A part that cannot be
+   minutes but re-read from eBay at most once a day (`mod_status.goals`: one reading costs 93 of eBay's
+   5,000 daily order-service calls), so a goal line can be up to a day old; `/store-daily` reads fresh. A part that cannot be
    read says "could not read", never "none".
 3. **Needs-your-yes band** above the prompt: one Yes button per proposed card, which sends
    "yes <card>" as the owner's own reply.

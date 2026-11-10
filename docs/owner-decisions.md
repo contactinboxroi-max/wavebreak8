@@ -2471,3 +2471,7 @@ minutes in each open session, 4,464 a day from one session. Fix: `mod_status.goa
 across every session on the computer (8 readings, 744 calls a day). Cost: a goal line in the pane can be up to 3
 hours old, and the pane does not show the goals' own reading time; `inbox.py` still reads fresh. Not changed: the
 order alert (1 call every 5 minutes per session) and the pane's own code.
+The same day (owner: "Yes note"): card 023f30cf used, the shipped note went to the buyer of 05-15418-14919 (eBay
+answered Success). And (owner: "Can you make it read it even less frequently? I'm honestly not using the pane almost
+at all"): the pane's goals reading is now reused for 24 hours, one reading and 93 calls a day; a goal line in the pane
+can be up to a day old. The order alert still checks every 5 minutes.
