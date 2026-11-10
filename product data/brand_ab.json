@@ -1171,6 +1171,53 @@
    },
    "listing_set_note": "65 live singles with a twin and a photo or item-detail gap, split at random (Python random.Random(20261108).shuffle on the sorted keys). Left out: daughter-love-knot-necklace-black-card (its Meta ads run to 2026-11-14); vintage-oval-watch-gold (its pay-per-click ad ends 2026-11-11, so its showings fall anyway); gold-oval-dainty-watch-roman (verify.py read OUT_OF_STOCK in its offer summary when the split was drawn; later the same day Trading (Active, 2 left) and Browse (IN_STOCK, 2) showed it buyable, an eBay-side mismatch since 2026-11-03. Kept out: its record was in doubt at the draw). The 12 September listings without a recorded twin have no gap to measure. Saved: product data/diagnosis/2026-11-08/page_gap_split.json. Amended 2026-11-08 before any change or read: shoe-boxes-12pk-black left arm A, ended that day (owner 'end it'), so arm A is 31.",
    "results": null
+  },
+  {
+   "status": "REGISTERED",
+   "surface": "facebook and instagram",
+   "registeredOn": "2026-11-10",
+   "readAfter": "2026-11-22",
+   "readRule": "Read 7 days after the last test Reel (planned slots 2026-11-12 to 2026-11-15, 15:00 UTC, so 2026-11-22): Instagram average watch time and reach per Reel from meta_post.py per-post insights.",
+   "assignment": "Four Reels, one per product, each carrying one opening arm and one ending arm in rotation: mop_grey_full5 named buyer with pitch, closet_black_full5 today's opening without pitch, bag_yellow_full5 named buyer without pitch, pliers_blue_full3 today's opening with pitch. Each post's tests field names both arms as 'opening: <arm> | ending: <arm>'. Two Reels an arm, and the arms hold different products: a lead, never a finding.",
+   "honesty": "Every word on screen is backed by the product's record. A cut without the end card says its limit in the caption.",
+   "id": "reels-named-buyer-2026-11",
+   "question": "Does a Reel whose first words name a buyer and a problem hold viewers longer than today's product-first opening?",
+   "why": "Owner 'Reels ideas 5 and 3', 2026-11-07 (docs/reels-findings-2026-11-06.md item 3), then 'Cut the reels', 2026-11-10. Viewers leave after 3.2 to 4.6 seconds.",
+   "one_variable": "THE OPENING WORDS (first beat). Footage windows, speed, steps and slots are the same kind in both arms.",
+   "arms": [
+    "today's opening",
+    "named buyer and problem"
+   ],
+   "primary_metric": "Instagram average watch time per Reel",
+   "secondary_metrics": [
+    "Instagram reach per Reel"
+   ],
+   "win_rule": "Named buyer leads only if both of its Reels have a longer average watch time than both of today's opening Reels. Anything less is NO DIFFERENCE. A lead means the next week's cuts repeat the test, nothing more.",
+   "kill_condition": "A Reel removed by Meta, or a claim found untrue to the record: drop that Reel and say so."
+  },
+  {
+   "status": "REGISTERED",
+   "surface": "facebook and instagram",
+   "registeredOn": "2026-11-10",
+   "readAfter": "2026-11-22",
+   "readRule": "Read 7 days after the last test Reel (planned slots 2026-11-12 to 2026-11-15, 15:00 UTC, so 2026-11-22): Instagram average watch time and reach per Reel from meta_post.py per-post insights.",
+   "assignment": "Four Reels, one per product, each carrying one opening arm and one ending arm in rotation: mop_grey_full5 named buyer with pitch, closet_black_full5 today's opening without pitch, bag_yellow_full5 named buyer without pitch, pliers_blue_full3 today's opening with pitch. Each post's tests field names both arms as 'opening: <arm> | ending: <arm>'. Two Reels an arm, and the arms hold different products: a lead, never a finding.",
+   "honesty": "Every word on screen is backed by the product's record. A cut without the end card says its limit in the caption.",
+   "id": "reels-no-pitch-2026-11",
+   "question": "Does a Reel with no price line and no sales end card in the video hold viewers longer and reach more accounts than today's ending?",
+   "why": "Owner 'Yes, but I'm not buying samples for now', then 'run both', 2026-11-07 (docs/marketing/organic-research-2026-11.md: the 5 high view unpaid necklace Shorts show no price or end card), then 'Cut the reels', 2026-11-10.",
+   "one_variable": "THE VIDEO'S ENDING: today's end card (pack, price, limits) against ending on the last footage beat with no price and no end card. Captions keep the price line in both arms.",
+   "arms": [
+    "today's ending",
+    "no price, no end card"
+   ],
+   "primary_metric": "Instagram average watch time per Reel",
+   "secondary_metrics": [
+    "Instagram reach per Reel",
+    "views from outside eBay of each listing in the 3 days after its Reel (analytics_report.py)"
+   ],
+   "win_rule": "No pitch leads only if both of its Reels have a longer average watch time than both of today's ending Reels. The no pitch cuts are about 4 seconds shorter, so watch time is also read as a share of length. Anything less is NO DIFFERENCE.",
+   "kill_condition": "A Reel removed by Meta, or a claim found untrue to the record: drop that Reel and say so."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",

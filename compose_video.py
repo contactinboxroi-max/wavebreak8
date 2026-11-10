@@ -1315,6 +1315,24 @@ REEL_JOBS["pliers_blue_full2"] = dict(REEL_JOBS["pliers_blue_full"], out="pliers
     *REEL_JOBS["pliers_blue_full"]["beats"][1:4],
     dict(REEL_JOBS["pliers_blue_full"]["beats"][4], say="Snip, trim, open rings."),
     REEL_JOBS["pliers_blue_full"]["beats"][5]])
+# Fifth cuts (2026-11-10, owner "Reels ideas 5 and 3" and "run both", 2026-11-07, then "Cut the reels"): two tests
+# on the same four cuts (brand_ab.json reels-named-buyer-2026-11 and reels-no-pitch-2026-11). Opening arm: the
+# first words name a buyer and a problem, against today's product-first opening. Ending arm: today's end card
+# (pack, price, limits) against no price and no end card, where the cut ends on the last footage beat and the
+# caption carries the limit. Rotation: mop named buyer with pitch, closet today's opening without pitch, bag
+# named buyer without pitch, pliers today's opening with pitch. Same approved windows at real speed.
+REEL_JOBS["mop_grey_full5"] = dict(REEL_JOBS["mop_grey_full3"], out="mop_grey_full5_reel.mp4", beats=[
+    dict(REEL_JOBS["mop_grey_full3"]["beats"][0], say="Renting? Hang the mop, no drill."),
+    *REEL_JOBS["mop_grey_full3"]["beats"][1:]])
+REEL_JOBS["closet_black_full5"] = dict(REEL_JOBS["closet_black_full4"], out="closet_black_full5_reel.mp4", beats=[
+    dict(REEL_JOBS["closet_black_full4"]["beats"][0], say="Five shirts hang where one did."),
+    *REEL_JOBS["closet_black_full4"]["beats"][1:-1]])
+REEL_JOBS["bag_yellow_full5"] = dict(REEL_JOBS["bag_yellow_full4"], out="bag_yellow_full5_reel.mp4", beats=[
+    dict(REEL_JOBS["bag_yellow_full4"]["beats"][0], say="Traveling soon? Loose socks and bras?"),
+    *REEL_JOBS["bag_yellow_full4"]["beats"][1:-1]])
+REEL_JOBS["pliers_blue_full3"] = dict(REEL_JOBS["pliers_blue_full2"], out="pliers_blue_full3_reel.mp4", beats=[
+    dict(REEL_JOBS["pliers_blue_full2"]["beats"][0], say="Three line jobs, one small tool."),
+    *REEL_JOBS["pliers_blue_full2"]["beats"][1:]])
 # steering-wheel-cover-38cm-grey (owner "Yes 1 to 3", 2026-11-01: a Reel for a product that sold):
 # the supplier's 21.1 s clip of the dark grey cover alone, leaning on a wall (product file,
 # supplierVideo, watched 2026-10-03). Only the windows with the whole cover in frame are used
