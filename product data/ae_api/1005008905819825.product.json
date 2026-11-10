@@ -1,0 +1,193 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#Red 8-15mm",
+      "offer_sale_price": "21.72",
+      "sku_id": "12000047145813848",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "47.22",
+      "offer_bulk_sale_price": "21.72",
+      "sku_available_stock": 5,
+      "id": "14:200006151#Red 8-15mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S02845e326ff04e99a0b17b25493971dcF.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red 8-15mm",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#Orange 20-30mm",
+      "offer_sale_price": "38.74",
+      "sku_id": "12000047145813846",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "86.09",
+      "offer_bulk_sale_price": "38.74",
+      "sku_available_stock": 3,
+      "id": "14:200006153#Orange 20-30mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S675b0e5ab7b748daac26c06dbca988fbx.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Orange 20-30mm",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006159#Blue 3-8mm",
+      "offer_sale_price": "14.02",
+      "sku_id": "12000047145813847",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "30.48",
+      "offer_bulk_sale_price": "14.02",
+      "sku_available_stock": 9,
+      "id": "14:200006159#Blue 3-8mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Mixed Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S6b05cec729df4c608d077ae70b8bcd3dV.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue 3-8mm",
+         "property_value_id": 200006159,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#Green 15-26mm",
+      "offer_sale_price": "32.89",
+      "sku_id": "12000047145813845",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "71.50",
+      "offer_bulk_sale_price": "32.89",
+      "sku_available_stock": 3,
+      "id": "14:200006152#Green 15-26mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S1f5414415bbd4468b1762e2ac30f829bB.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green 15-26mm",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S541d573f440841e8933c5184bb7cdfe4Q.jpg",
+       "ali_member_id": 2676530472,
+       "media_id": 1100168734835,
+       "media_url": "https://video.aliexpress-media.com/play/1100168734835.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S218ebe08c01941578d788968370c81f9O.png;https://ae01.alicdn.com/kf/S4499443d126f4abdb3ab47920fd1bf12h.jpg;https://ae01.alicdn.com/kf/Sde1bc0e4f782477e8f6a835efe536895Y.jpg;https://ae01.alicdn.com/kf/Sa20c628a94244aea889eea30d5ccac86Y.jpg;https://ae01.alicdn.com/kf/S79984c984cb841ab8eb03281fd3d0b21s.jpg;https://ae01.alicdn.com/kf/S53ec8428d63546e1a1d35dfd2d7b0272X.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 9,
+    "package_length": 15,
+    "gross_weight": "0.593",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008905819825,
+    "sub_product_id": "{\"US\":3256808719505073}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7c59fa90ad35467ea22510e7e324f4a1z.jpg\",\"style\":{\"width\":1000,\"height\":300}}},{\"type\":\"text\",\"data\":{\"content\":\"NEW Magnetic Glass Window Cleaning Tool Water Discharge Double-layer Wiper Household Special Window Cleaner For Home \\n    \",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product features:\\n    \",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Brand Name : Donirt\\n    \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Origin : Mainland China\\n    \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Feature 1 : Window cleaner\\n    \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Feature 2: : Window washer\\n    \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Type 1 : Cleaning glasses\\n    \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Type 2 : Magnetic glass window cleaning tool\\n    \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Type 3 : Magnetic window wiper\\n    \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Type 4 : Brush for cleaning windows\\n    \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable thickness: : 3-8mm/8-15mm/15-26mm/20-30mm\\n   \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"How to choose the correct size?\",\"style\":{\"fontSize\":20,\"fontWeight\":\"bold\",\"color\":\"rgb(248, 6, 6)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Single-layer glass choose blue style (3-8mm), blue style (3-8mm) is also suitable for cleaning fish tanks and car glass.\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\",\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Choose red style for Single thicken layer glass(8-15mm)\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\",\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Choose green style for double layer glass(15-26mm)\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\",\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Choose orange style for Double layer thicken glass(20-30mm) \",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\",\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\nPlease be sure to choose the correct size!\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\",\"color\":\"#f20505\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S95814b71d1e84446ab34ef2a5c81e8ba8.jpg\",\"style\":{\"width\":790,\"height\":2197}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S323be2a1d8864f7a80f92eca3519f942V.jpg\",\"style\":{\"width\":790,\"height\":2770}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5ca6a8eb8001431f9631939736ad38929.jpg\",\"style\":{\"width\":790,\"height\":3029}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf0f6bcae0a424e8ea97b996f1bc7c7807.jpg\",\"style\":{\"width\":790,\"height\":3249}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7d22650cc0b54fe5a68da300097513a5m.jpg\",\"style\":{\"width\":790,\"height\":2862}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2dcb3a89fac947cb81a5c11d45c02b976.jpg\",\"style\":{\"width\":790,\"height\":2644}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0dd5fede33004571a91ec6e4717dbf96g.jpg\",\"style\":{\"width\":790,\"height\":2195}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S79503934ca1949349e85c3b580dfc86du.jpg\",\"style\":{\"width\":790,\"height\":1573}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S89150bbd1b4d465ea513c508a267e2a59.jpg\",\"style\":{\"width\":906,\"height\":329}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S10a29d6ed5b74b2ba920e42b71b3263e4.jpg\",\"style\":{\"width\":923,\"height\":451}}}]}",
+    "subject": "NEW Magnetic Glass Window Cleaning Tool Water Discharge Double-layer Wiper Household Special Window Cleaner For Home",
+    "evaluation_count": "242",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.1",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200386168,
+    "product_id": 1005008905819825,
+    "detail": "<div class=\"detailmodule_dynamic\"></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_text\"><div><img src=\"https://ae01.alicdn.com/kf/S7c59fa90ad35467ea22510e7e324f4a1z.jpg\" slate-data-type=\"image\"/><br/><span style=\"font-size:24px\"><strong>NEW Magnetic Glass Window Cleaning Tool Water Discharge Double-layer Wiper Household Special Window Cleaner For Home </strong></span><br/><br/>Product features:<br/>Brand Name : Donirt<br/>Origin : Mainland China<br/>Feature 1 : Window cleaner<br/>Feature 2: : Window washer<br/>Type 1 : Cleaning glasses<br/>Type 2 : Magnetic glass window cleaning tool<br/>Type 3 : Magnetic window wiper<br/>Type 4 : Brush for cleaning windows<br/>Suitable thickness: : 3-8mm/8-15mm/15-26mm/20-30mm</div><div>\u00a0</div><div>\u00a0</div><p style=\"color:rgb(248, 6, 6)\"><strong><span style=\"font-size:24px\">How to choose the correct size?</span></strong></p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-size:20px\"><strong>Single-layer glass choose blue style (3-8mm), blue style (3-8mm) is also suitable for cleaning fish tanks and car glass.</strong></span></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-size:20px\"><strong>Choose red style for Single thicken layer glass(8-15mm)</strong></span></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-size:20px\"><strong>Choose green style for double layer glass(15-26mm)</strong></span></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-size:20px\"><strong>Choose orange style for Double layer thicken glass(20-30mm) </strong></span></p><div><br/></div><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"color:rgb(244, 78, 59);font-size:20px\"><strong>Please be sure to choose the correct size!</strong></span><br/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S95814b71d1e84446ab34ef2a5c81e8ba8.jpg\" slate-data-type=\"image\"/></p></div><div><br/><br/></div><div class=\"detailmodule_image\"><br/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S323be2a1d8864f7a80f92eca3519f942V.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><br/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S5ca6a8eb8001431f9631939736ad38929.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><br/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sf0f6bcae0a424e8ea97b996f1bc7c7807.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><br/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S7d22650cc0b54fe5a68da300097513a5m.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><br/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S2dcb3a89fac947cb81a5c11d45c02b976.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><br/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S0dd5fede33004571a91ec6e4717dbf96g.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><br/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S79503934ca1949349e85c3b580dfc86du.jpg\" slate-data-type=\"image\"/></div><p><img src=\"https://ae01.alicdn.com/kf/S89150bbd1b4d465ea513c508a267e2a59.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S10a29d6ed5b74b2ba920e42b71b3263e4.jpg\" slate-data-type=\"image\"/></p><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 18891826479,
+      "attr_name": "Brand Name",
+      "attr_value": "Donirt"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 4744000,
+      "attr_name": "Voltage",
+      "attr_value": "24V"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103057316,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "4.3",
+    "store_name": "Donirt Grobal Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "3.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d6a517943061634191457",
+  "_trace_id_": "2101611117943061634177529e0ced"
+ }
+}

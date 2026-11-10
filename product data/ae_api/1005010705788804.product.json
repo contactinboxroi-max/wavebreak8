@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:200025551#50G",
-      "offer_sale_price": "2.59",
+      "offer_sale_price": "2.65",
       "sku_id": "12000053252990587",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "5.76",
-      "offer_bulk_sale_price": "2.59",
-      "sku_available_stock": 53,
+      "sku_price": "5.77",
+      "offer_bulk_sale_price": "2.65",
+      "sku_available_stock": 43,
       "id": "14:200025551#50G",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -28,13 +28,13 @@
      },
      {
       "sku_attr": "14:193#100G",
-      "offer_sale_price": "3.89",
+      "offer_sale_price": "4.05",
       "sku_id": "12000053252990588",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "8.84",
-      "offer_bulk_sale_price": "3.89",
-      "sku_available_stock": 41,
+      "sku_price": "8.80",
+      "offer_bulk_sale_price": "4.05",
+      "sku_available_stock": 39,
       "id": "14:193#100G",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -51,13 +51,13 @@
      },
      {
       "sku_attr": "14:29#300G",
-      "offer_sale_price": "8.99",
+      "offer_sale_price": "9.39",
       "sku_id": "12000055838094701",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "20.43",
-      "offer_bulk_sale_price": "8.99",
-      "sku_available_stock": 5,
+      "sku_price": "20.42",
+      "offer_bulk_sale_price": "9.39",
+      "sku_available_stock": 3,
       "id": "14:29#300G",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -74,13 +74,13 @@
      },
      {
       "sku_attr": "14:365462#200G",
-      "offer_sale_price": "5.95",
+      "offer_sale_price": "6.19",
       "sku_id": "12000055838094700",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "13.53",
-      "offer_bulk_sale_price": "5.95",
-      "sku_available_stock": 12,
+      "sku_price": "13.46",
+      "offer_bulk_sale_price": "6.19",
+      "sku_available_stock": 11,
       "id": "14:365462#200G",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -98,18 +98,6 @@
     ]
    },
    "ae_multimedia_info_dto": {
-    "ae_video_dtos": {
-     "ae_video_d_t_o": [
-      {
-       "media_status": "approved",
-       "media_type": "video",
-       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf93c2962af584d0e8adafbd6e757f0d42.jpg",
-       "ali_member_id": 6000583323,
-       "media_id": 5000411416691,
-       "media_url": "https://video.aliexpress-media.com/play/5000411416691.mp4"
-      }
-     ]
-    },
     "image_urls": "https://ae01.alicdn.com/kf/Sd616caa4d5684b08bac432f2cf9c86cfV.jpg;https://ae01.alicdn.com/kf/Sdc2ab9fe92b14dee8a8c99c800233cf2t.jpg;https://ae01.alicdn.com/kf/Sc42b95b265f643f993175a0de66bb9dbX.jpg;https://ae01.alicdn.com/kf/S099db78763d8404385643ded86207df0p.jpg;https://ae01.alicdn.com/kf/S8278202891104a42ba09adb755200f19j.jpg;https://ae01.alicdn.com/kf/S4f7e5931814a4e09a94c7cd6efe20ae4H.jpg"
    },
    "package_info_dto": {
@@ -131,7 +119,7 @@
    "ae_item_base_info_dto": {
     "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc42b95b265f643f993175a0de66bb9dbX.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0850d852bcd24649b0a6c8a5abd4b833h.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S099db78763d8404385643ded86207df0p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb06a943a267749a5914f5d9df7ba0bcdi.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8278202891104a42ba09adb755200f19j.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S93e0670a4fd744ed95b093948e0b75e7G.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4f7e5931814a4e09a94c7cd6efe20ae4H.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S098cf409424b4b5fa88fa385b1f2f6e3A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S00e42786951344708694c502ed6474dfO.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc2ab9fe92b14dee8a8c99c800233cf2t.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
     "subject": "Car Plastic Restorer Back To Black Gloss Auto Interior Leather & Panel Renewal Wax Coating Agent Auto Polish And Repair Coating",
-    "evaluation_count": "5966",
+    "evaluation_count": "5985",
     "sales_count": "10000+",
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "4.4",
@@ -167,7 +155,7 @@
       "attr_name_id": 400000603,
       "attr_value_id": 23399591357,
       "attr_name": "High-concerned chemical",
-      "attr_value": "none"
+      "attr_value": "None"
      },
      {
       "attr_name_id": 219,
@@ -217,7 +205,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "2140d42a17936288963734207",
-  "_trace_id_": "210152bd17936288963725503e0d9e"
+  "request_id": "2151e41c17943063447648655",
+  "_trace_id_": "2141149b17943063447622443e0fab"
  }
 }

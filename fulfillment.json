@@ -297,7 +297,36 @@
               "cost": 1.98,
               "isChoice": true,
               "variantPick": "option C (colour name 'chocolate', its own option photo says Black)",
-              "note": "Shop1104036979 Store, 2,000 evaluations at 4.5 stars, 3,000+ orders. Stock was 88 on 2026-09-26. Brown (option A) is $1.79 with stock 527 if black runs out, but the listing says black."
+              "note": "Shop1104036979 Store, 2,000 evaluations at 4.5 stars, 3,000+ orders. Stock was 88 on 2026-09-26. Brown (option A) is $1.79 with stock 527 if black runs out, but the listing says black.",
+              "backups": [
+                {
+                  "supplierItem": "1005008207133180",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008207133180.html",
+                  "option": {
+                    "Color": "A",
+                    "Size": "One Size"
+                  },
+                  "skuId": "12000044234009928",
+                  "cost": 2.15,
+                  "stock": 74,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 8,
+                      "max_delivery_days": 13
+                    }
+                  ],
+                  "read": "2026-11-10",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "Shop1102914269 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $1.98 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
