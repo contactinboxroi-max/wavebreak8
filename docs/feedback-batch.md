@@ -515,7 +515,8 @@ cp1252) and ran clean with `PYTHONUTF8=1` set.
    supplier link with its rating and sales, delivery estimate, stock, and the honesty bans the
    copy must keep. **Zero passes is a valid answer**: say so, and say what was checked.
 6. Commit ONLY `product data/batch_log.md`, `product data/autonomy/tickets.jsonl`,
-   `product data/scout_seen.jsonl`, `product data/scout_eye.jsonl` (and
+   `product data/scout_seen.jsonl`, `product data/scout_eye.jsonl`, `product data/ebay_reads.jsonl` (what each run
+   spent of eBay's 5,000 reads a day, written by `scout.py` since 2026-11-10; `python scout.py reads`) (and
    `product data/eye_replay.jsonl` when a replay ran) and the day's
    `product data/demand_scan_*.json` to master and push. The seen list is what stops tomorrow re-reading today's products (a cloud session starts
    fresh), and `cat_scores` needs the scans to credit each verdict to its category; the 2026-10-09

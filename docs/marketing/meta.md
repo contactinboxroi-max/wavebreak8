@@ -242,6 +242,12 @@ tracking. Tap the link below."
    ends after the 2026-10-25 20:00 UTC slot, and carousels go back to the broad opening unless the owner
    approves the named one at the read. **ENDED, read 2026-10-30:** broad led by the rule (median reach 3
    against 2, 8 posts per arm, on 1 to 4 accounts per post), so the broad opening stays.
+7m. **SINCE 2026-11-10: ONE POST A DAY, AT 15:00 UTC (owner "Yes, stop all four"; the charter's
+   `social_posts_max_per_day` is 1).** The slot hours live in one place, `meta_post.SLOTS_UTC`, tested against the
+   charter. `python meta_post.py slots` prints the empty slots to the end of tomorrow, and `meta_post.py plan`
+   refuses a post set for any other hour, because the posting routine now runs only at 15:05, 17:05 and 20:05 UTC
+   (the two later runs are second tries). Every slot list in the rules above and below (01:00, 12:00, 17:00, 20:00,
+   23:00) is history. The carousel routine asks `slots` first and stops when the queue is full.
 7h. **STOPPED 2026-11-10 (owner "Yes, stop all four", 2026-11-10; `docs/owner-decisions.md`): no Etsy design post, and the 01:00 UTC slot stays empty.**
    The carousel routine does not fill it, `meta_post.py` refuses any `etsy-` post (charter goal 9 `stopped`), and
    the day's limit is 1 post, the eBay post at 15:00 UTC. As it ran until then:

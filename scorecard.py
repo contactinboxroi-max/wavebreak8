@@ -138,6 +138,56 @@ def pct(p, n):
     return f"{100 * p / (p + n):.1f}%" if p + n else "no feedback"
 
 
+def runway(fb, now, until, per_month):
+    """[(day, positives, negatives)] for `now` and for every later day to `until` on which the
+    12-month count changes, if `per_month` new positives arrive from now on (evenly spaced, the
+    first one 30 / per_month days from now) and no new negative does. A count by eBay's 12-month
+    window as window() reads it, each day taken at its end; eBay's own badge has matched this
+    count since the 2026-11-08 read (docs/account-standing.md) but is eBay's to compute."""
+    year = timedelta(days=365)
+    end = lambda d: d.replace(hour=23, minute=59, second=59, microsecond=0)
+    new, step = [], (timedelta(days=30) / per_month if per_month else None)
+    t = now + step if step else None
+    while t and t <= until:
+        new.append((t, "Positive"))
+        t += step
+    rows = list(fb) + new
+    days = {end(now), end(until)} | {end(t) for t, _ in new}
+    days |= {end(t + year) for t, _ in rows if now < t + year <= until}
+    out, last = [], None
+    for d in sorted(days):
+        got = window(rows, d)
+        if got != last or d == end(until):
+            out.append((d.date(), *got))
+        last = got
+    return out
+
+
+def runway_report(until_s="2027-04-27"):
+    """python scorecard.py runway [YYYY-MM-DD]: the feedback percentage on each date it changes,
+    with 0, 1 and 2 new positives a month, from today's real rows."""
+    now = datetime.now(timezone.utc)
+    until = datetime.fromisoformat(until_s).replace(tzinfo=timezone.utc)
+    try:
+        fb = feedback(L.mint_access_token())
+    except (Exception, SystemExit) as e:
+        print(f"RUNWAY COULD NOT READ eBay: {type(e).__name__}: {e}")
+        return 1
+    p, n = window(fb, now)
+    print(f"FEEDBACK RUNWAY {now:%Y-%m-%d} to {until:%Y-%m-%d}. Today: {p} positive, {n} negative = {pct(p, n)} "
+          f"({len(fb)} ratings as seller in all).")
+    inside = sorted((t, k) for t, k in fb if now - timedelta(days=365) < t <= now)
+    print("Ratings in the 12 months, with the day each stops counting:")
+    for t, k in inside:
+        print(f"  {t:%Y-%m-%d} {k:<8} stops counting {t + timedelta(days=365):%Y-%m-%d}")
+    for k in (0, 1, 2):
+        print(f"\nWith {k} new positive(s) a month and no new negative:")
+        for d, pos, neg in runway(fb, now, until, k):
+            print(f"  {d}  {pos} positive, {neg} negative = {pct(pos, neg)}")
+    print("\nA projection from today's rows, not a forecast of sales. A new negative is not modelled.")
+    return 0
+
+
 def main():
     now = datetime.now(timezone.utc)
     try:
@@ -167,8 +217,8 @@ def main():
 
     p, n = window(fb, now)
     week = [k for t, k in fb if t > now - timedelta(days=7)]
-    print(f"FEEDBACK   12 months: {p} positive, {n} negative = {pct(p, n)} (a count; eBay's badge "
-          f"read 81.8% on 2026-09-19). New this week: {len(week)}")
+    print(f"FEEDBACK   12 months: {p} positive, {n} negative = {pct(p, n)} (a count; the figure buyers "
+          f"see is eBay's own, read it on a live listing). New this week: {len(week)}")
     ahead = "  ".join(f"{d}d: {pct(*window(fb, now + timedelta(days=d)))}" for d in (30, 60, 100))
     print(f"           if no new feedback arrives:  {ahead}")
 
@@ -205,9 +255,24 @@ def selftest():
     assert profit({**line, "item": "2", "sku": "zzz"}, reg, 0.1554, 0.40) is None
     assert profit({**line, "item": "2", "sku": "y", "price": 30}, reg, 0.1554, 0.40) < 5
     assert profit({**line, "item": "9"}, reg, 0.1554, 0.40) is None
+    # The runway: one December positive and one April negative, read on 2026-11-10.
+    d = lambda y, m, dd: datetime(y, m, dd, 12, tzinfo=timezone.utc)
+    fb2 = [(d(2025, 12, 1), "Positive"), (d(2026, 4, 27), "Negative"), (d(2026, 10, 21), "Positive")]
+    r0 = runway(fb2, d(2026, 11, 10), d(2027, 4, 27), 0)
+    assert r0[0] == (d(2026, 11, 10).date(), 2, 1), r0
+    assert (d(2026, 12, 1).date(), 1, 1) in r0, r0                 # the December positive stops counting
+    assert r0[-1] == (d(2027, 4, 27).date(), 1, 0), r0             # the negative ages out on the last day
+    r1 = runway(fb2, d(2026, 11, 10), d(2027, 4, 27), 1)
+    assert (d(2026, 12, 10).date(), 2, 1) in r1, r1                # the first new positive lands 30 days on
+    assert r1[-1][1] == 1 + 5, r1                                  # 5 arrivals by 2027-04-27, one a month
+    r2 = runway(fb2, d(2026, 11, 10), d(2027, 4, 27), 2)
+    assert r2[-1][1] == 1 + 11 and r2[-1][2] == 0, r2              # 11 arrivals at one every 15 days
+    assert all(a[0] < b[0] for a, b in zip(r2, r2[1:])), "days in order, each once"
     print("scorecard selftest: OK")
     return 0
 
 
 if __name__ == "__main__":
+    if "runway" in sys.argv[1:2]:
+        sys.exit(runway_report(*sys.argv[2:3]))
     sys.exit(selftest() if "--selftest" in sys.argv else main())
