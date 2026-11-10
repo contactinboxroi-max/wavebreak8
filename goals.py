@@ -348,19 +348,67 @@ def month_profit(tok, now):
             return out
 
 
-def g_profit(goal, today, months=None):
-    """The owner's money goal (2026-10-20): last full month's profit against the ramp."""
-    if months is None:
-        import list as L
-        months = month_profit(L.mint_access_token(), dt.datetime.now(dt.timezone.utc))
+SPEND = HERE / "product data" / "outside_spend.json"
+
+
+def usd(x):
+    """$12.34, or minus $12.34: a loss is said in a word, never hidden in a sign."""
+    return f"minus ${-x:.2f}" if x < -0.004 else f"${max(x, 0.0):.2f}"
+
+
+def outside_spend(months, meta=None):
+    """{"YYYY-MM": (Meta ads, everything else)} in dollars, for each month asked: what was spent
+    outside eBay to sell (owner "Yes, as shown", 2026-11-10). Meta ads are read live from the ad
+    account in shekels and turned into dollars at the rate in outside_spend.json; the rest is that
+    file's rows. `meta(month)` returns shekels and is passed in by the selftest. A failed read
+    raises, so the goal reads unknown and never an old number."""
+    book = json.loads(SPEND.read_text(encoding="utf-8"))
+    rate = float(book["ils_per_usd"])
+    if meta is None:
+        import calendar as C
+        import meta_ad as MA
+
+        def meta(month):
+            y, m = int(month[:4]), int(month[5:])
+            try:
+                rows = MA.get(f"{MA.act()}/insights", fields="spend,account_currency", time_range=json.dumps(
+                    {"since": f"{month}-01", "until": f"{month}-{C.monthrange(y, m)[1]:02d}"})).get("data") or []
+            except SystemExit as e:                 # meta_ad exits on a refusal or a missing key
+                raise RuntimeError(f"Meta ad spend could not be read: {e}") from None
+            if rows and rows[0].get("account_currency") != "ILS":
+                raise RuntimeError(f"Meta ad account is in {rows[0].get('account_currency')}, the rate on file is for ILS")
+            return sum(float(r["spend"]) for r in rows)
+    out = {}
+    for month in months:
+        tools = sum(float(r["usd"]) for r in book["rows"] if r["date"][:7] == month)
+        out[month] = (meta(month) / rate, tools)
+    return out
+
+
+def g_profit(goal, today, months=None, spend=None):
+    """The owner's money goal (2026-10-20): last full month against the ramp, judged on what the
+    store KEPT: eBay profit minus what was spent outside eBay (2026-11-10). `months` and `spend`
+    are passed in by the selftest; left out, both are read live."""
     since = dt.date.fromisoformat(goal["since"])
     this = today.strftime("%Y-%m")
     last_end = today.replace(day=1) - dt.timedelta(days=1)
-    words = f"this month so far ${months.get(this, 0.0):.2f}"
+    last = last_end.strftime("%Y-%m")
+    if months is None:
+        import list as L
+        months = month_profit(L.mint_access_token(), dt.datetime.now(dt.timezone.utc))
+        if spend is None:
+            spend = outside_spend([this] if last_end < since else [last, this])
+    spend = spend or {}
+
+    def line(month):
+        ebay, (ads, tools) = months.get(month, 0.0), spend.get(month, (0.0, 0.0))
+        return ebay - ads - tools, (f"eBay profit {usd(ebay)}, spent outside eBay {usd(ads + tools)} "
+                                    f"(Meta ads {usd(ads)}, tools and fees {usd(tools)}), kept {usd(ebay - ads - tools)}")
+    words = f"this month so far: {line(this)[1]}"
     if last_end < since:
         return OK, f"{words}; the first full month read is {since:%B %Y}, on {since.replace(day=28) + dt.timedelta(days=4):%Y-%m}-01"
-    got, want = months.get(last_end.strftime("%Y-%m"), 0.0), ramp(goal["steps"], since, last_end)
-    words = f"{last_end:%B} made ${got:.2f} against ${want:.2f} on the way to " + ", then ".join(
+    (got, said), want = line(last), ramp(goal["steps"], since, last_end)
+    words = f"{last_end:%B}: {said}, against {usd(want)} on the way to " + ", then ".join(
         f"${s['usd']:,} a month by {s['by']}" for s in goal["steps"]) + f"; {words}"
     return (OK if got >= want else BEHIND), words
 
@@ -642,6 +690,20 @@ def selftest():
     want("before the first full month reads ok", g_profit(pg, d(2026, 10, 20), {})[0] == OK)
     want("$12 in October is behind", g_profit(pg, d(2026, 11, 2), {"2026-10": 12.0})[0] == BEHIND)
     want("$40 in October is on the ramp", g_profit(pg, d(2026, 11, 2), {"2026-10": 40.0})[0] == OK)
+    want("$40 in October with $10 spent outside eBay is behind, and says so",
+         g_profit(pg, d(2026, 11, 2), {"2026-10": 40.0}, {"2026-10": (6.0, 4.0)})[0] == BEHIND
+         and "kept $30.00" in g_profit(pg, d(2026, 11, 2), {"2026-10": 40.0}, {"2026-10": (6.0, 4.0)})[1])
+    want("a loss is said in a word", "kept minus $59.89" in g_profit(
+        pg, d(2026, 11, 10), {"2026-11": -2.67}, {"2026-11": (46.45, 10.77)})[1] and usd(-0.001) == "$0.00")
+    book = json.loads(SPEND.read_text(encoding="utf-8"))
+    want("outside spend: Meta shekels become dollars at the rate on file, rows are summed by month",
+         outside_spend(["2026-10", "2026-09"], lambda m: 31.629 if m == "2026-10" else 0.0)
+         == {"2026-10": (31.629 / float(book["ils_per_usd"]),
+                         sum(float(r["usd"]) for r in book["rows"] if r["date"].startswith("2026-10"))),
+             "2026-09": (0.0, sum(float(r["usd"]) for r in book["rows"] if r["date"].startswith("2026-09")))})
+    want("every outside spend row has a date, an amount, a what and a source",
+         all(dt.date.fromisoformat(r["date"]) and isinstance(r["usd"], (int, float)) and r["what"] and r["source"]
+             for r in book["rows"]))
     want("20 sales is met", pace(20, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 10, 1))[0] == OK)
     want("short after the deadline is missed",
          pace(3, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 11, 20))[1].startswith("missed"))

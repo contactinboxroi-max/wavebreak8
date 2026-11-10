@@ -94,7 +94,8 @@ makes. That is "better", not "more of everything".
 - **Orders:** nothing unshipped; 4 delivered, 1 on the way.
 
 ### Needs the owner (cards, in the order they matter for profit)
-1. **Show what the store keeps, not only what eBay pays.** Goal 5 counts eBay only. Outside eBay, November so
+1. **DONE 2026-11-10 (owner "Yes, as shown"; `docs/owner-decisions.md`): show what the store keeps, not only what
+   eBay pays.** As first written: goal 5 counts eBay only. Outside eBay, November so
    far: Meta ads 146.66 shekels on the necklace across both rounds (about $46.37 at the plan's rate; 342 clicks,
    0 necklace orders) and about $10.77 of AI video. Proposed: the daily reading gains one line, "spent outside
    eBay this month", from a small ledger file. Needs a yes because it changes goal 5's wording.

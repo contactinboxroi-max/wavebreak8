@@ -57,13 +57,13 @@
    "id": "profit",
    "rank": 5,
    "name": "Profit: $250 a month by 2027-04-30, $1,000 a month by 2027-10-31",
-   "plain": "The store makes $250 profit a month by 2027-04-30 and $1,000 a month by 2027-10-31, on a straight line from $0 on 2026-10-01. Profit for a month is what eBay paid on that month's sales after its own fees, minus its ad fees, minus the product record's cost for what sold. Each morning the daily check shows the last full month against the line, and this month so far. The targets are flexible (owner) and reviewed each quarter.",
+   "plain": "The store makes $250 profit a month by 2027-04-30 and $1,000 a month by 2027-10-31, on a straight line from $0 on 2026-10-01. Profit for a month is what eBay paid on that month's sales after its own fees, minus its ad fees, minus the product record's cost for what sold, minus what was spent outside eBay to sell that month: Meta ads (read from Meta, in dollars at the rate on file) and the tool costs listed in product data/outside_spend.json (AI video and voice credits, Etsy's fees). The Claude plan and the owner's time are still not subtracted. Each morning the daily check shows the last full month against the line, and this month so far, each as eBay profit, spent outside eBay, and kept. The targets are flexible (owner) and reviewed each quarter.",
    "gauge": "profit",
    "since": "2026-10-01",
    "steps": [{"by": "2027-04-30", "usd": 250}, {"by": "2027-10-31", "usd": 1000}],
-   "why": "None of the other goals measured money: on 2026-10-20 six of eight read on track while 30 days made about $16.81 estimated profit. The cost side is the product record's landed cost, not the AliExpress receipt, because no receipt amount is stored; the owner confirmed on 2026-10-20 that the 3 orders cost what the records say. The owner's own costs (the Claude plan, $20 a month, and about 1.5 hours a day) are not subtracted.",
+   "why": "None of the other goals measured money: on 2026-10-20 six of eight read on track while 30 days made about $16.81 estimated profit. The cost side is the product record's landed cost, not the AliExpress receipt, because no receipt amount is stored; the owner confirmed on 2026-10-20 that the 3 orders cost what the records say. The owner's own costs (the Claude plan, $20 a month, and about 1.5 hours a day) are not subtracted. From 2026-11-10 money spent outside eBay to sell is subtracted, so the goal is judged on what the store kept: the 2026-11-10 structure audit found 146.90 shekels of Meta ads and about $10.77 of AI video in November that the reading did not show (docs/structure-audit-2026-11-10.md, card 1).",
    "playbook": "docs/owner-decisions.md, 2026-10-20 entry",
-   "source": "owner, chat 2026-10-20 ('$250 a month by April 2027 and $1000 a month by October 2027. Flexible.', then 'Yes 1 to 3'). It takes rank 5 from the kit verdict, which the owner decided the same day.",
+   "source": "owner, chat 2026-10-20 ('$250 a month by April 2027 and $1000 a month by October 2027. Flexible.', then 'Yes 1 to 3'). It takes rank 5 from the kit verdict, which the owner decided the same day. Outside spend subtracted: owner, chat 2026-11-10 ('Card 1, true profit', then 'Yes, as shown').",
    "review_on": "2027-01-20"
   },
   {

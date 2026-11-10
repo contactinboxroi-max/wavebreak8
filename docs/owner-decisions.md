@@ -2502,3 +2502,26 @@ c53c650b1a10acf31546a8c8fffe35da. Four fifth-cut Reels carry two tests at once (
 `reels-no-pitch-2026-11`): posts 200 to 203, 15:00 UTC on 2026-11-12 to 2026-11-15, read 2026-11-22 (diary
 `reels-tests-readout`). Found in passing and not changed: post 165 (ebay-store-homes, 2026-11-07) was never posted
 and still sits in the batch, where `meta_post.py plan` refuses it.
+
+## 2026-11-10: profit is judged on what the store keeps (owner: "Card 1, true profit", then "Yes, as shown")
+
+Card 1 of the structure audit (`docs/structure-audit-2026-11-10.md`). Goal 5 counted eBay only: what eBay paid on
+the month's sales, minus eBay's ad fees, minus the product records' cost. From today it also subtracts what was
+spent outside eBay to sell that month, and the goal is judged on what is left ("kept"). The owner was shown the
+other choice, the same three numbers with the goal still judged on eBay profit alone, and chose this one. The
+targets did not change ($250 a month by 2027-04-30, $1,000 by 2027-10-31).
+- **Meta ads** are read live from the ad account each time (`goals.outside_spend`), in shekels, and turned into
+  dollars at the rate in `product data/outside_spend.json` (3.1629 shekels a dollar, the necklace plan's rate of
+  2026-11-07; the owner changes it there).
+- **Everything else** is that file's rows, entered by hand the day money is spent: AI video and voice credits,
+  Etsy's fees, any other tool. A cost with no row is not counted. An Etsy payout is entered as a negative row.
+  First rows: Etsy listing fees $2.00 (2026-10-23) and $1.60 (2026-10-24), by Etsy's $0.20 rule and each listing's
+  creation date read from Etsy today, not from an invoice; Higgsfield about $10.77 (2026-11-09), from the session
+  notes, not from a receipt.
+- **Still not subtracted,** by the owner's word of 2026-10-20: the Claude plan and the owner's time.
+- **Read back the same day:** October eBay profit $16.23, spent outside eBay $3.60, kept $12.63, against $35.55.
+  November so far: eBay profit minus $2.67, Meta ads $46.44 (146.90 shekels), tools $10.77, kept minus $59.88.
+- **Also fixed earlier the same day, inside the old wording:** the reading left out eBay's pay-per-click ad fee
+  (`PREMIUM_AD_FEES`, $6.33 in November so far), so November had read plus $3.66.
+- **Cost of the change:** on a computer without the Meta key goal 5 reads unknown, never an old number. Tool rows
+  depend on a session or the owner entering them.

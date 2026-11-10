@@ -1,0 +1,26 @@
+{
+ "_note": "MONEY SPENT OUTSIDE eBAY TO SELL. Goal 5 (charter 'profit') subtracts it from each month's eBay profit (owner 'Yes, as shown', 2026-11-10; docs/owner-decisions.md). Meta ads are NOT listed here: goals.py reads them live from the ad account in shekels and turns them into dollars at ils_per_usd, so no copy can go stale. rows holds everything else a session or the owner pays for to sell: AI video and voice credits, Etsy's fees, any other tool. One row per payment: date (YYYY-MM-DD), usd (a positive number is money spent; a negative number is money that came in outside eBay, such as an Etsy payout), what, source (a receipt, or say plainly that it is not from a receipt). Add a row the same day money is spent. A cost with no row is not counted. NOT counted, by the owner's word of 2026-10-20: the Claude plan and the owner's time.",
+ "ils_per_usd": 3.1629,
+ "rate_set": "2026-11-07",
+ "rate_source": "docs/meta-one-necklace-plan.md: 221.34 shekels = $69.98. The owner changes it here when the rate moves.",
+ "rows": [
+  {
+   "date": "2026-10-23",
+   "usd": 2.0,
+   "what": "Etsy listing fees, 10 listings at $0.20",
+   "source": "Etsy's fee rule (docs/etsy.md) and each live listing's creation date read from Etsy on 2026-11-10; not from an invoice, and any tax on the fees is not known"
+  },
+  {
+   "date": "2026-10-24",
+   "usd": 1.6,
+   "what": "Etsy listing fees, 8 listings at $0.20",
+   "source": "as the row above"
+  },
+  {
+   "date": "2026-11-09",
+   "usd": 10.77,
+   "what": "Higgsfield AI video runs for the drop-off Reel",
+   "source": "docs/continue-work.md ('about $10.77'), not from a receipt"
+  }
+ ]
+}
