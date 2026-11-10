@@ -5,12 +5,12 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:203603266#Buy 5 get 5 free",
-      "offer_sale_price": "72.39",
+      "offer_sale_price": "72.29",
       "sku_id": "12000058778274132",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "131.62",
-      "offer_bulk_sale_price": "72.39",
+      "sku_price": "131.44",
+      "offer_bulk_sale_price": "72.29",
       "sku_available_stock": 88886,
       "id": "14:203603266#Buy 5 get 5 free",
       "ae_sku_property_dtos": {
@@ -28,12 +28,12 @@
      },
      {
       "sku_attr": "14:193#Buy 3 get 2 free",
-      "offer_sale_price": "43.39",
+      "offer_sale_price": "43.29",
       "sku_id": "12000058778274133",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "78.89",
-      "offer_bulk_sale_price": "43.39",
+      "sku_price": "78.71",
+      "offer_bulk_sale_price": "43.29",
       "sku_available_stock": 88883,
       "id": "14:193#Buy 3 get 2 free",
       "ae_sku_property_dtos": {
@@ -51,13 +51,13 @@
      },
      {
       "sku_attr": "14:366106#1 PCS",
-      "offer_sale_price": "14.39",
+      "offer_sale_price": "14.36",
       "sku_id": "12000058778274130",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "26.17",
-      "offer_bulk_sale_price": "14.39",
-      "sku_available_stock": 88869,
+      "sku_price": "26.11",
+      "offer_bulk_sale_price": "14.36",
+      "sku_available_stock": 88868,
       "id": "14:366106#1 PCS",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -155,7 +155,7 @@
       "attr_name_id": 400000603,
       "attr_value_id": 23399591357,
       "attr_name": "High-concerned chemical",
-      "attr_value": "none"
+      "attr_value": "None"
      },
      {
       "attr_name_id": 200000197,
@@ -174,7 +174,7 @@
    "ae_store_info": {
     "store_id": 1105321000,
     "shipping_speed_rating": "4.7",
-    "communication_rating": "4.7",
+    "communication_rating": "4.6",
     "store_name": "Shop1105326032 Store",
     "store_country_code": "CN",
     "item_as_described_rating": "4.5"
@@ -182,7 +182,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "2101119a17936293074903301",
-  "_trace_id_": "210152bd17936293074898511e0e01"
+  "request_id": "2154147317943065054042007",
+  "_trace_id_": "2140d33617943065054033282e0f41"
  }
 }

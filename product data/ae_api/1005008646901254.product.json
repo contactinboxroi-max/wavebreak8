@@ -1,0 +1,165 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#M",
+      "offer_sale_price": "3.45",
+      "sku_id": "12000046083757026",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.50",
+      "offer_bulk_sale_price": "3.45",
+      "sku_available_stock": 4,
+      "id": "14:10#M",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S57cf897a862e48adb7bacec352f2a2e57.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "M",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#L",
+      "offer_sale_price": "4.29",
+      "sku_id": "12000046083757027",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.33",
+      "offer_bulk_sale_price": "4.29",
+      "sku_available_stock": 4,
+      "id": "14:29#L",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S380214c709a048e4a8b44ef0f399c3e60.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "L",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S6b2151aed5d04a1fb2809b888d6be30bP.jpg;https://ae01.alicdn.com/kf/S47e7a13096024757909a4f112a532e23p.jpg;https://ae01.alicdn.com/kf/Sdfb591114db444159ab3711fd0b233d9d.jpg;https://ae01.alicdn.com/kf/See961d880c534ab08bcea06693eacde2s.jpg;https://ae01.alicdn.com/kf/Sed80e9676afb48daadbd4efac554498av.jpg;https://ae01.alicdn.com/kf/S0e5a850c471d440cb196231467db63435.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 1,
+    "package_length": 11,
+    "gross_weight": "0.044",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008646901254,
+    "sub_product_id": "{\"US\":3256808460586502}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ufeff\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"fontSize\":20,\"fontWeight\":\"bold\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. This is a nail clipper with anti-splash function, which can effectively prevent nail shavings splash, facilitate cleaning and storage, and prevent eye injury.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Bionic design combined with excellent ergonomic design, feel good, delicate and beautiful appearance, just like a beautiful artwork.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. High grade stainless steel with zinc alloy nickel plating process, excellent anti-rust ability, it has outstanding texture and hand feel, let you have outstanding manicure experience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ufeff\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"specification:\",\"style\":{\"fontSize\":20,\"fontWeight\":\"bold\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product name: Anti Splash Nail Clippers\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: Ca.71mm*11mm(Medium) ; Ca.93mm*13mm(Large)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Gender: Unisex\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Stainless steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weight: Ca.43g(Medium) ; 64g(Large)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3ed31b33938b4f4fae121660e7a565f0y.jpg\",\"style\":{\"width\":750,\"height\":1428}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7830c8b7eaab4015a3bc4b7f51b8fe62L.jpg\",\"style\":{\"width\":750,\"height\":1302}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S020c7d62362d40f68744be0cad24247bn.jpg\",\"style\":{\"width\":750,\"height\":1408}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S582cec516da24236a635b7c2091c8645R.jpg\",\"style\":{\"width\":750,\"height\":1708}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S95a3a3325b4046b9be7e102c2a2475657.jpg\",\"style\":{\"width\":750,\"height\":1403}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S11a0f69dcdeb4da4ba712acf916b8988C.jpg\",\"style\":{\"width\":750,\"height\":1394}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S77641f61b6e54072be2d8762647ce49aI.jpg\",\"style\":{\"width\":750,\"height\":1446}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdd2144ef303f46fca32c865078ba919cl.jpg\",\"style\":{\"width\":750,\"height\":1650}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf6cc54ec264d405b9dece49df865168ek.jpg\",\"style\":{\"width\":750,\"height\":1455}}}]}",
+    "subject": "\u3010Anti-Splash Design\u3011Professional Stainless Steel Nail Clippers - Bionics Manicure Tool with Ergonomic Handle for Home Travel Use",
+    "evaluation_count": "201",
+    "sales_count": "700+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001305,
+    "product_id": 1005008646901254,
+    "detail": "<p>Product description</p><p><br/></p><p><span style=\"font-size:20px\"><strong>Features:</strong></span></p><p><br/></p><p>1. This is a nail clipper with anti-splash function, which can effectively prevent nail shavings splash, facilitate cleaning and storage, and prevent eye injury.</p><p><br/></p><p>2. Bionic design combined with excellent ergonomic design, feel good, delicate and beautiful appearance, just like a beautiful artwork.</p><p><br/></p><p>3. High grade stainless steel with zinc alloy nickel plating process, excellent anti-rust ability, it has outstanding texture and hand feel, let you have outstanding manicure experience.</p><p><br/></p><p><span style=\"font-size:20px\"><strong>Specification:</strong></span></p><p><br/></p><p>Product name: Anti Splash Nail Clippers</p><p><br/></p><p>Size: Ca.71mm*11mm(Medium) ; Ca.93mm*13mm(Large)</p><p><br/></p><p>Gender: Unisex</p><p><br/></p><p>Material: Stainless steel</p><p><br/></p><p>Weight: Ca.43g(Medium) ; 64g(Large)</p><p><img src=\"https://ae01.alicdn.com/kf/S3ed31b33938b4f4fae121660e7a565f0y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7830c8b7eaab4015a3bc4b7f51b8fe62L.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S020c7d62362d40f68744be0cad24247bn.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S582cec516da24236a635b7c2091c8645R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S95a3a3325b4046b9be7e102c2a2475657.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S11a0f69dcdeb4da4ba712acf916b8988C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S77641f61b6e54072be2d8762647ce49aI.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sdd2144ef303f46fca32c865078ba919cl.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf6cc54ec264d405b9dece49df865168ek.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 365921,
+      "attr_name": "Material",
+      "attr_value": "Carbon Steel"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002961,
+      "attr_name": "Item Type",
+      "attr_value": "Clipper & Trimmer"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353026,
+      "attr_name": "Application",
+      "attr_value": "Finger"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353027,
+      "attr_name": "Application",
+      "attr_value": "Toe"
+     },
+     {
+      "attr_name_id": 200000204,
+      "attr_value_id": 200002961,
+      "attr_name": "Item Type",
+      "attr_value": "Clipper & Trimmer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102625176,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "HAI JUE Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a715417943065502802712",
+  "_trace_id_": "2151fd3a17943065502791854e0f9f"
+ }
+}

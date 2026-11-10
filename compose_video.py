@@ -1083,7 +1083,7 @@ REEL_JOBS = {
              "at": (260, 1425), "look": (540, 500)},
             {"dur": 2.6, "clip": (9.4, 11.2), "say": "Best in a dark room!", "sfx": "pling",
              "at": (250, 1410), "look": (540, 750), "hops": 3},
-            {"dur": 4.0, "end": ["1 tree projector.", "One Merry Christmas picture."],
+            {"dur": 4.0, "end": ["1 tree projector.", "One Christmas picture."],
              "small": "Wall plug not included.",
              "say": "Get it on eBay!", "sfx": "pling", "at": (250, 1410),
              "look": (540, 900), "rock": True, "cta": "See it on eBay"},

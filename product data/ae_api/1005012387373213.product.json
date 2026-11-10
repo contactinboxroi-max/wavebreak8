@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:200006153#L2",
-      "offer_sale_price": "12.33",
+      "offer_sale_price": "12.29",
       "sku_id": "12000058243345308",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "12.33",
-      "offer_bulk_sale_price": "12.33",
-      "sku_available_stock": 4,
+      "sku_price": "12.29",
+      "offer_bulk_sale_price": "12.29",
+      "sku_available_stock": 3,
       "id": "14:200006153#L2",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -28,13 +28,13 @@
      },
      {
       "sku_attr": "14:200006152#L1",
-      "offer_sale_price": "12.39",
+      "offer_sale_price": "12.33",
       "sku_id": "12000058243345307",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "12.39",
-      "offer_bulk_sale_price": "12.39",
-      "sku_available_stock": 25,
+      "sku_price": "12.33",
+      "offer_bulk_sale_price": "12.33",
+      "sku_available_stock": 16,
       "id": "14:200006152#L1",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -57,7 +57,7 @@
       "currency_code": "USD",
       "sku_price": "8.85",
       "offer_bulk_sale_price": "8.85",
-      "sku_available_stock": 0,
+      "sku_available_stock": 2,
       "id": "14:200006151#S2",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -74,12 +74,12 @@
      },
      {
       "sku_attr": "14:202010806#S1",
-      "offer_sale_price": "9.39",
+      "offer_sale_price": "9.33",
       "sku_id": "12000058243345305",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "9.39",
-      "offer_bulk_sale_price": "9.39",
+      "sku_price": "9.33",
+      "offer_bulk_sale_price": "9.33",
       "sku_available_stock": 0,
       "id": "14:202010806#S1",
       "ae_sku_property_dtos": {
@@ -98,6 +98,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S29184d84098541c58ebd92cda3782303u.jpg",
+       "ali_member_id": 231111390,
+       "media_id": 5000519092901,
+       "media_url": "https://video.aliexpress-media.com/play/5000519092901.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/S76eb640d12454375a064b4d91a3417ac7.jpg;https://ae01.alicdn.com/kf/Sd81442ebf7ac43afa300442aee68bc0bc.jpg;https://ae01.alicdn.com/kf/Sc1a0f618fe1746b7a03e066ff4415089N.jpg;https://ae01.alicdn.com/kf/S8a4c830552354ae491b784231891fcbd5.jpg;https://ae01.alicdn.com/kf/S94629e9183124568b7968e87b1399f72s.jpg;https://ae01.alicdn.com/kf/S2434dbec5f4643cf8e00afc184ef4142U.jpg"
    },
    "package_info_dto": {
@@ -119,8 +131,8 @@
    "ae_item_base_info_dto": {
     "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\\nMaterial:plastic\\nSize:as show\\nColor:as show\\nPackage includes:\\n1pc x Socks drying rack\\nNote:\\n1. Please note that the photo does not show actual size, please refer to Description for size details.\\n2. Please allow differences due to manual measurement, thanks.\\n3. Due to the difference between different monitors, the image may not reflect the actual color of the item.\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfcf945590f6845fb8f74c14821db750dO.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa55cadf9e854f1688ca859507e4cd0ek.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8a1aed8899334af9a1942ca1b1c4f3a6F.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S54c7a274e72545f8aa0a8a17bdf1cc23R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S55bf46bc8ce84f9c9ead462a03b256a3R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2b7e9c026b26424bb283b8598c3bd3d1A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfcdc4a87196441c5bfbe936df64832ab4.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5035aed43d56479d9008c04aa0f839915.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0160757fcbd14a21a713f7de16b33bfeZ.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
     "subject": "*New Multi-Functional Multi-Clip Sock Drying Hanger Detachable Dryer Rack Space Saving for Underwear Towels Socks Baby Clothes",
-    "evaluation_count": "2",
-    "sales_count": "50",
+    "evaluation_count": "3",
+    "sales_count": "62",
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "5.0",
     "separated_listing": false,
@@ -167,7 +179,7 @@
       "attr_name_id": 400000603,
       "attr_value_id": 23399591357,
       "attr_name": "High-concerned chemical",
-      "attr_value": "none"
+      "attr_value": "None"
      },
      {
       "attr_name_id": 219,
@@ -204,7 +216,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "210171a817936295775245509",
-  "_trace_id_": "2140d36217936295775232818e0f39"
+  "request_id": "21015bde17943066066805756",
+  "_trace_id_": "2140f88817943066066788169e0dac"
  }
 }

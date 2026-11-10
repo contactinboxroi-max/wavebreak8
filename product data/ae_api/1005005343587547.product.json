@@ -1,0 +1,240 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#purple",
+      "offer_sale_price": "2.02",
+      "sku_id": "12000032727461876",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.52",
+      "offer_bulk_sale_price": "2.02",
+      "sku_available_stock": 6,
+      "id": "14:200006151#purple",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S282b19fcff4047e4be234302654af482L.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "purple",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#fuchsia",
+      "offer_sale_price": "2.00",
+      "sku_id": "12000032727461874",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.47",
+      "offer_bulk_sale_price": "2.00",
+      "sku_available_stock": 12,
+      "id": "14:193#fuchsia",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S09100b448ac44eeca32a8f7e43ac503aL.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "fuchsia",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052#gold",
+      "offer_sale_price": "2.07",
+      "sku_id": "12000032727461875",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.69",
+      "offer_bulk_sale_price": "2.07",
+      "sku_available_stock": 1643,
+      "id": "14:1052#gold",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sac5bf9e9ecde46278d26404faedf1a2db.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "gold",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#silver",
+      "offer_sale_price": "2.16",
+      "sku_id": "12000032727461872",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.75",
+      "offer_bulk_sale_price": "2.16",
+      "sku_available_stock": 8,
+      "id": "14:10#silver",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S8fb1602167c04fcfb212099b6c09d0a58.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "silver",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#pink",
+      "offer_sale_price": "2.22",
+      "sku_id": "12000032727461873",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.18",
+      "offer_bulk_sale_price": "2.22",
+      "sku_available_stock": 1,
+      "id": "14:29#pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S2d8966a184264936bfd15091832bf328C.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "pink",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S85368b74efa84c528add3e821d8ae13dJ.jpg;https://ae01.alicdn.com/kf/S6ca4027ed71e4c9183d60d9bdc25a27dD.jpg;https://ae01.alicdn.com/kf/S611cd450251c47f68fe36a25e0c974bbX.jpg;https://ae01.alicdn.com/kf/Sdf9e3fc3c5db435686659bccb44e25188.jpg;https://ae01.alicdn.com/kf/S7dbc39120582496287c6edd65c2af07aC.jpg;https://ae01.alicdn.com/kf/S66b28f0b64b14c669472b1c70ca08d6dA.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 2,
+    "package_length": 12,
+    "gross_weight": "0.048",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005343587547,
+    "sub_product_id": "{\"US\":3256805157272795}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S77337d025b174ac29ac2211dc99de0ffH.jpg\",\"style\":{\"width\":790,\"height\":890}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfcbf24c5068f4691a986dcb8e948229at.jpg\",\"style\":{\"width\":790,\"height\":486}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa483d5362bbf414c98fd2b1afba8512cK.jpg\",\"style\":{\"width\":790,\"height\":886}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8a5da04d4470411e963b756a4d547b5dM.jpg\",\"style\":{\"width\":790,\"height\":1117}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8b86750403914daa865271535d394b5bn.jpg\",\"style\":{\"width\":790,\"height\":551}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S506afa17b2894f2f8d3b1a3240451bfde.jpg\",\"style\":{\"width\":790,\"height\":678}}}]}",
+    "subject": "False Acrylic Tips Clipper Manicure Clamp Clippers Special Type U Word Cut False Manicure Tools Cut Clipper Nail Manicure Tools",
+    "evaluation_count": "662",
+    "sales_count": "3000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001305,
+    "product_id": 1005005343587547,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S77337d025b174ac29ac2211dc99de0ffH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfcbf24c5068f4691a986dcb8e948229at.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa483d5362bbf414c98fd2b1afba8512cK.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8a5da04d4470411e963b756a4d547b5dM.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8b86750403914daa865271535d394b5bn.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S506afa17b2894f2f8d3b1a3240451bfde.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203575327,
+      "attr_name": "Brand Name",
+      "attr_value": "Nibiru DU"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 491,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "7.8x13cm"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "NCT001"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353026,
+      "attr_name": "Application",
+      "attr_value": "Finger"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353027,
+      "attr_name": "Application",
+      "attr_value": "Toe"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002961,
+      "attr_name": "Item Type",
+      "attr_value": "Clipper & Trimmer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102603909,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Nibiru DU Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a73a517943065383576297",
+  "_trace_id_": "2141149b17943065383554420e0f27"
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "125:150#City Grid-City Grid;567:200003391#2P AC 110V",
+      "offer_sale_price": "32.79",
+      "sku_id": "12000038553286356",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "35.98",
+      "offer_bulk_sale_price": "32.79",
+      "sku_available_stock": 99985,
+      "id": "125:150#City Grid-City Grid;567:200003391#2P AC 110V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "1A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "2P AC 110V",
+         "property_value_id": 200003391,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "1",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-City Grid",
+         "property_value_id": 150,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "125:151#City Grid-Generator;567:200003391#2P AC 110V",
+      "offer_sale_price": "31.19",
+      "sku_id": "12000038553286357",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "34.40",
+      "offer_bulk_sale_price": "31.19",
+      "sku_available_stock": 31,
+      "id": "125:151#City Grid-Generator;567:200003391#2P AC 110V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "1A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "2P AC 110V",
+         "property_value_id": 200003391,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "2",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-Generator",
+         "property_value_id": 151,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "125:152#City Grid-PV Energy;567:200003391#2P AC 110V",
+      "offer_sale_price": "33.39",
+      "sku_id": "12000038553286358",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "36.97",
+      "offer_bulk_sale_price": "33.39",
+      "sku_available_stock": 8,
+      "id": "125:152#City Grid-PV Energy;567:200003391#2P AC 110V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "1A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "2P AC 110V",
+         "property_value_id": 200003391,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "3",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-PV Energy",
+         "property_value_id": 152,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "125:150#City Grid-City Grid;567:200003392#2P AC 230V",
+      "offer_sale_price": "29.79",
+      "sku_id": "12000038553286359",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "32.63",
+      "offer_bulk_sale_price": "29.79",
+      "sku_available_stock": 4,
+      "id": "125:150#City Grid-City Grid;567:200003392#2P AC 230V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "2A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "2P AC 230V",
+         "property_value_id": 200003392,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "1",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-City Grid",
+         "property_value_id": 150,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "125:151#City Grid-Generator;567:200003392#2P AC 230V",
+      "offer_sale_price": "31.89",
+      "sku_id": "12000038553286360",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "34.73",
+      "offer_bulk_sale_price": "31.89",
+      "sku_available_stock": 99983,
+      "id": "125:151#City Grid-Generator;567:200003392#2P AC 230V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "2A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "2P AC 230V",
+         "property_value_id": 200003392,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "2",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-Generator",
+         "property_value_id": 151,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "125:152#City Grid-PV Energy;567:200003392#2P AC 230V",
+      "offer_sale_price": "33.79",
+      "sku_id": "12000038553286361",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.14",
+      "offer_bulk_sale_price": "33.79",
+      "sku_available_stock": 12,
+      "id": "125:152#City Grid-PV Energy;567:200003392#2P AC 230V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "2A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "2P AC 230V",
+         "property_value_id": 200003392,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "3",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-PV Energy",
+         "property_value_id": 152,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "125:150#City Grid-City Grid;567:200003393#4P AC 110V",
+      "offer_sale_price": "35.99",
+      "sku_id": "12000038553286362",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.42",
+      "offer_bulk_sale_price": "35.99",
+      "sku_available_stock": 99983,
+      "id": "125:150#City Grid-City Grid;567:200003393#4P AC 110V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "3A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "4P AC 110V",
+         "property_value_id": 200003393,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "1",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-City Grid",
+         "property_value_id": 150,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "125:151#City Grid-Generator;567:200003393#4P AC 110V",
+      "offer_sale_price": "35.69",
+      "sku_id": "12000038553286363",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.12",
+      "offer_bulk_sale_price": "35.69",
+      "sku_available_stock": 6,
+      "id": "125:151#City Grid-Generator;567:200003393#4P AC 110V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "3A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "4P AC 110V",
+         "property_value_id": 200003393,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "2",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-Generator",
+         "property_value_id": 151,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "125:152#City Grid-PV Energy;567:200003393#4P AC 110V",
+      "offer_sale_price": "37.29",
+      "sku_id": "12000038553286364",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.06",
+      "offer_bulk_sale_price": "37.29",
+      "sku_available_stock": 15,
+      "id": "125:152#City Grid-PV Energy;567:200003393#4P AC 110V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "3A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "4P AC 110V",
+         "property_value_id": 200003393,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "3",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-PV Energy",
+         "property_value_id": 152,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "125:150#City Grid-City Grid;567:200003394#4P AC 230V",
+      "offer_sale_price": "35.19",
+      "sku_id": "12000038553286365",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "38.26",
+      "offer_bulk_sale_price": "35.19",
+      "sku_available_stock": 7,
+      "id": "125:150#City Grid-City Grid;567:200003394#4P AC 230V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "4A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "4P AC 230V",
+         "property_value_id": 200003394,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "1",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-City Grid",
+         "property_value_id": 150,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "125:151#City Grid-Generator;567:200003394#4P AC 230V",
+      "offer_sale_price": "35.69",
+      "sku_id": "12000038553286366",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "38.76",
+      "offer_bulk_sale_price": "35.69",
+      "sku_available_stock": 12,
+      "id": "125:151#City Grid-Generator;567:200003394#4P AC 230V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "4A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "4P AC 230V",
+         "property_value_id": 200003394,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "2",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-Generator",
+         "property_value_id": 151,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "125:152#City Grid-PV Energy;567:200003394#4P AC 230V",
+      "offer_sale_price": "37.49",
+      "sku_id": "12000038553286367",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.03",
+      "offer_bulk_sale_price": "37.49",
+      "sku_available_stock": 7,
+      "id": "125:152#City Grid-PV Energy;567:200003394#4P AC 230V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "4A",
+         "sku_property_name": "Rated Current",
+         "property_value_definition_name": "4P AC 230V",
+         "property_value_id": 200003394,
+         "sku_property_id": 567
+        },
+        {
+         "sku_property_value": "3",
+         "sku_property_name": "Poles Number",
+         "property_value_definition_name": "City Grid-PV Energy",
+         "property_value_id": 152,
+         "sku_property_id": 125
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfaaa209b510f44f6993dbf9b8adf53200.jpg",
+       "ali_member_id": 2672808006,
+       "media_id": 5000213222855,
+       "media_url": "https://video.aliexpress-media.com/play/5000213222855.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se62fc570e2ef41c9ad399ac1ef2f55b3L.jpg;https://ae01.alicdn.com/kf/S2c00fab035964988a61eb282fce381ff9.jpg;https://ae01.alicdn.com/kf/S2e4d4862cee346709c9232c0e5051a11Z.jpg;https://ae01.alicdn.com/kf/S263b65d4ed23473b97fdbf14c7225e9eA.jpg;https://ae01.alicdn.com/kf/Sff9081cbd451467489def440206e7e78e.jpg;https://ae01.alicdn.com/kf/See61afe568e34611b7730a5ae546d3dbE.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.710",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006756127225,
+    "sub_product_id": "{\"US\":3256806569812473}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"1.General\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The dual power automatic switch is a newly developed miniature household power switch, which is mainly used to test whether the main power supply or standby power supply is normal. When the normal power supply is abnormal, the standby power supply starts to work immediately, which ensures the continuity, reliability and safety of power supply. This product is specially designed for household rail instailation and is specially used for PZ30 distribution box.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The dual power automatic switch is suitable for emergency power supply systems with 50 or 60Hz and rated (L+N)110VAC/230VAC.ATS has the characteristics of solid structure. reliable conversion, convenient installation and maintenance and long service life. It is widely used in various occasions where power failure cannot be sustained, and can be operated by electricity or manually.ATS is composed of TSE and controller.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"According to lEC60947-6-1,Part 6-1: multifunctional equipment and switchgear is formulated. it can be seen that ATS is the most qualified low-voltage switchgear and control device.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Normal operation time and installation conditions\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.1 Ambient air temperature\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The maximum temperature shall not exceed 40\u2103, the minimum temperature shall not be lower than -5\u2103, and the average temperature within 24 hours shall not be higher than 35\u2103.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.2 Altitude\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The altitude of the installation site should not be higher than 2000m.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.3 Atmospheric conditions\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"When the maximum temperature reaches 40\u2103, the relative humidity of the installation site should not exceed 50%; when the temperature is the minimum temperature -5\u2103, the relative humidity is higher, for example, the temperature is 25\u2103, and the relative humidity is 90%. Due to the temperature change, special measures should be taken to deal with the occasional condensation on the surface of the product\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.4 Pollution grade\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The pollution grade of ATS conforms to grade 3 specified in IEC60947-6-1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.5 Installation category\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The installation type of ATS conforms to the category specified in1EC60947-6-1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.6 Installation conditions\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"ATS can be installed vertically in control cabinet or distribution cabinet.Make sure the installation distance meets the requirements in Figure 1.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se62fc570e2ef41c9ad399ac1ef2f55b3L.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2c00fab035964988a61eb282fce381ff9.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2e4d4862cee346709c9232c0e5051a11Z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sffb7eb5a3df04acc85ad72e5bc9d3a8eN.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S67047cebbee647df9bd6ab7fdcfa5cfeM.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S263b65d4ed23473b97fdbf14c7225e9eA.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7a4d6b4f3b75417abcfddf323b122d696.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1126be0cb3fa4f9080a308ff9caa0bc88.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff9081cbd451467489def440206e7e78e.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/See61afe568e34611b7730a5ae546d3dbE.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0fec4ab3ff814ea1ad7c2229f0b9187aX.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc44eb406adda4b2aa099932a1f658628H.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf991c23067d243ebab85047b51475ceep.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2a7f89d5909f42fb8312c073e92f5e4f2.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd0a00380ecd34dd999ef2e47c668090cv.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd8e9ce1eeb63466abefa40c01d2694430.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "EARU ATS 2P 4P 125A AC 110V 230V Solar PV Dual Power Automatic Transfer Switch Electrical Selector Switch Uninterrupted Power",
+    "evaluation_count": "215",
+    "sales_count": "424",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 141914,
+    "product_id": 1005006756127225,
+    "detail": "<div class=\"detailmodule_dynamic\"><kse:widget data-widget-type=\"customText\" id=\"1005000031859601\" title=\"\" type=\"custom\"></kse:widget></div>\r\n<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size:24px;font-family:arial, helvetica, sans-serif\"><strong>1.General</strong></span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">The dual power automatic switch is a newly developed miniature household power switch, which is mainly used to test whether the main power supply or standby power supply is normal. When the normal power supply is abnormal, the standby power supply starts to work immediately, which ensures the continuity, reliability and safety of power supply. This product is specially designed for household rail instailation and is specially used for PZ30 distribution box.</span></p>\n<p><br /></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">The dual power automatic switch is suitable for emergency power supply systems with 50 or 60Hz and rated (L+N)110VAC/230VAC.ATS has the characteristics of solid structure. reliable conversion, convenient installation and maintenance and long service life. It is widely used in various occasions where power failure cannot be sustained, and can be operated by electricity or manually.ATS is composed of TSE and controller.</span></p>\n<p><br /></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">According to lEC60947-6-1,Part 6-1: multifunctional equipment and switchgear is formulated. it can be seen that ATS is the most qualified low-voltage switchgear and control device.</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br /></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:24px;font-family:arial, helvetica, sans-serif\"><strong>2.Normal operation time and installation conditions</strong></span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">2.1 Ambient air temperature</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">The maximum temperature shall not exceed 40\u2103, the minimum temperature shall not be lower than -5\u2103, and the average temperature within 24 hours shall not be higher than 35\u2103.</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">2.2 Altitude</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">The altitude of the installation site should not be higher than 2000m.</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">2.3 Atmospheric conditions</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">When the maximum temperature reaches 40\u2103, the relative humidity of the installation site should not exceed 50%; when the temperature is the minimum temperature -5\u2103, the relative humidity is higher, for example, the temperature is 25\u2103, and the relative humidity is 90%. Due to the temperature change, special measures should be taken to deal with the occasional condensation on the surface of the product</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">2.4 Pollution grade</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">The pollution grade of ATS conforms to grade 3 specified in IEC60947-6-1</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">2.5 Installation category</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">The installation type of ATS conforms to the category specified in1EC60947-6-1</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">2.6 Installation conditions</span></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">ATS can be installed vertically in control cabinet or distribution cabinet.Make sure the installation distance meets the requirements in Figure 1.</span></p>\n<p><br /></p>\n<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se62fc570e2ef41c9ad399ac1ef2f55b3L.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2c00fab035964988a61eb282fce381ff9.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2e4d4862cee346709c9232c0e5051a11Z.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sffb7eb5a3df04acc85ad72e5bc9d3a8eN.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S67047cebbee647df9bd6ab7fdcfa5cfeM.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S263b65d4ed23473b97fdbf14c7225e9eA.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7a4d6b4f3b75417abcfddf323b122d696.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1126be0cb3fa4f9080a308ff9caa0bc88.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sff9081cbd451467489def440206e7e78e.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/See61afe568e34611b7730a5ae546d3dbE.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0fec4ab3ff814ea1ad7c2229f0b9187aX.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc44eb406adda4b2aa099932a1f658628H.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf991c23067d243ebab85047b51475ceep.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2a7f89d5909f42fb8312c073e92f5e4f2.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd0a00380ecd34dd999ef2e47c668090cv.jpg\" slate-data-type=\"image\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd8e9ce1eeb63466abefa40c01d2694430.jpg\" slate-data-type=\"image\" /><br /></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202009844,
+      "attr_name": "Brand Name",
+      "attr_value": "EARU"
+     },
+     {
+      "attr_name_id": 400083212,
+      "attr_value_id": 23399554847,
+      "attr_name": "Does it include wireless functionality?",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400084007,
+      "attr_value_id": 23399554847,
+      "attr_name": "Does it include a Battery?",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 400078606,
+      "attr_value_id": 1984039252,
+      "attr_name": "EU LVD Voltage",
+      "attr_value": "High voltage: Above 50Vac or 75Vdc"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 202,
+      "attr_name": "Type",
+      "attr_value": "Mini"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 560,
+      "attr_value_id": 31315358,
+      "attr_name": "Rated Voltage",
+      "attr_value": "220/380V"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349907,
+      "attr_name": "is_customized",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 136884857,
+      "attr_name": "Type",
+      "attr_value": "Circuit breaker"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "EAATS-A"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351628,
+      "attr_name": "Certification",
+      "attr_value": "RoHS"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model Number 1",
+      "attr_value": "EAATS-A-CG(City Power-Generator Power)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model Number 2",
+      "attr_value": "EAATS-A-CC(City Power-City Power)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model Number 3",
+      "attr_value": "EAATS-A-CC(City Power-Solar Power)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Rated Voltage 1",
+      "attr_value": "L+N: AC 110V"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Rated Voltage 1",
+      "attr_value": "L+N: AC 230V"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Frequency",
+      "attr_value": "50/60Hz"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Rated Working Current",
+      "attr_value": "125A"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Input Power 1",
+      "attr_value": "City Power"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Input Power 2",
+      "attr_value": "Generator"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Insulation Voltage",
+      "attr_value": "690V AC"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Impact-resistant Voltage",
+      "attr_value": "8kV"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Tse Class",
+      "attr_value": "PC"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Input Power 3",
+      "attr_value": "Solar Energy"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product Certification",
+      "attr_value": "CE/RoHS/REACH/SCCP"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102808466,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "EARU Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101521417943065712697107",
+  "_trace_id_": "2101611117943065712683861e108b"
+ }
+}
