@@ -5,14 +5,14 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "200001033:361180#Blue",
-      "offer_sale_price": "2.79",
+      "offer_sale_price": "2.82",
       "sku_id": "12000042217500438",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000043561791480,
-      "sku_price": "5.58",
-      "offer_bulk_sale_price": "2.79",
-      "sku_available_stock": 10,
+      "sku_price": "5.65",
+      "offer_bulk_sale_price": "2.82",
+      "sku_available_stock": 6,
       "id": "200001033:361180#Blue",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -29,14 +29,14 @@
      },
      {
       "sku_attr": "200001033:361181#Pink",
-      "offer_sale_price": "2.92",
+      "offer_sale_price": "2.95",
       "sku_id": "12000042217500437",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000043561791481,
-      "sku_price": "5.84",
-      "offer_bulk_sale_price": "2.92",
-      "sku_available_stock": 3,
+      "sku_price": "5.90",
+      "offer_bulk_sale_price": "2.95",
+      "sku_available_stock": 99,
       "id": "200001033:361181#Pink",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -75,8 +75,8 @@
    "ae_item_base_info_dto": {
     "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Exquisite Geometry Square Necklace Earrings Jewelry Set Charm Ladies Jewelry Fashion Bridal Accessory Set Romantic Gift\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se1a92079ac6f46289bdd57e460ccf620x.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd9e9f2e9d6d541ab9050fd970e098202N.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb345736530034495a0523678b6b45706G.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S78f91d7a9fb84d26bf824da9384a9c56Y.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se8e1374563dd4874a402fa12f518d0b5L.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S90dd5beb92b5408da3c9f60e929e5179q.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd2c43a3d350748668ee3ac1c202641547.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5c5bca6c4c6c48fa8ffd6d3d1b5790a5X.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S06e42203bd7b4a86927b46b209807f3f3.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9be0c9d6695449a1a6960117934cfaf55.jpg\",\"style\":{\"width\":1340,\"height\":1340}}}]}",
     "subject": "Exquisite Geometry Square Necklace Earrings Jewelry Set Charm Ladies Jewelry Fashion Bridal Accessory Set Romantic Gift",
-    "evaluation_count": "151",
-    "sales_count": "274",
+    "evaluation_count": "221",
+    "sales_count": "297",
     "sl_related_product_id": 1005008076112489,
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "4.9",
@@ -106,7 +106,7 @@
       "attr_name_id": 400000603,
       "attr_value_id": 23399591357,
       "attr_name": "High-concerned chemical",
-      "attr_value": "none"
+      "attr_value": "None"
      },
      {
       "attr_name_id": 100005859,
@@ -192,7 +192,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "0bb4a9a517936304236332453",
-  "_trace_id_": "212a7b8d17936304236325781e0f05"
+  "request_id": "21411fe917943068525853747",
+  "_trace_id_": "2141315917943068525836570e0fa2"
  }
 }

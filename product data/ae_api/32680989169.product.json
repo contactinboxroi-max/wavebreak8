@@ -1,0 +1,184 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "166:366003",
+      "offer_sale_price": "2.86",
+      "sku_id": "65148529661",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.94",
+      "offer_bulk_sale_price": "2.86",
+      "sku_available_stock": 2,
+      "id": "166:366003",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "1/2''",
+         "sku_property_name": "Diameter",
+         "property_value_id": 366003,
+         "sku_property_id": 166
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "166:366006",
+      "offer_sale_price": "3.29",
+      "sku_id": "65148529662",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.37",
+      "offer_bulk_sale_price": "3.29",
+      "sku_available_stock": 530,
+      "id": "166:366006",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "3/4''",
+         "sku_property_name": "Diameter",
+         "property_value_id": 366006,
+         "sku_property_id": 166
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/HTB1u0n7KeOSBuNjy0Fdq6zDnVXab.jpg;https://ae01.alicdn.com/kf/HTB10dE5KkOWBuNjSsppq6xPgpXab.jpg;https://ae01.alicdn.com/kf/HTB1cep9djfguuRjSspkq6xchpXa4.jpg;https://ae01.alicdn.com/kf/HTB1LEHPXtfvK1RjSspoq6zfNpXa4.jpg;https://ae01.alicdn.com/kf/HTB1S2YUXsrrK1Rjy1zeq6xalFXan.jpg;https://ae01.alicdn.com/kf/HTB1xfvuKkKWBuNjy1zjq6AOypXaH.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 15,
+    "gross_weight": "0.050",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 4,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 32680989169,
+    "sub_product_id": "{\"US\":2251832494674417}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1SsYXBZyYBuNkSnfoq6AWgVXaZ.jpg\",\"style\":{\"width\":1000,\"height\":117}}},{\"type\":\"text\",\"data\":{\"content\":\"Venturi Fertilizer Injectors\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"A venturi is a device which creates a vacuum when fluid flows through it.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The fluid which creates the vacuum is know as the motive fluid.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The motive fluid for irrigation injectors is the irrigation water itself.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Vacuum created by the venturi sucks fertilizer or chemical into motive water.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Our Venturi are water driven, ie they are driven by the pressure of the main irrigation pipeline.The energy to run these devices reduces the irrigation water pressure of the water line.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Applications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fertilizer and chemical injection through drip and sprinkler irrigation systems.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Made of engineering plastic.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Excellent chemical resistance to most of the chemicals.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Highly efficient and compact differential pressure injection device.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Economical and low cost option.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Available in 3/4\\\"or 1/2'' BSP inlet/outlet connection.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Inlet/outlet thread: 3/4 Inch\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: POM\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Flow range: 0.65-2.42 m3/h 0.7-9.5bar\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Self-priming capability: 9-92L/h\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Inlet/outlet thread: 1/2 Inch\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: POM\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Flow range:0.29-0.81 m3;/h 0.7-9.5bar\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Self-priming capability: 3-37L/h\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing include: 1 Pc xVenturi Fertilizer Injector ( size as you choose )\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notice: The color black and blue random send\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Please Note:\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n The size is measured by hands, please allow minor error of measurement. Photo color might be a little different from the actual product due to color display of different monitors.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1YoZDKeSSBuNjy0Flq6zBpVXaQ.jpg\",\"style\":{\"width\":1000,\"height\":115}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1y6fvKeGSBuNjSspbq6AiipXal.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1bpZEKeSSBuNjy0Flq6zBpVXaG.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1WjOkKv1TBuNjy0Fjq6yjyXXa6.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1zJTXBZyYBuNkSnfoq6AWgVXaK.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1BFYRXyDxK1RjSsphq6zHrpXaL.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB111PQXyLxK1Rjy0Ffq6zYdVXan.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1192VB8mWBuNkSndVq6AsApXaL.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1M.j8KeuSBuNjy1Xcq6AYjFXao.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1hjd1di6guuRkSmLyq6AulFXaw.jpg\",\"style\":{\"width\":1000,\"height\":115}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1wDgtB8yWBuNkSmFPq6xguVXaF.jpg\",\"style\":{\"width\":1000,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n PAYMENT:\\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Before placing your order,please confirm details with us if you have request on items.\\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Please make payment within 3 days of order if possible.\\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1cPpTKr9YBuNjy0Fgq6AxcXXa6.jpg\",\"style\":{\"width\":1000,\"height\":115}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1QsYXBZyYBuNkSnfoq6AWgVXa7.jpg\",\"style\":{\"width\":1000,\"height\":287}}}]}",
+    "subject": "G1/2'' G3/4\" Irrigation Venturi Fertilizer Mixer Injectors Agriculture Garden Water Tube Garden Hot Tub Spa Ozone Injector",
+    "evaluation_count": "18",
+    "sales_count": "83",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 100001818,
+    "product_id": 32680989169,
+    "detail": "<p><br/><br/></p><p><br/></p><br/><p><kse:widget data-widget-type=\"customText\" id=\"23929732\" type=\"undefined\"></kse:widget></p><p><br/></p><br/><p><br/></p><p><span style=\"color:rgb(38, 38, 38)\"><span style=\"font-size:22px\">Venturi Fertilizer Injectors</span></span></p><p><br/><span style=\"color:rgb(38, 38, 38)\"><span style=\"font-size:22px\">A venturi is a device which creates a vacuum when fluid flows through it.<br/>The fluid which creates the vacuum is know as the motive fluid.<br/>The motive fluid for irrigation injectors is the irrigation water itself.<br/>Vacuum created by the venturi sucks fertilizer or chemical into motive water.<br/>Our Venturi are water driven, ie they are driven by the pressure of the main irrigation pipeline.The energy to run these devices reduces the irrigation water pressure of the water line.<br/><br/>Applications:<br/>Fertilizer and chemical injection through drip and sprinkler irrigation systems.<br/><br/>Features:<br/>Made of engineering plastic.<br/>Excellent chemical resistance to most of the chemicals.<br/>Highly efficient and compact differential pressure injection device.<br/>Economical and low cost option.<br/>Available in 3/4&quot;or 1/2&#x27;&#x27; BSP inlet/outlet connection.<br/><br/>Specifications:<br/>Inlet/outlet thread: 3/4 Inch<br/>Material: POM<br/>Flow range: 0.65-2.42 m3/h 0.7-9.5bar<br/>Self-priming capability: 9-92L/h<br/>Inlet/outlet thread: 1/2 Inch<br/>Material: POM<br/>Flow range:0.29-0.81 m3;/h 0.7-9.5bar<br/>Self-priming capability: 3-37L/h</span></span></p><p><span style=\"color:rgb(38, 38, 38)\"><span style=\"font-size:22px\">Packing include: 1 Pc x</span></span><span style=\"color:rgb(38, 38, 38);font-size:22px\">Venturi Fertilizer Injector ( size as you choose )</span></p><p><br/></p><p><span style=\"background-color:rgb(255, 255, 0);color:rgb(38, 38, 38);font-size:22px\">Notice: The color black and blue random send</span></p><p><br/></p><div><strong><span style=\"font-size:16px\">Please Note:</span></strong></div><div><strong><span style=\"font-size:16px\">The size is measured by hands, please allow minor error of measurement. Photo color might be a little different from the actual product due to color display of different monitors.</span></strong></div><p><img src=\"https://ae01.alicdn.com/kf/HTB1YoZDKeSSBuNjy0Flq6zBpVXaQ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/HTB1y6fvKeGSBuNjSspbq6AiipXal.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/HTB1bpZEKeSSBuNjy0Flq6zBpVXaG.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/HTB1WjOkKv1TBuNjy0Fjq6yjyXXa6.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/HTB1zJTXBZyYBuNkSnfoq6AWgVXaK.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/HTB1BFYRXyDxK1RjSsphq6zHrpXaL.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/HTB111PQXyLxK1Rjy0Ffq6zYdVXan.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/HTB1192VB8mWBuNkSndVq6AsApXaL.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/HTB1M.j8KeuSBuNjy1Xcq6AYjFXao.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/HTB1hjd1di6guuRkSmLyq6AulFXaw.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/HTB1wDgtB8yWBuNkSmFPq6xguVXaF.jpg\" slate-data-type=\"image\"/></p><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px 0px 0px 0em;padding-bottom:0px;padding-top:0px;padding-right:0px\"><span style=\"font-size:20px\"><span>PAYMENT:</span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px 0px 0px 0em;padding-bottom:0px;padding-top:0px;padding-right:0px\"><span style=\"font-size:20px\"><span>Before placing your order,please confirm details with us if you have request on items.</span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px 0px 0px 0em;padding-bottom:0px;padding-top:0px;padding-right:0px\"><span style=\"font-size:20px\"><span>Please make payment within 3 days of order if possible.</span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px 0px 0px 0em;padding-bottom:0px;padding-top:0px;padding-right:0px\"><span style=\"font-size:20px\"><span>SHIPMENT:</span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px 0px 0px 0em;padding-bottom:0px;padding-top:0px;padding-right:0px\"><span style=\"font-size:20px\"><span>1.\u00a0Preparing Time:we need 1-2 working days to prepare your order according to our numberous orders every day.</span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px 0px 0px 0em;padding-bottom:0px;padding-top:0px;padding-right:0px\"><span style=\"font-size:20px\"><span>2.\u00a0Please double check your address when you write in aliexpress,if you want change before we ship them out,</span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px 0px 0px 0em;padding-bottom:0px;padding-top:0px;padding-right:0px\"><span style=\"font-size:20px\"><span>3.</span></span><span style=\"font-size:20px\">Parcel tracking information query</span></div><p><span style=\"font-size:20px\"><span style=\"color:rgb(0, 0, 0);font-family:arial, helvetica, sans-serif\">You can check your shipping information from the following link with your tracking no : www.17track.net/en \u00a0( copy it to browser)</span></span></p><p><img src=\"https://ae01.alicdn.com/kf/HTB1cPpTKr9YBuNjy0Fgq6AxcXXa6.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/HTB1QsYXBZyYBuNkSnfoq6AWgVXa7.jpg\" slate-data-type=\"image\"/></p><div><span style=\"font-size:16px\"><span style=\"color:rgb(0, 0, 0)\"><strong>1. If you are satisfied with our items and our service,please take a minute to leave us possitive feedback with all 5 stars .we will appreciate it.</strong></span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;color:rgb(0, 0, 0)\"><span style=\"font-size:16px\"><strong>2. Any problem,please contact us, please keep away from negative feedback. We can give you the best solution.</strong></span></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202627963,
+      "attr_name": "Brand Name",
+      "attr_value": "Adhere To Fly"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 1203,
+      "attr_value_id": 365789,
+      "attr_name": "Plastic Type",
+      "attr_value": "PP"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 297,
+      "attr_value_id": 1983352282,
+      "attr_name": "Pressure",
+      "attr_value": "\uff1c850 kPa"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 366060,
+      "attr_name": "Type",
+      "attr_value": "Garden Water Connectors"
+     },
+     {
+      "attr_name_id": 20689,
+      "attr_value_id": 366029,
+      "attr_name": "Garden Water Connector Type",
+      "attr_value": "Male Connectors"
+     },
+     {
+      "attr_name_id": 200009546,
+      "attr_value_id": -1,
+      "attr_name": "Standard",
+      "attr_value": "European Standard"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "10090 10091"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Name",
+      "attr_value": "1/2'',3/4'' Venturi Fertilization connector"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product Size",
+      "attr_value": "1/2 Inch and 3/4 Inch Male thread"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101045794,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Our good times",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83fe6a17943069207487157",
+  "_trace_id_": "0b8ded7b17943069207475461e0fbc"
+ }
+}

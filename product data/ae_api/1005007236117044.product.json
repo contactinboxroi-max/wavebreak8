@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:350850",
-      "offer_sale_price": "3.89",
+      "offer_sale_price": "3.85",
       "sku_id": "12000039909044362",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "8.64",
-      "offer_bulk_sale_price": "3.89",
-      "sku_available_stock": 92,
+      "sku_price": "7.40",
+      "offer_bulk_sale_price": "3.85",
+      "sku_available_stock": 122,
       "id": "14:350850",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -27,13 +27,13 @@
      },
      {
       "sku_attr": "14:350853",
-      "offer_sale_price": "4.29",
+      "offer_sale_price": "4.25",
       "sku_id": "12000039909044363",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "9.53",
-      "offer_bulk_sale_price": "4.29",
-      "sku_available_stock": 52,
+      "sku_price": "8.33",
+      "offer_bulk_sale_price": "4.25",
+      "sku_available_stock": 49,
       "id": "14:350853",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -50,6 +50,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/seller/cover/5000120758075.jpg",
+       "ali_member_id": 2682888159,
+       "media_id": 5000120758075,
+       "media_url": "https://video.aliexpress-media.com/play/5000120758075.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/S7188587062824e9b96ab8dc6cb14a03aO.jpg;https://ae01.alicdn.com/kf/S384449026aa14feeadf8435f080bce10h.jpg;https://ae01.alicdn.com/kf/S258ab567f014412e87456a7af5fc6838H.jpg;https://ae01.alicdn.com/kf/Sfbde8afc8d084c9ca11818e7a3c9120cB.jpg;https://ae01.alicdn.com/kf/S5706eb9af74a4560b15cf660803c1131Y.jpg;https://ae01.alicdn.com/kf/Sc64566c796b643c0be8156afb605f91fN.jpg"
    },
    "package_info_dto": {
@@ -71,7 +83,7 @@
    "ae_item_base_info_dto": {
     "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"watch for women\\nDial diameter:2.2CM\\nStrap length: 21 CM (including case)\",\"style\":{\"fontWeight\":\"bold\",\"align\":\"center\",\"color\":\"#9b9b9b\"}}},{\"type\":\"media\",\"data\":{\"mediaId\":5000120748668,\"previewImage\":\"https://ae-pic-a1.aliexpress-media.com/kf/S74e0ffeeb4314ccc829ee2c32627f673H.jpg\",\"src\":\"https://video.aliexpress-media.com/play/u/2682888159/v/5000120748668\",\"style\":{\"width\":1080,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S01e1e8411448473ea09fdf65e92b13fam.jpg\",\"style\":{\"width\":1500,\"height\":1670}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1d168cd4690c49c7a65a7fab015f1145z.jpg\",\"style\":{\"width\":1500,\"height\":1786}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3a6c14d59f384d85a3e7f9f324adf494B.jpg\",\"style\":{\"width\":1500,\"height\":1723}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6ee89a6d17bf4f4b804742c9e713f6262.jpg\",\"style\":{\"width\":1500,\"height\":1590}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3e937ffdadc2499ebf6469ff9e0cb1c81.jpg\",\"style\":{\"width\":1500,\"height\":1786}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3326a80593cd48709ee9041b2aae66e37.jpg\",\"style\":{\"width\":1500,\"height\":1919}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5494047073443c4a8aa4c4224216e55I.jpg\",\"style\":{\"width\":1500,\"height\":1913}}}]}",
     "subject": "1pc New Fashionable Women's Watch With Gold Bracelet, Vintage & Luxury Ins Style, Elegant & Versatile Quartz Watch ladies watch",
-    "evaluation_count": "1014",
+    "evaluation_count": "998",
     "sales_count": "2000+",
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "4.8",
@@ -119,7 +131,7 @@
       "attr_name_id": 400000603,
       "attr_value_id": 23399591357,
       "attr_name": "High-concerned chemical",
-      "attr_value": "none"
+      "attr_value": "None"
      },
      {
       "attr_name_id": 200000051,
@@ -229,7 +241,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "21410da317936302869453565",
-  "_trace_id_": "2151fca717936302869467747e0e65"
+  "request_id": "212a6b7f17943067944697751",
+  "_trace_id_": "2141315917943067944676654e0fc3"
  }
 }

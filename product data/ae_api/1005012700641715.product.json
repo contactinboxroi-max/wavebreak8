@@ -1,0 +1,154 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200211869#New Version",
+      "offer_sale_price": "14.95",
+      "sku_id": "12000059124448168",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "32.50",
+      "offer_bulk_sale_price": "14.95",
+      "sku_available_stock": 1,
+      "id": "14:200211869#New Version",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rose Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S58635936417e4a08a05d159d01ab9f97u.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "New Version",
+         "property_value_id": 200211869,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sdcbfaca5c4904f4b922fa02b3a9cd65bS.png;https://ae01.alicdn.com/kf/S9d7086c5f0a34cf1909c8942862c7fbd1.png;https://ae01.alicdn.com/kf/S41061caaadc146e5a50e8dc017ab2f61a.png;https://ae01.alicdn.com/kf/S8755b92ea32740aa9794c7ecc0268123F.png;https://ae01.alicdn.com/kf/Sbf36690f88e34e19a2694fe6d3a40117T.png;https://ae01.alicdn.com/kf/S13d476ebd83342b7a054124a76d6e353O.png"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 8,
+    "package_length": 17,
+    "gross_weight": "0.169",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012700641715,
+    "sub_product_id": "{\"US\":3256812514326963}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Note: \",\"style\":{\"fontWeight\":\"bold\",\"color\":\"#d0021b\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This product does not include a power bank! \\nIt must be connected to a 5V 2A adapter or power bank for use. The input must be 5V 2A. Low voltage won't power the device.\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\"}}},{\"type\":\"text\",\"data\":{\"content\":\"New Version Features\",\"style\":{\"color\":\"#d0021b\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. This electric heating shoulder neck pad provides three-zone heating (neck and dual shoulders heating), evenly wrapping your neck and shoulders to quickly relieve cold, stiffness, and tension.\",\"style\":{\"color\":\"#000000\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7315d174cfe04ee99f03ea69fba3bb3dW.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sadf7c83becdb4e28aec21a9ca10a024dq.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"2. The hot compress shawl offers 45\u00b0C, 55\u00b0C, and 65\u00b0C three heat settings, allowing you to customize heat levels for daily warmth or shoulder and neck relaxation.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb89def4d01384020828a2d180391268ci.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Equipped with an NTC intelligent chip, this winter neck back warmer maintains stable and comfortable heat, preventing local overheating and ensuring safe, long-lasting use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc9551644dcce42669f0885b51efa962cZ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"4. The USB neck and shoulder heating pad features an upgraded zipper. It fits snugly and securely\u00a0to neck and shoulder contours, making it effortless to use during office work, home use, or rest.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa34baaf22111464c999ef600a018a69fa.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"5. This heated neck wrap uses a 5V/2A low-voltage USB safe input, compatible with power banks or adapters, providing instant warmth anytime, anywhere.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb30f7738e4f04622a44ba6e4d9942239F.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"6. The hot compress cervical shawl is hand-washable for hassle-free cleaning. (Simply air dry; do not machine wash or wring.)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc052c05665d241baaecc5c6ff4843675I.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"How to use it\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6fd9f31214045ee9450ac314d35beddU.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Name: Heated Shawl\\nProduct Model: YT06\\nMaterial: Crystal Ultra-Soft\\nColor: Gray\\nInput Voltage/Current: 5V 2A\\nRated Power: 10W\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S11d0bd13a2f04cfe93aef11b36ae854ed.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0c0852c0514c420ca1edb70e53a2d4bdm.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Heated Shawl\\n\u200b1*English Instruction Manual\\n\u200b1*USB Cable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Electric Heating Shoulder Neck Pad USB Heated Back Wrap 3 Heat Level Soft Hot Compress Back Shawl Neck Shoulder Fast Heated Pad",
+    "evaluation_count": "57",
+    "sales_count": "483",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001427,
+    "product_id": 1005012700641715,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-weight:bold;color:rgb(208, 2, 27)\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">Note:</span></p><p style=\"font-size:16px;font-weight:bold\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">This product does not include a power bank! <br/>It must be connected to a 5V 2A adapter or power bank for use. The input must be 5V 2A. Low voltage won&#x27;t power the device.</span></p></div><div class=\"detailmodule_text-image\"><div><br/></div><p style=\"color:rgb(208, 2, 27)\"><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\"><strong>New Version Features</strong></span></p><p style=\"color:rgb(0, 0, 0)\"><span style=\"font-family:arial, helvetica, sans-serif\">1. This electric heating shoulder neck pad provides three-zone heating (neck and dual shoulders heating), evenly wrapping your neck and shoulders to quickly relieve cold, stiffness, and tension.</span></p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7315d174cfe04ee99f03ea69fba3bb3dW.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sadf7c83becdb4e28aec21a9ca10a024dq.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:arial, helvetica, sans-serif\">2. The hot compress shawl offers 45\u00b0C, 55\u00b0C, and 65\u00b0C three heat settings, allowing you to customize heat levels for daily warmth or shoulder and neck relaxation.</span></p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb89def4d01384020828a2d180391268ci.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:arial, helvetica, sans-serif\">3. Equipped with an NTC intelligent chip, this winter neck back warmer maintains stable and comfortable heat, preventing local overheating and ensuring safe, long-lasting use.</span></p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc9551644dcce42669f0885b51efa962cZ.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:arial, helvetica, sans-serif\">4. The USB neck and shoulder heating pad features an upgraded zipper. It fits snugly and securely\u00a0to neck and shoulder contours, making it effortless to use during office work, home use, or rest.</span></p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa34baaf22111464c999ef600a018a69fa.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:arial, helvetica, sans-serif\">5. This heated neck wrap uses a 5V/2A low-voltage USB safe input, compatible with power banks or adapters, providing instant warmth anytime, anywhere.</span></p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb30f7738e4f04622a44ba6e4d9942239F.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:arial, helvetica, sans-serif\">6. The hot compress cervical shawl is hand-washable for hassle-free cleaning. (Simply air dry; do not machine wash or wring.)</span></p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc052c05665d241baaecc5c6ff4843675I.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\"><span style=\"font-family:arial, helvetica, sans-serif\">How to use it</span></p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6fd9f31214045ee9450ac314d35beddU.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\"><span style=\"font-family:arial, helvetica, sans-serif\">Specifications:</span></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:arial, helvetica, sans-serif\">Product Name: Heated Shawl<br/>Product Model: YT06<br/>Material: Crystal Ultra-Soft<br/>Color: Gray<br/>Input Voltage/Current: 5V 2A<br/>Rated Power: 10W</span></p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S11d0bd13a2f04cfe93aef11b36ae854ed.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0c0852c0514c420ca1edb70e53a2d4bdm.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\"><span style=\"font-family:arial, helvetica, sans-serif\">Packing List:</span></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:arial, helvetica, sans-serif\">1*Heated Shawl<br/>1*English Instruction Manual<br/>1*USB Cable</span></p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S52ceedfc80ce4e4e975cbfeefc53293cj.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><div><br/></div><div>\u00a0</div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 3242151230,
+      "attr_name": "Brand Name",
+      "attr_value": "Hailicare"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2467,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Crystal Ultra-Soft"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 5719,
+      "attr_name": "Application",
+      "attr_value": "Shoulder"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200003425,
+      "attr_name": "Item Type",
+      "attr_value": "Braces & Supports"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Colour",
+      "attr_value": "Grey"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Input Voltage/Current",
+      "attr_value": "5V 2A"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Rated Power",
+      "attr_value": "10W"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102458786,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Hailicare VIP Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a745617943067369095404",
+  "_trace_id_": "2151fca717943067369063819e0d67"
+ }
+}
