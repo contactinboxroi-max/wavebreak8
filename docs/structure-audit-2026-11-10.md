@@ -148,9 +148,49 @@ found today: a number the owner steers by had no test for a fee type that did no
 habit to keep: when a new kind of money starts moving (a new ad type, a new channel), add it to the profit reading
 the same day.
 
+## Added the same day by a second session: the rest of the reading, and what it changes
+**Read in full, from YouTube's own machine-made captions:** Hormozi `uaLNfijnp-8` (a dental practice, 8,056
+words), `9q5ojtkqsBs` (AI in a business, 5,597), `B-ogfFiQpXg` (a private clinic, 6,848), `H8QfAfCbOXs` (who stays
+on a team, 3,067), `fr78adfAnuA` (AI by department, 3,463); Jake Van Clief `MkN-ss2Nl10` (folders as the
+workspace, 4,416), `H2bYz5kIYk4` (his essay read aloud, 5,633), `KFmnlS9Y3qo` (a class answer on sub-agents,
+2,023), `dZ8P7zevuGw` (1,030), `JPJ0gbCUSQk` (846); Mark Builds Brands `gibfOUrovCg` (his 0 to $1,000 a day
+course, 8,471). Jake's GitHub READMEs: `Interpretable-Context-Methodology`, `agentless`, `cost-of-remembering`,
+and the three changes to `icm-architect` since our copy. **Not read:** Mark's `BMtXze0kUaI` (YouTube refused its
+captions twice, error 429); the papers behind Jake's READMEs; any video's picture. Transcripts were kept out of
+the repo.
+
+**What changes a conclusion of this file.**
+1. **Section 3, card 4 (US stock) is narrower than written.** Costed at the US rivals' price, US stock loses
+   on everything that has sold; it works only for a product priced about $27 or more
+   (`docs/trust-delivery-plan-2026-11.md`). Hormozi's advice to the dental practice fits the result: get one
+   location right before opening more. Here: make the listing that sold better before buying stock for one
+   that has not.
+2. **Delivery is a lever in his terms too, and it is the dearer one.** In the same video he says that making
+   any sale faster almost always raises sales, and that buyers pay more for speed: that is the case for US
+   stock. He also says more marketing does nothing for a business held back somewhere else: that is the case
+   against buying clicks while a visitor buys 1 time in 196. Both were already this file's direction; the new
+   part is the order, free steps first.
+3. **Section 4 was too kind to the AI side.** Tracing each workflow found sixteen faults
+   (`docs/workflow-trace-2026-11.md`). The three that matter by Jake's and Kem's rules: the routines' own
+   instructions held facts (6 posts a day, an Etsy post, a second search) that had gone stale, where his method
+   keeps a fact in one file and points at it (his `agentless` README quotes a measurement in which a 54 word
+   instruction pointing at rule files beat one of 4,115 words with the rules pasted in; a small sample, by its
+   authors' own word); an action that cannot be undone was decided by a session and not by code; and four
+   tools that act without a yes have no test.
+4. **Mark's course names this store's own markets as the ones to avoid:** jewelry (he says it is hard to
+   stand apart on anything but looks), clothing, and novelty gadgets. His margin rule is 3 times cost and at least
+   $20 of profit a sale. This does not change a decision here, it sharpens section 2's table: by his test the
+   catalogue is in hard markets at low margin, which is why the $27 line in point 1 matters.
+5. **Nothing in the eleven videos argues for a new channel or a new tool.** Hormozi's two AI videos say to
+   write down each task at its smallest and automate one fully, and to judge an AI step against the same bar as
+   the person it replaces. Jake's say the model is the runner and the instructions are the program. Both point
+   at the work done today, not at more.
+
 ## Not checked
 - Whether the fifth sale's buyer came from any ad or post (eBay does not say).
-- Today's feedback percentage and count (the last read on file is 85.7% and 30, 2026-11-08).
-- Five more Hormozi videos, five of Jake's and two of Mark's (fetched or failed, not read).
+- (Read the same evening: 85.7% and 30, eBay `GetUser`; `docs/trust-delivery-plan-2026-11.md`.)
+- Mark's `BMtXze0kUaI` (captions refused twice). The other eleven listed here on 2026-11-10 were read the same day (section above).
 - Kem's paid community and his "artifacts", which sit behind his Instagram broadcast channel.
-- Why `inbox.py` is slow on this computer. It finished, exit 10 (goals behind, which is not a failure).
+- Why `inbox.py` took well over 10 minutes that morning. Timed part by part the same evening it took 181 seconds
+  for the goals, 168 for the whole message after two fixes (`docs/workflow-trace-2026-11.md`, section 6); the
+  rest of the morning's wait is not explained.

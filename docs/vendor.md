@@ -12,7 +12,7 @@ is: markdown only (no runtime), no credentials, no network call, and no path to 
 
 | Skill set | Source | Pin | License | Touches |
 |---|---|---|---|---|
-| `icm-architect` | github.com/RinDig/icm-architect | `e16cafe6` (2026-08-25) | MIT | folder structure and markdown contracts only |
+| `icm-architect` | github.com/RinDig/icm-architect | `e16cafe6` (2026-08-25); compared with `8bc2f56` (2026-10-24) on 2026-11-10 and left as it is: two of his ideas were taken as code, the rest removes no problem here (`docs/workflow-trace-2026-11.md`, section 7) | MIT | folder structure and markdown contracts only |
 | `ponytail`, `ponytail-review`, `ponytail-audit`, `ponytail-debt` | github.com/DietrichGebert/ponytail | `e3ba2aa6` (v4.10.0, 2026-09-14) | MIT | code shape and code review only |
 | `ab-testing` | github.com/coreyhaines31/marketingskills | `5b2c0007` (2026-09-05) | MIT | test DESIGN only, and it authorizes nothing |
 | `social` | github.com/coreyhaines31/marketingskills | `5b2c0007` (2026-09-05) | MIT | Facebook and Instagram craft for goal 7; three network or scraping files left out |

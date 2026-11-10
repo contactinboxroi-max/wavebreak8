@@ -210,14 +210,14 @@
   {
    "id": "us-stock-reinvest-hold",
    "due": "2026-11-15",
-   "what": "Paper costing of US stock, owner yes 2026-11-08 ('yes 1, 2 and 3', fix 3): fuse-kit-300, vintage-oval-watch-gold and rope-chain-3mm-gold-16in, landed cost per unit, net per sale, cash for a 20-unit test, break-even sales a month. No money moves and nothing is listed.",
+   "what": "US stock: the costing is done (docs/trust-delivery-plan-2026-11.md, 2026-11-10, with the grin mask and the 3 pack added and every product costed at the US rivals' price). Put its two cards on the 2026-11-15 page.",
    "why": "Owner, 2026-09-26: 'hold for when reinvesting profits into the business is possible' (same call as 2026-09-25, docs/us-suppliers.md section 5). The higher-leverage move after the draft stopper price cut: both products have proven US demand (fuse kit sellers of the identical box at 176 in 71 days, 109 in 141, 41 in 34, 36 in 16; rust paste lane 169 a month in the sample) and lose today on cost, speed or supplier stock. eBay check done 2026-09-26: an Israel-registered account needs eBay's approval to list US-warehouse stock (docs/us-suppliers.md section 6). Owner, 2026-11-01: \"I want to keep it no upfront cost for now\" (said of US stock, after the core problem was named: 13 to 33 day delivery and US sellers cheaper). Owner, 2026-11-08: yes to costing US stock on paper for products in lanes US sellers win, after the distribution diagnosis (docs/traffic.md, 2026-11-08): our listings priced against a US seller are shown about half as often.",
-   "then": "At the 2026-11-15 review ask the owner one question: run a 20-unit US stock test of the vintage oval watch, yes or no. If yes, in this order, with no money before eBay's approval: (1) the owner opens a US warehouse account (their terms, their yes); (2) Claude drafts the comment for eBay's 'Send us documentation' page (username wavebreak8, the product type, the warehouse address, US orders shipped domestically from it) and lists the files: the warehouse agreement as Contract, proof of identity as Proof of identity (docs/us-suppliers.md section 6); (3) the owner sends it; (4) stock is bought only after eBay approves. Never buy, sign up, pay or send for the owner.",
+   "then": "At the 2026-11-15 review show the owner two cards from docs/trust-delivery-plan-2026-11.md, section 4. Card A (free, the owner's 15 minutes): ask eBay exactly what its approval for a US warehouse takes (which papers, whether a signed warehouse agreement with no stock is enough, how long); Claude drafts the words, the owner sends them. Card B: agree the gate, no money now: 20 units of ONE product are bought only when a listing priced $27 or more has sold twice within 30 days from China and eBay has answered card A; or the owner chooses to test 20 oval watches now ($136.51 for the stock, after eBay approves). Never buy, sign up, pay or send for the owner.",
    "repeat_days": null,
    "done": false,
    "goal": "feedback-runway",
-   "last_read": "2026-11-08",
-   "outcome": "Costed 2026-11-08 (docs/us-suppliers.md section 7): fuse kit and rope chain never break even (US postage $7.33 to $8.95); the vintage oval watch nets $8.38 to $13.02 at $39.49 with a 20-unit test of $171.51 (Wasabi) or $136.51 in stock (Amazon MCF), against $16.33 worst case on today's China route."
+   "last_read": "2026-11-10",
+   "outcome": "Costed 2026-11-08 (docs/us-suppliers.md section 7): fuse kit and rope chain never break even (US postage $7.33 to $8.95); the vintage oval watch nets $8.38 to $13.02 at $39.49 with a 20-unit test of $171.51 (Wasabi) or $136.51 in stock (Amazon MCF), against $16.33 worst case on today's China route. Costed again 2026-11-10 at the US rivals' price: the grin mask loses $4.32 to $8.82 a sale at $8.99 to $9.89 and makes minus $2.56 to plus $1.50 at our $18.00; the 3 pack makes $6.29 to $9.74 at $39.99 against $11.82 worst case from China; the watch and the chain as on 2026-11-08."
   },
   {
    "id": "pinterest-standard-access-check",
@@ -2094,7 +2094,7 @@
    "goal": "profit",
    "what": "Put the four open owner cards of the 2026-11-10 structure audit on the 2026-11-15 decision page (cards 1, 2 and 3 were approved and done 2026-11-10)",
    "why": "Owner asked 2026-11-10 for the store's structure and workflows to be checked against the profit goal with Hormozi's ideas (docs/structure-audit-2026-11-10.md). Its cards change the charter, money or the account, so each needs the owner's yes.",
-   "then": "On the nov15-decision-page, beside each matching decision: card 4 (US stock, costed at the US rivals' price), card 5 (eBay selling limit or fewer units a listing), card 6 (no necklace Priority ad on 2026-11-14 unless a necklace sold), card 7 (the cold email routine's Gmail access). Re-read every number first. Mark done when the owner has answered.",
+   "then": "On the nov15-decision-page, beside each matching decision: card 4 (US stock: now the two cards of docs/trust-delivery-plan-2026-11.md, calendar us-stock-reinvest-hold), card 5 (eBay selling limit or fewer units a listing), card 6 (no necklace Priority ad on 2026-11-14 unless a necklace sold), card 7 (the cold email routine's Gmail access). Re-read every number first. Mark done when the owner has answered.",
    "repeat_days": null,
    "done": false
   },
@@ -2115,6 +2115,46 @@
    "what": "Title fix cards for the two fix-due listings outside test t5: the door draft stopper and the ocean wave projector",
    "why": "Owner 'Yes, hold them', 2026-11-10: the 11 fixes inside t5 wait for its read; these two are not in t5. eBay's search reads were down to the reserve of 60 that day, so the rivals' titles could not be read.",
    "then": "After eBay's reads reset (about 07:00 UTC): python lifecycle.py --live, then for door_draft_stopper_36in_black (step 2 of 3, shown 35 times in 28 days, not in the first 200 of 5,014 for 'Under Door Draft Stopper') and ocean-wave-projector-usb (step 1 of 3, shown 61 times, not in the first 200 of 1,675 for 'Ocean Wave Night Light') read the words at least half of the rivals' titles carry and ours lacks (lifecycle.rival_gap). Keep only words the product file proves; read each product's honesty bans first. Show each new title as a COPY card (one yes each), then python title_set.py <key> \"<title>\" --commit. The door draft stopper also has its 12% ad proposal open (calendar ad-12pct-door-draft-2026-11-10): one change at a time, so ask the owner which goes first. Mark done when both are answered.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "feedback-runway-read",
+   "due": "2026-12-02",
+   "goal": "feedback-runway",
+   "what": "Read the feedback percentage against the runway table: python scorecard.py runway",
+   "why": "docs/trust-delivery-plan-2026-11.md, section 3 (2026-11-10): with no new rating the figure buyers see reads 80.0% on 2026-12-02, 66.7% from 2026-12-30 to 2027-01-16 and 100.0% from 2027-04-27. The table has three columns (0, 1 and 2 new positives a month).",
+   "then": "Run python scorecard.py runway. Say in one line which column of the plan's table the store is on (today's figure against the table's figure for today), how many ratings arrived since 2026-11-10, and the next date the figure changes. If a negative arrived, say so first: the table does not model one. Read it again on 2026-12-30 and 2027-01-16 (move due to the next of those dates, then mark done after 2027-01-16).",
+   "repeat_days": 28,
+   "done": false
+  },
+  {
+   "id": "ebay-reads-ledger-read",
+   "due": "2026-11-17",
+   "goal": "feedback-runway",
+   "what": "Read a week of where eBay's 5,000 daily reads went: python scout.py reads",
+   "why": "docs/workflow-trace-2026-11.md, section 1 (2026-11-10): the search checked 18 and 31 products against 40. Since that day every scout.py, lifecycle.py --live, reconcile.py and products.py check all run writes eBay's count before and after to product data/ebay_reads.jsonl, and a listing read by number costs 1 read where it cost 2.",
+   "then": "Run python scout.py reads 7. Report per day: reads by tool, products counted, reads a product, and whether the day reached 40 checked (batch_log.md). If the search still stops short, name the biggest spender from the file and propose one cut. If the file has no lines, the daily operator is not committing it: check docs/feedback-batch.md step 6. Mark done.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "untested-auto-writers",
+   "due": "2026-11-24",
+   "goal": "orders-arrive",
+   "what": "Write selftests for the four tools that act without a yes and have none: backups.py, watchers_send.py, video_attach.py, meta_ad.py",
+   "why": "docs/workflow-trace-2026-11.md, sections 7 and 8 (2026-11-10). selfcheck.py fails any NEW tool that writes under an auto dial without a selftest; these four are on its known list (selfcheck.KNOWN_UNTESTED) and warn every day from 2026-11-24.",
+   "then": "For each tool, pin the rule it enforces in a --selftest with fixtures, no live call: backups.py auto swap (same photo files, ALIVE within 14 days, every tier keeps the charter's autonomous_min_margin), watchers_send.py (only listings eBay lists as eligible, at most offer_max_pct, every option keeps offer_min_margin, a freeze wins), video_attach.py (the card, the kits freeze), meta_ad.py (ads are built PAUSED; move-budget only under its conditions; add a stop-rule check in code if ads run again). Take each name out of selfcheck.KNOWN_UNTESTED as its test lands. Mark done when python selfcheck.py shows 0 known untested.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "rule-files-history-split",
+   "due": "2026-11-24",
+   "goal": "feedback-runway",
+   "what": "Move the history out of docs/feedback-batch.md (52,445 characters) and docs/marketing/meta.md (31,481), so a routine reads only today's rule",
+   "why": "docs/workflow-trace-2026-11.md, section 7 (2026-11-10): each file is a stack of dated rules where an old one sits beside the one that replaced it, and the routines' instructions had gone stale the same way. The daily operator loads about 19,000 tokens before it starts.",
+   "then": "Show the owner the plan first if any rule's meaning would change; a move that changes no rule needs no yes. Keep in each file only the rule as it stands today, with the owner's words and date beside it; move every 'as it ran until then' passage word for word to a history file beside it; point at the history file once. Then run the daily search's and the carousel routine's steps by hand against the new file to confirm nothing a tool or routine reads is gone. Mark done.",
    "repeat_days": null,
    "done": false
   }

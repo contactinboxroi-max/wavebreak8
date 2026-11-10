@@ -212,9 +212,12 @@ def render_owner(today, src, results, open_cards, done, owner, fresh, soon=()):
 
 def render(today, src, results, open_cards, done, owner, fresh, soon=()):
     items, line, detail = fresh
-    out = [f"DAILY MESSAGE  {today} ({src})", "", "GOALS"]
+    # The goal's short name, not its whole charter text (2026-11-10): the seven texts were 6,977 of
+    # this view's 13,626 characters, loaded at every session start and by every routine, and they
+    # change only when the owner changes the charter. The full text is one command away.
+    out = [f"DAILY MESSAGE  {today} ({src})", "", "GOALS (each goal's full text and rule: python charter.py)"]
     for g, state, words in results:
-        out.append(f"  {g['rank']}. {state.upper():<8}{g['plain']}")
+        out.append(f"  {g['rank']}. {state.upper():<8}{g['name']}")
         out.append(f"             {words}")
     out += ["", "DONE TODAY"] + ([f"  - {d}" for d in done] or ["  nothing yet"])
     waiting = [c for c in open_cards if c["state"] == "proposed"]
@@ -351,6 +354,8 @@ def selftest():
     want("a check that failed never reads as on track",
          "could not check (NOT an all-clear)" in render_owner(today, "x", [(g[0], G.UNKNOWN, "ORDERS     COULD NOT CHECK: no token")], [], [], [], (0, "", []))
          and "Orders: could not check: no token." in render_owner(today, "x", [(g[0], G.UNKNOWN, "ORDERS     COULD NOT CHECK: no token")], [], [], [], (0, "", [])))
+    want("the session view names each goal in a line and leaves its full text to charter.py",
+         f"1. BEHIND  {g[0]['name']}" in text and g[0]["plain"] not in text and "python charter.py" in text)
     want("the message keeps its five sections in order",
          [s for s in ("GOALS", "DONE TODAY", "NEEDS YOUR YES", "NEEDS YOU\n", "FRESHNESS")
           if s in text] == ["GOALS", "DONE TODAY", "NEEDS YOUR YES", "NEEDS YOU\n", "FRESHNESS"])

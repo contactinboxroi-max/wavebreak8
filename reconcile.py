@@ -223,7 +223,10 @@ def selftest():
 def main():
     if "--selftest" in sys.argv[1:]:
         return 0 if selftest() else 1
+    import products as P
+    before = P._reads_left()          # the daily consistency read spends about one eBay read a listing
     head, body, failed = render(reconcile(), index())
+    P._reads_spent("reconcile", before)
     print(head)
     print("\n".join(body))
     return 1 if failed else (10 if body else 0)

@@ -343,6 +343,34 @@ def check_routing_layer(f):
     _run_map_checker(f, "map index", ["docs/map/_meta/gen-index.py", "--check"])
 
 
+ROUTE = re.compile(r"(?:(?:product data|kit images|Aliexpress suppliers)/)?[\w.\-/]+\.(?:py|md|jsonl|json|yml)\b")
+
+
+def entry_routes(text):
+    """Every file the entry file sends a session to: the paths inside its backticks. A token with a
+    placeholder (<key>) or a wildcard names no one file and is skipped."""
+    out = set()
+    for tok in re.findall(r"`([^`\n]+)`", text):
+        if "<" in tok or "*" in tok:
+            continue
+        out |= set(ROUTE.findall(tok))
+    return sorted(out)
+
+
+def check_entry_routes_resolve(f, text=None):
+    """CLAUDE.md routes and holds no facts, so a route to a file that moved is a session sent
+    nowhere (ICM's walk test: a fresh agent must find its start from the entry file). A bare name
+    may live at the root or in docs/, as the file itself writes them."""
+    text = _read("CLAUDE.md") if text is None else text
+    routes = entry_routes(text)
+    lost = [r for r in routes if not any((HERE / base / r).exists() for base in ("", "docs", "product data"))]
+    if lost:
+        f.add(FAIL, "routes", f"CLAUDE.md points at file(s) that do not exist: {', '.join(lost)}",
+              "fix the route, or restore the file")
+    else:
+        f.add(OK, "routes", f"all {len(routes)} files CLAUDE.md points at exist")
+
+
 def check_new_modules_have_selftests(f):
     """Any module in the autonomy spine must be able to prove it still works."""
     spine = ["clock.py", "journal.py", "autonomy.py", "write_gate.py", "metrics.py",
@@ -504,6 +532,7 @@ CHECKS = [
     check_new_modules_have_selftests,
     check_journal_integrity,
     check_auto_writers_have_selftests,
+    check_entry_routes_resolve,
 ]
 
 
@@ -613,6 +642,15 @@ def selftest():
     check_folders_have_contracts(f10)
     want("every tracked folder has a contract, caches and ignored folders are not counted",
          not f10.warned() and not f10.failed())
+
+    f11 = Findings()
+    check_entry_routes_resolve(f11, "Read `docs/gone-file.md`, `python inbox.py --owner`, "
+                                    "`product data/autonomy/charter.json`, `product data/products/<key>.json`.")
+    want("a route to a missing file fails, real ones and a placeholder pass",
+         [r["msg"] for r in f11.failed()] == ["CLAUDE.md points at file(s) that do not exist: docs/gone-file.md"])
+    f12 = Findings()
+    check_entry_routes_resolve(f12)
+    want("every file the real CLAUDE.md points at exists", not f12.failed())
 
     f4 = Findings()
     check_honesty_claims_absent_from_live_copy(f4)

@@ -11,6 +11,41 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-10, later: every workflow traced, and the trust and delivery plan
+A second session did what the first structure audit left out. Read these two files before anything else:
+- **`docs/workflow-trace-2026-11.md`**: each workflow run end to end, sixteen faults, fourteen fixed. What a
+  session must know from it:
+  - A running test now HOLDS its listings in code (`due.test_hold`, the test's `holds` in
+    `product data/brand_ab.json`). `tickets.py` refuses a title, description, price or ad card on a held
+    listing; `lifecycle.py` prints HELD. Test t5 holds 64 listings to 2026-11-30. A photo change is not refused
+    in code: do not make one on a t5 listing except the test's own step on 2026-11-16.
+  - `end_listing.py --dead-supplier --commit` ends a listing only when `suppliers.dead_proof` shows a part read
+    DEAD today or yesterday with no ALIVE backup. A supplier that only stopped quoting US freight now needs the
+    owner's yes.
+  - One post a day at 15:00 UTC lives in `meta_post.SLOTS_UTC`. `python meta_post.py slots` says whether a slot
+    is empty; `plan` refuses any other hour. The posting routine runs at 15:05, 17:05 and 20:05 UTC.
+  - Three cloud routines had their instructions corrected on 2026-11-10 (operator, carousels, posting). The
+    live text is the routines tool's answer; what changed and why is in the trace, sections 1, 4 and 5.
+  - `python selfcheck.py` runs every tool's test (39) and must read 0 failures, 0 warnings. A new tool that
+    writes under an auto dial with no selftest fails it.
+  - Where eBay's reads go: `python scout.py reads`. `python products.py check all` and `reconcile.py` each
+    spend about 84 of the day's 5,000; do not run them late in the day for curiosity (it spent the last 60 on
+    2026-11-10).
+  - `python scorecard.py runway` prints the feedback percentage date by date from eBay's real rows.
+- **`docs/trust-delivery-plan-2026-11.md`**: the plan for the constraint. US stock loses on everything that has
+  sold; the feedback figure falls to 66.7% from 2026-12-30 with no new rating and reads 100.0% from 2027-04-27;
+  the recommended sequence spends nothing until a product priced $27 or more has sold twice from China and eBay
+  has said what its warehouse approval takes. Two cards wait for the owner (calendar `us-stock-reinvest-hold`).
+- **Waiting on the owner from that session:** card A (send eBay the approval question, Claude drafts it), card B
+  (agree the gate for US stock, or test 20 oval watches now), and three things to know: the dead supplier rule
+  got stricter, the side branch `claude/funny-gauss-sw3bhx` can be deleted (its records are on master), and no
+  paid clicks are advised from 2026-12-17 to 2027-01-16.
+- **Not done, in the diary:** tests for the four untested tools that act without a yes (2026-11-24), the rule
+  files' history moved out (2026-11-24), a week of the reads file read (2026-11-17), the runway read
+  (2026-12-02).
+- **Research:** eleven of the twelve listed videos and Jake's three READMEs were read; what changed is in
+  `docs/structure-audit-2026-11-10.md`, "Added the same day by a second session".
+
 ## Added 2026-11-10: the structure audit
 - The owner asked for the store's structure and workflows to be checked against the profit goal with Hormozi's
   ideas. The result is `docs/structure-audit-2026-11-10.md`: seven cards wait on the owner (calendar
@@ -29,9 +64,8 @@ machine that has the keys.
   eBay post at 15:00 UTC. Card 3 ("Yes, as shown"): for 2026-11-11 to 2026-12-08 the daily search runs once, a
   sibling of a listing that sold is looked for first, and fixes go first to listings whose rival ships from China
   (`docs/feedback-batch.md`, "CARD 3"; calendar `card3-fix-order`). Four cards remain for the 2026-11-15 page.
-- Found and not fixed: `python meta_post.py --selftest` fails since the white necklace listing ended on 2026-11-07
-  ("daughter-love-knot-necklace-card is not live"), because the gift page's list still names it. The live gift page
-  may still link to that ended listing; a page change is shown to the owner first.
+- (Fixed later the same day: `python meta_post.py --selftest` passes; the live gift page was read and links only
+  to live listings, so it needs no change. `docs/workflow-trace-2026-11.md`, section 5.)
 
 ## Where the 2026-11-09 session stopped
 - **The drop-off Reel** (AI real people, the card read on the real photo; `reels/ads/dropoff/`,

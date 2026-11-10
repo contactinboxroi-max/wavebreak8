@@ -165,6 +165,46 @@ def traffic(tok, ids, start, end):
     return out
 
 
+def selftest():
+    """traffic(): the numbers the life cycle's fix kind and tests t3 and t5 are judged on."""
+    import unittest.mock as um
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    def reply(keys, rows):
+        return True, {"header": {"metrics": [{"key": k} for k in keys]},
+                      "records": [{"dimensionValues": [{"value": i}], "metricValues": [{"value": v} for v in vals]}
+                                  for i, vals in rows]}
+    seen = []
+
+    def api(method, q, tok):
+        seen.append(q)
+        return reply(["LISTING_VIEWS_TOTAL", "LISTING_IMPRESSION_TOTAL"], [("11", [7, 151])])
+    with um.patch.object(L, "api", api), um.patch.object(L, "cfg", lambda *a, **k: "EBAY_US"):
+        got = traffic("t", ["11", "22"], "20261013", "20261109")
+    want("views and showings are told apart by eBay's own column names, whatever their order",
+         got["11"] == {"views": 7, "impressions": 151})
+    want("a listing eBay sends no row for reads 0, never missing", got["22"] == {"views": 0, "impressions": 0})
+    want("the question names both listings, the dates and both numbers",
+         "listing_ids:{11|22}" in seen[0] and "date_range:[20261013..20261109]" in seen[0]
+         and "LISTING_IMPRESSION_TOTAL,LISTING_VIEWS_TOTAL" in seen[0])
+    with um.patch.object(L, "api", lambda *a: reply(["LISTING_IMPRESSION_TOTAL", "LISTING_VIEWS_TOTAL"], [("11", [151, 7])])),             um.patch.object(L, "cfg", lambda *a, **k: "EBAY_US"):
+        want("the other column order gives the same numbers",
+             traffic("t", ["11"], "a", "b")["11"] == {"views": 7, "impressions": 151})
+    with um.patch.object(L, "api", lambda *a: (False, "429")), um.patch.object(L, "cfg", lambda *a, **k: "EBAY_US"):
+        try:
+            traffic("t", ["11"], "a", "b")
+            raised = False
+        except RuntimeError:
+            raised = True
+    want("a failed read raises, it is never read as zero traffic", raised)
+    return ok
+
+
 def main():
     ap = argparse.ArgumentParser(description="Per-listing traffic + conversion report")
     ap.add_argument("--days", type=int, default=14, help="window size (default 14)")
@@ -254,4 +294,6 @@ def main():
 
 
 if __name__ == "__main__":
+    if "--selftest" in sys.argv[1:]:
+        sys.exit(0 if selftest() else 1)
     main()

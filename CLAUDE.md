@@ -56,6 +56,8 @@ more easily: accuracy wins.
 | One listing's IDs, parts and honesty bans | `product data/products/<key>.json` for a single product (`python products.py show <key>`), else `docs/listings/KITS.md`, `docs/listings/shared-state.md` |
 | Running unattended: the gate, the ledger, the planner | `docs/autonomy.md`; `autopilot.py`, `journal.py`, `selfcheck.py`; does everything match the product files: `reconcile.py` |
 | Strategy, lanes, sourcing, suppliers | `docs/strategy.md`, `docs/lanes.md`, `docs/sourcing-system.md`, `docs/us-suppliers.md` |
+| What limits the store (trust and delivery): US stock costed, the feedback path, the sequence | `docs/trust-delivery-plan-2026-11.md`; the path printed live: `python scorecard.py runway` |
+| What each workflow reads, writes and is checked by; which routine proves what | `docs/workflow-trace-2026-11.md` |
 | Any lane number | `docs/lane-spec-drift.md` first |
 | The feedback badge and seller standing | `docs/account-standing.md` |
 | Traffic, ads, delivery estimate | `docs/traffic.md`, `docs/delivery.md` |

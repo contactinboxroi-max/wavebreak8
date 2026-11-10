@@ -248,6 +248,8 @@ so every new one was being dropped and the environment's `PINTEREST_REFRESH_TOKE
 out about 60 days after the owner set it. `pinterest_auth.py` now pushes each new pair there,
 encrypted with a key derived from `PINTEREST_APP_SECRET`, and every run takes the vault's pair when
 it expires later than its own. First save and a fresh run reading it back: 2026-10-18.
+**2026-11-10: three routines' instructions were corrected to the owner's decisions of that day** (the operator: one search run a day by `docs/feedback-batch.md`, the dead supplier proof, a last step proving its commits are on master; the carousels: one slot a day, `python meta_post.py slots` first, no Etsy or gift page post; the posting routine: 15:05, 17:05 and 20:05 UTC). Why and what was found: `docs/workflow-trace-2026-11.md`. The dated lines below are history.
+
 **CCR ROUTINES, AS OF 2026-09-24 EVENING: ONE DAILY OPERATOR (efficiency item 4, owner go).** The
 live list is the routines tool's answer (`list_triggers`), never this paragraph. What was done:
 - `wavebreak8 daily operator` trig_01TM3ttuNw46bpuQhgo41Gqp, daily 08:49 UTC, push + email, default

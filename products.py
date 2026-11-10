@@ -660,11 +660,32 @@ def do_check_group(key, r):
     return 10 if diffs else 0
 
 
+def _reads_left():
+    """eBay's Browse reads left today, or None. Each record's delivery promise costs one, outside
+    scout.py's reserve: on 2026-11-10 a check of all 113 records spent the day's last 60."""
+    try:
+        import scout
+        return scout.quota()
+    except (Exception, SystemExit):
+        return None
+
+
+def _reads_spent(tool, before):
+    """One line in product data/ebay_reads.jsonl (scout.reads_ledger). Never fails a check."""
+    try:
+        import scout
+        scout.reads_ledger(tool, before, scout.quota())
+    except (Exception, SystemExit):
+        pass
+
+
 def do_check_all():
     """check every record. 1 if any could not be read (never "fine"), else 10 if any differ."""
     codes = []
+    before = _reads_left()
     for p in sorted(DIR.glob("*.json")):
         codes.append(do_check(p.stem))
+    _reads_spent("products check all", before)
     print(f"\nALL {len(codes)} record(s): {codes.count(0)} match, {codes.count(10)} with differences, "
           f"{codes.count(1)} could not be read")
     return 1 if 1 in codes else (10 if 10 in codes else 0)
