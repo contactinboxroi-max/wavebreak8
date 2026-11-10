@@ -3,19 +3,19 @@
   "rank": 1,
   "name": "Orders arrive safely",
   "state": "ok",
-  "words": "ORDERS     nothing unshipped; DELIVERY   4 bought order(s): 4 DELIVERED; MESSAGES   no buyer mail awaiting reply (30 eBay notices)"
+  "words": "ORDERS     nothing unshipped; DELIVERY   5 bought order(s): 4 DELIVERED, 1 IN TRANSIT; MESSAGES   no buyer mail awaiting reply (32 eBay notices)"
  },
  {
   "rank": 2,
   "name": "No listing loses money",
-  "state": "ok",
-  "words": "every listing nets $0 or more a sale at the price on file, even for a buyer at the highest US tax; PRICING    in sync with live eBay; SUPPLIERS  all 86 parts ALIVE, last read 2026-11-09; every listing at or above $1.00 net and inside its delivery promise"
+  "state": "behind",
+  "words": "SUPPLIERS  ACTION: 5 listing(s) have fewer spare delivery days than the rule, at today's supplier quote: angel-wing-figurine-white, brass-gentleman-dog-figurine, electric-nail-clipper-grey, peacock-figurine-metal, slipper-socks-fuzzy-red (python suppliers.py)"
  },
  {
   "rank": 3,
   "name": "20 sales by 2026-12-07",
   "state": "behind",
-  "words": "behind pace: 4 of 20, 28 days left to 2026-12-07, need about 4.0 a week. eBay's monthly selling limit: $5,230.87 of $13,000.00 and 259 of 1,100 units used (stock on live listings plus this month's sales). Work yesterday (2026-11-08): 18 products checked (target 40), 2 passed, 1 published"
+  "words": "behind pace: 5 of 20, 27 days left to 2026-12-07, need about 3.9 a week. eBay's monthly selling limit: $5,316.28 of $13,000.00 and 261 of 1,100 units used (stock on live listings plus this month's sales). Work yesterday (2026-11-09): 18 products checked (target 40), 1 passed, 1 published"
  },
  {
   "rank": 4,
@@ -27,30 +27,30 @@
   "rank": 5,
   "name": "Profit: $250 a month by 2027-04-30, $1,000 a month by 2027-10-31",
   "state": "behind",
-  "words": "October made $16.91 against $35.55 on the way to $250 a month by 2027-04-30, then $1,000 a month by 2027-10-31; this month so far $0.00"
+  "words": "October made $16.23 against $35.55 on the way to $250 a month by 2027-04-30, then $1,000 a month by 2027-10-31; this month so far $3.66"
  },
  {
   "rank": 6,
   "name": "The pin channel earns attention",
   "state": "behind",
-  "words": "views behind pace: 306 of 5000, 6 days left to 2026-11-15, need about 5476.3 a week; clicks behind pace: 3 of 50, 6 days left to 2026-11-15, need about 54.8 a week. Pins: the 2-a-day count is waiting on Pinterest's Standard access; until then pins go through Metricool, at most 20 a month (owner 2026-10-03)"
+  "words": "views behind pace: 306 of 5000, 5 days left to 2026-11-15, need about 6571.6 a week; clicks behind pace: 3 of 50, 5 days left to 2026-11-15, need about 65.8 a week. Pins: the 2-a-day count is waiting on Pinterest's Standard access; until then pins go through Metricool, at most 20 a month (owner 2026-10-03)"
  },
  {
   "rank": 7,
   "name": "Facebook and Instagram: fast testing that earns clicks",
   "state": "behind",
-  "words": "views met: 3063 of 2500; clicks behind pace: 18 of 40, 6 days left to 2026-11-15, need about 25.7 a week (14 removed posts not counted: Meta keeps no numbers for a removed post). Posts made 2026-11-02 to 2026-11-08: 37 (scheduled 38)"
+  "words": "views met: 3066 of 2500; clicks behind pace: 18 of 40, 5 days left to 2026-11-15, need about 30.8 a week (17 removed posts not counted: Meta keeps no numbers for a removed post). Posts made 2026-11-03 to 2026-11-09: 33 (scheduled 34)"
  },
  {
   "rank": 8,
   "name": "Amazon: parked until 2026-11-15",
   "state": "ok",
-  "words": "due 2026-11-15, in 6 days"
+  "words": "due 2026-11-15, in 5 days"
  },
  {
   "rank": 9,
   "name": "First Etsy sale by 2026-12-31",
   "state": "behind",
-  "words": "behind pace: 0 of 1, 52 days left to 2026-12-31, need about 0.1 a week, on 18 live listing(s)"
+  "words": "behind pace: 0 of 1, 51 days left to 2026-12-31, need about 0.1 a week, on 18 live listing(s)"
  }
 ]
