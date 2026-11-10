@@ -307,9 +307,14 @@ def ramp(steps, since, day):
     return y0
 
 
+AD_FEE_TYPES = {"AD_FEE", "PREMIUM_AD_FEES"}   # eBay Finances feeType of each ad charge
+
+
 def month_profit(tok, now):
     """{"YYYY-MM": dollars}: what eBay paid on each sale after its own fees (Finances SALE amount),
-    minus its ad fees, minus the product record's landed cost for what sold. The cost is the
+    minus its ad fees, minus the product record's landed cost for what sold. Ad fees are both kinds
+    eBay bills: AD_FEE (the pay-per-sale ad) and PREMIUM_AD_FEES (the pay-per-click Priority ad, which
+    this left out until 2026-11-10 and so read November $6.33 too high). The cost is the
     record's, not the AliExpress receipt, which nothing here stores. A sale the record cannot
     price raises, so the month is never quietly short of a cost."""
     import requests
@@ -336,7 +341,7 @@ def month_profit(tok, now):
                         raise RuntimeError(f"order {x.get('orderId')}: no landed cost on file")
                     cost -= p
                 out[month] = out.get(month, 0.0) + amt - cost
-            elif x["transactionType"] == "NON_SALE_CHARGE" and x.get("feeType") == "AD_FEE":
+            elif x["transactionType"] == "NON_SALE_CHARGE" and x.get("feeType") in AD_FEE_TYPES:
                 out[month] = out.get(month, 0.0) + (amt if x.get("bookingEntry") == "CREDIT" else -amt)
         offset += 200
         if offset >= int(j.get("total") or 0):

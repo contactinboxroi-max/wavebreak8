@@ -11,6 +11,18 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-10: the structure audit
+- The owner asked for the store's structure and workflows to be checked against the profit goal with Hormozi's
+  ideas. The result is `docs/structure-audit-2026-11-10.md`: seven cards wait on the owner (calendar
+  `structure-audit-cards`, 2026-11-14, for the 2026-11-15 page). Nothing live changed.
+- Fixed that day: `goals.py` now counts eBay's pay-per-click ad fee in profit (November read plus $3.66, it is
+  minus $2.67 and will fall as eBay bills the rest).
+- The seventh export of saves is filed (rows 131 to 139), and the ORO Newstead film the owner called "an awesome
+  ad" is studied in `docs/oro-newstead-ad-2026-11-10.md`. Its one idea for us, a free Reel built around the black
+  card, is not built and needs a yes.
+- Frames of a reel can be read in the built-in browser without a download: pause the video, seek it by script and
+  draw six frames to a sheet, then take a picture of the sheet (the ORO study did 140 frames this way).
+
 ## Where the 2026-11-09 session stopped
 - **The drop-off Reel** (AI real people, the card read on the real photo; `reels/ads/dropoff/`,
   `docs/black-card-two-scripts-2026-11-09.md`) posts as post 198 on 2026-11-10 at 15:00 UTC with Meta's AI info

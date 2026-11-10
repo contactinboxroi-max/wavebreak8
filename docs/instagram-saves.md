@@ -298,6 +298,32 @@ Judged by Claude, not `route.py`. The patterns, the ad checks and the store's ow
 Also heard this time: `DfW-bEBxlGk` (row 65, failed in the first run): a Claude-built store platform, "Shopify on steroids",
 50 A/B tests at once. Its verdict stands (an own store waits on a business registration, `docs/shop.md`).
 
+## The seventh export (read 2026-11-10, owner "new saved reels attached to this message")
+
+`saved_posts.html` and `saved_collections.html`, generated 2026-11-10 09:03 UTC, not kept. 9 saves not in the first six
+exports, all reels, saved 2026-11-08 05:55 to 2026-11-09 07:46 UTC or gathered in a new private collection, "After 08.11"
+(8 of the 9; row 136 is outside it). 8 were heard on this computer (`python -I reels_watch.py`, yt-dlp without cookies,
+faster-whisper, audio deleted; the owner's 2026-11-10 ask covers this export); 3 of those have no speech and were watched
+by eye in the built-in browser after the owner signed it in to Instagram; 1 hides from logged-out readers and was
+watched by eye, pictures only. Likes and sends are Instagram's on 2026-11-10. Judged by Claude, not `route.py`. The same
+day's wider read of the store against these creators: `docs/structure-audit-2026-11-10.md`.
+
+| # | Creator, link | What it says | Pile | Verdict |
+|---|---|---|---|---|
+| 131 | `ericdoesecom`, [reel](https://www.instagram.com/reel/DctiNrcvJri/) | Heard, 79 s: "long form AI yapper ads". Stretch a winning script to 2 minutes, keep the product out until 1 minute 30, an AI-made young woman talking to the camera in bed, made on makewinners.ai; sells his course | C | An AI person presented as a real person talking about a product she never held is the line goal 7 forbids ("never people presented as real buyers"). "The highest converting ad format" is his claim, with no numbers. Rows 92 and 100 again. |
+| 132 | `saveo.house`, [reel](https://www.instagram.com/reel/De8qirotK5Q/) | Heard, 30 s: an AI serial where viewers vote on what happens next; "200,000 followers in 8 days, 32 million views"; one idea, one character in every shot, one voice; comment GUIDE | C, one point kept | The numbers are theirs and unchecked. A serial needs a posting team's time and sells nothing of ours. Kept: one character in every shot, which is also what the ORO film does (row 138). |
+| 133 | `anisfavoritefinds`, [reel](https://www.instagram.com/reel/De-u_5QsKhg/) | Watched by eye, 11 s, no speech: a hand shows a dog water bottle whose lid is a bowl, a small dog looks up; comment BOTTLE for the link (15.9K likes, 304 comments, 6,286 sends) | A, as proof of a shape | An affiliate's Reel: a real hand, the real product, one use, a pet, 11 seconds. The same recipe as rows 67 and 104. Only the first seconds were watched. |
+| 134 | `wearheelit`, [reel](https://www.instagram.com/reel/Dfcjnn6Rq8w/) | Watched by eye, 13 s, no speech: on-screen words "The idea" (a runner pours fuel on his shoes and runs with burning heels at night), then "The result" (a runner with red lights on the heels); comment RUN (9,211 likes, 125 comments, 3,486 sends) | A, the third save of one shape | Two labels on screen, a joke for the problem, the real product for the answer, no voice. Rows 67 (lumawalk) and 104 (Glowraid) are the same shape. The burning shoes look AI-made; the product shot looks real. Three frames were watched, not the whole Reel. |
+| 135 | `ericdoesecom`, [reel](https://www.instagram.com/reel/DekACmlP-GA/) | Heard, 59 s: fewer wasted AI video runs: a character sheet for every person, four views of the setting, the prompt laid out as the model's own guide says, pictures uploaded in the order the prompt names them; ends on makewinners.ai | A, small | The same craft note as row 94, for the day an AI clip is made again. Our drop-off Reel cost about $10.77 in Higgsfield runs (`docs/continue-work.md`). |
+| 136 | `orbismedia_`, [reel](https://www.instagram.com/reel/DaqOpxvPJQn/) | Heard, 39 s: Higgsfield's top plan gives 133 Seedance videos for 189 Canadian dollars a month; with his own tool and your own API key the same money makes 385; he offers the tool free | C, for now | The prices are his and unchecked. His tool is unreviewed code that would hold a paid key (`docs/vendor.md`). Worth a look only if AI video becomes a weekly cost, which the 2026-11-15 review decides. |
+| 137 | `ericdoesecom`, [reel](https://www.instagram.com/reel/DfiRWzdvsyx/) | Heard, 53 s: three AI openings "from videos over a million views": a truck hits a bridge and drops the product box into a hand; the product on the back of a muffin tin; a crowd rushing to the product in a shop. Pair with a holiday offer | C, one point kept | A crowd buying our product in a shop is invented proof, never used. The truck is the "impossible object" opening of row 105, allowed if it ends on the real photo. The view counts are his. The ORO film (row 138) is the same idea done as part of a story. |
+| 138 | `oronewstead`, [reel](https://www.instagram.com/reel/DdNp2_qp4qg/) | Studied properly (owner: "This was an awesome ad I saved"): a 65 s AI film for Brisbane apartments. A newspaper hits an old man in the face, he reads "ORO arrives in Newstead" and walks through a building site, off a pier onto a ferry and through traffic without looking up, to the building, then enjoys everything in it (51.6K likes, 31.2K sends) | A, the shape only | Runs as a paid ad since 2026-09-13 and still active. Full study: `docs/oro-newstead-ad-2026-11-10.md`. The economics are not ours (homes from $2.6M); the shape (a real printed thing drives the story, one character, one joke, music, a loop) fits one free Reel around the black card. |
+| 139 | `markbuildsbrands`, [reel](https://www.instagram.com/reel/DfiDFfyxJry/) | Hidden, watched by eye, pictures only: Mark to camera, a numbered list starting "1. Creative is king"; DM ZERO for his zero to $1,000 a day document (27 likes, 10 sends) | Have | A pointer to his 36 minute YouTube course, already weighed in `docs/mark-videos-findings-2026-11-07.md`. Only the first point was seen. |
+
+Six of the nine are about making ads with AI (rows 131, 135, 136, 137, 138, 139), one is an AI serial (132) and two are
+real product Reels (133, 134). None is about what to sell or eBay.
+The two real product Reels (rows 133 and 134) and the ORO film are the ones with numbers that are not the creator's own.
+
 ## Sent in chat
 
 Links the owner pastes into a session, one at a time, read the day they arrive.

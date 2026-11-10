@@ -2071,6 +2071,16 @@
    "then": "From product data/lifecycle_status.json: every listing whose rank carries a gap, the words named, and for each word whether it is true of the item (by eye, against the product file). From listings.json lifecycle.fixes: each visibility fix made since 2026-11-10 that added a named word, and times shown in the 28 days before against the days since (python lifecycle.py). Count the cards scout.py confirm stopped only if a record exists; none is kept. Stop rule, set before the data: if under half of the named words are true of their item, take the stop out of scout.py confirm (keep the daily line) and tell the owner. Tell the owner the numbers in plain words. Mark this done.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "structure-audit-cards",
+   "due": "2026-11-14",
+   "goal": "profit",
+   "what": "Put the seven owner cards of the 2026-11-10 structure audit on the 2026-11-15 decision page",
+   "why": "Owner asked 2026-11-10 for the store's structure and workflows to be checked against the profit goal with Hormozi's ideas (docs/structure-audit-2026-11-10.md). Its cards change the charter, money or the account, so each needs the owner's yes.",
+   "then": "On the nov15-decision-page, beside each matching decision: card 1 (a line for money spent outside eBay in goal 5's daily reading), card 2 (stop Etsy, Pinterest, cold emails and Amazon), card 3 (28 days of listing work on the balaclava family and rivals that ship from China), card 4 (US stock, costed at the US rivals' price), card 5 (eBay selling limit or fewer units a listing), card 6 (no necklace Priority ad on 2026-11-14 unless a necklace sold), card 7 (the cold email routine's Gmail access). Re-read every number first. Mark done when the owner has answered.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
