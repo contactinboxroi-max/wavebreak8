@@ -785,6 +785,37 @@ def cmd_check():
     return 0 if ok else 1
 
 
+SLOTS_UTC = (15,)   # the hours a post may be set for: one a day at 15:00 UTC since 2026-11-10 (owner "Yes,
+#   stop all four"; the charter's social_posts_max_per_day is 1). The posting routine runs only after these
+#   hours, so a post set for another hour would wait a day and then be dropped as missed.
+
+
+def open_slots(now, posts, days=1):
+    """The slots from `now` to the end of the UTC day `days` after it that hold no post (a dropped
+    post does not hold a slot), oldest first."""
+    held = {when(x["when"]) for x in posts if not x.get("dropped")}
+    last = (now + dt.timedelta(days=days)).date()
+    out, day = [], now.date()
+    while day <= last:
+        for h in SLOTS_UTC:
+            t = dt.datetime(day.year, day.month, day.day, h, tzinfo=dt.timezone.utc)
+            if t > now and t not in held:
+                out.append(t)
+        day += dt.timedelta(days=1)
+    return out
+
+
+def cmd_slots():
+    """What the carousel routine asks first: is there a slot to fill at all? Code decides, so on a
+    day when Reels already fill the queue the routine stops after one command (2026-11-10)."""
+    now = dt.datetime.now(dt.timezone.utc)
+    empty = open_slots(now, load(BATCH, {"posts": []})["posts"])
+    for t in empty:
+        print(f"EMPTY SLOT {t:%Y-%m-%dT%H:%M:%SZ}")
+    print("Every slot is filled." if not empty else f"{len(empty)} empty slot(s) to the end of tomorrow (UTC).")
+    return 0
+
+
 def cmd_plan(propose):
     b = load(BATCH, None)
     if not b:
@@ -795,6 +826,10 @@ def cmd_plan(propose):
     for post in posts:
         at = when(post["when"])
         post = dict(post, caption=fill(post["caption"], post["key"]), _raw=post["caption"])
+        if (at.hour, at.minute) not in {(h, 0) for h in SLOTS_UTC}:
+            bad.append(f"post {post['n']} is set for {at:%H:%M} UTC, which is not a slot "
+                       f"({', '.join(f'{h:02d}:00' for h in SLOTS_UTC)} UTC): the posting routine runs only after a slot")
+            continue
         try:
             p, _ = gates(post, at, sim, need_card=False)
         except Stop as e:
@@ -926,6 +961,13 @@ def selftest():
             dict(good, caption="Our last 3 delivered orders arrived 1, 2 and 3 days after purchase. $7.99"), p) != [])
     finally:
         globals()["record_line"], globals()["deadline_line"] = real
+    noon = dt.datetime(2026, 11, 11, 12, tzinfo=dt.timezone.utc)
+    q = [{"when": "2026-11-11T15:00:00Z"}, {"when": "2026-11-12T15:00:00Z", "dropped": "x"}]
+    want("a filled slot is not open, a dropped post leaves its slot open, and a passed slot is never offered",
+         [f"{t:%m-%d %H}" for t in open_slots(noon, q)] == ["11-12 15"]
+         and open_slots(noon + dt.timedelta(hours=4), q[:1]) == [dt.datetime(2026, 11, 12, 15, tzinfo=dt.timezone.utc)]
+         and open_slots(noon, q[:1] + [{"when": "2026-11-12T15:00:00Z"}]) == [])
+    want("the slots are the charter's posts a day", len(SLOTS_UTC) == charter.limit("social_posts_max_per_day"))
     at = dt.datetime(2026, 9, 29, 15, tzinfo=dt.timezone.utc)
     hist = [{"at": "2026-09-29T14:30:00+00:00"}]
     want("30 minutes after the last post is refused", schedule_problems(at, hist, 60, 3) != [])
@@ -1097,6 +1139,8 @@ def main():
             return cmd_check()
         if a[:1] == ["plan"]:
             return cmd_plan("--propose" in a)
+        if a[:1] == ["slots"]:
+            return cmd_slots()
         if a[:1] == ["due"]:
             return cmd_due("--commit" in a)
         if a[:1] == ["stats"]:
