@@ -105,7 +105,8 @@ makes. That is "better", not "more of everything".
    an owner in the same spot was to stop the three weak ones and put everything on the one that carries the rest,
    and that deciding to stop is "some of the best money you ever spend". Recommendation: stop all four, and keep
    Facebook and Instagram only as the free place to try one product's Reel.
-3. **More of what sold.** Three listings made every sale and the balaclava made three. The next 28 days of
+3. **DONE 2026-11-10 (owner "Yes, as shown"; `docs/owner-decisions.md`, `docs/feedback-batch.md` "CARD 3"): more of
+   what sold.** As first written: three listings made every sale and the balaclava made three. The next 28 days of
    listing work goes to its family (the 3 pack went live today; its worn-in-the-snow photos are proposed in
    `docs/ebay-winning-listing-2026-11-10.md`) and to products whose selling rival ships from China, where our
    listings are shown 2.22 times a day against 1.20 (`docs/traffic.md`).

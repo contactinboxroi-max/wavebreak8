@@ -2552,3 +2552,27 @@ and the other choice ("All but Etsy": let Etsy run as planned to 2026-12-31), an
   (goal 5) is on its line.
 - **Left to the owner:** if Etsy's auto-renew is on, switch it off (a renewal is $0.20 a listing).
 - **Not changed:** the Etsy listings themselves, existing pins and posts, Facebook and Instagram, the Meta ads.
+
+## 2026-11-10: 28 days of listing work on what sold (owner: "Yes, card 3", then "Yes, as shown")
+
+Card 3 of the structure audit (`docs/structure-audit-2026-11-10.md`). For 2026-11-11 to 2026-12-08:
+1. **One product search run a day,** no second run for missing cards. The cap of 5 cards a day stays a cap.
+2. **A sibling of a seller first each morning:** the same kind of item from the same supplier as a listing that has
+   sold (today the grin balaclava, the manicure set and the steering wheel cover), at most 1 sibling card a day,
+   through every usual check and the $7.00 floor, and never a copy of a live listing.
+3. **Fixes in order:** the 7 of the 13 due whose rival ships from China or Hong Kong first, then the 5 with a US
+   rival and the 1 unknown. Each fix still needs what its dial says.
+4. **Unchanged:** the skip of products where a US seller is cheapest, the $7.00 floor, the photo and honesty checks.
+- **The evidence shown, read that day.** Test T1 (five a day): 20 new singles went out 2026-10-14 to 2026-10-27,
+  under the 28 it needed; without the oval watch's pay-per-click ad they were shown 2.4377 times a listing a day;
+  the older 26 fell from 6.9842 to 2.0843, under the bar of 3.4921, and the test's own rule for that is one run a
+  day. Test T2 (sold groups first): 2 listings in 14 days, under the 5 it needed, no winner. Both outcomes are in
+  `product data/brand_ab.json`. By where the rival ships from, last 28 days, the oval watch left out: China, 33
+  listings, median 1.71 showings a day and 6.2 views a listing; United States, 29 listings, 1.11 and 2.3.
+- **Told to the owner before the yes:** this rests on 5 sales, and "what sold will sell again" is not proven; the
+  $7.00 floor will refuse most single siblings (a single mask at $18.00 makes $3.47 at worst), so siblings will
+  mostly be packs; which siblings the suppliers offer was not checked, and some days there may be none. The other
+  choice shown was part 1 alone.
+- **Where it lives:** `docs/feedback-batch.md` ("CARD 3"), `product data/brand_ab.json`
+  (`c3-siblings-first-2026-11`, read 2026-12-08 with the $7.00 floor read), calendar `card3-fix-order`.
+- **Not changed:** the charter. Goal 3 still asks for at least 40 products checked a day and up to 5 cards.

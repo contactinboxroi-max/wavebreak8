@@ -25,6 +25,9 @@ at $10 to $50 with shipping, those selling under 4 a month first, owner "Yes pro
 stop the product research if 0 passed, or just 1, unless you ran out of API calls"):** when the
 list is used up it refills itself from the next best-scoring categories and goes on, until the
 day has 5 cards (cards confirmed earlier that day count) or eBay's reads run down to the reserve.
+**From 2026-11-11 to 2026-12-08: ONE run a day, no second run for missing cards (owner "Yes, as shown",
+2026-11-10, card 3; test T1's own rule, read that day: the older 26 listings fell to 2.0843 showings a day, under
+its bar of 3.4921).** The cap of 5 cards a day stays a cap, not a target. As it ran until then:
 After Claude's eye check, if fewer than 5 cards stand and reads remain, run `python scout.py daily
 --log` again: it looks only for the cards still missing. It adds one rule
 the owner set that day: **an eBay listing with fewer than 2 sales in the last 30 days is skipped
@@ -314,7 +317,35 @@ cp1252) and ran clean with `PYTHONUTF8=1` set.
    2026-12-30) more than the count of 20 sales by 2026-11-15. Since 2026-10-19 that count runs to
    2026-12-07 instead, so the Christmas window and the goal's own window now overlap rather than
    missing each other, which is part of why the date moved.
-   **TESTS T1 AND T2, 2026-10-14 TO 2026-10-27 (owner "Yes 1 to 6", 2026-10-12; registered in
+   **CARD 3, 2026-11-11 TO 2026-12-08: A SIBLING OF A SELLER FIRST (owner "Yes, card 3", then "Yes, as shown",
+   2026-11-10; `docs/owner-decisions.md`; registered in `product data/brand_ab.json` as
+   `c3-siblings-first-2026-11`).** It replaces T2's "groups first" check below, which read NOT ENOUGH LISTINGS
+   on 2026-11-10 (2 listings in 14 days). Each morning BEFORE the day's one run:
+   1. **Look for one sibling of a listing that has sold.** The sellers are `lifecycle.py`'s KEEP stage: today
+      `funny-face-balaclava-grin`, `manicure_set_18pc_green` and `steering-wheel-cover-38cm-grey`. A sibling is
+      the same kind of item from the same supplier (the same AliExpress item or store in the seller's product
+      file): another face or pack of the balaclava, another colour or size of the steering wheel cover, another
+      manicure set. Take the sellers in turn, one a day.
+   2. **Check it the usual way:** find an eBay listing that sells it (2 or more in 30 days, the speed rule) and
+      run `python scout.py item <eBay id> --log`. A design, size or colour that the US-located sellers in the
+      first 20 search results do not offer goes first (the 2026-11-01 preference, kept).
+   3. **At most 1 sibling card a day,** and it counts in the day's 5. The $7.00 floor and every check in step 3
+      are unchanged and never loosened for a sibling. A single mask at $18.00 makes $3.47 at worst, so most
+      siblings that pass will be packs.
+   4. **Never a copy of a live listing.** `dedupe.py` must pass, and a sibling that differs from a live listing
+      only by an option a buyer would expect to pick (a colour of the same cover) is not built as a second
+      listing: eBay's duplicate rule, and a policy hit on this account is terminal. Note it for the owner
+      instead.
+   5. **No sibling after about 15 minutes of looking:** write "no sibling today" with the seller's key in
+      `product data/batch_log.md` and go on to the normal run. Some days there is none.
+   **Fixes, the same 28 days:** a listing whose selling rival ships from China or Hong Kong gets its fix step
+   before one whose rival ships from the United States (rival's country: `t.country` in
+   `product data/diagnosis/2026-11-08/twins.json`, or `python twin_gap.py` for a newer listing). The 13 due on
+   2026-11-10, in order: `travel-underwear-bag-yellow`, `fan-blade-puller-kit`, `ac-service-port-caps-brass-pair`, `heated-steering-wheel-cover-12v-black`, `false-nail-tips-coffin-xxl-504pc`, `o-ring-assortment-270pc-green`, `iron-powder-rust-remover-100ml` (China, the last one Hong Kong); then
+   `heart-bracelet-braided-red`, `cross-leather-bracelet-gold`, `ocean-wave-projector-usb`, `christmas-table-runner-poinsettia-150cm`, `meat-scraper-fat-trimmer-2pc`, `door_draft_stopper_36in_black` (US, the last one unknown). Each fix still needs what its dial
+   says. Read on 2026-12-08 with the $7.00 floor read (calendar `floor-7-readout`).
+   **TESTS T1 AND T2, 2026-10-14 TO 2026-10-27, BOTH READ 2026-11-10 AS NOT ENOUGH LISTINGS (outcomes in
+   `product data/brand_ab.json`); T2's check below ended that day.** (owner "Yes 1 to 6", 2026-10-12; registered in
    `product data/brand_ab.json` as `t1-five-a-day-2026-10` and `t2-sold-groups-first-2026-10`).**
    T1: no day is skipped, and the search runs again for missing cards while eBay reads remain, up
    to 5 cards a day; nothing else changes. T2: each morning BEFORE the normal run, check the rows

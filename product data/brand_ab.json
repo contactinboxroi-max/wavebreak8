@@ -1260,6 +1260,36 @@
    ],
    "win_rule": "No pitch leads only if both of its Reels have a longer average watch time than both of today's ending Reels. The no pitch cuts are about 4 seconds shorter, so watch time is also read as a share of length. Anything less is NO DIFFERENCE.",
    "kill_condition": "A Reel removed by Meta, or a claim found untrue to the record: drop that Reel and say so."
+  },
+  {
+   "id": "c3-siblings-first-2026-11",
+   "status": "REGISTERED",
+   "surface": "ebay",
+   "registeredOn": "2026-11-10",
+   "type": "dated measurement with a decision rule (not a test: products differ between the groups)",
+   "readAfter": "2026-12-08",
+   "readRule": "Read 2026-12-08 from lifecycle.py's live read and sales_report.py: for new singles published 2026-11-11 to 2026-12-08, sales, and showings and views per listing-day over each listing's days live, pooled per group.",
+   "question": "Do siblings of the listings that sold (same supplier, same kind of item) sell or get seen more than other new singles published the same days?",
+   "why": "Card 3 of docs/structure-audit-2026-11-10.md, owner 'Yes, card 3' then 'Yes, as shown', 2026-11-10. Hormozi: more of what sold before anything new. All 5 sales since 2026-09-24 came from 3 listings; T2's wider version (whole eBay categories first) produced 2 listings in 14 days and read NOT ENOUGH LISTINGS.",
+   "change": "docs/feedback-batch.md, 'CARD 3': each morning before the day's one run, look for one sibling of a seller and check it with scout.py item; at most 1 sibling card a day; one search run a day; fixes go first to listings whose rival ships from China or Hong Kong. The $7.00 floor, dedupe.py and every check are unchanged.",
+   "one_variable": "THE SOURCE OF THE PRODUCT ONLY (a seller's sibling against the normal list), on the same days under the same rules. Products, prices and seasons differ, so a lead is a lead, not proof.",
+   "arms": [
+    "A: sibling cards (batch_log.md and the card's summary say which seller it is a sibling of)",
+    "B: every other new single published the same days"
+   ],
+   "arms_note": "The three sellers themselves are in neither group. funny-face-balaclava-3pack (live 2026-11-09, before the window) is read beside Group A, not in it.",
+   "primary_metric": "sales per listing, then showings per listing-day, pooled per group",
+   "secondary_metrics": [
+    "views per showing",
+    "sibling cards found per morning looked (batch_log.md 'no sibling today' lines)",
+    "how many siblings the $7.00 floor refused",
+    "fix steps done in the China and Hong Kong group against the US group"
+   ],
+   "win_rule": "Group A has at least 1 sale and Group B's sales per listing are lower, or with no sale in either group Group A's pooled showings per listing-day are at least 1.5 times Group B's, with at least 5 listings in Group A. Then Claude proposes keeping siblings first, for one yes. A pass is a lead on a handful of listings, never proof.",
+   "kill_condition": "Fewer than 5 sibling listings published by 2026-12-08 -> NOT ENOUGH LISTINGS, no rule; say how many mornings found no sibling and how many the floor refused. If 7 mornings in a row find no sibling, stop looking and tell the owner the three sellers' families are used up.",
+   "listing_set": [],
+   "listing_set_note": "Filled at the read from tickets.jsonl: NEW_LISTING cards redeemed 2026-11-11 to 2026-12-08, split by the card's sibling note.",
+   "results": null
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",

@@ -1651,7 +1651,7 @@
    "goal": "profit",
    "what": "Read 28 days of the $7.00 floor: cards, sales and profit, against 2.8 cards a week",
    "why": "Owner \"Yes, $7, Nov 10\", 2026-11-06. Higher-profit products have not yet been shown to sell, and the floor pulls against 20 sales by 2026-12-07.",
-   "then": "From batch_log.md, tickets.jsonl and sales_report.py: passes a week, cards published, their sales and net, against the same 28 days of $3 listings before it. Say plainly whether higher-profit listings sell. The owner decides keep, raise or lower; lowering is the owner's word only. Also the charter's review of both limits.",
+   "then": "From batch_log.md, tickets.jsonl and sales_report.py: passes a week, cards published, their sales and net, against the same 28 days of $3 listings before it. Say plainly whether higher-profit listings sell. The owner decides keep, raise or lower; lowering is the owner's word only. Also the charter's review of both limits. Read card 3 in the same sitting (brand_ab c3-siblings-first-2026-11, python _read_experiments.py): siblings of the sellers against the other new singles of 2026-11-11 to 2026-12-08, the mornings with no sibling, and the fixes done by rival country.",
    "repeat_days": null,
    "done": false
   },
@@ -2092,9 +2092,19 @@
    "id": "structure-audit-cards",
    "due": "2026-11-14",
    "goal": "profit",
-   "what": "Put the five open owner cards of the 2026-11-10 structure audit on the 2026-11-15 decision page (cards 1 and 2 were approved and done 2026-11-10)",
+   "what": "Put the four open owner cards of the 2026-11-10 structure audit on the 2026-11-15 decision page (cards 1, 2 and 3 were approved and done 2026-11-10)",
    "why": "Owner asked 2026-11-10 for the store's structure and workflows to be checked against the profit goal with Hormozi's ideas (docs/structure-audit-2026-11-10.md). Its cards change the charter, money or the account, so each needs the owner's yes.",
-   "then": "On the nov15-decision-page, beside each matching decision: card 3 (28 days of listing work on the balaclava family and rivals that ship from China), card 4 (US stock, costed at the US rivals' price), card 5 (eBay selling limit or fewer units a listing), card 6 (no necklace Priority ad on 2026-11-14 unless a necklace sold), card 7 (the cold email routine's Gmail access). Re-read every number first. Mark done when the owner has answered.",
+   "then": "On the nov15-decision-page, beside each matching decision: card 4 (US stock, costed at the US rivals' price), card 5 (eBay selling limit or fewer units a listing), card 6 (no necklace Priority ad on 2026-11-14 unless a necklace sold), card 7 (the cold email routine's Gmail access). Re-read every number first. Mark done when the owner has answered.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "card3-fix-order",
+   "due": "2026-11-11",
+   "goal": "feedback-runway",
+   "what": "Do the 13 listing fixes due, the 7 whose rival ships from China or Hong Kong first (card 3)",
+   "why": "Owner 'Yes, as shown', 2026-11-10 (card 3, docs/owner-decisions.md): listings against China sellers were shown 1.71 times a day and got 6.2 views a listing in 28 days, against 1.11 and 2.3 for listings against US sellers.",
+   "then": "python lifecycle.py for each listing's fix kind. First, in this order: travel-underwear-bag-yellow, fan-blade-puller-kit, ac-service-port-caps-brass-pair, heated-steering-wheel-cover-12v-black, false-nail-tips-coffin-xxl-504pc, o-ring-assortment-270pc-green, iron-powder-rust-remover-100ml. Then: heart-bracelet-braided-red, cross-leather-bracelet-gold, ocean-wave-projector-usb, christmas-table-runner-poinsettia-150cm, meat-scraper-fat-trimmer-2pc, door_draft_stopper_36in_black. One fix a listing, each shown to the owner as its dial says (docs/rules). A fix that comes due later in the window follows the same order (rival's country: product data/diagnosis/2026-11-08/twins.json, or python twin_gap.py). Mark done when all 13 have had their step or the owner has said no to it.",
    "repeat_days": null,
    "done": false
   }

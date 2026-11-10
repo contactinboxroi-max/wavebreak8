@@ -26,7 +26,9 @@ machine that has the keys.
 - The same day the owner approved two of its cards. Card 1: goal 5 is judged on kept profit (eBay profit minus
   Meta ads and the rows in `product data/outside_spend.json`; add a row the day a session spends money on a tool).
   Card 2 ("Yes, stop all four"): Etsy work, Pinterest pins, cold emails and Amazon are stopped; 1 post a day, the
-  eBay post at 15:00 UTC. Five cards remain for the 2026-11-15 page.
+  eBay post at 15:00 UTC. Card 3 ("Yes, as shown"): for 2026-11-11 to 2026-12-08 the daily search runs once, a
+  sibling of a listing that sold is looked for first, and fixes go first to listings whose rival ships from China
+  (`docs/feedback-batch.md`, "CARD 3"; calendar `card3-fix-order`). Four cards remain for the 2026-11-15 page.
 - Found and not fixed: `python meta_post.py --selftest` fails since the white necklace listing ended on 2026-11-07
   ("daughter-love-knot-necklace-card is not live"), because the gift page's list still names it. The live gift page
   may still link to that ended listing; a page change is shown to the owner first.
