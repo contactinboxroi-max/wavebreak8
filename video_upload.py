@@ -90,6 +90,10 @@ VIDEO_MAP = {
     "daughter_black_card": {"mp4": "../footage/daughter-love-knot-necklace-black-card/other-seller_1005005628383920_1100152740089_mp4.mp4",
                             "key": "daughter-love-knot-necklace-black-card",
                             "title": "To My Daughter Love Knot Necklace"},
+    # ADDED 2026-11-10: the tree projector's mascot Reel from the supplier clip; owner watched it:
+    # "I approve the cuts and the Christmas tree reel" (diary video-usb-christmas-tree-projector).
+    "tree_projector": {"mp4": "../reels/tree_projector_reel.mp4", "key": "usb-christmas-tree-projector",
+                       "title": "USB Christmas Tree Projector"},
 }
 
 

@@ -2491,3 +2491,14 @@ Same day (owner: "posts removed"): pin 1124774075720841745 marked removed, Insta
 in the charter (`delivery`, `meta-posts`), which also failed autopilot's selftest; now `orders-arrive` and
 `meta-clicks`. The stage file read 170 problems from a read taken while eBay's call limit was spent; a fresh
 `lifecycle.py --live` reads 0.
+
+## 2026-11-10: the overdue diary cleared, the projector's video, four test Reels (owner: "Clear the overdue list", "Cut the reels", "I approve the cuts and the Christmas tree reel")
+
+The 27 overdue diary items were read and recorded the same day; each item's `outcome` in the calendar holds its
+numbers. Two tests moved on their own rules: T3's title half takes no new listings (showings ratio 0.77 on 10
+listings), and the carousel design test closed with no difference (classic stays). The tree projector's listing
+video (`tree_projector`, 14.8 s, end card "One Christmas picture.") is on 960148410338, videoId
+c53c650b1a10acf31546a8c8fffe35da. Four fifth-cut Reels carry two tests at once (`reels-named-buyer-2026-11`,
+`reels-no-pitch-2026-11`): posts 200 to 203, 15:00 UTC on 2026-11-12 to 2026-11-15, read 2026-11-22 (diary
+`reels-tests-readout`). Found in passing and not changed: post 165 (ebay-store-homes, 2026-11-07) was never posted
+and still sits in the batch, where `meta_post.py plan` refuses it.

@@ -1516,7 +1516,9 @@
    "why": "Owner, 2026-10-01: a new listing goes live before its video, and the video is added when it is made.",
    "then": "Make a mascot video (compose_video.py reel) from the supplier clip it records, read its contact sheet, have the owner watch it, then video_upload.py <job> --stage and video_attach.py <job> --commit (docs/video.md). video_audit.py is the only proof. Mark this done.",
    "repeat_days": null,
-   "goal": "orders-arrive"
+   "goal": "orders-arrive",
+   "done": true,
+   "outcome": "2026-11-10: owner watched reels/tree_projector_reel.mp4 and said 'I approve the cuts and the Christmas tree reel'. Staged as videoId c53c650b1a10acf31546a8c8fffe35da and attached with video_attach.py tree_projector --commit (MEDIA dial); GetItem and video_audit.py both show it on 960148410338."
   },
   {
    "id": "returns-line-day2",
@@ -1807,7 +1809,8 @@
    "why": "Owner \"Reels ideas 5 and 3\", 2026-11-07 (docs/reels-findings-2026-11-06.md items 5 and 3). Six saves agree on a narrow opening; the earlier test could not read (1 to 4 accounts a post). Viewers leave after 3.2 to 4.6 seconds.",
    "then": "Runs together with reels-no-pitch-test on the same cuts (owner \"run both\", 2026-11-07): every Reel carries one opening arm and one ending arm, rotated (named buyer with pitch, today's opening without pitch, named buyer without pitch, today's opening with pitch, then again) so each test has half the Reels each way. Register both in product data/brand_ab.json (this one: one variable, the opening; arms: named buyer and problem against today's opening; read by average watch time and reach, 7 days after the last test Reel). Each post's tests field names both arms, 'opening: <arm> | ending: <arm>, ...', so each read picks its own. Cut the week's Reels from the footage library (python footage.py summary) or scenes made with code or AI within charter goal 7, words inside the safe area (docs/marketing/meta.md 4b), no voice unless the owner says yes. The owner watches the cuts first. Mark done when the cuts are in the batch.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-10: four cuts made, watched and approved by the owner, in the batch as posts 200 to 203 (2026-11-12 to 2026-11-15, 15:00 UTC). Test reels-named-buyer-2026-11 registered, read 2026-11-22."
   },
   {
    "id": "owner-ai-label-check",
@@ -1850,7 +1853,8 @@
    "why": "Owner \"Yes, but I'm not buying samples for now. Scenes should be either copied, or created (code or gen AI)\", 2026-11-07, after docs/marketing/organic-research-2026-11.md: the 5 high view unpaid necklace Shorts show no price, discount or end card; the 2 low ones end on a pitch. Owner \"run both\", 2026-11-07: starts with the 2026-11-09 cuts together with reels-named-buyer-test, not after it (meta.md rule 3's one exception). The risk told: if openings and endings affect each other the reads blur; small, since most viewers leave at 3.2 to 4.6 seconds, before the ending, which is also why this test may move watch time little and show more in visits.",
    "then": "Done on the same cuts as reels-named-buyer-test, in its rotation (see there). Register the test in product data/brand_ab.json (one variable: the video's ending; arms: today's ending with the price line and sales end card, against no price and no sales end card; captions unchanged, claims on both arms per meta.md rule 7k). Cut the week's Reels half each way from the footage library (python footage.py summary: supplier and twin videos that show what ships, buyer photos labelled as a buyer's), or scenes made with code or AI within charter goal 7 (an AI-made product ends on its real photo, with no price on it). Copy a scene's idea from a video that worked, never another seller's or creator's footage (docs/owner-decisions.md, 2026-11-07). The owner watches the cuts first. Read 7 days after the last test Reel: average watch time and reach, and outside-eBay views of each listing in the 3 days after its Reel (analytics_report.py). Mark done when the cuts are in the batch.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-10: on the same four cuts, posts 200 to 203. Test reels-no-pitch-2026-11 registered, read 2026-11-22."
   },
   {
    "id": "black-card-budget-move",
@@ -2047,6 +2051,16 @@
    "done": true,
    "last_read": "2026-11-10",
    "outcome": "PAID 2026-11-10. Tracking YT2631421606009784 uploaded 08:05 UTC (owner: \"update tracking number\"), CompleteSale Success and eBay's order re-read shows it; ship-by was 2026-11-11. Note card 023f30cf drafted, waiting for the owner's yes. The 3 pack shows nine photos on the live listing; verify.py IN SYNC. The 5,000 calls: the store pane's goals reading costs 93 Trading calls and ran every 30 minutes (4,464 a day from one session); mod_status.goals now reuses a reading for 3 hours (owner: \"Fix 3\")."
+  },
+  {
+   "id": "reels-tests-readout",
+   "due": "2026-11-22",
+   "goal": "meta-clicks",
+   "what": "Read the two Reel tests (reels-named-buyer-2026-11, reels-no-pitch-2026-11) on posts 200 to 203",
+   "why": "Owner 'Cut the reels' and 'I approve the cuts', 2026-11-10. Two Reels an arm, different products: a lead, never a finding.",
+   "then": "Per post 200 to 203: Instagram average watch time and reach (meta_post.py per-post insights), and views from outside eBay of each listing in the 3 days after its Reel (analytics_report.py). Apply each test's win_rule in product data/brand_ab.json; read the no pitch arm's watch time also as a share of the cut's length (18.1, 11.6, 13.3 and 12.1 s). Tell the owner in plain words, close both tests, mark done.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
