@@ -221,7 +221,7 @@
   },
   {
    "id": "pinterest-standard-access-check",
-   "due": "2026-11-07",
+   "due": "2026-11-17",
    "what": "Check whether Pinterest has granted Standard access to app 1594926 (applied 2026-09-26; not granted when read 2026-10-04, no email from Pinterest since the 2026-09-26 acknowledgement; the owner submitted a support ticket through help.pinterest.com the same day, with the 403 code 29 error; Pinterest answers by email to the owner's Gmail). READ 2026-10-10 in the owner's Gmail: Pinterest declined the request on 2026-10-05 (pinbot email; the support reply from Omaira the same day said the video showed the sign-in but not the app using Pinterest, docs/marketing/growth_sop.md); support closed the ticket unanswered (its survey email came 2026-10-10); no new submission since. The third demo video is the owner's to record and submit (docs/marketing/pinterest_demo_3.md).",
    "why": "Owner, 2026-09-26: no pins by hand, posting waits for approval. Until then pins go out only through Metricool, at most 20 a month (owner 2026-10-03), and goal 6's 2-a-day count waits.",
    "then": "Read the owner's Gmail for Pinterest's answer. Not submitted yet: remind the owner of the third demo video (docs/marketing/pinterest_demo_3.md) in one line and move due 7 days on. Submitted, no answer: move due 7 days on, say nothing else. Granted: show the owner (1) creating the 5 new boards through marketing_pins_post.py --create-board, one yes, and (2) the first dry-run batch of 2 to 3 singles; post only on the owner's go, per docs/marketing/growth_sop.md.",
@@ -229,8 +229,8 @@
    "done": false,
    "goal": "pin-attention",
    "last_result": "2026-10-05: REJECTED a second time (email from pinbot and Pinterest support). The demo showed the sign-in but not the app using Pinterest. Next: the owner records the third demo (docs/marketing/pinterest_demo_3.md) and resubmits; check for the answer after that.",
-   "last_read": "2026-11-01",
-   "outcome": "Read 2026-11-01 in the owner's Gmail: nothing from Pinterest since 2026-10-24. Still declined, not resubmitted; the third demo video (docs/marketing/pinterest_demo_3.md) is the owner's, reminded in one line 2026-11-01."
+   "last_read": "2026-11-10",
+   "outcome": "2026-11-10: nothing from Pinterest since the 2026-10-05 decline (only the October newsletter, 2026-10-15). Owner reminded of the third demo video."
   },
   {
    "id": "canada-test-policy-check",
@@ -371,14 +371,14 @@
   },
   {
    "id": "ebay-growth-check-reply",
-   "due": "2026-11-07",
+   "due": "2026-11-17",
    "what": "Follow up eBay's Application Growth Check (raise the Buy Browse limit from 5,000 a day; ask for getItems). READ 2026-10-10 in the owner's Gmail: eBay Developer Support answered incident 261002-000054 on 2026-10-03 that they are checking with the eBay business team and will keep us informed; no answer since. The live limit read the same day is still 5,000 calls a day (5,170 counted, 0 left, resets 07:00 UTC). The owner's follow-up by email was REJECTED twice (sent 2026-10-18 05:38 UTC and 2026-10-19 08:22 UTC from hugi.liron@gmail.com; each answered within a minute 'Error Response: sender is not in contact or cc list', 'Please reply with the same email address that is used to open ticket'), although the 2026-10-02 email update from the same address was accepted. So it has NOT reached eBay. The owner then posted it on the ticket itself at https://developer.ebay.com/my/support/tickets on 2026-10-19 (owner: \"it's added\"); the ticket reads In Progress. That is the route for any later follow-up, not email.",
    "why": "Owner submitted it 2026-10-02 in the developer portal (eBay incident 261002-000054, answer promised in 1 to 2 business days, reply by email to _EDP_CSPORTAL@dts.ebay.com between the marker lines) (Support, Application Growth Check, purpose Increase My Call Limit, 25,000 a day asked). The daily batch stops at eBay's 5,000 Browse reads (4,960 used 2026-10-02), about 140 products checked a day, which caps goal 3's new listings. Since the same night the app is SUBSCRIBED to Marketplace Account Deletion notifications (endpoint https://wavebreak8.pages.dev/ebay-deletion), no longer exempt; the form says this is required.",
    "then": "Read eBay's answer in the owner's Gmail (eBay Developer Support, incident 261002-000054; the developer portal's Support, My Tickets shows the same). Read the limit live: GET /developer/analytics/v1_beta/rate_limit/?api_name=browse&api_context=buy (scout.check_quota). If raised, say the new limit; if eBay asked questions, draft the answers for the owner. Mark this done. Still being checked and the limit unchanged: move due 7 days on.",
    "repeat_days": null,
    "goal": "feedback-runway",
-   "last_read": "2026-11-01",
-   "outcome": "Read 2026-11-01: no reply since eBay Developer Support's 2026-10-24 email ('checking with our eBay business team'); the Browse limit reads 5,000 (scout.quota, 2026-11-01)."
+   "last_read": "2026-11-10",
+   "outcome": "2026-11-10: eBay's last answer is 2026-10-24, still checking with the business team. Live limit still 5,000 a day."
   },
   {
    "id": "video-steering-wheel-cover-38cm-grey",
@@ -433,8 +433,9 @@
    "why": "At the pace of the 10 days to 2026-10-04 the $13,000 is reached around 2026-11-14, at 5 new listings a day around 2026-10-30 (docs/owner-decisions.md 2026-10-04). The daily message reads the limit live every morning.",
    "then": "If the daily message shows the limit raised, mark this done. If not, show the owner a card to lower stock to 2 per listing (roughly doubles the room) and wait for the yes.",
    "repeat_days": null,
-   "done": false,
-   "goal": "feedback-runway"
+   "done": true,
+   "goal": "feedback-runway",
+   "outcome": "2026-11-10: not raised ($13,000 and 1,100 units). Use today is $5,364.85 and 264 units, 41% and 24%, so the stock cut to 2 per listing is not needed now; the daily message shows the limit every morning. Owner told."
   },
   {
    "id": "meta-data-access-renewal",
@@ -574,7 +575,8 @@
    "then": "Per half, pooled after-to-before ratio (price half: views per listing-day, title half: showings per listing-day) and the photo-fix group's ratio. A half at 1.0 or lower stops taking new listings, once it has 60 (price) or 40 (title) listing-days since its fixes. Fewer than 4 listings in a half by 2026-11-03 -> NOT ENOUGH LISTINGS. Tell the owner in plain words. Mark this done.",
    "repeat_days": null,
    "last_read": null,
-   "outcome": null
+   "outcome": "2026-11-10 (5 days late), eBay traffic from each fix date to 2026-11-09 against the saved 28 days before. Title half: 10 listings, 92 listing-days, showings a day 1.250 against 1.618 before, ratio 0.77 (0.45 on the 6 with no ad move); at 1.0 or lower with 40 or more listing-days, so by its rule the title half takes no new listings. Its views ratio is 1.47. Price half: 3 listings (tool roll, windshield wand, steam brush; the peacock is read apart), fewer than 4: NOT ENOUGH LISTINGS; views ratio 0.67 on 42 listing-days. Photo group: 7 listings, 105 listing-days, showings ratio 0.55, views 1.10. Showings fell in every group, the title half least. Final read 2026-11-15.",
+   "done": true
   },
   {
    "id": "t3-first-fixes",
@@ -934,13 +936,13 @@
   },
   {
    "id": "etsy-burst-day2",
-   "due": "2026-11-07",
+   "due": "2026-11-17",
    "goal": "etsy-first-sale",
    "what": "Day 2 of the Etsy burst: ten Hanukkah games and activities, then publish",
    "why": "The demand-led half of the burst. In the Jewish holiday printables niche, games and activities show the strongest view counts measured on 2026-10-24: a Hanukkah bingo listing at 2,671 views, a Rosh Hashanah kids craft at 5,963. The ten kits on day 1 are the design-led bet; these ten test whether format beats design.",
    "then": "Build ten games and activity printables (bingo sets, memory match, dreidel scorecards, colouring and activity packs) in the same design system, show them in one reply with prices, and on the owner's yes publish them one at a time and add their ids to product data/etsy/listings.json. Stop at ten for the day.",
    "repeat_days": null,
-   "outcome": "Held 2026-10-25 by the owner ('Hold burst'), on Claude's advice: 18 live Etsy listings had about 10 views between them, so covers, not count, hold the line back. Comes back once the owner's own photos are on the covers (etsy-own-photos); ask the owner again then, do not build before. 2026-11-01: still held, no owner photos yet (etsy-own-photos); due moved to 2026-11-07 to sit with the photo check."
+   "outcome": "Held 2026-10-25 by the owner ('Hold burst'), on Claude's advice: 18 live Etsy listings had about 10 views between them, so covers, not count, hold the line back. Comes back once the owner's own photos are on the covers (etsy-own-photos); ask the owner again then, do not build before. 2026-11-01: still held, no owner photos yet (etsy-own-photos); due moved to 2026-11-07 to sit with the photo check. 2026-11-10: still held, no owner photos yet; due moved to 2026-11-17 with the photo check."
   },
   {
    "id": "etsy-burst-day3",
@@ -955,14 +957,14 @@
   },
   {
    "id": "etsy-weekly-read",
-   "due": "2026-11-07",
+   "due": "2026-11-17",
    "goal": "etsy-first-sale",
    "what": "Read Etsy views and favourites for every live kit and change one element per listing",
    "why": "The loop that makes the line improve instead of accumulating listings. Views and favourites are readable with the API key alone. A median new Etsy listing gets no views, so the first job is to tell invisible listings from ignored ones.",
    "then": "Read each listing id in product data/etsy/listings.json and print views and favourites. Classify each: invisible (no views) gets new tags and a new cover, seen but ignored (views, no favourites) gets a new price or cover, wanted (favourites) gets a clearer description and file list. Change one element only, retire a design after two failed changes, and write the outcome in the journal so the next design starts from it. Record the total attention spent on the owner that week against the 60 minute cap.",
    "repeat_days": 7,
-   "last_read": "2026-11-01",
-   "outcome": "Read 2026-11-01: 18 live designs, 20 views, 0 favourites, 0 sales. Invisible (0 views, new tags and cover due): ivory-gold-star, white-sage-dreidel, ivory-navy-gift, ivory-gold-nights, hanukkah-bingo-gold, hanukkah-bingo-sage, eight-nights-navy, eight-nights-gold, blessings-navy. Seen, no favourites (new price or cover due): ivory-navy-star 1, white-slate-dreidel 1, ivory-gold-gift 8, white-slate-coin 1, white-sage-coin 1, ivory-navy-dreidel 2, hanukkah-bingo-navy 2, blessings-gold 1, hanukkah-table 3. No change made: covers wait on the owner's photos (2026-10-25), and a tag or price change is COPY ask, so it waits for the owner's yes. Owner attention this week: none spent."
+   "last_read": "2026-11-10",
+   "outcome": "2026-11-10: 18 listings, 24 views (20 on 2026-11-01; +4, all on blessings-navy), 0 favourites, 0 sales; 8 with no views, 10 seen with no favourite. No change made: covers wait for the owner's photos, tags and prices need the owner's yes and the desktop (no Etsy write key in the cloud)."
   },
   {
    "id": "wb8-mod-loads-check-2026-10-25",
@@ -993,7 +995,9 @@
    "what": "Stop check: do the looks and gift rows the daily search reads first still pass?",
    "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 2: the search reads looks and gift categories first and household utility last (scout.tier, docs/feedback-batch.md step 2). The stop rule was set before any data.",
    "then": "Count the batch log's PASS and FAIL lines from 2026-10-25 whose eBay row is in a scout.LOOKS_CATS category (cat_scores' join of demand_scan rows to log lines). With 100 or more checked and fewer than 1 in 40 passing, remove the tier sort and tell the owner in plain words; otherwise keep it and say the count. Mark this done.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "2026-11-10: 218 lines checked in the looks and gift categories since 2026-10-25, 12 passed, 1 in 18.2 (209 distinct products, 1 in 17.4). Not under 1 in 40, so the tier sort stays."
   },
   {
    "id": "looks-first-readout",
@@ -1069,14 +1073,14 @@
   },
   {
    "id": "etsy-own-photos",
-   "due": "2026-11-07",
+   "due": "2026-11-17",
    "goal": "etsy-first-sale",
    "what": "Etsy covers from the owner's own photos: ask once, then compose the covers when the photos arrive",
    "why": "Audit 2026-10-25: pale flat renders, no photo of the tags in use. Owner chose 'Recommended' (their own photos over stock mockups), 2026-10-25. Fits goal 9's weekly loop (no views gets a new cover) and its 20 minute owner week.",
    "then": "If no photos have arrived, remind the owner in one line of the shot list given 2026-10-25. When they arrive: crop to 2000 x 2000 for the cover, keep the design in focus, no faces, and put each on its listing as the new first photo with etsy_publish.replace on the desktop. Record the change for the weekly read.",
    "repeat_days": null,
-   "last_read": "2026-11-01",
-   "outcome": "2026-11-01: no photos yet; reminded the owner in one line of the 2026-10-25 shot list. Next look with the Etsy weekly read on 2026-11-07."
+   "last_read": "2026-11-10",
+   "outcome": "2026-11-10: no photos yet; owner reminded."
   },
   {
    "id": "meta-ads-question-2026-11-15",
@@ -1118,7 +1122,9 @@
    "what": "Read the carousel design test (classic, studio, label) and tell the owner which look leads, if any",
    "why": "Owner 'Yes 1 and two', 2026-10-25: test meta-carousel-design-2026-10 in product data/brand_ab.json, carousels rotating three looks from 2026-10-26 12:00 to 2026-11-06 23:00 UTC.",
    "then": "After 23:05 UTC, read each test carousel's Instagram reach, saves, shares and views (meta_post.py per-post insights), group by the job's style, apply the win rule in brand_ab.json, and tell the owner in plain words with the numbers. Propose the winner as the default look for a yes; until then classic stays. The carousel routine's prompt then drops the rotation.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "2026-11-10: no look leads. Median Instagram reach 2 for classic (15 posts with numbers), studio (14) and label (15); total reach 28, 30, 34; 0 saves and 0 shares in every arm; 5 removed posts have no numbers. Classic stays. Reach was read to date, not at exactly 72 hours."
   },
   {
    "id": "recount-readout",
@@ -1127,7 +1133,9 @@
    "what": "Read the two loosened photo check rules (parts for a named brand, the same item in a smaller count) and tell the owner",
    "why": "Owner 'yes both', 2026-10-26 (docs/owner-decisions.md): compatible parts and scout.py recount, with a 14 day read.",
    "then": "From batch_log.md and scout_eye.jsonl since 2026-10-27: how many products qualified under each rule, how many became cards, published, sold, returned, and any brand owner removal. Propose keep, change or stop, for a yes.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "2026-11-10: smaller count rule: 0 products qualified since 2026-10-27 (4 tried on 2026-10-28, all failed on pack). Parts for a named brand: 2 reached a verdict, 1 passed on the owner's Apple Watch band exception, published 2026-10-28 as 960125991774, no sale, return or removal on record. Proposed to the owner: keep both."
   },
   {
    "id": "search-direction-readout",
@@ -1136,7 +1144,9 @@
    "what": "Read the search direction change ($10 to $50 only, slow sellers first) and tell the owner",
    "why": "Owner 'Yes proposal', 2026-10-26 (docs/owner-decisions.md), under goal 3's 1 in 20 rule.",
    "then": "From batch_log.md since 2026-10-27, best-seller rows only: pass rate for rows selling under 4 a month and for faster rows, and cards, published, sold and returned by band. If the slow rows pass under 1 in 30, say so and propose going back to the old order (scout.SLOW_SELL); else propose keeping it, for a yes.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "2026-11-10: best-seller rows since 2026-10-27, by product: under 4 a month 10 of 197 passed (1 in 19.7); 4 or more a month 8 of 187 (1 in 23.4). 18 cards, 15 live, no sale on record. Slow rows are not under 1 in 30: proposed to the owner to keep the order."
   },
   {
    "id": "expedited-5day-test",
@@ -1299,7 +1309,8 @@
    "why": "Runs of 2026-10-28 to 10-30 stopped at the 25 cap; look-alikes passed the eye 5 of 69 under it. Expected about 1 more card a day where the list reaches the cap.",
    "then": "From product data/scout_eye.jsonl, 2026-11-02 to 2026-11-08: for each day, the look-alike records in file order; count the 26th to 40th and how many passed, and the days that reached 40. If they pass under 1 in 30, set scout.LOOKALIKE_EYE back to 25 and tell the owner in one line; otherwise keep it and report cards and sales from those products.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-10: 58 look-alike records on 2026-11-02 to 2026-11-08, 5 passed; the busiest day had 13, so no day reached a 26th record. The raise to 40 has not been tested; LOOKALIKE_EYE stays 40."
   },
   {
    "id": "gift-ad-test-decide",
@@ -1353,7 +1364,8 @@
    "why": "Owner 'yes go ahead with 3, 4 and 5', 2026-11-01: six Gmail drafts made, not sent (to hello@thenorthernprepster.com, athoughtfulplaceblog@gmail.com, hello@thegritandpolish.com, plus templates A, B and C with no recipient). The owner sends them. Most bloggers' 2026 pitch windows ran mid September to October, so expect little. 2026-11-04 (owner 'fix the dates and links but I want no manual work'): Claude updated the three addressed drafts in Gmail: a real line from each writer's own guide (Cathy: thegritandpolish.com/blog/gifts-for-50-and-under, 2025-11-25; Courtney: athoughtfulplaceblog.com/gift-guide-under-fifty-dollars, 2024-11-13, as her 2019 'for her under 50' guide was too old; Jayme: thenorthernprepster.com/2026/10/best-christmas-gifts-for-her-2026), signed Liron, delivery from Browse that day (watches and rose 2026-11-18 to 11-20, order by December 7; necklace and bracelet 2026-11-17 to 12-07, order by November 21), and 'send anything you need' narrowed to 'photos or any details' (no samples). The Gmail connector wraps EVERY link it saves in a google.com/url redirect (plain https, a bare domain, an HTML anchor and an entity-escaped address were all tried and all wrapped), so each draft shows the clean address as the link text and the click goes through Google's redirect. Not sent as of 2026-11-04.",
    "then": "Search Gmail for replies from those three addresses and any the owner added. Tell the owner in one line who answered. Never reply for the owner, never offer a free sample (the owner's money). Mark done.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-10: the three emails were sent 2026-11-04 17:05 UTC; no reply from any of the three addresses."
   },
   {
    "id": "gift-pins-round2",
@@ -1363,7 +1375,8 @@
    "why": "Owner 'yes go ahead with 3, 4 and 5', 2026-11-01. Pinterest favours fresh pins over repeats, and the order by date is 2026-11-21, so a second round has to go out by about 2026-11-12 to matter.",
    "then": "Gift page no longer a sales path (owner \"1\", 2026-11-06): read the five gift pins' clicks as before and tell the owner, but any new pin links straight to the gift's eBay listing, never the gift page. Read each pin in docs/marketing/pinterest_posted.json with style 'gift-page' through pinterest_metrics.py (impressions, outbound clicks, saves since posting). Propose to the owner, one line each: a new pin (different photo from the product's own images, new title, same gift page anchor link) for every gift with an outbound click; none for gifts with 0. At most 3 pins a day (docs/marketing/growth_sop.md). On a yes, post as gift-pins-day2 did and record it. Mark done.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-10 (2026-10-28 to 2026-11-09): four gift pins read 3 views each; the roman watch pin has 1 outbound click, the heart bracelet, oval watch and rose pins 0. Proposed to the owner: one new pin for the roman watch, linking to its eBay listing."
   },
   {
    "id": "listing-pins-2026-11",
@@ -1411,13 +1424,15 @@
   },
   {
    "id": "footage-web-search",
-   "due": "2026-11-03",
+   "due": "2026-11-11",
    "goal": "meta-clicks",
    "what": "Search the web for videos of 30 more live products a day until all 84 are searched (product data/footage_links.json lists the ones done)",
    "why": "Owner, 2026-11-02: 'search across the entire Google ... if there's footage of my products out there on the internet, I want you to find it', without vidIQ. 15 of 84 searched that day. Finding: a whole-web search returns product listings, rarely video pages; searches limited to video sites (youtube.com, tiktok.com, lazada video) are what surface videos. Raised from 12 to 30 a day on 2026-11-02 (owner 'Build all'): Jev now checks the thumbnails, which was most of each product's time.",
    "then": "If YOUTUBE_API_KEY is in the environment: python footage.py youtube (every product not yet searched, about 100 searches a day free), then python footage.py thumbs (Jev checks every saved YouTube thumbnail against our listing photo, about a second each) and look at every one Jev marks same before writing the verdict in footage_links.json 'match'. Otherwise, by hand: For each next product not in footage_links.json: one WebSearch with no site limit (to catch any brand or maker video page) and one limited to youtube.com and tiktok.com, using the product's own words from its title. Save every YouTube result's link in footage_links.json, run python footage.py thumbs so Jev checks the thumbnails, look at the ones it marks same, and write the verdict in 'match' (same item, look-alike, different, or misleading on size or colour). Never download from YouTube, TikTok or a marketplace; a usable video needs its creator's permission, which the owner asks for. Tell the owner in one line which products have a same-item video. Repeat daily until all 84 are in the file, then mark done.",
    "repeat_days": 1,
-   "done": false
+   "done": false,
+   "last_read": "2026-11-10",
+   "outcome": "2026-11-10: 30 more products searched (21 with candidate video links, title only); 37 of 84 remain."
   },
   {
    "id": "balaclava-option2-mixup",
@@ -1451,12 +1466,14 @@
   },
   {
    "id": "review-watch",
-   "due": "2026-11-09",
+   "due": "2026-11-17",
    "goal": "orders-arrive",
    "repeat_days": 7,
    "what": "Weekly: python review_watch.py (Jev sorts our suppliers' newest buyer reviews) and tell the owner any product it flags for 'not as pictured' reviews",
    "why": "Owner 'Build all', 2026-11-02: the balaclava's reviews showed 2 of 9 option-2 buyers got the wrong face, a risk nothing else would catch before a buyer of ours complained.",
-   "then": "For each flagged product: read the flagged reviews and whether they bought our option; if they did, tell the owner in one line and propose the fix (a supplier note, a backup, or ending the listing)."
+   "then": "For each flagged product: read the flagged reviews and whether they bought our option; if they did, tell the owner in one line and propose the fix (a supplier note, a backup, or ending the listing).",
+   "last_read": "2026-11-10",
+   "outcome": "2026-11-10: 88 supplier products read, 7 flagged. None needs a change: the cat bowl flags are on the bowl-only option (we buy Bowl with Holder), the copper bracelet listing already says zinc alloy, not solid copper, the tool roll listing already says tools not included; the 3 pack's are size and print brightness, already in the research."
   },
   {
    "id": "backups-find-weekly",
@@ -1475,7 +1492,8 @@
    "why": "Owner Yes, card 828eb27c. eBay accepted offer 92228694316 on 2026-11-01 at 18.99, status PENDING, journal 86f90743624a. Estimated worst-case profit 3.94. This was a one-time exception to the watcher-count rule. Public price was cut on 2026-10-31, so a subsequent sale alone cannot isolate the offer effect.",
    "then": "Read orders for listing 960003223263 and offer 92228694316 if available. Report accepted, declined, expired or unknown only when verified; record any paid sale and actual profit if available. Add the outcome to journal action 86f90743624a. Do not send another offer without a new approval.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-10: no order on 960003223263 from 2026-10-29 to 2026-11-10 (sales_report --days 12), so the offer brought no paid sale. The offer's own final status was not read."
   },
   {
    "id": "gift-buyer-words-readout",
@@ -1551,13 +1569,15 @@
   },
   {
    "id": "outreach-routine-setup",
-   "due": "2026-11-05",
+   "due": "2026-11-13",
    "goal": "feedback-runway",
    "what": "OWNER: create the daily email routine on claude.ai with Gmail switched on",
    "why": "Owner 'Yes automatic', 2026-11-04 (charter dial OUTREACH_EMAIL). A routine made from a chat cannot carry the Gmail connector (create_trigger refused connectors for this organization), so the first try, trig_01Xp8k926KDz6RtzYoMZqZtD, was deleted the same day before it ran. Steps for the owner: claude.ai/code/routines, New routine, daily at 13:17 New York time, this environment, Gmail on, prompt: 'Attach the repository contactinboxroi-max/wavebreak8 with the add_repo tool if it is not in this session, clone it, check out master, then follow docs/marketing/outreach-routine.md exactly.'",
    "then": "Remind the owner in one line until it exists (list_triggers shows a routine whose prompt names docs/marketing/outreach-routine.md). Then mark done.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "last_read": "2026-11-10",
+   "outcome": "2026-11-10: no routine naming outreach-routine.md exists (list_triggers); owner reminded."
   },
   {
    "id": "hf-free-video-test",
@@ -1735,15 +1755,15 @@
   },
   {
    "id": "black-card-meta-daily-read",
-   "due": "2026-11-09",
+   "due": "2026-11-11",
    "goal": "feedback-runway",
    "what": "Read the two black card Meta ads every day once the owner has switched them on",
    "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $15.88 in ads).",
    "then": "python meta_ad.py status 120252146126610383 120252146128650383; once ACTIVE, python meta_ad.py read 120252146124420383, plus eBay views and orders of 960165860072 (analytics_report.py, sales_report.py). One plain line for the owner. At the stop rule, python meta_ad.py pause <ad set id> and say so. Never switch on, raise or extend. Move due 1 day; last read 2026-11-15, then mark done. (Stop line $15.88 from 2026-11-08: the necklace's worst case at eBay's 15% jewelry fee; it read $16.44 at the 13.6% fee, owner 'yes' to the fee fix.)",
    "repeat_days": 1,
    "done": false,
-   "outcome": "2026-11-07: switched on by the owner (campaign 120252146124420383, both ad sets and ads ACTIVE; ads IN_PROCESS and PENDING_REVIEW at about 10:10 UTC). Published creatives 1095036903373624 (real-looking) and 1387662773442688 (cartoon) carry the re-cut videos 1631992341739610 and 2166278277294577, link 960165860072, every enhancement OPT_OUT. AI info: on for both ads, confirmed by the owner (\"Yes, AI label is on both\", 2026-11-07); no API field to read it back. An empty 'New Awareness Ad' draft appeared in the UI (not in the API): the owner was told not to switch it on and to delete it. Approved by Meta: campaign, both ad sets and both ads ACTIVE on 2026-11-07 (read back); no spend yet at that read. 2026-11-08 07:30 UTC (first read from the Windows box, keys now in .env): real-looking 15.96 shekels, 475 impressions, 30 link clicks, 0.532 a click; cartoon 17.80 shekels, 387 impressions, 37 link clicks, 0.481 a click. All 67 clicks from men 35 to 64: 11 aged 35-44, 19 aged 45-54, 37 aged 55-64. Placements mostly Facebook feed (41 of 67). eBay 960165860072 on 2026-11-07: 110 views, 106 from outside eBay, 2 search impressions, 0 sales, against Meta's 38 link clicks that day, so the clicks arrive (more outside views than clicks, cause not known). No order. Under the stop rule; nothing changed. Nov 10 budget move at this read: the dearer clicks cost 1.11 times the cheaper, under 2, so no move.",
-   "last_read": "2026-11-08"
+   "outcome": "2026-11-10: both ACTIVE. Real-looking 47.11 shekels, 91 link clicks; cartoon 57.31 shekels, 138 link clicks. No necklace order. Under the stop rule.",
+   "last_read": "2026-11-10"
   },
   {
    "id": "last-chance-posts-bracelet",
@@ -1815,7 +1835,8 @@
    "why": "Owner \"Yes, start it\", 2026-11-07: should posts lean toward Facebook, where a feed post's link is one tap to the listing? The last split on record is 2026-10-13 (18 clicks from 38 posts, all Instagram bio taps, 0 Facebook link clicks). This computer has no Meta key, so a run that has META_PAGE_TOKEN does the read.",
    "then": "Where META_PAGE_TOKEN exists: python meta_post.py stats 2026-10-14 --by-format. Write the numbers, per post as well as in total, under 'Facebook against Instagram' in docs/marketing/organic-research-2026-11.md, and tell the owner in plain words: Facebook link clicks against Instagram bio taps, and views on each platform for Reels and for feed posts. Facebook Reels have no link click Meta counts, and bio taps are account wide, never per post: say both. Read only, change nothing. Mark done.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-10: 2026-10-14 to 2026-11-10, 110 posts (104 with numbers): 0 Facebook link clicks and 0 Instagram bio taps. Views: Instagram 1,809, Facebook 301. Reels 1,099 Instagram and 214 Facebook views on 15; carousels 594 and 65 on 78. Written to docs/marketing/organic-research-2026-11.md."
   },
   {
    "id": "reels-no-pitch-test",
@@ -1845,7 +1866,9 @@
    "why": "Attached 2026-11-07 (videoId b732f84b1a10acf31546a8c8fffea110). The clip is another seller's, and eBay's moderation silently removed 6 of 8 supplier-footage videos within about a day in July (docs/video.md).",
    "then": "python video_audit.py and read the row for 960165860072. Still there: mark this done. Gone: tell the owner in one line and do not re-attach without a yes.",
    "repeat_days": null,
-   "goal": "orders-arrive"
+   "goal": "orders-arrive",
+   "done": true,
+   "outcome": "2026-11-10: video_audit.py still shows video b732f84b1a10acf31546a8c8fffea110 on 960165860072."
   },
   {
    "id": "band-sunday-shipping-read",
@@ -1952,14 +1975,14 @@
   },
   {
    "id": "watcher-offers-daily",
-   "due": "2026-11-09",
+   "due": "2026-11-11",
    "goal": "feedback-runway",
    "what": "Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
    "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3.",
    "then": "Run it once a day. It sends nothing when eBay lists nothing, and logs each offer in the journal, so the daily message reports it. Each offer's result (a sale of that listing within 7 days) is read by test t4 (brand_ab.json). Mark the day read; never send outside it.",
    "repeat_days": 1,
-   "last_read": null,
-   "outcome": null
+   "last_read": "2026-11-10",
+   "outcome": "2026-11-10: eBay listed 0 listings as eligible; nothing sent."
   },
   {
    "id": "dropoff-reel-72h",

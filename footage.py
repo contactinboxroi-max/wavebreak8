@@ -374,7 +374,12 @@ def thumbs(only=None):
         ours = LIB / key / "_ours.jpg"
         if not ours.exists():
             ours.parent.mkdir(parents=True, exist_ok=True)
-            ours.write_bytes(requests.get(_ours(json.loads(f.read_text(encoding="utf-8"))["ebay"]["itemId"]), timeout=60).content)
+            rec = json.loads(f.read_text(encoding="utf-8"))
+            iid = (rec.get("ebay") or {}).get("itemId") or (rec.get("registry", {}).get("listing") or {}).get("itemId")
+            if not iid:   # an older kit file keeps its item id only in the registry block, or nowhere
+                print(f"  {key}: no eBay item id on file, skipped")
+                continue
+            ours.write_bytes(requests.get(_ours(iid), timeout=60).content)
         for x in todo:
             vid = YT.search(x["url"]).group(1)
             try:

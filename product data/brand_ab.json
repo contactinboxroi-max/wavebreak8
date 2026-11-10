@@ -758,7 +758,8 @@
     }
    ],
    "listing_set_note": "Candidates on 2026-10-12 counts; a listing joins only if lifecycle.py names that kind of fix on the day (fewer than 100 showings = title, else price). Day-28 dates are approximate (2026-10-12 + 28 - age). The five bracelets join at day 28 (owner decision 3, 2026-10-12: their cuts are held). Left out: remote-organizer-4 and nail_liner_brush_5pc_pink ($0.50 leaves $0.63 and $0.70), steering-wheel-cover-38cm-grey (video due), curtain-lights-100 (already being fixed). Four price-half listings are on policy 426049561022, which ships to Canada (fuse-kit-300, fishing-pliers-colors, emotional-support-turtle, peacock-figurine-metal): each card flags that a cut could make a Canadian order net under $1.00 (calendar canada-test-read). No watcher offer on a T3 listing during its step.",
-   "results": null
+   "results": null,
+   "stopCheck_2026_11_10": "Title half: 10 listings, 92 listing-days, showings ratio 0.77 (0.45 on the 6 with no ad move), views ratio 1.47: at 1.0 or lower on showings, so it takes no new listings. Price half: 3 listings, NOT ENOUGH LISTINGS (views ratio 0.67). Photo group: 7 listings, showings 0.55, views 1.10. Final read 2026-11-15."
   },
   {
    "id": "t4-watcher-offers-2026-10",
@@ -982,7 +983,7 @@
   },
   {
    "id": "meta-carousel-design-2026-10",
-   "status": "OPEN",
+   "status": "CLOSED",
    "surface": "facebook and instagram",
    "registeredOn": "2026-10-25",
    "readAfter": "2026-11-09",
@@ -1004,7 +1005,8 @@
     "Instagram bio taps per day, account-wide, read beside the posts made that day"
    ],
    "win_rule": "An arm leads only if its median reach per post is at least 1.5 times classic's, or its saves plus shares per post at least twice classic's, with at least 8 posts in each arm. Anything less is NO DIFFERENCE and classic stays. If an arm leads, Claude proposes it as the default look for the owner's yes; nothing changes on the read alone.",
-   "kill_condition": "Fewer than 8 posted carousels in any arm by 2026-11-06 23:00 UTC (routines failing on their usage limit, for example): read what there is, say it is under-powered, and ask the owner whether to run it another week."
+   "kill_condition": "Fewer than 8 posted carousels in any arm by 2026-11-06 23:00 UTC (routines failing on their usage limit, for example): read what there is, say it is under-powered, and ask the owner whether to run it another week.",
+   "outcome": "NO DIFFERENCE, read 2026-11-10: median Instagram reach 2 for classic (15 posts with numbers), studio (14) and label (15); total reach 28, 30, 34; 0 saves and 0 shares in every arm; 5 removed posts have no numbers. Reach read to date, not at exactly 72 hours. Classic stays the look."
   },
   {
    "id": "gift-buyer-words-2026-11",
