@@ -50,16 +50,14 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   made with `make.py` on Marketing Studio Image; no white band in any of them. Storyboard spend so far $1.193;
   $0.37 of the $2.00 cap left (2 pictures); balance about $6.34. The owner passed the stills ("Yes, go to
   music").
-- **Music: the owner wants it "similar to how ORO did it" (2026-11-11), so a second shortlist waits for the
-  owner's ear** (`docs/ad-tests-2026-11-11.md`, "The music, second shortlist"): D "Happy Spring" (535, from
-  0:30), E "Secret Garden" (595, from 1:21), F "Wedding Music" (272, from 1:30), spare "A New Life" (543).
-  Orchestral, each with a 15 second stretch that rises steadily to the three masks; D also drops at the end
-  by itself. The first three (A "Fun Jazz", B "Bob", C "Jazz 1") do not rise. The four files are saved in
-  `reels/music/candidates/` (owner "Yes, save and run"; not in git; delete the ones not picked) and were read
-  with `hear.py --music` (new): D turns from "sneaky comedy" to "triumphant orchestral" at 7.5 seconds, where
-  the mask comes off. Claude's pick on those readings is D; the owner has not picked. The pick is also the yes to save that one file into `reels/music/` (add it to the
-  README there with its licence line). Then: beat times measured from the file, cuts set on the beat, then
-  clips, each with a price and a yes.
+- **Music is chosen and the cuts are set (owner "Yes, use D", 2026-11-11):** "Happy Spring" (Mixkit 535), filed
+  in `reels/music/` with its licence line; picked because the owner wants the music "similar to how ORO did it"
+  (orchestral, a steady rise, the peak on the payoff, a drop at the end). `hear.py --music` (new) reads it as
+  sneaky comedy that turns triumphant where the mask comes off. The beat is about 153.75 a minute, a bar 1.56 s
+  (`reels/ads/balaclava-3pack/music_beats.py`). The cut times live in `reels/ads/balaclava-3pack/animatic.py`:
+  the film starts 28.5 s into the track and runs 16.54 s. A free preview, the stills cut to the music with no
+  motion, is `storyboard/animatic_take_b.mp4`; the owner has not yet said whether it works. Next: clips for
+  shots 1 to 4, each with today's price and a yes (balance about $6.34). Both tools need ffmpeg on PATH.
 - **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask
   (description) say "a light fabric panel over the eyes". Told to the owner 2026-11-11; no card proposed yet.
   The fix is a COPY card for each and a new value card photo for the 3 pack.
