@@ -1,12 +1,12 @@
 {
   "_note": "Started 2026-11-11 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "christmas-projector-night-light-usb-white",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "XMAS-PROJ-NIGHT-LIGHT-WHITE",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
-    "offerId": null,
+    "itemId": "960183833923",
+    "offerId": "354200277011",
     "categoryId": "20702",
     "_categoryNote": "20702 Home & Garden > Lamps, Lighting & Ceiling Fans > Night Lights: the card's category (95680790), the leaf of the listing the price rests on, 137861642635, and of the live usb-christmas-tree-projector.",
     "quantity": 2,
@@ -80,32 +80,32 @@
       {
         "file": "kit images/xmas_night_light_hero.png",
         "slug": "xmas-night-light-hero",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/h68AAeSwqolq9LhP/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/xmas_night_light_value.png",
         "slug": "xmas-night-light-value",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/j-0AAeSwDrRq9LhR/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/xmas_night_light_room.png",
         "slug": "xmas-night-light-room",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/iDoAAeSwTQFq9LhT/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/xmas_night_light_real.png",
         "slug": "xmas-night-light-real",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/fnIAAeSw9GBq9LhU/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/xmas_night_light_lens.png",
         "slug": "xmas-night-light-lens",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/fnkAAeSw9GBq9LhW/$_1.PNG?set_id=8800005007"
       },
       {
         "file": "kit images/xmas_night_light_close.png",
         "slug": "xmas-night-light-close",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/kBAAAeSwKDZq9LhX/$_1.PNG?set_id=8800005007"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -172,7 +172,7 @@
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {
-    "card": "95680790",
+    "card": "6d5fc4e6",
     "research": "product data/batch_log.md (2026-11-11, ebay-137861642635)",
     "summary": "Single product from the daily batch, card 95680790 (owner 'yes 95680790', 2026-11-11). Priced under the comp 137861642635 ($39.99, 2 in 21 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14). All room pictures are computer-made and the description says so."
   },
@@ -182,5 +182,54 @@
     "to": 2,
     "source": "owner, chat 2026-10-01: \"same rule for all\"; in the template since 2026-11-09 (owner: \"Yes, add to all\")"
   },
-  "_restockNote": "When a sale lowers eBay stock to `at`, listing_events.py sets it back to `to` under the RESTOCK dial. `to` equals ebay.quantity: change both together. 62 live files went without this rule until 2026-11-09 because the template lacked it, and the balaclava sold out."
+  "_restockNote": "When a sale lowers eBay stock to `at`, listing_events.py sets it back to `to` under the RESTOCK dial. `to` equals ebay.quantity: change both together. 62 live files went without this rule until 2026-11-09 because the template lacked it, and the balaclava sold out.",
+  "registry": {
+    "listing": {
+      "key": "christmas-projector-night-light-usb-white",
+      "itemId": "960183833923",
+      "title": "Christmas Projection Night Light 360 Rotating USB Plug In Projector Indoor White",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "39.49",
+          "landed": 11.78,
+          "costBeforeTax": 10.38,
+          "skus": [
+            "XMAS-PROJ-NIGHT-LIGHT-WHITE"
+          ],
+          "offers": [
+            "354200277011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-11-11 (offer 354200277011). Built by products.py from product data/products/christmas-projector-night-light-usb-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 95680790 (owner 'yes 95680790', 2026-11-11). Priced under the comp 137861642635 ($39.99, 2 in 21 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14). All room pictures are computer-made and the description says so.)."
+    },
+    "listingsOrder": 83,
+    "fulfillment": {
+      "itemId": "960183833923",
+      "title": "Christmas Projection Night Light 360 Rotating USB Plug In Projector Indoor White",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $39.49, SKU XMAS-PROJ-NIGHT-LIGHT-WHITE (offer 354200277011)",
+          "sku": "XMAS-PROJ-NIGHT-LIGHT-WHITE",
+          "components": [
+            {
+              "name": "Christmas projection night light, White-USB plug in option",
+              "supplierUrl": "https://www.aliexpress.us/item/3256813330957948.html",
+              "isChoice": true,
+              "variantPick": "Emitting Color: White-USB plug in (sku 12000061372822025)",
+              "cost": 8.39,
+              "note": "Item 3256813330957948, option White-USB plug in, sku 12000061372822025, $8.39, stock 100, freight $1.99 CAINIAO_FULFILLMENT_STD (AliExpress Selection Standard) from CN 9 to 14 days (read 2026-11-11). Store Shop1105641610, item as described 4.2; the item shows 0 sales and 0 reviews. Spec: Brand Name NONE, Type Night light, Choice yes. The other option, White-USB charging ($11.25), is the rechargeable version and is not what the listing sells."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $8.39 plus $1.99 freight as read 2026-11-11, plus the buyer-state sales tax at checkout. Pick the option White-USB plug in, never White-USB charging."
+        }
+      ],
+      "_note": "LIVE 2026-11-11 (offer 354200277011). Built by products.py from product data/products/christmas-projector-night-light-usb-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 95680790 (owner 'yes 95680790', 2026-11-11). Priced under the comp 137861642635 ($39.99, 2 in 21 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14). All room pictures are computer-made and the description says so.)."
+    },
+    "fulfillmentOrder": 84
+  }
 }

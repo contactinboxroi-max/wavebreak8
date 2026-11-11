@@ -1528,3 +1528,9 @@
 {"card": "aad9e564", "date": "2026-11-11", "type": "redeem"}
 {"card": "95680790", "date": "2026-11-11", "expires": "2026-11-14", "quote": "yes 95680790", "type": "approve"}
 {"card": "86963f06", "date": "2026-11-11", "expires": "2026-11-14", "quote": "yes 86963f06", "type": "approve"}
+{"date": "2026-11-11", "fields": {"ad": 0.12, "cost": 10.38, "price": 39.49, "title": "Christmas Projection Night Light 360 Rotating USB Plug In Projector Indoor White"}, "id": "6d5fc4e6", "key": "christmas-projector-night-light-usb-white", "kind": "NEW_LISTING", "summary": "nets $15.25 to $18.09 a sale, by the buyer's tax. Waiting for the owner's yes (NEW_LISTING).", "type": "card"}
+{"card": "6d5fc4e6", "date": "2026-11-11", "expires": "2026-11-14", "quote": "Yes, publish it", "type": "approve"}
+{"card": "95680790", "date": "2026-11-11", "reason": "replaced by card 6d5fc4e6, the same price, title, cost and ad: the build sends no category, so it could not match this card's cat field (bug since 2026-11-08); owner 'yes 95680790', then 'Yes, publish it'", "type": "void"}
+{"card": "6d5fc4e6", "date": "2026-11-11", "type": "redeem"}
+{"date": "2026-11-11", "fields": {"itemId": 960183833923.0}, "id": "d8add867", "key": "christmas-projector-night-light-usb-white", "kind": "VOLUME_JOIN", "summary": "Under the charter dial VOLUME_JOIN=auto.", "type": "card"}
+{"card": "d8add867", "date": "2026-11-11", "expires": "2026-11-14", "quote": "charter dial VOLUME_JOIN=auto", "type": "approve"}
