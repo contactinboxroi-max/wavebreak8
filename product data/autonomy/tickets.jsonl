@@ -1517,3 +1517,6 @@
 {"date": "2026-11-11", "fields": {"price": 25.49}, "id": "88fed887", "key": "toilet-flapper-vormax-kit", "kind": "PRICING", "summary": "eBay 960018601102 from 22.78 to 25.49 after a supplier cost rise: its part read 13.14 on 2026-11-11 against 10.08 on file, cost a sale 14.30 against 11.24. At 25.49 with the 12% ad: worst case 1.08 a sale (buyer at 13.5% tax), 2.45 at 7% tax, 3.93 with no tax. Taken out of test t5 the same day (group B 33 to 32). Title, photos, ad unchanged. Run: python price_set.py toilet-flapper-vormax-kit 25.49 --cost --commit", "type": "card"}
 {"card": "88fed887", "date": "2026-11-11", "expires": "2026-11-14", "quote": "Yes, $25.49", "type": "approve"}
 {"card": "88fed887", "date": "2026-11-11", "type": "redeem"}
+{"date": "2026-11-11", "fields": {"remove": "post 149"}, "id": "e73cab69", "key": "manual-citrus-juicer-aluminum-silver", "kind": "SOCIAL_POST", "summary": "Under the charter dial SOCIAL_POST=auto.", "type": "card"}
+{"card": "e73cab69", "date": "2026-11-11", "expires": "2026-11-14", "quote": "charter dial SOCIAL_POST=auto", "type": "approve"}
+{"card": "e73cab69", "date": "2026-11-11", "type": "redeem"}
