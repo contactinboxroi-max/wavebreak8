@@ -58,10 +58,11 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   - Seen in the volume discount dry run: the toilet flapper kit is still enrolled, and at 10% off for 3 its
     unit nets minus $0.29 for a buyer at the highest US tax since its cost rose to $14.30. Removing it is the
     owner's, in Seller Hub.
-  - `cash-book-combination-lock-red` (86963f06): not built. By Claude's eye all 10 supplier pictures are
-    computer-made (the banknotes in one are garbled), its 3 reviews have no words or photos, and the written
-    description is empty. The rule (owner "yes 8b", 2026-10-18) says such a product does not pass; the scout
-    passed it. The owner decides: void the card, or list it anyway.
+  - `cash-book-combination-lock-red` (86963f06): VOIDED (owner "Void 86963f06"). By Claude's eye all 10
+    supplier pictures are computer-made, so the real-photo rule (owner "yes 8b", 2026-10-18) was not met;
+    the scout's PASS that morning was a miss. A FAIL line with the code `unshown` is in the batch log and the
+    eye record, written by hand because `scout.py reject` needs the run file, which is not on the owner's
+    computer.
   - `review_watch.py item` cannot sort worries on the owner's computer (the Jev module is not installed
     there); the reviews were read raw instead: the night light has none.
 - **Also changed live that day:** the 3 pack moved to the middle shipping setting with no spare day and orders
