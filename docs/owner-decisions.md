@@ -2634,3 +2634,7 @@ Also that day (owner "Yes aad9", card aad9e564): the steering wheel cover's desc
 days? Full refund, and we cover return shipping." (policy 417870064022 read live: 30 days, money back, the seller pays),
 and three wordings the copy check refuses were changed in the same text: "Colour" to "Color", and "the supplier's
 measurement" and "the supplier's spec" dropped.
+The same day, the 3 pack film's two lines (owner: "I liked line 2", then "the original line"): opening "Wear it. Count
+the double takes.", closing "Three faces. One for you, two for your crew.", word for word. The script (one man in the
+grin mask who never reacts while everyone else does, music and no narrator) was shown and is not yet approved; nothing
+is built (`docs/ad-tests-2026-11-11.md`).
