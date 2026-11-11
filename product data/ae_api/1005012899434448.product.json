@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "200001034:17053024#Black",
-      "offer_sale_price": "1.32",
+      "offer_sale_price": "1.33",
       "sku_id": "12000059681528364",
       "price_include_tax": false,
       "currency_code": "USD",
       "sku_price": "1.95",
-      "offer_bulk_sale_price": "1.32",
-      "sku_available_stock": 8573,
+      "offer_bulk_sale_price": "1.33",
+      "sku_available_stock": 8556,
       "id": "200001034:17053024#Black",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -176,7 +176,7 @@
    "ae_store_info": {
     "store_id": 1105478152,
     "shipping_speed_rating": "4.6",
-    "communication_rating": "4.6",
+    "communication_rating": "4.5",
     "store_name": "Molly Chic Store",
     "store_country_code": "CN",
     "item_as_described_rating": "4.5"
@@ -184,7 +184,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "0bb4a9a517943001375334072",
-  "_trace_id_": "2151fce817943001375316989e0f33"
+  "request_id": "2140c5a217943790290778352",
+  "_trace_id_": "2140f88817943790290763941e0e10"
  }
 }

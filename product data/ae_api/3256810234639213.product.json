@@ -5,12 +5,12 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "200001034:5740#Style A",
-      "offer_sale_price": "2.14",
+      "offer_sale_price": "2.15",
       "sku_id": "12000052355340975",
       "price_include_tax": false,
       "currency_code": "USD",
       "sku_price": "3.70",
-      "offer_bulk_sale_price": "2.14",
+      "offer_bulk_sale_price": "2.15",
       "sku_available_stock": 9983,
       "id": "200001034:5740#Style A",
       "ae_sku_property_dtos": {
@@ -213,6 +213,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S506c363a17904deaa8a29eac6c21ed99E.jpg",
+       "ali_member_id": 230582669,
+       "media_id": 5000392978736,
+       "media_url": "https://video.aliexpress-media.com/play/5000392978736.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/S04fc6320dae9418c91547b81861f2b77G.jpg;https://ae01.alicdn.com/kf/Sd6ae779fd34c494bbb51f60cb7048ec4U.png;https://ae01.alicdn.com/kf/S925deabb4a7842a19868097195e96154p.jpg;https://ae01.alicdn.com/kf/S5e736721eb384ba89f3be5e6edaca84cY.jpg;https://ae01.alicdn.com/kf/Sf06cbb6b665b4c74b1fbb972b123c34aB.jpg;https://ae01.alicdn.com/kf/S5e0f2647683741efa4c4a3278063544aJ.jpg"
    },
    "package_info_dto": {
@@ -235,7 +247,7 @@
     "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item: Bracelets\\r\\nColor: As Pictures\\r\\nPerimeter: 16-26cm(6.30-10.24in)\\r\\nMaterial: Stone\\r\\nPacking: 1 Pc Bracelet\\n\\nPlease note:\\r\\n1.The wearing effect in the picture is for reference only, the actual size is subject to the data.\\r\\n2.Please allow a deviation of 1 to 3 mm(0.12 in) in size due to manual measurement, thanks.\\r\\n3.Affected by light or equipment, the actual color may be slightly different from the picture.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf06cbb6b665b4c74b1fbb972b123c34aB.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5e0f2647683741efa4c4a3278063544aJ.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se1f45a808f5d4b90b9b9dde4945b5724q.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdd8174722cb04632ab188da487ac84c4X.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa10cf31e4a5447168096fefd1d585cf9y.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8cbcf5cb83a641a7be68f5c573990834r.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7a47a99c44004fce895ed1a3015df610X.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S032028886e8b4398aa76d6f2c98bc635d.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd6ae779fd34c494bbb51f60cb7048ec4U.png\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S014eeb304e3046d19dd1f9fa1fc4280d2.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S199f1466f31745d7b2be1123558f95e9o.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc6c53df8d72b4197927310090a76ec6a1.jpg\",\"style\":{}}}]}",
     "subject": "Retro Beads Weave Bracelets Colorful Stone Hand Jewelry Bohemian Braided Bracelets Adjustable Double Layer Heart Bead Bangle",
     "evaluation_count": "0",
-    "sales_count": "5",
+    "sales_count": "6",
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "0.0",
     "separated_listing": false,
@@ -309,7 +321,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "212a640e17942923556212195",
-  "_trace_id_": "2141149b17942923556188978e0cf5"
+  "request_id": "212a715417943793901372228",
+  "_trace_id_": "2151fd2c17943793901366344e0f23"
  }
 }
