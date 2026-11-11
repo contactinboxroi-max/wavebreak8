@@ -43,6 +43,23 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   like a phone photo but its moustache and skin colour drifted. Pictures `t3_` and `t4_` in
   `reels/ads/balaclava-3pack/test/`. The owner has not yet said which one, if either, is good enough to make
   the storyboard with; $1.56 of the $2.00 storyboard cap is left.
+- **The owner chose Marketing Studio Image for the storyboard** ("Marketing Studio Image looks way better",
+  2026-11-11). Not started: each picture is $0.170 at high, 1k, so the $1.56 left of the cap buys 9. Say the
+  price and get a yes before making them.
+- **Two new listing cards approved the same evening, neither published (owner "yes 95680790", "yes 86963f06";
+  both expire 2026-11-14):**
+  - `christmas-projector-night-light-usb-white` (95680790): the product file is filled, six photos are composed
+    (`compose_batch_2026_11_11_images.py`) and the dry build is clean. Held for the owner's word because the
+    card did not show two things: every room picture is computer-made, and the supplier item has 0 sales and 0
+    reviews, so nothing shows what it really projects. The description says so. Preview:
+    `kit images/_preview_xmas_night_light_gallery.jpg` (on the owner's computer only, not in git). On a yes: `products.py build <key>` with the commit flag,
+    then the steps in `docs/feedback-batch.md` step 7.
+  - `cash-book-combination-lock-red` (86963f06): not built. By Claude's eye all 10 supplier pictures are
+    computer-made (the banknotes in one are garbled), its 3 reviews have no words or photos, and the written
+    description is empty. The rule (owner "yes 8b", 2026-10-18) says such a product does not pass; the scout
+    passed it. The owner decides: void the card, or list it anyway.
+  - `review_watch.py item` cannot sort worries on the owner's computer (the Jev module is not installed
+    there); the reviews were read raw instead: the night light has none.
 - **Also changed live that day:** the 3 pack moved to the middle shipping setting with no spare day and orders
   paid within one day (calendar `balaclava-3pack-shipping-watch`); the cover's description gained the refund line.
 

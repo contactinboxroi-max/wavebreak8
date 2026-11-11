@@ -1,0 +1,186 @@
+{
+  "_note": "Started 2026-11-11 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "christmas-projector-night-light-usb-white",
+  "status": "draft",
+  "ebay": {
+    "sku": "XMAS-PROJ-NIGHT-LIGHT-WHITE",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": null,
+    "offerId": null,
+    "categoryId": "20702",
+    "_categoryNote": "20702 Home & Garden > Lamps, Lighting & Ceiling Fans > Night Lights: the card's category (95680790), the leaf of the listing the price rests on, 137861642635, and of the live usb-christmas-tree-projector.",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "condition": "NEW",
+    "_conditionNote": "NEW shows on eBay as the category's first condition, which in many categories is a promise: New with tags (clothing, bracelets), New with box (beauty), New with box and papers (watches). Use NEW only when that label is true for what ships; otherwise NEW_OTHER, which shows as New without tags, box or papers (owner, 2026-11-03: both watches showed New with box and papers but ship no box, and 26 more live listings showed tags, a box or packaging, each checked against its record)."
+  },
+  "listing": {
+    "title": "Christmas Projection Night Light 360 Rotating USB Plug In Projector Indoor White",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>A Small White Christmas Night Light That Projects Onto Your Ceiling and Walls</h2><p>Plug it into a USB port or a USB wall plug and it shines a Christmas light pattern up from the top. The supplier describes it as a 360 degree rotating projection. It is small: about 3.2 inches wide and 3.4 inches tall (8.2 x 8.6 cm).</p><ul><li>In the pack: 1 projector with its USB cable</li><li>Power: USB, 5 V. It works while plugged in. No wall plug is included</li><li>Body: white ABS plastic, LED light</li><li>For indoor use</li></ul><p>Before you buy: this is the plug-in version, so it has no battery inside. The room photo is the supplier's computer-made picture, not a photograph: expect a softer, dimmer pattern in a real room, and use it in the dark. The supplier's pictures show snowflakes, stars and a Santa sleigh; we cannot confirm which patterns your unit shows.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Projector"
+      ],
+      "Power Source": [
+        "USB"
+      ],
+      "Material": [
+        "ABS"
+      ],
+      "Occasion": [
+        "Christmas"
+      ],
+      "Theme": [
+        "Christmas"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Installation Area": [
+        "Indoor"
+      ],
+      "Color": [
+        "White"
+      ],
+      "Lighting Technology": [
+        "LED"
+      ],
+      "Voltage": [
+        "5 V"
+      ],
+      "Room": [
+        "Bedroom"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Sensor Type": "the record names no sensor",
+      "Light Color": "the record does not state the light's colour; only computer-made pictures show it",
+      "Character Family": "no licensed character family",
+      "Character": "no licensed character",
+      "Features": "the record states none of eBay's listed features for the plug-in version",
+      "Department": "no department in the record",
+      "Finish": "the record states no finish",
+      "Energy Star": "no Energy Star rating in the record",
+      "LED String/Strip Type": "not a string or strip light",
+      "EC Range": "no energy class in the record"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/xmas_night_light_hero.png",
+        "slug": "xmas-night-light-hero",
+        "url": null
+      },
+      {
+        "file": "kit images/xmas_night_light_value.png",
+        "slug": "xmas-night-light-value",
+        "url": null
+      },
+      {
+        "file": "kit images/xmas_night_light_room.png",
+        "slug": "xmas-night-light-room",
+        "url": null
+      },
+      {
+        "file": "kit images/xmas_night_light_real.png",
+        "slug": "xmas-night-light-real",
+        "url": null
+      },
+      {
+        "file": "kit images/xmas_night_light_lens.png",
+        "slug": "xmas-night-light-lens",
+        "url": null
+      },
+      {
+        "file": "kit images/xmas_night_light_close.png",
+        "slug": "xmas-night-light-close",
+        "url": null
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "39.49",
+    "promotedPct": 0.12,
+    "costBeforeTax": 10.38,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "rechargeable",
+      "battery",
+      "type-c",
+      "type c",
+      "wireless",
+      "cordless",
+      "portable",
+      "remote",
+      "timer",
+      "music",
+      "bluetooth",
+      "waterproof",
+      "outdoor",
+      "laser",
+      "galaxy",
+      "hd",
+      "premium",
+      "high quality",
+      "quality checked",
+      "inspected",
+      "fast shipping"
+    ],
+    "required": [
+      "in the pack: 1 projector with its usb cable",
+      "no wall plug is included",
+      "computer-made picture",
+      "we cannot confirm which patterns your unit shows"
+    ],
+    "negated": [
+      "it has no battery inside"
+    ],
+    "why": "Supplier item 3256813330957948 has two options: White-USB plug in ($8.39, the one sold) and White-USB charging ($11.25). One supplier frame holds two real photographs: the rechargeable version with a Type-C jack, and the plug-in version, which 'comes with a built-in cable'. So rechargeable, battery, Type-C, cordless and portable are never claimed, and the pack is said as 1 projector with its USB cable. The option picture's loose cable and printed leaflet are cropped out: the supplier's pack list reads '1pc Christmas Projector(USB data cable)' and names no leaflet. Every room picture is computer-made (the Santa sleigh, snowflake and star scenes); the item has 0 sales and 0 reviews at the supplier and no video, so nothing shows what the projection really looks like. The description says so and promises no pattern. '360 Rotating' is the supplier's title and the approved card's title; the description gives it as the supplier's description. Size 8.2 x 8.6 cm (3.23 x 3.39 in) is in the supplier's written description and its size picture, which agree. Material ABS shell, PET films, LED beads, 5V, White: the written description. The spec fields 'Voltage 220-240V' and 'Nominal Voltage 9v' disagree with the description's 5V USB and are not used. No wall plug is in the pack list.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Christmas projection night light, White-USB plug in option",
+      "supplierUrl": "https://www.aliexpress.us/item/3256813330957948.html",
+      "option": "Emitting Color: White-USB plug in (sku 12000061372822025)",
+      "cost": 8.39,
+      "isChoice": true,
+      "note": "Item 3256813330957948, option White-USB plug in, sku 12000061372822025, $8.39, stock 100, freight $1.99 CAINIAO_FULFILLMENT_STD (AliExpress Selection Standard) from CN 9 to 14 days (read 2026-11-11). Store Shop1105641610, item as described 4.2; the item shows 0 sales and 0 reviews. Spec: Brand Name NONE, Type Night light, Choice yes. The other option, White-USB charging ($11.25), is the rechargeable version and is not what the listing sells."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item: $8.39 plus $1.99 freight as read 2026-11-11, plus the buyer-state sales tax at checkout. Pick the option White-USB plug in, never White-USB charging.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no video (card 95680790, read 2026-11-11). No Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "95680790",
+    "research": "product data/batch_log.md (2026-11-11, ebay-137861642635)",
+    "summary": "Single product from the daily batch, card 95680790 (owner 'yes 95680790', 2026-11-11). Priced under the comp 137861642635 ($39.99, 2 in 21 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14). All room pictures are computer-made and the description says so."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "restock": {
+    "at": 1,
+    "to": 2,
+    "source": "owner, chat 2026-10-01: \"same rule for all\"; in the template since 2026-11-09 (owner: \"Yes, add to all\")"
+  },
+  "_restockNote": "When a sale lowers eBay stock to `at`, listing_events.py sets it back to `to` under the RESTOCK dial. `to` equals ebay.quantity: change both together. 62 live files went without this rule until 2026-11-09 because the template lacked it, and the balaclava sold out."
+}
