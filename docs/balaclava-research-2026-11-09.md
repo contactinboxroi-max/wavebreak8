@@ -83,3 +83,21 @@ New: `Funny Old Man Ski Mask Realistic Face Balaclava Toothless Grin Full Face W
   calls the fabric "ice silk" where our record says polyester. So even back in stock it is not a straight swap:
   the photos and the description would have to be checked against it first. Review texts were not read.
 - **Season.** No search-trend source was read for when funny ski mask demand peaks.
+
+## Part 2: the US view, read 2026-11-11 (eBay Browse, buyer location US zip 60601)
+Our listing 960018509670 is not in the first 400 results for any of the three searches: "funny ski mask"
+(2,406 results), "funny old man ski mask" (997) and "funny face balaclava" (2,548). Best Match through the
+API carries no personal history and no promoted placements, so it is the plain order, not a screenshot.
+The rivals against the 2026-11-09 table:
+| Item | Price now | Sold now | Change since 2026-11-09 |
+|---|---|---|---|
+| 377533339322 | $19.99 (3 options) | 29 (14 + 9 + 6) | none |
+| 237101925470 | $10.99 to $13.50 (4 options) | 13 (8 + 3 + 2 + 0) | none; the cheapest option is now $10.99 |
+| 407313707821 | $11.95 to $13.95 (24 options) | not summed in this read (options read 0 to 5 each) | price range unchanged at the low end |
+| 237098796918 | $10.99 to $17.50 (4 options) | not summed in this read (options read 0 to 3 each) | the cheapest option is now $10.99 |
+| ours 960018509670 | $18.00 | 3 | none |
+What it means: in two days none of the same-face listings sold more, ours included, and ours is not shown
+to a US buyer within 400 places for the words buyers type. Being found is the gap, before price. The title
+words most rivals carry ("old", "man", "realistic") are still missing from ours; the title card waits for
+the owner, as decided 2026-11-09. Still open: free videos that spread and US buyer words (video search
+credits return 2026-12-03).

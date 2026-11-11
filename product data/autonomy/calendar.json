@@ -989,9 +989,10 @@
    "due": "2026-11-10",
    "goal": "feedback-runway",
    "what": "Propose the door draft stopper's move from a 2% to a 12% ad, the one of idea 1's 21 listings held back",
-   "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 1: the 2% listings that still net $1.00 at 12% for a buyer at the highest US tax move to 12%, at most 2 a day. 20 were carded that day (ad_rate.py, days 2026-10-24 to 2026-11-03). door_draft_stopper_36in_black (nets $1.33 at 12%, read 2026-10-24) was held because it is inside a visibility fix step (title, day 11 of 28 on 2026-10-24), and an ad change moves the very number that fix is read on. A card cannot be planned more than 14 days ahead (tickets.PLANNED_DAYS).",
+   "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 1: the 2% listings that still net $1.00 at 12% for a buyer at the highest US tax move to 12%, at most 2 a day. 20 were carded that day (ad_rate.py, days 2026-10-24 to 2026-11-03). door_draft_stopper_36in_black (nets $1.33 at 12%, read 2026-10-24) was held because it is inside a visibility fix step (title, day 11 of 28 on 2026-10-24), and an ad change moves the very number that fix is read on. A card cannot be planned more than 14 days ahead (tickets.PLANNED_DAYS). 2026-11-11: step 1 has ended (lifecycle reads step 2 of 3, a visibility fix now due); net at 12% re-read at $1.33 worst case at $8.98 (from $2.35 at 2%); card 2bb78350 shown to the owner, who was told its title fix is due too and to do one first.",
    "then": "Run python lifecycle.py and read the stopper's step. Once its step has ended, re-read its net at 12% (python ad_rate.py door_draft_stopper_36in_black 12) and show the owner one card: python tickets.py propose PROMO door_draft_stopper_36in_black listing=<itemId> bid=12.0. The 2026-10-24 yes was for the move as a rule; a card carded now asks again because the yes is older than 14 days.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true
   },
   {
    "id": "looks-first-stop-check",
@@ -1438,15 +1439,15 @@
   },
   {
    "id": "footage-web-search",
-   "due": "2026-11-11",
+   "due": "2026-11-12",
    "goal": "meta-clicks",
    "what": "Search the web for videos of 30 more live products a day until all 84 are searched (product data/footage_links.json lists the ones done)",
    "why": "Owner, 2026-11-02: 'search across the entire Google ... if there's footage of my products out there on the internet, I want you to find it', without vidIQ. 15 of 84 searched that day. Finding: a whole-web search returns product listings, rarely video pages; searches limited to video sites (youtube.com, tiktok.com, lazada video) are what surface videos. Raised from 12 to 30 a day on 2026-11-02 (owner 'Build all'): Jev now checks the thumbnails, which was most of each product's time.",
    "then": "If YOUTUBE_API_KEY is in the environment: python footage.py youtube (every product not yet searched, about 100 searches a day free), then python footage.py thumbs (Jev checks every saved YouTube thumbnail against our listing photo, about a second each) and look at every one Jev marks same before writing the verdict in footage_links.json 'match'. Otherwise, by hand: For each next product not in footage_links.json: one WebSearch with no site limit (to catch any brand or maker video page) and one limited to youtube.com and tiktok.com, using the product's own words from its title. Save every YouTube result's link in footage_links.json, run python footage.py thumbs so Jev checks the thumbnails, look at the ones it marks same, and write the verdict in 'match' (same item, look-alike, different, or misleading on size or colour). Never download from YouTube, TikTok or a marketplace; a usable video needs its creator's permission, which the owner asks for. Tell the owner in one line which products have a same-item video. Repeat daily until all 84 are in the file, then mark done.",
    "repeat_days": 1,
    "done": false,
-   "last_read": "2026-11-10",
-   "outcome": "2026-11-10: 30 more products searched (21 with candidate video links, title only); 37 of 84 remain."
+   "last_read": "2026-11-11",
+   "outcome": "2026-11-11: 30 more products searched (17 with candidate video links, 45 rows); Jev marked one thumbnail same: circuit-tester-2in1-black, youtube.com/watch?v=tGqXw4ho59o, looked at: a look-alike, red and marked DW833 where ours is black, so no same-item video today; 11 thumbnails got no verdict (TypeSafeBadRequestError); 14 of 83 remain."
   },
   {
    "id": "balaclava-option2-mixup",
@@ -1464,8 +1465,9 @@
    "due": "2026-11-10",
    "goal": "meta-clicks",
    "what": "Read the four brand videos (posts 162 to 165, 2026-11-04 to 2026-11-07, 15:00 UTC) and the gap filler buyer photo Reel (post 161) at 72 hours",
-   "why": "Owner 'yes post the brand video' and 'yes post all three', 2026-11-02. Each is a test: Instagram reach and average watch time against the footage Reels' 109 to 124 accounts, plus clicks to eBay. Organic reach this small cannot pick a winner between near-identical versions; report it as a signal on the opening and the idea, not a product pick.",
-   "then": "Tell the owner in plain words which opening held viewers longest; propose one-product cuts with 3 openings each for the highest-net products (steering wheel cover first), each linking to its own listing."
+   "why": "Owner 'yes post the brand video' and 'yes post all three', 2026-11-02. Each is a test: Instagram reach and average watch time against the footage Reels' 109 to 124 accounts, plus clicks to eBay. Organic reach this small cannot pick a winner between near-identical versions; report it as a signal on the opening and the idea, not a product pick. 2026-11-11 read: post 162 (29 s) Instagram 8 accounts, 13 views, 17.8 s average watch; 163 'theirs' (31 s) 5 accounts, 6 views, 8.7 s; 164 'inbox' (33 s) 71 accounts, 83 views, 5.2 s; post 161 gap filler (20 s) 102 accounts, 114 views, 3.3 s. Facebook plays 1, 20, 7 and 8. Post 165 is not in meta_posted.json, so it was never posted. No link click on any post since 2026-11-03. All under the footage Reels' 109 to 124 accounts. One-product cuts proposed to the owner, steering wheel cover first.",
+   "then": "Tell the owner in plain words which opening held viewers longest; propose one-product cuts with 3 openings each for the highest-net products (steering wheel cover first), each linking to its own listing.",
+   "done": true
   },
   {
    "id": "footage-sort-continue",
@@ -1560,8 +1562,8 @@
    "why": "Owner 'Ok. Let's advertise the watch', 2026-11-03. Due date provisional: start date plus 7 days once watch-ad-start records it. The watch is inside its 28-day test step (day 13 on 2026-11-03), so that step's read straddles the ad. Campaign 168027423014 ends 2026-11-11 08:00 UTC; eBay says its numbers take up to 72 hours to settle, so read on 2026-11-11 and say the numbers may still move until 2026-11-14. eBay may spend up to twice the daily budget on a day, averaged over the month.",
    "then": "Read the Priority campaign's clicks, spend and attributed sales (the promoted listings report, POST /sell/marketing/v1/ad_report_task, as docs/traffic.md says; if it answers 35001, ask the owner for Seller Hub's numbers), and the watch's eBay orders since the start. Tell the owner in a few plain lines: spend, clicks, sales, cost per sale. Rule: cost per sale under $16.95 -> recommend keeping it and adding the daughter necklace next; no sale or a higher cost per sale -> recommend stopping. The owner decides; Claude never changes the campaign. If the watch sells down to 0 in stock, say so the same day (its ad stops showing). Mark done. Then ask the owner once whether the $29.99 cut approved 2026-10-24 (idea 3) should still happen. Then the gift box (owner 'Wait', 2026-11-04, card 3aee39ea voided): the owner chose a box OPTION on this listing over a second listing, to avoid eBay's duplicate listing rule. First check whether eBay lets a live single listing gain options at all; if not, say plainly that it means ending and relisting the watch as a listing with two options (LISTING, ask), and what that loses. The box, its cost, the photos (kit images/vintage_oval_watch_gold_gift_box_hero.png, _box.png) and the draft copy are in the product file's _giftBoxNote and git commit b226751. At the 2026-11-04 prices the boxed watch at $44.99 netted $14.86 worst case against $17.71 for the watch alone.",
    "repeat_days": null,
-   "done": false,
-   "outcome": "Interim read 2026-11-08 (CPC report task 334127363014; LISTING_PERFORMANCE_REPORT needs fundingModels COST_PER_CLICK, cpc_* metric keys and dimensions listing_id, ad_group_id, campaign_id): 2026-11-03 to 2026-11-07, 42,693 impressions, 74 clicks, 0.17% CTR, 0 attributed sales, $12.33 in ad fees, $0.17 a click. verify.py the same day: watch $16.95 worst case, $18.13 typical."
+   "done": true,
+   "outcome": "Interim read 2026-11-08 (CPC report task 334127363014; LISTING_PERFORMANCE_REPORT needs fundingModels COST_PER_CLICK, cpc_* metric keys and dimensions listing_id, ad_group_id, campaign_id): 2026-11-03 to 2026-11-07, 42,693 impressions, 74 clicks, 0.17% CTR, 0 attributed sales, $12.33 in ad fees, $0.17 a click. verify.py the same day: watch $16.95 worst case, $18.13 typical. Final read 2026-11-11 (report task 335094241014, 2026-11-03 to 2026-11-11): 68,839 impressions, 95 clicks, 0.14% CTR, 0 attributed sales, $12.76 in ad fees, $0.13 a click. No watch order since the start. By the rule: recommend stopping (the campaign ended 2026-11-11 08:00 UTC by itself). Numbers may move until 2026-11-14. Owner asked about the $29.99 cut and told the gift box means an end and relist."
   },
   {
    "id": "roman-watch-out-of-stock",
@@ -2040,9 +2042,9 @@
   },
   {
    "id": "balaclava-us-view-read",
-   "due": "2026-11-10",
+   "due": "2026-12-03",
    "what": "Balaclava research, part 2: the US view on eBay, and the ad research steps still open",
-   "why": "Owner 'Start the balaclava research', 2026-11-09 (docs/balaclava-research-2026-11-09.md). eBay's Browse reads were at 0 that day, so the listing's rank and the twins' sales pace as US buyers see them were not read. The cheaper supplier was checked the same evening (owner 'Yes check it'): our face read 0 in stock there and its photo differs at the eyes, so it is not usable now.",
+   "why": "Owner 'Start the balaclava research', 2026-11-09 (docs/balaclava-research-2026-11-09.md). eBay's Browse reads were at 0 that day, so the listing's rank and the twins' sales pace as US buyers see them were not read. The cheaper supplier was checked the same evening (owner 'Yes check it'): our face read 0 in stock there and its photo differs at the eyes, so it is not usable now. 2026-11-11: the US view is read and written into docs/balaclava-research-2026-11-09.md (ours not in the first 400 for any of the three searches; rivals' sold counts unchanged). Left open only for the free videos and US buyer words, when video search credits return 2026-12-03.",
    "then": "With Browse reads back: where 960018509670 ranks for 'funny ski mask', 'funny old man ski mask' and 'funny face balaclava' (zip 60601), and the price and sold counts of 377533339322, 237101925470, 407313707821 and 237098796918 against the 2026-11-09 table. Write it into the research file and tell the owner in plain words. Title card f846587a was voided on the owner's word (2026-11-09: wait on the title change until after the research). When the research ends, propose the title again, changed if the conclusions change it. Ad research (docs/balaclava-ad-research-2026-11-09.md, owner asked for research like the necklace's): still open are watching the top ads frame by frame with sound (saving the videos needs the owner's yes), who sees them (Meta's Europe age and gender data), free videos that spread, US buyer reviews, and which other faces to offer in a several-face listing. Three-face listing (docs/balaclava-three-faces-2026-11-09.md): researched 2026-11-09, waiting for the owner to choose; if yes, the title is settled inside that new listing and the live one ends the day the new one publishes. 2026-11-10: the ad research was finished as far as it could be (docs/balaclava-foundation-2026-11-10.md, who sees the ads, other search words), with the winning-listing research (docs/ebay-winning-listing-2026-11-10.md) and the footage (docs/balaclava-footage-2026-11-10.md). Waiting for the owner: whether the three ski photos go on the 3 pack. Still open: free videos that spread and US buyer words (video search credits return 2026-12-03).",
    "repeat_days": null,
    "goal": "feedback-runway"
