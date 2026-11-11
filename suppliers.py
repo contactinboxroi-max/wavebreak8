@@ -151,6 +151,17 @@ def units():
             yield label, money, days, out
 
 
+def ship_total(fees):
+    """Shipping for one sale from [(supplier product id, fee)]: parts bought from ONE supplier
+    product go in one cart and pay its shipping once, the dearest fee read. Until 2026-11-11 every
+    part paid its own: the mask 3 pack (three faces of one product, $4.62 each) read as $13.86 of
+    shipping and $22.98 a sale against $13.71 on file. Still a candidate: the cart is the authority."""
+    once = {}
+    for pid, fee in fees:
+        once[pid] = max(once.get(pid, 0.0), fee)
+    return sum(once.values())
+
+
 def cost_watch():
     """(rows, matched, unmatched) from the last saved reads: what each live product costs today.
 
@@ -177,7 +188,7 @@ def cost_watch():
     for label, money, days, prts in units():
         if not money.get("price") or money.get("costBeforeTax") is None:
             continue
-        item_up, ship_now, ship_ok, slowest, whole = 0.0, 0.0, True, None, True
+        item_up, fees, ship_ok, slowest, whole = 0.0, [], True, None, True
         for pid, sku, p in prts:
             raw = HERE / "product data" / "ae_api" / f"{pid}.product.json"
             if not (pid and sku and raw.exists()):
@@ -195,7 +206,7 @@ def cost_watch():
             item_up += now - float(p["cost"])
             fr = ((state.get(pid) or {}).get("freight") or {}).get(sku) or {}
             if fr.get("fee") is not None:
-                ship_now += fr["fee"]
+                fees.append((pid, fr["fee"]))
                 slowest = max(slowest or 0, fr["maxDays"])
             else:
                 ship_ok = False
@@ -205,7 +216,7 @@ def cost_watch():
         part_cost = sum(float(p["cost"]) for _, _, p in prts)
         # With every part's shipping read, today's cost is items plus shipping; otherwise only the
         # item prices move and the shipping on file (costBeforeTax minus the parts) stays.
-        today = part_cost + item_up + (ship_now if ship_ok else on_file - part_cost)
+        today = part_cost + item_up + (ship_total(fees) if ship_ok else on_file - part_cost)
         net = round(L.net_at_tax(money["price"], today, tax, money.get("promotedPct") or 0,
                                 cat=L.category_of(label.split(" / ")[0])), 2)
         rows.append((label, on_file, round(today, 2), net, days, slowest if ship_ok else None, ship_ok))
@@ -465,6 +476,8 @@ def selftest():
         ("every option at stock 0 is DEAD, stock on one option is ALIVE",
          [verdict({"skus": [{"stock": "0"}, {"stock": "0"}]}, None)[0], verdict({"skus": [{"stock": "0"}, {"stock": "3"}]}, None)[0]],
          [DEAD, ALIVE]),
+        ("three parts of one supplier product pay its shipping once; another product pays its own",
+         round(ship_total([("1", 4.62), ("1", 4.62), ("1", 4.62), ("2", 1.99)]), 2), 6.61),
     ]
     for n, got, wanted in cases:
         print(f"  {n} {'OK' if got == wanted else f'FAIL got {got!r} want {wanted!r}'}")
