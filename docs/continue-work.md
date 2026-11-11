@@ -48,9 +48,13 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   buyer photos in `footage/funny-face-balaclava-grin/` show. The owner chose sunglasses over the opening ("do
   sunglasses"). Take b: four stills, $0.600, sheet `reels/ads/balaclava-3pack/storyboard/storyboard_take_b.jpg`,
   made with `make.py` on Marketing Studio Image; no white band in any of them. Storyboard spend so far $1.193;
-  $0.37 of the $2.00 cap left (2 pictures); balance about $6.34. Next in the agreed order: the owner's word on
-  the stills, then 3 music tracks for the owner to pick from, the cuts set on the beat, then clips, each with
-  a price and a yes.
+  $0.37 of the $2.00 cap left (2 pictures); balance about $6.34. The owner passed the stills ("Yes, go to
+  music").
+- **Music: three Mixkit tracks are shortlisted and wait for the owner's ear** (`docs/ad-tests-2026-11-11.md`,
+  "The music shortlist"): A "Fun Jazz" (647), B "Bob" (824), C "Jazz 1" (639), spare "Kidding Around" (9).
+  Measured by streaming, never heard, nothing saved. The pick is also the yes to save that one file into
+  `reels/music/` (add it to the README there with its licence line). Then: beat times measured from the file,
+  cuts set on the beat, then clips, each with a price and a yes.
 - **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask
   (description) say "a light fabric panel over the eyes". Told to the owner 2026-11-11; no card proposed yet.
   The fix is a COPY card for each and a new value card photo for the 3 pack.
