@@ -54,8 +54,10 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   owner's ear** (`docs/ad-tests-2026-11-11.md`, "The music, second shortlist"): D "Happy Spring" (535, from
   0:30), E "Secret Garden" (595, from 1:21), F "Wedding Music" (272, from 1:30), spare "A New Life" (543).
   Orchestral, each with a 15 second stretch that rises steadily to the three masks; D also drops at the end
-  by itself. The first three (A "Fun Jazz", B "Bob", C "Jazz 1") do not rise. All measured by streaming, never
-  heard, nothing saved. The pick is also the yes to save that one file into `reels/music/` (add it to the
+  by itself. The first three (A "Fun Jazz", B "Bob", C "Jazz 1") do not rise. The four files are saved in
+  `reels/music/candidates/` (owner "Yes, save and run"; not in git; delete the ones not picked) and were read
+  with `hear.py --music` (new): D turns from "sneaky comedy" to "triumphant orchestral" at 7.5 seconds, where
+  the mask comes off. Claude's pick on those readings is D; the owner has not picked. The pick is also the yes to save that one file into `reels/music/` (add it to the
   README there with its licence line). Then: beat times measured from the file, cuts set on the beat, then
   clips, each with a price and a yes.
 - **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask

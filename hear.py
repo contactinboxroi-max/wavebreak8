@@ -7,7 +7,7 @@ Two ears, both local, nothing uploaded:
 Plus loudness per slice from the waveform. CLAP ranks descriptions against each other; it is not a person's ear,
 and its scores are only comparable within one run.
 
-    python hear.py <video or audio> [--slice 4] [--words]
+    python hear.py <video or audio> [--slice 4] [--words] [--music] [--start 30 --end 45]
 """
 import argparse
 import subprocess
@@ -20,6 +20,12 @@ LABELS = ["a warm, calm male voice speaking", "an emotional male voice", "a flat
           "a female voice speaking", "soft piano music", "upbeat pop music", "dramatic orchestral music",
           "music louder than the voice", "a voice clearly over quiet background music", "silence",
           "noise or distortion"]
+# For a music track with no voice (--music; owner "Yes, save and run", 2026-11-11, choosing music for the 3 pack
+# film). The same limits: descriptions are ranked against each other, and it is not a person's ear.
+MUSIC = ["playful comedic orchestral music", "sneaky tiptoeing comedy music", "children's cartoon music",
+         "romantic wedding music", "epic dramatic film trailer music", "sad slow piano music", "upbeat pop music",
+         "jazz lounge music", "calm ambient background music", "suspenseful tense music",
+         "triumphant uplifting orchestral music", "silence"]
 
 
 def load(path):
@@ -28,7 +34,8 @@ def load(path):
     return np.frombuffer(raw, np.float32)
 
 
-def sound(x, step):
+def sound(x, step, labels=None, offset=0.0):
+    labels = labels or LABELS
     import torch
     from transformers import ClapModel, ClapProcessor
     proc = ClapProcessor.from_pretrained("laion/clap-htsat-unfused")
@@ -39,11 +46,12 @@ def sound(x, step):
         if len(part) < SR // 2:
             break
         db = 20 * np.log10(np.sqrt(np.mean(part ** 2)) + 1e-9)
-        inp = proc(text=LABELS, audio=[part], sampling_rate=SR, return_tensors="pt", padding=True)
+        inp = proc(text=labels, audio=[part], sampling_rate=SR, return_tensors="pt", padding=True)
         with torch.no_grad():
             p = model(**inp).logits_per_audio.softmax(-1)[0]
-        top = sorted(zip(p.tolist(), LABELS), reverse=True)[:3]
-        print(f"{a / SR:5.1f}-{(a + len(part)) / SR:5.1f}s  {db:6.1f} dB  " + "; ".join(f"{l} {s:.0%}" for s, l in top))
+        top = sorted(zip(p.tolist(), labels), reverse=True)[:3]
+        print(f"{offset + a / SR:5.1f}-{offset + (a + len(part)) / SR:5.1f}s  {db:6.1f} dB  "
+              + "; ".join(f"{l} {s:.0%}" for s, l in top))
 
 
 def words(path):
@@ -58,8 +66,13 @@ if __name__ == "__main__":
     ap.add_argument("path")
     ap.add_argument("--slice", type=float, default=4.0)
     ap.add_argument("--words", action="store_true")
+    ap.add_argument("--music", action="store_true", help="rank music descriptions, for a track with no voice")
+    ap.add_argument("--start", type=float, default=0.0, help="seconds in, to hear only a stretch")
+    ap.add_argument("--end", type=float, default=None)
     a = ap.parse_args()
     if a.words:
         words(a.path)
-    sound(load(a.path), a.slice)
+    x = load(a.path)
+    x = x[int(a.start * SR):int(a.end * SR) if a.end else None]
+    sound(x, a.slice, MUSIC if a.music else None, a.start)
     sys.exit(0)
