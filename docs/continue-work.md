@@ -37,8 +37,12 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
 - **Step (1) done the same evening on the owner's computer (free):** the console now opens a public catalogue,
   read without a sign-in. Two Higgsfield models take our photos with an instruction and the owner's key prices
   them: `xai/grok-imagine-image-2.0` ($0.080 at medium, 1k) and `marketing-studio/image` ($0.170 at high, 1k).
-  Whether either keeps the printed face is not known. One test picture on each ($0.25 together) waits for the
-  owner's yes; the table is in `docs/ad-tests-2026-11-11.md`, "Higgsfield's own picture editors".
+  The table is in `docs/ad-tests-2026-11-11.md`, "Higgsfield's own picture editors".
+- **The editor test worked (owner "Yes, both", $0.25, balance about $7.53):** both put our mask into the red light
+  scene, which the reference tool could not. Grok keeps the printed face closer; Marketing Studio looks more
+  like a phone photo but its moustache and skin colour drifted. Pictures `t3_` and `t4_` in
+  `reels/ads/balaclava-3pack/test/`. The owner has not yet said which one, if either, is good enough to make
+  the storyboard with; $1.56 of the $2.00 storyboard cap is left.
 - **Also changed live that day:** the 3 pack moved to the middle shipping setting with no spare day and orders
   paid within one day (calendar `balaclava-3pack-shipping-watch`); the cover's description gained the refund line.
 
