@@ -2638,3 +2638,5 @@ The same day, the 3 pack film's two lines (owner: "I liked line 2", then "the or
 the double takes.", closing "Three faces. One for you, two for your crew.", word for word. The script (one man in the
 grin mask who never reacts while everyone else does, music and no narrator) was shown and is not yet approved; nothing
 is built (`docs/ad-tests-2026-11-11.md`).
+Then the script itself (owner: "I approve the script"). The shot list is written in `docs/ad-tests-2026-11-11.md`;
+no picture or clip is made and no credit spent until the owner says so.
