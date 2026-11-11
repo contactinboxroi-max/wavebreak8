@@ -50,11 +50,14 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   made with `make.py` on Marketing Studio Image; no white band in any of them. Storyboard spend so far $1.193;
   $0.37 of the $2.00 cap left (2 pictures); balance about $6.34. The owner passed the stills ("Yes, go to
   music").
-- **Music: three Mixkit tracks are shortlisted and wait for the owner's ear** (`docs/ad-tests-2026-11-11.md`,
-  "The music shortlist"): A "Fun Jazz" (647), B "Bob" (824), C "Jazz 1" (639), spare "Kidding Around" (9).
-  Measured by streaming, never heard, nothing saved. The pick is also the yes to save that one file into
-  `reels/music/` (add it to the README there with its licence line). Then: beat times measured from the file,
-  cuts set on the beat, then clips, each with a price and a yes.
+- **Music: the owner wants it "similar to how ORO did it" (2026-11-11), so a second shortlist waits for the
+  owner's ear** (`docs/ad-tests-2026-11-11.md`, "The music, second shortlist"): D "Happy Spring" (535, from
+  0:30), E "Secret Garden" (595, from 1:21), F "Wedding Music" (272, from 1:30), spare "A New Life" (543).
+  Orchestral, each with a 15 second stretch that rises steadily to the three masks; D also drops at the end
+  by itself. The first three (A "Fun Jazz", B "Bob", C "Jazz 1") do not rise. All measured by streaming, never
+  heard, nothing saved. The pick is also the yes to save that one file into `reels/music/` (add it to the
+  README there with its licence line). Then: beat times measured from the file, cuts set on the beat, then
+  clips, each with a price and a yes.
 - **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask
   (description) say "a light fabric panel over the eyes". Told to the owner 2026-11-11; no card proposed yet.
   The fix is a COPY card for each and a new value card photo for the 3 pack.
