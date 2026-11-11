@@ -11,6 +11,32 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-11: two ad tests approved, and the 3 pack film is stopped at one picture test
+Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the look, the tests), then
+`docs/ad-product-research-2026-11-11.md` (why these two products).
+- **Approved by the owner, not yet running:** a Meta ad for the balaclava 3 pack ($5 a day, 7 days, stop at $35 with
+  no sale or a sale over $11.82) and an eBay pay-per-click ad for the suede steering wheel cover (the owner sets it
+  up in Seller Hub; stop at $16.06 with no sale). Calendar `balaclava-3pack-meta-ad-build`,
+  `steering-cover-priority-ad-read`.
+- **The 3 pack film, approved in words:** the script (a man in the moustache mask who never reacts, three growing
+  reactions, the reveal and the smile), the two lines, the look shot by shot. Order agreed: storyboard stills,
+  music chosen by the owner, cuts set on the beat, clips, a free Reel first, then the $35.
+- **Where it stopped:** the still pictures need our exact mask in new scenes. Higgsfield's `soul/reference`
+  redrew the reference and ignored the scene (2 pictures, $0.188, balance about $7.78). The owner wants Higgsfield
+  only ("I don't think we need anything else other than higgsfield"); OpenRouter's editors need $1.00 in that
+  account and it has $0.46, and the owner has not agreed to add credit.
+- **What a session ON THE OWNER'S COMPUTER can do that the cloud one could not** (the owner asked for this,
+  2026-11-11; no computer was reachable from the cloud session): in the built-in browser, signed in as the owner,
+  (1) open console.higgsfield.ai and read the list of picture models, noting the exact API name of any that edits
+  a photo or takes a reference (Nano Banana, an edit model, Elements), so the key can call it; or (2) on
+  higgsfield.ai make ONE test picture with a photo-editing model: upload
+  `kit images/balaclava_3pack_moustache.png` and `kit images/balaclava_life_moustache_ski.png`, paste
+  `reels/ads/balaclava-3pack/test/editor_instruction.txt`, and save the result beside it. Each picture spends
+  the owner's credits: say the price shown and get a yes first. Judge it only on whether the mask matches the real
+  photo (moustache, frown, the pale eye panel) and whether the scene is the red light.
+- **Also changed live that day:** the 3 pack moved to the middle shipping setting with no spare day and orders
+  paid within one day (calendar `balaclava-3pack-shipping-watch`); the cover's description gained the refund line.
+
 ## Added 2026-11-10, later: every workflow traced, and the trust and delivery plan
 A second session did what the first structure audit left out. Read these two files before anything else:
 - **`docs/workflow-trace-2026-11.md`**: each workflow run end to end, sixteen faults, fourteen fixed. What a
