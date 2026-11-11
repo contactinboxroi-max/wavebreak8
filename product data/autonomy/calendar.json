@@ -2179,6 +2179,16 @@
    "then": "After 15:30 UTC on 2026-11-11, with the routines tool (list_runs, then get_run_log) and git log on master: (1) the operator ran the product search ONCE, its message does not start 'TODAY'S RECORDS ARE NOT ON MASTER', its commits are on master, and product data/ebay_reads.jsonl has a 'scout daily' line for the day; (2) the carousel routine stopped at 'Every slot is filled.' or filled only a 15:00 UTC slot, with no Etsy or gift page post; (3) post 197 went out at about 15:05 UTC and any later run that day said 'Nothing due.'; (4) python jobs_watch.py reads all 4 on time. If a routine read a sentence another way, fix that sentence in the routine, say what changed in docs/workflow-trace-2026-11.md, and tell the owner in one line. Mark done.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "delivery-line-dearer-three",
+   "due": "2026-12-02",
+   "goal": "feedback-runway",
+   "what": "Propose the delivery record line on the three dearer listings as each one's 28 day step ends: the oval watch (about 2026-12-02), the black card necklace (about 2026-12-06), the mask 3 pack (about 2026-12-08)",
+   "why": "Owner 2026-11-11 'Yes, card them'. No card could be made that day: lifecycle.py read each of the three inside a 28 day step (watch FIXING day 6, necklace TEST day 2, 3 pack TEST day 0 on the 2026-11-10 read), and the charter's lifecycle_cycle_days says nothing about a listing changes inside a step. The first card went to the manicure set instead (aa56f7fe), the only listing outside test t5 and outside a step. docs/trust-delivery-plan-2026-11.md section 5, item 1.",
+   "then": "Run python lifecycle.py. For each of the three whose step has ended: read python -c \"import meta_post; print(meta_post.record_line())\" (None means the record cannot be quoted, so no card), check the product file's supplierMaxDays against the record's longest day (the necklace's supplier read 9 to 14 days on 2026-11-06, slower than the record of 7, 12 and 13: no card for it unless that has changed), append '<p>Delivery so far: as of <today>, ' plus the record line to the LIVE description, and python description_apply.py <key> <file> --propose. The line counts as that step's one change. Show the owner each card. If the manicure set's card was used, also say what its views and sales did since.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
