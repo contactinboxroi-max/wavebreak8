@@ -43,12 +43,16 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   like a phone photo but its moustache and skin colour drifted. Pictures `t3_` and `t4_` in
   `reels/ads/balaclava-3pack/test/`. The owner has not yet said which one, if either, is good enough to make
   the storyboard with; $1.56 of the $2.00 storyboard cap is left.
-- **The storyboard's first take is made (owner "start storyboard", 2026-11-11; four stills, $0.593, balance
-  about $6.94, $0.97 of the $2.00 cap left):** `reels/ads/balaclava-3pack/storyboard/`, one sheet in
-  `storyboard_take_a.jpg`, made with `make.py` on Marketing Studio Image (the owner's choice: "Marketing
-  Studio Image looks way better"). The owner has not yet said which shots stand and which are made again.
-  Next in the agreed order: the owner's eye on the stills, then 3 music tracks for the owner to pick from,
-  the cuts set on the beat, then clips. No clip is made without a yes and a price.
+- **The storyboard's first take is made and is WRONG at the eyes (owner: "The area of the eyes is all wrong
+  though", 2026-11-11):** four stills, $0.593, in `reels/ads/balaclava-3pack/storyboard/` (`make.py`, Marketing
+  Studio Image, the owner's choice). The mask has an eye OPENING, not a pale panel: the 35 buyer photos in
+  `footage/funny-face-balaclava-grin/` show the wearer's own eyes, or sunglasses or goggles over the hole.
+  Every instruction so far asked for a white panel. Before the next take: the owner picks goggles over the
+  opening or his own eyes showing, then `prompts.json` is rewritten (its OPEN text still says panel). Four
+  pictures are $0.592; $0.97 of the $2.00 cap is left; balance about $6.94.
+- **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask
+  (description) say "a light fabric panel over the eyes". Told to the owner 2026-11-11; no card proposed yet.
+  The fix is a COPY card for each and a new value card photo for the 3 pack.
 - **Two new listing cards approved the same evening, one published (owner "yes 95680790", "yes 86963f06";
   both expire 2026-11-14):**
   - `christmas-projector-night-light-usb-white`: PUBLISHED the same evening as 960183833923 (owner "Yes, publish
