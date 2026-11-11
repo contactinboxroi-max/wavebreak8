@@ -2189,6 +2189,16 @@
    "then": "Run python lifecycle.py. For each of the three whose step has ended: read python -c \"import meta_post; print(meta_post.record_line())\" (None means the record cannot be quoted, so no card), check the product file's supplierMaxDays against the record's longest day (the necklace's supplier read 9 to 14 days on 2026-11-06, slower than the record of 7, 12 and 13: no card for it unless that has changed), append '<p>Delivery so far: as of <today>, ' plus the record line to the LIVE description, and python description_apply.py <key> <file> --propose. The line counts as that step's one change. Show the owner each card. If the manicure set's card was used, also say what its views and sales did since.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "delivery-line-record-watch",
+   "due": "2026-12-02",
+   "goal": "feedback-runway",
+   "what": "Check that the delivery record still backs the dated delivery line on the listings that carry it (the 18 piece manicure set from 2026-11-11, card aa56f7fe)",
+   "why": "The line says 'as of November 11, 2026, our last 3 delivered orders arrived 7, 12 and 13 days after purchase'. It stays true as written, but it should not stay on a listing once an order has arrived late: then it would point buyers at a record the store no longer keeps. Posts refuse the sentence by code (meta_post.claim_problems); a listing description has no such check.",
+   "then": "Run python -c \"import meta_post; print(meta_post.record_line())\". If it prints None (an order late or still late), show the owner one COPY card per listing that carries the line to take it out: write the live text without the line to product data/description_drafts/ and run python description_apply.py <key> <file> --propose. Do not use --restore on the manicure set's backup of 2026-11-11: it still has the British spelling 'sterilised', which the copy check refuses. If the record has only got better, leave the line. Also read the manicure set's views and sales since 2026-11-11 (python lifecycle.py) and tell the owner in one line. Add each new listing that gets the line to this entry's 'what'.",
+   "repeat_days": 28,
+   "done": false
   }
  ]
 }
