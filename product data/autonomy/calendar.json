@@ -2199,6 +2199,24 @@
    "then": "Run python -c \"import meta_post; print(meta_post.record_line())\". If it prints None (an order late or still late), show the owner one COPY card per listing that carries the line to take it out: write the live text without the line to product data/description_drafts/ and run python description_apply.py <key> <file> --propose. Do not use --restore on the manicure set's backup of 2026-11-11: it still has the British spelling 'sterilised', which the copy check refuses. If the record has only got better, leave the line. Also read the manicure set's views and sales since 2026-11-11 (python lifecycle.py) and tell the owner in one line. Add each new listing that gets the line to this entry's 'what'.",
    "repeat_days": 28,
    "done": false
+  },
+  {
+   "id": "balaclava-3pack-meta-ad-build",
+   "due": "2026-11-12",
+   "goal": "profit",
+   "what": "Build the funny face balaclava 3 pack Meta ad PAUSED and show it to the owner before anything runs",
+   "why": "Owner 'yes both', 2026-11-11 (docs/ad-tests-2026-11-11.md, research docs/ad-product-research-2026-11-11.md): one ad to US men 35 to 64, straight to eBay item 960176041695, 15.81 shekels a day for 7 days (110.67 in all, about $35). Dial META_AD covers this one ad. The owner asked how it would be built and was shown the plan the same day; the creative itself still needs the owner's eyes and yes.",
+   "then": "Make the creative as the plan says (the mask on screen from the first frame, three faces, worn on a slope, ends on the real listing photo with $39.99, free US shipping, the 30 day refund and the dates eBay shows). Only the record's words: polyester, 3 balaclavas in the pack; never thermal, fleece, windproof. AI-made frames labelled. Build with meta_ad.py, status PAUSED. Show the owner the video and the ad text, then the owner ticks Meta's AI label, switches it on and pays. Then read it daily (python meta_ad.py read <campaign>) and pause at the stop rule: $35 spent with 0 sales, or a sale costing more than $11.82.",
+   "repeat_days": null
+  },
+  {
+   "id": "steering-cover-priority-ad-read",
+   "due": "2026-11-13",
+   "goal": "profit",
+   "what": "Read the suede steering wheel cover's eBay pay-per-click ad every day once the owner has started it",
+   "why": "Owner 'yes both', 2026-11-11 (docs/ad-tests-2026-11-11.md): a Priority campaign on item 960007583822 only, Smart targeting, $5 a day, at most $0.30 a click, 7 days at most, set up and paid by the owner in Seller Hub. Claude never creates or changes the campaign. Worst-case net $8.03 a sale (verify.py 2026-11-11). Taken out of test t5 the same day.",
+   "then": "Ask the owner once whether it is live and for its campaign id. Read clicks, spend and attributed sales with the pay-per-click report (docs/traffic.md, 'PRIORITY ADS'), and the cover's eBay orders since the start. Tell the owner in plain lines. Stop rule: $16.06 spent with no sale, or a sale that cost more than $8.03: tell the owner the same day to end it. eBay's numbers take up to 72 hours to settle and eBay may spend up to twice the daily budget on one day. If stock reaches 0, say so the same day.",
+   "repeat_days": 1
   }
  ]
 }

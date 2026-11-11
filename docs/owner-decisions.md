@@ -2595,3 +2595,23 @@ day; not confirmed in a cart), so a sale at $22.78 lost $0.81 in the worst case.
 $25.49 (card 88fed887, `price_set.py --cost`, read back). Worst case $1.08 a sale at the 12% ad. $23.99 was offered first and
 withdrawn: it left $0.03, under the $1.00 floor a price change must keep. Still open that day: the listing is in the buy more
 discount, where 3 units at 10% off lose $1.28 an order in the worst case, and the tool never removes a live listing by itself.
+
+## 2026-11-11: two small ad tests, the balaclava 3 pack on Meta and the steering wheel cover on eBay (owner: "yes both")
+The owner asked which of the most profitable listings solve the most painful problem in the most passionate market and
+wanted Meta ads tested on them, then asked for research first. Shown (`docs/ad-product-research-2026-11-11.md`, 13
+listings): no listing is strong on pain, passion, proof and price at once; for 10 of 13 the same kind of item sells
+well below our price; the grease fitting cleaner, named first by Claude, is weaker than said (owners replace a
+fitting for a couple of dollars). Shown the two best backed tests with budget and stop rule, and that the store's
+buying rate is about 1 in 200 on 4 sales while the tests need 1 in 86 and 1 in 47. Owner "yes both":
+1. **Meta, funny face balaclava 3 pack (960176041695):** 15.81 shekels a day for 7 days (about $35), US men 35 to
+   64, straight to the listing. Stop at $35 spent with 0 sales or a sale costing more than $11.82. Claude builds it
+   PAUSED and shows the creative first; the owner switches on and pays. Dial META_AD now names this one ad too; the
+   rest of the dial is unchanged.
+2. **eBay pay-per-click, suede steering wheel cover (960007583822):** this listing only, Smart targeting, $5 a day,
+   at most $0.30 a click, 7 days at most, set up and paid by the owner in Seller Hub. Stop at $16.06 spent with no
+   sale (twice one sale's worst-case profit, about 94 clicks; one sale's worth would be too few clicks to read) or
+   a sale costing more than $8.03. Taken out of test t5 (`taken_out`, arm B 31).
+The most that can be lost as shown: $51.06. Calendar `balaclava-3pack-meta-ad-build`, `steering-cover-priority-ad-read`.
+The plan, the funnel's known leaks and why a buyer would choose this store: `docs/ad-tests-2026-11-11.md`.
+Corrected the same day: Claude first told the owner the necklace Meta ad had not been switched on; both were running,
+and the approval that lapsed was only the conditional budget move (card a1fbdbdb, 1.28 times, under 2.0).

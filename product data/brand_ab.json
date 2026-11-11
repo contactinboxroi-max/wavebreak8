@@ -1228,6 +1228,12 @@
      "arm": "B",
      "on": "2026-11-11",
      "why": "Owner 'Yes, $25.49', 2026-11-11: its supplier's price read $13.14 against $10.08 on file, so a sale at $22.78 lost $0.81 in the worst case (goal 2). The price goes to $25.49, which changes how often eBay shows it, so its showings are left out of the read. Arm B is 32 listings from this day; arm A is still 31."
+    },
+    {
+     "key": "steering-wheel-cover-38cm-grey",
+     "arm": "B",
+     "on": "2026-11-11",
+     "why": "Owner 'yes both', 2026-11-11: an eBay pay-per-click (Priority) ad on this listing, set up and paid by the owner in Seller Hub ($5 a day, 7 days at most, stop at $16.06 spent with no sale). Paid placement changes how often eBay shows it, so its showings are left out of the read from the day the ad starts. Arm B is 31 listings from this day; arm A is still 31."
     }
    ]
   },
