@@ -1,5 +1,5 @@
 {
- "read": "2026-11-10",
+ "read": "2026-11-11",
  "via": "backups.py find --api",
  "parts": {
   "3256804453967780": {
@@ -1838,8 +1838,7 @@
      "id": "1005009706334572",
      "photos": "different",
      "jev": {
-      "choice": "similar",
-      "confidence": 0.91
+      "error": "ModuleNotFoundError: No module named 'typesafe_sdk'"
      },
      "title": "Lemon Squeezer Manual Juicer Citrus Lemon Squeezer Fruit Juicer Lime P"
     },
@@ -1847,26 +1846,15 @@
      "id": "1005005751070037",
      "photos": "different",
      "jev": {
-      "choice": "similar",
-      "confidence": 0.88
+      "error": "ModuleNotFoundError: No module named 'typesafe_sdk'"
      },
      "title": "Portable Fresh Juice Presser Fruit Extractor Orange Citrus Lime Lemon "
-    },
-    {
-     "id": "1005010583741989",
-     "photos": "different",
-     "jev": {
-      "choice": "same",
-      "confidence": 0.31
-     },
-     "title": "Fruit Juice Squeezer Heavy-Duty Metal Lemon Squeezer Easy Manual Citru"
     },
     {
      "id": "1005010659044737",
      "photos": "different",
      "jev": {
-      "choice": "same",
-      "confidence": 0.43
+      "error": "ModuleNotFoundError: No module named 'typesafe_sdk'"
      },
      "title": "Manual Juicer, Fruit Juice Squeezer, Detachable Heavy Duty Easy Manual"
     },
@@ -1874,8 +1862,7 @@
      "id": "1005010166322058",
      "photos": "different",
      "jev": {
-      "choice": "similar",
-      "confidence": 0.76
+      "error": "ModuleNotFoundError: No module named 'typesafe_sdk'"
      },
      "title": "Manual Juicer, Fruit Hand Squeeze Juicer for Fruits Such As Lemons/cit"
     },
@@ -1883,10 +1870,17 @@
      "id": "1005007559980886",
      "photos": "different",
      "jev": {
-      "choice": "similar",
-      "confidence": 0.79
+      "error": "ModuleNotFoundError: No module named 'typesafe_sdk'"
      },
      "title": "Manual Portable Citrus Juicer Kitchen Hand Press Apple Lemon Squeezer "
+    },
+    {
+     "id": "1005012058507910",
+     "photos": "different",
+     "jev": {
+      "error": "ModuleNotFoundError: No module named 'typesafe_sdk'"
+     },
+     "title": "Fruit Juice Squeezer Heavy-Duty Metal Easy Manual Citrus Press Juicer "
     }
    ]
   },

@@ -1775,15 +1775,15 @@
   },
   {
    "id": "black-card-meta-daily-read",
-   "due": "2026-11-11",
+   "due": "2026-11-12",
    "goal": "feedback-runway",
    "what": "Read the two black card Meta ads every day once the owner has switched them on",
    "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $15.88 in ads).",
    "then": "python meta_ad.py status 120252146126610383 120252146128650383; once ACTIVE, python meta_ad.py read 120252146124420383, plus eBay views and orders of 960165860072 (analytics_report.py, sales_report.py). One plain line for the owner. At the stop rule, python meta_ad.py pause <ad set id> and say so. Never switch on, raise or extend. Move due 1 day; last read 2026-11-15, then mark done. (Stop line $15.88 from 2026-11-08: the necklace's worst case at eBay's 15% jewelry fee; it read $16.44 at the 13.6% fee, owner 'yes' to the fee fix.)",
    "repeat_days": 1,
    "done": false,
-   "outcome": "2026-11-10: both ACTIVE. Real-looking 47.11 shekels, 91 link clicks; cartoon 57.31 shekels, 138 link clicks. No necklace order. Under the stop rule.",
-   "last_read": "2026-11-10"
+   "outcome": "2026-11-11: both ACTIVE. Real-looking 62.74 shekels ($19.84), 125 link clicks, 0.502 a click; cartoon 72.64 shekels ($22.97), 185 link clicks, 0.393 a click. No necklace order (sales_report --days 6). Under the stop rule ($35 an ad set). Budget move dry run: NO MOVE, 1.28 times, under 2.0; card a1fbdbdb expires today unused.",
+   "last_read": "2026-11-11"
   },
   {
    "id": "last-chance-posts-bracelet",
