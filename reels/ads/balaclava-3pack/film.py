@@ -2,7 +2,8 @@
 
 A rough cut for the owner's eye, not a post: no voice yet, and nothing is uploaded. The cut times, the track and
 the ending picture all come from animatic.py, their single home. Each clip is trimmed from its start to its
-shot's length, or from a later point when the pick ends in @seconds. ffmpeg must be on PATH.
+shot's length, or from a later point when the pick ends in @seconds; +0.6 after a pick mixes in that clip's
+own sound at that volume (the video tool makes sound with every clip). ffmpeg must be on PATH.
 
     python reels/ads/balaclava-3pack/film.py shot1=shot1_kling40_t1 shot4=shot4_kling40_t1@0.35 ... [out name]
 """
@@ -46,13 +47,22 @@ def main():
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
         cmd, filt, labels = ["ffmpeg", "-loglevel", "error", "-y"], [], []
+        sounds, slabels = [], []
         n = 0
+        t = 0.0
         for i, (cname, _path, bars, words, label) in enumerate(cuts):
             dur = bars * A.BAR
             ov = td / f"ov{i}.png"
             if i < len(ORDER):
-                pick, _, off = picks[ORDER[i]].partition("@")       # name@seconds starts the clip later
+                pick, _, vol = picks[ORDER[i]].partition("+")       # name+0.6 mixes in the clip's own sound
+                pick, _, off = pick.partition("@")                  # name@seconds starts the clip later
                 off = float(off or 0)
+                if vol:
+                    keep = min(dur, 3.0)                            # the clips' own sound drifts after 3 seconds
+                    sounds.append(f"[{n}:a]atrim={off:.3f}:{off + keep:.3f},asetpts=PTS-STARTPTS,volume={float(vol)},"
+                                  f"afade=t=in:d=0.15,afade=t=out:st={keep - 0.4:.2f}:d=0.4,"
+                                  f"adelay={round(t * 1000)}:all=1[s{i}]")
+                    slabels.append(f"[s{i}]")
                 clip = CLIPS / (pick + ".mp4")
                 overlay(words, label).save(ov)
                 cmd += ["-i", str(clip), "-loop", "1", "-t", f"{dur:.3f}", "-i", str(ov)]
@@ -68,10 +78,14 @@ def main():
                 filt.append(f"[{n}:v]fps={FPS},scale={W}:{H},setsar=1,format=yuv420p[v{i}]")
                 n += 1
             labels.append(f"[v{i}]")
-            print(f"{cname}: {dur:.2f} s")
+            print(f"{t:5.2f} {cname}: {dur:.2f} s")
+            t += dur
         cmd += ["-ss", f"{A.START}", "-t", f"{total:.3f}", "-i", str(A.TRACK)]
         filt.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[v]")
-        filt.append(f"[{n}:a]afade=t=out:st={total - 1.2:.2f}:d=1.2[a]")
+        filt += sounds
+        mix = (f"[{n}:a]" + "".join(slabels) + f"amix=inputs={len(slabels) + 1}:duration=first:normalize=0,"
+               if slabels else f"[{n}:a]")
+        filt.append(mix + f"afade=t=out:st={total - 1.2:.2f}:d=1.2[a]")
         out = HERE / f"{name}.mp4"
         cmd += ["-filter_complex", ";".join(filt), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "19",
                 "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.3f}", str(out)]
