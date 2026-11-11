@@ -33,8 +33,10 @@ P = json.loads((HERE / "prompts.json").read_text(encoding="utf-8"))
 
 
 def args(shot):
-    # A shot may carry its own opening (OPEN_<shot>): the reveal has the mask off, so no eyewear on it.
-    return {"prompt": P.get("OPEN_" + shot, P["OPEN"]) + "\n\n" + P[shot] + "\n\n" + P["STYLE"], "image_urls": P["REFS"],
+    # A shot may carry its own opening (OPEN_<shot>) and its own reference pictures (REFS_<shot>): the reveal
+    # has the mask off, and the smile recreates the reveal's own still.
+    return {"prompt": P.get("OPEN_" + shot, P["OPEN"]) + "\n\n" + P[shot] + "\n\n" + P["STYLE"],
+            "image_urls": P.get("REFS_" + shot, P["REFS"]),
             "quality": "high", "resolution": "1k", "aspect_ratio": "9:16", "enhance_prompt": False}
 
 

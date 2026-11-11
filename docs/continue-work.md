@@ -56,8 +56,17 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   sneaky comedy that turns triumphant where the mask comes off. The beat is about 153.75 a minute, a bar 1.56 s
   (`reels/ads/balaclava-3pack/music_beats.py`). The cut times live in `reels/ads/balaclava-3pack/animatic.py`:
   the film starts 28.5 s into the track and runs 16.54 s. A free preview, the stills cut to the music with no
-  motion, is `storyboard/animatic_take_b.mp4`; the owner has not yet said whether it works. Next: clips for
-  shots 1 to 4, each with today's price and a yes (balance about $6.34). Both tools need ffmpeg on PATH.
+  motion, was `storyboard/animatic_take_b.mp4`. Both tools need ffmpeg on PATH.
+- **The owner's three notes on that preview (2026-11-11), built into `storyboard/animatic_take_b_v2.mp4`
+  (20.28 s):** (1) "the ending beat is when he smiles": the smile now sits on the drop to the quiet piano (a
+  new still, `shot4smile_b.png`, $0.124), and the frown is held through the loud part; (2) "a short narration
+  telling about the offer (NOT in a slop way)": a draft spoken line is shown as a caption, no voice made, the
+  words and the voice need the owner's yes; (3) "the cut to the product page feels slop ... make the offer
+  part of the video like in the ORO video": the white product photo and the value card are gone, and the
+  ending is the three real masks cut out of the studio photo over the party (`ending_mock_b.png`), because the
+  store's rule says such a film ends on the real photo. The owner has not yet answered v2. Storyboard spend
+  $1.317, $0.24 of the $2.00 cap left (1 picture), balance about $6.22. Before any offer line says "free
+  shipping", read it off the live listing: it was not checked.
 - **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask
   (description) say "a light fabric panel over the eyes". Told to the owner 2026-11-11; no card proposed yet.
   The fix is a COPY card for each and a new value card photo for the 3 pack.
