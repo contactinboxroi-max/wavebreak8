@@ -45,6 +45,14 @@ def estimate(model, args, aspect="9:16"):
     j = r.json()
     if j.get("usd") is not None:
         return float(j["usd"])
+    desc = j.get("pricing_description", "")
+    # Read 2026-11-11: the Kling and Wan video models answer in words, "rates in USD per video second: 720p:
+    # $0.1257; 1080p: $0.1879. Total price = selected rate x output duration in seconds." The price is the rate for
+    # the size asked times the seconds; with one rate listed, that one. A size that is not listed gives no price.
+    if "per video second" in desc and args.get("duration"):
+        rates = {k: float(v) for k, v in re.findall(r"(\d+p): \$(\d+(?:\.\d+)?)", desc)}
+        rate = rates.get(args.get("resolution")) or (next(iter(rates.values())) if len(rates) == 1 else None)
+        return None if rate is None else rate * args["duration"]
     m = re.search(r"1,000 video tokens costs \$([\d.]+) at 480p or 720p and \$([\d.]+) at 1080p", j.get("pricing_description", ""))
     if not m:
         return None

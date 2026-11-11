@@ -66,12 +66,16 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   ending is the three real masks cut out of the studio photo over the party (`ending_mock_b.png`), because the
   store's rule says such a film ends on the real photo. The owner approved it ("Ending works"). Storyboard
   spend $1.317, $0.24 of the $2.00 cap left (1 picture), balance about $6.22.
-- **Clips: prices are read, nothing is made, and a first test waits for the owner's yes**
-  (`docs/ad-tests-2026-11-11.md`, "The ending is approved; clip prices read free"): five clips, 21 seconds a
-  set, $1.43 to $5.56 a set by tool. Proposed: shot 1 as a 4 s test on Kling 3.0 Pro ($0.38) and Kling 4.0 at
-  720p ($0.50). Still to make: the reveal's first picture, the close-up with the mask on (about $0.15). The
-  offer's facts were read off the live listing: $39.99, free US shipping, 30 day returns paid by the seller.
-  The spoken line's words and voice (ElevenLabs, `compose_video.make_voice`) need the owner's yes.
+- **Clips: the tool is chosen by a test (owner "Yes, both tests", 2026-11-11, $0.888, balance about $5.33).** The
+  chairlift shot was made as a 4 s clip on two tools (`reels/ads/balaclava-3pack/clips/`, `make.py` there).
+  Kling 3.0 Pro FAILED: the printed mouth opens in 7 of 16 frames looked at, the woman's look comes at 3.75 s,
+  and a mark appears on her helmet. Kling 4.0 at 720p PASSED the mask rule: all 97 frames show the print
+  unchanged, and her look lands at 1.25 to 1.75 s, on the music's hit; she then leans out of the frame. Next,
+  waiting for the owner's yes: the other four clips on Kling 4.0 at 720p (red light 4 s $0.50, party 4 s
+  $0.50, reveal 5 s $0.63, smile 4 s $0.50, $2.14 together) and the reveal's first picture, the close-up with
+  the mask on (about $0.15). `make.py`'s APPROVED line is the money said yes to so far; raise it only on a
+  yes. The offer's facts, read off the live listing: $39.99, free US shipping, 30 day returns paid by the
+  seller. The spoken line's words and voice (ElevenLabs, `compose_video.make_voice`) need the owner's yes.
 - **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask
   (description) say "a light fabric panel over the eyes". Told to the owner 2026-11-11; no card proposed yet.
   The fix is a COPY card for each and a new value card photo for the 3 pack.
