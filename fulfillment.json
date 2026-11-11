@@ -1353,24 +1353,24 @@
                   },
                   "skuId": "12000060823934284",
                   "cost": 4.75,
-                  "stock": 621,
+                  "stock": 407,
                   "photoMatch": "different",
                   "freight": [
                     {
                       "code": "CAINIAO_STANDARD",
                       "ship_from_country": "CN",
                       "free_shipping": false,
-                      "shipping_fee_cent": "5.70",
+                      "shipping_fee_cent": "5.69",
                       "free_shipping_threshold": null,
                       "min_delivery_days": 10,
-                      "max_delivery_days": 17
+                      "max_delivery_days": 16
                     }
                   ],
-                  "read": "2026-11-02",
+                  "read": "2026-11-11",
                   "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
                   "jevMatch": {
                     "choice": "same",
-                    "confidence": 0.52
+                    "confidence": 0.61
                   },
                   "store": "Shop1105639127 Store",
                   "sharesStock": false
@@ -2928,7 +2928,40 @@
               "isChoice": false,
               "variantPick": "Color: 2 (the toothless grin face; sku 12000060836292657)",
               "cost": 2.99,
-              "note": "Nice Attire Store (store 1105587119), item as described 4.4, 221 reviews averaging 4.6, 3000+ sold, read 2026-11-09. PICK BY THE SKU NUMBER AND THE TILE'S PHOTO: the page labels repeat across 121 faces (15 different faces are labelled 'Color 2'). Message the seller with the order: 'Three masks, one of each: sku 12000060836292657 toothless grin, sku 12000060836292656 moustache, sku 12000061066096355 cigarette with the white eye panel. Please check before shipping.' Freight $4.62 from CN, 6 to 14 days, read 2026-11-09. Spec: Material POLYESTER. This face: $2.99, stock 8425."
+              "note": "Nice Attire Store (store 1105587119), item as described 4.4, 221 reviews averaging 4.6, 3000+ sold, read 2026-11-09. PICK BY THE SKU NUMBER AND THE TILE'S PHOTO: the page labels repeat across 121 faces (15 different faces are labelled 'Color 2'). Message the seller with the order: 'Three masks, one of each: sku 12000060836292657 toothless grin, sku 12000060836292656 moustache, sku 12000061066096355 cigarette with the white eye panel. Please check before shipping.' Freight $4.62 from CN, 6 to 14 days, read 2026-11-09. Spec: Material POLYESTER. This face: $2.99, stock 8425.",
+              "backups": [
+                {
+                  "supplierItem": "1005013310694475",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005013310694475.html",
+                  "option": {
+                    "Color": "A",
+                    "Size": "Dralonstyle"
+                  },
+                  "skuId": "12000060823934284",
+                  "cost": 4.75,
+                  "stock": 407,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "5.69",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 16
+                    }
+                  ],
+                  "read": "2026-11-11",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.61
+                  },
+                  "store": "Shop1105639127 Store",
+                  "sharesStock": false
+                }
+              ]
             },
             {
               "name": "Funny face balaclava, moustache",
@@ -2936,7 +2969,40 @@
               "isChoice": false,
               "variantPick": "Color: 1 (the white moustache face; sku 12000060836292656)",
               "cost": 2.95,
-              "note": "Nice Attire Store (store 1105587119), item as described 4.4, 221 reviews averaging 4.6, 3000+ sold, read 2026-11-09. PICK BY THE SKU NUMBER AND THE TILE'S PHOTO: the page labels repeat across 121 faces (15 different faces are labelled 'Color 2'). Message the seller with the order: 'Three masks, one of each: sku 12000060836292657 toothless grin, sku 12000060836292656 moustache, sku 12000061066096355 cigarette with the white eye panel. Please check before shipping.' Freight $4.62 from CN, 6 to 14 days, read 2026-11-09. Spec: Material POLYESTER. This face: $2.95, stock 9618."
+              "note": "Nice Attire Store (store 1105587119), item as described 4.4, 221 reviews averaging 4.6, 3000+ sold, read 2026-11-09. PICK BY THE SKU NUMBER AND THE TILE'S PHOTO: the page labels repeat across 121 faces (15 different faces are labelled 'Color 2'). Message the seller with the order: 'Three masks, one of each: sku 12000060836292657 toothless grin, sku 12000060836292656 moustache, sku 12000061066096355 cigarette with the white eye panel. Please check before shipping.' Freight $4.62 from CN, 6 to 14 days, read 2026-11-09. Spec: Material POLYESTER. This face: $2.95, stock 9618.",
+              "backups": [
+                {
+                  "supplierItem": "1005013310694475",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005013310694475.html",
+                  "option": {
+                    "Color": "A",
+                    "Size": "Dralonstyle"
+                  },
+                  "skuId": "12000060823934284",
+                  "cost": 4.75,
+                  "stock": 407,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "5.69",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 16
+                    }
+                  ],
+                  "read": "2026-11-11",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.61
+                  },
+                  "store": "Shop1105639127 Store",
+                  "sharesStock": false
+                }
+              ]
             },
             {
               "name": "Funny face balaclava, cigarette",
@@ -2944,7 +3010,40 @@
               "isChoice": false,
               "variantPick": "Color: 10 (the cigarette face with the white eye panel; sku 12000061066096355)",
               "cost": 3.15,
-              "note": "Nice Attire Store (store 1105587119), item as described 4.4, 221 reviews averaging 4.6, 3000+ sold, read 2026-11-09. PICK BY THE SKU NUMBER AND THE TILE'S PHOTO: the page labels repeat across 121 faces (15 different faces are labelled 'Color 2'). Message the seller with the order: 'Three masks, one of each: sku 12000060836292657 toothless grin, sku 12000060836292656 moustache, sku 12000061066096355 cigarette with the white eye panel. Please check before shipping.' Freight $4.62 from CN, 6 to 14 days, read 2026-11-09. Spec: Material POLYESTER. This face: $3.15, stock 9978."
+              "note": "Nice Attire Store (store 1105587119), item as described 4.4, 221 reviews averaging 4.6, 3000+ sold, read 2026-11-09. PICK BY THE SKU NUMBER AND THE TILE'S PHOTO: the page labels repeat across 121 faces (15 different faces are labelled 'Color 2'). Message the seller with the order: 'Three masks, one of each: sku 12000060836292657 toothless grin, sku 12000060836292656 moustache, sku 12000061066096355 cigarette with the white eye panel. Please check before shipping.' Freight $4.62 from CN, 6 to 14 days, read 2026-11-09. Spec: Material POLYESTER. This face: $3.15, stock 9978.",
+              "backups": [
+                {
+                  "supplierItem": "1005013310694475",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005013310694475.html",
+                  "option": {
+                    "Color": "A",
+                    "Size": "Dralonstyle"
+                  },
+                  "skuId": "12000060823934284",
+                  "cost": 4.75,
+                  "stock": 407,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "5.69",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 16
+                    }
+                  ],
+                  "read": "2026-11-11",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.61
+                  },
+                  "store": "Shop1105639127 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One cart, three items from one store: one of each sku. The subtotal, $9.09, is under the $10 US free-ship threshold, so the supplier's $4.62 freight applies once (read 2026-11-09 for 2, 3 and 4 masks of one face; three different faces in one cart were not read: check the cart before paying). Plus the buyer-state sales tax."

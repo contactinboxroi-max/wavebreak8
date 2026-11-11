@@ -203,24 +203,24 @@
                   },
                   "skuId": "12000060823934284",
                   "cost": 4.75,
-                  "stock": 621,
+                  "stock": 407,
                   "photoMatch": "different",
                   "freight": [
                     {
                       "code": "CAINIAO_STANDARD",
                       "ship_from_country": "CN",
                       "free_shipping": false,
-                      "shipping_fee_cent": "5.70",
+                      "shipping_fee_cent": "5.69",
                       "free_shipping_threshold": null,
                       "min_delivery_days": 10,
-                      "max_delivery_days": 17
+                      "max_delivery_days": 16
                     }
                   ],
-                  "read": "2026-11-02",
+                  "read": "2026-11-11",
                   "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
                   "jevMatch": {
                     "choice": "same",
-                    "confidence": 0.52
+                    "confidence": 0.61
                   },
                   "store": "Shop1105639127 Store",
                   "sharesStock": false
