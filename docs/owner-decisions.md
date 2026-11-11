@@ -2615,3 +2615,22 @@ The most that can be lost as shown: $51.06. Calendar `balaclava-3pack-meta-ad-bu
 The plan, the funnel's known leaks and why a buyer would choose this store: `docs/ad-tests-2026-11-11.md`.
 Corrected the same day: Claude first told the owner the necklace Meta ad had not been switched on; both were running,
 and the approval that lapsed was only the conditional budget move (card a1fbdbdb, 1.28 times, under 2.0).
+
+## 2026-11-11: the balaclava 3 pack shows about 17 to 19 days instead of 30 (owner: "Yes 1 and 2")
+Asked why the 3 pack showed buyers up to 30 days when its supplier quotes 15. Shown: the store has three shipping
+settings (latest date shown about 15, 17 and 30 days); the rule needs supplier 15 + 2 to buy + 1 spare = 18, one day
+over the middle setting's 17, so the listing sat on the slowest. A faster supplier was searched first (owner "Yes"):
+five sellers read, 16, 15, 15, 15 and 14 days; the 14 day one has 155 sold, 3.6 stars from 5 reviews, 43 in stock and
+no confirmed photo match, and costs about $2.65 more a pack, so it was not proposed. Our own supplier has one shipping
+option only. Then two ways to close the one day, both shown with the risk (a parcel on the supplier's slowest day
+lands on the last promised day; late delivery caused both negative ratings): (1) no spare day, (2) the owner pays
+each order within one day of the sale instead of two. Owner "Yes 1 and 2": both. Done the same day:
+`shipping_policy_apply.py funny-face-balaclava-3pack --expedited5 --commit`, offer 351622304011 on 430167209022, read
+back; buyers saw 2026-11-23 to 2026-12-11 before and 2026-11-25 to 2026-11-30 after (latest 19 days that day; the
+policy has read 17 on other weekdays). Product file `ebay.minLatestDays` 16. Weekly re-read: calendar
+`balaclava-3pack-shipping-watch`. Not changed: the single grin mask, same supplier, still on Standard; the rule
+(`shipping_policy_apply.py` BUY_DAYS 2, MARGIN 1) for every other listing.
+Also that day (owner "Yes aad9", card aad9e564): the steering wheel cover's description gained "Not happy within 30
+days? Full refund, and we cover return shipping." (policy 417870064022 read live: 30 days, money back, the seller pays),
+and three wordings the copy check refuses were changed in the same text: "Colour" to "Color", and "the supplier's
+measurement" and "the supplier's spec" dropped.

@@ -15,7 +15,8 @@
     "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
     "condition": "NEW",
     "_conditionNote": "NEW shows on eBay as the category's first condition, which in many categories is a promise: New with tags (clothing, bracelets), New with box (beauty), New with box and papers (watches). Use NEW only when that label is true for what ships; otherwise NEW_OTHER, which shows as New without tags, box or papers (owner, 2026-11-03: both watches showed New with box and papers but ship no box, and 26 more live listings showed tags, a box or packaging, each checked against its record).",
-    "_deliveryNote": "The supplier's freight read 14 days max on 2026-11-09 and 15 on 2026-11-03; the slower is used, as on the single mask's listing, so three masks in one parcel are never promised sooner."
+    "_deliveryNote": "The supplier's freight read 14 days max on 2026-11-09 and 15 on 2026-11-03; the slower is used, as on the single mask's listing, so three masks in one parcel are never promised sooner. Owner 2026-11-11, 'Yes 1 and 2': moved from Standard 424678066022 (buyers saw up to 30 days) to Expedited 5d 430167209022, with no spare day and each order paid within one day of the sale instead of two (15 supplier + 1 to buy = 16). Read the same day: buyers see 2026-11-25 to 2026-11-30, latest 19 days; the policy has read 17 on other weekdays. products.py check flags a latest date under minLatestDays, 16. If the supplier's quote rises above 15 days or eBay's latest drops under 16, move it back: python shipping_policy_apply.py funny-face-balaclava-3pack --expedited5 --revert --commit (the owner's yes first).",
+    "minLatestDays": 16
   },
   "listing": {
     "title": "Funny Old Man Ski Mask 3 Pack Realistic Face Balaclava Set 3 Faces Full Face",

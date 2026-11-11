@@ -2219,6 +2219,15 @@
    "why": "Owner 'yes both', 2026-11-11 (docs/ad-tests-2026-11-11.md): a Priority campaign on item 960007583822 only, Smart targeting, $5 a day, at most $0.30 a click, 7 days at most, set up and paid by the owner in Seller Hub. Claude never creates or changes the campaign. Worst-case net $8.03 a sale (verify.py 2026-11-11). Taken out of test t5 the same day.",
    "then": "Ask the owner once whether it is live and for its campaign id. Read clicks, spend and attributed sales with the pay-per-click report (docs/traffic.md, 'PRIORITY ADS'), and the cover's eBay orders since the start. Tell the owner in plain lines. Stop rule: $16.06 spent with no sale, or a sale that cost more than $8.03: tell the owner the same day to end it. eBay's numbers take up to 72 hours to settle and eBay may spend up to twice the daily budget on one day. If stock reaches 0, say so the same day.",
    "repeat_days": 1
+  },
+  {
+   "id": "balaclava-3pack-shipping-watch",
+   "due": "2026-11-18",
+   "goal": "feedback-runway",
+   "what": "Re-read the 3 pack's delivery dates and its supplier's quote: the listing runs with no spare day (owner 'Yes 1 and 2', 2026-11-11)",
+   "why": "Moved 2026-11-11 from Standard (up to 30 days shown) to Expedited 5d 430167209022, on the owner's word: no spare day, and each 3 pack order paid within one day of the sale instead of two (15 + 1 = 16; product file ebay.minLatestDays 16). Read that day: 2026-11-25 to 2026-11-30, latest 19 days; the policy read 17 on other weekdays. Supplier quote read the same day: 15 days at most on all three faces (YunExpress, the only option). A late parcel is what caused both of the store's negative ratings.",
+   "then": "Run python products.py check funny-face-balaclava-3pack and read the SHIPPING CHECK line; re-read the three faces' freight (suppliers.read_freight, item 3256813129266143). If the supplier's maximum is above 15 days, or the shown latest date is under 16 days, tell the owner the same day and propose the move back (python shipping_policy_apply.py funny-face-balaclava-3pack --expedited5 --revert --commit, the owner's yes first). When a 3 pack sells, tell the owner at once that it needs paying within one day. Read each delivered 3 pack order's days against the date the buyer was shown.",
+   "repeat_days": 7
   }
  ]
 }
