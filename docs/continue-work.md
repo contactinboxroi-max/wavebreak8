@@ -34,6 +34,11 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   `reels/ads/balaclava-3pack/test/editor_instruction.txt`, and save the result beside it. Each picture spends
   the owner's credits: say the price shown and get a yes first. Judge it only on whether the mask matches the real
   photo (moustache, frown, the pale eye panel) and whether the scene is the red light.
+- **Step (1) done the same evening on the owner's computer (free):** the console now opens a public catalogue,
+  read without a sign-in. Two Higgsfield models take our photos with an instruction and the owner's key prices
+  them: `xai/grok-imagine-image-2.0` ($0.080 at medium, 1k) and `marketing-studio/image` ($0.170 at high, 1k).
+  Whether either keeps the printed face is not known. One test picture on each ($0.25 together) waits for the
+  owner's yes; the table is in `docs/ad-tests-2026-11-11.md`, "Higgsfield's own picture editors".
 - **Also changed live that day:** the 3 pack moved to the middle shipping setting with no spare day and orders
   paid within one day (calendar `balaclava-3pack-shipping-watch`); the cover's description gained the refund line.
 
