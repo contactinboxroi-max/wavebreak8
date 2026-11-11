@@ -46,14 +46,18 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
 - **The owner chose Marketing Studio Image for the storyboard** ("Marketing Studio Image looks way better",
   2026-11-11). Not started: each picture is $0.170 at high, 1k, so the $1.56 left of the cap buys 9. Say the
   price and get a yes before making them.
-- **Two new listing cards approved the same evening, neither published (owner "yes 95680790", "yes 86963f06";
+- **Two new listing cards approved the same evening, one published (owner "yes 95680790", "yes 86963f06";
   both expire 2026-11-14):**
-  - `christmas-projector-night-light-usb-white` (95680790): the product file is filled, six photos are composed
-    (`compose_batch_2026_11_11_images.py`) and the dry build is clean. Held for the owner's word because the
-    card did not show two things: every room picture is computer-made, and the supplier item has 0 sales and 0
-    reviews, so nothing shows what it really projects. The description says so. Preview:
-    `kit images/_preview_xmas_night_light_gallery.jpg` (on the owner's computer only, not in git). On a yes: `products.py build <key>` with the commit flag,
-    then the steps in `docs/feedback-batch.md` step 7.
+  - `christmas-projector-night-light-usb-white`: PUBLISHED the same evening as 960183833923 (owner "Yes, publish
+    it" after seeing that every room picture is computer-made and that the supplier item has 0 sales and 0
+    reviews; the description says the room photo is computer-made and promises no pattern). Card 6d5fc4e6
+    replaced 95680790: the build sent no category, so it could not match a card that carries one. Fixed the
+    same evening in `tickets.check` and `products.py`, with tests. After publish: `verify.py` in sync, the
+    order path resolves, buyers see 2026-11-25 to 2026-11-30. Not yet in the volume discount: eBay drops a
+    listing minutes old, and the daily sync retries it.
+  - Seen in the volume discount dry run: the toilet flapper kit is still enrolled, and at 10% off for 3 its
+    unit nets minus $0.29 for a buyer at the highest US tax since its cost rose to $14.30. Removing it is the
+    owner's, in Seller Hub.
   - `cash-book-combination-lock-red` (86963f06): not built. By Claude's eye all 10 supplier pictures are
     computer-made (the banknotes in one are garbled), its 3 reviews have no words or photos, and the written
     description is empty. The rule (owner "yes 8b", 2026-10-18) says such a product does not pass; the scout

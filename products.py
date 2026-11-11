@@ -777,7 +777,7 @@ def do_build_group(key, r, stage, commit, reupload):
         # the worst case.
         ok_, why, card = tickets.allowed("NEW_LISTING", key, price=o[0]["price"],
                                          cost=max(x["costBeforeTax"] for x in o), ad=m["promotedPct"],
-                                         title=r["listing"]["title"])
+                                         title=r["listing"]["title"], cat=r["ebay"]["categoryId"])
         if not ok_:
             sys.exit(f"Stopped before any write: {why}")
         print(f"TICKET card {card['id']}, approved {card['approved']} ({card.get('quote')!r})")
@@ -943,7 +943,8 @@ def do_build(key, stage, commit, reupload):
     if commit:
         import tickets
         ok_, why, card = tickets.allowed("NEW_LISTING", key, price=m["price"], cost=cost,
-                                         ad=m["promotedPct"], title=r["listing"]["title"])
+                                         ad=m["promotedPct"], title=r["listing"]["title"],
+                                         cat=r["ebay"]["categoryId"])
         if not ok_:
             sys.exit(f"Stopped before any write: {why}")
         print(f"TICKET card {card['id']}, approved {card['approved']} ({card.get('quote')!r})")

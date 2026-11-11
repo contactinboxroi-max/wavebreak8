@@ -187,7 +187,12 @@ def check(kind, key, **fields):
     want = {k: _norm(v) for k, v in fields.items()}
     mine = [c for c in cards() if c["kind"] == kind and c["key"] == key]
     for c in mine:
-        if c["state"] == "approved" and c["fields"] == want:
+        # A card carries `cat` (the fee's category) only when scout.py priced it with one, since
+        # 2026-11-08. The build always states its category: it must equal the card's when the card
+        # has one, and is not held against a card that never showed one. Until 2026-11-11 the
+        # build sent no category, so no card with `cat` could match (95680790, the night light).
+        w = want if "cat" in c["fields"] else {k: v for k, v in want.items() if k != "cat"}
+        if c["state"] == "approved" and c["fields"] == w:
             return c
     if not mine:
         raise TicketError(f"no card for {kind} {key}. Propose one and get the owner's yes first.")
@@ -308,8 +313,18 @@ def selftest():
              raises(check, "NEW_LISTING", "org", **dict(good, price=8.49)))
         want("a changed title is refused",
              raises(check, "NEW_LISTING", "org", **dict(good, title="Other")))
+        want("a build that states its category still matches a card that showed none",
+             check("NEW_LISTING", "org", **dict(good, cat="20702"))["id"] == c["id"])
         redeem(c["id"])
         want("a redeemed ticket cannot be used again", raises(check, "NEW_LISTING", "org", **good))
+        cc = propose("NEW_LISTING", "catcard", dict(good, cat=20702.0))
+        approve(cc["id"], "yes")
+        want("a card priced with a category matches a build in that category",
+             check("NEW_LISTING", "catcard", **dict(good, cat="20702"))["id"] == cc["id"])
+        want("and refuses a build in another category",
+             raises(check, "NEW_LISTING", "catcard", **dict(good, cat="3295")))
+        want("and refuses a build that states no category",
+             raises(check, "NEW_LISTING", "catcard", **good))
         c2 = propose("NEW_LISTING", "org2", good)
         approve(c2["id"], "yes")
         os.environ["WAVEBREAK_FAKE_TODAY"] = "2026-09-29"
