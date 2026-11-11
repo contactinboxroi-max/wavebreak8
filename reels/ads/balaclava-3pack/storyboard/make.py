@@ -33,7 +33,8 @@ P = json.loads((HERE / "prompts.json").read_text(encoding="utf-8"))
 
 
 def args(shot):
-    return {"prompt": P["OPEN"] + "\n\n" + P[shot] + "\n\n" + P["STYLE"], "image_urls": P["REFS"],
+    # A shot may carry its own opening (OPEN_<shot>): the reveal has the mask off, so no eyewear on it.
+    return {"prompt": P.get("OPEN_" + shot, P["OPEN"]) + "\n\n" + P[shot] + "\n\n" + P["STYLE"], "image_urls": P["REFS"],
             "quality": "high", "resolution": "1k", "aspect_ratio": "9:16", "enhance_prompt": False}
 
 
