@@ -43,9 +43,12 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   like a phone photo but its moustache and skin colour drifted. Pictures `t3_` and `t4_` in
   `reels/ads/balaclava-3pack/test/`. The owner has not yet said which one, if either, is good enough to make
   the storyboard with; $1.56 of the $2.00 storyboard cap is left.
-- **The owner chose Marketing Studio Image for the storyboard** ("Marketing Studio Image looks way better",
-  2026-11-11). Not started: each picture is $0.170 at high, 1k, so the $1.56 left of the cap buys 9. Say the
-  price and get a yes before making them.
+- **The storyboard's first take is made (owner "start storyboard", 2026-11-11; four stills, $0.593, balance
+  about $6.94, $0.97 of the $2.00 cap left):** `reels/ads/balaclava-3pack/storyboard/`, one sheet in
+  `storyboard_take_a.jpg`, made with `make.py` on Marketing Studio Image (the owner's choice: "Marketing
+  Studio Image looks way better"). The owner has not yet said which shots stand and which are made again.
+  Next in the agreed order: the owner's eye on the stills, then 3 music tracks for the owner to pick from,
+  the cuts set on the beat, then clips. No clip is made without a yes and a price.
 - **Two new listing cards approved the same evening, one published (owner "yes 95680790", "yes 86963f06";
   both expire 2026-11-14):**
   - `christmas-projector-night-light-usb-white`: PUBLISHED the same evening as 960183833923 (owner "Yes, publish
