@@ -83,11 +83,14 @@ def cut_out(path):
     return out
 
 
-def ending():
+def ending(caption=True):
+    """The three real masks over the party. caption=True adds the draft spoken line as text, for the preview."""
     back = fill(Image.open(SB / f"shot4smile_{TAKE}.png").convert("RGB")).filter(ImageFilter.GaussianBlur(28))
     back = Image.blend(back, Image.new("RGB", (W, H), (0, 0, 0)), 0.45)
     masks = cut_out(KIT / "balaclava_3pack_hero.png").resize((1000, 1000), Image.LANCZOS)
     back.paste(masks, ((W - 1000) // 2, 420), masks)
+    if not caption:
+        return back
     d = ImageDraw.Draw(back)
     f = ImageFont.truetype("arialbd.ttf", 44)
     cap = f'VOICE (draft): "{VOICE}"'

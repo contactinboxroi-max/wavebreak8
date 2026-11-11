@@ -26,7 +26,8 @@ if not (os.environ.get("HIGGSFIELD_API_KEY") or os.environ.get("HF_KEY")):
 
 import higgsfield_video as hv
 
-APPROVED = 0.89          # owner "Yes, both tests", 2026-11-11: the chairlift on two tools, $0.88 together
+APPROVED = 3.03          # owner "Yes, both tests" ($0.888), then "Yes, make them" ($2.14: the red light, the
+                         # party, the reveal and the smile on Kling 4.0 at 720p), both 2026-11-11
 SPEND = HERE / "spend.json"
 P = json.loads((HERE / "prompts.json").read_text(encoding="utf-8"))
 # tool -> (model id, the field that carries the last picture, fixed settings)
