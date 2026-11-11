@@ -2,7 +2,8 @@
 
 A rough cut for the owner's eye, not a post: no voice yet, and nothing is uploaded. The cut times, the track and
 the ending picture all come from animatic.py, their single home. Each clip is trimmed from its start to its
-shot's length, or from a later point when the pick ends in @seconds; +0.6 after a pick mixes in that clip's
+shot's length, or from a later point when the pick ends in @seconds (@start:end also sets how long it
+runs, for two clips that are one continuous move across a bar line); +0.6 after a pick mixes in that clip's
 own sound at that volume (the video tool makes sound with every clip). ffmpeg must be on PATH.
 
     python reels/ads/balaclava-3pack/film.py shot1=shot1_kling40_t1 shot4=shot4_kling40_t1@0.35 ... [out name]
@@ -55,8 +56,11 @@ def main():
             ov = td / f"ov{i}.png"
             if i < len(ORDER):
                 pick, _, vol = picks[ORDER[i]].partition("+")       # name+0.6 mixes in the clip's own sound
-                pick, _, off = pick.partition("@")                  # name@seconds starts the clip later
-                off = float(off or 0)
+                pick, _, off = pick.partition("@")                  # name@seconds starts the clip later;
+                off, _, end = off.partition(":")                    # name@start:end also sets its length, for two
+                off = float(off or 0)                               # clips that are one move across a bar line
+                if end:
+                    dur = float(end) - off
                 if vol:
                     keep = min(dur, 3.0)                            # the clips' own sound drifts after 3 seconds
                     sounds.append(f"[{n}:a]atrim={off:.3f}:{off + keep:.3f},asetpts=PTS-STARTPTS,volume={float(vol)},"

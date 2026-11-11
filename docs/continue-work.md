@@ -66,18 +66,18 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   ending is the three real masks cut out of the studio photo over the party (`ending_mock_b.png`), because the
   store's rule says such a film ends on the real photo. The owner approved it ("Ending works"). Storyboard
   spend $1.317, $0.24 of the $2.00 cap left (1 picture), balance about $6.22.
-- **Rough cut 2 of the film exists; two retakes wait for the owner's yes (2026-11-11):**
-  `reels/ads/balaclava-3pack/rough_cut_2.mp4`, 20.28 s, made with `film.py` there from the clips in `clips/`
-  (all Kling 4.0 at 720p, one take each; Kling 3.0 Pro failed its test because the printed mouth moved). The
-  owner's notes on cut 1: shots 1 and 2 good; shot 3 wanted a light group laugh (done free: the clip's own
-  sound, mixed in by `film.py`, `shot3=...+1.6`); shot 4 had a "weird cut" at 9 to 10 s (the clip no longer
-  starts mid-pull, but his beanie and sunglasses still vanish at that cut); the smile "turned to a static
-  image with a robotic little smile". Proposed: the smile again ($0.50), words that let him move, no last
-  picture, starting from the reveal clip's last frame; the reveal again from a new first picture with the
-  sunglasses on (still about $0.15, clip $0.63). `clips/make.py` APPROVED is $3.03 and is used up; raise it
-  only on a yes. Balance about $3.06. Not done: the spoken offer line (words and voice need the owner's yes;
-  ElevenLabs, `compose_video.make_voice`), a free Reel post. The offer's facts, read off the live listing:
-  $39.99, free US shipping, 30 day returns paid by the seller.
+- **Rough cut 3 of the film exists and waits for the owner's eye (2026-11-11):**
+  `reels/ads/balaclava-3pack/rough_cut_3.mp4`, 20.28 s, made with `film.py` there (the exact command is in
+  `docs/ad-tests-2026-11-11.md`, "Rough cut 3"). Shots 1 and 2 are approved ("good"). Shot 3 carries its own
+  group laughter. The reveal and the smile were made again (owner "Yes, both", $1.28): the reveal now starts
+  with the sunglasses and beanie on, as in shot 3, and the smile starts from the reveal clip's own last
+  frame, so the two run as one move. Faults told to the owner: the hand that pulls the mask off comes in on a
+  cream sleeve, the hand is gloved in the reveal and bare in the smile, and the smile breaks about a second
+  after the music's drop. All clips are Kling 4.0 at 720p (Kling 3.0 Pro failed its test: the printed mouth
+  moved). `clips/make.py` APPROVED is $4.16 and is used up; `storyboard/make.py` CAP is $1.61 and is used up;
+  raise either only on a yes. Balance about $1.78, which is three 4 second clips. Not done: the spoken offer
+  line (words and voice need the owner's yes; ElevenLabs, `compose_video.make_voice`), a free Reel post. The
+  offer's facts, read off the live listing: $39.99, free US shipping, 30 day returns paid by the seller.
 - **The owner is steering from a phone (Remote Control switched on for the session, 2026-11-11).** The work
   still runs on the owner's computer, which must stay awake with the app open.
 - **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask
