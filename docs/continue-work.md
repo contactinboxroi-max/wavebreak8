@@ -64,9 +64,14 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   words and the voice need the owner's yes; (3) "the cut to the product page feels slop ... make the offer
   part of the video like in the ORO video": the white product photo and the value card are gone, and the
   ending is the three real masks cut out of the studio photo over the party (`ending_mock_b.png`), because the
-  store's rule says such a film ends on the real photo. The owner has not yet answered v2. Storyboard spend
-  $1.317, $0.24 of the $2.00 cap left (1 picture), balance about $6.22. Before any offer line says "free
-  shipping", read it off the live listing: it was not checked.
+  store's rule says such a film ends on the real photo. The owner approved it ("Ending works"). Storyboard
+  spend $1.317, $0.24 of the $2.00 cap left (1 picture), balance about $6.22.
+- **Clips: prices are read, nothing is made, and a first test waits for the owner's yes**
+  (`docs/ad-tests-2026-11-11.md`, "The ending is approved; clip prices read free"): five clips, 21 seconds a
+  set, $1.43 to $5.56 a set by tool. Proposed: shot 1 as a 4 s test on Kling 3.0 Pro ($0.38) and Kling 4.0 at
+  720p ($0.50). Still to make: the reveal's first picture, the close-up with the mask on (about $0.15). The
+  offer's facts were read off the live listing: $39.99, free US shipping, 30 day returns paid by the seller.
+  The spoken line's words and voice (ElevenLabs, `compose_video.make_voice`) need the owner's yes.
 - **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask
   (description) say "a light fabric panel over the eyes". Told to the owner 2026-11-11; no card proposed yet.
   The fix is a COPY card for each and a new value card photo for the 3 pack.
