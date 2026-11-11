@@ -205,6 +205,12 @@ The ad links to https://wavebreak8.pages.dev/gifts/?src=meta#necklace so its vis
 third-party gateway, and Shopify Payments does not appear to serve stores based in Israel, so it waits on a
 business registration, as PayPal did; Claude advised testing on eBay first.
 
+**Higgsfield balance: $7.97 on 2026-11-11, read by the owner in the account and told in chat.** The key on file
+cannot read a balance (only a price estimate and a run), so the owner's reading is the only source; every paid run
+after it is written under this line with its cost, so the balance can be worked out. Claude had said "about $9
+left" the same day from the first $10 and one $1.12 run, missing the drop-off Reel's about $10.77 after a top-up
+whose size is not on record. Runs since the reading: none yet.
+
 **Higgsfield prices, read 2026-11-04 from its free estimate endpoint with the owner's key (`higgsfield_video.py`;
 5 second clips, before any discount):** Seedance 2.5 $1.03 at 480p, $2.31 at 720p, $5.69 at 1080p (9:16, worked from
 its per-token rate); Kling 3.0 Pro (`kling-video/v3.0/pro/image-to-video` or `/text-to-video`) $0.56 with sound off,
