@@ -1204,7 +1204,6 @@
      "steering-wheel-cover-38cm-grey",
      "stone-bead-bracelet-multicolor",
      "stone-bead-bracelet-purple-braided",
-     "toilet-flapper-vormax-kit",
      "travel-underwear-bag-yellow",
      "uv-blacklight-lamp-torch",
      "vegetable-peeler-2in1",
@@ -1220,9 +1219,17 @@
      "PRICING",
      "PROMO"
     ],
-    "plain": "it is judged on how often eBay shows each listing from 2026-11-02 to 2026-11-30, so no title, description, price or ad rate change on its 64 listings; photos and item details change only as the test's own step (arm A on 2026-11-16).",
+    "plain": "it is judged on how often eBay shows each listing from 2026-11-02 to 2026-11-30, so no title, description, price or ad rate change on its 63 listings; photos and item details change only as the test's own step (arm A on 2026-11-16).",
     "_note": "Read by due.test_hold: tickets.py refuses a card of these classes on a listed key and lifecycle.py prints the hold. Owner 'Yes, hold them', 2026-11-10 (docs/owner-decisions.md). MEDIA is not refused in code because the test's own step is a photo change: for photos this sentence is the only guard."
-   }
+   },
+   "taken_out": [
+    {
+     "key": "toilet-flapper-vormax-kit",
+     "arm": "B",
+     "on": "2026-11-11",
+     "why": "Owner 'Yes, $25.49', 2026-11-11: its supplier's price read $13.14 against $10.08 on file, so a sale at $22.78 lost $0.81 in the worst case (goal 2). The price goes to $25.49, which changes how often eBay shows it, so its showings are left out of the read. Arm B is 32 listings from this day; arm A is still 31."
+    }
+   ]
   },
   {
    "status": "REGISTERED",

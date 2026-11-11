@@ -2588,3 +2588,10 @@ calendar `card3-free-fixes`). Also told to the owner: copying the selling rival'
 read 0.77 times the showings on 10 listings that day (T3's title half), so a title fix now starts from the words at
 least half the rivals' titles carry (`lifecycle.rival_gap`, built the same day, no result yet). Parts 1 and 2 of
 card 3 are not affected.
+
+2026-11-11, the toilet flapper kit (owner: "Yes, $25.49"): its supplier's price read $13.14 against $10.08 on file (API, twice that
+day; not confirmed in a cart), so a sale at $22.78 lost $0.81 in the worst case. Taken out of test t5 (`taken_out` in
+`product data/brand_ab.json`; group B is 32 listings, group A 31), cost on file $11.24 to $14.30 before tax, price $22.78 to
+$25.49 (card 88fed887, `price_set.py --cost`, read back). Worst case $1.08 a sale at the 12% ad. $23.99 was offered first and
+withdrawn: it left $0.03, under the $1.00 floor a price change must keep. Still open that day: the listing is in the buy more
+discount, where 3 units at 10% off lose $1.28 an order in the worst case, and the tool never removes a live listing by itself.
