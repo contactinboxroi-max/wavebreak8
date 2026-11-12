@@ -2736,3 +2736,17 @@ missing... add some reviews to it").** Done on the draft, NOT published:
   also says the item's air flow is weak (quoting only its good half would mislead); the supplier's single 5 star
   rating for this necklace (it has no words); any star line or review count like the rivals'.
 Still needing their own yes: the page's words and pictures, the privacy line, a payment route, and the ad.
+
+## 2026-11-12, later still: a payment route exists after all, PayPal's older "Buy Now" button (the owner made it)
+After "Payment Links and Buttons" was refused, the owner opened the older "Buy Now" tile on the same PayPal page and
+its form opened on the personal account. The owner filled it with Claude checking each field from screenshots: the
+necklace's name, $29.99 USD, no tax, shipping 0, the buyer's shipping address requested, no return page yet. The
+owner clicked "Save and Create Button" and pasted the code: hosted button id QBEPSQ5T5VGVN (not a secret). No business
+account was created and no terms were shown.
+Done by Claude, NOT published: both buttons of the draft page point to
+https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QBEPSQ5T5VGVN. Opened once in the built-in
+browser, read only, nothing typed: PayPal's checkout page loads, shows $29.99 USD, offers a PayPal sign-in or "Pay
+with Debit or Credit Card", and names the seller to the buyer by the owner's personal email address, not Wavebreak8.
+Not proven: that a payment goes through, and that the address reaches us; no test payment was made (a purchase is
+the owner's). The plan's stop rule is unchanged: stop at once on any PayPal notice that asks for a business account
+or limits the account. Still needing their own yes: the page's words and pictures, the privacy line, and the ad.

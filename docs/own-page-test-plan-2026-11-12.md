@@ -16,6 +16,9 @@ On eBay the answer was 0 sales from 513 outside visits (2026-11-07 to 2026-11-11
   words as the eBay listing.
 - **One page:** a single page on wavebreak8.pages.dev, built from the listing's own photos and record. One
   button.
+- **A ROUTE EXISTS since the same evening:** PayPal's older "Buy Now" button, made by the owner on the personal
+  account (hosted button QBEPSQ5T5VGVN, $29.99, shipping 0, address requested). The checkout page loads and shows
+  $29.99; it names the seller by the owner's email address. No payment has been tested. What came first:
 - **BLOCKED 2026-11-12, later:** PayPal answered "Payment Links and Buttons requires a Business account" on the
   owner's personal account. The test has no payment route until one is found (`docs/owner-decisions.md`, last
   entry). As planned:
