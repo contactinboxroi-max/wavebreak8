@@ -360,3 +360,24 @@ our Christmas gift page.", the caption is checked against every gift's bans and 
 live prices, and the only allowed video is `reels/brag-output/brag.mp4`. `social_sync.py` counts the
 page live while all five gifts are. The owner adds wavebreak8.pages.dev/gifts to the Instagram bio
 before it posts.
+
+## Taking payment on our own page without a registered business: researched 2026-11-12 (owner "Yes, research that")
+Web searches only, no account opened, nothing asked of any company. No route was confirmed.
+| Route | What was read | Verdict |
+|---|---|---|
+| Payoneer Checkout (the owner already has Payoneer) | Payoneer publishes no eligibility rule that the searches found. Its own sign-up FAQ says an unregistered business signs up as Individual, a registered one as Company; its Checkout page is aimed at businesses. A Shopify forum reply says Checkout is available in Israel | Unknown. Only Payoneer's support can say whether the owner's Individual account may use Checkout |
+| Gumroad (it is the seller of record and pays an Israeli bank in shekels) | Its help page "Things you can't sell" lists dropshipping and physical goods the seller did not create | No. Our products are a supplier's |
+| Other "seller of record" services (Lemon Squeezy, Paddle, Polar and the like) | Built for digital goods and software; no source found one that takes dropshipped physical goods | No |
+| PayPal personal account | PayPal Israel's user agreement says a personal account can receive payment for goods or services, and its help page suggests personal for casual sellers. Community answers say an account used mainly for selling must become a business account, and that the full checkout on a website points to business. On 2026-10-31 the business signup asked the owner for a registration number | Not a dependable base for a store: PayPal can require the upgrade, and money can be held while it checks |
+This corrects what Claude told the owner earlier the same day ("a personal PayPal account is not a route"): PayPal
+allows casual sales on one; it is steady selling that needs the business account.
+**A payment tool does not change the tax question.** Whether steady selling needs a registered file in Israel
+is an accountant's answer, whichever tool takes the money.
+**One free next step, the owner's:** ask Payoneer's support whether the existing Individual account can use
+Payoneer Checkout on a one-product page, and what it needs.
+Sources: [Payoneer sign-up FAQ](https://payoneer.custhelp.com/app/answers/detail/a_id/30809/~/signing-up-to-payoneer-faq),
+[Shopify forum on Payoneer Checkout in Israel](https://community.shopify.com/t/is-payoneer-checkout-available-in-israel-and-how-to-connect-it/209297),
+[Gumroad, things you can't sell](https://gumroad.com/help/article/155-things-you-cant-sell-on-gumroad),
+[Gumroad, getting paid](https://gumroad.com/help/article/13-getting-paid),
+[PayPal Israel user agreement](https://www.paypal.com/il/webapps/mpp/ua/useragreement-full),
+[Stripe on seller of record](https://stripe.com/en-lv/resources/more/seller-of-record).
