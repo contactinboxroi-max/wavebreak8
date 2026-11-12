@@ -2,6 +2,8 @@
 
 The owner asked Claude to study the channel (youtube.com/@markbuildsbrands). These are findings, not authorization: each change needs its own yes. Saves rows 21, 32, 33 and 59 in `docs/instagram-saves.md` and the "Missed by this list" note in `docs/reels-findings-2026-11-06.md` asked for this weighing.
 
+His own prompt documents (product research, landing page, landing page images), sent by the owner on 2026-11-12, are on record in `docs/mark-docs-2026-11-12.md`.
+
 ## How far this can be trusted
 - **Read in full: 12 of 107 long videos, 4.43 of 32.8 hours**, chosen by title as the ones closest to the necklace ads, product choice and profit. The other 95 were judged by title only, and many are about mindset and habits. **The 1,396 Shorts were not read.** The William Hicks interview (`docs/marketing/buyer-words.md`) was not re-read.
 - Source: YouTube's own transcript panel in the built-in browser. Captions are machine-made, so names can be wrong. Transcripts are not kept; this file is in Claude's own words.
