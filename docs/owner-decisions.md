@@ -2804,3 +2804,17 @@ separation. Done on the draft, NOT published:
   the eBay listing by the owner's yes); it is not on the page. Not claimed anywhere: the card's real size, which the
   record does not hold.
 Checked: phone width, the necklace's honesty rules, reading level about grade 2.8.
+
+## 2026-11-12, night, later: three lines taken off the draft page, and its pictures fixed (owner: "don't say ...")
+The owner opened the draft file and saw no pictures, and wrote: don't say "from other sellers", "None is a review of
+ours: ours is new and has none yet.", "Of Our Other Items". Done on the draft, NOT published:
+- **Pictures:** the page used addresses that only work on the live site or the local server. They are now relative
+  (`../gifts/img/`, `img/`), so they load on the live site, on the local server and when the file is opened by
+  itself; the new picture was taken from the file itself.
+- **The box at the top** now reads: "We sell one, so do not take our word for it. We read what 100 buyers of
+  necklaces like it wrote, good and bad. This is what they said." The two phrases are gone.
+- **The eBay heading** now reads "What Our eBay Buyers Wrote", under the small line "ABOUT OUR SHOP".
+- **Kept, and told to the owner:** the page still does not say or imply that the 100 reviews are of our necklace.
+  "necklaces like it" in the box and "a necklace like this one" under each quote carry that. Claude will not show
+  another product's review as a review of ours. The small labels under the quotes changed from "another seller's" to
+  "a necklace like this one", "a daughter necklace" and "the white card version of this necklace".
