@@ -6,7 +6,7 @@
 // `python gift_counts.py`.
 
 const EVENTS = new Set(["visit", "buy", "see"]);
-const GIFTS = new Set(["", "necklace", "rose", "oval-watch", "roman-watch", "heart-bracelet"]);
+const GIFTS = new Set(["", "daughter", "necklace", "rose", "oval-watch", "roman-watch", "heart-bracelet"]);
 const SOURCES = new Set(["", "meta"]);
 
 export async function onRequestPost({ request, env }) {

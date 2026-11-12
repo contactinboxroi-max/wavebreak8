@@ -2672,3 +2672,17 @@ Not proven yet: the first test is the operator run of 2026-11-13, 08:49 UTC. If 
 a job for a session on the owner's computer, and no other route is tried (`docs/rules/cloud-writes.md`).
 The same read corrected an earlier line of Claude's: the 2026-11-11 run's one denial was its opening git command
 ("[Irreversible Local Destruction]", it held `git reset --hard`), not the watcher send, which that run never tried.
+
+## 2026-11-12: an own page test for the necklace, ahead of the 2026-11-15 review (owner "Let's proceed anyway")
+After the necklace ads brought 513 outside visits and no sale, and the page was read against its eBay rivals
+(`docs/necklace-page-gap-2026-11-12.md`), the owner asked whether money can be taken outside eBay, had the
+routes researched (`docs/shop.md`, last section), and asked for a small test to be planned
+(`docs/own-page-test-plan-2026-11-12.md`). Told that goal 3's hold on new channels runs to the 2026-11-15
+review, the owner said "Let's proceed anyway". So this one test is approved by name ahead of the review: one
+page for the black card necklace at $34.99, a PayPal link from the owner's personal account, one ad, stop at
+$35, 5 sales or 7 days, and at once on any PayPal notice. Still needing their own yes: the page's words and
+pictures before it is published, the privacy line, and the ad; switching on and paying stay the owner's.
+The charter is unchanged: no goal, limit or dial moved. Drafted the same day, not published:
+`cloudflare/pages/public/daughter/index.html` (picture: `docs/own-page-draft-2026-11-12.png`), and the counter
+now accepts the page's visits and taps (`cloudflare/pages/functions/count.js`, live only after a deploy).
+
