@@ -19,14 +19,15 @@ Read `docs/owner-decisions.md`, "2026-11-12, 21:44 UTC", and calendar `balaclava
 - **Settled by the owner the same evening:** the page sells a single mask, the 3 pack at $39.99 and a 5 pack;
   $10 an ad a day for 5 days; buyer photos from the supplier's reviews on the page; Meta's tracker on the page.
 - **Also settled:** the 5 pack is $59.99; a single mask's buyer picks the face.
-- **The page is in its third draft, NOT deployed:** `cloudflare/pages/public/masks/` (index.html, thanks.html,
-  img/), in the rival's "7 Reasons" layout, pared down on the owner's word, with three new AI pictures. See it
-  with the `site` preview at /masks/. Its record: `product data/own_page_masks.json`.
-- **Settled:** a single mask $18.00 (the buyer picks the face), the 3 pack $39.99, a 5 pack $59.99 with faces A and B;
-  $10 an ad a day for 5 days; buyer photos on the page; Meta's tracker (pixel 1117156737882380, made by Claude).
-- **Open with the owner:** eyes on the new pictures; the fourth picture ($0.172); three PayPal buttons with return
-  addresses (thanks.html?p=1, 3, 5) and a test payment; the deploy (page, thanks page, privacy text, count.js);
-  two still ads; the start date; the META_AD dial change.
+- **THE MASK PAGE IS LIVE** since 2026-11-12 23:23 UTC: wavebreak8.pages.dev/masks (deployment 0b48b018), with
+  its thank-you page, the privacy section that names Meta's tracker (pixel 1117156737882380) and the owner's three
+  PayPal buttons. Sells one mask $18.00 (the buyer picks the face), the 3 pack $39.99, a 5 pack $59.99. Its record:
+  `product data/own_page_masks.json`. Weekly check: calendar `mask-page-publish-checks`.
+- **Open with the owner:** one test payment (does the receipt name the face, does the buyer land on the thank-you
+  page, does the tracker count it); then the META_AD dial change, a start date, and the build of the campaign in
+  `reels/ads/balaclava-3pack/meta_spec_page.json` (film, still 1 three faces, still 3 article), PAUSED.
+  `meta_ad.build` must first learn a link of its own for each ad. The eBay click ad on the 3 pack is the owner's
+  to set up, no sooner than the 2026-11-15 read.
 - **Found:** the one rival still running 7 days or more is Coparim Gift's grid of selfies in the masks (since
   2026-10-12).
 

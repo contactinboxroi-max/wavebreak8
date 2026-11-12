@@ -3216,3 +3216,26 @@ each picture's crop is set so the faces stay in. The buyer photo grid was remade
 the page is 7,347 pixels tall, down from about 8,000. Checked in the built-in browser: all pictures load, no
 sideways scroll. The owner also asked to be guided through the three PayPal buttons and was given the steps
 (names, prices, the Face menu for one mask, and each button's return address, thanks.html?p=3, 5 and 1).
+
+## 2026-11-12, 23:26 UTC: the mask page is LIVE at wavebreak8.pages.dev/masks (owner: "Yes, publish")
+- **Buttons first:** the owner made three PayPal buttons on the personal account and pasted each one's code: the 3
+  pack DLNY5JRL22NKE, the 5 pack M9DMLFZAUK3UC, one mask 9YRMH7HP5P8EW. The first paste of the one mask button had no
+  Face menu; told so, the owner added it ("button updated") and the second paste carries on0 Face and the five
+  names, letter for letter as the page's menu. Each button was opened once, read-only, logged out: PayPal showed
+  $39.99, $59.99 and $18.00. Whether each return address was saved cannot be seen without a payment.
+- **Asked to publish, shown what goes live** (the page, the thank-you page, the privacy section that names Meta's
+  tracker, the counter's new names) and that it starts no ad and spends nothing, the owner said "Yes, publish".
+- **Before the deploy, read the same hour:** `meta_post.order_by` 2026-12-02; `meta_post.record_line()` 7, 12 and 13
+  days; `scorecard.py runway` 21 ratings as seller, 2 negative. Read earlier the same evening: the supplier's 4.6
+  from 237 ratings and 3000+ sold, the five faces' stock and prices, freight $4.63, and the rival's $47.88. The
+  byline date was set to November 12, 2026, the day by UTC and in the US.
+- **Deployed:** `npx wrangler pages deploy public --project-name wavebreak8 --branch main` from `cloudflare/pages`,
+  the Cloudflare keys read from `.env`. Deployment 0b48b018; 18 files uploaded, 656 already there.
+- **Read back live:** /masks/ is byte for byte the file on master; all 14 pictures and the film answer; the
+  thank-you page answers at /masks/thanks (Cloudflare drops the .html and keeps ?p=1); /privacy shows "Our mask
+  page"; the necklace page and the gift page still answer. One load in the built-in browser: no console error, the
+  counter answered 204 (so the page has 1 visit that is Claude's), the 3 pack button carries DLNY5JRL22NKE, and
+  Meta shows the tracker last fired at 23:24 UTC (that one page view is Claude's too).
+- **Not proven yet:** a payment through any of the three buttons; that PayPal's receipt names the face; that the
+  buyer lands on the thank-you page; that the tracker counts a purchase. The owner's test payment is next.
+No ad was built or started. The weekly check is calendar `mask-page-publish-checks`.
