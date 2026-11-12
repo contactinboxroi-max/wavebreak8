@@ -199,7 +199,11 @@ document.querySelectorAll(".go").forEach(b => b.addEventListener("click", () => 
 const PACKS = {
   3: { text: "GET THE 3 PACK, $39.99", href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DLNY5JRL22NKE", usd: 39.99, img: () => "img/pack3.jpg" },
   5: { text: "GET THE 5 PACK, $59.99", href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=M9DMLFZAUK3UC", usd: 59.99, img: () => "img/pack5.jpg" },
-  1: { text: "GET ONE MASK, $18.00", href: "#PAYPAL_SINGLE_NEEDED", usd: 18.00, img: () => "img/one-" + face.value + ".jpg" },
+  1: { text: "GET ONE MASK, $18.00", usd: 18.00, img: () => "img/one-" + face.value + ".jpg",
+       // The face goes to PayPal as the button's own "Face" option: the names here must equal the names saved
+       // in the PayPal button, letter for letter.
+       get href() { return "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9YRMH7HP5P8EW&on0=Face&os0="
+                           + encodeURIComponent(face.options[face.selectedIndex].text); } },
 };
 const buy = document.getElementById("buy"), face = document.getElementById("face");
 let pick = "3";
