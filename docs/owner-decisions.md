@@ -2828,3 +2828,22 @@ words cannot be changed, so read them before you buy. If they are what you would
 line "The card text is printed as shown in the photo and cannot be changed" moved to the list in point 4. Of the 7,
 6 had the message on the pendant and 1 on a small card; the page no longer gives that split. The page no longer
 says the card "fills the gift box": its size is not on record.
+
+## 2026-11-12, 16:36 UTC: the necklace page is LIVE at wavebreak8.pages.dev/daughter (owner: "ok. publish it", then "Yes, publish both")
+The owner saw the page running in the built-in browser, had point 2 reworded, and said "ok. publish it". Told that
+the privacy text had never been shown, and shown it word for word, the owner said "Yes, publish both".
+- **Before the deploy, read the same hour:** `verify.py` IN SYNC with the eBay price at $34.99;
+  `meta_post.record_line()` 7, 12 and 13 days; `meta_post.order_by` 2026-12-03.
+- **Deployed:** `npx wrangler pages deploy public --project-name wavebreak8 --branch main` from `cloudflare/pages`,
+  with the Cloudflare keys read from `.env` (the saved sign-in on the owner's computer had expired). Deployment
+  28670718; 7 files uploaded, 650 already there.
+- **Read back live:** /daughter answers (it redirects to /daughter/), the page is byte for byte the file on master,
+  all 5 pictures answer, both buttons carry the PayPal button QBEPSQ5T5VGVN, the bar reads 21 days left, and
+  /privacy.html shows the new section "Our necklace page" and "Last updated: 12 November 2026". No console error.
+  Claude's own check counted as visits in the page's totals that day.
+- **Not proven:** that a payment goes through and that the buyer's address reaches the owner. No test payment has
+  been made; paying is the owner's.
+- **The owner's two ad ideas, the same hour:** pointing the running necklace ads at this page (Claude advised no:
+  their words say $34.99 and Dec 5, they end 2026-11-14 09:35 UTC, and a link change sends them back through
+  review), or a new campaign testing stills (the plan's own shape: drafts for the owner's yes, built paused, the
+  owner switches on and pays, stop at $35, 5 sales or 7 days). Nothing built yet.

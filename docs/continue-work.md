@@ -53,6 +53,9 @@ Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-
   can send a phone screenshot of ebay.com/itm/960165860072 from a private window.
 - **4 and 5, not done:** PayPal and CJdropshipping need the owner signed in and present.
 - **Waiting on the owner from this session:**
+  LIVE (2026-11-12 16:36 UTC, owner "Yes, publish both"): wavebreak8.pages.dev/daughter, deployment 28670718, with the
+     privacy section. Next, in order: one test payment by the owner (then a refund), then 3 or 4 still ads drafted
+     for the owner's yes and built paused. The running necklace ads are NOT to be pointed at it.
   REWRITTEN ON 100 REAL REVIEWS (night): the headline and all five points now rest on 100 reviews of other sellers'
      daughter necklaces, read and counted that day (`product data/daughter_necklace_reviews_2026-11-12.json`); five
      are quoted with true labels. No real footage of what arrives exists. `docs/owner-decisions.md`, last entry.

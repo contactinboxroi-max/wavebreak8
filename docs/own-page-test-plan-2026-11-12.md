@@ -1,5 +1,10 @@
 # A small test: does the necklace sell from our own page? (plan, 2026-11-12)
 
+**LIVE since 2026-11-12 16:36 UTC: wavebreak8.pages.dev/daughter (deployment 28670718, owner "Yes, publish both").
+No ad points at it yet and no payment has been tested. What changed on the way from this plan to the live page
+(one page, $29.99, the article look, the 100 reviews, PayPal's older Buy Now button) is in
+`docs/owner-decisions.md`, the entries of 2026-11-12.**
+
 Asked by the owner on 2026-11-12 ("Yes", to "plan such a small test"). A plan only: nothing is built, no
 account is opened, no money is spent. Every step that is live needs its own yes, and goal 3's hold on new
 channels runs to the 2026-11-15 review, so the earliest decision is on that page. The research behind it:
