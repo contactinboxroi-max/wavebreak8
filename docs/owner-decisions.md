@@ -2942,3 +2942,17 @@ table read the same day (4.01% of $29.99 plus $0.35), because the test payer was
 Asked and NOT answered, so still unknown: whether the money was available at once or held, whether the payer's
 address shows on the seller's payment page, and whether the refund gave the fee back. None stops the ads; the first
 real sale will show the first two, and Claude asks the owner to look at them then.
+
+## 2026-11-12, 17:35 UTC: buyer photos of the exact same necklace were looked for on AliExpress, and there are none
+The owner, holding the ads' date move: "why not add real pictures from real reviews from buyers of other peopole
+selling the exact same product? to the lander". Looked the same hour, read only: AliExpress's search by picture
+(`scout.ae_photo_search`) with the listing's own card photo and hand photo, 10 results each, 12 distinct listings,
+each one's picture files compared with our supplier's (`backups.photo_match`) and its reviews read with their photo
+addresses. Result: one listing carries the same 5 picture files, and it is our own supplier's item under its other
+number (4 sold, 1 rating, no photo). The other 11 are different products (heart knots, clover pendants, other cards,
+light-up boxes); among all their reviews there is 1 photo, of a clover necklace. So no buyer photo of this exact
+item exists on AliExpress. Not looked at yet: Amazon, Temu, Walmart. The US shops that advertise a "To My Daughter"
+black card (the ones read for the page) sell a differently made necklace and box, so their buyers' photos would not
+show what arrives from us and are not used as that. The standing decision that would allow a true same-item photo,
+with a label and the owner accepting that the photo is the buyer's: `docs/shop.md` section 7, 2026-11-01.
+The ads' dates are NOT moved and the ads are still paused, waiting for the owner.
