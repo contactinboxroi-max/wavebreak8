@@ -23,6 +23,8 @@ versions), and Instagram's own read-back must say the label is on (owner, 2026-1
     python meta_post.py delete <n>       # deletes post n on Facebook; Instagram has no API delete
     python meta_post.py stats [YYYY-MM-DD] [--by-format]  # read-only: clicks and views since that day
                                             # (default: first post); --by-format splits Reels from feed posts
+    python meta_post.py comments [days]  # read-only: every comment on the posts of the last 30 days and on the
+                                         # ads in reels/ads/*/meta_spec.json; a reply is one COMMENT_REPLY yes
     python meta_post.py claims <key> ...    # read-only: the delivery record and holiday deadline lines today
     python meta_post.py --selftest
 
@@ -658,6 +660,53 @@ def is_reel(h):
     return "/reel/" in h["facebook"].get("url", "")
 
 
+def comment_targets(history, specs, since):
+    """(label, Facebook object id, Instagram media id) for every post made since `since` that is still
+    up, then every ad in the ad specs. An ad's comments sit on its own hidden post, which only its
+    creative names, so ads are read through meta_ad."""
+    out = []
+    for h in history:
+        if when(h["at"]) >= since:
+            out.append((f"post {h['n']} {h['key']}",
+                        None if h.get("deleted") else (h.get("facebook") or {}).get("id"),
+                        None if h.get("instagram_gone") else (h.get("instagram") or {}).get("id")))
+    for name, creative in specs:
+        import meta_ad
+        c = meta_ad.get(creative, fields="effective_object_story_id,effective_instagram_media_id")
+        out.append((f"ad {name}", c.get("effective_object_story_id"), c.get("effective_instagram_media_id")))
+    return out
+
+
+def comments(days=30):
+    """Print every comment found, newest target last; return how many. Read-only. A post Meta will not
+    read is named, never skipped silently."""
+    since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
+    specs = [(a["name"], a["creative_id"]) for f in sorted((HERE / "reels" / "ads").glob("*/meta_spec.json"))
+             for a in json.loads(f.read_text(encoding="utf-8"))["ads"] if a.get("creative_id")]
+    targets = comment_targets(load(POSTED, {"posts": []})["posts"], specs, since)
+    n = unread = 0
+    for label, fb, ig in targets:
+        for where, oid, fields, text, who in (("Facebook", fb, "message,created_time,from", "message", "from"),
+                                              ("Instagram", ig, "text,timestamp,username", "text", "username")):
+            if not oid:
+                continue
+            try:
+                rows = call("GET", f"{oid}/comments", fields=fields, limit=100)["data"]
+            except RuntimeError as e:
+                unread += 1
+                print(f"COULD NOT READ {label} on {where}: {e}")
+                continue
+            for r in rows:
+                n += 1
+                name = r.get(who)
+                name = name.get("name") if isinstance(name, dict) else name
+                print(f"{label} | {where} | {r.get('created_time') or r.get('timestamp')} | {name or 'name hidden'} | "
+                      f"{r.get(text)!r} | comment id {r['id']}")
+    print(f"{n} comment(s) on {len(targets)} post(s) and ad(s) of the last {days} days"
+          + (f"; {unread} could not be read" if unread else "") + ". A reply needs the owner's yes, one each.")
+    return n
+
+
 def stats(since, until, keep=None, memo=None):
     """Clicks and views for the UTC days since <= day < until, read live from Meta. keep(h), if
     given, limits the posts read (bio taps stay account-wide: Instagram never ties them to a post).
@@ -943,6 +992,14 @@ def selftest():
     good = {"n": 1, "key": "remote-organizer-4", "image": photo(p), "when": "2026-09-29T15:00:00Z",
             "caption": f"Four remotes, one spot. Remotes not included. {rp} on eBay."}
     want("a clean caption at the price on file passes", caption_problems(good, p) == [])
+    old = dt.datetime(2026, 11, 1, tzinfo=dt.timezone.utc)
+    hist = [{"n": 1, "key": "k", "at": "2026-10-31T15:00:00+00:00", "facebook": {"id": "f1"}, "instagram": {"id": "i1"}},
+            {"n": 2, "key": "k", "at": "2026-11-02T15:00:00+00:00", "facebook": {"id": "f2"}, "instagram": {"id": "i2"},
+             "deleted": True},
+            {"n": 3, "key": "k", "at": "2026-11-03T15:00:00+00:00", "facebook": {"id": "f3"}, "instagram": {"id": "i3"},
+             "instagram_gone": True}]
+    want("comments are read only on posts inside the window, and never on a removed post",
+         comment_targets(hist, [], old) == [("post 2 k", None, "i2"), ("post 3 k", "f3", None)])
     want("a word the product bans is caught",
          any("white" in x for x in caption_problems(dict(good, caption="White. $7.99"), p)))
     want("a wrong price is caught", caption_problems(dict(good, caption="Remotes. $6.99"), p) != [])
@@ -1149,6 +1206,9 @@ def main():
             return cmd_due("--commit" in a)
         if a[:1] == ["stats"]:
             return cmd_stats(next((x for x in a[1:] if not x.startswith("--")), None), "--by-format" in a)
+        if a[:1] == ["comments"]:
+            comments(int(a[1]) if len(a) > 1 else 30)
+            return 0
         if a[:1] == ["delete"] and len(a) > 1:
             return cmd_delete(a[1])
         if a[:1] == ["claims"]:   # read-only: the two claim lines as they read today, per product

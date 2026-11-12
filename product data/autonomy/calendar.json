@@ -2269,6 +2269,15 @@
    "why": "Owner 'Let's do it', 2026-11-12. Three things wait for the owner's word: the four still ads for the 3 pack and where their money comes from (section 3), reading and answering comments on the ads (section 6), and whether to search Meta's Ad Library for the five buyers named in section 7.",
    "then": "Add them to the page built by nov15-decision-page with the necklace read beside them (378 clicks, $53.41, no sale on 2026-11-12; re-read). If card 7cca2946 is still open, show it again; it may have expired, then propose it afresh.",
    "repeat_days": null
+  },
+  {
+   "id": "comments-daily-read",
+   "due": "2026-11-13",
+   "goal": "meta-clicks",
+   "what": "Read the comments on the last 30 days of posts and on the ads: python meta_post.py comments",
+   "why": "Owner 'Ok', 2026-11-12 (docs/mark-gaps-2026-11-12.md, section 6): Claude reads comments once a day and drafts each reply; each reply is one yes (dial COMMENT_REPLY, ask). First read 2026-11-12: 0 comments on 122 posts and ads of the last 30 days; the reader was proven on 4 older comments, all from the owner's family.",
+   "then": "Run it (about 2 minutes). For each new comment from a real person outside the store: show the owner the comment and a drafted reply, and wait for the yes. Never reply as a buyer, never invent a customer. Copy the comment's words into docs/marketing/buyer-words.md. Nothing new: say so in one line of the daily message.",
+   "repeat_days": 1
   }
  ]
 }
