@@ -11,6 +11,37 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-12 (cloud session): Mark's method against ours, and an own page test for the necklace
+Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-12.md`,
+`docs/own-page-test-plan-2026-11-12.md` and `docs/own-page-mark-process-2026-11-12.md`.
+- **Found:** the necklace ads brought 513 outside visits and 0 sales (2026-11-07 to 11); 16 eBay rivals beat our
+  page on price, seller score and delivery at once. Claude's advice: no more paid clicks to eBay listings, the 3
+  pack ad included, until the 2026-11-15 read.
+- **Done live:** the 3 pack's description and two pictures now say eye opening (owner "yes 7cca2946", "I allow
+  it"). The single grin mask waits for test t5 (calendar `grin-mask-eye-wording`).
+- **Built:** `python meta_ad.py margin <key>` (printed by every ad build) and `python meta_post.py comments`
+  (daily, calendar `comments-daily-read`; 0 comments in 30 days on 2026-11-12).
+- **The own page test (owner "Let's proceed anyway", `docs/owner-decisions.md`):** a draft page is in
+  `cloudflare/pages/public/daughter/` (NOT deployed; its button holds the placeholder PAYPAL_LINK_NEEDED). The
+  owner wants it built by Mark's written process, which makes it two pages: a five point warm-up page, then
+  this offer page. Waiting on the owner: the angle and first half of the warm-up page, and what PayPal shows at
+  paypal.com/buttons on the personal account.
+- **What a session ON THE OWNER'S COMPUTER can do that the cloud one could not** (owner asked, 2026-11-12):
+  1. Read Mark's lander video in the built-in browser's transcript panel (youtube.com/watch?v=r3Ozh7EtoEw; the
+     cloud got 429 and 302) and check the two page plan against it. Also the research video
+     youtube.com/watch?v=1KrsOagtWgM.
+  2. Open the necklace listing (ebay.com/itm/960165860072) signed out, at phone width, and record what a visitor
+     from an ad sees: the seller line, the dates, and whether rival items show on the page (the cloud got 403).
+  3. Meta's Ad Library: find a long-running "listicle" page for a gift, as his step 2 asks, and the pages the
+     necklace advertisers send people to.
+  4. With the owner present and signed in: look at what PayPal offers (paypal.com/buttons, then paypal.me). Read
+     the screen to the owner; never upgrade the account, enter a registration number or accept terms.
+  5. CJdropshipping's site, signed in: search US stock for the daughter necklace (the API answers "access
+     disabled"; switching it back on is the owner's, My CJ, Authorization, API).
+- **Still the owner's, on any machine:** the question to eBay (984 characters, in
+  `docs/necklace-page-gap-2026-11-12.md` section 4) and the question to Payoneer (`docs/shop.md`, last section).
+- **All of this is on the branch `claude/gallant-goodall-tmbtg4` until the owner says to merge it to master.**
+
 ## Added 2026-11-11: two ad tests approved, and the 3 pack film is stopped at one picture test
 Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the look, the tests), then
 `docs/ad-product-research-2026-11-11.md` (why these two products).
