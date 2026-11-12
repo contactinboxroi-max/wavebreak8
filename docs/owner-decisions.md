@@ -2885,3 +2885,10 @@ picture was good, so no second was made. A second needs a new yes (`make_ai.py`,
 **To remember at switch-on:** the Blank card ad is an AI picture of a person, so the owner turns Meta's AI label on
 for it, as on 2026-11-12 for the necklace videos. Still waiting on the owner: a yes to these pictures and words,
 to the budget, and one test payment before any build.
+
+## 2026-11-12, 17:50 UTC: the four reworked stills and their words are approved (owner: "Yes.")
+Asked "Do you approve these four stills and their words?", the owner said "Yes. do they fit meta ads' format?".
+Approved as shown in `reels/ads/own-page/_stills_2x2.jpg` and `meta_spec.json`: the pictures, the words on them and
+the text under each. Measured the same minute: all four are JPEG, 1080 by 1350 (4 to 5), 262 to 325 KB; the title
+is 23 characters; the text is 163 characters under the two direct stills and 456 and 586 under the two indirect.
+NOT approved yet, so nothing is built: the budget, and the test payment has not been made.
