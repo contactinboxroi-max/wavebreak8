@@ -2847,3 +2847,21 @@ the privacy text had never been shown, and shown it word for word, the owner sai
   their words say $34.99 and Dec 5, they end 2026-11-14 09:35 UTC, and a link change sends them back through
   review), or a new campaign testing stills (the plan's own shape: drafts for the owner's yes, built paused, the
   owner switches on and pays, stop at $35, 5 sales or 7 days). Nothing built yet.
+
+## 2026-11-12, 17:00 UTC: four still ads drafted for the necklace page (owner: "Yes, draft them"), nothing built
+Asked "Should I draft the still ads for this page now?", the owner said "Yes, draft them". Made, NOT uploaded and NOT
+built: four stills, 1080 by 1350, one idea each, from the listing's own photos with no AI
+(`reels/ads/own-page/make_stills.py`; sheet `reels/ads/own-page/_stills_2x2.jpg`):
+| Still | Words on it | Belief it speaks to (`docs/meta-one-necklace-plan.md`) |
+|---|---|---|
+| 100 reviews | "We Read 100 Reviews Of Daughter Necklaces. 4 Things Went Wrong. Read them before you buy her one." | 5 to 7, the page's own headline |
+| The card she reads again | "The necklace is what she wears. The card is what she reads again." | 1 |
+| Can't find the words | "Can't find the words? They are already on the card." | 2, never spoken to by a paid ad before |
+| Nothing to choose | "One necklace. One card. Nothing to choose." | 3, never spoken to by a paid ad before |
+Each carries the bar "$29.99 | Free US shipping | 30 day full refund". Ad text for all four: "To My Daughter, Love,
+Dad. A love knot necklace on a black message card, in a gift box. $29.99, free US shipping, 30 day full refund. Order
+by Dec 3 for Christmas." Link: the page with `?src=meta`, so the page's totals count ad visits apart.
+The draft spec is `reels/ads/own-page/meta_spec.json`: men 35 to 64 in the US as before, each still in its own ad
+set, and a PROPOSED 9.22 shekels (about $2.92) a day each for 3 days, about $35 in all, the plan's stop rule.
+Shown with it: the margin rule passes at the eBay price ($27.52) and does not pass at the page's $29.99 ($22.52
+against $25). Waiting on the owner: a yes to the pictures and words, to the budget, and one test payment first.
