@@ -4,7 +4,8 @@ A rough cut for the owner's eye, not a post: no voice yet, and nothing is upload
 the ending picture all come from animatic.py, their single home. Each clip is trimmed from its start to its
 shot's length, or from a later point when the pick ends in @seconds (@start:end also sets how long it
 runs, for two clips that are one continuous move across a bar line); +0.6 after a pick mixes in that clip's
-own sound at that volume (the video tool makes sound with every clip). ffmpeg must be on PATH.
+own sound at that volume (the video tool makes sound with every clip); voice=bill@16.4 lays the spoken
+line from voice.py over the film from that second, with the music lowered under it. ffmpeg must be on PATH.
 
     python reels/ads/balaclava-3pack/film.py shot1=shot1_kling40_t1 shot4=shot4_kling40_t1@0.35 ... [out name]
 """
@@ -88,9 +89,29 @@ def main():
         cmd += ["-ss", f"{A.START}", "-t", f"{total:.3f}", "-i", str(A.TRACK)]
         filt.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[v]")
         filt += sounds
-        mix = (f"[{n}:a]" + "".join(slabels) + f"amix=inputs={len(slabels) + 1}:duration=first:normalize=0,"
-               if slabels else f"[{n}:a]")
-        filt.append(mix + f"afade=t=out:st={total - 1.2:.2f}:d=1.2[a]")
+        music = f"[{n}:a]"
+        if "voice" in picks:                        # voice=bill@16.4: the spoken line, the music lowered under it
+            vname, _, vat = picks["voice"].partition("@")
+            vat = float(vat or 0)
+            raw = HERE.parents[1] / "voice" / f"3pack_close_{vname}.mp3"
+            tight = td / "voice.wav"                # the take with the silence cut off both ends
+            cut = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.02"
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af",
+                            f"{cut},areverse,{cut},areverse", str(tight)], check=True)
+            import wave
+            with wave.open(str(tight)) as wv:
+                vlen = wv.getnframes() / wv.getframerate()
+            print(f"voice {vname}: {vlen:.2f} s, from {vat:.2f} to {vat + vlen:.2f} s")
+            if vat + vlen > total - 0.2:
+                print("  the line runs past the end of the film: start it earlier or use a shorter take")
+            cmd += ["-i", str(tight)]
+            filt.append(f"[{n + 1}:a]volume=1.6,adelay={round(vat * 1000)}:all=1[vo]")
+            filt.append(f"{music}volume=0.4:enable='between(t,{vat - 0.15:.2f},{vat + vlen + 0.15:.2f})'[duck]")
+            music = "[duck]"
+            slabels.append("[vo]")
+        filt.append(f"{music}afade=t=out:st={total - 1.2:.2f}:d=1.2[m]")      # only the music fades: a spoken line
+        filt.append("[m]" + "".join(slabels) + f"amix=inputs={len(slabels) + 1}:duration=first:normalize=0[a]"
+                    if slabels else "[m]anull[a]")                                # must not fade with it
         out = HERE / f"{name}.mp4"
         cmd += ["-filter_complex", ";".join(filt), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "19",
                 "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.3f}", str(out)]
