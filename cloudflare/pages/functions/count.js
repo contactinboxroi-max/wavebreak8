@@ -6,8 +6,9 @@
 // `python gift_counts.py`.
 
 const EVENTS = new Set(["visit", "buy", "see"]);
-const GIFTS = new Set(["", "daughter", "necklace", "rose", "oval-watch", "roman-watch", "heart-bracelet"]);
-const SOURCES = new Set(["", "meta"]);
+const GIFTS = new Set(["", "daughter", "necklace", "rose", "oval-watch", "roman-watch", "heart-bracelet",
+  "masks", "masks-1", "masks-3", "masks-5"]);   // the mask page, and which of its three buy buttons was tapped
+const SOURCES = new Set(["", "meta", "meta-film", "meta-still1", "meta-still2"]);
 
 export async function onRequestPost({ request, env }) {
   const q = new URL(request.url).searchParams;

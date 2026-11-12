@@ -3082,3 +3082,34 @@ cart at checkout is the authority.
 | 5 pack with A and B, proposed | $59.99 | $19.96 | $22.65 | about $32.21 | $37.34 | 2.65 |
 The 5 pack at $59.99 is just under $12.00 a mask against $13.33 in the 3 pack and $18.00 single. It passes Mark's $30 line
 and not his 3 times line (that needs $67.95). Nothing was built, spent or changed live.
+
+## 2026-11-12, 22:13 UTC: 5 pack at $59.99, a single's buyer picks the face, and the first draft of the mask page
+The owner on the 5 pack at $59.99: "Price is good." On whether a single mask comes in any face or the grin only:
+"Buyers pick." Not yet answered: the single's price ($18.00 proposed, as on eBay) and which two faces join the 5
+pack (asked twice; the draft uses A, the laughing grandpa, and B, the stern moustache, as stand-ins).
+
+**The draft page** is `cloudflare/pages/public/masks/index.html`, with its pictures in `masks/img/`. It is NOT
+deployed and was shown to the owner as two phone-width pictures. Built like the necklace page the owner shaped:
+- Headline on the supplier's newest 200 ratings of this same item (3256813129266143, all faces, 2026-10-19 to
+  2026-11-10, read 2026-11-12): 183 five star, 8 four, 3 three, 3 two, 3 one. 60 buyers wrote words, 28 sent
+  photos. Counted by Claude reading each: 19 call it funny, cool, awesome or hilarious; 6 had trouble with the fit
+  and 5 said it fit well; 3 said the print is less bright than the pictures; 2 named a smell when new (1 fine
+  after washing); 1 said thick and hard to breathe in; 1 US buyer wrote the parcel did not arrive. 40 of the 60 with
+  words are from Russia and are shown in AliExpress's translation, marked "(translated)".
+- Left out on purpose: a buyer's line that there is a fleece lining (the record bans fleece), and "Arrived fairly
+  quick" from the UK buyer's review (only its first sentence is quoted).
+- The film at the top with "This short film is AI-made. The three masks at the end are the real ones."
+- Six buyers' own photos, every one with sunglasses or goggles over the eye opening (owner "yes buyers photos from
+  reviews"); the studio picture beside a buyer's photo of the same face.
+- Our own buyer's eBay feedback on the grin mask, "worth the fun" (2026-10-21), and 19 of 21 positive.
+- Three offers: the 3 pack $39.99 ("Save $14.01" against three singles at $18.00), the 5 pack $59.99 ("Save
+  $30.01" against five singles), one mask $18.00 with a face menu. Christmas order by December 2
+  (`meta_post.order_by` on the 3 pack, read 2026-11-12); "allow up to 19 days" (eBay's latest date for the 3 pack,
+  read 2026-11-11); the delivery record 7, 12 and 13 days; the 30 day refund line.
+- `functions/count.js` now also counts the mask page (visits, taps on "see the packs", taps on each of the three buy
+  buttons) by ad: meta-film, meta-still1, meta-still2. It goes live only with a deploy.
+
+**Before a deploy, each on the owner's yes or the owner's act:** the two faces and an honesty record for each;
+three PayPal buttons (the single with a Face menu) and a return address to a thank-you page; Meta's tracker (the
+ad account has none: `adspixels` read empty) and the privacy text that names it; a re-read of every number on the
+publish day; the deploy itself.

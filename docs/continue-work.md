@@ -18,9 +18,13 @@ Read `docs/owner-decisions.md`, "2026-11-12, 21:44 UTC", and calendar `balaclava
   sets up in Seller Hub (stop line $11.82 spent with no sale). The $35 Meta ad to the eBay listing is dropped.
 - **Settled by the owner the same evening:** the page sells a single mask, the 3 pack at $39.99 and a 5 pack;
   $10 an ad a day for 5 days; buyer photos from the supplier's reviews on the page; Meta's tracker on the page.
-- **Open with the owner:** which two faces join the 5 pack (shortlist A to E in `docs/owner-decisions.md`,
-  Claude's pick A and B), the 5 pack's price (proposal $59.99), the single's price and faces (proposal $18.00,
-  any face), the start date, and the META_AD dial change. Next free step: draft the page for the owner's eyes.
+- **Also settled:** the 5 pack is $59.99; a single mask's buyer picks the face.
+- **A DRAFT page exists, NOT deployed:** `cloudflare/pages/public/masks/` (see it with the `site` preview at
+  /masks/). Its buy buttons hold PAYPAL_..._NEEDED, its tracker PIXEL_ID_NEEDED; faces 4 and 5 are stand-ins.
+- **Open with the owner:** the owner's eyes on the draft; which two faces join the 5 pack (shortlist A to E in
+  `docs/owner-decisions.md`, Claude's pick A and B); the single's price ($18.00 proposed); three PayPal buttons
+  and a return address; Meta's tracker (none exists in the ad account) and its privacy text; the start date;
+  the META_AD dial change. After that: the thank-you page, two still candidates, then the build.
 - **Found:** the one rival still running 7 days or more is Coparim Gift's grid of selfies in the masks (since
   2026-10-12).
 
