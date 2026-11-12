@@ -3208,3 +3208,11 @@ each ad's link carries its own source (meta-film, meta-still1, meta-still2) so t
 and the direct still say "Shop now", the article still "Learn more"; the words of each ad are in the file.
 Before it can be built: the page live, the META_AD dial naming this campaign (shown to the owner the same
 minute, waiting for a yes), a start date, and `meta_ad.build` taught a link of its own for each ad.
+
+## 2026-11-12, 23:11 UTC: the page's pictures and film made smaller (owner: "aren't the images and the video ... slightly too large?")
+Agreed and changed in the draft (NOT deployed): every picture is now a square of at most 400 pixels wide, centred
+(it was 4 by 5 and as wide as the text); the film is at most 250 pixels wide (444 tall on a phone, down from 588);
+each picture's crop is set so the faces stay in. The buyer photo grid was remade as four squares. At phone width
+the page is 7,347 pixels tall, down from about 8,000. Checked in the built-in browser: all pictures load, no
+sideways scroll. The owner also asked to be guided through the three PayPal buttons and was given the steps
+(names, prices, the Face menu for one mask, and each button's return address, thanks.html?p=3, 5 and 1).
