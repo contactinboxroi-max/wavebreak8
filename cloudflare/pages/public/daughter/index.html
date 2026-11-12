@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>To My Daughter Necklace From Dad, Love Knot on a Black Card | Wavebreak8</title>
-<meta name="description" content="A love knot necklace on a black To My Daughter card signed Love, Dad, in its gift box. $34.99, free US shipping, 30 day full refund.">
+<meta name="description" content="A love knot necklace on a black To My Daughter card signed Love, Dad, in its gift box. $29.99, free US shipping, 30 day full refund.">
 <meta property="og:title" content="To My Daughter, Love, Dad">
-<meta property="og:description" content="A love knot necklace on a black To My Daughter card, in its gift box. $34.99, free US shipping.">
+<meta property="og:description" content="A love knot necklace on a black To My Daughter card, in its gift box. $29.99, free US shipping.">
 <meta property="og:image" content="https://wavebreak8.pages.dev/gifts/img/necklace-1.jpg">
 <style>
   :root { --deep:#0F3D3A; --sea:#115E59; --sky:#E0F2F1; --sun:#F0FDFA; --ink:#111827; --soft:#4B5563; --line:#D1E7E5; --red:#9F1239; }
@@ -24,6 +24,8 @@
   .buy { display: block; background: var(--deep); color: #fff; border-radius: 10px; padding: 16px; font-size: 18px; font-weight: bold; text-align: center; text-decoration: none; margin: 12px 0 6px; }
   .buy:hover { background: var(--sea); }
   .under { font-size: 14px; color: var(--soft); text-align: center; margin: 0 0 4px; }
+  .here { font-size: 15px; color: var(--ink); margin: 0 0 4px; }
+  .badge { border: 2px solid var(--deep); border-radius: 10px; padding: 10px 12px; text-align: center; font-weight: bold; color: var(--deep); font-size: 15px; margin: 8px 0 8px; }
   h2 { font-size: 24px; line-height: 1.2; color: var(--deep); margin: 38px 0 4px; }
   h3 { font-size: 20px; line-height: 1.25; color: var(--deep); margin: 0 0 8px; }
   .point { border-top: 1px solid var(--line); padding-top: 22px; margin-top: 22px; }
@@ -42,7 +44,7 @@
 </head>
 <body>
 
-<div class="bar">Free US shipping. <b>Order by December 3 for Christmas.</b></div>
+<div class="bar">Free US shipping. <b class="xmas">Order by December 3 for Christmas.</b></div>
 
 <main class="wrap">
   <div class="mark">wavebreak8</div>
@@ -51,9 +53,11 @@
 
   <img class="shot" src="/gifts/img/necklace-1.jpg" alt="Love knot necklace on a black To My Daughter card in its box, held in two hands">
 
-  <div class="price">$34.99 <small>free US shipping</small></div>
-  <a class="buy" id="buy1" href="PAYPAL_LINK_NEEDED">Buy It For Her, $34.99</a>
-  <p class="under">Pay with PayPal or a card. 30 day full refund.</p>
+  <div class="price">$29.99 <small>free US shipping</small></div>
+  <p class="here">$34.99 on our eBay store. $29.99 here.</p>
+  <a class="buy" id="buy1" href="PAYPAL_LINK_NEEDED">Buy It For Her, $29.99</a>
+  <div class="badge">30 Day Full Refund. We Pay Return Shipping.</div>
+  <p class="under">Pay with PayPal or a card.</p>
   <p class="under">Our last 3 delivered orders arrived 7, 12 and 13 days after purchase.</p>
 
   <h2>5 Things A Dad Should Know Before He Buys It</h2>
@@ -97,16 +101,18 @@
     <h3>You Will Know When It Arrives, And What Happens If She Does Not Love It.</h3>
     <div class="panel">
       <p><b>Free shipping to the US.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 17 days.</p>
-      <p><b>For Christmas, order by December 3.</b></p>
+      <p class="xmas-line"><b>For Christmas, order by December 3.</b></p>
     </div>
     <div class="panel">
       <p><b>Not happy within 30 days? Full refund, and we cover return shipping.</b> Wavebreak8 is a small online gift shop. We also sell on eBay under the same name.</p>
     </div>
   </section>
 
-  <div class="price">$34.99 <small>free US shipping</small></div>
-  <a class="buy" id="buy2" href="PAYPAL_LINK_NEEDED">Buy It For Her, $34.99</a>
-  <p class="under">Pay with PayPal or a card. 30 day full refund.</p>
+  <div class="price">$29.99 <small>free US shipping</small></div>
+  <p class="here">$34.99 on our eBay store. $29.99 here.</p>
+  <a class="buy" id="buy2" href="PAYPAL_LINK_NEEDED">Buy It For Her, $29.99</a>
+  <div class="badge">30 Day Full Refund. We Pay Return Shipping.</div>
+  <p class="under">Pay with PayPal or a card.</p>
 </main>
 
 <footer>
@@ -120,6 +126,17 @@ const SRC = new URLSearchParams(location.search).get("src") === "meta" ? "meta" 
 const tally = e => { try { navigator.sendBeacon("/count?e=" + e + "&g=daughter&src=" + SRC); } catch (_) {} };
 tally("visit");
 document.querySelectorAll(".buy").forEach(b => b.addEventListener("click", () => tally("buy")));
+
+// Days left to the Christmas order-by date. ORDER_BY is the store's own rule read live off the eBay
+// listing (meta_post.order_by): re-read it on the day this page is published and whenever it moves.
+// Without JavaScript the plain "Order by December 3" stays; after the date both Christmas lines go.
+const ORDER_BY = new Date(2026, 11, 3);
+const now = new Date();
+const left = Math.round((ORDER_BY - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+const bar = document.querySelector(".xmas");
+if (left < 0) { bar.remove(); document.querySelector(".xmas-line").remove(); }
+else bar.textContent = left === 0 ? "Last day to order for Christmas."
+  : left + (left === 1 ? " day" : " days") + " left to order for Christmas (by December 3).";
 </script>
 </body>
 </html>

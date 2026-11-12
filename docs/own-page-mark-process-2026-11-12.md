@@ -35,7 +35,7 @@ listicle.
 | Part | Ours | The two competitors (read 2026-11-12) |
 |---|---|---|
 | What she gets | 1 love knot necklace, 1 black message card signed Love, Dad, 1 gift box | The same kind of set; a wooden box with a light as an upgrade |
-| Price | $34.99, no fake "was" price | $59.95, shown against a struck-through $97 or $109.95 |
+| Price | $29.99 on the page, beside the true line "$34.99 on our eBay store. $29.99 here." (owner "Yes, $29.99"; $34.99 as first written), no fake "was" price | $59.95, shown against a struck-through $97 or $109.95 |
 | Delivery | Last 3 orders arrived in 7, 12 and 13 days; allow up to 17 | Ships in 1 to 2 business days, 5 to 8 business days in the US, with exact dates shown beside the button |
 | Proof | No reviews of our own for this item; the supplier's item has 1 rating | "4.9 by 120K+ daughters" with one review shown; "4.8 from 1,540 reviews" with photos (the same page also says 13,000) |
 | Risk | 30 day full refund, we pay return shipping | 30 day returns; a "100% happiness guarantee" |

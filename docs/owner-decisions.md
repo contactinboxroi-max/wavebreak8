@@ -2697,3 +2697,17 @@ owner said "One page". Done the same day, NOT published: `cloudflare/pages/publi
 offer page with the five points on it, between the first button and the last (picture:
 `docs/own-page-draft-2026-11-12.png`). Still needing their own yes, unchanged: the page's words and pictures before
 it is published, the privacy line, the ad, and the PayPal link (the button still holds PAYPAL_LINK_NEEDED).
+
+## 2026-11-12, later: the own page sells at $29.99, shown against the eBay price (owner: "Yes, $29.99")
+The owner asked what the draft page had in place of the rivals' reviews and sale prices ("what about reviews, sale,
+somehting?"). Shown: no review of this necklace is ours to show (0 sold, the supplier's item has 1 rating, the store's
+eBay score is 85.7% on other products), and a made-up "was" price stays barred. One true sale line exists: the same
+necklace is $34.99 on the eBay listing, so the page can be cheaper and say so. Shown with it: about $5 less kept a
+sale, the eBay listing must stay at $34.99 while the line is up, and the test can no longer tell the page from the
+price. Asked "Sell it at $29.99 on the page, shown against $34.99 on eBay?", the owner said "Yes, $29.99".
+Done the same day on the draft, NOT published: $29.99 on both buttons, the line "$34.99 on our eBay store. $29.99
+here.", and the three free additions Claude advised in the same message: a refund badge under each button, and a
+count of days left to the Christmas order-by date in the top bar. The PayPal protection line was not added (PayPal's
+terms for the account type are not read). Not said before the yes, told right after: at $29.99 the store's ad margin
+rule does not pass ($22.52 against $25). Money: `docs/own-page-test-plan-2026-11-12.md`. The eBay listing is unchanged.
+Still needing their own yes: the page's words and pictures, the privacy line, the PayPal link and the ad.

@@ -11,7 +11,8 @@ When the same ad sends the same dad to a page with no rival sellers and no selle
 On eBay the answer was 0 sales from 513 outside visits (2026-11-07 to 2026-11-11).
 
 ## What it is
-- **One product:** the black card necklace, $34.99, free US shipping, the same supplier and the same honest
+- **One product:** the black card necklace, $29.99 on the page since the owner's "Yes, $29.99" ($34.99 as first
+  planned), free US shipping, the same supplier and the same honest
   words as the eBay listing.
 - **One page:** a single page on wavebreak8.pages.dev, built from the listing's own photos and record. One
   button.
@@ -20,7 +21,22 @@ On eBay the answer was 0 sales from 513 outside visits (2026-11-07 to 2026-11-11
 - **One ad:** a copy of the cartoon necklace ad (the cheaper clicks, 0.39 shekels) pointing at the page. A new ad,
   not an edit of the running ones.
 
-## The money
+## The money at $29.99 (owner "Yes, $29.99", 2026-11-12, later; this replaces the $34.99 figures below)
+- **The page sells at $29.99 and says so against the eBay price:** "$34.99 on our eBay store. $29.99 here." True
+  only while the eBay listing stays at $34.99 (calendar `own-page-publish-checks`). No struck-through price.
+- **A sale would keep about $19.31:** the $23.90 below, less $5.00, plus $0.41 of PayPal fee not paid on that $5.00
+  (8.14% on the 2026-10-31 rate card: 5.19% plus 2.95% to convert). An estimate, to be worked again from PayPal's
+  live fees before any launch. On eBay the worst case is $15.88.
+- **At about $0.12 a click, a sale pays for about 161 clicks,** so break-even is about 0.62% of visitors buying.
+- **Spend: $35, about 291 visits.** At break-even that would bring about 1.8 sales, and none at all would still
+  happen about 16 times in 100.
+- **The store's own ad margin rule does not pass at $29.99:** $22.52 between price and landed cost against the
+  rule's $25 (`meta_ad.margin_rule(29.99, 7.47)`); 4.01 times the cost passes the other half. The rule advises and
+  never refuses. Told to the owner the same day.
+- **What the lower price costs the test:** if it sells, the page and the price changed together, so the test no
+  longer says which one did it. The owner chose a first sale and a first real review over a clean reading.
+
+## The money as first planned, at $34.99
 - **A sale would keep about $23.90** (worked from the file's $20.79 on the old supplier at the 2026-10-31
   PayPal rate card, with today's supplier $3.11 cheaper; to be worked again from PayPal's live fees before any
   launch). On eBay the worst case is $15.88.

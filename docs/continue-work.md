@@ -53,6 +53,9 @@ Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-
   can send a phone screenshot of ebay.com/itm/960165860072 from a private window.
 - **4 and 5, not done:** PayPal and CJdropshipping need the owner signed in and present.
 - **Waiting on the owner from this session:**
+  0. ANSWERED ("Yes, $29.99"): the draft sells at $29.99 beside "$34.99 on our eBay store. $29.99 here.", with a
+     refund badge and a Christmas countdown. At $29.99 the ad margin rule does not pass ($22.52 against $25).
+     Calendar `own-page-publish-checks`.
   1. ANSWERED ("One page"): the draft `cloudflare/pages/public/daughter/index.html` is rebuilt as one page with
      the five points on it, not published; picture `docs/own-page-draft-2026-11-12.png`.
   2. The words and pictures of that page (every word needs the owner's yes), then the privacy line, the PayPal
