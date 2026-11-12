@@ -3151,8 +3151,8 @@ Christmas morning, a man in the mask on a fishing boat or a bike. Each needs the
 ## 2026-11-12, 22:52 UTC: the mask page pared down (owner: "the page feels all over the place. can you simplify? make it more elegant?")
 Draft 3 of `cloudflare/pages/public/masks/index.html`, NOT deployed, shown as three phone-width pictures. The
 seven reasons and every number stay; the look is cut back: one accent colour (the deep green) in place of red, gold,
-blush and yellow boxes; every picture the same 4 by 5 shape; one quote and one quiet "Pick your pack" link a
-reason in place of a black button each time; the ratings as one large "183 of 200" in place of the bars and the
+blush and yellow boxes; every picture the same 4 by 5 shape; one quote a reason and no button or link after it
+(the owner, minutes later: "too many 'Pick your pack'"; it now stands only on the bar fixed to the bottom); the ratings as one large "183 of 200" in place of the bars and the
 proof box; the three steps as a plain list; "Before You Buy" as three short lines between two rules; the price
 table and the wall of six review cards gone (the rival's $47.88 against our $39.99 is now one line under the
 button); the three offer cards replaced by one pack picker (3 pack ticked, 5 pack, one mask with a face menu) and
