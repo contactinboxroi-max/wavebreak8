@@ -204,6 +204,52 @@ Their struck-through prices are the fake-discount pattern the necklace plan alre
 - **Footage:** `docs/balaclava-footage-2026-11-10.md`. **What a winning eBay listing looks like:**
   `docs/ebay-winning-listing-2026-11-10.md`.
 
+## Rival landing pages, read 2026-11-12 22:39 UTC (owner: "What do winning landers look like for this product?")
+Read in the built-in browser at phone width, logged out. "Winning" here means only: the page behind the ads that
+have run longest or in the most copies. Nobody's sales or profit can be seen.
+
+**Where the ads send people** (Meta Ad Library, US, active, "old man ski mask" exact phrase: about 4,000 results,
+first 78 cards read; "funny ski mask": about 77, first 17 read):
+| Advertiser | Ads seen | Oldest start seen | Lands on |
+|---|---|---|---|
+| Bamaxisboon network (zenblux.com, rowgins, colaborateam, nookvely, cresomall: the same page on each) | 30 cards, 1,414 ads on one page name alone | 2026-10-28 in this read (2026-10-22 on 2026-11-09) | A two page funnel: an article, then an offer with checkout |
+| Coparim Gift | 3 cards, 4 ads | 2026-10-12 | An ordinary shop product page |
+| LuxArmy (read 2026-11-09, not again today) | 17 cards | 2026-09-27 | An ordinary shop product page |
+| Pawfect House, Printerval, Soulprise | 9 cards and fewer | 2026-09-24 | Product pages for a custom mask with the buyer's own picture (a different product) |
+| Antalora | 7 cards | 2026-11-07 | Its own page for the mask (not read: 5 days old) |
+
+**The Bamaxisboon article page** (zenblux.com/funnel/news-funny-3d-grumpy-old-man-ski-mask-m-10):
+- Headline in the "7 Reasons Thousands Are ..." shape. A named author with a photo and a job title; the date is
+  always today's.
+- The top picture is the same three faces we sell. Then seven numbered reasons, each with a computer-made picture of
+  a man in the mask on a ski slope, a short paragraph, a quoted buyer with a first name, and the same button.
+- Six of the seven reasons are about the fun: the chairlift, the gift exchange, videos, group photos. One says it
+  keeps you warm. One is "how to use it" in three steps.
+- A table against "generic novelty masks"; "UP TO 50% OFF, LIMITED TIME ONLY"; a 90 day money back line; a block
+  made to look like Facebook comments; a button fixed to the bottom of the screen the whole way down.
+- Every headline and button opens the offer page.
+
+**Its offer page** (reached by its button; the address alone answers 404):
+- "Order in the next 5 minutes and get 50% OFF". One face $19.99 beside a struck $39.99, for each of three faces. The
+  3 pack is ticked already and marked Best Seller: $37.99 beside a struck $75.99, "only $12.66 each".
+- Shipping $7.99 and "Shipping Protection" $1.90 are added, so the 3 pack comes to $47.88. What is added for one mask was not read.
+- Card, Google Pay and Shop Pay, and the address form, on the same page. Reviews marked "Verified".
+
+**Coparim's page:** 20 faces to pick from, a price shown struck through with "47% OFF", "Buy 2 get 5% OFF", bundles
+with other masks, material given as Dralon, "7-15 business days".
+
+**Against our draft** (`cloudflare/pages/public/masks/`):
+- Same already: an article with numbered points, the three faces at the top, the pack as the main offer, a price
+  for each mask, a single mask too, a refund line, a button fixed to the bottom.
+- Theirs and not ours, and honest to add: reasons that lead with the fun (ours has 2 that went right and 3 that
+  went wrong); a picture of the mask worn outdoors at each point; the button after every point; a gift point; a
+  price set beside the advertised store's ($39.99 delivered against $47.88, re-read on the publish day).
+- Theirs and not possible for us today: payment on the page itself (ours hops to PayPal); a 90 day promise (ours is
+  30, and the policy is the owner's).
+- Theirs and never ours: the invented author, "Thousands" and "7,000+", a survey nobody can check, named and
+  "Verified" quotes, the made-up comments, struck prices, the 5 minute clock, the warmth claim.
+- Meta disabled one page of this network (seen 2026-11-09), and its ads are about three weeks old.
+
 ## Still open
 - Free videos that spread, and US buyers' own words (above).
 - LuxArmy's first ad (1475021564472071) and TyiiMax's reveal ad were not watched.
