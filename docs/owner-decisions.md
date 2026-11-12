@@ -3009,3 +3009,38 @@ day each; 2026-11-12 18:00 UTC to 2026-11-16 18:00 UTC. Seen in the same screens
 draft, "New Awareness Ad" at 15 shekels a day (it belongs to a paused campaign of May 2026), sits beside them, and the
 blue "Review and publish (2)" button would publish it together with the Blank card edit; advised to publish the
 Blank card edit alone and to delete the draft. Meta's banner asking to verify the advertiser was left to the owner.
+
+## 2026-11-12, 21:44 UTC: the balaclava 3 pack ad plan changed (one Meta campaign to an own page at $50 an ad, plus an eBay click ad)
+The owner asked for help planning the 3 pack's ads: at first two Meta campaigns of three ads each (the film and two
+stills), one opening the eBay listing and one opening a page like the necklace's, $25 an ad. Shown: profit a sale
+$13.02 on eBay ($11.82 worst case, `verify.py` 2026-11-11) against about $20.89 on a page with PayPal (Claude's
+estimate: PayPal 5.19% plus $0.35, 2.95% conversion, landed cost $15.56); the ad margin rule not passed ($24.43
+between price and landed cost, 2.57 times); the necklace's 378 Meta clicks to eBay with 0 sales. The owner then
+asked: "Wouldn't it be better to send clicks from meta ads to the landing page as a single campaign and test eBay
+ads? (like the watch)". Claude agreed and showed the watch's click ad (74 clicks, $12.33, 0 sales, 2026-11-03 to
+11-07) and a stop line of $11.82 spent with no sale. Owner: "Yes. we'll do 50$ per meta ad, so we have to make
+good ones."
+
+**Agreed:** (1) one Meta campaign, three ads (the approved film and two stills), all opening a new own page for
+the 3 pack, $50 an ad, $150 in all; (2) an eBay pay per click (Priority) ad on item 960176041695, set up and paid by
+the owner in Seller Hub, as the watch's: $5 a day, at most $0.30 a click, 7 days at most, stop at $11.82 spent with
+no sale. This replaces the $35 Meta ad to the eBay listing approved on 2026-11-11.
+
+**Not yet agreed:** the days ($10 an ad a day for 5 days is Claude's proposal), the page price ($39.99 or $46.99),
+pack options on the page (the owner asked about a single mask and a 5 pack), buyer photos on the page, Meta's
+tracker on the page, the start date (Claude's advice: after the necklace page read on 2026-11-16). The META_AD
+dial still names the old $35 ad and must be changed on the owner's yes before anything is built in Ads Manager.
+Nothing was built, spent or changed live.
+
+**Rival stills, read the same evening** (Meta Ad Library, United States, active, pictures only, exact phrase, read
+logged out in the built-in browser; impressions are not shown):
+- "funny ski mask": 4 results, all Coparim Gift, all running since 2026-10-12 (31 days). The picture is a grid of
+  six selfies of people wearing different old man faces with goggles on a slope; the headline calls it the funniest
+  mask on the mountain and says "50% OFF"; the text claims windproof. Ids 1782473816233465, 954170660610998,
+  1279196404339837, 4560378237538140.
+- "old man ski mask": about 29 results, every one started 2026-11-06 or later except one of a page Meta disabled;
+  most show under 100 impressions. The copy-paste network of `docs/balaclava-ad-research-2026-11-09.md`.
+- "funny face balaclava": 2 results, Wander Prints, since 2026-10-03: a custom mask with the buyer's own picture,
+  a different product.
+So the one still that passes Mark's test (running at least 7 days) is the selfie grid. Its windproof and 50% off
+are not ours to say. Three searches only.

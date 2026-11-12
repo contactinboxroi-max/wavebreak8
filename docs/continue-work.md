@@ -11,6 +11,17 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-12, late evening: the balaclava 3 pack ad plan changed (nothing built yet)
+Read `docs/owner-decisions.md`, "2026-11-12, 21:44 UTC", and calendar `balaclava-3pack-meta-ad-build`.
+- **Agreed:** one Meta campaign, three ads (the approved film and two stills), all opening a NEW own page for
+  the 3 pack with a PayPal button, $50 an ad, $150 in all; plus an eBay click ad on the 3 pack that the owner
+  sets up in Seller Hub (stop line $11.82 spent with no sale). The $35 Meta ad to the eBay listing is dropped.
+- **Open with the owner:** days, page price ($39.99 or $46.99), pack options (Claude's advice: a 3 pack and a 6
+  pack, no single; the 6 pack's supplier cart is not read), buyer photos on the page, Meta's tracker, the start
+  date (after the necklace page read on 2026-11-16), and the META_AD dial change.
+- **Found:** the one rival still running 7 days or more is Coparim Gift's grid of selfies in the masks (since
+  2026-10-12).
+
 ## Added 2026-11-12 (cloud session): Mark's method against ours, and an own page test for the necklace
 Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-12.md`,
 `docs/own-page-test-plan-2026-11-12.md` and `docs/own-page-mark-process-2026-11-12.md`.
