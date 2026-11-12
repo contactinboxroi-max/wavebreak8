@@ -3000,3 +3000,12 @@ the ads". Done through `meta_ad.py`: each of the four ad sets' start and end mov
 all four ads and the campaign PAUSED; 9.49 shekels a day each, unchanged. Nothing was switched on by Claude and no
 budget was raised. Switching on, and Meta's AI label on the Blank card ad, are the owner's. If the owner switches
 on later than the start, the ads run less than 4 days and spend under $48. The test now reads after 2026-11-16.
+
+## 2026-11-12, 17:52 UTC: the owner switched the four still ads ON
+The owner switched on the campaign, the four ad sets and the four ads in Ads Manager, and turned Meta's AI label on
+for the Blank card ad (its edit was still unpublished in the owner's screenshot). Read from Meta at 17:52 UTC:
+campaign 120252237795100383 ACTIVE; four ad sets ACTIVE; four ads ACTIVE with Meta's review pending; 9.49 shekels a
+day each; 2026-11-12 18:00 UTC to 2026-11-16 18:00 UTC. Seen in the same screenshot and told to the owner: an old
+draft, "New Awareness Ad" at 15 shekels a day (it belongs to a paused campaign of May 2026), sits beside them, and the
+blue "Review and publish (2)" button would publish it together with the Blank card edit; advised to publish the
+Blank card edit alone and to delete the draft. Meta's banner asking to verify the advertiser was left to the owner.
