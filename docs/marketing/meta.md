@@ -331,6 +331,15 @@ tracking. Tap the link below."
    breaks the FTC rule on reviews and testimonials (16 CFR 465.2 and 465.5, in force since
    2024-10-21). Guy answers real people; nobody from the store likes or comments as a buyer.
 
+## Before a paid ad (owner "Let's do it", 2026-11-12; why: `docs/mark-gaps-2026-11-12.md`)
+1. **The margin line goes on the card.** `python meta_ad.py margin <key>` and show its line to the owner with the
+   ad, pass or not. `build` prints it too. It advises; the yes is still the owner's.
+2. **Each ad names the belief it speaks to**, from that product's "what he must believe" list. No list, no ad:
+   write the list first.
+3. **Stills before film.** Several plain image ads, one idea each, each in its own ad set, before money goes
+   into a film. Film the idea that wins.
+4. **Read the running test before starting on another product.**
+
 ## Links that work
 
 Instagram captions do not make links clickable. Clicks come from Facebook post links, the
