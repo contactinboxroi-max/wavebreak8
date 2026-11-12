@@ -2848,7 +2848,7 @@ the privacy text had never been shown, and shown it word for word, the owner sai
   review), or a new campaign testing stills (the plan's own shape: drafts for the owner's yes, built paused, the
   owner switches on and pays, stop at $35, 5 sales or 7 days). Nothing built yet.
 
-## 2026-11-12, 17:00 UTC: four still ads drafted for the necklace page (owner: "Yes, draft them"), nothing built
+## 2026-11-12, about 16:45 UTC: four still ads drafted for the necklace page (owner: "Yes, draft them"), nothing built
 Asked "Should I draft the still ads for this page now?", the owner said "Yes, draft them". Made, NOT uploaded and NOT
 built: four stills, 1080 by 1350, one idea each, from the listing's own photos with no AI
 (`reels/ads/own-page/make_stills.py`; sheet `reels/ads/own-page/_stills_2x2.jpg`):
@@ -2866,7 +2866,7 @@ set, and a PROPOSED 9.22 shekels (about $2.92) a day each for 3 days, about $35 
 Shown with it: the margin rule passes at the eBay price ($27.52) and does not pass at the page's $29.99 ($22.52
 against $25). Waiting on the owner: a yes to the pictures and words, to the budget, and one test payment first.
 
-## 2026-11-12, 17:40 UTC: the four still drafts reworked on Mark's method (owner: "Yes, rework them"), nothing built
+## 2026-11-12, about 16:50 UTC: the four still drafts reworked on Mark's method (owner: "Yes, rework them"), nothing built
 The owner asked "How does mark make his still ads?"; two of his videos were read and recorded
 (`docs/mark-gaps-2026-11-12.md`, section 9), with four changes proposed, one of them an AI picture at about $0.17.
 The owner said "Yes, rework them". Done, NOT uploaded and NOT built (`reels/ads/own-page/`, sheet `_stills_2x2.jpg`):
@@ -2886,14 +2886,14 @@ picture was good, so no second was made. A second needs a new yes (`make_ai.py`,
 for it, as on 2026-11-12 for the necklace videos. Still waiting on the owner: a yes to these pictures and words,
 to the budget, and one test payment before any build.
 
-## 2026-11-12, 17:50 UTC: the four reworked stills and their words are approved (owner: "Yes.")
+## 2026-11-12, about 16:55 UTC: the four reworked stills and their words are approved (owner: "Yes.")
 Asked "Do you approve these four stills and their words?", the owner said "Yes. do they fit meta ads' format?".
 Approved as shown in `reels/ads/own-page/_stills_2x2.jpg` and `meta_spec.json`: the pictures, the words on them and
 the text under each. Measured the same minute: all four are JPEG, 1080 by 1350 (4 to 5), 262 to 325 KB; the title
 is 23 characters; the text is 163 characters under the two direct stills and 456 and 586 under the two indirect.
 NOT approved yet, so nothing is built: the budget, and the test payment has not been made.
 
-## 2026-11-12, 17:05 UTC: the four still ads are BUILT PAUSED at $48 in all (owner: "ok. yes 48$")
+## 2026-11-12, about 17:00 UTC: the four still ads are BUILT PAUSED at $48 in all (owner: "ok. yes 48$")
 Offered $35 ($2.92 a day each for 3 days), the owner said "Different budget", asked what Mark would test with (about
 $10 a day an ad, never under $50 a day, read after 7 days: $280 for four stills, about 14.5 sales to break even at
 our $19.31 a sale), said "I want to test all 4 though", asked whether the month's loss was the only reason against
@@ -2943,7 +2943,7 @@ Asked and NOT answered, so still unknown: whether the money was available at onc
 address shows on the seller's payment page, and whether the refund gave the fee back. None stops the ads; the first
 real sale will show the first two, and Claude asks the owner to look at them then.
 
-## 2026-11-12, 17:35 UTC: buyer photos of the exact same necklace were looked for on AliExpress, and there are none
+## 2026-11-12, about 17:25 UTC: buyer photos of the exact same necklace were looked for on AliExpress, and there are none
 The owner, holding the ads' date move: "why not add real pictures from real reviews from buyers of other peopole
 selling the exact same product? to the lander". Looked the same hour, read only: AliExpress's search by picture
 (`scout.ae_photo_search`) with the listing's own card photo and hand photo, 10 results each, 12 distinct listings,
@@ -2957,7 +2957,7 @@ show what arrives from us and are not used as that. The standing decision that w
 with a label and the owner accepting that the photo is the buyer's: `docs/shop.md` section 7, 2026-11-01.
 The ads' dates are NOT moved and the ads are still paused, waiting for the owner.
 
-## 2026-11-12, 17:45 UTC: Amazon, Temu and Walmart looked at for buyer photos of the same necklace (owner: "Yes, look")
+## 2026-11-12, 17:30 UTC: Amazon, Temu and Walmart looked at for buyer photos of the same necklace (owner: "Yes, look")
 In the built-in browser, read only.
 - **Amazon:** refused. It answered "Access restricted. Continued access by an unauthorized AI agent violates Amazon's
   Conditions of Use". Not gone past; nothing read.

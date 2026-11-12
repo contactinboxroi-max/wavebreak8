@@ -58,9 +58,9 @@ Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-
   BUILT PAUSED (owner "ok. yes 48$"): campaign 120252237795100383, four still ads, $3 a day each, 2026-11-14 to
      2026-11-18, $48 in all. The owner's next: one test payment and refund, then switch on, AI label on for the
      Blank card ad. Test `own-page-stills-2026-11`; calendar `own-page-ads-daily-read`.
-  REWORKED 17:40 UTC on Mark's method (owner "Yes, rework them"): two indirect stills (100 reviews; an AI "blank card"
+  REWORKED about 16:50 UTC on Mark's method (owner "Yes, rework them"): two indirect stills (100 reviews; an AI "blank card"
      picture, $0.146 spent) and two direct. Meta's AI label must be on for the blank card ad.
-  FOUR STILL ADS DRAFTED (17:00 UTC, owner "Yes, draft them"), not built: `reels/ads/own-page/`, spec `meta_spec.json`.
+  FOUR STILL ADS DRAFTED (about 16:45 UTC, owner "Yes, draft them"), not built: `reels/ads/own-page/`, spec `meta_spec.json`.
      Waiting on the owner: yes to pictures, words and budget, and one test payment before any build.
   LIVE (2026-11-12 16:36 UTC, owner "Yes, publish both"): wavebreak8.pages.dev/daughter, deployment 28670718, with the
      privacy section. Next, in order: one test payment by the owner (then a refund), then 3 or 4 still ads drafted
