@@ -83,8 +83,13 @@ the 12 with the most orders read with their shipping to the US:
   (the fastest setting tested shows a latest date 15 to 19 days out, `docs/delivery.md`).
 - A faster supplier would also leave the other two gaps as they are: the 85.7% seller score and the
   "located in Israel" line.
-Limits: one search phrase, the first in-stock option of each item, and AliExpress only. CJdropshipping's US
-stock was not searched for this necklace.
+Limits: one search phrase, the first in-stock option of each item, and AliExpress only.
+**CJdropshipping's US stock could not be searched (owner asked, 2026-11-12).** The key is in the session, but CJ
+answered every search with code 1600014, "Your API access has been disabled", and names the page that switches
+it back on: cjdropshipping.com, My CJ, Authorization, API. That is an account setting, so it is the owner's.
+CJ's public search page asked for a human check, which was not worked around. Once the access is back on:
+search US stock for "daughter" and "necklace" with `cj_screen.CJ.search`, keep the message card necklaces, read
+US units for each option and the US to US freight.
 
 ## 5. Not done
 - No maker's real price, shipping cost, delivery time or terms was read. Opening an account or accepting terms
