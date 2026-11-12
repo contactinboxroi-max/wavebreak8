@@ -3147,3 +3147,15 @@ picture on Higgsfield's Marketing Studio Image (the editor of the film's stills)
 last recorded on 2026-11-12, so about 7 pictures. Proposed first four: a crew of three on a slope in three
 different faces (the top picture and reason 4), a chairlift double take in the toothless grin, a gift opened on
 Christmas morning, a man in the mask on a fishing boat or a bike. Each needs the owner's yes at the price shown.
+
+## 2026-11-12, 22:52 UTC: the mask page pared down (owner: "the page feels all over the place. can you simplify? make it more elegant?")
+Draft 3 of `cloudflare/pages/public/masks/index.html`, NOT deployed, shown as three phone-width pictures. The
+seven reasons and every number stay; the look is cut back: one accent colour (the deep green) in place of red, gold,
+blush and yellow boxes; every picture the same 4 by 5 shape; one quote and one quiet "Pick your pack" link a
+reason in place of a black button each time; the ratings as one large "183 of 200" in place of the bars and the
+proof box; the three steps as a plain list; "Before You Buy" as three short lines between two rules; the price
+table and the wall of six review cards gone (the rival's $47.88 against our $39.99 is now one line under the
+button); the three offer cards replaced by one pack picker (3 pack ticked, 5 pack, one mask with a face menu) and
+ONE button that follows the choice. The page is 8,269 pixels tall at phone width, down from 11,695. Checked in the
+built-in browser: no picture missing, no sideways scroll, the picker changes the button's words, link, counter name
+and picture, and the face menu shows only for one mask.
