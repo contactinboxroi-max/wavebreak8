@@ -1443,11 +1443,11 @@
    "due": "2026-11-12",
    "goal": "meta-clicks",
    "what": "Search the web for videos of 30 more live products a day until all 84 are searched (product data/footage_links.json lists the ones done)",
-   "why": "Owner, 2026-11-02: 'search across the entire Google ... if there's footage of my products out there on the internet, I want you to find it', without vidIQ. 15 of 84 searched that day. Finding: a whole-web search returns product listings, rarely video pages; searches limited to video sites (youtube.com, tiktok.com, lazada video) are what surface videos. Raised from 12 to 30 a day on 2026-11-02 (owner 'Build all'): Jev now checks the thumbnails, which was most of each product's time.",
+   "why": "Owner, 2026-11-02: 'search across the entire Google ... if there's footage of my products out there on the internet, I want you to find it', without vidIQ. 15 of 84 searched that day. Finding: a whole-web search returns product listings, rarely video pages; searches limited to video sites (youtube.com, tiktok.com, lazada video) are what surface videos. Raised from 12 to 30 a day on 2026-11-02 (owner 'Build all'): Jev now checks the thumbnails, which was most of each product's time. 2026-11-12: the last 21 products searched (15 with video links, 53 links), so all 84 are in the file. Jev marked 6 thumbnails same; looked at: two are the same item by thumbnail, both for the handheld UV lamp (youtube.com/watch?v=OqhgU8R-5E8 and m.youtube.com/watch?v=3rFQvomBb2s), the rest look-alikes or unclear. 12 thumbnails got no verdict (TypeSafeBadRequestError). Done.",
    "then": "If YOUTUBE_API_KEY is in the environment: python footage.py youtube (every product not yet searched, about 100 searches a day free), then python footage.py thumbs (Jev checks every saved YouTube thumbnail against our listing photo, about a second each) and look at every one Jev marks same before writing the verdict in footage_links.json 'match'. Otherwise, by hand: For each next product not in footage_links.json: one WebSearch with no site limit (to catch any brand or maker video page) and one limited to youtube.com and tiktok.com, using the product's own words from its title. Save every YouTube result's link in footage_links.json, run python footage.py thumbs so Jev checks the thumbnails, look at the ones it marks same, and write the verdict in 'match' (same item, look-alike, different, or misleading on size or colour). Never download from YouTube, TikTok or a marketplace; a usable video needs its creator's permission, which the owner asks for. Tell the owner in one line which products have a same-item video. Repeat daily until all 84 are in the file, then mark done.",
    "repeat_days": 1,
-   "done": false,
-   "last_read": "2026-11-11",
+   "done": true,
+   "last_read": "2026-11-12",
    "outcome": "2026-11-11: 30 more products searched (17 with candidate video links, 45 rows); Jev marked one thumbnail same: circuit-tester-2in1-black, youtube.com/watch?v=tGqXw4ho59o, looked at: a look-alike, red and marked DW833 where ours is black, so no same-item video today; 11 thumbnails got no verdict (TypeSafeBadRequestError); 14 of 83 remain."
   },
   {
@@ -1778,15 +1778,15 @@
   },
   {
    "id": "black-card-meta-daily-read",
-   "due": "2026-11-12",
+   "due": "2026-11-13",
    "goal": "feedback-runway",
    "what": "Read the two black card Meta ads every day once the owner has switched them on",
-   "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $15.88 in ads).",
+   "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $15.88 in ads). 2026-11-12: both ACTIVE. Real-looking 80.92 shekels spent, 154 clicks; cartoon 85.23 shekels, 216 clicks (sums of the placement rows; about $25.59 and $26.95 at the 2026-11-11 rate). No necklace order in 7 days (sales_report). Under the stop rule of $35 an ad set; nothing paused.",
    "then": "python meta_ad.py status 120252146126610383 120252146128650383; once ACTIVE, python meta_ad.py read 120252146124420383, plus eBay views and orders of 960165860072 (analytics_report.py, sales_report.py). One plain line for the owner. At the stop rule, python meta_ad.py pause <ad set id> and say so. Never switch on, raise or extend. Move due 1 day; last read 2026-11-15, then mark done. (Stop line $15.88 from 2026-11-08: the necklace's worst case at eBay's 15% jewelry fee; it read $16.44 at the 13.6% fee, owner 'yes' to the fee fix.)",
    "repeat_days": 1,
    "done": false,
    "outcome": "2026-11-11: both ACTIVE. Real-looking 62.74 shekels ($19.84), 125 link clicks, 0.502 a click; cartoon 72.64 shekels ($22.97), 185 link clicks, 0.393 a click. No necklace order (sales_report --days 6). Under the stop rule ($35 an ad set). Budget move dry run: NO MOVE, 1.28 times, under 2.0; card a1fbdbdb expires today unused.",
-   "last_read": "2026-11-11"
+   "last_read": "2026-11-12"
   },
   {
    "id": "last-chance-posts-bracelet",
@@ -2005,7 +2005,7 @@
    "due": "2026-11-11",
    "goal": "feedback-runway",
    "what": "Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
-   "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3.",
+   "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3. 2026-11-12: eBay listed 4 as eligible (dry run: 10% off each on the vintage oval watch, green manicure set, gold oval dainty watch, grin balaclava). The send was refused by the cloud session's own permission check, not by the charter; nothing sent.",
    "then": "Run it once a day. It sends nothing when eBay lists nothing, and logs each offer in the journal, so the daily message reports it. Each offer's result (a sale of that listing within 7 days) is read by test t4 (brand_ab.json). Mark the day read; never send outside it.",
    "repeat_days": 1,
    "last_read": "2026-11-10",
@@ -2116,7 +2116,7 @@
    "due": "2026-11-11",
    "goal": "feedback-runway",
    "what": "Title fix cards for the two fix-due listings outside test t5: the door draft stopper and the ocean wave projector",
-   "why": "Owner 'Yes, hold them', 2026-11-10: the 11 fixes inside t5 wait for its read; these two are not in t5. eBay's search reads were down to the reserve of 60 that day, so the rivals' titles could not be read.",
+   "why": "Owner 'Yes, hold them', 2026-11-10: the 11 fixes inside t5 wait for its read; these two are not in t5. eBay's search reads were down to the reserve of 60 that day, so the rivals' titles could not be read. 2026-11-12: rivals read. Door draft stopper: 31 different rival titles for 'Under Door Draft', no word half of them carry that ours lacks, so no title card; its 12% ad proposal stays its one open change. Ocean wave projector: LED in 21 of 38 rival titles, the spec states LED; COPY card 3b59e078 proposed, waits for the owner.",
    "then": "After eBay's reads reset (about 07:00 UTC): python lifecycle.py --live, then for door_draft_stopper_36in_black (step 2 of 3, shown 35 times in 28 days, not in the first 200 of 5,014 for 'Under Door Draft Stopper') and ocean-wave-projector-usb (step 1 of 3, shown 61 times, not in the first 200 of 1,675 for 'Ocean Wave Night Light') read the words at least half of the rivals' titles carry and ours lacks (lifecycle.rival_gap). Keep only words the product file proves; read each product's honesty bans first. Show each new title as a COPY card (one yes each), then python title_set.py <key> \"<title>\" --commit. The door draft stopper also has its 12% ad proposal open (calendar ad-12pct-door-draft-2026-11-10): one change at a time, so ask the owner which goes first. Mark done when both are answered.",
    "repeat_days": null,
    "done": false
@@ -2178,7 +2178,7 @@
    "due": "2026-11-11",
    "goal": "orders-arrive",
    "what": "Read the first runs of the three cloud routines under the instructions corrected on 2026-11-10: the daily operator (08:49 UTC), the carousels (10:41) and the posting routine (15:05)",
-   "why": "docs/workflow-trace-2026-11.md (2026-11-10): the three instructions were rewritten to the owner's decisions of that day and each was read back from the routines tool, but none had run yet. A changed instruction is only proven by a run.",
+   "why": "docs/workflow-trace-2026-11.md (2026-11-10): the three instructions were rewritten to the owner's decisions of that day and each was read back from the routines tool, but none had run yet. A changed instruction is only proven by a run. 2026-11-12: the daily operator session has no routines tool, so the run logs were not read. From git only: ebay_reads.jsonl has one 'scout daily' line for 2026-11-11 (09:20 UTC) and jobs_watch reads all 4 on time. Stays open for a session with the routines tool.",
    "then": "After 15:30 UTC on 2026-11-11, with the routines tool (list_runs, then get_run_log) and git log on master: (1) the operator ran the product search ONCE, its message does not start 'TODAY'S RECORDS ARE NOT ON MASTER', its commits are on master, and product data/ebay_reads.jsonl has a 'scout daily' line for the day; (2) the carousel routine stopped at 'Every slot is filled.' or filled only a 15:00 UTC slot, with no Etsy or gift page post; (3) post 197 went out at about 15:05 UTC and any later run that day said 'Nothing due.'; (4) python jobs_watch.py reads all 4 on time. If a routine read a sentence another way, fix that sentence in the routine, say what changed in docs/workflow-trace-2026-11.md, and tell the owner in one line. Mark done.",
    "repeat_days": null,
    "done": false
