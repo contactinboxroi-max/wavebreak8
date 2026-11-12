@@ -1,14 +1,33 @@
 {
  "campaign": "Mask page, film and 2 stills 2026-11",
- "_note": "DRAFT, NOT BUILT. Owner, 2026-11-12: one Meta campaign for the mask page (wavebreak8.pages.dev/masks), three ads, \"we'll do 50$ per meta ad\", \"10$ an ad a day for 5 days\", stills \"1 and 3\" of the five candidates (reels/ads/balaclava-3pack/stills/). Each ad in its own ad set (docs/marketing/meta.md, Before a paid ad, rule 3), so each spends its own $50. Before `python meta_ad.py build` on this file: the page must be live, the META_AD dial must name this campaign (the owner's yes), the owner must give the start date, and meta_ad.build must learn a link of its own for each ad (it reads one link for the whole file today), with its test.",
+ "_note": "DRAFT, NOT BUILT. Owner, 2026-11-12: one Meta campaign for the mask page (wavebreak8.pages.dev/masks), three ads, \"we'll do 50$ per meta ad\", \"10$ an ad a day for 5 days\", stills \"1 and 3\" of the five candidates (reels/ads/balaclava-3pack/stills/). Each ad in its own ad set (docs/marketing/meta.md, Before a paid ad, rule 3), so each spends its own $50. Before `python meta_ad.py build` on this file: the page must be live, the META_AD dial must name this campaign (the owner's yes) and the owner must give the start date. The page is live since 2026-11-12 and meta_ad.build reads each ad's own link and title since the same night.",
  "link": "https://wavebreak8.pages.dev/masks/",
+ "margin_key": "funny-face-balaclava-3pack",
  "page_id": "995117643693711",
  "instagram_user_id": "17841445624740969",
  "title": "Funny Old Man Ski Masks",
  "message": "Three old man faces. One for you, two for your crew. 3 pack $39.99, free US shipping, 30 day full refund.",
  "daily_budget": 3163,
  "_budgetNote": "3163 agorot (31.63 shekels, $10.00 at 3.1629 shekels to the dollar) a day for each of the 3 ad sets, 5 days: 474.45 shekels, about $150 in all. Owner, 2026-11-12.",
- "targeting": {"geo_locations": {"countries": ["US"], "location_types": ["home", "recent"]}, "age_min": 35, "age_max": 64, "genders": [1], "targeting_automation": {"advantage_audience": 0}},
+ "targeting": {
+  "geo_locations": {
+   "countries": [
+    "US"
+   ],
+   "location_types": [
+    "home",
+    "recent"
+   ]
+  },
+  "age_min": 35,
+  "age_max": 64,
+  "genders": [
+   1
+  ],
+  "targeting_automation": {
+   "advantage_audience": 0
+  }
+ },
  "_targetingNote": "US men 35 to 64, as the 3 pack's first plan (docs/balaclava-foundation-2026-11-10.md: who the rival ads reached, in Europe).",
  "start_time": null,
  "end_time": null,

@@ -153,10 +153,12 @@ def build(spec_path):
     """spec: {"campaign": name, "link": url, "page_id", "instagram_user_id", "message", "title",
     "daily_budget": agorot, "start_time", "end_time", "targeting": {...},
     "opt_out_from_creative": an existing creative id whose degrees_of_freedom_spec is copied (every feature OPT_OUT),
-    "ads": [{"name", "video", "thumb_second"} or {"name", "image"}, each may carry its own "message" and "cta"]}.
+    "ads": [{"name", "video", "thumb_second"} or {"name", "image"}, each may carry its own "message", "cta",
+    "link" and "title"]}. An ad's own "link" lets a page tell its ads apart (?src=...); "margin_key" names the
+    listing the margin rule is printed for when the link is a page of ours and holds no eBay item id.
     An "image" ad is a still picture ad (owner "Yes, build them", 2026-11-09). Writes the ids back as it goes."""
     s = json.loads(Path(spec_path).read_text())
-    margin(s["link"])
+    margin(s.get("margin_key") or s["link"])
     dof = get(s["opt_out_from_creative"], fields="degrees_of_freedom_spec")["degrees_of_freedom_spec"]
     if not s.get("campaign_id"):
         s["campaign_id"] = post(f"{act()}/campaigns", name=s["campaign"], objective="OUTCOME_TRAFFIC", status="PAUSED",
@@ -182,14 +184,15 @@ def build(spec_path):
             a["image_hash"] = upload_image(thumb)
         Path(spec_path).write_text(json.dumps(s, indent=1) + "\n")
         if not a.get("creative_id"):
-            cta = {"type": a.get("cta", "SHOP_NOW"), "value": {"link": s["link"]}}   # "cta": "LEARN_MORE" for an ad that leads to an article
+            link, title = a.get("link", s["link"]), a.get("title", s["title"])
+            cta = {"type": a.get("cta", "SHOP_NOW"), "value": {"link": link}}   # "cta": "LEARN_MORE" for an ad that leads to an article
             msg = a.get("message", s["message"])
             story = {"page_id": s["page_id"], "instagram_user_id": s["instagram_user_id"]}
             if a.get("image"):
-                story["link_data"] = {"image_hash": a["image_hash"], "link": s["link"], "name": s["title"],
+                story["link_data"] = {"image_hash": a["image_hash"], "link": link, "name": title,
                                       "message": msg, "call_to_action": cta}
             else:
-                story["video_data"] = {"video_id": a["video_id"], "image_hash": a["image_hash"], "title": s["title"],
+                story["video_data"] = {"video_id": a["video_id"], "image_hash": a["image_hash"], "title": title,
                                        "message": msg, "call_to_action": cta}
             a["creative_id"] = post(f"{act()}/adcreatives", name=a["name"], object_story_spec=story,
                                     degrees_of_freedom_spec=dof)["id"]
@@ -326,7 +329,8 @@ def selftest():
     spec = {"campaign": "c", "link": "https://www.ebay.com/itm/1", "page_id": "p", "instagram_user_id": "i",
             "message": "m", "title": "t", "daily_budget": 1581, "start_time": "s", "end_time": "e", "targeting": {},
             "opt_out_from_creative": "cr0",
-            "ads": [{"name": "video ad", "video": "v.mp4"}, {"name": "still ad", "image": "s.jpg"}]}
+            "ads": [{"name": "video ad", "video": "v.mp4"},
+                    {"name": "still ad", "image": "s.jpg", "link": "https://x.pages.dev/p/?src=meta-still1", "title": "own title"}]}
     with tempfile.TemporaryDirectory() as td:
         sp = Path(td) / "spec.json"
         sp.write_text(json.dumps(spec))
@@ -345,6 +349,12 @@ def selftest():
          [p["daily_budget"] for path, p in posts if path.endswith("adsets")] == [1581, 1581]
          and all(a.get("adset_id") and a.get("ad_id") and a.get("creative_id") for a in built["ads"])
          and len({a["adset_id"] for a in built["ads"]}) == 2)
+    stories = [p["object_story_spec"] for path, p in posts if path.endswith("adcreatives")]
+    vd, ld = stories[0]["video_data"], stories[1]["link_data"]
+    want("an ad with no link or title of its own takes the spec's",
+         vd["call_to_action"]["value"]["link"] == "https://www.ebay.com/itm/1" and vd["title"] == "t")
+    want("an ad's own link and title go into its picture, its button and nowhere else",
+         ld["link"] == ld["call_to_action"]["value"]["link"] == "https://x.pages.dev/p/?src=meta-still1" and ld["name"] == "own title")
 
     # move_budget(): the one move approved in advance, and only inside its conditions.
     def move(a_spend, a_clicks, b_spend, b_clicks, commit=False, allowed=(True, "card", {"id": "c1"})):

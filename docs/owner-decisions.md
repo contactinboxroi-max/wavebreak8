@@ -3239,3 +3239,10 @@ sideways scroll. The owner also asked to be guided through the three PayPal butt
 - **Not proven yet:** a payment through any of the three buttons; that PayPal's receipt names the face; that the
   buyer lands on the thank-you page; that the tracker counts a purchase. The owner's test payment is next.
 No ad was built or started. The weekly check is calendar `mask-page-publish-checks`.
+
+## 2026-11-12, 23:27 UTC: the test payment waits (owner: "Later"); the ad builder reads a link for each ad
+Asked whether to make the $18.00 test payment now, the owner said "Later". It is on the calendar as
+`mask-page-test-payment`, asked once a day; no ad should start before it. Meanwhile `meta_ad.build` was taught to
+read each ad's own link and title (so the page can tell the film, still 1 and still 3 apart) and to print the margin
+rule for a named listing when the link is a page of ours (`margin_key`); two new lines in its self test pin both,
+and the whole self test passes. Nothing was built in Ads Manager.
