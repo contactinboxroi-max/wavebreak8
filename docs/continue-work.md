@@ -53,6 +53,9 @@ Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-
   can send a phone screenshot of ebay.com/itm/960165860072 from a private window.
 - **4 and 5, not done:** PayPal and CJdropshipping need the owner signed in and present.
 - **Waiting on the owner from this session:**
+  REWRITTEN ON 100 REAL REVIEWS (night): the headline and all five points now rest on 100 reviews of other sellers'
+     daughter necklaces, read and counted that day (`product data/daughter_necklace_reviews_2026-11-12.json`); five
+     are quoted with true labels. No real footage of what arrives exists. `docs/owner-decisions.md`, last entry.
   RESTYLED (evening, owner "Yes, restyle it"): the draft now looks like Mark's article page, with true stand-ins for
      the four invented things on his (author, verified quotes, before and after, undated offer); the owner asked for
      those and Claude declined them. `docs/owner-decisions.md`, last entry.

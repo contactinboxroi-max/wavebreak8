@@ -2773,3 +2773,34 @@ claiming what the record does not show, and the US rule on fake reviews, 16 CFR 
 New pictures on the page, both from the eBay listing's own set: the size picture and the pendant close-up
 (`cloudflare/pages/public/daughter/img/`). Checked: phone width, the necklace's honesty rules, reading level about
 grade 2.3. Still needing their own yes: the page's words and pictures, the privacy line, and the ad.
+
+## 2026-11-12, night: the page's story is now 100 real reviews of other sellers' daughter necklaces (owner's four notes)
+The owner's notes on the restyled draft: the "we are not neutral" line "sounds wierd"; the headline about 24 reviews
+"does not strike me as very interesting. why not read more so we can say hundreds or thousands"; "can't we add other
+people's reviews? and do we have real footage of what arrives"; and the eBay buyers' words ran into point 5 with no
+separation. Done on the draft, NOT published:
+- **More reviews were really read.** Four AliExpress searches found 24 listings; the newest reviews of each were read
+  (341 ratings, `product data/daughter_necklace_reviews_2026-11-12.json`) and joined to the 2026-11-03 read
+  (`product data/buyer_words_reviews.json`). Left out: a keychain set, a gift for a grandmother and a sister necklace.
+  That leaves exactly 100 reviews with words, of 13 necklaces sold as a gift for a daughter. Claude read all 100
+  itself (not sent to `route.py`: 100 short texts, and the page quotes them). AliExpress holds no more than this for
+  the gift; "hundreds" would need another source and has not been read, so the page does not say it.
+- **What the 100 say, counted:** 73 gave 5 stars (5 gave 4, 6 gave 3, 2 gave 2, 14 gave 1); 14 are about her reaction
+  or the words; 7 say the words were too small or blurry (6 of them on the pendant itself); 4 got the wrong version;
+  3 say it did not look like the picture; 3 never got it; 4 got a broken box, a broken necklace or a missing stone.
+- **The page is rebuilt on that:** headline "We Read 100 Reviews Of Daughter Necklaces. Here Is What Went Right, And
+  The 4 Things That Went Wrong."; one point for what went right and four for what went wrong, each ending on how
+  ours answers it from its record.
+- **Other people's reviews are now quoted (the owner asked).** This changes the bar of 2026-11-01 for this page only
+  (`docs/shop.md` section 7: a look-alike's reviews were not used). Five quotes, letter for letter, each labelled as a
+  buyer of another seller's necklace with the country and month, one labelled as a buyer of the earlier white card
+  version at our supplier; the box at the top says none is a review of ours and that ours has none yet. One quote is
+  shortened with "..." where it praised a box that lights up, which ours does not have. No quote names the other
+  parent: those words are banned for this product.
+- **The line that sounded odd** now reads "We sell one, so do not take our word for it. Take the buyers' word."
+- **The eBay buyers' words** are their own section under point 5, with a line and a heading.
+- **Footage, answered:** there is no real footage of what arrives. No necklace has sold, so no buyer photo is ours.
+  On file is one 15 second clip from another seller of the pendant on a hand, with no card and no box (already on
+  the eBay listing by the owner's yes); it is not on the page. Not claimed anywhere: the card's real size, which the
+  record does not hold.
+Checked: phone width, the necklace's honesty rules, reading level about grade 2.8.
