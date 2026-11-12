@@ -3184,3 +3184,18 @@ attached. inconsistency + 1 pack shows 3" with three screenshots of the pack pic
   email the tracking number when the order ships, which is a promise the store must then keep.
 Nothing is deployed. Still the owner's: three PayPal buttons with their return addresses, a test payment, the
 deploy, switching ads on.
+
+## 2026-11-12, 23:07 UTC: the fourth page picture skipped (owner: "Skip it"); five still ad candidates drafted
+Asked whether to make the fishing boat picture for $0.172, the owner said "Skip it". Reason 5 of the page keeps the
+motorcycle frame of our film. Picture spend for the page stays $0.529.
+
+Five still ad candidates were then built at no cost from pictures already on file
+(`reels/ads/balaclava-3pack/stills/make_stills.py`, sheet `_candidates.jpg`, shown to the owner), 1080 by 1350:
+1. three-faces, DIRECT: the three real masks, "Three faces. One for you, two for your crew.", the price bar.
+2. gift, DIRECT: the Christmas picture, "The gift nobody sees coming.", the price bar.
+3. article, INDIRECT: the crew picture over the page's own headline, "Read the 7 reasons", no price.
+4. crew, INDIRECT: the crew selfie, "Nobody on the slope was ready for this crew.", no price.
+5. chairlift, INDIRECT: the chairlift picture, "Wear it. Count the double takes.", no price.
+Numbers 2 to 5 use AI pictures and say "AI-made picture" on them; the owner also ticks Meta's AI label. Number 1
+shows the cigarette face, which Meta's tobacco rule may stop at review (the film's ending shows it too). Claude's
+pick: 1 and 3. The owner picks two; nothing is built in Ads Manager.
