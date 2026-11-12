@@ -2972,3 +2972,20 @@ In the built-in browser, read only.
   show a card like ours with a necklace and box that are not what we ship.
 No buyer photo of the exact item was found anywhere that could be read. Left: the supplier (a real photo and video of
 the packed box, asked by message on the owner's yes) and the first buyers. The ads are still paused, dates not moved.
+
+## 2026-11-12, evening: reverse picture search for the necklace's exact card photo (owner: "did you try reverse google search?")
+Not tried before the owner asked; only AliExpress's own search by picture had been run. Done in the built-in
+browser, read only, with the card photo that is public on the store's page (`gifts/img/necklace-2.jpg`):
+- **Google Lens:** answered with its "I'm not a robot" check. Not solved, nothing read.
+- **Bing's picture search:** worked. "Pages with this image": 14, read in full.
+  - 8 Walmart listings carry the exact picture. All 8 opened: 7 have 0 ratings; one (seller Euphrates Direct, $25.99,
+    arrives in about 13 days) has 4 ratings (one 5, two 3, one 1) with no written review and no photo. Sellers seen:
+    Euphrates Direct and NoriuCo ($36.99).
+  - 1 other AliExpress listing (1005010683374946): AliExpress answers "All SKU Unsaleable"; no reviews could be read.
+  - 3 Amazon pages (a store page for the brand Mapileng, amazon.com/dp/B0CLGKMJCR, and an Amazon India listing):
+    not opened, because Amazon refuses automated reading. The owner can open them in person.
+  - 2 pages that are articles, not listings.
+- **Result:** the exact picture is sold by several sellers, so the item is not ours alone, but no buyer photo of it
+  was found on any page that could be read. The one place left where such photos may exist is Amazon.
+The owner offered the use of their own browser. It was not used to get past Amazon's or Google's refusals: those
+are checks against automated reading, and the store's rule is to stop at them.
