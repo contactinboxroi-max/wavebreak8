@@ -77,15 +77,16 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   object. All clips are Kling 4.0 at 720p. `clips/make.py` APPROVED is $4.79 and is used up;
   `storyboard/make.py` CAP is $1.61 and is used up; raise either only on a yes. Balance about $1.15, which
   is two 4 second clips.
-- **The voice line is made in three voices and waits for the owner's ear (2026-11-12):** the owner chose the
-  short line, "Three faces. One for you, two for your crew.", and wants it to sound like the man in the film
-  says it ("The sound should fit the character"). Takes: Bill, Callum, Brian (`reels/voice/3pack_close_*.mp3`,
-  made with `reels/ads/balaclava-3pack/voice.py`, 132 characters; the account is at 6,388 of 10,000 on the
-  FREE plan, which has no commercial licence, a risk the owner accepted on 2026-11-07 for the necklace ads).
-  Cuts with each voice: `rough_cut_5_bill.mp4`, `_callum.mp4`, `_brian.mp4` (`film.py ... voice=bill@16.4`).
-  The sound tool calls all three mostly "flat robotic" and none "an old man's gruff voice"; if the owner's
-  ear agrees, the next try is a voice made from a description (cost on the free plan not read). After the
-  voice: the owner's last look, then a free Reel post first, as agreed, before any ad money.
+- **The voice is chosen: Bill, a bit louder (owner, 2026-11-12).** `rough_cut_6.mp4` is the current cut: Bill
+  says "Three faces. One for you, two for your crew." from 16.4 s over the three real masks, and the same
+  words are written on the ending (the exact command is in `docs/ad-tests-2026-11-11.md`, "Bill, louder").
+  The takes are in `reels/voice/3pack_close_*.mp3` (ElevenLabs FREE plan, 6,388 of 10,000 characters, no
+  commercial licence, a risk the owner accepted on 2026-11-07 for the necklace ads).
+- **Open with the owner: what the ending's text says.** Three versions are in
+  `storyboard/ending_text_options.jpg`: no words, the spoken line, the line plus "3 for $39.99, free US
+  shipping". Claude recommended the spoken line for the free Reel with the price in the post's caption. After
+  that: the owner's last look, then a free Reel post first, as agreed, before any ad money. The Reel needs a
+  caption and its own yes (`docs/marketing/meta.md`, the one post a day at 15:00 UTC).
 - **The owner is steering from a phone (Remote Control switched on for the session, 2026-11-11).** The work
   still runs on the owner's computer, which must stay awake with the app open.
 - **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask

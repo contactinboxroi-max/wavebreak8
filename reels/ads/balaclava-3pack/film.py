@@ -5,7 +5,8 @@ the ending picture all come from animatic.py, their single home. Each clip is tr
 shot's length, or from a later point when the pick ends in @seconds (@start:end also sets how long it
 runs, for two clips that are one continuous move across a bar line); +0.6 after a pick mixes in that clip's
 own sound at that volume (the video tool makes sound with every clip); voice=bill@16.4 lays the spoken
-line from voice.py over the film from that second, with the music lowered under it. ffmpeg must be on PATH.
+line from voice.py over the film from that second (+2.2 after it sets its loudness), with the music lowered
+under it; endtext="Three faces.|One for you..." writes words on the ending picture. ffmpeg must be on PATH.
 
     python reels/ads/balaclava-3pack/film.py shot1=shot1_kling40_t1 shot4=shot4_kling40_t1@0.35 ... [out name]
 """
@@ -28,14 +29,16 @@ W, H, FPS = A.W, A.H, A.FPS
 ORDER = ["shot1", "shot2", "shot3", "shot4", "shot5"]
 
 
-def overlay(words, label):
+def overlay(words, label, top=240):
+    """Words in white on black boxes (a | starts a new line), and the small corner label."""
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    if words:
-        f = ImageFont.truetype("arialbd.ttf", 58)
-        tw = d.textlength(words, font=f)
-        d.rectangle([(W - tw) / 2 - 24, 240, (W + tw) / 2 + 24, 324], fill=(0, 0, 0, 255))
-        d.text(((W - tw) / 2, 250), words, font=f, fill="white")
+    f = ImageFont.truetype("arialbd.ttf", 58)
+    for k, line in enumerate([w for w in words.split("|") if w]):
+        tw = d.textlength(line, font=f)
+        y = top + k * 96
+        d.rectangle([(W - tw) / 2 - 24, y, (W + tw) / 2 + 24, y + 84], fill=(0, 0, 0, 255))
+        d.text(((W - tw) / 2, y + 10), line, font=f, fill="white")
     f = ImageFont.truetype("arial.ttf", 34)
     tw = d.textlength(label, font=f)
     d.rectangle([40, H - 150, 40 + tw + 28, H - 96], fill=(0, 0, 0, 255))
@@ -78,7 +81,8 @@ def main():
                 dur = total - t                     # it takes whatever the pieces before it left of the film
                 end = td / "end.png"
                 frame = A.ending(caption=False)
-                frame.paste(overlay("", label), (0, 0), overlay("", label))
+                ov_end = overlay(picks.get("endtext", ""), label, top=1440)     # endtext=Three faces.|One for you...
+                frame.paste(ov_end, (0, 0), ov_end)
                 frame.save(end)
                 cmd += ["-loop", "1", "-t", f"{dur:.3f}", "-i", str(end)]
                 filt.append(f"[{n}:v]fps={FPS},scale={W}:{H},setsar=1,format=yuv420p[v{i}]")
@@ -91,8 +95,9 @@ def main():
         filt += sounds
         music = f"[{n}:a]"
         if "voice" in picks:                        # voice=bill@16.4: the spoken line, the music lowered under it
-            vname, _, vat = picks["voice"].partition("@")
-            vat = float(vat or 0)
+            vname, _, vat = picks["voice"].partition("@")      # voice=bill@16.4+2.2: name, start, loudness
+            vat, _, vvol = vat.partition("+")
+            vat, vvol = float(vat or 0), float(vvol or 1.6)
             raw = HERE.parents[1] / "voice" / f"3pack_close_{vname}.mp3"
             tight = td / "voice.wav"                # the take with the silence cut off both ends
             cut = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.02"
@@ -105,12 +110,12 @@ def main():
             if vat + vlen > total - 0.2:
                 print("  the line runs past the end of the film: start it earlier or use a shorter take")
             cmd += ["-i", str(tight)]
-            filt.append(f"[{n + 1}:a]volume=1.6,adelay={round(vat * 1000)}:all=1[vo]")
-            filt.append(f"{music}volume=0.4:enable='between(t,{vat - 0.15:.2f},{vat + vlen + 0.15:.2f})'[duck]")
+            filt.append(f"[{n + 1}:a]volume={vvol},alimiter=limit=0.95:level=disabled,adelay={round(vat * 1000)}:all=1[vo]")
+            filt.append(f"{music}volume=0.33:enable='between(t,{vat - 0.15:.2f},{vat + vlen + 0.15:.2f})'[duck]")
             music = "[duck]"
             slabels.append("[vo]")
         filt.append(f"{music}afade=t=out:st={total - 1.2:.2f}:d=1.2[m]")      # only the music fades: a spoken line
-        filt.append("[m]" + "".join(slabels) + f"amix=inputs={len(slabels) + 1}:duration=first:normalize=0[a]"
+        filt.append("[m]" + "".join(slabels) + f"amix=inputs={len(slabels) + 1}:duration=first:normalize=0,volume=0.75,alimiter=limit=0.95:level=disabled[a]"
                     if slabels else "[m]anull[a]")                                # must not fade with it
         out = HERE / f"{name}.mp4"
         cmd += ["-filter_complex", ";".join(filt), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "19",
