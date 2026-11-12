@@ -2956,3 +2956,19 @@ black card (the ones read for the page) sell a differently made necklace and box
 show what arrives from us and are not used as that. The standing decision that would allow a true same-item photo,
 with a label and the owner accepting that the photo is the buyer's: `docs/shop.md` section 7, 2026-11-01.
 The ads' dates are NOT moved and the ads are still paused, waiting for the owner.
+
+## 2026-11-12, 17:45 UTC: Amazon, Temu and Walmart looked at for buyer photos of the same necklace (owner: "Yes, look")
+In the built-in browser, read only.
+- **Amazon:** refused. It answered "Access restricted. Continued access by an unauthorized AI agent violates Amazon's
+  Conditions of Use". Not gone past; nothing read.
+- **Temu:** sends a search straight to its sign-in page. No account was made and nothing was read.
+- **Walmart:** the search "to my daughter necklace from dad love knot black message card" answered (119 results). Of
+  the first 30, twelve are To My Daughter love knot necklaces. One (item 0VN8P2XTOTRD) shows a card that looks the
+  same as ours by eye: black, gold frame, the same words in the same places, signed Love, Dad. It has no reviews,
+  and none of the other eleven has any either. The only daughter necklace there with reviews (15) has a different
+  card (a lion).
+- **What the Walmart find means:** our supplier's card is the same design that US made-to-order sellers offer. The
+  card may match; the necklace's metal and the box are theirs, not ours. So a photo from one of their buyers would
+  show a card like ours with a necklace and box that are not what we ship.
+No buyer photo of the exact item was found anywhere that could be read. Left: the supplier (a real photo and video of
+the packed box, asked by message on the owner's yes) and the first buyers. The ads are still paused, dates not moved.
