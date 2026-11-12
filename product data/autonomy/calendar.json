@@ -2119,7 +2119,8 @@
    "why": "Owner 'Yes, hold them', 2026-11-10: the 11 fixes inside t5 wait for its read; these two are not in t5. eBay's search reads were down to the reserve of 60 that day, so the rivals' titles could not be read. 2026-11-12: rivals read. Door draft stopper: 31 different rival titles for 'Under Door Draft', no word half of them carry that ours lacks, so no title card; its 12% ad proposal stays its one open change. Ocean wave projector: LED in 21 of 38 rival titles, the spec states LED; COPY card 3b59e078 proposed, waits for the owner.",
    "then": "After eBay's reads reset (about 07:00 UTC): python lifecycle.py --live, then for door_draft_stopper_36in_black (step 2 of 3, shown 35 times in 28 days, not in the first 200 of 5,014 for 'Under Door Draft Stopper') and ocean-wave-projector-usb (step 1 of 3, shown 61 times, not in the first 200 of 1,675 for 'Ocean Wave Night Light') read the words at least half of the rivals' titles carry and ours lacks (lifecycle.rival_gap). Keep only words the product file proves; read each product's honesty bans first. Show each new title as a COPY card (one yes each), then python title_set.py <key> \"<title>\" --commit. The door draft stopper also has its 12% ad proposal open (calendar ad-12pct-door-draft-2026-11-10): one change at a time, so ask the owner which goes first. Mark done when both are answered.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "2026-11-12: both answered. Ocean wave projector: owner 'Yes 1', title set live by title_set.py (card 3b59e078 used, read back on eBay, before: 58 shown and 2 views in 28 days); its next 28 days start 2026-11-12. Door draft stopper: no title card (no word half of 31 rival titles carry that ours lacks) and its 12% ad was declined (card 2bb78350 void)."
   },
   {
    "id": "feedback-runway-read",
