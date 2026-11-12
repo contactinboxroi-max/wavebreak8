@@ -24,6 +24,8 @@ is `docs/own-page-test-plan-2026-11-12.md`. Drafts here are not authorization.
 | 3 | Rewrite it for our product around ONE angle and outcome. First half, the owner approves, then the second half | Angle proposed and first half drafted below. Waits for the owner |
 | 4 | Make the pictures with his image guide | Concepts listed below; no picture made (each AI picture costs money and needs a yes) |
 | 5 | The owner gives spoken feedback, Claude applies it | After step 3 |
+**ONE PAGE since the same evening (owner "One page", `docs/owner-decisions.md`): the five points now sit on the offer
+page itself, and the draft is rebuilt that way. The two page shape below is the morning's reading, kept as the record.**
 **The shape this gives:** his guide builds a warm-up page that leads to the product page. So the test becomes
 two pages: the listicle (new), then the offer page with the PayPal button (the draft of today,
 `cloudflare/pages/public/daughter/index.html`, to be reworked after step 2's findings). The ad lands on the

@@ -2686,3 +2686,14 @@ The charter is unchanged: no goal, limit or dial moved. Drafted the same day, no
 `cloudflare/pages/public/daughter/index.html` (picture: `docs/own-page-draft-2026-11-12.png`), and the counter
 now accepts the page's visits and taps (`cloudflare/pages/functions/count.js`, live only after a deploy).
 
+
+## 2026-11-12, later: the own page test is ONE page, not two (owner: "One page")
+Mark's written guide builds a warm-up page before the product page, so the morning's plan became two pages. On the
+owner's computer the same day his lander video was read in full (he says to copy a competitor's page that works, and
+does not say every product needs a warm-up page), and Meta's Ad Library showed every long-running "To My Daughter"
+advertiser found (7, oldest ad seen from 2025-02-11) sending people straight to a product page
+(`docs/own-page-mark-process-2026-11-12.md`, last section). Asked "One page or two", with Claude's advice of one, the
+owner said "One page". Done the same day, NOT published: `cloudflare/pages/public/daughter/index.html` is now the
+offer page with the five points on it, between the first button and the last (picture:
+`docs/own-page-draft-2026-11-12.png`). Still needing their own yes, unchanged: the page's words and pictures before
+it is published, the privacy line, the ad, and the PayPal link (the button still holds PAYPAL_LINK_NEEDED).

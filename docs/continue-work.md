@@ -53,8 +53,11 @@ Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-
   can send a phone screenshot of ebay.com/itm/960165860072 from a private window.
 - **4 and 5, not done:** PayPal and CJdropshipping need the owner signed in and present.
 - **Waiting on the owner from this session:**
-  1. Two pages or one for the own page test. Claude's advice: one (the offer page with the five points on it).
-  2. The angle and first half of the words (unchanged from the morning), with headlines in Capitalised Words.
+  1. ANSWERED ("One page"): the draft `cloudflare/pages/public/daughter/index.html` is rebuilt as one page with
+     the five points on it, not published; picture `docs/own-page-draft-2026-11-12.png`.
+  2. The words and pictures of that page (every word needs the owner's yes), then the privacy line, the PayPal
+     link and the ad. The Christmas date on it (December 3) and the delivery record line are live reads of
+     2026-11-12: re-read both on the day it is published.
   3. Mark's margin number is now $30, ours is $25: keep or change (2026-11-15 page).
   4. Six listings have no spare delivery day at today's supplier quote (`python suppliers.py`): angel wing
      figurine, brass gentleman dog, electric nail clipper, ocean wave projector, peacock figurine, silver
