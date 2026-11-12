@@ -16,9 +16,11 @@ Read `docs/owner-decisions.md`, "2026-11-12, 21:44 UTC", and calendar `balaclava
 - **Agreed:** one Meta campaign, three ads (the approved film and two stills), all opening a NEW own page for
   the 3 pack with a PayPal button, $50 an ad, $150 in all; plus an eBay click ad on the 3 pack that the owner
   sets up in Seller Hub (stop line $11.82 spent with no sale). The $35 Meta ad to the eBay listing is dropped.
-- **Open with the owner:** days, page price ($39.99 or $46.99), pack options (Claude's advice: a 3 pack and a 6
-  pack, no single; the 6 pack's supplier cart is not read), buyer photos on the page, Meta's tracker, the start
-  date (after the necklace page read on 2026-11-16), and the META_AD dial change.
+- **Settled by the owner the same evening:** the page sells a single mask, the 3 pack at $39.99 and a 5 pack;
+  $10 an ad a day for 5 days; buyer photos from the supplier's reviews on the page; Meta's tracker on the page.
+- **Open with the owner:** which two faces join the 5 pack (shortlist A to E in `docs/owner-decisions.md`,
+  Claude's pick A and B), the 5 pack's price (proposal $59.99), the single's price and faces (proposal $18.00,
+  any face), the start date, and the META_AD dial change. Next free step: draft the page for the owner's eyes.
 - **Found:** the one rival still running 7 days or more is Coparim Gift's grid of selfies in the masks (since
   2026-10-12).
 

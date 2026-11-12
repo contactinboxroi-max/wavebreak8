@@ -3044,3 +3044,41 @@ logged out in the built-in browser; impressions are not shown):
   a different product.
 So the one still that passes Mark's test (running at least 7 days) is the selfie grid. Its windproof and 50% off
 are not ours to say. Three searches only.
+
+## 2026-11-12, 22:00 UTC: the owner's seven answers on the balaclava page, and the shortlist for faces 4 and 5
+Asked the open choices, the owner answered: "1. add a single 2. find 2 more for a 5 pack 3. 10$ an ad a day for 5
+days 4. 39.99$ for the 3 pack 5. yes buyers photos from reviews 6. yes meta's tracker 7. don't know when to start
+yet". Claude had advised a 3 pack and a 6 pack with no single; the owner chose a single, the 3 pack and a 5 pack.
+
+**Settled:** the page sells a single mask, the 3 pack at $39.99 and a 5 pack; three Meta ads at $10 a day each for
+5 days ($150 in all); buyer photos from our supplier's reviews go on the page; Meta's tracker goes on the page, with
+a privacy text change. **Open:** which two faces, the 5 pack's and the single's price, the start date, the META_AD
+dial change.
+
+**Faces 4 and 5** (supplier item 3256813129266143, all 121 option pictures looked at by Claude; the pictures are
+computer renders with a pale eye panel, the real mask has an eye opening):
+| | Face | Supplier sku | Price | Stock | Buyer photo on file |
+|---|---|---|---|---|---|
+| A | Laughing grandpa: white moustache, grey stubble, laughing | 12000061030581330 | $3.15 | 927 | yes (1) |
+| B | Stern moustache: grey hair, big dark grey moustache | 12000061005010465 | $3.09 | 9,958 | yes (1) |
+| C | Dark beard: balding, dark beard, closed mouth | 12000061005010478 | $3.05 | 9,902 | yes (1) |
+| D | Gap tooth handlebar: white handlebar moustache, missing teeth | 12000061030581328 | $3.15 | 784 | none |
+| E | Grandma: pink headscarf, printed glasses, tongue out | 12000060980147001 | $3.33 | 9,930 | none |
+Claude's pick: A and B (both old men, both with a buyer photo of what arrived). Left out on purpose: every face
+with a cigarette (Meta restricts tobacco in ads), the Christmas faces, and one that looks like a famous man. A
+guess, not a finding: stock numbers look like they started at round figures (10,000 and 1,000), which would make
+the grin the best seller by far (8,398 left), then our moustache (9,615), with D (784 of 1,000) and A (927 of 1,000)
+the best of their group.
+
+**Shipping, read the same evening** (AliExpress freight query, one option at a time): $4.63 to the US for 1, 5 and
+6 grin masks alike, and for one of A and one of B; 6 to 13 days. A cart with five different faces was not read: the
+cart at checkout is the authority.
+
+**The money on the page, Claude's estimates** (PayPal 5.19% plus $0.35, 2.95% conversion, cost with tax at 13.5%):
+| Offer | Price | Cost before tax | Cost with tax | Kept a sale | Price minus cost | Times cost |
+|---|---|---|---|---|---|---|
+| Single (grin) | $18.00 | $7.62 | $8.65 | about $7.57 | $9.35 | 2.08 |
+| 3 pack | $39.99 | $13.72 | $15.57 | about $20.89 | $24.42 | 2.57 |
+| 5 pack with A and B, proposed | $59.99 | $19.96 | $22.65 | about $32.21 | $37.34 | 2.65 |
+The 5 pack at $59.99 is just under $12.00 a mask against $13.33 in the 3 pack and $18.00 single. It passes Mark's $30 line
+and not his 3 times line (that needs $67.95). Nothing was built, spent or changed live.
