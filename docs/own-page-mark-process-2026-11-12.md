@@ -173,3 +173,19 @@ Read in full as text captions. **B** is backed by a read, **G** is Claude's gues
   you a robot" page and then an error (403), the same as the cloud. Not worked around. The owner can open
   ebay.com/itm/960165860072 on a phone in a private window and send a screenshot of the first two screens.
 - PayPal and CJdropshipping: both need the owner signed in and present.
+
+## The page he builds in the video, seen (2026-11-12, later; owner: "Show me a landing page mark has built")
+Four frames of his final page, taken from the video at 11:40, 12:52, 13:02 and 13:10 in the built-in browser:
+`docs/mark-lander-frames-2026-11-12.png`. It is a demonstration page for a made-up body oil brand. **B**, seen.
+- **The top is a magazine article, not a shop page:** a magazine name, a long story headline in the first person, a
+  line under it, an author with a photo, a date and "7 min read", then a tinted box that starts "Read this before
+  you spend another penny". No price and no button at the top.
+- **Each point:** a tall picture on the left with a small label under it, "POINT ONE" above a headline, two or three
+  short paragraphs with one sentence in bold, and a short quote in a buyer's voice.
+- **The product appears only at the end:** one card with a product picture, "Completely Risk Free", one line of
+  what it is, the money-back line, and one dark button.
+- **The look:** a cream background, serif headlines, a lot of empty space, one accent colour.
+- **What on it we cannot copy:** the first-person story and the named author (invented), the "verified" buyer quotes
+  (invented for the demonstration), the before and after picture, "Limited Time Offer" with no date.
+- **What we can:** the article look, a label under each picture, one sentence in bold per point, a real buyer's
+  words beside a point (only with a true label of whose words they are), the single product card at the end.
