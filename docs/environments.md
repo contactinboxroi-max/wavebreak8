@@ -258,7 +258,9 @@ live list is the routines tool's answer (`list_triggers`), never this paragraph.
   the old daily listing batch updated in place) was deleted by mistake with the old reminders. It
   does the whole day
   in ONE session and ONE message: `inbox.py`, orders (`new_orders.py`, `order_prep.py`,
-  `order_guard.py`), buyer mail drafts, `feedback_prep.py`, Sundays `watchers_prep.py`, Mondays
+  `order_guard.py`), buyer mail drafts, `feedback_prep.py`, every day `watchers_send.py --eligible`
+  then `--eligible --commit`, each run on its own (step 6 since 2026-11-12, owner "Yes, both"; before
+  that it read "Sundays `watchers_prep.py` ... Send nothing without the owner's yes"), Mondays
   `scorecard.py`, `cross_links_audit.py`, the new-product batch (`docs/feedback-batch.md`), then
   `inbox.py --owner` sent unchanged plus what it cannot know. It runs each live step through the
   charter (THE ONE RULE, owner 2026-10-01): a step whose dial reads auto runs and is reported, and

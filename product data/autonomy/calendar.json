@@ -2241,6 +2241,16 @@
    "then": "Report the numbers and every comment to the owner in plain words. Only after this read: build the $35 Meta ad for the 3 pack PAUSED (calendar balaclava-3pack-meta-ad-build, owner 'yes both', 2026-11-11) and show it to the owner; switching it on is the owner's. Mark this done.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "watcher-send-cloud-proof",
+   "due": "2026-11-13",
+   "goal": "feedback-runway",
+   "what": "Read whether the daily operator's run of 2026-11-13 (08:49 UTC) sent the watcher offers by itself",
+   "why": "Owner 'Yes, both', 2026-11-12: the operator's step 6 was rewritten (send every day, each command on its own) and .claude/settings.json gained its own auto mode line for watcher offers, after the run of 2026-11-12 was refused with '[Real-World Transactions]' (docs/owner-decisions.md). Only a real cloud send proves the fix.",
+   "then": "After 09:40 UTC on 2026-11-13: read the journal on master for GROWTH lines dated 2026-11-13 and the operator's message. With the routines tool (a session on the owner's computer has it; the cloud run does not), list_runs for trig_01TM3ttuNw46bpuQhgo41Gqp and get_run_log, and find the step 6 commands. SENT, or 'eBay reports 0 listing(s) eligible' with no refusal: say so (0 eligible proves nothing, so move this item one day and read again). Refused: quote the refusal word for word to the owner, say the daily send stays a job for a session on the owner's computer, and try no other route (docs/rules/cloud-writes.md). Mark done once a send or a refusal has been seen.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

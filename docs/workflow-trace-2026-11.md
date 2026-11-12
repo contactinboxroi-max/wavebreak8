@@ -208,3 +208,13 @@ exactly why the four untested ones mattered; they are tested now (section 8).
 | `autopilot.py`, `learn.py`, `metrics.py`: keep or remove | A planner that has not run in seven weeks is checked every day | the 2026-11-15 page, as a question |
 | The side branch `claude/funny-gauss-sw3bhx` | Its useful records are on master. Deleting it is the owner's call. It leaves the daily message by itself on 2026-11-18 | owner |
 | 20 one-off scripts from the kits (`*_apply.py`, `*_gallery_revise.py`) | Untested code that can write live. None is called by a routine | not scheduled |
+
+## Added 2026-11-12: the operator's step 6 (watcher offers) corrected
+The first-run check of the three routines (calendar `routines-first-run-check`) passed all four checks for 2026-11-11.
+One sentence was still out of date and was not among those corrected on 2026-11-10: step 6 read "SUNDAYS ONLY:
+`python watchers_prep.py` ... Send nothing without the owner's yes", against the GROWTH dial (auto since 2026-11-08).
+On 2026-11-12 the run's permission check refused the send ("[Real-World Transactions]"). Step 6 now reads: every day,
+`python watchers_send.py --eligible` on its own, then `python watchers_send.py --eligible --commit` on its own, never
+joined or piped; a refusal is quoted word for word and no other route is tried. `.claude/settings.json` gained its
+own auto mode line for the send. Owner "Yes, both", 2026-11-12 (`docs/owner-decisions.md`). First proof: the run of
+2026-11-13.

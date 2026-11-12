@@ -2654,3 +2654,21 @@ moved to 2026-11-15).
 The same day the owner declined the door draft stopper's ad move from 2% to 12% (card 2bb78350, worst case net $2.35
 to $1.33 a sale at $8.98): "No. It's too little for me to care". The card is voided and the ad stays at 2%. Claude's
 reading, not the owner's words: changes worth about a dollar a sale on one listing are not worth a card of their own.
+
+**2026-11-12: watcher offers from the cloud run, two fixes (owner "Yes, both").**
+On 2026-11-12 at 09:03:35 UTC the daily operator's own permission check refused
+`python watchers_send.py --eligible --commit`: "Permission for this action was denied by the Claude Code auto mode
+classifier. Reason: [Real-World Transactions]." eBay had listed 4 listings as eligible. The 4 offers went out the same
+day from the owner's computer at 10% off each (owner "Yes, run it"; journal, `watcher-offers-daily`).
+Shown to the owner as the likely causes, none proven because the check names only its category: the operator's step 6
+still read "SUNDAYS ONLY ... Send nothing without the owner's yes" against the GROWTH dial (auto since 2026-11-08);
+`.claude/settings.json` named `watchers_send.py` only inside the general list of apply scripts; and the send was joined
+to two other commands and piped.
+Done, both worded to the owner first: (1) the operator routine's step 6 now runs the dry run and then the send every
+day, each command on its own, and quotes any refusal word for word (routine trig_01TM3ttuNw46bpuQhgo41Gqp, stored text
+compared with the approved text, identical); (2) `.claude/settings.json` has its own auto mode line for watcher offers
+with the dial's limits and the owner's words. The charter is unchanged.
+Not proven yet: the first test is the operator run of 2026-11-13, 08:49 UTC. If the check refuses again, the send stays
+a job for a session on the owner's computer, and no other route is tried (`docs/rules/cloud-writes.md`).
+The same read corrected an earlier line of Claude's: the 2026-11-11 run's one denial was its opening git command
+("[Irreversible Local Destruction]", it held `git reset --hard`), not the watcher send, which that run never tried.
