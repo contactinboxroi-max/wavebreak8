@@ -1,6 +1,6 @@
 {
  "campaign": "Necklace own page, 4 stills 2026-11",
- "_note": "DRAFT, NOT BUILT. Owner \"Yes, draft them\", 2026-11-12, for the page wavebreak8.pages.dev/daughter (live that day). Four still pictures, one idea each, each in its own ad set (docs/marketing/meta.md, Before a paid ad, rule 3). Build PAUSED only after the owner's yes to the pictures, the words and the budget; the owner switches on and pays. Before any build: one test payment through the page's button (the owner's), the money worked again from PayPal's live fees, and start_time and end_time set. Stop rule: $35 spent in all, or 5 sales, or 7 days, and at once on any PayPal notice (docs/own-page-test-plan-2026-11-12.md). Margin rule at the page price $29.99: $22.52 against $25, does not pass; it advises.",
+ "_note": "DRAFT, NOT BUILT. Owner \"Yes, draft them\", 2026-11-12, for the page wavebreak8.pages.dev/daughter (live that day). Four still pictures, one idea each, reworked the same evening on Mark's method (two indirect, two direct; docs/mark-gaps-2026-11-12.md section 9), each in its own ad set (docs/marketing/meta.md, Before a paid ad, rule 3). Build PAUSED only after the owner's yes to the pictures, the words and the budget; the owner switches on and pays. Before any build: one test payment through the page's button (the owner's), the money worked again from PayPal's live fees, and start_time and end_time set. Stop rule: $35 spent in all, or 5 sales, or 7 days, and at once on any PayPal notice (docs/own-page-test-plan-2026-11-12.md). Margin rule at the page price $29.99: $22.52 against $25, does not pass; it advises.",
  "link": "https://wavebreak8.pages.dev/daughter/?src=meta",
  "page_id": "995117643693711",
  "instagram_user_id": "17841445624740969",
@@ -29,24 +29,30 @@
  },
  "ads": [
   {
-   "name": "Still, 100 reviews",
+   "name": "Still, indirect, 100 reviews",
    "image": "reels/ads/own-page/own-page-reviews.jpg",
-   "_belief": "5 to 7: what arrives matches the photo, it arrives, the seller can be trusted (the page's own headline)"
+   "message": "We sell a To My Daughter necklace, so we read 100 buyer reviews of necklaces like it.\n\n73 of the 100 gave 5 stars. The unhappy buyers had the same few problems:\nThe words were too small to read.\nThe wrong version came.\nIt did not look like the picture.\nIt came broken, or not at all.\n\nYou can check every one of these before you buy. We wrote down how, and what the happy buyers said mattered most. It was not the necklace.\n\nRead it before you buy her one.",
+   "_belief": "5 to 7: what arrives matches the photo, it arrives, the seller can be trusted (the page's own headline)",
+   "_kind": "indirect: no price on the picture, long text"
   },
   {
-   "name": "Still, The card she reads again",
+   "name": "Still, indirect, Blank card",
+   "image": "reels/ads/own-page/own-page-blank-card.jpg",
+   "message": "Some dads know what they feel about their daughter and get stuck on the words.\n\nWe read 100 buyer reviews of To My Daughter necklaces. 14 were about one thing: what she did when she read the card, or the words themselves. One buyer of a necklace like ours wrote that they bought it for the words, not the item.\n\nThe card on ours is already written, and signed Love, Dad. Every word is on the page, so you can read it before you buy. If they are the words you would say, they are yours.\n\n$29.99, free US shipping, 30 day full refund. Order by Dec 3 for Christmas. The picture is AI-made.",
+   "_belief": "2, from its bad side: he cannot find the words",
+   "_kind": "indirect: an AI picture of a person, no product; the owner switches Meta's AI label on"
+  },
+  {
+   "name": "Still, direct, The card she reads again",
    "image": "reels/ads/own-page/own-page-words.jpg",
-   "_belief": "1: my words are what she wants, more than the jewelry"
+   "_belief": "1: my words are what she wants, more than the jewelry",
+   "_kind": "direct"
   },
   {
-   "name": "Still, Can't find the words",
+   "name": "Still, direct, Can't find the words",
    "image": "reels/ads/own-page/own-page-write.jpg",
-   "_belief": "2: printed words can still come from me"
-  },
-  {
-   "name": "Still, Nothing to choose",
-   "image": "reels/ads/own-page/own-page-simple.jpg",
-   "_belief": "3: I do not need to know jewelry"
+   "_belief": "2: printed words can still come from me",
+   "_kind": "direct"
   }
  ]
 }

@@ -2865,3 +2865,23 @@ The draft spec is `reels/ads/own-page/meta_spec.json`: men 35 to 64 in the US as
 set, and a PROPOSED 9.22 shekels (about $2.92) a day each for 3 days, about $35 in all, the plan's stop rule.
 Shown with it: the margin rule passes at the eBay price ($27.52) and does not pass at the page's $29.99 ($22.52
 against $25). Waiting on the owner: a yes to the pictures and words, to the budget, and one test payment first.
+
+## 2026-11-12, 17:40 UTC: the four still drafts reworked on Mark's method (owner: "Yes, rework them"), nothing built
+The owner asked "How does mark make his still ads?"; two of his videos were read and recorded
+(`docs/mark-gaps-2026-11-12.md`, section 9), with four changes proposed, one of them an AI picture at about $0.17.
+The owner said "Yes, rework them". Done, NOT uploaded and NOT built (`reels/ads/own-page/`, sheet `_stills_2x2.jpg`):
+| Still | Kind | Words on it | Belief |
+|---|---|---|---|
+| 100 reviews | indirect: no price, looks like a news item | "We Read 100 Reviews Of Daughter Necklaces. 4 Things Went Wrong. Read what went wrong >" | 5 to 7 |
+| Blank card | indirect: an AI picture of a dad at a table with a blank card, no product | "He knows what he feels. He can't find the words." and "AI-made picture" | 2, from its bad side |
+| The card she reads again | direct, price bar | "The necklace is what she wears. The card is what she reads again." | 1 |
+| Can't find the words | direct, price bar | "Can't find the words? They are already on the card." | 2 |
+The "Nothing to choose" still is dropped. The two indirect stills carry longer text under the ad, in the page's
+voice and with the page's counts (73 of 100, 14 of 100, the four problems); the two direct ones keep the short
+line. All of it is in the draft spec, `meta_spec.json`.
+**Money spent:** one AI picture, $0.146 on Higgsfield's Marketing Studio Image from the prepaid balance, under the
+$0.17 named to the owner (`reels/ads/own-page/spend.json`, a row in `product data/outside_spend.json`). The first
+picture was good, so no second was made. A second needs a new yes (`make_ai.py`, CAP).
+**To remember at switch-on:** the Blank card ad is an AI picture of a person, so the owner turns Meta's AI label on
+for it, as on 2026-11-12 for the necklace videos. Still waiting on the owner: a yes to these pictures and words,
+to the budget, and one test payment before any build.

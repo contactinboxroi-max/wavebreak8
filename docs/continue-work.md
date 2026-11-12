@@ -53,6 +53,8 @@ Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-
   can send a phone screenshot of ebay.com/itm/960165860072 from a private window.
 - **4 and 5, not done:** PayPal and CJdropshipping need the owner signed in and present.
 - **Waiting on the owner from this session:**
+  REWORKED 17:40 UTC on Mark's method (owner "Yes, rework them"): two indirect stills (100 reviews; an AI "blank card"
+     picture, $0.146 spent) and two direct. Meta's AI label must be on for the blank card ad.
   FOUR STILL ADS DRAFTED (17:00 UTC, owner "Yes, draft them"), not built: `reels/ads/own-page/`, spec `meta_spec.json`.
      Waiting on the owner: yes to pictures, words and budget, and one test payment before any build.
   LIVE (2026-11-12 16:36 UTC, owner "Yes, publish both"): wavebreak8.pages.dev/daughter, deployment 28670718, with the
