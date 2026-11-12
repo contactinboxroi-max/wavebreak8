@@ -164,7 +164,7 @@
         <option value="laughing">Laughing grandpa</option>
         <option value="stern">Stern moustache</option>
       </select>
-      <a class="buy" id="buy" data-g="masks-3" href="#PAYPAL_3PACK_NEEDED">GET THE 3 PACK, $39.99 &rarr;</a>
+      <a class="buy" id="buy" data-g="masks-3" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=DLNY5JRL22NKE">GET THE 3 PACK, $39.99 &rarr;</a>
       <p class="fine"><b>Free US shipping. 30 day full refund, and we cover return shipping.</b> Pay with PayPal or a card.</p>
       <p class="fine">The same three faces from a store that advertises them came to $47.88 delivered on November 12, 2026. Here the 3 pack is $39.99.</p>
       <p class="fine">Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days.</p>
@@ -197,7 +197,7 @@ document.querySelectorAll(".go").forEach(b => b.addEventListener("click", () => 
 // The pack picker: one button that follows the choice. Without JavaScript it stays on the 3 pack.
 // The picture always shows exactly the faces that ship: three, five, or the one face picked.
 const PACKS = {
-  3: { text: "GET THE 3 PACK, $39.99", href: "#PAYPAL_3PACK_NEEDED", usd: 39.99, img: () => "img/pack3.jpg" },
+  3: { text: "GET THE 3 PACK, $39.99", href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DLNY5JRL22NKE", usd: 39.99, img: () => "img/pack3.jpg" },
   5: { text: "GET THE 5 PACK, $59.99", href: "#PAYPAL_5PACK_NEEDED", usd: 59.99, img: () => "img/pack5.jpg" },
   1: { text: "GET ONE MASK, $18.00", href: "#PAYPAL_SINGLE_NEEDED", usd: 18.00, img: () => "img/one-" + face.value + ".jpg" },
 };
