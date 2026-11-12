@@ -3113,3 +3113,37 @@ deployed and was shown to the owner as two phone-width pictures. Built like the 
 three PayPal buttons (the single with a Face menu) and a return address to a thank-you page; Meta's tracker (the
 ad account has none: `adspixels` read empty) and the privacy text that names it; a re-read of every number on the
 publish day; the deploy itself.
+
+## 2026-11-12, 22:48 UTC: the mask page rebuilt in the rival's layout (owner: "Do not hold back. copy as mark would."); new pictures wanted
+Shown how the page behind the most copied rival ads is built (`docs/balaclava-ad-research-2026-11-09.md`, "Rival
+landing pages") and asked whether to rework our draft, the owner said: "Do not hold back. copy as mark would."
+While it was being rewritten the owner added: "I think we should generate new images."
+
+**Draft 2** (`cloudflare/pages/public/masks/index.html`, NOT deployed, shown as two phone-width pictures) takes
+the rival's layout piece by piece, each piece in a true form:
+| The rival's piece | Ours |
+|---|---|
+| "7 Reasons Thousands Are Ditching Boring Ski Masks ..." | "7 Reasons Skiers Are Ditching Boring Ski Masks For This Grumpy Old Man Balaclava" |
+| A named author with a photo | "By the Wavebreak8 shop" |
+| "Trusted by 7,000+", a survey of 4,125 | 4.6 average from 237 ratings and more than 3,000 sold (this item at our supplier, read 2026-11-12); 183 of the newest 200 ratings are 5 stars, drawn as bars |
+| A picture of the mask worn outdoors at every reason | Three frames of our own film (chairlift, party, motorcycle), each marked "AI-made picture", standing in until new pictures are made; six buyers' own photos; the three real masks |
+| A quoted buyer with a first name at every reason | A real line from a buyer of this same mask with country and month, "(translated)" where it is |
+| The same button after every reason, and one fixed to the bottom | The same: "PICK YOUR PACK" ten times |
+| Six reasons about the fun, one "keeps you warm", one "how to use it" | Five about the fun (chairlift, real photos, gift, crew, anywhere), one on the ratings, one "3 steps"; no warmth claim |
+| A table against "generic novelty masks" | A table of what three masks cost delivered: $39.99 here, $47.88 at "a store that advertises the same three faces" ($37.99 plus $7.99 shipping plus $1.90 shipping protection, as its checkout showed on 2026-11-12); to be re-read on the publish day |
+| "UP TO 50% OFF, LIMITED TIME", a 5 minute clock, struck prices | "Save $14.01" and "Save $30.01" against singles at $18.00, and the days left to the real Christmas order-by date (December 2) |
+| A block made to look like Facebook comments | Six real review cards with their stars, a 4 star and a 3 star among them |
+| The 3 pack ticked as "Best Seller", "only $12.66 each" | The 3 pack first and framed, "THE ONE IN THE FILM", "$13.33 a mask"; the 5 pack "LOWEST PRICE A MASK" |
+| 90 day money back | 30 day full refund, we pay return shipping (the store's policy) |
+Added and not in theirs: a "Before You Buy" box with the three things unhappy buyers said.
+
+**Not copied, and said so to the owner:** the invented author, "Thousands", the uncheckable survey, made-up
+quotes under buyers' names and "Verified" marks, the made-up comments, struck prices that were never charged, the
+5 minute clock, and the warmth claim. Each would be a false statement to a buyer (the store's own rule, and the
+record bans thermal words); Meta disabled one page of that network.
+
+**New pictures (owner: "I think we should generate new images"): proposed, nothing made or spent.** About $0.15 a
+picture on Higgsfield's Marketing Studio Image (the editor of the film's stills); the balance was about $1.15 when
+last recorded on 2026-11-12, so about 7 pictures. Proposed first four: a crew of three on a slope in three
+different faces (the top picture and reason 4), a chairlift double take in the toothless grin, a gift opened on
+Christmas morning, a man in the mask on a fishing boat or a bike. Each needs the owner's yes at the price shown.

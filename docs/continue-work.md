@@ -19,6 +19,9 @@ Read `docs/owner-decisions.md`, "2026-11-12, 21:44 UTC", and calendar `balaclava
 - **Settled by the owner the same evening:** the page sells a single mask, the 3 pack at $39.99 and a 5 pack;
   $10 an ad a day for 5 days; buyer photos from the supplier's reviews on the page; Meta's tracker on the page.
 - **Also settled:** the 5 pack is $59.99; a single mask's buyer picks the face.
+- **Draft 2 of the page is in the rival's "7 Reasons" layout** (owner: "Do not hold back. copy as mark would.";
+  what was and was not copied is in `docs/owner-decisions.md`). The owner wants NEW pictures in place of the
+  film frames: about $0.15 each, each on the owner's yes; four are proposed.
 - **A DRAFT page exists, NOT deployed:** `cloudflare/pages/public/masks/` (see it with the `site` preview at
   /masks/). Its buy buttons hold PAYPAL_..._NEEDED, its tracker PIXEL_ID_NEEDED; faces 4 and 5 are stand-ins.
 - **Open with the owner:** the owner's eyes on the draft; which two faces join the 5 pack (shortlist A to E in
