@@ -17,6 +17,10 @@ pays or raises a budget. Nothing here sets a status to ACTIVE. The account bills
                                                   2026-11-10): dry run by default, --commit applies it
     python meta_ad.py stop-check <spec.json>      each ad set's spend in dollars against the stop rule ($35 with
                                                   no sale); read-only, it names what is due and pauses nothing
+    python meta_ad.py margin <key or item id>     the margin rule for paid ads, from listings.json: at least $25
+                                                  between price and landed cost, and a price at least 3 times
+                                                  landed cost (docs/mark-videos-findings-2026-11-07.md). It is
+                                                  shown on every ad card before the owner's yes; build prints it
     python meta_ad.py --selftest
 """
 import json
@@ -118,6 +122,33 @@ def upload_image(path):
     return next(iter(res["images"].values()))["hash"]
 
 
+MARGIN_USD, MARGIN_TIMES = 25.0, 3.0
+
+
+def margin_rule(price, landed):
+    """(gross, times, passes): price minus landed cost, price over landed cost, and whether both clear
+    the rule. Advice for the owner's yes, never a refusal: the 3 pack ad was approved at $24.43 and
+    2.57 times (2026-11-11) before anyone had put the rule beside it."""
+    gross, times = round(price - landed, 2), round(price / landed, 2)
+    return gross, times, gross >= MARGIN_USD and times >= MARGIN_TIMES
+
+
+def margin(ref):
+    """Print the rule for each tier of one listing, by its key or its eBay item id (or a link holding it)."""
+    rows = json.loads(Path(__file__).with_name("listings.json").read_text(encoding="utf-8"))["listings"]
+    hit = [x for x in rows if x["key"] == ref or (x.get("itemId") and x["itemId"] in ref)]
+    if not hit:
+        print(f"MARGIN RULE: no listing in listings.json matches {ref}, so the rule could not be checked")
+        return None
+    out = []
+    for t in hit[0]["tiers"]:
+        g, x, ok = margin_rule(float(t["price"]), float(t["landed"]))
+        out.append(ok)
+        print(f"MARGIN RULE {hit[0]['key']} / {t['tier']}: ${g:.2f} between price and landed cost (rule ${MARGIN_USD:.0f}), "
+              f"price is {x:.2f} times landed cost (rule {MARGIN_TIMES:.0f}): {'PASSES' if ok else 'DOES NOT PASS'}")
+    return all(out)
+
+
 def build(spec_path):
     """spec: {"campaign": name, "link": url, "page_id", "instagram_user_id", "message", "title",
     "daily_budget": agorot, "start_time", "end_time", "targeting": {...},
@@ -125,6 +156,7 @@ def build(spec_path):
     "ads": [{"name", "video", "thumb_second"} or {"name", "image"}, each may carry its own "message"]}.
     An "image" ad is a still picture ad (owner "Yes, build them", 2026-11-09). Writes the ids back as it goes."""
     s = json.loads(Path(spec_path).read_text())
+    margin(s["link"])
     dof = get(s["opt_out_from_creative"], fields="degrees_of_freedom_spec")["degrees_of_freedom_spec"]
     if not s.get("campaign_id"):
         s["campaign_id"] = post(f"{act()}/campaigns", name=s["campaign"], objective="OUTCOME_TRAFFIC", status="PAUSED",
@@ -345,6 +377,11 @@ def selftest():
     calls, _, _, r = move(20, 5, 20, 20, commit=True, allowed=(False, "no card", None))
     want("without the owner's card the move stops before any change", calls == [] and r[0] == "exit")
 
+    want("the margin rule: the necklace passes, the 3 pack misses both halves, $25.00 at exactly 3 times passes",
+         margin_rule(34.99, 7.47) == (27.52, 4.68, True) and margin_rule(39.99, 15.56) == (24.43, 2.57, False)
+         and margin_rule(37.50, 12.50)[2] and not margin_rule(37.49, 12.50)[2] and not margin_rule(30.00, 5.01)[2])
+    want("an ad link that matches no listing says the rule could not be checked",
+         quiet(margin, "https://www.ebay.com/itm/1")[0] is None)
     want("the stop rule is $35 an ad set at the rate on file: 110.70 shekels is under, 110.71 is at it",
          not stop_due(110.70, 3.1629) and stop_due(110.71, 3.1629) and stop_due(221.34, 3.1629))
     with tempfile.TemporaryDirectory() as td:
@@ -366,5 +403,5 @@ if __name__ == "__main__":
     if a[0] == "--selftest":
         sys.exit(0 if selftest() else 1)
     {"read": lambda: read(a[1]), "status": lambda: status(*a[1:]), "pause": lambda: pause(a[1]),
-     "build": lambda: build(a[1]), "revideo": lambda: revideo(a[1]), "stop-check": lambda: stop_check(a[1]),
+     "build": lambda: build(a[1]), "revideo": lambda: revideo(a[1]), "stop-check": lambda: stop_check(a[1]), "margin": lambda: margin(a[1]),
      "move-budget": lambda: move_budget(a[1], "--commit" in a)}[a[0]]()

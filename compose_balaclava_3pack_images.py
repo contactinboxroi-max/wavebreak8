@@ -33,15 +33,15 @@ def main():
     value(three, "balaclava_3pack_value.png", "FUNNY FACE BALACLAVAS", "3 pack: three faces, one of each", [
         ("3 FACES", "grin, moustache, cigarette print"),
         ("FULL FACE", "head, face and neck"),
-        ("EYE PANEL", "a light fabric panel"),
-        ("POLYESTER", "the supplier's material"),
+        ("EYE OPENING", "one wide opening"),
+        ("POLYESTER", "one size, fits most adults"),
     ], "In the pack: 3 balaclavas")
     for name, face in FACES:
         square(src(name), f"balaclava_3pack_{face}.png")
     value(three, "balaclava_3pack_pack.png", "IN THE PACK", "Exactly what arrives", [
         ("3 x BALACLAVA", "one of each face shown"),
         ("NO GOGGLES", "the masks only"),
-        ("PRINTED FABRIC", "colours vary a little"),
+        ("PRINTED FABRIC", "colors vary a little"),
     ], "3 balaclavas, one of each face")
 
 
