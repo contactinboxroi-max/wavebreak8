@@ -1,0 +1,46 @@
+{
+ "campaign": "Mask page, film and 2 stills 2026-11",
+ "_note": "DRAFT, NOT BUILT. Owner, 2026-11-12: one Meta campaign for the mask page (wavebreak8.pages.dev/masks), three ads, \"we'll do 50$ per meta ad\", \"10$ an ad a day for 5 days\", stills \"1 and 3\" of the five candidates (reels/ads/balaclava-3pack/stills/). Each ad in its own ad set (docs/marketing/meta.md, Before a paid ad, rule 3), so each spends its own $50. Before `python meta_ad.py build` on this file: the page must be live, the META_AD dial must name this campaign (the owner's yes), the owner must give the start date, and meta_ad.build must learn a link of its own for each ad (it reads one link for the whole file today), with its test.",
+ "link": "https://wavebreak8.pages.dev/masks/",
+ "page_id": "995117643693711",
+ "instagram_user_id": "17841445624740969",
+ "title": "Funny Old Man Ski Masks",
+ "message": "Three old man faces. One for you, two for your crew. 3 pack $39.99, free US shipping, 30 day full refund.",
+ "daily_budget": 3163,
+ "_budgetNote": "3163 agorot (31.63 shekels, $10.00 at 3.1629 shekels to the dollar) a day for each of the 3 ad sets, 5 days: 474.45 shekels, about $150 in all. Owner, 2026-11-12.",
+ "targeting": {"geo_locations": {"countries": ["US"], "location_types": ["home", "recent"]}, "age_min": 35, "age_max": 64, "genders": [1], "targeting_automation": {"advantage_audience": 0}},
+ "_targetingNote": "US men 35 to 64, as the 3 pack's first plan (docs/balaclava-foundation-2026-11-10.md: who the rival ads reached, in Europe).",
+ "start_time": null,
+ "end_time": null,
+ "_datesNote": "Not set. Owner, 2026-11-12: \"don't know when to start yet\". Five days from the start. Claude's advice: after the necklace page test is read on 2026-11-16 (same audience).",
+ "opt_out_from_creative": "2686157908533455",
+ "_stopRule": "Stop at 474.45 shekels spent in all, or at the end date, or at once on any PayPal notice about a business account or a limit. From day 3: tell the owner of any ad whose click costs at least twice the best one's (money is not moved). A sale is read from PayPal's notices to the owner and from the tracker's purchase count.",
+ "_margin": "The 3 pack does not pass the ad margin rule: $24.43 between price and landed cost on eBay (rule $25), 2.57 times (rule 3). Shown to the owner 2026-11-12. On the page a 3 pack keeps about $20.89, a 5 pack about $32.21, one mask about $7.57 (Claude's estimates, product data/own_page_masks.json).",
+ "ads": [
+  {
+   "name": "Film, 3 pack",
+   "video": "reels/ads/balaclava-3pack/balaclava-3pack-film.mp4",
+   "link": "https://wavebreak8.pages.dev/masks/?src=meta-film",
+   "message": "Pull it on. Say nothing. Count the double takes.\n\nThree old man faces in the pack: one for you, two for your crew. $39.99, free US shipping, 30 day full refund.",
+   "cta": "SHOP_NOW",
+   "_kind": "the approved film (owner \"It's perfect\", 2026-11-12). AI-made: the owner ticks Meta's AI label. Its ending shows the cigarette face, which Meta's tobacco rule may stop at review."
+  },
+  {
+   "name": "Still, direct, three faces",
+   "image": "reels/ads/balaclava-3pack/stills/masks-three-faces.jpg",
+   "link": "https://wavebreak8.pages.dev/masks/?src=meta-still1",
+   "message": "Three faces. One for you, two for your crew.\n\nA full face ski mask printed with a grumpy old man's face. Polyester, one size, fits most adults. 3 pack $39.99, free US shipping, 30 day full refund.",
+   "cta": "SHOP_NOW",
+   "_kind": "direct: the three real masks, the film's closing line, the price bar. Shows the cigarette face: if Meta rejects it, the gift still (masks-gift.jpg) takes its place on the owner's word."
+  },
+  {
+   "name": "Still, indirect, 7 reasons",
+   "image": "reels/ads/balaclava-3pack/stills/masks-article.jpg",
+   "link": "https://wavebreak8.pages.dev/masks/?src=meta-still2",
+   "title": "7 Reasons Skiers Are Ditching Boring Ski Masks",
+   "message": "183 of this mask's newest 200 buyer ratings are 5 stars.\n\nWe sell it, so do not take our word for it. We read what the buyers wrote: why they love it, and the three things the unhappy ones said.\n\nRead it before you buy one for your crew.",
+   "cta": "LEARN_MORE",
+   "_kind": "indirect: a news style teaser with the page's own headline, no price. Our version of the rival still that has run since 2026-10-12 (a crew selfie). AI-made picture: the owner ticks Meta's AI label."
+  }
+ ]
+}

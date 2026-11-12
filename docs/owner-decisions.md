@@ -3199,3 +3199,12 @@ Five still ad candidates were then built at no cost from pictures already on fil
 Numbers 2 to 5 use AI pictures and say "AI-made picture" on them; the owner also ticks Meta's AI label. Number 1
 shows the cigarette face, which Meta's tobacco rule may stop at review (the film's ending shows it too). Claude's
 pick: 1 and 3. The owner picks two; nothing is built in Ads Manager.
+
+## 2026-11-12, 23:09 UTC: the two stills are picked (owner: "1 and 3"); the ad plan is written down, nothing built
+The owner picked candidates 1 (three-faces, direct) and 3 (article, indirect) to run beside the film. The plan is in
+`reels/ads/balaclava-3pack/meta_spec_page.json`, marked DRAFT, NOT BUILT: one campaign, three ads each in its own ad
+set, 31.63 shekels a day each ($10.00 at 3.1629) for 5 days, 474.45 shekels in all (about $150); US men 35 to 64;
+each ad's link carries its own source (meta-film, meta-still1, meta-still2) so the page counts them apart; the film
+and the direct still say "Shop now", the article still "Learn more"; the words of each ad are in the file.
+Before it can be built: the page live, the META_AD dial naming this campaign (shown to the owner the same
+minute, waiting for a yes), a start date, and `meta_ad.build` taught a link of its own for each ad.
