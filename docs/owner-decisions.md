@@ -2651,3 +2651,6 @@ to 2026-11-17; the two Reel tests are read on 2026-11-23, not 2026-11-22. `pytho
 gate passed. The film's 72 hour read against post 198 is calendar `balaclava-3pack-reel-72h` (2026-11-15); the $35
 Meta ad (owner "yes both", 2026-11-11) is built PAUSED only after that read (calendar `balaclava-3pack-meta-ad-build`,
 moved to 2026-11-15).
+The same day the owner declined the door draft stopper's ad move from 2% to 12% (card 2bb78350, worst case net $2.35
+to $1.33 a sale at $8.98): "No. It's too little for me to care". The card is voided and the ad stays at 2%. Claude's
+reading, not the owner's words: changes worth about a dollar a sale on one listing are not worth a card of their own.

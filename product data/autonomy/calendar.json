@@ -992,7 +992,8 @@
    "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 1: the 2% listings that still net $1.00 at 12% for a buyer at the highest US tax move to 12%, at most 2 a day. 20 were carded that day (ad_rate.py, days 2026-10-24 to 2026-11-03). door_draft_stopper_36in_black (nets $1.33 at 12%, read 2026-10-24) was held because it is inside a visibility fix step (title, day 11 of 28 on 2026-10-24), and an ad change moves the very number that fix is read on. A card cannot be planned more than 14 days ahead (tickets.PLANNED_DAYS). 2026-11-11: step 1 has ended (lifecycle reads step 2 of 3, a visibility fix now due); net at 12% re-read at $1.33 worst case at $8.98 (from $2.35 at 2%); card 2bb78350 shown to the owner, who was told its title fix is due too and to do one first.",
    "then": "Run python lifecycle.py and read the stopper's step. Once its step has ended, re-read its net at 12% (python ad_rate.py door_draft_stopper_36in_black 12) and show the owner one card: python tickets.py propose PROMO door_draft_stopper_36in_black listing=<itemId> bid=12.0. The 2026-10-24 yes was for the move as a rule; a card carded now asks again because the yes is older than 14 days.",
    "repeat_days": null,
-   "done": true
+   "done": true,
+   "outcome": "2026-11-12: card 2bb78350 shown (worst case net $2.35 to $1.33 a sale at $8.98) and declined by the owner: 'No. It's too little for me to care'. Card voided; the ad stays at 2%. Do not propose it again."
   },
   {
    "id": "looks-first-stop-check",
