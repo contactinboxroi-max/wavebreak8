@@ -3159,3 +3159,28 @@ button); the three offer cards replaced by one pack picker (3 pack ticked, 5 pac
 ONE button that follows the choice. The page is 8,269 pixels tall at phone width, down from 11,695. Checked in the
 built-in browser: no picture missing, no sideways scroll, the picker changes the button's words, link, counter name
 and picture, and the face menu shows only for one mask.
+
+## 2026-11-12, 23:04 UTC: faces A and B, one mask at $18.00, Meta's tracker made, three new pictures, the pack picker fixed
+The owner answered five things at once: "1. yes" (make the first four new pictures for about $0.60), "2. yes
+that's fine" (faces A and B), "3. yes 18$" (one mask), "4. you, create it." (Meta's tracker), and "5. images
+attached. inconsistency + 1 pack shows 3" with three screenshots of the pack picker.
+
+- **Faces 4 and 5:** A, the laughing grandpa (sku 12000061030581330, $3.15), and B, the stern moustache (sku
+  12000061005010465, $3.09). The page's own record, with every face's supplier number and what may be said, is
+  `product data/own_page_masks.json`.
+- **Meta's tracker:** made through the Marketing API at 22:59 UTC: pixel 1117156737882380, "wavebreak8 pages"; the
+  ad account had none. Its code is in the draft page and in `masks/thanks.html`, set to run only on
+  wavebreak8.pages.dev, so nothing is sent until a deploy. It sends a page view, a checkout start on the buy button
+  and a purchase from the thank-you page with the pack's price; no name, email or address. The privacy page has a
+  new section, "Our mask page", that says so. None of it is live.
+- **New pictures:** the four priced at $0.701 ($0.185 for the crew of three, $0.172 each for the others), over the
+  $0.60 the owner approved, so THREE were made for $0.529 (crew, chairlift, Christmas gift) and the fourth, a
+  fishing boat, waits for a yes at $0.172. Made with `reels/ads/balaclava-3pack/page/make.py` (cap $0.65); the
+  spend is in `product data/outside_spend.json`.
+- **The pack picker:** the picture now always shows exactly what ships, in one style: three faces in a row for the
+  3 pack, the same three with two more under them for the 5 pack, and for one mask the one face chosen in the
+  menu. Checked in the built-in browser.
+- **A thank-you page** (`masks/thanks.html`): what happens next, the delivery record, the refund line. It says we
+  email the tracking number when the order ships, which is a promise the store must then keep.
+Nothing is deployed. Still the owner's: three PayPal buttons with their return addresses, a test payment, the
+deploy, switching ads on.

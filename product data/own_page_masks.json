@@ -1,0 +1,112 @@
+{
+ "_note": "The mask page (cloudflare/pages/public/masks/) sells outside eBay through PayPal, so it has no eBay product file. This is its record: what it offers, each face's supplier number, and what may be said. Started 2026-11-12 on the owner's answers (docs/owner-decisions.md). The 3 pack's eBay file, product data/products/funny-face-balaclava-3pack.json, stays the home of the three first faces and of the honesty bans, which hold for every face here.",
+ "page": "cloudflare/pages/public/masks/index.html (NOT deployed when this was written)",
+ "supplier": {
+  "item": "3256813129266143",
+  "store": "Nice Attire Store (store 1105587119)",
+  "freight": "$4.63 to the US for 1, 5 or 6 masks of one face alike, 6 to 13 days (AliExpress freight query, 2026-11-12). A cart with several different faces was not read: the cart at checkout is the authority.",
+  "ratings": "4.6 average from 237 ratings, 3000+ sold (read 2026-11-12). The newest 200 ratings, 2026-10-19 to 2026-11-10: 183 five star, 8 four, 3 three, 3 two, 3 one."
+ },
+ "faces": {
+  "grin": {
+   "name": "Toothless grin",
+   "sku": "12000060836292657",
+   "cost": 2.99,
+   "label": "Color 2"
+  },
+  "moustache": {
+   "name": "Big white moustache",
+   "sku": "12000060836292656",
+   "cost": 2.95,
+   "label": "Color 1"
+  },
+  "cigarette": {
+   "name": "Cigarette",
+   "sku": "12000061066096355",
+   "cost": 3.15,
+   "label": "Color 10",
+   "note": "The cigarette is printed on the fabric. Meta restricts tobacco in ads: keep this face out of ad pictures."
+  },
+  "laughing": {
+   "name": "Laughing grandpa",
+   "sku": "12000061030581330",
+   "cost": 3.15,
+   "label": "Color 3",
+   "looks": "An old man with grey hair at the sides, a white moustache, grey stubble and an open laugh showing his upper teeth.",
+   "proof": "One buyer photo of it worn, footage/funny-face-balaclava-grin/review-photo_3256813129266143_Aa0637db1ede34484abee212919ceb297N_jpeg.jpg (the buyer's eyes show: not for the page).",
+   "picked": "Owner, 2026-11-12: face A of the shortlist, 'yes that's fine'."
+  },
+  "stern": {
+   "name": "Stern moustache",
+   "sku": "12000061005010465",
+   "cost": 3.09,
+   "label": "Color 8",
+   "looks": "A man with grey hair, a big dark grey moustache and a stern look.",
+   "proof": "One buyer photo of it worn, footage/funny-face-balaclava-grin/review-photo_3256813129266143_A409077e9c4e34e26b390b69d0ad739caa_jpeg.jpg (the buyer looks young and the eyes show: not for the page).",
+   "picked": "Owner, 2026-11-12: face B of the shortlist, 'yes that's fine'."
+  }
+ },
+ "_facesNote": "PICK BY THE SKU NUMBER AND THE TILE'S PHOTO: the supplier's labels repeat across 121 faces. Send the seller the sku numbers with every order and ask them to check before shipping (2 of 9 'Color 2' buyers in the reviews got a wrong face). The supplier's pictures are computer renders with a pale panel at the eyes; the real mask has one wide opening there. Stock and price were read 2026-11-12: re-read before the page goes live.",
+ "offers": {
+  "1": {
+   "what": "One mask, the buyer picks the face",
+   "price": "18.00",
+   "owner": "'Buyers pick', then 'yes 18$', 2026-11-12"
+  },
+  "3": {
+   "what": "One of each: grin, moustache, cigarette",
+   "price": "39.99",
+   "owner": "'39.99$ for the 3 pack', 2026-11-12"
+  },
+  "5": {
+   "what": "The three, plus laughing and stern",
+   "price": "59.99",
+   "owner": "'Price is good', 2026-11-12"
+  }
+ },
+ "money": {
+  "_note": "Claude's estimates, not from a payment: PayPal 5.19% plus $0.35, 2.95% conversion, cost with sales tax at 13.5%. Read the first real payment and correct these.",
+  "1": {
+   "costBeforeTax": 7.62,
+   "costWithTax": 8.65,
+   "keptAboutUsd": 7.57
+  },
+  "3": {
+   "costBeforeTax": 13.72,
+   "costWithTax": 15.57,
+   "keptAboutUsd": 20.89
+  },
+  "5": {
+   "costBeforeTax": 19.96,
+   "costWithTax": 22.65,
+   "keptAboutUsd": 32.21
+  }
+ },
+ "honesty": {
+  "banned": [
+   "wool",
+   "fleece",
+   "thermal",
+   "windproof",
+   "waterproof",
+   "goggles included",
+   "uv protection",
+   "anti-fog"
+  ],
+  "required": [
+   "polyester"
+  ],
+  "negated": [
+   "no goggles"
+  ],
+  "why": "The same item and spec as the 3 pack: Material POLYESTER and nothing warmer. One size fits most adults is the supplier's own frame text. Reviews quoted on the page are from buyers of this item at the supplier, never presented as our customers; our own buyer's feedback is quoted as ours. A buyer's line about a fleece lining is not quoted. AI-made pictures and the film carry the words AI-made."
+ },
+ "tracker": {
+  "metaPixelId": "1117156737882380",
+  "name": "wavebreak8 pages",
+  "made": "2026-11-12 22:59 UTC through the Marketing API, on the owner's word ('you, create it'). Its code is in the draft page and thanks.html and runs only on wavebreak8.pages.dev; cloudflare/pages/public/privacy.html names it ('Our mask page')."
+ },
+ "paypal": {
+  "needed": "Three hosted buttons made by the owner on the personal account: one mask $18.00 with a Face menu of the five names above, the 3 pack $39.99, the 5 pack $59.99; shipping 0, the buyer's address asked for; each with its return address https://wavebreak8.pages.dev/masks/thanks.html?p=1, ?p=3 or ?p=5."
+ }
+}

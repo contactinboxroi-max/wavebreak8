@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Thank You | Wavebreak8</title>
+<!-- DRAFT, NOT PUBLISHED. PayPal sends a buyer here after paying: each of the three buttons carries this page as
+     its return address with its own pack size (thanks.html?p=1, 3 or 5). -->
+<style>
+  :root { --paper:#FBF9F5; --card:#FFFFFF; --deep:#0F3D3A; --ink:#1C2430; --soft:#6B7280; --line:#E8E2D6; }
+  * { box-sizing: border-box; }
+  body { font-family: Arial, Helvetica, sans-serif; margin: 0; color: var(--ink); line-height: 1.65; font-size: 17px; background: var(--paper); }
+  .wrap { max-width: 600px; margin: 0 auto; padding: 0 22px 50px; }
+  .mast { text-align: center; font-family: Georgia, "Times New Roman", serif; font-size: 16px; letter-spacing: .5px; color: var(--deep); padding: 16px 0; border-bottom: 1px solid var(--line); }
+  h1, h2 { font-family: Georgia, "Times New Roman", serif; color: #111; font-weight: normal; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 34px 0 12px; }
+  h2 { font-size: 22px; margin: 30px 0 10px; }
+  ol { padding-left: 22px; margin: 0 0 14px; }
+  li { margin-bottom: 10px; }
+  .fine { font-size: 14px; color: var(--soft); }
+  a { color: var(--deep); }
+</style>
+</head>
+<body>
+<div class="mast">wavebreak8</div>
+<main class="wrap">
+  <h1>Thank You. Your Order Is In.</h1>
+  <p>PayPal has sent your receipt to your email. Here is what happens now.</p>
+
+  <h2>What Happens Next</h2>
+  <ol>
+    <li><b>Today or tomorrow</b> we place your order with our supplier, with the exact faces you picked.</li>
+    <li><b>When it ships</b> we email you the tracking number, to the address you use with PayPal.</li>
+    <li><b>Then it travels.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days.</li>
+  </ol>
+
+  <h2>If Anything Is Wrong</h2>
+  <p>Wrong face, a fault, or it is just not funny in real life? Write to us within 30 days for a full refund. We cover return shipping.</p>
+  <p><a href="mailto:hugi.liron@gmail.com">hugi.liron@gmail.com</a></p>
+
+  <p class="fine">wavebreak8 is a small online shop. <a href="../privacy.html">Privacy and contact</a></p>
+</main>
+<script>
+// Tell Meta's tracker about the purchase once, on the published page only. The pack size comes from the
+// return address PayPal was given for that button; no name, email or address is sent from this page.
+const USD = { 1: 18.00, 3: 39.99, 5: 59.99 };
+const p = new URLSearchParams(location.search).get("p");
+let seen = false;
+try { seen = sessionStorage.getItem("masks-thanks") === "1"; sessionStorage.setItem("masks-thanks", "1"); } catch (_) {}
+if (location.hostname === "wavebreak8.pages.dev" && USD[p] && !seen) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+  s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+  fbq("init", "1117156737882380");
+  fbq("track", "Purchase", { value: USD[p], currency: "USD", content_name: "masks-" + p });
+}
+</script>
+</body>
+</html>

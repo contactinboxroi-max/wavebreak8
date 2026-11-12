@@ -12,10 +12,9 @@
      landing pages"), pared down on the owner's word ("simplify, make it more elegant"): one accent colour, every
      picture the same shape, one quote a reason, one pack picker with one button; "pick your pack" only on the
      bar fixed to the bottom (owner: too many). Every number
-     and quote is real. Still needed before a deploy: the owner's pick of faces 4 and 5 (laughing grandpa and stern
-     moustache are stand-ins), new pictures (chair, party and bike are frames of our film), three PayPal buttons
-     (PAYPAL_..._NEEDED), Meta's tracker (PIXEL_ID_NEEDED) and its privacy text, and a re-read of every number, the
-     rival's price included, on the publish day. -->
+     and quote is real. Still needed before a deploy: the owner's eye on the new pictures, three PayPal buttons
+     (PAYPAL_..._NEEDED) each with its return address (thanks.html?p=1, 3 or 5), and a re-read of every number,
+     the rival's price included, on the publish day. Faces 4 and 5 are the owner's pick (A and B, 2026-11-12). -->
 <style>
   :root { --paper:#FBF9F5; --card:#FFFFFF; --deep:#0F3D3A; --ink:#1C2430; --soft:#6B7280; --line:#E8E2D6; --star:#D9A514; }
   * { box-sizing: border-box; }
@@ -86,7 +85,7 @@
   <p class="lead"><b>Now picture one grumpy old man with a huge white moustache, staring straight ahead.</b> That is the one people point at. It could be you.</p>
 
   <section>
-    <img class="frame" src="img/chair.jpg" alt="A man in the moustache face mask and sunglasses on a chairlift, a woman beside him staring">
+    <img class="frame" src="img/chair.jpg" alt="A man in the toothless grin face mask and goggles on a chairlift, the two riders beside him staring and laughing">
     <p class="cap">AI-made picture</p>
     <span class="num">Reason 1</span>
     <h2>It Turns A Chairlift Ride Into A Comedy Show</h2>
@@ -102,7 +101,7 @@
     <blockquote>"The mask is awesome, very detailed, I thought it would be much worse."<small>A buyer of this mask, Russia, October 2026 (translated)</small></blockquote>  </section>
 
   <section>
-    <img class="frame" src="img/party.jpg" alt="A man in the moustache face mask walks into a party with a tray of drinks while guests laugh and point">
+    <img class="frame" src="img/gift.jpg" alt="Christmas morning: a man on a sofa wearing the moustache face mask and sunglasses, torn wrapping paper on his lap, his family laughing beside him">
     <p class="cap">AI-made picture</p>
     <span class="num">Reason 3</span>
     <h2>It Is The Gift Nobody Sees Coming</h2>
@@ -110,8 +109,8 @@
     <blockquote>"worth the fun"<small>An eBay buyer of our toothless grin mask, October 2026</small></blockquote>  </section>
 
   <section>
-    <img class="frame studio" src="img/hero.jpg" alt="Three funny face balaclavas: a toothless grin, a big white moustache, and a grey haired face with a printed cigarette">
-    <p class="cap">The three faces in the 3 pack</p>
+    <img class="frame" src="img/crew.jpg" alt="Three friends on a ski slope taking a selfie, each in a different old man face mask with goggles or sunglasses">
+    <p class="cap">AI-made picture</p>
     <span class="num">Reason 4</span>
     <h2>One Is Funny. A Whole Crew Is Funnier.</h2>
     <p>One old man on the slope is a joke. Three in a row is the photo of the trip. That is why we sell packs: one for you, the rest for your crew.</p>
@@ -155,16 +154,16 @@
     <p class="sub xmas">Order by December 2 for Christmas</p>
 
     <div class="card">
-      <img id="packimg" src="img/hero.jpg" alt="The faces in the pack">
+      <img id="packimg" src="img/pack3.jpg" alt="The faces in the pack you picked">
       <label class="opt on"><input type="radio" name="pack" value="3" checked><span class="t"><b>3 Pack</b><small>One of each face</small></span><span class="pr">$39.99<small>$13.33 a mask</small></span></label>
       <label class="opt"><input type="radio" name="pack" value="5"><span class="t"><b>5 Pack</b><small>Adds the laughing grandpa and the stern moustache</small></span><span class="pr">$59.99<small>just under $12.00 a mask</small></span></label>
       <label class="opt"><input type="radio" name="pack" value="1"><span class="t"><b>One Mask</b><small>You pick the face</small></span><span class="pr">$18.00</span></label>
       <select id="face" aria-label="Pick the face" hidden>
-        <option>Toothless grin</option>
-        <option>Big white moustache</option>
-        <option>Cigarette</option>
-        <option>Laughing grandpa</option>
-        <option>Stern moustache</option>
+        <option value="grin">Toothless grin</option>
+        <option value="moustache">Big white moustache</option>
+        <option value="cigarette">Cigarette</option>
+        <option value="laughing">Laughing grandpa</option>
+        <option value="stern">Stern moustache</option>
       </select>
       <a class="buy" id="buy" data-g="masks-3" href="#PAYPAL_3PACK_NEEDED">GET THE 3 PACK, $39.99 &rarr;</a>
       <p class="fine"><b>Free US shipping. 30 day full refund, and we cover return shipping.</b> Pay with PayPal or a card.</p>
@@ -197,25 +196,40 @@ tally("visit", "masks");
 document.querySelectorAll(".go").forEach(b => b.addEventListener("click", () => tally("see", "masks")));
 
 // The pack picker: one button that follows the choice. Without JavaScript it stays on the 3 pack.
+// The picture always shows exactly the faces that ship: three, five, or the one face picked.
 const PACKS = {
-  3: { text: "GET THE 3 PACK, $39.99", href: "#PAYPAL_3PACK_NEEDED", img: "img/hero.jpg" },
-  5: { text: "GET THE 5 PACK, $59.99", href: "#PAYPAL_5PACK_NEEDED", img: "img/five.jpg" },
-  1: { text: "GET ONE MASK, $18.00", href: "#PAYPAL_SINGLE_NEEDED", img: "img/hero.jpg" },
+  3: { text: "GET THE 3 PACK, $39.99", href: "#PAYPAL_3PACK_NEEDED", usd: 39.99, img: () => "img/pack3.jpg" },
+  5: { text: "GET THE 5 PACK, $59.99", href: "#PAYPAL_5PACK_NEEDED", usd: 59.99, img: () => "img/pack5.jpg" },
+  1: { text: "GET ONE MASK, $18.00", href: "#PAYPAL_SINGLE_NEEDED", usd: 18.00, img: () => "img/one-" + face.value + ".jpg" },
 };
 const buy = document.getElementById("buy"), face = document.getElementById("face");
-document.querySelectorAll(".opt input").forEach(r => r.addEventListener("change", () => {
-  const p = PACKS[r.value];
-  document.querySelectorAll(".opt").forEach(o => o.classList.toggle("on", o.contains(r)));
+let pick = "3";
+const show = () => {
+  const p = PACKS[pick];
+  document.querySelectorAll(".opt").forEach(o => o.classList.toggle("on", o.querySelector("input").value === pick));
   buy.innerHTML = p.text + " &rarr;";
   buy.href = p.href;
-  buy.dataset.g = "masks-" + r.value;
-  document.getElementById("packimg").src = p.img;
-  face.hidden = r.value !== "1";
-}));
-buy.addEventListener("click", () => tally("buy", buy.dataset.g));
+  buy.dataset.g = "masks-" + pick;
+  document.getElementById("packimg").src = p.img();
+  face.hidden = pick !== "1";
+};
+document.querySelectorAll(".opt input").forEach(r => r.addEventListener("change", () => { pick = r.value; show(); }));
+face.addEventListener("change", show);
+buy.addEventListener("click", () => {
+  tally("buy", buy.dataset.g);
+  if (window.fbq) fbq("track", "InitiateCheckout", { value: PACKS[pick].usd, currency: "USD", content_name: buy.dataset.g });
+});
 
-// META TRACKER: goes here once the owner's tracker exists (PIXEL_ID_NEEDED) and the privacy text names it.
-// It will send a page view, and a purchase from the thank-you page. Nothing is sent to Meta until then.
+// META'S TRACKER (the "wavebreak8 pages" pixel, made 2026-11-12 on the owner's word; the privacy page names
+// it). It runs only on the published page, never on a local preview: a page view here, a checkout start on
+// the buy button, and a purchase on the thank-you page.
+if (location.hostname === "wavebreak8.pages.dev") {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+  s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+  fbq("init", "1117156737882380");
+  fbq("track", "PageView");
+}
 
 // The Christmas order-by date is the store's own rule read live off the 3 pack's eBay listing
 // (meta_post.order_by, read 2026-11-12: December 2). Re-read it on the publish day and whenever it moves.

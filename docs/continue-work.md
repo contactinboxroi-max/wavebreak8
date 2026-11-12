@@ -19,15 +19,14 @@ Read `docs/owner-decisions.md`, "2026-11-12, 21:44 UTC", and calendar `balaclava
 - **Settled by the owner the same evening:** the page sells a single mask, the 3 pack at $39.99 and a 5 pack;
   $10 an ad a day for 5 days; buyer photos from the supplier's reviews on the page; Meta's tracker on the page.
 - **Also settled:** the 5 pack is $59.99; a single mask's buyer picks the face.
-- **Draft 2 of the page is in the rival's "7 Reasons" layout** (owner: "Do not hold back. copy as mark would.";
-  what was and was not copied is in `docs/owner-decisions.md`). The owner wants NEW pictures in place of the
-  film frames: about $0.15 each, each on the owner's yes; four are proposed.
-- **A DRAFT page exists, NOT deployed:** `cloudflare/pages/public/masks/` (see it with the `site` preview at
-  /masks/). Its buy buttons hold PAYPAL_..._NEEDED, its tracker PIXEL_ID_NEEDED; faces 4 and 5 are stand-ins.
-- **Open with the owner:** the owner's eyes on the draft; which two faces join the 5 pack (shortlist A to E in
-  `docs/owner-decisions.md`, Claude's pick A and B); the single's price ($18.00 proposed); three PayPal buttons
-  and a return address; Meta's tracker (none exists in the ad account) and its privacy text; the start date;
-  the META_AD dial change. After that: the thank-you page, two still candidates, then the build.
+- **The page is in its third draft, NOT deployed:** `cloudflare/pages/public/masks/` (index.html, thanks.html,
+  img/), in the rival's "7 Reasons" layout, pared down on the owner's word, with three new AI pictures. See it
+  with the `site` preview at /masks/. Its record: `product data/own_page_masks.json`.
+- **Settled:** a single mask $18.00 (the buyer picks the face), the 3 pack $39.99, a 5 pack $59.99 with faces A and B;
+  $10 an ad a day for 5 days; buyer photos on the page; Meta's tracker (pixel 1117156737882380, made by Claude).
+- **Open with the owner:** eyes on the new pictures; the fourth picture ($0.172); three PayPal buttons with return
+  addresses (thanks.html?p=1, 3, 5) and a test payment; the deploy (page, thanks page, privacy text, count.js);
+  two still ads; the start date; the META_AD dial change.
 - **Found:** the one rival still running 7 days or more is Coparim Gift's grid of selfies in the masks (since
   2026-10-12).
 
