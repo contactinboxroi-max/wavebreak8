@@ -16,6 +16,9 @@ On eBay the answer was 0 sales from 513 outside visits (2026-11-07 to 2026-11-11
   words as the eBay listing.
 - **One page:** a single page on wavebreak8.pages.dev, built from the listing's own photos and record. One
   button.
+- **BLOCKED 2026-11-12, later:** PayPal answered "Payment Links and Buttons requires a Business account" on the
+  owner's personal account. The test has no payment route until one is found (`docs/owner-decisions.md`, last
+  entry). As planned:
 - **One payment:** a PayPal payment link or simple button from the owner's personal PayPal account, set to ask
   for the shipping address. Not the full checkout of 2026-10-31, which needs a business account.
 - **One ad:** a copy of the cartoon necklace ad (the cheaper clicks, 0.39 shekels) pointing at the page. A new ad,

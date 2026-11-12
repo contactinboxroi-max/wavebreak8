@@ -53,6 +53,10 @@ Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-
   can send a phone screenshot of ebay.com/itm/960165860072 from a private window.
 - **4 and 5, not done:** PayPal and CJdropshipping need the owner signed in and present.
 - **Waiting on the owner from this session:**
+  BLOCKED: PayPal refused the payment link on the personal account ("requires a Business account"). The page
+     cannot take money until a route is found: Payoneer's answer, a PayPal.Me check with the owner, or a
+     business account (owner and accountant). The draft now has a sale box (eBay price crossed out, named as
+     our eBay price) and three real eBay buyers' words; `docs/owner-decisions.md`, last entry.
   0. ANSWERED ("Yes, $29.99"): the draft sells at $29.99 beside "$34.99 on our eBay store. $29.99 here.", with a
      refund badge and a Christmas countdown. At $29.99 the ad margin rule does not pass ($22.52 against $25).
      Calendar `own-page-publish-checks`.

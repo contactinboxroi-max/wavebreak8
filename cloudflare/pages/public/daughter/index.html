@@ -24,7 +24,14 @@
   .buy { display: block; background: var(--deep); color: #fff; border-radius: 10px; padding: 16px; font-size: 18px; font-weight: bold; text-align: center; text-decoration: none; margin: 12px 0 6px; }
   .buy:hover { background: var(--sea); }
   .under { font-size: 14px; color: var(--soft); text-align: center; margin: 0 0 4px; }
-  .here { font-size: 15px; color: var(--ink); margin: 0 0 4px; }
+  .deal { background: #FFFBEB; border: 2px solid #F59E0B; border-radius: 12px; padding: 14px 16px 12px; margin: 18px 0 4px; }
+  .deal .tag { display: inline-block; background: var(--red); color: #fff; font-weight: bold; font-size: 15px; letter-spacing: .3px; border-radius: 6px; padding: 4px 10px; }
+  .deal .price { margin: 8px 0 2px; font-size: 34px; }
+  .deal .was { font-size: 17px; color: var(--soft); margin: 0 0 6px; }
+  .deal .was s { color: var(--red); }
+  .deal .why { font-size: 14px; color: var(--soft); margin: 0; }
+  .said { border-left: 4px solid var(--deep); background: var(--sun); border-radius: 0 10px 10px 0; padding: 10px 14px; margin: 0 0 10px; font-size: 17px; }
+  .said small { display: block; color: var(--soft); font-size: 13px; margin-top: 2px; }
   .badge { border: 2px solid var(--deep); border-radius: 10px; padding: 10px 12px; text-align: center; font-weight: bold; color: var(--deep); font-size: 15px; margin: 8px 0 8px; }
   h2 { font-size: 24px; line-height: 1.2; color: var(--deep); margin: 38px 0 4px; }
   h3 { font-size: 20px; line-height: 1.25; color: var(--deep); margin: 0 0 8px; }
@@ -44,7 +51,7 @@
 </head>
 <body>
 
-<div class="bar">Free US shipping. <b class="xmas">Order by December 3 for Christmas.</b></div>
+<div class="bar">Save $5.00 on this page. Free US shipping.<br><b class="xmas">Order by December 3 for Christmas.</b></div>
 
 <main class="wrap">
   <div class="mark">wavebreak8</div>
@@ -53,8 +60,12 @@
 
   <img class="shot" src="/gifts/img/necklace-1.jpg" alt="Love knot necklace on a black To My Daughter card in its box, held in two hands">
 
-  <div class="price">$29.99 <small>free US shipping</small></div>
-  <p class="here">$34.99 on our eBay store. $29.99 here.</p>
+  <div class="deal">
+    <span class="tag">Save $5.00 On This Page</span>
+    <div class="price">$29.99 <small>free US shipping</small></div>
+    <p class="was">Our eBay price: <s>$34.99</s></p>
+    <p class="why">Same necklace, same shop. On eBay we pay eBay a fee on every sale. Here we do not pay that fee, so you pay $5.00 less.</p>
+  </div>
   <a class="buy" id="buy1" href="PAYPAL_LINK_NEEDED">Buy It For Her, $29.99</a>
   <div class="badge">30 Day Full Refund. We Pay Return Shipping.</div>
   <p class="under">Pay with PayPal or a card.</p>
@@ -104,12 +115,23 @@
       <p class="xmas-line"><b>For Christmas, order by December 3.</b></p>
     </div>
     <div class="panel">
-      <p><b>Not happy within 30 days? Full refund, and we cover return shipping.</b> Wavebreak8 is a small online gift shop. We also sell on eBay under the same name.</p>
+      <p><b>Not happy within 30 days? Full refund, and we cover return shipping.</b> Wavebreak8 is a small online gift shop.</p>
     </div>
   </section>
 
-  <div class="price">$29.99 <small>free US shipping</small></div>
-  <p class="here">$34.99 on our eBay store. $29.99 here.</p>
+  <h2>What Our eBay Buyers Wrote</h2>
+  <p>This necklace is new in our shop, so it has no reviews yet. These are the words of people who bought other things from us on eBay.</p>
+  <div class="said">"Great product and service"<small>eBay buyer, August 2025</small></div>
+  <div class="said">"As shown."<small>eBay buyer, August 2025</small></div>
+  <div class="said">"Thank you very much great seller"<small>eBay buyer, September 2025</small></div>
+  <p>19 of our 21 eBay ratings are positive. You can read all of them on eBay under the name wavebreak8.</p>
+
+  <div class="deal">
+    <span class="tag">Save $5.00 On This Page</span>
+    <div class="price">$29.99 <small>free US shipping</small></div>
+    <p class="was">Our eBay price: <s>$34.99</s></p>
+    <p class="why">Same necklace, same shop. On eBay we pay eBay a fee on every sale. Here we do not pay that fee, so you pay $5.00 less.</p>
+  </div>
   <a class="buy" id="buy2" href="PAYPAL_LINK_NEEDED">Buy It For Her, $29.99</a>
   <div class="badge">30 Day Full Refund. We Pay Return Shipping.</div>
   <p class="under">Pay with PayPal or a card.</p>

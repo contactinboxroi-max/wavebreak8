@@ -2711,3 +2711,28 @@ count of days left to the Christmas order-by date in the top bar. The PayPal pro
 terms for the account type are not read). Not said before the yes, told right after: at $29.99 the store's ad margin
 rule does not pass ($22.52 against $25). Money: `docs/own-page-test-plan-2026-11-12.md`. The eBay listing is unchanged.
 Still needing their own yes: the page's words and pictures, the privacy line, the PayPal link and the ad.
+
+## 2026-11-12, later: PayPal refuses the payment link on a personal account, and the draft page gains a sale box and real eBay buyer words
+**PayPal.** The owner opened paypal.com/buttons and chose "Payment Links and Buttons". PayPal answered: "Payment Links
+and Buttons requires a Business account", with one link, "Create a Business account" (the owner's screenshot). That
+is the test plan's stop rule ("stop at once on any PayPal notice that asks for a business account"), reached before
+anything ran. Nothing was created or accepted. The own page test therefore has NO way to take payment today. Open
+routes, none confirmed: the question to Payoneer's support (`docs/shop.md`, last section), a PayPal.Me link on the
+personal account (not researched, and the buyer would see a personal name), or a business account, which on
+2026-10-31 asked for a registration number and is the owner's and an accountant's matter.
+**The page (owner: "The sale does not read as a sale... it's not noticeable or significant enough. Something feels
+missing... add some reviews to it").** Done on the draft, NOT published:
+- A sale box at both buttons: a "Save $5.00 On This Page" tag, $29.99 large, "Our eBay price: $34.99" with the
+  $34.99 crossed out, and the reason ("On eBay we pay eBay a fee on every sale. Here we do not pay that fee"). The
+  top bar says "Save $5.00 on this page." This changes what Claude said an hour earlier ("no crossed-out price"):
+  the crossed-out figure is our own live eBay price, named as such, not an invented "regular" price. True only while
+  the eBay listing stays at $34.99 (calendar `own-page-publish-checks`).
+- A block "What Our eBay Buyers Wrote": three buyers' words copied letter for letter from eBay's own feedback record
+  read that day ("Great product and service", "As shown.", "Thank you very much great seller"), no usernames, the
+  line "This necklace is new in our shop, so it has no reviews yet", and "19 of our 21 eBay ratings are positive"
+  (all 21 ratings as seller; the 12 month figure eBay shows is 85.7%).
+- Left out on purpose: the nine ratings that read "Order delivered on time with no issues" or "Order completed
+  successfully" (they read as eBay's automatic wording, not a buyer's own words); one longer positive review that
+  also says the item's air flow is weak (quoting only its good half would mislead); the supplier's single 5 star
+  rating for this necklace (it has no words); any star line or review count like the rivals'.
+Still needing their own yes: the page's words and pictures, the privacy line, a payment route, and the ad.
