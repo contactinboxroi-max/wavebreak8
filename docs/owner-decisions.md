@@ -2640,3 +2640,14 @@ grin mask who never reacts while everyone else does, music and no narrator) was 
 is built (`docs/ad-tests-2026-11-11.md`).
 Then the script itself (owner: "I approve the script"). The shot list is written in `docs/ad-tests-2026-11-11.md`;
 no picture or clip is made and no credit spent until the owner says so.
+
+## 2026-11-12: the 3 pack film goes out as a free Reel today (owner: "I want the balaclava video posted as reel today")
+The film was approved earlier that day ("It's perfect") and the post was proposed for 2026-11-16 or 2026-11-17 with
+its caption word for word (`docs/ad-tests-2026-11-11.md`, "The film is approved"). The owner asked for today instead.
+One post a day is the limit, and 2026-11-12 held post 200, the first of the four Reels of the two running Reel tests.
+Done: the film is post 204 on 2026-11-12 at 15:00 UTC with Meta's AI info label; posts 200 to 203 each moved one day
+later, still four days in a row (2026-11-13 to 2026-11-16); the brand video "homes" (post 165) moved from 2026-11-16
+to 2026-11-17; the two Reel tests are read on 2026-11-23, not 2026-11-22. `python meta_post.py plan`: 6 posts, every
+gate passed. The film's 72 hour read against post 198 is calendar `balaclava-3pack-reel-72h` (2026-11-15); the $35
+Meta ad (owner "yes both", 2026-11-11) is built PAUSED only after that read (calendar `balaclava-3pack-meta-ad-build`,
+moved to 2026-11-15).

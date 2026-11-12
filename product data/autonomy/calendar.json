@@ -2072,10 +2072,10 @@
   },
   {
    "id": "reels-tests-readout",
-   "due": "2026-11-22",
+   "due": "2026-11-23",
    "goal": "meta-clicks",
    "what": "Read the two Reel tests (reels-named-buyer-2026-11, reels-no-pitch-2026-11) on posts 200 to 203",
-   "why": "Owner 'Cut the reels' and 'I approve the cuts', 2026-11-10. Two Reels an arm, different products: a lead, never a finding.",
+   "why": "Owner 'Cut the reels' and 'I approve the cuts', 2026-11-10. Two Reels an arm, different products: a lead, never a finding. Moved from 2026-11-22 on 2026-11-12: posts 200 to 203 each went one day later (2026-11-13 to 2026-11-16) when the 3 pack film took the 2026-11-12 slot.",
    "then": "Per post 200 to 203: Instagram average watch time and reach (meta_post.py per-post insights), and views from outside eBay of each listing in the 3 days after its Reel (analytics_report.py). Apply each test's win_rule in product data/brand_ab.json; read the no pitch arm's watch time also as a share of the cut's length (18.1, 11.6, 13.3 and 12.1 s). Tell the owner in plain words, close both tests, mark done.",
    "repeat_days": null,
    "done": false
@@ -2204,10 +2204,10 @@
   },
   {
    "id": "balaclava-3pack-meta-ad-build",
-   "due": "2026-11-12",
+   "due": "2026-11-15",
    "goal": "profit",
    "what": "Build the funny face balaclava 3 pack Meta ad PAUSED and show it to the owner before anything runs",
-   "why": "Owner 'yes both', 2026-11-11 (docs/ad-tests-2026-11-11.md, research docs/ad-product-research-2026-11-11.md): one ad to US men 35 to 64, straight to eBay item 960176041695, 15.81 shekels a day for 7 days (110.67 in all, about $35). Dial META_AD covers this one ad. The owner asked how it would be built and was shown the plan the same day; the creative itself still needs the owner's eyes and yes.",
+   "why": "Owner 'yes both', 2026-11-11 (docs/ad-tests-2026-11-11.md, research docs/ad-product-research-2026-11-11.md): one ad to US men 35 to 64, straight to eBay item 960176041695, 15.81 shekels a day for 7 days (110.67 in all, about $35). Dial META_AD covers this one ad. The owner asked how it would be built and was shown the plan the same day; the creative itself still needs the owner's eyes and yes. Due moved from 2026-11-12 to 2026-11-15 on 2026-11-12: the agreed order is the free Reel first (post 204, 2026-11-12), read at 72 hours (calendar balaclava-3pack-reel-72h), then this ad. The creative is the approved film (owner 'It's perfect', 2026-11-12).",
    "then": "Make the creative as the plan says (the mask on screen from the first frame, three faces, worn on a slope, ends on the real listing photo with $39.99, free US shipping, the 30 day refund and the dates eBay shows). Only the record's words: polyester, 3 balaclavas in the pack; never thermal, fleece, windproof. AI-made frames labelled. Build with meta_ad.py, status PAUSED. Show the owner the video and the ad text, then the owner ticks Meta's AI label, switches it on and pays. Then read it daily (python meta_ad.py read <campaign>) and pause at the stop rule: $35 spent with 0 sales, or a sale costing more than $11.82.",
    "repeat_days": null
   },
@@ -2228,6 +2228,16 @@
    "why": "Moved 2026-11-11 from Standard (up to 30 days shown) to Expedited 5d 430167209022, on the owner's word: no spare day, and each 3 pack order paid within one day of the sale instead of two (15 + 1 = 16; product file ebay.minLatestDays 16). Read that day: 2026-11-25 to 2026-11-30, latest 19 days; the policy read 17 on other weekdays. Supplier quote read the same day: 15 days at most on all three faces (YunExpress, the only option). A late parcel is what caused both of the store's negative ratings.",
    "then": "Run python products.py check funny-face-balaclava-3pack and read the SHIPPING CHECK line; re-read the three faces' freight (suppliers.read_freight, item 3256813129266143). If the supplier's maximum is above 15 days, or the shown latest date is under 16 days, tell the owner the same day and propose the move back (python shipping_policy_apply.py funny-face-balaclava-3pack --expedited5 --revert --commit, the owner's yes first). When a 3 pack sells, tell the owner at once that it needs paying within one day. Read each delivered 3 pack order's days against the date the buyer was shown.",
    "repeat_days": 7
+  },
+  {
+   "id": "balaclava-3pack-reel-72h",
+   "due": "2026-11-15",
+   "goal": "meta-clicks",
+   "what": "Read the 3 pack film Reel (post 204, 2026-11-12 15:00 UTC) at 72 hours: python meta_post.py stats 2026-11-12 --by-format, its Instagram reach, average watch time and sends against post 198 (the drop-off Reel), and every comment word for word",
+   "why": "Owner 'It's perfect', then 'I want the balaclava video posted as reel today', 2026-11-12: the film goes out as a free Reel first and is judged before any ad money (docs/ad-tests-2026-11-11.md).",
+   "then": "Report the numbers and every comment to the owner in plain words. Only after this read: build the $35 Meta ad for the 3 pack PAUSED (calendar balaclava-3pack-meta-ad-build, owner 'yes both', 2026-11-11) and show it to the owner; switching it on is the owner's. Mark this done.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

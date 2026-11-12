@@ -85,12 +85,13 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
 - **The film is APPROVED (owner "It's perfect", 2026-11-12):** `reels/ads/balaclava-3pack/balaclava-3pack-film.mp4`,
   20.28 s, the spoken line written on the ending and no price in the picture. It cost $6.386 on Higgsfield
   (balance about $1.15) and 132 ElevenLabs characters.
-- **The free Reel post is proposed and waits for the owner's yes** (`docs/ad-tests-2026-11-11.md`, "The film
-  is approved"): post 204 on 2026-11-16 15:00 UTC with the brand video (post 165) moved to 2026-11-17, or on
-  2026-11-17 with nothing moved; the caption is drafted there word for word. On a yes: the film into
-  `meta_post.AI_VOICED` and `OWNER_VIDEOS`, post 204 into `product data/meta_batch.json`, `meta_post.py plan`,
-  a calendar item for the 72 hour read against post 198. Only after that read: the $35 Meta ad the owner
-  approved on 2026-11-11 (calendar `balaclava-3pack-meta-ad-build`).
+- **The film posts as a free Reel on 2026-11-12 at 15:00 UTC, post 204 (owner "I want the balaclava video
+  posted as reel today", 2026-11-12).** The posting routine sends it from master; check it went out with
+  `python inbox.py` (DONE TODAY) or `product data/meta_posted.json`. To make room, posts 200 to 203 (the two
+  Reel tests) each moved one day later, to 2026-11-13 to 2026-11-16, post 165 moved to 2026-11-17, and the
+  tests are read on 2026-11-23. Calendar `balaclava-3pack-reel-72h` (2026-11-15) reads the film against post
+  198. Only after that read: the $35 Meta ad the owner approved on 2026-11-11 (calendar
+  `balaclava-3pack-meta-ad-build`, now due 2026-11-15).
 - **The owner is steering from a phone (Remote Control switched on for the session, 2026-11-11).** The work
   still runs on the owner's computer, which must stay awake with the app open.
 - **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask

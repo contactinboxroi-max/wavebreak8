@@ -116,6 +116,7 @@ for _k in [k for k in PAGES if k.startswith("ebay-store")]:
 # Videos made outside compose_video.py whose voice is AI (Kokoro, 2026-11-02): they carry the AI info label too.
 AI_VOICED = {f"reels/drafts-2026-11/{v}.mp4" for v in ("brand", "theirs", "inbox", "homes")}
 AI_VOICED.add("reels/ads/dropoff/dropoff-girl-dads.mp4")   # AI people and AI voices: the AI info label goes on
+AI_VOICED.add("reels/ads/balaclava-3pack/balaclava-3pack-film.mp4")   # AI people, an AI voice (owner "It's perfect", 2026-11-12)
 GRAPH = "https://graph.facebook.com/v21.0/"
 PAGE_ID = "995117643693711"          # Wavebreak8, read 2026-09-28 (docs/marketing/meta.md)
 IG_ID = "17841445624740969"          # wavebreak8
@@ -355,6 +356,9 @@ def price(p):
 OWNER_VIDEOS = {"reels/drafts-2026-11/gap.mp4": "car_seat_gap_filler_2pc_black"}   # "yes second video", 2026-11-02
 # "The drop-off", AI people and the real card photo (owner watched it and said "Yes, post as Reel", 2026-11-09)
 OWNER_VIDEOS["reels/ads/dropoff/dropoff-girl-dads.mp4"] = "daughter-love-knot-necklace-black-card"
+# The 3 pack film, AI people and the real photo of the three masks at the end (owner watched it and said "It's
+# perfect", then "I want the balaclava video posted as reel today", 2026-11-12)
+OWNER_VIDEOS["reels/ads/balaclava-3pack/balaclava-3pack-film.mp4"] = "funny-face-balaclava-3pack"
 
 
 def reel_problems(post):
