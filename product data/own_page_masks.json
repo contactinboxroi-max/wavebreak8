@@ -107,7 +107,7 @@
   "made": "2026-11-12 22:59 UTC through the Marketing API, on the owner's word ('you, create it'). Its code is in the draft page and thanks.html and runs only on wavebreak8.pages.dev; cloudflare/pages/public/privacy.html names it ('Our mask page')."
  },
  "paypal": {
-  "needed": "All three hosted buttons exist (see buttons). Still needed: the Face drop-down on the one mask button (five names, letter for letter as in faces.*.name), and one test payment that shows the face on PayPal's receipt and lands on thanks.html.",
+  "needed": "All three hosted buttons exist (see buttons). Still needed: one test payment on the live page that shows the face on PayPal's receipt and lands on thanks.html.",
   "buttons": {
    "3": {
     "hosted_button_id": "DLNY5JRL22NKE",
@@ -119,7 +119,7 @@
    },
    "1": {
     "hosted_button_id": "9YRMH7HP5P8EW",
-    "made": "by the owner, 2026-11-12; opened read-only the same night: PayPal shows $18.00 USD. THE CODE THE OWNER PASTED HAS NO FACE MENU IN IT: until the button carries a drop-down named Face with the five names, PayPal may not tell us which face a buyer picked. The page sends the face as on0=Face and os0=<name>; whether PayPal keeps it without the menu is not known. Not yet paid through."
+    "made": "by the owner, 2026-11-12; PayPal shows $18.00 USD. The owner then added the drop-down Face with the five names (code pasted the same night: on0 Face, os0 the five names, letter for letter as the page's menu and faces.*.name). Not yet paid through."
    }
   }
  }
