@@ -1,13 +1,13 @@
 {
  "campaign": "Necklace own page, 4 stills 2026-11",
- "_note": "DRAFT, NOT BUILT. Owner \"Yes, draft them\", 2026-11-12, for the page wavebreak8.pages.dev/daughter (live that day). Four still pictures, one idea each, reworked the same evening on Mark's method (two indirect, two direct; docs/mark-gaps-2026-11-12.md section 9), each in its own ad set (docs/marketing/meta.md, Before a paid ad, rule 3). Build PAUSED only after the owner's yes to the pictures, the words and the budget; the owner switches on and pays. Before any build: one test payment through the page's button (the owner's), the money worked again from PayPal's live fees, and start_time and end_time set. Stop rule: $35 spent in all, or 5 sales, or 7 days, and at once on any PayPal notice (docs/own-page-test-plan-2026-11-12.md). Margin rule at the page price $29.99: $22.52 against $25, does not pass; it advises.",
+ "_note": "Owner \"Yes, draft them\", \"Yes, rework them\", \"Yes.\" to the four stills and their words, and \"ok. yes 48$\" to the budget, all 2026-11-12, for the page wavebreak8.pages.dev/daughter (live that day). Four still pictures, one idea each, each in its own ad set (docs/marketing/meta.md, Before a paid ad, rule 3), on Mark's method: two indirect, two direct (docs/mark-gaps-2026-11-12.md section 9). Built PAUSED. The owner switches on and pays, and turns Meta's AI label on for the Blank card ad. Before switching on: one test payment through the page's button (the owner's). Stop rule: $48 spent in all, or 5 sales, or the 4 days end, and at once on any PayPal notice; after 2 days Claude pauses a still whose click costs twice the best one's and tells the owner. Margin rule at the page price $29.99: $22.52 against $25, does not pass; it advises.",
  "link": "https://wavebreak8.pages.dev/daughter/?src=meta",
  "page_id": "995117643693711",
  "instagram_user_id": "17841445624740969",
  "title": "To My Daughter Necklace",
  "message": "To My Daughter, Love, Dad. A love knot necklace on a black message card, in a gift box. $29.99, free US shipping, 30 day full refund. Order by Dec 3 for Christmas.",
- "daily_budget": 922,
- "_budgetNote": "922 agorot (9.22 shekels, about $2.92) a day for each of the 4 ad sets, 3 days: about $35 in all at 3.162 shekels to the dollar. A proposal, not yet agreed.",
+ "daily_budget": 949,
+ "_budgetNote": "949 agorot (9.49 shekels, $3.00 at 3.1629 shekels to the dollar) a day for each of the 4 ad sets, 4 days: 151.84 shekels, about $48 in all. Owner \"ok. yes 48$\", 2026-11-12.",
  "targeting": {
   "geo_locations": {
    "countries": [
@@ -33,26 +33,49 @@
    "image": "reels/ads/own-page/own-page-reviews.jpg",
    "message": "We sell a To My Daughter necklace, so we read 100 buyer reviews of necklaces like it.\n\n73 of the 100 gave 5 stars. The unhappy buyers had the same few problems:\nThe words were too small to read.\nThe wrong version came.\nIt did not look like the picture.\nIt came broken, or not at all.\n\nYou can check every one of these before you buy. We wrote down how, and what the happy buyers said mattered most. It was not the necklace.\n\nRead it before you buy her one.",
    "_belief": "5 to 7: what arrives matches the photo, it arrives, the seller can be trusted (the page's own headline)",
-   "_kind": "indirect: no price on the picture, long text"
+   "_kind": "indirect: no price on the picture, long text",
+   "cta": "LEARN_MORE",
+   "adset_id": "120252237796310383",
+   "image_hash": "b745c1b5833cb37c92562920839a19e2",
+   "creative_id": "2063149644277938",
+   "ad_id": "120252237802080383"
   },
   {
    "name": "Still, indirect, Blank card",
    "image": "reels/ads/own-page/own-page-blank-card.jpg",
    "message": "Some dads know what they feel about their daughter and get stuck on the words.\n\nWe read 100 buyer reviews of To My Daughter necklaces. 14 were about one thing: what she did when she read the card, or the words themselves. One buyer of a necklace like ours wrote that they bought it for the words, not the item.\n\nThe card on ours is already written, and signed Love, Dad. Every word is on the page, so you can read it before you buy. If they are the words you would say, they are yours.\n\n$29.99, free US shipping, 30 day full refund. Order by Dec 3 for Christmas. The picture is AI-made.",
    "_belief": "2, from its bad side: he cannot find the words",
-   "_kind": "indirect: an AI picture of a person, no product; the owner switches Meta's AI label on"
+   "_kind": "indirect: an AI picture of a person, no product; the owner switches Meta's AI label on",
+   "cta": "LEARN_MORE",
+   "adset_id": "120252237802380383",
+   "image_hash": "7b88a653d2e2774d1a8638576b112c6c",
+   "creative_id": "2245996889294184",
+   "ad_id": "120252237806610383"
   },
   {
    "name": "Still, direct, The card she reads again",
    "image": "reels/ads/own-page/own-page-words.jpg",
    "_belief": "1: my words are what she wants, more than the jewelry",
-   "_kind": "direct"
+   "_kind": "direct",
+   "adset_id": "120252237807490383",
+   "image_hash": "cd2562458e143da1bedc29cc9994e567",
+   "creative_id": "2231564134431494",
+   "ad_id": "120252237812450383"
   },
   {
    "name": "Still, direct, Can't find the words",
    "image": "reels/ads/own-page/own-page-write.jpg",
    "_belief": "2: printed words can still come from me",
-   "_kind": "direct"
+   "_kind": "direct",
+   "adset_id": "120252237813120383",
+   "image_hash": "aab54106c5ef3d8fa547ab96cd4689f7",
+   "creative_id": "2257792508411506",
+   "ad_id": "120252237816340383"
   }
- ]
+ ],
+ "start_time": "2026-11-14T10:00:00+00:00",
+ "end_time": "2026-11-18T10:00:00+00:00",
+ "_datesNote": "Starts after the running necklace test ends (2026-11-14 09:35 UTC), so the two do not bid for the same men at once and that test's read stays clean. The owner may change the dates in Ads Manager.",
+ "opt_out_from_creative": "2686157908533455",
+ "campaign_id": "120252237795100383"
 }

@@ -2892,3 +2892,31 @@ Approved as shown in `reels/ads/own-page/_stills_2x2.jpg` and `meta_spec.json`: 
 the text under each. Measured the same minute: all four are JPEG, 1080 by 1350 (4 to 5), 262 to 325 KB; the title
 is 23 characters; the text is 163 characters under the two direct stills and 456 and 586 under the two indirect.
 NOT approved yet, so nothing is built: the budget, and the test payment has not been made.
+
+## 2026-11-12, 17:05 UTC: the four still ads are BUILT PAUSED at $48 in all (owner: "ok. yes 48$")
+Offered $35 ($2.92 a day each for 3 days), the owner said "Different budget", asked what Mark would test with (about
+$10 a day an ad, never under $50 a day, read after 7 days: $280 for four stills, about 14.5 sales to break even at
+our $19.31 a sale), said "I want to test all 4 though", asked whether the month's loss was the only reason against
+more (it was the weakest of eight: the button is untested, PayPal can freeze a personal account that suddenly sells,
+nothing yet shows the page sells, Meta cannot learn from purchases without a tracking code, a thin margin, two weeks
+from China with no eBay in between, tax, and the loss), and then said "ok. yes 48$".
+- **Built PAUSED:** campaign 120252237795100383, "Necklace own page, 4 stills 2026-11", four ad sets and four ads
+  (`reels/ads/own-page/meta_spec.json` holds every id). Read back from Meta the same minute: all PAUSED; 9.49 shekels
+  ($3.00) a day each, 151.84 shekels ($48.01) over the 4 days; 2026-11-14 10:00 UTC to 2026-11-18 10:00 UTC; men 35
+  to 64, US; link wavebreak8.pages.dev/daughter/?src=meta; the two indirect ads carry the button "Learn more" and
+  their longer text, the two direct ones "Shop now" and the short line; each text matches the spec letter for letter.
+  Meta shows the ads as in review while paused.
+- **`meta_ad.py`:** an ad may now carry its own button (`"cta"`), default Shop now as before; the self test passes.
+- **The dates** start after the running necklace test ends (2026-11-14 09:35 UTC), so the two do not bid for the same
+  men at once and that test's read stays clean. The owner may change them.
+- **PayPal's fees re-read the same hour** (PayPal Israel's fee page, last updated 13 October 2026): 4.01% plus 1.18%
+  for a US buyer, with VAT, and $0.35 fixed; unchanged since the 2026-10-31 read. A sale still keeps about $19.31
+  (worked straight from the fee table and a 2.95% conversion it comes to $19.79; the lower figure is kept).
+- **Stop rules, agreed with the $48:** $48 spent, or 5 sales, or the 4 days end; at once on any PayPal notice; after
+  2 days Claude pauses a still whose click costs twice the best one's and tells the owner, its money not moved.
+- **Proposed and NOT agreed:** if the first $48 brings at least 1 sale, raise the stills that earned it to $10 a day
+  up to the 5 sale cap. Raising a budget is the owner's act.
+- **The owner's, before switching on:** one test payment through the page's button and a refund; then switch the four
+  on in Ads Manager and turn Meta's AI label on for "Still, indirect, Blank card".
+Registered as test `own-page-stills-2026-11` (`product data/brand_ab.json`); daily read in the calendar,
+`own-page-ads-daily-read`.

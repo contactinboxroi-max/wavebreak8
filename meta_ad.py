@@ -153,7 +153,7 @@ def build(spec_path):
     """spec: {"campaign": name, "link": url, "page_id", "instagram_user_id", "message", "title",
     "daily_budget": agorot, "start_time", "end_time", "targeting": {...},
     "opt_out_from_creative": an existing creative id whose degrees_of_freedom_spec is copied (every feature OPT_OUT),
-    "ads": [{"name", "video", "thumb_second"} or {"name", "image"}, each may carry its own "message"]}.
+    "ads": [{"name", "video", "thumb_second"} or {"name", "image"}, each may carry its own "message" and "cta"]}.
     An "image" ad is a still picture ad (owner "Yes, build them", 2026-11-09). Writes the ids back as it goes."""
     s = json.loads(Path(spec_path).read_text())
     margin(s["link"])
@@ -182,7 +182,7 @@ def build(spec_path):
             a["image_hash"] = upload_image(thumb)
         Path(spec_path).write_text(json.dumps(s, indent=1) + "\n")
         if not a.get("creative_id"):
-            cta = {"type": "SHOP_NOW", "value": {"link": s["link"]}}
+            cta = {"type": a.get("cta", "SHOP_NOW"), "value": {"link": s["link"]}}   # "cta": "LEARN_MORE" for an ad that leads to an article
             msg = a.get("message", s["message"])
             story = {"page_id": s["page_id"], "instagram_user_id": s["instagram_user_id"]}
             if a.get("image"):

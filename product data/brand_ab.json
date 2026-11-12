@@ -1312,6 +1312,34 @@
    "listing_set": [],
    "listing_set_note": "Filled at the read from tickets.jsonl: NEW_LISTING cards redeemed 2026-11-11 to 2026-12-08, split by the card's sibling note.",
    "results": null
+  },
+  {
+   "status": "REGISTERED",
+   "surface": "meta ads, own page",
+   "registeredOn": "2026-11-12",
+   "readAfter": "2026-11-18",
+   "id": "own-page-stills-2026-11",
+   "question": "When a dad lands on our own page instead of the eBay listing, does he buy, and which of four still ideas brings him cheapest?",
+   "why": "Owner 'One page', 'Yes, $29.99', 'Yes, publish both', 'Yes, rework them', 'Yes.' and 'ok. yes 48$', all 2026-11-12 (docs/owner-decisions.md). The eBay listing took 513 outside visits and 0 sales (docs/necklace-page-gap-2026-11-12.md).",
+   "one_variable": "THE STILL: four pictures, each in its own ad set with the same audience, budget, dates and landing page. Two are indirect (no price, a longer text, button Learn more) and two direct (price bar, short text, button Shop now), so kind and idea move together: a ranking of four ads, not a clean test of indirect against direct.",
+   "arms": [
+    "indirect: 100 reviews",
+    "indirect: blank card (AI picture of a person)",
+    "direct: the card she reads again",
+    "direct: can't find the words"
+   ],
+   "assignment": "Campaign 120252237795100383, built PAUSED 2026-11-12 from reels/ads/own-page/meta_spec.json: men 35 to 64 in the US, 9.49 shekels ($3.00) a day each, 2026-11-14 10:00 UTC to 2026-11-18 10:00 UTC, link wavebreak8.pages.dev/daughter/?src=meta. The owner switches on and may change the dates.",
+   "primary_metric": "payments through the page's PayPal button (the owner forwards PayPal's notice)",
+   "secondary_metrics": [
+    "cost of a link click per still (python meta_ad.py read 120252237795100383)",
+    "page visits and button taps from the ads (the page's daily totals, src=meta)"
+   ],
+   "win_rule": "The page works if at least 1 payment arrives inside the $48. A still leads only on the cost of a click; at about $12 a still that is a ranking, never a finding (Mark's own line is hundreds of dollars).",
+   "stop": "$48 spent in all (151.84 shekels), or 5 sales, or the 4 days end, whichever comes first; at once on any PayPal notice asking for a business account or limiting the account. After 2 days Claude pauses a still whose click costs at least twice the best one's and tells the owner; its money is not moved. meta_ad.py stop-check speaks of $35 an ad set and does not fit this test: read the spend by hand.",
+   "kill_condition": "An ad refused by Meta, a claim found untrue to the record, or the eBay price leaving $34.99 while the page says so: pause, fix, tell the owner.",
+   "honesty": "Three stills use the listing's own photos. The blank card still is an AI picture of a person with no product in it, says so on the picture, and needs Meta's AI label switched on by the owner. Every count in the ad text is the page's own (100 reviews, 73, 14, the four problems).",
+   "power_note": "About 280 to 400 visits in all at the earlier click price. At break-even (about 0.62% buying) that is about 2.5 sales expected, and none at all would still happen about 8 times in 100.",
+   "read_note": "Before switching on: one test payment through the button, then a refund (the owner's). No payment has been tested. If the first $48 brings at least 1 sale, Claude proposed raising the stills that earned it to $10 a day up to the 5 sale cap; the owner has not said yes to that step, and raising a budget is the owner's act."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",

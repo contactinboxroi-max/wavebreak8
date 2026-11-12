@@ -53,6 +53,9 @@ Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-
   can send a phone screenshot of ebay.com/itm/960165860072 from a private window.
 - **4 and 5, not done:** PayPal and CJdropshipping need the owner signed in and present.
 - **Waiting on the owner from this session:**
+  BUILT PAUSED (owner "ok. yes 48$"): campaign 120252237795100383, four still ads, $3 a day each, 2026-11-14 to
+     2026-11-18, $48 in all. The owner's next: one test payment and refund, then switch on, AI label on for the
+     Blank card ad. Test `own-page-stills-2026-11`; calendar `own-page-ads-daily-read`.
   REWORKED 17:40 UTC on Mark's method (owner "Yes, rework them"): two indirect stills (100 reviews; an AI "blank card"
      picture, $0.146 spent) and two direct. Meta's AI label must be on for the blank card ad.
   FOUR STILL ADS DRAFTED (17:00 UTC, owner "Yes, draft them"), not built: `reels/ads/own-page/`, spec `meta_spec.json`.
