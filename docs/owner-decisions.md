@@ -2920,3 +2920,16 @@ from China with no eBay in between, tax, and the loss), and then said "ok. yes 4
   on in Ads Manager and turn Meta's AI label on for "Still, indirect, Blank card".
 Registered as test `own-page-stills-2026-11` (`product data/brand_ab.json`); daily read in the calendar,
 `own-page-ads-daily-read`.
+
+## 2026-11-12, evening: the test payment through the page's button went through and was refunded (the owner did both)
+Guided step by step, the owner paid $29.99 through the live page's button as a guest with a card, and sent the
+payer's confirmation screen. It shows: "$29.99 USD" paid; a shipping address asked for and taken; a receipt number;
+a confirmation email sent to the payer; the seller named by the owner's personal email address; and the line that
+the charge appears on the buyer's card statement as "PAYPAL *" followed by the owner's name, not Wavebreak8. The
+owner then wrote "refunded". It is a test, NOT a sale: it does not count toward goal 3 or the test's 5 sale cap.
+- **Proven:** the button takes a card payment without a PayPal account, at the right amount, and asks for the address.
+- **NOT read:** the seller's side. The refund was made before the screenshot Claude asked for, so these are still
+  unknown: whether the money came in as completed or on hold, the fee PayPal took and how much of it the refund
+  gave back, whether the payer's address shows on the seller's payment page, and whether PayPal showed any notice.
+  The payment's page in the owner's PayPal Activity still holds all of it; asked for the same hour.
+- No personal details of the payment are kept in this repo.
