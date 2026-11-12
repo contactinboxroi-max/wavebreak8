@@ -198,7 +198,7 @@ document.querySelectorAll(".go").forEach(b => b.addEventListener("click", () => 
 // The picture always shows exactly the faces that ship: three, five, or the one face picked.
 const PACKS = {
   3: { text: "GET THE 3 PACK, $39.99", href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DLNY5JRL22NKE", usd: 39.99, img: () => "img/pack3.jpg" },
-  5: { text: "GET THE 5 PACK, $59.99", href: "#PAYPAL_5PACK_NEEDED", usd: 59.99, img: () => "img/pack5.jpg" },
+  5: { text: "GET THE 5 PACK, $59.99", href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=M9DMLFZAUK3UC", usd: 59.99, img: () => "img/pack5.jpg" },
   1: { text: "GET ONE MASK, $18.00", href: "#PAYPAL_SINGLE_NEEDED", usd: 18.00, img: () => "img/one-" + face.value + ".jpg" },
 };
 const buy = document.getElementById("buy"), face = document.getElementById("face");
