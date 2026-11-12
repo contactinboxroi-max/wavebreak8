@@ -2002,14 +2002,14 @@
   },
   {
    "id": "watcher-offers-daily",
-   "due": "2026-11-11",
+   "due": "2026-11-13",
    "goal": "feedback-runway",
    "what": "Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
    "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3. 2026-11-12: eBay listed 4 as eligible (dry run: 10% off each on the vintage oval watch, green manicure set, gold oval dainty watch, grin balaclava). The send was refused by the cloud session's own permission check, not by the charter; nothing sent.",
    "then": "Run it once a day. It sends nothing when eBay lists nothing, and logs each offer in the journal, so the daily message reports it. Each offer's result (a sale of that listing within 7 days) is read by test t4 (brand_ab.json). Mark the day read; never send outside it.",
    "repeat_days": 1,
-   "last_read": "2026-11-10",
-   "outcome": "2026-11-10: eBay listed 0 listings as eligible; nothing sent."
+   "last_read": "2026-11-12",
+   "outcome": "2026-11-12: eBay listed 4 as eligible; 4 offers sent at 10% off from the owner's computer (owner 'Yes, run it'), each HTTP 200, 4 day offers, no counter offer. Worst case net for a buyer at the highest US tax: vintage oval watch $13.65 (38.4%) at $35.54; green manicure set $1.05 (6.3%) at $16.64; gold oval dainty watch $5.44 (24.7%) at $22.04; grin balaclava $2.22 (13.7%) at $16.20. 2026-11-11 was not run. 2026-11-10: eBay listed 0 as eligible; nothing sent."
   },
   {
    "id": "dropoff-reel-72h",
