@@ -2278,6 +2278,15 @@
    "why": "Owner 'Ok', 2026-11-12 (docs/mark-gaps-2026-11-12.md, section 6): Claude reads comments once a day and drafts each reply; each reply is one yes (dial COMMENT_REPLY, ask). First read 2026-11-12: 0 comments on 122 posts and ads of the last 30 days; the reader was proven on 4 older comments, all from the owner's family.",
    "then": "Run it (about 2 minutes). For each new comment from a real person outside the store: show the owner the comment and a drafted reply, and wait for the yes. Never reply as a buyer, never invent a customer. Copy the comment's words into docs/marketing/buyer-words.md. Nothing new: say so in one line of the daily message.",
    "repeat_days": 1
+  },
+  {
+   "id": "3pack-eye-cards-attach",
+   "due": "2026-11-13",
+   "goal": "profit",
+   "what": "Swap the corrected value card and pack card into the 3 pack's gallery (960176041695), positions 4 and 8",
+   "why": "Owner 'yes 7cca2946', 2026-11-12: the description now says 'one wide opening for the eyes' and is live, but picture 5 still reads 'EYE PANEL, a light fabric panel'. The cloud session's dry run of reskin_apply.py with --force was refused by the session's own safety check ('Modify Shared Resources'), so no other route was tried (docs/rules/cloud-writes.md). The redrawn files are in kit images/ on the branch claude/gallant-goodall-tmbtg4.",
+   "then": "From a session on the owner's computer, or after the owner allows it in the cloud: python reskin_apply.py funny-face-balaclava-3pack --at 4 --images \"kit images/balaclava_3pack_value.png\" --force, read the dry run, then --commit; the same with --at 8 and balaclava_3pack_pack.png. Check the video survives, write the new urls into the product file's gallery, run python verify.py.",
+   "repeat_days": null
   }
  ]
 }
