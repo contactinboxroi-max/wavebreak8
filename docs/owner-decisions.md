@@ -2818,3 +2818,13 @@ ours: ours is new and has none yet.", "Of Our Other Items". Done on the draft, N
   "necklaces like it" in the box and "a necklace like this one" under each quote carry that. Claude will not show
   another product's review as a review of ours. The small labels under the quotes changed from "another seller's" to
   "a necklace like this one", "a daughter necklace" and "the white card version of this necklace".
+
+## 2026-11-12, night, later still: point 2 of the draft page reworded (owner: "What does this mean?", then "use it")
+The owner did not understand the paragraph under "Make Sure She Can Read It." Claude explained it and offered a
+plainer version; the owner said "use it". On the draft, NOT published, point 2 now reads: "Some necklaces print the
+message in tiny letters on the pendant. 7 of the 100 buyers could not read it." then the quote, then "Ours is
+different. The message is on the black card in the box, not on the pendant. Every word of it is typed out here. The
+words cannot be changed, so read them before you buy. If they are what you would say, they are yours." The required
+line "The card text is printed as shown in the photo and cannot be changed" moved to the list in point 4. Of the 7,
+6 had the message on the pendant and 1 on a small card; the page no longer gives that split. The page no longer
+says the card "fills the gift box": its size is not on record.
