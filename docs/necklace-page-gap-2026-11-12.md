@@ -71,6 +71,21 @@ checked for eBay sellers).
   >
   > Thank you.
 
+## 4b. Would a faster AliExpress supplier solve it? Read the same day (owner's question). B
+**Correction first:** the parcel ships from China, not Israel. "Israel" is only what eBay prints as the item's
+location, from the account's registered address (eBay refused a China location, `docs/delivery.md`).
+One AliExpress search through the API, "to my daughter necklace from dad love knot message card", 13 matches,
+the 12 with the most orders read with their shipping to the US:
+- **All 12 ship from China. None has a US warehouse option.**
+- The fastest read 6 to 13 and 7 to 12 days. Our supplier (1005013097806077) read 8 to 13 today.
+- So the best a supplier swap can do is about 1 day, and the date eBay shows would stay near 2 weeks, because
+  the store's rule adds 2 days to buy and 1 spare, and eBay's "from outside the US" setting pads it further
+  (the fastest setting tested shows a latest date 15 to 19 days out, `docs/delivery.md`).
+- A faster supplier would also leave the other two gaps as they are: the 85.7% seller score and the
+  "located in Israel" line.
+Limits: one search phrase, the first in-stock option of each item, and AliExpress only. CJdropshipping's US
+stock was not searched for this necklace.
+
 ## 5. Not done
 - No maker's real price, shipping cost, delivery time or terms was read. Opening an account or accepting terms
   is the owner's.

@@ -12,19 +12,34 @@
       "free_shipping": false,
       "mayHavePFS": false,
       "guaranteed_delivery_days": "60",
-      "max_delivery_days": 15,
+      "max_delivery_days": 17,
       "tracking": true,
       "shipping_fee_format": "$5.45",
-      "delivery_date_desc": "Nov 15 - 21",
+      "delivery_date_desc": "Nov 22 - 29",
       "company": "AliExpress standard shipping",
       "ship_from_country": "CN",
-      "min_delivery_days": 9,
+      "min_delivery_days": 10,
       "shipping_fee_cent": "5.45"
+     },
+     {
+      "code": "CAINIAO_PREMIUM",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 13,
+      "tracking": true,
+      "shipping_fee_format": "$6.18",
+      "delivery_date_desc": "Nov 19 - 25",
+      "company": "AliExpress Premium shipping",
+      "ship_from_country": "CN",
+      "min_delivery_days": 7,
+      "shipping_fee_cent": "6.18"
      }
     ]
    }
   },
-  "request_id": "2140faf117939829544172530",
-  "_trace_id_": "2140f88817939829544146351e0f39"
+  "request_id": "212a6b7f17944917232362256",
+  "_trace_id_": "0b8ded7b17944917232357225e0d89"
  }
 }
