@@ -82,11 +82,15 @@ Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the
   words are written on the ending (the exact command is in `docs/ad-tests-2026-11-11.md`, "Bill, louder").
   The takes are in `reels/voice/3pack_close_*.mp3` (ElevenLabs FREE plan, 6,388 of 10,000 characters, no
   commercial licence, a risk the owner accepted on 2026-11-07 for the necklace ads).
-- **Open with the owner: what the ending's text says.** Three versions are in
-  `storyboard/ending_text_options.jpg`: no words, the spoken line, the line plus "3 for $39.99, free US
-  shipping". Claude recommended the spoken line for the free Reel with the price in the post's caption. After
-  that: the owner's last look, then a free Reel post first, as agreed, before any ad money. The Reel needs a
-  caption and its own yes (`docs/marketing/meta.md`, the one post a day at 15:00 UTC).
+- **The film is APPROVED (owner "It's perfect", 2026-11-12):** `reels/ads/balaclava-3pack/balaclava-3pack-film.mp4`,
+  20.28 s, the spoken line written on the ending and no price in the picture. It cost $6.386 on Higgsfield
+  (balance about $1.15) and 132 ElevenLabs characters.
+- **The free Reel post is proposed and waits for the owner's yes** (`docs/ad-tests-2026-11-11.md`, "The film
+  is approved"): post 204 on 2026-11-16 15:00 UTC with the brand video (post 165) moved to 2026-11-17, or on
+  2026-11-17 with nothing moved; the caption is drafted there word for word. On a yes: the film into
+  `meta_post.AI_VOICED` and `OWNER_VIDEOS`, post 204 into `product data/meta_batch.json`, `meta_post.py plan`,
+  a calendar item for the 72 hour read against post 198. Only after that read: the $35 Meta ad the owner
+  approved on 2026-11-11 (calendar `balaclava-3pack-meta-ad-build`).
 - **The owner is steering from a phone (Remote Control switched on for the session, 2026-11-11).** The work
   still runs on the owner's computer, which must stay awake with the app open.
 - **The same error is in two LIVE listings:** the 3 pack (description and value card) and the single grin mask
