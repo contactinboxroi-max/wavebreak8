@@ -7,10 +7,9 @@ is `docs/own-page-test-plan-2026-11-12.md`. Drafts here are not authorization.
 
 ## What could and could not be followed
 - **Followed: his written guide,** step by step, below.
-- **Not read: the video the guide belongs to** (youtube.com/watch?v=r3Ozh7EtoEw). YouTube refused the transcript
-  tool (429), the cloud browser (302) and three transcript sites. A session on the owner's computer can read it
-  in the built-in browser, as the 12 videos of 2026-11-07 were read, or the owner can paste the transcript. Until
-  then nothing here claims to match the video.
+- **The video the guide belongs to is now read** (youtube.com/watch?v=r3Ozh7EtoEw, all 17 minutes, as text
+  captions, on the owner's computer the same day; the cloud session could not reach it). What it adds, and one
+  open choice it raises about two pages or one, is in the last section, "The video, read".
 - **Not in hand: his own templates for the four foundation documents.** Ours are written from his description of
   them.
 - **Where the store's own rules win over his method,** and stay unless the owner changes them: no struck-through
@@ -41,7 +40,9 @@ listicle.
 | Urgency | Only a real date: order by December 3 for Christmas | "Save up to 70% this week", "almost gone" |
 | Effort | Nothing to choose | Two finishes and two boxes to choose |
 **The offer in one line:** the words a dad means, printed on a card she keeps, with a necklace, in a box, for
-$34.99, about $25 under the stores that advertise it, and a full refund if she does not love it.
+$34.99, and a full refund if she does not love it. (As first written this said "about $25 under the stores
+that advertise it". Taken out the same day: a third advertiser, read later, sells at $29.99. See the last
+section.)
 **Honest weak points:** slower delivery than theirs and no reviews of our own. The page must say the delivery
 plainly and lean on the refund.
 
@@ -100,3 +101,73 @@ box, what the photos show that does not ship). 5. Know when it arrives and what 
 | Us against them | Our price and plain terms beside "stores that advertise it charge $59.95" | Code; the $59.95 was read on both pages today, to be re-read before use |
 | The product in a scene | A dad's hands holding the open box | AI, labelled, only with the owner's yes and at the price shown |
 Left out because they would be invented: before and after, testimonial, press, statistics.
+
+## The video, read (2026-11-12, on the owner's computer)
+Read in full as text captions. **B** is backed by a read, **G** is Claude's guess.
+
+**His six steps in the video. B**
+1. A page to copy from (he calls it a swipe): "one of your competitors' landing pages", found in Meta's Ad
+   Library, saved as a PDF. He adds that starting from nothing is also allowed.
+2. The words: the four foundation documents, then the analysis of the swipe, then the rewrite. The same three
+   prompts as the written guide.
+3. The pictures: each one must do one of two jobs, plant a belief the buyer needs or remove an objection, and
+   each must match the point it sits beside. He makes them with Nano Banana Pro inside Higgsfield, tall
+   (9 by 16), with a photo of the product attached.
+4. The design: the page takes the swipe's layout but our own colours and letters, from a brand kit
+   (ours is `docs/brand.md`).
+5. Re-reading until it flows (he calls it "chiefing"): read aloud 5 to 7 times; headlines with Capitalised
+   Words, never ALL CAPITALS; cut anything said twice; a reading level of eighth grade at most, fifth or
+   below if possible.
+6. Putting it live: a private GitHub repository linked to Cloudflare Pages. That is what the store already uses.
+
+**Our draft against it**
+- Reading level of the first half above: about grade 2 by the standard formula (Claude's own count, 175 words,
+  17 sentences; not his tool). Inside his limit. B
+- The three point headlines are written as sentences. His are Capitalised Words. A small change to make when
+  the owner approves the words.
+- His warm-up page is: picture, headline, text, repeated, and "a product card" at the bottom. The video does
+  not show where that card's button leads. B
+- No picture exists yet. By his rule each of the five points needs one that plants a belief or removes an
+  objection; the step 4 table above has five candidates.
+
+**Two pages or one: an open choice for the owner**
+- In the video the warm-up page is the example he builds, "a format of a pre-sales page". He does not say every
+  product needs one. What he does say is to copy a competitor's page that works. B
+- Meta's Ad Library, read signed out on 2026-11-12 (exact phrase "to my daughter", active ads, US, the first 27
+  of about 17,000, sorted by times shown). Every seller of this kind of gift in those 27 sends people straight
+  to a product page. None uses a warm-up page. B
+
+  | Advertiser | Oldest ad seen still running | Where the ad sends people |
+  |---|---|---|
+  | Alma Gems (three page names, one site) | 2025-02-11 | product pages |
+  | Bencartz | 2025-08-12 | product page, a "To My Daughter, Love Dad" gift set |
+  | Tophstore | 2025-11-13 | product page, the same kind of set |
+  | Eccentica | 2026-02-15 | product page, the same kind of set |
+  | Cherish These | 2026-05-09 | product page (a bracelet) |
+  | Beloved Keepsake | 2026-09-21 | product page (daughter necklace from dad) |
+  | Gift Soul | 2026-10-12 | a product code page |
+
+  "Oldest ad seen" is the oldest among the 27 loaded, not proof of when the advertiser began.
+- A warm-up page for a gift was looked for in four searches and not found. The warm-up pages seen were all for
+  health and beauty products. His written step 2 allows a page from another market, but none was read.
+- **So, G:** following his process exactly ("copy a competitor's page that works") points to ONE page for this
+  gift, because the sellers who have paid for these ads the longest all use one. Two pages is the shape of his
+  example, and it costs a second click. Claude's advice: one page, the offer page, with the five points on it
+  above the button. The owner decides.
+
+**The longest-running of those pages, read the same day (bencartz.com, ad since 2025-08-12). B**
+- Order on the page: star line, title, price $29.99 beside a struck-through $74.98, "ships in 1 to 2 business
+  days", two finishes and two boxes to choose, the button, a short emotional paragraph, what is in the set, the
+  card's full words, the box, the size, then "Made in the USA", a guarantee, and 19 reviews.
+- **This corrects the offer brief above.** It says we are "about $25 under the stores that advertise it". That
+  was true of the two pages read in the morning ($59.95). This one sells at $29.99, $5.00 under our $34.99, and
+  says it ships from the US in 1 to 2 business days. The "about $25 under" line must not go on our page.
+- One of its buyers wrote that the card's words were better than he could say himself. It is a rival's review,
+  so it cannot be quoted as ours, but it is the same reason our angle is built on.
+- What we still cannot copy from it: the star line, the struck-through price, the review count.
+
+**Not done on the owner's computer, and why**
+- What a signed-out phone visitor sees on our eBay listing: eBay answered the built-in browser with its "are
+  you a robot" page and then an error (403), the same as the cloud. Not worked around. The owner can open
+  ebay.com/itm/960165860072 on a phone in a private window and send a screenshot of the first two screens.
+- PayPal and CJdropshipping: both need the owner signed in and present.

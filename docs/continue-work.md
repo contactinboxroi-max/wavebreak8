@@ -40,7 +40,26 @@ Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-
      disabled"; switching it back on is the owner's, My CJ, Authorization, API).
 - **Still the owner's, on any machine:** the question to eBay (984 characters, in
   `docs/necklace-page-gap-2026-11-12.md` section 4) and the question to Payoneer (`docs/shop.md`, last section).
-- **All of this is on the branch `claude/gallant-goodall-tmbtg4` until the owner says to merge it to master.**
+- The branch `claude/gallant-goodall-tmbtg4` holds nothing master lacks (compared 2026-11-12: 0 commits apart).
+
+## Added 2026-11-12, later (on the owner's computer): the five jobs above, three done
+- **1, done:** both of Mark's videos read in full. The lander video: `docs/own-page-mark-process-2026-11-12.md`,
+  last section. The research video: `docs/mark-gaps-2026-11-12.md`, section 8.
+- **3, done:** Meta's Ad Library read signed out. Every long-running "To My Daughter" advertiser found sends
+  people straight to a product page; no warm-up page for a gift was found in four searches. One of them
+  (bencartz.com, ad since 2025-08-12) sells the set at $29.99, so the "about $25 under" line was taken out of
+  the offer brief.
+- **2, not done:** eBay refused the built-in browser too (robot check, then 403). Not worked around. The owner
+  can send a phone screenshot of ebay.com/itm/960165860072 from a private window.
+- **4 and 5, not done:** PayPal and CJdropshipping need the owner signed in and present.
+- **Waiting on the owner from this session:**
+  1. Two pages or one for the own page test. Claude's advice: one (the offer page with the five points on it).
+  2. The angle and first half of the words (unchanged from the morning), with headlines in Capitalised Words.
+  3. Mark's margin number is now $30, ours is $25: keep or change (2026-11-15 page).
+  4. Six listings have no spare delivery day at today's supplier quote (`python suppliers.py`): angel wing
+     figurine, brass gentleman dog, electric nail clipper, ocean wave projector, peacock figurine, silver
+     jubilee watch band. Shown to the owner 2026-11-12; no listing changed.
+- Post 204, the 3 pack film, went out as a Reel on 2026-11-12 (commit b4c61f73).
 
 ## Added 2026-11-11: two ad tests approved, and the 3 pack film is stopped at one picture test
 Read `docs/ad-tests-2026-11-11.md` first (the plan, both buyers, the script, the look, the tests), then
