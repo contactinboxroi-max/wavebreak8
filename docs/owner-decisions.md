@@ -2933,3 +2933,12 @@ owner then wrote "refunded". It is a test, NOT a sale: it does not count toward 
   gave back, whether the payer's address shows on the seller's payment page, and whether PayPal showed any notice.
   The payment's page in the owner's PayPal Activity still holds all of it; asked for the same hour.
 - No personal details of the payment are kept in this repo.
+
+## 2026-11-12, evening, later: the test payment's fee and "no notice", from the owner
+The owner read from PayPal: the $29.99 test payment left $28.43, a fee of $1.56, and wrote "no notice" (PayPal
+showed nothing about a business account, documents or a limit). $1.56 is PayPal Israel's home rate on the fee
+table read the same day (4.01% of $29.99 plus $0.35), because the test payer was in Israel; a US buyer falls under
+5.19% plus $0.35, $1.91 a sale, the figure already used, so a US sale still keeps about $19.31.
+Asked and NOT answered, so still unknown: whether the money was available at once or held, whether the payer's
+address shows on the seller's payment page, and whether the refund gave the fee back. None stops the ads; the first
+real sale will show the first two, and Claude asks the owner to look at them then.
