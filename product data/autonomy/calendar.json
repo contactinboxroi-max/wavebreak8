@@ -2286,7 +2286,9 @@
    "what": "Swap the corrected value card and pack card into the 3 pack's gallery (960176041695), positions 4 and 8",
    "why": "Owner 'yes 7cca2946', 2026-11-12: the description now says 'one wide opening for the eyes' and is live, but picture 5 still reads 'EYE PANEL, a light fabric panel'. The cloud session's dry run of reskin_apply.py with --force was refused by the session's own safety check ('Modify Shared Resources'), so no other route was tried (docs/rules/cloud-writes.md). The redrawn files are in kit images/ on the branch claude/gallant-goodall-tmbtg4.",
    "then": "From a session on the owner's computer, or after the owner allows it in the cloud: python reskin_apply.py funny-face-balaclava-3pack --at 4 --images \"kit images/balaclava_3pack_value.png\" --force, read the dry run, then --commit; the same with --at 8 and balaclava_3pack_pack.png. Check the video survives, write the new urls into the product file's gallery, run python verify.py.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "2026-11-12: done the same day. The owner said 'I allow it' and the cloud session then ran reskin_apply.py: the value card (position 4) and the pack card (position 8) are on the listing, 9 of 9 pictures read back, verify.py in sync, the new links are in the product file. Undo: python reskin_apply.py funny-face-balaclava-3pack --restore --commit."
   }
  ]
 }
