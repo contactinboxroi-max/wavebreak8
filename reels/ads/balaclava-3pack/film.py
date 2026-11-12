@@ -74,6 +74,7 @@ def main():
                             f"crop={W}:{H}[b{i}];[b{i}][{n + 1}:v]overlay=0:0:shortest=1,setsar=1,format=yuv420p[v{i}]")
                 n += 2
             else:                                   # the ending: the three real masks over the party, no caption
+                dur = total - t                     # it takes whatever the pieces before it left of the film
                 end = td / "end.png"
                 frame = A.ending(caption=False)
                 frame.paste(overlay("", label), (0, 0), overlay("", label))

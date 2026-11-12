@@ -26,9 +26,10 @@ if not (os.environ.get("HIGGSFIELD_API_KEY") or os.environ.get("HF_KEY")):
 
 import higgsfield_video as hv
 
-APPROVED = 4.16          # owner "Yes, both tests" ($0.888), then "Yes, make them" ($2.14: the red light, the
+APPROVED = 4.79          # owner "Yes, both tests" ($0.888), then "Yes, make them" ($2.14: the red light, the
                          # party, the reveal and the smile on Kling 4.0 at 720p), then "Yes, both" ($1.13: the
-                         # reveal and the smile again), all 2026-11-11
+                         # reveal and the smile again), all 2026-11-11; then "actually, retake the reveal"
+                         # ($0.63), 2026-11-12
 SPEND = HERE / "spend.json"
 P = json.loads((HERE / "prompts.json").read_text(encoding="utf-8"))
 # tool -> (model id, the field that carries the last picture, fixed settings)
@@ -51,7 +52,7 @@ def spent():
 
 def main():
     if sys.argv[1] == "price":
-        for shot in [k for k in P if k.startswith("shot") and not k.endswith("_v1")]:
+        for shot in [k for k in P if k.startswith("shot") and "_v" not in k]:
             for tool in TOOLS:
                 model, _, args, _, _ = job(shot, tool)
                 print(shot, tool, args["duration"], "s", hv.estimate(model, dict(args, image_url="https://example.com/a.png")))
