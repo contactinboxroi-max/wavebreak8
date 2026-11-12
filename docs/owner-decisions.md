@@ -2750,3 +2750,26 @@ with Debit or Credit Card", and names the seller to the buyer by the owner's per
 Not proven: that a payment goes through, and that the address reaches us; no test payment was made (a purchase is
 the owner's). The plan's stop rule is unchanged: stop at once on any PayPal notice that asks for a business account
 or limits the account. Still needing their own yes: the page's words and pictures, the privacy line, and the ad.
+
+## 2026-11-12, evening: the draft page rebuilt in the look of Mark's article page (owner: "Yes, restyle it")
+Shown four frames of the page Mark builds in his video (`docs/mark-lander-frames-2026-11-12.png`) and asked "Should I
+restyle our page to look like Mark's article page?", the owner said "Yes, restyle it", and added "include the things
+you says we cannot copy from his". Done on the draft, NOT published (`docs/own-page-draft-2026-11-12.png`): a cream
+article page with a magazine style top, a story headline, a byline, a "read this before you buy" box, five points
+each with a picture, a label under it and one bold sentence, the eBay buyers' words inside point 5, one product card
+at the end with the sale box and the PayPal button, and a small bar fixed to the bottom of the screen with the price
+and the button (Mark's page has none; kept so a dad who is ready never has to scroll, since this is one page).
+**Not done, and said to the owner in the same message: the four invented things.** Each has a true stand-in:
+- His made-up author with a photo and a first-person story: ours says "By the Wavebreak8 shop" and "we sell the one
+  on this page, so we are not neutral". The headline's story is true: 24 buyer reviews with words were read on
+  2026-11-03, of the earlier white card version of this necklace, and 8 were about her reaction to the message
+  (`docs/marketing/buyer-words.md`).
+- His "verified" buyer quotes written for the demonstration: ours quotes the card's own printed line, and three real
+  eBay buyers of other items, labelled as that.
+- His before and after picture: nothing stands in; a necklace has no before and after.
+- His "Limited Time Offer" with no date: ours says the real one, the days left to order for Christmas (December 3).
+Why: a made-up review or a made-up person shown as real is a false claim to the buyer (the store's own rule against
+claiming what the record does not show, and the US rule on fake reviews, 16 CFR 465). Claude does not write those.
+New pictures on the page, both from the eBay listing's own set: the size picture and the pendant close-up
+(`cloudflare/pages/public/daughter/img/`). Checked: phone width, the necklace's honesty rules, reading level about
+grade 2.3. Still needing their own yes: the page's words and pictures, the privacy line, and the ad.

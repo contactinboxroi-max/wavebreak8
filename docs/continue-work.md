@@ -53,6 +53,9 @@ Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-
   can send a phone screenshot of ebay.com/itm/960165860072 from a private window.
 - **4 and 5, not done:** PayPal and CJdropshipping need the owner signed in and present.
 - **Waiting on the owner from this session:**
+  RESTYLED (evening, owner "Yes, restyle it"): the draft now looks like Mark's article page, with true stand-ins for
+     the four invented things on his (author, verified quotes, before and after, undated offer); the owner asked for
+     those and Claude declined them. `docs/owner-decisions.md`, last entry.
   PAYMENT ROUTE FOUND (later the same evening): the owner made PayPal's older "Buy Now" button; both buttons of the
      draft point to it (hosted button QBEPSQ5T5VGVN). PayPal's checkout shows $29.99 and the owner's email address
      as the seller. No test payment made. What came before it:
