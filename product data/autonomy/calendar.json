@@ -2301,11 +2301,11 @@
   },
   {
    "id": "own-page-ads-daily-read",
-   "due": "2026-11-14",
+   "due": "2026-11-13",
    "goal": "profit",
    "what": "Read the four still ads for the necklace page every day once the owner has switched them on (campaign 120252237795100383, test own-page-stills-2026-11)",
-   "why": "Built PAUSED 2026-11-12 on the owner's yes to the stills, the words and $48 (docs/owner-decisions.md). Set to run 2026-11-14 10:00 UTC to 2026-11-18 10:00 UTC at 9.49 shekels a day each. Only the owner switches on and pays, and turns Meta's AI label on for the Blank card ad.",
-   "then": "python meta_ad.py status 120252237795100383 first: if still PAUSED, ask the owner whether to keep the dates (the test payment was made and refunded 2026-11-12), and stop. If running: python meta_ad.py read 120252237795100383 (spend, clicks, cost of a click per still); the page's totals for visits and button taps with src=meta; ask the owner for any PayPal payment notice. Apply the stop rules by hand: 151.84 shekels spent in all, or 5 sales, or the end date; at once on any PayPal notice. From day 3: pause a still whose click costs at least twice the best one's (python meta_ad.py pause, with its ad set id) and tell the owner. Each sale: the owner pays the supplier cart; Claude prepares it from the address in PayPal's notice. Read the test after 2026-11-18 (python _read_experiments.py).",
+   "why": "Built PAUSED 2026-11-12 on the owner's yes to the stills, the words and $48 (docs/owner-decisions.md). Set to run 2026-11-12 18:00 UTC to 2026-11-16 18:00 UTC (moved from 2026-11-14 on the owner's word) at 9.49 shekels a day each. Only the owner switches on and pays, and turns Meta's AI label on for the Blank card ad.",
+   "then": "python meta_ad.py status 120252237795100383 first: if still PAUSED, tell the owner the ads are still waiting to be switched on (the test payment was made and refunded 2026-11-12), and stop. If running: python meta_ad.py read 120252237795100383 (spend, clicks, cost of a click per still); the page's totals for visits and button taps with src=meta; ask the owner for any PayPal payment notice. Apply the stop rules by hand: 151.84 shekels spent in all, or 5 sales, or the end date; at once on any PayPal notice. From day 3: pause a still whose click costs at least twice the best one's (python meta_ad.py pause, with its ad set id) and tell the owner. Each sale: the owner pays the supplier cart; Claude prepares it from the address in PayPal's notice. Read the test after 2026-11-16 (python _read_experiments.py).",
    "repeat_days": 1
   }
  ]

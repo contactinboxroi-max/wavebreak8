@@ -2989,3 +2989,14 @@ browser, read only, with the card photo that is public on the store's page (`gif
   was found on any page that could be read. The one place left where such photos may exist is Amazon.
 The owner offered the use of their own browser. It was not used to get past Amazon's or Google's refusals: those
 are checks against automated reading, and the store's rule is to stop at them.
+
+## 2026-11-12, 17:42 UTC: the four ads' dates moved to start that evening (owner: "Start sooner", then "Skip, start the ads")
+Asked "Keep the ads' start on 14 November, or start sooner?", the owner said "Start sooner". Shown the exact change
+(12 November 20:00 to 16 November 20:00 Israel time, 4 days and $48 as before, the ads staying paused) and what it
+costs (the running necklace test stays on until 2026-11-14 09:35 UTC, so both bid for the same men for a day and a
+half and that test's read gets blurrier), the owner first held it to look for buyer photos, then said "Skip, start
+the ads". Done through `meta_ad.py`: each of the four ad sets' start and end moved from 2026-11-14 10:00 UTC and
+2026-11-18 10:00 UTC to 2026-11-12 18:00 UTC and 2026-11-16 18:00 UTC. Read back the same minute: all four ad sets,
+all four ads and the campaign PAUSED; 9.49 shekels a day each, unchanged. Nothing was switched on by Claude and no
+budget was raised. Switching on, and Meta's AI label on the Blank card ad, are the owner's. If the owner switches
+on later than the start, the ads run less than 4 days and spend under $48. The test now reads after 2026-11-16.

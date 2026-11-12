@@ -55,6 +55,8 @@ Read `docs/mark-gaps-2026-11-12.md` first, then `docs/necklace-page-gap-2026-11-
 - **Waiting on the owner from this session:**
   TEST PAYMENT DONE AND REFUNDED by the owner (evening): the button takes a guest card payment and the address. The
      seller's side (held or completed, fee, address shown) was NOT read; ask for that page from PayPal Activity.
+  DATES MOVED (17:42 UTC, owner "Skip, start the ads"): the four ads now run 2026-11-12 18:00 UTC to 2026-11-16 18:00
+     UTC once the owner switches them on. Still PAUSED when this was written.
   BUILT PAUSED (owner "ok. yes 48$"): campaign 120252237795100383, four still ads, $3 a day each, 2026-11-14 to
      2026-11-18, $48 in all. The owner's next: one test payment and refund, then switch on, AI label on for the
      Blank card ad. Test `own-page-stills-2026-11`; calendar `own-page-ads-daily-read`.
