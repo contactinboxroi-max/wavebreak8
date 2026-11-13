@@ -30,7 +30,7 @@ if not (os.environ.get("HIGGSFIELD_API_KEY") or os.environ.get("HF_KEY")):
 import higgsfield_video as hv
 
 MODEL = "marketing-studio/image"
-CAP = 0.731       # owner, 2026-11-13: "yes images" to $0.731 in all; "test 1 with people and necklace first and show me"
+CAP = 0.760       # owner, 2026-11-13: "yes images" ($0.731), the test wears_a ($0.161), then "Yes, make the other 4" ($0.599 more, $0.760 in all)
 SPEND = HERE / "spend.json"
 P = json.loads((HERE / "prompts.json").read_text(encoding="utf-8"))
 SHOTS = [k for k, v in P.items() if isinstance(v, dict)]

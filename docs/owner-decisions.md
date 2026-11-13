@@ -3301,3 +3301,21 @@ The record: `product data/daughter_necklace_lookalikes_2026-11-13.json`.
   its love knot shape and silver color and is about fingertip size. Sent to the owner. $0.570 of the yes is left;
   nothing more is made until the owner has seen the test.
 Nothing is published.
+
+## 2026-11-13, 08:31 UTC: necklace draft: four more AI pictures made (owner: "Yes, make the other 4"); two held back for a wrong box color
+Shown the test picture and the price of the rest ($0.599 more, $0.760 in all, $0.029 over the first yes), the owner
+said "Yes, make the other 4". Made on Higgsfield: the hug with the necklace on her ($0.161), dad reading the card
+before wrapping, hands opening the box, the parcel at the door ($0.146 each). Spent in this folder: $0.760.
+- **In the draft, each with the words AI-made picture:** the test picture (she wears it, dad beside her) heads "What
+  went right"; the hug heads "What went wrong, 2"; the parcel heads "What went wrong, 4", above the 7, 12, 13 days.
+  The real card close-up left the first section (the same card is the page's top picture); the size picture moved
+  under the list in "What went wrong, 3".
+- **Held back, not on the page: 2 of the 4.** `writes_a.png` and `opens_a.png` show a white gift box. The box that
+  ships is black (the supplier's option reads "Silver black box", and the listing's own pictures show it). The
+  mistake is Claude's: its prompt said white. A picture of a box that does not ship cannot sit in an article about
+  pictures that did not match the parcel. The prompts now say black; a retake of the two is $0.293 and waits for the
+  owner's yes. `opens_a.png` also shows bare legs under the sweater; the corrected prompt says jeans.
+- **Checked by eye:** the pendant in the hug picture keeps its love knot shape and silver color at about fingertip
+  size. The test picture's flaws stand as told: a tiny ear stud, a plain black empty box at the bottom edge (cropped
+  out of the square on the page).
+Nothing is published.
