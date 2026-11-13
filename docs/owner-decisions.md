@@ -3390,3 +3390,11 @@ all 10 pictures. The byline date is now November 13, 2026, the day the words las
 the same one as before (QBEPSQ5T5VGVN). The draft file is deleted. Known cost, as the draft's own note said: the
 four still ads (campaign 120252237795100383) were on day 2, so test `own-page-stills-2026-11` now covers two
 looks; its visits and button taps are read before and after 09:55 UTC apart. No money was spent.
+
+## 2026-11-13, 10:34 UTC: mask page: the one mask line is LIVE (owner: "Add the one mask line now")
+From the menu upsell carousel the owner sent (`docs/instagram-saves.md` row 140, step 1: say what the buyer
+does not need). The owner picked the words from three shown: "Buying for one person? You only need one mask.
+The packs are for a group, or for giving away." It sits under the Pick Your Pack heading and its Christmas
+line, above the three choices. Deployed (wrangler deployment f3b9be3d) and read back live, the page byte for
+byte; the necklace page is unchanged. Nothing else on the page changed: the 3 pack still opens chosen. The
+5 pack as the chosen one is not done (a test for after 2026-11-16). No money was spent.
