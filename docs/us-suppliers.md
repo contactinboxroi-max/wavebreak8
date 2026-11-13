@@ -257,3 +257,47 @@ Service and ShipMonk, returns cost, whether the owner's Amazon account is usable
     man 3D printed balaclava at $2.20 to $2.50, minimum 1 or 2 pieces, 1,399 sold; no US location shown.
   - CJ Dropshipping: no listing of this mask came up in a web search of its site; its own search needs a
     signed-in account.
+- **Fourth pass the same day, on the owner's computer (the owner's Chrome, signed in to CJ), still no US supplier:**
+  - **CJ Dropshipping, US warehouses:** "old man balaclava", "old man ski mask" and "realistic ski face mask" with
+    Ship From set to United States gave 25, 46 and 58 results. Every title was read: none is this mask (clothes,
+    shoes, skincare masks, a fishing hoodie).
+  - **CJ Dropshipping does list the same mask, from China only:** "Realistic Winter Ski Face Mask Windproof Thermal
+    Balaclava For Outdoor Sports And Parties"
+    (cjdropshipping.com/product/realistic-winter-ski-face-mask-windproof-thermal-balaclava-for-outdoor-sports-and-parties-p-2609290358281623700.html).
+    Polyester, one wide eye opening in the pictures, about 35 options (Whitebeard, Grandma, Missing teeth, Men
+    Smoking, Men Two front teeth and others). Shipping From offers China and nothing else; its Inventory Details
+    name one warehouse, "China (In Large Stock)". Prices: most faces $1.83; Whitebeard, Grandma and Missing teeth
+    $2.85; Combo pack 3pcs $7.81; Missing teeth 3PCS $8.55 and 6PCS $17.10; no 5 pack. Stock read: Whitebeard
+    7,870 (CJ 18, factory 7,852), Grandma 6,999 (CJ 1,106), Men Smoking 14,997 (CJ 6,412), Missing teeth 7,391
+    (CJ 0). To a US address by "LuWei Ordinary US", Whitebeard: 1 mask $2.85 plus $5.43 postage, $8.28; 3 masks
+    $8.55 plus $7.00, $15.55; 5 masks $14.25 plus $8.28, $22.53. CJ's own estimate: processing 1 to 3 days for
+    52.2% of orders, delivery 5 to 11 days for 62% of orders. Not read: postage for the 3 pack options, what the
+    other 38% of orders take, and how this compares with our AliExpress supplier's quote (`suppliers.py`).
+  - **Alibaba** (not signed in, shown in shekels, so the delivery country was not the US): the search "old man
+    face balaclava" shows this mask from about 20 suppliers, all in China but one in Hong Kong. The filter panel
+    offers supplier countries China, Pakistan and Hong Kong only, and has no Ships From choice. Guangzhou Fanpeng's
+    old man listing (alibaba.com/product-detail/Funny-Old-Man-Ski-Mask-Realistic_1601964652516.html): 100%
+    polyester, 24 options, minimum 2, 2,818 sold, ILS 6.26 to 7.11 after 13% off (ILS 7.21 to 8.19 before, the
+    $2.20 to $2.50 of the third pass), origin Guangdong, and no word of US stock anywhere on the page.
+  - **The one lead: Fanpeng holds US stock of a sister mask, not of the old man faces.** Its store search for
+    "USA" gives one listing, "Ready to Ship From USA 3D Animal Print Balaclava Full Face Mask"
+    (alibaba.com/product-detail/Ready-to-Ship-From-USA-3D_1601724685600.html): 12 options, all animals and
+    skulls (gorilla with cigar, cats, dog, skulls), same build (printed, one wide eye opening, spandex and
+    polyester), ILS 24.86 each for 1 to 9, ILS 24.20 for 10 to 49, ILS 22.89 for 50 or more, about three times
+    the old man listing's price. Its picture says "ready to ship from overseas warehouse, fast delivery 3-7 days,
+    1 piece available"; postage reads "to be negotiated". So Fanpeng has a US warehouse; whether it will put the
+    old man faces in it was not asked (a message to a supplier needs the owner's yes and an Alibaba account).
+  - **Alibaba sellers registered in the US** that came up for "ship from USA" searches (A PLUS TECHNOLOGIES,
+    Regal three LLC, Jersiz LLC, IADAM INTERNATIONAL, Ubit Sports Goods, SWIFTSTOCK) sell plain or knitted
+    balaclavas, no old man face. Party Fun Global Inc sells a celebrity face balaclava, minimum 200, origin
+    Zhejiang: a different product.
+  - **AliExpress signed in: not done.** The owner's AliExpress opens with delivery to Israel, where Ships From
+    offers Israel, Turkey and China only. Reading it for the US means switching the delivery country to the
+    United States in the owner's browser, a settings change left for the owner's yes.
+  - **Spocket, Zendrop, TopDawg, Syncee: nothing read.** Spocket and Zendrop open a login page, TopDawg sends a
+    search to its home page (catalogue behind sign-up), Syncee's search returned its own 404 page.
+  - **How it was read:** CJ's "verify you are human" check refuses the built-in browser ("Bot behavior
+    detected") and passes by itself in the owner's Chrome through the Claude extension.
+  - **Reading:** no US wholesale or dropship source of the old man mask was found in any catalogue that could be
+    searched. What is new: CJ is a second source of the same mask (from China, quoted 5 to 11 days), and Fanpeng
+    is the one supplier seen to keep this kind of mask in a US warehouse.
