@@ -279,14 +279,21 @@ Service and ShipMonk, returns cost, whether the owner's Amazon account is usable
     old man listing (alibaba.com/product-detail/Funny-Old-Man-Ski-Mask-Realistic_1601964652516.html): 100%
     polyester, 24 options, minimum 2, 2,818 sold, ILS 6.26 to 7.11 after 13% off (ILS 7.21 to 8.19 before, the
     $2.20 to $2.50 of the third pass), origin Guangdong, and no word of US stock anywhere on the page.
-  - **The one lead: Fanpeng holds US stock of a sister mask, not of the old man faces.** Its store search for
-    "USA" gives one listing, "Ready to Ship From USA 3D Animal Print Balaclava Full Face Mask"
-    (alibaba.com/product-detail/Ready-to-Ship-From-USA-3D_1601724685600.html): 12 options, all animals and
-    skulls (gorilla with cigar, cats, dog, skulls), same build (printed, one wide eye opening, spandex and
-    polyester), ILS 24.86 each for 1 to 9, ILS 24.20 for 10 to 49, ILS 22.89 for 50 or more, about three times
-    the old man listing's price. Its picture says "ready to ship from overseas warehouse, fast delivery 3-7 days,
-    1 piece available"; postage reads "to be negotiated". So Fanpeng has a US warehouse; whether it will put the
-    old man faces in it was not asked (a message to a supplier needs the owner's yes and an Alibaba account).
+  - **The one lead: Fanpeng holds US stock of 12 printed face masks, three of them bearded men.** Its store
+    search for "USA" gives one listing, "Ready to Ship From USA 3D Animal Print Balaclava Full Face Mask"
+    (alibaba.com/product-detail/Ready-to-Ship-From-USA-3D_1601724685600.html); searches for "warehouse", "US"
+    and "ready to ship" gave no second one. Its 12 options, each picture looked at (corrected the same day: the
+    first note here said "animals and skulls" from the title picture, which was wrong): NK258 an old man with a
+    white beard, NK261 a bearded man with a red bow tie, NK2020 a grey bearded man, NK263 a clown, NK2029 a
+    woman sticking her tongue out, NK2008 a young woman, NK2027 a tattooed man sticking his tongue out, NK10 a
+    white mask with a moustache, NK257 a black grinning face, NK256, NK03 and NK04 skulls. All are drawn faces
+    printed on a black hood, not the skin coloured realistic faces of the old man listing, and none was compared
+    with the 121 faces of our supplier. Same build (printed, one wide eye opening, spandex and polyester).
+    ILS 24.86 each for 1 to 9, ILS 24.20 for 10 to 49, ILS 22.89 for 50 or more, about three times the old man
+    listing's price. Its picture says "ready to ship from overseas warehouse, fast delivery 3-7 days, 1 piece
+    available"; postage reads "to be negotiated". So Fanpeng has a US warehouse; whether it will put the
+    realistic old man faces in it was not asked (a message to a supplier needs the owner's yes and an Alibaba
+    account).
   - **Alibaba sellers registered in the US** that came up for "ship from USA" searches (A PLUS TECHNOLOGIES,
     Regal three LLC, Jersiz LLC, IADAM INTERNATIONAL, Ubit Sports Goods, SWIFTSTOCK) sell plain or knitted
     balaclavas, no old man face. Party Fun Global Inc sells a celebrity face balaclava, minimum 200, origin
