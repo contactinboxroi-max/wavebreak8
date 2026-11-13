@@ -1,10 +1,19 @@
 """Turn the white gift box in writes_a.png and opens_a.png black, with code, at no cost.
 
 Why: Claude's prompt asked for a white box and the box that ships is black (the supplier's option reads "Silver
-black box"). Owner, 2026-11-13: "Can't you just color them with code?" Each box is outlined by hand (the corner
-points below, read off the picture) and darkened inside the outline; her two thumbs, which lie in front of the box,
-are outlined too and left alone, and strongly colored pixels at the edge (red paper, wood) keep their color. The shading of the box is kept, so its faces and edges
-still read. Run from the repo root:
+black box"). Owner, 2026-11-13: "Can't you just color them with code?", then, of the first try on opens, "looks
+edited" and "I believe you can fix it. Find a way".
+
+What the first try got wrong, and what this one does:
+  1. It painted one flat, cold black. A black box in a sunlit room is dark warm grey with lighter edges, so here
+     the box's own light and shade are kept and mapped into the dark tones the rest of the picture already has
+     (TONE), with a little film grain so it does not look smoother than the picture around it.
+  2. Her thumbs were outlined by hand, which left a pale fringe. Here skin is told from cardboard by color: skin
+     is much redder than it is green, pale cardboard is not (measured on the picture: 0.05 to 0.07 on the box,
+     0.30 and more on her fingers), more strictly in rough zones around her fingers (FINGERS).
+  3. opens showed bare legs. opens_black.png is cut to a square around the box and her hands (CROP), which
+     leaves only a strip of knee at the edge.
+Each box is still outlined by hand (the corner points below, read off the picture). Run from the repo root:
     python reels/ads/own-page/page/recolor_box.py
 """
 from pathlib import Path
@@ -17,40 +26,59 @@ BOXES = {
     "writes": [(348, 800), (516, 779), (609, 820), (610, 850), (606, 916), (426, 942), (353, 895), (347, 837)],
     "opens": [(435, 243), (694, 325), (693, 346), (594, 600), (585, 649), (324, 609), (324, 500), (315, 496), (315, 480)],
 }
-# What lies in front of a box and must keep its color: her two thumbs and the fingers under the box. Inside these
-# outlines only skin colored pixels are kept; the pale box between them is still darkened.
-KEEP = {
-    "opens": [[(555, 500), (580, 497), (600, 512), (618, 545), (625, 590), (585, 602), (565, 570), (549, 535)],
-              [(318, 545), (345, 542), (354, 557), (353, 582), (335, 601), (318, 601)],
-              [(340, 610), (445, 624), (445, 700), (340, 700)]],
-}
+# (darkest, lightest) tone of the black box, as a share of white, and its tint. opens is in sunlight.
+TONE = {"writes": (0.075, 0.21, (1.05, 0.98, 0.92)), "opens": (0.085, 0.27, (1.05, 0.98, 0.93))}
+CROP = {"opens": (292, 110, 880, 698)}
+# Rough zones around her two thumbs and the fingers under the box (opens). Not outlines: inside them a pixel is
+# still judged by its color, only more strictly, so a pale highlight on a thumb is not taken for cardboard.
+FINGERS = [[(548, 492), (584, 490), (606, 508), (624, 545), (630, 596), (585, 608), (560, 574), (543, 535)],
+           [(314, 540), (348, 538), (358, 556), (357, 585), (338, 605), (314, 605)],
+           [(336, 606), (450, 622), (450, 704), (336, 704)]]
 
-GATE = {"writes": 0.78, "opens": 0.50}      # the saturation above which a pixel is never darkened
 
-
-def soft(size, polys, blur, shrink=0):
+def outline(size, polys, grow):
     m = Image.new("L", size, 0)
-    for poly in polys:
+    for poly in (polys if isinstance(polys[0], list) else [polys]):
         ImageDraw.Draw(m).polygon(poly, fill=255)
-    if shrink:      # the hand-drawn outlines run a few pixels wide of the fingers
-        m = m.filter(ImageFilter.MinFilter(shrink))
-    return np.asarray(m.filter(ImageFilter.GaussianBlur(blur))).astype(np.float32) / 255
+    if grow:      # a hand-drawn outline runs a pixel or two inside the real edge
+        m = m.filter(ImageFilter.MaxFilter(grow))
+    return np.asarray(m.filter(ImageFilter.GaussianBlur(0.9))).astype(np.float32) / 255
 
 
 def recolor(name):
     im = Image.open(HERE / f"{name}_a.png").convert("RGB")
     a = np.asarray(im).astype(np.float32) / 255
     v, lo = a.max(axis=2), a.min(axis=2)
-    s = np.where(v > 0, (v - lo) / np.maximum(v, 1e-6), 0)
-    gate = np.clip((GATE[name] - s) / 0.10, 0, 1)      # strong color (red paper) at the outline's edge is left alone
-    skin = np.clip((s - 0.12) / 0.06, 0, 1)
-    m = soft(im.size, [BOXES[name]], 1.0) * gate * (1 - soft(im.size, KEEP.get(name, []), 1.5, shrink=9) * skin)
-    m = m[..., None]
-    grey = a.mean(axis=2, keepdims=True)
-    dark = (grey ** 1.6) * 0.22 * np.array([1.0, 0.98, 0.96], dtype=np.float32)      # matte black, faintly warm, shading kept
-    out = a * (1 - m) + dark * m
-    Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8)).save(HERE / f"{name}_black.png")
-    print(f"{name}_black.png", f"{float(m.mean()) * 100:.1f}% of the picture recolored")
+    if name == "opens":
+        red = (a[..., 0] - a[..., 1]) / np.maximum(v, 1e-6)
+        near = outline(im.size, FINGERS, 0)[..., None][..., 0]      # where her fingers are: the paler highlights on them count as skin too
+        limit = 0.27 - 0.06 * near
+        keep = np.clip((limit - red) / 0.05, 0, 1) * np.clip((v - 0.36) / 0.08, 0, 1)      # not skin, not red paper, not the dark blanket
+        grow = 5
+    else:
+        s = (v - lo) / np.maximum(v, 1e-6)
+        keep = np.clip((0.78 - s) / 0.10, 0, 1)      # not the red paper roll in front of the box
+        grow = 0
+    m = outline(im.size, BOXES[name], grow) * keep
+    if name == "opens":      # near her fingers, drop specks of mask smaller than a few pixels: they are highlights on skin
+        mi = Image.fromarray((m * 255).astype(np.uint8))
+        opened = np.asarray(mi.filter(ImageFilter.MinFilter(7)).filter(ImageFilter.MaxFilter(7))).astype(np.float32) / 255
+        m = np.where(near > 0.5, np.minimum(m, opened), m)
+    m = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.6))).astype(np.float32) / 255
+    grey = a.mean(axis=2)
+    inside = grey[m > 0.6]
+    p5, p95 = np.percentile(inside, 5), np.percentile(inside, 95)
+    dark, light, tint = TONE[name]
+    t = np.clip((grey - p5) / max(p95 - p5, 1e-6), -0.6, 1.5)
+    rng = np.random.default_rng(8)
+    tone = dark + (light - dark) * t + rng.normal(0, 0.006, grey.shape)
+    black = tone[..., None] * np.array(tint, dtype=np.float32)
+    out = a * (1 - m[..., None]) + black * m[..., None]
+    res = Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8))
+    if name in CROP:
+        res = res.crop(CROP[name]).resize((880, 880), Image.LANCZOS)
+    res.save(HERE / f"{name}_black.png")
+    print(f"{name}_black.png", res.size, f"{float(m.mean()) * 100:.1f}% of the picture recolored")
 
 
 if __name__ == "__main__":

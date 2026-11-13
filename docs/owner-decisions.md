@@ -3339,3 +3339,18 @@ agrees: the box is a flat black shape with a pale fringe by the thumbs. Taken of
 "What went wrong, 3" is headed by the real in-the-pack picture again, with the size picture under the list. The
 other recolored picture (dad at the kitchen table) stays. Four AI pictures are on the draft. A paid retake of the
 opening-the-box picture, with a black box and jeans, is $0.146 and waits for the owner's yes. Nothing is published.
+
+## 2026-11-13, 08:58 UTC: necklace draft: the opening-the-box picture redone by code and back on the page (owner: "I believe you can fix it. Find a way")
+Offered a paid retake ($0.146), the owner said no and asked for a fix. Done at no cost, `recolor_box.py` rewritten:
+- **Why the first try looked edited, as Claude reads it:** one flat, cold black; and her thumbs outlined by hand,
+  which left a pale fringe.
+- **What changed:** the box keeps its own light and shade, mapped into dark warm tones like the picture's own
+  shadows, with a little grain; skin is told from cardboard by color (measured on the picture: red minus green is
+  0.05 to 0.07 of the brightness on the box, 0.30 and more on her fingers), so the hand-drawn thumb outlines are
+  gone; the picture is cut to a square around the box and her hands, which removes most of the bare legs (a strip
+  of knee at the left and a little thigh at the bottom remain).
+- **Looked at up close:** the lid, its edges and the inside of the box read as one black box; the thumb is clean.
+  Left over: a pale sliver a few pixels wide by her left thumb and by her right thumb, and the cut makes this
+  picture a little softer than the others. The kitchen table picture got the same treatment and reads clean.
+The picture heads "What went wrong, 3" again; the real in-the-pack picture sits under "So here is ours, in full:".
+All five AI pictures are on the draft. Nothing is published. No money was spent.
