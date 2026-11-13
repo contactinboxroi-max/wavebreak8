@@ -3376,3 +3376,8 @@ cause each time was Claude's outline being a few pixels off, patched over by gue
 and 10 times its size, with corner points between pixels; the thumbs are cut out by that tracing; inside the
 outline everything is recolored, and color is only asked at the outline's rim. At four times its size both thumb
 areas now read clean. Not changed: the strip of knee and thigh, and the picture's softness. Nothing is published.
+
+## 2026-11-13, 09:30 UTC: necklace draft: the owner keeps the opening-the-box picture ("Yes keep it")
+Shown the fourth pass and both thumb areas at four times their size, the owner said "Yes keep it". All five AI
+pictures are now approved for the draft, each with the words AI-made picture. The draft is still not published:
+the four still ads run to the live page until 2026-11-16 18:00 UTC (calendar `necklace-page-new-look`).
