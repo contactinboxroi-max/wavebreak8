@@ -284,6 +284,20 @@ Service and ShipMonk, returns cost, whether the owner's Amazon account is usable
     supplier's longest delivery 15 days, backup 10 to 16 days. Not established: whether these shares hold for
     our orders (they are CJ's figures, no order placed), processing time beyond "1 to 3 days for 52.2%", which
     CJ faces match our three, and sales tax or fees at checkout.
+  - **Cheapest supplier with a fastest delivery of 7 days that carries our three faces (owner's ask, same day;
+    fresh AliExpress quotes of 2026-11-13, one of each face, before sales tax):**
+    Nice Attire Store, the current one (3256813129266143): $9.09 plus $4.63 postage, $13.72, 6 to 13 days.
+    EIEI Store (3256813142511746, 305 sold, 4.7 stars): moustache $2.79, grin $2.75, the third $3.05, plus
+    $4.43, $13.02, 6 to 13 days, the same YunExpress line; its moustache and grin are our pictures, its third
+    option (number 7) has a badge over the mouth so the cigarette was not confirmed. One Cart Market Store
+    (3256813186222034, Choice, 1,000+ sold, 4.7 stars, exactly our three faces as A, B, C): $8.59 by the feed
+    ($7.73 on the page, a sale to 2026-11-19) plus $1.99, $10.58 (or $9.72), but 9 to 15 days that day (an
+    earlier saved read said 7 to 12; its page said "Nov 23 - 29, 81.0% within 13 days"); moustache stock 46.
+    CJ (above): $7.53 plus $7.00 on its default line, $14.53; its 4 to 7 day line was not priced for three.
+    So on that day only the current supplier and EIEI quote 7 days or fewer as their fastest, 70 cents apart;
+    the cheapest, One Cart, does not. Seen in the saved data but not matched by picture: AUTOFUN Top1, FAFAPICKS,
+    Universe Goods, GETUWANT (Choice, $4.15 to $4.85 a mask, dearer than the current one) and YO Bloom Store
+    (108 options). Elle Store and Pink Skies Store have other faces. Re-read due 2026-11-20 (calendar).
   - **Alibaba** (not signed in, shown in shekels, so the delivery country was not the US): the search "old man
     face balaclava" shows this mask from about 20 suppliers, all in China but one in Hong Kong. The filter panel
     offers supplier countries China, Pakistan and Hong Kong only, and has no Ships From choice. Guangzhou Fanpeng's
