@@ -1778,15 +1778,15 @@
   },
   {
    "id": "black-card-meta-daily-read",
-   "due": "2026-11-13",
+   "due": "2026-11-14",
    "goal": "feedback-runway",
    "what": "Read the two black card Meta ads every day once the owner has switched them on",
-   "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $15.88 in ads). 2026-11-12: both ACTIVE. Real-looking 80.92 shekels spent, 154 clicks; cartoon 85.23 shekels, 216 clicks (sums of the placement rows; about $25.59 and $26.95 at the 2026-11-11 rate). No necklace order in 7 days (sales_report). Under the stop rule of $35 an ad set; nothing paused.",
+   "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $15.88 in ads). 2026-11-12: both ACTIVE. Real-looking 80.92 shekels spent, 154 clicks; cartoon 85.23 shekels, 216 clicks (sums of the placement rows; about $25.59 and $26.95 at the 2026-11-11 rate). No necklace order in 7 days (sales_report). Under the stop rule of $35 an ad set; nothing paused. 2026-11-13: both ACTIVE. Real-looking 95.43 shekels spent, 235 clicks; cartoon 97.74 shekels, 246 clicks (sums of the placement rows; about $30.18 and $30.91 at the 2026-11-11 rate). No necklace order (sales_report). Under the stop rule of $35 an ad set; nothing paused. Each is likely to cross $35 before the next read.",
    "then": "python meta_ad.py status 120252146126610383 120252146128650383; once ACTIVE, python meta_ad.py read 120252146124420383, plus eBay views and orders of 960165860072 (analytics_report.py, sales_report.py). One plain line for the owner. At the stop rule, python meta_ad.py pause <ad set id> and say so. Never switch on, raise or extend. Move due 1 day; last read 2026-11-15, then mark done. (Stop line $15.88 from 2026-11-08: the necklace's worst case at eBay's 15% jewelry fee; it read $16.44 at the 13.6% fee, owner 'yes' to the fee fix.)",
    "repeat_days": 1,
    "done": false,
-   "outcome": "2026-11-11: both ACTIVE. Real-looking 62.74 shekels ($19.84), 125 link clicks, 0.502 a click; cartoon 72.64 shekels ($22.97), 185 link clicks, 0.393 a click. No necklace order (sales_report --days 6). Under the stop rule ($35 an ad set). Budget move dry run: NO MOVE, 1.28 times, under 2.0; card a1fbdbdb expires today unused.",
-   "last_read": "2026-11-12"
+   "outcome": "2026-11-13: both ACTIVE. Real-looking 95.43 shekels spent, 235 clicks; cartoon 97.74 shekels, 246 clicks (sums of the placement rows; about $30.18 and $30.91 at the 2026-11-11 rate). No necklace order (sales_report). Under the stop rule of $35 an ad set; nothing paused. Each is likely to cross $35 before the next read.",
+   "last_read": "2026-11-13"
   },
   {
    "id": "last-chance-posts-bracelet",
@@ -2002,22 +2002,23 @@
   },
   {
    "id": "watcher-offers-daily",
-   "due": "2026-11-13",
+   "due": "2026-11-14",
    "goal": "feedback-runway",
    "what": "Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
-   "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3. 2026-11-12: eBay listed 4 as eligible (dry run: 10% off each on the vintage oval watch, green manicure set, gold oval dainty watch, grin balaclava). The send was refused by the cloud session's own permission check, not by the charter; nothing sent.",
+   "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3. 2026-11-12: eBay listed 4 as eligible (dry run: 10% off each on the vintage oval watch, green manicure set, gold oval dainty watch, grin balaclava). The send was refused by the cloud session's own permission check, not by the charter; nothing sent. 2026-11-13: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal.",
    "then": "Run it once a day. It sends nothing when eBay lists nothing, and logs each offer in the journal, so the daily message reports it. Each offer's result (a sale of that listing within 7 days) is read by test t4 (brand_ab.json). Mark the day read; never send outside it.",
    "repeat_days": 1,
-   "last_read": "2026-11-12",
-   "outcome": "2026-11-12: eBay listed 4 as eligible; 4 offers sent at 10% off from the owner's computer (owner 'Yes, run it'), each HTTP 200, 4 day offers, no counter offer. Worst case net for a buyer at the highest US tax: vintage oval watch $13.65 (38.4%) at $35.54; green manicure set $1.05 (6.3%) at $16.64; gold oval dainty watch $5.44 (24.7%) at $22.04; grin balaclava $2.22 (13.7%) at $16.20. 2026-11-11 was not run. 2026-11-10: eBay listed 0 as eligible; nothing sent."
+   "last_read": "2026-11-13",
+   "outcome": "2026-11-13: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal."
   },
   {
    "id": "dropoff-reel-72h",
    "due": "2026-11-13",
    "goal": "meta-clicks",
    "what": "Read the drop-off Reel (post 198, 2026-11-10 15:00 UTC) at 72 hours: python meta_post.py stats 2026-11-10 --by-format, its Instagram reach and average watch time against post 165, and every comment word for word",
-   "why": "Owner 'Yes, post as Reel' and 'Exception, post tomorrow', 2026-11-09: the AI real-people Reel goes out as a normal post before any ad money (docs/black-card-two-scripts-2026-11-09.md).",
-   "then": "Report the numbers and every comment to the owner in plain words. Owner 'Wait for Nov 13', 2026-11-09: the running real-people ad is not swapped mid-test; if the Reel is received well, build the drop-off as a new PAUSED ad on 2026-11-14, after the current test ends at 09:35 UTC, for the owner to switch on. Whether it runs is the owner's call."
+   "why": "Owner 'Yes, post as Reel' and 'Exception, post tomorrow', 2026-11-09: the AI real-people Reel goes out as a normal post before any ad money (docs/black-card-two-scripts-2026-11-09.md). 2026-11-13, read at about 66 hours: Instagram reach 112, 136 views, average watch time 7.9 seconds, 3 likes, 0 comments, 0 shares, 0 saves. Since 2026-11-10 the 2 Reels together (posts 198 and 204) had 291 Facebook views and 0 Facebook link clicks. No comparison with post 165: it has not been posted (moved to 2026-11-17). Reported to the owner; whether it becomes a paused ad is the owner's call.",
+   "then": "Report the numbers and every comment to the owner in plain words. Owner 'Wait for Nov 13', 2026-11-09: the running real-people ad is not swapped mid-test; if the Reel is received well, build the drop-off as a new PAUSED ad on 2026-11-14, after the current test ends at 09:35 UTC, for the owner to switch on. Whether it runs is the owner's call.",
+   "done": true
   },
   {
    "id": "scan-memory-readout",
@@ -2244,10 +2245,10 @@
   },
   {
    "id": "watcher-send-cloud-proof",
-   "due": "2026-11-13",
+   "due": "2026-11-14",
    "goal": "feedback-runway",
    "what": "Read whether the daily operator's run of 2026-11-13 (08:49 UTC) sent the watcher offers by itself",
-   "why": "Owner 'Yes, both', 2026-11-12: the operator's step 6 was rewritten (send every day, each command on its own) and .claude/settings.json gained its own auto mode line for watcher offers, after the run of 2026-11-12 was refused with '[Real-World Transactions]' (docs/owner-decisions.md). Only a real cloud send proves the fix.",
+   "why": "Owner 'Yes, both', 2026-11-12: the operator's step 6 was rewritten (send every day, each command on its own) and .claude/settings.json gained its own auto mode line for watcher offers, after the run of 2026-11-12 was refused with '[Real-World Transactions]' (docs/owner-decisions.md). Only a real cloud send proves the fix. 2026-11-13: the cloud operator ran both step 6 commands on their own at about 09:15 UTC. eBay reported 0 listings eligible and there was no refusal, which proves nothing, so this moves one day.",
    "then": "After 09:40 UTC on 2026-11-13: read the journal on master for GROWTH lines dated 2026-11-13 and the operator's message. With the routines tool (a session on the owner's computer has it; the cloud run does not), list_runs for trig_01TM3ttuNw46bpuQhgo41Gqp and get_run_log, and find the step 6 commands. SENT, or 'eBay reports 0 listing(s) eligible' with no refusal: say so (0 eligible proves nothing, so move this item one day and read again). Refused: quote the refusal word for word to the owner, say the daily send stays a job for a session on the owner's computer, and try no other route (docs/rules/cloud-writes.md). Mark done once a send or a refusal has been seen.",
    "repeat_days": null,
    "done": false
@@ -2272,10 +2273,10 @@
   },
   {
    "id": "comments-daily-read",
-   "due": "2026-11-13",
+   "due": "2026-11-14",
    "goal": "meta-clicks",
    "what": "Read the comments on the last 30 days of posts and on the ads: python meta_post.py comments",
-   "why": "Owner 'Ok', 2026-11-12 (docs/mark-gaps-2026-11-12.md, section 6): Claude reads comments once a day and drafts each reply; each reply is one yes (dial COMMENT_REPLY, ask). First read 2026-11-12: 0 comments on 122 posts and ads of the last 30 days; the reader was proven on 4 older comments, all from the owner's family.",
+   "why": "Owner 'Ok', 2026-11-12 (docs/mark-gaps-2026-11-12.md, section 6): Claude reads comments once a day and drafts each reply; each reply is one yes (dial COMMENT_REPLY, ask). First read 2026-11-12: 0 comments on 122 posts and ads of the last 30 days; the reader was proven on 4 older comments, all from the owner's family. 2026-11-13: 0 comments on 124 posts and ads of the last 30 days.",
    "then": "Run it (about 2 minutes). For each new comment from a real person outside the store: show the owner the comment and a drafted reply, and wait for the yes. Never reply as a buyer, never invent a customer. Copy the comment's words into docs/marketing/buyer-words.md. Nothing new: say so in one line of the daily message.",
    "repeat_days": 1
   },
@@ -2301,10 +2302,10 @@
   },
   {
    "id": "own-page-ads-daily-read",
-   "due": "2026-11-13",
+   "due": "2026-11-14",
    "goal": "profit",
    "what": "Read the four still ads for the necklace page every day once the owner has switched them on (campaign 120252237795100383, test own-page-stills-2026-11)",
-   "why": "Built PAUSED 2026-11-12 on the owner's yes to the stills, the words and $48 (docs/owner-decisions.md). Set to run 2026-11-12 18:00 UTC to 2026-11-16 18:00 UTC (moved from 2026-11-14 on the owner's word) at 9.49 shekels a day each. Only the owner switches on and pays, and turns Meta's AI label on for the Blank card ad.",
+   "why": "Built PAUSED 2026-11-12 on the owner's yes to the stills, the words and $48 (docs/owner-decisions.md). Set to run 2026-11-12 18:00 UTC to 2026-11-16 18:00 UTC (moved from 2026-11-14 on the owner's word) at 9.49 shekels a day each. Only the owner switches on and pays, and turns Meta's AI label on for the Blank card ad. 2026-11-13: campaign ACTIVE. 25.23 shekels spent in all, 38 link clicks: 100 reviews 5.92 and 6 clicks (0.99 a click), Blank card 6.73 and 13 (0.52), The card she reads again 6.71 and 12 (0.56), Can't find the words 5.87 and 7 (0.84). Page visits from meta: 13 on 2026-11-12 with 2 button taps, 36 on 2026-11-13 with 2 (gift_counts.py). Under the stop of 151.84 shekels; not yet day 3, nothing paused. PayPal notices not read: asked the owner.",
    "then": "python meta_ad.py status 120252237795100383 first: if still PAUSED, tell the owner the ads are still waiting to be switched on (the test payment was made and refunded 2026-11-12), and stop. If running: python meta_ad.py read 120252237795100383 (spend, clicks, cost of a click per still); the page's totals for visits and button taps with src=meta; ask the owner for any PayPal payment notice. Apply the stop rules by hand: 151.84 shekels spent in all, or 5 sales, or the end date; at once on any PayPal notice. From day 3: pause a still whose click costs at least twice the best one's (python meta_ad.py pause, with its ad set id) and tell the owner. Each sale: the owner pays the supplier cart; Claude prepares it from the address in PayPal's notice. Read the test after 2026-11-16 (python _read_experiments.py).",
    "repeat_days": 1
   },
