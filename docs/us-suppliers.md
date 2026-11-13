@@ -207,3 +207,25 @@ Duty from 2026-07-24 includes a new Section 301 12.5% on products of China (CSMS
 fuses 40.2%, chain 31%, the watch $2.34 each. **Rule of thumb from this:** US stock does not work under about $26 a
 sale. **Not established:** a real bulk price, a 3PL's actual postage, Wasabi's location, quotes from eFulfillment
 Service and ShipMonk, returns cost, whether the owner's Amazon account is usable for MCF, and eBay's approval route.
+
+## 2026-11-13: a US supplier for the old man masks (owner: "Find a us supplier"): none found from a cloud session
+- **Our supplier** (AliExpress 3256813129266143): 121 faces, 0 ship from the United States (API, same day).
+- **AliExpress as a whole:** six searches (old man balaclava, old man face ski mask, funny old man balaclava 3D,
+  grandpa face balaclava, realistic old man face mask balaclava, old man ski mask US) gave 68 listings of this kind
+  of mask. No variant on any carries a Ships From choice. The freight query answered for 65: all 65 ship from CN;
+  3 gave no freight answer.
+- **US wholesale and dropship catalogues:** CJ Dropshipping's search sends a plain reader to a verification page;
+  Alibaba returned an empty page; DHgate refused; Doba's search showed unrelated goods. Two web searches named no
+  US wholesaler of this mask (Faire and Walmart lots are plain balaclavas). Not read, so not ruled out.
+- **Who holds it in the US:** eBay's search with the item located in the US gave 229 old man mask listings
+  (of about 770 to 816 results a search). Many sellers with no tie to each other use the same title and the same
+  first three postcode digits, 606 (Chicago): eve2026_5 27 listings from $10.97, jayrocke 23 from $10.42, aquoof 8,
+  verrijdc10 6, blisslink 5, katherine_2025 5, ccbeauty 5. That pattern fits one shared US source that many
+  sellers resell from; which source it is was not established. Their delivery dates and sold counts were not read
+  (the listings are option groups and the item call refused them).
+- **Not a route:** buying each order from a US retailer (an eBay, Amazon or TikTok Shop seller) and having it sent
+  to our buyer. eBay forbids it for eBay sales (section 2), Amazon's terms forbid it, and the parcel would arrive
+  with the other seller's name and price in it.
+- **Open, for the owner's computer or the owner:** ask our supplier whether they or their factory hold US stock;
+  search CJ Dropshipping signed in, filtered to its US warehouses; ask one of the 606 sellers nothing (a rival
+  will not name a source), but look at a parcel's return address if one is ever bought.

@@ -1,8 +1,343 @@
 {
  "aliexpress_ds_product_get_response": {
-  "rsp_code": 605,
-  "rsp_msg": "ITEM_ID_NOT_FOUND",
-  "request_id": "21015bde17943912098772055",
-  "_trace_id_": "21013cc617943912098756905e0ed6"
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350852#08",
+      "offer_sale_price": "4.55",
+      "sku_id": "12000061150332321",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.00",
+      "offer_bulk_sale_price": "4.55",
+      "sku_available_stock": 0,
+      "id": "14:350852#08",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbbaee5c209e04c4496f62452a9d6cf68H.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "08",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#07",
+      "offer_sale_price": "4.85",
+      "sku_id": "12000061150332320",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.29",
+      "offer_bulk_sale_price": "4.85",
+      "sku_available_stock": 0,
+      "id": "14:175#07",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfabaf2ffde50405a93f2fe2b57dfeae8N.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "07",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052#3pcs",
+      "offer_sale_price": "12.25",
+      "sku_id": "12000061150332322",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.65",
+      "offer_bulk_sale_price": "12.25",
+      "sku_available_stock": 66,
+      "id": "14:1052#3pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S3680e66749f9443094095b337c51c465H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#02",
+      "offer_sale_price": "4.85",
+      "sku_id": "12000061150332315",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.30",
+      "offer_bulk_sale_price": "4.85",
+      "sku_available_stock": 57,
+      "id": "14:193#02",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S60bafe6da8934994ac1a2545ee4ba3a0L.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "02",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:771#01",
+      "offer_sale_price": "4.69",
+      "sku_id": "12000061150332314",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.14",
+      "offer_bulk_sale_price": "4.69",
+      "sku_available_stock": 41,
+      "id": "14:771#01",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S170799c1ee114383bbae3cba51b550c34.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "01",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#04",
+      "offer_sale_price": "4.75",
+      "sku_id": "12000061150332317",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.20",
+      "offer_bulk_sale_price": "4.75",
+      "sku_available_stock": 48,
+      "id": "14:365458#04",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S3b9ae075f5d94c3fa0eb754492b13c84a.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "04",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#03",
+      "offer_sale_price": "4.39",
+      "sku_id": "12000061150332316",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.76",
+      "offer_bulk_sale_price": "4.39",
+      "sku_available_stock": 57,
+      "id": "14:173#03",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S9b1252da755541d5987ccfc421851524c.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "03",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:691#06",
+      "offer_sale_price": "4.75",
+      "sku_id": "12000061150332319",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.20",
+      "offer_bulk_sale_price": "4.75",
+      "sku_available_stock": 0,
+      "id": "14:691#06",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S843247a8d5a94bc19b833eb4029d1876h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "06",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#05",
+      "offer_sale_price": "4.59",
+      "sku_id": "12000061150332318",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.03",
+      "offer_bulk_sale_price": "4.59",
+      "sku_available_stock": 0,
+      "id": "14:350850#05",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S7bee297f30254042ab88649fdb17b3c0o.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "05",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S95f774700a0b476686bda3e7cd315ae4s.jpg",
+       "ali_member_id": 6001250700,
+       "media_id": 5000648102963,
+       "media_url": "https://video.aliexpress-media.com/play/5000648102963.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sf0e81adddb1448e9b31ab636f3064a3et.jpg;https://ae01.alicdn.com/kf/S598314572e7943919105ba43db73f3a4q.jpg;https://ae01.alicdn.com/kf/S9d894ba7db41473bba11e95385089038h.jpg;https://ae01.alicdn.com/kf/S8f65d1defb5f433d97fb894a490d0b78z.jpg;https://ae01.alicdn.com/kf/S2ce1c172bdc54182b0ee8109248c175bl.jpg;https://ae01.alicdn.com/kf/Se30dd1d562d64ee99d3ca02bae4203182.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 20,
+    "gross_weight": "0.060",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013418855788,
+    "sub_product_id": "{\"US\":3256813232541036}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27cf1bead1bb4ec2a89590588f0d35034.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5b35af77379452597cf60e326f82313x.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S97aa916a8cc34f04bfbbf9bb8673b2efn.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2dcccf9ce07d470984400f02a94852c5p.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seea0ebd177894c3e808e040054ca19b1i.jpg\",\"style\":{\"width\":1464,\"height\":600}}}]}",
+    "subject": "Old Man Ski Mask Funny Realistic Face Balaclava 3D Printed Full Face Winter With Neck Coverage",
+    "evaluation_count": "1",
+    "sales_count": "85",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001831,
+    "product_id": 1005013418855788,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27cf1bead1bb4ec2a89590588f0d35034.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5b35af77379452597cf60e326f82313x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S97aa916a8cc34f04bfbbf9bb8673b2efn.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2dcccf9ce07d470984400f02a94852c5p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seea0ebd177894c3e808e040054ca19b1i.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 482,
+      "attr_name": "Occasion",
+      "attr_value": "Party"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2467,
+      "attr_name": "Electronic",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 20650,
+      "attr_value_id": 100006091,
+      "attr_name": "Mask Material",
+      "attr_value": "Fabric"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 227611301,
+      "attr_value_id": 1888,
+      "attr_name": "Age",
+      "attr_value": "adults"
+     },
+     {
+      "attr_name_id": 200001493,
+      "attr_value_id": 200010783,
+      "attr_name": "Cover Area",
+      "attr_value": "Full Face"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Funny Old F*cker Man",
+      "attr_value": "Winter Balaclava Ski Mask 3D Face Print"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104334150,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Home Manufacturer Discount Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf053b17945687365436240",
+  "_trace_id_": "2140d36217945687365411320e0dae"
  }
 }

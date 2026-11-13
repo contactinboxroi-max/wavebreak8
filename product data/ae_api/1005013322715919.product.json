@@ -1,0 +1,246 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#A",
+      "offer_sale_price": "5.27",
+      "sku_id": "12000060883586686",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "10",
+         "wholesale_price": "5.11",
+         "discount": 0.69
+        },
+        {
+         "min_quantity": "4",
+         "wholesale_price": "5.16",
+         "discount": 0.69
+        },
+        {
+         "min_quantity": "3",
+         "wholesale_price": "5.22",
+         "discount": 0.68
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.82",
+      "offer_bulk_sale_price": "5.27",
+      "sku_available_stock": 663,
+      "id": "14:193#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb551f5c7d46a47169440e605d55c965bh.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#B",
+      "offer_sale_price": "5.27",
+      "sku_id": "12000060883586687",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "10",
+         "wholesale_price": "5.11",
+         "discount": 0.69
+        },
+        {
+         "min_quantity": "4",
+         "wholesale_price": "5.16",
+         "discount": 0.69
+        },
+        {
+         "min_quantity": "3",
+         "wholesale_price": "5.22",
+         "discount": 0.68
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.82",
+      "offer_bulk_sale_price": "5.27",
+      "sku_available_stock": 663,
+      "id": "14:10#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S27611aa8a89844829d86e4bccbc501bb8.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#C",
+      "offer_sale_price": "5.27",
+      "sku_id": "12000060883586688",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "10",
+         "wholesale_price": "5.11",
+         "discount": 0.69
+        },
+        {
+         "min_quantity": "4",
+         "wholesale_price": "5.16",
+         "discount": 0.69
+        },
+        {
+         "min_quantity": "3",
+         "wholesale_price": "5.22",
+         "discount": 0.68
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.82",
+      "offer_bulk_sale_price": "5.27",
+      "sku_available_stock": 665,
+      "id": "14:29#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S9487a47c4a9a466f9e363d4ffd7ea2bbj.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S95d2982af27044b2b8da96905161aafan.jpg;https://ae01.alicdn.com/kf/S058fb356097f40d39bb9f97d75bbfe1cu.jpg;https://ae01.alicdn.com/kf/Sdc3b4c1806374367856c02f1be734b88F.jpg;https://ae01.alicdn.com/kf/S21d34d094aa84a1a986fa63696d55fc0q.jpg;https://ae01.alicdn.com/kf/Sbfcb690f74914cda981fce18337c2247A.jpg;https://ae01.alicdn.com/kf/Sf9c563499e0c482282d97bab70fa003aq.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 1,
+    "package_length": 16,
+    "gross_weight": "0.120",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013322715919,
+    "sub_product_id": "{\"US\":3256813136401167}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Funny Old Man Ski Mask Realistic Face Balaclava Summer Winter 3D Printed Full Face Mask for Skiing Snowboarding Outdoor Sports\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S95d2982af27044b2b8da96905161aafan.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S058fb356097f40d39bb9f97d75bbfe1cu.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S21d34d094aa84a1a986fa63696d55fc0q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc3b4c1806374367856c02f1be734b88F.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6aee5be8321d4650a252cd8e549a4f25d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbfcb690f74914cda981fce18337c2247A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf9c563499e0c482282d97bab70fa003aq.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb551f5c7d46a47169440e605d55c965bh.jpg\",\"style\":{\"width\":446,\"height\":471}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27611aa8a89844829d86e4bccbc501bb8.jpg\",\"style\":{\"width\":458,\"height\":475}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9487a47c4a9a466f9e363d4ffd7ea2bbj.jpg\",\"style\":{\"width\":461,\"height\":486}}}]}",
+    "subject": "Funny Old Man Ski Mask Realistic Face Balaclava Winter Cycling Windproof Warm Face Mask for Skiing Snowboarding Outdoor Sports",
+    "evaluation_count": "0",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 154101,
+    "product_id": 1005013322715919,
+    "detail": "<p><kse:widget data-widget-type=\"customText\" id=\"1005000026842801\" type=\"relation\"></kse:widget></p><p style=\"text-align:center\" align=\"center\"><span style=\"color:rgb(0, 0, 0);font-size:20px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">Funny Old Man Ski Mask Realistic Face Balaclava Summer Winter 3D Printed Full Face Mask for Skiing Snowboarding Outdoor Sports</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S95d2982af27044b2b8da96905161aafan.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S058fb356097f40d39bb9f97d75bbfe1cu.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S21d34d094aa84a1a986fa63696d55fc0q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc3b4c1806374367856c02f1be734b88F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6aee5be8321d4650a252cd8e549a4f25d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbfcb690f74914cda981fce18337c2247A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf9c563499e0c482282d97bab70fa003aq.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb551f5c7d46a47169440e605d55c965bh.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27611aa8a89844829d86e4bccbc501bb8.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9487a47c4a9a466f9e363d4ffd7ea2bbj.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 23399620951,
+      "attr_name": "Feature",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 200008820,
+      "attr_name": "Material",
+      "attr_value": "Artificial Silk"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014107,
+      "attr_name": "Type",
+      "attr_value": "Storage Bags"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105195905,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "4.2",
+    "store_name": "YiLiZe Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.1"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d6a517945688304133460",
+  "_trace_id_": "2101611117945688304126799e0fa3"
+ }
+}

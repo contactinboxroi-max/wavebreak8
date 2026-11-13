@@ -5,14 +5,12 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:200004889#A",
-      "offer_sale_price": "4.75",
+      "offer_sale_price": "5.39",
       "sku_id": "12000061000884943",
-      "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "10.80",
-      "buy_amount_limit_set_by_promotion": "1",
-      "offer_bulk_sale_price": "4.75",
+      "sku_price": "10.78",
+      "offer_bulk_sale_price": "5.39",
       "sku_available_stock": 97,
       "id": "14:200004889#A",
       "ae_sku_property_dtos": {
@@ -30,14 +28,12 @@
      },
      {
       "sku_attr": "14:173#D",
-      "offer_sale_price": "4.85",
+      "offer_sale_price": "5.49",
       "sku_id": "12000061000884946",
-      "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "11.02",
-      "buy_amount_limit_set_by_promotion": "1",
-      "offer_bulk_sale_price": "4.85",
+      "sku_price": "10.98",
+      "offer_bulk_sale_price": "5.49",
       "sku_available_stock": 99,
       "id": "14:173#D",
       "ae_sku_property_dtos": {
@@ -55,14 +51,12 @@
      },
      {
       "sku_attr": "14:365458#E",
-      "offer_sale_price": "4.75",
+      "offer_sale_price": "5.39",
       "sku_id": "12000061000884947",
-      "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
       "sku_price": "10.80",
-      "buy_amount_limit_set_by_promotion": "1",
-      "offer_bulk_sale_price": "4.75",
+      "offer_bulk_sale_price": "5.39",
       "sku_available_stock": 100,
       "id": "14:365458#E",
       "ae_sku_property_dtos": {
@@ -80,14 +74,12 @@
      },
      {
       "sku_attr": "14:771#B",
-      "offer_sale_price": "4.75",
+      "offer_sale_price": "5.39",
       "sku_id": "12000061000884944",
-      "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
       "sku_price": "10.80",
-      "buy_amount_limit_set_by_promotion": "1",
-      "offer_bulk_sale_price": "4.75",
+      "offer_bulk_sale_price": "5.39",
       "sku_available_stock": 100,
       "id": "14:771#B",
       "ae_sku_property_dtos": {
@@ -105,14 +97,12 @@
      },
      {
       "sku_attr": "14:193#C",
-      "offer_sale_price": "4.75",
+      "offer_sale_price": "5.39",
       "sku_id": "12000061000884945",
-      "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
       "sku_price": "10.80",
-      "buy_amount_limit_set_by_promotion": "1",
-      "offer_bulk_sale_price": "4.75",
+      "offer_bulk_sale_price": "5.39",
       "sku_available_stock": 98,
       "id": "14:193#C",
       "ae_sku_property_dtos": {
@@ -176,7 +166,7 @@
       "attr_name_id": 400000603,
       "attr_value_id": 23399591357,
       "attr_name": "High-concerned chemical",
-      "attr_value": "none"
+      "attr_value": "None"
      },
      {
       "attr_name_id": 219,
@@ -202,7 +192,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "212a6b7f17936083379547837",
-  "_trace_id_": "2141149b17936083379527263e0e9c"
+  "request_id": "213ba8d017945687833363704",
+  "_trace_id_": "21013cc617945687833344332e0fc5"
  }
 }

@@ -10,7 +10,7 @@
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "7.76",
+      "sku_price": "7.75",
       "buy_amount_limit_set_by_promotion": "1",
       "offer_bulk_sale_price": "3.49",
       "sku_available_stock": 5,
@@ -35,7 +35,7 @@
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "7.76",
+      "sku_price": "7.75",
       "buy_amount_limit_set_by_promotion": "1",
       "offer_bulk_sale_price": "3.49",
       "sku_available_stock": 5,
@@ -60,7 +60,7 @@
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "7.76",
+      "sku_price": "7.75",
       "buy_amount_limit_set_by_promotion": "1",
       "offer_bulk_sale_price": "3.49",
       "sku_available_stock": 5,
@@ -85,10 +85,10 @@
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "7.76",
+      "sku_price": "7.75",
       "buy_amount_limit_set_by_promotion": "1",
       "offer_bulk_sale_price": "3.49",
-      "sku_available_stock": 5,
+      "sku_available_stock": 4,
       "id": "14:193#02",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -106,6 +106,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S474ecc205d754caeada9e85050460237x.jpg",
+       "ali_member_id": 6001339434,
+       "media_id": 5000638494505,
+       "media_url": "https://video.aliexpress-media.com/play/5000638494505.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/S34ce3b22aad04110b15807c78bd027f6g.png;https://ae01.alicdn.com/kf/S5f708f6718f44cbb83135d0869571485Z.png;https://ae01.alicdn.com/kf/S21d7380368e44f4c9100488f7d6bdfb7U.png;https://ae01.alicdn.com/kf/Sa306a7ba254c4e499f3c017ad2c910efP.png;https://ae01.alicdn.com/kf/Sd5876dc00f8840e5a44e7690e07d8faco.png;https://ae01.alicdn.com/kf/Sc3a97792be644389af7fc1a1a308cdf9d.png"
    },
    "package_info_dto": {
@@ -127,10 +139,10 @@
    "ae_item_base_info_dto": {
     "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Is the old man face actually realistic and funny? \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Yes, it's ultra-realistic and hilarious! The vivid full-face print creates an eye-catching look. It stands out instantly for anyone wanting a funny, prank-style appearance. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Does this fit well with ski helmets and goggles? \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Absolutely. It fits with ski helmets, cycling helmets, and winter goggles. The full-face and neck coverage design works for skiing, snowboarding, and motorcycling. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Is this old man mask good for Halloween cosplay and parties? \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Definitely! It's a huge hit for Halloween cosplay, holiday parties, festival dress-up, and street performances. The funny old man design makes you the center of attention. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Would this funny make a nice present for friends? \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Yes, it's a hilarious and unique present! Suits skiers, snowboarders, prank lovers, or cosplay fans. Works for Christmas, birthdays. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Is this full face comfortable for long-time wearing? \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Yes, it's made of stretch soft fabric that is lightweight and skin-friendly. It provides a snug, comfortable fit for all-day wear during outdoor sports or parties.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9397cb3286514574ab1b7b3ca4e946afC.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3b2b94fa4f7241f9ab90da42e3b9fefez.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7359a1bf678444458579919ccb7ca9dfd.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se45077f7adb64357bd9830a9ce35fb92p.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd61ddc67988244ff942224176ab54ea4T.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8bb088bdab6f42af93ef4f4d2e3c351dw.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf82cc9d17e294fb6a6de0c9fd306f7e6S.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scc2724157a4247eb8c39eb00cfa9f6c5F.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbe3c479cbe6a4fd19fd5bac2c253b69dH.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S86e0c3f6af094116aa499b00dc43a111H.png\",\"style\":{\"width\":1464,\"height\":600}}}]}",
     "subject": "Funny Old Man Ski Mask Realistic Face Balaclava Summer Winter 3D Printed Full Face Mask for Skiing Snowboarding Outdoor Sports",
-    "evaluation_count": "0",
-    "sales_count": "6",
+    "evaluation_count": "1",
+    "sales_count": "7",
     "product_status_type": "onSelling",
-    "avg_evaluation_rating": "0.0",
+    "avg_evaluation_rating": "3.0",
     "separated_listing": false,
     "currency_code": "CNY",
     "sl_product": false,
@@ -157,7 +169,7 @@
       "attr_name_id": 400000603,
       "attr_value_id": 23399591357,
       "attr_name": "High-concerned chemical",
-      "attr_value": "none"
+      "attr_value": "None"
      },
      {
       "attr_name_id": 200009715,
@@ -207,7 +219,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "2141138a17936082876662687",
-  "_trace_id_": "214114e317936082876651918e0e65"
+  "request_id": "2151e81a17945687509574309",
+  "_trace_id_": "212a7b8d17945687509556860e0e3f"
  }
 }
