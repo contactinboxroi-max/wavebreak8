@@ -3283,3 +3283,21 @@ rival's price line". Done on the DRAFT only (`cloudflare/pages/drafts/daughter.h
   any, so none can misdescribe what ships. Higgsfield's price: $0.731 for the five ($0.147 + 4 x $0.146). Waiting
   for the owner's yes to that amount; `reels/ads/own-page/page/make.py` cannot pay before it (CAP 0).
 The record: `product data/daughter_necklace_lookalikes_2026-11-13.json`.
+
+## 2026-11-13, 07:57 UTC: necklace draft, third pass (owner: say "this necklace"; drop the no-photos line; "yes images, test 1 with people and necklace first")
+- **"This necklace":** done, on a narrower count. Of the 18 listings the picture search matched, 7 state the same
+  metal as our supplier's record (copper); the other 11 state stainless steel. Only the 7 are counted now: 361
+  ratings (307 at 5 stars, 35 at 4, 8 at 3, 2 at 2, 9 at 1), average 4.74 (1712 / 361 = 4.7424). The star line reads
+  "4.74 from 361 buyer ratings of this necklace at other sellers". Claude's ground for the word: the same pendant by
+  eye and the same stated metal; the same factory is still not proven. The first count (all 18: 478 ratings, 4.72)
+  is kept in the record.
+- **Buyers' photos:** now four photos by four different buyers of one of those 7 listings (328 ratings, its card
+  says MOM), with one of those buyers' words. The line "it has no buyer photos of its own yet" is gone, as the
+  owner said. Still on the page, in the small print under the offer: "This necklace is new in our shop and has no
+  reviews of its own yet." The owner was told it is there.
+- **AI pictures:** the owner said yes to the pictures ($0.731 shown) and asked for one test with people and the
+  necklace first. Made: `reels/ads/own-page/page/wears_a.png`, $0.161, from the listing's own pendant picture: a
+  daughter wearing the necklace, her dad beside her, Christmas tree behind. Looked at up close: the pendant keeps
+  its love knot shape and silver color and is about fingertip size. Sent to the owner. $0.570 of the yes is left;
+  nothing more is made until the owner has seen the test.
+Nothing is published.

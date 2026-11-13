@@ -1,5 +1,5 @@
 {
- "_note": "Lifestyle pictures for the necklace page's new look (owner, 2026-11-13: \"new lifestyle pictures (AI-made) for each section\"). People and moments only: NO necklace, pendant or readable card in any of them, so no picture can misdescribe what ships (the rule of reels/ads/own-page/make_ai.py). Each is shown on the page with the words AI-made picture. NOT MADE until the owner says yes to the price.",
+ "_note": "Lifestyle pictures for the necklace page's new look (owner, 2026-11-13: \"new lifestyle pictures (AI-made) for each section\", then \"yes images, test 1 with people and necklace first and show me\"). The first five scenes show people only. 'wears' is the owner's test: people AND the necklace, made from the listing's own pendant picture, so it must be checked by eye against that picture before it goes on the page (shape, silver color, true size). Each is shown on the page with the words AI-made picture.",
  "STYLE": "Style: candid photo taken on a phone, not posed, slightly soft focus, light grain, ordinary real people in an ordinary American home, natural skin and real textures, warm natural light, not glossy, not 3D, no beauty lighting. No readable text, letters, logos or brand marks anywhere in the picture. No necklace, pendant or other jewelry is visible on anyone or anywhere. Square-ish portrait shape, 3:4, the people in the middle of the frame.",
  "reads": {
   "section": "What went right: She remembers the words, not the necklace",
@@ -20,5 +20,15 @@
  "parcel": {
   "section": "What went wrong, 4: Know when it comes",
   "scene": "A man of about 58 with short grey hair, in a plain brown winter jacket, stands on the front step of an ordinary suburban house on a grey December afternoon, a plain green wreath with a red bow on the door behind him. He has just picked up a small plain padded grey mailer from the doormat and looks down at it in his hands with a relieved smile. The mailer has no label and no writing on it. A little snow lies on the edge of the step."
+ },
+ "PENDANT": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/PKYAAeSwPWJq7u19/$_1.PNG?set_id=8800005007",
+ "STYLE_PRODUCT": "Style: candid photo taken on a phone, not posed, slightly soft focus on the background, light grain, ordinary real people in an ordinary American home, natural skin and real textures, warm natural light, not glossy, not 3D, no beauty lighting. No readable text, letters, logos or brand marks anywhere in the picture. The only jewelry in the picture is the one necklace from picture 1. Portrait shape, 3:4, the people in the middle of the frame.",
+ "wears": {
+  "section": "TEST, owner 2026-11-13: people and the necklace",
+  "refs": [
+   "PENDANT"
+  ],
+  "open": "Picture 1 is a real product held on a hand: a love knot pendant necklace. The pendant is two interlocking silver colored loops, each set with a row of small clear stones, around one round clear center stone, hanging on a thin silver colored cable chain. The whole pendant is small, about 0.62 inch (16 mm) across, about the width of a fingertip.",
+  "scene": "Make ONE new photograph: Christmas morning in an ordinary family living room, the warm glow of a decorated tree soft in the background. A woman of about 25 with brown hair in a loose ponytail sits on the sofa in a plain cream sweater with an open round neckline. She is wearing the necklace from picture 1: the thin silver colored chain around her neck and the small love knot pendant resting on her skin just below her collarbones, in sharp focus, exactly the shape and silver color of picture 1 and no bigger than her fingertip. She touches the chain lightly beside the pendant with two fingers and looks down toward it, her eyes wet, smiling. On her lap sits a small open square gift box, black inside, empty. Next to her sits her father, a man of about 58 with short grey hair and a plain navy sweater, watching her with a quiet proud smile. Framed from the waist up so that the pendant is clearly seen."
  }
 }

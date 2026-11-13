@@ -1,11 +1,12 @@
 """Lifestyle pictures for the necklace page's new look (cloudflare/pages/drafts/daughter.html), on Higgsfield's
 marketing-studio/image. Owner, 2026-11-13: "new lifestyle pictures (AI-made) for each section".
 
-People and moments only: no necklace and no readable card in any of them, so no picture can misdescribe what
-ships. Each picture is one paid request from the owner's prepaid balance. CAP is the owner's yes: the script adds
-up what this folder's spend.json already holds and stops before a picture that would pass it. CAP is 0 until
-the owner says yes to a price; raise it only to the amount of that yes. The key is read from the environment or
-.env, never printed.
+Five scenes show people and moments only: no necklace and no readable card, so they cannot misdescribe what
+ships. "wears" is the owner's test with the necklace in it, made from the listing's own pendant picture: check it
+by eye against that picture before it goes on the page. Each picture is one paid request from the owner's prepaid
+balance. CAP is the owner's yes: the script adds up what this folder's spend.json already holds and stops before a
+picture that would pass it. Raise it only to the amount of a new yes. The key is read from the environment or .env,
+never printed.
 
     python reels/ads/own-page/page/make.py price          free: the price of each picture
     python reels/ads/own-page/page/make.py reads a        one paid picture, saved as reads_a.png
@@ -29,15 +30,18 @@ if not (os.environ.get("HIGGSFIELD_API_KEY") or os.environ.get("HF_KEY")):
 import higgsfield_video as hv
 
 MODEL = "marketing-studio/image"
-CAP = 0.0         # no yes yet (2026-11-13): nothing can be paid for
+CAP = 0.731       # owner, 2026-11-13: "yes images" to $0.731 in all; "test 1 with people and necklace first and show me"
 SPEND = HERE / "spend.json"
 P = json.loads((HERE / "prompts.json").read_text(encoding="utf-8"))
 SHOTS = [k for k, v in P.items() if isinstance(v, dict)]
 
 
 def args(shot):
-    return {"prompt": P[shot]["scene"] + "\n\n" + P["STYLE"],
-            "quality": "high", "resolution": "1k", "aspect_ratio": "3:4", "enhance_prompt": False}
+    s = P[shot]
+    base = {"quality": "high", "resolution": "1k", "aspect_ratio": "3:4", "enhance_prompt": False}
+    if s.get("refs"):   # a picture with the necklace in it: made from the listing's own pendant picture
+        return {"prompt": s["open"] + "\n\n" + s["scene"] + "\n\n" + P["STYLE_PRODUCT"], "image_urls": [P[r] for r in s["refs"]], **base}
+    return {"prompt": s["scene"] + "\n\n" + P["STYLE"], **base}
 
 
 def spent():
