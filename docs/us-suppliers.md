@@ -293,7 +293,8 @@ Service and ShipMonk, returns cost, whether the owner's Amazon account is usable
     listing's price. Its picture says "ready to ship from overseas warehouse, fast delivery 3-7 days, 1 piece
     available"; postage reads "to be negotiated". So Fanpeng has a US warehouse; whether it will put the
     realistic old man faces in it was not asked (a message to a supplier needs the owner's yes and an Alibaba
-    account).
+    account). **Owner's verdict on the 12 pictures, 2026-11-13: "oh... these are terrible".** Do not propose
+    these 12 designs for a listing; the only use left for this lead is the question about the realistic faces.
   - **Alibaba sellers registered in the US** that came up for "ship from USA" searches (A PLUS TECHNOLOGIES,
     Regal three LLC, Jersiz LLC, IADAM INTERNATIONAL, Ubit Sports Goods, SWIFTSTOCK) sell plain or knitted
     balaclavas, no old man face. Party Fun Global Inc sells a celebrity face balaclava, minimum 200, origin
