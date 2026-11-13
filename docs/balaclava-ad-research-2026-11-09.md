@@ -282,3 +282,11 @@ What could be read from a cloud session, and what could not:
   under 100 sold. Shipping cost and delivery time were not read.
 - **What it means:** the mask sells on TikTok Shop, and far under our page's prices ($18.00 one, $39.99 three).
   The page's rival line compares with an advertiser at $47.88 delivered; it does not mention TikTok Shop.
+
+## 2026-11-13: three TikTok videos of the old man masks, sent by the owner and watched (`docs/instagram-saves.md` rows 141 to 143)
+819,900 views (a building site crew), 384,300 (fishing), 7,561 (skiing). What all three share: one pop song, no
+voice, no price; a moment where the mask goes on or comes off; and a group of three to five in masks as the last
+picture. What differs is only the place. The two big ones are not on a ski slope, and both carry a shop listing's
+title as their caption, so they are likely sellers' posts and their views may be paid (Claude's reading). The
+two with words use one line: "POV: you found (or bought) the best mask for ...". Not ours to reuse: other
+people's footage and a licensed song.
