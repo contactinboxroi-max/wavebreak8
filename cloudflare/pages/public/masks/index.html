@@ -28,14 +28,14 @@
   .meta .st { color: var(--star); letter-spacing: 2px; }
   .frame { width: 100%; max-width: 400px; aspect-ratio: 1 / 1; object-fit: cover; display: block; margin: 0 auto; border-radius: 4px; background: #111; }
   .film { width: 100%; max-width: 300px; aspect-ratio: 9 / 16; display: block; margin: 0 auto; border-radius: 4px; background: #111; }
-  .cap { font-size: 12px; color: var(--soft); margin: 8px 0 0; text-align: center; }
+  .cap { font-size: 14px; color: var(--soft); margin: 8px 0 0; text-align: center; }
   .lead { font-size: 19px; margin: 24px 0 0; }
   section { padding: 44px 0 0; }
   .num { display: block; font-size: 15px; font-style: italic; color: var(--deep); margin: 22px 0 4px; }
   h2 { font-size: 25px; line-height: 1.25; margin: 0 0 12px; }
   p { margin: 0 0 14px; }
   blockquote { margin: 18px 0; padding: 0 0 0 16px; border-left: 2px solid var(--deep); font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 18px; }
-  blockquote small { display: block; font-family: Arial, Helvetica, sans-serif; font-style: normal; font-size: 12px; color: var(--soft); margin-top: 6px; }
+  blockquote small { display: block; font-family: Arial, Helvetica, sans-serif; font-style: normal; font-size: 14px; color: var(--soft); margin-top: 6px; }
   .stat { font-size: 64px; line-height: 1; color: var(--deep); margin: 0; }
   .stat small { display: block; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: var(--soft); margin-top: 8px; }
   ol.steps { margin: 0 0 14px; padding-left: 22px; }
@@ -53,20 +53,24 @@
   .opt input { accent-color: var(--deep); width: 18px; height: 18px; margin: 0; flex: 0 0 auto; }
   .opt .t { flex: 1; line-height: 1.3; }
   .opt .t b { display: block; font-size: 17px; }
-  .opt small { font-size: 13px; color: var(--soft); }
+  .opt small { font-size: 14px; color: var(--soft); }
   .opt .pr { text-align: right; font-weight: bold; font-size: 19px; color: var(--deep); line-height: 1.2; white-space: nowrap; }
   .opt .pr small { display: block; font-weight: normal; }
   #face { width: 100%; font-size: 16px; padding: 12px 10px; border: 1px solid var(--soft); border-radius: 6px; background: #fff; margin: 0 0 10px; }
   .buy, .go { display: block; background: var(--deep); color: #fff; border-radius: 6px; padding: 17px 10px; font-size: 15px; font-weight: bold; letter-spacing: 1.2px; text-align: center; text-decoration: none; }
   .buy { margin-top: 6px; }
-  .fine { font-size: 13.5px; color: var(--soft); margin: 14px 0 0; }
+  .fine { font-size: 14px; color: var(--soft); margin: 14px 0 0; }
   .fine b { color: var(--ink); }
-  footer { text-align: center; padding: 40px 16px 30px; color: var(--soft); font-size: 13px; }
+  footer { text-align: center; padding: 40px 16px 30px; color: var(--soft); font-size: 14px; }
   footer a { color: var(--deep); }
   .stick { position: fixed; left: 0; right: 0; bottom: 0; background: var(--card); border-top: 1px solid var(--line); padding: 10px 16px; display: flex; align-items: center; justify-content: center; gap: 16px; z-index: 5; }
   .stick .p { font-size: 15px; line-height: 1.25; }
   .stick .p b { display: block; font-size: 17px; color: var(--deep); }
   .stick .go { padding: 13px 20px; font-size: 13px; flex: 0 1 220px; }
+  .next { list-style: none; display: flex; gap: 8px; padding: 0; margin: 14px 0 0; counter-reset: n; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: var(--ink); }
+  .next li { flex: 1; text-align: center; counter-increment: n; line-height: 1.3; }
+  .next li::before { content: counter(n); display: block; width: 28px; height: 28px; line-height: 28px; margin: 0 auto 5px; border-radius: 50%; background: var(--deep); color: #fff; font-weight: bold; }
+  details.fine summary { cursor: pointer; text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -157,8 +161,8 @@
 
     <div class="card">
       <img id="packimg" src="img/pack3.jpg" alt="The faces in the pack you picked">
-      <label class="opt on"><input type="radio" name="pack" value="3" checked><span class="t"><b>3 Pack</b><small>One of each face</small></span><span class="pr">$39.99<small>$13.33 a mask</small></span></label>
-      <label class="opt"><input type="radio" name="pack" value="5"><span class="t"><b>5 Pack</b><small>Adds the laughing grandpa and the stern moustache</small></span><span class="pr">$59.99<small>just under $12.00 a mask</small></span></label>
+      <label class="opt on"><input type="radio" name="pack" value="3" checked><span class="t"><b>3 Pack</b><small>One of each face</small></span><span class="pr">$39.99</span></label>
+      <label class="opt"><input type="radio" name="pack" value="5"><span class="t"><b>5 Pack</b><small>Adds the laughing grandpa and the stern moustache</small></span><span class="pr">$59.99</span></label>
       <label class="opt"><input type="radio" name="pack" value="1"><span class="t"><b>One Mask</b><small>You pick the face</small></span><span class="pr">$18.00</span></label>
       <select id="face" aria-label="Pick the face" hidden>
         <option value="grin">Toothless grin</option>
@@ -168,12 +172,13 @@
         <option value="stern">Stern moustache</option>
       </select>
       <a class="buy" id="buy" data-g="masks-3" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=DLNY5JRL22NKE">GET THE 3 PACK, $39.99 &rarr;</a>
+      <ol class="next"><li>Tap the button</li><li>Pay with PayPal or a card</li><li>It comes to your door</li></ol>
       <p class="fine"><b>Free US shipping. 30 day full refund, and we cover return shipping.</b> Pay with PayPal or a card.</p>
       <p class="fine"><b>Fastest delivery so far: 7 days.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days.</p>
       <p class="fine">The same three faces from a store that advertises them came to $47.88 delivered on November 12, 2026. Here the 3 pack is $39.99.</p>
     </div>
     <p class="fine">In every pack: polyester balaclavas, one size, each with one wide opening for the eyes. The pictures of the faces are studio pictures, and printed colors can vary a little. The cigarette is printed on the fabric. The masks come on their own: no goggles, hat, helmet or jacket.</p>
-    <p class="fine">About the ratings: the newest 200 from buyers of this same mask at our supplier, in all its faces, October 19 to November 10, 2026, read November 12. Most were written in Russian and are shown in translation. Our own shop has 19 positive eBay ratings of 21, under the name wavebreak8.</p>
+    <details class="fine"><summary>About the ratings</summary><p class="fine">the newest 200 from buyers of this same mask at our supplier, in all its faces, October 19 to November 10, 2026, read November 12. Most were written in Russian and are shown in translation. Our own shop has 19 positive eBay ratings of 21, under the name wavebreak8.</p></details>
   </section>
 </main>
 

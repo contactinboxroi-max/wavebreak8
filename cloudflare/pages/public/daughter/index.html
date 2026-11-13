@@ -19,7 +19,7 @@
   .meta { font-size: 14px; color: var(--soft); margin: 0 0 22px; }
   .meta .st { color: var(--star); letter-spacing: 2px; }
   .frame { width: 100%; max-width: 400px; aspect-ratio: 1 / 1; object-fit: cover; display: block; margin: 0 auto; border-radius: 4px; background: #111; }
-  .cap { font-size: 12px; color: var(--soft); margin: 8px 0 0; text-align: center; }
+  .cap { font-size: 14px; color: var(--soft); margin: 8px 0 0; text-align: center; }
   .cap.after { margin-bottom: 26px; }
   .lead { font-size: 19px; margin: 24px 0 0; }
   section { padding: 44px 0 0; }
@@ -27,7 +27,7 @@
   h2 { font-size: 25px; line-height: 1.25; margin: 0 0 12px; }
   p { margin: 0 0 14px; }
   blockquote { margin: 18px 0; padding: 0 0 0 16px; border-left: 2px solid var(--deep); font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 18px; }
-  blockquote small { display: block; font-family: Arial, Helvetica, sans-serif; font-style: normal; font-size: 12px; color: var(--soft); margin-top: 6px; }
+  blockquote small { display: block; font-family: Arial, Helvetica, sans-serif; font-style: normal; font-size: 14px; color: var(--soft); margin-top: 6px; }
   .words { max-width: 400px; margin: 18px auto 0; background: #111; color: #fff; border-radius: 4px; padding: 24px 24px 22px; font-family: Georgia, "Times New Roman", serif; font-size: 16px; line-height: 1.65; }
   .words .sign { display: block; margin-top: 12px; font-style: italic; font-size: 19px; }
   ul { margin: 0 0 14px; padding-left: 22px; }
@@ -47,14 +47,18 @@
   .price small { font-family: Arial, Helvetica, sans-serif; font-size: 15px; color: var(--soft); }
   .was { font-size: 15px; color: var(--soft); margin: 0 0 12px; }
   .buy { display: block; background: var(--deep); color: #fff; border-radius: 6px; padding: 17px 10px; font-size: 15px; font-weight: bold; letter-spacing: 1.2px; text-align: center; text-decoration: none; margin-top: 6px; }
-  .fine { font-size: 13.5px; color: var(--soft); margin: 14px 0 0; }
+  .fine { font-size: 14px; color: var(--soft); margin: 14px 0 0; }
   .fine b { color: var(--ink); }
-  footer { text-align: center; padding: 40px 16px 30px; color: var(--soft); font-size: 13px; }
+  footer { text-align: center; padding: 40px 16px 30px; color: var(--soft); font-size: 14px; }
   footer a { color: var(--deep); }
   .stick { position: fixed; left: 0; right: 0; bottom: 0; background: var(--card); border-top: 1px solid var(--line); padding: 10px 16px; display: flex; align-items: center; justify-content: center; gap: 16px; z-index: 5; }
   .stick .p { font-size: 13px; line-height: 1.25; color: var(--soft); white-space: nowrap; }
   .stick .p b { display: block; font-size: 17px; color: var(--deep); }
   .stick .buy { margin: 0; padding: 13px 20px; font-size: 13px; flex: 0 1 220px; }
+  .next { list-style: none; display: flex; gap: 8px; padding: 0; margin: 14px 0 0; counter-reset: n; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: var(--ink); }
+  .next li { flex: 1; text-align: center; counter-increment: n; line-height: 1.3; }
+  .next li::before { content: counter(n); display: block; width: 28px; height: 28px; line-height: 28px; margin: 0 auto 5px; border-radius: 50%; background: var(--deep); color: #fff; font-weight: bold; }
+  details.fine summary { cursor: pointer; text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -165,13 +169,14 @@
       <p class="price">$29.99 <small>free US shipping</small></p>
       <p class="was">Our eBay price: <s>$34.99</s>. Save $5.00 on this page.</p>
       <a class="buy" id="buy1" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=QBEPSQ5T5VGVN">BUY IT FOR HER, $29.99 &rarr;</a>
+      <ol class="next"><li>Tap the button</li><li>Pay with PayPal or a card</li><li>It comes to your door</li></ol>
       <p class="fine"><b>30 day full refund. We pay return shipping.</b> Pay with PayPal or a card.</p>
       <p class="fine"><b>Fastest delivery so far: 7 days.</b> Please allow up to 17 days.</p>
       <p class="fine">The necklace, the black message card and the gift box. Free US shipping. She loves it, or your money back.</p>
       <p class="fine">Same necklace, same shop. On eBay we pay eBay a fee on every sale. Here we do not pay that fee, so you pay $5.00 less.</p>
       <p class="fine">For comparison: a US gift store sold a love knot necklace on a To My Daughter card, signed Love, Dad, for $59.95 with free shipping on November 13, 2026. Theirs ships from Florida and is white gold finish over stainless steel. Ours is $29.99.</p>
     </div>
-    <p class="fine">About the ratings: 361 buyer ratings of this necklace on 7 other sellers' listings, found by a picture search on November 13, 2026: the same love knot pendant and the same stated metal, on cards with other words. 307 of the 361 gave 5 stars and 9 gave 1 star. This necklace is new in our shop and has no reviews of its own yet. The 100 reviews in the article are a different set: reviews of 13 necklaces sold as a gift for a daughter.</p>
+    <details class="fine"><summary>About the ratings</summary><p class="fine">361 buyer ratings of this necklace on 7 other sellers' listings, found by a picture search on November 13, 2026: the same love knot pendant and the same stated metal, on cards with other words. 307 of the 361 gave 5 stars and 9 gave 1 star. This necklace is new in our shop and has no reviews of its own yet. The 100 reviews in the article are a different set: reviews of 13 necklaces sold as a gift for a daughter.</p></details>
   </section>
 </main>
 
