@@ -2325,7 +2325,9 @@
    "what": "Mask page: ask the owner for the $18.00 test payment and read what it proves",
    "why": "The page went live 2026-11-12 with three PayPal buttons no payment has gone through. Asked to pay the test that night, the owner said 'Later'. Until it is done three things are unproven: that PayPal's receipt names the face a buyer picked, that the buyer lands on the thank-you page, and that Meta's tracker counts a purchase. No ad should start before it.",
    "then": "Ask once a day, in the daily message. The steps given to the owner: open wavebreak8.pages.dev/masks, Pick Your Pack, One Mask, face Stern moustache (the last in the menu), GET ONE MASK, pay as for the necklace test, land on the thank-you page. Then ask for: whether the thank-you page showed; a screenshot of the payment in PayPal's Activity as the seller (does it say Face: Stern moustache, does it show the shipping address, the fee, available or on hold); then the owner refunds it. Read the tracker after: python -c with meta_ad.get('1117156737882380/stats', aggregation='event') should show a Purchase. If the receipt does not name the face, the one mask button must become five buttons, one a face, before any ad. Write what was seen into product data/own_page_masks.json (paypal.buttons and money, with the real fee) and docs/owner-decisions.md, then mark done.",
-   "repeat_days": 1
+   "repeat_days": 1,
+   "done": true,
+   "outcome": "Not done, by the owner's choice. Owner, 2026-11-13, after the mask page ads were switched on and being asked once more: \"I trust paypal to work\". So three things stay unproven until the first real sale: that PayPal's receipt names the face a one mask buyer picked, that the buyer lands on the thank-you page, and that Meta's tracker counts a purchase. On the first sale from the page, ask the owner for the PayPal receipt and read the tracker."
   },
   {
    "id": "necklace-page-new-look",
@@ -2343,7 +2345,8 @@
    "goal": "profit",
    "what": "Masks: re-read One Cart Market Store's price and delivery quote (AliExpress 3256813186222034, our three faces as options A, B, C) against the current supplier and EIEI Store, and tell the owner whether it now quotes 7 days",
    "why": "Owner, 2026-11-13: \"find me the cheapest 7 days minimum supplier or suppliers that cover our masks\". That day One Cart was the cheapest for the 3 pack ($9.72 at its sale price, $10.58 at the price the AliExpress feed gave, against $13.72 now) but quoted 9 to 15 days; an earlier read of it said 7 to 12. Its sale ends 2026-11-19 and its moustache option had 46 in stock.",
-   "then": "If it quotes 7 days or fewer as its fastest and holds stock of all three, show the owner the switch as a card (docs/us-suppliers.md, the 2026-11-13 section). If not, say so and keep the current supplier."
+   "then": "If it quotes 7 days or fewer as its fastest and holds stock of all three, show the owner the switch as a card (docs/us-suppliers.md, the 2026-11-13 section). If not, say so and keep the current supplier.",
+   "repeat_days": null
   },
   {
    "id": "mask-page-ads-daily-read",
@@ -2351,7 +2354,8 @@
    "goal": "profit",
    "what": "Read the three mask page ads every day once the owner has switched them on (campaign 120252255240240383, built PAUSED 2026-11-13)",
    "why": "Owner, 2026-11-13: \"Let's run the balaclava ad\", \"Start today\". $10 a day for each of three ads, 5 days, 474.45 shekels in all (about $150), to wavebreak8.pages.dev/masks. Dial META_AD: Claude reads the results daily and pauses at the stop rule; only the owner switches on. The owner was told that day that the $18.00 test payment on the mask page was still not done (calendar mask-page-test-payment), that the run overlaps the necklace page test until 2026-11-16 18:00 UTC, and that the 3 pack does not pass the ad margin rule ($24.43, 2.57 times). SWITCHED ON by the owner 2026-11-13, read 16:25 UTC: campaign, three ad sets and the film ad ACTIVE (film in Meta's processing); the two still ads were still PAUSED at the ad level (pending review) and the owner was told to switch those two on. The $18.00 test payment was still not done. Read again 16:27 UTC: all three ads ACTIVE (the film running, the two stills in Meta's processing).",
-   "then": "python meta_ad.py status 120252255240240383 first: if still PAUSED, tell the owner the ads are waiting to be switched on, and stop. If running: python meta_ad.py read 120252255240240383 and python meta_ad.py stop-check reels/ads/balaclava-3pack/meta_spec_page.json; read PayPal sales of the page with the owner; report spend, clicks, cost per click per ad and any sale in plain words. Stop rule in the spec (_stopRule): 474.45 shekels in all, the end date 2026-11-18 17:00 UTC, or at once on any PayPal notice about a business account or a limit. If Meta rejected the film or the three faces still for the cigarette face, tell the owner: the gift still is the agreed stand-in on the owner's word. Repeat daily until 2026-11-19, then report the whole run."
+   "then": "python meta_ad.py status 120252255240240383 first: if still PAUSED, tell the owner the ads are waiting to be switched on, and stop. If running: python meta_ad.py read 120252255240240383 and python meta_ad.py stop-check reels/ads/balaclava-3pack/meta_spec_page.json; read PayPal sales of the page with the owner; report spend, clicks, cost per click per ad and any sale in plain words. Stop rule in the spec (_stopRule): 474.45 shekels in all, the end date 2026-11-18 17:00 UTC, or at once on any PayPal notice about a business account or a limit. If Meta rejected the film or the three faces still for the cigarette face, tell the owner: the gift still is the agreed stand-in on the owner's word. Repeat daily until 2026-11-19, then report the whole run.",
+   "repeat_days": 1
   }
  ]
 }
