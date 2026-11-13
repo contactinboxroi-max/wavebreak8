@@ -299,9 +299,18 @@ Service and ShipMonk, returns cost, whether the owner's Amazon account is usable
     Regal three LLC, Jersiz LLC, IADAM INTERNATIONAL, Ubit Sports Goods, SWIFTSTOCK) sell plain or knitted
     balaclavas, no old man face. Party Fun Global Inc sells a celebrity face balaclava, minimum 200, origin
     Zhejiang: a different product.
-  - **AliExpress signed in: not done.** The owner's AliExpress opens with delivery to Israel, where Ships From
-    offers Israel, Turkey and China only. Reading it for the US means switching the delivery country to the
-    United States in the owner's browser, a settings change left for the owner's yes.
+  - **AliExpress signed in, "Shipping from: United States" switched on (owner: "Yes, run it", after the owner
+    set the site to the US, delivery to a US town, prices in dollars): no old man mask in US stock.**
+    "old man balaclava": page 1 holds 17 listings, all plain or fleece balaclavas, two cat hoods and a skull
+    print. Page 2 shows three old man listings (3256813211474296 at $2.32, 3256813230677691 at $3.49,
+    3256813239121247 at $3.19 for one, with 2 and 3 packs), but each was opened: none has a Ships From choice and
+    each shows delivery Nov 22 to 28, 9 to 15 days. They are China stock that the site adds under the filtered
+    results. "old man ski mask": 47 listings, plain balaclavas, costume masks, and 17 printed "funny face" or
+    "celebrity face" head covers, most titled mesh; no old man title. One of those was opened (3256812257239676, a 2 pack at
+    $7.52): it does ship from the United States ("Local+", fastest delivery in 6 days, 66.2% within 6 days), but
+    it is a different product: see-through mesh over the whole face with no eye opening, printed with the faces
+    of real famous people. So a true US stock listing is marked on its page, and the old man listings are not.
+    Not read: page 2 of the second search, and the other 16 mesh listings one by one.
   - **Spocket, Zendrop, TopDawg, Syncee: nothing read.** Spocket and Zendrop open a login page, TopDawg sends a
     search to its home page (catalogue behind sign-up), Syncee's search returned its own 404 page.
   - **How it was read:** CJ's "verify you are human" check refuses the built-in browser ("Bot behavior
