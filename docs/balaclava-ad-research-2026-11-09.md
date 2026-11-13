@@ -263,3 +263,22 @@ with other masks, material given as Dralon, "7-15 business days".
   Viqzen 2582436135551765; Pawfect House 1399368865067018.
 - Store pages: luxarmy.store/products/ski-mask, rodentlab.com/products/funny-face-ski-mask-winter.
 - Supplier reviews: `product data/review_watch.json`, product 3256813129266143, read 2026-11-02.
+
+## 2026-11-13: TikTok read for the old man masks (owner: "Do you have access to TikTok ads or viral videos", "The old man masks")
+What could be read from a cloud session, and what could not:
+- **TikTok videos and TikTok's ad library: not readable.** The discover pages
+  (`tiktok.com/discover/funny-realistic-face-ski-mask-3d-novelty-old-man-balaclava`, `.../grandpa-with-ski-mask`,
+  `.../old-man-funny-3d-face-print-neck-coverage-realistic-winter-balaclava-face-mask-review`) and
+  `tiktok.com/product/papa-face-cover` answer with an empty page to a plain reader; reading them with the browser
+  was refused by this session's safety check. vidIQ, which can search and watch TikTok, holds 0 credits until
+  2026-12-03. YouTube's search key is not in this session.
+- **Search snippets only (not seen by Claude):** TikTok's discover page says buyers use the mask for pranks, one
+  being to ask for a senior discount at a hotel; a seller named newyorkmode.usa is shown with a video at about
+  3.9M views. Neither was opened.
+- **TikTok Shop, read in full** (`shop.tiktok.com/us/k/old-man-ski-mask`, 25 products, all old man face masks, no
+  seller names shown): a 3 pack at $5.59 with 778 sold (4.7); singles at $9.99 with 364 sold (4.4), $10.99 with
+  348 sold (4.3), $10.99 with 306 sold (4.3), $12.99 with 182 sold (rated 1.0), $7.99 with 167 sold; one listing
+  shows $69.99 and 12.0K sold (4.3), a price that does not fit the rest and was not opened. Most others show
+  under 100 sold. Shipping cost and delivery time were not read.
+- **What it means:** the mask sells on TikTok Shop, and far under our page's prices ($18.00 one, $39.99 three).
+  The page's rival line compares with an advertiser at $47.88 delivered; it does not mention TikTok Shop.
