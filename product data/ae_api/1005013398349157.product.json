@@ -1,0 +1,199 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:504#02",
+      "offer_sale_price": "4.65",
+      "sku_id": "12000061033539764",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.29",
+      "offer_bulk_sale_price": "4.65",
+      "sku_available_stock": 2,
+      "id": "14:504#02",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "BROWN",
+         "sku_image": "https://ae01.alicdn.com/kf/S247601422092451da450d4154960ff8aA.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "02",
+         "property_value_id": 504,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1202#03",
+      "offer_sale_price": "4.65",
+      "sku_id": "12000061033539765",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.29",
+      "offer_bulk_sale_price": "4.65",
+      "sku_available_stock": 1,
+      "id": "14:1202#03",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S41e361c1529d43308d3d7831ffef1818E.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "03",
+         "property_value_id": 1202,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1254#07",
+      "offer_sale_price": "4.62",
+      "sku_id": "12000061033539766",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.23",
+      "offer_bulk_sale_price": "4.62",
+      "sku_available_stock": 5,
+      "id": "14:1254#07",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/Saa53797ecf93498da8881384cb0f0a32N.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "07",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:34088429#11",
+      "offer_sale_price": "4.59",
+      "sku_id": "12000061033539767",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.19",
+      "offer_bulk_sale_price": "4.59",
+      "sku_available_stock": 4,
+      "id": "14:34088429#11",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Lvory",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa3817348c04b442c90a3430ff88289fbD.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "11",
+         "property_value_id": 34088429,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfd75eab9bef24a70b4dc3e9993bda85ca.jpg",
+       "ali_member_id": 2671801499,
+       "media_id": 5000643512320,
+       "media_url": "https://video.aliexpress-media.com/play/5000643512320.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S5029f992c7bf4bd2bdbe79669c9289bdq.jpg;https://ae01.alicdn.com/kf/S8cc90107cc7b4dccbfb3aeb71ac803e5S.jpg;https://ae01.alicdn.com/kf/S1616c9a08a444e34bbd71015bba27be1Q.png;https://ae01.alicdn.com/kf/Se0ac7f100cbf4466a17df1a74c8f246fM.jpg;https://ae01.alicdn.com/kf/S7d8097fdc6264572bbfa659979b8065aI.jpg;https://ae01.alicdn.com/kf/S9f12a0a8ccc9400e80470f84df21177cy.png"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 5,
+    "package_length": 19,
+    "gross_weight": "0.044",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013398349157,
+    "sub_product_id": "{\"US\":3256813212034405}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Is the old man face actually realistic and funny? \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Yes, it's ultra-realistic and hilarious! The vivid full-face print creates an eye-catching look. It stands out instantly for anyone wanting a funny, prank-style appearance. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Does this fit well with ski helmets and goggles? \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Absolutely. It fits with ski helmets, cycling helmets, and winter goggles. The full-face and neck coverage design works for skiing, snowboarding, and motorcycling. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Is this old man mask good for Halloween cosplay and parties? \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Definitely! It's a huge hit for Halloween cosplay, holiday parties, festival dress-up, and street performances. The funny old man design makes you the center of attention. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Would this funny make a nice present for friends? \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Yes, it's a hilarious and unique present! Suits skiers, snowboarders, prank lovers, or cosplay fans. Works for Christmas, birthdays. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Is this full face comfortable for long-time wearing? \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Yes, it's made of stretch soft fabric that is lightweight and skin-friendly. It provides a snug, comfortable fit for all-day wear during outdoor sports or parties.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S97b3cb6901b741c7be1f674401969bfeK.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sda9dfec438274e7fb63ee1ec5f51a120C.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S01a1846a15244f83852354520c67648d2.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S77a0fc3efcfb4e4c80d2956877a7da62F.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se11712368b93473b804b67c8a3e7f455a.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se399211dffab475eaf27f09f5b1fab766.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S07854617c740477aa92f6dd6db18de294.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se83dbe4bd03f4cb49672d98beb9657d0e.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sad969acd81d843a1801a732ed9925ba2d.png\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3e3aa873326b4f219301056dada07206B.png\",\"style\":{\"width\":1464,\"height\":600}}}]}",
+    "subject": "Funny 3d Balaclava Men Cosplay Realistic Old Man Face Cover Halloween Full Head Mask Novelty Party Protection Hood Outdoor 2026",
+    "evaluation_count": "3",
+    "sales_count": "21",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201172604,
+    "product_id": 1005013398349157,
+    "detail": "<p>Is the old man face actually realistic and funny?</p><p>Yes, it&#x27;s ultra-realistic and hilarious! The vivid full-face print creates an eye-catching look. It stands out instantly for anyone wanting a funny, prank-style appearance.</p><p>Does this fit well with ski helmets and goggles?</p><p>Absolutely. It fits with ski helmets, cycling helmets, and winter goggles. The full-face and neck coverage design works for skiing, snowboarding, and motorcycling.</p><p>Is this old man mask good for Halloween cosplay and parties?</p><p>Definitely! It&#x27;s a huge hit for Halloween cosplay, holiday parties, festival dress-up, and street performances. The funny old man design makes you the center of attention.</p><p>Would this funny make a nice present for friends?</p><p>Yes, it&#x27;s a hilarious and unique present! Suits skiers, snowboarders, prank lovers, or cosplay fans. Works for Christmas, birthdays.</p><p>Is this full face comfortable for long-time wearing?</p><p>Yes, it&#x27;s made of stretch soft fabric that is lightweight and skin-friendly. It provides a snug, comfortable fit for all-day wear during outdoor sports or parties.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S97b3cb6901b741c7be1f674401969bfeK.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sda9dfec438274e7fb63ee1ec5f51a120C.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S01a1846a15244f83852354520c67648d2.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S77a0fc3efcfb4e4c80d2956877a7da62F.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se11712368b93473b804b67c8a3e7f455a.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se399211dffab475eaf27f09f5b1fab766.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S07854617c740477aa92f6dd6db18de294.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se83dbe4bd03f4cb49672d98beb9657d0e.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sad969acd81d843a1801a732ed9925ba2d.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3e3aa873326b4f219301056dada07206B.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102667379,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "AT198 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155f117945697581743880",
+  "_trace_id_": "210152bd17945697581737973e0fce"
+ }
+}

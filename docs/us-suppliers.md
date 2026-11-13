@@ -245,3 +245,15 @@ Service and ShipMonk, returns cost, whether the owner's Amazon account is usable
   - **Reading:** every source that could be read ships this mask from China. A US supplier of it may not exist as a
     wholesale offer; the US route that is known to exist is our own stock in a US warehouse
     (`docs/trust-delivery-plan-2026-11.md`: 60 masks, $197.83, the 3 pack works on paper).
+- **Third pass the same day (owner: "All I asked for was you to find a US supplier"), still none:**
+  - AliExpress under 14 other names (realistic face balaclava, funny face ski mask, missing teeth balaclava,
+    white beard ski mask, grandma face balaclava and others, two pages each): 69 more listings, all 69 ship from
+    CN. With the first pass that is 137 listings and 134 freight answers, every one from China.
+  - eBay, 582 old man mask listings marked as located in the US, read from a New York buyer's view: 4 show
+    arrival within 6 days (trend-world, Colorado, $14.99, 1 available; wholesomebuys24, Pennsylvania, $10.34,
+    1 to 2 available an option, USPS; trendyteoveone, California, $13.79, 1 available an option, UPS Ground).
+    Holders of one or two masks are resellers, not suppliers.
+  - Alibaba (search result summary only, page not read): Guangzhou Fanpeng Commercial And Trading sells the old
+    man 3D printed balaclava at $2.20 to $2.50, minimum 1 or 2 pieces, 1,399 sold; no US location shown.
+  - CJ Dropshipping: no listing of this mask came up in a web search of its site; its own search needs a
+    signed-in account.

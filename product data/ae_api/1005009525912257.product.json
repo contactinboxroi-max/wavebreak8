@@ -1,0 +1,212 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#A",
+      "offer_sale_price": "3.15",
+      "sku_id": "12000049365593268",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.43",
+      "offer_bulk_sale_price": "3.15",
+      "sku_available_stock": 18,
+      "id": "14:29#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S94e4cdc45f464d3485d44f5cb6ed7bb2E.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#B",
+      "offer_sale_price": "3.09",
+      "sku_id": "12000049365593269",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.31",
+      "offer_bulk_sale_price": "3.09",
+      "sku_available_stock": 3,
+      "id": "14:193#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Scf8d09e591b14af3bcb59b026d4dbbdfe.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#C Fleece material",
+      "offer_sale_price": "30.79",
+      "sku_id": "12000061111902513",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "61.58",
+      "offer_bulk_sale_price": "30.79",
+      "sku_available_stock": 16,
+      "id": "14:175#C Fleece material",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa7cc3293fb9740629a8c6d83c067d74eY.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C Fleece material",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sfa9e4b40dec24b8f8920a3f664683db3k.jpg;https://ae01.alicdn.com/kf/S40c2404aa2534dbd8f1eece3822db69bB.jpg;https://ae01.alicdn.com/kf/S7213ef1ce219497399d858e7240256cdo.jpg;https://ae01.alicdn.com/kf/Sbbfb43384ff64748a558487cb118414f3.jpg;https://ae01.alicdn.com/kf/S69a88eae32964ad992277708cb850f1eh.jpg;https://ae01.alicdn.com/kf/S8be00c81c49c43f3b584e8c83a319735P.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 3,
+    "package_length": 25,
+    "gross_weight": "0.021",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009525912257,
+    "sub_product_id": "{\"US\":3256809339597505}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Material: Nylon\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 24*40cm/9.8*15.7in, elastic material suitable for both adults and children\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: as shown in the picture\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Unique design: exquisite printing technology can perfectly fit the contours of the face.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Windproof and warm: The mask uses high-quality windproof materials to effectively prevent cold winds from invading, ensuring you won't feel too cold during outdoor activities or wearing.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Multiple uses: Not only suitable for outdoor sports, but also for cycling, motorcycles, tourism, and other occasions, allowing you to experience comfortable wearing in different environments.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Does not block the line of sight: Mesh material allows you to see while wearing it on your head.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Washable: The printed pattern will not fade after repeated washing.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package includes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1pc Mask\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"hello, guys, thank you for visiting my store.You can contact with us to get more detail of the goods .Have a nice day!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S39cc8752d5f3490cbe1c9bf25217423cq.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Safea29868a6e45be892528d483ee4b4cx.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S94e4cdc45f464d3485d44f5cb6ed7bb2E.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S68aa7808736146ca999a5bfa883b5242b.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8f7df2fd6a6c4c94b7fea6f4e40fb308V.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S410d54c25b6f49499a90653e11ea14e2S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbbfb43384ff64748a558487cb118414f3.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa9e4b40dec24b8f8920a3f664683db3k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S40c2404aa2534dbd8f1eece3822db69bB.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd3d7d78e9ffe44c8b6cd958542b2e641m.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scf8d09e591b14af3bcb59b026d4dbbdfe.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7213ef1ce219497399d858e7240256cdo.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Realistic Mesh Balaclava Mask Full Face Disguise for Role-Play Cosplay Costumes Pranks Breathable Novelty Headwear",
+    "evaluation_count": "1",
+    "sales_count": "7",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000447,
+    "product_id": 1005009525912257,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\">Material: Nylon<br/>Size: 24*40cm/9.8*15.7in, elastic material suitable for both adults and children<br/>Color: as shown in the picture<br/><br/>1. Unique design: exquisite printing technology can perfectly fit the contours of the face.<br/>2. Windproof and warm: The mask uses high-quality windproof materials to effectively prevent cold winds from invading, ensuring you won&#x27;t feel too cold during outdoor activities or wearing.<br/>3. Multiple uses: Not only suitable for outdoor sports, but also for cycling, motorcycles, tourism, and other occasions, allowing you to experience comfortable wearing in different environments.<br/>4. Does not block the line of sight: Mesh material allows you to see while wearing it on your head.<br/>5. Washable: The printed pattern will not fade after repeated washing.<br/><br/>Package includes:<br/>1pc Mask<br/></p><div><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S39cc8752d5f3490cbe1c9bf25217423cq.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Safea29868a6e45be892528d483ee4b4cx.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S94e4cdc45f464d3485d44f5cb6ed7bb2E.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S68aa7808736146ca999a5bfa883b5242b.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8f7df2fd6a6c4c94b7fea6f4e40fb308V.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S410d54c25b6f49499a90653e11ea14e2S.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbbfb43384ff64748a558487cb118414f3.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa9e4b40dec24b8f8920a3f664683db3k.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S40c2404aa2534dbd8f1eece3822db69bB.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd3d7d78e9ffe44c8b6cd958542b2e641m.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scf8d09e591b14af3bcb59b026d4dbbdfe.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7213ef1ce219497399d858e7240256cdo.jpg\" slate-data-type=\"image\"/><br/></div><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\">hello, guys, thank you for visiting my store.You can contact with us to get more detail of the goods .Have a nice day!</p></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 200002204,
+      "attr_name": "Material",
+      "attr_value": "Cotton Blends"
+     },
+     {
+      "attr_name_id": 200000043,
+      "attr_value_id": 4100,
+      "attr_name": "Department Name",
+      "attr_value": "Adult"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "as show"
+     },
+     {
+      "attr_name_id": 200006489,
+      "attr_value_id": 100006596,
+      "attr_name": "Applicable Scene",
+      "attr_value": "CASUAL"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 973,
+      "attr_value_id": 12208988521,
+      "attr_name": "Feature",
+      "attr_value": "Decorate\u00a0"
+     },
+     {
+      "attr_name_id": 200443303,
+      "attr_value_id": 200010266,
+      "attr_name": "Applicable Season",
+      "attr_value": "Four Seasons"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 1982837881,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Not Clothing or Textiles"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001173,
+      "attr_name": "Item Type",
+      "attr_value": "Skullies & Beanies"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104747399,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1104740416 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117945695444653867",
+  "_trace_id_": "214114e317945695444635381e0e65"
+ }
+}

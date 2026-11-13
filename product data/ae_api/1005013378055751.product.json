@@ -1,0 +1,216 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173#D",
+      "offer_sale_price": "4.22",
+      "sku_id": "12000060980665246",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.61",
+      "offer_bulk_sale_price": "4.22",
+      "sku_available_stock": 1999,
+      "id": "14:173#D",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S92b0b37716d74535ba553f3b06371559z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "D",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#E",
+      "offer_sale_price": "4.22",
+      "sku_id": "12000060980665247",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.61",
+      "offer_bulk_sale_price": "4.22",
+      "sku_available_stock": 1987,
+      "id": "14:365458#E",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf7702aee5c064f3486dc0ae39f7d23adO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "E",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:771#B",
+      "offer_sale_price": "4.19",
+      "sku_id": "12000060980665244",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.55",
+      "offer_bulk_sale_price": "4.19",
+      "sku_available_stock": 1993,
+      "id": "14:771#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S1a321c0521fa4a18b18dc622b59996ed9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#C",
+      "offer_sale_price": "4.09",
+      "sku_id": "12000060980665245",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.51",
+      "offer_bulk_sale_price": "4.09",
+      "sku_available_stock": 1995,
+      "id": "14:193#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sabbb54ee56d044acad3382e8f4544377E.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004889#A",
+      "offer_sale_price": "4.25",
+      "sku_id": "12000060980665243",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.67",
+      "offer_bulk_sale_price": "4.25",
+      "sku_available_stock": 1998,
+      "id": "14:200004889#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/S51d8eb8b774941ee8b367cf08903309bD.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S313c493fc5634421b93dd7747b58f9d1k.jpg",
+       "ali_member_id": 6002556093,
+       "media_id": 5000641554573,
+       "media_url": "https://video.aliexpress-media.com/play/5000641554573.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S860c3ffb31db4d7ab2b3fea2c4c14e4a1.jpg;https://ae01.alicdn.com/kf/S98fcafecba73440a83c78298f91c9646M.jpg;https://ae01.alicdn.com/kf/Scdee5122ab6d400f9942099edb2f2998A.jpg;https://ae01.alicdn.com/kf/S3dcee6d7c7c3471c85091a1aea22c3cez.jpg;https://ae01.alicdn.com/kf/Sef763093529e43f599f8c8d354d0f245z.jpg;https://ae01.alicdn.com/kf/S7433eb82c96a42848da3d11accabb077R.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 2,
+    "package_length": 18,
+    "gross_weight": "0.037",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013378055751,
+    "sub_product_id": "{\"US\":3256813191740999}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Informa\u00e7\u00f5es gerais\",\"style\":{\"color\":\"var(--color-grey-10)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"report\",\"style\":{\"color\":\"rgb(25, 25, 25)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Poli\u00e9ster\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Tamanho: 55-63 cm / 21,65\\\" - 24,8\\\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010DESIGN PARA DESPORTOS DE INVERNO\u3011Concebida para esquiadores e praticantes de snowboard que enfrentam terrenos com vento forte no inverno, esta balaclava ajusta-se perfeitamente por baixo dos \u00f3culos de prote\u00e7\u00e3o.O tecido altamente el\u00e1stico adapta-se a diferentes circunfer\u00eancias de cabe\u00e7a, dentro da faixa de 55 a 63 cm, mantendo-se firme mesmo durante movimentos r\u00e1pidos.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010IMPRESS\u00c3O 3D REAL\u00cdSTICA\u3011Esta m\u00e1scara facial engra\u00e7ada apresenta impress\u00e3o digital de alta defini\u00e7\u00e3o com texturas de pele realistas, rugas e barba.\u00c9 perfeito para quem gosta de fazer brincadeiras e para festas a fantasia, proporcionando momentos de riso instant\u00e2neos durante as celebra\u00e7\u00f5es de fim de ano.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010CONFORTO T\u00c9RMICO COM POLI\u00c9STER\u3011Confeccionado em poli\u00e9ster macio, este acess\u00f3rio para a cabe\u00e7a oferece um calor leve e confort\u00e1vel, sem ser volumoso.O tecido respir\u00e1vel permite a circula\u00e7\u00e3o do ar, mantendo o rosto aquecido em temperaturas extremamente baixas e, ao mesmo tempo, evitando o ac\u00famulo de humidade.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010PROTE\u00c7\u00c3O ENSACOLHEDORA E RESISTENTE AO VENTO\u3011O tecido com elasticidade em quatro dire\u00e7\u00f5es permite que a pe\u00e7a seja colocada em menos de 2 segundos, oferecendo cobertura total do pesco\u00e7o e do rosto.Impede a entrada de rajadas de vento frio durante os passeios de moto matinais ou as corridas de inverno, sem escorregar.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010S\u00c9RIAS DE FOTOS DIVERTIDAS\u3011Destaque-se durante passeios noturnos de esqui ou em atividades em grupo.A express\u00e3o engra\u00e7ada e peculiar do velho enrugado torna-o um presente de Natal memor\u00e1vel e garante que as fotos do seu grupo tiradas na cabana de esqui fiquem repletas de momentos inesquec\u00edveis.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Lista de itens inclu\u00eddos na embalagem:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x M\u00e1scara Facial Balaclava\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"media\",\"data\":{\"mediaId\":5000641558167,\"previewImage\":\"https://ae-pic-a1.aliexpress-media.com/kf/S313c493fc5634421b93dd7747b58f9d1k.jpg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5c72cdaf825d4e70890ffbd5c837d954w.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27af4116372c436789ff7c0202ffe98d4.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7ee003126e44b03a7063bbf36e8a19dG.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se0a565aa5f084bd495c0a2bd033052abs.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3ab6c32f6e2045c4a91fdfa6881bff84Q.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se909802f80f046f287e25bebe58dc695Q.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6578ec6ae1e54a3594475adc8c69e41eB.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S93ec228feb0a44248deecf39c91c0733g.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S72520120b1b249888b2d58a651c7ee52g.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5bcbb9f7dc2f4ea6a6ee985ee61f1d87m.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd33504749177447e982b71ab7a1bd5aeZ.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc397c1709bdc4c90b69295d44f2857ec1.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd0984a7207294cffa946994fe9641526t.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6a5f9b763a1049a591fc850e17dea79cX.jpg\",\"style\":{\"width\":1001,\"height\":1001}}}]}",
+    "subject": "Gorro Balaclava 3D Divertido Com Cobertura Facial Completa, Capuz Balaclava Para Motociclismo, Esqui, M\u00e1scara Facial, Gorro Bala",
+    "evaluation_count": "1",
+    "sales_count": "32",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003415,
+    "product_id": 1005013378055751,
+    "detail": "<p><br/></p><div style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:56px;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:flex;height:56px;box-sizing:border-box\" class=\"title--wrap--NWOaiSp description--title--NMh4UiD\" align=\"start\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:inline-block;height:56px;box-sizing:border-box\" class=\"title--text--Otu0bLr\"><h2 style=\"font-size:24px;font-weight:var(--font-weight-bold);color:var(--color-grey-10);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;display:inline-block;box-sizing:border-box\" class=\"title--title--O6xcB1q\">Informa\u00e7\u00f5es gerais</h2></div><div><a style=\"font-size:var(--font-size-2);font-weight:var(--font-weight-bold);color:rgb(25, 25, 25);background-color:transparent;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"description--report--_8LzMSh\" href=\"https://report.aliexpress.com/health/reportIndex.htm?product_id=1005013320120868\" target=\"_blank\">report</a></div></div><div style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;position:relative;box-sizing:border-box\" class=\"extend--wrap--yXwoDbO\" align=\"start\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-height:1200px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"extend--content--VuIQZia\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><div id=\"product-description\" style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:944px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"description--product-description--Mjtql28\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><div id=\"product-description\" style=\"max-width:944px;overflow:hidden;position:relative\" class=\"product-description\"><div style=\"box-sizing:content-box\" class=\"detailmodule_html\"><div style=\"box-sizing:content-box\" class=\"detail-desc-decorate-richtext\"><div style=\"box-sizing:content-box\" class=\"detailmodule_html\"><div style=\"box-sizing:content-box\" class=\"detail-desc-decorate-richtext\"><div style=\"box-sizing:content-box\"><p id=\"tl_1\" style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px;line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\">Material: Poli\u00e9ster<br/>Tamanho: 55-63 cm / 21,65&quot; - 24,8&quot;<br/>\u3010DESIGN PARA DESPORTOS DE INVERNO\u3011Concebida para esquiadores e praticantes de snowboard que enfrentam terrenos com vento forte no inverno, esta balaclava ajusta-se perfeitamente por baixo dos \u00f3culos de prote\u00e7\u00e3o.O tecido altamente el\u00e1stico adapta-se a diferentes circunfer\u00eancias de cabe\u00e7a, dentro da faixa de 55 a 63 cm, mantendo-se firme mesmo durante movimentos r\u00e1pidos.<br/>\u3010IMPRESS\u00c3O 3D REAL\u00cdSTICA\u3011Esta m\u00e1scara facial engra\u00e7ada apresenta impress\u00e3o digital de alta defini\u00e7\u00e3o com texturas de pele realistas, rugas e barba.\u00c9 perfeito para quem gosta de fazer brincadeiras e para festas a fantasia, proporcionando momentos de riso instant\u00e2neos durante as celebra\u00e7\u00f5es de fim de ano.<br/>\u3010CONFORTO T\u00c9RMICO COM POLI\u00c9STER\u3011Confeccionado em poli\u00e9ster macio, este acess\u00f3rio para a cabe\u00e7a oferece um calor leve e confort\u00e1vel, sem ser volumoso.O tecido respir\u00e1vel permite a circula\u00e7\u00e3o do ar, mantendo o rosto aquecido em temperaturas extremamente baixas e, ao mesmo tempo, evitando o ac\u00famulo de humidade.<br/>\u3010PROTE\u00c7\u00c3O ENSACOLHEDORA E RESISTENTE AO VENTO\u3011O tecido com elasticidade em quatro dire\u00e7\u00f5es permite que a pe\u00e7a seja colocada em menos de 2 segundos, oferecendo cobertura total do pesco\u00e7o e do rosto.Impede a entrada de rajadas de vento frio durante os passeios de moto matinais ou as corridas de inverno, sem escorregar.<br/>\u3010S\u00c9RIAS DE FOTOS DIVERTIDAS\u3011Destaque-se durante passeios noturnos de esqui ou em atividades em grupo.A express\u00e3o engra\u00e7ada e peculiar do velho enrugado torna-o um presente de Natal memor\u00e1vel e garante que as fotos do seu grupo tiradas na cabana de esqui fiquem repletas de momentos inesquec\u00edveis.<br/>Lista de itens inclu\u00eddos na embalagem:<br/>1x M\u00e1scara Facial Balaclava</p></div></div></div></div></div></div></div></div></div></div></div><p><br/></p><div><div><div class=\"detailmodule_media\"><div class=\"video-container-5000641558167\"><div class=\"detail-video\" id=\"5000641558167\" data-previewUrl=\"https://ae-pic-a1.aliexpress-media.com/kf/S313c493fc5634421b93dd7747b58f9d1k.jpg\"></div></div></div></dada-widget:video></div></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5c72cdaf825d4e70890ffbd5c837d954w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27af4116372c436789ff7c0202ffe98d4.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7ee003126e44b03a7063bbf36e8a19dG.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se0a565aa5f084bd495c0a2bd033052abs.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3ab6c32f6e2045c4a91fdfa6881bff84Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se909802f80f046f287e25bebe58dc695Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6578ec6ae1e54a3594475adc8c69e41eB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S93ec228feb0a44248deecf39c91c0733g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S72520120b1b249888b2d58a651c7ee52g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5bcbb9f7dc2f4ea6a6ee985ee61f1d87m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd33504749177447e982b71ab7a1bd5aeZ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc397c1709bdc4c90b69295d44f2857ec1.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd0984a7207294cffa946994fe9641526t.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6a5f9b763a1049a591fc850e17dea79cX.jpg\" slate-data-type=\"image\"/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 362222,
+      "attr_name": "Feature",
+      "attr_value": "Quick-Dry"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104820309,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1104819314 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117945696846242553",
+  "_trace_id_": "212a7b8d17945696846235249e0cd4"
+ }
+}
