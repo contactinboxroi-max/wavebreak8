@@ -313,6 +313,19 @@ Service and ShipMonk, returns cost, whether the owner's Amazon account is usable
     Not read: page 2 of the second search, and the other 16 mesh listings one by one.
   - **Spocket, Zendrop, TopDawg, Syncee: nothing read.** Spocket and Zendrop open a login page, TopDawg sends a
     search to its home page (catalogue behind sign-up), Syncee's search returned its own 404 page.
+  - **Where the masks in the US are (owner, on hearing "none": "no freaking way"; a fair doubt, since four eBay
+    sellers deliver within 6 days).** A Chinese trade report (baijing.cn/article/57231, not checked on TikTok
+    itself) says a "funny old man" balaclava from the TikTok Shop US shop "Pour Cranny", listed on October 13,
+    had sold 18,100 pieces for $206,000 by October 28, 6,316 in one week, eighth in sports and outdoors; three
+    faces, eye opening for goggles. So the US volume of this mask is on TikTok Shop, in retail sellers' hands.
+    Where that shop sends from was not read. It is a seller, not a supplier: buying from it for each order is
+    the route section 2 rules out; whether it sells in bulk was not asked.
+  - **Search by picture** (Bing, our supplier's first picture, 50 links): latex costume masks and look-alikes, no
+    US wholesaler of this mask. One US brand's look-alike: Faux Real "Old Man Photo Realistic Fabric Mask" on
+    Walmart, $13.42, out of stock, a fabric mask over the whole face, a different product. AliExpress search by
+    picture not run. Two more web searches named plain balaclava wholesalers only (Faire, a Walmart 48 pack).
+  - **Not read:** Saleyee (a Chinese distribution platform with US warehouses) opens a login page. Amazon and
+    TikTok Shop refuse an automated reader; the owner can look at them in person.
   - **How it was read:** CJ's "verify you are human" check refuses the built-in browser ("Bot behavior
     detected") and passes by itself in the owner's Chrome through the Claude extension.
   - **Reading:** no US wholesale or dropship source of the old man mask was found in any catalogue that could be
