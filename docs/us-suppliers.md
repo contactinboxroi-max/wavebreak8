@@ -229,3 +229,19 @@ Service and ShipMonk, returns cost, whether the owner's Amazon account is usable
 - **Open, for the owner's computer or the owner:** ask our supplier whether they or their factory hold US stock;
   search CJ Dropshipping signed in, filtered to its US warehouses; ask one of the 606 sellers nothing (a rival
   will not name a source), but look at a parcel's return address if one is ever bought.
+- **Second pass the same day (owner: "I want you to find a us supplier"), still none:**
+  - Doba (a US dropship platform) lists the same mask as "Windproof Realistic Winter Ski Face Mask for Outdoor"
+    (item D01017HCYZW, supplier adawe-store, options Grandma, Missing teeth, Whitebeard, polyester). Its page says
+    "Ships from China, Est. delivery time 8-17 days". Price hidden without an account. A CJ Dropshipping listing
+    with a like title showed in a search result only; its page was not readable.
+  - The US-located eBay listings, read through eBay's item group call from a New York buyer's view on 2026-11-13:
+    the Chicago ones (jayrocke $10.42, eve2026_5 $10.97, aquoof $10.42) show free Standard Shipping arriving
+    2026-11-17 to 2026-11-23, 4 to 10 days; hig259882 (Delaware, 36 options, 52 sold) the same dates; zestprouk
+    (Texas, $8.28, 14 sold) shows 2026-11-28 to 2026-12-08, which is not US stock whatever its location says. So
+    "located in the US" on eBay does not prove US stock. No US lot or wholesale listing of this mask on eBay: the
+    16 hits were 3 packs from the same resellers.
+  - Web searches for a US wholesaler or importer named only plain balaclava wholesalers. Print on demand in the US
+    (PrintKK's "Made in USA" balaclava, IK Apparel) would be a different product with our own artwork, not this mask.
+  - **Reading:** every source that could be read ships this mask from China. A US supplier of it may not exist as a
+    wholesale offer; the US route that is known to exist is our own stock in a US warehouse
+    (`docs/trust-delivery-plan-2026-11.md`: 60 masks, $197.83, the 3 pack works on paper).
