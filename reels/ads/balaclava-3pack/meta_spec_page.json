@@ -29,9 +29,9 @@
   }
  },
  "_targetingNote": "US men 35 to 64, as the 3 pack's first plan (docs/balaclava-foundation-2026-11-10.md: who the rival ads reached, in Europe).",
- "start_time": null,
- "end_time": null,
- "_datesNote": "Not set. Owner, 2026-11-12: \"don't know when to start yet\". Five days from the start. Claude's advice: after the necklace page test is read on 2026-11-16 (same audience).",
+ "start_time": "2026-11-13T17:00:00+00:00",
+ "end_time": "2026-11-18T17:00:00+00:00",
+ "_datesNote": "Owner, 2026-11-13: \"Let's run the balaclava ad\", then \"Start today\". Five days: 2026-11-13 17:00 UTC to 2026-11-18 17:00 UTC. The owner was told it overlaps the necklace page test (same audience) until 2026-11-16 18:00 UTC, that the $18.00 test payment on the mask page was still not done, and that the 3 pack does not pass the ad margin rule. Built PAUSED; switching on is the owner's.",
  "opt_out_from_creative": "2686157908533455",
  "_stopRule": "Stop at 474.45 shekels spent in all, or at the end date, or at once on any PayPal notice about a business account or a limit. From day 3: tell the owner of any ad whose click costs at least twice the best one's (money is not moved). A sale is read from PayPal's notices to the owner and from the tracker's purchase count.",
  "_margin": "The 3 pack does not pass the ad margin rule: $24.43 between price and landed cost on eBay (rule $25), 2.57 times (rule 3). Shown to the owner 2026-11-12. On the page a 3 pack keeps about $20.89, a 5 pack about $32.21, one mask about $7.57 (Claude's estimates, product data/own_page_masks.json).",
@@ -42,7 +42,12 @@
    "link": "https://wavebreak8.pages.dev/masks/?src=meta-film",
    "message": "Pull it on. Say nothing. Count the double takes.\n\nThree old man faces in the pack: one for you, two for your crew. $39.99, free US shipping, 30 day full refund.",
    "cta": "SHOP_NOW",
-   "_kind": "the approved film (owner \"It's perfect\", 2026-11-12). AI-made: the owner ticks Meta's AI label. Its ending shows the cigarette face, which Meta's tobacco rule may stop at review."
+   "_kind": "the approved film (owner \"It's perfect\", 2026-11-12). AI-made: the owner ticks Meta's AI label. Its ending shows the cigarette face, which Meta's tobacco rule may stop at review.",
+   "adset_id": "120252255276290383",
+   "video_id": "4693767544192891",
+   "image_hash": "b904635bfde0129f4be13e93e6169d16",
+   "creative_id": "3160853270775327",
+   "ad_id": "120252255294390383"
   },
   {
    "name": "Still, direct, three faces",
@@ -50,7 +55,11 @@
    "link": "https://wavebreak8.pages.dev/masks/?src=meta-still1",
    "message": "Three faces. One for you, two for your crew.\n\nA full face ski mask printed with a grumpy old man's face. Polyester, one size, fits most adults. 3 pack $39.99, free US shipping, 30 day full refund.",
    "cta": "SHOP_NOW",
-   "_kind": "direct: the three real masks, the film's closing line, the price bar. Shows the cigarette face: if Meta rejects it, the gift still (masks-gift.jpg) takes its place on the owner's word."
+   "_kind": "direct: the three real masks, the film's closing line, the price bar. Shows the cigarette face: if Meta rejects it, the gift still (masks-gift.jpg) takes its place on the owner's word.",
+   "adset_id": "120252255294700383",
+   "image_hash": "52d0407016c068cc048f74a0d55b569c",
+   "creative_id": "1496186552391033",
+   "ad_id": "120252255297560383"
   },
   {
    "name": "Still, indirect, 7 reasons",
@@ -59,7 +68,12 @@
    "title": "7 Reasons Skiers Are Ditching Boring Ski Masks",
    "message": "183 of this mask's newest 200 buyer ratings are 5 stars.\n\nWe sell it, so do not take our word for it. We read what the buyers wrote: why they love it, and the three things the unhappy ones said.\n\nRead it before you buy one for your crew.",
    "cta": "LEARN_MORE",
-   "_kind": "indirect: a news style teaser with the page's own headline, no price. Our version of the rival still that has run since 2026-10-12 (a crew selfie). AI-made picture: the owner ticks Meta's AI label."
+   "_kind": "indirect: a news style teaser with the page's own headline, no price. Our version of the rival still that has run since 2026-10-12 (a crew selfie). AI-made picture: the owner ticks Meta's AI label.",
+   "adset_id": "120252255298640383",
+   "image_hash": "d0879e012f7dc90d74e8bc7c7b29787e",
+   "creative_id": "1172286158653482",
+   "ad_id": "120252255308940383"
   }
- ]
+ ],
+ "campaign_id": "120252255240240383"
 }
