@@ -2325,6 +2325,14 @@
    "why": "The page went live 2026-11-12 with three PayPal buttons no payment has gone through. Asked to pay the test that night, the owner said 'Later'. Until it is done three things are unproven: that PayPal's receipt names the face a buyer picked, that the buyer lands on the thank-you page, and that Meta's tracker counts a purchase. No ad should start before it.",
    "then": "Ask once a day, in the daily message. The steps given to the owner: open wavebreak8.pages.dev/masks, Pick Your Pack, One Mask, face Stern moustache (the last in the menu), GET ONE MASK, pay as for the necklace test, land on the thank-you page. Then ask for: whether the thank-you page showed; a screenshot of the payment in PayPal's Activity as the seller (does it say Face: Stern moustache, does it show the shipping address, the fee, available or on hold); then the owner refunds it. Read the tracker after: python -c with meta_ad.get('1117156737882380/stats', aggregation='event') should show a Purchase. If the receipt does not name the face, the one mask button must become five buttons, one a face, before any ad. Write what was seen into product data/own_page_masks.json (paypal.buttons and money, with the real fee) and docs/owner-decisions.md, then mark done.",
    "repeat_days": 1
+  },
+  {
+   "id": "necklace-page-new-look",
+   "due": "2026-11-16",
+   "goal": "profit",
+   "what": "Necklace page: the new look (the mask page's design) is a DRAFT at cloudflare/pages/drafts/daughter.html. Ask the owner whether it goes live",
+   "why": "Owner, 2026-11-13: \"Can you make the necklace lander more like the balaclava one?\" Drafted the same day with the live page's own words and numbers. Not published: the four still ads (campaign 120252237795100383, ACTIVE) run to the live page until 2026-11-16 18:00 UTC, and a new look in the middle of the test would muddy its reading.",
+   "then": "After the still ads' test is read (calendar own-page-ads-daily-read, after 2026-11-16 18:00 UTC), or sooner if the owner says so: show the owner the draft (preview server pages-draft, /drafts/daughter.html) and ask for a yes to publish. On a yes: re-read the live facts (calendar own-page-publish-checks: the eBay price 34.99, the 7, 12 and 13 days, the order-by date 2026-12-03, 19 of 21 ratings), copy the draft over cloudflare/pages/public/daughter/index.html, delete its <base> line and its DRAFT comment, deploy (docs/ebay-api.md, the wrangler line), read the live page back, and delete the draft file. On a no: delete the draft file and mark this done."
   }
  ]
 }

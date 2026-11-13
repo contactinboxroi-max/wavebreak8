@@ -6,6 +6,12 @@
       "runtimeExecutable": "python",
       "runtimeArgs": ["-m", "http.server", "8788", "--directory", "cloudflare/pages/public"],
       "port": 8788
+    },
+    {
+      "name": "pages-draft",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8789", "--directory", "cloudflare/pages"],
+      "port": 8789
     }
   ]
 }

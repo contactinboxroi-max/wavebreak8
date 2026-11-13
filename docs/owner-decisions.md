@@ -3246,3 +3246,16 @@ Asked whether to make the $18.00 test payment now, the owner said "Later". It is
 read each ad's own link and title (so the page can tell the film, still 1 and still 3 apart) and to print the margin
 rule for a named listing when the link is a page of ours (`margin_key`); two new lines in its self test pin both,
 and the whole self test passes. Nothing was built in Ads Manager.
+
+## 2026-11-13, 07:12 UTC: the necklace page in the mask page's look, as a DRAFT (owner asked; not published)
+The owner asked: "Can you make the necklace lander more like the balaclava one?" Drafted at
+`cloudflare/pages/drafts/daughter.html`: one accent colour, one narrow column, every picture the same square,
+plain captions, one price line and one button. Every word and number is the live page's own, with two exceptions
+in the offer box: the yellow "Save $5.00 On This Page" box became the line "Our eBay price: $34.99 (struck). Save
+$5.00 on this page.", and the refund badge became a bold line under the button. The PayPal button, the counter
+and the Christmas date script are unchanged.
+- **Not published, on Claude's judgment:** the four still ads (campaign 120252237795100383, read ACTIVE at
+  07:12 UTC) run to the live page until 2026-11-16 18:00 UTC. A new look mid-test would muddy that reading. The
+  draft sits outside `public/` so that no deploy can publish it by accident.
+- **To see it:** preview server `pages-draft` (new in `.claude/launch.json`), then `/drafts/daughter.html`.
+- **Open with the owner:** publish now, or after the test is read. Calendar `necklace-page-new-look`.
