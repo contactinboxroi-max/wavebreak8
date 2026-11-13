@@ -3367,3 +3367,12 @@ Looked at beside the original at four times its size, three things were off, and
 Claude's reading at page size and up close: it reads as a black box in the scene. Not fixed, and not fixable by
 code: a strip of knee at the left and a little thigh at the bottom, and this picture is a little softer than the
 others because it is cut from a smaller area. The owner's eye decides. Nothing is published. No money was spent.
+
+## 2026-11-13, 09:11 UTC: necklace draft: opening-the-box picture, fourth pass (owner: "small area under the thumbs are off")
+Looked at four times its size beside the original, the owner was right in four places: a pale smear and a black
+blob where the lid's edge meets her right thumb, and a pale wedge and a dashed line under her left thumb. The
+cause each time was Claude's outline being a few pixels off, patched over by guessing skin from color. Fixed in
+`recolor_box.py` at no cost: both thumbs and the box's edges beside them were traced again on the original at 8
+and 10 times its size, with corner points between pixels; the thumbs are cut out by that tracing; inside the
+outline everything is recolored, and color is only asked at the outline's rim. At four times its size both thumb
+areas now read clean. Not changed: the strip of knee and thigh, and the picture's softness. Nothing is published.
