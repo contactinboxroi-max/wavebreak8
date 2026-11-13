@@ -273,6 +273,17 @@ Service and ShipMonk, returns cost, whether the owner's Amazon account is usable
     $8.55 plus $7.00, $15.55; 5 masks $14.25 plus $8.28, $22.53. CJ's own estimate: processing 1 to 3 days for
     52.2% of orders, delivery 5 to 11 days for 62% of orders. Not read: postage for the 3 pack options, what the
     other 38% of orders take, and how this compares with our AliExpress supplier's quote (`suppliers.py`).
+  - **CJ's delivery lines for this mask to the US, read later the same day (owner: "What about the CJ
+    dropshipping supplier?"). CJ is a usable supplier now: not US stock, but its faster lines quote about a
+    week.** One mask (Men Smoking, $1.83, 60g), CJ's own shares of past orders: YunExpress Ordinary $5.93, 62%
+    in 4 to 7 days, 30% in 8 to 9, 8% in 10 or more; CJPacket Fast Ordinary $6.51, 50% in 4 to 6, 39% in 7 to 8,
+    11% in 9 or more; CJPacket Ordinary $5.54, 62% in 4 to 9, 31% in 10 to 12, 7% in 13 or more; LuWei Ordinary
+    US $5.43, 62% in 5 to 11, 27% in 12 to 13, 11% in 14 or more; DHL Official $30.92, 3 to 7 days. 30 lines in
+    all. Three masks at $1.83 by LuWei: $12.49 (180g, $7.00 postage); the faster lines were not read for three.
+    Against today's 3 pack (`product data/products/funny-face-balaclava-3pack.json`): cost before tax $13.71,
+    supplier's longest delivery 15 days, backup 10 to 16 days. Not established: whether these shares hold for
+    our orders (they are CJ's figures, no order placed), processing time beyond "1 to 3 days for 52.2%", which
+    CJ faces match our three, and sales tax or fees at checkout.
   - **Alibaba** (not signed in, shown in shekels, so the delivery country was not the US): the search "old man
     face balaclava" shows this mask from about 20 suppliers, all in China but one in Hong Kong. The filter panel
     offers supplier countries China, Pakistan and Hong Kong only, and has no Ships From choice. Guangzhou Fanpeng's
