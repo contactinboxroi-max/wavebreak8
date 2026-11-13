@@ -10,9 +10,9 @@
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000039307588157,
-      "sku_price": "10.33",
+      "sku_price": "10.32",
       "offer_bulk_sale_price": "4.75",
-      "sku_available_stock": 1,
+      "sku_available_stock": 9,
       "id": "136:504;200007763:201336100",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -41,7 +41,7 @@
       "sl_related_skuId": 12000039307588158,
       "sku_price": "9.88",
       "offer_bulk_sale_price": "4.25",
-      "sku_available_stock": 44,
+      "sku_available_stock": 39,
       "id": "136:173;200007763:201336100",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -64,6 +64,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1ec456a74ffd4616bbe99b5c6566c91fv.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000221096540,
+       "media_url": "https://video.aliexpress-media.com/play/5000221096540.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/Scbcabba2f6c846489628e4a75cb3df11B.jpg;https://ae01.alicdn.com/kf/Se65c58e56a364f21a15b548d1e6c7c87M.jpg;https://ae01.alicdn.com/kf/S5c0aeb07c8e54732a5e9311bbc1b63e7O.jpg;https://ae01.alicdn.com/kf/A5b6c67873b6541fe9f5a424c99d69f02P.jpg;https://ae01.alicdn.com/kf/S3925a9fe8bbd4a939c6528c91da0a14fk.jpg;https://ae01.alicdn.com/kf/Af541340e4ebb44d788979a659bc0b23dv.jpg"
    },
    "package_info_dto": {
@@ -280,7 +292,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "210155f117944649906254294",
-  "_trace_id_": "210152bd17944649906231931e0f4a"
+  "request_id": "0bb4a80e17945519076732947",
+  "_trace_id_": "212a7b8d17945519076725669e0ec3"
  }
 }

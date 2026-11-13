@@ -34,7 +34,7 @@
       "currency_code": "USD",
       "sku_price": "25.41",
       "offer_bulk_sale_price": "11.69",
-      "sku_available_stock": 88,
+      "sku_available_stock": 87,
       "id": "14:691#US Plug 110V",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -57,7 +57,7 @@
       "currency_code": "USD",
       "sku_price": "25.30",
       "offer_bulk_sale_price": "11.89",
-      "sku_available_stock": 34,
+      "sku_available_stock": 33,
       "id": "14:200004890#EU Plug 220V",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -75,6 +75,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S00d33221caf648af87fe01e9ea004981u.jpg",
+       "ali_member_id": 2671874107,
+       "media_id": 5000305702475,
+       "media_url": "https://video.aliexpress-media.com/play/5000305702475.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/S7845fc47953a4824b062dd11d3aa728c6.png;https://ae01.alicdn.com/kf/S35535e60992e4502b949be539eba4ecbt.png;https://ae01.alicdn.com/kf/S8fa6b83661774f098e0c41edcb99c1d6s.png;https://ae01.alicdn.com/kf/S65f0c982a3a449dc9c4fa3221b899f8dq.png;https://ae01.alicdn.com/kf/S31db132e937b46eda017547583a61c8ct.png;https://ae01.alicdn.com/kf/S36837120cd314fe5881533da8cae8c33N.png"
    },
    "package_info_dto": {
@@ -206,7 +218,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "212a640e17944651466351143",
-  "_trace_id_": "2151fca717944651466338156e1033"
+  "request_id": "0bb49d8517945520616357423",
+  "_trace_id_": "2140da8b17945520616337019e0dfa"
  }
 }
