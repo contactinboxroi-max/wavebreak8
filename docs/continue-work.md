@@ -23,9 +23,9 @@ Read `docs/owner-decisions.md`, "2026-11-12, 21:44 UTC", and calendar `balaclava
   its thank-you page, the privacy section that names Meta's tracker (pixel 1117156737882380) and the owner's three
   PayPal buttons. Sells one mask $18.00 (the buyer picks the face), the 3 pack $39.99, a 5 pack $59.99. Its record:
   `product data/own_page_masks.json`. Weekly check: calendar `mask-page-publish-checks`.
-- **Necklace page, new look (2026-11-13):** a DRAFT in the mask page's design sits at
-  `cloudflare/pages/drafts/daughter.html` (owner asked for it). Not published: the four still ads run to the
-  live page until 2026-11-16 18:00 UTC. The owner decides when it goes live: calendar `necklace-page-new-look`.
+- **Necklace page, new look: LIVE** since 2026-11-13 09:55 UTC (owner "Live the necklace page", deployment
+  40b2d196), in the mask page's design. The four still ads were on day 2, so test `own-page-stills-2026-11` is
+  read before and after that time apart. Weekly check: calendar `own-page-publish-checks`.
 - **Open with the owner:** one test payment (does the receipt name the face, does the buyer land on the thank-you
   page, does the tracker count it); then the META_AD dial change, a start date, and the build of the campaign in
   `reels/ads/balaclava-3pack/meta_spec_page.json` (film, still 1 three faces, still 3 article), PAUSED.

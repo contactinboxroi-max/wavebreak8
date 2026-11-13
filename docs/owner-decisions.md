@@ -3381,3 +3381,12 @@ areas now read clean. Not changed: the strip of knee and thigh, and the picture'
 Shown the fourth pass and both thumb areas at four times their size, the owner said "Yes keep it". All five AI
 pictures are now approved for the draft, each with the words AI-made picture. The draft is still not published:
 the four still ads run to the live page until 2026-11-16 18:00 UTC (calendar `necklace-page-new-look`).
+
+## 2026-11-13, 09:55 UTC: the necklace page's new look is LIVE (owner: "Live the necklace page")
+The draft went over `cloudflare/pages/public/daughter/index.html` and was deployed (wrangler deployment 40b2d196).
+Read first, all unchanged: eBay price 34.99, the 7, 12 and 13 days, the Christmas order-by date 2026-12-03,
+19 positive of 21 ratings, and the rival's $59.95 (re-read 09:54 UTC). Read back live: the page byte for byte,
+all 10 pictures. The byline date is now November 13, 2026, the day the words last changed. The PayPal button is
+the same one as before (QBEPSQ5T5VGVN). The draft file is deleted. Known cost, as the draft's own note said: the
+four still ads (campaign 120252237795100383) were on day 2, so test `own-page-stills-2026-11` now covers two
+looks; its visits and button taps are read before and after 09:55 UTC apart. No money was spent.

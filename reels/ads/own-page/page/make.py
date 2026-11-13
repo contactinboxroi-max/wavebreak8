@@ -1,4 +1,4 @@
-"""Lifestyle pictures for the necklace page's new look (cloudflare/pages/drafts/daughter.html), on Higgsfield's
+"""Lifestyle pictures for the necklace page's new look (cloudflare/pages/public/daughter/index.html, live since 2026-11-13), on Higgsfield's
 marketing-studio/image. Owner, 2026-11-13: "new lifestyle pictures (AI-made) for each section".
 
 Five scenes show people and moments only: no necklace and no readable card, so they cannot misdescribe what
