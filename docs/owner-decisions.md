@@ -3259,3 +3259,27 @@ and the Christmas date script are unchanged.
   draft sits outside `public/` so that no deploy can publish it by accident.
 - **To see it:** preview server `pages-draft` (new in `.claude/launch.json`), then `/drafts/daughter.html`.
 - **Open with the owner:** publish now, or after the test is read. Calendar `necklace-page-new-look`.
+
+## 2026-11-13, 07:47 UTC: necklace draft, second pass: star line, buyers' photos, a rival's price; AI pictures priced
+Told the draft "left out some important details", and asked which, the owner named four from the mask page: "a star
+rating line under the headline", "buyers' own photos", "new lifestyle pictures (AI-made) for each section", "a
+rival's price line". Done on the DRAFT only (`cloudflare/pages/drafts/daughter.html`); nothing is published.
+- **The fact under all of it:** our own necklace has nothing to show. Its supplier's item has 1 rating (5 stars, no
+  words, no photo, re-read today) and our eBay listing has no review. So every new line is about other sellers'
+  necklaces of the same love knot design, and says so on the page.
+- **Star line:** AliExpress's search by picture, run on three of our own pictures, returned 18 listings. Claude
+  looked at each main picture: all 18 show the love knot pendant on a message card. Together they hold 478 ratings:
+  407 at 5 stars, 41 at 4, 11 at 3, 7 at 2, 12 at 1; average 4.72 (2258 / 478 = 4.7238). On the page: "4.72 from
+  478 buyer ratings of this love knot design at other sellers", with a note under the offer that this necklace has
+  no reviews of its own and that the article's 100 reviews are a different set.
+- **Buyers' photos:** the same 18 listings' reviews held 24 photos, 7 of them of the necklace. Four are on the page
+  as one picture, captioned as other sellers' necklaces whose cards carry other words (one says MOM, one Queen),
+  with one buyer's words and the line that ours has no buyer photos yet.
+- **Rival's price:** familylovetree.com sells a love knot necklace on a To My Daughter card signed Love, Dad for
+  $59.95 with free shipping (its product page, read today; the checkout was not walked). Theirs ships from Florida
+  and is white gold finish over stainless steel; the page says both in the same line as the price.
+- **AI lifestyle pictures: priced, NOT made.** Five, one for each section (she reads the card; dad reads it before
+  wrapping; the hug; opening the box; the parcel at the door), people only, no necklace and no readable card in
+  any, so none can misdescribe what ships. Higgsfield's price: $0.731 for the five ($0.147 + 4 x $0.146). Waiting
+  for the owner's yes to that amount; `reels/ads/own-page/page/make.py` cannot pay before it (CAP 0).
+The record: `product data/daughter_necklace_lookalikes_2026-11-13.json`.
