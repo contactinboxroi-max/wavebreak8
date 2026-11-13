@@ -174,6 +174,9 @@ def build(spec_path):
                                  optimization_goal="LINK_CLICKS", bid_strategy="LOWEST_COST_WITHOUT_CAP",
                                  destination_type="WEBSITE", targeting=s["targeting"], start_time=s["start_time"],
                                  end_time=s["end_time"], status="PAUSED")["id"]
+            # saved at once: a build that stopped at the thumbnail (2026-11-13, no ffmpeg) left this id unsaved,
+            # and the resumed build made a second, empty ad set
+            Path(spec_path).write_text(json.dumps(s, indent=1) + "\n")
         if a.get("image") and not a.get("image_hash"):
             a["image_hash"] = upload_image(a["image"])
         if a.get("video") and not a.get("video_id"):

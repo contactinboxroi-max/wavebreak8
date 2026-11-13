@@ -75,5 +75,6 @@
    "ad_id": "120252255308940383"
   }
  ],
- "campaign_id": "120252255240240383"
+ "campaign_id": "120252255240240383",
+ "_duplicateNote": "2026-11-13: the first build run stopped at the film's thumbnail after making an ad set whose id was not saved; the resumed run made the film's ad set again. The first one, 120252255242380383, is empty (no ad), PAUSED, and renamed 'EMPTY DUPLICATE, leave off (no ad inside)'. It cannot spend with no ad in it. Deleting it is the owner's call."
 }
