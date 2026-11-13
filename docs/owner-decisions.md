@@ -3354,3 +3354,16 @@ Offered a paid retake ($0.146), the owner said no and asked for a fix. Done at n
   picture a little softer than the others. The kitchen table picture got the same treatment and reads clean.
 The picture heads "What went wrong, 3" again; the real in-the-pack picture sits under "So here is ours, in full:".
 All five AI pictures are on the draft. Nothing is published. No money was spent.
+
+## 2026-11-13, 09:04 UTC: necklace draft: the opening-the-box picture, third pass by code (owner: "Still a bit off. Continue fixing")
+Looked at beside the original at four times its size, three things were off, and each is fixed in `recolor_box.py`:
+- **A dotted, jagged outline.** A brightness test let the blanket's texture switch the edge on and off. The test is
+  gone; the box now has one even, thin dark rim.
+- **Specks and slivers at her fingers.** Near her fingers the color is now read from a small neighbourhood, not one
+  pixel, and the middle of her right thumb is never touched. A pale wedge under the box and a dark blob on the
+  sweater cuff came from the hand-drawn outline being a few pixels off there; its corner points were moved.
+- **A lid with no light on it.** The grain was halved and the lid is now a little lighter toward the sun, which
+  comes from the top left in this picture.
+Claude's reading at page size and up close: it reads as a black box in the scene. Not fixed, and not fixable by
+code: a strip of knee at the left and a little thigh at the bottom, and this picture is a little softer than the
+others because it is cut from a smaller area. The owner's eye decides. Nothing is published. No money was spent.

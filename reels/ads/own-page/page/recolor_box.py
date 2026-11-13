@@ -24,16 +24,20 @@ from PIL import Image, ImageDraw, ImageFilter
 HERE = Path(__file__).parent
 BOXES = {
     "writes": [(348, 800), (516, 779), (609, 820), (610, 850), (606, 916), (426, 942), (353, 895), (347, 837)],
-    "opens": [(435, 243), (694, 325), (693, 346), (594, 600), (585, 649), (324, 609), (324, 500), (315, 496), (315, 480)],
+    "opens": [(435, 243), (694, 325), (693, 346), (594, 600), (590, 628), (574, 643), (322, 618), (324, 500), (315, 496), (315, 480)],
 }
 # (darkest, lightest) tone of the black box, as a share of white, and its tint. opens is in sunlight.
 TONE = {"writes": (0.075, 0.21, (1.05, 0.98, 0.92)), "opens": (0.085, 0.27, (1.05, 0.98, 0.93))}
 CROP = {"opens": (292, 110, 880, 698)}
+# From the sunlit corner of the box to its far corner, and how much lighter the sunlit corner is (opens: sun from the top left).
+SUN = {"opens": ((400, 250), (600, 640), 0.07)}
 # Rough zones around her two thumbs and the fingers under the box (opens). Not outlines: inside them a pixel is
 # still judged by its color, only more strictly, so a pale highlight on a thumb is not taken for cardboard.
 FINGERS = [[(548, 492), (584, 490), (606, 508), (624, 545), (630, 596), (585, 608), (560, 574), (543, 535)],
            [(314, 540), (348, 538), (358, 556), (357, 585), (338, 605), (314, 605)],
-           [(336, 606), (450, 622), (450, 704), (336, 704)]]
+           [(336, 628), (450, 640), (450, 704), (336, 704)]]
+# The middle of her right thumb, drawn well inside it: never darkened, whatever its color (the nail is pale).
+CORE = [[(558, 512), (578, 507), (596, 524), (608, 548), (614, 582), (588, 588), (570, 560), (558, 535)]]
 
 
 def outline(size, polys, grow):
@@ -52,18 +56,20 @@ def recolor(name):
     if name == "opens":
         red = (a[..., 0] - a[..., 1]) / np.maximum(v, 1e-6)
         near = outline(im.size, FINGERS, 0)[..., None][..., 0]      # where her fingers are: the paler highlights on them count as skin too
+        # Near her fingers the redness is read from a small neighbourhood, not one pixel: a pale highlight on a thumb
+        # then counts as skin, and a sliver of cardboard beside a thumb counts as cardboard.
+        smooth = np.asarray(Image.fromarray((np.clip(red, 0, 1) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(2.0))).astype(np.float32) / 255
+        red = red * (1 - near) + smooth * near
         limit = 0.27 - 0.06 * near
-        keep = np.clip((limit - red) / 0.05, 0, 1) * np.clip((v - 0.36) / 0.08, 0, 1)      # not skin, not red paper, not the dark blanket
+        # Not skin, not red paper. There is no brightness test: one let the blanket's texture switch the edge on and
+        # off, which drew a dotted outline. The outline now carries one even, thin dark rim, like a box's own edge.
+        keep = np.clip((limit - red) / 0.05, 0, 1) * (1 - outline(im.size, CORE, 0))
         grow = 5
     else:
         s = (v - lo) / np.maximum(v, 1e-6)
         keep = np.clip((0.78 - s) / 0.10, 0, 1)      # not the red paper roll in front of the box
         grow = 0
     m = outline(im.size, BOXES[name], grow) * keep
-    if name == "opens":      # near her fingers, drop specks of mask smaller than a few pixels: they are highlights on skin
-        mi = Image.fromarray((m * 255).astype(np.uint8))
-        opened = np.asarray(mi.filter(ImageFilter.MinFilter(7)).filter(ImageFilter.MaxFilter(7))).astype(np.float32) / 255
-        m = np.where(near > 0.5, np.minimum(m, opened), m)
     m = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.6))).astype(np.float32) / 255
     grey = a.mean(axis=2)
     inside = grey[m > 0.6]
@@ -71,7 +77,12 @@ def recolor(name):
     dark, light, tint = TONE[name]
     t = np.clip((grey - p5) / max(p95 - p5, 1e-6), -0.6, 1.5)
     rng = np.random.default_rng(8)
-    tone = dark + (light - dark) * t + rng.normal(0, 0.006, grey.shape)
+    tone = dark + (light - dark) * t + rng.normal(0, 0.003, grey.shape)
+    if name in SUN:      # a matte black lid in sunlight is a little lighter toward the sun
+        (x0, y0), (x1, y1), gain = SUN[name]
+        yy, xx = np.mgrid[0:grey.shape[0], 0:grey.shape[1]].astype(np.float32)
+        along = ((xx - x0) * (x1 - x0) + (yy - y0) * (y1 - y0)) / float((x1 - x0) ** 2 + (y1 - y0) ** 2)
+        tone = tone + gain * (1 - np.clip(along, 0, 1))
     black = tone[..., None] * np.array(tint, dtype=np.float32)
     out = a * (1 - m[..., None]) + black * m[..., None]
     res = Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8))
