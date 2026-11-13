@@ -3332,3 +3332,10 @@ and `opens_black.png`; the paid originals are kept beside them.
   opening-the-box picture a thin pale fringe remains beside both thumbs, and it still shows bare legs under the
   sweater.
 Nothing is published. No money was spent.
+
+## 2026-11-13, 08:50 UTC: necklace draft: the recolored opening-the-box picture is off the page (owner: it "looks edited")
+Shown the five pictures again, the owner said of the recolored one with the girl's legs: "looks edited". Claude
+agrees: the box is a flat black shape with a pale fringe by the thumbs. Taken off the draft the same minute;
+"What went wrong, 3" is headed by the real in-the-pack picture again, with the size picture under the list. The
+other recolored picture (dad at the kitchen table) stays. Four AI pictures are on the draft. A paid retake of the
+opening-the-box picture, with a black box and jeans, is $0.146 and waits for the owner's yes. Nothing is published.
