@@ -3319,3 +3319,16 @@ before wrapping, hands opening the box, the parcel at the door ($0.146 each). Sp
   size. The test picture's flaws stand as told: a tiny ear stud, a plain black empty box at the bottom edge (cropped
   out of the square on the page).
 Nothing is published.
+
+## 2026-11-13, 08:43 UTC: necklace draft: the two white boxes made black with code (owner: "Can't you just color them with code?")
+Asked whether to pay $0.293 for a retake of the two pictures with a white gift box, the owner asked for code
+instead. Done at no cost: `reels/ads/own-page/page/recolor_box.py` outlines each box by hand, darkens it and keeps
+its shading; her thumbs, which lie in front of the box, are outlined and left alone. It writes `writes_black.png`
+and `opens_black.png`; the paid originals are kept beside them.
+- **Now in the draft:** all five AI pictures, one at the head of each section, each with the words AI-made picture.
+  The card's words box moved under "Every word of it is typed out here."; the real in-the-pack picture moved under
+  "So here is ours, in full:", and the size picture stays under the list.
+- **Looked at up close, flaws told to the owner:** the black box on the kitchen table reads clean; in the
+  opening-the-box picture a thin pale fringe remains beside both thumbs, and it still shows bare legs under the
+  sweater.
+Nothing is published. No money was spent.
