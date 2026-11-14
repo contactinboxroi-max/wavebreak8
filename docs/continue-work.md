@@ -66,6 +66,8 @@ Read `docs/product-hunt-2026-11-14.md`.
   `brand/reels/old-man-winter/ski-trip-G.mp4`, `brand/reels/signed-love-dad/already-written-F.mp4` (second
   choices beside them). Tools: `brand/reels/studio.py` and one `reel_*.py` per brand. The sound is unheard by
   Claude. The knitter and the six skiers are AI-made, so those posts need Instagram's AI label.
+  **The masks Reel is posted** on @oldmanwinterco (about 21:32 UTC, https://www.instagram.com/reel/DfvLbZGMqyU/, owner "Masks first"
+  then "Yes, post it"); its 72 hour read is in the calendar (`mask-reel-72h-read`). The other two wait for a yes.
 - **One leftover in the old research:** the To My Son cross necklace (card 22ee1362, voided 2026-10-19 only for
   the daily cap).
 

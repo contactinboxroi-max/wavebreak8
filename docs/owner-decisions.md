@@ -3469,3 +3469,18 @@ to four things. What happened to each:
    was re-encoded from 11.4 MB to 7.2 MB for the browser's upload limit, same size and length.
 4. **Word tiles: MADE, not posted.** Nine drafts (`brand/posts/tiles-sheet.jpg`, A to I), shown to the owner
    first as promised. No money was spent on any of this.
+
+## 2026-11-14, about 21:32 UTC: the new masks Reel is on @oldmanwinterco (owner: "Masks first", then "Yes, post it")
+The owner called the evening's first films slop and said "Yes, go" to a night's work on three Reels
+(`docs/reel-study-2026-11-14.md`). Shown the three, the owner picked the masks Reel to post first, then said
+yes to its caption as shown.
+- **Posted:** `brand/reels/old-man-winter/ski-trip-G.mp4` as a Reel, full 9:16, sound on, cover the first
+  frame, Instagram's "made with AI" label on (seen on the live post). Link: https://www.instagram.com/reel/DfvLbZGMqyU/
+- **Caption, word for word:** "POV: your dad on the ski trip" with a laughing emoji; "Real buyers, their own
+  photos. The six skiers and the chairlift scene are AI-made."; "Grumpy old man ski masks. One for you, two
+  for your crew. Link in bio."; #skimask #balaclava #skiing #snowboarding #skitrip.
+- **The bio link is set** (seen on the profile the same hour): wavebreak8.pages.dev/masks. The owner added it.
+- Chrome was on @signedlovedad; it was switched to @oldmanwinterco in Instagram's own switcher, no password
+  typed. The switcher now lists all four accounts. Nothing was posted to any other account.
+- The account showed 5 posts and 0 followers after the post. The read is due after 72 hours (calendar
+  `mask-reel-72h-read`). No money was spent. Higgsfield credits: 0 left.
