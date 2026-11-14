@@ -52,12 +52,15 @@ Read `docs/product-hunt-2026-11-14.md`.
 - **The trial:** Higgsfield showed the owner 72 hours of unlimited pictures and clips for $0, then $79 for the
   first month and $129 a month after. Not started. Claude's advice: a shot list first, the trial second, and
   the owner cancels; a cancel-by time goes in the calendar the minute it starts.
-- **Instagram as income (owner asked, late evening):** the research, a free way to make films with code, and
-  the plan are in `docs/instagram-income-plan-2026-11-14.md`. The one number: paid orders per 100 people
-  Instagram sends to a page (0 of 417 today). A sample film made with code alone, not posted:
-  `brand/reels/evening-stitch/light-on.mp4` (`brand/reels/light_on.py`). Higgsfield read the same evening: 7
-  credits left, unlimited not active. Nothing in the plan is approved; it waits for the owner's yes, and the
-  three accounts need the business switch (the owner, on the phone) before sends can be read.
+- **Instagram as income (owner asked, late evening; second version after "not good enough, go all out"):**
+  `docs/instagram-income-plan-2026-11-14.md`. The finding that matters: every ad runs on the Traffic goal and
+  the mask page's first buy button is 68 in 100 of the way down, so on 2026-11-14 the mask ads sent 298
+  visits and 5 reached the button. The plan: first screen offer and a buy bar, the next ad on the Sales goal,
+  then one repeating series per brand. Three films made with code alone, none posted
+  (`brand/reels/studio.py` and one file per film): `evening-stitch/just-one-more-row.mp4`,
+  `old-man-winter/grumpy-reviews.mp4`, `signed-love-dad/dads-dont-say.mp4`, plus a knitting chart
+  (`brand/posts/evening-stitch/chart-just-one-more-row.png`). Claude cannot hear the sound. Nothing is
+  approved: each page change, ad and post is its own yes. vidIQ has 0 credits until 2026-12-03.
 - **One leftover in the old research:** the To My Son cross necklace (card 22ee1362, voided 2026-10-19 only for
   the daily cap).
 

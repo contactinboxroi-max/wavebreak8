@@ -1,145 +1,182 @@
-# Instagram as income: what it takes, the free content method, the plan (2026-11-14)
+# Instagram as income: the plan, second version (2026-11-14, late evening)
 
-The owner asked three things on 2026-11-14: what it would take for the three brand Instagram accounts
-(@eveningstitchco, @oldmanwinterco, @signedlovedad) to become a reliable source of income, a way to make free,
-high end, original content if Higgsfield is not really unlimited, and the plan with its reasons, its one metric,
-what becomes an ad and why anyone would buy from us. This is the full record. The chat answer was kept short on
-the owner's word ("make it short and light"). **Nothing here is approved yet and nothing was posted.**
+The owner asked on 2026-11-14 what it would take for the three brand Instagram accounts (@eveningstitchco,
+@oldmanwinterco, @signedlovedad) to become a reliable source of income, for a free way to make high end
+content, and for the plan with its reasons. The first version (same day, commit 0163641f) was answered with
+"This plan and this post are not good enough. Go all out", and later "useful repos, skills or tools in general,
+you can use them". This version replaces it. What changed: the store's own ads and pages were read live, what
+knitters post was looked at first hand, and three films were built instead of one.
+**Nothing here is approved and nothing was posted.**
 
-## 1. The short answer
+## 1. What our own numbers say (read live, 2026-11-14 about 20:25 UTC)
 
-- Instagram alone will not pay us. A small shop's account earns when three things are true together: the page
-  the visitor lands on takes payments, the posts are ones people send to each other, and the best posts get
-  paid reach as ads. Today the first is false, so it comes first.
-- Free, high end content is possible on this computer with code. One sample film is made as proof
-  (`brand/reels/evening-stitch/light-on.mp4`, made by `brand/reels/light_on.py`, no paid tool, nothing new
-  installed).
-- The one number to steer by: **paid orders per 100 people Instagram sends to a page.** Today it is 0 of 417.
+**We have been buying clicks, and the clicks do not read the page.**
 
-## 2. What the research says (web searches, 2026-11-14; reported by others, not measured by us)
+| Ad (mask page campaign 120252255240240383) | Spent | Seen | Link clicks | Per click |
+|---|---|---|---|---|
+| The film | 37.59 shekels ($11.88) | 1,368 | 214 (15.6 in 100) | $0.056 |
+| Still, direct | 36.34 shekels ($11.49) | 1,627 | 108 | $0.106 |
+| Still, indirect | 35.80 shekels ($11.32) | 1,689 | 61 | $0.186 |
 
-| Finding | Source as read | What it means for us |
+Dollars at 3.1629 shekels, the rate on file since 2026-11-07 (`product data/outside_spend.json`). The film
+holds: 21.1 in 100 watch 3 seconds, 68.8 in 100 of those watch to the end, 13.0 seconds on average. Its money
+went to men aged 55 to 64 (21.15 of 37.59 shekels) on the Facebook feed (33.46 of 37.59). The necklace page
+campaign: 127 clicks for 80.51 shekels ($25.45).
+
+Then the page (`python gift_counts.py`, same hour):
+
+| Day | Visits from the mask ads | Reached the buy button | Picked a pack | Tapped buy |
+|---|---|---|---|---|
+| 2026-11-13 | 122 | not counted yet | not counted yet | 3 |
+| 2026-11-14 | 298 | 5 | 1 | 0 |
+
+The step counting went live at 09:11 UTC on the 14th, so some of the 298 came before it and the true share is
+a little higher than 5 in 298. It is still tiny. The necklace page: 74 ad visits on the 14th, no taps.
+
+Three causes, all checked in the code and the ad account:
+1. **Every ad is set to the Traffic goal, paid per link click** (`meta_ad.py` builds `OUTCOME_TRAFFIC` with
+   `LINK_CLICKS`). Meta then finds people who click, not people who buy. A 15.6 in 100 click rate is the mark of
+   that. Mark's own rule is the Sales goal, tuned for purchases; the store's note on why we did not
+   (`docs/mark-videos-findings-2026-11-07.md`) says eBay gives no tracking code. The own pages do: the mask page
+   already reports the page view, the buy tap and the purchase to Meta. So the reason is gone.
+2. **The first buy button sits 68 in 100 of the way down the mask page.** A visitor who came from a 13 second
+   funny film meets a long article and leaves.
+3. **The clicks are cheap enough that they could still pay.** At 5.6 cents a click the film ad breaks even
+   if about 1 visitor in 370 buys a 3 pack. So the ad is not the waste. The page's first screen is.
+
+## 2. The money math (the 3 pack keeps about $20.89, the 5 pack about $32.21: estimates in
+`product data/own_page_masks.json`, not yet from a real payment)
+
+What a visitor may cost before an order loses money:
+
+| Of 100 visitors, buy | 3 pack | 5 pack |
 |---|---|---|
-| Instagram's head, Adam Mosseri, named three signals in January 2025: watch time, likes per reach, sends per reach. Sends weigh most for reaching people who do not follow the account. | buffer.com/resources/instagram-algorithms, later.com/blog/how-instagram-algorithm-works | A new account has no followers, so the post that gets sent is the post that travels. |
-| Original content is favoured. Accounts that mostly repost other people's content are reported to be left out of recommendations after 2026-04-30. | the same two guides | Supplier films alone will not carry an account. Our own made films will. |
-| Typical engagement is small: about 0.30% to 0.48% of followers per post; carousels 0.55%, Reels 0.52%, single pictures 0.37%. | Socialinsider and Emplifi benchmark reports, as quoted in search results | Followers are not income. 1,000 followers is about 5 people reacting to a post. |
-| A link can be tapped in only three places: the bio, a Story link sticker, a direct message. Captions cannot carry one. | the same guides | Every post needs one clear path: "link in bio", or "comment a word and we send it". |
-| Small shops grow by sending free product to 20 to 50 small creators a month, and by reposting buyers' own posts. A buyer's picture needs written permission before it runs as an ad. | shop guides in search results | Buyer and creator footage is the content we cannot make with code. It costs product, so it is the owner's call. |
-| Higgsfield "Unlimited" is a slow one at a time queue on named models, for a limited time, with fair use limits. One guide says it runs only on higgsfield.ai, not through a connection like ours. | higgsfield.ai/blog/seedance-unlimited, aliteq.com/higgsfield-unlimited-explained, dev.to (dineshstack) | The owner's guess was right: it is not free generations for us. |
+| half of one | $0.10 a visitor | $0.16 |
+| 1 | $0.21 | $0.32 |
+| 2 | $0.42 | $0.64 |
+| 3 | $0.63 | $0.97 |
 
-Higgsfield, read first hand through the connection the same day: plan "ultra", **7 credits left** (10 at the
-start; 6 pictures cost 0.5 each), unlimited not active. 7 credits is about 14 more pictures and no video.
+The charter's goal is $250 kept a month by 2027-04-30. That is 12 three packs a month. At 1 buyer in 100 it
+is 1,200 visitors a month, 40 a day. Paid alone that is thin: every cent a visitor costs comes off $0.21. So
+income that lasts needs three things at once: **free visitors** from posts people send on, **a bigger order**
+(the 5 pack, two lights), and **a page that sells on its first screen**. That is the whole plan below.
 
-## 3. Where we stand (our own numbers)
+## 3. The plan: four parts, in this order
 
-- The two own pages (masks, daughter necklace): **417 ad visits, 10 buy taps, 0 payments**, read 07:55 UTC on
-  2026-11-14 (`product data/autonomy/calendar.json`). The counting between the visit and the tap went live at
-  09:11 UTC the same day, so the 2026-11-15 and 2026-11-16 reads will show where people stop.
-- This month so far: Meta ads $135.44, and eBay profit minus $2.75 (`python inbox.py`, 2026-11-14).
-- The three accounts opened today. Nine first posts and one Reel are live, nine word tiles wait for a yes.
-  **Their reach is not read yet**, and sends cannot be read at all until each account is switched to a
-  business account (free, in the phone app, the owner's step).
-- The knitting light's page is a draft and is not live. Its price, its PayPal button and a second supplier are
-  open (`docs/brands-2026-11-14.md`).
+**Part 1. Make the page sell on the first screen (this week, before any new content matters).**
+- A short offer at the very top of each page: the picture, the price, the button, the refund promise. The long
+  story stays below for those who want it.
+- A buy bar that stays at the bottom of the phone screen while the visitor scrolls.
+- Measure: of 100 ad visitors, how many reach the buy button. Today about 2. Target 40.
+- Each page change is its own yes. The necklace page waits until after its 2026-11-16 read.
 
-So the leak is after the click, not before it. More posts will not fix a page that 417 people left.
+**Part 2. Stop paying for clickers.** The next ad for an own page is built on the Sales goal, tuned to the buy
+tap first (there are no purchases yet for Meta to learn from) and to the purchase once a few exist. Same
+budget, same stop rule ($35 with no sale). It needs a small change in `meta_ad.py`, which builds paused; the
+owner switches on. Mark's warning stands: at about $5 a day Meta learns slowly, so this shows direction only.
 
-## 4. The free content method: a small studio made of code
+**Part 3. Each account becomes a small show, not a shop window.** One repeating series per brand, made with
+code for free, built to be sent to a friend (section 4). Three posts a week on each: the series film, one
+proof post, one tile or carousel of the same joke. The week's nine are made in one batch, approved in one
+reply, posted through Chrome.
 
-Everything below runs on this computer with tools already on it (Python with Pillow, numpy, OpenCV, ffmpeg).
-Nothing was installed for the sample.
+**Part 4. Things that pile up over time.** Buyers' own photos (with their written yes), a free knitting
+chart given for an email address once the owner wants a list, free samples to small creators (costs product,
+the owner's call), and the light's page going live.
 
-| Kind | How it is made | Cost |
+## 4. The three series, each with its first film made
+
+All three are drawn frame by frame by code on this computer, sound included, with no paid tool:
+`brand/reels/studio.py` holds the shared tools, one file per film. The first sample of the evening
+(`light_on.py`) is deleted; these replace it.
+
+| Brand | The series | First film | Why someone sends it |
+|---|---|---|---|
+| Evening Stitch Co. | **Knitted words.** A swatch knits itself, stitch by stitch, into something every knitter says. | `brand/reels/evening-stitch/just-one-more-row.mp4` (19 s). "Every knitter's favorite lie" knits into JUST ONE MORE ROW while the clock runs from 9:04 PM past 1 AM and the room goes dark. A stitch drops unseen. The neck light clicks on and shows the hole. The rows rip back and knit again in the light. | It is their own joke, and it is satisfying to watch. |
+| Old Man Winter Co. | **Grumpy reviews.** Old Man Winter reviews ski trip things, one star each. | `brand/reels/old-man-winter/grumpy-reviews.mp4` (13 s). Four real buyers in the masks (the photos already posted) review the lift line, apres-ski and your goggle tan with one star, then the mask with five. | It is a joke to tag the ski crew in. |
+| Signed, Love Dad | **How dads say I love you.** The things a dad says instead. | `brand/reels/signed-love-dad/dads-dont-say.mp4` (13 s). "Did you check your tires? Text me when you land. You need money?" write themselves in gold, then the card that says the rest (the supplier's real photo, ribbon and flowers named as not included). | Daughters send it to dads. Dads see themselves. |
+
+The knitting film also gives a second post for free: its 26 by 43 stitch chart
+(`brand/posts/evening-stitch/chart-just-one-more-row.png`). A chart is what knitters save. It has not been
+knitted by anyone, and it says so.
+
+Checked before building, in the owner's Chrome on Instagram (keyword "knitting humor", 2026-11-14): among the
+first 24 posts were two about black yarn and failing eyesight, one about saying "just one more row" 45 minutes
+ago, one about late night knitting, and several "tag that person" jokes. Their likes were small (7 to 501) and
+that search ranks by words, not by size. So the jokes are the crowd's own. It proves nothing about reach.
+
+The openings follow the store's hook rules (`Skill(hooksmith)`): one viewer named in the first second, an
+open question the film answers, no invented proof, nobody insulted.
+
+What was not checked: I cannot hear, so all three sound tracks are unheard by me. No film has been through
+Instagram's compression. The dad lines and the reviews are our own writing, read by no buyer yet.
+
+## 5. The one metric, and the gauges that feed it
+
+**Paid orders per 100 people Instagram sends to a page** (posts and ads together). Today 0.
+
+| Gauge | Today | First target | Read with |
+|---|---|---|---|
+| Of 100 ad visitors, reach the buy button | about 2 | 40 | `gift_counts.py` |
+| Of 100 visitors, tap buy | 0 on the 14th, 2.5 on the 13th | 5 | `gift_counts.py` |
+| Of 100 visitors, pay | 0 | 1 | PayPal, the thank-you page |
+| Sends per 100 people reached, per post | unread | best post of the week | Instagram insights (needs business accounts) |
+| Film watched to the end | 68.8 in 100 of 3 second viewers (the mask ad film) | hold it above 50 | `meta_ad.py read` |
+
+## 6. What becomes an ad
+
+A post becomes an ad when all are true: it is 3 days old and 200 people saw it; it has the most sends per
+reach of that account's last 10 posts; it can run honestly (AI pictures labelled, no cigarette face, buyers'
+written yes for their photos); and the page it sends to has passed the first screen fix. It runs as the same
+post, on the Sales goal. Each ad is its own yes. If no post reaches 200 people in two weeks, free reach is too
+thin for a new account, and the choice becomes a small paid push or free samples to creators: the owner's.
+
+## 7. Why would people buy from us
+
+Not on price or speed: the same goods are cheaper and faster on Amazon (the neck light is $20 to $30 there
+against our proposed $39.99). So the offer has to be more than the item:
+- **A brand that is one of them.** A knitter buys from the account that made her laugh about frogging at 1 AM.
+- **A bundle Amazon does not have.** The crew pack of masks. Two lights, one to keep and one to give. With
+  the light, the "knitted words" charts as a free extra that costs us nothing to give.
+- **No risk.** 30 days, full refund, return shipping paid, as the mask and necklace pages already promise.
+  The light's page would need the same from the owner.
+- **Honesty nobody else shows.** Real numbers with dates, what unhappy buyers said, AI pictures labelled.
+
+If the first screen is fixed and good visitors still do not pay, the honest reading is that this is not
+enough at these prices, and the price or the product changes before more content is made.
+
+## 8. The next 90 days, with stop lines
+
+| By | What must be true | If not |
 |---|---|---|
-| Films (Reels) | Drawn frame by frame in code: light that spreads, slow camera push, words that rise, numbers that count up, dust and film grain. Sound made in code too (click, chord, bells), so there is no music licence to keep. | free |
-| Word tiles and carousels | `brand/posts/make_tiles.py`, `compose_carousel.py` | free |
-| Real pictures, restyled | Supplier and buyer photos cut out from their background (rembg, already here) and set in the brand's own colors | free |
-| Music, when wanted | The two Mixkit tracks already licensed in `reels/music/README.md` | free |
-| A spoken voice, if the owner wants one | Kokoro, a free voice that may be used for business (Apache 2.0 licence, as reported). Not installed; about 350 MB | free |
-| Hero pictures code cannot draw | Higgsfield, from the 7 credits left | about 14 pictures, then nothing |
+| 2026-11-21 | First screen fix live on the mask page; first Sales goal ad built paused; three accounts on business | Nothing else moves until these do |
+| 2026-12-14 | 40 in 100 ad visitors reach the button; the first payment; 36 posts out; sends being read | Change the page again, not the content |
+| 2027-01-14 | 1 paid order per 100 visitors on at least one page; one post running as an ad | Change the price or the product on that page |
+| 2027-02-14 | One brand keeps at least $100 a month after its ad cost | Close the weakest account and put its hours into the strongest |
 
-The sample, "the light turns on" (10 seconds, 1080 x 1920): the knitting picture sits in the dark with the
-words "Dark yarn. Dim room. Where did that stitch go?", a click, the two lamps come on and the light spreads
-over the stitches ("There it is."), then the number counts up to 188 with "of this light's 200 newest buyer
-ratings are 5 stars" and five stars. The picture is AI-made and says so on screen. Frames:
-`brand/reels/evening-stitch/light-on-sheet.jpg`.
+The masks and the necklace are Christmas gifts and their order cut off is in early December, so their
+real test ends there. The knitting light has no season.
 
-What was not checked: I cannot hear, so the sound is unheard by me (the owner's ear decides, as with every
-film), and the film has not been through Instagram's own compression.
+## 9. What was researched, and what could not be
 
-What code cannot make: a real hand holding the real product. One sample of each product filmed on a phone
-would lift every film above anything a tool can draw. It costs one unit and a delivery wait, so it is the
-owner's call.
+- Read first hand: the ad account, the page counts, the page's code, Instagram's own search, Higgsfield's
+  balance (7 credits, unlimited not active; its "unlimited" is a slow queue on its website for a set time).
+- From web searches the same day (reported by others): Instagram's head named watch time, likes per reach and
+  sends per reach as the top signals in January 2025, sends weighing most for people who do not follow you;
+  original content is favoured; typical engagement is about half of one follower in 100 per post; a link can
+  be tapped only in the bio, a Story sticker or a message; a buyer's picture needs written permission before
+  it runs as an ad. Sources: buffer.com/resources/instagram-algorithms,
+  later.com/blog/how-instagram-algorithm-works, Socialinsider and Emplifi benchmarks, higgsfield.ai/blog.
+- Could not be done: a ranked study of the best performing Reels in each crowd. The tool for it (vidIQ) has
+  0 credits until 2026-12-03.
+- Free tools the owner allowed that are worth adding next, none installed yet: Kokoro (a free spoken voice,
+  business use allowed, as reported) for narrated films.
 
-Each brand gets its own repeating film idea, so the accounts do not look alike:
-- **Evening Stitch Co.**: "the dark test". The same reveal with a different dark yarn each time (navy, black,
-  bottle green), and a count the stitches game in the dark half.
-- **Old Man Winter Co.**: buyers' own photos cut out and dropped into ski trip scenes, in loud red and white,
-  with one deadpan line each. Never the cigarette face in an ad.
-- **Signed, Love Dad**: the card's own words appearing one line at a time, as if written, on black and gold.
+## 10. What waits for the owner
 
-## 5. The plan
-
-1. **First, the page.** Read the counts on 2026-11-15 and 2026-11-16 (already in the calendar) and fix the
-   step where people stop. No new ad money goes to a page before it has taken a payment, beyond what the
-   owner has already approved.
-2. **Three posts a week on each account, all from the code studio**: one film, one proof post (a number, a
-   buyer's words, what unhappy buyers said), one post made to be sent to a friend. I make the week's nine
-   in one batch, the owner approves the batch in one reply, I post them through Chrome.
-3. **Read every Monday**: for each post, people reached and sends (needs the business accounts), and for each
-   page, visits and payments (`python gift_counts.py`).
-4. **The best post of the week may become an ad** (rule in section 7). Each ad is its own yes.
-5. **Four weeks, then a decision on 2026-12-12** for each account: keep, change or stop. The masks and the
-   necklace are Christmas gifts and their order cut off falls in early December, so their test is really
-   three weeks. The knitting light has no season.
-
-Why this plan and not "post more and grow followers": followers react at about half a percent, the link sits
-only in the bio, and our own 417 visits already showed the problem is the page. Free code content lets us try
-many ideas for nothing and spend money only on the ones buyers already chose.
-
-## 6. The one metric
-
-**Paid orders per 100 people Instagram sends to a page** (posts and ads together). Today: 0 of 417.
-First target: the first payment. Then 1 in 100, read weekly. With numbers this small one week proves little,
-so the decision date is four weeks out, not one.
-
-One early signal picks which posts deserve attention, because orders come too slowly to judge a single post:
-**sends per 100 people reached.**
-
-## 7. What becomes an ad
-
-A post becomes an ad only when all four are true:
-1. It is at least 3 days old and at least 200 people saw it.
-2. Its sends per reach is the best of that account's last 10 posts.
-3. Its product's page has taken at least one payment (or it runs on test money the owner already approved).
-4. It can legally and honestly run: AI pictures labelled, no cigarette face, any buyer's picture has that
-   buyer's written yes.
-
-It runs as the same post, not a copy, so its likes and comments stay with it. If no post reaches 200 people
-in the first two weeks, that is the finding: free reach is too thin for a new account, and the choice
-becomes a very small paid push or free samples to small creators. Both cost money, so both are the owner's.
-
-## 8. Why would people buy from us
-
-Not on price and not on speed. The same goods sell for less on Amazon and AliExpress (the neck light is $20
-to $30 on Amazon against our proposed $39.99) and our delivery is slower. What we have:
-- **A brand for one crowd.** A knitter's light from a knitting brand, not reading light number 400 in a list.
-- **Honesty nobody else shows.** Real numbers with their dates, what the unhappy buyers said, AI pictures
-  labelled, buyers' own photos.
-- **A promise that removes the risk.** The mask and necklace pages give 30 days, full refund, return shipping
-  paid. The light's page would need the same from the owner.
-- **One sharp reason each.** Evening Stitch: you can see dark yarn at night without lighting the room.
-  Old Man Winter: the joke gift for the ski crew, in packs. Signed, Love Dad: one version of the card, so the
-  wrong one cannot be sent (4 buyers in 100 rival reviews got the wrong version).
-
-If the page reads still show nobody paying after the fix, the honest conclusion is that these reasons are not
-enough at these prices, and the product or the price changes before any more content is made.
-
-## 9. What waits for the owner
-
-- Yes or no to the plan, and to the sample film as the style.
-- On the phone: switch the three accounts to business accounts (free) and add the bio links. Without the
-  switch, sends per reach (section 6) cannot be read.
-- Whether to buy one sample of each product to film (the biggest lift code cannot give).
-- Still open from earlier today: which word tiles to post, the Christmas date on the mask page, the light's
-  price and PayPal button.
+1. Yes or no to Part 1 on the mask page: a short offer on the first screen and a buy bar that stays.
+2. Yes or no to Part 2: the next own page ad on the Sales goal.
+3. Which of the three films may be posted (each is its own yes), after the owner has listened to them.
+4. On the phone: the three accounts to business accounts, and the bio links.
+5. Still open from earlier: the word tiles, the Christmas date on the mask page, the light's price and
+   PayPal button.
