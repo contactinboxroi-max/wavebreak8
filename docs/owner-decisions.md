@@ -3398,3 +3398,14 @@ The packs are for a group, or for giving away." It sits under the Pick Your Pack
 line, above the three choices. Deployed (wrangler deployment f3b9be3d) and read back live, the page byte for
 byte; the necklace page is unchanged. Nothing else on the page changed: the 3 pack still opens chosen. The
 5 pack as the chosen one is not done (a test for after 2026-11-16). No money was spent.
+
+## 2026-11-14, 16:22 UTC: three product brand names (owner: "Yes, those three")
+The owner asked for a brand, an Instagram account and a page for each of the knitting neck light, the masks and
+the daughter necklace, with pictures made on Higgsfield, after seeing that every advertiser read that day sells
+under a product's or a crowd's own name and none under an unrelated store name (`docs/product-hunt-2026-11-14.md`).
+Shown Claude's picks, the owner said "Yes, those three": **Evening Stitch Co.** (the knitting light),
+**Old Man Winter Co.** (the masks), **Signed, Love Dad** (the daughter necklace). The Instagram handles
+`@eveningstitchco`, `@oldmanwinterco` and `@signedlovedad` looked free that day; opening the accounts is the
+owner's. This is a yes to the names only. Not yet decided: any page change, the light's price, its PayPal
+button, any ad. Told to the owner and not checked: whether "Old Man Winter" is someone's trademark for clothing.
+The kits are in `docs/brands-2026-11-14.md`. Each brand's page footer says it is a name of the Wavebreak8 shop.

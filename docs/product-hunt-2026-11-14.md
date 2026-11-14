@@ -156,8 +156,8 @@ crowd around it, and the sharpener's keen crowd is probably not its buyer (G, no
 problem **in** a passionate market, and the first pass picked problems by pain alone. So step 1 was redone from
 the crowd side: a crowd that spends on its hobby, then its named annoyance, then a small tool for it.
 
-**Method.** One Ad Library search by the tool's name for each of 12 crowds (same settings as above, about 16:10 to
-16:50 UTC), then each promising brand's total, its page and price, and the AliExpress cost. About 13 more crowds
+**Method.** One Ad Library search by the tool's name for each of 12 crowds (same settings as above, between
+15:25 and 16:20 UTC), then each promising brand's total, its page and price, and the AliExpress cost. About 13 more crowds
 Claude listed were not searched in this pass (they were searched the same evening, third pass below): bird watchers, jigsaw puzzlers, pickleball players, guitar beginners, home
 espresso, gardeners, RV owners, horse owners, aquarium keepers, knitters, houseplant keepers, runners, cyclists.
 
@@ -213,7 +213,7 @@ Sources for the crowd size: https://thehiveindex.com/communities/r-woodworking/ 
 https://painonsocial.com/subreddits/carpenters
 
 ## Third pass, the same day: the 13 crowds not yet searched (owner: "search the other 13")
-Same method as the second pass, about 17:10 to 17:50 UTC: one search for each crowd (the crowd's own name where
+Same method as the second pass, between 15:25 and 16:20 UTC, after the second pass: one search for each crowd (the crowd's own name where
 the ads address it, a tool's name otherwise), then the promising brands' totals, pages, prices and supplier cost.
 
 | Crowd | Search | Results | What it showed |
