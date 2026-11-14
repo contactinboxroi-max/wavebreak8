@@ -3454,7 +3454,7 @@ posted to wavebreak8. No money was spent.
 three AI pictures (1, 3 and 6) carry Instagram's "made with AI" label, switched on in the composer; the tall
 pictures (6 and 8) went out at 4:5. Each of the three profiles shows 3 posts. All nine are out.
 
-## 2026-11-14, about 20:00 to 20:20 UTC: Instagram profiles, "like the winning brands" (owner: "Yes, do them")
+## 2026-11-14, about 19:43 to 19:51 UTC: Instagram profiles, "like the winning brands" (owner: "Yes, do them")
 After a read of seven winning brands' profiles (`docs/brands-2026-11-14.md`, last section), the owner said yes
 to four things. What happened to each:
 1. **A link in each bio: NOT done.** Instagram's edit page on a computer shows the website box locked and says
@@ -3463,7 +3463,7 @@ to four things. What happened to each:
 2. **The Love Dad bio line: NOT done.** When the owner signed Chrome in to the other two accounts, @signedlovedad
    left Chrome's switcher (it lists @oldmanwinterco, wavebreak8 and @eveningstitchco). The owner can change it
    on the phone to "The words are already written, and signed Love, Dad."
-3. **The mask film as a Reel on @oldmanwinterco: DONE**, about 20:13 UTC, full 9:16, sound on, Instagram's "made
+3. **The mask film as a Reel on @oldmanwinterco: DONE**, about 19:48 UTC, full 9:16, sound on, Instagram's "made
    with AI" label on, with the caption the owner approved for this film on 2026-11-12 (post 204), word for
    word. That caption ends "$39.99 on eBay"; the owner may want that line changed for this account. The film
    was re-encoded from 11.4 MB to 7.2 MB for the browser's upload limit, same size and length.
