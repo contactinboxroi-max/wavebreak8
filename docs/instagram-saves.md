@@ -324,6 +324,21 @@ Six of the nine are about making ads with AI (rows 131, 135, 136, 137, 138, 139)
 real product Reels (133, 134). None is about what to sell or eBay.
 The two real product Reels (rows 133 and 134) and the ORO film are the ones with numbers that are not the creator's own.
 
+## The eighth read (2026-11-14, owner "Watch the latest saves batch as well")
+
+No export this time: the saved list was read in the built-in browser, signed in to `wavebreak8` by the owner that
+morning (instagram.com/wavebreak8/saved/all-posts/, the newest 42 saves checked against this file). 2 saves were not in
+it, both newer than the seventh export and in no collection. Likes and sends are Instagram's on 2026-11-14. Judged by
+Claude, not `route.py`.
+
+| # | Creator, link | What it says | Pile | Verdict |
+|---|---|---|---|---|
+| 144 | `markbuildsbrands`, [reel](https://www.instagram.com/reel/DfsHaEkRvzu/) | Hidden from logged-out readers. Heard in full, 93 s (the owner sent the sound's link and asked for the words; the sound file came from the signed-in page with no login passed, was transcribed with faster-whisper and deleted), and seen: every quarter second of the first 5 s, then one frame every 3 s. Mark to camera, no shirt; two small ad pictures sit above him for the first 3 s and again near 14 to 17 s, labelled with the start of "Look what this" and "Raise your hand". His point, "micro commitments": a sale is many small yeses, not one big one. Each small instruction an ad or page gives ("look at this", "watch what happens", "think about the last time you...") that the viewer follows is a yes, and each makes the next ask easier. The mistake is asking for the biggest commitment first, a card from a stranger of 30 seconds; he calls this the idea under quiz funnels. His method: every 5 to 10 seconds of an ad, ask what small action the viewer should take there (look, think, answer in their head, keep watching), and add one where there is none (249 likes, 2 reposts, 63 sends) | A, small | No numbers are given: "they'll probably do better" is his word. It costs nothing to try and fits two things already in hand. One: a pass over the next Reel or ad script, marking a small ask every 5 to 10 seconds. Two: the pages. On 2026-11-14 the two own pages had 10 taps on the buy button and 0 payments, and the next screen was PayPal's "Log in to your PayPal account": a big ask straight after the tap. The line "No PayPal account needed" went live the same morning (`docs/owner-decisions.md` has the page's history; calendar `own-page-ads-daily-read`). Not built: any quiz, and any change to an ad. |
+| 145 | `hormozi`, [post](https://www.instagram.com/p/Dfn2YKdCDqL/) | Read in full, a 12 picture carousel, "How to open a sales call". The first 30 to 60 seconds can lose a 30 minute call. Four things every call must have (he says by law): your name, your company, that the call is recorded, why you are calling. Then state the agenda: what the call will cover, and that it ends with a yes or a no, either being fine. An example script, two tips (say the recorded line plainly; get to the point), and what an opening is not: small talk, a pitch, a place to lie or rush. Slide 12 and the caption are a waitlist for his sales teams class (8.3K likes, 618 comments) | C, one point kept | Phone selling; the store makes no calls. The point that carries over: say who you are and what happens next, plainly and early. The three steps under the buy button do the second since 2026-11-13. The first is weaker than it looks: PayPal names the seller to the buyer by the owner's personal email, not Wavebreak8 (`docs/owner-decisions.md`, 2026-11-12). Row 140 is the same class's other carousel. |
+
+Both are about selling, not about what to sell or eBay. Row 144 is the first save that bears on the step between the
+buy button and the payment.
+
 ## Sent in chat
 
 Links the owner pastes into a session, one at a time, read the day they arrive.
