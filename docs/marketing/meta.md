@@ -339,6 +339,15 @@ tracking. Tap the link below."
 3. **Stills before film.** Several plain image ads, one idea each, each in its own ad set, before money goes
    into a film. Film the idea that wins.
 4. **Read the running test before starting on another product.**
+5. **The small-ask pass, on every new ad script and every new Reel script** (owner "A", 2026-11-14; from Mark's
+   micro commitments reel, `docs/instagram-saves.md` row 144). Before the script goes to the owner, go through it in
+   steps of 5 to 10 seconds and write beside each step the one small thing the viewer is asked to do there: look
+   at something, think of something, answer in their head, keep watching for the next thing. A step with no ask
+   gets one, or is cut. The biggest ask (tap, buy) comes last. A still ad gets the same pass on its lines, top
+   to bottom. Show the owner the script with the asks marked. It is a writing prompt, not a score: Claude's last
+   ad checklist predicted nothing on our own 20 Reels (2026-11-09), so no script is ranked or rejected by it, and
+   whether it helps is read from a registered test (`docs/brand-testing.md`), not assumed. An ask never claims
+   what the product's record does not show.
 
 ## Links that work
 
@@ -368,7 +377,7 @@ The vendored `social` skill (`.claude/skills/social/`, taken 2026-09-28) is the 
 for Reels, carousels and captions; its `VENDOR.md` lists what it must not be used for. Since
 2026-10-03 the vendored `hooksmith` skill (`.claude/skills/hooksmith/`) is the reference for a
 Reel's opening seconds and its caption hook; its `VENDOR.md` says why no caption may promise a
-message or a link by message. The
+message or a link by message. Every new Reel script also gets the small-ask pass ("Before a paid ad", rule 5). The
 owner's claude.ai account also shows Anthropic's "Marketing", "Customer Support" and "Design"
 plugins, all added about 2026-09-23 (account level, not vendored here). Their skills load in these
 code sessions (seen 2026-10-18; none appeared in the 2026-09-28 session). Like everything in
