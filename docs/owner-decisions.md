@@ -3409,3 +3409,27 @@ Shown Claude's picks, the owner said "Yes, those three": **Evening Stitch Co.** 
 owner's. This is a yes to the names only. Not yet decided: any page change, the light's price, its PayPal
 button, any ad. Told to the owner and not checked: whether "Old Man Winter" is someone's trademark for clothing.
 The kits are in `docs/brands-2026-11-14.md`. Each brand's page footer says it is a name of the Wavebreak8 shop.
+
+## 2026-11-14, about 16:39 UTC: the mask page is LIVE under the name Old Man Winter Co. (owner: "Yes, publish it")
+Shown a draft of the live mask page with only the name changed, the owner said "Yes, publish it". Changed on
+`cloudflare/pages/public/masks/index.html` and its thank-you page: the name at the top, the browser title, the
+byline (now "By Old Man Winter Co.", dated November 14, 2026, the day the words changed), the footer line ("Old
+Man Winter Co. is a name of the Wavebreak8 shop, a small online shop") and the colors (charcoal, with a red
+button). Every quote, picture, price and PayPal button is as before.
+**Read first, as the weekly check lists them:** all five faces in stock at the recorded prices and the freight
+still $4.63; the delivery record still 7, 12 and 13 days and eBay's latest date for the 3 pack 18 days out; 21
+ratings as seller with 2 negative; the eBay single mask still $18.00. **Two facts had moved.** The supplier's
+rating count was 256, not 237, and the page now says 256. The store's Christmas rule read December 4, not
+December 2; the page still says December 2, the earlier and safer date, because the yes covered the name
+only. Moving it is the owner's call. Not re-read: the rival's $47.88, which the page dates November 12.
+**Read back live:** the page and the thank-you page byte for byte, all 15 pictures and the film, and the
+necklace page unchanged. The three mask ads (campaign 120252255240240383) are still not switched on, and they
+still run from the Wavebreak8 Facebook Page until the owner links the new account. The first deploy attempt
+failed before anything was sent (the tool could not find npx on Windows; fixed in `compose_carousel.deploy`).
+Deployed as wrangler deployment 95095cc4: 2 files uploaded, and every carousel slide still answers. No money
+was spent. The draft file is deleted.
+
+## 2026-11-14, about 16:45 UTC: the owner opened the three Instagram accounts ("all 3 instagram accounts are set")
+`@eveningstitchco`, `@oldmanwinterco` and `@signedlovedad` each answer with an account page (read 16:47 UTC,
+logged out); none had a display name yet. The profile pictures are in `brand/avatars/` and the bios in
+`docs/brands-2026-11-14.md`. Not done: linking them to the posting tool, and any post.

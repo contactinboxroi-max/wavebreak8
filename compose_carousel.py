@@ -402,8 +402,12 @@ def deploy():
     """Publish the whole cloudflare/pages folder (docs/ebay-api.md: every deployment replaces the
     site, so the brand page, the privacy page and every slide must be in it), then check each slide
     on file answers as a JPEG."""
+    import shutil
+
     import requests
-    subprocess.run(["npx", "--yes", "wrangler", "pages", "deploy", "public", "--project-name", "wavebreak8",
+    # On Windows npx is npx.cmd, which subprocess only finds by its full path (2026-11-14: a deploy from
+    # the owner's computer died with FileNotFoundError before wrangler ran).
+    subprocess.run([shutil.which("npx") or "npx", "--yes", "wrangler", "pages", "deploy", "public", "--project-name", "wavebreak8",
                     "--branch", "main", "--commit-dirty=true"], cwd=SITE, check=True)
     import time
     todo = [u for jf in sorted(JOBS.glob("*.json")) for u in urls(jf.stem)]
