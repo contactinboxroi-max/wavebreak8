@@ -11,6 +11,20 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-14: a product hunt Mark's way, and a free trial the owner is weighing
+Read `docs/product-hunt-2026-11-14.md`.
+- **Found:** two products with advertisers behind them and a supplier cost that clears $30 and 3 times: a rolling
+  knife sharpener (Hatori, about 360 ads, $79.95; sets land at $13.32 to $15.74) and a toenail clipper for
+  seniors (Truviona, about 88 ads, $39.99 for one or two; $3.82 to $8.49 landed a piece). Neither is proven
+  for us. Nothing built, nothing proposed as a card.
+- **Open before either goes further:** shop prices elsewhere, a photo match with the supplier's item, and for
+  the sharpener any patent or design right. 8 of his 20 searches are not run.
+- **The trial:** Higgsfield showed the owner 72 hours of unlimited pictures and clips for $0, then $79 for the
+  first month and $129 a month after. Not started. Claude's advice: a shot list first, the trial second, and
+  the owner cancels; a cancel-by time goes in the calendar the minute it starts.
+- **One leftover in the old research:** the To My Son cross necklace (card 22ee1362, voided 2026-10-19 only for
+  the daily cap).
+
 ## Added 2026-11-12, late evening: the balaclava 3 pack ad plan changed (nothing built yet)
 Read `docs/owner-decisions.md`, "2026-11-12, 21:44 UTC", and calendar `balaclava-3pack-meta-ad-build`.
 - **Agreed:** one Meta campaign, three ads (the approved film and two stills), all opening a NEW own page for

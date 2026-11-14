@@ -1,0 +1,143 @@
+# Product hunt in Meta's Ad Library, Mark's way (2026-11-14)
+
+The owner asked: "why not find more, better products, build more, better pages, and run more, better ads?",
+then said "yes" to running Mark Builds Brands' product search (`docs/mark-docs-2026-11-12.md`, section 1; the
+step `docs/mark-gaps-2026-11-12.md` row 7 called "Never run"). These are findings, not authorization: a new
+page, a new listing, an ad and any spend each need the owner's yes. Judged by Claude, not `route.py` (no
+checkable right answer). **B** is a read, **G** is Claude's guess.
+
+## The plain answer
+- **Two products came out with advertisers behind them and a supplier cost that clears his current line ($30
+  between price and landed cost, price 3 times landed cost): a rolling knife sharpener and a toenail clipper
+  for seniors.** B on the ad counts and the costs, G on "the same kind of item": no photo was compared.
+- **Neither is proven for us.** The library shows that others advertise, not that they profit, and nothing in
+  this store has sold from an ad yet.
+- **It is 2 products, not the 5 asked for.** 12 of his 20 searches were run, and his first step was shortened.
+- **The store's past research holds almost none** (the same day's screen, last section).
+
+## How it was done, and how far it can be trusted
+- **His step 1, shortened (G).** He asks for 30 narrow painful problems across 8 families, then the 5 strongest.
+  Claude picked 6 by judgment without writing the 30: thick toenails an older person cannot cut, back hair a
+  man cannot reach, dull kitchen knives, a dog afraid of nail trims, fear of cutting a baby's nails, pet hair
+  on furniture. Problems that sell only on a health claim were left out, because the store's rule bars a claim
+  the product's record does not show.
+- **His step 2.** Meta's Ad Library, United States, active ads, exact phrase, read logged out in the built-in
+  browser on 2026-11-14, about 14:20 to 15:20 UTC. The first 40 to 60 ad cards of each search were read:
+  advertiser, start date, how many ads share the creative, where the ad sends people. A brand's total is
+  Meta's own "~N results" on that advertiser's page in the library. No ad was watched.
+- His paid search tool is not connected, so there is no performance score. The library shows no spend and no
+  sales.
+- **His four filters:** the ad lands on a one-product page; 100 to 500 active ads; sells from its own site; a
+  standard supplier carries it.
+- **Supplier cost:** AliExpress keyword search through the store's own reader (`winner_match.ae_search`,
+  `ae_cost`), cheapest option in stock plus freight to the US, read the same hour.
+- **Not read:** what Amazon, Walmart or eBay charge for either product; any patent or design right; what each
+  AliExpress "set" contains; supplier reviews; whether the supplier item is the advertiser's item.
+
+## The 12 searches
+| Search (exact phrase) | Results | What it showed |
+|---|---|---|
+| thick toenails | about 350 | Truviona leads; a wave of copy stores since September |
+| toenail clipper | about 68 | The same sellers, plus 2 and 3 piece clipper sets |
+| back shaver | about 85 | BakBlade, a Sakerplus sales page, many throwaway pages |
+| back hair | about 870 | Mostly women's facial hair products; BakBlade again |
+| rolling knife sharpener | about 280 | Hatori, Tumbler, Horl, Curent |
+| dull knives | about 7,000 | Tumbler and Hatori on top |
+| dog nail grinder | about 19 | Temu and review sites. No market |
+| baby nail trimmer | about 3 | No market |
+| pet hair remover | about 710 | Uproot Clean, PurePath |
+| without bending | about 1,400 | Slip-on shoes mostly; one toenail clipper; a hip surgery recovery kit |
+| hard to reach | about 13,000 | Mixed; an inspection camera store stood out |
+| endoscope camera | about 320 | Enjoyaitlife, Cozy Hoome, copy stores since November |
+
+## The brands against his filters
+| Brand | Product | Active US ads | Oldest ad seen | Lands on | His filters |
+|---|---|---|---|---|---|
+| Hatori Knives | Rolling knife sharpener | about 360 | Jun 17, 2026 | Its own product pages and two article pages | Pass |
+| Truviona | Toenail clipper for seniors | about 88 | Mar 4, 2026 | One product page (80 of the 80 ads loaded) | Just under 100 ads; the rest pass |
+| Tumbler | Rolling knife sharpener | about 120 | Oct 11, 2025 | A product inside its shop | In range, an established brand |
+| Curent | Rolling knife sharpener | about 43 | Sep 8, 2026 | Its home page | Fail: under 100, home page |
+| BakBlade | Back shaver | about 26 | Dec 10, 2025 | Its home page | Fail: under 100 |
+| Uproot Clean | Pet hair remover | about 2,600 | Jun 23, 2025 | Sales pages | Fail: over 500 |
+| PurePath | Pet hair glove | about 1,200 | Apr 15, 2026 | A sales page | Fail: over 500 |
+| Cozy Hoome | Inspection camera | about 310 | Oct 27, 2025 | A product page | In range; whether it is a one-product store was not read |
+
+## Candidate 1: the rolling knife sharpener
+- **What it is:** a roller with a grinding disc and a magnetic block that holds the knife at 15 or 20 degrees.
+- **Advertisers (B):** Hatori, about 360 active ads, the oldest seen from Jun 17, 2026, with two article style
+  pages in front of the product page (`/pages/adv11shpnr`, `/pages/adv01shpnr`), which is Mark's own pairing.
+  Tumbler has advertised it since Oct 11, 2025. Horl, which calls itself the original, since Jul 30, 2026.
+- **Hatori's US price (B, its page with `?country=US`):** $79.95 for the sharpener, the block, one extra disc and
+  a leather strop; $119.95 for the larger kit. Its page claims 250,000 buyers and 4.6 from 514 Trustpilot
+  reviews; those are its claims, not read at Trustpilot.
+- **Supplier (B):** AliExpress 1005010044055062 (4,000+ orders, rating 98.0): SET-A $11.33, SET-B $11.49, freight
+  $1.99, 7 to 13 days, so $13.32 and $13.48 landed, over 1,000 in stock each. AliExpress 1005008845882086
+  (5,000+ orders, rating 92.5): A Set $13.59, B Set $13.75, the same freight. Spare discs $3.69 to $5.79.
+- **Against his line:** at $79.95 and $13.48 landed, $66.47 between and 5.93 times. At $49.95, $36.47 and 3.71
+  times. Both pass. The strop was not sourced and the set's contents were not read.
+- **Against it (G unless marked):** Horl's "original" claim suggests a patent or design right: not checked, and
+  it must be before anything is built. Two large brands already own the search. Dull knives are an annoyance,
+  not a pain felt now. A $13 tool sold at $80 lives or dies on whether it works: no review was read.
+
+## Candidate 2: the toenail clipper for seniors
+- **What it is:** a clipper with an angled head, a long lever handle, a wide jaw and a catcher for clippings.
+- **Advertisers (B):** Truviona, about 88 active ads, the oldest seen from Mar 4, 2026, all to one product page.
+  Around it at least 9 other pages advertise the same kind of clipper, most started September to November
+  2026 (Vontario, Copenrain, Everyneeding, Botheloquent, Riveloop, Creclockdit, Guecea, Nuvellihome, Forubom);
+  EZPIK's page sends people to Amazon.
+- **Truviona's price (B, its page):** $39.99 for one; the same $39.99 for two, marked "Most Popular"; $69.96 for
+  four. 90 day return. It claims 8,462 customers.
+- **Supplier (B):** AliExpress 1005008198132327 $3.99 plus $1.99 freight, $5.98 landed (1,000+ orders, rating
+  95.5, 40 in stock, 6 to 10 days); 1005012254611828 $4.98 landed (243 orders, 996 in stock); 1005009148723179
+  $8.49 with free shipping (800+ orders, 152 in stock, 9 to 16 days). The range read was $3.82 to $8.49.
+- **Against his line:** one at $39.99 and $5.98 landed, $34.01 between and 6.69 times. Two for $39.99, the offer
+  buyers are steered to: about $9.97 for two if the freight stays $1.99 (not read), so $30.02 and 4.01 times.
+  It passes, with nothing to spare on the two-piece offer.
+- **For it (G):** a real problem felt today by older people, who are Facebook's heaviest users; the result shows
+  in one photo; it is small and cheap to post.
+- **Against it:** Truviona's page says "Suitable for arthritis or joint pain". The store's rule bars that
+  wording unless the product's record shows it; what can be said is the long handle, the jaw opening and the
+  angled head, once the supplier's spec is read. Under 100 ads by his own filter. A wave of copy stores
+  arrived this autumn. What shops charge for such a clipper was not read, and price against others is where
+  10 of 13 of our products fell short (`docs/ad-product-research-2026-11-11.md`).
+
+## Seen and dropped
+- **Back shaver:** BakBlade about 26 ads, a Sakerplus sales page since Sep 1, 2026, many throwaway pages.
+- **Pet hair remover:** the two leaders run about 2,600 and about 1,200 ads, far over his 500.
+- **Inspection camera:** a live market (about 320 results) that the "hard to reach" search surfaced. A tool, not
+  a pain. Not costed.
+- **Dog nail grinder, baby nail trimmer:** about 19 and about 3 results. No market.
+- **Hip surgery recovery kit** (Piventra, since Jun 22, 2026): medical. Not pursued.
+
+## Side read: message gifts (Claude's shortcut, run before switching to his method)
+Five searches. Mark rates love and belonging as harder to sell than a painful problem, and our necklace has
+513 visits and 0 sales, so this is kept as a record, not a recommendation. Brand totals were not read.
+- **"to my son"** (about 22,000 results): the sellers push bracelets, not necklaces. Cherish These, a braided
+  leather bracelet, 17 cards and 35 ads, since May 10, 2026. Summoraft, a tiger eye bracelet, 16 cards, since
+  Apr 2, 2026. Top 5 Gifts, a tiger eye bracelet, since Jul 27, 2025. Worthy Always, a necklace, since
+  Jul 27, 2025. We already list a tiger eye bracelet ($22.40, landed $6.36, `listings.json`).
+- **"to my wife"** (about 14,000): Ziella, 29 cards and 62 ads, since Aug 13, 2025, a necklace with the couple's
+  names on it. A personalised item, which our supplier route cannot be relied on to fill.
+- **"to my granddaughter"** (about 4,200): a "hug ring" from four sellers (Hope Rings, Svere, Clever Jewelry
+  since Nov 4, 2025, Coco Jewelry since Jan 26, 2026).
+- **"to my mom"** (about 8,000): mostly unrelated brands. One gift seller, Bae and Friends, since Jul 21, 2026.
+
+## Not done
+- 8 of his 20 searches, and the written list of 30 problems.
+- Shop prices for both candidates (Amazon, Walmart, eBay), supplier reviews, a photo match between the
+  advertiser's item and the supplier's, and any patent or design right on the rolling sharpener.
+- No ad was watched. Which idea each advertiser leans on is still to read (and to watch properly, with sound,
+  before anything is said about it).
+- Brand totals for the gift advertisers and for Horl.
+
+## The same day's screen of the store's own records
+- `listings.json`, 93 offers on 84 listings: at $30 and 3 times, 0 pass. At the older $25 line 4 pass: the
+  vintage oval watch ($29.41, 3.92 times), the Christmas projector night light ($27.71, 3.35), the daughter
+  black card necklace ($27.52, 4.68), the 20mm jubilee bracelet ($25.56, 3.99).
+- `product data/batch_log.md`, 2,795 lines with a selling price and a landed cost: 281 clear $25 and 3 times, and
+  275 of those failed the store's checks. Of the 98 with a reason tag: 39 a different item, 21 a brand, 20 a
+  smaller pack than the eBay listing, 7 stock, 11 other. In that log a large margin is mostly a sign that the
+  supplier's item is not the item that sells. Some landed costs there exclude freight.
+- **One leftover:** the To My Son cross necklace passed every check on 2026-10-19 ($39.45, landed $10.54, card
+  22ee1362) and was voided only because 5 listings had been approved that day. Never proposed again; the
+  supplier facts are from that day.
