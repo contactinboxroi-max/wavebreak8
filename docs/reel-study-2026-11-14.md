@@ -114,7 +114,8 @@ product in hand are what spreads.
 | Old Man Winter Co. | `brand/reels/old-man-winter/ski-trip-G.mp4` | `ski-trip-H.mp4` |
 | Signed, Love Dad | `brand/reels/signed-love-dad/already-written-F.mp4` | `already-written-B.mp4` |
 
-Each has a sheet of eight frames beside it. The four films of earlier the same evening (`knit_row.py`,
+Each has a sheet of eight frames beside it, and `brand/reels/morning-sheet.jpg` shows all three with their
+scores on one picture (`python brand/reels/morning_sheet.py`). The four films of earlier the same evening (`knit_row.py`,
 `grumpy_reviews.py`, `dad_lines.py` and their films) are deleted: the owner called them slop, and these replace
 them. The knitting chart stays (`brand/posts/evening-stitch/chart-just-one-more-row.png`).
 
