@@ -52,6 +52,12 @@ Read `docs/product-hunt-2026-11-14.md`.
 - **The trial:** Higgsfield showed the owner 72 hours of unlimited pictures and clips for $0, then $79 for the
   first month and $129 a month after. Not started. Claude's advice: a shot list first, the trial second, and
   the owner cancels; a cancel-by time goes in the calendar the minute it starts.
+- **Instagram as income (owner asked, late evening):** the research, a free way to make films with code, and
+  the plan are in `docs/instagram-income-plan-2026-11-14.md`. The one number: paid orders per 100 people
+  Instagram sends to a page (0 of 417 today). A sample film made with code alone, not posted:
+  `brand/reels/evening-stitch/light-on.mp4` (`brand/reels/light_on.py`). Higgsfield read the same evening: 7
+  credits left, unlimited not active. Nothing in the plan is approved; it waits for the owner's yes, and the
+  three accounts need the business switch (the owner, on the phone) before sends can be read.
 - **One leftover in the old research:** the To My Son cross necklace (card 22ee1362, voided 2026-10-19 only for
   the daily cap).
 
