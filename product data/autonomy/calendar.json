@@ -2396,6 +2396,14 @@
    "what": "Read the masks Reel on @oldmanwinterco 72 hours after it went up, and tell the owner what it shows",
    "why": "The Reel 'POV: your dad on the ski trip' (https://www.instagram.com/reel/DfvLbZGMqyU/) was posted 2026-11-14 about 21:32 UTC on the owner's word ('Masks first', 'Yes, post it'). It is the first Reel built from study (docs/reel-study-2026-11-14.md): its opening was picked by cold reads from AI readers, which are not an audience. The account had 0 followers when it went up.",
    "then": "In the owner's Chrome, on @oldmanwinterco: the Reel's views, likes, comments, sends and saves, and its watch time if insights show (they need a business account, the owner's step on the phone). Read the mask page the same day: python gift_counts.py, visits from other than the ads. Compare with the store's own Reels (docs/reels-findings-2026-11-08.md: reach about 110, 3.2 to 5.8 s watched, 0 shares). If it reached under 200 people, say so plainly: that is too few to judge the film. Then ask the owner about the other two Reels and whether this one runs as an ad."
+  },
+  {
+   "id": "necklace-reel-72h-read",
+   "due": "2026-11-18",
+   "goal": "meta-clicks",
+   "what": "Read the necklace Reel on @signedlovedad 72 hours after it went up, and tell the owner what it shows",
+   "why": "The Reel 'He didn't know what to write. So he didn't have to' (https://www.instagram.com/reel/DfvMMaWM7N5/) was posted 2026-11-14 about 21:38 UTC on the owner's word ('Yes, post it', after seeing the caption). It is built only from real footage (docs/reel-study-2026-11-14.md). The account had 0 followers when it went up.",
+   "then": "In the owner's Chrome, on @signedlovedad: views, likes, comments, sends and saves, and watch time if insights show (a business account is needed, the owner's step). Read the necklace page the same day (python gift_counts.py: visits that are not from the ads). Read it beside the masks Reel (mask-reel-72h-read) and say which opening held better. If it reached under 200 people, say plainly that this is too few to judge. Check whether the bio still says 'You just sign it' and remind the owner if so."
   }
  ]
 }

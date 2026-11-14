@@ -67,7 +67,9 @@ Read `docs/product-hunt-2026-11-14.md`.
   choices beside them). Tools: `brand/reels/studio.py` and one `reel_*.py` per brand. The sound is unheard by
   Claude. The knitter and the six skiers are AI-made, so those posts need Instagram's AI label.
   **The masks Reel is posted** on @oldmanwinterco (about 21:32 UTC, https://www.instagram.com/reel/DfvLbZGMqyU/, owner "Masks first"
-  then "Yes, post it"); its 72 hour read is in the calendar (`mask-reel-72h-read`). The other two wait for a yes.
+  then "Yes, post it"); its 72 hour read is in the calendar (`mask-reel-72h-read`). **The necklace Reel is
+  posted** on @signedlovedad (about 21:38 UTC, https://www.instagram.com/reel/DfvMMaWM7N5/, AI label off because nothing in it is
+  AI-made; read due `necklace-reel-72h-read`). The knitting Reel waits for a yes, and its page is not live.
 - **One leftover in the old research:** the To My Son cross necklace (card 22ee1362, voided 2026-10-19 only for
   the daily cap).
 

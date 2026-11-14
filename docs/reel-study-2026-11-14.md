@@ -106,13 +106,13 @@ the phone sits oddly in her mouth; the necklace card reads as an ad; the labels 
 in the masks scored highest of everything, which matches the store's own finding that real people with the
 product in hand are what spreads.
 
-## The films (the masks Reel was posted on 2026-11-14 about 21:32 UTC; the other two are not posted)
+## The films (the masks Reel was posted on 2026-11-14 about 21:32 UTC and the necklace Reel about 21:38 UTC; the knitting Reel is not posted)
 
 | Brand | First choice | Second choice |
 |---|---|---|
 | Evening Stitch Co. | `brand/reels/evening-stitch/every-knitter-G.mp4` | `every-knitter-F.mp4` |
 | Old Man Winter Co. | `brand/reels/old-man-winter/ski-trip-G.mp4`, live at https://www.instagram.com/reel/DfvLbZGMqyU/ (owner: "Masks first", "Yes, post it") | `ski-trip-H.mp4` |
-| Signed, Love Dad | `brand/reels/signed-love-dad/already-written-F.mp4` | `already-written-B.mp4` |
+| Signed, Love Dad | `brand/reels/signed-love-dad/already-written-F.mp4`, live at https://www.instagram.com/reel/DfvMMaWM7N5/ (owner: "Yes, post it") | `already-written-B.mp4` |
 
 Each has a sheet of eight frames beside it, and `brand/reels/morning-sheet.jpg` shows all three with their
 scores on one picture (`python brand/reels/morning_sheet.py`). The four films of earlier the same evening (`knit_row.py`,

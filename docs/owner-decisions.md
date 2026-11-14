@@ -3484,3 +3484,22 @@ yes to its caption as shown.
   typed. The switcher now lists all four accounts. Nothing was posted to any other account.
 - The account showed 5 posts and 0 followers after the post. The read is due after 72 hours (calendar
   `mask-reel-72h-read`). No money was spent. Higgsfield credits: 0 left.
+
+## 2026-11-14, about 21:38 UTC: the necklace Reel is on @signedlovedad (owner: "Show its caption", then "Yes, post it")
+The second of the night's three Reels (`docs/reel-study-2026-11-14.md`). The owner saw the caption first and
+said yes to it as shown.
+- **Posted:** `brand/reels/signed-love-dad/already-written-F.mp4` as a Reel, full 9:16, sound on, cover the
+  first frame. Instagram's "made with AI" label is OFF, because nothing in this Reel is AI-made: the card is
+  the supplier's photo, the pendant in a palm is another seller's clip of the same necklace, the hand with the
+  blank card is a Pexels clip. Seen on the live post: the caption, and no AI label. Link: https://www.instagram.com/reel/DfvMMaWM7N5/
+- **Caption, word for word:** "He didn't know what to write. So he didn't have to" with a red heart; "The card
+  comes already printed, and signed Love, Dad. Its words are the ones in the video and cannot be changed.";
+  "In the box: 1 necklace, 1 message card, 1 gift box. The pink ribbon at the edge of the photo is not
+  included. The hand with the blank card is stock footage."; "Link in bio."; #tomydaughter #daddaughter
+  #giftfordaughter #fatherdaughter. No metal, plating or gem is named.
+- **The bio link is set** (seen the same hour): wavebreak8.pages.dev/daughter. The necklace page itself was not
+  touched, so the 2026-11-16 ad read stands; bio visitors count apart from the ad's.
+- **Still the owner's, on the phone:** the bio says "You just sign it", and the card is already signed Love,
+  Dad. Suggested: "The words are already written, and signed Love, Dad."
+- Chrome was switched from @oldmanwinterco to @signedlovedad in Instagram's own switcher, no password typed.
+  The account showed 4 posts and 0 followers after the post. No money was spent.
