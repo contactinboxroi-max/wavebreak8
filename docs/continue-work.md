@@ -28,8 +28,14 @@ Read `docs/product-hunt-2026-11-14.md`.
   on paper, a neck light sold to knitters (Lumos, ads since January 2024, about 75 ads, $54.95; $12.51 landed,
   $42.44 between, 4.39 times). Weak point: Amazon sells the kind at about $20 to $30. The owner also said a gap
   a little under $30 is fine ("29.19 is close enough"); the stair tread tool still fails 3 times cost (1.95).
-- **The owner's brand idea** (a name for each advertised product, not "Wavebreak8"): Claude advised trying it on
-  one page first, the masks. Not decided, nothing built.
+- **The owner's brand idea became an order the same evening:** a brand, an Instagram account and a page for the
+  knitting light, the masks and the daughter necklace, with Higgsfield pictures. Drafted, nothing live:
+  `docs/brands-2026-11-14.md` (the three kits, Claude's name picks Evening Stitch Co., Old Man Winter Co. and
+  Signed, Love Dad, the picture list, what only the owner can do) and `brand/drafts/evening-stitch/index.html`
+  (the light's page, real buyer numbers, no pictures, no PayPal button; preview with the `brand-drafts`
+  server). Waiting on the owner: the names, the three Instagram accounts (the owner opens them), the light's
+  price and PayPal button. The Higgsfield connector was added to the session and no picture is made yet. The
+  necklace page is not to change before the 2026-11-16 read.
 - **The trial:** Higgsfield showed the owner 72 hours of unlimited pictures and clips for $0, then $79 for the
   first month and $129 a month after. Not started. Claude's advice: a shot list first, the trial second, and
   the owner cancels; a cancel-by time goes in the calendar the minute it starts.
