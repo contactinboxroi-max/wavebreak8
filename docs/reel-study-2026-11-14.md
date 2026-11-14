@@ -119,6 +119,117 @@ scores on one picture (`python brand/reels/morning_sheet.py`). The four films of
 `grumpy_reviews.py`, `dad_lines.py` and their films) are deleted: the owner called them slop, and these replace
 them. The knitting chart stays (`brand/posts/evening-stitch/chart-just-one-more-row.png`).
 
+## The second pass (2026-11-14 about 21:50 UTC onward): what the top ads do
+
+The owner, after the two Reels were posted: "It certainly did not take you all night." True: the three Reels
+took about 45 minutes, and the study behind them was one Reel and one brand's ads. Promised was 10 to 15
+winners in each crowd. This pass did the two crowds that had been skipped, in Meta's Ad Library, logged out,
+US, active video ads, sorted by most seen.
+
+**My own three films, watched at 4 frames a second for 5 seconds, then 2 a second.** The masks Reel that was
+posted is still photos for 10 of its 13 seconds; the only moving shot is the chairlift. Eight stills a film,
+which is how they were first checked, hid that.
+
+**"funny ski mask": the 12 most seen ads (8 to 28 seconds). They sell this same mask.**
+- 12 of 12 are real phone footage in real places: a chairlift, a ski shop, a resort. None is AI. None is a
+  slideshow.
+- None is "problem, then solution". They are a fast run of reveals with one line held on screen from the
+  first frame to the last: "Send this to your ski buddy" (2 ads), "POV: your ski buddies show up wearing THIS"
+  (1), "Tag the friend who'd wear this without hesitation" (1), "The perfect gift for a fisher" (2).
+- The most seen one, 19 seconds, beat by beat: 0 to 1.5 s a hand reaches for the shoulder of someone in a
+  hood, seen from behind; 1.7 s the person turns and it is the mask; 4 s a man on a chairlift pulls his on;
+  8 s three men in masks on the lift. Every beat is someone turning round or pulling it on.
+- One names the face: "Gap-Tooth Gary has entered the chat". Others sell on Christmas and on a hidden sale.
+
+**"to my daughter necklace dad": 2 of the 12 most seen are card necklaces (the other 10 are story apps).**
+- The most seen, 41 seconds, holds one line on screen: "Make your daughter cry for hours in just 30 seconds".
+  0 to 2 s a real girl reads the card on the floor at Christmas, and by 2 s her hand is over her mouth. 3 to 5 s
+  the bag and the box are opened. From 8 s the card's own words run as subtitles over the necklace in a hand,
+  cut with two more daughters reading it. A logo ends it.
+- The other, 60 seconds: a girl opens a light-up box, and at 20 s she is hugging her father.
+- So the genre is the daughter's face, then the card's words read aloud on screen. We have no such footage,
+  and "make her cry" is a promise nothing in our record supports.
+
+**Knitting.** YouTube's most viewed videos for "neck light for knitting" are comparisons and reviews ("the
+best neck lights, ranked", "don't buy a neck light until you watch this"): this crowd compares before it buys.
+A YouTube search for the other two crowds returned noise and is not used.
+
+**What it changes.** Two new cuts, both drafts, neither posted:
+
+| Cut | What it takes from the top ads | File |
+|---|---|---|
+| Masks, "Send this to your ski buddy" | One line held throughout, reveals back to back, moving shots first. Ours has no real slope footage, so the moving shots are the store's own AI-made shots, labelled, between three real buyers. | `brand/reels/old-man-winter/send-this.mp4` (`reel_masks_send.py`) |
+| Necklace, "Dads: try reading this out loud without stopping" | The card's words as big subtitles, one line at a time, over the real pendant, ending on the card's own "Love, Dad". No tears promised, nothing AI-made. | `brand/reels/signed-love-dad/read-it-out-loud.mp4` (`reel_dad_read.py`) |
+
+**The plain conclusion.** In both crowds the ads that win are a real person with the real product in a real
+place. For the mask that is one 3 pack (cost with freight $13.72 in `product data/own_page_masks.json`) and
+twenty minutes with a phone. Nothing made on this computer replaces it.
+
+## Whole films read by fresh readers (2026-11-14 about 22:00 UTC)
+
+The first cold reads judged only a first frame. This time each reader saw one whole film as time-stamped frames
+(4 a second for 5 seconds, then 2 a second) and gave a score for watching to the end and a score for sending it
+on. Two readers a film, 12 readers in all, none with any context. They are AI models, not viewers.
+
+| Film | Watch to the end, of 10 | Send it on, of 10 |
+|---|---|---|
+| Masks, the posted Reel (`ski-trip-G.mp4`) | 5 and 4 | 6 and 5 |
+| Masks, "Send this to your ski buddy", first try | 5 and 5 | 6 and 6 |
+| Masks, the same, rebuilt on the readers' notes (`send-this.mp4`) | 5 and 5 | 6 and 6 |
+| Necklace, the posted Reel (`already-written-F.mp4`) | 4 and 3 | 3 and 2 |
+| Necklace, the read-along, first try | 3 and 3 | 4 and 4 |
+| Necklace, the same, rebuilt on the readers' notes (`read-it-out-loud.mp4`) | 4 and 3 | 4 and 4 |
+
+What they agreed on:
+- **The "problem" beats are dead zones.** The six skiers ("nothing happening for 2 seconds") and the stock hand
+  over a blank card ("filler, off topic") are where both pairs said they would swipe. That shape came from the
+  Glowraid Reel, where the problem is a real boy doing something. Ours are a still picture and a stock clip.
+- **Still photos read as a different, cheaper video** next to moving shots.
+- **The strongest moments are reactions and reveals**: the room laughing, the mask coming off, the gap-toothed
+  grin, the card's "Love, Dad".
+- **What is sold arrives too late** (the name is on the last two seconds).
+
+What they did not agree on: one pair called the party shot the strongest opening, the next pair called it the
+weakest. So single notes from these readers are noise. The scores are the steadier signal, and the scores did
+not move across two rebuilds.
+
+**Reading:** re-cutting the same material has reached its ceiling: about 5 of 10 for the masks, 3 to 4 for the
+necklace. The readers keep asking for the one thing that is not in the footage: a real person putting the mask
+on, a real person reading the card.
+
+## The shot list, if one sample of each is ever bought (the owner's call)
+
+Each list copies the beats of the most seen ads in that crowd. Twenty minutes with a phone, held upright, in
+daylight, two takes of each, no talking needed. Claude cuts the clips with `brand/reels/studio.py`.
+
+**Mask (no snow needed):**
+1. The shoulder tap, 3 seconds: someone in a hood with their back to the camera; a hand taps; they turn round.
+2. The pull on, 3 seconds: close on a face, the mask pulled down from the forehead, then a one second stare.
+3. The group, 3 seconds: two or three people in different faces all turn to the camera at once.
+4. The straight face, 2 seconds: something ordinary done in the mask, such as pouring a coffee.
+5. The reaction, 3 seconds: someone seeing it for the first time. Film their laugh, not the mask.
+6. The product, 2 seconds: the masks held up to the camera.
+
+**Necklace:**
+1. The box opens, 3 seconds, hands only.
+2. The card is read, 5 seconds, over the reader's shoulder.
+3. The pendant is lifted out on a finger and turned to the light, 3 seconds.
+4. The clasp is fastened at the back of a neck, 3 seconds.
+5. A hug, from behind, 3 seconds.
+
+**Neck light:**
+1. A dark room, knitting on a lap, a phone torch held in the teeth, 3 seconds.
+2. The light goes round the neck and clicks on, in one take with no cut, 5 seconds.
+3. Over the shoulder: dark stitches under the light, the needle moving, 4 seconds.
+4. One arm of the light bent to aim it, 2 seconds.
+5. Someone asleep or a TV on beside the knitter, undisturbed, 2 seconds.
+
+Anyone whose face shows gives a written yes; sunglasses or goggles make that unnecessary for the mask.
+Costs on record: the mask 3 pack $13.72 at the supplier with freight to the US
+(`product data/own_page_masks.json`), a necklace sample $6.58 (`docs/reels-findings-2026-11-08.md`), the light
+$12.51 landed in the US (`docs/product-hunt-2026-11-14.md`). The owner lives in Israel: freight and delivery
+time to Israel were not read.
+
 ## What was not checked, and what would still lift them
 
 - **The sound.** Claude cannot hear. The music is the owner's two approved Mixkit tracks; the clicks and the

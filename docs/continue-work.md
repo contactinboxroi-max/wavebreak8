@@ -70,6 +70,13 @@ Read `docs/product-hunt-2026-11-14.md`.
   then "Yes, post it"); its 72 hour read is in the calendar (`mask-reel-72h-read`). **The necklace Reel is
   posted** on @signedlovedad (about 21:38 UTC, https://www.instagram.com/reel/DfvMMaWM7N5/, AI label off because nothing in it is
   AI-made; read due `necklace-reel-72h-read`). The knitting Reel waits for a yes, and its page is not live.
+- **After the two posts the owner said "It certainly did not take you all night" (true: 45 minutes).** The
+  skipped study was then done (same file, "The second pass"): the 12 most seen ads for this very mask are all
+  real phone footage with one line held on screen ("Send this to your ski buddy"); the most seen card necklace
+  ad opens on a daughter in tears. Two new cuts were built and rebuilt (`brand/reels/old-man-winter/send-this.mp4`,
+  `brand/reels/signed-love-dad/read-it-out-loud.mp4`, neither posted). Twelve fresh readers scored whole films:
+  masks about 5 of 10, necklace 3 to 4, and two rebuilds did not move the scores. The ceiling is the footage.
+  A shot list for real footage is in the study file; buying samples is the owner's call.
 - **One leftover in the old research:** the To My Son cross necklace (card 22ee1362, voided 2026-10-19 only for
   the daily cap).
 
