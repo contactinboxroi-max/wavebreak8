@@ -39,8 +39,8 @@ Read `docs/product-hunt-2026-11-14.md`.
   credits, no money; the 72 hour trial did not look started), two profile pictures made locally
   (`brand/avatars/`), and the mask page, which is LIVE under the name Old Man Winter Co. since 2026-11-14 about
   16:39 UTC (owner "Yes, publish it"; its Christmas line still says December 2 while the rule reads December 4,
-  the owner's call). The owner opened the three Instagram accounts the same evening; they have no display
-  name, picture, bio or post yet and are not linked to the posting tool. The light's page is still a draft. The necklace page is not to change before the
+  the owner's call). The owner opened the three Instagram accounts the same evening; each has its
+  display name, picture and bio, 0 posts, no link in the bio, and is not linked to any posting tool. The light's page is still a draft. The necklace page is not to change before the
   2026-11-16 read.
 - **The trial:** Higgsfield showed the owner 72 hours of unlimited pictures and clips for $0, then $79 for the
   first month and $129 a month after. Not started. Claude's advice: a shot list first, the trial second, and

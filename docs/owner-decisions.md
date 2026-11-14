@@ -3433,3 +3433,7 @@ was spent. The draft file is deleted.
 `@eveningstitchco`, `@oldmanwinterco` and `@signedlovedad` each answer with an account page (read 16:47 UTC,
 logged out); none had a display name yet. The profile pictures are in `brand/avatars/` and the bios in
 `docs/brands-2026-11-14.md`. Not done: linking them to the posting tool, and any post.
+**Later the same evening (owner: "All 3 accounts set"):** each account now shows its display name, its profile
+picture and its bio, word for word as drafted (seen signed in, in the built-in browser). Each has 0 posts and
+no link in its bio. Metricool holds one brand with only Pinterest connected, so nothing can post to the three
+accounts yet.
