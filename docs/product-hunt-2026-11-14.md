@@ -13,7 +13,11 @@ checkable right answer). **B** is a read, **G** is Claude's guess.
 - **Neither is proven for us.** The library shows that others advertise, not that they profit, and nothing in
   this store has sold from an ad yet.
 - **It is 2 products, not the 5 asked for.** 12 of his 20 searches were run, and his first step was shortened.
-- **The store's past research holds almost none** (the same day's screen, last section).
+- **The store's past research holds almost none** (the same day's screen, further down).
+- **Neither of the two sits in a passionate market, and a second pass that started from keen crowds found the
+  opposite problem:** woodworkers have the crowd, the pain and long-running advertisers, but a single tool
+  bought from AliExpress does not clear the $30 line (one near miss, the miter saw protractor). Nothing found
+  has pain, passion, proof and margin at once. The second pass is the last section.
 
 ## How it was done, and how far it can be trusted
 - **His step 1, shortened (G).** He asks for 30 narrow painful problems across 8 families, then the 5 strongest.
@@ -141,3 +145,65 @@ Five searches. Mark rates love and belonging as harder to sell than a painful pr
 - **One leftover:** the To My Son cross necklace passed every check on 2026-10-19 ($39.45, landed $10.54, card
   22ee1362) and was voided only because 5 listings had been approved that day. Never proposed again; the
   supplier facts are from that day.
+
+## Second pass, the same day: keen crowds first (owner: "are these passionate markets?", then "yes")
+The owner asked whether the two candidates sit in passionate markets. They do not: the clipper is a need with no
+crowd around it, and the sharpener's keen crowd is probably not its buyer (G, nothing read). Mark wants a painful
+problem **in** a passionate market, and the first pass picked problems by pain alone. So step 1 was redone from
+the crowd side: a crowd that spends on its hobby, then its named annoyance, then a small tool for it.
+
+**Method.** One Ad Library search by the tool's name for each of 12 crowds (same settings as above, about 16:10 to
+16:50 UTC), then each promising brand's total, its page and price, and the AliExpress cost. About 13 more crowds
+Claude listed were not searched: bird watchers, jigsaw puzzlers, pickleball players, guitar beginners, home
+espresso, gardeners, RV owners, horse owners, aquarium keepers, knitters, houseplant keepers, runners, cyclists.
+
+| Crowd | Search | Results | What it showed |
+|---|---|---|---|
+| Woodworkers | corner clamp; woodworkers | about 80; about 1,300 | Two brands in his range, below |
+| Anglers | fishing line spooler | about 120 | Beyond Braid (about 340 ads, a fishing line brand) and 5 copy stores since November. The spooler sells at $18.99, so the gap cannot reach $30 |
+| Golfers | golf swing trainer | about 74 | Plane Swing (34 ad cards since Aug 25, 2026, a large hoop); 13 Under Golf's TA25 at $159.99, its own device, about 33 ads plus partner pages. Not sourced |
+| Dog owners | dog car seat | about 230 | FirmPaw seat cover, about 25 ads since Nov 9, 2025; hard seat extenders (bulky) |
+| Grillers | grill brush | about 330 | An electric brush, most ads started November 2026; Grill Rescue. Not costed |
+| Sourdough bakers | sourdough starter | about 680 | Starter sellers and kits. No tool brand in range |
+| Chicken keepers | chicken coop door | about 71 | Copy stores only, all started Nov 5 to 11 |
+| Hummingbird lovers | hummingbird feeder | about 1,200 | A retail chain and review-site pages |
+| Skiers | heated socks | about 210 | An established brand and medical angles; a battery item. Skipped |
+| Crocheters | crochet hook | about 600 | Yarn brands |
+| Car detailers | foam cannon | about 780 | Established car care brands |
+
+**Woodworkers: the crowd, the pain and the advertisers are all there (B).** r/woodworking has about 5.7 to 6.2
+million members by two third-party trackers (not Reddit's own figure). The named annoyance in the ads: a joint out
+of square, a hinge drilled in the wrong place, a wrong miter angle, each one a ruined piece of wood.
+- **Fivalo:** about 240 active US ads, the oldest loaded from Sep 15, 2024. A shelf of small tools, each ad to
+  its own product page: a 35mm hinge jig (15 of the 62 ads loaded), a countersink bit set (15), steel squares (8),
+  drawer front clamps (5), scribing clamps (4).
+- **Bevis Wood Club:** about 110 active US ads, the oldest loaded from May 16, 2026: a miter saw protractor (22 of
+  79), a corner clamp set (22), a stair tread template tool (15), an angle finder (7), a tool roll (7). Its page
+  says it ships from New Jersey in 1 to 3 business days and claims 4.9 from 393 reviews.
+- So these are not one-product brands. They are **one crowd, one name, a shelf of tools**, with 2 and 3 set
+  bundles and add-on offers on every page.
+
+**But single pieces from AliExpress do not clear his line (B on prices and costs; the item match is by title):**
+| Tool | Their price | AliExpress landed | Between | Times | His $30 and 3 times |
+|---|---|---|---|---|---|
+| Corner clamp set, 4 aluminum squares (Bevis) | $59.97 | $45.78 (1005005544292121, 4 pack) | $14.19 | 1.31 | Fails |
+| Stair tread template tool (Bevis) | $59.97 | $30.78 (1005009357366651) | $29.19 | 1.95 | Fails |
+| Miter saw protractor (Bevis) | $34.97 | $7.58 (1005005460370346, black) | $27.39 | 4.61 | $2.61 short |
+| The same, 2 pack | $58.97 | about $13.17 (freight for two not read) | $45.80 | 4.48 | Passes |
+| 35mm hinge jig (Fivalo) | 88.50 shekels, about $27.98 at the 2026-11-12 rate (82.17 shekels = $25.98); the US price was not shown | $8.98 (1005008060475107, Type-B) | about $19.00 | 3.12 | Fails |
+
+**What the two passes say together (G):** nothing found has all four of pain, passion, proof and margin. The first
+pass gave margin and proof without passion (the clipper, the sharpener). This pass gave passion, pain and proof
+without margin on a single piece. The woodworking brands make their money on bundles, add-ons and stock bought in
+bulk and held in the US, none of which a single piece from AliExpress gives us. The one opening seen is the
+protractor sold as a 2 pack. The store's own closest to pain and passion together is still the 20mm jubilee
+bracelet (`docs/ad-product-research-2026-11-11.md`), which has no advertiser.
+
+**On the owner's brand question the same day** ("each product gets its own brand while we distribute all as
+Wavebreak8"): the advertisers read on 2026-11-14 are either one product under its own name (Truviona, Hatori) or
+one crowd under one name (Fivalo, Bevis). None sells unrelated things under one store name. Claude's advice was
+yes, try a name on one page first (the masks, whose ads are not on yet), with no invented maker's story and a
+footer that says who sells; no measure shows a name alone lifts sales. Nothing was built or decided.
+
+Sources for the crowd size: https://thehiveindex.com/communities/r-woodworking/ ,
+https://painonsocial.com/subreddits/carpenters

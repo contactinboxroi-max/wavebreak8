@@ -19,6 +19,13 @@ Read `docs/product-hunt-2026-11-14.md`.
   for us. Nothing built, nothing proposed as a card.
 - **Open before either goes further:** shop prices elsewhere, a photo match with the supplier's item, and for
   the sharpener any patent or design right. 8 of his 20 searches are not run.
+- **Neither is a passionate market (owner asked).** A second pass from keen crowds (12 searched, about 13 listed
+  and not searched) found woodworkers: two brands in Mark's range (Fivalo about 240 ads since Sep 2024, Bevis
+  about 110), each a shelf of small tools under one name. Single pieces from AliExpress fail the $30 line; the
+  miter saw protractor is $2.61 short and passes as a 2 pack. Nothing found has pain, passion, proof and margin
+  together.
+- **The owner's brand idea** (a name for each advertised product, not "Wavebreak8"): Claude advised trying it on
+  one page first, the masks. Not decided, nothing built.
 - **The trial:** Higgsfield showed the owner 72 hours of unlimited pictures and clips for $0, then $79 for the
   first month and $129 a month after. Not started. Claude's advice: a shot list first, the trial second, and
   the owner cancels; a cancel-by time goes in the calendar the minute it starts.
