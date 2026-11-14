@@ -17,7 +17,11 @@ checkable right answer). **B** is a read, **G** is Claude's guess.
 - **Neither of the two sits in a passionate market, and a second pass that started from keen crowds found the
   opposite problem:** woodworkers have the crowd, the pain and long-running advertisers, but a single tool
   bought from AliExpress does not clear the $30 line (one near miss, the miter saw protractor). Nothing found
-  has pain, passion, proof and margin at once. The second pass is the last section.
+  has pain, passion, proof and margin at once. The second pass is further down.
+- **A third pass over 13 more crowds found one product with all four on paper: a neck light sold to knitters**
+  (Lumos, advertising since January 2024, $54.95; $12.51 landed, so $42.44 between and 4.39 times). Its weak
+  point is that the same kind of light sells on Amazon at about $20 to $30. The third pass is the last section,
+  with a table of the five products side by side.
 
 ## How it was done, and how far it can be trusted
 - **His step 1, shortened (G).** He asks for 30 narrow painful problems across 8 families, then the 5 strongest.
@@ -154,7 +158,7 @@ the crowd side: a crowd that spends on its hobby, then its named annoyance, then
 
 **Method.** One Ad Library search by the tool's name for each of 12 crowds (same settings as above, about 16:10 to
 16:50 UTC), then each promising brand's total, its page and price, and the AliExpress cost. About 13 more crowds
-Claude listed were not searched: bird watchers, jigsaw puzzlers, pickleball players, guitar beginners, home
+Claude listed were not searched in this pass (they were searched the same evening, third pass below): bird watchers, jigsaw puzzlers, pickleball players, guitar beginners, home
 espresso, gardeners, RV owners, horse owners, aquarium keepers, knitters, houseplant keepers, runners, cyclists.
 
 | Crowd | Search | Results | What it showed |
@@ -207,3 +211,73 @@ footer that says who sells; no measure shows a name alone lifts sales. Nothing w
 
 Sources for the crowd size: https://thehiveindex.com/communities/r-woodworking/ ,
 https://painonsocial.com/subreddits/carpenters
+
+## Third pass, the same day: the 13 crowds not yet searched (owner: "search the other 13")
+Same method as the second pass, about 17:10 to 17:50 UTC: one search for each crowd (the crowd's own name where
+the ads address it, a tool's name otherwise), then the promising brands' totals, pages, prices and supplier cost.
+
+| Crowd | Search | Results | What it showed |
+|---|---|---|---|
+| Knitters | knitters | about 1,700 | **Lumos Knitting Light**, one product, below. The rest are yarn sellers and gifts |
+| Jigsaw puzzlers | puzzle board | about 360 | Puzzle Port (about 270 ads, since Jul 23, 2026), All4JIG (since Dec 4, 2025). A large board: AliExpress $30.99 to $38.29 plus $1.99, and 36 to 50 days to arrive. Fails |
+| Gardeners | gardeners | about 7,500 | Haus and Garten pruning shears, about 12 ads, an article page in front. Under 100. Seeds and gifts otherwise |
+| RV owners | rv owners | about 2,200 | Sofyre, a mouse repeller, 17 cards and 93 ads since Sep 18, 2026: a pest claim the store cannot make. Roof covers (bulky) |
+| Cyclists | cyclists | about 3,300 | Saddles (Ascent, Sierna). Not sourced |
+| Pickleball players | pickleball players | about 980 | Shoes and insoles. No small tool |
+| Bird lovers | bird lovers | about 1,700 | Gifts; Birdbuddy's camera feeder |
+| Guitar players | guitar players | about 590 | Gifts, lessons, books |
+| Horse owners | horse owners | about 750 | Supplements, boots |
+| Plant lovers | plant lovers | about 1,000 | Gifts, a seed calendar |
+| Runners | runners | about 23,000 | Shoes, apps, a knee band |
+| Aquarium keepers | fish tank | about 1,600 | Unrelated ads |
+| Home espresso | espresso tamper | about 4 | No market |
+
+### The knitting neck light: the first find with all four, on paper
+- **What it is:** a soft loop worn round the neck with a small light at each end, pointed at the hands.
+- **Crowd (B, search summaries, not opened):** 28.8 million US knitters and crocheters in a 2016 craft industry
+  figure, 45 million in a yarn maker's 2023 report. The two do not agree; either is a large crowd.
+- **Pain, in the seller's own buyer quote (B):** not seeing the stitches in the evening, most of all with dark
+  yarn.
+- **Advertiser (B):** Lumos, about 75 active US ads (under Mark's 100), the oldest loaded from Jan 25, 2024, so
+  close to three years of advertising. 67 of the 75 ads loaded go to the light's own page. Its price: $54.95 for
+  one, $89.90 for two, $129.85 for three, ten colors. Its page says free 2 to 5 day shipping from Arizona and
+  claims 150,000 customers.
+- **Supplier (B):** AliExpress 1005007594151139 $10.52 plus $1.99, $12.51 landed (700+ orders, rating 97.0, three
+  light colors, 26 and 31 in stock, 6 to 11 days). 1005009939246957 $9.58 landed (800+ orders, rating 89.7, 907
+  in stock). 1005007749458049 $13.44 landed (700+ orders, rating 96.1).
+- **Against his line:** at $54.95 and $12.51 landed, $42.44 between and 4.39 times. Passes.
+- **Against it:**
+  - **The same kind of light sells on Amazon at about $20 to $30,** and at $13 to $15 on deal days (search
+    summaries of deal sites, 2026-11-14, not opened; the best seller there is Glocusent). At $29.99 the gap on
+    $12.51 is $17.48. The margin exists only at Lumos's price, and nothing shows a new seller can charge it.
+  - Lumos's page says "ophthalmologist-approved" and "immediate relief on back pain". The store cannot say
+    either. What can be said is what the supplier's record shows: the light colors, the brightness steps, the
+    battery.
+  - Lumos ships from US stock in 2 to 5 days. Ours would take 6 to 13 from China.
+  - The supplier's lights are black or white; Lumos's ten colors are part of its offer. Matched by title only.
+- **What it shows about names (G):** Lumos sells at about twice Amazon's price a light of the same kind, named
+  for one crowd. That is the strongest sign seen today that a name aimed at one crowd can carry a price.
+
+### The owner's word on the line, and what it does not cover
+Owner, 2026-11-14: "29.19 is close enough to 30 so I'm fine with that" (the stair tread tool). Noted: a gap a
+little under $30 is acceptable to the owner. The stair tread tool still fails the other half of Mark's rule:
+its price is 1.95 times its cost, against 3 times, so $30.78 of every $59.97 goes to the supplier before any ad
+is paid for. By the owner's reading the miter saw protractor ($27.39 between, 4.61 times) is the closer fit of
+the two.
+
+### Where the three passes leave it (G on the ranking)
+| Product | Crowd | Pain | Advertisers | Between, times | Weakest point |
+|---|---|---|---|---|---|
+| Knitting neck light | Yes | Yes | One brand since Jan 2024, about 75 ads | $42.44, 4.39 | Amazon sells the kind at $20 to $30 |
+| Miter saw protractor | Yes | Yes | Bevis, about 110 ads | $27.39, 4.61 | $2.61 under $30; one tool on a shelf of several |
+| Rolling knife sharpener | Partly | Mild | Hatori, about 360 ads | $66.47, 5.93 | Patent not checked; two large brands |
+| Toenail clipper for seniors | No | Yes | Truviona, about 88 ads | $34.01, 6.69 | No crowd; health wording we cannot use |
+| Stair tread tool | Yes | Yes | Bevis | $29.19, 1.95 | Half the price goes to the supplier |
+
+25 crowds have now been searched. Not done for any of the five: shop prices read first hand, a photo match with
+the supplier's item, supplier reviews, and no ad was watched.
+
+Sources for this pass: https://tnna.org/resources/Documents/TNNA%202016%20Market%20Summary%20FINAL.pdf ,
+https://crafttribeonline.com/knitting-stats ,
+https://slickdeals.net/f/19988928-prime-glocusent-80-hour-rechargeable-neck-reading-light-w-3-colors-6-brightness-levels-gray-12-99-free-shipping ,
+https://www.today.com/shop/glocusent-neck-reading-light-review-t289002

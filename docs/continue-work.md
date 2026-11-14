@@ -24,6 +24,10 @@ Read `docs/product-hunt-2026-11-14.md`.
   about 110), each a shelf of small tools under one name. Single pieces from AliExpress fail the $30 line; the
   miter saw protractor is $2.61 short and passes as a 2 pack. Nothing found has pain, passion, proof and margin
   together.
+- **Third pass, 13 more crowds (owner "search the other 13"):** one find with crowd, pain, advertiser and margin
+  on paper, a neck light sold to knitters (Lumos, ads since January 2024, about 75 ads, $54.95; $12.51 landed,
+  $42.44 between, 4.39 times). Weak point: Amazon sells the kind at about $20 to $30. The owner also said a gap
+  a little under $30 is fine ("29.19 is close enough"); the stair tread tool still fails 3 times cost (1.95).
 - **The owner's brand idea** (a name for each advertised product, not "Wavebreak8"): Claude advised trying it on
   one page first, the masks. Not decided, nothing built.
 - **The trial:** Higgsfield showed the owner 72 hours of unlimited pictures and clips for $0, then $79 for the
