@@ -1,11 +1,12 @@
-"""The code studio: shared tools for films drawn frame by frame on this computer, at no cost (2026-11-14).
+"""The code studio: shared tools for the brand Reels, which are cut on this computer at no cost (2026-11-14).
 
-A film is a function that returns one 1080 x 1920 picture for a time in seconds, plus a Sound made here
-from sines and noise, so no film needs a paid tool or a music licence. Each brand's film lives in its
-own file beside this one and calls render(). Nothing here posts anything.
+A Reel is a list of parts (a clip, a still with a slow push, words in the plain style a phone app writes them),
+drawn one 1080 x 1920 frame at a time and written with a sound track: a stretch of licensed music
+(reels/music/README.md) plus small sounds made here. Each brand's Reel lives in its own reel_*.py beside this
+file and calls sequence() and render(). Nothing here posts anything.
 
-    python brand/reels/<film>.py          the film and a sheet of its frames
-    python brand/reels/<film>.py --sheet  only the sheet (seconds, to look before a long render)
+    python brand/reels/reel_<brand>.py            the film and a sheet of eight of its frames
+    python brand/reels/reel_<brand>.py --sheet    only the sheet (seconds, to look before a long render)
 """
 import subprocess
 import sys
@@ -31,11 +32,6 @@ def font(name, size):
     raise FileNotFoundError(name)
 
 
-def fit(name, size, text, width):
-    """The largest size up to `size` that keeps `text` on one line of `width`."""
-    while size > 20 and font(name, size).getlength(text) > width:
-        size -= 2
-    return font(name, size)
 
 
 def ease(x):
@@ -43,12 +39,6 @@ def ease(x):
     return 1 - (1 - x) ** 3
 
 
-def fade(t, start, stop=None, rise=0.35, fall=0.25):
-    """Opacity and a small upward slide for a line that comes in at `start` and leaves at `stop`."""
-    a = ease((t - start) / rise)
-    if stop is not None:
-        a *= 1 - ease((t - stop) / fall)
-    return a, int(22 * (1 - ease((t - start) / rise)))
 
 
 def layer():
@@ -56,26 +46,10 @@ def layer():
     return im, ImageDraw.Draw(im)
 
 
-def words(d, text, f, y, fill, alpha=1.0, dy=0, x=None):
-    """One line, centered unless x is given."""
-    if alpha <= 0:
-        return
-    w = d.textlength(text, font=f)
-    d.text(((W - w) / 2 if x is None else x, y + dy), text, font=f, fill=tuple(fill) + (int(255 * min(alpha, 1.0)),))
 
 
-def star(d, cx, cy, r, fill):
-    pts = []
-    for i in range(10):
-        ang = -np.pi / 2 + i * np.pi / 5
-        rr = r if i % 2 == 0 else r * 0.42
-        pts.append((cx + rr * np.cos(ang), cy + rr * np.sin(ang)))
-    d.polygon(pts, fill=fill)
 
 
-def grain(page, amount=0.007):
-    g = RNG.standard_normal((H // 2, W // 2, 1), dtype=np.float32) * amount
-    return page + g.repeat(2, axis=0).repeat(2, axis=1)
 
 
 def flatten(page, over):
@@ -157,3 +131,132 @@ def render(mp4, seconds, frame, sound, sheet_at):
     sheet.save(mp4.with_name(mp4.stem + "-sheet.jpg"), quality=88)
     peak = float(np.abs(sound.out).max())
     print(mp4.name, "sheet only" if only_sheet else f"{mp4.stat().st_size / 1e6:.2f} MB", f"| sound peak {peak:.2f}")
+
+
+# ---- cutting real footage (added the same night): clips, stills, captions in Instagram's own plain style ----
+
+EMOJI = "seguiemj.ttf"   # Windows' own emoji font, drawn in color
+
+
+class Clip:
+    """A stretch of a video file as 1080 x 1920 frames, read through ffmpeg as the film is drawn.
+    fx, fy say where the 9:16 window sits on a wider or taller picture (0 to 1), zoom tightens it,
+    look is an optional ffmpeg colour filter (for example a dim evening grade)."""
+
+    def __init__(self, path, start=0.0, fx=0.5, fy=0.5, zoom=1.0, look="", speed=1.0):
+        self.path, self.start, self.speed = str(path), start, speed
+        w = f"min(iw,ih*9/16)/{zoom}"
+        self.vf = (f"crop=w='{w}':h='{w}*16/9':x='(iw-ow)*{fx}':y='(ih-oh)*{fy}',scale={W}:{H},"
+                   + (f"setpts=PTS/{speed}," if speed != 1.0 else "") + (look + "," if look else "") + f"fps={FPS}")
+        self.pipe, self.index, self.last = None, 0, None
+
+    def _open(self, index):
+        if self.pipe:
+            self.pipe.kill()
+        self.pipe = subprocess.Popen(
+            [imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-ss", f"{self.start + index / FPS * self.speed:.3f}",
+             "-i", self.path, "-vf", self.vf, "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+        self.index = index
+
+    def at(self, t):
+        want = int(round(t * FPS))
+        if self.pipe is None or want < self.index:
+            self._open(want)
+        while self.index <= want:
+            raw = self.pipe.stdout.read(W * H * 3)
+            if len(raw) < W * H * 3:
+                break          # past the end of the file: hold the last frame
+            self.last = np.frombuffer(raw, np.uint8).reshape(H, W, 3)
+            self.index += 1
+        return self.last
+
+
+class Still:
+    """A picture as a moving shot: a slow push from zoom z0 to z1 around a point (0 to 1 of the picture)."""
+
+    def __init__(self, path, z0=1.0, z1=1.08, cx=0.5, cy=0.5, seconds=3.0, box=None, zx=None, zy=None):
+        im = Image.open(path).convert("RGB")
+        if box:
+            im = im.crop(box)
+        s = max(W / im.width, H / im.height)
+        im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
+        left, top = int((im.width - W) * cx), int((im.height - H) * cy)
+        self.im = np.asarray(im.crop((left, top, left + W, top + H)))
+        self.z0, self.z1, self.seconds = z0, z1, seconds
+        self.cx, self.cy = (cx if zx is None else zx), (cy if zy is None else zy)   # the point the push closes in on
+
+    def at(self, t):
+        import cv2
+        z = self.z0 + (self.z1 - self.z0) * min(max(t / self.seconds, 0), 1)
+        m = cv2.getRotationMatrix2D((W * self.cx, H * self.cy), 0, z)
+        return cv2.warpAffine(self.im, m, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+
+def _runs(text):
+    """Split a caption into plain words and emoji, because they need different fonts."""
+    out, cur, emo = [], "", None
+    for ch in text:
+        e = ord(ch) > 0x2190 and ch not in "\u2018\u2019\u201c\u201d"
+        if emo is None or e == emo:
+            cur += ch
+        else:
+            out.append((cur, emo))
+            cur = ch
+        emo = e
+    return out + [(cur, emo)] if cur else out
+
+
+def caption(over, text, y, size=64, fill=(255, 255, 255), name="Inter-SemiBold.otf", alpha=1.0, x=None):
+    """Words the way a phone app writes them on a video: white, a soft dark edge, emoji in color."""
+    d = ImageDraw.Draw(over)
+    while True:
+        runs = [(s, font(EMOJI if e else name, int(size * 0.92) if e else size), e) for s, e in _runs(text)]
+        total = sum(d.textlength(s, font=f) for s, f, _ in runs)
+        if total <= W - 70 or size <= 30:
+            break
+        size -= 2
+    px = (W - total) / 2 if x is None else x
+    a = int(255 * min(max(alpha, 0), 1))
+    for s, f, e in runs:
+        if e:
+            d.text((px, y + size * 0.06), s, font=f, embedded_color=True)
+        else:
+            edge = max(4, size // 11)      # a firm dark edge, so white words read on snow and on paper alike
+            d.text((px, y + 3), s, font=f, fill=(0, 0, 0, int(a * 0.5)), stroke_width=edge + 2, stroke_fill=(0, 0, 0, int(a * 0.28)))
+            d.text((px, y), s, font=f, fill=tuple(fill) + (a,), stroke_width=edge, stroke_fill=(0, 0, 0, int(a * 0.82)))
+        px += d.textlength(s, font=f)
+
+
+def tag(over, text, y=1500, x=48, size=30):
+    """A small honest label in the corner: what kind of footage this is."""
+    d = ImageDraw.Draw(over)
+    f = font("Inter-Regular.otf", size - 4)
+    d.text((x, y), text, font=f, fill=(255, 255, 255, 215), stroke_width=2, stroke_fill=(0, 0, 0, 150))
+
+
+def music(sound, path, at=0.0, start=0.0, seconds=None, vol=0.5, fade_in=0.3, fade_out=1.5):
+    """Lay a stretch of a music file (licences: reels/music/README.md) under the made sounds."""
+    seconds = seconds or (sound.out.size / SR - at)
+    raw = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-ss", str(start), "-t", str(seconds),
+                          "-i", str(path), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout
+    x = np.frombuffer(raw, np.float32).astype(np.float64)
+    t = np.arange(x.size) / SR
+    x = x * np.clip(t / fade_in, 0, 1) * np.clip((x.size / SR - t) / fade_out, 0, 1) * vol
+    sound._add(at, x)
+
+
+def sequence(parts):
+    """A film as a list of (seconds, draw) parts. draw(local_t, over) returns the picture and may write on `over`.
+    Returns the frame function, each part's start time, and the total length."""
+    starts, total = [], 0.0
+    for seconds, _ in parts:
+        starts.append(total)
+        total += seconds
+
+    def frame(t):
+        k = max(i for i, s in enumerate(starts) if s <= t + 1e-6)
+        over, _ = layer()
+        pic = parts[k][1](t - starts[k], over)
+        return flatten(pic if pic.dtype != np.uint8 else pic.astype(np.float32) / 255, over)
+
+    return frame, starts, total

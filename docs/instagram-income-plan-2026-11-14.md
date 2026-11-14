@@ -84,32 +84,22 @@ reply, posted through Chrome.
 chart given for an email address once the owner wants a list, free samples to small creators (costs product,
 the owner's call), and the light's page going live.
 
-## 4. The three series, each with its first film made
+## 4. The three Reels (rebuilt the same night; the first films are deleted)
 
-All three are drawn frame by frame by code on this computer, sound included, with no paid tool:
-`brand/reels/studio.py` holds the shared tools, one file per film. The first sample of the evening
-(`light_on.py`) is deleted; these replace it.
+The owner called the first films slop: no instant click, no feeling, no small yeses. They were word slides,
+built before anything was studied. The night's work is in `docs/reel-study-2026-11-14.md`: the winning Reel in
+the owner's own saves was watched frame by frame, the neck light brand's top 12 ads were read (all 12 open on a
+real knitter wearing the light), real footage was gathered, and each Reel's opening was picked from two rounds
+of cold reads by fresh readers.
 
-| Brand | The series | First film | Why someone sends it |
-|---|---|---|---|
-| Evening Stitch Co. | **Knitted words.** A swatch knits itself, stitch by stitch, into something every knitter says. | `brand/reels/evening-stitch/just-one-more-row.mp4` (19 s). "Every knitter's favorite lie" knits into JUST ONE MORE ROW while the clock runs from 9:04 PM past 1 AM and the room goes dark. A stitch drops unseen. The neck light clicks on and shows the hole. The rows rip back and knit again in the light. | It is their own joke, and it is satisfying to watch. |
-| Old Man Winter Co. | **Grumpy reviews.** Old Man Winter reviews ski trip things, one star each. | `brand/reels/old-man-winter/grumpy-reviews.mp4` (13 s). Four real buyers in the masks (the photos already posted) review the lift line, apres-ski and your goggle tan with one star, then the mask with five. | It is a joke to tag the ski crew in. |
-| Signed, Love Dad | **How dads say I love you.** The things a dad says instead. | `brand/reels/signed-love-dad/dads-dont-say.mp4` (13 s). "Did you check your tires? Text me when you land. You need money?" write themselves in gold, then the card that says the rest (the supplier's real photo, ribbon and flowers named as not included). | Daughters send it to dads. Dads see themselves. |
+| Brand | First choice (not posted) | It opens on |
+|---|---|---|
+| Evening Stitch Co. | `brand/reels/evening-stitch/every-knitter-G.mp4` | A knitter with her phone torch in her teeth (AI-made, labelled) |
+| Old Man Winter Co. | `brand/reels/old-man-winter/ski-trip-G.mp4` | A real buyer in the mask: "POV: your dad on the ski trip" |
+| Signed, Love Dad | `brand/reels/signed-love-dad/already-written-F.mp4` | The real card: "He didn't know what to write. So he didn't have to" |
 
-The knitting film also gives a second post for free: its 26 by 43 stitch chart
-(`brand/posts/evening-stitch/chart-just-one-more-row.png`). A chart is what knitters save. It has not been
-knitted by anyone, and it says so.
-
-Checked before building, in the owner's Chrome on Instagram (keyword "knitting humor", 2026-11-14): among the
-first 24 posts were two about black yarn and failing eyesight, one about saying "just one more row" 45 minutes
-ago, one about late night knitting, and several "tag that person" jokes. Their likes were small (7 to 501) and
-that search ranks by words, not by size. So the jokes are the crowd's own. It proves nothing about reach.
-
-The openings follow the store's hook rules (`Skill(hooksmith)`): one viewer named in the first second, an
-open question the film answers, no invented proof, nobody insulted.
-
-What was not checked: I cannot hear, so all three sound tracks are unheard by me. No film has been through
-Instagram's compression. The dad lines and the reviews are our own writing, read by no buyer yet.
+Each then runs "The problem", "Vs...", "The solution", the shape of the Reel in the owner's saves with 86.7K
+sends. Not checked: the sound (Claude cannot hear), real viewers, Instagram's compression.
 
 ## 5. The one metric, and the gauges that feed it
 

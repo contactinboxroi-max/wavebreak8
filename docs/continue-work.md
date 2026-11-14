@@ -56,11 +56,16 @@ Read `docs/product-hunt-2026-11-14.md`.
   `docs/instagram-income-plan-2026-11-14.md`. The finding that matters: every ad runs on the Traffic goal and
   the mask page's first buy button is 68 in 100 of the way down, so on 2026-11-14 the mask ads sent 298
   visits and 5 reached the button. The plan: first screen offer and a buy bar, the next ad on the Sales goal,
-  then one repeating series per brand. Three films made with code alone, none posted
-  (`brand/reels/studio.py` and one file per film): `evening-stitch/just-one-more-row.mp4`,
-  `old-man-winter/grumpy-reviews.mp4`, `signed-love-dad/dads-dont-say.mp4`, plus a knitting chart
-  (`brand/posts/evening-stitch/chart-just-one-more-row.png`). Claude cannot hear the sound. Nothing is
-  approved: each page change, ad and post is its own yes. vidIQ has 0 credits until 2026-12-03.
+  then Reels. Nothing is approved: each page change, ad and post is its own yes.
+- **Three Reels, studied before built (owner: the first films "feel like slop", then "Yes, go" to a night's
+  work):** `docs/reel-study-2026-11-14.md` is the whole record. Glowraid's Reel from the owner's saves was
+  watched frame by frame and its shape copied ("The problem", "Vs...", "The solution"); the neck light
+  brand's top 12 ads all open on a real knitter; Mixkit's video licence forbids business use, Pexels' allows
+  it; Higgsfield's 7 credits are spent (0 left). Openings were picked by two rounds of cold reads. First
+  choices, none posted: `brand/reels/evening-stitch/every-knitter-G.mp4`,
+  `brand/reels/old-man-winter/ski-trip-G.mp4`, `brand/reels/signed-love-dad/already-written-F.mp4` (second
+  choices beside them). Tools: `brand/reels/studio.py` and one `reel_*.py` per brand. The sound is unheard by
+  Claude. The knitter and the six skiers are AI-made, so those posts need Instagram's AI label.
 - **One leftover in the old research:** the To My Son cross necklace (card 22ee1362, voided 2026-10-19 only for
   the daily cap).
 
