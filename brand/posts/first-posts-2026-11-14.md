@@ -99,3 +99,19 @@ No size to get wrong.
   nothing to sign, so a buyer could expect a blank line. Suggested instead: "The words are already written,
   and signed Love, Dad." The owner's to change.
 - None of the three bios has a link yet. The masks account can carry wavebreak8.pages.dev/masks today.
+
+## Word tiles (drafts, made 2026-11-14; NOT posted, shown to the owner first)
+Nine tiles in the style seen on Hatori's grid, made by `make_tiles.py` at no cost: `tiles/<account>/t1.jpg` to
+`t3.jpg`, all on `tiles-sheet.jpg` as A to I. Every number is one already on the brand's page.
+
+| Tile | Account | What it says | Caption (draft) |
+|---|---|---|---|
+| A | @eveningstitchco | "If you tilt your knitting toward the lamp, this is for you." on the AI hands picture | Dark yarn, dim room. A small light for your hands. AI-made picture. #knitting #crochet |
+| B | @eveningstitchco | "188 of 200 of this light's newest buyer ratings are 5 stars." | From buyers of this light at our supplier, read November 14, 2026. #knitting #crochet |
+| C | @eveningstitchco | No: tilting your work toward the lamp. No: lighting up the whole room. Yes: a small light on your hands. | A small light on your hands. #knitting #crochet |
+| D | @oldmanwinterco | "Pull it on. Say nothing." on the real buyers' photos | Real buyers, their own photos. #skimask #skiing |
+| E | @oldmanwinterco | "183 of 200 newest buyer ratings are 5 stars" | From buyers of this mask at our supplier, October 19 to November 10, 2026. #skimask |
+| F | @oldmanwinterco | No: another plain black ski mask. No: socks for Christmas. Yes: a grumpy old man. | A grumpy old man beats socks. #giftsforhim #skimask |
+| G | @signedlovedad | "She remembers the words, not the necklace." | The card is what she reads, and reads again. #tomydaughter |
+| H | @signedlovedad | "We read 100 reviews of daughter necklaces. 4 buyers got the wrong version of the card. Ours has one version. It says Love, Dad." | One version, so the wrong one cannot be sent. #tomydaughter #giftfordaughter |
+| I | @signedlovedad | The card's own closing line, in quotes | The words on the card. #tomydaughter #daddaughter |

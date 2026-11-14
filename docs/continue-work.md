@@ -44,7 +44,10 @@ Read `docs/product-hunt-2026-11-14.md`.
   posting through Chrome and approved nine first posts (`brand/posts/first-posts-2026-11-14.md`): all nine
   are live, three on each account (Chrome's Instagram is signed in to the three accounts and to wavebreak8; the
   account switcher is on the home page, top left). To post: the create link, the newest file input, crop, two
-  "next", the caption, the AI switch for an AI picture, share. The light's page is still a draft. The necklace page is not to change before the
+  "next", the caption, the AI switch for an AI picture, share. A file must be under 10 MB. Later the same
+  evening: the mask film went up as a Reel on @oldmanwinterco; bio links cannot be set from a computer (the
+  phone app only, the owner's); @signedlovedad dropped out of Chrome's switcher; nine word tiles are drafted
+  and wait for the owner's eye (`brand/posts/tiles-sheet.jpg`). The light's page is still a draft. The necklace page is not to change before the
   2026-11-16 read.
 - **The trial:** Higgsfield showed the owner 72 hours of unlimited pictures and clips for $0, then $79 for the
   first month and $129 a month after. Not started. Claude's advice: a shot list first, the trial second, and
