@@ -34,8 +34,12 @@ Read `docs/product-hunt-2026-11-14.md`.
   Signed, Love Dad, the picture list, what only the owner can do) and `brand/drafts/evening-stitch/index.html`
   (the light's page, real buyer numbers, no pictures, no PayPal button; preview with the `brand-drafts`
   server). Waiting on the owner: the names, the three Instagram accounts (the owner opens them), the light's
-  price and PayPal button. The Higgsfield connector was added to the session and no picture is made yet. The
-  necklace page is not to change before the 2026-11-16 read.
+  price and PayPal button. The owner approved the three names the same evening ("Yes, those three"). Made since: three AI
+  pictures for the light's page and the Evening Stitch profile picture on Higgsfield (3 of the account's 10
+  credits, no money; the 72 hour trial did not look started), two profile pictures made locally
+  (`brand/avatars/`), and a name-only draft of the mask page (`cloudflare/pages/drafts/masks/index.html`,
+  preview `pages-draft` at `/drafts/masks/`). Nothing is live. The necklace page is not to change before the
+  2026-11-16 read.
 - **The trial:** Higgsfield showed the owner 72 hours of unlimited pictures and clips for $0, then $79 for the
   first month and $129 a month after. Not started. Claude's advice: a shot list first, the trial second, and
   the owner cancels; a cancel-by time goes in the calendar the minute it starts.
