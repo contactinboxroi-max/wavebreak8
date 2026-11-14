@@ -1,11 +1,15 @@
 // Gift page counter (owner "Yes", 2026-11-04, the drop-off test in docs/shop.md). The page sends
-// POST /count?e=visit|buy|see&g=<gift>&src=<ad> and this adds 1 to a plain daily total in the
+// POST /count?e=<event>&g=<gift>&src=<ad> and this adds 1 to a plain daily total in the
 // COUNTS KV namespace (bound on the Pages project, not in a wrangler.toml, so the project's
 // VERIFICATION_TOKEN variable stays as it is). Nothing about the visitor is read or stored:
 // no IP address, no cookie, no identifier. Key: "YYYY-MM-DD|event|gift|source". Read with
 // `python gift_counts.py`.
 
-const EVENTS = new Set(["visit", "buy", "see"]);
+// The small steps before a buy tap on the mask and necklace pages (2026-11-14): "offer" the buy button
+// came into view, "pick" a pack was chosen, "face" a face was chosen, "ratings" the ratings note was
+// opened. Each page sends each at most once a visit. KV on the free plan takes 1,000 writes a day, so
+// add a new event only when its number will be used.
+const EVENTS = new Set(["visit", "buy", "see", "offer", "pick", "face", "ratings"]);
 const GIFTS = new Set(["", "daughter", "necklace", "rose", "oval-watch", "roman-watch", "heart-bracelet",
   "masks", "masks-1", "masks-3", "masks-5"]);   // the mask page, and which of its three buy buttons was tapped
 const SOURCES = new Set(["", "meta", "meta-film", "meta-still1", "meta-still2"]);

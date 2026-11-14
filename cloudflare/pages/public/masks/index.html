@@ -225,8 +225,18 @@ const show = () => {
   document.getElementById("packimg").src = p.img();
   face.hidden = pick !== "1";
 };
-document.querySelectorAll(".opt input").forEach(r => r.addEventListener("change", () => { pick = r.value; show(); }));
-face.addEventListener("change", show);
+document.querySelectorAll(".opt input").forEach(r => r.addEventListener("change", () => { pick = r.value; show(); step("pick", "masks-" + pick); }));
+face.addEventListener("change", () => { show(); step("face", "masks"); });
+
+// The small steps before the buy tap, each counted once a visit: the buy button coming into view, a pack
+// chosen, a face chosen, the ratings note opened (owner "A", 2026-11-14: see where visitors stop).
+// Few on purpose: the counter's store takes 1,000 writes a day.
+const stepped = new Set();
+function step(e, g) { if (!stepped.has(e + g)) { stepped.add(e + g); tally(e, g); } }
+if ("IntersectionObserver" in window) new IntersectionObserver((seen, o) => {
+  if (seen.some(s => s.isIntersecting)) { step("offer", "masks"); o.disconnect(); }
+}).observe(buy);
+document.querySelector("details.fine").addEventListener("toggle", t => { if (t.target.open) step("ratings", "masks"); });
 buy.addEventListener("click", () => {
   tally("buy", buy.dataset.g);
   if (window.fbq) fbq("track", "InitiateCheckout", { value: PACKS[pick].usd, currency: "USD", content_name: buy.dataset.g });

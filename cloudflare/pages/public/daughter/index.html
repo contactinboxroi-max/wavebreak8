@@ -198,6 +198,16 @@ const tally = e => { try { navigator.sendBeacon("/count?e=" + e + "&g=daughter&s
 tally("visit");
 document.querySelectorAll(".buy").forEach(b => b.addEventListener("click", () => tally("buy")));
 
+// The small steps before the buy tap, each counted once a visit: the main buy button coming into view and
+// the ratings note opened (owner "A", 2026-11-14: see where visitors stop). Few on purpose: the counter's
+// store takes 1,000 writes a day.
+const stepped = new Set();
+const step = e => { if (!stepped.has(e)) { stepped.add(e); tally(e); } };
+if ("IntersectionObserver" in window) new IntersectionObserver((seen, o) => {
+  if (seen.some(s => s.isIntersecting)) { step("offer"); o.disconnect(); }
+}).observe(document.getElementById("buy1"));
+document.querySelector("details.fine").addEventListener("toggle", t => { if (t.target.open) step("ratings"); });
+
 // Days left to the Christmas order-by date. ORDER_BY is the store's own rule read live off the eBay
 // listing (meta_post.order_by): re-read it on the day this page is published and whenever it moves.
 // Without JavaScript the plain "Order by December 3" stays; after the date both Christmas lines go.
