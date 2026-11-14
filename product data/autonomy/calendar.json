@@ -2217,12 +2217,14 @@
   },
   {
    "id": "steering-cover-priority-ad-read",
-   "due": "2026-11-13",
+   "due": "2026-11-21",
    "goal": "profit",
    "what": "Read the suede steering wheel cover's eBay pay-per-click ad every day once the owner has started it",
-   "why": "Owner 'yes both', 2026-11-11 (docs/ad-tests-2026-11-11.md): a Priority campaign on item 960007583822 only, Smart targeting, $5 a day, at most $0.30 a click, 7 days at most, set up and paid by the owner in Seller Hub. Claude never creates or changes the campaign. Worst-case net $8.03 a sale (verify.py 2026-11-11). Taken out of test t5 the same day. 2026-11-14 (cloud operator): asked the owner in the daily message whether the campaign is live and for its campaign id. No answer on file yet, so nothing was read and the item stays open.",
-   "then": "Ask the owner once whether it is live and for its campaign id. Read clicks, spend and attributed sales with the pay-per-click report (docs/traffic.md, 'PRIORITY ADS'), and the cover's eBay orders since the start. Tell the owner in plain lines. Stop rule: $16.06 spent with no sale, or a sale that cost more than $8.03: tell the owner the same day to end it. eBay's numbers take up to 72 hours to settle and eBay may spend up to twice the daily budget on one day. If stock reaches 0, say so the same day.",
-   "repeat_days": 1
+   "why": "Owner 'yes both', 2026-11-11 (docs/ad-tests-2026-11-11.md): a Priority campaign on item 960007583822 only, Smart targeting, $5 a day, at most $0.30 a click, 7 days at most, set up and paid by the owner in Seller Hub. Claude never creates or changes the campaign. Worst-case net $8.03 a sale (verify.py 2026-11-11). Taken out of test t5 the same day. 2026-11-14 (cloud operator): asked the owner in the daily message whether the campaign is live and for its campaign id. No answer on file yet, so nothing was read and the item stays open. 2026-11-14 09:29 UTC: the owner answered \"It's not live\". Nothing to read, and no daily read is owed until the owner says the campaign has started and gives its id. Due moved to 2026-11-21 so the question is not asked again every day: on that day ask once whether the owner still means to start it.",
+   "then": "Do not ask daily: the owner said on 2026-11-14 that it is not live. On 2026-11-21 ask once whether the owner still means to start it. Once the owner says it is live and gives the campaign id, set due to that day and: Read clicks, spend and attributed sales with the pay-per-click report (docs/traffic.md, 'PRIORITY ADS'), and the cover's eBay orders since the start. Tell the owner in plain lines. Stop rule: $16.06 spent with no sale, or a sale that cost more than $8.03: tell the owner the same day to end it. eBay's numbers take up to 72 hours to settle and eBay may spend up to twice the daily budget on one day. If stock reaches 0, say so the same day.",
+   "repeat_days": 1,
+   "outcome": "2026-11-14 09:29 UTC: the owner answered \"It's not live\". Nothing to read, and no daily read is owed until the owner says the campaign has started and gives its id. Due moved to 2026-11-21 so the question is not asked again every day: on that day ask once whether the owner still means to start it.",
+   "last_read": "2026-11-14"
   },
   {
    "id": "balaclava-3pack-shipping-watch",
