@@ -3437,3 +3437,15 @@ logged out); none had a display name yet. The profile pictures are in `brand/ava
 picture and its bio, word for word as drafted (seen signed in, in the built-in browser). Each has 0 posts and
 no link in its bio. Metricool holds one brand with only Pinterest connected, so nothing can post to the three
 accounts yet.
+
+## 2026-11-14, about 19:20 to 19:25 UTC: the first three posts are on @signedlovedad (owner: "post all 9")
+The owner chose the browser over the API ("Browser") and, shown nine drafted posts with their pictures and
+captions (`brand/posts/first-posts-2026-11-14.md`), said "post all 9". **Posted, through the owner's Chrome, on
+@signedlovedad:** post 7 (the supplier's photo of the necklace on its card, instagram.com/signedlovedad/p/Dfu8k_qsLh_/),
+post 8 (the AI picture of a dad at his kitchen table, /p/Dfu8w_rsKzt/, with Instagram's "made with AI" label
+on, seen on the post) and post 9 (the supplier's picture with the sizes, /p/Dfu85z8sXq0/). Captions as approved,
+word for word. The profile shows 3 posts.
+**Not posted: posts 1 to 6.** Chrome's Instagram is signed in to @signedlovedad and wavebreak8 only; the
+switcher does not list @oldmanwinterco or @eveningstitchco, and signing in means a password, which is the
+owner's. The yes for posts 1 to 6 stands for when those accounts are signed in on this Chrome. Nothing was
+posted to wavebreak8. No money was spent.
