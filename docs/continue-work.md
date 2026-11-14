@@ -41,9 +41,10 @@ Read `docs/product-hunt-2026-11-14.md`.
   16:39 UTC (owner "Yes, publish it"; its Christmas line still says December 2 while the rule reads December 4,
   the owner's call). The owner opened the three Instagram accounts the same evening; each has its
   display name, picture and bio, no link in the bio, and is not linked to any posting tool. The owner chose
-  posting through Chrome and approved nine first posts (`brand/posts/first-posts-2026-11-14.md`): 7, 8 and 9
-  are live on @signedlovedad; 1 to 6 wait until the owner signs Chrome's Instagram in to @oldmanwinterco and
-  @eveningstitchco (the switcher lists only @signedlovedad and wavebreak8). The light's page is still a draft. The necklace page is not to change before the
+  posting through Chrome and approved nine first posts (`brand/posts/first-posts-2026-11-14.md`): all nine
+  are live, three on each account (Chrome's Instagram is signed in to the three accounts and to wavebreak8; the
+  account switcher is on the home page, top left). To post: the create link, the newest file input, crop, two
+  "next", the caption, the AI switch for an AI picture, share. The light's page is still a draft. The necklace page is not to change before the
   2026-11-16 read.
 - **The trial:** Higgsfield showed the owner 72 hours of unlimited pictures and clips for $0, then $79 for the
   first month and $129 a month after. Not started. Claude's advice: a shot list first, the trial second, and

@@ -2,8 +2,8 @@
 
 Drafted on the owner's word ("Browser": Claude prepares the first posts and posts each one through the browser
 as the owner approves it). **Posted 2026-11-14 about 19:20 to 19:25 UTC (owner "post all 9"): posts 7, 8 and 9, on @signedlovedad.**
-Posts 1 to 6 are approved and not posted: Chrome's Instagram is not signed in to @oldmanwinterco or
-@eveningstitchco (the owner signs in; then they go out as written here). Each post is one yes from the owner. The pictures are in this
+Posts 1 to 6 went out about 19:35 to 19:42 UTC the same evening, once the owner had signed Chrome in to
+@eveningstitchco and @oldmanwinterco. **All nine are posted, as written here.** Each post is one yes from the owner. The pictures are in this
 folder; `first-posts-sheet.jpg` shows all nine with their numbers. Posting is through the owner's Chrome, which
 is signed in to Instagram with an account switcher (seen 2026-11-14: the new post box opens and has a file
 input). On an AI-made picture the caption says so and Instagram's own AI label is switched on.

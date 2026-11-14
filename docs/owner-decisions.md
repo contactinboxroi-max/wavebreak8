@@ -3449,3 +3449,7 @@ word for word. The profile shows 3 posts.
 switcher does not list @oldmanwinterco or @eveningstitchco, and signing in means a password, which is the
 owner's. The yes for posts 1 to 6 stands for when those accounts are signed in on this Chrome. Nothing was
 posted to wavebreak8. No money was spent.
+**About 19:35 to 19:42 UTC, after the owner signed both accounts in on Chrome: posts 1 to 6 went out.** Posts 1,
+2 and 3 on @eveningstitchco and posts 4, 5 and 6 on @oldmanwinterco, captions as approved, word for word. The
+three AI pictures (1, 3 and 6) carry Instagram's "made with AI" label, switched on in the composer; the tall
+pictures (6 and 8) went out at 4:5. Each of the three profiles shows 3 posts. All nine are out.
