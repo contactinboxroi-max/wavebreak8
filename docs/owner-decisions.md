@@ -3776,3 +3776,32 @@ said yes to it as shown.
   $31.99 and 5 pack $47.99 with the usual prices crossed out, and sends buyers to the owner's two sale buttons.
 - **Still held, the owner's:** the necklace page's $24.99 button, and switching the Black Friday ad on.
 - **To undo:** empty the two ids in the page's SALE block and deploy, or `git revert` and deploy.
+
+## 2026-11-15, 08:55 UTC: the mask page's sale starts early, on Monday 2026-11-16 (owner: "I though about starting the black friday sale now", then "yes, monday")
+
+- **Claude's answer to starting now:** half yes. The mask page early makes sense: its ads bring about 200 to 400
+  visitors a day until 2026-11-18 17:00 UTC, already paid for, and none are promised on Black Friday itself (the
+  Black Friday ad is on hold). Not that same day: the morning's first-screen change had had about 10 ad visits
+  (the counter at 08:51 UTC: 198 mask ad visits that day, 0 buy taps, nearly all before the change), so Sunday
+  was left as one clean US day at the usual prices. eBay stays 2026-11-27: few views, a longer blur on each
+  listing's 28 day read, and less profit for 12 extra days on any sale that would have come anyway.
+- **Caveats said before the yes:** the crossed-out $39.99 is only 4 days old on the page by Monday (6 on eBay),
+  true but thin as a usual price; the line becomes "Early Black Friday"; the running ads' words say $39.99
+  while the page will show $31.99; a lower price does not fix PayPal's "Create an Account" screen. Also said:
+  the change is one date and one word on the mask page, then a deploy, on the owner's yes.
+- **Asked:** "When does the Black Friday sale start?", with "Mask page Monday" and "Everything now". The owner
+  asked "monday as in tomorrow?" (yes: 2026-11-16, 05:00 UTC, 07:00 in Israel, midnight US Eastern) and then
+  answered "yes, monday".
+- **Changed in `cloudflare/pages/public/masks/index.html`:** the sale's start, 2026-11-27 05:00 UTC to
+  2026-11-16 05:00 UTC; the line, "Black Friday: 20% off ..." to "Early Black Friday: 20% off the 3 pack and the
+  5 pack. Ends Monday, November 30." Nothing else. The end stays 2026-12-01 10:00 UTC.
+- **Deployed:** commit ac9f109b, 1 file uploaded, deployment 169e11fd, about 08:55 UTC.
+- **Read on the live page at phone width right after:** it serves the new start and the new line; the sale is off
+  (20.1 hours to the start), so it is the usual page: $39.99, $59.99, $18.00, the usual buttons, 7,994 pixels
+  tall, no picture missing, no error, the tracker loaded. One more visit "from other".
+- **Not changed:** the six eBay cuts (2026-11-27), the necklace page (its sale still set for 2026-11-27 and
+  without a button), the Black Friday ad (paused, on hold, its dates 2026-11-27 to 2026-12-01), the running
+  mask ads.
+- **Nobody has seen the sale live yet:** it turns on by the visitor's clock at 05:00 UTC Monday. Calendar
+  `mask-early-sale` (2026-11-16) checks it shows and reads it each day to 2026-11-18.
+- **To undo before Monday:** put the start back to `Date.UTC(2026, 10, 27, 5)` and deploy.

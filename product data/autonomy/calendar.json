@@ -2431,7 +2431,7 @@
    "goal": "feedback-runway",
    "what": "Black Friday starts: check the six eBay prices went down and the two pages show the sale",
    "why": "Owner 'Pages and 6 listings', 2026-11-15 (docs/owner-decisions.md): a Black Friday sale from Friday 2026-11-27 to Monday 2026-11-30 on the mask page, the necklace page and six eBay listings. eBay's own sale tool and coupon codes need a paid Store plan the account does not have, so on eBay it is a plain lower price with no badge.",
-   "then": "After the daily operator (08:49 UTC): python price_set.py due must list nothing left for today, python verify.py must be in sync at the sale prices (33.57, 29.74, 33.57, 33.99, 26.85, 20.82). Open wavebreak8.pages.dev/masks and /daughter at phone width: the sale shows only if the owner's buttons are in and the pages were deployed. The day's post must carry the live price. Tell the owner what is on and what is not.",
+   "then": "NOTE 2026-11-15: the MASK PAGE's sale already runs from 2026-11-16 (calendar mask-early-sale), so on this day only its still being on is checked. After the daily operator (08:49 UTC): python price_set.py due must list nothing left for today, python verify.py must be in sync at the sale prices (33.57, 29.74, 33.57, 33.99, 26.85, 20.82). Open wavebreak8.pages.dev/masks and /daughter at phone width: the sale shows only if the owner's buttons are in and the pages were deployed. The day's post must carry the live price. Tell the owner what is on and what is not.",
    "repeat_days": null,
    "done": false
   },
@@ -2462,6 +2462,16 @@
    "what": "PayPal sometimes shows a card buyer 'Create an Account' and no card button: put the wording fix for both pages to the owner",
    "why": "Read 2026-11-15 from the owner's computer in Israel, logged out, 12 loads of the six buttons: 8 showed 'Pay with Debit or Credit Card', 4 showed 'Create an Account' in its place (the live 3 pack once in 3 loads, the necklace 3 times in 4). Behind 'Create an Account' PayPal's next screen reads 'Create a PayPal account', an email box and 'Continue to Payment'. Both live pages say 'No PayPal account needed. On the next screen, tap Pay with Debit or Credit Card', which is not true for a buyer who gets that screen. What a US buyer gets was not read. 12 buy taps and 0 payments on the two pages since 2026-11-12 (docs/owner-decisions.md, 2026-11-15).",
    "then": "(1) Ask the owner for one screenshot of the first PayPal screen from a phone in the US (a friend, no payment), for the necklace button and the 3 pack button. (2) Propose new words for that line on both pages that are true either way, for the owner's yes; a page change is its own yes, and the necklace page not before its 2026-11-16 read. (3) When the owner has a PayPal business account (the registration, 2026-11-15), re-read all of this on the new buttons: guest card checkout is a setting there.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "mask-early-sale",
+   "due": "2026-11-16",
+   "goal": "profit",
+   "what": "Mask page: the sale starts early, Monday 2026-11-16 05:00 UTC. Check it shows, then read it each day while the mask ads run (to 2026-11-18 17:00 UTC)",
+   "why": "Owner 'yes, monday', 2026-11-15 (docs/owner-decisions.md): the mask ads bring about 200 to 400 visitors a day until 2026-11-18 and none are promised on Black Friday itself, so the page's sale (3 pack $31.99, 5 pack $47.99, line 'Early Black Friday') starts while they run. Sunday 2026-11-15 was left as one clean US day for that morning's first-screen change at the usual prices. Deployed 2026-11-15 08:55 UTC, deployment 169e11fd; the switch is by date in the page.",
+   "then": "(1) After 05:00 UTC on 2026-11-16 open wavebreak8.pages.dev/masks at phone width: the line 'Early Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.', $39.99 and $59.99 crossed out beside $31.99 and $47.99, the main button and the bar going to PayPal buttons 44T4VC9QF9HDE and W88NLHJMSYM2L, one mask still $18.00. If not, tell the owner at once. Do not tap a buy button. (2) Each day to 2026-11-18: python gift_counts.py 2026-11-15 (needs the two CLOUDFLARE values from .env in the environment) and ask the owner for any PayPal notice. Report buy taps for each 100 ad visitors in three rows: 2026-11-15 after 07:51 UTC (new first screen, usual prices), then each sale day. Before the first-screen change: 3 of 122 on 2026-11-13, 0 of 399 on 2026-11-14, 0 of 188 on 2026-11-15 up to 07:51 UTC. Small numbers: say what they can and cannot show. (3) The running mask ads' own words still say $39.99; changing an ad's words is a new ad and the owner's yes.",
    "repeat_days": null,
    "done": false
   }

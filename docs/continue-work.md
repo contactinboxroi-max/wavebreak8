@@ -27,6 +27,8 @@ for the mask page"): the owner makes two sale buttons and pastes the codes; the 
 The mask page is DEPLOYED with its two sale buttons (2026-11-15 08:46 UTC, deployment 50ddb27d, owner "Deploy now"): it shows the
 sale by itself from 2026-11-27 05:00 UTC to 2026-12-01 10:00 UTC. PayPal sometimes shows a card buyer "Create an Account" (calendar
 `paypal-first-screen`).
+**The mask page's sale now starts Monday 2026-11-16 05:00 UTC** (owner "yes, monday"; deployment 169e11fd; calendar
+`mask-early-sale`): check it shows, then read it daily to 2026-11-18. The eBay cuts stay on 2026-11-27.
 The six eBay cuts are NOT held (owner "Keep eBay cuts", the same hour): they run on 2026-11-27 with the daily routine.
 
 ## Added 2026-11-14: a product hunt Mark's way, and a free trial the owner is weighing
