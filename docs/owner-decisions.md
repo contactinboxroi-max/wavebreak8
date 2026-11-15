@@ -3634,3 +3634,29 @@ said yes to it as shown.
 - **Before it is switched on:** the mask page must show the sale (the owner's two PayPal buttons, the page
   deployed). Until then "20% off" and "$31.99" are not true of the page and the ad stays off. Calendar
   `black-friday-ad` (2026-11-25).
+
+## 2026-11-15, 08:24 UTC: the Black Friday ad is built PAUSED (owner: "Yes, build paused")
+
+- **Shown:** the headline, the words, $35.00 for the whole run, the dates, the people, the Sales goal and that it
+  is untested, what the ad has to earn, that the 3 pack does not pass the ad margin rule, and that the yes also
+  adds this ad to the list the charter lets Claude build paused.
+- **Asked:** "Build this ad paused in Ads Manager, exactly as drafted?", with "Yes, build paused" and "Hold it".
+- **Answer:** "Yes, build paused".
+- **The charter changed with it:** the META_AD dial now also names "one Black Friday ad for the mask page, the
+  approved film with sale words, $35.00 for the whole run, 2026-11-27 to 2026-12-01". Nothing else in the dial
+  moved: starting, paying, raising a budget and longer dates stay the owner's.
+- **Built** with `python meta_ad.py build reels/ads/balaclava-3pack/meta_spec_black_friday.json`: campaign
+  120252279170980383, ad set 120252279173470383, ad 120252279173830383.
+- **One thing went wrong on the way:** Meta refused the first try because the buy tap event is spelled
+  INITIATED_CHECKOUT, not INITIATE_CHECKOUT as the draft had it. The campaign had been made by then; the ad set
+  had not. The name was corrected (the same event, nothing else changed) and the build went on in that same
+  campaign. One campaign, one ad set and one ad exist: read back.
+- **Read back from Meta:** the campaign is PAUSED on the Sales goal; the ad set is PAUSED, 110.70 shekels for the
+  whole run and no daily budget, tuned to the buy tap on tracker 1117156737882380, 2026-11-27 05:00 UTC to
+  2026-12-01 05:00 UTC, US men 35 to 64; the ad is PAUSED (Meta showed it as still being processed), and its
+  headline, words, button link and video are letter for letter the draft's.
+- **Meta took the Sales goal at build time.** Whether it then finds people and spends is still not known: that
+  shows only once the ad runs.
+- **Not done, the owner's:** switching it on (by Thursday 2026-11-26, so Meta's review is over by the start),
+  ticking Meta's AI label, and the two PayPal buttons the mask page needs before the ad's words are true.
+- **To undo:** leave it paused, or delete the campaign in Ads Manager. Paused, it cannot spend.

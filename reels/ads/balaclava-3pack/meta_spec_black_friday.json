@@ -1,6 +1,6 @@
 {
  "campaign": "Mask page, Black Friday 2026-11",
- "_note": "DRAFT, NOT BUILT. Owner, 2026-11-15: \"Draft one, paused\" (docs/owner-decisions.md), after Claude advised no paid ad until one real payment has come through the pages. One ad: the approved film, which had the cheapest click of the three mask ads (read 2026-11-15: 0.174 shekels a click against 0.295 and 0.565), with Black Friday words. BEFORE `python meta_ad.py build` on this file: the owner's yes to these words, this budget and these dates, and the META_AD dial must name this campaign (a charter change, the owner's yes). BEFORE THE OWNER SWITCHES IT ON: the mask page must show the sale (the owner's two PayPal buttons in the page's SALE block, the page deployed): until then the words '20% off' and '$31.99' are not true of the page, and the ad must stay off.",
+ "_note": "Owner, 2026-11-15: \"Draft one, paused\" (docs/owner-decisions.md), after Claude advised no paid ad until one real payment has come through the pages. One ad: the approved film, which had the cheapest click of the three mask ads (read 2026-11-15: 0.174 shekels a click against 0.295 and 0.565), with Black Friday words. BEFORE `python meta_ad.py build` on this file: the owner's yes to these words, this budget and these dates, and the META_AD dial must name this campaign (a charter change, the owner's yes). BEFORE THE OWNER SWITCHES IT ON: the mask page must show the sale (the owner's two PayPal buttons in the page's SALE block, the page deployed): until then the words '20% off' and '$31.99' are not true of the page, and the ad must stay off. OWNER, 2026-11-15, to \"Build this ad paused in Ads Manager, exactly as drafted?\": \"Yes, build paused\". That yes is also the yes to name this ad in the META_AD dial (charter.json, the same day).",
  "link": "https://wavebreak8.pages.dev/masks/?src=meta-film",
  "_linkNote": "The page and its counter know three ad sources (meta-film, meta-still1, meta-still2). The first film ad ends 2026-11-18, so from 2026-11-27 to 2026-12-01 every meta-film visit is this ad's, and neither the page nor the counter has to change.",
  "margin_key": "funny-face-balaclava-3pack",
@@ -12,7 +12,7 @@
  "optimization_goal": "OFFSITE_CONVERSIONS",
  "promoted_object": {
   "pixel_id": "1117156737882380",
-  "custom_event_type": "INITIATE_CHECKOUT"
+  "custom_event_type": "INITIATED_CHECKOUT"
  },
  "_goalNote": "The Sales goal, tuned to the buy tap (the page sends InitiateCheckout to the tracker on every buy button tap): docs/instagram-income-plan-2026-11-14.md, Part 2. The three ads before it ran on the Traffic goal: 671 link clicks for 179.39 shekels by 2026-11-15, and 0 payments. NOT TESTED: no ad of ours has been built on this goal, so Meta may refuse it (too few buy taps seen by the tracker) or spend little. To go back to Traffic, delete objective, optimization_goal and promoted_object: that needs the owner's word, because it is a different ad from the one shown.",
  "lifetime_budget": 11070,
@@ -50,7 +50,13 @@
    "video_id": "4693767544192891",
    "image_hash": "b904635bfde0129f4be13e93e6169d16",
    "cta": "SHOP_NOW",
-   "_kind": "the approved film (owner \"It's perfect\", 2026-11-12), already uploaded for the first run: the same video and thumbnail, new words. No price is in the picture. AI-made: the owner ticks Meta's AI label. Its ending shows the cigarette face; Meta let the first run through."
+   "_kind": "the approved film (owner \"It's perfect\", 2026-11-12), already uploaded for the first run: the same video and thumbnail, new words. No price is in the picture. AI-made: the owner ticks Meta's AI label. Its ending shows the cigarette face; Meta let the first run through.",
+   "_belief": "Beliefs 1 and 5 of docs/balaclava-foundation-2026-11-10.md, section 4: it is really funny on a person (the film shows it worn, three reactions), and his friends will want one (one for you, two for your crew). The sale words add a reason to buy this weekend and promise nothing about the mask.",
+   "_asks": "The small-ask pass on the words (docs/marketing/meta.md, Before a paid ad, rule 5): line 1, notice there is a sale and when it ends; line 2, picture yourself doing it; line 3, weigh the price against the usual one; the button, tap. The film itself was passed on 2026-11-12 and is unchanged.",
+   "adset_id": "120252279173470383",
+   "creative_id": "1443689033956643",
+   "ad_id": "120252279173830383"
   }
- ]
+ ],
+ "campaign_id": "120252279170980383"
 }

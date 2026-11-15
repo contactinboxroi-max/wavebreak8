@@ -372,7 +372,7 @@ def selftest():
          and all(p["optimization_goal"] == "LINK_CLICKS" and "promoted_object" not in p and "lifetime_budget" not in p
                  for path, p in posts if path.endswith("adsets")))
     posts.clear()
-    tuned = {"pixel_id": "px", "custom_event_type": "INITIATE_CHECKOUT"}
+    tuned = {"pixel_id": "px", "custom_event_type": "INITIATED_CHECKOUT"}
     run_build({**{k: v for k, v in spec.items() if k != "daily_budget"}, "objective": "OUTCOME_SALES",
                "optimization_goal": "OFFSITE_CONVERSIONS", "promoted_object": tuned, "lifetime_budget": 11070,
                "ads": [{"name": "video ad", "video": "v.mp4"}]})

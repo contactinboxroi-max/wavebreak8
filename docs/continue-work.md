@@ -18,6 +18,9 @@ badge and coupons need a paid Store plan). Nothing is live. Six PRICING cards fo
 approved. Both pages carry a dated sale block that does nothing until the owner's three PayPal buttons exist and
 their ids are filled in. The steps are in the calendar under `black-friday-`: the restore cards (2026-11-17), the
 buttons (2026-11-20), the start check (2026-11-27), the end check (2026-12-01).
+The six cuts are approved (owner "Yes, all six"). A Black Friday ad for the mask page is BUILT PAUSED (owner "Yes,
+build paused"): campaign 120252279170980383, the film with sale words, $35.00 for the whole run, on the Sales goal.
+It must stay off until the mask page shows the sale; the owner switches it on (calendar `black-friday-ad`).
 
 ## Added 2026-11-14: a product hunt Mark's way, and a free trial the owner is weighing
 Read `docs/product-hunt-2026-11-14.md`.
