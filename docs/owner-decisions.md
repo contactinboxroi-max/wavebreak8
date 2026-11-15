@@ -3805,3 +3805,32 @@ said yes to it as shown.
 - **Nobody has seen the sale live yet:** it turns on by the visitor's clock at 05:00 UTC Monday. Calendar
   `mask-early-sale` (2026-11-16) checks it shows and reads it each day to 2026-11-18.
 - **To undo before Monday:** put the start back to `Date.UTC(2026, 10, 27, 5)` and deploy.
+
+## 2026-11-15, about 15:00 UTC: the eight decisions of the 2026-11-15 page (owner: "All 8")
+
+The page: https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (results read 13:00 to 14:30 UTC that day, eight decisions, Claude's advice on each).
+Asked: "Take all eight as advised, or answer each by number?" The owner answered "All 8". What that settled:
+
+1. **No new paid ad until one payment comes through.** 929 paid clicks to the two own pages, 16 buy taps, 0
+   payments. The two running campaigns end by themselves (necklace 2026-11-16, masks 2026-11-18). Nothing new,
+   the Black Friday ad included, until a PayPal Business checkout is in and one real payment has gone through it.
+2. **The owner sends eBay the US warehouse question** (the 984 character text of
+   `docs/necklace-page-gap-2026-11-12.md` section 4). Given to the owner in chat. Not confirmed sent.
+3. **US stock: the gate is agreed.** 20 units of one product only when a listing priced $27 or more has sold
+   twice within 30 days from China and eBay has answered. Nothing is spent now.
+4. **Goal 7:** 1 post a day stays; the 40 clicks target (18 reached) is dropped; the account is judged on views
+   and on visits to the two own pages; looked at again 2026-12-13. Charter changed (`targets`, `by`,
+   `review_on`, `plain`), and `goals.py` reads a goal with no clicks target. The 28 day clicks rule was not on
+   the page and stands.
+5. **The buyer words test is closed** as no difference and under-powered (3 posts against 4).
+6. **One "last chance" post for the red heart bracelet,** not three: post 205, 2026-11-19 15:00 UTC.
+7. **The knife sharpener and the toenail clipper are parked** until one of the two own pages takes a payment.
+8. **The charter's 30 reviews:** all kept as they are. The MEDIA dial runs auto until 2026-12-15 (was
+   2026-11-15). The 29 other review dates moved to 2026-12-15; that date was Claude's pick and was not on the
+   page.
+
+- **Earlier the same afternoon:** the owner's phone read of PayPal's first screen (a US VPN, one load, in
+  Hebrew): a "log in to your PayPal account" heading, the card button second, the owner's personal email as the
+  seller. The owner said "Leave as is" for the page line (calendar `paypal-first-screen`).
+- **Nothing on the live store, the two pages or any ad changed.**
+- **To undo:** `git revert` this commit puts the charter, the test and post 205 back.

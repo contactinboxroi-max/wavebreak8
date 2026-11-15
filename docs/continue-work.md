@@ -15,7 +15,9 @@ machine that has the keys.
 https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV holds the day's results and eight decisions, each with Claude's
 advice: no new paid ad until one payment comes through, the eBay warehouse question, the US stock gate, the
 wavebreak8 posts and their clicks target, closing the buyer words test, one bracelet post in place of three, parking
-the sharpener and the clipper, and the 30 charter reviews (the MEDIA dial ended that day). The owner has not answered.
+the sharpener and the clipper, and the 30 charter reviews. **The owner answered "All 8" (about 15:00 UTC)** and all
+eight are carried out and recorded (`docs/owner-decisions.md`, last entry): the charter is changed, the test is closed,
+post 205 (the bracelet) is set for 2026-11-19, MEDIA runs auto to 2026-12-15. Still the owner's: sending eBay the question.
 Not on it: the old kits question, the store flow page's refresh, and four reads due that day (calendar).
 The owner's phone read of PayPal (a US VPN, one load) showed the card button under a "log in" heading, with the
 owner's personal email as the seller; the owner said "Leave as is" for the page line (calendar `paypal-first-screen`).

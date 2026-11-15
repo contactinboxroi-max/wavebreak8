@@ -538,8 +538,11 @@ def g_meta_metrics(goal, today, read=None, posted=None, batch=None):
     elif goal.get("targets"):
         by = dt.date.fromisoformat(goal["by"])
         vs, vw = pace(t["views"], goal["targets"]["views"], first, by, today)
-        cs, cw = pace(t["clicks"], goal["targets"]["clicks"], first, by, today)
-        state, words = worst(vs, cs), f"views {vw}; clicks {cw}"
+        if goal["targets"].get("clicks") is None:   # owner "All 8", 2026-11-15: judged on views, no clicks target
+            state, words = vs, f"views {vw}; {t['clicks']} clicks (no clicks target)"
+        else:
+            cs, cw = pace(t["clicks"], goal["targets"]["clicks"], first, by, today)
+            state, words = worst(vs, cs), f"views {vw}; clicks {cw}"
     else:
         state, words = OK, f"{words}; targets not set yet"
     words += MP.gone_note(t)

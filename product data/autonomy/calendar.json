@@ -214,10 +214,10 @@
    "why": "Owner, 2026-09-26: 'hold for when reinvesting profits into the business is possible' (same call as 2026-09-25, docs/us-suppliers.md section 5). The higher-leverage move after the draft stopper price cut: both products have proven US demand (fuse kit sellers of the identical box at 176 in 71 days, 109 in 141, 41 in 34, 36 in 16; rust paste lane 169 a month in the sample) and lose today on cost, speed or supplier stock. eBay check done 2026-09-26: an Israel-registered account needs eBay's approval to list US-warehouse stock (docs/us-suppliers.md section 6). Owner, 2026-11-01: \"I want to keep it no upfront cost for now\" (said of US stock, after the core problem was named: 13 to 33 day delivery and US sellers cheaper). Owner, 2026-11-08: yes to costing US stock on paper for products in lanes US sellers win, after the distribution diagnosis (docs/traffic.md, 2026-11-08): our listings priced against a US seller are shown about half as often.",
    "then": "At the 2026-11-15 review show the owner two cards from docs/trust-delivery-plan-2026-11.md, section 4. Card A (free, the owner's 15 minutes): ask eBay exactly what its approval for a US warehouse takes (which papers, whether a signed warehouse agreement with no stock is enough, how long); Claude drafts the words, the owner sends them. Card B: agree the gate, no money now: 20 units of ONE product are bought only when a listing priced $27 or more has sold twice within 30 days from China and eBay has answered card A; or the owner chooses to test 20 oval watches now ($136.51 for the stock, after eBay approves). Never buy, sign up, pay or send for the owner.",
    "repeat_days": null,
-   "done": false,
+   "done": true,
    "goal": "feedback-runway",
    "last_read": "2026-11-10",
-   "outcome": "Costed 2026-11-08 (docs/us-suppliers.md section 7): fuse kit and rope chain never break even (US postage $7.33 to $8.95); the vintage oval watch nets $8.38 to $13.02 at $39.49 with a 20-unit test of $171.51 (Wasabi) or $136.51 in stock (Amazon MCF), against $16.33 worst case on today's China route. Costed again 2026-11-10 at the US rivals' price: the grin mask loses $4.32 to $8.82 a sale at $8.99 to $9.89 and makes minus $2.56 to plus $1.50 at our $18.00; the 3 pack makes $6.29 to $9.74 at $39.99 against $11.82 worst case from China; the watch and the chain as on 2026-11-08."
+   "outcome": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 3: the gate is agreed. US stock, 20 units of one product, only when a listing priced $27 or more has sold twice within 30 days from China and eBay has answered the warehouse question. Nothing is spent now. Decision 2: the owner sends eBay the question (calendar ebay-warehouse-approval-answer)."
   },
   {
    "id": "pinterest-standard-access-check",
@@ -1104,7 +1104,9 @@
    "what": "Owner asked 2026-10-25 what would make Meta ads make sense: bring the answer back with the numbers as they stand",
    "why": "Charter goal 3: a new kind of ad is answered in one line and held to 2026-11-15; goal 7 says no paid boosting. The 2026-10-25 answer: an ad pays only when net profit per order is at least the cost of one sale through ads (cost per click divided by the share of clicks that buy). The store's nets ran $1.00 to $16.59 a sale (verify.py, 2026-10-25), eBay passes Meta no purchase signal, so Meta can only aim at clicks. Etsy's Offsite Ads already advertise on Meta and charge 15% only when a sale comes from them.",
    "then": "Re-read verify.py's net column, goal 7's clicks and any eBay sales traced to Meta (analytics_report.py OFFEB column). Show the owner in plain words whether any product clears the bar; propose nothing paid unless one does and the owner asks.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Answered on the page with the numbers of that day: 929 paid clicks to the two own pages, 16 buy taps, 0 payments. Decision 1: a paid ad makes sense only after one real payment has come through a PayPal Business checkout; until then no new ad, the Black Friday ad included."
   },
   {
    "id": "research-lost-2026-10-25",
@@ -1798,8 +1800,8 @@
    "why": "Owner \"Reels ideas 5 and 3\", 2026-11-07 (docs/reels-findings-2026-11-06.md items 5 and 3). Its eBay latest date read 32 days on 2026-11-07, so by the store's deadline rule (meta_post DEADLINE_SPARE 2) its Christmas order-by is about Nov 20.",
    "then": "Add the posts to product data/meta_batch.json inside the 6 a day, each with the [deadline Christmas] token so the date is read live at send time (meta_post.py fill), no fake discount, one test label each; run python meta_post.py plan. If the token reads no date, the post is dropped, never typed by hand. Mark done when plan passes.",
    "repeat_days": null,
-   "done": false,
-   "outcome": "2026-11-15: not drafted. Posts are 1 a day now, not 6, so three posts would take three whole days; the Christmas order-by read November 22 that day. Put to the owner as decision 6 on the 2026-11-15 page (https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV) with the advice of one post on 2026-11-19. Draft on the owner's answer."
+   "done": true,
+   "outcome": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 6: one post, not three. Post 205 is in meta_batch.json for 2026-11-19 15:00 UTC on carousel heart-bracelet-3 with the [deadline Christmas] token; python meta_post.py plan passed every gate. If the token reads no date that day, drop the post."
   },
   {
    "id": "last-chance-posts-december",
@@ -2103,8 +2105,8 @@
    "why": "Owner asked 2026-11-10 for the store's structure and workflows to be checked against the profit goal with Hormozi's ideas (docs/structure-audit-2026-11-10.md). Its cards change the charter, money or the account, so each needs the owner's yes.",
    "then": "On the nov15-decision-page, beside each matching decision: card 4 (US stock: now the two cards of docs/trust-delivery-plan-2026-11.md, calendar us-stock-reinvest-hold), card 5 (eBay selling limit or fewer units a listing), card 6 (no necklace Priority ad on 2026-11-14 unless a necklace sold), card 7 (the cold email routine's Gmail access). Re-read every number first. Mark done when the owner has answered.",
    "repeat_days": null,
-   "done": false,
-   "outcome": "On the 2026-11-15 page (https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV): card 4 as decisions 2 and 3, card 5 as settled (the limit is not in the way: $5,366.41 of $13,000.00, 261 of 1,100 units), cards 6 and 7 as no longer applying. Waits for the owner's answer."
+   "done": true,
+   "outcome": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Card 4 is answered by decisions 2 and 3; card 5 needs nothing (the limit is not in the way); cards 6 and 7 no longer apply."
   },
   {
    "id": "card3-fix-order",
@@ -2171,13 +2173,14 @@
   },
   {
    "id": "ebay-warehouse-approval-answer",
-   "due": "2026-11-15",
+   "due": "2026-11-22",
    "goal": "feedback-runway",
    "what": "OWNER: send eBay the drafted question on what its approval for a US warehouse takes, then pass the answer to Claude (card A of docs/trust-delivery-plan-2026-11.md)",
    "why": "Owner 'Yes, draft it', 2026-11-10. The draft (956 characters) is in docs/us-suppliers.md section 6. It asks five things and commits to nothing. The answer is one of the two conditions for any US stock (us-stock-reinvest-hold), so it is asked before a warehouse or stock is chosen.",
    "then": "Ask the owner whether it was sent and what came back. Sent, no answer yet: move due 7 days on. Answered: file the answer word for word in docs/us-suppliers.md section 6 with its date and whether a person or the assistant wrote it, say which of the five questions it left open, and update step 3 of docs/trust-delivery-plan-2026-11.md section 4. Never send it for the owner, and never upload a document: an application is account policy. Mark done once the answer is filed. UPDATED 2026-11-12: the words to send are now the 984 character draft in docs/necklace-page-gap-2026-11-12.md section 4 (it adds a line about a US maker that ships each order with no stock). When eBay answers, also get one real quote from a US print-on-demand jewelry maker (base price, shipping, days) before anything else; opening an account or accepting terms is the owner's.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "outcome": "2026-11-15: the owner agreed to send it ('All 8', decision 2) and was given the 984 character text in chat with where to send it (Seller Hub, Help, Message support). Not yet confirmed sent."
   },
   {
    "id": "routines-first-run-check",
@@ -2212,12 +2215,13 @@
   },
   {
    "id": "balaclava-3pack-meta-ad-build",
-   "due": "2026-11-15",
+   "due": "2026-12-15",
    "goal": "profit",
    "what": "Balaclava 3 pack: draft the own page and two stills for the owner's eyes, then build ONE Meta campaign PAUSED (the film and two stills, all opening the page), and give the owner the eBay click ad's setup line",
    "why": "Owner 'yes both', 2026-11-11 (docs/ad-tests-2026-11-11.md, research docs/ad-product-research-2026-11-11.md): one ad to US men 35 to 64, straight to eBay item 960176041695, 15.81 shekels a day for 7 days (110.67 in all, about $35). Dial META_AD covers this one ad. The owner asked how it would be built and was shown the plan the same day; the creative itself still needs the owner's eyes and yes. Due moved from 2026-11-12 to 2026-11-15 on 2026-11-12: the agreed order is the free Reel first (post 204, 2026-11-12), read at 72 hours (calendar balaclava-3pack-reel-72h), then this ad. The creative is the approved film (owner 'It's perfect', 2026-11-12). CHANGED 2026-11-12 evening (docs/owner-decisions.md, 'the balaclava 3 pack ad plan changed'): the owner dropped the $35 Meta ad to the eBay listing. Agreed instead: one Meta campaign of three ads (the approved film and two stills), all opening a new own page for the 3 pack with a PayPal button, $50 an ad, $150 in all (owner: 'Yes. we'll do 50$ per meta ad, so we have to make good ones'); and an eBay pay per click (Priority) ad on item 960176041695, set up and paid by the owner in Seller Hub. The META_AD dial still names the old $35 ad.",
    "then": "BUILT PAUSED 2026-11-13 about 16:20 UTC (owner: \"Let's run the balaclava ad\", \"Start today\"): campaign 120252255240240383, three ad sets and three ads (film, still three faces, still 7 reasons), all to wavebreak8.pages.dev/masks, 3163 agorot a day each, 2026-11-13 17:00 UTC to 2026-11-18 17:00 UTC, spec reels/ads/balaclava-3pack/meta_spec_page.json. Switching on is the owner's. Daily read: calendar mask-page-ads-daily-read. SETTLED 2026-11-12 (docs/owner-decisions.md, 'the owner's seven answers'): the page sells a single mask, the 3 pack at $39.99 and a 5 pack; $10 an ad a day for 5 days; buyer photos from the supplier's reviews go on the page; Meta's tracker goes on the page (privacy text change with it). ALSO SETTLED the same night: the 5 pack is $59.99 (owner 'Price is good') and a single mask's buyer picks the face (owner 'Buyers pick'). A DRAFT page is in cloudflare/pages/public/masks/ (NOT deployed; its three buy buttons hold PAYPAL_..._NEEDED and the tracker holds PIXEL_ID_NEEDED; the ad account has no tracker yet, read 2026-11-12). SETTLED later that night: faces A and B join the 5 pack, one mask is $18.00, Claude made Meta's tracker (pixel 1117156737882380), and the page is in its simpler third draft with new pictures (record: product data/own_page_masks.json). STILL OPEN: the owner's eyes on the new pictures (the fourth, a fishing boat, was skipped on the owner's word), (stills 1 and 3 are picked and the ad plan is drafted in reels/ads/balaclava-3pack/meta_spec_page.json, not built), THE PAGE IS LIVE since 2026-11-12 23:23 UTC (deployment 0b48b018) with the owner's three PayPal buttons wired in. STILL OPEN: one test payment (the receipt must name the face, the buyer must land on thanks.html, the tracker must count a purchase), the start date, and the META_AD dial change. Then: (1) draft the page beside cloudflare/pages/public/daughter/, shown locally, deployed only on the owner's yes; (2) draft still candidates: one direct (the three real masks, the film's line, a price bar), one a version of the rival still that has run since 2026-10-12 (Coparim Gift's grid of selfies in the masks; never its 'windproof' or '50% OFF'); (3) the owner makes the PayPal button with a return address and makes one test payment; (4) show the META_AD dial change in plain words and get a yes; (5) build with meta_ad.py, PAUSED, one ad set an ad, margin line shown; the owner ticks Meta's AI label on the film and any AI still, switches on and pays. (6) The eBay click ad: no sooner than the 2026-11-15 read; one line to the owner with the setup as for the watch (this listing only, Smart targeting, $5 a day, at most $0.30 a click, 7 days at most) and the stop line told up front: $11.82 spent with no sale (the 3 pack's worst-case net, verify.py 2026-11-11; re-read it). Claude never creates or changes that campaign. Only the record's words anywhere: polyester, 3 balaclavas in the pack; never thermal, fleece, windproof.",
-   "repeat_days": null
+   "repeat_days": null,
+   "outcome": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 1: no new paid ad of any kind until one payment has come through a PayPal Business checkout. The running mask page campaign ends by itself 2026-11-18 17:00 UTC."
   },
   {
    "id": "steering-cover-priority-ad-read",
@@ -2276,7 +2280,8 @@
    "why": "Owner 'Let's do it', 2026-11-12. Three things wait for the owner's word: the four still ads for the 3 pack and where their money comes from (section 3), reading and answering comments on the ads (section 6), and whether to search Meta's Ad Library for the five buyers named in section 7.",
    "then": "Add them to the page built by nov15-decision-page with the necklace read beside them (378 clicks, $53.41, no sale on 2026-11-12; re-read). If card 7cca2946 is still open, show it again; it may have expired, then propose it afresh. Added 2026-11-12: also show the own page test plan (docs/own-page-test-plan-2026-11-12.md), which needs the owner's yes or no and waits for goal 3's hold to end, and remind the owner of the two free questions: eBay's US approval (docs/necklace-page-gap-2026-11-12.md section 4) and Payoneer Checkout (docs/shop.md, last section).",
    "repeat_days": null,
-   "outcome": "On the 2026-11-15 page (https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV) as decision 1 (no new paid ad until one payment comes through) and the owner-only list (eBay question, Payoneer question). Card 7cca2946 was carried out on 2026-11-12. Waits for the owner's answer."
+   "outcome": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 1: no new paid ad until one payment has come through a PayPal Business checkout. The two questions (eBay, Payoneer) stay the owner's.",
+   "done": true
   },
   {
    "id": "comments-daily-read",
@@ -2386,7 +2391,9 @@
    "what": "Put the two products of the 2026-11-14 hunt on the 2026-11-15 decision page: the rolling knife sharpener and the toenail clipper for seniors",
    "why": "Owner 'yes', 2026-11-14, to running Mark's product search in Meta's Ad Library (docs/product-hunt-2026-11-14.md). Two products came out with advertisers behind them and a supplier cost that clears $30 and 3 times. Neither is proven for us, and whether to go further is the owner's.",
    "then": "Show both beside the own page reads of 2026-11-15 and 2026-11-16. Before either is proposed as a page or a listing: read what shops charge for it, match the supplier's photos to the advertiser's item, and for the sharpener check any patent or design right. If the owner wants the hunt finished, 8 of his 20 searches are not run. Also show the second pass of the same file (keen crowds first): woodworking tools have the crowd and the advertisers but fail the $30 line on a single piece, the miter saw protractor passes as a 2 pack, and the 13 other listed crowds were searched the same evening (third pass): one find with crowd, pain, advertiser and margin on paper, a neck light sold to knitters (Lumos, $54.95; $12.51 landed), whose weak point is Amazon's $20 to $30 for the same kind. The file ends with a table of the five products side by side. The owner said a gap a little under $30 is fine. And the owner's open brand question (a name for each advertised product; Claude advised the mask page first). The To My Son cross necklace (card 22ee1362, voided 2026-10-19 for the daily cap only) can be re-checked and proposed again.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 7: the rolling knife sharpener and the toenail clipper are parked until one of the two own pages has taken a payment. Nothing built."
   },
   {
    "id": "instagram-plan-owner-choice",
@@ -2460,7 +2467,8 @@
    "why": "Owner 'Draft one, paused', then 'Yes, build paused', 2026-11-15 (docs/owner-decisions.md), after Claude advised no paid ad until one real payment has come through the pages. The draft is reels/ads/balaclava-3pack/meta_spec_black_friday.json: the approved film with Black Friday words, $35.00 for the whole run, 2026-11-27 05:00 UTC to 2026-12-01 05:00 UTC, on the Sales goal tuned to the buy tap. Its words say 20% off and $31.99, which are true only once the mask page shows the sale.",
    "then": "While the hold stands the ad stays PAUSED and nobody is asked to switch it on. If the mask page does not show the sale by 2026-11-27 the ad is never switched on, and after 2026-12-01 05:00 UTC its dates are over and it cannot run. When the owner lifts the hold: Built PAUSED on the owner's yes: campaign 120252279170980383, ad set 120252279173470383, ad 120252279173830383. (1) by 2026-11-25 open wavebreak8.pages.dev/masks and confirm the SALE block has both PayPal button ids and is deployed; if not, tell the owner the ad must stay off, because its words would not be true of the page; (2) the owner switches it on by Thursday 2026-11-26 and ticks Meta's AI label; (3) from 2026-11-27 to 2026-12-01, each day: python meta_ad.py read <campaign_id> and python meta_ad.py stop-check on the file, and ask the owner for any PayPal notice; (4) on 2026-12-01 report spend, buy taps and payments in plain words.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "outcome": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 1 keeps it off: not before one payment has come through a PayPal Business checkout."
   },
   {
    "id": "paypal-first-screen",
@@ -2479,6 +2487,16 @@
    "what": "Mask page: the sale starts early, Monday 2026-11-16 05:00 UTC. Check it shows, then read it each day while the mask ads run (to 2026-11-18 17:00 UTC)",
    "why": "Owner 'yes, monday', 2026-11-15 (docs/owner-decisions.md): the mask ads bring about 200 to 400 visitors a day until 2026-11-18 and none are promised on Black Friday itself, so the page's sale (3 pack $31.99, 5 pack $47.99, line 'Early Black Friday') starts while they run. Sunday 2026-11-15 was left as one clean US day for that morning's first-screen change at the usual prices. Deployed 2026-11-15 08:55 UTC, deployment 169e11fd; the switch is by date in the page.",
    "then": "(1) After 05:00 UTC on 2026-11-16 open wavebreak8.pages.dev/masks at phone width: the line 'Early Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.', $39.99 and $59.99 crossed out beside $31.99 and $47.99, the main button and the bar going to PayPal buttons 44T4VC9QF9HDE and W88NLHJMSYM2L, one mask still $18.00. If not, tell the owner at once. Do not tap a buy button. (2) Each day to 2026-11-18: python gift_counts.py 2026-11-15 (needs the two CLOUDFLARE values from .env in the environment) and ask the owner for any PayPal notice. Report buy taps for each 100 ad visitors in three rows: 2026-11-15 after 07:51 UTC (new first screen, usual prices), then each sale day. Before the first-screen change: 3 of 122 on 2026-11-13, 0 of 399 on 2026-11-14, 0 of 188 on 2026-11-15 up to 07:51 UTC. Small numbers: say what they can and cannot show. (3) The running mask ads' own words still say $39.99; changing an ad's words is a new ad and the owner's yes.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "meta-goal-relook-2026-12-13",
+   "due": "2026-12-13",
+   "goal": "meta-clicks",
+   "what": "Look again at the wavebreak8 Facebook and Instagram account: views, and visits to the two own pages that came from posts",
+   "why": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 4: 1 post a day stays, the 40 clicks target is dropped (18 reached), and the account is judged on views and on visits to the two own pages. The charter's goal 7 carries this date.",
+   "then": "python meta_post.py stats 2026-11-15 --by-format and python gift_counts.py for the days since; tell the owner both numbers in plain words and ask keep, change or stop. The 28 day clicks rule in the charter was not part of the decision: say what it reads.",
    "repeat_days": null,
    "done": false
   }
