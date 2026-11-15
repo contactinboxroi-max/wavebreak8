@@ -108,6 +108,13 @@ Read `docs/product-hunt-2026-11-14.md`.
   `brand/reels/signed-love-dad/read-it-out-loud.mp4`, neither posted). Twelve fresh readers scored whole films:
   masks about 5 of 10, necklace 3 to 4, and two rebuilds did not move the scores. The ceiling is the footage.
   A shot list for real footage is in the study file; buying samples is the owner's call.
+- **2026-11-15, moving footage found for the masks (owner "B", then "yes" to a build):** 56 AliExpress listings of
+  these faces were read through the API; 12 carry a listing video, 4 different films, 0 buyer review videos. Two of
+  the films show the mask pulled off on a chairlift and worn in groups. They are sellers' advertising, the maker is
+  not known and some scenes may be AI-made. A third cut was built from them, one line held ("Send this to your ski
+  buddy"), 12.1 s: `brand/reels/old-man-winter/seller-footage.mp4` (`reel_masks_seller.py`, sources in
+  `brand/reels/src/seller-A.mp4` and `seller-B.mp4`). NOT posted: it waits for the owner's yes, and would carry
+  Instagram's AI label. The cigarette face shows in two shots. The sound is unheard by Claude.
 - **2026-11-15: the owner answered "No samples".** No third rebuild of the Reels. The mask page's first screen
   was drafted instead (plan Part 1) and went LIVE on the owner's "Yes", Sun, 15 Nov 2026 07:42:43 UTC, deployment 843dcc7d
   (`docs/owner-decisions.md`; before and after in `docs/mask-first-screen-draft-2026-11-15.jpg`). The offer (pack
