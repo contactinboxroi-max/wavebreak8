@@ -11,6 +11,15 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-15, afternoon: the decision page is out and waits for one reply
+https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV holds the day's results and eight decisions, each with Claude's
+advice: no new paid ad until one payment comes through, the eBay warehouse question, the US stock gate, the
+wavebreak8 posts and their clicks target, closing the buyer words test, one bracelet post in place of three, parking
+the sharpener and the clipper, and the 30 charter reviews (the MEDIA dial ended that day). The owner has not answered.
+Not on it: the old kits question, the store flow page's refresh, and four reads due that day (calendar).
+The owner's phone read of PayPal (a US VPN, one load) showed the card button under a "log in" heading, with the
+owner's personal email as the seller; the owner said "Leave as is" for the page line (calendar `paypal-first-screen`).
+
 ## Added 2026-11-15: a Black Friday sale is built and waits for the owner
 Read `docs/owner-decisions.md`, "2026-11-15: a Black Friday sale". Friday 2026-11-27 to Monday 2026-11-30: the
 mask page's packs 20% off, the necklace page $24.99, six eBay listings 15% lower (a plain lower price: eBay's sale

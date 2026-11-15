@@ -770,8 +770,9 @@
    "then": "One page, plain words: goal results (sales, pins, Facebook and Instagram); the 15 kits (reprice to what each category sells at, turn the best into an option on a single, or end), with their clicks, views and sales since 2026-09-16; Amazon start or not; channel ideas held to that date (docs/expansion-review-2026-10-12.md, the Mark Builds Brands guide weighed 2026-10-18 in docs/owner-decisions.md); a bundle offered as a second option on a single that has sold (first candidate manicure_set_18pc_green if it is still KEEP, an add-on from the same supplier, priced from verify.py), with the price and profit it would carry; US stock for 2 or 3 proven products; the MEDIA dial and the build pause that end that day; the charter entries due for review. Link the store-flow page the owner asked for on 2026-11-08 (Hormozi's value equation, Core Four and money model applied to the store, with his lens on each 2026-11-15 decision): https://claude.ai/artifact/3YKc9U7smVDFyKHehbPDc2. Read it with the Artifact tool, refresh every number from the sources in its footer, and republish it to the same link before the owner reads it. Added 2026-11-08 (owner 'ok. agreed.', docs/owner-decisions.md): Etsy, Pinterest and the cold emails, keep or stop, each with its put-in and came-out numbers (docs/traffic.md, outside eBay); the three post rules from docs/reels-findings-2026-11-08.md (no standing rule from a test on under 100 viewers, which strikes rule 7g's standing; the one eBay post a day to 3 named products for 28 days; posts judged on sends and saves per 100 reached, the channel on outside eBay views in 3 days); and the black card necklace sample and supplier video, asked only if Instagram stays. Ask for one reply. Mark this done. Decided early on 2026-11-10 (owner 'Yes, stop all four', docs/owner-decisions.md), so leave them off the page except as one line: Etsy work, Pinterest pins, the cold emails and Amazon are stopped; goal 5 is judged on kept profit (owner 'Yes, as shown').",
    "repeat_days": null,
    "last_read": null,
-   "outcome": null,
-   "goal": "feedback-runway"
+   "outcome": "Published 2026-11-15: https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (results and eight decisions, one reply asked). NOT on it, and said so on the page: the old kits question, the store flow page's refresh (it still carries 2026-11-08 numbers), and four reads due that day (fee model, dive kit price cut, black card ad, 3 pack Reel at 72 hours). The owner's answers are still to come.",
+   "goal": "feedback-runway",
+   "done": true
   },
   {
    "id": "watch-hero-crop",
@@ -1522,7 +1523,8 @@
    "why": "Owner 'Yes research', then 'scale tests and make them as fast as possible', 2026-11-03: test buyer-words-2026-11 in product data/brand_ab.json (replaced gift-buyer-words-2026-11), every carousel 2026-11-07 to 2026-11-11 in two arms by slot.",
    "then": "After 23:05 UTC, read every carousel of 2026-11-07 12:00 to 2026-11-11 23:00 UTC whose tests field starts 'buyer words:': Facebook link clicks, Instagram reach, saves and shares per post (meta_post.py per-post insights), and the 48 hour reach where Meta reports it. Group by arm, apply the win rule in brand_ab.json, and tell the owner in plain words with the numbers and the read_note. Mark done.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "Read 2026-11-15 about 13:40 UTC. Under-powered: the cut from 6 posts a day to 2 and then 1 left 3 buyer words carousels (posts 180, 182, 197) and 4 usual (181, 183, 185, 192), where the rule needs 8 an arm. Facebook link clicks 0 and 0; Instagram saves plus shares 0 and 0; Instagram reach per post 3, 6, 11 (median 6) against 3, 4, 6, 7 (median 5). NO DIFFERENCE by the win rule, and too small to show anything. Put to the owner as decision 5 on the 2026-11-15 page with the advice to close it; the test's status in brand_ab.json changes on the owner's answer."
   },
   {
    "id": "video-usb-christmas-tree-projector",
@@ -1790,13 +1792,14 @@
   },
   {
    "id": "last-chance-posts-bracelet",
-   "due": "2026-11-14",
+   "due": "2026-11-17",
    "goal": "meta-clicks",
    "what": "Idea 5: draft three 'last chance' posts for the red heart bracelet (960011480439) on 2026-11-18, 11-19 and 11-20, linking to its eBay listing",
    "why": "Owner \"Reels ideas 5 and 3\", 2026-11-07 (docs/reels-findings-2026-11-06.md items 5 and 3). Its eBay latest date read 32 days on 2026-11-07, so by the store's deadline rule (meta_post DEADLINE_SPARE 2) its Christmas order-by is about Nov 20.",
    "then": "Add the posts to product data/meta_batch.json inside the 6 a day, each with the [deadline Christmas] token so the date is read live at send time (meta_post.py fill), no fake discount, one test label each; run python meta_post.py plan. If the token reads no date, the post is dropped, never typed by hand. Mark done when plan passes.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "outcome": "2026-11-15: not drafted. Posts are 1 a day now, not 6, so three posts would take three whole days; the Christmas order-by read November 22 that day. Put to the owner as decision 6 on the 2026-11-15 page (https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV) with the advice of one post on 2026-11-19. Draft on the owner's answer."
   },
   {
    "id": "last-chance-posts-december",
@@ -2094,13 +2097,14 @@
   },
   {
    "id": "structure-audit-cards",
-   "due": "2026-11-14",
+   "due": "2026-11-17",
    "goal": "profit",
    "what": "Put the four open owner cards of the 2026-11-10 structure audit on the 2026-11-15 decision page (cards 1, 2 and 3 were approved and done 2026-11-10)",
    "why": "Owner asked 2026-11-10 for the store's structure and workflows to be checked against the profit goal with Hormozi's ideas (docs/structure-audit-2026-11-10.md). Its cards change the charter, money or the account, so each needs the owner's yes.",
    "then": "On the nov15-decision-page, beside each matching decision: card 4 (US stock: now the two cards of docs/trust-delivery-plan-2026-11.md, calendar us-stock-reinvest-hold), card 5 (eBay selling limit or fewer units a listing), card 6 (no necklace Priority ad on 2026-11-14 unless a necklace sold), card 7 (the cold email routine's Gmail access). Re-read every number first. Mark done when the owner has answered.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "outcome": "On the 2026-11-15 page (https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV): card 4 as decisions 2 and 3, card 5 as settled (the limit is not in the way: $5,366.41 of $13,000.00, 261 of 1,100 units), cards 6 and 7 as no longer applying. Waits for the owner's answer."
   },
   {
    "id": "card3-fix-order",
@@ -2266,21 +2270,24 @@
   },
   {
    "id": "mark-gaps-owner-choices",
-   "due": "2026-11-14",
+   "due": "2026-11-17",
    "goal": "profit",
    "what": "Put the open choices of docs/mark-gaps-2026-11-12.md on the 2026-11-15 decision page",
    "why": "Owner 'Let's do it', 2026-11-12. Three things wait for the owner's word: the four still ads for the 3 pack and where their money comes from (section 3), reading and answering comments on the ads (section 6), and whether to search Meta's Ad Library for the five buyers named in section 7.",
    "then": "Add them to the page built by nov15-decision-page with the necklace read beside them (378 clicks, $53.41, no sale on 2026-11-12; re-read). If card 7cca2946 is still open, show it again; it may have expired, then propose it afresh. Added 2026-11-12: also show the own page test plan (docs/own-page-test-plan-2026-11-12.md), which needs the owner's yes or no and waits for goal 3's hold to end, and remind the owner of the two free questions: eBay's US approval (docs/necklace-page-gap-2026-11-12.md section 4) and Payoneer Checkout (docs/shop.md, last section).",
-   "repeat_days": null
+   "repeat_days": null,
+   "outcome": "On the 2026-11-15 page (https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV) as decision 1 (no new paid ad until one payment comes through) and the owner-only list (eBay question, Payoneer question). Card 7cca2946 was carried out on 2026-11-12. Waits for the owner's answer."
   },
   {
    "id": "comments-daily-read",
-   "due": "2026-11-14",
+   "due": "2026-11-16",
    "goal": "meta-clicks",
    "what": "Read the comments on the last 30 days of posts and on the ads: python meta_post.py comments",
    "why": "Owner 'Ok', 2026-11-12 (docs/mark-gaps-2026-11-12.md, section 6): Claude reads comments once a day and drafts each reply; each reply is one yes (dial COMMENT_REPLY, ask). First read 2026-11-12: 0 comments on 122 posts and ads of the last 30 days; the reader was proven on 4 older comments, all from the owner's family. 2026-11-13: 0 comments on 124 posts and ads of the last 30 days.",
    "then": "Run it (about 2 minutes). For each new comment from a real person outside the store: show the owner the comment and a drafted reply, and wait for the yes. Never reply as a buyer, never invent a customer. Copy the comment's words into docs/marketing/buyer-words.md. Nothing new: say so in one line of the daily message.",
-   "repeat_days": 1
+   "repeat_days": 1,
+   "last_read": "2026-11-15",
+   "outcome": "2026-11-15: 1 comment on 120 posts and ads of the last 30 days: Instagram, post 200 (mop holder Reel), 2026-11-13 19:15 UTC, from taylortheplantguy. Meta returned no words for it (the text field came back empty on two reads), so there is nothing to answer or to copy into buyer-words.md. Told to the owner on the decision page."
   },
   {
    "id": "3pack-eye-cards-attach",
