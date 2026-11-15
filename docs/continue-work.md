@@ -108,17 +108,32 @@ Read `docs/product-hunt-2026-11-14.md`.
   `brand/reels/signed-love-dad/read-it-out-loud.mp4`, neither posted). Twelve fresh readers scored whole films:
   masks about 5 of 10, necklace 3 to 4, and two rebuilds did not move the scores. The ceiling is the footage.
   A shot list for real footage is in the study file; buying samples is the owner's call.
-- **2026-11-15, moving footage found for the masks (owner "B", then "yes" to a build):** 56 AliExpress listings of
-  these faces were read through the API; 12 carry a listing video, 4 different films, 0 buyer review videos. Two of
-  the films show the mask pulled off on a chairlift and worn in groups. They are sellers' advertising, the maker is
-  not known and some scenes may be AI-made. A third cut was built from them, one line held ("Send this to your ski
-  buddy"), 12.1 s: `brand/reels/old-man-winter/seller-footage.mp4` (`reel_masks_seller.py`, sources in
-  `brand/reels/src/seller-A.mp4` and `seller-B.mp4`). NOT posted: it waits for the owner's yes, and would carry
-  Instagram's AI label. The cigarette face shows in two shots. The sound is unheard by Claude.
-  Owner on the first cut: "why it feels such low quality?" It had cropped the sides and enlarged the 720 wide source
-  2.3 times. Rebuilt the same day: the whole picture, enlarged 1.5 times, lightly sharpened, over a blurred copy
-  of itself, the words in the band above. The TikTok copy of film A (`lucianking50`) is also 720 wide and carries a
-  "Comment MASK" line and a 50% OFF badge, so it is no better a source.
+- **2026-11-15, the Reel machine (owner: "find a way to make it repeatable ... a lot of videos ... not slop"):**
+  `docs/reel-machine.md` is the method, the bar and the record; `brand/reels/machine.py` is the tool (scenes, films,
+  check, read, selftest). How it came about: the owner asked for Simonas Diponas's "unlimited UGC" method (it is his
+  own paid tools: UGCdrop clips, VidCloner face swaps, Tikomate accounts; none free, two of them not for this store),
+  then for a free way to better content. Read that day: 155 posts for 4,677 views; the 25 Reels brought 3,088 of
+  them. A search of 56 AliExpress listings of the masks found 4 seller films with moving footage. A first cut from
+  them drew the owner's "why it feels such low quality?" (a 720 wide source enlarged 2.3 times) and "there are
+  blips" (a frame repeated after a cut, a tenth of a second of the wrong shot). Both are now caught by
+  `studio.check` before anyone looks. Looking at the seller films at full size against real buyers' photos then
+  dropped most of them: their moustache face has a cigarette, ours has none. What is left is 8 scenes (5 from the
+  owner's approved film, 3 seller shots of the toothless grin, sharpened once by a free model) and 8 films of 7 to
+  12 seconds, one idea each, cut on the beat, each ending on two real buyers' photos and the owner's approved
+  ending (the three real masks).
+  Fresh readers (AI, one a film, two rounds of eight) scored them 6.1 to stop, 5.3 to watch and 4.9 to send, of
+  10: no better than the films of 2026-11-14, and every reader names the AI look. Best by readers: not-his-face,
+  send-this-mask, spot, dont-buy. A second version added two real buyers' photos before every ending; the scores
+  moved a third of a point, inside the noise. The ceiling is still the footage. 17 more seller films were saved
+  for a second batch and not yet looked at.
+  **Nothing is posted.** The films wait for the owner's eye on `brand/reels/old-man-winter/batch-sheet.jpg`; a post
+  goes through Chrome on @oldmanwinterco with Instagram's AI label on, captions in the tool (`caption_of`). The
+  sound is unheard by Claude. A trending song cannot go in the file; Metricool can attach Instagram's own sounds
+  and schedule posts, but only Pinterest is connected there, so that is the owner's step if wanted.
+  Also read the same day, for the calendar's `balaclava-3pack-reel-72h`: post 204 (the 3 pack film) at 72 hours
+  has 286 Instagram views, reach 224, 9.5 s watched on average of 20.3, 4 likes, 1 send, 1 comment with no
+  readable text, and 232 Facebook plays; posts 200 and 201 (mop holder, closet hanger) have about 120 views and
+  3.3 to 3.6 s watched. The $35 ad that entry names was not built: the month stands at minus $200.74.
 - **2026-11-15: the owner answered "No samples".** No third rebuild of the Reels. The mask page's first screen
   was drafted instead (plan Part 1) and went LIVE on the owner's "Yes", Sun, 15 Nov 2026 07:42:43 UTC, deployment 843dcc7d
   (`docs/owner-decisions.md`; before and after in `docs/mask-first-screen-draft-2026-11-15.jpg`). The offer (pack

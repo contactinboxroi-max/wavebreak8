@@ -107,13 +107,15 @@ def render(mp4, seconds, frame, sound, sheet_at):
     mp4.parent.mkdir(parents=True, exist_ok=True)
     only_sheet = "--sheet" in sys.argv
     shots, ff, wav = {}, None, mp4.with_suffix(".wav")
+    rate = min(8000, int(64000 / seconds))
     if not only_sheet:
         sf.write(wav, sound.wave(), SR)
         ff = subprocess.Popen(
             [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
              "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-pix_fmt", "yuv420p",
-             "-crf", "22", "-preset", "medium", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart",
-             str(mp4)], stdin=subprocess.PIPE)
+             # the best picture that still fits Instagram's web upload (10 MB): the rate cap gives about 8 MB of video
+             "-crf", "18", "-maxrate", f"{rate}k", "-bufsize", f"{2 * rate}k", "-preset", "medium",
+             "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(mp4)], stdin=subprocess.PIPE)
     marks = {int(at * FPS): at for at in sheet_at}
     for i in (sorted(marks) if only_sheet else range(int(seconds * FPS))):
         f = frame(i / FPS)
@@ -131,6 +133,33 @@ def render(mp4, seconds, frame, sound, sheet_at):
     sheet.save(mp4.with_name(mp4.stem + "-sheet.jpg"), quality=88)
     peak = float(np.abs(sound.out).max())
     print(mp4.name, "sheet only" if only_sheet else f"{mp4.stat().st_size / 1e6:.2f} MB", f"| sound peak {peak:.2f}")
+
+
+def check(mp4, cuts=None):
+    """The technical check a film must pass before anyone looks at it: a list of problems, empty when it passes.
+    Written after the owner saw "blips" in a film (2026-11-15): a frame repeated after a cut, and a tenth of a
+    second of the wrong shot at a cut. cuts: the planned cut times in seconds; a jump anywhere else is a problem."""
+    mp4 = Path(mp4)
+    raw = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-i", str(mp4), "-vf", "scale=180:320",
+                          "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+    fr = np.frombuffer(raw, np.uint8).reshape(-1, 320, 180).astype(np.int16)
+    d = np.abs(np.diff(fr, axis=0)).mean(axis=(1, 2))        # d[i - 1]: how much frame i differs from the one before
+    seconds, mb, out = len(fr) / FPS, mp4.stat().st_size / 1e6, []
+    still = [i + 1 for i, x in enumerate(d) if x < 0.05]
+    if still:
+        out.append(f"{len(still)} repeated frame(s), first at {still[0] / FPS:.2f} s")
+    # ponytail: one fixed threshold, set on the mask films (cuts measured 60 to 89, the fastest move inside a shot 40);
+    # a film with wilder motion may need the neighbouring frames compared instead
+    jumps = [(i + 1) / FPS for i, x in enumerate(d) if x > 48]
+    if cuts is None:
+        out += [f"two jumps {b - a:.2f} s apart at {a:.2f} s: a shot too short to see" for a, b in zip(jumps, jumps[1:]) if b - a < 0.2]
+    else:
+        out += [f"a jump at {j:.2f} s that is not a planned cut" for j in jumps if all(abs(j - c) > 1.5 / FPS for c in cuts)]
+    if not 5 <= seconds <= 20:
+        out.append(f"{seconds:.1f} s long (5 to 20 wanted)")
+    if mb >= 10:
+        out.append(f"{mb:.2f} MB (Instagram's web upload takes under 10)")
+    return out
 
 
 # ---- cutting real footage (added the same night): clips, stills, captions in Instagram's own plain style ----
@@ -154,8 +183,12 @@ class Clip:
         if self.pipe:
             self.pipe.kill()
         self.pipe = subprocess.Popen(
-            [imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-ss", f"{self.start + index / FPS * self.speed:.3f}",
-             "-i", self.path, "-vf", self.vf, "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+            # The seek lands a thousandth of a second early and frames pass through untouched: a seek rounded to just
+            # past a frame made ffmpeg start one frame late and fill the gap by repeating it, a stutter after a cut.
+            [imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error",
+             "-ss", f"{max(0.0, self.start + index / FPS * self.speed - 0.001):.4f}", "-i", self.path, "-vf", self.vf,
+             "-an", "-fps_mode", "passthrough", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+            stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
         self.index = index
 
     def at(self, t):

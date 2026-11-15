@@ -63,6 +63,7 @@ more easily: accuracy wins.
 | Traffic, ads, delivery estimate | `docs/traffic.md`, `docs/delivery.md` |
 | Which stage a listing is in (test, fix, keep, end) | `lifecycle.py`; the rule: `docs/owner-decisions.md` TENTH amendment, fix kind as of 2026-10-28 |
 | Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)`; gift buyers' worries in their own words: `docs/marketing/buyer-words.md` |
+| Making Reels in batches from moving footage: scenes, recipes, the checks a film must pass, each batch's record | `docs/reel-machine.md`; `brand/reels/machine.py` |
 | Ideas from the owner's Instagram saves, and their verdicts | `docs/instagram-saves.md` |
 | Pinterest pins: stopped 2026-11-10, the record | `docs/marketing/growth_sop.md`, `docs/marketing/pinterest_pins.md`; pin search words: `Skill(pinterest-seo)` |
 | The gift page (wavebreak8.pages.dev/gifts): no longer a sales path since 2026-11-06; its history and the first Meta ad | `docs/shop.md` |

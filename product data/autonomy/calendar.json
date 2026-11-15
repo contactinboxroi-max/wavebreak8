@@ -2251,7 +2251,9 @@
    "why": "Owner 'It's perfect', then 'I want the balaclava video posted as reel today', 2026-11-12: the film goes out as a free Reel first and is judged before any ad money (docs/ad-tests-2026-11-11.md).",
    "then": "Report the numbers and every comment to the owner in plain words. Only after this read: build the $35 Meta ad for the 3 pack PAUSED (calendar balaclava-3pack-meta-ad-build, owner 'yes both', 2026-11-11) and show it to the owner; switching it on is the owner's. Mark this done.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-11-15",
+   "outcome": "READ 2026-11-15 through Meta's API (docs/reel-machine.md, 'Why it exists'): post 204 has 286 Instagram views, reach 224, 9.5 s watched on average of 20.3, 4 likes, 1 send, 0 saves, 1 comment whose text the API does not return, and 232 Facebook plays (4.7 s watched). Post 198, the drop-off Reel: 145 views, reach 119, 7.6 s watched, 3 likes, 0 sends. Posts 200 and 201 (mop holder, closet hanger): about 120 views and 3.3 to 3.6 s watched. So the mask film is the store's most watched Reel, on small numbers (reach 224). Told to the owner the same day. The $35 ad this entry names was NOT built: the month stands at minus $200.74 and the owner has not asked for it since; calendar balaclava-3pack-meta-ad-build holds that step."
   },
   {
    "id": "watcher-send-cloud-proof",
@@ -2497,6 +2499,26 @@
    "what": "Look again at the wavebreak8 Facebook and Instagram account: views, and visits to the two own pages that came from posts",
    "why": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 4: 1 post a day stays, the 40 clicks target is dropped (18 reached), and the account is judged on views and on visits to the two own pages. The charter's goal 7 carries this date.",
    "then": "python meta_post.py stats 2026-11-15 --by-format and python gift_counts.py for the days since; tell the owner both numbers in plain words and ask keep, change or stop. The 28 day clicks rule in the charter was not part of the decision: say what it reads.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "reel-machine-batch1-owner",
+   "due": "2026-11-17",
+   "goal": "meta-clicks",
+   "what": "Batch 1 of the Reel machine (8 mask films, built 2026-11-15) waits for the owner's eye: ask which to post",
+   "why": "Owner, 2026-11-15: 'find a way to make it repeatable ... a lot of videos ... not slop'. The films, their fresh reader scores and their captions are in docs/reel-machine.md; the sheet is brand/reels/old-man-winter/batch-sheet.jpg. Nothing is posted until the owner names films.",
+   "then": "If the owner has named films: post each through the owner's Chrome on @oldmanwinterco with Instagram's AI label on and the caption from machine.caption_of, at least an hour apart, write the link and time into the batch table in docs/reel-machine.md, and add a 72 hour read to this calendar for each. If the owner has connected @oldmanwinterco to Metricool, schedule them there instead (isAiGenerated true). If the owner has said nothing, ask once, in one line, and move this date two days on.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "reel-machine-batch2-footage",
+   "due": "2026-11-19",
+   "goal": "meta-clicks",
+   "what": "Reel machine, batch 2: look through the 17 more seller films of the masks found on 2026-11-15 and cut the shots that pass",
+   "why": "Batch 1 uses all 8 scenes there are. A wider AliExpress search the same day saved 17 more listing videos (python scratchpad script, not kept: run the search again with the queries in docs/reel-machine.md). One of them, item 1005013382435065, has new shots of the toothless grin on a slope. None has been looked at second by second against the product's record.",
+   "then": "For each film: a frame a second, then every face at full size against the buyers' photos in footage/funny-face-balaclava-3pack/ (docs/reel-machine.md, step 2). Add what passes to SCENES in brand/reels/machine.py, write new recipes around whichever batch 1 ideas the owner posted and their 72 hour numbers, render, check, read, and show the owner the sheet.",
    "repeat_days": null,
    "done": false
   }
