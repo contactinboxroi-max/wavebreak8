@@ -8,6 +8,7 @@ file and calls sequence() and render(). Nothing here posts anything.
     python brand/reels/reel_<brand>.py            the film and a sheet of eight of its frames
     python brand/reels/reel_<brand>.py --sheet    only the sheet (seconds, to look before a long render)
 """
+import re
 import subprocess
 import sys
 from functools import lru_cache
@@ -101,8 +102,23 @@ class Sound:
         return (self.out / max(1.0, np.abs(self.out).max() / 0.9)).astype(np.float32)
 
 
+LOUD = -14.0     # the loudness a film is set to, in LUFS: about where Instagram and TikTok level a post
+
+
+def loudness(path):
+    """How loud a sound or video file is, by ffmpeg's own meter (EBU R128): (LUFS over the whole file, highest
+    true peak in dBFS). A measurement, not an ear. A file that is all silence reads (-70.0, -70.0)."""
+    e = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-hide_banner", "-nostats", "-i", str(path), "-vn", "-af",
+                        "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8",
+                       errors="replace").stderr
+    tail = e[e.rfind("Summary:"):]
+    num = lambda label: float(re.search(label + r"\s+(-?[\d.]+|-inf)", tail).group(1).replace("-inf", "-70"))
+    return num(r"I:"), num(r"Peak:")
+
+
 def render(mp4, seconds, frame, sound, sheet_at):
-    """Draw every frame, add the sound, write the film and a sheet of eight of its frames."""
+    """Draw every frame, add the sound, write the film and a sheet of eight of its frames. The sound is set to
+    LOUD by one fixed gain (no pumping), with a limiter that holds the peaks near -2 dB (the AAC coding then adds up to a decibel)."""
     mp4 = Path(mp4)
     mp4.parent.mkdir(parents=True, exist_ok=True)
     only_sheet = "--sheet" in sys.argv
@@ -110,11 +126,13 @@ def render(mp4, seconds, frame, sound, sheet_at):
     rate = min(8000, int(64000 / seconds))
     if not only_sheet:
         sf.write(wav, sound.wave(), SR)
+        gain = min(30.0, LOUD - loudness(wav)[0])          # a film with no sound at all is not turned up into hiss
         ff = subprocess.Popen(
             [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
              "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-pix_fmt", "yuv420p",
              # the best picture that still fits Instagram's web upload (10 MB): the rate cap gives about 8 MB of video
              "-crf", "18", "-maxrate", f"{rate}k", "-bufsize", f"{2 * rate}k", "-preset", "medium",
+             "-af", f"volume={gain:.2f}dB,alimiter=limit=0.78:level=disabled:attack=2:release=60",
              "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(mp4)], stdin=subprocess.PIPE)
     marks = {int(at * FPS): at for at in sheet_at}
     for i in (sorted(marks) if only_sheet else range(int(seconds * FPS))):
@@ -159,6 +177,30 @@ def check(mp4, cuts=None):
         out.append(f"{seconds:.1f} s long (4 to 20 wanted)")
     if mb >= 10:
         out.append(f"{mb:.2f} MB (Instagram's web upload takes under 10)")
+    return out + check_sound(mp4)
+
+
+def check_sound(mp4):
+    """The sound's part of the check, added 2026-11-15 because nobody here can hear a film: a list of problems,
+    empty when it passes. It measures; it does not judge taste. Loudness within 2 of LOUD, peaks under -1 dB (a
+    louder peak can crackle once Instagram re-encodes it), and no half second of dead silence inside the film."""
+    lufs, peak = loudness(mp4)
+    out = []
+    if abs(lufs - LOUD) > 2:
+        out.append(f"sound at {lufs:.1f} LUFS ({LOUD:.0f} wanted, within 2)")
+    if peak > -1.0:
+        out.append(f"sound peaks at {peak:.1f} dB (under -1 wanted): it may crackle")
+    raw = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-i", str(mp4), "-vn", "-ac", "1", "-ar",
+                          "8000", "-f", "f32le", "-"], capture_output=True).stdout
+    x = np.frombuffer(raw, np.float32)
+    step = 800                                               # a tenth of a second
+    quiet = [np.sqrt(np.mean(x[i:i + step] ** 2)) < 1e-4 for i in range(0, len(x) - step - 4000, step)]  # the fade at the very end may be silent
+    run = best = 0
+    for q in quiet:
+        run = run + 1 if q else 0
+        best = max(best, run)
+    if best >= 5:
+        out.append(f"{best / 10:.1f} s of dead silence inside the film")
     return out
 
 
@@ -239,9 +281,10 @@ def _runs(text):
     return out + [(cur, emo)] if cur else out
 
 
-def caption(over, text, y, size=64, fill=(255, 255, 255), name="Inter-SemiBold.otf", alpha=1.0, x=None, edge=True):
+def caption(over, text, y, size=64, fill=(255, 255, 255), name="Inter-SemiBold.otf", alpha=1.0, x=None, edge=True, upto=None):
     """Words the way a phone app writes them on a video: white, a soft dark edge, emoji in color. edge=False draws
-    the words alone, for dark words on a plain light band."""
+    the words alone, for dark words on a plain light band. upto: draw only that many words (an emoji counts as
+    one), each in the place it has in the whole line, so a line can land word by word without moving."""
     d = ImageDraw.Draw(over)
     while True:
         runs = [(s, font(EMOJI if e else name, int(size * 0.92) if e else size), e) for s, e in _runs(text)]
@@ -251,16 +294,21 @@ def caption(over, text, y, size=64, fill=(255, 255, 255), name="Inter-SemiBold.o
         size -= 2
     px = (W - total) / 2 if x is None else x
     a = int(255 * min(max(alpha, 0), 1))
-    for s, f, e in runs:
-        if e:
-            d.text((px, y + size * 0.06), s, font=f, embedded_color=True)
-        elif not edge:
-            d.text((px, y), s, font=f, fill=tuple(fill) + (a,))
-        else:
-            w = max(4, size // 11)         # a firm dark edge, so white words read on snow and on paper alike
-            d.text((px, y + 3), s, font=f, fill=(0, 0, 0, int(a * 0.5)), stroke_width=w + 2, stroke_fill=(0, 0, 0, int(a * 0.28)))
-            d.text((px, y), s, font=f, fill=tuple(fill) + (a,), stroke_width=w, stroke_fill=(0, 0, 0, int(a * 0.82)))
-        px += d.textlength(s, font=f)
+    seen = 0
+    for run, f, e in runs:
+        for s in [run] if e else re.findall(r"\S+|\s+", run):
+            seen += not s.isspace()
+            if upto is not None and seen > upto:
+                pass
+            elif e:
+                d.text((px, y + size * 0.06), s, font=f, embedded_color=True)
+            elif not edge:
+                d.text((px, y), s, font=f, fill=tuple(fill) + (a,))
+            else:
+                w = max(4, size // 11)         # a firm dark edge, so white words read on snow and on paper alike
+                d.text((px, y + 3), s, font=f, fill=(0, 0, 0, int(a * 0.5)), stroke_width=w + 2, stroke_fill=(0, 0, 0, int(a * 0.28)))
+                d.text((px, y), s, font=f, fill=tuple(fill) + (a,), stroke_width=w, stroke_fill=(0, 0, 0, int(a * 0.82)))
+            px += d.textlength(s, font=f)
 
 
 def tag(over, text, y=1500, x=48, size=30):
@@ -270,12 +318,16 @@ def tag(over, text, y=1500, x=48, size=30):
     d.text((x, y), text, font=f, fill=(255, 255, 255, 215), stroke_width=2, stroke_fill=(0, 0, 0, 150))
 
 
-def music(sound, path, at=0.0, start=0.0, seconds=None, vol=0.5, fade_in=0.3, fade_out=1.5):
-    """Lay a stretch of a music file (licences: reels/music/README.md) under the made sounds."""
+def music(sound, path, at=0.0, start=0.0, seconds=None, vol=0.5, fade_in=0.3, fade_out=1.5, level=None):
+    """Lay a stretch of a sound file under the made sounds: music (licences: reels/music/README.md), a sound
+    effect (reels/sfx/README.md) or a scene's own sound. level: instead of vol, how loud the stretch should sit,
+    as its average level in dB (music about -20, a scene's own wind and voices about -27 under music)."""
     seconds = seconds or (sound.out.size / SR - at)
     raw = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-ss", str(start), "-t", str(seconds),
                           "-i", str(path), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout
     x = np.frombuffer(raw, np.float32).astype(np.float64)
+    if level is not None:
+        vol = min(40.0, 10 ** (level / 20) / (np.sqrt(np.mean(x ** 2)) + 1e-9))    # a silent stretch is not turned into hiss
     t = np.arange(x.size) / SR
     x = x * np.clip(t / fade_in, 0, 1) * np.clip((x.size / SR - t) / fade_out, 0, 1) * vol
     sound._add(at, x)

@@ -2,9 +2,9 @@
 
 Reads the stretch used (about 0:28 to 0:47), finds the tempo from the jumps in the sound's spectrum, fits a beat
 grid to it, and prints the beat times, the loudness every quarter second and the strongest jumps. Numpy and
-scipy only; ffmpeg must be on PATH (hear.py's own need). A measurement, not an ear.
+scipy only. A measurement, not an ear.
 
-    python reels/ads/balaclava-3pack/music_beats.py [start] [end]
+    python reels/ads/balaclava-3pack/music_beats.py [start] [end] [another track's file]
 """
 import sys
 from pathlib import Path
@@ -16,7 +16,7 @@ REPO = Path(__file__).parents[3]
 sys.path.insert(0, str(REPO))
 import hear
 
-TRACK = REPO / "reels" / "music" / "mixkit-happy-spring-535.mp3"
+TRACK = Path(sys.argv[3]) if len(sys.argv) > 3 else REPO / "reels" / "music" / "mixkit-happy-spring-535.mp3"
 A = float(sys.argv[1]) if len(sys.argv) > 1 else 28.0
 B = float(sys.argv[2]) if len(sys.argv) > 2 else 47.0
 SR = hear.SR

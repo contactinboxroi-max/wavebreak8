@@ -7,9 +7,10 @@ Two ears, both local, nothing uploaded:
 Plus loudness per slice from the waveform. CLAP ranks descriptions against each other; it is not a person's ear,
 and its scores are only comparable within one run.
 
-    python hear.py <video or audio> [--slice 4] [--words] [--music] [--start 30 --end 45]
+    python hear.py <video or audio> [--slice 4] [--words] [--music] [--scene] [--start 30 --end 45]
 """
 import argparse
+import shutil
 import subprocess
 import sys
 
@@ -28,8 +29,17 @@ MUSIC = ["playful comedic orchestral music", "sneaky tiptoeing comedy music", "c
          "triumphant uplifting orchestral music", "silence"]
 
 
+# For footage shot outdoors or made for a Reel (--scene; added 2026-11-15 for the Reel machine's clips): is it wind
+# and a lift, or did a voice or music get in. The same limits as above.
+SCENE = ["wind blowing", "the mechanical hum of a ski chairlift", "a person speaking", "people talking in a crowd",
+         "music", "people laughing", "silence", "skis scraping on snow", "footsteps crunching in snow", "a car engine",
+         "glasses clinking in a bar", "fabric or a plastic bag rustling", "a loud bang or click"]
+# ffmpeg from PATH, else the copy that imageio_ffmpeg ships (this computer has no ffmpeg on PATH)
+FFMPEG = shutil.which("ffmpeg") or __import__("imageio_ffmpeg").get_ffmpeg_exe()
+
+
 def load(path):
-    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+    raw = subprocess.run([FFMPEG, "-loglevel", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
                          capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.float32)
 
@@ -67,6 +77,7 @@ if __name__ == "__main__":
     ap.add_argument("--slice", type=float, default=4.0)
     ap.add_argument("--words", action="store_true")
     ap.add_argument("--music", action="store_true", help="rank music descriptions, for a track with no voice")
+    ap.add_argument("--scene", action="store_true", help="rank outdoor and room sounds, for a clip with no voice meant")
     ap.add_argument("--start", type=float, default=0.0, help="seconds in, to hear only a stretch")
     ap.add_argument("--end", type=float, default=None)
     a = ap.parse_args()
@@ -74,5 +85,5 @@ if __name__ == "__main__":
         words(a.path)
     x = load(a.path)
     x = x[int(a.start * SR):int(a.end * SR) if a.end else None]
-    sound(x, a.slice, MUSIC if a.music else None, a.start)
+    sound(x, a.slice, MUSIC if a.music else SCENE if a.scene else None, a.start)
     sys.exit(0)

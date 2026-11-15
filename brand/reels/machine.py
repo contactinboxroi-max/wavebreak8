@@ -2,14 +2,16 @@
 different, explore different concepts and ideas, all free and high quality. not slop"). The whole method, the
 rules a film must pass and the record of what was posted: docs/reel-machine.md.
 
-Three steps, each a command. Nothing here posts anything.
+Each step is a command. Nothing here posts anything.
 
+    python brand/reels/machine.py look <video> [a second]      any clip as sheets of time-stamped frames beside
+                                                    it (4 a second unless told): how a new clip is watched
     python brand/reels/machine.py scenes [--look] [name ...]   cut, clean and sharpen every scene not yet in
                                                     footage/scenes/, or only those named (--look: only a sheet
                                                     of each scene's crop, in seconds)
     python brand/reels/machine.py films [name ...]  render the films (all, or those named) into footage/reels/,
                                                     check each one, write brand/reels/<brand>/batch-<n>-sheet.jpg
-    python brand/reels/machine.py check <film.mp4>  the technical check alone
+    python brand/reels/machine.py check <film.mp4>  the technical check alone, picture and sound
     python brand/reels/machine.py read [name ...]   a sheet of time-stamped frames of each film (4 a second for
                                                     5 seconds, then 2 a second), for a fresh reader's cold read
     python brand/reels/machine.py selftest          every recipe can be built and every word may be said (the
@@ -17,27 +19,41 @@ Three steps, each a command. Nothing here posts anything.
 
 A SCENE is one unbroken shot, cut out of a source film once: the part of the picture that fills a phone screen
 (or a square of it, for the band layout), any caption strip someone else burned in left outside the crop, every
-frame kept but the ones the source repeats (a 24 a second source plays a quarter faster at 30, so no frame is
-doubled; a 60 a second source gives every second frame), written 1080 x 1920 or 1080 x 1080. A small or squeezed source is sharpened by the
-free Real-ESRGAN model (weights only, fetched once from its makers' GitHub release and checked by fingerprint; the
-network is written out below, so no outside program runs). That costs about 5 seconds a frame on this computer's
-processor, once: the scene file is kept in footage/scenes/ (not in git, rebuilt by this command).
+frame kept but the ones the source repeats, written 1080 x 1920 or 1080 x 1080 at 30 a second. Two free models
+run on this computer's graphics card, each written out below so that only its weights come from outside (fetched
+once, checked by fingerprint, loaded as numbers and never as code):
+  - Real-ESRGAN sharpens a source under 1080 wide (`sharpen`), about a second a frame;
+  - RIFE draws the frames between a 24 or 25 a second source's own, so the shot plays at its true speed at 30 a
+    second (`smooth`). The scenes cut before 2026-11-15 evening have no `smooth`: they play a quarter faster, and
+    the 27 films of that day are timed on that.
+A scene can also carry its own sound (`sound`), be played backwards (`reverse`), and have a logo that a video
+tool drew on a goggle strap painted out (`paint`, `mend`). The scene file is kept in footage/scenes/ (not in git,
+rebuilt by this command).
 
 A FILM is a recipe: one idea, a line held on screen (over the picture, or in a white band above a square picture),
-a list of scenes with their length in beats of the music, real buyers' photos where the recipe has them, and the
-three real masks at the end (charter goal 7: a post that shows an AI-made product ends
-on the real photo; the owner's approved ending, reels/ads/balaclava-3pack/animatic.py). Every cut lands on a beat, and the film's
-strongest moment is put on the track's big hit. After the render the film is checked (studio.check): no repeated
-frame, no jump that is not a planned cut, 4 to 20 seconds, under 10 MB (the limit of Instagram's web upload).
+a list of scenes with their length in beats of its music, real buyers' photos where the recipe has them, and the
+three real masks at the end (charter goal 7: a post that shows an AI-made product ends on the real photo; the
+owner's approved ending, reels/ads/balaclava-3pack/animatic.py). Every cut lands on a beat, and the film's
+strongest moment is put on the track's big hit. A recipe can ask for the line to land word by word (`words`), for
+the picture to jump closer on a beat (`punch`) or freeze on one frame (`hold`), and for the masks at the end to
+sit over the film's own first frame so the Reel loops without a jump (`loop`). Its sound is the track it names
+(or none), each scene's own sound under it, and effects laid by rule (SFX).
+
+After the render the film is checked (studio.check): no repeated frame, no jump that is not a planned cut, 4 to
+20 seconds, under 10 MB (the limit of Instagram's web upload); and its sound: the loudness every film is set to,
+no peak that could crackle, no dead silence. Nobody here can hear a film. The check measures; taste is the owner's.
 
 Before a scene goes in SCENES, every second of it is looked at against the product's record (its honesty block and
 real buyers' photos). On 2026-11-15 that dropped every seller shot of the moustache face up close (the sellers'
 films give it a cigarette, ours has none) and every shot of the cigarette face (tobacco in a picture is a risk if
 a Reel is ever boosted, docs/balaclava-three-faces-2026-11-09.md). A shot is also dropped when the face sits at
-the very top of the picture, where the held line goes: the seller's ski shop shot went for that.
+the very top of the picture, where the held line goes: the seller's ski shop shot went for that. The same evening
+it dropped the second half of the store's own first Gemini clip: the tool drew a black rim round the mask's eye
+opening, and the real one has a thin pale edge.
 """
 import hashlib
 import json
+import math
 import os
 import re
 import subprocess
@@ -48,7 +64,7 @@ import imageio_ffmpeg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-from studio import FPS, H, HERE, REPO, W, Clip, Sound, Still, caption, check, ease, music, render, sequence, tag
+from studio import FPS, H, HERE, REPO, SR, W, Clip, Sound, Still, caption, check, ease, music, render, sequence, tag
 
 sys.path.insert(0, str(REPO / "reels/ads/balaclava-3pack"))
 
@@ -58,10 +74,24 @@ MODEL = REPO / "footage" / "models" / "realesr-general-x4v3.pth"
 MODEL_URL = "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-general-x4v3.pth"
 MODEL_SHA = "8dc7edb9ac80ccdc30c3a5dca6616509367f05fbc184ad95b731f05bece96292"
 
-# The music: "Happy Spring" (reels/music/README.md has its licence), the owner's pick for the masks. Its tempo and
-# its big hit were measured by reels/ads/balaclava-3pack/music_beats.py and animatic.py.
-TRACK, BEAT, HIT = REPO / "reels/music/mixkit-happy-spring-535.mp3", 60 / 153.75, 34.74
+# The music (licences: reels/music/README.md). Each track: its file, the length of one beat, and the second of a
+# big hit that a film lands its strongest moment on. "spring" is "Happy Spring", the owner's pick for the masks,
+# measured by reels/ads/balaclava-3pack/music_beats.py and animatic.py; the others by `machine.py beats <file>`.
+# A film names its track (track=None: no music, only the scenes' own sound and the effects) and is cut on its beat.
+TRACKS = {"spring": dict(file=REPO / "reels/music/mixkit-happy-spring-535.mp3", beat=60 / 153.75, hit=34.74),
+          "comical": dict(file=REPO / "reels/music/mixkit-comical-2.mp3", beat=0.4285, hit=32.99),
+          "kidding": dict(file=REPO / "reels/music/mixkit-just-kidding-11.mp3", beat=0.5, hit=24.12),
+          "sun": dict(file=REPO / "reels/music/mixkit-under-the-sun-859.mp3", beat=0.5, hit=32.74)}
+# Sound effects (licences: reels/sfx/README.md), laid by rule: a pop when a second line lands, a boom on a punch
+# or a freeze, a whoosh on each cut of a film that asks for it. A film can name more in sfx=[(beat, name, volume)].
+# LEAD: how far into its file an effect is loudest (measured), so that moment lands on the picture's moment.
+SFX = {p.stem: p for p in (REPO / "reels/sfx").glob("*.mp3")}
+LEAD = {"whoosh": 0.71, "boom": 0.41, "shutter": 0.19}
 BAND = 470      # the row where the square picture starts in the band layout; the words sit above it
+
+
+def beat_of(film):
+    return TRACKS[film.get("track") or "spring"]["beat"]
 
 SELLER, OWN = HERE / "src", REPO / "reels/ads/balaclava-3pack/clips"
 # Four more listing videos, found by the wider search of 2026-11-15 (docs/reel-machine.md): a gift story (G, item
@@ -77,9 +107,19 @@ K, PP = SELLER / "seller-K.mp4", SELLER / "seller-P.mp4"
 # docs/reel-study-2026-11-14.md). Nobody in it can be recognised, so nobody is shown as vouching for the mask.
 LIFT = REPO / "footage/stock/pexels_36019048.mp4"
 STOCK = "real stock video from Pexels (id 36019048), a phone held on a chairlift; not the store's, not a buyer's"
+# Two more real clips from Pexels (same licence), fetched 2026-11-15: a skier's own view of a run. Nobody is in
+# them. Only the first 7 seconds of each are kept on disk; neither has sound.
+RUN, PEAK = REPO / "footage/stock/pexels_36517441.mp4", REPO / "footage/stock/pexels_36517446.mp4"
+RUN_STOCK = "real stock video from Pexels (id {}), filmed from a skier's own eyes; not the store's, not a buyer's"
 REAL_VIDEO = "real phone footage from a seller's listing video (the mask worn in an office; maker not known)"
 AI_SELLER = "AI-made, from a listing video several AliExpress sellers of this mask carry (maker not known)"
 AI_OWN = "AI-made by the store from its own listing photo (Kling, 2026-11-11; the owner's approved film)"
+# Footage the store made itself on 2026-11-15, at no cost, in the owner's Gemini (docs/reel-machine.md, "Making
+# footage"): a picture drawn from the store's own listing photo of one face, then that picture set moving, with
+# the sound the scene would have. 720 by 1280 at 24 a second, so each scene is cut with smooth and sharpen.
+GEM = REPO / "footage/gemini/clips"
+AI_GEM = ("AI-made by the store in Google's Gemini: a picture drawn from the store's own listing photo of this face, "
+          "then set moving, with sound (2026-11-15)")
 BUYERS = REPO / "footage/funny-face-balaclava-3pack"
 REAL = ("a buyer's own photo from our supplier's reviews of this mask, eyes covered (footage.py); the same photos the "
         "owner approved in the first posts and the Reel of 2026-11-14")
@@ -161,6 +201,22 @@ SCENES = {
                           shows="the toothless grin under goggles waves at the camera"),
         "grin-goggles": dict(src=K, a=10.25, b=15.0, shape="square", made=AI_SELLER,
                              shows="he lifts his goggles with both hands: young eyes in the mask's one wide opening, then the goggles go back"),
+        # Old Man Winter, the grumpy local, on the lift (Gemini). 0 to 3.3 s he stares; 3.3 to 4.5 s he shakes his
+        # head once. The video model drew a goggle maker's logo on the strap during the shake (the picture it
+        # started from has none): painted out, and the four frames where the logo is half hidden are drawn again
+        # from their clean neighbours. From 5.2 s he lifts his goggles and the eye opening gets a black rim that
+        # the real mask does not have (real buyers' photos show a thin pale edge): that part is in no scene.
+        "local": dict(src=GEM / "lift-stare-02.mp4", a=0, b=5.0, smooth=True, sharpen=0.5, sound=True,
+                      paint=(200, 380, 620, 620), mend=[(80, 81), (105, 106)], made=AI_GEM,
+                      shows="close on the moustache face under plain black goggles, in the next seat of a chairlift in falling "
+                            "snow: he stares into the camera without moving for 3.3 s, then shakes his head once and looks back"),
+        # a skier's own view (stock): 60 pictures a second, so every second one is kept
+        "ski-run": dict(src=RUN, a=0.2, b=3.4, real=True, stock=True, what="ski clip", label="Stock video",
+                        made=RUN_STOCK.format(36517441),
+                        shows="seen from a skier's own eyes: blue skis running down a soft trail between snowy pines"),
+        "ski-peak": dict(src=PEAK, a=3.6, b=6.6, real=True, stock=True, what="ski clip", label="Stock video",
+                         made=RUN_STOCK.format(36517446),
+                         shows="seen from a skier's own eyes: blue skis on a wide groomed run in the sun, a white peak ahead"),
         "buyer-grin": dict(photo=BUYERS / "review-photo_3256813129266143_Afe832d580ded4ca7847f82911a36c7fa4_jpg.jpg",
                            seconds=1.2, label="A real buyer's own photo", made=REAL,
                            shows="a real buyer in the toothless grin and his own ski goggles, in a kitchen"),
@@ -184,10 +240,24 @@ SCENES = {
 }
 
 
-def P(scene, beats, at=0.0, say=None, after=0, line=None):
+# Since 2026-11-15 the sharpening model runs on the graphics card (about a second a frame, where the processor took
+# five), so every scene cut from a source under 1080 wide gets it: at half strength over a plain enlargement,
+# because the model alone draws edges that look painted. Sellers A and B keep the full model their films were
+# made with. The scenes among these whose sources hold 24 or 25 pictures a second (the store's own shots and
+# sellers G, K, M and P) still play a quarter faster than they were shot: the 27 films of 2026-11-15 are timed
+# on that, so it is left alone. Every scene cut since has `smooth` and plays at its true speed.
+for _name in ("lift-stare", "red-light", "party", "mask-off", "beside-face", "gift-puzzled", "gift-opens", "gift-board",
+              "gift-crew", "cabin-door", "crew-selfie", "crew-board", "crew-lodge", "grin-ride", "real-turn", "unbox-walk",
+              "unbox-bag", "unbox-pull", "stache-stare", "grin-laugh", "grin-wave", "grin-goggles"):
+    SCENES["old-man-winter"][_name]["sharpen"] = 0.5
+
+
+def P(scene, beats, at=0.0, say=None, after=0, line=None, hold=False, punch=None):
     """One part of a film: a scene, its length in beats, where in the scene it starts (seconds), a second line of
-    words that appears `after` that many beats, and its own held line when the film's line changes with the shot."""
-    return dict(scene=scene, beats=beats, at=at, say=say, after=after, line=line)
+    words that appears `after` that many beats, and its own held line when the film's line changes with the shot.
+    hold: the one frame at `at`, held for the whole part while the picture drifts closer (a freeze on the reveal).
+    punch: the beat inside the part where the picture jumps a tenth closer and settles back."""
+    return dict(scene=scene, beats=beats, at=at, say=say, after=after, line=line, hold=hold, punch=punch)
 
 
 GRIN, EYES, CRY, TREE, SHOCK, FISH = "\U0001F602", "\U0001F440", "\U0001F62D", "\U0001F384", "\U0001F633", "\U0001F41F"
@@ -361,6 +431,37 @@ FILMS = {
              line=f"Guess how old he is {EYES}", hit=(1, 3), end=LOCAL_END, end_beats=4,
              caption="Go on, guess. Then look at the eyes.",
              parts=[P("grin-laugh", 4), P("grin-goggles", 9, 0, f"it is a ski mask {GRIN}", 3)]),
+
+        # Batch 6 (owner, 2026-11-15 evening: "make it produce 100 more times better videos ... Hold nothing back").
+        # What changed is the footage: scenes the store made itself in Gemini from its own listing photos, so the
+        # faces are exactly the ones that ship, in what looks like a friend's phone video, with the scene's own
+        # sound. The films copy the shape of the most seen ads for this mask (docs/reel-machine.md, "The study of
+        # 2026-11-15"): one joke line held from the first frame, a face in the first second, a reaction, the masks.
+        # The local films are one character, Old Man Winter, the grumpy local: one stare, one line every skier knows.
+        dict(name="sick-day", batch=6, idea="the local as your boss: a powder day joke to send to a workmate; the face first (pair with sick-day-run)",
+             line="POV: powder day.\nYou called in sick.", words=True, loop=True, track="comical", hit=(0, 3),
+             end=LOCAL_END, end_beats=4, caption="He is not mad. He is just not surprised.",
+             parts=[P("local", 9, 0.9, "So did your boss.", 3, punch=3)]),
+        dict(name="sick-day-run", batch=6, idea="the same joke told by a cut: a real ski run first, then the boss (pair with sick-day)",
+             line="POV: powder day.\nYou called in sick.", words=True, loop=True, track="comical", hit=1,
+             end=LOCAL_END, end_beats=4, caption="He is not mad. He is just not surprised.",
+             parts=[P("ski-run", 3, 0.2), P("local", 6, 2.4, "So did your boss.", 0, punch=0)]),
+        dict(name="last-run-local", batch=6, idea="the same stare under the skier's superstition",
+             line="When someone says\n'last run' out loud", words=True, loop=True, track="kidding", hit=(0, 2),
+             end=LOCAL_END, end_beats=4, caption="Never say it. He heard you.",
+             parts=[P("local", 8, 0.9, "He heard that.", 2, punch=2)]),
+        dict(name="singles-local", batch=6, idea="the singles line joke, on the seat you got",
+             line="POV: you took\nthe singles line", words=True, loop=True, track="sun", hit=(0, 2),
+             end=LOCAL_END, end_beats=4, caption="Every singles line has one.",
+             parts=[P("local", 8, 0.9, "And got paired with him.", 2, punch=2)]),
+        dict(name="yesterday", batch=6, idea="the line every local says, on the face that would say it",
+             line="Every chairlift\nhas this guy", words=True, loop=True, hit=(0, 3),
+             end=LOCAL_END, end_beats=4, caption="It was better yesterday. It is always better yesterday.",
+             parts=[P("local", 10, 0.9, "'Should've been here yesterday.'", 3, punch=3)]),
+        dict(name="stash", batch=6, idea="no music: only the lift's own sound, and his head shake is the answer",
+             line="POV: you asked the local\nwhere the powder is", words=True, loop=True, track=None, hit=0,
+             end=LOCAL_END, end_beats=4, caption="He will take it to the grave.",
+             parts=[P("local", 10, 0.9, "No.", 6, punch=6)]),
     ],
 }
 
@@ -439,13 +540,133 @@ def sharpener():
     net = Compact()
     state = torch.load(MODEL, map_location="cpu", weights_only=True)   # weights_only: a tensor file, never code
     net.load_state_dict(state.get("params_ema") or state.get("params") or state, strict=True)
-    net.eval()
+    dev = device()
+    net.eval().to(dev)
 
     def run(img):
         with torch.no_grad():
-            x = torch.from_numpy(img.copy()).permute(2, 0, 1).float().div(255).unsqueeze(0)
-            return net(x).clamp(0, 1).squeeze(0).permute(1, 2, 0).mul(255).round().byte().numpy()
+            x = torch.from_numpy(img.copy()).to(dev).permute(2, 0, 1).float().div(255).unsqueeze(0)
+            return net(x).clamp(0, 1).squeeze(0).permute(1, 2, 0).mul(255).round().byte().cpu().numpy()
     return run
+
+
+def device():
+    """The graphics card when torch can use it (since 2026-11-15: the cu126 build, the last that keeps this GTX
+    1050 Ti; torch.cuda.get_arch_list() must name sm_61), else the processor. Whole numbers stay 32 bit: this card
+    has no fast 16 bit mode."""
+    import torch
+    return torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
+
+RIFE = REPO / "footage" / "models" / "rife-v4.26-flownet.pkl"
+RIFE_URL = "https://huggingface.co/hzwer/RIFE/resolve/main/RIFEv4.26_0921.zip"     # its author's own page
+RIFE_SHA = "45c7f74156704769dc9f85cfcaf8552e1e926f9399dcfa3a553dee88fac6f53f"      # of flownet.pkl inside the zip
+
+
+def smoother():
+    """The RIFE frame interpolation network, version 4.26 (IFNet_HDv3 from github.com/hzwer/Practical-RIFE, MIT
+    licence, copyright 2021 hzwer), written out here so only its weights come from outside. Returns a function:
+    two neighbouring frames and a point between them (0 to 1) in, the picture at that point out. It gives a 24 or
+    25 a second source true 30 a second motion, where the tool used to play such a source a quarter faster."""
+    import io
+    import zipfile
+    import torch
+    import torch.nn as nn
+    import torch.nn.functional as F
+    if not RIFE.exists():
+        RIFE.parent.mkdir(parents=True, exist_ok=True)
+        with zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(RIFE_URL, timeout=120).read())) as z:
+            RIFE.write_bytes(z.read("RIFEv4.26_0921/flownet.pkl"))
+    if hashlib.sha256(RIFE.read_bytes()).hexdigest() != RIFE_SHA:
+        raise SystemExit(f"{RIFE} is not the file this code was written for: delete it and run again")
+
+    def conv(i, o, stride):
+        return nn.Sequential(nn.Conv2d(i, o, 3, stride, 1), nn.LeakyReLU(0.2, True))
+
+    class Head(nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.cnn0, self.cnn1, self.cnn2 = nn.Conv2d(3, 16, 3, 2, 1), nn.Conv2d(16, 16, 3, 1, 1), nn.Conv2d(16, 16, 3, 1, 1)
+            self.cnn3, self.relu = nn.ConvTranspose2d(16, 4, 4, 2, 1), nn.LeakyReLU(0.2, True)
+
+        def forward(self, x):
+            return self.cnn3(self.relu(self.cnn2(self.relu(self.cnn1(self.relu(self.cnn0(x)))))))
+
+    class ResConv(nn.Module):
+        def __init__(self, c):
+            super().__init__()
+            self.conv, self.beta, self.relu = nn.Conv2d(c, c, 3, 1, 1), nn.Parameter(torch.ones((1, c, 1, 1))), nn.LeakyReLU(0.2, True)
+
+        def forward(self, x):
+            return self.relu(self.conv(x) * self.beta + x)
+
+    class Block(nn.Module):
+        def __init__(self, i, c):
+            super().__init__()
+            self.conv0 = nn.Sequential(conv(i, c // 2, 2), conv(c // 2, c, 2))
+            self.convblock = nn.Sequential(*[ResConv(c) for _ in range(8)])
+            self.lastconv = nn.Sequential(nn.ConvTranspose2d(c, 4 * 13, 4, 2, 1), nn.PixelShuffle(2))
+
+        def forward(self, x, flow, scale):
+            x = F.interpolate(x, scale_factor=1 / scale, mode="bilinear", align_corners=False)
+            if flow is not None:
+                x = torch.cat((x, F.interpolate(flow, scale_factor=1 / scale, mode="bilinear", align_corners=False) / scale), 1)
+            tmp = F.interpolate(self.lastconv(self.convblock(self.conv0(x))), scale_factor=scale, mode="bilinear", align_corners=False)
+            return tmp[:, :4] * scale, tmp[:, 4:5], tmp[:, 5:]
+
+    def warp(img, flow):
+        h, w = flow.shape[2:]
+        gx = torch.linspace(-1, 1, w, device=flow.device).view(1, 1, 1, w).expand(flow.shape[0], -1, h, -1)
+        gy = torch.linspace(-1, 1, h, device=flow.device).view(1, 1, h, 1).expand(flow.shape[0], -1, -1, w)
+        f = torch.cat([flow[:, 0:1] / ((w - 1) / 2), flow[:, 1:2] / ((h - 1) / 2)], 1)
+        return F.grid_sample(img, (torch.cat([gx, gy], 1) + f).permute(0, 2, 3, 1), mode="bilinear", padding_mode="border", align_corners=True)
+
+    class Net(nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.block0 = Block(7 + 8, 192)
+            self.block1, self.block2, self.block3, self.block4 = (Block(8 + 4 + 8 + 8, c) for c in (128, 96, 64, 32))
+            self.encode = Head()
+
+        def forward(self, a, b, t):
+            step = a[:, :1] * 0 + t
+            f0, f1 = self.encode(a), self.encode(b)
+            flow = mask = feat = None
+            wa, wb = a, b
+            for block, scale in zip((self.block0, self.block1, self.block2, self.block3, self.block4), (16, 8, 4, 2, 1)):
+                if flow is None:
+                    flow, mask, feat = block(torch.cat((a, b, f0, f1, step), 1), None, scale)
+                else:
+                    more, mask, feat = block(torch.cat((wa, wb, warp(f0, flow[:, :2]), warp(f1, flow[:, 2:4]), step, mask, feat), 1), flow, scale)
+                    flow = flow + more
+                wa, wb = warp(a, flow[:, :2]), warp(b, flow[:, 2:4])
+            m = torch.sigmoid(mask)
+            return wa * m + wb * (1 - m)
+
+    net, dev = Net(), device()
+    state = torch.load(RIFE, map_location="cpu", weights_only=True)    # weights_only: a tensor file, never code
+    # the file also holds two parts used only in training (teacher, caltime): every part named here must load
+    net.load_state_dict({k[7:]: v for k, v in state.items() if k.split(".")[1] not in ("teacher", "caltime")}, strict=True)
+    net.eval().to(dev)
+
+    def mid(a, b, t):
+        h, w = a.shape[:2]
+        ph, pw = -h % 128, -w % 128                    # the network wants sides that divide by 128
+        with torch.no_grad():
+            x, y = (F.pad(torch.from_numpy(f.copy()).to(dev).permute(2, 0, 1).float().div(255).unsqueeze(0), (0, pw, 0, ph))
+                    for f in (a, b))
+            return net(x, y, t)[0, :, :h, :w].clamp(0, 1).permute(1, 2, 0).mul(255).round().byte().cpu().numpy()
+    return mid
+
+
+def retime(shots, rate, to=FPS, mid=None):
+    """Frames filmed at `rate` a second as frames at `to` a second, at the true speed: a frame that falls between
+    two source frames is drawn by the interpolation network. Yields frames."""
+    shots = list(shots)
+    for k in range(int((len(shots) - 1) * to / rate) + 1):
+        pos = k * rate / to
+        i, t = int(pos + 1e-6), pos - int(pos + 1e-6)
+        yield shots[i] if t < 0.02 or i + 1 >= len(shots) else mid(shots[i], shots[i + 1], t)
 
 
 def to_screen(img, plain):
@@ -465,10 +686,45 @@ def scene_file(brand, name):
     return SCENE_DIR / brand / f"{name}.mp4"
 
 
+def unmark(f, box):
+    """A frame with the bright marks on a dark strap painted out, inside the window box (x0, y0, x1, y1) of the
+    source. Why: the video model draws a goggle maker's logo on the strap when a head turns, though the picture it
+    started from has none, and another company's mark may not ride in a business's post. Only a bright patch with
+    dark right above and right below it is touched, so hair and sky beside the strap stay as they are. A logo half
+    hidden at the strap's end is not caught: name those frames in the scene's `mend`."""
+    import cv2
+    x0, y0, x1, y1 = box
+    part = np.ascontiguousarray(f[y0:y1, x0:x1])
+    gray = cv2.cvtColor(part, cv2.COLOR_RGB2GRAY)
+    dark = gray < 75
+    n, lab, stats, _ = cv2.connectedComponentsWithStats((gray > 120).astype(np.uint8), connectivity=8)
+    mark = np.zeros(gray.shape, np.uint8)
+    for k in range(1, n):
+        x, y, w, h, area = stats[k]
+        if 30 < area < 8000 and y >= 7 and y + h + 7 <= gray.shape[0] and \
+                dark[y - 7:y - 2, x:x + w].mean() > 0.7 and dark[y + h + 2:y + h + 7, x:x + w].mean() > 0.7:
+            mark[lab == k] = 1
+    if not mark.any():
+        return f
+    out = f.copy()
+    out[y0:y1, x0:x1] = cv2.inpaint(part, cv2.dilate(mark, np.ones((9, 9), np.uint8)), 4, cv2.INPAINT_TELEA)
+    return out
+
+
+def unique(shots):
+    """The frames of a shot without the ones its source repeats."""
+    last = None
+    for f in shots:
+        if last is None or np.abs(f.astype(np.int16) - last).mean() >= 0.4:
+            last = f.astype(np.int16)
+            yield f
+
+
 def cut_scenes(look=False, only=()):
     """Write every scene that is missing or whose recipe changed (only: just those named). look: only a sheet of
     crops, nothing slow."""
-    sharp = None
+    import cv2
+    sharp = mid = None
     for brand, scenes in SCENES.items():
         tiles = []
         for name, spec in scenes.items():
@@ -503,28 +759,50 @@ def cut_scenes(look=False, only=()):
             enc = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{tall}",
                                     "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "12", "-preset", "medium",
                                     "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
-            done, last = 0, None
-            for f in shots():
+            moving = "photo" not in spec and not spec.get("still")
+            seq = shots()
+            if moving and (not spec.get("smooth") or spec.get("repeats")):
                 # a frame the source repeats would show as a stutter: leave it out (seller A repeats three; the gift
-                # film is 24 pictures a second in a 30 a second file, so it loses one in five and plays a fifth faster)
-                moving = "photo" not in spec and not spec.get("still")
-                if moving and last is not None and np.abs(f.astype(np.int16) - last).mean() < 0.4:
-                    continue
-                last = f.astype(np.int16)
-                f = f if "photo" in spec else to_screen(sharp(f), False) if spec.get("sharpen") else to_screen(f, True)
+                # film is 24 pictures a second in a 30 a second file, so it loses one in five)
+                seq = unique(seq)
+            if spec.get("smooth"):
+                # true speed: the source's own pictures, turned round if the recipe plays the shot backwards, then
+                # drawn at 30 a second by the interpolation network. Without `smooth` a 24 a second source plays a
+                # quarter faster, which is how the 27 films of 2026-11-15 were timed: their scenes stay that way.
+                raw = list(seq)
+                rate = fps / (2 if fps > 45 else 1) * len(raw) / n
+                mid = mid or smoother()
+                if spec.get("paint"):
+                    raw = [unmark(f, spec["paint"]) for f in raw]
+                for i0, i1 in spec.get("mend", []):         # source frames i0 to i1, drawn again from the two around them
+                    for i in range(i0, i1 + 1):
+                        raw[i] = mid(raw[i0 - 1], raw[i1 + 1], (i - i0 + 1) / (i1 - i0 + 2))
+                if spec.get("reverse"):
+                    raw.reverse()
+                seq = retime(raw, rate, FPS, mid) if abs(rate - FPS) > 0.5 else raw
+            done = 0
+            for f in seq:
+                if "photo" not in spec:
+                    k = spec.get("sharpen")      # True: the model's picture; a number: that share of it over a plain enlargement
+                    big = to_screen(sharp(f), False) if k else None
+                    f = big if k is True else cv2.addWeighted(to_screen(f, True), 1 - k, big, k, 0) if k else to_screen(f, True)
                 if spec.get("still"):               # one picture held: land large, settle, then drift in
-                    import cv2
                     z = 1.0 + 0.10 * (1 - ease(done / FPS / 0.2)) + 0.05 * done / n
                     m = cv2.getRotationMatrix2D((f.shape[1] / 2, f.shape[0] * 0.45), 0, z)
                     f = cv2.warpAffine(f, m, (f.shape[1], f.shape[0]), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
                 enc.stdin.write(f.tobytes())
                 done += 1
                 if done % 10 == 0:
-                    print(f"  {name}: {done} of {n} frames", flush=True)
+                    print(f"  {name}: {done} frames", flush=True)
             enc.stdin.close()
             enc.wait()
-            note.write_text(json.dumps({"stamp": stamp, "frames": done, "seconds": round(done / FPS, 3)}))
-            print(f"{brand}/{name}: {done} frames, {done / FPS:.2f} s" + (" (sharpened)" if spec.get("sharpen") else ""), flush=True)
+            sound = bool(spec.get("sound")) and not spec.get("reverse")
+            if sound:       # the shot's own sound (wind, a lift, a room), cut to the same seconds, for the film to lay under it
+                subprocess.run([FF, "-y", "-loglevel", "error", "-ss", f"{spec['a']:.4f}", "-t", f"{spec['b'] - spec['a']:.4f}", "-i",
+                                str(spec["src"]), "-vn", "-ac", "1", "-ar", str(SR), str(out.with_suffix(".wav"))], check=True)
+            note.write_text(json.dumps({"stamp": stamp, "frames": done, "seconds": round(done / FPS, 3), "sound": sound}))
+            print(f"{brand}/{name}: {done} frames, {done / FPS:.2f} s" + (" (sharpened)" if spec.get("sharpen") else "")
+                  + (" (true speed)" if spec.get("smooth") else "") + (" (with its sound)" if sound else ""), flush=True)
         if look:
             sheet = Image.new("RGB", (3 * 274 + 6, len(tiles) * 500 + 6), "white")
             d = ImageDraw.Draw(sheet)
@@ -552,17 +830,40 @@ def ending(brand, film, last_clip, last_t):
     return Still(path, 1.0, 1.05, 0.5, 0.42, 2.4)
 
 
+def zoomed(pic, z, band):
+    """The picture a little closer, around the face (band: only the square under the words)."""
+    import cv2
+    pic = pic.copy()
+    part = pic[BAND:BAND + W] if band else pic
+    h, w = part.shape[:2]
+    part[:] = cv2.warpAffine(part, cv2.getRotationMatrix2D((w / 2, h * 0.42), 0, z), (w, h), flags=cv2.INTER_LINEAR,
+                             borderMode=cv2.BORDER_REFLECT)
+    return pic
+
+
 def build(brand, film):
-    """A film's frame function, its cut times and its length, with every cut on a beat."""
-    mark, parts = [0], []
+    """A film's frame function, its cut times, its length and where its music starts, with every cut on a beat;
+    then the scenes' own sounds to lay under it (second in the film, file, second in the file, length) and its
+    sound effects (second, name, volume)."""
+    beat = beat_of(film)
+    mark, parts, nat, fx, first = [0], [], [], [], None
     for p in film["parts"]:
         mark.append(mark[-1] + p["beats"])
     mark.append(mark[-1] + film.get("end_beats", 5))
-    edge = [round(b * BEAT * FPS) for b in mark]                 # each cut as a whole frame
+    edge = [round(b * beat * FPS) for b in mark]                 # each cut as a whole frame
     for k, p in enumerate(film["parts"]):
-        have = json.loads(scene_file(brand, p["scene"]).with_suffix(".json").read_text())["frames"]
-        start, n = round(p["at"] * FPS), edge[k + 1] - edge[k]
-        assert start + n <= have, f"{film['name']}: {p['scene']} has {have} frames, the part wants {start} to {start + n}"
+        note = json.loads(scene_file(brand, p["scene"]).with_suffix(".json").read_text())
+        start, n, t0 = round(p["at"] * FPS), edge[k + 1] - edge[k], edge[k] / FPS
+        assert start + (1 if p["hold"] else n) <= note["frames"], \
+            f"{film['name']}: {p['scene']} has {note['frames']} frames, the part wants {start} to {start + n}"
+        if note.get("sound") and not p["hold"]:
+            nat.append((t0, scene_file(brand, p["scene"]).with_suffix(".wav"), start / FPS, n / FPS))
+        if k and film.get("whoosh"):
+            fx.append((t0, "whoosh", 0.22))
+        if p["say"]:
+            fx.append((t0 + p["after"] * beat, "pop", 0.30))
+        if p["hold"] or p["punch"] is not None:
+            fx.append((t0 + (p["punch"] or 0) * beat, "boom", 0.55))
         clip = Clip(scene_file(brand, p["scene"]), start=start / FPS)
         # A scene file is already the screen's size at 30 a second, so it is read as it is. The reader's own rate
         # filter drops the last frame of a file read from its start (measured: 35 of 36), and a part that needs
@@ -572,27 +873,42 @@ def build(brand, film):
             # a square picture under the words: a square scene gives all of itself, a tall scene its rows 150 to
             # 1230, a buyer's photo its rows 420 to 1500 (the face sits lower in those, and its mouth must be in)
             spec = SCENES[brand][p["scene"]]
-            cut = "" if spec.get("shape") == "square" else f"crop={W}:{W}:0:{420 if 'photo' in spec else 150},"
+            cut = "" if spec.get("shape") == "square" else f"crop={W}:{W}:0:{420 if 'photo' in spec else spec.get('row', 150)},"
             clip.vf = f"{cut}pad={W}:{H}:0:{BAND}:white"
+        first = first or clip
 
-        def draw(t, over, clip=clip, p=p, label=SCENES[brand][p["scene"]].get("label", "AI-made scene")):
+        def draw(t, over, clip=clip, p=p, t0=t0, n=n, label=SCENES[brand][p["scene"]].get("label", "AI-made scene")):
+            pic, z = clip.at(0 if p["hold"] else t), 1.0
+            if p["hold"]:                 # a held frame drifts closer, so the freeze is never one frame repeated
+                z = 1.04 + 0.06 * t * FPS / n
+            if p["punch"] is not None and t >= p["punch"] * beat:
+                z += 0.10 * math.exp(-(t - p["punch"] * beat) / 0.16)
+            if z != 1.0:
+                pic = zoomed(pic, z, film.get("band"))
             rows = (p["line"] or film["line"]).split("\n")
+            # words=True: a second line lands word by word from its beat. The held line is whole from the very first
+            # frame: landing it word by word left a first frame that read "POV: powder" (a cold reader, 2026-11-15).
+            said = p["say"] and t >= p["after"] * beat and (1 + int((t - p["after"] * beat) / 0.08) if film.get("words") else 99)
             if film.get("band"):
                 # the words sit in a white band above a square picture, as a meme page sets it: large, never on a face.
                 # A film with a second line anywhere keeps that row free in every part, so the held line never jumps.
                 y = BAND - 34 - 96 * (len(rows) + any(q["say"] for q in film["parts"]))
-                for i, row in enumerate(rows + ([p["say"]] if p["say"] and t >= p["after"] * BEAT else [])):
+                for i, row in enumerate(rows):
                     caption(over, row, y + 96 * i, size=76, fill=(20, 20, 20), name="InterDisplay-Bold.otf", edge=False)
+                if said:
+                    caption(over, p["say"], y + 96 * len(rows), size=76, fill=(20, 20, 20), name="InterDisplay-Bold.otf", edge=False, upto=said)
                 tag(over, label, y=BAND + W - 60)
-                return clip.at(t)
+                return pic
             for i, row in enumerate(rows):
                 caption(over, row, 250 + 86 * i, size=66)
-            if p["say"] and t >= p["after"] * BEAT:
-                caption(over, p["say"], 262 + 86 * len(rows), size=62)
+            if said:
+                caption(over, p["say"], 262 + 86 * len(rows), size=62, upto=said)
             tag(over, label)
-            return clip.at(t)
+            return pic
         parts.append((n / FPS, draw))
-    still = ending(brand, film, clip, (n - 1) / FPS)
+    # loop=True: the masks at the end sit over the film's own first frame, blurred, so when the Reel starts again the
+    # picture behind them comes into focus instead of jumping. The last frame is still the real product photo.
+    still = ending(brand, film, first if film.get("loop") else clip, 0 if film.get("loop") or p["hold"] else (n - 1) / FPS)
     top, bottom = film.get("end", END)
 
     def end(t, over):
@@ -603,21 +919,27 @@ def build(brand, film):
         tag(over, "Real product photo", y=1700)
         return still.at(t)
     parts.append(((edge[-1] - edge[-2]) / FPS, end))
+    if nat and film.get("track", "spring") is None:      # no music: the last scene's own sound carries on under the masks
+        nat.append((edge[-2] / FPS, nat[-1][1], 0.0, (edge[-1] - edge[-2]) / FPS))
     frame, starts, total = sequence(parts)
     hit = film["hit"] if isinstance(film["hit"], tuple) else (film["hit"], 0)
-    return frame, starts, total, HIT - (mark[hit[0]] + hit[1]) * BEAT
+    fx += [(b * beat, name, vol) for b, name, vol in film.get("sfx", [])]
+    return frame, starts, total, TRACKS[film.get("track") or "spring"]["hit"] - (mark[hit[0]] + hit[1]) * beat, nat, fx
 
 
 def caption_of(brand, film):
     """The words that go under the post."""
     scenes = [SCENES[brand][p["scene"]] for p in film["parts"]]
-    photos, stock = [bool(s.get("photo")) for s in scenes], any(s.get("stock") for s in scenes)
+    photos, stock = sum(bool(s.get("photo")) for s in scenes), any(s.get("stock") for s in scenes)
     if all(s.get("photo") or s.get("real") for s in scenes):
         real = ALL_REAL_STOCK if stock else ALL_REAL_VIDEO if any(s.get("real") for s in scenes) else ALL_REAL
+    elif stock and photos:
+        real = "AI-made scenes. The chairlift clip is real stock video, the buyers' photos are real, and the three masks at the end are the real ones.\n\n"
     else:
-        assert not (stock and any(photos)), f"{film['name']}: no caption ending yet for stock video, AI scenes and photos together"
-        real = AI_WITH_STOCK if stock else REAL_WITH_BUYERS if any(photos) else REAL_MASKS_ONLY
-    return f"{film['caption']}\n\n{TAIL[brand]}{real}{film.get('tags', TAGS)}"
+        real = AI_WITH_STOCK if stock else REAL_WITH_BUYERS if photos == 2 else REAL_WITH_BUYERS.replace("two ", "") if photos else REAL_MASKS_ONLY
+    # a stock scene says what it is (what="ski clip"); without that it is the chairlift ride
+    what = next((s.get("what", "chairlift clip") for s in scenes if s.get("stock")), "chairlift clip")
+    return f"{film['caption']}\n\n{TAIL[brand]}{real.replace('chairlift clip', what)}{film.get('tags', TAGS)}"
 
 
 def selftest():
@@ -631,9 +953,17 @@ def selftest():
         if len({f["name"] for f in films}) != len(films):
             bad.append(f"{brand}: two films share a name")
         for f in films:
-            seconds = (sum(p["beats"] for p in f["parts"]) + f.get("end_beats", 5)) * BEAT
+            if f.get("track", "spring") not in (None, *TRACKS):
+                bad.append(f"{f['name']}: no track named {f['track']}")
+                continue
+            seconds = (sum(p["beats"] for p in f["parts"]) + f.get("end_beats", 5)) * beat_of(f)
             if not 4 <= seconds <= 20:
                 bad.append(f"{f['name']}: {seconds:.1f} s long (4 to 20 wanted)")
+            # a sound effect the rules will reach for must be on disk, or the film would be quietly missing it
+            want = {name for _, name, _ in f.get("sfx", [])} | ({"whoosh"} if f.get("whoosh") else set()) | \
+                   ({"pop"} if any(p["say"] for p in f["parts"]) else set()) | \
+                   ({"boom"} if any(p["hold"] or p["punch"] is not None for p in f["parts"]) else set())
+            bad += [f"{f['name']}: no sound effect named {name} in reels/sfx" for name in sorted(want - set(SFX))]
             bad += [f"{f['name']}: no scene named {p['scene']}" for p in f["parts"] if p["scene"] not in SCENES[brand]]
             bad += [f"{f['name']}: {p['scene']} is square, so the film must be set in the band layout" for p in f["parts"]
                     if SCENES[brand].get(p["scene"], {}).get("shape") == "square" and not f.get("band")]
@@ -662,9 +992,17 @@ def make_films(only):
         for film in films:
             mp4 = FILM_DIR / brand / f"{film['name']}.mp4"
             if not only or film["name"] in only:
-                frame, starts, total, music_from = build(brand, film)
-                sound = Sound(total)
-                music(sound, TRACK, start=music_from, vol=0.8, fade_in=0.15, fade_out=1.0)
+                frame, starts, total, music_from, nat, fx = build(brand, film)
+                sound, track = Sound(total), film.get("track", "spring")
+                # The mix, by numbers (nobody here can hear it): music at an average of -20 dB; a scene's own sound 7
+                # under it, or at -21 when the film has no music; effects by their volume. render() then sets the
+                # whole film to the same loudness.
+                if track:
+                    music(sound, TRACKS[track]["file"], start=music_from, fade_in=0.15, fade_out=1.0, level=film.get("music", -20))
+                for at, wav, off, secs in nat:
+                    music(sound, wav, at=at, start=off, seconds=secs, fade_in=0.04, fade_out=0.10, level=film.get("nat", -27 if track else -21))
+                for at, name, vol in fx:
+                    music(sound, SFX[name], at=max(0.0, at - LEAD.get(name, 0)), vol=vol, fade_in=0.001, fade_out=0.03)
                 marks = sorted({0.1, *(s + 0.3 for s in starts[1:]), total - 0.3})
                 while len(marks) < 8:                                   # eight frames a sheet: add the widest gap's middle
                     gap = max(range(len(marks) - 1), key=lambda i: marks[i + 1] - marks[i])
@@ -746,9 +1084,38 @@ def wrap(d, text, f, width):
     return out
 
 
+def look(path, rate=4.0, cols=8, tw=200):
+    """Any video file as sheets of time-stamped frames, written beside it: how a new clip is watched frame by
+    frame before a second of it goes into a scene. Prints the file's size, rate and whether it carries sound."""
+    from studio import font
+    path = REPO / path if not os.path.isabs(path) else type(REPO)(path)
+    e = subprocess.run([FF, "-i", str(path)], capture_output=True, text=True, encoding="utf-8", errors="replace").stderr
+    print("\n".join(line.strip() for line in e.splitlines() if re.search(r"Duration|Stream", line)))
+    w, h = map(int, re.search(r"Video:.*?, (\d+)x(\d+)", e).groups())
+    hh, mm, ss = re.search(r"Duration: (\d+):(\d+):([\d.]+)", e).groups()
+    seconds, th = int(hh) * 3600 + int(mm) * 60 + float(ss), round(tw * h / w)
+    times = [k / rate for k in range(int(seconds * rate) + 1) if k / rate < seconds - 0.02]
+    for s in range(0, len(times), cols * 4):
+        part = times[s:s + cols * 4]
+        sheet = Image.new("RGB", (cols * (tw + 4) + 4, -(-len(part) // cols) * (th + 22) + 4), "white")
+        d = ImageDraw.Draw(sheet)
+        for i, at in enumerate(part):
+            raw = subprocess.run([FF, "-loglevel", "error", "-ss", f"{at:.3f}", "-i", str(path), "-frames:v", "1", "-vf",
+                                  f"scale={tw}:{th}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+            if len(raw) == tw * th * 3:
+                x, y = 4 + (i % cols) * (tw + 4), 4 + (i // cols) * (th + 22)
+                sheet.paste(Image.frombytes("RGB", (tw, th), raw), (x, y + 20))
+                d.text((x + 2, y), f"{at:.2f}", font=font("Inter-SemiBold.otf", 16), fill="black")
+        out = path.with_name(f"{path.stem}-look-{s // (cols * 4) + 1}.jpg")
+        sheet.save(out, quality=82)
+        print(out)
+
+
 if __name__ == "__main__":
     verb = sys.argv[1] if len(sys.argv) > 1 else ""
-    if verb == "scenes":
+    if verb == "look":
+        look(sys.argv[2], *map(float, sys.argv[3:4]))
+    elif verb == "scenes":
         cut_scenes(look="--look" in sys.argv, only=[a for a in sys.argv[2:] if not a.startswith("--")])
     elif verb == "films":
         make_films(sys.argv[2:])
