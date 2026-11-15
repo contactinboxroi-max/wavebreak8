@@ -115,6 +115,10 @@ Read `docs/product-hunt-2026-11-14.md`.
   buddy"), 12.1 s: `brand/reels/old-man-winter/seller-footage.mp4` (`reel_masks_seller.py`, sources in
   `brand/reels/src/seller-A.mp4` and `seller-B.mp4`). NOT posted: it waits for the owner's yes, and would carry
   Instagram's AI label. The cigarette face shows in two shots. The sound is unheard by Claude.
+  Owner on the first cut: "why it feels such low quality?" It had cropped the sides and enlarged the 720 wide source
+  2.3 times. Rebuilt the same day: the whole picture, enlarged 1.5 times, lightly sharpened, over a blurred copy
+  of itself, the words in the band above. The TikTok copy of film A (`lucianking50`) is also 720 wide and carries a
+  "Comment MASK" line and a 50% OFF badge, so it is no better a source.
 - **2026-11-15: the owner answered "No samples".** No third rebuild of the Reels. The mask page's first screen
   was drafted instead (plan Part 1) and went LIVE on the owner's "Yes", Sun, 15 Nov 2026 07:42:43 UTC, deployment 843dcc7d
   (`docs/owner-decisions.md`; before and after in `docs/mask-first-screen-draft-2026-11-15.jpg`). The offer (pack
