@@ -3660,3 +3660,26 @@ said yes to it as shown.
 - **Not done, the owner's:** switching it on (by Thursday 2026-11-26, so Meta's review is over by the start),
   ticking Meta's AI label, and the two PayPal buttons the mask page needs before the ad's words are true.
 - **To undo:** leave it paused, or delete the campaign in Ads Manager. Paused, it cannot spend.
+
+## 2026-11-15, about 08:25 UTC: hold on the PayPal steps; the owner will register as an exempt dealer (owner: "Hold on that. I decided to become osek patur.")
+
+- **Said in answer to** the list of what was the owner's before the Black Friday ad could be switched on: the
+  three PayPal buttons at the sale prices, the button ids, Meta's AI label and the switch.
+- **Read as:** a hold on those steps, not a cancellation. Nothing was asked of the owner after it and nothing was
+  deployed or switched on. Whether the six eBay price cuts of 2026-11-27 are held too was asked the same hour;
+  until the owner answers, their cards stay approved (they need no PayPal and run with the daily routine).
+- **Where things stand under the hold:** the Black Friday ad is built and PAUSED and cannot spend; both pages
+  are the usual pages (the sale block does nothing with empty button ids); the two live pages still use the
+  buttons of the owner's personal PayPal account.
+- **What the store's own records already say about the registration** (not re-read today, and not advice):
+  PayPal's business signup asked for a registration number on 2026-10-31 (`docs/shop.md`); TikTok verifies a
+  business in Israel with a VAT registration certificate whose name and address match the account; an exempt
+  dealer file opens online at gov.il, for yearly turnover up to 122,833 shekels in 2026, and carries yearly
+  reports and National Insurance payments; an accountant's answer comes before it (entry of 2026-10-03, above).
+  Registering, and every form and payment in it, is the owner's own act.
+- **What it may change here, for the owner to decide once it is done:** which PayPal account the pages' buttons
+  come from, the old ones and the sale ones; the TikTok business account; and whether money that comes in
+  outside eBay needs its own record for the accountant.
+- **Timing, said to the owner:** without sale buttons in both pages by about 2026-11-25 the page sale and the ad
+  do not happen this year. The eBay cuts do not depend on it.
+- **In the calendar:** `black-friday-paypal-buttons` and `black-friday-ad` are marked ON HOLD.
