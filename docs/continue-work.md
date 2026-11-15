@@ -124,9 +124,23 @@ Read `docs/product-hunt-2026-11-14.md`.
   Fresh readers (AI, one a film, two rounds of eight) scored them 6.1 to stop, 5.3 to watch and 4.9 to send, of
   10: no better than the films of 2026-11-14, and every reader names the AI look. Best by readers: not-his-face,
   send-this-mask, spot, dont-buy. A second version added two real buyers' photos before every ending; the scores
-  moved a third of a point, inside the noise. The ceiling is still the footage. 17 more seller films were saved
-  for a second batch and not yet looked at.
-  **Nothing is posted.** The films wait for the owner's eye on `brand/reels/old-man-winter/batch-sheet.jpg`; a post
+  moved a third of a point, inside the noise. The ceiling is still the footage.
+  **Later the same day** (owner: "Make the machine produce videos that are 100 times better", then "Don't stop
+  until it's actually 100 times better"): four more batches, so 27 films and 37 scenes in all, every film passing
+  the tool's check. Batch 2 is five skier jokes set in a white band above the picture; batch 3 is nothing but real
+  buyers' photos; batch 4 is a gift story and friends laughing, from four more seller films; batch 5 opens two
+  films on real chairlift video (a stock clip already on disk), shows the mask unpacked in a hand, and shows the
+  goggles lifted so it is plainly a mask. All 24 seller films found were looked at: one holds real video, the
+  rest are AI-made, show other faces, or carry another company's name.
+  **What "100 times" came to:** it cannot be shown on this computer. 36 fresh readers scored the films 3 to 7 of
+  10 whatever was changed (batch 5 reads best: 5.8 to watch and 5.5 to send on average, `pov-wife` 7 to send), and two readers given the store's most watched Reel (post 204) scored it 6, 5, 6 and
+  5, 4, 4: the same as everything else, and 2 points apart from each other. So reader scores cannot rank films.
+  Only posting can, and the store's Reels would have to go from about 120 views to 12,000. Free levers checked
+  and closed that day: Higgsfield has 0 credits and its trial ends 2026-11-17; no TikTok account is connected
+  (its publish window is the one place a trending licensed sound could be added); Metricool has Pinterest only.
+  Each of those is the owner's step.
+  **Nothing is posted.** The films wait for the owner's eye on `brand/reels/old-man-winter/batch-1-sheet.jpg` to
+  `batch-5-sheet.jpg`; a post
   goes through Chrome on @oldmanwinterco with Instagram's AI label on, captions in the tool (`caption_of`). The
   sound is unheard by Claude. A trending song cannot go in the file; Metricool can attach Instagram's own sounds
   and schedule posts, but only Pinterest is connected there, so that is the owner's step if wanted.

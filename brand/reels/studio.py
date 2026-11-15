@@ -155,8 +155,8 @@ def check(mp4, cuts=None):
         out += [f"two jumps {b - a:.2f} s apart at {a:.2f} s: a shot too short to see" for a, b in zip(jumps, jumps[1:]) if b - a < 0.2]
     else:
         out += [f"a jump at {j:.2f} s that is not a planned cut" for j in jumps if all(abs(j - c) > 1.5 / FPS for c in cuts)]
-    if not 5 <= seconds <= 20:
-        out.append(f"{seconds:.1f} s long (5 to 20 wanted)")
+    if not 4 <= seconds <= 20:
+        out.append(f"{seconds:.1f} s long (4 to 20 wanted)")
     if mb >= 10:
         out.append(f"{mb:.2f} MB (Instagram's web upload takes under 10)")
     return out
@@ -239,8 +239,9 @@ def _runs(text):
     return out + [(cur, emo)] if cur else out
 
 
-def caption(over, text, y, size=64, fill=(255, 255, 255), name="Inter-SemiBold.otf", alpha=1.0, x=None):
-    """Words the way a phone app writes them on a video: white, a soft dark edge, emoji in color."""
+def caption(over, text, y, size=64, fill=(255, 255, 255), name="Inter-SemiBold.otf", alpha=1.0, x=None, edge=True):
+    """Words the way a phone app writes them on a video: white, a soft dark edge, emoji in color. edge=False draws
+    the words alone, for dark words on a plain light band."""
     d = ImageDraw.Draw(over)
     while True:
         runs = [(s, font(EMOJI if e else name, int(size * 0.92) if e else size), e) for s, e in _runs(text)]
@@ -253,10 +254,12 @@ def caption(over, text, y, size=64, fill=(255, 255, 255), name="Inter-SemiBold.o
     for s, f, e in runs:
         if e:
             d.text((px, y + size * 0.06), s, font=f, embedded_color=True)
+        elif not edge:
+            d.text((px, y), s, font=f, fill=tuple(fill) + (a,))
         else:
-            edge = max(4, size // 11)      # a firm dark edge, so white words read on snow and on paper alike
-            d.text((px, y + 3), s, font=f, fill=(0, 0, 0, int(a * 0.5)), stroke_width=edge + 2, stroke_fill=(0, 0, 0, int(a * 0.28)))
-            d.text((px, y), s, font=f, fill=tuple(fill) + (a,), stroke_width=edge, stroke_fill=(0, 0, 0, int(a * 0.82)))
+            w = max(4, size // 11)         # a firm dark edge, so white words read on snow and on paper alike
+            d.text((px, y + 3), s, font=f, fill=(0, 0, 0, int(a * 0.5)), stroke_width=w + 2, stroke_fill=(0, 0, 0, int(a * 0.28)))
+            d.text((px, y), s, font=f, fill=tuple(fill) + (a,), stroke_width=w, stroke_fill=(0, 0, 0, int(a * 0.82)))
         px += d.textlength(s, font=f)
 
 

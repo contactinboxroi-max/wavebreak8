@@ -2506,8 +2506,8 @@
    "id": "reel-machine-batch1-owner",
    "due": "2026-11-17",
    "goal": "meta-clicks",
-   "what": "Batch 1 of the Reel machine (8 mask films, built 2026-11-15) waits for the owner's eye: ask which to post",
-   "why": "Owner, 2026-11-15: 'find a way to make it repeatable ... a lot of videos ... not slop'. The films, their fresh reader scores and their captions are in docs/reel-machine.md; the sheet is brand/reels/old-man-winter/batch-sheet.jpg. Nothing is posted until the owner names films.",
+   "what": "The Reel machine's 27 mask films in 5 batches (built 2026-11-15) wait for the owner's eye: ask which to post",
+   "why": "Owner, 2026-11-15: 'find a way to make it repeatable ... a lot of videos ... not slop'. The films, their fresh reader scores and their captions are in docs/reel-machine.md; the sheets are brand/reels/old-man-winter/batch-1-sheet.jpg to batch-5-sheet.jpg. Fresh readers cannot rank the films (two readers gave the store's most watched Reel the same scores as the rest, docs/reel-machine.md, 'The yardstick'), so the order comes from posting. Nothing is posted until the owner names films.",
    "then": "If the owner has named films: post each through the owner's Chrome on @oldmanwinterco with Instagram's AI label on and the caption from machine.caption_of, at least an hour apart, write the link and time into the batch table in docs/reel-machine.md, and add a 72 hour read to this calendar for each. If the owner has connected @oldmanwinterco to Metricool, schedule them there instead (isAiGenerated true). If the owner has said nothing, ask once, in one line, and move this date two days on.",
    "repeat_days": null,
    "done": false
@@ -2520,7 +2520,9 @@
    "why": "Batch 1 uses all 8 scenes there are. A wider AliExpress search the same day saved 17 more listing videos (python scratchpad script, not kept: run the search again with the queries in docs/reel-machine.md). One of them, item 1005013382435065, has new shots of the toothless grin on a slope. None has been looked at second by second against the product's record.",
    "then": "For each film: a frame a second, then every face at full size against the buyers' photos in footage/funny-face-balaclava-3pack/ (docs/reel-machine.md, step 2). Add what passes to SCENES in brand/reels/machine.py, write new recipes around whichever batch 1 ideas the owner posted and their 72 hour numbers, render, check, read, and show the owner the sheet.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-11-15",
+   "outcome": "DONE 2026-11-15, the same day. All 17 were looked at (24 with the first search): one holds real video (R, an office), the rest are AI-made, show other faces, or carry another company's name; the table is in docs/reel-machine.md. Six gave scenes (G, H, M, R, K, P), which with one real chairlift stock clip make 37 scenes and batches 4 and 5. No recipe was built on 72 hour numbers, because nothing has been posted yet: that part moves to reel-machine-batch1-owner."
   }
  ]
 }
