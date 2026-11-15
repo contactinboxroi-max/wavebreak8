@@ -65,7 +65,7 @@
   }
  },
  "sale": {
-  "_note": "Black Friday 2026 (owner 'Pages and 6 listings', 2026-11-15, docs/owner-decisions.md). NOT LIVE: the page's SALE block does nothing until both button ids are filled in and the date is inside the sale.",
+  "_note": "Black Friday 2026 (owner 'Pages and 6 listings', 2026-11-15, docs/owner-decisions.md). DEPLOYED 2026-11-15 08:46 UTC (deployment 50ddb27d, owner 'Deploy now') with both button ids in the page's SALE block: the page is the usual one until the date is inside the sale, then shows the sale by itself.",
   "from": "2026-11-27 05:00 UTC",
   "to": "2026-12-01 10:00 UTC",
   "3": {"price": "31.99", "keptAboutUsd": 13.53, "hosted_button_id": "44T4VC9QF9HDE", "made": "by the owner, 2026-11-15, pasted as PayPal's form code; cancel address the mask page", "return": "thanks.html?p=3s"},

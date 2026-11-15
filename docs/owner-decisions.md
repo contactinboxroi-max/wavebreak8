@@ -3749,3 +3749,30 @@ said yes to it as shown.
   loads (four loads prove nothing). It is still only a lead on the 12 buy taps and 0 payments.
 - **No page words were changed.** Calendar `paypal-first-screen` (2026-11-16): a US screenshot, and words for
   that line that are true either way, for the owner's yes.
+
+## 2026-11-15, 08:46 UTC: the site is deployed with the mask page's sale switch (owner: "Deploy now")
+
+- **Asked:** "When do I deploy the mask page with its sale switch?", with "After tomorrow's read" (Claude's pick:
+  the necklace page had been promised untouched before its 2026-11-16 ad read, and nothing was gained by going 11
+  days early) and "Deploy now". The owner was told the deploy replaces the whole site and so carries the necklace
+  page's switched-off sale block too.
+- **Answer:** "Deploy now".
+- **Before it:** the site folder held nothing uncommitted, and against the 07:42 UTC deploy of the same day only
+  three files differed: `masks/index.html`, `masks/thanks.html`, `daughter/index.html`.
+- **Done:** from `cloudflare/pages`, `npx wrangler pages deploy public --project-name wavebreak8 --branch main`
+  (wrangler 4.162.0): 3 files uploaded, 678 already there, deployment 50ddb27d, about 08:46 UTC.
+- **Read on the live site at phone width, the same minutes:**
+  - `/masks/`: the usual page. $39.99, $59.99 and $18.00, the three usual buttons, the sale line hidden, 7,994
+    pixels tall as before the deploy, no picture missing, no error, Meta's tracker loaded. Its code carries both
+    sale button ids. It still says 17 days left to order for Christmas (December 2).
+  - `/daughter/`: the usual page. $29.99, the eBay price line and the fee line both there, the usual button. Its
+    sale block is there with an empty id, so it can do nothing.
+  - `/masks/thanks.html` carries the two sale return keys (3s, 5s).
+- **These reads count as visits "from other"** on the counter: one on each page (and one on the mask page a few
+  minutes earlier). No buy button was tapped.
+- **Not re-read on this deploy:** the page's dated numbers. The supplier's rating count was re-read that morning
+  for the 07:42 deploy (259); "19 positive eBay ratings of 21" was not re-read then either.
+- **What happens by itself now:** from 2026-11-27 05:00 UTC to 2026-12-01 10:00 UTC the mask page shows 3 pack
+  $31.99 and 5 pack $47.99 with the usual prices crossed out, and sends buyers to the owner's two sale buttons.
+- **Still held, the owner's:** the necklace page's $24.99 button, and switching the Black Friday ad on.
+- **To undo:** empty the two ids in the page's SALE block and deploy, or `git revert` and deploy.

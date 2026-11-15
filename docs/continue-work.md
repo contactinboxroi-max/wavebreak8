@@ -24,6 +24,9 @@ It must stay off until the mask page shows the sale; the owner switches it on (c
 **ON HOLD since 2026-11-15 (owner: "Hold on that. I decided to become osek patur."):** do not ask for the PayPal
 buttons, deploy nothing, leave the ad paused. Later the same hour the owner lifted the hold for the MASK PAGE buttons only ("in the meantime let's get the buttons down
 for the mask page"): the owner makes two sale buttons and pastes the codes; the necklace button and the ad switch stay held.
+The mask page is DEPLOYED with its two sale buttons (2026-11-15 08:46 UTC, deployment 50ddb27d, owner "Deploy now"): it shows the
+sale by itself from 2026-11-27 05:00 UTC to 2026-12-01 10:00 UTC. PayPal sometimes shows a card buyer "Create an Account" (calendar
+`paypal-first-screen`).
 The six eBay cuts are NOT held (owner "Keep eBay cuts", the same hour): they run on 2026-11-27 with the daily routine.
 
 ## Added 2026-11-14: a product hunt Mark's way, and a free trial the owner is weighing
