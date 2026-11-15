@@ -139,6 +139,15 @@ Read `docs/product-hunt-2026-11-14.md`.
   and closed that day: Higgsfield has 0 credits and its trial ends 2026-11-17; no TikTok account is connected
   (its publish window is the one place a trending licensed sound could be added); Metricool has Pinterest only.
   Each of those is the owner's step.
+  **The owner's answer the same evening:** "make it produce 100 more times better videos. I'm expecting 10000x
+  results. If you need to download an editing software, materials, or anything else you might need, you're
+  allowed to. Just use computer use. ... Hold nothing back. Let it take as long as needed." So free software and
+  free materials for the Reels may be downloaded, each licence written down. Paying, accepting terms, opening
+  accounts and typing passwords stay the owner's. A fresh session was started for this push the same evening.
+  What it starts from: this computer has a GeForce GTX 1050 Ti with 4 GB (too small to make video with open
+  models, enough to sharpen and smooth footage many times faster than the processor does), 16 GB of memory and
+  17.3 GB of free disk, so downloads must stay small. The six films sent to the owner for a first posting
+  (`pov-wife`, `guess-age`, `singles-wave`, `last-run`, `not-his-face`, `spot`) have no answer yet.
   **Nothing is posted.** The films wait for the owner's eye on `brand/reels/old-man-winter/batch-1-sheet.jpg` to
   `batch-5-sheet.jpg`; a post
   goes through Chrome on @oldmanwinterco with Instagram's AI label on, captions in the tool (`caption_of`). The
