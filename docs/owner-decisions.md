@@ -3583,3 +3583,21 @@ said yes to it as shown.
   `black-friday-start-check` (2026-11-27), `black-friday-end-check` (2026-12-01).
 - **To undo before it starts:** `python tickets.py void <card> --reason "..."` for each card, and leave the button
   ids empty. After it starts: the restore cards.
+
+## 2026-11-15: the six Black Friday price cuts are approved (owner: "Yes, all six")
+
+- **Shown:** the six cards in a table (card, listing, price now, sale price, worst-case profit), the two corrected
+  profits ($4.73 and $4.61), that the sale leaves each listing's 28 day clock alone, that eBay shows no badge,
+  and that the steering wheel cover's eBay click ad at the lower price was not checked.
+- **Asked:** "Yes to the six eBay cuts on Nov 27 and the prices going back on Dec 1?", with "Yes, all six" and
+  "Five, skip cover".
+- **Answer:** "Yes, all six".
+- **Recorded:** cards bc53ca67, 4613956d, bd8af70b, 1c18e72d, 24b630bb and 0720948c are approved with those words,
+  each for 2026-11-27, each good to 2026-11-28. A dry run of every one against live eBay read the old price and
+  answered that its card covers it. `python price_set.py due` reads "Nothing due." until that day.
+- **The prices going back are covered by the same yes,** but their cards cannot exist before 2026-11-17 (a
+  planned day is at most 14 days ahead). Calendar `black-friday-restore-cards` makes and approves them that day
+  at exactly the old prices: $39.49, $34.99, $39.49, $39.99, $31.59, $24.49.
+- **Nothing changed on eBay today.** The cuts run with the daily routine on 2026-11-27, about 08:49 UTC.
+- **Still waiting on the owner:** the three PayPal buttons, a yes on each page before it is deployed, and whether
+  a Black Friday ad is wanted.
