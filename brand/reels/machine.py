@@ -27,7 +27,7 @@ once, checked by fingerprint, loaded as numbers and never as code):
     second (`smooth`). The scenes cut before 2026-11-15 evening have no `smooth`: they play a quarter faster, and
     the 27 films of that day are timed on that.
 A scene can also carry its own sound (`sound`), be played backwards (`reverse`), and have a logo that a video
-tool drew on a goggle strap painted out (`paint`, `mend`). The scene file is kept in footage/scenes/ (not in git,
+tool drew on a goggle strap painted out (`paint`). The scene file is kept in footage/scenes/ (not in git,
 rebuilt by this command).
 
 A FILM is a recipe: one idea, a line held on screen (over the picture, or in a white band above a square picture),
@@ -202,14 +202,21 @@ SCENES = {
         "grin-goggles": dict(src=K, a=10.25, b=15.0, shape="square", made=AI_SELLER,
                              shows="he lifts his goggles with both hands: young eyes in the mask's one wide opening, then the goggles go back"),
         # Old Man Winter, the grumpy local, on the lift (Gemini). 0 to 3.3 s he stares; 3.3 to 4.5 s he shakes his
-        # head once. The video model drew a goggle maker's logo on the strap during the shake (the picture it
-        # started from has none): painted out, and the four frames where the logo is half hidden are drawn again
-        # from their clean neighbours. From 5.2 s he lifts his goggles and the eye opening gets a black rim that
-        # the real mask does not have (real buyers' photos show a thin pale edge): that part is in no scene.
+        # head once. The video tool drew a goggle maker's logo on the strap during the shake (the picture it
+        # started from has none): painted out. From 5.2 s he lifts his goggles and the eye opening gets a black
+        # rim that the real mask does not have (real buyers' photos show a thin pale edge): that part is in no scene.
         "local": dict(src=GEM / "lift-stare-02.mp4", a=0, b=5.0, smooth=True, sharpen=0.5, sound=True,
-                      paint=(200, 380, 620, 620), mend=[(80, 81), (105, 106)], made=AI_GEM,
+                      paint=(340, 478, 620, 600), made=AI_GEM,
                       shows="close on the moustache face under plain black goggles, in the next seat of a chairlift in falling "
                             "snow: he stares into the camera without moving for 3.3 s, then shakes his head once and looks back"),
+        # The local at the lodge bar (the same picture tool, set moving in Google Vids, whose export is 1080 wide
+        # with every fifth frame a repeat: read at 720, repeats left out). 0 to 3.2 s he stares; 3.3 to 6.6 s he
+        # lifts his beer and tries to drink through the mask; by 7.5 s the glass is back on the bar and he stares
+        # again. A logo on the strap from 3.8 to 6.7 s: painted out (this strap is grey, so its own shade is named).
+        "bar": dict(src=GEM / "bar-stare-01.mp4", a=0, b=10.0, width=720, repeats=True, smooth=True, sharpen=0.5, sound=True,
+                    paint=(495, 430, 640, 560), shade=(70, 125), made=AI_GEM,
+                    shows="the moustache face under goggles at the wooden bar of a ski lodge, skiers laughing behind him: he "
+                          "stares, lifts a glass of beer to the printed mouth, cannot drink, and puts it down"),
         # a skier's own view (stock): 60 pictures a second, so every second one is kept
         "ski-run": dict(src=RUN, a=0.2, b=3.4, real=True, stock=True, what="ski clip", label="Stock video",
                         made=RUN_STOCK.format(36517441),
@@ -439,27 +446,27 @@ FILMS = {
         # 2026-11-15"): one joke line held from the first frame, a face in the first second, a reaction, the masks.
         # The local films are one character, Old Man Winter, the grumpy local: one stare, one line every skier knows.
         dict(name="sick-day", batch=6, idea="the local as your boss: a powder day joke to send to a workmate; the face first (pair with sick-day-run)",
-             line="POV: powder day.\nYou called in sick.", words=True, loop=True, track="comical", hit=(0, 3),
+             line="POV: powder day.\nYou called in sick.", words=True, loop=True, pops=True, track="comical", hit=(0, 3),
              end=LOCAL_END, end_beats=4, caption="He is not mad. He is just not surprised.",
              parts=[P("local", 9, 0.9, "So did your boss.", 3, punch=3)]),
         dict(name="sick-day-run", batch=6, idea="the same joke told by a cut: a real ski run first, then the boss (pair with sick-day)",
-             line="POV: powder day.\nYou called in sick.", words=True, loop=True, track="comical", hit=1,
+             line="POV: powder day.\nYou called in sick.", words=True, loop=True, pops=True, track="comical", hit=1,
              end=LOCAL_END, end_beats=4, caption="He is not mad. He is just not surprised.",
              parts=[P("ski-run", 3, 0.2), P("local", 6, 2.4, "So did your boss.", 0, punch=0)]),
         dict(name="last-run-local", batch=6, idea="the same stare under the skier's superstition",
-             line="When someone says\n'last run' out loud", words=True, loop=True, track="kidding", hit=(0, 2),
+             line="When someone says\n'last run' out loud", words=True, loop=True, pops=True, track="kidding", hit=(0, 2),
              end=LOCAL_END, end_beats=4, caption="Never say it. He heard you.",
              parts=[P("local", 8, 0.9, "He heard that.", 2, punch=2)]),
         dict(name="singles-local", batch=6, idea="the singles line joke, on the seat you got",
-             line="POV: you took\nthe singles line", words=True, loop=True, track="sun", hit=(0, 2),
+             line="POV: you took\nthe singles line", words=True, loop=True, pops=True, track="sun", hit=(0, 2),
              end=LOCAL_END, end_beats=4, caption="Every singles line has one.",
              parts=[P("local", 8, 0.9, "And got paired with him.", 2, punch=2)]),
         dict(name="yesterday", batch=6, idea="the line every local says, on the face that would say it",
-             line="Every chairlift\nhas this guy", words=True, loop=True, hit=(0, 3),
+             line="Every chairlift\nhas this guy", words=True, loop=True, pops=True, hit=(0, 3),
              end=LOCAL_END, end_beats=4, caption="It was better yesterday. It is always better yesterday.",
              parts=[P("local", 10, 0.9, "'Should've been here yesterday.'", 3, punch=3)]),
         dict(name="stash", batch=6, idea="no music: only the lift's own sound, and his head shake is the answer",
-             line="POV: you asked the local\nwhere the powder is", words=True, loop=True, track=None, hit=0,
+             line="POV: you asked the local\nwhere the powder is", words=True, loop=True, pops=True, track=None, hit=0,
              end=LOCAL_END, end_beats=4, caption="He will take it to the grave.",
              parts=[P("local", 10, 0.9, "No.", 6, punch=6)]),
     ],
@@ -491,12 +498,16 @@ def window(spec):
 def frames(spec, only=None):
     """The scene's frames as arrays, cropped to its window. only: a list of frame numbers to read (for --look)."""
     w, h, x, y, fps = window(spec)
+    cut = f"crop={w}:{h}:{x}:{y}"
+    if spec.get("width"):                   # a source its maker enlarged (a Vids export) is read at its own size
+        w, h = spec["width"], round(h * spec["width"] / w / 2) * 2
+        cut += f",scale={w}:{h}"
     n = round((spec["b"] - spec["a"]) * fps)
     step = 2 if fps > 45 else 1             # a 60 a second source gives every second picture
     for k in (only if only is not None else [0]):
         raw = subprocess.Popen([FF, "-loglevel", "error", "-ss", f"{max(0.0, spec['a'] + k * step / fps - 0.001):.4f}",
                                 "-i", str(spec["src"]), "-frames:v", "1" if only is not None else str(n),
-                                "-vf", f"crop={w}:{h}:{x}:{y}", "-fps_mode", "passthrough", "-f", "rawvideo",
+                                "-vf", cut, "-fps_mode", "passthrough", "-f", "rawvideo",
                                 "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
         i = 0
         while True:
@@ -686,28 +697,35 @@ def scene_file(brand, name):
     return SCENE_DIR / brand / f"{name}.mp4"
 
 
-def unmark(f, box):
-    """A frame with the bright marks on a dark strap painted out, inside the window box (x0, y0, x1, y1) of the
-    source. Why: the video model draws a goggle maker's logo on the strap when a head turns, though the picture it
-    started from has none, and another company's mark may not ride in a business's post. Only a bright patch with
-    dark right above and right below it is touched, so hair and sky beside the strap stay as they are. A logo half
-    hidden at the strap's end is not caught: name those frames in the scene's `mend`."""
+def unmark(f, box, shade=(0, 75), reach=48):
+    """A frame with a pale mark on a goggle strap painted out, inside the window box (x0, y0, x1, y1) of the frame.
+    Why: the video tool draws a goggle maker's logo on the strap when a head turns, though the picture it started
+    from has none, and another company's mark may not ride in a business's post. A pixel is part of the mark when
+    it is pale and has the strap's own shade (grey levels `shade`, no colour: not dark wood, not skin) within
+    `reach` rows both above and below it; so hair, sky or a window beside the strap are left alone, and they are
+    never painted over even where they touch the mark. Keep the window off the lens and off the brows: a short
+    highlight boxed in by the goggle frame would go too. Looked at frame by frame on the chairlift and the bar
+    clips, 2026-11-15."""
     import cv2
     x0, y0, x1, y1 = box
     part = np.ascontiguousarray(f[y0:y1, x0:x1])
     gray = cv2.cvtColor(part, cv2.COLOR_RGB2GRAY)
-    dark = gray < 75
-    n, lab, stats, _ = cv2.connectedComponentsWithStats((gray > 120).astype(np.uint8), connectivity=8)
+    spread = part.max(axis=2).astype(np.int16) - part.min(axis=2)
+    strap = ((gray >= shade[0]) & (gray < shade[1]) & (spread < 30)).astype(np.uint8)
+    line = np.ones((reach + 1, 1), np.uint8)
+    boxed = (cv2.dilate(strap, line, anchor=(0, reach)) > 0) & (cv2.dilate(strap, line, anchor=(0, 0)) > 0)
+    pale = (gray > 130) & (spread < 45)
+    n, lab, stats, _ = cv2.connectedComponentsWithStats((pale & boxed).astype(np.uint8), connectivity=8)
     mark = np.zeros(gray.shape, np.uint8)
     for k in range(1, n):
         x, y, w, h, area = stats[k]
-        if 30 < area < 8000 and y >= 7 and y + h + 7 <= gray.shape[0] and \
-                dark[y - 7:y - 2, x:x + w].mean() > 0.7 and dark[y + h + 2:y + h + 7, x:x + w].mean() > 0.7:
+        if 20 < area < 6000 and w <= 140 and h <= 70:
             mark[lab == k] = 1
     if not mark.any():
         return f
+    mark = cv2.dilate(mark, np.ones((5, 5), np.uint8)) & ~(pale & (mark == 0)).astype(np.uint8)
     out = f.copy()
-    out[y0:y1, x0:x1] = cv2.inpaint(part, cv2.dilate(mark, np.ones((9, 9), np.uint8)), 4, cv2.INPAINT_TELEA)
+    out[y0:y1, x0:x1] = cv2.inpaint(part, mark, 4, cv2.INPAINT_TELEA)
     return out
 
 
@@ -773,10 +791,7 @@ def cut_scenes(look=False, only=()):
                 rate = fps / (2 if fps > 45 else 1) * len(raw) / n
                 mid = mid or smoother()
                 if spec.get("paint"):
-                    raw = [unmark(f, spec["paint"]) for f in raw]
-                for i0, i1 in spec.get("mend", []):         # source frames i0 to i1, drawn again from the two around them
-                    for i in range(i0, i1 + 1):
-                        raw[i] = mid(raw[i0 - 1], raw[i1 + 1], (i - i0 + 1) / (i1 - i0 + 2))
+                    raw = [unmark(f, spec["paint"], spec.get("shade", (0, 75))) for f in raw]
                 if spec.get("reverse"):
                     raw.reverse()
                 seq = retime(raw, rate, FPS, mid) if abs(rate - FPS) > 0.5 else raw
@@ -816,7 +831,10 @@ def cut_scenes(look=False, only=()):
 
 def ending(brand, film, last_clip, last_t):
     """The owner's approved ending: the three real masks, cut out of the real studio photo, over the blurred last
-    scene. Returns a Still that pushes in slowly."""
+    scene, pushing in slowly. Returns a function: the picture at a second. pops=True: the three masks land one
+    after another in the first half second, each a fifth large and settling, because two cold readers of
+    2026-11-15 called the card "abrupt" and "static"; from then on it is the same card."""
+    import cv2
     from animatic import KIT, cut_out
     last = Image.fromarray(last_clip.at(last_t))
     if film.get("band"):                  # only the picture, not the white band, behind the masks
@@ -824,10 +842,35 @@ def ending(brand, film, last_clip, last_t):
     back = last.filter(ImageFilter.GaussianBlur(28))
     back = Image.blend(back, Image.new("RGB", (W, H), (0, 0, 0)), 0.45)
     masks = cut_out(KIT / "balaclava_3pack_hero.png").resize((1000, 1000), Image.LANCZOS)
-    back.paste(masks, ((W - 1000) // 2, 360), masks)
+    x0, y0 = (W - 1000) // 2, 360
+    whole = back.copy()
+    whole.paste(masks, (x0, y0), masks)
     path = FILM_DIR / brand / f"{film['name']}-end.png"
-    back.save(path)
-    return Still(path, 1.0, 1.05, 0.5, 0.42, 2.4)
+    whole.save(path)
+    still = Still(path, 1.0, 1.05, 0.5, 0.42, 2.4)
+    if not film.get("pops"):
+        return still.at
+    # the three masks as three pieces: the largest three patches of the cut-out, the top one first, then left to right
+    n, lab, stats, _ = cv2.connectedComponentsWithStats((np.asarray(masks)[..., 3] > 60).astype(np.uint8))
+    three = sorted(sorted(range(1, n), key=lambda k: -stats[k][4])[:3], key=lambda k: (stats[k][1] > 150, stats[k][0]))
+    pieces = [(masks.crop((x, y, x + w, y + h)), x0 + x, y0 + y) for x, y, w, h, _ in (stats[k] for k in three)]
+
+    def at(t):
+        if t >= POP * 2 + 0.16:
+            return still.at(t)
+        im = back.copy()
+        for i, (piece, x, y) in enumerate(pieces):
+            k = (t - POP * i) / 0.16
+            if k > 0:
+                z = 1 + 0.22 * (1 - ease(k))
+                big = piece.resize((round(piece.width * z), round(piece.height * z)), Image.LANCZOS)
+                im.paste(big, (x - (big.width - piece.width) // 2, y - (big.height - piece.height) // 2), big)
+        m = cv2.getRotationMatrix2D((W * 0.5, H * 0.42), 0, 1.0 + 0.05 * t / 2.4)      # the same slow push as the card
+        return cv2.warpAffine(np.asarray(im), m, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    return at
+
+
+POP = 0.2       # seconds between the three masks landing at the end of a film with pops=True
 
 
 def zoomed(pic, z, band):
@@ -912,13 +955,15 @@ def build(brand, film):
     top, bottom = film.get("end", END)
 
     def end(t, over):
-        k = ease(t / 0.12)
+        k = ease((t - (POP * 2 + 0.1 if film.get("pops") else 0)) / 0.12)     # the words wait for the third mask
         caption(over, top, 1400, size=84, alpha=k)
         caption(over, bottom, 1508, size=60, alpha=k)
         caption(over, "Link in bio", 1604, size=46, name="Inter-Regular.otf", alpha=k)
         tag(over, "Real product photo", y=1700)
-        return still.at(t)
+        return still(t)
     parts.append(((edge[-1] - edge[-2]) / FPS, end))
+    if film.get("pops"):
+        fx += [(edge[-2] / FPS + POP * i, "pop", 0.22) for i in range(3)]
     if nat and film.get("track", "spring") is None:      # no music: the last scene's own sound carries on under the masks
         nat.append((edge[-2] / FPS, nat[-1][1], 0.0, (edge[-1] - edge[-2]) / FPS))
     frame, starts, total = sequence(parts)
@@ -961,7 +1006,7 @@ def selftest():
                 bad.append(f"{f['name']}: {seconds:.1f} s long (4 to 20 wanted)")
             # a sound effect the rules will reach for must be on disk, or the film would be quietly missing it
             want = {name for _, name, _ in f.get("sfx", [])} | ({"whoosh"} if f.get("whoosh") else set()) | \
-                   ({"pop"} if any(p["say"] for p in f["parts"]) else set()) | \
+                   ({"pop"} if f.get("pops") or any(p["say"] for p in f["parts"]) else set()) | \
                    ({"boom"} if any(p["hold"] or p["punch"] is not None for p in f["parts"]) else set())
             bad += [f"{f['name']}: no sound effect named {name} in reels/sfx" for name in sorted(want - set(SFX))]
             bad += [f"{f['name']}: no scene named {p['scene']}" for p in f["parts"] if p["scene"] not in SCENES[brand]]
