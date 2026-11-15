@@ -255,7 +255,7 @@ face.addEventListener("change", () => { show(); step("face", "masks"); });
 // preview shows the sale with ?sale in the address; the published page ignores that. Delete this block, the
 // .sale line and its two styles once the sale is over.
 const SALE = { from: Date.UTC(2026, 10, 27, 5), to: Date.UTC(2026, 11, 1, 10),
-               3: { usd: 31.99, id: "" }, 5: { usd: 47.99, id: "" } };
+               3: { usd: 31.99, id: "44T4VC9QF9HDE" }, 5: { usd: 47.99, id: "W88NLHJMSYM2L" } };   // the owner's, 2026-11-15
 if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(location.search).has("sale")) ||
     (Date.now() >= SALE.from && Date.now() < SALE.to && SALE[3].id && SALE[5].id)) {
   for (const n of [3, 5]) {

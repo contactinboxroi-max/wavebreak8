@@ -3718,3 +3718,34 @@ said yes to it as shown.
   buyers: On the next screen, tap "Pay with Debit or Credit Card". What a US buyer sees was NOT read (PayPal
   shows different screens by country and device), so this is a lead on the 12 buy taps and 0 payments, not a
   finding. No page words were changed.
+
+## 2026-11-15, about 08:45 UTC: the mask page's two sale buttons are in the page, not deployed (the owner pasted both codes)
+
+- **The owner made both buttons** on the PayPal account the page already uses and pasted PayPal's form code for
+  each: 3 pack 44T4VC9QF9HDE, 5 pack W88NLHJMSYM2L (ids, not secrets). On the owner's question "no canceled
+  checkout URL?" Claude answered to set it to the mask page, https://wavebreak8.pages.dev/masks/, on both.
+- **Done by Claude:** the two ids are in the SALE block of `cloudflare/pages/public/masks/index.html` and in
+  `product data/own_page_masks.json`. Each link was opened once, logged out, nothing typed: PayPal showed $31.99
+  USD and $47.99 USD. Whether the return and cancel addresses were saved cannot be seen without a payment.
+- **Checked in the local preview at phone width:** with `?sale` the 3 pack's button and bar go to 44T4VC9QF9HDE
+  at $31.99, the 5 pack's to W88NLHJMSYM2L at $47.99, one mask is unchanged at $18.00. Without it the page shows
+  the usual prices and the usual three buttons, and is 7,994 pixels tall, the same as the live page read the same
+  minute (that read is one visit "from other" on the counter).
+- **NOT deployed.** The deploy waits for the owner's yes. It replaces the whole site, so it also carries the
+  necklace page's switched-off sale block; nothing a visitor sees changes on either page before 2026-11-27.
+- **Still held:** the necklace page's $24.99 button and switching the ad on.
+
+### What PayPal's first screen showed, 12 loads, same hour (a correction and a finding)
+- From the owner's computer in Israel, logged out, nothing typed: 8 loads showed "Pay with Debit or Credit Card"
+  under the log in box; 4 showed "Create an Account" in its place. By button: live 3 pack 1 of 3 loads, live 5
+  pack 0 of 1, one mask 0 of 1, necklace 3 of 4, new 3 pack 0 of 2, new 5 pack 0 of 1.
+- **Correction:** the entry above this one took the first 3 pack load for the button's fixed screen. It is not:
+  the same button showed the card button on its next two loads.
+- **Behind "Create an Account"** (tapped once on the necklace button, nothing typed, nothing sent): "Create a
+  PayPal account", an email box and "Continue to Payment". So a buyer who gets that screen is asked to open a
+  PayPal account, while both live pages say "No PayPal account needed. On the next screen, tap Pay with Debit or
+  Credit Card".
+- **Not known:** how often a US buyer gets that screen, and why the necklace button got it more often in four
+  loads (four loads prove nothing). It is still only a lead on the 12 buy taps and 0 payments.
+- **No page words were changed.** Calendar `paypal-first-screen` (2026-11-16): a US screenshot, and words for
+  that line that are true either way, for the owner's yes.
