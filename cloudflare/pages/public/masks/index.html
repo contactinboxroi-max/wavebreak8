@@ -90,7 +90,7 @@
     <h1>The Grumpy Old Man Ski Mask</h1>
     <p class="meta"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 259 buyer ratings &middot; More than 3,000 sold</p>
 
-    <p class="sale" id="sale" hidden>Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.</p>
+    <p class="sale" id="sale" hidden>Early Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.</p>
     <div class="packs">
       <label class="opt on"><input type="radio" name="pack" value="3" checked><b>3 Pack</b><span>$39.99</span></label>
       <label class="opt"><input type="radio" name="pack" value="5"><b>5 Pack</b><span>$59.99</span></label>
@@ -247,14 +247,16 @@ const show = () => {
 document.querySelectorAll(".opt input").forEach(r => r.addEventListener("change", () => { pick = r.value; show(); step("pick", "masks-" + pick); }));
 face.addEventListener("change", () => { show(); step("face", "masks"); });
 
-// BLACK FRIDAY 2026 (owner "Pages and 6 listings", 2026-11-15): 20% off the two packs from Friday November 27,
+// BLACK FRIDAY 2026 (owner "Pages and 6 listings", 2026-11-15): 20% off the two packs. It starts EARLY on this
+// page (owner "yes, monday", 2026-11-15: the mask ads bring visitors until 2026-11-18 and none are promised on
+// Black Friday itself), so the line says "Early Black Friday": from Monday November 16,
 // 00:00 US Eastern, to Tuesday December 1, 10:00 UTC, which is past the end of Monday in every US time zone
 // and after the eBay prices have gone back. PayPal holds each price in its button, so each sale price needs a
 // button of its own, made by the owner, with the return address thanks.html?p=3s or ?p=5s: while either id
 // below is empty nothing changes. Outside the dates, and without JavaScript, this is the usual page. A local
 // preview shows the sale with ?sale in the address; the published page ignores that. Delete this block, the
 // .sale line and its two styles once the sale is over.
-const SALE = { from: Date.UTC(2026, 10, 27, 5), to: Date.UTC(2026, 11, 1, 10),
+const SALE = { from: Date.UTC(2026, 10, 16, 5), to: Date.UTC(2026, 11, 1, 10),
                3: { usd: 31.99, id: "44T4VC9QF9HDE" }, 5: { usd: 47.99, id: "W88NLHJMSYM2L" } };   // the owner's, 2026-11-15
 if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(location.search).has("sale")) ||
     (Date.now() >= SALE.from && Date.now() < SALE.to && SALE[3].id && SALE[5].id)) {
