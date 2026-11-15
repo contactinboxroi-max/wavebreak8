@@ -3635,7 +3635,7 @@ said yes to it as shown.
   deployed). Until then "20% off" and "$31.99" are not true of the page and the ad stays off. Calendar
   `black-friday-ad` (2026-11-25).
 
-## 2026-11-15, 08:24 UTC: the Black Friday ad is built PAUSED (owner: "Yes, build paused")
+## 2026-11-15, 08:21 UTC: the Black Friday ad is built PAUSED (owner: "Yes, build paused")
 
 - **Shown:** the headline, the words, $35.00 for the whole run, the dates, the people, the Sales goal and that it
   is untested, what the ad has to earn, that the 3 pack does not pass the ad margin rule, and that the yes also
@@ -3653,7 +3653,7 @@ said yes to it as shown.
   campaign. One campaign, one ad set and one ad exist: read back.
 - **Read back from Meta:** the campaign is PAUSED on the Sales goal; the ad set is PAUSED, 110.70 shekels for the
   whole run and no daily budget, tuned to the buy tap on tracker 1117156737882380, 2026-11-27 05:00 UTC to
-  2026-12-01 05:00 UTC, US men 35 to 64; the ad is PAUSED (Meta showed it as still being processed), and its
+  2026-12-01 05:00 UTC, US men 35 to 64; the ad is PAUSED (made 08:21:25 UTC by Meta's own stamp; at 08:22 UTC Meta showed it as waiting for review, so the review runs while it is paused, not only after it is switched on as the owner was told), and its
   headline, words, button link and video are letter for letter the draft's.
 - **Meta took the Sales goal at build time.** Whether it then finds people and spends is still not known: that
   shows only once the ad runs.
