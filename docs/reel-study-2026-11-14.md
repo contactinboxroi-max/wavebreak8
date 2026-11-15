@@ -199,6 +199,8 @@ on, a real person reading the card.
 
 ## The shot list, if one sample of each is ever bought (the owner's call)
 
+**Owner, 2026-11-15: "No samples".** Nothing is bought; this list stays unused unless that changes.
+
 Each list copies the beats of the most seen ads in that crowd. Twenty minutes with a phone, held upright, in
 daylight, two takes of each, no talking needed. Claude cuts the clips with `brand/reels/studio.py`.
 

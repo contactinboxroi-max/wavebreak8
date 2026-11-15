@@ -69,6 +69,15 @@ income that lasts needs three things at once: **free visitors** from posts peopl
 - A buy bar that stays at the bottom of the phone screen while the visitor scrolls.
 - Measure: of 100 ad visitors, how many reach the buy button. Today about 2. Target 40.
 - Each page change is its own yes. The necklace page waits until after its 2026-11-16 read.
+- **Drafted 2026-11-15, not live:** `brand/drafts/old-man-winter/index.html`, shown beside the live page in
+  `docs/mask-first-screen-draft-2026-11-15.jpg`. A correction to the line above: the live page already had a
+  bar fixed to the bottom, but its button only scrolled down to the offer (9 taps from about 580 ad visits on
+  2026-11-14 and 15). In the draft the bar's button buys the picked pack. One Mask at $18.00 is now on the
+  first screen too; before, a visitor saw only "3 pack $39.99" until the very end of the page.
+- **The gauge changes with it.** With the button on the first screen, "reached the buy button" is every
+  visit, so the page stops counting it (the counter's store takes 1,000 writes a day). After a publish the
+  gauge is buy taps for each 100 ad visitors: 3 of 122 on 2026-11-13, 0 of 399 on 2026-11-14, 0 of 180 on
+  2026-11-15 at about 07:05 UTC.
 
 **Part 2. Stop paying for clickers.** The next ad for an own page is built on the Sales goal, tuned to the buy
 tap first (there are no purchases yet for Meta to learn from) and to the purchase once a few exist. Same

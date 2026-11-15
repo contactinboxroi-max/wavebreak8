@@ -3503,3 +3503,13 @@ said yes to it as shown.
   Dad. Suggested: "The words are already written, and signed Love, Dad."
 - Chrome was switched from @oldmanwinterco to @signedlovedad in Instagram's own switcher, no password typed.
   The account showed 4 posts and 0 followers after the post. No money was spent.
+
+## 2026-11-15: no samples for filming (owner: "No samples")
+
+- **Asked** at the end of the second study pass (docs/reel-study-2026-11-14.md): "Buy one sample of each product
+  so real footage can be filmed?", with the choices "Mask sample only" and "No samples".
+- **Answer, about 07:00 UTC:** "No samples". Nothing is bought. The shot list stays in the study file unused.
+- **What follows from it:** no third rebuild of the Reels (two rebuilds on the same stills and AI-made clips did
+  not move the readers' scores). The two posted Reels are read on 2026-11-18 as planned. Work moved to the part
+  of the plan that needs no footage: the mask page's first screen (draft, not live:
+  `brand/drafts/old-man-winter/index.html`, picture `docs/mask-first-screen-draft-2026-11-15.jpg`).

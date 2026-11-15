@@ -77,6 +77,13 @@ Read `docs/product-hunt-2026-11-14.md`.
   `brand/reels/signed-love-dad/read-it-out-loud.mp4`, neither posted). Twelve fresh readers scored whole films:
   masks about 5 of 10, necklace 3 to 4, and two rebuilds did not move the scores. The ceiling is the footage.
   A shot list for real footage is in the study file; buying samples is the owner's call.
+- **2026-11-15: the owner answered "No samples".** No third rebuild of the Reels. The mask page's first screen
+  was drafted instead (plan Part 1): `brand/drafts/old-man-winter/index.html`, NOT live, with a before and after
+  picture in `docs/mask-first-screen-draft-2026-11-15.jpg`. The offer (pack picture, picker, button, refund line)
+  opens the page, the story follows word for word, and the bottom bar buys the picked pack once the main button
+  is out of sight. It waits for the owner's yes; publishing is one file copied over
+  `cloudflare/pages/public/masks/index.html` and a deploy. The page no longer sends the "offer" count, so after a
+  publish the gauge is buy taps for each 100 ad visitors (0 of 180 on 2026-11-15 at about 07:05 UTC).
 - **One leftover in the old research:** the To My Son cross necklace (card 22ee1362, voided 2026-10-19 only for
   the daily cap).
 
