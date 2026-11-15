@@ -3601,3 +3601,36 @@ said yes to it as shown.
 - **Nothing changed on eBay today.** The cuts run with the daily routine on 2026-11-27, about 08:49 UTC.
 - **Still waiting on the owner:** the three PayPal buttons, a yes on each page before it is deployed, and whether
   a Black Friday ad is wanted.
+
+## 2026-11-15: a Black Friday ad is drafted, not built (owner: "Draft one, paused")
+
+- **Asked:** "Do you want a paid Black Friday ad for the pages?", with "No ad" (Claude's pick: no paid ad until one
+  real payment has come through the pages; 12 buy taps and 0 payments since 2026-11-12, Meta $171.46 this month
+  with 0 sales) and "Draft one, paused".
+- **Answer:** "Draft one, paused". Read as: write the ad, show it, and build it PAUSED only on the yes to what is
+  shown. Nothing was built in Ads Manager on this answer and no money can be spent.
+- **Read first, 2026-11-15:** the three mask ads so far, in shekels: the film 65.55 for 377 link clicks (0.174 a
+  click), the three faces still 57.30 for 194 (0.295), the 7 reasons still 56.54 for 100 (0.565). 671 clicks,
+  179.39 shekels, 0 payments.
+- **The draft** (`reels/ads/balaclava-3pack/meta_spec_black_friday.json`): one ad, the approved film, the cheapest
+  click of the three, with new words and no new picture.
+  - Headline: "Black Friday: 20% Off Old Man Ski Masks".
+  - Words: "Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30." / "Pull it on. Say
+    nothing. Count the double takes." / "Three old man faces in the pack: one for you, two for your crew. 3 pack
+    $31.99 (usually $39.99), free US shipping, 30 day full refund."
+  - Money: $35.00 for the whole run (110.70 shekels), the charter's stop figure, as a whole-run budget so it
+    cannot spend past it.
+  - Dates: 2026-11-27 05:00 UTC to 2026-12-01 05:00 UTC, inside the page's sale.
+  - People: US men 35 to 64, as the film's first run.
+  - Goal: Sales, tuned to the buy tap, in place of Traffic (the income plan's Part 2). NOT TESTED: no ad of ours
+    has been built this way, and Meta may refuse it or spend little.
+- **What it has to earn:** at the sale price a 3 pack keeps about $13.53 and a 5 pack about $21.17 (estimates,
+  no real payment read yet), so $35.00 is paid back by 3 three packs or 2 five packs. The 3 pack does not pass
+  the ad margin rule ($24.43 and 2.57 times at its usual price; less at the sale price).
+- **Built for it:** `meta_ad.py build` now reads a spec's own goal, tracker event and whole-run budget; a spec
+  that names none builds exactly as before (two new self-test lines).
+- **Before a build:** the owner's yes to the words, the $35.00 and the dates, which is also the yes to add this
+  ad to the META_AD dial in the charter.
+- **Before it is switched on:** the mask page must show the sale (the owner's two PayPal buttons, the page
+  deployed). Until then "20% off" and "$31.99" are not true of the page and the ad stays off. Calendar
+  `black-friday-ad` (2026-11-25).

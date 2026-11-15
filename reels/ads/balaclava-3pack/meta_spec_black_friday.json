@@ -1,0 +1,56 @@
+{
+ "campaign": "Mask page, Black Friday 2026-11",
+ "_note": "DRAFT, NOT BUILT. Owner, 2026-11-15: \"Draft one, paused\" (docs/owner-decisions.md), after Claude advised no paid ad until one real payment has come through the pages. One ad: the approved film, which had the cheapest click of the three mask ads (read 2026-11-15: 0.174 shekels a click against 0.295 and 0.565), with Black Friday words. BEFORE `python meta_ad.py build` on this file: the owner's yes to these words, this budget and these dates, and the META_AD dial must name this campaign (a charter change, the owner's yes). BEFORE THE OWNER SWITCHES IT ON: the mask page must show the sale (the owner's two PayPal buttons in the page's SALE block, the page deployed): until then the words '20% off' and '$31.99' are not true of the page, and the ad must stay off.",
+ "link": "https://wavebreak8.pages.dev/masks/?src=meta-film",
+ "_linkNote": "The page and its counter know three ad sources (meta-film, meta-still1, meta-still2). The first film ad ends 2026-11-18, so from 2026-11-27 to 2026-12-01 every meta-film visit is this ad's, and neither the page nor the counter has to change.",
+ "margin_key": "funny-face-balaclava-3pack",
+ "page_id": "995117643693711",
+ "instagram_user_id": "17841445624740969",
+ "title": "Black Friday: 20% Off Old Man Ski Masks",
+ "message": "Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.\n\nPull it on. Say nothing. Count the double takes.\n\nThree old man faces in the pack: one for you, two for your crew. 3 pack $31.99 (usually $39.99), free US shipping, 30 day full refund.",
+ "objective": "OUTCOME_SALES",
+ "optimization_goal": "OFFSITE_CONVERSIONS",
+ "promoted_object": {
+  "pixel_id": "1117156737882380",
+  "custom_event_type": "INITIATE_CHECKOUT"
+ },
+ "_goalNote": "The Sales goal, tuned to the buy tap (the page sends InitiateCheckout to the tracker on every buy button tap): docs/instagram-income-plan-2026-11-14.md, Part 2. The three ads before it ran on the Traffic goal: 671 link clicks for 179.39 shekels by 2026-11-15, and 0 payments. NOT TESTED: no ad of ours has been built on this goal, so Meta may refuse it (too few buy taps seen by the tracker) or spend little. To go back to Traffic, delete objective, optimization_goal and promoted_object: that needs the owner's word, because it is a different ad from the one shown.",
+ "lifetime_budget": 11070,
+ "_budgetNote": "11070 agorot (110.70 shekels, $35.00 at 3.1629 shekels to the dollar, product data/outside_spend.json) for the whole run, not a day: the charter's stop rule for one ad set with no sale is $35, and a whole-run budget cannot spend past it. About $8.75 a day over 4 days.",
+ "targeting": {
+  "geo_locations": {
+   "countries": [
+    "US"
+   ],
+   "location_types": [
+    "home",
+    "recent"
+   ]
+  },
+  "age_min": 35,
+  "age_max": 64,
+  "genders": [
+   1
+  ],
+  "targeting_automation": {
+   "advantage_audience": 0
+  }
+ },
+ "_targetingNote": "US men 35 to 64, the same people as the film's first run (204 of its 377 clicks came from men 55 to 64).",
+ "start_time": "2026-11-27T05:00:00+00:00",
+ "end_time": "2026-12-01T05:00:00+00:00",
+ "_datesNote": "Friday 2026-11-27 00:00 US Eastern to Tuesday 2026-12-01 00:00 US Eastern: four days, inside the page's sale (which ends 2026-12-01 10:00 UTC), so the ad never runs while the page shows the usual price. Meta reviews an ad after it is switched on: the owner switches it on by Thursday 2026-11-26 and it waits for its start time.",
+ "opt_out_from_creative": "2686157908533455",
+ "_stopRule": "The budget itself is the stop: 110.70 shekels in all. Stop at once on any PayPal notice about a business account or a limit. A sale is read from PayPal's notices to the owner and from the tracker's purchase count (masks/thanks.html, ?p=3s and ?p=5s).",
+ "_margin": "The 3 pack does not pass the ad margin rule at its usual price ($24.43 between price and landed cost on eBay, rule $25; 2.57 times, rule 3) and is further from it at the sale price. On the page at the sale price a 3 pack keeps about $13.53 and a 5 pack about $21.17 (Claude's estimates, product data/own_page_masks.json, not from a real payment). So $35.00 of ads is paid back by 3 three packs ($40.59) or 2 five packs ($42.34). The mask ads so far: 0 payments.",
+ "ads": [
+  {
+   "name": "Film, Black Friday",
+   "video": "reels/ads/balaclava-3pack/balaclava-3pack-film.mp4",
+   "video_id": "4693767544192891",
+   "image_hash": "b904635bfde0129f4be13e93e6169d16",
+   "cta": "SHOP_NOW",
+   "_kind": "the approved film (owner \"It's perfect\", 2026-11-12), already uploaded for the first run: the same video and thumbnail, new words. No price is in the picture. AI-made: the owner ticks Meta's AI label. Its ending shows the cigarette face; Meta let the first run through."
+  }
+ ]
+}

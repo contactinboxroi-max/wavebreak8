@@ -2444,6 +2444,16 @@
    "then": "After the daily operator: python verify.py in sync at the old prices (39.49, 34.99, 39.49, 39.99, 31.59, 24.49); if one did not go back, python price_set.py <key> <old> --sale black-friday-2026 --commit under its restore card, the same day. Read orders and page buy taps for 2026-11-27 to 2026-11-30 against the four days before, and tell the owner in plain words. Then delete the SALE block and its styles from both pages and the 3s and 5s keys from masks/thanks.html, and deploy on the owner's yes.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "black-friday-ad",
+   "due": "2026-11-25",
+   "goal": "profit",
+   "what": "Black Friday ad for the mask page: drafted 2026-11-15, not built. If the owner said yes, check it may be switched on; then read it each day of the sale",
+   "why": "Owner 'Draft one, paused', 2026-11-15 (docs/owner-decisions.md), after Claude advised no paid ad until one real payment has come through the pages. The draft is reels/ads/balaclava-3pack/meta_spec_black_friday.json: the approved film with Black Friday words, $35.00 for the whole run, 2026-11-27 05:00 UTC to 2026-12-01 05:00 UTC, on the Sales goal tuned to the buy tap. Its words say 20% off and $31.99, which are true only once the mask page shows the sale.",
+   "then": "If the file has no campaign_id, the owner has not yet said yes to the words, budget, dates and the META_AD dial change: ask once more, and without a yes leave it. If it is built: (1) by 2026-11-25 open wavebreak8.pages.dev/masks and confirm the SALE block has both PayPal button ids and is deployed; if not, tell the owner the ad must stay off, because its words would not be true of the page; (2) the owner switches it on by Thursday 2026-11-26 and ticks Meta's AI label; (3) from 2026-11-27 to 2026-12-01, each day: python meta_ad.py read <campaign_id> and python meta_ad.py stop-check on the file, and ask the owner for any PayPal notice; (4) on 2026-12-01 report spend, buy taps and payments in plain words.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

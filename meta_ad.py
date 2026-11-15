@@ -156,12 +156,19 @@ def build(spec_path):
     "ads": [{"name", "video", "thumb_second"} or {"name", "image"}, each may carry its own "message", "cta",
     "link" and "title"]}. An ad's own "link" lets a page tell its ads apart (?src=...); "margin_key" names the
     listing the margin rule is printed for when the link is a page of ours and holds no eBay item id.
-    An "image" ad is a still picture ad (owner "Yes, build them", 2026-11-09). Writes the ids back as it goes."""
+    An "image" ad is a still picture ad (owner "Yes, build them", 2026-11-09). Writes the ids back as it goes.
+    Optional, for an own page that reports to Meta's tracker (docs/instagram-income-plan-2026-11-14.md, Part 2):
+    "objective" (default OUTCOME_TRAFFIC), "optimization_goal" (default LINK_CLICKS) and "promoted_object"
+    (the tracker and the event to tune for); "lifetime_budget" in place of "daily_budget", so the whole run
+    cannot spend past one figure."""
     s = json.loads(Path(spec_path).read_text())
     margin(s.get("margin_key") or s["link"])
+    money = {k: s[k] for k in ("daily_budget", "lifetime_budget") if k in s}
+    goal = {"optimization_goal": s.get("optimization_goal", "LINK_CLICKS"),
+            **({"promoted_object": s["promoted_object"]} if "promoted_object" in s else {})}
     dof = get(s["opt_out_from_creative"], fields="degrees_of_freedom_spec")["degrees_of_freedom_spec"]
     if not s.get("campaign_id"):
-        s["campaign_id"] = post(f"{act()}/campaigns", name=s["campaign"], objective="OUTCOME_TRAFFIC", status="PAUSED",
+        s["campaign_id"] = post(f"{act()}/campaigns", name=s["campaign"], objective=s.get("objective", "OUTCOME_TRAFFIC"), status="PAUSED",
                                 special_ad_categories=[], buying_type="AUCTION",
                                 is_adset_budget_sharing_enabled="false")["id"]
         Path(spec_path).write_text(json.dumps(s, indent=1) + "\n")
@@ -170,8 +177,8 @@ def build(spec_path):
             continue
         if not a.get("adset_id"):
             a["adset_id"] = post(f"{act()}/adsets", name=a["name"], campaign_id=s["campaign_id"],
-                                 daily_budget=s["daily_budget"], billing_event="IMPRESSIONS",
-                                 optimization_goal="LINK_CLICKS", bid_strategy="LOWEST_COST_WITHOUT_CAP",
+                                 **money, billing_event="IMPRESSIONS",
+                                 **goal, bid_strategy="LOWEST_COST_WITHOUT_CAP",
                                  destination_type="WEBSITE", targeting=s["targeting"], start_time=s["start_time"],
                                  end_time=s["end_time"], status="PAUSED")["id"]
             # saved at once: a build that stopped at the thumbnail (2026-11-13, no ffmpeg) left this id unsaved,
@@ -334,17 +341,19 @@ def selftest():
             "opt_out_from_creative": "cr0",
             "ads": [{"name": "video ad", "video": "v.mp4"},
                     {"name": "still ad", "image": "s.jpg", "link": "https://x.pages.dev/p/?src=meta-still1", "title": "own title"}]}
-    with tempfile.TemporaryDirectory() as td:
-        sp = Path(td) / "spec.json"
-        sp.write_text(json.dumps(spec))
-        with um.patch.object(me, "post", fake_post), um.patch.object(me, "act", lambda: "act_1"), \
-                um.patch.object(me, "get", lambda path, **p: {"degrees_of_freedom_spec": {}}), \
-                um.patch.object(me, "upload_video", lambda path, name: "vid1"), \
-                um.patch.object(me, "upload_image", lambda path: "hash1"), \
-                um.patch.object(me, "frame", lambda *a: None), um.patch.object(me, "status", lambda *a: None):
-            quiet(build, sp)
-        built = json.loads(sp.read_text())
-    made = [(path.split("/")[-1], p.get("status")) for path, p in posts if path.split("/")[-1] in ("campaigns", "adsets", "ads")]
+    def run_build(spec):
+        with tempfile.TemporaryDirectory() as td:
+            sp = Path(td) / "spec.json"
+            sp.write_text(json.dumps(spec))
+            with um.patch.object(me, "post", fake_post), um.patch.object(me, "act", lambda: "act_1"), \
+                    um.patch.object(me, "get", lambda path, **p: {"degrees_of_freedom_spec": {}}), \
+                    um.patch.object(me, "upload_video", lambda path, name: "vid1"), \
+                    um.patch.object(me, "upload_image", lambda path: "hash1"), \
+                    um.patch.object(me, "frame", lambda *a: None), um.patch.object(me, "status", lambda *a: None):
+                quiet(build, sp)
+            return json.loads(sp.read_text())
+    built = run_build(spec)
+    made =[(path.split("/")[-1], p.get("status")) for path, p in posts if path.split("/")[-1] in ("campaigns", "adsets", "ads")]
     want("a build makes 1 campaign, 2 ad sets and 2 ads, each PAUSED",
          sorted(made) == sorted([("campaigns", "PAUSED")] + [("adsets", "PAUSED")] * 2 + [("ads", "PAUSED")] * 2))
     want("no call in a build carries any status but PAUSED", {p["status"] for _, p in posts if "status" in p} == {"PAUSED"})
@@ -358,6 +367,21 @@ def selftest():
          vd["call_to_action"]["value"]["link"] == "https://www.ebay.com/itm/1" and vd["title"] == "t")
     want("an ad's own link and title go into its picture, its button and nowhere else",
          ld["link"] == ld["call_to_action"]["value"]["link"] == "https://x.pages.dev/p/?src=meta-still1" and ld["name"] == "own title")
+    want("a spec that names no goal builds on Traffic, tuned to link clicks, on a daily budget, as every ad before it",
+         next(p for path, p in posts if path.endswith("campaigns"))["objective"] == "OUTCOME_TRAFFIC"
+         and all(p["optimization_goal"] == "LINK_CLICKS" and "promoted_object" not in p and "lifetime_budget" not in p
+                 for path, p in posts if path.endswith("adsets")))
+    posts.clear()
+    tuned = {"pixel_id": "px", "custom_event_type": "INITIATE_CHECKOUT"}
+    run_build({**{k: v for k, v in spec.items() if k != "daily_budget"}, "objective": "OUTCOME_SALES",
+               "optimization_goal": "OFFSITE_CONVERSIONS", "promoted_object": tuned, "lifetime_budget": 11070,
+               "ads": [{"name": "video ad", "video": "v.mp4"}]})
+    sets = [p for path, p in posts if path.endswith("adsets")]
+    want("a spec's own goal, tracker event and whole-run budget reach Meta as written, still PAUSED",
+         next(p for path, p in posts if path.endswith("campaigns"))["objective"] == "OUTCOME_SALES"
+         and len(sets) == 1 and sets[0]["optimization_goal"] == "OFFSITE_CONVERSIONS" and sets[0]["promoted_object"] == tuned
+         and sets[0]["lifetime_budget"] == 11070 and "daily_budget" not in sets[0]
+         and {p["status"] for _, p in posts if "status" in p} == {"PAUSED"})
 
     # move_budget(): the one move approved in advance, and only inside its conditions.
     def move(a_spend, a_clicks, b_spend, b_clicks, commit=False, allowed=(True, "card", {"id": "c1"})):
