@@ -3696,3 +3696,25 @@ said yes to it as shown.
 - **What Black Friday is, as things stand:** six eBay listings 15% lower for four days, with no badge. The page
   sale and the ad happen only if the owner lifts the hold and the sale buttons are in both pages by about
   2026-11-25.
+
+## 2026-11-15, about 08:36 UTC: the mask page's two sale buttons go ahead (owner: "It's going to take a couple days so in the meantime let's get the buttons down for the mask page")
+
+- **Read as:** the registration takes a couple of days, so the owner makes the two Black Friday buttons for the
+  mask page now, on the PayPal account the page already uses. NOT read as taking the live buy buttons off the
+  page; the owner was told this reading in the answer, so a different meaning can be said.
+- **The hold is lifted for the mask page's buttons only.** Still held: the necklace page's $24.99 button (the
+  owner named the mask page), and switching the ad on.
+- **Steps given to the owner,** as on 2026-11-12 (the older "Buy Now" tile at paypal.com/buttons, or a copy of a
+  saved button): 3 pack $31.99 USD, return address https://wavebreak8.pages.dev/masks/thanks.html?p=3s; 5 pack
+  $47.99 USD, return address https://wavebreak8.pages.dev/masks/thanks.html?p=5s; no tax, shipping 0, the
+  buyer's shipping address asked for; the three live buttons left alone; stop at any ask for a business account
+  or any terms. The owner pastes each button's code.
+- **Then, Claude's:** the ids into the page's SALE block and `product data/own_page_masks.json`, each PayPal
+  link opened read-only to check its price, a preview, and a deploy only on the owner's yes.
+- **Seen on the way, 2026-11-15 08:36 UTC, from the owner's computer in Israel, logged out, nothing typed:** the
+  live 3 pack button (DLNY5JRL22NKE) opens PayPal on "$39.99 USD", "Log in to your PayPal account", an email
+  box, "Log in with Passkey" and "Create an Account". No "Pay with Debit or Credit Card" button was on that
+  first screen. On 2026-11-12 the same kind of read showed that button for the necklace. The mask page tells
+  buyers: On the next screen, tap "Pay with Debit or Credit Card". What a US buyer sees was NOT read (PayPal
+  shows different screens by country and device), so this is a lead on the 12 buy taps and 0 payments, not a
+  finding. No page words were changed.
