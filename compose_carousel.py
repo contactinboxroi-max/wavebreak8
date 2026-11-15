@@ -405,6 +405,10 @@ def deploy():
     import shutil
 
     import requests
+    from dotenv import load_dotenv
+    # wrangler needs the site's key in the environment. The Windows box keeps it in .env; real env vars (cloud)
+    # win. Without this a deploy from that box stopped at once with "auth missing api token" (2026-11-15).
+    load_dotenv(HERE / ".env")
     # On Windows npx is npx.cmd, which subprocess only finds by its full path (2026-11-14: a deploy from
     # the owner's computer died with FileNotFoundError before wrangler ran).
     subprocess.run([shutil.which("npx") or "npx", "--yes", "wrangler", "pages", "deploy", "public", "--project-name", "wavebreak8",

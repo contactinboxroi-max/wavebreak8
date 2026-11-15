@@ -3513,3 +3513,24 @@ said yes to it as shown.
   not move the readers' scores). The two posted Reels are read on 2026-11-18 as planned. Work moved to the part
   of the plan that needs no footage: the mask page's first screen (draft, not live:
   `brand/drafts/old-man-winter/index.html`, picture `docs/mask-first-screen-draft-2026-11-15.jpg`).
+
+## 2026-11-15: the mask page opens on the offer (owner: "Yes")
+
+- **Shown first:** a picture of the live first screen beside the draft (`docs/mask-first-screen-draft-2026-11-15.jpg`),
+  then, on the owner's "What's the difference", the three changes in a table: the first screen, where the buy
+  button is, and what the bottom bar does; and that One Mask at $18.00 now shows on the first screen.
+- **Answer:** "Yes". Read as the yes to publish that draft, which the message before had said it was waiting for.
+- **Done, Sun, 15 Nov 2026 07:42:43 UTC, deployment 843dcc7d:** `cloudflare/pages/public/masks/index.html` now opens on the picture of
+  the pack, the pack picker, the main button and the refund line. The "7 reasons" story follows word for word
+  (checked line by line against the old file). The bar fixed to the bottom shows once the main button is out
+  of sight and goes straight to PayPal for the picked pack. Same prices, same three PayPal buttons, same pictures.
+- **One number changed on the publish day re-read:** the supplier's rating count, 256 to 259 (AliExpress read
+  2026-11-15 06:36 UTC; still 4.6 and 3000+ sold). Not re-read: our own "19 positive eBay ratings of 21".
+- **Left as it was, still the owner's call:** the Christmas line says December 2. The store's rule read live off
+  the 3 pack's eBay listing gave December 5 that morning, so the page errs early.
+- **Checked on the live page at phone width:** the button is on the first screen, every picture loads, no errors,
+  Meta's tracker runs. The buy button was not tapped. One visit "from other" at about 07:50 UTC is this check.
+- **To undo:** `git revert` this commit and deploy; the old page comes back as it was.
+- **How it is read:** the page no longer sends "offer" (the button coming into view), which would now be every
+  visit. The gauge is buy taps for each 100 ad visitors. Before, on 2026-11-15 up to 07:51 UTC: 188 ad visits,
+  11 saw the button, 5 tapped the bar, 0 buy taps. 2026-11-14: 399 ad visits, 0 buy taps. 2026-11-13: 122 and 3.
