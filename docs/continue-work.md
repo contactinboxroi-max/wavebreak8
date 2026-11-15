@@ -11,6 +11,14 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-15: a Black Friday sale is built and waits for the owner
+Read `docs/owner-decisions.md`, "2026-11-15: a Black Friday sale". Friday 2026-11-27 to Monday 2026-11-30: the
+mask page's packs 20% off, the necklace page $24.99, six eBay listings 15% lower (a plain lower price: eBay's sale
+badge and coupons need a paid Store plan). Nothing is live. Six PRICING cards for 2026-11-27 are proposed, not
+approved. Both pages carry a dated sale block that does nothing until the owner's three PayPal buttons exist and
+their ids are filled in. The steps are in the calendar under `black-friday-`: the restore cards (2026-11-17), the
+buttons (2026-11-20), the start check (2026-11-27), the end check (2026-12-01).
+
 ## Added 2026-11-14: a product hunt Mark's way, and a free trial the owner is weighing
 Read `docs/product-hunt-2026-11-14.md`.
 - **Found:** two products with advertisers behind them and a supplier cost that clears $30 and 3 times: a rolling

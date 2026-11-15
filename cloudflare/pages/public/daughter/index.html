@@ -45,6 +45,7 @@
   .card img { width: 100%; display: block; margin: 0 0 14px; border-radius: 4px; }
   .price { font-size: 38px; line-height: 1.1; color: var(--deep); margin: 0 0 2px; }
   .price small { font-family: Arial, Helvetica, sans-serif; font-size: 15px; color: var(--soft); }
+  .price s { font-size: 22px; color: var(--soft); }
   .was { font-size: 15px; color: var(--soft); margin: 0 0 12px; }
   .buy { display: block; background: var(--deep); color: #fff; border-radius: 6px; padding: 17px 10px; font-size: 15px; font-weight: bold; letter-spacing: 1.2px; text-align: center; text-decoration: none; margin-top: 6px; }
   .fine { font-size: 14px; color: var(--soft); margin: 14px 0 0; }
@@ -166,16 +167,16 @@
 
     <div class="card">
       <img src="img/pendant.jpg" alt="The love knot pendant held between two fingers">
-      <p class="price">$29.99 <small>free US shipping</small></p>
-      <p class="was">Our eBay price: <s>$34.99</s>. Save $5.00 on this page.</p>
+      <p class="price" id="price">$29.99 <small>free US shipping</small></p>
+      <p class="was" id="was">Our eBay price: <s>$34.99</s>. Save $5.00 on this page.</p>
       <a class="buy" id="buy1" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=QBEPSQ5T5VGVN">BUY IT FOR HER, $29.99 &rarr;</a>
       <ol class="next"><li>Tap the button</li><li>Pay with PayPal or a card</li><li>It comes to your door</li></ol>
       <p class="fine"><b>No PayPal account needed.</b> On the next screen, tap &ldquo;Pay with Debit or Credit Card&rdquo;.</p>
       <p class="fine"><b>30 day full refund. We pay return shipping.</b></p>
       <p class="fine"><b>Fastest delivery so far: 7 days.</b> Please allow up to 17 days.</p>
       <p class="fine">The necklace, the black message card and the gift box. Free US shipping. She loves it, or your money back.</p>
-      <p class="fine">Same necklace, same shop. On eBay we pay eBay a fee on every sale. Here we do not pay that fee, so you pay $5.00 less.</p>
-      <p class="fine">For comparison: a US gift store sold a love knot necklace on a To My Daughter card, signed Love, Dad, for $59.95 with free shipping on November 13, 2026. Theirs ships from Florida and is white gold finish over stainless steel. Ours is $29.99.</p>
+      <p class="fine" id="ebayfee">Same necklace, same shop. On eBay we pay eBay a fee on every sale. Here we do not pay that fee, so you pay $5.00 less.</p>
+      <p class="fine">For comparison: a US gift store sold a love knot necklace on a To My Daughter card, signed Love, Dad, for $59.95 with free shipping on November 13, 2026. Theirs ships from Florida and is white gold finish over stainless steel. <span id="ours">Ours is $29.99.</span></p>
     </div>
     <details class="fine"><summary>About the ratings</summary><p class="fine">361 buyer ratings of this necklace on 7 other sellers' listings, found by a picture search on November 13, 2026: the same love knot pendant and the same stated metal, on cards with other words. 307 of the 361 gave 5 stars and 9 gave 1 star. This necklace is new in our shop and has no reviews of its own yet. The 100 reviews in the article are a different set: reviews of 13 necklaces sold as a gift for a daughter.</p></details>
   </section>
@@ -186,7 +187,7 @@
 </footer>
 
 <div class="stick">
-  <div class="p"><b>$29.99</b>our eBay price <s>$34.99</s></div>
+  <div class="p" id="barp"><b>$29.99</b>our eBay price <s>$34.99</s></div>
   <a class="buy" id="buy2" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=QBEPSQ5T5VGVN">BUY IT FOR HER &rarr;</a>
 </div>
 
@@ -207,6 +208,25 @@ if ("IntersectionObserver" in window) new IntersectionObserver((seen, o) => {
   if (seen.some(s => s.isIntersecting)) { step("offer"); o.disconnect(); }
 }).observe(document.getElementById("buy1"));
 document.querySelector("details.fine").addEventListener("toggle", t => { if (t.target.open) step("ratings"); });
+
+// BLACK FRIDAY 2026 (owner "Pages and 6 listings", 2026-11-15): $24.99 from Friday November 27, 00:00 US
+// Eastern, to Tuesday December 1, 10:00 UTC, which is past the end of Monday in every US time zone and after
+// the eBay price has gone back. PayPal holds the price in its button, so the sale needs a $24.99 button of its
+// own, made by the owner: while the id below is empty nothing changes. During the sale the page says nothing
+// about our eBay price, which is lower those days, so the two lines that name it go. Outside the dates, and
+// without JavaScript, this is the usual page. A local preview shows the sale with ?sale in the address; the
+// published page ignores that. Delete this block and the .price s style once the sale is over.
+const SALE = { from: Date.UTC(2026, 10, 27, 5), to: Date.UTC(2026, 11, 1, 10), usd: "24.99", id: "" };
+if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(location.search).has("sale")) ||
+    (Date.now() >= SALE.from && Date.now() < SALE.to && SALE.id)) {
+  document.getElementById("price").innerHTML = "<s>$29.99</s> $" + SALE.usd + "<br><small>free US shipping</small>";
+  document.getElementById("was").textContent = "Black Friday: $5.00 off. Ends Monday, November 30.";
+  document.getElementById("buy1").innerHTML = "BUY IT FOR HER, $" + SALE.usd + " &rarr;";
+  document.getElementById("ebayfee").remove();
+  document.getElementById("ours").textContent = "Ours is $" + SALE.usd + " until the end of Monday, November 30.";
+  document.getElementById("barp").innerHTML = "<b>$" + SALE.usd + "</b>Black Friday, was <s>$29.99</s>";
+  if (SALE.id) document.querySelectorAll(".buy").forEach(b => { b.href = b.href.replace(/hosted_button_id=\w+/, "hosted_button_id=" + SALE.id); });
+}
 
 // Days left to the Christmas order-by date. ORDER_BY is the store's own rule read live off the eBay
 // listing (meta_post.order_by): re-read it on the day this page is published and whenever it moves.

@@ -2404,6 +2404,46 @@
    "what": "Read the necklace Reel on @signedlovedad 72 hours after it went up, and tell the owner what it shows",
    "why": "The Reel 'He didn't know what to write. So he didn't have to' (https://www.instagram.com/reel/DfvMMaWM7N5/) was posted 2026-11-14 about 21:38 UTC on the owner's word ('Yes, post it', after seeing the caption). It is built only from real footage (docs/reel-study-2026-11-14.md). The account had 0 followers when it went up.",
    "then": "In the owner's Chrome, on @signedlovedad: views, likes, comments, sends and saves, and watch time if insights show (a business account is needed, the owner's step). Read the necklace page the same day (python gift_counts.py: visits that are not from the ads). Read it beside the masks Reel (mask-reel-72h-read) and say which opening held better. If it reached under 200 people, say plainly that this is too few to judge. Check whether the bio still says 'You just sign it' and remind the owner if so."
+  },
+  {
+   "id": "black-friday-restore-cards",
+   "due": "2026-11-17",
+   "goal": "feedback-runway",
+   "what": "Black Friday: make the six cards that put the eBay prices back on 2026-12-01",
+   "why": "Owner 'Pages and 6 listings', 2026-11-15 (docs/owner-decisions.md): a Black Friday sale from Friday 2026-11-27 to Monday 2026-11-30 on the mask page, the necklace page and six eBay listings. eBay's own sale tool and coupon codes need a paid Store plan the account does not have, so on eBay it is a plain lower price with no badge. A card's planned day may be at most 14 days ahead, so the cards for 2026-12-01 could not be made on 2026-11-15.",
+   "then": "For each of the six, python tickets.py propose PRICING <key> price=<old> sale=black-friday-2026 --day 2026-12-01: vintage-oval-watch-gold 39.49, daughter-love-knot-necklace-black-card 34.99, christmas-projector-night-light-usb-white 39.49, funny-face-balaclava-3pack 39.99, steering-wheel-cover-38cm-grey 31.59, gold-oval-dainty-watch-roman 24.49. Only for a listing whose cut card (bc53ca67, 4613956d, bd8af70b, 1c18e72d, 24b630bb, 0720948c) the owner approved. Approve a restore card only with the owner's own words that covered the price going back. listing_events.py sync carries them out on the day (price_set.due).",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "black-friday-paypal-buttons",
+   "due": "2026-11-20",
+   "goal": "profit",
+   "what": "Black Friday: OWNER makes three PayPal buttons at the sale prices; then the ids go into the two pages and the pages are shown for a yes",
+   "why": "Owner 'Pages and 6 listings', 2026-11-15 (docs/owner-decisions.md): a Black Friday sale from Friday 2026-11-27 to Monday 2026-11-30 on the mask page, the necklace page and six eBay listings. eBay's own sale tool and coupon codes need a paid Store plan the account does not have, so on eBay it is a plain lower price with no badge. PayPal holds each price in its button, so a sale price needs a button of its own. The sale code is already in both pages and does nothing while an id is empty.",
+   "then": "Ask the owner for three hosted buttons: mask 3 pack $31.99 (return address thanks.html?p=3s), mask 5 pack $47.99 (thanks.html?p=5s), necklace $24.99 (same settings as button QBEPSQ5T5VGVN). Put the ids in SALE in cloudflare/pages/public/masks/index.html and daughter/index.html, open each PayPal link read-only to check the price it shows, preview with ?sale on the local site, show the owner both pages and deploy only on the yes (npx wrangler pages deploy, docs/ebay-api.md). The necklace page must not be deployed before the 2026-11-16 ad read. Re-read every dated number on each page on the deploy day. Pictures of the draft: docs/black-friday-masks-draft-2026-11-15.jpg, docs/black-friday-necklace-draft-2026-11-15.jpg.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "black-friday-start-check",
+   "due": "2026-11-27",
+   "goal": "feedback-runway",
+   "what": "Black Friday starts: check the six eBay prices went down and the two pages show the sale",
+   "why": "Owner 'Pages and 6 listings', 2026-11-15 (docs/owner-decisions.md): a Black Friday sale from Friday 2026-11-27 to Monday 2026-11-30 on the mask page, the necklace page and six eBay listings. eBay's own sale tool and coupon codes need a paid Store plan the account does not have, so on eBay it is a plain lower price with no badge.",
+   "then": "After the daily operator (08:49 UTC): python price_set.py due must list nothing left for today, python verify.py must be in sync at the sale prices (33.57, 29.74, 33.57, 33.99, 26.85, 20.82). Open wavebreak8.pages.dev/masks and /daughter at phone width: the sale shows only if the owner's buttons are in and the pages were deployed. The day's post must carry the live price. Tell the owner what is on and what is not.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "black-friday-end-check",
+   "due": "2026-12-01",
+   "goal": "feedback-runway",
+   "what": "Black Friday ends: check the six eBay prices went back, the pages are the usual ones after 10:00 UTC, and read what the sale sold",
+   "why": "Owner 'Pages and 6 listings', 2026-11-15 (docs/owner-decisions.md): a Black Friday sale from Friday 2026-11-27 to Monday 2026-11-30 on the mask page, the necklace page and six eBay listings. eBay's own sale tool and coupon codes need a paid Store plan the account does not have, so on eBay it is a plain lower price with no badge. The necklace page names our eBay price ($34.99) again once its sale ends, so that line is false until the eBay price is back.",
+   "then": "After the daily operator: python verify.py in sync at the old prices (39.49, 34.99, 39.49, 39.99, 31.59, 24.49); if one did not go back, python price_set.py <key> <old> --sale black-friday-2026 --commit under its restore card, the same day. Read orders and page buy taps for 2026-11-27 to 2026-11-30 against the four days before, and tell the owner in plain words. Then delete the SALE block and its styles from both pages and the 3s and 5s keys from masks/thanks.html, and deploy on the owner's yes.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

@@ -111,6 +111,10 @@ Continues the PROMOTE rule in `publish.md`: the ads, the closed 12% vs 25% A/B, 
   <price> --commit`** (PRICING card, PRICING cap, only while the listing is unsold, worst case $1.00 or more at
   its live ad, read back, registry, journal, `lifecycle.py fixed <key> offer`); `price_set.due` carries a
   card on its planned day. Never `reprice_apply.py` (the 2026-07-17 one-off).
+  **A dated sale (owner "Pages and 6 listings", 2026-11-15, Black Friday) is `price_set.py <key> <price> --sale
+  <name> --commit`:** the PRICING card carries the sale's name beside the price, the cut and the price going back
+  are one card each, and unlike a price fix it runs at any stage and leaves the 28-day clock alone (a sale is not
+  a fix). eBay shows no badge or crossed-out price for it: that needs a Store plan the account does not have.
   Volume pricing (buy 2=5% / 3+=10%) LIVE via
   volume_pricing_apply.py, promo 1616868090404@EBAY_US. Covered all **16** listings as of
   2026-08-01 (fishing-tool-kit 158144109700 enrolled that day; ski-snowboard-travel-kit

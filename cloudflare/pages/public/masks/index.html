@@ -59,6 +59,8 @@
   .opt:focus-within { outline: 2px solid var(--deep); outline-offset: 2px; }
   .opt b { display: block; font-size: 16px; }
   .opt span { font-size: 16px; color: var(--deep); }
+  .opt s { display: block; font-size: 13px; color: var(--soft); }
+  .sale { text-align: center; font-weight: bold; font-size: 15px; color: var(--red); margin: 12px 0 0; }
   #face { width: 100%; font-size: 16px; padding: 12px 10px; border: 1px solid var(--soft); border-radius: 6px; background: #fff; margin: 0 0 10px; }
   .buy, .stick .get { display: block; background: var(--red); color: #fff; border-radius: 6px; padding: 17px 10px; font-size: 15px; font-weight: bold; letter-spacing: 1.2px; text-align: center; text-decoration: none; }
   .fine { font-size: 14px; color: var(--soft); margin: 14px 0 0; }
@@ -88,6 +90,7 @@
     <h1>The Grumpy Old Man Ski Mask</h1>
     <p class="meta"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 259 buyer ratings &middot; More than 3,000 sold</p>
 
+    <p class="sale" id="sale" hidden>Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.</p>
     <div class="packs">
       <label class="opt on"><input type="radio" name="pack" value="3" checked><b>3 Pack</b><span>$39.99</span></label>
       <label class="opt"><input type="radio" name="pack" value="5"><b>5 Pack</b><span>$59.99</span></label>
@@ -109,7 +112,7 @@
     <p class="fine"><b>Fastest delivery so far: 7 days.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days.</p>
     <p class="fine">In every pack: polyester balaclavas, one size, each with one wide opening for the eyes. The pictures of the faces are studio pictures, and printed colors can vary a little. The cigarette is printed on the fabric. The masks come on their own: no goggles, hat, helmet or jacket.</p>
     <p class="fine">Buying for one person? You only need one mask. The packs are for a group, or for giving away.</p>
-    <p class="fine">The same three faces from a store that advertises them came to $47.88 delivered on November 12, 2026. Here the 3 pack is $39.99.</p>
+    <p class="fine">The same three faces from a store that advertises them came to $47.88 delivered on November 12, 2026. <span id="here">Here the 3 pack is $39.99.</span></p>
     <details class="fine"><summary>About the ratings</summary><p class="fine">the newest 200 from buyers of this same mask at our supplier, in all its faces, October 19 to November 10, 2026, read November 12. Most were written in Russian and are shown in translation. Our own shop has 19 positive eBay ratings of 21, under the name wavebreak8.</p></details>
   </section>
 
@@ -243,6 +246,30 @@ const show = () => {
 };
 document.querySelectorAll(".opt input").forEach(r => r.addEventListener("change", () => { pick = r.value; show(); step("pick", "masks-" + pick); }));
 face.addEventListener("change", () => { show(); step("face", "masks"); });
+
+// BLACK FRIDAY 2026 (owner "Pages and 6 listings", 2026-11-15): 20% off the two packs from Friday November 27,
+// 00:00 US Eastern, to Tuesday December 1, 10:00 UTC, which is past the end of Monday in every US time zone
+// and after the eBay prices have gone back. PayPal holds each price in its button, so each sale price needs a
+// button of its own, made by the owner, with the return address thanks.html?p=3s or ?p=5s: while either id
+// below is empty nothing changes. Outside the dates, and without JavaScript, this is the usual page. A local
+// preview shows the sale with ?sale in the address; the published page ignores that. Delete this block, the
+// .sale line and its two styles once the sale is over.
+const SALE = { from: Date.UTC(2026, 10, 27, 5), to: Date.UTC(2026, 11, 1, 10),
+               3: { usd: 31.99, id: "" }, 5: { usd: 47.99, id: "" } };
+if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(location.search).has("sale")) ||
+    (Date.now() >= SALE.from && Date.now() < SALE.to && SALE[3].id && SALE[5].id)) {
+  for (const n of [3, 5]) {
+    const s = SALE[n], p = PACKS[n], was = p.usd.toFixed(2), now = s.usd.toFixed(2);
+    p.text = p.text.replace(was, now);
+    p.tag = p.tag.replace(was, now);
+    p.usd = s.usd;
+    if (s.id) p.href = p.href.replace(/hosted_button_id=\w+/, "hosted_button_id=" + s.id);
+    document.querySelector('.opt input[value="' + n + '"]').parentNode.querySelector("span").innerHTML = "<s>$" + was + "</s>$" + now;
+  }
+  document.getElementById("sale").hidden = false;
+  document.getElementById("here").textContent = "Here the 3 pack is $" + SALE[3].usd.toFixed(2) + " until the end of Monday, November 30.";
+  show();
+}
 
 // The small steps before the buy tap, each counted once a visit: a pack chosen, a face chosen, the ratings
 // note opened (owner "A", 2026-11-14: see where visitors stop). Few on purpose: the counter's store takes

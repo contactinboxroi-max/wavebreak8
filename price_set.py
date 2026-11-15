@@ -20,6 +20,8 @@ then the card used up. Single-option listings only.
     python price_set.py <key> <price> --cost --commit   # a supplier cost rose (suppliers.py COST WATCH):
                                                        # any live stage, its 28-day clock left alone,
                                                        # worst case checked at today's supplier cost
+    python price_set.py <key> <price> --sale black-friday-2026 [--commit]   # a dated sale's cut, or its
+                                                       # price going back: any live stage, clock left alone
     python price_set.py due [--commit]            # approved PRICING cards whose day has come
 """
 import json
@@ -35,10 +37,14 @@ def _stage(key):
     return (s["listings"].get(key) or {}).get("stage")
 
 
-def apply(key, price, commit=False, cost_rise=False):
+def apply(key, price, commit=False, cost_rise=False, sale=None):
     """[plain lines]. Dry run unless commit. cost_rise (owner "Yes 3", 2026-11-02): a raise that
     puts back the $1.00 floor after a supplier's cost rose, so the stage gate and the lifecycle
-    reset, which belong to an offer fix, do not apply, and the net is checked at today's cost."""
+    reset, which belong to an offer fix, do not apply, and the net is checked at today's cost.
+    sale (owner "Pages and 6 listings", 2026-11-15): the name of a dated sale. Its card carries the
+    same name, the cut and the price going back are one card each, and like a cost rise it runs at
+    any live stage and leaves the 28-day clock alone: a sale is not a fix and must not use up one."""
+    card_fields = {"price": f"{float(price):.2f}", **({"sale": sale} if sale else {})}
     import ad_rate
     import autonomy
     import charter
@@ -66,14 +72,14 @@ def apply(key, price, commit=False, cost_rise=False):
         return [f"{key}: already ${new} on eBay; nothing changed."]
     if not commit:
         try:
-            c = tickets.check("PRICING", key, price=new)
+            c = tickets.check("PRICING", key, **card_fields)
             return [f"DRY RUN {head}. Card {c['id']} covers it; stage now {_stage(key)}."]
         except tickets.TicketError as e:
             return [f"DRY RUN {head}. {e}"]
-    ok, why, card = tickets.allowed("PRICING", key, price=new)
+    ok, why, card = tickets.allowed("PRICING", key, **card_fields)
     if not ok:
         return [f"{key}: not changed. {why}"]
-    if not cost_rise and _stage(key) not in ("TEST", "FIX DUE"):
+    if not (cost_rise or sale) and _stage(key) not in ("TEST", "FIX DUE"):
         tickets.void(card["id"], f"the listing is {_stage(key)} on its day, not unsold, so the cut is not made")
         return [f"{key}: not changed, it is {_stage(key)}, not unsold; card {card['id']} voided."]
     halted, reason = autonomy.stopped()
@@ -106,8 +112,8 @@ def apply(key, price, commit=False, cost_rise=False):
     journal.record("PRICING", key, f"price {old} -> {new}", f"owner '{card.get('quote')}', card {card['id']}",
                    f"python price_set.py {key} {old} --commit (needs a new yes)",
                    before={"price": str(old)}, after={"price": new}, metric="views", window_days=28,
-                   play="PRICING/cost-rise" if cost_rise else "PRICING/price-down")
-    if cost_rise:
+                   play="PRICING/cost-rise" if cost_rise else f"PRICING/sale {sale}" if sale else "PRICING/price-down")
+    if cost_rise or sale:
         tickets.redeem(card["id"])
         return [f"Set {head}. Read back ${after} on eBay; card {card['id']} used; its stage and 28-day clock unchanged."]
     lifecycle.fixed(key, "offer", f"price {old} -> {new} (owner idea 3, card {card['id']})", clock.today()[0])
@@ -126,21 +132,23 @@ def due(commit=False):
     room = autonomy.CLASSES["PRICING"]["daily_cap"] - journal.spent_today("PRICING")
     out = []
     for c in ad_rate.pick(tickets.cards(), today, room if commit else 99, kind="PRICING"):
-        if "price" not in c["fields"] or len(c["fields"]) != 1:
+        f = c["fields"]
+        if "price" not in f or set(f) - {"price", "sale"}:
             continue
-        out += apply(c["key"], c["fields"]["price"], commit) if commit else \
-            [f"Price change due: {c['key']} to ${c['fields']['price']:.2f} (card {c['id']}, day {c.get('day', c['date'])})."]
+        out += apply(c["key"], f["price"], commit, sale=f.get("sale")) if commit else \
+            [f"Price change due: {c['key']} to ${f['price']:.2f} (card {c['id']}, day {c.get('day', c['date'])})."]
     return out
 
 
 def main():
     a = sys.argv[1:]
     commit, cost_rise = "--commit" in a, "--cost" in a
-    a = [x for x in a if x not in ("--commit", "--cost")]
+    sale = a.pop(a.index("--sale") + 1) if "--sale" in a[:-1] else None
+    a = [x for x in a if x not in ("--commit", "--cost", "--sale")]
     if a[:1] == ["due"]:
         lines = due(commit)
     elif len(a) == 2:
-        lines = apply(a[0], a[1], commit, cost_rise)
+        lines = apply(a[0], a[1], commit, cost_rise, sale)
     else:
         print(__doc__)
         return 2

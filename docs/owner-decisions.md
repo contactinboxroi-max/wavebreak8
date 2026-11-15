@@ -3534,3 +3534,52 @@ said yes to it as shown.
 - **How it is read:** the page no longer sends "offer" (the button coming into view), which would now be every
   visit. The gauge is buy taps for each 100 ad visitors. Before, on 2026-11-15 up to 07:51 UTC: 188 ad visits,
   11 saw the button, 5 tapped the bar, 0 buy taps. 2026-11-14: 399 ad visits, 0 buy taps. 2026-11-13: 122 and 3.
+
+## 2026-11-15: a Black Friday sale (owner: "Let's throw a black friday sale.", then "Pages and 6 listings")
+
+- **Found first:** eBay's own sale (a crossed-out price and a percent-off badge) needs a Basic or higher Store plan,
+  and coupon codes need a Store plan. The account has none (`docs/strategy.md`, "Account trust / store"), and paying
+  is the owner's. Without one a sale on eBay is a plain lower price with no badge. Test t5 holds 61 of the 84
+  listings against a price change until 2026-11-30; of the 23 free ones, six keep real profit at 15% off.
+- **Shown:** two tables (the pages' sale prices with the estimated money kept, six eBay listings at 15% off with the
+  worst-case profit after) and the caveats: 12 buy taps and 0 payments on the two pages since 2026-11-12, the mask
+  ads end 2026-11-18 so the pages get few visitors on the day without a new ad, Meta $171.46 and 0 sales this month.
+- **Asked:** "Which Black Friday plan do I build?", with "Pages and 6 listings" and "Pages only".
+- **Answer:** "Pages and 6 listings". Read as the yes to BUILD it. Nothing live changed on that answer: each eBay
+  price card and each page deploy still waits for its own yes.
+- **The sale:** Friday 2026-11-27 to Monday 2026-11-30.
+  - Mask page: 3 pack $39.99 to $31.99, 5 pack $59.99 to $47.99 (20% off each); one mask stays $18.00.
+  - Necklace page: $29.99 to $24.99.
+  - eBay, 15% lower, cards proposed for 2026-11-27 (none approved yet): vintage oval watch $39.49 to $33.57
+    (bc53ca67), daughter necklace $34.99 to $29.74 (4613956d), Christmas projector $39.49 to $33.57 (bd8af70b),
+    mask 3 pack $39.99 to $33.99 (1c18e72d), suede steering wheel cover $31.59 to $26.85 (24b630bb), gold oval
+    Roman watch $24.49 to $20.82 (0720948c). Worst-case profit after, in the same order: $12.31, $12.32, $11.14,
+    $7.65, $4.73, $4.61 (the first table said $4.74 and $4.60 for the last two; these are at the rounded prices).
+- **Built, nothing live:**
+  - `price_set.py --sale <name>`: a dated sale's cut, and its price going back, each under its own card that
+    carries the sale's name. Unlike a price fix it runs at any stage (the oval watch is FIXING and the steering
+    cover has sold, so the old tool would have refused both) and leaves the 28 day clock alone: a sale is not a
+    fix and must not use up one of a listing's three. This is NOT what the first message said ("the cut restarts
+    each listing's 28 day read"): the sale days now sit inside each listing's running step and are named in the
+    journal (`PRICING/sale black-friday-2026`), so that step's read must allow for them.
+  - Both pages carry a dated sale block that does nothing until its PayPal button ids are filled in AND the date
+    is inside the sale (2026-11-27 05:00 UTC, midnight US Eastern, to 2026-12-01 10:00 UTC, past the end of Monday
+    in every US time zone and after the eBay prices go back at about 08:49 UTC). It shows the usual price crossed
+    out, the sale price, and the line "Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November
+    30." (masks) or "Black Friday: $5.00 off. Ends Monday, November 30." (necklace). The crossed-out prices are
+    the prices each page has charged since 2026-11-12. During the sale the necklace page drops its two lines
+    about our eBay price, which is lower those days. Without JavaScript, outside the dates, or with an empty id,
+    each page is exactly the usual one, so a deploy for any other reason changes nothing a visitor sees.
+    Pictures: `docs/black-friday-masks-draft-2026-11-15.jpg`, `docs/black-friday-necklace-draft-2026-11-15.jpg`
+    (local preview with `?sale` in the address, which the published page ignores).
+  - `masks/thanks.html` counts a sale purchase at the sale price (return addresses `?p=3s` and `?p=5s`).
+- **Waiting on the owner:** a yes on the six cut cards and on the prices going back on 2026-12-01; three PayPal
+  buttons ($31.99, $47.99, $24.99); a yes on each page before it is deployed (the necklace page not before the
+  2026-11-16 ad read); whether a Black Friday ad is wanted at all.
+- **Not checked:** what the steering wheel cover's eBay pay-per-click ad does at the lower price (the owner's ad,
+  stop line $16.06). Volume pricing (5% for 2, 10% for 3) and watcher offers stack on the sale price; the six
+  keep profit there, by the 20% and 25% rows of the first table.
+- **In the calendar:** `black-friday-restore-cards` (2026-11-17), `black-friday-paypal-buttons` (2026-11-20),
+  `black-friday-start-check` (2026-11-27), `black-friday-end-check` (2026-12-01).
+- **To undo before it starts:** `python tickets.py void <card> --reason "..."` for each card, and leave the button
+  ids empty. After it starts: the restore cards.

@@ -64,6 +64,14 @@
    "owner": "'Price is good', 2026-11-12"
   }
  },
+ "sale": {
+  "_note": "Black Friday 2026 (owner 'Pages and 6 listings', 2026-11-15, docs/owner-decisions.md). NOT LIVE: the page's SALE block does nothing until both button ids are filled in and the date is inside the sale.",
+  "from": "2026-11-27 05:00 UTC",
+  "to": "2026-12-01 10:00 UTC",
+  "3": {"price": "31.99", "keptAboutUsd": 13.53, "hosted_button_id": "", "return": "thanks.html?p=3s"},
+  "5": {"price": "47.99", "keptAboutUsd": 21.17, "hosted_button_id": "", "return": "thanks.html?p=5s"},
+  "1": "stays $18.00"
+ },
  "money": {
   "_note": "Claude's estimates, not from a payment: PayPal 5.19% plus $0.35, 2.95% conversion, cost with sales tax at 13.5%. Read the first real payment and correct these.",
   "1": {
