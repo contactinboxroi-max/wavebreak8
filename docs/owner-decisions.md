@@ -3683,3 +3683,16 @@ said yes to it as shown.
 - **Timing, said to the owner:** without sale buttons in both pages by about 2026-11-25 the page sale and the ad
   do not happen this year. The eBay cuts do not depend on it.
 - **In the calendar:** `black-friday-paypal-buttons` and `black-friday-ad` are marked ON HOLD.
+
+## 2026-11-15, about 08:28 UTC: the six eBay price cuts go ahead (owner: "Keep eBay cuts")
+
+- **Asked** right after the hold on the PayPal steps: "Do the six eBay price cuts on Nov 27 still go ahead?", with
+  "Keep eBay cuts" and "Hold those too".
+- **Answer:** "Keep eBay cuts".
+- **So:** cards bc53ca67, 4613956d, bd8af70b, 1c18e72d, 24b630bb and 0720948c stay approved for 2026-11-27 (read
+  again after the answer: 6 of 6 approved, good to 2026-11-28). The prices go back on 2026-12-01 under the
+  earlier "Yes, all six" (calendar `black-friday-restore-cards`, 2026-11-17).
+- **Unchanged by this answer:** the hold on the PayPal buttons, the page sale and the paused ad.
+- **What Black Friday is, as things stand:** six eBay listings 15% lower for four days, with no badge. The page
+  sale and the ad happen only if the owner lifts the hold and the sale buttons are in both pages by about
+  2026-11-25.

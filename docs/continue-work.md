@@ -22,8 +22,7 @@ The six cuts are approved (owner "Yes, all six"). A Black Friday ad for the mask
 build paused"): campaign 120252279170980383, the film with sale words, $35.00 for the whole run, on the Sales goal.
 It must stay off until the mask page shows the sale; the owner switches it on (calendar `black-friday-ad`).
 **ON HOLD since 2026-11-15 (owner: "Hold on that. I decided to become osek patur."):** do not ask for the PayPal
-buttons, deploy nothing, leave the ad paused. The six eBay cuts are a separate question the owner was asked the
-same hour: read `docs/owner-decisions.md` for the answer before 2026-11-27.
+buttons, deploy nothing, leave the ad paused. The six eBay cuts are NOT held (owner "Keep eBay cuts", the same hour): they run on 2026-11-27 with the daily routine.
 
 ## Added 2026-11-14: a product hunt Mark's way, and a free trial the owner is weighing
 Read `docs/product-hunt-2026-11-14.md`.
