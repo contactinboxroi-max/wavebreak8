@@ -630,6 +630,13 @@ the tunes fit and the laughing sounds real is for the owner's ear.
   queue. The laptop's scheduled task "Old Man Winter Reels" stays as a backup 35 minutes later (19:45 and 03:45
   Israel time): it posts only if the cloud run did not. NOT YET PROVEN: the cloud routine has not posted once;
   when it has, by itself, switch the laptop task off.
+- **The first post, 2026-11-16 17:13 UTC:** `forty-years`, https://www.instagram.com/reel/Dfz3exnK9r8/, AI label on,
+  and its Story. It went out from the laptop by hand, because the first cloud run (17:11 UTC) crashed before any
+  gate: "No module named 'soundfile'". The poster loaded the Reel tool only to read a caption, and the cloud has
+  no sound library. Fixed the same hour: the captions are a file beside the films
+  (`brand/reels/old-man-winter/films/captions.json`, written by `python brand_post.py captions` on the laptop
+  after the Reel tool's word check), and posting loads nothing of the Reel tool. A film added to the queue needs
+  its caption written and committed the same way.
 - **Comments on the brand account, since 2026-11-16:** the same cloud routine, after it posts, runs
   `python comment_reply.py list oldmanwinterco 7` and answers up to 5 plain comments a run in the brand's voice,
   each through the tool's dry run first. A comment about an order, a refund, money or a complaint is HELD by
