@@ -608,6 +608,37 @@ the tunes fit and the laughing sounds real is for the owner's ear.
 - **After a post:** a 72 hour read goes in the calendar for that film: views, sends, saves, likes, comments and
   watch time, read in the owner's Chrome.
 
+## Where a cloud session finds the finished films (since 2026-11-16)
+
+The films are not in git. On 2026-11-16 (14:27 to 14:32 UTC) a laptop session copied them to the owner's Google
+Drive through the Google Drive connector:
+
+- **Folder:** "wavebreak8 reels - Old Man Winter Co", in the top of My Drive, id
+  `1EFOh8FDEBKa_Lh__BHnCBLkS6zV0pY_p`
+  (https://drive.google.com/drive/folders/1EFOh8FDEBKa_Lh__BHnCBLkS6zV0pY_p). Private: shared with nobody.
+- **In it: 48 of the 49 current films**, each as `<name>.mp4`, the same bytes as on the laptop (Drive's size for
+  each matched the file). The six the owner approved went up first: `forty-years`
+  (`1vTgQ6kEW_fqXb_YJoCBxBjzf0fR-EvUg`), `senior` (`1mBmnHNIqjQUnmhfYUk4L8iMKuFrnwiOW`), `crew-order`
+  (`1jpptpSpfvZl3s9zXWOy1iHhjFxXKmiGL`), `act-normal` (`1sfMq-EpTPCvMvpLObLU-wUiFi7d4Mkzv`), `apres-sip`
+  (`1zBX_vPAuyTH6Fnt3fGZaTQtC4PKsj2x9`), `sick-day` (`1EMF6ZrCol7Njp5kyZVK9DA2UJXVFX34T`).
+- **Not in it: `dont-buy`** (batch 1, 7,551,577 bytes). The connector refused it ("Request payload size exceeds
+  the limit: 10000000 bytes"): a file goes up as text a third larger than itself, so the limit is about 7.4 MB a
+  file. It is not one of the approved six. It stays on the laptop until someone drags it into the folder by hand
+  or the tool renders it smaller.
+- **Also not in it:** the scenes, the source clips, the read sheets and the check files (`footage/scenes/`,
+  `footage/reels/old-man-winter/*-read.jpg`, `*.check.json`). The batch sheets are in git
+  (`brand/reels/old-man-winter/batch-1-sheet.jpg` to `batch-6-sheet.jpg`).
+- **How a cloud session reaches it:** with the Google Drive connector's tools, if that session has them: list
+  with `search_files`, query `parentId = '1EFOh8FDEBKa_Lh__BHnCBLkS6zV0pY_p'`, then `download_file_content`
+  with a file's id. NOT TESTED from a cloud session: the first one to try writes here whether it worked.
+- **A film in Drive can be posted from the cloud without making it public.** Meta's own pages (read
+  2026-11-16) give two ways to hand Instagram a Reel: a public web address (`video_url`), or the file's own
+  bytes sent to `rupload.facebook.com` (`upload_type=resumable`). The second needs no public address, so the
+  folder stays private. NOT BUILT and not tried: `docs/instagram-brand-research-2026-11.md`, "What the API can
+  do".
+- **A new or re-rendered film** is not copied by itself: a laptop session uploads it again (the film's name and
+  the folder id above are enough) and the old copy is put in Drive's bin.
+
 ## What limits the machine
 
 - **Footage.** 49 scenes: eleven of the store's own (AI-made in Gemini and Vids), five from the owner's approved

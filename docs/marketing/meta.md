@@ -94,6 +94,45 @@ and `me?fields=instagram_business_account{...}`, Graph API v21.0. Nothing was po
 On 2026-12-27 the key stops reading and posting until the owner renews data access in Meta;
 renewing it is the owner's (`CREDENTIAL`). `python meta_post.py check` repeats the read.
 
+### The second key: `META_PAGE_TOKEN_OMW`, for the Page Old Man Winter Co. (made by the owner 2026-11-16)
+
+**Read through the API 2026-11-16 (14:22 UTC), read-only, from the laptop:** `debug_token` on
+`META_PAGE_TOKEN_OMW` and `me?fields=instagram_business_account{...}`, Graph API v21.0. Nothing was
+posted or changed. The key is in the laptop's `.env` under that name (245 characters). Whether it is
+also in the cloud environment's settings was not checked from here; a cloud session must check.
+
+| Field | Read |
+|---|---|
+| Valid | true |
+| Type | `PAGE` |
+| App | Wavebreak8 Posting (app id 1611787170537696) |
+| Page | Old Man Winter Co., ID 1506129595908671, category "Clothing (Brand)" |
+| Expires | **2026-11-16 16:00 UTC, the same day it was made** |
+| Data access expires | 2027-02-14 14:15 UTC |
+| Linked Instagram | `oldmanwinterco`, ID 17841460421299786, 0 followers, 5 posts, bio link `https://wavebreak8.pages.dev/masks/` |
+| Scopes | 13, plus `public_profile`: the first key's 11 and `ads_management`, `ads_read` |
+| Pages and Instagram accounts ticked | both Pages (1506129595908671, 995117643693711) and both Instagram accounts (17841460421299786, 17841445624740969); businesses 1787299382565098 and 992265356494587 |
+
+**This key stops working at 16:00 UTC on 2026-11-16.** It is the short-lived kind: a Page key made
+from a short-lived user key lasts about as long as that user key (an hour or two), where the first
+key (`META_PAGE_TOKEN`, `expires_at` 0) was made from a long-lived one. Do not build on it.
+
+**What works in its place, read the same minute, read-only:** `META_ADS_TOKEN` (type `USER`,
+`expires_at` 0, made 2026-11-04, data access until 2027-02-14 14:15 UTC) lists both Pages in
+`me/accounts`, and the Page key Meta hands out there for Old Man Winter Co. reads valid, type
+`PAGE`, **`expires_at` 0 (never)**, data access until 2027-02-14 14:15 UTC. So a tool can ask Meta
+for the Old Man Winter Co. Page key at run time from `META_ADS_TOKEN` and store nothing new. That
+needs no work from the owner and no new credential. NOT BUILT: `meta_post.py` still reads only
+`META_PAGE_TOKEN` (`token()`); teaching it the second account this way is the next build. If the
+owner would rather keep a stored key, the owner makes it again from a long-lived user key
+(`CREDENTIAL`, owner-only) and saves it over `META_PAGE_TOKEN_OMW`.
+
+**The first key, read the same minute:** `python meta_post.py check` prints "META KEY valid: page
+Wavebreak8 995117643693711, instagram wavebreak8 (146 posts), data access until 2027-02-14".
+`debug_token`: valid, `PAGE`, `expires_at` 0, 40 followers. Its data access date moved from
+2026-12-27 to 2027-02-14 14:15 UTC when the owner made the new key (the table above is the
+2026-09-28 read). On 2027-02-14 all three keys stop until the owner renews data access.
+
 **The key goes into the environment settings as `META_PAGE_TOKEN`, never into chat.** Creating
 it is the owner's (it accepts Meta's terms); replacing it is `CREDENTIAL`, owner-only. Some Meta
 user tokens expire after 60 days; a Page token made from a long-lived user token does not, and
