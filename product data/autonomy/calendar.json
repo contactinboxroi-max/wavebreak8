@@ -1983,7 +1983,9 @@
    "then": "For each arm A listing: the twin's photo count and item details (python twin_gap.py), the supplier's gallery and description photos, and eBay's recommended item details for the category (products.py lists them). Add only photos that show what ships (docs/strategy.md image-integrity rule) and only details the supplier record proves. Show the owner one list (listing, photos added, details added) and wait for the yes: the owner's 'yes 1' approved the plan, and one yes covers one action exactly as shown. Then apply one listing at a time within the MEDIA and COPY daily caps, record each with python lifecycle.py fixed <key> offer \"<photos and details added>\", re-read with verify.py. Touch nothing in arm B. If a listing cannot be done on 2026-11-16, note it in the test record.",
    "repeat_days": null,
    "last_read": null,
-   "outcome": null
+   "outcome": null,
+   "done": true,
+   "done_note": "Not done, on the owner's word (owner 'Skip t5', 2026-11-16). Test t5 is closed unread in product data/brand_ab.json."
   },
   {
    "id": "page-gaps-read",
@@ -1994,13 +1996,15 @@
    "then": "Traffic report LISTING_IMPRESSION_TOTAL per listing for 2026-11-02 to 11-15 and 2026-11-17 to 11-30; r = (after + 1) / (before + 1); median r per arm and the permutation test as registered. Write the result into the test record and docs/traffic.md, tell the owner in plain words with the numbers, then fill arm B the same way (page-gaps-fill-b). The same day, after this read: the 11 fixes held for it (calendar card3-fix-order).",
    "repeat_days": null,
    "last_read": null,
-   "outcome": null
+   "outcome": null,
+   "done": true,
+   "done_note": "Nothing to read: test t5 was closed unread on 2026-11-16 (owner 'Skip t5', 2026-11-16)."
   },
   {
    "id": "page-gaps-fill-b",
-   "due": "2026-12-01",
+   "due": "2026-12-03",
    "goal": "feedback-runway",
-   "what": "Fill the photo and item-detail gaps on arm B's 33 listings, after the t5 read and after showing the owner every change",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-12-01). Test t5 was skipped (owner 'Skip t5', 2026-11-16), so this is no longer a test step. If the owner still wants it: fill the photo and item-detail gaps on the 62 listings of both arms, after showing the owner every change (the owner's 'yes 1' of 2026-11-08 covered both halves).",
    "why": "Owner 'yes 1', 2026-11-08: the other half follows 14 days after the first.",
    "then": "As page-gaps-fill-a, on arm B. Show the list, wait for the yes, apply one at a time within the caps.",
    "repeat_days": null,
@@ -2112,9 +2116,9 @@
   },
   {
    "id": "card3-fix-order",
-   "due": "2026-12-01",
+   "due": "2026-12-03",
    "goal": "feedback-runway",
-   "what": "After the t5 read: the 11 listing fixes held for it, the 7 whose rival ships from China or Hong Kong first (card 3)",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-12-01). Test t5 no longer holds these listings (closed unread, owner 'Skip t5', 2026-11-16). The 11 listing fixes that were held for it, the 7 whose rival ships from China or Hong Kong first (card 3).",
    "why": "Owner 'Yes, as shown' (card 3), then 'Yes, hold them', 2026-11-10 (docs/owner-decisions.md): 11 of the 13 fixes due that day are on listings in test t5 (brand_ab t5-page-gaps-2026-11), which is judged on showings to 2026-11-30, so they wait for its read.",
    "then": "First read t5 (calendar page-gaps-read, the same day). Then python lifecycle.py --live for each listing's fix kind as it stands that day (a listing that sold, or that arm A's photos lifted, may need none). In this order: travel-underwear-bag-yellow, fan-blade-puller-kit, ac-service-port-caps-brass-pair, heated-steering-wheel-cover-12v-black, false-nail-tips-coffin-xxl-504pc, o-ring-assortment-270pc-green, iron-powder-rust-remover-100ml (rival in China, the last one Hong Kong); then heart-bracelet-braided-red, cross-leather-bracelet-gold, christmas-table-runner-poinsettia-150cm, meat-scraper-fat-trimmer-2pc (rival in the US). A title fix starts from lifecycle.rival_gap, not from copying the twin's words (T3's title half read 0.77 times the showings on 10 listings, 2026-11-10). One fix a listing, each shown to the owner as its dial says. Until this date NO title, photo or price fix goes on a t5 listing, arm A's 2026-11-16 photo fill aside. Mark done when all 11 have had their step or the owner has said no to it.",
    "repeat_days": null,
@@ -2271,10 +2275,10 @@
   },
   {
    "id": "grin-mask-eye-wording",
-   "due": "2026-12-01",
+   "due": "2026-11-17",
    "goal": "profit",
    "what": "Propose the eye wording fix on the single grin balaclava (960018509670): it says 'a light fabric panel over the eyes' and the mask has an eye opening",
-   "why": "Owner 'Let's do it', 2026-11-12 (docs/mark-gaps-2026-11-12.md, fix 2). Test t5 holds this listing to 2026-11-30, so tickets.py refuses a description card before then. The 3 pack's same fix is card 7cca2946.",
+   "why": "Owner 'Let's do it', 2026-11-12 (docs/mark-gaps-2026-11-12.md, fix 2). Test t5 holds this listing to 2026-11-30, so tickets.py refuses a description card before then. The 3 pack's same fix is card 7cca2946. Moved up from 2026-12-01 on 2026-11-16: it waited only for test t5, which held this listing's description, and t5 is closed (owner 'Skip t5', 2026-11-16). It is a truth fix on a mask listing.",
    "then": "After the t5 read: write the corrected description as the 3 pack's was (product data/description_drafts/), python description_apply.py funny-face-balaclava-grin <file> --propose, show the owner the changed words, and on a yes --commit and read it back. Also fix 'colours' and 'the supplier's material', which the copy check refuses.",
    "repeat_days": null
   },

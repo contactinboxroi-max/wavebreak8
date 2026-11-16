@@ -145,9 +145,12 @@ Moved to 2026-12-03, the day after Christmas orders close, each marked PARKED: `
 `black-card-faster-shipping`, `canada-test-read`.
 
 Left alone on purpose: orders, buyer mail, supplier and delivery checks, every check that keeps a live page or
-listing true (dates, prices, the Black Friday cards), everything about the masks and the Reels, and test t5
-(`page-gaps-fill-a`, due 2026-11-16: 31 listings, each change shown to the owner). Skipping t5's step voids
-that test, so it is the owner's call and was not parked.
+listing true (dates, prices, the Black Friday cards), and everything about the masks and the Reels.
+
+Test t5 (photo and item-detail gaps on 62 eBay listings) was put to the owner, who answered "Skip t5" the same
+evening. It is closed unread, with no result claimed, and its hold on those listings ended. `page-gaps-fill-a`
+and `page-gaps-read` are closed; `page-gaps-fill-b` and `card3-fix-order` are parked to 2026-12-03 with the
+others; `grin-mask-eye-wording` moved up to 2026-11-17, since only t5 held it.
 
 To undo the parking: `git revert` the commit that carries this file.
 

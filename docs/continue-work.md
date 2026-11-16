@@ -22,7 +22,8 @@ Read `docs/first-payment-2026-11-16.md` before anything else about the mask page
 - **LIVE the same evening (owner "Yes publish it"):** the mask page opens on four worn pictures to swipe,
   deployment 8ce323e2, about 19:29 UTC. Its read: calendar `mask-first-picture-read` (2026-11-23).
 - **Parked that evening:** ten calendar entries closed, eleven moved to 2026-12-03; the list is in the record.
-  Test t5's step (`page-gaps-fill-a`) was left for the owner: do it or skip it.
+  Test t5 is closed unread (owner "Skip t5"): it holds no listing any more, and the lines below that say it
+  holds 64 listings to 2026-11-30 are history.
 - The Reels post by themselves, 2 a day (`brand_post.py`); the first one had 19 views that evening.
 
 ## Added 2026-11-16: the Reel machine's batch 6 (22 mask films from the store's own footage) waits for the owner

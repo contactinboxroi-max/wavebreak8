@@ -3993,3 +3993,20 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
 - **The read:** calendar `mask-first-picture-read`, 2026-11-23.
 - **To undo:** `git revert` this commit, then `python compose_carousel.py deploy`.
 
+## 2026-11-16, about 19:33 UTC: test t5 is skipped and closed unread (owner: "Skip t5")
+
+- **Asked, twice the same evening:** "Test t5 on eBay: its step due today needs your eye on changes to 31
+  listings. Skipping voids that test. Skip t5 or Do t5?", the second time as "old eBay test t5 needs your eye on
+  changes to 31 listings. Skip t5 (test is lost) or Do t5?". **Answer:** "Skip t5".
+- **Done, in the records only:** `t5-page-gaps-2026-11` in `product data/brand_ab.json` reads CLOSED, unread, with
+  no result claimed either way. No listing was changed by the test, and none was changed now.
+- **What follows from it:** the test's hold on 62 listings (title, description, price, ad rate, to 2026-11-30)
+  ended. Nothing acts on that by itself: a fix on any of them is still a card and still needs a yes.
+- **Calendar:** `page-gaps-fill-a` and `page-gaps-read` closed. `page-gaps-fill-b` and `card3-fix-order` parked to
+  2026-12-03 with the other old chores. `grin-mask-eye-wording` moved up to 2026-11-17: it is a truth fix on a
+  mask listing and only t5 held it.
+- **Claude's picks, not the owner's words:** parking the two entries, and moving the eye wording up.
+- **To undo:** `git revert` this commit reopens the test and puts the calendar back. The before window of the
+  test (2026-11-02 to 2026-11-15) is not lost by the skip itself, but arm A's change was due 2026-11-16, so a
+  reopened test would need new dates.
+
