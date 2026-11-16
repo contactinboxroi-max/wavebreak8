@@ -3872,3 +3872,22 @@ What that settled, and what changed:
 - **Nothing on the live store or the two pages changed.** Calendar: `organic-only-plan`.
 - **To undo:** `git revert` this commit puts both dials back. It does not switch any ad on.
 
+## 2026-11-16, about 13:50 UTC: the sequence and its measures (owner: "Yes, those numbers are fine")
+
+The owner, word for word: "Make the masks work, then add paid ads and make them work, then scale to more
+products". Claude proposed a measure for each step and said the numbers were its own picks; the owner answered
+"Yes, those numbers are fine".
+
+1. **The masks work:** strangers pay through the mask page with no ad running. First one payment, then 5 sales
+   within 14 days.
+2. **Paid ads work:** one ad, on the sales goal, small budget. It works when a sale costs less in ads than the
+   sale earns, for two weeks running. Switching it on is still the owner's, by a new yes (META_AD reads never).
+3. **More products:** the next product goes through the same machine: its own films, its own account, the same
+   two tests.
+
+- **Said with it, and not objected to:** if step 1 is not reached by about the end of January 2027, the machine
+  moves to the next product (Christmas orders close December 2 on the page; ski season fades by spring). The
+  necklace page stays live and gets no effort meanwhile. The knitting light is parked.
+- **Changed:** one sentence in the META_AD dial's words (the measure). Nothing on the live store or the pages.
+- **To undo:** `git revert` this commit.
+
