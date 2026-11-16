@@ -3898,3 +3898,29 @@ choices, the owner took: "2, rewrite as provisional then send".
 - **Changed:** one sentence in the META_AD dial's words (the measure). Nothing on the live store or the pages.
 - **To undo:** `git revert` this commit.
 
+## 2026-11-16, about 15:10 UTC: the posting plan for Old Man Winter Co. (owner: "yes plan")
+
+Shown to the owner after the research (`docs/instagram-brand-research-2026-11.md`, section 9), as one question:
+"Post 2 Reels a day on @oldmanwinterco (noon and 8 PM US Eastern), masks only?" with these lines under it:
+Reels 2 a day at noon and 8 PM US Eastern, masks only; Stories 1 a day, the noon Reel shared again, said to be
+not backed by a measurement; no carousels and no photos; stop line 30 Reels with none over 10,000 views; and "A
+yes would cover more films than the six you named: at 2 a day the 48 last 24 days." The owner, word for word:
+"yes plan".
+
+What changed:
+1. **Charter dial SOCIAL_POST** now includes the brand account with those numbers. Two new limits:
+   `brand_reels_per_day` 2 and `brand_reels_stop_line` 30. The Wavebreak8 account's own number
+   (`social_posts_max_per_day`, 1) is untouched.
+2. **A new tool, `brand_post.py`**, posts one film at a time through Meta's API with the AI label on, from the
+   laptop, where the films are. It replaces "one a day through the owner's Chrome".
+3. **Which films:** the six the owner named go first, in the order agreed, then the other 16 of batch 6: 22
+   films, 11 days. **Claude's narrowing, not the owner's words:** the 26 older films in Drive (batches 1 to 5)
+   are left out of the queue for now, because they are cut from other sellers' files and nobody knows who made
+   those (`docs/reel-machine.md`, "What limits the machine"). Putting them in is one line and the owner's call.
+4. **Not changed, and still provisional:** the sales measure, the two weeks for an ad and the end of January
+   date. The yes was asked for the posting plan and its stop line only. The research's proposals for the
+   measures (its section 8) are still a question for the owner.
+5. **Not changed:** the films themselves, the product card ending, the captions.
+
+- **To undo:** `git revert` this commit puts the dial back and removes the tool; switch the scheduled task
+  "Old Man Winter Reels" off in the Claude app. A posted Reel is removed by hand in the Instagram app.

@@ -122,8 +122,9 @@ key (`META_PAGE_TOKEN`, `expires_at` 0) was made from a long-lived one. Do not b
 `me/accounts`, and the Page key Meta hands out there for Old Man Winter Co. reads valid, type
 `PAGE`, **`expires_at` 0 (never)**, data access until 2027-02-14 14:15 UTC. So a tool can ask Meta
 for the Old Man Winter Co. Page key at run time from `META_ADS_TOKEN` and store nothing new. That
-needs no work from the owner and no new credential. NOT BUILT: `meta_post.py` still reads only
-`META_PAGE_TOKEN` (`token()`); teaching it the second account this way is the next build. If the
+needs no work from the owner and no new credential. BUILT 2026-11-16 as its own small tool,
+`brand_post.py` (`token()` there asks `me/accounts` each run); `meta_post.py` still posts only to
+Wavebreak8 with `META_PAGE_TOKEN`. If the
 owner would rather keep a stored key, the owner makes it again from a long-lived user key
 (`CREDENTIAL`, owner-only) and saves it over `META_PAGE_TOKEN_OMW`.
 

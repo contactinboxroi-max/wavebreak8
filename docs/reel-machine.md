@@ -590,7 +590,14 @@ the tunes fit and the laughing sounds real is for the owner's ear.
   six and no others. **None is posted yet:** the answer came in a cloud session, and a post goes through the
   owner's Chrome on the laptop, so the first goes out the next time the laptop is open (calendar
   `reel-machine-batch1-owner`).
-- **Today's way:** the owner names films; Claude posts each through the owner's Chrome on @oldmanwinterco (the
+- **Since 2026-11-16, about 15:10 UTC (owner: "yes plan", `docs/owner-decisions.md`): 2 Reels a day at 12:00
+  noon and 8:00 PM US Eastern, and 1 Story, through `python brand_post.py due --commit`** (Meta's API, the AI
+  label on, the caption from `caption_of`). Its queue is the six named films, then the other 16 of batch 6.
+  The record of what went out is `product data/brand_posts.json`; `python brand_post.py status` reads each
+  film's views and the stop line (30 Reels, none over 10,000 views). A scheduled task on the laptop, "Old Man
+  Winter Reels", runs it at both hours; the laptop must be on and the Claude app open, or that slot is missed.
+  The lines below this one are the way it was before.
+- **The way before:** the owner names films; Claude posts each through the owner's Chrome on @oldmanwinterco (the
   create link, the file, the caption from `caption_of`, Instagram's AI switch on, share), at least an hour apart,
   and writes the link into this file. A file must be under 10 MB; the tool keeps every film under 8.
 - **A sound that is trending** cannot go inside the file: it is not ours to use. It can be added in three places.

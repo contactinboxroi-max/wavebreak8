@@ -1,0 +1,279 @@
+"""brand_post.py: post the Reel machine's finished films to a brand Instagram account.
+
+The owner's yes, 2026-11-16 ("yes plan", docs/owner-decisions.md): on @oldmanwinterco, 2 Reels a day at 12:00
+noon and 8:00 PM US Eastern, 1 Story a day (the noon Reel shared again), nothing else. The numbers live in the
+charter (SOCIAL_POST dial, limits brand_reels_per_day and brand_reels_stop_line). The research behind them:
+docs/instagram-brand-research-2026-11.md.
+
+    python brand_post.py check            read-only: the key, the account, Meta's quota, the next film, every gate
+    python brand_post.py due              what would go out now, and why not if nothing would
+    python brand_post.py due --commit     post at most ONE Reel if a slot is open, then the day's Story
+    python brand_post.py status           every posted film with its views, and where the stop line stands
+
+How it reaches the account: it asks Meta for the brand Page's key at run time from META_ADS_TOKEN (me/accounts).
+Nothing new is stored, and that key does not expire (docs/marketing/meta.md, 2026-11-16).
+The film is sent as a file (upload_type=resumable), so it needs no public address.
+Instagram has no delete for apps: a post is removed by hand in the Instagram app.
+The record is product data/brand_posts.json. Commit it and the journal to master after every post.
+"""
+import datetime as dt
+import json
+import os
+import sys
+import time
+import zoneinfo
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+import charter
+
+HERE = Path(__file__).parent
+load_dotenv(HERE / ".env")
+GRAPH = "https://graph.facebook.com/v21.0/"
+RECORD = HERE / "product data" / "brand_posts.json"
+ET = zoneinfo.ZoneInfo("America/New_York")
+SLOTS_ET = (12, 20)      # the hours a Reel may go out, US Eastern (owner "yes plan", 2026-11-16)
+SLOT_OPEN_HOURS = 3      # a slot stays open this long, so a laptop that wakes late still posts
+BRANDS = {"old-man-winter": {"page": "1506129595908671", "ig": "17841460421299786", "handle": "oldmanwinterco"}}
+# The order films go out in. The six the owner named first ("Post your pick of six"), then the rest of batch 6.
+# Batches 1 to 5 are not here: they are cut from other sellers' files (docs/reel-machine.md) and wait for a look.
+QUEUE = {"old-man-winter": [
+    "forty-years", "senior", "crew-order", "act-normal", "apres-sip", "sick-day",
+    "guess-wrong", "caught-up", "last-run-local", "lodge-beer", "singles-local", "send-buddy", "stash",
+    "local-seat", "shortcut", "yesterday", "first-chair", "which-one", "watch-this", "dad-502", "no-more",
+    "gift-early"]}
+
+
+class Stop(Exception):
+    """A gate said no. The message is the reason, in plain words."""
+
+
+def now():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def load():
+    return json.loads(RECORD.read_text(encoding="utf-8")) if RECORD.exists() else {}
+
+
+def posted(brand):
+    return load().get(brand, [])
+
+
+_KEYS = {}
+
+
+def token(brand):
+    """The brand Page's key, asked from Meta each run and kept only in memory."""
+    if brand not in _KEYS:
+        import requests
+        user = os.environ.get("META_ADS_TOKEN")
+        if not user:
+            raise Stop("META_ADS_TOKEN is not in this environment")
+        r = requests.get(GRAPH + "me/accounts", params={"fields": "id,access_token", "limit": 100,
+                                                        "access_token": user}, timeout=60)
+        pages = {p["id"]: p["access_token"] for p in (r.json().get("data") or [])}
+        if BRANDS[brand]["page"] not in pages:
+            raise Stop(f"Meta does not list the Page for {brand} under META_ADS_TOKEN "
+                       f"({(r.json().get('error') or {}).get('message') or 'not ticked when the key was made'})")
+        _KEYS[brand] = pages[BRANDS[brand]["page"]]
+    return _KEYS[brand]
+
+
+def call(brand, method, path, **params):
+    import requests
+    params["access_token"] = token(brand)
+    r = requests.request(method, GRAPH + path, params=params if method == "GET" else None,
+                         data=None if method == "GET" else params, timeout=60)
+    body = r.json() if r.content else {}
+    if r.status_code >= 400 or "error" in body:
+        raise RuntimeError(f"Meta {method} {path}: {(body.get('error') or {}).get('message') or r.status_code}")
+    return body
+
+
+def send_file(brand, container, path):
+    import requests
+    data = Path(path).read_bytes()
+    r = requests.post(f"https://rupload.facebook.com/ig-api-upload/v21.0/{container}", data=data, timeout=300,
+                      headers={"Authorization": f"OAuth {token(brand)}", "offset": "0", "file_size": str(len(data))})
+    body = r.json() if r.content else {}
+    if r.status_code >= 400 or "error" in body:
+        raise RuntimeError(f"Meta upload: {(body.get('error') or {}).get('message') or r.status_code}")
+
+
+def wait(brand, container):
+    for _ in range(60):
+        st = call(brand, "GET", container, fields="status_code,status")
+        if st.get("status_code") == "FINISHED":
+            return
+        if st.get("status_code") == "ERROR":
+            raise RuntimeError(f"Instagram refused the file: {st.get('status')}")
+        time.sleep(5)
+    raise RuntimeError(f"Instagram container {container} never finished")
+
+
+def machine():
+    sys.path.insert(0, str(HERE / "brand" / "reels"))
+    import machine as m
+    return m
+
+
+def film_of(brand, name):
+    return next(f for f in machine().FILMS[brand] if f["name"] == name)
+
+
+def slot_of(t):
+    """(the US Eastern day, the slot's hour) if t falls inside an open slot, else None."""
+    e = t.astimezone(ET)
+    for h in SLOTS_ET:
+        if h <= e.hour < h + SLOT_OPEN_HOURS:
+            return e.date().isoformat(), h
+    return None
+
+
+def next_film(brand):
+    done = {p["film"] for p in posted(brand)}
+    return next((n for n in QUEUE[brand] if n not in done), None)
+
+
+def gates(brand, t=None, online=True):
+    """Every reason a Reel may not go out now, as a list (empty: it may). The film is the queue's next."""
+    t = t or now()
+    why = []
+    hist = posted(brand)
+    name = next_film(brand)
+    if charter.dial("SOCIAL_POST")[0] == "never":
+        why.append("the SOCIAL_POST dial reads never")
+    if not name:
+        return why + ["the queue is empty: every film in QUEUE has been posted"]
+    slot = slot_of(t)
+    if not slot:
+        why.append(f"no slot is open: it is {t.astimezone(ET):%H:%M} US Eastern and Reels go out at "
+                   + " and ".join(f"{h}:00" for h in SLOTS_ET))
+    elif any(p.get("slot") == list(slot) for p in hist):
+        why.append(f"the {slot[1]}:00 slot of {slot[0]} already has its Reel")
+    day = t.astimezone(ET).date().isoformat()
+    if sum(p.get("slot", [None])[0] == day for p in hist) >= charter.limit("brand_reels_per_day"):
+        why.append(f"{charter.limit('brand_reels_per_day')} Reels already went out today (the charter's number)")
+    gap = charter.limit("social_post_min_gap_minutes")
+    if hist and (t - dt.datetime.fromisoformat(hist[-1]["at"])).total_seconds() < gap * 60:
+        why.append(f"the last Reel went out under {gap} minutes ago")
+    stop = charter.limit("brand_reels_stop_line")
+    if len(hist) >= stop and max((p.get("views") or 0) for p in hist) < 10000:
+        why.append(f"STOP LINE: {len(hist)} Reels are out and none has passed 10,000 views on the last read "
+                   "(python brand_post.py status). Change the films and tell the owner before posting more")
+    path = HERE / "footage" / "reels" / brand / f"{name}.mp4"
+    if not path.exists():
+        why.append(f"the film is not on this computer: {path.relative_to(HERE)} (the films are in the owner's "
+                   "Google Drive, docs/reel-machine.md)")
+    m = machine()
+    caption = m.caption_of(brand, film_of(brand, name))
+    if chr(8211) in caption or chr(8212) in caption:
+        why.append("the caption holds a dash")
+    why += [f"the Reel tool's own check: {b}" for b in m.selftest() if name in b]
+    if online and not why:
+        used = (call(brand, "GET", f"{BRANDS[brand]['ig']}/content_publishing_limit",
+                     fields="quota_usage,config").get("data") or [{}])[0]
+        if int(used.get("quota_usage") or 0) >= int((used.get("config") or {}).get("quota_total") or 1):
+            why.append("Meta's own daily posting limit is used up")
+        head = " ".join(caption.split())[:60]
+        live = call(brand, "GET", f"{BRANDS[brand]['ig']}/media", fields="caption", limit=50).get("data") or []
+        if any(" ".join((x.get("caption") or "").split())[:60] == head for x in live):
+            why.append(f"a post with this caption is already live on @{BRANDS[brand]['handle']}: {name} may have "
+                       "gone out without being recorded. Look at the account before posting again")
+    return why
+
+
+def publish(brand, kind, path, caption=None):
+    """One Reel or one Story from a local file, with the AI label. Returns Meta's id for it."""
+    ig = BRANDS[brand]["ig"]
+    extra = {"caption": caption, "share_to_feed": "true"} if kind == "REELS" else {}
+    box = call(brand, "POST", f"{ig}/media", media_type=kind, upload_type="resumable",
+               is_ai_generated="true", **extra)["id"]
+    send_file(brand, box, path)
+    wait(brand, box)
+    return call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
+
+
+def post(brand):
+    import journal
+    t = now()
+    name = next_film(brand)
+    m = machine()
+    caption = m.caption_of(brand, film_of(brand, name))
+    path = HERE / "footage" / "reels" / brand / f"{name}.mp4"
+    slot = slot_of(t)
+    mid = publish(brand, "REELS", path, caption)
+    seen = call(brand, "GET", mid, fields="permalink,is_ai_generated")
+    entry = {"film": name, "at": t.isoformat(), "slot": list(slot), "id": mid, "url": seen.get("permalink"),
+             "ai_label": seen.get("is_ai_generated") is True}
+    data = load()
+    data.setdefault(brand, []).append(entry)
+    RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")       # saved before anything else can fail
+    journal.record("SOCIAL_POST", m.KEY[brand], f"posted Reel {name} on @{BRANDS[brand]['handle']}: {entry['url']}",
+                   "owner 'yes plan' 2026-11-16: 2 Reels a day on the brand account",
+                   f"remove by hand in the Instagram app (no delete for apps): {entry['url']}",
+                   metric="views", window_days=3)
+    print(f"POSTED {name}: {entry['url']}" + ("" if entry["ai_label"] else "  WITHOUT the AI label: add it in the app now"))
+    if slot[1] == SLOTS_ET[0]:                                                    # the day's Story: the noon Reel again
+        try:
+            entry["story"] = publish(brand, "STORIES", path)
+            print(f"STORY out: {entry['story']}")
+        except Exception as e:                                                    # the Reel is live either way
+            entry["story_error"] = str(e)
+            print(f"The Story did not go out: {e}")
+        RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
+    return entry
+
+
+def status(brand):
+    data = load()
+    rows = data.get(brand, [])
+    for p in rows:
+        try:
+            got = call(brand, "GET", f"{p['id']}/insights", metric="views,reach,shares,saved,likes,comments")
+            p.update({d["name"]: (d.get("values") or [{}])[0].get("value") for d in got.get("data", [])})
+            p["read_at"] = now().isoformat()
+        except Exception as e:
+            p["read_error"] = str(e)
+        print(f"{p['at'][:16]}  {p['film']:<16} views {p.get('views')}  reach {p.get('reach')}  shares {p.get('shares')}  "
+              f"saves {p.get('saved')}  likes {p.get('likes')}  comments {p.get('comments')}  {p.get('url')}")
+    if rows:
+        RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
+    best = max((p.get("views") or 0 for p in rows), default=0)
+    print(f"{len(rows)} of {len(QUEUE[brand])} films posted; the most seen has {best} views; the stop line is "
+          f"{charter.limit('brand_reels_stop_line')} Reels with none over 10,000")
+
+
+def main():
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "due"
+    brand = "old-man-winter"
+    if cmd == "status":
+        return status(brand)
+    if cmd == "check":
+        me = call(brand, "GET", "me", fields="name,instagram_business_account{username,followers_count,media_count}")
+        acct = me.get("instagram_business_account") or {}
+        print(f"KEY ok: Page {me.get('name')}, Instagram {acct.get('username')} "
+              f"({acct.get('followers_count')} followers, {acct.get('media_count')} posts)")
+    why = gates(brand)
+    name = next_film(brand)
+    if why:
+        print(f"NOTHING GOES OUT (next film: {name}):")
+        for w in why:
+            print("  - " + w)
+        return 0
+    if cmd == "due" and "--commit" in sys.argv:
+        post(brand)
+        return 0
+    print(f"WOULD POST {name} now to @{BRANDS[brand]['handle']} (dry run; --commit posts it)")
+    print(machine().caption_of(brand, film_of(brand, name)))
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except Stop as e:
+        print(f"STOP: {e}")
+        sys.exit(1)
