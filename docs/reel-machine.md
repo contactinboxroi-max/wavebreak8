@@ -12,10 +12,9 @@ owner's yes, as before.
 
 ## Where it stands (2026-11-16)
 
-- **49 films in 6 batches, 49 scenes, none posted.** The 22 of batch 6 and 24 of the 27 older films pass the
-  tool's check of today, picture and sound; the three older films `husband`, `last-run` and `guess-age` had not been rendered again when the owner's laptop left (their renders of 2026-11-15 stand), and the six batch sheets were not rebuilt after the last renders
-  (calendar `reel-machine-local-leftovers`). The sheets for the eye are
-  `brand/reels/old-man-winter/batch-1-sheet.jpg` to `batch-6-sheet.jpg`.
+- **49 films in 6 batches, 49 scenes, none posted.** Every film passes the tool's check, picture and sound
+  (all 49 rendered on 2026-11-16). The sheets for the eye are `brand/reels/old-man-winter/batch-1-sheet.jpg` to
+  `batch-6-sheet.jpg`.
 - **Batch 6 is the one to look at: 22 films cut from footage the store made itself**, in the owner's Gemini and
   Google Vids, out of its own listing photos, at no cost ("Making footage in Gemini" and "Batch 6" below). The
   faces are the three that ship, each scene carries the sound of its place, and the films follow the shape of

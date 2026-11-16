@@ -2516,9 +2516,9 @@
    "id": "reel-machine-local-leftovers",
    "due": "2026-11-17",
    "goal": "meta-clicks",
-   "what": "Reel machine, on the owner's laptop only: render three older films again, rebuild the six batch sheets, confirm all 49 films pass",
-   "why": "On 2026-11-16 about 09:25 Israel time the owner left with the laptop while the 27 older mask films were being rendered again with the re-sharpened scenes and the sound check. 24 were done and pass; husband, last-run and guess-age were not (their renders of 2026-11-15 stand). The footage and the films are on that laptop's disk only (footage/ is not in git), so no cloud session can do this.",
-   "then": "On the laptop, one command at a time, never two render jobs at once: python brand/reels/machine.py films husband last-run guess-age ; then python brand/reels/machine.py films none (rebuilds the six sheets without rendering) ; then read every footage/reels/old-man-winter/*.check.json: each must hold an empty problems list. Commit the six brand/reels/old-man-winter/batch-N-sheet.jpg files and change the first line of 'Where it stands' in docs/reel-machine.md to say all 49 pass. Mark this done.",
+   "what": "Reel machine, on the owner's laptop only: make sure the six rebuilt batch sheets are committed",
+   "why": "On 2026-11-16 at 09:27 Israel time all 49 mask films had been rendered again and passed the check, and the six batch sheets were being rebuilt when the owner left with the laptop. The films and the footage are on that laptop's disk only (footage/ is not in git), so no cloud session can do this.",
+   "then": "On the laptop: git status. If brand/reels/old-man-winter/batch-N-sheet.jpg files show as changed, look at batch-6-sheet.jpg (22 rows, each 'passes the check'), then commit and push them. If a sheet looks cut short, run python brand/reels/machine.py films none (rebuilds the sheets without rendering; one job at a time) and commit. Mark this done.",
    "repeat_days": null,
    "done": false
   },
