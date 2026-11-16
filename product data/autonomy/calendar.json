@@ -47,9 +47,9 @@
   },
   {
    "id": "fee-model-remeasure",
-   "due": "2026-11-15",
+   "due": "2027-03-16",
    "what": "Re-measure the fee model once orders from the current single-product listings have landed",
-   "why": "fvfPct 0.1554 was measured across 55 orders that were mostly pre-rehab $9.97 singles, and NONE of the 16 current kits had sold. It is not evidence about the categories the store now sells in. The tax component is a property of the BUYER's state, so a shift in where buyers live moves it without anything being wrong. CHECKED 2026-10-02: Sell Finances has 56 sales, one new since the 55 it was measured on: order 10-15236-15568 (manicure set 158343614922, a daily-batch single, not a kit) on 2026-09-30, $16.99, tax $0.90, charged $3.06 (FVF $2.43 = 13.58% of the $17.89 basis, international $0.23 = 1.29%, per-order $0.40); the model predicts $3.04. verify.py fee check: all OK, 17.48% modelled vs 17.38% charged over 56 orders. No change to fvfPct. No kit has sold, and kits are frozen after the pivot, so the re-measure now waits on singles: due 2026-11-15, the end of the 20-sale window.",
+   "why": "fvfPct 0.1554 was measured across 55 orders that were mostly pre-rehab $9.97 singles, and NONE of the 16 current kits had sold. It is not evidence about the categories the store now sells in. The tax component is a property of the BUYER's state, so a shift in where buyers live moves it without anything being wrong. CHECKED 2026-10-02: Sell Finances has 56 sales, one new since the 55 it was measured on: order 10-15236-15568 (manicure set 158343614922, a daily-batch single, not a kit) on 2026-09-30, $16.99, tax $0.90, charged $3.06 (FVF $2.43 = 13.58% of the $17.89 basis, international $0.23 = 1.29%, per-order $0.40); the model predicts $3.04. verify.py fee check: all OK, 17.48% modelled vs 17.38% charged over 56 orders. No change to fvfPct. No kit has sold, and kits are frozen after the pivot, so the re-measure now waits on singles: due 2026-11-15, the end of the 20-sale window. CHECKED 2026-11-16 (verify.py --full): 17.47% modelled against 17.41% charged over 60 orders, fvfBasisPct 13.60% and intlFeeBasisPct 1.30% both as charged on 60 line items, all OK. No change to fvfPct. Next due 2027-03-16.",
    "then": "python verify.py reads live Sell Finances and flags fee drift. Re-derive fvfPct if the measured share of price has moved.",
    "repeat_days": 120,
    "done": false,
@@ -94,7 +94,7 @@
    "id": "pro-dive-price-cut-readout",
    "due": "2026-11-15",
    "what": "Read out the pro-dive watcher price cut (Mask + Mount Only 39.99 -> 36.99, Complete 57.99 -> 54.99, live 2026-09-22)",
-   "why": "pro-dive 157159947957 had 16 watchers and no sale since 2026-07-04. Send Offers refuses multi-variation listings, so a price drop of at least 5% was the only channel to them (eBay's watcher price-drop alert: community-reported threshold, not in eBay's help pages, unverified on a multi-variation listing, and buyers can opt out). Baseline, captured before the change: 392 impressions / 6 views / 0 transactions over the 24d to 2026-09-21. Owner go 2026-09-22, a SECOND override of the 2026-09-16 freeze; pro-dive is in neither live test, so the 14-kit readout stays attributable. One sale proves nothing statistically: this is a cheap bet, not a test. MOVED 2026-09-29 from 2026-10-16: the kit freeze now runs to 2026-11-15 (owner, FOURTEENTH amendment), so a revert could not happen before then; it is read with the owner's one decision on the kits.",
+   "why": "pro-dive 157159947957 had 16 watchers and no sale since 2026-07-04. Send Offers refuses multi-variation listings, so a price drop of at least 5% was the only channel to them (eBay's watcher price-drop alert: community-reported threshold, not in eBay's help pages, unverified on a multi-variation listing, and buyers can opt out). Baseline, captured before the change: 392 impressions / 6 views / 0 transactions over the 24d to 2026-09-21. Owner go 2026-09-22, a SECOND override of the 2026-09-16 freeze; pro-dive is in neither live test, so the 14-kit readout stays attributable. One sale proves nothing statistically: this is a cheap bet, not a test. MOVED 2026-09-29 from 2026-10-16: the kit freeze now runs to 2026-11-15 (owner, FOURTEENTH amendment), so a revert could not happen before then; it is read with the owner's one decision on the kits. READ 2026-11-16: learn.py scores it FLAT, txn 0 to 0; sales_report shows no pro-dive order in 90 days. By the rule set before the data that means REVERT, which needs the owner's go: asked in the daily message of 2026-11-16, stays open until the answer.",
    "then": "python learn.py scores it from journal 32a9f5ecd0c3 (metric txn). Cross-check with python sales_report.py and the watch count in python watchers_prep.py. DECISION RULE, set before the data: a pro-dive sale landed -> KEEP the price through the feedback window and fulfil it clean. No sale -> REVERT with python pro_dive_reprice_apply.py --revert --commit (owner go first), because the mask tier was already at the lane median and the cut costs about $2.18 per future sale for nothing.",
    "repeat_days": null,
    "done": false,
@@ -790,12 +790,13 @@
    "id": "sales-pace-check",
    "due": "2026-11-15",
    "what": "Goal 3's halfway read: are there at least 10 sales, and if not, is the publishing pace the reason",
-   "why": "Goal 3's date moved from 2026-11-15 to 2026-12-07 on 2026-10-19 (owner \"Yes\") with the target left at 20. The old date was the point where a miss became visible; without a read here the first sign of trouble would be December. 10 is what the measured trend gives by this date (one sale per 408 listing-days, 3 over 1,225 to 2026-10-19), so it is a pace check, not an ambition: 20 by 2026-12-07 needs publishing back at its 2.68-a-day average, against 1.38 a day in the 8 days to 2026-10-19.",
+   "why": "Goal 3's date moved from 2026-11-15 to 2026-12-07 on 2026-10-19 (owner \"Yes\") with the target left at 20. The old date was the point where a miss became visible; without a read here the first sign of trouble would be December. 10 is what the measured trend gives by this date (one sale per 408 listing-days, 3 over 1,225 to 2026-10-19), so it is a pace check, not an ambition: 20 by 2026-12-07 needs publishing back at its 2.68-a-day average, against 1.38 a day in the 8 days to 2026-10-19. READ 2026-11-16 by the daily operator: see outcome. Told to the owner in that day's message with one proposed change (read the $7.00 floor now instead of 2026-12-08).",
    "then": "Read the sales count and days left from python inbox.py (goal 3), and the publish cadence from product data/autonomy/tickets.jsonl (redeem records whose card kind is NEW_LISTING, by day). Tell the owner three numbers: sales so far, listings published per day over the last 14 days, and what per-day pace the remaining days need for 20 by 2026-12-07. If sales are under 10, say plainly which of the two is short, the pass rate or the publishing, and propose one change; do not propose a lower target, because 20 is what the badge arithmetic needs. Mark this done.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
-   "goal": "feedback-runway"
+   "last_read": "2026-11-16",
+   "outcome": "2026-11-16: 5 sales of 20, 21 days left. 8 listings published in the 14 days 2026-11-02 to 2026-11-15 (0.57 a day). 20 by 2026-12-07 needs 15 more sales, about 0.71 a day, against 5 in 53 days so far. Under 10, and the short one is the pass rate, not the publishing: 9 products passed of 295 checked in those 14 days and 8 of the 9 were published; since the $7.00 floor began 2026-11-10, 2 passed of 167 checked.",
+   "goal": "feedback-runway",
+   "done": true
   },
   {
    "id": "ad-report-retry",
@@ -1734,7 +1735,7 @@
    "due": "2026-11-15",
    "goal": "feedback-runway",
    "what": "Plan step 9: read the black card ad and apply the plan's rules for each read",
-   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD).",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). READ 2026-11-16: both ads ran out at their own end date (2026-11-14 09:35 UTC) and have spent nothing since: real-looking 110.37 shekels and 211 link clicks, cartoon 109.89 shekels and 269 link clicks (sums of the placement rows; about $34.90 and $34.75 at the 2026-11-11 rate). No necklace order (sales_report). 0 sales on both: the plan's three options were put to the owner in the daily message of 2026-11-16; stays open until the owner decides.",
    "then": "Ads: campaign 120252146124420383; real-looking: ad set 120252146124480383, ad 120252146126610383; cartoon: ad set 120252146126750383, ad 120252146128650383 (python meta_ad.py read 120252146124420383). Stop rule: $35 spent with 0 sales, or a sale costing more than $15.88 in ads: pause it and say so. Compare eBay outside views with Meta link clicks (under half means junk clicks). A sale under $15.88 in ads: keep to 2026-12-07 at the same budget, any raise the owner's. 0 sales on both ads: stop, and give the owner the plan's three options. Mark done when the owner has decided. Two ads from 2026-11-07: apply the stop rule to each ad set on its own; compare cost per link click and sales, and say plainly that 7 days at $5 a day can name a winner only if the gap is large (brand_ab black-card-meta-ad-2026-11). (Stop line $15.88 from 2026-11-08: the necklace's worst case at eBay's 15% jewelry fee; it read $16.44 at the 13.6% fee, owner 'yes' to the fee fix.)",
    "repeat_days": null,
    "done": false
@@ -1785,12 +1786,12 @@
    "due": "2026-11-15",
    "goal": "feedback-runway",
    "what": "Read the two black card Meta ads every day once the owner has switched them on",
-   "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $15.88 in ads). 2026-11-12: both ACTIVE. Real-looking 80.92 shekels spent, 154 clicks; cartoon 85.23 shekels, 216 clicks (sums of the placement rows; about $25.59 and $26.95 at the 2026-11-11 rate). No necklace order in 7 days (sales_report). Under the stop rule of $35 an ad set; nothing paused. 2026-11-13: both ACTIVE. Real-looking 95.43 shekels spent, 235 clicks; cartoon 97.74 shekels, 246 clicks (sums of the placement rows; about $30.18 and $30.91 at the 2026-11-11 rate). No necklace order (sales_report). Under the stop rule of $35 an ad set; nothing paused. Each is likely to cross $35 before the next read. 2026-11-14 (read about 09:07 UTC): both ACTIVE. Real-looking 109.99 shekels spent, 210 link clicks; cartoon 109.74 shekels, 268 link clicks (meta_ad.py read, PER AD lines; about $34.78 and $34.71 at the 2026-11-11 rate). No necklace order (sales_report). Each is cents under the stop rule of $35 an ad set; nothing paused. Both end by their own end date, 2026-11-14 09:35 UTC.",
+   "why": "Charter dial META_AD: Claude reads daily and pauses an ad set at the stop rule ($35 spent with 0 sales, or a sale costing more than $15.88 in ads). 2026-11-12: both ACTIVE. Real-looking 80.92 shekels spent, 154 clicks; cartoon 85.23 shekels, 216 clicks (sums of the placement rows; about $25.59 and $26.95 at the 2026-11-11 rate). No necklace order in 7 days (sales_report). Under the stop rule of $35 an ad set; nothing paused. 2026-11-13: both ACTIVE. Real-looking 95.43 shekels spent, 235 clicks; cartoon 97.74 shekels, 246 clicks (sums of the placement rows; about $30.18 and $30.91 at the 2026-11-11 rate). No necklace order (sales_report). Under the stop rule of $35 an ad set; nothing paused. Each is likely to cross $35 before the next read. 2026-11-14 (read about 09:07 UTC): both ACTIVE. Real-looking 109.99 shekels spent, 210 link clicks; cartoon 109.74 shekels, 268 link clicks (meta_ad.py read, PER AD lines; about $34.78 and $34.71 at the 2026-11-11 rate). No necklace order (sales_report). Each is cents under the stop rule of $35 an ad set; nothing paused. Both end by their own end date, 2026-11-14 09:35 UTC. 2026-11-16: last read done, see outcome; marked done as its 'then' says.",
    "then": "python meta_ad.py status 120252146126610383 120252146128650383; once ACTIVE, python meta_ad.py read 120252146124420383, plus eBay views and orders of 960165860072 (analytics_report.py, sales_report.py). One plain line for the owner. At the stop rule, python meta_ad.py pause <ad set id> and say so. Never switch on, raise or extend. Move due 1 day; last read 2026-11-15, then mark done. (Stop line $15.88 from 2026-11-08: the necklace's worst case at eBay's 15% jewelry fee; it read $16.44 at the 13.6% fee, owner 'yes' to the fee fix.)",
    "repeat_days": 1,
-   "done": false,
-   "outcome": "2026-11-13: both ACTIVE. Real-looking 95.43 shekels spent, 235 clicks; cartoon 97.74 shekels, 246 clicks (sums of the placement rows; about $30.18 and $30.91 at the 2026-11-11 rate). No necklace order (sales_report). Under the stop rule of $35 an ad set; nothing paused. Each is likely to cross $35 before the next read.",
-   "last_read": "2026-11-14"
+   "done": true,
+   "outcome": "2026-11-16: last read. Both ads still read ACTIVE but their ad sets ended 2026-11-14 09:35 UTC and spend has not moved: real-looking 110.37 shekels, 211 link clicks; cartoon 109.89 shekels, 269 link clicks. No necklace order. Nothing paused.",
+   "last_read": "2026-11-16"
   },
   {
    "id": "last-chance-posts-bracelet",
@@ -2007,13 +2008,13 @@
   },
   {
    "id": "watcher-offers-daily",
-   "due": "2026-11-15",
+   "due": "2026-11-17",
    "goal": "feedback-runway",
    "what": "Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
-   "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3. 2026-11-12: eBay listed 4 as eligible (dry run: 10% off each on the vintage oval watch, green manicure set, gold oval dainty watch, grin balaclava). The send was refused by the cloud session's own permission check, not by the charter; nothing sent. 2026-11-13: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal. 2026-11-14: eBay listed 1 as eligible (960125985599, the brown leather cord cross necklace); the cloud operator sent 10% off, SENT HTTP 200, no refusal.",
+   "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3. 2026-11-12: eBay listed 4 as eligible (dry run: 10% off each on the vintage oval watch, green manicure set, gold oval dainty watch, grin balaclava). The send was refused by the cloud session's own permission check, not by the charter; nothing sent. 2026-11-13: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal. 2026-11-14: eBay listed 1 as eligible (960125985599, the brown leather cord cross necklace); the cloud operator sent 10% off, SENT HTTP 200, no refusal. 2026-11-16: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal.",
    "then": "Run it once a day. It sends nothing when eBay lists nothing, and logs each offer in the journal, so the daily message reports it. Each offer's result (a sale of that listing within 7 days) is read by test t4 (brand_ab.json). Mark the day read; never send outside it.",
    "repeat_days": 1,
-   "last_read": "2026-11-14",
+   "last_read": "2026-11-16",
    "outcome": "2026-11-13: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal."
   },
   {

@@ -8,14 +8,14 @@
  {
   "rank": 2,
   "name": "No listing loses money",
-  "state": "ok",
-  "words": "every listing nets $0 or more a sale at the price on file, even for a buyer at the highest US tax; PRICING    in sync with live eBay; SUPPLIERS  all 85 parts ALIVE, last read 2026-11-15; every listing at or above $1.00 net and inside its delivery promise"
+  "state": "behind",
+  "words": "SUPPLIERS  ACTION: 5 listing(s) have fewer spare delivery days than the rule, at today's supplier quote: angel-wing-figurine-white, brass-gentleman-dog-figurine, electric-nail-clipper-grey, peacock-figurine-metal, slipper-socks-fuzzy-red (python suppliers.py)"
  },
  {
   "rank": 3,
   "name": "20 sales by 2026-12-07",
   "state": "behind",
-  "words": "behind pace: 5 of 20, 22 days left to 2026-12-07, need about 4.8 a week. eBay's monthly selling limit: $5,366.41 of $13,000.00 and 261 of 1,100 units used (stock on live listings plus this month's sales). Work yesterday (2026-11-14): 11 products checked (target 40), 0 passed, 0 published"
+  "words": "behind pace: 5 of 20, 21 days left to 2026-12-07, need about 5.0 a week. eBay's monthly selling limit: $5,303.44 of $13,000.00 and 258 of 1,100 units used (stock on live listings plus this month's sales). Work yesterday (2026-11-15): 16 products checked (target 40), 0 passed, 0 published"
  },
  {
   "rank": 4,
@@ -27,18 +27,18 @@
   "rank": 5,
   "name": "Profit: $250 a month by 2027-04-30, $1,000 a month by 2027-10-31",
   "state": "behind",
-  "words": "October: eBay profit $16.23, spent outside eBay $3.60 (Meta ads $0.00, tools and fees $3.60), kept $12.63, against $35.55 on the way to $250 a month by 2027-04-30, then $1,000 a month by 2027-10-31; this month so far: eBay profit minus $2.75, spent outside eBay $191.82 (Meta ads $172.79, tools and fees $19.03), kept minus $194.57"
+  "words": "October: eBay profit $16.23, spent outside eBay $3.60 (Meta ads $0.00, tools and fees $3.60), kept $12.63, against $35.55 on the way to $250 a month by 2027-04-30, then $1,000 a month by 2027-10-31; this month so far: eBay profit minus $2.75, spent outside eBay $225.04 (Meta ads $206.01, tools and fees $19.03), kept minus $227.79"
  },
  {
   "rank": 7,
   "name": "Facebook and Instagram: fast testing that earns clicks",
-  "state": "behind",
-  "words": "views met: 4673 of 2500; clicks behind pace: 18 of 40, 0 days left to 2026-11-15, need about 154.0 a week (19 removed posts not counted: Meta keeps no numbers for a removed post). Posts made 2026-11-08 to 2026-11-14: 10 (scheduled 10)"
+  "state": "unknown",
+  "words": "could not read Meta statistics (RuntimeError: Meta GET 995117643693711_122128070234982475/insights: An unexpected error has oc)"
  },
  {
   "rank": 9,
   "name": "First Etsy sale by 2026-12-31",
   "state": "behind",
-  "words": "behind pace: 0 of 1, 46 days left to 2026-12-31, need about 0.2 a week, on 18 live listing(s)"
+  "words": "behind pace: 0 of 1, 45 days left to 2026-12-31, need about 0.2 a week, on 18 live listing(s)"
  }
 ]
