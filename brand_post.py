@@ -321,7 +321,110 @@ def status(brand):
           f"{charter.limit('brand_reels_stop_line')} Reels with none over 10,000")
 
 
+def selftest():
+    """The rules this tool holds while it posts with no yes, checked with no network and no post: the two slots,
+    one Reel a slot, the charter's number a day, the gap, the stop line, the caption, the dial, the AI label,
+    and that every film still waiting in the queue is in the repo with its caption."""
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    brand = "old-man-winter"
+    g = globals()
+    real = {k: g[k] for k in ("posted", "caption_for", "film_path", "call", "send_file", "wait")}
+    real_dial, real_limit = charter.dial, charter.limit
+    hist = []
+    g["posted"] = lambda b: hist
+    g["caption_for"] = lambda b, n: "POV: the local. Link in bio. AI-made film."
+    g["film_path"] = lambda b, n: HERE / "brand_post.py"            # any file that is surely here
+    utc = dt.timezone.utc
+    noon = dt.datetime(2026, 11, 16, 17, 10, tzinfo=utc)             # 12:10 US Eastern
+    night = dt.datetime(2026, 11, 17, 1, 10, tzinfo=utc)             # 8:10 PM US Eastern, still November 16 there
+
+    def said(text, t=noon):
+        return any(text in w for w in gates(brand, t, online=False))
+
+    def row(film, at, slot, views=0):
+        return {"film": film, "at": at.isoformat(), "slot": list(slot), "views": views}
+    try:
+        want("12:10 US Eastern is the noon slot of that day", slot_of(noon) == ("2026-11-16", 12))
+        want("01:10 UTC is the 8 PM slot of the day before, as US Eastern counts it", slot_of(night) == ("2026-11-16", 20))
+        want("a slot is open for 3 hours and no longer", slot_of(noon + dt.timedelta(hours=2, minutes=45)) is not None
+             and slot_of(noon + dt.timedelta(hours=3)) is None)
+        want("summer time moves the slot with the clock: 16:10 UTC in July is 12:10 Eastern",
+             slot_of(dt.datetime(2026, 7, 1, 16, 10, tzinfo=utc)) == ("2026-07-01", 12))
+        want("with nothing posted, a film and a caption on file, a Reel may go out at noon", gates(brand, noon, online=False) == [])
+        want("outside the two slots nothing goes out", said("no slot is open", dt.datetime(2026, 11, 16, 15, 0, tzinfo=utc)))
+        hist[:] = [row(QUEUE[brand][0], noon - dt.timedelta(minutes=5), ("2026-11-16", 12))]
+        want("a slot that has its Reel takes no second one", said("already has its Reel"))
+        want("a Reel under 60 minutes after the last one is refused", said("minutes ago"))
+        hist[:] = [row(QUEUE[brand][0], noon, ("2026-11-16", 12))]
+        want("the evening slot of the same day is free after the noon Reel", gates(brand, night, online=False) == [])
+        hist[:] = [row(QUEUE[brand][0], noon, ("2026-11-16", 12)), row(QUEUE[brand][1], noon + dt.timedelta(hours=2), ("2026-11-16", 12))]
+        want("the charter's number of Reels a day is the cap", said("already went out today", night))
+        charter.limit = lambda name, today=None: 1 if name == "brand_reels_per_day" else real_limit(name, today)
+        hist[:] = [row(QUEUE[brand][0], noon, ("2026-11-16", 12))]
+        want("the cap is read from the charter, not written here: at 1 a day the evening Reel is refused",
+             said("already went out today", night))
+        charter.limit = real_limit
+        stop = charter.limit("brand_reels_stop_line")
+        days = [noon - dt.timedelta(days=d + 1) for d in range(stop)]
+        hist[:] = [row(f"old-{i}", d, (d.astimezone(ET).date().isoformat(), 12), views=9999) for i, d in enumerate(days)]
+        want("the stop line: the charter's count of Reels with none at 10,000 views stops the posting", said("STOP LINE"))
+        hist[0]["views"] = 10001
+        want("one Reel past 10,000 views lifts the stop line", not said("STOP LINE"))
+        hist[:] = hist[1:]
+        want("one Reel short of the count, the stop line does not fire", not said("STOP LINE"))
+        hist[:] = []
+        g["caption_for"] = lambda b, n: "The local " + chr(8212) + " link in bio"
+        want("a caption with a dash is refused", said("holds a dash"))
+        g["caption_for"] = lambda b, n: None
+        want("a film with no caption on file is refused", said("no caption on file"))
+        g["caption_for"] = lambda b, n: "ok"
+        g["film_path"] = lambda b, n: HERE / "no-such-film.mp4"
+        want("a film that is not in the repo is refused", said("the film is not on this computer"))
+        g["film_path"] = lambda b, n: HERE / "brand_post.py"
+        charter.dial = lambda kind, today=None: ("never", None)
+        want("a SOCIAL_POST dial that reads never stops everything", said("dial reads never"))
+        charter.dial = real_dial
+        hist[:] = [row(n, noon, ("2026-01-01", 12)) for n in QUEUE[brand]]
+        want("an empty queue posts nothing", said("the queue is empty", noon))
+        hist[:] = []
+        sent = []
+        g["call"] = lambda b, method, path, **p: sent.append((method, path, p)) or {"id": "x1"}
+        g["send_file"] = lambda b, box, path: None
+        g["wait"] = lambda b, box: None
+        publish(brand, "REELS", "film.mp4", "a caption")
+        made = next(p for m, path, p in sent if path.endswith("/media"))
+        want("every Reel is sent with Instagram's AI label on", made.get("is_ai_generated") == "true"
+             and made.get("media_type") == "REELS" and made.get("caption") == "a caption")
+        sent.clear()
+        publish(brand, "STORIES", "film.mp4")
+        want("the day's Story of a Reel carries the AI label too",
+             next(p for m, path, p in sent if path.endswith("/media")).get("is_ai_generated") == "true")
+    finally:
+        g.update(real)
+        charter.dial, charter.limit = real_dial, real_limit
+    # The real queue, as it stands in the repo: what an unattended run will meet.
+    q = QUEUE[brand]
+    want("no film is in the queue twice", len(q) == len(set(q)))
+    done = {p["film"] for p in posted(brand)}
+    left = [n for n in q if n not in done]
+    want(f"every film still to post is in the repo ({len(left)} left)", all(film_path(brand, n).exists() for n in left))
+    caps = {n: caption_for(brand, n) for n in left}
+    want("every film still to post has its caption on file", all(caps.values()))
+    want("no caption on file holds a dash", not any(chr(8211) in (c or "") or chr(8212) in (c or "") for c in caps.values()))
+    want("the two slots are noon and 8 PM US Eastern, the owner's 'yes plan'", SLOTS_ET == (12, 20))
+    print("brand_post selftest: " + ("all pass" if ok else "FAILED"))
+    return ok
+
+
 def main():
+    if "--selftest" in sys.argv:
+        return 0 if selftest() else 1
     cmd = sys.argv[1] if len(sys.argv) > 1 else "due"
     brand = "old-man-winter"
     if cmd == "status":
