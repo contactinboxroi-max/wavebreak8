@@ -3834,3 +3834,41 @@ Asked: "Take all eight as advised, or answer each by number?" The owner answered
   seller. The owner said "Leave as is" for the page line (calendar `paypal-first-screen`).
 - **Nothing on the live store, the two pages or any ad changed.**
 - **To undo:** `git revert` this commit puts the charter, the test and post 205 back.
+
+## 2026-11-16, about 13:25 to 13:35 UTC: no more paid ads; everything into organic content (owner's change of plan)
+
+Said in a cloud session, word for word:
+- "Pause the ads", then "Pause all ads" (about 11:55 UTC). Done: campaigns 120252255240240383 (mask page, 267.61
+  shekels spent, 997 link clicks), 120252237795100383 (necklace page, 136.66 and 259) and 120252146124420383
+  (black card test, 220.26 and 480) read PAUSED; the account listed no campaign as ACTIVE. 0 payments from
+  either page ("No PayPal payment").
+- "Change in plans: no more paid ads. We are narrowing down only to the best few products and investing all into
+  organic content / channel growth / community / insert thing that already works for other people. You can't do
+  the research properly because you are running in the cloud so that would have to wait for a local session. It
+  will take a couple more days until I get the PayPal business account set up. Until then I want an autonomous
+  process working 24/7, improving the content machine, creating content, replying to comments, gathering data,
+  testing new concepts. I want 0 work on my side. What would that take?"
+- After being shown three charter changes and asked for a number of posts a day: "Paid ads can resume once I'm
+  getting consistent sales. Let's do [however many successful brands post] reels a day, [however many \"]
+  carousels / posts, and if you can do stories and highlights as well. Research everything about how to run a
+  successful Instagram dropshipping brand. (On a local session to completion) Guide me through the meta key
+  process Yes comment replies without my yes"
+
+What that settled, and what changed:
+1. **Paid ads are stopped.** Charter dial META_AD: auto to never. Nothing is built, proposed or switched on, the
+   paused Black Friday ad included. They may resume once sales are consistent; that is the owner's call and a
+   new yes.
+2. **Comment replies go out without a yes.** Charter dial COMMENT_REPLY: ask to auto, for plain replies on the
+   store's own accounts. A comment about an order, a complaint, a refund or money is not answered and goes to
+   the owner. The limits in the dial's words are Claude's, shown to the owner before the yes in short form
+   ("Anything about an order, a complaint or money still comes to you").
+3. **How many Reels, carousels, posts and Stories a day is NOT set.** The owner asked for the number successful
+   brands use; that comes from the research, which the owner wants done in a local session, to completion. Until
+   then SOCIAL_POST and goal 7 stand as they were (1 post a day, Wavebreak8 only). Highlights and Stories: asked
+   for "if you can"; what the key can and cannot do there is part of the research.
+4. **The brand account cannot be posted to or read from the cloud yet.** It needs the owner's one-time Meta key
+   steps (given in chat, docs/marketing/meta.md has the first key's record). Not done yet.
+
+- **Nothing on the live store or the two pages changed.** Calendar: `organic-only-plan`.
+- **To undo:** `git revert` this commit puts both dials back. It does not switch any ad on.
+
