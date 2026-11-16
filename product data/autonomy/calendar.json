@@ -2555,6 +2555,26 @@
    "then": "OWNER 2026-11-16 about 15:10 UTC: 'yes plan' (docs/owner-decisions.md). The dial is changed and brand_post.py is built; a scheduled task on the laptop posts at both hours. STILL OPEN, ask the owner once: the research's proposals for the three provisional measures (its section 8), the product card ending (its section 10), and whether the 26 older films join the queue. Then build the comment reply tool for @oldmanwinterco (COMMENT_REPLY reads auto) and the way to post from the cloud out of the Drive folder. Do not switch any ad on. Get the owner's yes or no on the research's posting plan (docs/instagram-brand-research-2026-11.md, section 9) and on its three changed measures (section 8); write the answer into docs/owner-decisions.md the same day. On a yes: teach meta_post.py the second account (ask Meta for the Page key from META_ADS_TOKEN at run time) and the send-the-file way of posting a Reel, then post from the Drive folder. Do not switch any ad on. If the owner has said yes: show each charter change in plain words, commit it to master the same day (docs/owner-decisions.md), then build the routine. If the owner has not answered, ask once in the daily message. The research into what already works for others (which products to keep, which channels) waits for a local session, by the owner's word. Do not switch any ad on.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "omw-profile-owner-steps",
+   "due": "2026-11-17",
+   "goal": "meta-clicks",
+   "what": "Old Man Winter Co. profile: check the owner made the five Highlights and pasted the new name line and bio",
+   "why": "Owner, 2026-11-16: 'build old man winter co's instagram page like a proper brand', then 'Yes, go ahead'. Nine Story cards went out through the key at about 17:00 UTC (product data/brand_stories.json; the kit is brand/render/omw_profile.py and brand/drafts/old-man-winter/instagram/). Highlights can only be made in the phone app, and the bio and name line are typed by hand: the built-in browser is signed in to wavebreak8, not to the brand account. The texts were given to the owner in chat: name line 'Old Man Winter Co. | Funny Ski Masks'; bio 'Grumpy old man ski masks', '3 faces. One for you, two for your crew.', 'Free US shipping. 30 day refund.', 'Early Black Friday: 20% off packs'.",
+   "then": "Open instagram.com/oldmanwinterco and read the name line, the bio and the Highlights. If the Stories have left (24 hours) and no Highlight exists, tell the owner they are still in the Story archive in the app, or post the cards again with python brand_post.py story (the record must be cleared for a card first). Then pick three posts to pin once views are in.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "omw-profile-sale-ends",
+   "due": "2026-12-01",
+   "goal": "meta-clicks",
+   "what": "Old Man Winter Co. profile: the sale ends 2026-12-01 10:00 UTC and Christmas orders close December 2. Take the sale and the Christmas words off the profile",
+   "why": "The bio's last line ('Early Black Friday: 20% off packs'), the SALE Highlight and the FAQ shipping card's small line ('For Christmas 2026, order by December 2') are true only until then (product data/own_page_masks.json, sale.to). A stale offer on the profile is a claim the page no longer makes.",
+   "then": "Ask the owner to delete the SALE Highlight and the bio's last line on 2026-12-01, and after December 2 to swap the FAQ shipping card: change the card in brand/render/omw_profile.py (drop the Christmas line), build, post it with python brand_post.py story, and the owner puts it in the FAQ Highlight in place of the old one.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

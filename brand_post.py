@@ -9,6 +9,7 @@ docs/instagram-brand-research-2026-11.md.
     python brand_post.py due              what would go out now, and why not if nothing would
     python brand_post.py due --commit     post at most ONE Reel if a slot is open, then the day's Story
     python brand_post.py status           every posted film with its views, and where the stop line stands
+    python brand_post.py story <card.jpg> [more] [--commit]   Story cards for the profile's Highlights, one each
 
 How it reaches the account: it asks Meta for the brand Page's key at run time from META_ADS_TOKEN (me/accounts).
 Nothing new is stored, and that key does not expire (docs/marketing/meta.md, 2026-11-16).
@@ -237,6 +238,46 @@ def post(brand):
     return entry
 
 
+STORIES = HERE / "product data" / "brand_stories.json"     # its own file, so it never collides with the Reels' record
+
+
+def story(brand, picture, commit=False):
+    """One Story card (a JPEG from brand/drafts/<brand>/instagram/) as a 5 second still film, sent as a file.
+    Meta takes a Story picture only from a public web address, and a film from the file itself, so the card
+    goes up as a film. No AI label: the cards are words and the real product photo. For the profile's Highlights
+    (owner, 2026-11-16: "Yes, go ahead"); the day's Story of a Reel is post()'s."""
+    import subprocess
+    import tempfile
+    import imageio_ffmpeg
+    import journal
+    src = Path(picture)
+    done = json.loads(STORIES.read_text(encoding="utf-8")) if STORIES.exists() else {}
+    if any(x["card"] == src.name for x in done.get(brand, [])):
+        raise Stop(f"{src.name} already went out as a Story")
+    if charter.dial("SOCIAL_POST")[0] == "never":
+        raise Stop("the SOCIAL_POST dial reads never")
+    if not commit:
+        print(f"WOULD POST the Story card {src.name} to @{BRANDS[brand]['handle']} (dry run; --commit posts it)")
+        return None
+    film = Path(tempfile.gettempdir()) / (src.stem + ".mp4")
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-loop", "1", "-i", str(src),
+                    "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100", "-t", "5", "-r", "30",
+                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", "-movflags", "+faststart",
+                    str(film)], check=True)
+    ig = BRANDS[brand]["ig"]
+    box = call(brand, "POST", f"{ig}/media", media_type="STORIES", upload_type="resumable")["id"]
+    send_file(brand, box, film)
+    wait(brand, box)
+    mid = call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
+    done.setdefault(brand, []).append({"card": src.name, "at": now().isoformat(), "id": mid})
+    STORIES.write_text(json.dumps(done, indent=1) + "\n", encoding="utf-8")
+    journal.record("SOCIAL_POST", machine().KEY[brand], f"posted Story card {src.name} on @{BRANDS[brand]['handle']} (id {mid})",
+                   "owner 'Yes, go ahead' 2026-11-16: the profile kit's Story cards, for the Highlights",
+                   "a Story leaves by itself after 24 hours; sooner, remove it by hand in the Instagram app")
+    print(f"STORY out: {src.name} ({mid})")
+    return mid
+
+
 def status(brand):
     data = load()
     rows = data.get(brand, [])
@@ -261,6 +302,10 @@ def main():
     brand = "old-man-winter"
     if cmd == "status":
         return status(brand)
+    if cmd == "story":
+        for pic in [x for x in sys.argv[2:] if not x.startswith("--")]:
+            story(brand, pic, "--commit" in sys.argv)
+        return 0
     if cmd == "check":
         me = call(brand, "GET", "me", fields="name,instagram_business_account{username,followers_count,media_count}")
         acct = me.get("instagram_business_account") or {}
