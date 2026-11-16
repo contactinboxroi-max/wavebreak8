@@ -9,6 +9,7 @@ docs/instagram-brand-research-2026-11.md.
     python brand_post.py due              what would go out now, and why not if nothing would
     python brand_post.py due --commit     post at most ONE Reel if a slot is open, then the day's Story
     python brand_post.py status           every posted film with its views, and where the stop line stands
+    python brand_post.py captions         laptop only: write the queued films' captions beside the films
     python brand_post.py story <card.jpg> [more] [--commit]   Story cards for the profile's Highlights, one each
 
 How it reaches the account: it asks Meta for the brand Page's key at run time from META_ADS_TOKEN (me/accounts).
@@ -37,7 +38,8 @@ RECORD = HERE / "product data" / "brand_posts.json"
 ET = zoneinfo.ZoneInfo("America/New_York")
 SLOTS_ET = (12, 20)      # the hours a Reel may go out, US Eastern (owner "yes plan", 2026-11-16)
 SLOT_OPEN_HOURS = 3      # a slot stays open this long, so a laptop that wakes late still posts
-BRANDS = {"old-man-winter": {"page": "1506129595908671", "ig": "17841460421299786", "handle": "oldmanwinterco"}}
+BRANDS = {"old-man-winter": {"page": "1506129595908671", "ig": "17841460421299786", "handle": "oldmanwinterco",
+                             "key": "funny-face-balaclava-3pack"}}      # key: the product record the posts belong to
 # The order films go out in.
 # Batches 1 to 5 are not here: they are cut from other sellers' files (docs/reel-machine.md) and wait for a look.
 QUEUE = {"old-man-winter": [
@@ -128,6 +130,29 @@ def film_of(brand, name):
     return next(f for f in machine().FILMS[brand] if f["name"] == name)
 
 
+def captions_path(brand):
+    return HERE / "brand" / "reels" / brand / "films" / "captions.json"
+
+
+def caption_for(brand, name):
+    """The film's caption, from the file written on the laptop beside the films. Posting must not need the Reel
+    tool: on 2026-11-16 the first cloud run crashed on its imports (No module named 'soundfile') before any
+    gate ran, and nothing went out."""
+    f = captions_path(brand)
+    return (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)
+
+
+def write_captions(brand):
+    """Laptop only: every queued film's caption, written out after the Reel tool's own word check passes."""
+    m = machine()
+    bad = [b for b in m.selftest() if any(n in b for n in QUEUE[brand])]
+    if bad:
+        raise Stop("the Reel tool's own check fails: " + "; ".join(bad))
+    out = {n: m.caption_of(brand, film_of(brand, n)) for n in QUEUE[brand]}
+    captions_path(brand).write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"{len(out)} captions written to {captions_path(brand).relative_to(HERE)}")
+
+
 def film_path(brand, name):
     """The film as committed in the repo, so a cloud routine posts the same bytes the laptop would. A film enters
     this folder when it enters QUEUE: copy it from footage/reels/<brand>/ and commit it."""
@@ -178,11 +203,11 @@ def gates(brand, t=None, online=True):
     if not path.exists():
         why.append(f"the film is not on this computer: {path.relative_to(HERE)} (copy it from footage/reels and commit "
                    "it, docs/reel-machine.md)")
-    m = machine()
-    caption = m.caption_of(brand, film_of(brand, name))
+    caption = caption_for(brand, name)
+    if not caption:
+        return why + [f"no caption on file for {name}: run python brand_post.py captions on the laptop and commit it"]
     if chr(8211) in caption or chr(8212) in caption:
         why.append("the caption holds a dash")
-    why += [f"the Reel tool's own check: {b}" for b in m.selftest() if name in b]
     if online and not why:
         used = (call(brand, "GET", f"{BRANDS[brand]['ig']}/content_publishing_limit",
                      fields="quota_usage,config").get("data") or [{}])[0]
@@ -211,8 +236,7 @@ def post(brand):
     import journal
     t = now()
     name = next_film(brand)
-    m = machine()
-    caption = m.caption_of(brand, film_of(brand, name))
+    caption = caption_for(brand, name)
     path = film_path(brand, name)
     slot = slot_of(t)
     mid = publish(brand, "REELS", path, caption)
@@ -222,7 +246,7 @@ def post(brand):
     data = load()
     data.setdefault(brand, []).append(entry)
     RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")       # saved before anything else can fail
-    journal.record("SOCIAL_POST", m.KEY[brand], f"posted Reel {name} on @{BRANDS[brand]['handle']}: {entry['url']}",
+    journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted Reel {name} on @{BRANDS[brand]['handle']}: {entry['url']}",
                    "owner 'yes plan' 2026-11-16: 2 Reels a day on the brand account",
                    f"remove by hand in the Instagram app (no delete for apps): {entry['url']}",
                    metric="views", window_days=3)
@@ -271,7 +295,7 @@ def story(brand, picture, commit=False):
     mid = call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
     done.setdefault(brand, []).append({"card": src.name, "at": now().isoformat(), "id": mid})
     STORIES.write_text(json.dumps(done, indent=1) + "\n", encoding="utf-8")
-    journal.record("SOCIAL_POST", machine().KEY[brand], f"posted Story card {src.name} on @{BRANDS[brand]['handle']} (id {mid})",
+    journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted Story card {src.name} on @{BRANDS[brand]['handle']} (id {mid})",
                    "owner 'Yes, go ahead' 2026-11-16: the profile kit's Story cards, for the Highlights",
                    "a Story leaves by itself after 24 hours; sooner, remove it by hand in the Instagram app")
     print(f"STORY out: {src.name} ({mid})")
@@ -302,6 +326,8 @@ def main():
     brand = "old-man-winter"
     if cmd == "status":
         return status(brand)
+    if cmd == "captions":
+        return write_captions(brand)
     if cmd == "story":
         for pic in [x for x in sys.argv[2:] if not x.startswith("--")]:
             story(brand, pic, "--commit" in sys.argv)
@@ -322,7 +348,7 @@ def main():
         post(brand)
         return 0
     print(f"WOULD POST {name} now to @{BRANDS[brand]['handle']} (dry run; --commit posts it)")
-    print(machine().caption_of(brand, film_of(brand, name)))
+    print(caption_for(brand, name))
     return 0
 
 
