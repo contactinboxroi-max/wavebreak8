@@ -37,10 +37,13 @@ ET = zoneinfo.ZoneInfo("America/New_York")
 SLOTS_ET = (12, 20)      # the hours a Reel may go out, US Eastern (owner "yes plan", 2026-11-16)
 SLOT_OPEN_HOURS = 3      # a slot stays open this long, so a laptop that wakes late still posts
 BRANDS = {"old-man-winter": {"page": "1506129595908671", "ig": "17841460421299786", "handle": "oldmanwinterco"}}
-# The order films go out in. The six the owner named first ("Post your pick of six"), then the rest of batch 6.
+# The order films go out in.
 # Batches 1 to 5 are not here: they are cut from other sellers' files (docs/reel-machine.md) and wait for a look.
 QUEUE = {"old-man-winter": [
-    "forty-years", "senior", "crew-order", "act-normal", "apres-sip", "sick-day",
+    # Short and long turn and turn about (owner, 2026-11-16: "Yes, alternate"): the six named films with the six
+    # longer cuts of batch 7 between them, then the rest of batch 6.
+    "forty-years", "whole-crew", "senior", "three-faces", "crew-order", "started-going",
+    "act-normal", "trip-days", "apres-sip", "every-trip", "sick-day", "local-day",
     "guess-wrong", "caught-up", "last-run-local", "lodge-beer", "singles-local", "send-buddy", "stash",
     "local-seat", "shortcut", "yesterday", "first-chair", "which-one", "watch-this", "dad-502", "no-more",
     "gift-early"]}

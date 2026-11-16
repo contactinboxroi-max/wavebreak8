@@ -565,7 +565,7 @@ and the lot hold the printed face as it is printed.
   through the eye opening) and said the printed cigarette on the third face may put some people off. Both are
   the product as it ships.
 
-### Batch 7: the same footage cut long (6 films, 2026-11-16, not posted, not in the queue)
+### Batch 7: the same footage cut long (6 films, 2026-11-16; in the queue since the owner's "Yes, alternate" the same day)
 
 The owner, on seeing batch 6: "They are pretty short". The big Reels read the same day run 11 to 14 seconds
 (`docs/instagram-brand-research-2026-11.md`, section 3): one joke in three or four places, a new shot about
@@ -591,7 +591,7 @@ every 3 seconds. Batch 7 is that shape from the scenes already made, with no new
 - **Not checked:** the sound (nobody has heard it), and fresh readers. `local-day` still opens on the dark lot
   shot, the weakest opening of the six. Four of the six are 8.2 to 8.4 MB, over the 8 MB the tool kept before;
   Meta's own limit for a Reel sent as a file is 300 MB.
-- **Whether long beats short is not known.** The plan put to the owner: short and long go out turn and turn
+- **Whether long beats short is not known.** The plan, approved by the owner ("Yes, alternate", 2026-11-16): the queue in `brand_post.py` now runs short, long, short, long after `forty-years`, 28 films in all. In words: short and long go out turn and turn
   about, and the views decide what the next footage is shot for.
 
 **The lines.** About 30 were drafted with `Skill(hooksmith)` on the first evening for the two characters and

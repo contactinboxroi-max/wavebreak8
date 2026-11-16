@@ -3924,3 +3924,20 @@ What changed:
 
 - **To undo:** `git revert` this commit puts the dial back and removes the tool; switch the scheduled task
   "Old Man Winter Reels" off in the Claude app. A posted Reel is removed by hand in the Instagram app.
+
+## 2026-11-16, about 16:00 to 16:45 UTC: longer films, a new ending, posting from the cloud (owner, in chat)
+
+- **Posting with the laptop closed** ("can't it post with my computer closed?", then "sure"): the 22 queued films
+  went into the repo and a cloud routine posts them at 17:10 and 01:10 UTC; the laptop task is its backup.
+- **The 26 older films stay out of the queue** ("I'm not sure", then "ok" to being asked again with the first
+  views, calendar 2026-11-19).
+- **Longer films** ("They are pretty short", then "yes" to six longer cuts from the same footage): batch 7,
+  10.93 to 14.5 seconds (`docs/reel-machine.md`).
+- **The ending** ("yes 3"): the three real masks as the last shot of the joke, about a second, with the punchline
+  and "Link in bio", no brand name and no selling line. The real photo stays, so goal 7 is unchanged. It applies
+  to batch 7; the short films keep the card until rendered again.
+- **No sale films** (asked "should we also prepare sale films?"; Claude advised no, the sale belongs in the bio
+  and the caption; the owner did not object and nothing was built).
+- **The queue alternates short and long** ("Yes, alternate"): 28 films, 14 days at 2 a day.
+- **To undo:** `git revert` the commits of this date that touch `brand_post.py` and `brand/reels/machine.py`.
+
