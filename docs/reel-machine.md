@@ -585,6 +585,11 @@ the tunes fit and the laughing sounds real is for the owner's ear.
 
 ## Posting
 
+- **The owner's yes, 2026-11-16, word for word: "Post your pick of six, one a day".** The six: `forty-years`,
+  `senior`, `crew-order`, `act-normal`, `apres-sip`, `sick-day`, one a day, in that order. The yes covers these
+  six and no others. **None is posted yet:** the answer came in a cloud session, and a post goes through the
+  owner's Chrome on the laptop, so the first goes out the next time the laptop is open (calendar
+  `reel-machine-batch1-owner`).
 - **Today's way:** the owner names films; Claude posts each through the owner's Chrome on @oldmanwinterco (the
   create link, the file, the caption from `caption_of`, Instagram's AI switch on, share), at least an hour apart,
   and writes the link into this file. A file must be under 10 MB; the tool keeps every film under 8.
