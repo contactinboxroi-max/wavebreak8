@@ -34,7 +34,9 @@ produce 100 more times better videos ... Hold nothing back") ended in this:
 - **HyperFrames** (from the owner's slides) was tested as a layer of moving words and not adopted; why, and the
   two fixes it needs on this computer, are in `docs/reel-machine.md`. Nothing of it is left installed.
 - **Next batch, when asked:** the eleven written lines not built yet each name the shot they need
-  (`docs/reel-machine.md`, "The lines"); make those shots in Vids first, then Gemini.
+  (`docs/reel-machine.md`, "The lines"); make those shots in Vids first, then Gemini. The requests for every
+  shot, the order to make them in and a draft recipe for each line (the eleven and ten more) were written on
+  2026-11-16 in `brand/reels/old-man-winter/shots.md`, "Next run, written and not made". Nothing there is made.
 
 ## Added 2026-11-15, afternoon: the decision page is out and waits for one reply
 https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV holds the day's results and eight decisions, each with Claude's

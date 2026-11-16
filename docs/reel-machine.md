@@ -573,7 +573,9 @@ on the iciest day; the bar dropped without warning (batch 2 has it); "POV: it's 
 tell"; "You said 'send it.' You did not send it."; "POV: the lift stops. It's just you and him."; "POV: you
 stepped on his skis in the lift line"; "POV: you took a phone call on the chairlift"; "'No friends on a powder
 day.' He means it."; "POV: you told him you learned on YouTube"; "POV: you said 'last call' to the local";
-"POV: you ordered a water at apres".
+"POV: you ordered a water at apres". On 2026-11-16 the shot each of the eleven needs was written out
+(picture request, clip request, seconds wanted, draft recipe), with ten more lines, in
+`brand/reels/old-man-winter/shots.md`, "Next run, written and not made". None of it is made, rendered or checked.
 
 **What is not known.** Whether any of this is better where it counts: views, sends and watch time come only
 from posting, and nothing is posted. No multiple was measured, so none is claimed: not 100 times, not 2 times.

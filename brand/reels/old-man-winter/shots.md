@@ -70,3 +70,314 @@ What is always in the words, because leaving it out went wrong once:
   2026-11-16, 16:53).
 - **Google Vids stopped at six clips**: "You've hit your limits for generating videos in Vids." It does not say
   when that resets. Vids clips do not move Gemini's meter.
+
+## Next run, written and not made
+
+Written 2026-11-16 in a cloud session with no footage and no browser. **Nothing in this section is made,
+rendered or checked: no picture, no clip, no scene, no film.** None of these recipes is in `FILMS` in
+`brand/reels/machine.py`, and none goes in until its film is rendered and passes the check. Every request below
+is a draft in the form that worked above; what comes back decides what is used. The calendar entry is
+`reel-machine-batch7-footage`.
+
+What steered the drafts (the fresh readers of batch 6, `docs/reel-machine.md`): a stare alone loses a reader in
+one to three seconds, so every clip asks for only about one second of stillness and then a move, and every film
+starts just before the first move. The films readers followed were the ones where something happens to the mask
+(pulled on, pulled off, stretched), so the new shots lean that way.
+
+### The words that end every request
+
+**Every picture request ends with (P-END):**
+"Vertical photo, 9:16. It looks like a casual phone snapshot taken by a friend, not a film set and not an
+advert. Nobody's bare face is in the picture: every person either wears the balaclava with ski goggles or is
+seen only from behind or as hands. The balaclava is thin printed fabric with the face copied exactly from the
+attached reference picture. Ski goggles completely plain. No logos, no brand names, no text anywhere."
+For the moustache face add: "Nothing is in the printed mouth: no cigarette, no pipe."
+
+**Every clip request ends with (C-END), and names the sound of its place where it says [sound]:**
+"The balaclava is thin printed fabric: the printed face stays exactly as in the photo, it is a print, so its
+mouth never moves. Faces stay turned toward the camera. Goggles plain, no logos. Handheld phone feel, like a
+friend's phone video, not a film set. Only the sound this place would have: [sound]. No music, no speech, no
+captions, no text."
+"Faces stay turned toward the camera" is new and untried: it is there because a head turned sideways got a side
+the real mask does not have (`duo-01`, from 5 s).
+
+**Who is who, the same in every picture:** the local is the moustache face, dark green jacket, plain black
+goggles, hood or beanie so no hair shows (`kit images/balaclava_3pack_moustache.png` attached). The buddy is the
+toothless grin, mustard yellow jacket, hood up (`kit images/balaclava_3pack_grin.png`). A picture with both, or
+with the flat masks, attaches `kit images/balaclava_3pack_hero.png` and names the face in words. Where a shot
+starts from a picture the laptop already holds, no new picture is asked for.
+
+**Before any of it is cut:** every picture at full size against the listing photo; every clip's faces close up,
+a quarter second apart (`python brand/reels/machine.py look <clip> 4 x y w h`); `python hear.py <clip> --scene`
+for a voice or music that got in. Record each picture and clip in the two tables above, used or not.
+
+**How to read a draft recipe:** held line (whole from the first frame), second line, the beat it lands on,
+the track (`spring` 0.39 s a beat, `comical` 0.43, `kidding` 0.5, `sun` 0.5, or none), and the ending:
+"It's a ski mask." when the mask never comes off, "Old Man Winter Co." when the mask is seen as a thing. Clip
+seconds and beats assume the clip comes back as asked; set both again from the real clip.
+
+### What the run costs, and the order to make it in
+
+The eleven written lines need 6 new pictures and 9 clips (shots A to H). The ten new lines add 4 pictures and 4
+clips (shots J to M); five of the ten are cut from shots A to H, and one more shares shot L's clip. By the meter above (a picture about 4 of 100, a
+clip about 33, a tenth left for the owner), Gemini alone gives two clips a window, so 13 clips are seven windows
+unless Google Vids has reset. Try one clip in Vids first.
+
+Order, by what the readers followed and by how many films a clip feeds:
+1. Shot J (the nose pinch) and shot K (the mask stretched in two hands): something happens to the mask.
+2. Shot L (the mask goes on in the car) and shot M (three hands, three masks).
+3. Shot D and shot H: one clip each, two written lines each, and each feeds a third film.
+4. Shot B, both clips: no new picture needed.
+5. Shots F, A, G, E, C.
+
+### Shots for the eleven written lines
+
+#### Shot A, `lift-pair-01`: the bar comes down (not made)
+- **Picture:** "A friend's phone snapshot from the end seat of a chairlift, looking along the chair. Nearest the
+  camera sits a man in a dark green ski jacket, wearing this exact balaclava with the big white moustache face,
+  hands on his knees, looking into the camera. Beyond him sits his buddy in a mustard yellow jacket, hood up,
+  wearing the toothless grin balaclava from the reference picture, leaning forward to look into the camera too.
+  The safety bar is up, above their heads, in the picture. Snowy trees below." + P-END, with the moustache line.
+- **Clip:** "One second of both men holding still. Then the man in green, without looking, reaches up with one
+  hand and pulls the safety bar down in front of them in one hard move. His buddy in yellow flinches and grabs
+  the bar with both gloves. The man in green puts his hand back on his knee and keeps looking into the camera.
+  The buddy slowly raises one hand, palm up, as if to say 'really?'." + C-END, sound: "wind, the hum of the
+  lift, the clank of the bar".
+- **Seconds wanted, in order:** 0 to 1 still; 1 to 2.5 the bar comes down; 2.5 to 4 the flinch and the grab;
+  4 to 6 the local still, the buddy's palm up.
+- **Look for:** the bar drawn as one solid thing all the way down; both printed mouths still through the flinch.
+- **Draft recipe `bar-drop`** (written line 2, "the bar dropped without warning"; batch 2's `bar-down` tells it
+  on a seller's file): held "When he drops the bar\nwithout saying a word"; second "Every. Time."; clip 0.6 to
+  4.6 s; second line lands on beat 4 of 8, as the bar hits; `kidding`; a boom on the bar; ending "It's a ski
+  mask."; tall.
+
+#### Shot B, from `lift-stare-02.jpg` (the picture exists on the laptop; two clips, neither made)
+- **Picture:** none new. First frame: `footage/gemini/stills/lift-stare-02.jpg` (the local, head and shoulders,
+  plain black goggles, falling snow).
+- **Clip B1, `lift-stop-01`:** "One second of him looking into the camera. Then the chairlift jolts to a stop:
+  the chair swings forward and back, and he sways with it. As the swinging slows he leans slowly toward the
+  camera until his face nearly fills the picture, and holds there." + C-END, sound: "wind, then the lift hum
+  cutting out, a creak of the chair, then only wind".
+  **Seconds wanted:** 0 to 1 still; 1 to 3.5 the jolt and the sway; 3.5 to 6 the slow lean in; 6 to 8 held close.
+- **Clip B2, `lift-phone-01`:** "One second of him looking into the camera. Then he slowly raises one gloved
+  finger and holds it upright against the printed lips, the sign for 'quiet'. He holds it there, then lowers the
+  hand and looks ahead up the lift." + C-END, sound: "wind and the hum of the lift".
+  **Seconds wanted:** 0 to 1 still; 1 to 3 the finger rises; 3 to 5.5 held at the lips; 5.5 to 7 the hand down.
+- **Look for:** B1, the face close up at the end of the lean (the print must not sharpen into a real face);
+  B2, the lips under and beside the finger (a glass held at the print came back right in `bar-stare-01`).
+- **Draft recipe `lift-stops`** (written line 5): held "POV: the lift stops.\nIt's just you and him."; second
+  "He has opinions."; clip 0.7 to 5.7 s; lands on beat 6 of 10, as he starts to lean; no track (the lift's own
+  sound going quiet is the joke; `stash` is cut the same way); ending "It's a ski mask."; tall.
+- **Draft recipe `phone-call`** (written line 7): held "POV: you took a phone call\non the chairlift"; second
+  "On speaker."; clip 0.6 to 5.1 s; lands on beat 5 of 9, as the finger reaches the lips; `comical`; ending
+  "It's a ski mask."; tall.
+
+#### Shot C, `ice-01`: the iciest day (not made)
+- **Picture:** "A friend's phone snapshot on a steep ski slope that is bare, shiny blue ice, on a grey day. In
+  the middle of the picture a man in a dark green ski jacket stands on his skis with his arms crossed, wearing
+  this exact balaclava with the big white moustache face, looking into the camera. A few steps up the slope
+  behind him, to the right, his buddy in a mustard yellow jacket, hood up, in the toothless grin balaclava from
+  the reference picture, sits on the ice with his skis off beside him, facing the camera." + P-END, with the
+  moustache line.
+- **Clip:** "One second of both holding still. Then the buddy in yellow starts to slide slowly down the ice on
+  his backside, arms out, passing behind the man in green from right to left, facing the camera the whole way.
+  The man in green does not look round. When the buddy has slid past, the man in green gives one small shrug."
+  + C-END, sound: "wind, skis scraping on ice far off, the scrape of a jacket sliding on ice".
+- **Seconds wanted:** 0 to 1 still; 1 to 5 the slide, still inside the picture at 5; 5.5 to 7 the shrug.
+- **Look for:** the buddy while he passes behind the local (things change when they are half hidden or leave
+  the middle); if he comes out wrong on the far side, use only the seconds before.
+- **Draft recipe `not-icy`** (written line 1): held "The local: 'it's not that icy.'"; second "It was that
+  icy."; clip 0.6 to 5.1 s; lands on beat 4 of 9, with the buddy mid slide; `comical`; one trombone at the end;
+  ending "It's a ski mask."; tall.
+
+#### Shot D, `base-01`: he looks you up and down (not made; one clip, two written lines)
+- **Picture:** "A phone snapshot taken by someone standing in front of him at the bottom of a ski hill, by a
+  wooden ski rack. A man in a dark green ski jacket stands facing the camera from the waist up, wearing this
+  exact balaclava with the big white moustache face, ski poles in one hand, the other hand free. Behind him,
+  far off and out of focus, small skiers seen from behind." + P-END, with the moustache line.
+- **Clip:** "One second of him holding still. Then he slowly tips his head down, as if looking at the boots of
+  the person filming, and slowly back up to the camera. Then he lifts his free glove and lays it flat over his
+  goggles and forehead, head bowed a little, a slow facepalm, and holds it. Last, he drags the glove down his
+  face and off his chin, so the fabric of the balaclava pulls down and stretches with the glove and springs
+  back." + C-END, sound: "wind, far off chatter of a crowd with no words, a lift running".
+- **Seconds wanted:** 0 to 1 still; 1 to 3.5 the look down and back up; 4 to 6.5 the facepalm, held; 7 to 9 the
+  glove dragged down and the fabric springing back.
+- **Look for:** the face after the glove comes off (it must be the print as it ships again); the drag is the
+  part most likely to be drawn wrong, and both films work without it.
+- **Draft recipe `first-time`** (written line 3): held "POV: it's your first time\nand he can tell"; second "It
+  was the jeans."; clip 0.6 to 4.1 s; lands on beat 4 of 8, as his head comes back up; `kidding`; ending "It's a
+  ski mask."; tall.
+- **Draft recipe `youtube`** (written line 9): held "POV: you told him you\nlearned on YouTube"; second "He
+  needs a minute."; clip 3.6 to 8.1 s (to 9 s if the drag is drawn right); lands on beat 3 of 9, as the glove
+  covers his goggles; `sun`; ending "It's a ski mask."; tall. "YouTube" is another company's name and the line
+  is the one written on the first evening; if the owner would sooner not name it, the line becomes "POV: you
+  told him you learned from videos".
+
+#### Shot E, `drop-01`: the buddy at the edge (not made)
+- **Picture:** "A phone snapshot taken from below a small snowy drop on a ski hill, looking up. At the top edge,
+  in the middle of the picture, stands a skier in a mustard yellow jacket, hood up, wearing this exact balaclava
+  with the toothless grin face, skis on, the tips of his skis poking over the edge, leaning forward and looking
+  down into the camera. Blue sky behind him." + P-END.
+- **Clip:** "One second of him looking down over the edge into the camera. He leans a little further, then
+  straightens up and shakes both gloves side to side in front of him, 'no'. Then he shuffles his skis one small
+  step back from the edge and sits down in the snow at the top, still facing the camera, still in the picture."
+  + C-END, sound: "wind, a friend below laughing, no words".
+- **Seconds wanted:** 0 to 1 the look down; 1 to 2.5 the lean; 2.5 to 4.5 the gloves saying no; 4.5 to 7 the
+  step back and the sit.
+- **Look for:** he stays whole and inside the picture when he steps back; the grin steady while a friend laughs
+  (`fall-01` moved the printed mouth under the same sound).
+- **Draft recipe `send-it`** (written line 4): held "You said 'send it.'"; second "You did not send it."; clip
+  0.5 to 5 s; lands on beat 5 of 9, on the gloves saying no; `spring`; ending "It's a ski mask."; tall.
+
+#### Shot F, `liftline-01`: he looks back in the lift line (not made)
+- **Picture:** "A phone snapshot taken by the person standing right behind him in a crowded ski lift line. A man
+  in a dark green ski jacket and a beanie is seen from behind, skis on, looking back over his shoulder straight
+  into the camera, wearing this exact balaclava with the big white moustache face. Everyone else in the line is
+  seen only from behind: helmets, hoods and jackets. The tails of his skis are at the bottom of the picture."
+  + P-END, with the moustache line.
+- **Clip:** "He holds the look over his shoulder for one second. Then he tips his head slowly down toward the
+  tails of his skis at the bottom of the picture, and slowly back up into the camera. Then he turns his head
+  away to face the front of the line, so only the back of his beanie shows." + C-END, sound: "a crowd in a lift
+  line with no words, the lift machinery, skis clacking".
+- **Seconds wanted:** 0 to 1 the look; 1 to 3.5 down at the skis and back up; 4 to 5.5 the turn away.
+- **Look for:** the side of the mask while he turns away. The turn is wanted only to be played backwards as an
+  opening (the back of a beanie, he turns, it is him), as `tap-turn-01` is; if the side is drawn wrong, drop the
+  turn and start on the look.
+- **Draft recipe `lift-line`** (written line 6): held "POV: you stepped on his\nskis in the lift line"; second
+  "Twice."; part 1 the turn played backwards, 3 beats; part 2 clip 0.8 to 3.8 s, 6 beats; lands on beat 3 of
+  part 2, as he looks down at the skis; `kidding`; ending "It's a ski mask."; tall.
+
+#### Shot G, `powder-top-01`: he does not wait (not made)
+- **Picture:** "A friend's phone snapshot at the top of a ski run after a night of fresh snow, untracked powder
+  everywhere, low morning sun. Near the camera on the left, a man in a dark green ski jacket, hood up, stands on
+  his skis, poles planted, wearing this exact balaclava with the big white moustache face, looking into the
+  camera. A few steps behind him on the right, his buddy in a mustard yellow jacket, hood up, in the toothless
+  grin balaclava from the reference picture, sits in the snow facing the camera with one ski still off, holding
+  the loose ski." + P-END, with the moustache line.
+- **Clip:** "One second of both holding still. The man in green looks down at his own skis, back up into the
+  camera, and gives one small nod. Then he pushes off with both poles and skis away down the hill, out of the
+  bottom left of the picture, and is gone. The buddy in yellow, still sitting, raises both arms, the loose ski
+  in one hand, and then lets them drop." + C-END, sound: "wind, the swish of skis in soft snow, nothing else".
+- **Seconds wanted:** 0 to 1 still; 1 to 3 the look down, up, the nod; 3 to 4.5 he skis out; 4.5 to 7 the
+  buddy's arms up and down.
+- **Look for:** nothing odd left behind where the local stood; the buddy unchanged after the local leaves.
+- **Draft recipe `no-friends`** (written line 8): held "'No friends on a powder day.'"; second "He means it.";
+  clip 1.8 to 6.3 s; lands on beat 3 of 9, as he pushes off; `spring`; a whoosh as he leaves; ending "It's a ski
+  mask."; tall.
+
+#### Shot H, from `bar-stare-01.jpg` (the picture exists on the laptop; one clip, two written lines, not made)
+- **Picture:** none new. First frame: `footage/gemini/stills/bar-stare-01.jpg` (the local at the lodge bar, a
+  full glass of beer, people laughing behind him out of focus).
+- **Clip `bar-no-01`:** "One second of him looking into the camera. He tips his head slowly down toward the bar
+  top on the camera's side, as if looking at the glass of the person filming, and slowly back up. He gives one
+  slow shake of the head. Then he puts both hands round his glass of beer, pulls it in against his chest, and
+  holds it there, looking into the camera." + C-END, sound: "a busy bar, people talking and laughing with no
+  clear words, glasses clinking".
+- **Seconds wanted:** 0 to 1 still; 1 to 3 down and back up; 3.5 to 5 the head shake; 6 to 8 the beer pulled in
+  and held.
+- **Look for:** the people behind him are made by the tool and out of focus; if one comes into focus as a clear
+  face, those seconds are out. The printed mouth through the head shake.
+- **Draft recipe `water`** (written line 11): held "POV: you ordered a\nwater at apres"; second "He saw."; clip
+  0.6 to 5.1 s; lands on beat 4 of 9, as his head comes back up; `comical`; ending "It's a ski mask."; tall.
+- **Draft recipe `last-call`** (written line 10): held "POV: you said 'last call'\nto the local"; second "He is
+  not leaving."; clip 5.5 to 9 s; lands on beat 2 of 7, as the beer reaches his chest; `sun`; ending "It's a
+  ski mask."; tall.
+
+### Ten more lines, by the rules in `HOOKS.md` (written 2026-11-16, none built)
+
+Each held line is one joke a skier knows, in plain words, with no buyer's own story, no other company's name
+and no word the product record bans. Five are told on four new shots (J to M, two of them on shot L); five are cut from shots A to H above.
+
+#### Shot J, `pinch-01`: a friend checks that it is a mask (not made)
+- **Picture:** "A friend's phone snapshot on a ski hill, close: a skier in a mustard yellow jacket, hood up, head
+  and shoulders, wearing this exact balaclava with the toothless grin face, looking into the camera. There is
+  open space on the left of the picture." + P-END.
+- **Clip:** "One second of him holding still. Then a friend's gloved hand comes in from the left edge of the
+  picture, pinches the fabric of the balaclava at the printed nose between thumb and finger, and pulls it
+  slowly out toward the camera, so the thin fabric stretches into a point and the printed face stretches with
+  it. The hand lets go and the fabric springs back flat. The skier does not move at all. Only the hand and
+  sleeve of the friend are ever seen." + C-END, sound: "wind, a friend laughing behind the camera, no words".
+- **Seconds wanted:** 0 to 1 still; 1 to 2 the hand comes in; 2 to 4 the pinch and the pull; 4 to 5 the spring
+  back; 5 to 7 he has still not moved.
+- **Look for:** the print stretching as a print does (`unpack-01` drew that right) and the same face after.
+- **Draft recipe `real-face`** (new line 1): held "POV: you had to check\nit was a mask"; second "It was a
+  mask."; clip 0.7 to 5.7 s; lands on beat 8 of 12, on the spring back; `spring`; a pop on the spring back;
+  ending "Old Man Winter Co." (the film itself shows it is fabric); tall. This is the film for the half of the
+  readers who took the print for a real face.
+
+#### Shot K, `stretch-01`: the moustache mask in two hands (not made)
+- **Picture:** "Seen through the eyes of someone sitting on the open tailgate of a car in a snowy ski resort
+  parking lot: two bare hands hold up one flat, empty balaclava by its sides, the big white moustache face from
+  the reference picture, facing the camera. It is thin printed fabric with one wide opening for the eyes; the
+  inside is white. Ski boots and a pair of gloves lie on the tailgate beside it. No person's face is in the
+  picture." + P-END, with the moustache line.
+- **Clip:** "One second of the hands holding the flat balaclava still. Then the hands pull it wide apart
+  sideways, so the fabric and the printed face stretch wide, hold it, and let it spring back. They do that
+  twice. The balaclava stays in the middle of the picture the whole time and is never put down." + C-END,
+  sound: "a quiet parking lot, a car door far off, the soft snap of fabric".
+- **Seconds wanted:** 0 to 1 still; 1 to 3 the first stretch and back; 3.5 to 5.5 the second; 5.5 to 8 held.
+- **Look for:** the mask never leaves the hands (`unpack-01` lost a mask the moment it was laid down).
+- **Draft recipe `big-head`** (new line 2): held "'Will it fit my big head?'"; second "It stretches."; clip 0.7
+  to 4.2 s; lands on beat 3 of 9, at the widest point of the first stretch; `spring`; ending "Old Man Winter
+  Co."; tall. The record says one size, fits most adults, stretchy; the line says no more than that.
+
+#### Shot L, `car-on-01`: the mask goes on in the car (not made; played backwards)
+- **Picture:** "A phone snapshot taken from the driver's seat of a car parked in a snowy ski resort lot: the
+  passenger, in a mustard yellow jacket with the hood down and a grey beanie, sits belted in, turned to face the
+  camera, wearing this exact balaclava with the toothless grin face and ski goggles, one glove raised in a
+  small wave. Frosted window behind him." + P-END.
+- **Clip:** "Two seconds of him waving at the camera. Then he pushes his goggles up onto his beanie, takes the
+  balaclava at the chin with one hand and pulls it up and off his face in one move, and laughs, holding the
+  balaclava in his glove beside his face." + C-END, sound: "the inside of a parked car, a heater fan, a friend
+  laughing, no words".
+- **Seconds wanted:** 0 to 2 the wave; 2 to 3.5 the goggles go up; 3.5 to 5.5 the mask comes off; 5.5 to 8 he
+  laughs, the mask in his glove.
+- **Look for:** the eye opening with the goggles up (a thin pale edge, not a black rim); the mask still the grin
+  in his glove. The picture has no bare face; the tool draws the man under the mask itself, as in
+  `grin-lift-01`.
+- **Draft recipe `essentials`** (new line 3): held "He forgot his gloves.\nHe packed this."; second
+  "Priorities."; the clip from about 6.5 back to 1.5 s, played backwards (he pulls the mask on, as `grin-on`
+  does); lands on beat 9 of 12, as the mask settles; `spring`; ending "Old Man Winter Co."; tall. If he wears
+  gloves in the picture the held line is wrong: ask for bare hands in the picture, or use the next recipe only.
+- **Draft recipe `pass-photo`** (new line 4, same clip, backwards): held "POV: you asked him to smile\nfor his
+  pass photo"; second "He smiled."; lands on beat 9 of 12; `kidding`; ending "Old Man Winter Co."; tall. Pair
+  with `essentials`, as `senior` pairs with `guess-wrong`.
+
+#### Shot M, `dibs-01`: three hands, three masks (not made)
+- **Picture:** "Seen from straight above a wooden table in a ski lodge: the three flat, empty balaclavas from
+  the reference picture lie side by side, faces up: the toothless grin, the big white moustache, and the grey
+  haired face with its printed cigarette. A torn clear bag lies above them. At the bottom and the two sides of
+  the picture, the tips of three different gloved hands rest on the table edge. No person's face is in the
+  picture." + P-END, with the moustache line (the third face keeps its printed cigarette: it ships that way).
+- **Clip:** "One second of nothing moving. Then all three gloved hands shoot in at the same time. Two of them
+  land on the moustache balaclava in the middle and tug it between them, so it stretches; the third hand lands
+  flat on the grin. All three balaclavas stay on the table and in the picture." + C-END, sound: "a lodge room,
+  friends laughing and shouting with no clear words, a thump on the table".
+- **Seconds wanted:** 0 to 1 still; 1 to 2 the hands shoot in; 2 to 5 the tug over the moustache; 5 to 7 held.
+- **Look for:** three masks in every frame used (the record: 3 in the pack, one of each face), and the
+  moustache with nothing in its mouth while it is tugged.
+- **Draft recipe `dibs`** (new line 5): held "3 faces in the pack.\n3 friends."; second "Dibs on the
+  moustache."; clip 0.6 to 4.1 s; lands on beat 2 of 9, as the hands land; `spring`; a boom as they land;
+  ending "Old Man Winter Co."; tall.
+
+#### Five lines that need no new shot (none built)
+
+| Draft film | Cut from | Held line | Second line | Lands on | Track | Ending |
+|---|---|---|---|---|---|---|
+| `french-fries` (new line 6) | shot D, the facepalm, 3.6 to 8.1 s | POV: you asked him what 'french fries' means | Lesson over. | beat 3 of 9, as the glove covers his goggles | `comical` | It's a ski mask. |
+| `wait-up` (new line 7) | shot G, 1.8 to 6.3 s | POV: you asked him to wait at the top | He did not wait. | beat 3 of 9, as he pushes off | `kidding` | It's a ski mask. |
+| `way-bigger` (new line 8) | shot E, 0.5 to 5 s | My buddy: 'I've hit way bigger.' | He had not. | beat 5 of 9, on the gloves saying no | `comical` | It's a ski mask. |
+| `no-lesson` (new line 9) | shot C, 0.6 to 5.1 s | My buddy: 'I don't need a lesson.' | Also my buddy: | beat 2 of 9, as the slide starts | `sun` | It's a ski mask. |
+| `a-sip` (new line 10) | shot H, 5.5 to 9 s | POV: you asked the local for a sip | Get your own. | beat 2 of 7, as the beer reaches his chest | `kidding` | It's a ski mask. |
+
+Each of these shares its seconds with a film above, as the pairs in batch 6 do (`senior` and `guess-wrong`).
+Post one of a pair, not both in a row.
+
+### What this section does not know
+
+- Whether either tool will draw any of this as asked. Two masked people in one picture came back right once
+  (`duo-01`); a second person moving behind the first (shots C and G) has not been tried.
+- Whether Google Vids has reset. Whether a hand that comes in from the edge (shot J) is drawn as well as the
+  friend who leaned in (`duo-01`).
+- Whether any line is funny to a skier. Fresh readers cannot rank films; only posting can, and nothing is
+  posted.
