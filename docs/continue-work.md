@@ -11,6 +11,31 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-16: the Reel machine's batch 6 (22 mask films from the store's own footage) waits for the owner
+Read `docs/reel-machine.md`, "Where it stands" and "Batch 6". The owner's push of 2026-11-15, evening ("make it
+produce 100 more times better videos ... Hold nothing back") ended in this:
+- **The store now makes its own footage, free.** The owner's Gemini (Plus plan, signed in in Chrome) draws our
+  exact mask faces from the listing photo and sets the picture moving with sound; Google Vids does the same on
+  an allowance of its own. Nine clips, eleven scenes; every picture and clip, with what was dropped and why, is
+  in `brand/reels/old-man-winter/shots.md`. Limits met: Gemini gives two clips and a handful of pictures every
+  five hours (leave the owner a tenth); Vids stopped after six clips with no date; neither will move a picture
+  that shows a bare face; one clip of nine moved the printed mouth, which is why every clip's faces are now
+  looked at close up before a film is cut (`machine.py look <clip> 4 x y w h`).
+- **22 films, 4.3 to 8.6 seconds**, two characters (Old Man Winter the grumpy local; the buddy in the grin), each
+  film one joke a skier knows, each passing the tool's check for picture and sound, each watched frame by frame,
+  each read once by a fresh reader. The readers' words changed most of them; their scores sat where they always
+  sit and rank nothing. 24 of the 27 older films were rendered again and pass the same check; the three older films `husband`, `last-run` and `guess-age` had not been rendered again when the owner's laptop left (their renders of 2026-11-15 stand), and the six batch sheets were not rebuilt after the last renders (calendar `reel-machine-local-leftovers`).
+- **No multiple was measured and none is claimed.** Views come only from posting, and nothing is posted.
+- **Waiting on the owner, one decision:** which films to post on @oldmanwinterco, or a standing yes for a number
+  a day. Claude's pick of six: `forty-years`, `senior`, `crew-order`, `act-normal`, `apres-sip`, `sick-day`. The
+  six from batch 5 sent on 2026-11-15 were never answered. Calendar: `reel-machine-batch1-owner`.
+- **Owner-only, each one click or sign-in, none needed for the next batch:** Flow's privacy window, AI Studio's
+  "Acknowledge", sign-ins to Meta AI and Bing's creator.
+- **HyperFrames** (from the owner's slides) was tested as a layer of moving words and not adopted; why, and the
+  two fixes it needs on this computer, are in `docs/reel-machine.md`. Nothing of it is left installed.
+- **Next batch, when asked:** the eleven written lines not built yet each name the shot they need
+  (`docs/reel-machine.md`, "The lines"); make those shots in Vids first, then Gemini.
+
 ## Added 2026-11-15, afternoon: the decision page is out and waits for one reply
 https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV holds the day's results and eight decisions, each with Claude's
 advice: no new paid ad until one payment comes through, the eBay warehouse question, the US stock gate, the

@@ -2504,11 +2504,31 @@
   },
   {
    "id": "reel-machine-batch1-owner",
+   "due": "2026-11-18",
+   "goal": "meta-clicks",
+   "what": "The Reel machine's mask films wait for the owner's eye: batch 6 first (22 films from the store's own footage, built 2026-11-16), then the 27 of batches 1 to 5. Ask which to post, or for a standing yes for a number a day",
+   "why": "Owner, 2026-11-15: 'find a way to make it repeatable ... a lot of videos ... not slop', then 'make it produce 100 more times better videos ... Hold nothing back'. The films, what fresh readers said of them and their captions are in docs/reel-machine.md ('Where it stands', 'Batch 6'); the sheets are brand/reels/old-man-winter/batch-1-sheet.jpg to batch-6-sheet.jpg. Claude's pick of six from batch 6, sent to the owner on 2026-11-16: forty-years, senior, crew-order, act-normal, apres-sip, sick-day. The six from batch 5 sent on 2026-11-15 were never answered. Fresh readers cannot rank films (docs/reel-machine.md, 'The yardstick'), so the order comes from posting. Nothing is posted until the owner names films or gives a standing yes.",
+   "then": "If the owner has named films or given a standing yes: post each through the owner's Chrome on @oldmanwinterco with Instagram's AI label on and the caption from machine.caption_of, at least an hour apart, write the link and time into the batch table in docs/reel-machine.md, and add a 72 hour read to this calendar for each (views, sends, saves, likes, comments, watch time). If the owner has connected @oldmanwinterco to Metricool, schedule them there instead (isAiGenerated true). If the owner has said nothing, ask once, in one line, and move this date two days on.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "reel-machine-local-leftovers",
    "due": "2026-11-17",
    "goal": "meta-clicks",
-   "what": "The Reel machine's 27 mask films in 5 batches (built 2026-11-15) wait for the owner's eye: ask which to post",
-   "why": "Owner, 2026-11-15: 'find a way to make it repeatable ... a lot of videos ... not slop'. The films, their fresh reader scores and their captions are in docs/reel-machine.md; the sheets are brand/reels/old-man-winter/batch-1-sheet.jpg to batch-5-sheet.jpg. Fresh readers cannot rank the films (two readers gave the store's most watched Reel the same scores as the rest, docs/reel-machine.md, 'The yardstick'), so the order comes from posting. Nothing is posted until the owner names films.",
-   "then": "If the owner has named films: post each through the owner's Chrome on @oldmanwinterco with Instagram's AI label on and the caption from machine.caption_of, at least an hour apart, write the link and time into the batch table in docs/reel-machine.md, and add a 72 hour read to this calendar for each. If the owner has connected @oldmanwinterco to Metricool, schedule them there instead (isAiGenerated true). If the owner has said nothing, ask once, in one line, and move this date two days on.",
+   "what": "Reel machine, on the owner's laptop only: render three older films again, rebuild the six batch sheets, confirm all 49 films pass",
+   "why": "On 2026-11-16 about 09:25 Israel time the owner left with the laptop while the 27 older mask films were being rendered again with the re-sharpened scenes and the sound check. 24 were done and pass; husband, last-run and guess-age were not (their renders of 2026-11-15 stand). The footage and the films are on that laptop's disk only (footage/ is not in git), so no cloud session can do this.",
+   "then": "On the laptop, one command at a time, never two render jobs at once: python brand/reels/machine.py films husband last-run guess-age ; then python brand/reels/machine.py films none (rebuilds the six sheets without rendering) ; then read every footage/reels/old-man-winter/*.check.json: each must hold an empty problems list. Commit the six brand/reels/old-man-winter/batch-N-sheet.jpg files and change the first line of 'Where it stands' in docs/reel-machine.md to say all 49 pass. Mark this done.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "reel-machine-batch7-footage",
+   "due": "2026-11-19",
+   "goal": "meta-clicks",
+   "what": "Reel machine, next footage run: make the shots the eleven unbuilt lines need, in Google Vids first, then Gemini",
+   "why": "Batch 6 (2026-11-16) used all eleven of the store's own scenes. Eleven written lines were not built for want of a shot (docs/reel-machine.md, 'The lines': the lift stops with only you and him, the lift line, a phone call on the chairlift, 'it's not that icy', last call at the bar, a water at apres and others). Google Vids stopped after six clips on 2026-11-16 ('You've hit your limits for generating videos in Vids') and did not say when that resets; Gemini gives two clips and a handful of pictures every five hours.",
+   "then": "Wait for the owner's posting answer if it has come (reel-machine-batch1-owner): build on the films that were posted and their 72 hour numbers first. Then: try one clip in Vids to learn whether its limit has reset, and write the date into docs/reel-machine.md. Make each picture in Gemini with no bare face in it (brand/reels/old-man-winter/shots.md), set it moving, look at every face close up a quarter second apart (python brand/reels/machine.py look <clip> 4 x y w h) BEFORE cutting, leave the owner a tenth of each five hour window, and record every picture and clip in shots.md. Move due 3 days if the owner has not answered.",
    "repeat_days": null,
    "done": false
   },

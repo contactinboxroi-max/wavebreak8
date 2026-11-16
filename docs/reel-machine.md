@@ -10,27 +10,37 @@ This file is the method, the bar a film must pass, and the record of each batch.
 `brand/reels/machine.py` (its top comment lists the commands). Nothing in the tool posts anything: a post is the
 owner's yes, as before.
 
-## Where it stands (2026-11-15, evening)
+## Where it stands (2026-11-16)
 
-- **27 films in 5 batches, 37 scenes, none posted.** Every film passes the tool's own check. The sheets for the
-  eye are `brand/reels/old-man-winter/batch-1-sheet.jpg` to `batch-5-sheet.jpg`.
-- **"100 times better" cannot be shown on this computer.** The store's Reels get about 120 views; 100 times is
-  12,000. Views come from posting, and nothing here is posted. What can be measured here is the technical check
-  (all pass) and fresh readers' scores, and the readers turned out unable to rank films (next point).
-- **The readers cannot tell these films apart.** 36 fresh readers scored the machine's films between 3 and 7 of
-  10 whatever was changed. Two more readers were given the store's most watched Reel (post 204, 286 views,
-  9.5 s watched): they gave it 6, 5, 6 and 5, 4, 4. So the one film with a real number scores the same as the
-  rest, and two readers of the same film differ by up to 2 points. Reader scores stay only as a check that a film
-  can be followed. Ranking is by posting.
-- **The last batch reads best, for what that is worth.** Batch 5 has the highest averages to watch (5.8) and to
-  send (5.5) of any batch, and the single highest send score of the day (`pov-wife`, 7). Six readers cannot
-  prove a gain of that size.
-- **Real footage is still the ceiling, and there is no more of it to find for free.** All 24 seller films found
-  were looked at. One holds real video (a mask worn in an office). The rest are AI-made, show other faces, or
-  carry another company's name. The owner said "No samples" on 2026-11-15, so nothing real can be filmed.
-- **What was added for that:** one real chairlift video (stock, free for business use), real buyers' photos used
-  as the punchline, and AI shots that show the two things readers missed: the mask as a thing in a hand, and the
-  goggles lifted so it is plainly a mask.
+- **49 films in 6 batches, 49 scenes, none posted.** The 22 of batch 6 and 24 of the 27 older films pass the
+  tool's check of today, picture and sound; the three older films `husband`, `last-run` and `guess-age` had not been rendered again when the owner's laptop left (their renders of 2026-11-15 stand), and the six batch sheets were not rebuilt after the last renders
+  (calendar `reel-machine-local-leftovers`). The sheets for the eye are
+  `brand/reels/old-man-winter/batch-1-sheet.jpg` to `batch-6-sheet.jpg`.
+- **Batch 6 is the one to look at: 22 films cut from footage the store made itself**, in the owner's Gemini and
+  Google Vids, out of its own listing photos, at no cost ("Making footage in Gemini" and "Batch 6" below). The
+  faces are the three that ship, each scene carries the sound of its place, and the films follow the shape of
+  the most seen ads for this mask. No seller's file is in them.
+- **"100 times better" was not measured, and cannot be on this computer.** The store's Reels get about 120
+  views; views come from posting, and nothing is posted. No multiple is claimed. What was measured: the check
+  (all pass) and one fresh reader a film. Their scores sit where every batch has sat (6.0 to stop, 5.5 to watch,
+  5.7 to send, of 10) and cannot rank films ("The yardstick" below). Their words were used; their scores were
+  not.
+- **What the readers' words say, for what that is worth:** a stare alone loses them in one to three seconds;
+  the films where the mask is pulled on, pulled off or stretched in two hands are the ones they follow; about
+  half took the printed face for a real one at first. The films were changed for each of those.
+- **Claude's pick to post first, by eye, one of each kind:** `forty-years` (the mask goes on), `senior` (the
+  mask comes off), `crew-order` (the pack, then the crew), `act-normal` (a friend cracks up), `apres-sip` (the
+  local cannot drink), `sick-day` (the local as your boss). The six sent on 2026-11-15 (`pov-wife`,
+  `guess-age`, `singles-wave`, `last-run`, `not-his-face`, `spot`) had no answer; they are cut from sellers'
+  films and the store's first AI film, and are the older work.
+- **Nobody here has heard a film.** Loudness, peaks and silence are measured, and a free model names each
+  clip's sound (laughing, wind, a room). Whether a tune fits the joke is for the owner's ear.
+- **In batch 6 everything that moves and shows the mask is AI-made, and says so on screen.** Real footage would
+  still beat it; the owner said "No samples" on 2026-11-15, and that stands.
+- **What only the owner can open, each one click or sign-in:** Flow's first-use window ("Review our privacy
+  policy", flow.google.com), AI Studio's "Acknowledge" on its upload notice (aistudio.google.com), and sign-ins
+  to Meta AI (meta.ai) and Bing's creator (bing.com/images/create). None is needed for the next batch: Gemini
+  and Vids are enough, inside their allowances.
 
 ## Why it exists, in numbers
 
@@ -49,7 +59,9 @@ each). So the work goes into Reels made of moving footage, and photo posts are n
    now the main source for the masks, because the faces come out exactly as they ship.
 2. **Look at every second against the product's record** (its honesty block, the store's listing photos, real
    buyers' photos). A shot stays only if it shows what ships. What this dropped for the masks is listed below.
-   This step is by eye and is never skipped: the charter says Claude checks every frame.
+   This step is by eye and is never skipped: the charter says Claude checks every frame. A face in a clip is
+   also looked at close up, a quarter second apart (`machine.py look <clip> 4 x y w h`): a printed mouth that
+   moves for a second does not show on a sheet of whole frames (found the hard way, batch 6).
 3. **Cut scenes** (`machine.py scenes`): each kept shot becomes one clean clip, phone-shaped or square, any
    burned-in caption left outside the crop, every repeated frame of the source left out, small sources sharpened
    once by a free model.
@@ -58,7 +70,7 @@ each). So the work goes into Reels made of moving footage, and photo posts are n
    mattered. Hooks are written with `Skill(hooksmith)`.
 5. **Render and check** (`machine.py films`). Every word is checked first against the product's bans and the
    store's. Every film is then checked by the tool: no repeated frame, no jump that is not a planned cut, 4 to 20
-   seconds, under 10 MB.
+   seconds, under 10 MB, and its sound (one loudness, no peak that could crackle, no dead silence).
 6. **Read.** A fresh reader (an AI model with no context, shown only time-stamped frames from
    `machine.py read`) says what the film is and where it loses them. That catches a film nobody can follow. Its
    scores do not rank films (see "Where it stands"). Then the owner's eye on the batch sheet decides.
@@ -72,35 +84,56 @@ each). So the work goes into Reels made of moving footage, and photo posts are n
 The owner's Chrome is signed in to gemini.google.com on a Google AI Plus plan, so this costs nothing more. Two
 of its tools do the work, in two steps, because a picture is cheap and a video is not:
 
-1. **A picture first** (the "+" in the box, Create image, 9:16), with the store's own listing photo of ONE face
-   attached (`kit images/balaclava_3pack_moustache.png` or `_grin.png`). The words ask for "a casual phone
-   snapshot taken by a friend", say the balaclava is "thin printed fabric" with the face "copied exactly", and
-   say "no logos". It comes back at 1536 by 2752. Look at it at full size against the listing photo before going
-   on: the face, nothing in the mouth of the moustache face, no logo. A follow-up in the same chat keeps the same
-   man and jacket ("New vertical photo of the same man ... now he sits at the bar").
-2. **Then that picture set moving** (a new chat, Create video, Portrait, the picture attached as the first
-   frame). The words give two or three beats in order ("he holds the stare, then shakes his head once") and
-   always end with the four fixed lines in `brand/reels/old-man-winter/shots.md`: the face is a print and never
-   moves, no logo from any side, only the sound the place would have, a phone and not a film set. It comes back
-   as 10.0 seconds, 720 by 1280, 24 pictures a second, with sound.
-3. **Watch it** (`python brand/reels/machine.py look <clip>`, then close-ups of any doubt) and **hear it**
-   (`python hear.py <clip> --scene`: wind and a lift, or did a voice or music get in). Only the seconds that
-   show what ships go into a scene; the rest is written down in `shots.md` with the reason.
+1. **A picture first** (the "+" in the box, Create image, 9:16), with the store's own listing photo attached:
+   one face (`kit images/balaclava_3pack_moustache.png` or `_grin.png`) or all three
+   (`balaclava_3pack_hero.png`; then the words name the face: "the toothless grin from this reference picture").
+   The words ask for "a casual phone snapshot taken by a friend", say the balaclava is "thin printed fabric"
+   with the face "copied exactly", and say "no logos". It comes back at 1536 by 2752. Look at it at full size
+   against the listing photo before going on: the face, nothing in the mouth of the moustache face. A follow-up
+   in the same chat keeps the same man and jacket ("New vertical photo of the same man ... now he sits at the
+   bar").
+2. **Then that picture set moving**, the picture attached as the first frame. Two places make the same kind of
+   clip, each on its own allowance:
+   - **Google Vids first** (docs.google.com/videos, the project "Untitled video" in the owner's Drive; AI video,
+     Animate; "Omni, 720p, 9:16, 10s"). A clip is ready in about half a minute. To save it: with the clip on the
+     timeline selected, "Replace" under the new clip, then File, Download, MP4 video. It stopped after six clips
+     ("You've hit your limits for generating videos in Vids"), and does not say when that resets.
+   - **Gemini's own video tool** (a new chat, Create video, Portrait): two to three minutes a clip.
+   The words give two or three beats in order ("he holds the stare, then shakes his head once") and always end
+   with the fixed lines in `brand/reels/old-man-winter/shots.md`: the face is a print and never moves, plain
+   goggles, only the sound the place would have, a phone and not a film set. A clip is 10.0 seconds with sound:
+   720 by 1280 at 24 pictures a second from Gemini, the same picture enlarged to 1080 wide at 30 from Vids
+   (every fifth frame a repeat: the scene reads it at 720 with `width=720, repeats=True`).
+3. **Watch it** (`python brand/reels/machine.py look <clip>`, at 2 and then 4 pictures a second, then close-ups
+   of any doubt) and **hear it** (`python hear.py <clip> --scene`: wind and a lift, or did a voice or music get
+   in). Only the seconds that show what ships go into a scene; the rest is written down in `shots.md` with the
+   reason.
 
-What it costs is the plan's allowance, read at gemini.google.com/usage: a picture takes about 5 in 100 of a five
-hour window, a video about 33 in 100 (and about 2 in 100 of the week). So about three videos every five hours.
-The owner uses the same account for their studies: leave about a tenth of each window, and say in the report
-how much was used.
+What it costs is the plan's allowance, read at gemini.google.com/usage: a picture takes about 4 in 100 of a five
+hour window, a video 33 in 100 (and about 2 in 100 of the week). So two videos and a handful of pictures every
+five hours. The owner uses the same account for their studies: leave about a tenth of each window, and say in
+the report how much was used.
 
-How a file gets in and out without a file window (Claude cannot work one): open the "+" menu, `find` the first
-hidden file input after "Upload files", `file_upload` to it; hover the result and click its download button (the
-owner allowed downloads for this work on 2026-11-15); it lands in Downloads and is moved to
-`footage/gemini/stills` or `clips`.
+How a file gets in and out without a file window (Claude cannot work one): open the "+" menu (in Vids, the "Add
+image" box), `find` the first hidden file input, `file_upload` to it; hover the result and click its download
+button (the owner allowed downloads for this work on 2026-11-15); it lands in Downloads and is moved to
+`footage/gemini/stills` or `clips`. Both pages sometimes stop giving screenshots while the graphics card is
+busy cutting scenes; they can still be worked by asking the page where its buttons are.
 
-Two traps, both met on the first evening: the video tool draws a goggle maker's logo on the strap as soon as a
-head turns sideways, even from a picture without one; and with the goggles lifted it drew a black rim round the
-eye opening, where the real mask has a thin pale edge. The first is painted out by the tool (`paint`, `mend`),
-the second is simply not used.
+Four traps, all met:
+- **A bare face in the picture, and neither tool will move it** (Vids: "goes against our terms"; Gemini:
+  "interests of third-party content providers"). A refusal costs nothing. The way round: draw the picture with
+  only masked people, leave room, and ask the video tool to bring the friend in. The summit selfie was made so.
+- **The printed mouth can open.** It did in one clip of eight (the fall, 3.9 to 5.2 s). Those seconds are in no
+  scene. Every clip is looked at 4 pictures a second for it.
+- **Things vanish or change when they leave the middle of the picture.** The unpacking clip lays the mask down
+  and it is gone (two masks left of three); a head turned sideways gets a side the real mask does not have. Only
+  the seconds before are used.
+- **With the goggles lifted** the first clip drew a black rim round the eye opening, where the real mask has a
+  thin pale edge. Not used. (A later clip drew it right.)
+
+The video tool also draws a goggle maker's logo on the strap as soon as a head turns. The first evening that
+was painted out (`paint`). The owner on it, 2026-11-15: "The logo if fine man". Nothing is painted since.
 
 ### What a fresh reader is asked (step 6), word for word
 
@@ -120,7 +153,7 @@ Then: the films of 2026-11-14 scored 5 and 6 of 10.
 
 | Kind | The rule | Who checks |
 |---|---|---|
-| Technical | No repeated frame; every cut on a whole frame and on a beat; nothing sped up or slowed unevenly (a scene cut since 2026-11-15 evening plays at its true speed); no stray caption from another seller; no other company's logo; 4 to 20 s; under 10 MB | `machine.py` |
+| Technical | No repeated frame; every cut on a whole frame and on a beat; nothing sped up or slowed unevenly (a scene cut since 2026-11-15 evening plays at its true speed); no stray caption from another seller; no other seller's name across the picture (the small goggle maker's logo the video tool draws on a strap stays: the owner, 2026-11-15, "The logo if fine man"); 4 to 20 s; under 10 MB | `machine.py` |
 | Sound, measured and never heard | Every film set to the same loudness (-14 LUFS, within 2); no peak over -1 dB; no half second of dead silence. Whether the tune fits the joke is not checked by anything here | `machine.py` (`studio.check`), then the owner's ear |
 | Honest | Only faces that ship; nothing the product does not have; no banned word; no warmth claim; no line that reads as a buyer's own story; AI-made scenes labelled on screen and with Instagram's AI label; stock video labelled "Stock video"; ends on the real product photo (charter goal 7) | Claude by eye at step 2, `machine.py selftest` for words |
 | First second | A face or an odd thing that reads with no sound; one line of 8 words or fewer that names the viewer or opens a question | reader, then owner |
@@ -142,7 +175,14 @@ The owner's go-ahead that evening covered free software and materials. What was 
 | Sharpening on every source under 1080 wide | Real-ESRGAN, about 1.1 s a frame on the card where the processor took about 5. New scenes take it at half strength over a plain enlargement (`sharpen=0.5`): at full strength a real-looking clip starts to look painted. The 22 older scenes were cut again this way | weights from its makers' GitHub release, BSD-3 |
 | True speed for 24 and 25 a second sources | RIFE 4.26 draws the frames in between (`smooth`), 0.14 s a frame. Looked at on the fastest motion on hand (a glove lifting goggles): no tearing. The older scenes keep their old speed, a quarter fast, because the 27 films are timed on them | weights from its author's page (huggingface.co/hzwer/RIFE), MIT, copyright 2021 hzwer; the network is written out in the tool, the weights are loaded as numbers only |
 | A scene's own sound | cut to the same seconds and laid under the music, or alone | the clip's own |
-| A logo painted out | `paint` (a pale mark boxed in, above and below, by the strap's own shade, inside a window; hair, sky and windows are never touched) | OpenCV |
+| A logo painted out | `paint` (a pale mark boxed in, above and below, by the strap's own shade, inside a window; hair, sky and windows are never touched). Used once, on the first chairlift scene; not since the owner's word that the logo is fine | OpenCV |
+| A Vids clip read at its own size | `width=720, repeats=True`: the enlarged export is read at 720 wide and its repeated frames are left out before the true speed step | |
+| A scene's place in the band layout | `row`: the first row of the square that a tall scene gives to a band film (150 unless said), so a head that sits where a held line would go can still be used | |
+| An effect by name on a beat | `sfx=[(beat, name, volume)]` in a recipe, on top of the rule-laid ones (Mixkit's "Trombone disappoint" when the glass goes back down) | Mixkit, `reels/sfx/README.md` |
+| A slow push | `push` on a part: the picture drifts a twentieth closer over it, for a shot where the man sits still (readers: "nothing moves"; and a shot that still reads to the check as a repeated frame) | |
+| An ending that says what it is | `end=MASK_END`: "It's a ski mask." over the three real masks, for a film in which the mask never comes off | |
+| A face, close up | `machine.py look <clip> 4 x y w h`: only that window of the clip, large, a quarter second apart | |
+| A peak put right | if a film's own meter reads a peak over -1 dB after the render (two of the 49 did), the sound alone is coded again a little lower; the picture is copied | ffmpeg |
 | A shot played backwards | `reverse`: a turn towards the camera is made as a turn away, so the first frame can be the checked picture | |
 | Words that land | `words=True`: the second line lands word by word on its beat. The held line is whole in the first frame (a reader saw a first frame that read only "POV: powder") | |
 | A punch, a freeze | `punch`: the picture jumps a tenth closer on a beat and settles; `hold`: one frame held while it drifts closer | |
@@ -164,11 +204,34 @@ none, in a minute.
 | **Gemini** (gemini.google.com, the owner's Plus plan) | **Pictures and 10 second videos with sound from our own listing photo.** The main find. Also a music maker (not used: its terms for a business's posts were not read) |
 | Flow (flow.google.com; Whisk now opens there too) | Stops at a first-use window, "Review our privacy policy". The owner's click |
 | AI Studio (aistudio.google.com) | Video (Gemini Omni 1.2 Flash) and music (Lyria) are paid there. A free picture model, Nano Banana 2 Lite, is on the list, but attaching a picture raises "Start creating with media ... uploads may be used to develop and improve Google products" with an Acknowledge button. The owner's click |
-| **Google Vids** (docs.google.com/videos, the same plan) | **Opens with no wall, and its "AI video clip, Animate" makes the same 10 second clips (up to 15 s) from a picture, on an allowance of its own:** three clips made there on 2026-11-15 did not move Gemini's meter. Its limit was not reached and is not known. A clip is saved by inserting it into the project and File, Download, MP4 (1080 wide, every fifth frame a repeat, which the tool leaves out). The project "Untitled video" is in the owner's Drive |
+| **Google Vids** (docs.google.com/videos, the same plan) | **Opens with no wall, and its "AI video clip, Animate" makes the same 10 second clips (up to 15 s) from a picture, on an allowance of its own:** six clips made there (three on 2026-11-15, three on 2026-11-16) did not move Gemini's meter. **The seventh was refused: "You've hit your limits for generating videos in Vids."** It does not say when that resets. A clip is saved by putting it on the timeline and File, Download, MP4 (1080 wide, every fifth frame a repeat, which the tool leaves out). The project "Untitled video" is in the owner's Drive |
 | Meta AI (meta.ai) | Not signed in: its makers sit behind the sign-in. The owner's |
 | Bing's creator (bing.com/images/create) | Not signed in. The owner's |
 | vidIQ | 0 credits; the free plan's 150 come back on 2026-12-03 |
 | Higgsfield | 0 credits; the trial ends 2026-11-17. Paying is the owner's |
+
+### HyperFrames, tested 2026-11-16 (a tool that turns a web page of moving words into video)
+
+The owner's slides named `heygen-com/hyperframes` (free, Apache 2.0, version 0.9.55). It was tested as one
+thing only: a layer of moving words over the machine's own footage. It was installed in a throwaway folder, not
+in this repository and not into Claude's setup; its usage reporting was turned off; nobody signed in to HeyGen;
+none of its paid models were touched.
+
+- **It works here, after two fixes.** It needs `ffprobe`, which this computer did not have (a build from
+  gyan.dev, the one ffmpeg.org points to, was fetched and its fingerprint matched the publisher's). And it fails
+  with that newest ffmpeg (9.0.2) while reading a video's frames; pointed at the older ffmpeg the machine already
+  uses (7.1, `HYPERFRAMES_FFMPEG_PATH`) it renders.
+- **What was made:** the words of `sick-day` over the chairlift scene, the second line springing in word by
+  word in yellow. 45 seconds to render 3.9 seconds with the footage inside it; 19 seconds for the words alone as
+  a see-through layer, which was then laid over the scene with the film's own sound. That layered clip passed
+  `studio.check`, picture and sound (it failed only on length, being a part and not a film).
+- **Verdict: it did not earn a place in the machine.** The films carry two short lines, and the machine already
+  lands them word by word on the beat; in the frames the two versions read the same. What HyperFrames adds is
+  how words move (a spring, a colour sweep, about 450 ready blocks). The most seen ads for this mask use none of
+  that: one plain line, held. It would cost a second set of tools to keep working (Node, a browser, the two
+  fixes above) and its scaffold tries by default to install skills and report usage. If a film ever needs drawn
+  motion that plain words cannot give (a counting number, a map, a title card), this is the tool, and the two
+  fixes are written here. The test files were deleted after the test.
 
 ## The study of 2026-11-15: the most seen ads, frame by frame
 
@@ -230,11 +293,18 @@ honest about that, and still the real thing in a real hand would beat them
 (docs/reel-study-2026-11-14.md: "Nothing made on this computer replaces it").
 
 **Real material in use:** 11 of the 35 buyers' photos on disk (the other 24 show faces we do not ship or a
-buyer's eyes), the one real video (R), and one stock clip: a phone held on a moving chairlift (Pexels id
-36019048, in `footage/stock/` since 2026-11-14; nobody in it can be recognised, so nobody is shown as vouching
-for the mask).
+buyer's eyes), the one real video (R), and two stock clips: a phone held on a moving chairlift (Pexels id
+36019048, in `footage/stock/` since 2026-11-14) and a skier's own view of a run between pines (Pexels id
+36517441, since 2026-11-15). Nobody can be recognised in either, so nobody is shown as vouching for the mask.
+(A second run clip fetched that day, id 36517446, went into no film and was deleted.)
 
-### The scenes (37), in `footage/scenes/old-man-winter/` (not in git; `machine.py scenes` rebuilds them)
+**The store's own footage, since 2026-11-15:** eleven scenes cut from nine clips that the store made in the
+owner's Gemini and Google Vids from its own listing photos ("Making footage in Gemini" above; every picture and
+clip is in `brand/reels/old-man-winter/shots.md`). They are AI-made and say so on screen. Their gain over the
+sellers' films: the faces are exactly the three that ship, they look like a friend's phone video, they carry
+the place's own sound, and nobody else's file is in them.
+
+### The scenes (49), in `footage/scenes/old-man-winter/` (not in git; `machine.py scenes` rebuilds them)
 
 | Scene | What it shows | Made by |
 |---|---|---|
@@ -248,6 +318,16 @@ for the mask).
 | `unbox-walk`, `unbox-bag`, `unbox-pull` | Seen from a seat in the snow: the mask handed over in a clear bag, the bag opened, the mask held up; square | seller P (AI) |
 | `real-turn` | The real moustache mask on a real head, turning | seller R (real video) |
 | `lift-ride` | The view from a moving chairlift | stock (real video) |
+| `ski-run` | A skier's own view of a soft trail between snowy pines | stock (real video, Pexels id 36517441, the same licence as the chairlift clip; nobody is in it; the first 7 s are on disk, without sound) |
+| `local` | Old Man Winter, the grumpy local (the moustache face under plain goggles), in the next seat of a chairlift: a stare, then one shake of the head | the store, in Gemini (AI), with the lift's own sound |
+| `bar` | The local at a lodge bar, skiers laughing behind him: the stare, a beer lifted to the printed mouth, put down again | the store: a Gemini picture set moving in Vids (AI), with the room's sound |
+| `lot` | The local on the tailgate of an old pickup in an empty lot at dawn: a stare, a look at his wrist, a shake of the head | the store, in Gemini (AI), with the wind |
+| `grin`, `grin-on` | The buddy (the toothless grin) on a chairlift: a thumb up, then the goggles up and the mask off, a young man laughing. `grin-on` is the same shot backwards: he pulls the mask on | the store, Gemini and Vids (AI); `grin` with its sound |
+| `tap` | From behind: a yellow hood on a slope; he turns round and it is the grin (made as a turn away, played backwards) | the store, Gemini and Vids (AI) |
+| `fall`, `fall-up` | The buddy face down in deep powder, skis crossed behind him: a thumb up and a shake of the head; then his head drops, comes up, and the thumb goes up again | the store, in Gemini (AI), with a friend's laughing |
+| `duo` | A selfie on a summit: the local up close and the buddy behind him, both dead still; a friend in a bobble hat leans in and bursts out laughing | the store, Gemini and Vids (AI), with her laughing |
+| `unpack` | The pack as it arrives: two bare hands hold up the grin mask over a lodge table and stretch its eye opening; the other two masks lie below, beside a torn clear bag | the store, Gemini and Vids (AI), with the room's sound |
+| `home` | A man at home in a hoodie and pyjama trousers, in the grin mask and ski goggles, a Christmas tree behind him: two thumbs up, then his arms spread wide | the store, Gemini and Vids (AI), with someone laughing |
 | `buyer-grin`, `buyer-moustache`, `real-1` to `real-9` | Real buyers in the masks under their own goggles or sunglasses; `real-9` is the mask laid flat, as it arrives | buyers at our supplier (real photos) |
 
 Measured while cutting: film H is still pictures (its frames do not differ); G and P hold 24 or 25 pictures a
@@ -362,6 +442,7 @@ the same sheet and given to two fresh readers with the same questions. They gave
 | Batch 4 | 6 | 4.8 | 5.5 | 4.0 |
 | Post 204, the most watched Reel | 2 | 5.5 | 4.5 | 5.0 |
 | Batch 5 (read after the yardstick) | 6 | 5.0 | 5.8 | 5.5 |
+| Batch 6, first cuts (2026-11-16) | 22 | 6.0 | 5.5 | 5.7 |
 
 Every row sits within about a point of every other, and the two readers of post 204 are 2 points apart on the
 send score. So a reader's score says nothing about which film will be watched. What the readers are still good
@@ -393,6 +474,114 @@ The line the unpacking film came with, "I regret buying this for my husband", is
 store may not say it: nobody here bought it for a husband. `pov-wife` and `husband` say the same thing as a POV
 and as a warning, which claim nothing.
 
+### Batch 6: the store's own footage (22 films, 2026-11-15 evening to 2026-11-16)
+
+The owner, 2026-11-15, evening: "make it produce 100 more times better videos. I'm expecting 10000x results ...
+Hold nothing back. Let it take as long as needed." What changed against batches 1 to 5:
+
+- **The footage is the store's own.** Eleven scenes from nine clips made in the owner's Gemini and Google Vids
+  out of the store's listing photos (`brand/reels/old-man-winter/shots.md`). The faces are the three that ship,
+  the clips look like a friend's phone video, and each carries the sound of its place: a lift, a bar, a friend
+  laughing. No seller's file is in any of these films.
+- **The shape is copied from the most seen ads for this mask** ("The study of 2026-11-15"): one joke line held
+  from the first frame, a person in the first second, the mask as a thing, friends, then the pack.
+- **Two characters.** Old Man Winter, the grumpy local (the moustache face): one stare or one small move, and
+  one line every skier knows. The buddy (the toothless grin): the one things happen to. He turns round, falls
+  in powder, pulls the mask on, and pulls it off.
+- **Sound.** Four tracks instead of one, or none; each scene's own sound under the music; a pop when a line
+  lands, a low hit on the punch, one trombone. Every film is set to the same loudness and its sound is measured
+  (loudness, peaks, dead silence). Nobody here has heard any of it.
+- **Words and endings.** The held line is whole in the first frame; the second line lands word by word on a
+  beat; the picture jumps a little closer on the punch; the three real masks land one after another at the end,
+  over the film's own first frame, so the Reel loops without a jump.
+
+| Film | Layout | Held line | Second line | Scenes | Music | The ending's first words | Length | First cut's reader: stop, watch, send |
+|---|---|---|---|---|---|---|---|---|
+| `sick-day` | tall | POV: powder day. You called in sick. | So did your boss. | local | Comical | It's a ski mask. | 4.7 s | 6, 6, 5 |
+| `last-run-local` | tall | When someone says 'last run' out loud | He heard that. | local | Just Kidding | It's a ski mask. | 5.0 s | 6, 6, 6 |
+| `singles-local` | tall | POV: you took the singles line | And got paired with him. | local | Under the Sun | It's a ski mask. | 5.0 s | 6, 5, 6 |
+| `yesterday` | tall | Every chairlift has this guy | 'Should've been here yesterday.' | local | Happy Spring | It's a ski mask. | 4.67 s | 6, 5, 5 |
+| `stash` | tall | POV: you asked the local where the powder is | No. | local | none (the lift's own sound) | It's a ski mask. | 4.67 s | 6, 6, 5 |
+| `apres-sip` | tall | When you forget to take your mask off at apres | Every. Single. Time. | bar | Comical | Old Man Winter Co. | 6.87 s | 6, 5, 6 |
+| `lodge-beer` | tall | He paid $14 for that beer | He forgot about the mask. | bar | Under the Sun | It's a ski mask. | 7.0 s | 6, 6, 5 |
+| `local-seat` | tall | POV: you sat in the local's seat | His seat since 1974. | bar | Just Kidding | It's a ski mask. | 5.0 s | 6, 5, 6 |
+| `caught-up` | tall | POV: you finally caught up to your ski buddy | He aged waiting for you. | tap, grin | Happy Spring | It's a ski mask. | 5.87 s | 6, 6, 6 |
+| `senior` | tall | POV: your buddy wants the senior lift ticket | Almost had it. | grin | Comical | Old Man Winter Co. | 6.43 s | 7, 7, 6 |
+| `guess-wrong` | tall | Guess how old my ski buddy is | Not even close. | grin | Just Kidding | Old Man Winter Co. | 6.5 s | 7, 7, 7 |
+| `forty-years` | tall | How to look 40 years older in 2 seconds | Done. | grin-on | Happy Spring | Old Man Winter Co. | 5.47 s | 7, 8, 7 |
+| `no-more` | band | Her: no more dumb ski stuff this year | Him: | home | Happy Spring | It's a ski mask. | 4.3 s | 6, 4, 5 |
+| `gift-early` | band | POV: he found his Christmas gift early | He will not take it off. | home | Just Kidding | It's a ski mask. | 5.0 s | 5, 4, 5 |
+| `which-one` | tall | 3 faces in the pack. Which one are you? | Tell us in the comments. | unpack | Happy Spring | Old Man Winter Co. | 4.3 s | 6, 4, 6 |
+| `crew-order` | tall | POV: you ordered ski masks for the whole crew | Worth it. | unpack, duo | Happy Spring | Old Man Winter Co. | 7.03 s | 6, 6, 6 |
+| `act-normal` | tall | POV: your friends promised to act normal this trip | They lied. | duo | Just Kidding | It's a ski mask. | 5.5 s | 6, 6, 6 |
+| `send-buddy` | tall | Send this to your ski buddy |  | tap, local, bar, duo | Happy Spring | It's a ski mask. | 8.6 s | 5, 6, 7 |
+| `watch-this` | tall | He said 'watch this' | We watched. | ski-run, fall | Happy Spring | It's a ski mask. | 4.67 s | 6, 5, 4 |
+| `shortcut` | tall | My buddy: 'follow me, I know a shortcut' | The shortcut: | ski-run, fall-up | Happy Spring | It's a ski mask. | 5.07 s | 6, 6, 5 |
+| `first-chair` | tall | POV: you got to the lot at 7 for first chair | He has been here since 5. | lot | Just Kidding | It's a ski mask. | 7.0 s | 6, 5, 6 |
+| `dad-502` | tall | Dad said 'we leave at 5.' You, at 5:02: | Two whole minutes. | lot | Under the Sun | It's a ski mask. | 7.0 s | 6, 4, 5 |
+
+Captions are in the tool (`caption_of`); each ends "AI-made scenes. The three masks at the end are the real ones."
+(the two fall films: "AI-made scenes. The ski clip is real stock video. ...") and five plain hashtags. Every
+film passes the tool's check, picture and sound. Lengths run from 4.3 to 8.6 seconds.
+
+**Looked at by Claude, frame by frame.** Every clip at 2 and 4 pictures a second before it became a scene, every
+film on its read sheet after each render, and every final cut once more as a strip of frames a third of a
+second apart. One thing got through the first look and was caught on the second: the fall clip closes the
+mask's printed mouth, opens it wide, and later widens the grin as in a laugh (2.5 to 7.7 s), and a film had been
+cut on part of that. The two fall scenes now keep only 0 to 2.3 s and 7.8 to 10 s, both fall films were cut
+again, and the faces in all eight clips where a mask is worn were looked at again close up, a quarter second
+apart (`machine.py look <clip> 4 x y w h`): the lift (both men), the bar, the turn, the selfie, the living room
+and the lot hold the printed face as it is printed.
+
+**Read once each by a fresh reader** (the scores in the table are of the first cut; scores cannot rank films,
+"The yardstick" above). Averages: 6.0 to stop, 5.5 to watch, 5.7 to send. That is where every batch has sat
+(batch 5: 5.0, 5.8, 5.5), so the scores say nothing new. Their words did:
+
+- **A shot where the man only stares loses them within 1 to 3 seconds** (five readers of the chairlift and bar
+  films; one: "Nothing moves except the text"). Changed: each such film now starts just before he moves, the second
+  line lands in the first second, and the picture pushes in slowly. They are 4.7 to 5 seconds long now.
+- **The films where something happens to the mask are the ones they followed**: the mask pulled on
+  (`forty-years`: "The transformation is quick, the payoff is funny"), the mask pulled off (`senior`,
+  `guess-wrong`). Changed there: each stops sooner after the reveal.
+- **About half of the readers took the printed face for the man's own, or for a filter, at least at first.**
+  Changed: a film in which the mask never comes off now ends on "It's a ski mask." over the three real masks, so
+  the ending is the answer and not only the offer. Films that show the mask as a thing keep "Old Man Winter Co.".
+- **Second lines that did not land** were rewritten: "Since 1974." became "His seat since 1974."; "He WILL
+  finish it." became "He forgot about the mask."; "Wrong." became "Not even close."; "Every ski trip." became
+  "Two whole minutes."; "They lied." now lands in the first half second.
+- **The two living room films** ("Almost nothing changes for 5 seconds") now start just before his arms go wide
+  and are 4.3 and 5 seconds long. They are still the weakest pair by the readers' words.
+- **The two parking lot films** ("Almost nothing moves", "dark and static") take a closer window of the clip and
+  start just before he looks at his wrist. They were not read again.
+- **"We watched" with no crash to watch** (`watch-this`): a real ski run now comes first, then the thumb out of
+  the snow, as in `shortcut`. There is still no crash in either: the clip has none.
+- **The share film opened on the back of a hood** (`send-buddy`): it now opens with the turn under way, and the
+  bar shot is shorter.
+- **`sick-day-run` was dropped**: it opened on a ski run with no face in it, which its reader named, as two
+  readers of batch 5 had.
+- **Not changed, and said by nearly every reader:** the cut to the three masks "reads as an ad", and the
+  "AI-made scene" label makes the scene look fake. Both stay: a post that shows an AI-made product ends on the
+  real photo (charter goal 7), and the label is the store's rule. They are the owner's to change.
+- One reader of `which-one` could not tell how you see out of the mask (the flat mask shows its white inside
+  through the eye opening) and said the printed cigarette on the third face may put some people off. Both are
+  the product as it ships.
+
+**The lines.** About 30 were drafted with `Skill(hooksmith)` on the first evening for the two characters and
+the pack (`brand/reels/old-man-winter/HOOKS.md`), and more on the second night by the same rules as each new
+shot came in: 33 in all. 22 became the 22 films in the table (the dropped `sick-day-run` shared its line with
+`sick-day`). The other eleven were not built, most for want of a shot: "It's not that icy."
+on the iciest day; the bar dropped without warning (batch 2 has it); "POV: it's your first time and he can
+tell"; "You said 'send it.' You did not send it."; "POV: the lift stops. It's just you and him."; "POV: you
+stepped on his skis in the lift line"; "POV: you took a phone call on the chairlift"; "'No friends on a powder
+day.' He means it."; "POV: you told him you learned on YouTube"; "POV: you said 'last call' to the local";
+"POV: you ordered a water at apres".
+
+**What is not known.** Whether any of this is better where it counts: views, sends and watch time come only
+from posting, and nothing is posted. No multiple was measured, so none is claimed: not 100 times, not 2 times.
+What can be said: these films show the faces that ship, move from the first second, carry sound that belongs
+to the picture, and tell jokes a skier knows; the 27 before them were cut from other sellers' files. Whether
+the tunes fit and the laughing sounds real is for the owner's ear.
+
 ## Posting
 
 - **Today's way:** the owner names films; Claude posts each through the owner's Chrome on @oldmanwinterco (the
@@ -415,14 +604,17 @@ and as a warning, which claim nothing.
 
 ## What limits the machine
 
-- **Footage.** 37 scenes, of which one real video, one stock video and 11 real photos. Every free source the
-  method names has been searched for this product. More real footage needs a sample filmed on a phone (the owner
-  said "No samples" on 2026-11-15) or a creator's yes.
-- **Music.** The track is free and licensed (`reels/music/README.md`), and Claude cannot hear it. Every film
-  uses the same track.
+- **Footage.** 49 scenes: eleven of the store's own (AI-made in Gemini and Vids), five from the owner's approved
+  film, 19 from sellers' films, one real video, two real stock videos and 11 real buyers' photos. New footage
+  now costs only the plan's allowance: in Gemini two clips and a handful of pictures every five hours (a tenth
+  left for the owner), in Vids six clips and then "You've hit your limits" with no date. A picture that shows
+  a bare face cannot be set moving, and about one clip in nine moves the printed mouth. More real footage needs
+  a sample filmed on a phone (the owner said "No samples" on 2026-11-15) or a creator's yes.
+- **Sound.** Four tracks and eight effects, all free and licensed (`reels/music/README.md`,
+  `reels/sfx/README.md`), and Claude cannot hear any of them.
 - **Readers are not viewers.** They cannot rank films (the yardstick above). The only real test is posting.
 - **Who made the sellers' films is not known.** Several sellers use the same files. If anyone ever claims one,
-  the Reel that uses it comes down the same day.
+  the Reel that uses it comes down the same day. Batch 6 uses none of them.
 - **Old renders.** `footage/reels/old-man-winter/` (not in git) still holds films from recipes that were dropped
   (`send-this-laugh`, `crew`, `boss`, `summer`, `apres` and others). Only the films named in this file are
   current.

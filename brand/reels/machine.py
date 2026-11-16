@@ -4,8 +4,10 @@ rules a film must pass and the record of what was posted: docs/reel-machine.md.
 
 Each step is a command. Nothing here posts anything.
 
-    python brand/reels/machine.py look <video> [a second]      any clip as sheets of time-stamped frames beside
-                                                    it (4 a second unless told): how a new clip is watched
+    python brand/reels/machine.py look <video> [a second] [x y w h]   any clip as sheets of time-stamped frames
+                                                    beside it (4 a second unless told): how a new clip is watched.
+                                                    With a window (x y w h in the clip's own pixels) the sheets
+                                                    show only that part, large: a face, close up
     python brand/reels/machine.py scenes [--look] [name ...]   cut, clean and sharpen every scene not yet in
                                                     footage/scenes/, or only those named (--look: only a sheet
                                                     of each scene's crop, in seconds)
@@ -107,10 +109,10 @@ K, PP = SELLER / "seller-K.mp4", SELLER / "seller-P.mp4"
 # docs/reel-study-2026-11-14.md). Nobody in it can be recognised, so nobody is shown as vouching for the mask.
 LIFT = REPO / "footage/stock/pexels_36019048.mp4"
 STOCK = "real stock video from Pexels (id 36019048), a phone held on a chairlift; not the store's, not a buyer's"
-# Two more real clips from Pexels (same licence), fetched 2026-11-15: a skier's own view of a run. Nobody is in
-# them. Only the first 7 seconds of each are kept on disk; neither has sound.
-RUN, PEAK = REPO / "footage/stock/pexels_36517441.mp4", REPO / "footage/stock/pexels_36517446.mp4"
-RUN_STOCK = "real stock video from Pexels (id {}), filmed from a skier's own eyes; not the store's, not a buyer's"
+# One more real clip from Pexels (same licence), fetched 2026-11-15: a skier's own view of a run between pines.
+# Nobody is in it. Only its first 7 seconds are kept on disk; it has no sound.
+RUN = REPO / "footage/stock/pexels_36517441.mp4"
+RUN_STOCK = "real stock video from Pexels (id 36517441), filmed from a skier's own eyes; not the store's, not a buyer's"
 REAL_VIDEO = "real phone footage from a seller's listing video (the mask worn in an office; maker not known)"
 AI_SELLER = "AI-made, from a listing video several AliExpress sellers of this mask carry (maker not known)"
 AI_OWN = "AI-made by the store from its own listing photo (Kling, 2026-11-11; the owner's approved film)"
@@ -132,6 +134,8 @@ REAL = ("a buyer's own photo from our supplier's reviews of this mask, eyes cove
 # corner while the scene is on (without one: "AI-made scene"). shape="square": keep a square of the source, for a
 # square or wide film; such a scene only goes in a film set in the band layout. real: not AI-made. still: the
 # source shot is one picture held (film H is nine of them), so every frame is kept and the scene is given a push.
+# width, repeats: a source its maker enlarged (a Google Vids export) is read at that width, its repeated frames
+# left out. row: the first row of the square a tall scene gives to a band film (150 unless said).
 SCENES = {
     "old-man-winter": {
         "lift-stare": dict(src=OWN / "shot1_kling40_t1.mp4", a=0, b=4.0, made=AI_OWN,
@@ -209,21 +213,87 @@ SCENES = {
                       paint=(340, 478, 620, 600), made=AI_GEM,
                       shows="close on the moustache face under plain black goggles, in the next seat of a chairlift in falling "
                             "snow: he stares into the camera without moving for 3.3 s, then shakes his head once and looks back"),
-        # The local at the lodge bar (the same picture tool, set moving in Google Vids, whose export is 1080 wide
-        # with every fifth frame a repeat: read at 720, repeats left out). 0 to 3.2 s he stares; 3.3 to 6.6 s he
-        # lifts his beer and tries to drink through the mask; by 7.5 s the glass is back on the bar and he stares
-        # again. A logo on the strap from 3.8 to 6.7 s: painted out (this strap is grey, so its own shade is named).
+        # Three clips set moving in Google Vids from pictures drawn in Gemini (brand/reels/old-man-winter/shots.md).
+        # A Vids export is 1080 wide with every fifth frame a repeat: read at 720, its own size, repeats left out.
+        # The video tool draws a goggle maker's logo on the strap when a head turns. The owner on that,
+        # 2026-11-15: "The logo if fine man". So it stays, and nothing is painted here.
+        # The local at the lodge bar: 0 to 3.2 s he stares; 3.3 to 6.6 s he lifts his beer and tries to drink
+        # through the mask; by 7.5 s the glass is back on the bar and he stares again.
         "bar": dict(src=GEM / "bar-stare-01.mp4", a=0, b=10.0, width=720, repeats=True, smooth=True, sharpen=0.5, sound=True,
-                    paint=(495, 430, 640, 560), shade=(70, 125), made=AI_GEM,
+                    made=AI_GEM,
                     shows="the moustache face under goggles at the wooden bar of a ski lodge, skiers laughing behind him: he "
                           "stares, lifts a glass of beer to the printed mouth, cannot drink, and puts it down"),
+        # His buddy in the toothless grin on the same chairlift: 0 to 6 s thumbs up, nodding, head tilting; 6.2 to
+        # 7.9 s he lifts his goggles (the eye opening shows its thin pale edge, as the real one has) and pulls the
+        # mask off; 8 to 10 s a young man laughing, the mask in his glove.
+        "grin": dict(src=GEM / "grin-lift-01.mp4", a=0, b=10.0, width=720, repeats=True, smooth=True, sharpen=0.5, sound=True,
+                     made=AI_GEM,
+                     shows="the toothless grin under goggles in a mustard jacket on a chairlift, thumb up, nodding; from 6.2 s "
+                           "he lifts the goggles and pulls the mask off: a young man laughing"),
+        # The tap on the shoulder, the shape the most seen ad for this mask opens on. Made the other way round and
+        # played backwards, so that the frame with the face is the picture that was checked: the clip starts on him
+        # looking back over his shoulder and he turns away. Backwards: a yellow hood from behind (0.5 s), he turns
+        # (1.2 s), the grin (1.2 s). Only the first 2.95 s of the clip are used; no sound (it would run backwards).
+        "tap": dict(src=GEM / "tap-turn-01.mp4", a=0, b=2.95, width=720, repeats=True, smooth=True, sharpen=0.5, reverse=True,
+                    made=AI_GEM,
+                    shows="from behind: a yellow hood on an empty slope, a glove on his shoulder; he turns round and it is the "
+                          "toothless grin under goggles"),
+        # The same clip from 8.6 s back to 2.6 s, played backwards: a young man pulls the mask on, sets his goggles,
+        # then nods with his thumb up (the shape "mask pulled on" of the most seen ads, in one shot). No sound.
+        "grin-on": dict(src=GEM / "grin-lift-01.mp4", a=2.6, b=8.6, width=720, repeats=True, smooth=True, sharpen=0.5,
+                        reverse=True, made=AI_GEM,
+                        shows="a young man on a chairlift pulls the toothless grin mask down over his face, sets his goggles, "
+                              "and gives a thumbs up"),
+        # The second night's clips (2026-11-16), each from a picture drawn in Gemini and set moving in Google Vids.
+        # The pack as it arrives: two bare hands hold the grin mask up over a lodge table, the other two lie
+        # below beside a torn clear bag. 0 to 4 s the hands shake it and stretch the eye opening wide, twice.
+        # From 4.5 s the tool lays it on the moustache mask and it is gone (two masks left): in no scene. In a
+        # film this scene sits in the band layout, whose square shows the hands and the grin mask.
+        "unpack": dict(src=GEM / "unpack-01.mp4", a=0, b=4.0, width=720, repeats=True, smooth=True, sharpen=0.5, sound=True,
+                       row=110, made=AI_GEM,
+                       shows="two bare hands hold the empty toothless grin mask up over a wooden lodge table and stretch its eye "
+                             "opening wide; the other two masks lie below it beside a torn clear bag"),
+        # A man at home in a hoodie and pyjama trousers, the grin mask and goggles on, a Christmas tree behind, an
+        # open box at his feet: 0 to 6 s two thumbs up and a small proud dance, from 6.5 s his arms spread wide.
+        # His head sits where the held line goes, so a film sets this scene in the band layout (rows 300 down).
+        "home": dict(src=GEM / "home-01.mp4", a=0, b=10.0, width=720, repeats=True, smooth=True, sharpen=0.5, sound=True,
+                     row=300, made=AI_GEM,
+                     shows="a man at home in a grey hoodie and pyjama trousers wears the toothless grin mask and ski goggles, a "
+                           "Christmas tree behind him: two thumbs up, a small dance, then both arms spread wide"),
+        # Two friends in the moustache face and the grin take a selfie on the summit; from 2.3 s a laughing friend
+        # leans in from the left. Both tools refuse to move a picture that shows a bare face (Vids: "goes
+        # against our terms"; Gemini: "interests of third-party content providers"), so the picture held only
+        # the two masked men and the words asked the video tool to bring her in. From 5 s the local turns his
+        # head and the mask's side is drawn as a pattern the real one does not have: that part is in no scene.
+        "duo": dict(src=GEM / "duo-01.mp4", a=0, b=4.8, width=720, repeats=True, smooth=True, sharpen=0.5, sound=True,
+                    made=AI_GEM,
+                    shows="a selfie on a summit: the moustache face up close, dead still, the toothless grin behind him with a "
+                          "thumb up; a friend in a bobble hat leans in from the left and bursts out laughing"),
+        # The buddy after a fall in deep powder, skis crossed behind him (made in Gemini's own video tool: 720
+        # wide, 24 a second). 0 to 2.3 s: a thumb up from the snow, then he starts to lift his head. From 2.5 to
+        # 5.0 s the tool closes the printed mouth and then opens it wide, which printed fabric cannot do: in no
+        # scene. (Seen only in close-ups a quarter second apart, after a film had been cut on those seconds.)
+        "fall": dict(src=GEM / "fall-01.mp4", a=0, b=2.3, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                     shows="the toothless grin under goggles, face down in deep powder with his skis crossed behind him, a thumb "
+                           "up; he starts to lift his head"),
+        # The same fall from 7.8 s: the thumb up again, the grin as printed and steady. Between 5.3 and 7.7 s his
+        # head drops into the snow and comes up, and from 6.8 s the printed grin widens as in a laugh (seen in
+        # close-ups of the cut scene): in no scene.
+        "fall-up": dict(src=GEM / "fall-01.mp4", a=7.8, b=10.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                        shows="the same fall a few seconds on: his thumb up out of the snow again, the grin as printed"),
+        # The local on the tailgate of an old pickup in an empty resort lot at dawn (Gemini's video tool). 0 to
+        # 3.5 s he stares, arms crossed; 4 to 5.5 s he looks down at his wrist; 6 s he looks up; 7 to 8 s he
+        # shakes his head once. The mask was looked at close, a quarter second apart: the face as it ships.
+        # He is small in the clip (two cold readers: "nothing moves"), so the scene keeps a closer window of it:
+        # 540 of its 720 columns, which the sharpening model then doubles.
+        "lot": dict(src=GEM / "lot-01.mp4", a=0, b=10.0, box=(90, 250, 540, 960), smooth=True, sharpen=0.5, sound=True,
+                    made=AI_GEM,
+                    shows="the moustache face under goggles, arms crossed on the tailgate of an old pickup in an empty resort "
+                          "parking lot at dawn: he stares, looks down at his wrist, looks up and shakes his head"),
         # a skier's own view (stock): 60 pictures a second, so every second one is kept
         "ski-run": dict(src=RUN, a=0.2, b=3.4, real=True, stock=True, what="ski clip", label="Stock video",
-                        made=RUN_STOCK.format(36517441),
+                        made=RUN_STOCK,
                         shows="seen from a skier's own eyes: blue skis running down a soft trail between snowy pines"),
-        "ski-peak": dict(src=PEAK, a=3.6, b=6.6, real=True, stock=True, what="ski clip", label="Stock video",
-                         made=RUN_STOCK.format(36517446),
-                         shows="seen from a skier's own eyes: blue skis on a wide groomed run in the sun, a white peak ahead"),
         "buyer-grin": dict(photo=BUYERS / "review-photo_3256813129266143_Afe832d580ded4ca7847f82911a36c7fa4_jpg.jpg",
                            seconds=1.2, label="A real buyer's own photo", made=REAL,
                            shows="a real buyer in the toothless grin and his own ski goggles, in a kitchen"),
@@ -259,12 +329,15 @@ for _name in ("lift-stare", "red-light", "party", "mask-off", "beside-face", "gi
     SCENES["old-man-winter"][_name]["sharpen"] = 0.5
 
 
-def P(scene, beats, at=0.0, say=None, after=0, line=None, hold=False, punch=None):
+def P(scene, beats, at=0.0, say=None, after=0, line=None, hold=False, punch=None, push=0.0):
     """One part of a film: a scene, its length in beats, where in the scene it starts (seconds), a second line of
     words that appears `after` that many beats, and its own held line when the film's line changes with the shot.
     hold: the one frame at `at`, held for the whole part while the picture drifts closer (a freeze on the reveal).
-    punch: the beat inside the part where the picture jumps a tenth closer and settles back."""
-    return dict(scene=scene, beats=beats, at=at, say=say, after=after, line=line, hold=hold, punch=punch)
+    punch: the beat inside the part where the picture jumps a tenth closer and settles back.
+    push: how much closer the picture drifts over the whole part (0.05: a twentieth), for a shot where the man
+    sits still: five cold readers of 2026-11-16 said of such a shot that "nothing moves", and a shot that still
+    reads to the check as a frame repeated."""
+    return dict(scene=scene, beats=beats, at=at, say=say, after=after, line=line, hold=hold, punch=punch, push=push)
 
 
 GRIN, EYES, CRY, TREE, SHOCK, FISH = "\U0001F602", "\U0001F440", "\U0001F62D", "\U0001F384", "\U0001F633", "\U0001F41F"
@@ -282,6 +355,9 @@ ALL_REAL_STOCK = ("Nothing here is AI-made. The chairlift clip is stock video; t
                   "our supplier's reviews; the three masks at the end are the real ones.\n\n")
 AI_WITH_STOCK = "AI-made scenes. The chairlift clip is real stock video. The three masks at the end are the real ones.\n\n"
 LOCAL_END = ("Old Man Winter Co.", "One for you, two for your crew.")
+# For a film where the mask never comes off: about half of the 22 cold readers of batch 6 took the printed face for
+# the man's own, or for a filter, at least at first. The three real masks then land as the answer, under these words.
+MASK_END = ("It's a ski mask.", "One for you, two for your crew.")
 GIFT_TAGS = "#skimask #giftsforhim #christmasgifts #skiing #snowboarding"
 TAGS = "#skimask #balaclava #skiing #snowboarding #skitrip"
 
@@ -445,30 +521,103 @@ FILMS = {
         # sound. The films copy the shape of the most seen ads for this mask (docs/reel-machine.md, "The study of
         # 2026-11-15"): one joke line held from the first frame, a face in the first second, a reaction, the masks.
         # The local films are one character, Old Man Winter, the grumpy local: one stare, one line every skier knows.
-        dict(name="sick-day", batch=6, idea="the local as your boss: a powder day joke to send to a workmate; the face first (pair with sick-day-run)",
+        dict(name="sick-day", batch=6, idea="the local as your boss: a powder day joke to send to a workmate",
              line="POV: powder day.\nYou called in sick.", words=True, loop=True, pops=True, track="comical", hit=(0, 3),
-             end=LOCAL_END, end_beats=4, caption="He is not mad. He is just not surprised.",
-             parts=[P("local", 9, 0.9, "So did your boss.", 3, punch=3)]),
-        dict(name="sick-day-run", batch=6, idea="the same joke told by a cut: a real ski run first, then the boss (pair with sick-day)",
-             line="POV: powder day.\nYou called in sick.", words=True, loop=True, pops=True, track="comical", hit=1,
-             end=LOCAL_END, end_beats=4, caption="He is not mad. He is just not surprised.",
-             parts=[P("ski-run", 3, 0.2), P("local", 6, 2.4, "So did your boss.", 0, punch=0)]),
+             end=MASK_END, end_beats=4, caption="He is not mad. He is just not surprised.",
+             parts=[P("local", 7, 1.9, "So did your boss.", 1, punch=3, push=0.05)]),
         dict(name="last-run-local", batch=6, idea="the same stare under the skier's superstition",
-             line="When someone says\n'last run' out loud", words=True, loop=True, pops=True, track="kidding", hit=(0, 2),
-             end=LOCAL_END, end_beats=4, caption="Never say it. He heard you.",
-             parts=[P("local", 8, 0.9, "He heard that.", 2, punch=2)]),
+             line="When someone says\n'last run' out loud", words=True, loop=True, pops=True, track="kidding", hit=(0, 3),
+             end=MASK_END, end_beats=4, caption="Never say it. He heard you.",
+             parts=[P("local", 6, 1.9, "He heard that.", 1, punch=3, push=0.05)]),
         dict(name="singles-local", batch=6, idea="the singles line joke, on the seat you got",
-             line="POV: you took\nthe singles line", words=True, loop=True, pops=True, track="sun", hit=(0, 2),
-             end=LOCAL_END, end_beats=4, caption="Every singles line has one.",
-             parts=[P("local", 8, 0.9, "And got paired with him.", 2, punch=2)]),
+             line="POV: you took\nthe singles line", words=True, loop=True, pops=True, track="sun", hit=(0, 3),
+             end=MASK_END, end_beats=4, caption="Every singles line has one.",
+             parts=[P("local", 6, 1.9, "And got paired with him.", 1, punch=3, push=0.05)]),
         dict(name="yesterday", batch=6, idea="the line every local says, on the face that would say it",
-             line="Every chairlift\nhas this guy", words=True, loop=True, pops=True, hit=(0, 3),
-             end=LOCAL_END, end_beats=4, caption="It was better yesterday. It is always better yesterday.",
-             parts=[P("local", 10, 0.9, "'Should've been here yesterday.'", 3, punch=3)]),
+             line="Every chairlift\nhas this guy", words=True, loop=True, pops=True, hit=(0, 4),
+             end=MASK_END, end_beats=4, caption="It was better yesterday. It is always better yesterday.",
+             parts=[P("local", 8, 1.8, "'Should've been here yesterday.'", 1, punch=4, push=0.05)]),
         dict(name="stash", batch=6, idea="no music: only the lift's own sound, and his head shake is the answer",
              line="POV: you asked the local\nwhere the powder is", words=True, loop=True, pops=True, track=None, hit=0,
-             end=LOCAL_END, end_beats=4, caption="He will take it to the grave.",
-             parts=[P("local", 10, 0.9, "No.", 6, punch=6)]),
+             end=MASK_END, end_beats=4, caption="He will take it to the grave.",
+             parts=[P("local", 8, 1.8, "No.", 4, punch=4, push=0.05)]),
+
+        # The second night (2026-11-16): more shots of the store's own (the lodge bar, the grin on the lift with
+        # the mask coming off, the turn on the slope, the pack in two hands, a man at home, a summit selfie that
+        # a laughing friend walks into, a fall in powder, the local in the lot at dawn), so the batch is not one
+        # stare told six ways. The buddy (the grin) is the second character: he is the one things happen to.
+        # The first cut of 13 of these was read cold. What the readers' words changed: a shot where the man sits
+        # still now starts just before he moves and pushes in slowly; a film where the mask never comes off ends
+        # on "It's a ski mask."; three second lines say more plainly what is going on; the reveals stop sooner
+        # after the reveal; the pair film that opened on a ski run with no face in it is gone.
+        dict(name="apres-sip", batch=6, idea="the apres joke as a sight gag: he tries to drink through the mask (pair with lodge-beer)",
+             line="When you forget to take\nyour mask off at apres", words=True, loop=True, pops=True, track="comical", hit=(0, 5),
+             end=LOCAL_END, end_beats=4, caption="It happens to the best of us.", sfx=[(10.5, "trombone", 0.5)],
+             parts=[P("bar", 12, 2.4, "Every. Single. Time.", 5)]),
+        dict(name="lodge-beer", batch=6, idea="the same gag under a lodge prices joke (pair with apres-sip)",
+             line="He paid $14\nfor that beer", words=True, loop=True, pops=True, track="sun", hit=(0, 4),
+             end=MASK_END, end_beats=4, caption="He is still working on it.", sfx=[(9, "trombone", 0.5)],
+             parts=[P("bar", 10, 2.5, "He forgot about the mask.", 4)]),
+        dict(name="local-seat", batch=6, idea="the local at the bar: only the stare, and how long the seat has been his",
+             line="POV: you sat in\nthe local's seat", words=True, loop=True, pops=True, track="kidding", hit=(0, 1),
+             end=MASK_END, end_beats=4, caption="Every lodge bar has one. Do not sit there.",
+             parts=[P("bar", 6, 2.0, "His seat since 1974.", 1, punch=1, push=0.05)]),
+        dict(name="caught-up", batch=6, idea="the turn on the slope, the shape the most seen ad opens on: he turns and it is the grin",
+             line="POV: you finally caught up\nto your ski buddy", words=True, loop=True, pops=True, hit=(0, 3),
+             end=MASK_END, end_beats=4, caption="You were gone a while.",
+             parts=[P("tap", 6, 0.45, "He aged waiting for you.", 3, punch=3), P("grin", 5, 0.4)]),
+        dict(name="senior", batch=6, idea="a lift ticket joke answered by the mask coming off (pair with guess-wrong)",
+             line="POV: your buddy wants\nthe senior lift ticket", words=True, loop=True, pops=True, track="comical", hit=(0, 7),
+             end=LOCAL_END, end_beats=4, caption="The ticket window was not fooled.",
+             parts=[P("grin", 11, 4.6, "Almost had it.", 7, punch=7)]),
+        dict(name="guess-wrong", batch=6, idea="the same reveal as a guessing game (pair with senior)",
+             line=f"Guess how old\nmy ski buddy is {EYES}", words=True, loop=True, pops=True, track="kidding", hit=(0, 6),
+             end=LOCAL_END, end_beats=4, caption="Go on, guess.",
+             parts=[P("grin", 9, 4.8, "Not even close.", 6, punch=6)]),
+        dict(name="forty-years", batch=6, idea="the mask going on in one shot: what the thing does, told as a how-to",
+             line="How to look 40 years\nolder in 2 seconds", words=True, loop=True, pops=True, hit=(0, 6),
+             end=LOCAL_END, end_beats=4, caption="Step one: pull it on. There is no step two.",
+             parts=[P("grin-on", 10, 0.0, "Done.", 6, punch=6)]),
+        dict(name="no-more", batch=6, band=True, idea="a couple's joke, in a living room instead of on snow (pair with gift-early)",
+             line="Her: no more dumb\nski stuff this year", words=True, loop=True, pops=True, hit=(0, 2),
+             end=MASK_END, end_beats=4, caption="Every house has one.", tags=GIFT_TAGS,
+             parts=[P("home", 7, 5.6, "Him:", 0, punch=2)]),
+        dict(name="gift-early", batch=6, band=True, idea="the same shot as a Christmas gift found early (pair with no-more)",
+             line="POV: he found his\nChristmas gift early", words=True, loop=True, pops=True, track="kidding", hit=(0, 2),
+             end=MASK_END, end_beats=4, caption="The gift nobody sees coming. For Christmas, order by December 2.", tags=GIFT_TAGS,
+             parts=[P("home", 6, 5.5, "He will not take it off.", 2, punch=2)]),
+        dict(name="which-one", batch=6, idea="the pack in two hands, and a question to answer in the comments",
+             line="3 faces in the pack.\nWhich one are you?", words=True, loop=True, pops=True, hit=(0, 3),
+             end=LOCAL_END, end_beats=4, caption="Pick your face. Your crew gets the other two.",
+             parts=[P("unpack", 7, 0.2, "Tell us in the comments.", 3)]),
+        dict(name="crew-order", batch=6, idea="a story in two shots: the pack arrives, then the crew wears it and a friend cannot stop laughing",
+             line="POV: you ordered ski masks\nfor the whole crew", words=True, loop=True, pops=True, hit=(1, 4),
+             end=LOCAL_END, end_beats=4, caption="Nobody asked. Everybody wore one.",
+             parts=[P("unpack", 6, 0.3), P("duo", 8, 1.6, "Worth it.", 4, punch=4)]),
+        dict(name="act-normal", batch=6, idea="the summit selfie: two friends dead serious, a third who cannot hold it in",
+             line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
+             end=MASK_END, end_beats=4, caption="They lasted until the first photo.",
+             parts=[P("duo", 7, 1.2, "They lied.", 1, punch=4)]),
+        dict(name="send-buddy", batch=6, idea="the most seen ad's own line over four of the store's shots, cut on the beat",
+             line=f"Send this to your ski buddy {EYES}", words=True, loop=True, pops=True, whoosh=True, hit=2,
+             end=MASK_END, end_beats=4, caption="You know exactly who this is for.",
+             parts=[P("tap", 5, 0.6), P("local", 3, 0.6), P("bar", 4, 4.4), P("duo", 6, 2.4)]),
+        dict(name="watch-this", batch=6, idea="famous last words: a real ski run, then a thumb up out of the snow",
+             line="He said 'watch this'", words=True, loop=True, pops=True, hit=1,
+             end=MASK_END, end_beats=4, caption="He is fine. He would like you to know he meant to do that.",
+             parts=[P("ski-run", 3, 0.6), P("fall", 5, 0.0, "We watched.", 0, punch=0)]),
+        dict(name="shortcut", batch=6, idea="a story told by one cut: a real ski run through the trees, then where it ended",
+             line="My buddy: 'follow me,\nI know a shortcut'", words=True, loop=True, pops=True, hit=1,
+             end=MASK_END, end_beats=4, caption="He knows a lot of shortcuts.",
+             parts=[P("ski-run", 4, 0.2), P("fall-up", 5, 0.0, "The shortcut:", 0, punch=0)]),
+        dict(name="first-chair", batch=6, idea="the local in the empty lot at dawn: he looks at his wrist, and the line says since when (pair with dad-502)",
+             line="POV: you got to the lot\nat 7 for first chair", words=True, loop=True, pops=True, track="kidding", hit=(0, 8),
+             end=MASK_END, end_beats=4, caption="First chair or no chair.",
+             parts=[P("lot", 10, 3.2, "He has been here since 5.", 1, punch=8, push=0.05)]),
+        dict(name="dad-502", batch=6, idea="the same shot as a dad joke: the look at the wrist, the head shake (pair with first-chair)",
+             line="Dad said 'we leave at 5.'\nYou, at 5:02:", words=True, loop=True, pops=True, track="sun", hit=(0, 8),
+             end=MASK_END, end_beats=4, caption="He will bring this up all day.",
+             parts=[P("lot", 10, 3.2, "Two whole minutes.", 8, punch=8, push=0.05)]),
     ],
 }
 
@@ -924,6 +1073,8 @@ def build(brand, film):
             pic, z = clip.at(0 if p["hold"] else t), 1.0
             if p["hold"]:                 # a held frame drifts closer, so the freeze is never one frame repeated
                 z = 1.04 + 0.06 * t * FPS / n
+            elif p["push"]:
+                z += p["push"] * t * FPS / n
             if p["punch"] is not None and t >= p["punch"] * beat:
                 z += 0.10 * math.exp(-(t - p["punch"] * beat) / 0.16)
             if z != 1.0:
@@ -1057,7 +1208,7 @@ def make_films(only):
                 print("  " + ("; ".join(problems) if problems else "passes the check"), flush=True)
                 mp4.with_suffix(".check.json").write_text(json.dumps({"problems": problems, "seconds": round(total, 2),
                                                                       "mb": round(mp4.stat().st_size / 1e6, 2)}))
-            if mp4.exists():
+            if mp4.exists() and mp4.with_suffix(".check.json").exists():   # not a film another run is still writing
                 rows.append((film, mp4, json.loads(mp4.with_suffix(".check.json").read_text())))
         for batch in sorted({film.get("batch", 1) for film, _, _ in rows}):
             batch_sheet(brand, batch, [r for r in rows if r[0].get("batch", 1) == batch])
@@ -1129,15 +1280,21 @@ def wrap(d, text, f, width):
     return out
 
 
-def look(path, rate=4.0, cols=8, tw=200):
+def look(path, rate=4.0, x=None, y=0, bw=0, bh=0, cols=8, tw=200):
     """Any video file as sheets of time-stamped frames, written beside it: how a new clip is watched frame by
-    frame before a second of it goes into a scene. Prints the file's size, rate and whether it carries sound."""
+    frame before a second of it goes into a scene. Prints the file's size, rate and whether it carries sound.
+    x, y, bw, bh: only that window of the picture, drawn large (sheets named -close-). Why: on 2026-11-16 the fall
+    clip closed and then opened the mask's printed mouth, and on the whole-frame sheets the face was too small
+    to show it. Every new clip's faces are now looked at this way, a quarter second apart."""
     from studio import font
     path = REPO / path if not os.path.isabs(path) else type(REPO)(path)
     e = subprocess.run([FF, "-i", str(path)], capture_output=True, text=True, encoding="utf-8", errors="replace").stderr
     print("\n".join(line.strip() for line in e.splitlines() if re.search(r"Duration|Stream", line)))
     w, h = map(int, re.search(r"Video:.*?, (\d+)x(\d+)", e).groups())
     hh, mm, ss = re.search(r"Duration: (\d+):(\d+):([\d.]+)", e).groups()
+    cut = ""
+    if x is not None:
+        cut, w, h, tw = f"crop={int(bw)}:{int(bh)}:{int(x)}:{int(y)},", bw, bh, 256
     seconds, th = int(hh) * 3600 + int(mm) * 60 + float(ss), round(tw * h / w)
     times = [k / rate for k in range(int(seconds * rate) + 1) if k / rate < seconds - 0.02]
     for s in range(0, len(times), cols * 4):
@@ -1146,12 +1303,12 @@ def look(path, rate=4.0, cols=8, tw=200):
         d = ImageDraw.Draw(sheet)
         for i, at in enumerate(part):
             raw = subprocess.run([FF, "-loglevel", "error", "-ss", f"{at:.3f}", "-i", str(path), "-frames:v", "1", "-vf",
-                                  f"scale={tw}:{th}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+                                  f"{cut}scale={tw}:{th}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
             if len(raw) == tw * th * 3:
-                x, y = 4 + (i % cols) * (tw + 4), 4 + (i // cols) * (th + 22)
-                sheet.paste(Image.frombytes("RGB", (tw, th), raw), (x, y + 20))
-                d.text((x + 2, y), f"{at:.2f}", font=font("Inter-SemiBold.otf", 16), fill="black")
-        out = path.with_name(f"{path.stem}-look-{s // (cols * 4) + 1}.jpg")
+                px, py = 4 + (i % cols) * (tw + 4), 4 + (i // cols) * (th + 22)
+                sheet.paste(Image.frombytes("RGB", (tw, th), raw), (px, py + 20))
+                d.text((px + 2, py), f"{at:.2f}", font=font("Inter-SemiBold.otf", 16), fill="black")
+        out = path.with_name(f"{path.stem}-{'close' if cut else 'look'}-{s // (cols * 4) + 1}.jpg")
         sheet.save(out, quality=82)
         print(out)
 
@@ -1159,7 +1316,7 @@ def look(path, rate=4.0, cols=8, tw=200):
 if __name__ == "__main__":
     verb = sys.argv[1] if len(sys.argv) > 1 else ""
     if verb == "look":
-        look(sys.argv[2], *map(float, sys.argv[3:4]))
+        look(sys.argv[2], *map(float, sys.argv[3:8]))
     elif verb == "scenes":
         cut_scenes(look="--look" in sys.argv, only=[a for a in sys.argv[2:] if not a.startswith("--")])
     elif verb == "films":

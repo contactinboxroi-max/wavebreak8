@@ -111,6 +111,8 @@ def loudness(path):
     e = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-hide_banner", "-nostats", "-i", str(path), "-vn", "-af",
                         "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8",
                        errors="replace").stderr
+    if "Summary:" not in e:          # a file with no sound at all (a render from another tool): silence, not a crash
+        return -70.0, -70.0
     tail = e[e.rfind("Summary:"):]
     num = lambda label: float(re.search(label + r"\s+(-?[\d.]+|-inf)", tail).group(1).replace("-inf", "-70"))
     return num(r"I:"), num(r"Peak:")
@@ -144,6 +146,21 @@ def render(mp4, seconds, frame, sound, sheet_at):
     if ff:
         ff.stdin.close()
         ff.wait()
+        # The AAC coding can push a peak past the limiter's ceiling (one film of 49 came out at -0.6 dB). If the
+        # film's own meter reads over -1 dB, the sound alone is coded again with the ceiling lowered by that much;
+        # the picture is copied, not drawn again.
+        limit = 0.78
+        for _ in range(3):
+            peak = loudness(mp4)[1]
+            if peak <= -1.0:
+                break
+            limit *= 10 ** (-(peak + 1.3) / 20)
+            fixed = mp4.with_suffix(".fixed.mp4")
+            subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(mp4), "-i", str(wav),
+                            "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                            "-af", f"volume={gain:.2f}dB,alimiter=limit={limit:.3f}:level=disabled:attack=2:release=60",
+                            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(fixed)], check=True)
+            fixed.replace(mp4)
         wav.unlink()
     sheet = Image.new("RGB", (4 * 280 + 10, 2 * 490 + 10), "white")
     for k, at in enumerate(sheet_at):
