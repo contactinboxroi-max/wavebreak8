@@ -59,8 +59,17 @@ a paid extra. Our page's numbers are real and stay real.
 - **The first picture is the second gap.** It shows three faces floating on white, each with a pale band over
   the eyes. The real mask has an eye opening there (`product data/own_page_masks.json`), and nobody is wearing
   it. A visitor who has just watched a Reel of the mask on a skier lands on something that looks different.
-  Every rival page opens on the product worn or in use. Not changed: a proposal is in the calendar
-  (`mask-page-first-picture`).
+  Every rival page opens on the product worn or in use. At phone width the two rivals measured (bigfooties.co,
+  buckblast) open on a square picture as wide as the screen, with more to swipe, and their main button sits
+  below the first screen (968 and 1,355 points down on an 812 point screen).
+- **A new first picture is drafted, not live** (the same evening): `brand/drafts/old-man-winter/first-picture/`.
+  Four pictures to swipe, the next one peeking in at the edge: the chairlift, the four real buyers, the same
+  man with and without the mask, the three friends. All four are already on the live page lower down and
+  keep their labels ("AI-made picture", "Real buyers, their own photos"). The picture of the faces that ship
+  moves down under the pack tiles, smaller. No script changed. Cost: the main button moves from 521 to 821
+  points down, just under the first screen, so the bottom bar with the price and the button shows from the
+  start. Before and after: `docs/first-payment-first-picture-draft-2026-11-16.jpg`. It waits for the owner's
+  yes (calendar `mask-page-first-picture`).
 - The page is 8,095 points long at phone width. Theirs ran from 3,023 to 11,136 at desktop width. Length is
   not the gap.
 - The ladder from ad visits cannot say more than this. 1,178 of the 1,239 visits were bought on Meta's Traffic goal
@@ -148,4 +157,4 @@ To undo the parking: `git revert` the commit that carries this file.
 - Five rival checkouts were not opened; one rival page would not load.
 - Shopify, or another payment company, was not costed. It matters only if PayPal will not show a US buyer the
   card button.
-- The first picture was not redrawn.
+- The first picture is a draft only. Whether it sells better is not known; no visitor has seen it.

@@ -2605,9 +2605,9 @@
    "id": "mask-page-first-picture",
    "due": "2026-11-19",
    "goal": "profit",
-   "what": "Mask page: propose a first picture that shows the real mask worn, in place of the three studio faces",
+   "what": "Mask page: the new first picture is drafted (four worn pictures to swipe, in place of the three studio faces). Get the owner's yes or no",
    "why": "Read 2026-11-16 (docs/first-payment-2026-11-16.md): the page opens on three studio pictures with a pale band over the eyes, where the real mask has an eye opening, and nobody wears it. Every rival page read opens on the product worn or in use, and a visitor from a Reel has just seen the mask on a skier.",
-   "then": "Look at the buyer photos in footage/funny-face-balaclava-grin/ and the approved film's frames first (never describe the mask from memory). Draft one first picture for each pack choice that shows exactly the faces that ship, worn, with the eye opening as it is. An AI-made picture must say so, as the page's others do. Show the owner before and after at phone width; the change is a live page change and needs a yes.",
+   "then": "Draft: brand/drafts/old-man-winter/first-picture/index.html, before and after in docs/first-payment-first-picture-draft-2026-11-16.jpg (sent to the owner 2026-11-16). It uses only pictures the live page already shows lower down (chair, buyers, reveal, crew) with the same labels; the picture of the faces that ship moves down under the pack tiles; the main button drops to just under the first screen at phone size and the bottom bar shows from the start. On a yes: move the lines marked NEW FIRST PICTURE into cloudflare/pages/public/masks/index.html (not the base line), check at phone width, deploy, update product data/own_page_masks.json. It is a live page change: one yes, as shown. If the new checkout (first-payment-checkout) goes in too, both sets of marked lines go into the same page.",
    "repeat_days": null
   }
  ]
