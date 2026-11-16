@@ -2520,7 +2520,8 @@
    "why": "On 2026-11-16 at 09:27 Israel time all 49 mask films had been rendered again and passed the check, and the six batch sheets were being rebuilt when the owner left with the laptop. The films and the footage are on that laptop's disk only (footage/ is not in git), so no cloud session can do this.",
    "then": "On the laptop: git status. If brand/reels/old-man-winter/batch-N-sheet.jpg files show as changed, look at batch-6-sheet.jpg (22 rows, each 'passes the check'), then commit and push them. If a sheet looks cut short, run python brand/reels/machine.py films none (rebuilds the sheets without rendering; one job at a time) and commit. Mark this done.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "DONE 2026-11-16 about 09:30 Israel time, before the laptop left: the six sheets were rebuilt from the 49 finished films and committed."
   },
   {
    "id": "reel-machine-batch7-footage",

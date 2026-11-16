@@ -24,8 +24,7 @@ produce 100 more times better videos ... Hold nothing back") ended in this:
 - **22 films, 4.3 to 8.6 seconds**, two characters (Old Man Winter the grumpy local; the buddy in the grin), each
   film one joke a skier knows, each passing the tool's check for picture and sound, each watched frame by frame,
   each read once by a fresh reader. The readers' words changed most of them; their scores sat where they always
-  sit and rank nothing. The 27 older films were rendered again, so all 49 pass the same check (the batch sheets
-  were being rebuilt as the owner's laptop left: calendar `reel-machine-local-leftovers`).
+  sit and rank nothing. The 27 older films were rendered again, so all 49 pass the same check, and the six batch sheets were rebuilt.
 - **No multiple was measured and none is claimed.** Views come only from posting, and nothing is posted.
 - **Waiting on the owner, one decision:** which films to post on @oldmanwinterco, or a standing yes for a number
   a day. Claude's pick of six: `forty-years`, `senior`, `crew-order`, `act-normal`, `apres-sip`, `sick-day`. The
