@@ -92,8 +92,8 @@
   },
   {
    "id": "pro-dive-price-cut-readout",
-   "due": "2026-11-15",
-   "what": "Read out the pro-dive watcher price cut (Mask + Mount Only 39.99 -> 36.99, Complete 57.99 -> 54.99, live 2026-09-22)",
+   "due": "2026-12-03",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-15). Read out the pro-dive watcher price cut (Mask + Mount Only 39.99 -> 36.99, Complete 57.99 -> 54.99, live 2026-09-22)",
    "why": "pro-dive 157159947957 had 16 watchers and no sale since 2026-07-04. Send Offers refuses multi-variation listings, so a price drop of at least 5% was the only channel to them (eBay's watcher price-drop alert: community-reported threshold, not in eBay's help pages, unverified on a multi-variation listing, and buyers can opt out). Baseline, captured before the change: 392 impressions / 6 views / 0 transactions over the 24d to 2026-09-21. Owner go 2026-09-22, a SECOND override of the 2026-09-16 freeze; pro-dive is in neither live test, so the 14-kit readout stays attributable. One sale proves nothing statistically: this is a cheap bet, not a test. MOVED 2026-09-29 from 2026-10-16: the kit freeze now runs to 2026-11-15 (owner, FOURTEENTH amendment), so a revert could not happen before then; it is read with the owner's one decision on the kits. READ 2026-11-16: learn.py scores it FLAT, txn 0 to 0; sales_report shows no pro-dive order in 90 days. By the rule set before the data that means REVERT, which needs the owner's go: asked in the daily message of 2026-11-16, stays open until the answer.",
    "then": "python learn.py scores it from journal 32a9f5ecd0c3 (metric txn). Cross-check with python sales_report.py and the watch count in python watchers_prep.py. DECISION RULE, set before the data: a pro-dive sale landed -> KEEP the price through the feedback window and fulfil it clean. No sale -> REVERT with python pro_dive_reprice_apply.py --revert --commit (owner go first), because the mask tier was already at the lane median and the cut costs about $2.18 per future sale for nothing.",
    "repeat_days": null,
@@ -246,8 +246,8 @@
   },
   {
    "id": "canada-test-read",
-   "due": "2026-11-27",
-   "what": "Read the Canada test: Canadian orders, views from Canada if readable, and on the first Canadian order the fees in Finances (1.65% or 1.30% international fee, or both) and whether the buyer paid anything at the door.",
+   "due": "2026-12-03",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-27). Read the Canada test: Canadian orders, views from Canada if readable, and on the first Canadian order the fees in Finances (1.65% or 1.30% international fee, or both) and whether the buyer paid anything at the door.",
    "why": "Owner, 2026-09-27: test shipping to Canada. docs/international.md lists what is not established (demand, ranking on ebay.ca, the fee). MOVED 2026-10-12 from 2026-10-27 to 2026-11-27, and the pass rule below set before any result (owner: \"Yes, set that rule for Canada but for a november 27\").",
    "then": "PASS RULE, set by the owner on 2026-10-12, before any result: Canada passes only if ALL three hold for the Canadian orders since 2026-09-27: (1) at least one Canadian order came in; (2) every Canadian order netted $1.00 or more in eBay Finances (after the international fee); (3) no Canadian parcel was lost or arrived after the latest date eBay promised the buyer. An order still in transit whose promised date has not passed is not yet known: if that leaves no decided order, re-date this 7 days on. If Canada passes: tell the owner, keep Canada, and propose Australia for their yes (docs/expansion-review-2026-10-12.md, rank 1). If it fails on any one: tell the owner which, and propose removing Canada from policy 426049561022 for their yes. Plain words either way.",
    "repeat_days": null,
@@ -373,8 +373,8 @@
   },
   {
    "id": "ebay-growth-check-reply",
-   "due": "2026-11-17",
-   "what": "Follow up eBay's Application Growth Check (raise the Buy Browse limit from 5,000 a day; ask for getItems). READ 2026-10-10 in the owner's Gmail: eBay Developer Support answered incident 261002-000054 on 2026-10-03 that they are checking with the eBay business team and will keep us informed; no answer since. The live limit read the same day is still 5,000 calls a day (5,170 counted, 0 left, resets 07:00 UTC). The owner's follow-up by email was REJECTED twice (sent 2026-10-18 05:38 UTC and 2026-10-19 08:22 UTC from hugi.liron@gmail.com; each answered within a minute 'Error Response: sender is not in contact or cc list', 'Please reply with the same email address that is used to open ticket'), although the 2026-10-02 email update from the same address was accepted. So it has NOT reached eBay. The owner then posted it on the ticket itself at https://developer.ebay.com/my/support/tickets on 2026-10-19 (owner: \"it's added\"); the ticket reads In Progress. That is the route for any later follow-up, not email.",
+   "due": "2026-12-03",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-17). Follow up eBay's Application Growth Check (raise the Buy Browse limit from 5,000 a day; ask for getItems). READ 2026-10-10 in the owner's Gmail: eBay Developer Support answered incident 261002-000054 on 2026-10-03 that they are checking with the eBay business team and will keep us informed; no answer since. The live limit read the same day is still 5,000 calls a day (5,170 counted, 0 left, resets 07:00 UTC). The owner's follow-up by email was REJECTED twice (sent 2026-10-18 05:38 UTC and 2026-10-19 08:22 UTC from hugi.liron@gmail.com; each answered within a minute 'Error Response: sender is not in contact or cc list', 'Please reply with the same email address that is used to open ticket'), although the 2026-10-02 email update from the same address was accepted. So it has NOT reached eBay. The owner then posted it on the ticket itself at https://developer.ebay.com/my/support/tickets on 2026-10-19 (owner: \"it's added\"); the ticket reads In Progress. That is the route for any later follow-up, not email.",
    "why": "Owner submitted it 2026-10-02 in the developer portal (eBay incident 261002-000054, answer promised in 1 to 2 business days, reply by email to _EDP_CSPORTAL@dts.ebay.com between the marker lines) (Support, Application Growth Check, purpose Increase My Call Limit, 25,000 a day asked). The daily batch stops at eBay's 5,000 Browse reads (4,960 used 2026-10-02), about 140 products checked a day, which caps goal 3's new listings. Since the same night the app is SUBSCRIBED to Marketplace Account Deletion notifications (endpoint https://wavebreak8.pages.dev/ebay-deletion), no longer exempt; the form says this is required.",
    "then": "Read eBay's answer in the owner's Gmail (eBay Developer Support, incident 261002-000054; the developer portal's Support, My Tickets shows the same). Read the limit live: GET /developer/analytics/v1_beta/rate_limit/?api_name=browse&api_context=buy (scout.check_quota). If raised, say the new limit; if eBay asked questions, draft the answers for the owner. Mark this done. Still being checked and the limit unchanged: move due 7 days on.",
    "repeat_days": null,
@@ -1010,9 +1010,9 @@
   },
   {
    "id": "looks-first-readout",
-   "due": "2026-11-21",
+   "due": "2026-12-03",
    "goal": "feedback-runway",
-   "what": "Readout: do listings found in looks and gift categories get viewed and sell more than utility ones?",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-21). Readout: do listings found in looks and gift categories get viewed and sell more than utility ones?",
    "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 2. Baseline read 2026-10-24 (28 days): looks and gift listings 2,854 showings, 309 views (10.8%), 3 sales; utility listings 2,149 showings, 84 views (3.9%), no sale.",
    "then": "From product data/lifecycle_status.json, for listings published from 2026-10-25, sum showings, views and sales by scout.tier of the category each was found in (its PASS line's eBay row), and set them beside the baseline. Tell the owner in plain words; a result is a lead, not proof. If looks listings draw fewer views per showing than utility ones, propose ending the tier order. Mark this done.",
    "repeat_days": null
@@ -1738,7 +1738,8 @@
    "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). READ 2026-11-16: both ads ran out at their own end date (2026-11-14 09:35 UTC) and have spent nothing since: real-looking 110.37 shekels and 211 link clicks, cartoon 109.89 shekels and 269 link clicks (sums of the placement rows; about $34.90 and $34.75 at the 2026-11-11 rate). No necklace order (sales_report). 0 sales on both: the plan's three options were put to the owner in the daily message of 2026-11-16; stays open until the owner decides.",
    "then": "Ads: campaign 120252146124420383; real-looking: ad set 120252146124480383, ad 120252146126610383; cartoon: ad set 120252146126750383, ad 120252146128650383 (python meta_ad.py read 120252146124420383). Stop rule: $35 spent with 0 sales, or a sale costing more than $15.88 in ads: pause it and say so. Compare eBay outside views with Meta link clicks (under half means junk clicks). A sale under $15.88 in ads: keep to 2026-12-07 at the same budget, any raise the owner's. 0 sales on both ads: stop, and give the owner the plan's three options. Mark done when the owner has decided. Two ads from 2026-11-07: apply the stop rule to each ad set on its own; compare cost per link click and sales, and say plainly that 7 days at $5 a day can name a winner only if the gap is large (brand_ab black-card-meta-ad-2026-11). (Stop line $15.88 from 2026-11-08: the necklace's worst case at eBay's 15% jewelry fee; it read $16.44 at the 13.6% fee, owner 'yes' to the fee fix.)",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "done_note": "Closed 2026-11-16: all paid ads were paused on the owner's word that day and the charter dial META_AD reads never; nothing is left to read daily."
   },
   {
    "id": "black-card-delivery-date",
@@ -1773,9 +1774,9 @@
   },
   {
    "id": "black-card-faster-shipping",
-   "due": "2026-11-26",
+   "due": "2026-12-03",
    "goal": "orders-arrive",
-   "what": "Black card necklace: propose moving from Expedited 5d (about 17 days shown) to Expedited (about 15) once its first orders arrived on time",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-26). Black card necklace: propose moving from Expedited 5d (about 17 days shown) to Expedited (about 15) once its first orders arrived on time",
    "why": "Owner \"Start at 17 days\", 2026-11-07: Aoyou quoted 7 to 12 days on 2026-11-07 but 9 to 14 the day before, and on another supplier 17.2% of parcels arrived after its quoted maximum (shipping_policy_apply MARGIN note), so the listing starts at supplierMaxDays 14.",
    "then": "Count black card orders delivered (order_prep / delivery check) and whether each arrived by eBay's latest date. If at least 3 arrived on time and freight.query still reads a 12-day maximum or less, propose the switch to the owner as a card (supplierMaxDays 12 picks Expedited). Not before 3 on-time deliveries; if none yet, move due 7 days and say so. Mark done when the owner has decided.",
    "repeat_days": null,
@@ -1940,8 +1941,8 @@
   },
   {
    "id": "uslane-readout",
-   "due": "2026-11-23",
-   "what": "Read the US-lane skip (scout.us_priced, owner 'yes 1, 2 and 3', 2026-11-08): how many products it skipped, the cards a day before and after, and how often eBay shows the listings published since",
+   "due": "2026-12-03",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-23). Read the US-lane skip (scout.us_priced, owner 'yes 1, 2 and 3', 2026-11-08): how many products it skipped, the cards a day before and after, and how often eBay shows the listings published since",
    "why": "Built 2026-11-08 on a retrospective read: same calendar weeks, listings priced against a US seller were shown a median 6.67 times a week after their first week, against 14.0 for China or Hong Kong (29 and 22 listings, p 0.011, docs/traffic.md). Only 1 of 19 listings published 2026-10-25 to 11-08 was US-priced, so the skip should cost few cards; this checks both.",
    "then": "Count [uslane] SKIPPED lines in product data/batch_log.md since 2026-11-09 (python scout.py reasons 14). Cards a day for 2026-11-09 to 11-22 against 2026-10-26 to 11-08 (tickets.jsonl NEW_LISTING cards). Then python twin_gap.py and the weekly traffic read (docs/traffic.md, 2026-11-08 method) for listings published from 2026-11-09: median showings a week after week 1 against 14.0. Stop rule, set before the data: if cards a day fell under half of the 14 days before, tell the owner and propose lifting the skip. Tell the owner the numbers in plain words. Full read again at 28 days, 2026-12-07.",
    "repeat_days": null,
@@ -2028,8 +2029,8 @@
   },
   {
    "id": "scan-memory-readout",
-   "due": "2026-11-16",
-   "what": "Read the list refill's memory (demand_scan.pointless, owner 'Yes, build it', 2026-11-09): eBay reads it saved, products checked a day, and whether fresh rows fell",
+   "due": "2026-12-03",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-16). Read the list refill's memory (demand_scan.pointless, owner 'Yes, build it', 2026-11-09): eBay reads it saved, products checked a day, and whether fresh rows fell",
    "why": "Built 2026-11-09: the refills spent about 4,270 of eBay's 5,000 daily reads re-reading 87 categories, leaving 14 to 23 products checked a day against a target of 40. Replayed on 2026-11-05 to 11-09 the rule skips 2,296 of 4,022 reads a day and is late on 0 rows that first sell 2 a month (docs/feedback-batch.md, 'Changed 2026-11-09'). The $7.00 floor starts 2026-11-10, so cards a day cannot judge this; checks and fresh rows can.",
    "then": "For 2026-11-10 to 11-15, from product data/demand_scan_<day>*.json: the sum of 'remembered' and of 'read' a day, and the rows a day that first sell 2 a month at $10 to $50 from CN or HK (not at 2 a month in any earlier file); baseline 61, 53, 63, 59, 39, mean 55.0. From product data/batch_log.md: lines a day; baseline 14, 21, 23, 18, 19. Stop rule, set before the data: if fresh rows a day average under 27.5 (half the baseline), tell the owner and propose removing the memory. If checks a day did not rise, say so plainly and say what the day ran out of (reads, or rows to check). Tell the owner the numbers in plain words. Mark this done.",
    "repeat_days": null,
@@ -2080,9 +2081,9 @@
   },
   {
    "id": "reels-tests-readout",
-   "due": "2026-11-23",
+   "due": "2026-12-03",
    "goal": "meta-clicks",
-   "what": "Read the two Reel tests (reels-named-buyer-2026-11, reels-no-pitch-2026-11) on posts 200 to 203",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-23). Read the two Reel tests (reels-named-buyer-2026-11, reels-no-pitch-2026-11) on posts 200 to 203",
    "why": "Owner 'Cut the reels' and 'I approve the cuts', 2026-11-10. Two Reels an arm, different products: a lead, never a finding. Moved from 2026-11-22 on 2026-11-12: posts 200 to 203 each went one day later (2026-11-13 to 2026-11-16) when the 3 pack film took the 2026-11-12 slot.",
    "then": "Per post 200 to 203: Instagram average watch time and reach (meta_post.py per-post insights), and views from outside eBay of each listing in the 3 days after its Reel (analytics_report.py). Apply each test's win_rule in product data/brand_ab.json; read the no pitch arm's watch time also as a share of the cut's length (18.1, 11.6, 13.3 and 12.1 s). Tell the owner in plain words, close both tests, mark done.",
    "repeat_days": null,
@@ -2142,9 +2143,9 @@
   },
   {
    "id": "ebay-reads-ledger-read",
-   "due": "2026-11-17",
+   "due": "2026-12-03",
    "goal": "feedback-runway",
-   "what": "Read a week of where eBay's 5,000 daily reads went: python scout.py reads",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-17). Read a week of where eBay's 5,000 daily reads went: python scout.py reads",
    "why": "docs/workflow-trace-2026-11.md, section 1 (2026-11-10): the search checked 18 and 31 products against 40. Since that day every scout.py, lifecycle.py --live, reconcile.py and products.py check all run writes eBay's count before and after to product data/ebay_reads.jsonl, and a listing read by number costs 1 read where it cost 2.",
    "then": "Run python scout.py reads 7. Report per day: reads by tool, products counted, reads a product, and whether the day reached 40 checked (batch_log.md). If the search still stops short, name the biggest spender from the file and propose one cut. If the file has no lines, the daily operator is not committing it: check docs/feedback-batch.md step 6. Mark done.",
    "repeat_days": null,
@@ -2164,9 +2165,9 @@
   },
   {
    "id": "rule-files-history-split",
-   "due": "2026-11-24",
+   "due": "2026-12-03",
    "goal": "feedback-runway",
-   "what": "Move the history out of docs/feedback-batch.md (52,445 characters) and docs/marketing/meta.md (31,481), so a routine reads only today's rule",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-24). Move the history out of docs/feedback-batch.md (52,445 characters) and docs/marketing/meta.md (31,481), so a routine reads only today's rule",
    "why": "docs/workflow-trace-2026-11.md, section 7 (2026-11-10): each file is a stack of dated rules where an old one sits beside the one that replaced it, and the routines' instructions had gone stale the same way. The daily operator loads about 19,000 tokens before it starts.",
    "then": "Show the owner the plan first if any rule's meaning would change; a move that changes no rule needs no yes. Keep in each file only the rule as it stands today, with the owner's words and date beside it; move every 'as it ran until then' passage word for word to a history file beside it; point at the history file once. Then run the daily search's and the carousel routine's steps by hand against the new file to confirm nothing a tool or routine reads is gone. Mark done.",
    "repeat_days": null,
@@ -2174,9 +2175,9 @@
   },
   {
    "id": "ebay-warehouse-approval-answer",
-   "due": "2026-11-22",
+   "due": "2026-12-03",
    "goal": "feedback-runway",
-   "what": "OWNER: send eBay the drafted question on what its approval for a US warehouse takes, then pass the answer to Claude (card A of docs/trust-delivery-plan-2026-11.md)",
+   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-22). OWNER: send eBay the drafted question on what its approval for a US warehouse takes, then pass the answer to Claude (card A of docs/trust-delivery-plan-2026-11.md)",
    "why": "Owner 'Yes, draft it', 2026-11-10. The draft (956 characters) is in docs/us-suppliers.md section 6. It asks five things and commits to nothing. The answer is one of the two conditions for any US stock (us-stock-reinvest-hold), so it is asked before a warehouse or stock is chosen.",
    "then": "Ask the owner whether it was sent and what came back. Sent, no answer yet: move due 7 days on. Answered: file the answer word for word in docs/us-suppliers.md section 6 with its date and whether a person or the assistant wrote it, say which of the five questions it left open, and update step 3 of docs/trust-delivery-plan-2026-11.md section 4. Never send it for the owner, and never upload a document: an application is account policy. Mark done once the answer is filed. UPDATED 2026-11-12: the words to send are now the 984 character draft in docs/necklace-page-gap-2026-11-12.md section 4 (it adds a line about a US maker that ships each order with no stock). When eBay answers, also get one real quote from a US print-on-demand jewelry maker (base price, shipping, days) before anything else; opening an account or accepting terms is the owner's.",
    "repeat_days": null,
@@ -2233,7 +2234,9 @@
    "then": "Do not ask daily: the owner said on 2026-11-14 that it is not live. On 2026-11-21 ask once whether the owner still means to start it. Once the owner says it is live and gives the campaign id, set due to that day and: Read clicks, spend and attributed sales with the pay-per-click report (docs/traffic.md, 'PRIORITY ADS'), and the cover's eBay orders since the start. Tell the owner in plain lines. Stop rule: $16.06 spent with no sale, or a sale that cost more than $8.03: tell the owner the same day to end it. eBay's numbers take up to 72 hours to settle and eBay may spend up to twice the daily budget on one day. If stock reaches 0, say so the same day.",
    "repeat_days": 1,
    "outcome": "2026-11-14 09:29 UTC: the owner answered \"It's not live\". Nothing to read, and no daily read is owed until the owner says the campaign has started and gives its id. Due moved to 2026-11-21 so the question is not asked again every day: on that day ask once whether the owner still means to start it.",
-   "last_read": "2026-11-14"
+   "last_read": "2026-11-14",
+   "done": true,
+   "done_note": "Closed 2026-11-16: the owner never started this eBay ad, and on 2026-11-16 said 'no more paid ads'."
   },
   {
    "id": "balaclava-3pack-shipping-watch",
@@ -2326,7 +2329,9 @@
    "then": "python meta_ad.py status 120252237795100383 first: if still PAUSED, tell the owner the ads are still waiting to be switched on (the test payment was made and refunded 2026-11-12), and stop. If running: python meta_ad.py read 120252237795100383 (spend, clicks, cost of a click per still); the page's totals for visits and button taps with src=meta; ask the owner for any PayPal payment notice. Apply the stop rules by hand: 151.84 shekels spent in all, or 5 sales, or the end date; at once on any PayPal notice. From day 3: pause a still whose click costs at least twice the best one's (python meta_ad.py pause, with its ad set id) and tell the owner. Each sale: the owner pays the supplier cart; Claude prepares it from the address in PayPal's notice. Read the test after 2026-11-16 (python _read_experiments.py).",
    "repeat_days": 1,
    "outcome": "2026-11-15, read about 07:30 UTC: campaign ACTIVE. 110.67 shekels spent in all ($34.99 at 3.1629 shekels a dollar), 197 link clicks: 100 reviews 29.60 and 35 clicks (0.85 a click), Blank card 26.89 and 75 (0.36), The card she reads again 26.51 and 46 (0.58), Can't find the words 27.67 and 41 (0.67). Page visits from meta (gift_counts.py, read about 07:05 UTC): 123 on 2026-11-14 with 0 button taps, 30 so far on 2026-11-15 with 2. Under the stop of 151.84 shekels. PAUSED Sun, 15 Nov 2026 07:31 UTC by the agreed rule (after 2 days, a still whose click costs twice the best one's): 'Still, indirect, 100 reviews', ad set 120252237796310383, 0.85 a click against 2 x 0.36 = 0.72; Meta answered PAUSED. Its money was not moved. 'Can't find the words' at 0.67 is under the line and runs on. The other three run to 2026-11-16 18:00 UTC. To undo: the owner switches that ad set on in Ads Manager. PayPal: the owner answered 'No PayPal notice' for both pages (Sun, 15 Nov 2026, about 07:29 UTC): 0 sales.",
-   "last_read": "2026-11-15"
+   "last_read": "2026-11-15",
+   "done": true,
+   "done_note": "Closed 2026-11-16: the campaign is paused (owner 'Pause all ads'), META_AD reads never."
   },
   {
    "id": "mask-page-publish-checks",
@@ -2376,7 +2381,9 @@
    "then": "python meta_ad.py status 120252255240240383 first: if still PAUSED, tell the owner the ads are waiting to be switched on, and stop. If running: python meta_ad.py read 120252255240240383 and python meta_ad.py stop-check reels/ads/balaclava-3pack/meta_spec_page.json; read PayPal sales of the page with the owner; report spend, clicks, cost per click per ad and any sale in plain words. Stop rule in the spec (_stopRule): 474.45 shekels in all, the end date 2026-11-18 17:00 UTC, or at once on any PayPal notice about a business account or a limit. If Meta rejected the film or the three faces still for the cigarette face, tell the owner: the gift still is the agreed stand-in on the owner's word. Repeat daily until 2026-11-19, then report the whole run.",
    "repeat_days": 1,
    "outcome": "2026-11-15, read about 07:05 UTC: campaign ACTIVE. 174.61 shekels spent in all ($55.21 at 3.1629 shekels a dollar), 656 link clicks: Film 64.58 and 373 clicks (0.17 a click; 449 watched 3 s, 328 to the end, average 15.0 s), Still three faces 55.40 and 185 (0.30), Still 7 reasons 54.63 and 98 (0.56). stop-check a few minutes later: no ad set at the stop rule ($20.46, $17.60 and $17.31 of $35.00). Page visits (gift_counts.py): 2026-11-14 from the film 243, the three faces still 102, the 7 reasons still 54 (399 in all); 6 saw the buy button (counted from 09:11 UTC only), 4 tapped the bar, 1 picked the 5 pack, 0 buy taps. 2026-11-15 so far: 80, 67 and 33 (180 in all); 10 saw the buy button, 5 tapped the bar, 0 buy taps. Under the stop of 474.45 shekels; nothing paused. PayPal: the owner answered 'No PayPal notice' for both pages (Sun, 15 Nov 2026, about 07:29 UTC): 0 sales. The page's first screen changed at Sun, 15 Nov 2026 07:42:43 UTC (see why): read buy taps before and after that time apart.",
-   "last_read": "2026-11-15"
+   "last_read": "2026-11-15",
+   "done": true,
+   "done_note": "Closed 2026-11-16: the campaign is paused (owner 'Pause all ads'), META_AD reads never."
   },
   {
    "id": "own-pages-small-steps-read",
@@ -2385,7 +2392,9 @@
    "what": "Read the small-step counts on the mask page and the necklace page as a ladder (visit, buy button seen, pack or face picked, buy tap, payment) and bring the owner part 2 of the buyer path",
    "why": "Owner, 2026-11-14: 'I want to implement these cleanly. I'm missing a flow in my current system', then 'A' (the buyer path) after Mark's micro commitments reel (docs/instagram-saves.md row 144). Part 1, the counts, went live 2026-11-14 09:11 UTC (deployment 01c9ccc4). Before it: 417 ad visits, 10 buy taps, 0 payments on the two pages (07:55 UTC read), with nothing counted between the visit and the tap.",
    "then": "python gift_counts.py 2026-11-14 (the Cloudflare keys from .env). For each page and each ad: visits, offer, pick, face, ratings, buy; ask the owner for PayPal payments. Say which rung loses the most people. Then draft part 2 for the owner's yes, as a registered test (docs/brand-testing.md): two or three small yeses before the money ask on the rung that leaks, each one counted. Part 3, the small-ask pass on every new ad or Reel script, is a rule since 2026-11-14 (docs/marketing/meta.md, Before a paid ad, rule 5). The counter's store takes 1,000 writes a day: check the day's total before adding any count.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "done_note": "Read 2026-11-16: 1,239 visits, 15 buy taps, 0 payments on the two pages, 2026-11-14 to 2026-11-16. The rung that is proven broken is the last one, PayPal's screen. Part 2 is the new checkout: docs/first-payment-2026-11-16.md."
   },
   {
    "id": "product-hunt-owner-choice",
@@ -2404,7 +2413,9 @@
    "goal": "meta-clicks",
    "what": "Get the owner's answers on the Instagram plan and the three Reels made overnight: the first screen fix on the mask page, the Sales goal for the next ad, and which Reel may be posted",
    "why": "Owner asked 2026-11-14 what it would take for the three brand Instagram accounts to earn, then said the first plan and sample were not good enough. The second version (docs/instagram-income-plan-2026-11-14.md) read the ads and pages live: every ad runs on the Traffic goal, and on 2026-11-14 the mask ads sent 298 visits of which 5 reached the buy button, which sits 68 in 100 of the way down the page. Three films were made with code alone (brand/reels/). Nothing is approved and nothing was posted.",
-   "then": "ANSWERED 2026-11-15: samples, \"No samples\"; the mask page's first screen, \"Yes\", live Sun, 15 Nov 2026 07:42:43 UTC, deployment 843dcc7d (docs/owner-decisions.md). Two Reels are posted (masks and necklace, read 2026-11-18). STILL OPEN, each its own yes: (1) the next own page ad on the Sales goal: change meta_ad.py to build it (buy tap first), paused, and show the card. (2) Whether brand/reels/old-man-winter/send-this.mp4, signed-love-dad/read-it-out-loud.mp4 or the knitting Reel is posted. (3) The Christmas line on the mask page: December 2 on the page, December 5 by the store's rule read 2026-11-15. The owner's own steps: three accounts to business accounts on the phone, and the @signedlovedad bio line."
+   "then": "ANSWERED 2026-11-15: samples, \"No samples\"; the mask page's first screen, \"Yes\", live Sun, 15 Nov 2026 07:42:43 UTC, deployment 843dcc7d (docs/owner-decisions.md). Two Reels are posted (masks and necklace, read 2026-11-18). STILL OPEN, each its own yes: (1) the next own page ad on the Sales goal: change meta_ad.py to build it (buy tap first), paused, and show the card. (2) Whether brand/reels/old-man-winter/send-this.mp4, signed-love-dad/read-it-out-loud.mp4 or the knitting Reel is posted. (3) The Christmas line on the mask page: December 2 on the page, December 5 by the store's rule read 2026-11-15. The owner's own steps: three accounts to business accounts on the phone, and the @signedlovedad bio line.",
+   "done": true,
+   "done_note": "Closed 2026-11-16: every part is answered. The first screen went live 2026-11-15, paid ads stopped 2026-11-16, the posting plan was approved ('yes plan') 2026-11-16."
   },
   {
    "id": "mask-reel-72h-read",
@@ -2420,7 +2431,9 @@
    "goal": "meta-clicks",
    "what": "Read the necklace Reel on @signedlovedad 72 hours after it went up, and tell the owner what it shows",
    "why": "The Reel 'He didn't know what to write. So he didn't have to' (https://www.instagram.com/reel/DfvMMaWM7N5/) was posted 2026-11-14 about 21:38 UTC on the owner's word ('Yes, post it', after seeing the caption). It is built only from real footage (docs/reel-study-2026-11-14.md). The account had 0 followers when it went up.",
-   "then": "In the owner's Chrome, on @signedlovedad: views, likes, comments, sends and saves, and watch time if insights show (a business account is needed, the owner's step). Read the necklace page the same day (python gift_counts.py: visits that are not from the ads). Read it beside the masks Reel (mask-reel-72h-read) and say which opening held better. If it reached under 200 people, say plainly that this is too few to judge. Check whether the bio still says 'You just sign it' and remind the owner if so."
+   "then": "In the owner's Chrome, on @signedlovedad: views, likes, comments, sends and saves, and watch time if insights show (a business account is needed, the owner's step). Read the necklace page the same day (python gift_counts.py: visits that are not from the ads). Read it beside the masks Reel (mask-reel-72h-read) and say which opening held better. If it reached under 200 people, say plainly that this is too few to judge. Check whether the bio still says 'You just sign it' and remind the owner if so.",
+   "done": true,
+   "done_note": "Closed 2026-11-16 unread: the necklace page stays live and gets no effort (owner, 2026-11-16, the sequence)."
   },
   {
    "id": "black-friday-restore-cards",
@@ -2470,8 +2483,9 @@
    "why": "Owner 'Draft one, paused', then 'Yes, build paused', 2026-11-15 (docs/owner-decisions.md), after Claude advised no paid ad until one real payment has come through the pages. The draft is reels/ads/balaclava-3pack/meta_spec_black_friday.json: the approved film with Black Friday words, $35.00 for the whole run, 2026-11-27 05:00 UTC to 2026-12-01 05:00 UTC, on the Sales goal tuned to the buy tap. Its words say 20% off and $31.99, which are true only once the mask page shows the sale.",
    "then": "While the hold stands the ad stays PAUSED and nobody is asked to switch it on. If the mask page does not show the sale by 2026-11-27 the ad is never switched on, and after 2026-12-01 05:00 UTC its dates are over and it cannot run. When the owner lifts the hold: Built PAUSED on the owner's yes: campaign 120252279170980383, ad set 120252279173470383, ad 120252279173830383. (1) by 2026-11-25 open wavebreak8.pages.dev/masks and confirm the SALE block has both PayPal button ids and is deployed; if not, tell the owner the ad must stay off, because its words would not be true of the page; (2) the owner switches it on by Thursday 2026-11-26 and ticks Meta's AI label; (3) from 2026-11-27 to 2026-12-01, each day: python meta_ad.py read <campaign_id> and python meta_ad.py stop-check on the file, and ask the owner for any PayPal notice; (4) on 2026-12-01 report spend, buy taps and payments in plain words.",
    "repeat_days": null,
-   "done": false,
-   "outcome": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 1 keeps it off: not before one payment has come through a PayPal Business checkout."
+   "done": true,
+   "outcome": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 1 keeps it off: not before one payment has come through a PayPal Business checkout.",
+   "done_note": "Closed 2026-11-16: META_AD reads never; the Black Friday campaign 120252279170980383 stays paused. Switching any ad on is a new yes from the owner."
   },
   {
    "id": "paypal-first-screen",
@@ -2481,7 +2495,8 @@
    "why": "Read 2026-11-15 from the owner's computer in Israel, logged out, 12 loads of the six buttons: 8 showed 'Pay with Debit or Credit Card', 4 showed 'Create an Account' in its place (the live 3 pack once in 3 loads, the necklace 3 times in 4). Behind 'Create an Account' PayPal's next screen reads 'Create a PayPal account', an email box and 'Continue to Payment'. Both live pages say 'No PayPal account needed. On the next screen, tap Pay with Debit or Credit Card', which is not true for a buyer who gets that screen. What a US buyer gets was not read. OWNER'S PHONE, 2026-11-15 about 13:45 UTC, private window through a US VPN, the 3 pack button, one load: PayPal's screen came in Hebrew (the phone's language), headed 'You need to log in to your PayPal account', an email box and Next, then under 'or' an outlined button 'Pay with credit or debit card'; the cancel link names the owner's personal email address as the seller. So the card button showed on that load, second to the log in ask. One load on an Israeli phone, not a US buyer's own. 12 buy taps and 0 payments on the two pages since 2026-11-12 (docs/owner-decisions.md, 2026-11-15).",
    "then": "OWNER 2026-11-15, after the phone read: 'Leave as is.' Do not propose new words for the line on either page; step (2) is closed. Only step (3) is left. As written before: (1) Ask the owner for one screenshot of the first PayPal screen from a phone in the US (a friend, no payment), for the necklace button and the 3 pack button. (2) Propose new words for that line on both pages that are true either way, for the owner's yes; a page change is its own yes, and the necklace page not before its 2026-11-16 read. (3) When the owner has a PayPal business account (the registration, 2026-11-15), re-read all of this on the new buttons: guest card checkout is a setting there.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "done_note": "Closed 2026-11-16: replaced by first-payment-checkout. Read that day from Israel at phone width: PayPal's screen is headed 'Log in to your PayPal account', names the owner's personal email address and has no card button. docs/first-payment-2026-11-16.md."
   },
   {
    "id": "mask-early-sale",
@@ -2491,7 +2506,8 @@
    "why": "Owner 'yes, monday', 2026-11-15 (docs/owner-decisions.md): the mask ads bring about 200 to 400 visitors a day until 2026-11-18 and none are promised on Black Friday itself, so the page's sale (3 pack $31.99, 5 pack $47.99, line 'Early Black Friday') starts while they run. Sunday 2026-11-15 was left as one clean US day for that morning's first-screen change at the usual prices. Deployed 2026-11-15 08:55 UTC, deployment 169e11fd; the switch is by date in the page. STEP 1 CHECKED 2026-11-16 11:36 UTC from a cloud session, at phone width, nothing tapped: the Early Black Friday line shows, $39.99 and $59.99 beside $31.99 and $47.99, one mask $18.00, the main button and the bar go to PayPal button 44T4VC9QF9HDE (the 5 pack button was not read: it shows only after the 5 pack is picked). gift_counts.py read 11:34 UTC, visits from the three mask ads and their buy taps: 2026-11-13 122 and 3; 2026-11-14 399 and 0; 2026-11-15 445 and 1; 2026-11-16 so far 108 and 4 (all four on the 5 pack; the film's row and the 7 reasons still's row list the very same taps, so they may be one visitor counted twice or two: not known). Meta's own screen, owner's phone 13:33 Israel time: 994 link clicks, 266.54 shekels, 0.27 a click, reach 10,897. Payments since the sale began: OWNER, 2026-11-16 about 11:45 UTC, word for word: 'No PayPal payment'. The same message: 'I want to launch a black friday / Christmas sale. Whatever makes more sense. Deploy the website sale first and after that tell me what to write a session running locally to make the sale ads'. Answered from the cloud session: the mask page's sale is already live to 2026-11-30 and needs no deploy; the necklace page needs the owner's $24.99 PayPal button before it can show a sale; one sale under the Black Friday name was advised, since the page's Christmas order-by date is December 2; a prompt for a local session was given that builds sale ads PAUSED only. Decision 1 of 2026-11-15 (no new paid ad before one payment through a PayPal Business checkout) was named to the owner as the thing this would change; switching an ad on stays the owner's. PAUSED 2026-11-16 11:55 UTC on the owner's word ('Pause the ads', after Claude advised pausing): campaign 120252255240240383 reads PAUSED. Spent in all 267.61 shekels of the 474.45 set: Film 93.71 and 565 link clicks, Still three faces 86.74 and 278, Still 7 reasons 87.16 and 154; 997 link clicks, 0 payments. Only the owner switches it on again. The necklace page campaign 120252237795100383 was left running: it ends by itself 2026-11-16 18:00 UTC and the owner was asked. OWNER, a minute later: 'Pause all ads'. PAUSED 2026-11-16 11:56 UTC: 120252237795100383 (Necklace own page, 4 stills; 136.66 shekels, 259 link clicks in all; about six hours short of its end, so its last day is a part day when the test is read) and 120252146124420383 (Black card necklace test; 220.26 shekels, 480 link clicks; its end date had passed on 2026-11-14). The account then listed no campaign as ACTIVE. Only the owner switches any on.",
    "then": "(1) After 05:00 UTC on 2026-11-16 open wavebreak8.pages.dev/masks at phone width: the line 'Early Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.', $39.99 and $59.99 crossed out beside $31.99 and $47.99, the main button and the bar going to PayPal buttons 44T4VC9QF9HDE and W88NLHJMSYM2L, one mask still $18.00. If not, tell the owner at once. Do not tap a buy button. (2) Each day to 2026-11-18: python gift_counts.py 2026-11-15 (needs the two CLOUDFLARE values from .env in the environment) and ask the owner for any PayPal notice. Report buy taps for each 100 ad visitors in three rows: 2026-11-15 after 07:51 UTC (new first screen, usual prices), then each sale day. Before the first-screen change: 3 of 122 on 2026-11-13, 0 of 399 on 2026-11-14, 0 of 188 on 2026-11-15 up to 07:51 UTC. Small numbers: say what they can and cannot show. (3) The running mask ads' own words still say $39.99; changing an ad's words is a new ad and the owner's yes.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "done_note": "Closed 2026-11-16: the sale shows on the live mask page (3 pack $31.99, 5 pack $47.99, read about 19:00 UTC). The daily read was tied to the mask ads, which are off."
   },
   {
    "id": "meta-goal-relook-2026-12-13",
@@ -2575,6 +2591,24 @@
    "then": "Ask the owner to delete the SALE Highlight and the bio's last line on 2026-12-01, and after December 2 to swap the FAQ shipping card: change the card in brand/render/omw_profile.py (drop the Christmas line), build, post it with python brand_post.py story, and the owner puts it in the FAQ Highlight in place of the old one.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "first-payment-checkout",
+   "due": "2026-11-18",
+   "goal": "profit",
+   "what": "The mask page's new checkout: ask the owner whether the PayPal Business account is open; when it is, walk the owner through the two values and put the drafted checkout in",
+   "why": "Owner, 2026-11-16: 'Yes' to making the first stranger's payment the one job. 15 buy taps and 0 payments on the two own pages, 2026-11-14 to 2026-11-16. The buy button opens a PayPal screen headed 'Log in to your PayPal account' with the owner's personal email address and, as read from Israel, no card button. The six Reel stores read take the card on their own site. The owner said on 2026-11-15 and 2026-11-16 that the business account takes a couple more days.",
+   "then": "Read docs/first-payment-2026-11-16.md. Draft: brand/drafts/old-man-winter/checkout/ (pay.js, its test, the page copy). Owner's steps: on developer.paypal.com make a Live app, then add PAYPAL_CLIENT_ID and the secret PAYPAL_CLIENT_SECRET to the wavebreak8 Pages project in Cloudflare; the Secret never goes in chat. Then: show the owner the page's changed words for a yes, copy pay.js to cloudflare/pages/functions/pay.js, move the NEW CHECKOUT lines into cloudflare/pages/public/masks/index.html (not the base line), run the test, deploy, and ask the owner for one $18.00 payment and refund. Check on that payment: the card button shows, the name PayPal shows is the business and not the email address, the thank-you page opens, python gift_counts.py shows 'paid masks-1: 1'. If PayPal does not show a US buyer the card button, say so the same day and cost the next payment company. Until the account is open, re-ask every two days and do nothing to the live page.",
+   "repeat_days": 2
+  },
+  {
+   "id": "mask-page-first-picture",
+   "due": "2026-11-19",
+   "goal": "profit",
+   "what": "Mask page: propose a first picture that shows the real mask worn, in place of the three studio faces",
+   "why": "Read 2026-11-16 (docs/first-payment-2026-11-16.md): the page opens on three studio pictures with a pale band over the eyes, where the real mask has an eye opening, and nobody wears it. Every rival page read opens on the product worn or in use, and a visitor from a Reel has just seen the mask on a skier.",
+   "then": "Look at the buyer photos in footage/funny-face-balaclava-grin/ and the approved film's frames first (never describe the mask from memory). Draft one first picture for each pack choice that shows exactly the faces that ship, worn, with the eye opening as it is. An AI-made picture must say so, as the page's others do. Show the owner before and after at phone width; the change is a live page change and needs a yes.",
+   "repeat_days": null
   }
  ]
 }

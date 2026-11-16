@@ -3941,3 +3941,29 @@ What changed:
 - **The queue alternates short and long** ("Yes, alternate"): 28 films, 14 days at 2 a day.
 - **To undo:** `git revert` the commits of this date that touch `brand_post.py` and `brand/reels/machine.py`.
 
+## 2026-11-16, evening (before 19:06 UTC): the first stranger's payment is the one job; the old chores are parked (owner: "Yes")
+
+The owner, word for word: "What would it take for you to start working on the most deep, meaningful work".
+Claude's answer named one job, getting the first stranger to pay for the masks, worked back from the money and
+not forward from the films, and asked: "make first stranger's payment my one job and park old chores?" with
+this under it: the calendar's dated chores from stopped work (paused ads, Etsy, old eBay tests) are parked;
+"Orders, buyer mail and supplier checks keep running." The owner: "Yes".
+
+What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the whole record):
+1. **The leak was read first hand.** The mask page's buy button opens a PayPal screen headed "Log in to your
+   PayPal account" that names the owner's personal email address and, as read from Israel at phone width,
+   has no card button. 15 buy taps and 0 payments on the two own pages, 2026-11-14 to 2026-11-16.
+2. **Six of the nine Reel stores' pages were read.** Five run on Shopify; the one checkout opened takes the
+   card on the store's own site.
+3. **A new checkout is drafted and tested without money**, in `brand/drafts/old-man-winter/checkout/`:
+   PayPal's own buttons on our page, one of them "Debit or Credit Card". It is not on the live site and does
+   nothing until the owner's PayPal Business account gives two values (calendar `first-payment-checkout`).
+4. **Ten calendar entries were closed and eleven moved to 2026-12-03**, each named in the record. Left alone:
+   orders, buyer mail, supplier and delivery checks, every check that keeps a live page or listing true, the
+   masks, the Reels, and test t5, whose step due that day was not parked because skipping it voids the test.
+
+- **Claude's picks, not the owner's words:** which entries count as "old chores", and 2026-12-03 as the day
+  they come back (the day after Christmas orders close on the mask page).
+- **Nothing on the live store, the two pages or any account changed.** Nothing was deployed.
+- **To undo:** `git revert` this commit puts the calendar back and removes the draft.
+

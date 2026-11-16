@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<!-- DRAFT, NOT PUBLISHED (2026-11-16). A copy of the live mask page with one change: the new checkout, marked
+     "NEW CHECKOUT" below (one style line, three lines of the offer, one block of script). Why:
+     docs/first-payment-2026-11-16.md. The base line under this note exists only so this copy can borrow the
+     live page's pictures in a preview; it does not go to the live page. Preview: the brand-drafts server,
+     /old-man-winter/checkout/ (the file "pay" beside this one stands in for the function and answers with
+     PayPal's public demo id, so the buttons draw but no order can be made). -->
+<base href="https://wavebreak8.pages.dev/masks/">
+<title>7 Reasons Skiers Are Ditching Boring Ski Masks For This Grumpy Old Man Balaclava | Old Man Winter Co.</title>
+<meta name="description" content="A full face ski mask printed with a grumpy old man's face. 183 of its newest 200 buyer ratings are 5 stars. 3 pack $39.99, free US shipping, 30 day full refund.">
+<meta property="og:title" content="7 Reasons Skiers Are Ditching Boring Ski Masks For This Grumpy Old Man Balaclava">
+<meta property="og:description" content="Three old man faces, one of each. 3 pack $39.99, free US shipping.">
+<meta property="og:image" content="https://wavebreak8.pages.dev/masks/img/hero.jpg">
+<!-- LIVE. The rival's "7 reasons" layout (docs/balaclava-ad-research-2026-11-09.md, "Rival landing pages"),
+     pared down on the owner's word ("simplify, make it more elegant"). Since 2026-11-15 (owner "Yes",
+     docs/owner-decisions.md) the offer opens the page: the picture of the pack, the pack picker, the one main
+     button and the refund line. The "7 reasons" story follows, and the bar fixed to the bottom buys the picked
+     pack once the main button is out of sight. One picker and one main button (owner, 2026-11-12: too many
+     "pick your pack"). Why it moved: on 2026-11-15, by about 07:05 UTC, 180 visitors had come from the three
+     ads, 10 had scrolled far enough to see the buy button and none had tapped it.
+     Every number and quote is real. Re-read them, the rival's price included, whenever the page changes: the
+     supplier's rating count was 259 on 2026-11-15. Faces 4 and 5 are the owner's pick (A and B, 2026-11-12).
+     The page's record is product data/own_page_masks.json. -->
+<style>
+  :root { --paper:#FBF9F5; --card:#FFFFFF; --deep:#22262B; --red:#C8102E; --ink:#1C2430; --soft:#6B7280; --line:#E8E2D6; --star:#D9A514; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Arial, Helvetica, sans-serif; margin: 0; color: var(--ink); line-height: 1.65; font-size: 17px; background: var(--paper); padding-bottom: 80px; }
+  .wrap { max-width: 600px; margin: 0 auto; padding: 0 22px; }
+  .mast { text-align: center; font-family: Impact, "Arial Narrow", Arial, sans-serif; font-size: 20px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--deep); padding: 16px 0; border-bottom: 1px solid var(--line); }
+  h1, h2, .num, .stat { font-family: Georgia, "Times New Roman", serif; color: #111; font-weight: normal; }
+  h1 { font-size: clamp(26px, 7vw, 36px); line-height: 1.2; margin: 16px 0 4px; text-wrap: balance; }
+  .story { font-size: clamp(27px, 6.8vw, 36px); line-height: 1.2; margin: 44px 0 10px; text-wrap: balance; }
+  .shot { background: #fff; border-bottom: 1px solid var(--line); }
+  .shot img { width: 100%; max-width: 600px; aspect-ratio: 3 / 1; display: block; margin: 0 auto; }
+  section.top { padding: 0; }
+  .top .meta { margin: 0; }
+  .packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 14px 0 8px; }
+  .what { font-size: 15px; color: var(--soft); text-align: center; margin: 0 0 10px; }
+  .meta { font-size: 14px; color: var(--soft); margin: 0 0 22px; }
+  .meta .st { color: var(--star); letter-spacing: 2px; }
+  .frame { width: 100%; max-width: 400px; aspect-ratio: 1 / 1; object-fit: cover; display: block; margin: 0 auto; border-radius: 4px; background: #111; }
+  .film { width: 100%; max-width: 300px; aspect-ratio: 9 / 16; display: block; margin: 0 auto; border-radius: 4px; background: #111; }
+  .cap { font-size: 14px; color: var(--soft); margin: 8px 0 0; text-align: center; }
+  .lead { font-size: 19px; margin: 24px 0 0; }
+  section { padding: 44px 0 0; }
+  .num { display: block; font-size: 15px; font-style: italic; color: var(--deep); margin: 22px 0 4px; }
+  h2 { font-size: 25px; line-height: 1.25; margin: 0 0 12px; }
+  p { margin: 0 0 14px; }
+  blockquote { margin: 18px 0; padding: 0 0 0 16px; border-left: 2px solid var(--deep); font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 18px; }
+  blockquote small { display: block; font-family: Arial, Helvetica, sans-serif; font-style: normal; font-size: 14px; color: var(--soft); margin-top: 6px; }
+  .stat { font-size: 64px; line-height: 1; color: var(--deep); margin: 0; }
+  .stat small { display: block; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: var(--soft); margin-top: 8px; }
+  ol.steps { margin: 0 0 14px; padding-left: 22px; }
+  ol.steps li { margin-bottom: 8px; }
+  .know { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 44px; padding: 28px 0 16px; }
+  .know h2 { font-size: 21px; }
+  .know p { font-size: 15.5px; }
+  .opt { position: relative; display: block; text-align: center; padding: 10px 4px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); cursor: pointer; line-height: 1.3; }
+  .opt.on { border-color: var(--deep); box-shadow: inset 0 0 0 1px var(--deep); }
+  .opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .opt:focus-within { outline: 2px solid var(--deep); outline-offset: 2px; }
+  .opt b { display: block; font-size: 16px; }
+  .opt span { font-size: 16px; color: var(--deep); }
+  .opt s { display: block; font-size: 13px; color: var(--soft); }
+  .sale { text-align: center; font-weight: bold; font-size: 15px; color: var(--red); margin: 12px 0 0; }
+  #face { width: 100%; font-size: 16px; padding: 12px 10px; border: 1px solid var(--soft); border-radius: 6px; background: #fff; margin: 0 0 10px; }
+  .buy, .stick .get { display: block; background: var(--red); color: #fff; border-radius: 6px; padding: 17px 10px; font-size: 15px; font-weight: bold; letter-spacing: 1.2px; text-align: center; text-decoration: none; }
+  .fine { font-size: 14px; color: var(--soft); margin: 14px 0 0; }
+  .fine b { color: var(--ink); }
+  footer { text-align: center; padding: 40px 16px 30px; color: var(--soft); font-size: 14px; }
+  footer a { color: var(--deep); }
+  .stick { position: fixed; left: 0; right: 0; bottom: 0; background: var(--card); border-top: 1px solid var(--line); padding: 10px 16px; display: flex; align-items: center; justify-content: center; gap: 16px; z-index: 5; }
+  .stick[hidden] { display: none; }
+  .stick .p { font-size: 15px; line-height: 1.25; color: var(--ink); text-decoration: none; }
+  .stick .p b { display: block; font-size: 17px; color: var(--deep); }
+  .stick .p u { color: var(--soft); }
+  .stick .get { padding: 14px 18px; font-size: 14px; letter-spacing: .8px; white-space: nowrap; flex: 0 0 auto; }
+  .next { list-style: none; display: flex; gap: 8px; padding: 0; margin: 14px 0 0; counter-reset: n; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: var(--ink); }
+  .next li { flex: 1; text-align: center; counter-increment: n; line-height: 1.3; }
+  .next li::before { content: counter(n); display: block; width: 28px; height: 28px; line-height: 28px; margin: 0 auto 5px; border-radius: 50%; background: var(--deep); color: #fff; font-weight: bold; }
+  details.fine summary { cursor: pointer; text-decoration: underline; }
+  /* NEW CHECKOUT: what is being bought, above PayPal's own buttons */
+  .total { text-align: center; font-size: 17px; font-weight: bold; color: var(--ink); margin: 0 0 10px; }
+  #pay { min-height: 110px; }
+  .buy[hidden] { display: none; }
+  .payerr { color: var(--red); font-weight: bold; }
+</style>
+</head>
+<body>
+
+<div class="mast">Old Man Winter <span style="color:var(--red)">Co.</span></div>
+
+<div class="shot" id="offer"><img id="packimg" src="img/pack3.jpg" alt="The faces in the pack you picked"></div>
+
+<main class="wrap">
+  <section class="top">
+    <h1>The Grumpy Old Man Ski Mask</h1>
+    <p class="meta"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 259 buyer ratings &middot; More than 3,000 sold</p>
+
+    <p class="sale" id="sale" hidden>Early Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.</p>
+    <div class="packs">
+      <label class="opt on"><input type="radio" name="pack" value="3" checked><b>3 Pack</b><span>$39.99</span></label>
+      <label class="opt"><input type="radio" name="pack" value="5"><b>5 Pack</b><span>$59.99</span></label>
+      <label class="opt"><input type="radio" name="pack" value="1"><b>One Mask</b><span>$18.00</span></label>
+    </div>
+    <p class="what" id="what">One of each face</p>
+    <select id="face" aria-label="Pick the face" hidden>
+      <option value="grin">Toothless grin</option>
+      <option value="moustache">Big white moustache</option>
+      <option value="cigarette">Cigarette</option>
+      <option value="laughing">Laughing grandpa</option>
+      <option value="stern">Stern moustache</option>
+    </select>
+    <!-- NEW CHECKOUT: these three stay hidden, and the old button below stays, until the function says the
+         PayPal account is set up and PayPal's buttons have drawn. -->
+    <p class="total" id="total" hidden></p>
+    <div id="pay" hidden></div>
+    <p class="fine payerr" id="payerr" hidden>The payment did not go through. Please try again, or write to us at hugi.liron@gmail.com.</p>
+    <a class="buy" id="buy" data-g="masks-3" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=DLNY5JRL22NKE">GET THE 3 PACK, $39.99 &rarr;</a>
+    <p class="fine"><b>Free US shipping. 30 day full refund, and we cover return shipping.</b></p>
+    <p class="fine xmas">Order by December 2 for Christmas</p>
+    <ol class="next" id="next"><li>Tap the button</li><li>Pay with PayPal or a card</li><li>It comes to your door</li></ol>
+    <p class="fine" id="nopp"><b>No PayPal account needed.</b> On the next screen, tap &ldquo;Pay with Debit or Credit Card&rdquo;.</p>
+    <p class="fine"><b>Fastest delivery so far: 7 days.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days.</p>
+    <p class="fine">In every pack: polyester balaclavas, one size, each with one wide opening for the eyes. The pictures of the faces are studio pictures, and printed colors can vary a little. The cigarette is printed on the fabric. The masks come on their own: no goggles, hat, helmet or jacket.</p>
+    <p class="fine">Buying for one person? You only need one mask. The packs are for a group, or for giving away.</p>
+    <p class="fine">The same three faces from a store that advertises them came to $47.88 delivered on November 12, 2026. <span id="here">Here the 3 pack is $39.99.</span></p>
+    <details class="fine"><summary>About the ratings</summary><p class="fine">the newest 200 from buyers of this same mask at our supplier, in all its faces, October 19 to November 10, 2026, read November 12. Most were written in Russian and are shown in translation. Our own shop has 19 positive eBay ratings of 21, under the name wavebreak8.</p></details>
+  </section>
+
+  <h2 class="story">7 Reasons Skiers Are Ditching Boring Ski Masks For This Grumpy Old Man Balaclava</h2>
+  <p class="meta">By Old Man Winter Co. &middot; November 14, 2026</p>
+
+  <video class="film" src="img/film.mp4" poster="img/film-poster.jpg" controls muted autoplay loop playsinline preload="metadata"></video>
+  <p class="cap">AI-made film. The three masks at the end are the real ones.</p>
+
+  <p class="lead">Look down any ski lift. Black helmets, bright jackets, and the same plain face mask on everybody.</p>
+  <p class="lead"><b>Now picture one grumpy old man with a huge white moustache, staring straight ahead.</b> That is the one people point at. It could be you.</p>
+
+  <section>
+    <img class="frame" style="object-position:50% 30%" src="img/chair.jpg" alt="A man in the toothless grin face mask and goggles on a chairlift, the two riders beside him staring and laughing">
+    <p class="cap">AI-made picture</p>
+    <span class="num">Reason 1</span>
+    <h2>It Turns A Chairlift Ride Into A Comedy Show</h2>
+    <p>You do not have to say a word. You sit down, you look ahead, and the person next to you does the rest.</p>
+    <blockquote>"Brilliant fun product, good quality."<small>A buyer of this mask, UK, October 2026</small></blockquote>  </section>
+
+  <section>
+    <img class="frame" src="img/buyers.jpg" alt="Four buyers' own photos, each wearing an old man face mask with sunglasses or goggles over the eye opening">
+    <p class="cap">Real buyers, their own photos</p>
+    <span class="num">Reason 2</span>
+    <h2>It Looks This Good On A Real Head</h2>
+    <p>A printed face can look great in a studio and silly on a person. So do not trust the studio. These photos are from buyers, not from us.</p>
+    <blockquote>"The mask is awesome, very detailed, I thought it would be much worse."<small>A buyer of this mask, Russia, October 2026 (translated)</small></blockquote>  </section>
+
+  <section>
+    <img class="frame" style="object-position:50% 22%" src="img/gift.jpg" alt="Christmas morning: a man on a sofa wearing the moustache face mask and sunglasses, torn wrapping paper on his lap, his family laughing beside him">
+    <p class="cap">AI-made picture</p>
+    <span class="num">Reason 3</span>
+    <h2>It Is The Gift Nobody Sees Coming</h2>
+    <p>Socks get a thank you. This gets pulled on before the wrapping paper hits the floor. <b class="xmas-line">For Christmas, order by December 2.</b></p>
+    <blockquote>"worth the fun"<small>An eBay buyer of our toothless grin mask, October 2026</small></blockquote>  </section>
+
+  <section>
+    <img class="frame" style="object-position:50% 62%" src="img/crew.jpg" alt="Three friends on a ski slope taking a selfie, each in a different old man face mask with goggles or sunglasses">
+    <p class="cap">AI-made picture</p>
+    <span class="num">Reason 4</span>
+    <h2>One Is Funny. A Whole Crew Is Funnier.</h2>
+    <p>One old man on the slope is a joke. Three in a row is the photo of the trip. That is why we sell packs: one for you, the rest for your crew.</p>
+    <blockquote>"I bought some different balaclavas for fun for my friends so we could snowboard together"<small>A buyer of this mask, Russia, November 2026 (translated)</small></blockquote>  </section>
+
+  <section>
+    <img class="frame" style="object-position:50% 28%" src="img/bike.jpg" alt="A man in the moustache face mask, sunglasses and a helmet on a motorcycle at a red light, seen from the next car">
+    <p class="cap">AI-made picture</p>
+    <span class="num">Reason 5</span>
+    <h2>It Is Not Just For The Slopes</h2>
+    <p>Wear it anywhere a stranger can look twice. It covers the head, face and neck, and it stretches to fit most adults.</p>
+    <blockquote>"I'll get on my bike and scare people"<small>A buyer of this mask, Russia, November 2026 (translated)</small></blockquote>  </section>
+
+  <section>
+    <p class="stat">183 of 200<small>of this mask's newest buyer ratings are 5 stars</small></p>
+    <span class="num">Reason 6</span>
+    <h2>The People Who Bought It Love It</h2>
+    <p>We sell this mask, so do not take our word for it. Those are the newest 200 ratings from buyers of this same mask, in all its faces.</p>
+    <blockquote>"Funny hood of good quality, thick and well-made, I recommend it."<small>A buyer of this mask, France, October 2026 (translated)</small></blockquote>  </section>
+
+  <section>
+    <img class="frame" style="aspect-ratio:900 / 1195" src="img/reveal.jpg" alt="The same young man twice at the bottom of a ski slope: on the left his own face, holding the folded moustache face mask; on the right wearing it, with ski goggles over the eye opening">
+    <p class="cap">AI-made picture</p>
+    <span class="num">Reason 7</span>
+    <h2>It Takes Three Steps</h2>
+    <ol class="steps">
+      <li><b>Pull it on.</b> Line up the eye opening.</li>
+      <li><b>Cover your eyes.</b> Your own sunglasses or goggles go on top, as in the buyers' photos.</li>
+      <li><b>Turn around.</b> Say nothing. Count the double takes.</li>
+    </ol>
+  </section>
+
+  <div class="know">
+    <h2>Before You Buy: What Unhappy Buyers Said</h2>
+    <p>17 of the 200 ratings were under 5 stars. Here is why.</p>
+    <p><b>The fit.</b> 6 buyers found it too big or hard to line up. 5 said it fit well. It is one size, made for a grown head, not a child's.</p>
+    <p><b>The print.</b> 3 said it is less bright than the studio pictures. The buyer photos above show the real thing.</p>
+    <p><b>The rest.</b> 1 found the fabric thick and hard to breathe in. 2 named a smell when new, and one of them said it washed out. 1 US buyer wrote that the parcel did not arrive.</p>
+  </div>
+
+</main>
+
+<footer>
+  Old Man Winter Co. is a name of the Wavebreak8 shop, a small online shop &middot; <a href="../privacy.html">Privacy and contact</a>
+</footer>
+
+<div class="stick" id="stick">
+  <a class="p go" href="#offer"><b id="barwhat">3 pack $39.99</b><u>other packs</u></a>
+  <a class="get" id="buy2" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=DLNY5JRL22NKE">GET THE 3 PACK &rarr;</a>
+</div>
+
+<script>
+// Plain daily totals, as on the gift page (functions/count.js): visits, taps on the bar's "other packs" link
+// and taps on a buy button (the main one or the bar's) for each pack size, by the ad the visitor came from.
+// No cookie, no identifier; the buttons work the same if the count fails.
+const ADS = ["meta-film", "meta-still1", "meta-still2"];
+const from = new URLSearchParams(location.search).get("src") || "";
+const SRC = ADS.includes(from) ? from : "";
+const tally = (e, g) => { try { navigator.sendBeacon("/count?e=" + e + "&g=" + g + "&src=" + SRC); } catch (_) {} };
+tally("visit", "masks");
+document.querySelectorAll(".go").forEach(b => b.addEventListener("click", () => tally("see", "masks")));
+
+// The pack picker: the main button and the bar's button both follow the choice. Without JavaScript they stay
+// on the 3 pack. The picture always shows exactly the faces that ship: three, five, or the one face picked.
+const PACKS = {
+  3: { text: "GET THE 3 PACK, $39.99", bar: "GET THE 3 PACK", tag: "3 pack $39.99", what: "One of each face",
+       href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DLNY5JRL22NKE", usd: 39.99, img: () => "img/pack3.jpg" },
+  5: { text: "GET THE 5 PACK, $59.99", bar: "GET THE 5 PACK", tag: "5 pack $59.99", what: "Adds the laughing grandpa and the stern moustache",
+       href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=M9DMLFZAUK3UC", usd: 59.99, img: () => "img/pack5.jpg" },
+  1: { text: "GET ONE MASK, $18.00", bar: "GET ONE MASK", tag: "One mask $18.00", what: "You pick the face",
+       usd: 18.00, img: () => "img/one-" + face.value + ".jpg",
+       // The face goes to PayPal as the button's own "Face" option: the names here must equal the names saved
+       // in the PayPal button, letter for letter.
+       get href() { return "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9YRMH7HP5P8EW&on0=Face&os0="
+                           + encodeURIComponent(face.options[face.selectedIndex].text); } },
+};
+const buy = document.getElementById("buy"), buy2 = document.getElementById("buy2"), face = document.getElementById("face");
+const bar = document.getElementById("stick"), shot = document.getElementById("packimg");
+let pick = "3";
+const show = () => {
+  const p = PACKS[pick];
+  document.querySelectorAll(".opt").forEach(o => o.classList.toggle("on", o.querySelector("input").value === pick));
+  buy.innerHTML = p.text + " &rarr;";
+  buy2.innerHTML = p.bar + " &rarr;";
+  buy.href = buy2.href = p.href;
+  buy.dataset.g = "masks-" + pick;
+  document.getElementById("total").textContent = p.tag.replace(/^(\d) pack/, "$1 Pack").replace(" $", ": $") + ", free US shipping";   // NEW CHECKOUT
+  document.getElementById("barwhat").textContent = p.tag;
+  document.getElementById("what").textContent = p.what;
+  shot.src = p.img();
+  shot.style.aspectRatio = pick === "5" ? "3 / 2" : "3 / 1";   // the 5 pack's picture is two rows
+  face.hidden = pick !== "1";
+};
+document.querySelectorAll(".opt input").forEach(r => r.addEventListener("change", () => { pick = r.value; show(); step("pick", "masks-" + pick); }));
+face.addEventListener("change", () => { show(); step("face", "masks"); });
+
+// BLACK FRIDAY 2026 (owner "Pages and 6 listings", 2026-11-15): 20% off the two packs. It starts EARLY on this
+// page (owner "yes, monday", 2026-11-15: the mask ads bring visitors until 2026-11-18 and none are promised on
+// Black Friday itself), so the line says "Early Black Friday": from Monday November 16,
+// 00:00 US Eastern, to Tuesday December 1, 10:00 UTC, which is past the end of Monday in every US time zone
+// and after the eBay prices have gone back. PayPal holds each price in its button, so each sale price needs a
+// button of its own, made by the owner, with the return address thanks.html?p=3s or ?p=5s: while either id
+// below is empty nothing changes. Outside the dates, and without JavaScript, this is the usual page. A local
+// preview shows the sale with ?sale in the address; the published page ignores that. Delete this block, the
+// .sale line and its two styles once the sale is over.
+const SALE = { from: Date.UTC(2026, 10, 16, 5), to: Date.UTC(2026, 11, 1, 10),
+               3: { usd: 31.99, id: "44T4VC9QF9HDE" }, 5: { usd: 47.99, id: "W88NLHJMSYM2L" } };   // the owner's, 2026-11-15
+if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(location.search).has("sale")) ||
+    (Date.now() >= SALE.from && Date.now() < SALE.to && SALE[3].id && SALE[5].id)) {
+  for (const n of [3, 5]) {
+    const s = SALE[n], p = PACKS[n], was = p.usd.toFixed(2), now = s.usd.toFixed(2);
+    p.text = p.text.replace(was, now);
+    p.tag = p.tag.replace(was, now);
+    p.usd = s.usd;
+    p.was = was;   // NEW CHECKOUT: tells the thank-you page it was a sale price (thanks.html?p=3s, 5s)
+    if (s.id) p.href = p.href.replace(/hosted_button_id=\w+/, "hosted_button_id=" + s.id);
+    document.querySelector('.opt input[value="' + n + '"]').parentNode.querySelector("span").innerHTML = "<s>$" + was + "</s>$" + now;
+  }
+  document.getElementById("sale").hidden = false;
+  document.getElementById("here").textContent = "Here the 3 pack is $" + SALE[3].usd.toFixed(2) + " until the end of Monday, November 30.";
+  show();
+}
+
+// The small steps before the buy tap, each counted once a visit: a pack chosen, a face chosen, the ratings
+// note opened (owner "A", 2026-11-14: see where visitors stop). Few on purpose: the counter's store takes
+// 1,000 writes a day. "offer" (the buy button coming into view) is no longer sent: the button now opens the
+// page, so it would be one more write for every visit and say nothing.
+const stepped = new Set();
+function step(e, g) { if (!stepped.has(e + g)) { stepped.add(e + g); tally(e, g); } }
+document.querySelector("details.fine").addEventListener("toggle", t => { if (t.target.open) step("ratings", "masks"); });
+const started = () => {
+  tally("buy", buy.dataset.g);
+  if (window.fbq) fbq("track", "InitiateCheckout", { value: PACKS[pick].usd, currency: "USD", content_name: buy.dataset.g });
+};
+[buy, buy2].forEach(b => b.addEventListener("click", () => { if (!newPay) started(); }));
+
+// NEW CHECKOUT (draft, 2026-11-16; docs/first-payment-2026-11-16.md). The old button sends the buyer away to a
+// PayPal screen headed "Log in to your PayPal account". This puts PayPal's own buttons on this page instead,
+// one of them "Debit or Credit Card", whose card form opens right here. The function /pay (functions/pay.js)
+// sets the price, opens the order and takes the payment; the page only says which pack and which face.
+// While the PayPal account is not set up /pay answers with no client id and nothing here changes: the old
+// button, its words and the bar stay exactly as they are. PayPal's script is loaded only once it is set up.
+let newPay = false;
+const PAY = location.hostname === "wavebreak8.pages.dev" ? "/pay" : new URL("pay", location.href).href;   // a preview reads the file beside it
+const ask = (what, body) => fetch(PAY + "?do=" + what, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }).then(r => r.json());
+fetch(PAY).then(r => r.json()).then(({ client }) => {
+  if (!client) return;
+  const s = document.createElement("script");
+  s.src = "https://www.paypal.com/sdk/js?client-id=" + encodeURIComponent(client) + "&currency=USD&components=buttons&enable-funding=card";
+  s.onload = () => paypal.Buttons({
+    style: { layout: "vertical", shape: "rect", label: "pay", height: 50 },
+    createOrder: () => {
+      document.getElementById("payerr").hidden = true;
+      started();
+      return ask("create", { pack: pick, face: face.value, src: SRC }).then(o => { if (!o.id) throw new Error(o.why || "no order"); return o.id; });
+    },
+    onApprove: (data, actions) => ask("capture", { id: data.orderID }).then(o => {
+      if (o.ok) location.href = new URL("thanks.html?p=" + o.pack + (PACKS[o.pack].was ? "s" : ""), document.baseURI).href;
+      else if (o.why === "declined") return actions.restart();   // PayPal's own way to let the buyer pick another card
+      else throw new Error(o.why || "not completed");
+    }),
+    onError: () => { document.getElementById("payerr").hidden = false; },
+  }).render("#pay").then(() => {
+    newPay = true;
+    document.getElementById("pay").hidden = document.getElementById("total").hidden = false;
+    buy.hidden = true;
+    buy2.href = location.href.split("#")[0] + "#offer";       // the bar now brings the buyer back up to the buttons
+    document.getElementById("next").innerHTML = "<li>Pick your pack</li><li>Pay by card or PayPal, on this page</li><li>It comes to your door</li>";
+    document.getElementById("nopp").innerHTML = "<b>No PayPal account needed.</b> Tap &ldquo;Debit or Credit Card&rdquo; and type your card right here.";
+    sync();
+  });
+  document.head.appendChild(s);
+}).catch(() => {});
+
+// The bar at the bottom shows only while the main button is out of sight, so the first screen is one offer,
+// not two. Without JavaScript it simply stays.
+const sync = () => { const r = (newPay ? document.getElementById("pay") : buy).getBoundingClientRect(); bar.hidden = r.bottom > 0 && r.top < innerHeight; };
+addEventListener("scroll", sync, { passive: true });
+addEventListener("resize", sync);
+shot.addEventListener("load", sync);   // a taller picture (the 5 pack) moves the button
+sync();
+
+// META'S TRACKER (the "wavebreak8 pages" pixel, made 2026-11-12 on the owner's word; the privacy page names
+// it). It runs only on the published page, never on a local preview: a page view here, a checkout start on
+// the buy button, and a purchase on the thank-you page.
+if (location.hostname === "wavebreak8.pages.dev") {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+  s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+  fbq("init", "1117156737882380");
+  fbq("track", "PageView");
+}
+
+// The Christmas order-by date is the store's own rule read live off the 3 pack's eBay listing
+// (meta_post.order_by, read 2026-11-12: December 2). Re-read it on the publish day and whenever it moves.
+// After the date both Christmas lines go.
+const ORDER_BY = new Date(2026, 11, 2);
+const now = new Date();
+const left = Math.round((ORDER_BY - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+if (left < 0) { document.querySelector(".xmas").remove(); document.querySelector(".xmas-line").remove(); }
+else document.querySelector(".xmas").textContent = left === 0 ? "Last day to order for Christmas"
+  : left + (left === 1 ? " day" : " days") + " left to order for Christmas";
+</script>
+</body>
+</html>

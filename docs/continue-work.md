@@ -11,6 +11,19 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-16, evening: the first stranger's payment is the one job (owner "Yes")
+Read `docs/first-payment-2026-11-16.md` before anything else about the mask page.
+- **Found:** the mask page's buy button opens a PayPal screen headed "Log in to your PayPal account", with the
+  owner's personal email address and, as read from Israel, no card button. 15 buy taps, 0 payments, 2026-11-14
+  to 2026-11-16. The Reel stores read take the card on their own site.
+- **Drafted, not live:** a new checkout in `brand/drafts/old-man-winter/checkout/` (PayPal's buttons on our
+  page, the card form included; the function passes its test; no payment has gone through it). It waits for
+  the owner's PayPal Business account: calendar `first-payment-checkout`, re-asked every two days.
+- **Next after that:** the page's first picture (calendar `mask-page-first-picture`).
+- **Parked that evening:** ten calendar entries closed, eleven moved to 2026-12-03; the list is in the record.
+  Test t5's step (`page-gaps-fill-a`) was left for the owner: do it or skip it.
+- The Reels post by themselves, 2 a day (`brand_post.py`); the first one had 19 views that evening.
+
 ## Added 2026-11-16: the Reel machine's batch 6 (22 mask films from the store's own footage) waits for the owner
 Read `docs/reel-machine.md`, "Where it stands" and "Batch 6". The owner's push of 2026-11-15, evening ("make it
 produce 100 more times better videos ... Hold nothing back") ended in this:
