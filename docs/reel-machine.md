@@ -601,6 +601,12 @@ the tunes fit and the laughing sounds real is for the owner's ear.
   queue. The laptop's scheduled task "Old Man Winter Reels" stays as a backup 35 minutes later (19:45 and 03:45
   Israel time): it posts only if the cloud run did not. NOT YET PROVEN: the cloud routine has not posted once;
   when it has, by itself, switch the laptop task off.
+- **Comments on the brand account, since 2026-11-16:** the same cloud routine, after it posts, runs
+  `python comment_reply.py list oldmanwinterco 7` and answers up to 5 plain comments a run in the brand's voice,
+  each through the tool's dry run first. A comment about an order, a refund, money or a complaint is HELD by
+  the tool and goes to the owner word for word. `comment_reply.py` reaches the brand account with a key asked
+  from Meta each run (`key_of`), since the stored one expired. Read 2026-11-16: 0 comments on @oldmanwinterco.
+  The laptop backup task posts only; it does not answer comments.
   The lines below this one are the way it was before.
 - **The way before:** the owner names films; Claude posts each through the owner's Chrome on @oldmanwinterco (the
   create link, the file, the caption from `caption_of`, Instagram's AI switch on, share), at least an hour apart,

@@ -14,7 +14,8 @@ reply's words in a session (never a model call from here: copy is never routed);
 
 Accounts and their keys (a Page key reaches its own Page and the Instagram account linked to it):
     wavebreak8      META_PAGE_TOKEN
-    oldmanwinterco  META_PAGE_TOKEN_OMW   (made by the owner 2026-11-16, docs/marketing/meta.md)
+    oldmanwinterco  asked from Meta each run through META_ADS_TOKEN (key_of); META_PAGE_TOKEN_OMW, made by the
+                    owner 2026-11-16, expired the same day (docs/marketing/meta.md)
 
 EVERY GATE RUNS BEFORE A SEND: the dial, the comment found and still unanswered, the comment not HELD, the
 day's cap, and the words (no dash, no banned product word, no figure of money or days, no promise, 300
@@ -29,6 +30,11 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
+try:                                   # the laptop keeps its keys in .env; the cloud has them in the environment
+    from dotenv import load_dotenv
+    load_dotenv(HERE / ".env")
+except ImportError:
+    pass
 GRAPH = "https://graph.facebook.com/v21.0/"
 ACCOUNTS = {"wavebreak8": "META_PAGE_TOKEN", "oldmanwinterco": "META_PAGE_TOKEN_OMW"}
 DAILY_CAP = 20   # replies a day, all accounts: a backstop if a session misfires, not a pace
@@ -79,14 +85,27 @@ def text_problems(text, bans=None):
     return out
 
 
+BRAND_OF = {"oldmanwinterco": "old-man-winter"}   # the account's name in brand_post.py
+
+
+def key_of(account):
+    """The account's Page key. A brand account's is asked from Meta each run through META_ADS_TOKEN
+    (brand_post.token), because the stored META_PAGE_TOKEN_OMW was the short-lived kind and expired on
+    2026-11-16 at 16:00 UTC (docs/marketing/meta.md). The stored key is the fallback."""
+    if account in BRAND_OF and os.environ.get("META_ADS_TOKEN"):
+        import brand_post
+        return brand_post.token(BRAND_OF[account])
+    return os.environ.get(ACCOUNTS.get(account, ""))
+
+
 def call(account, method, path, **params):
     import requests
     env = ACCOUNTS.get(account)
     if not env:
         sys.exit(f"no account {account!r}; known: {', '.join(ACCOUNTS)}")
-    if not os.environ.get(env):
+    if not key_of(account):
         sys.exit(f"{env} is not in this environment, so {account} cannot be read or answered from here")
-    params["access_token"] = os.environ[env]
+    params["access_token"] = key_of(account)
     r = requests.request(method, GRAPH + path, params=params if method == "GET" else None,
                          data=None if method == "GET" else params, timeout=60)
     body = r.json() if r.content else {}
@@ -137,7 +156,7 @@ def rows(account, days=30, call=call):
 def show(account=None, days=30):
     n = {"OPEN": 0, "HELD": 0, "answered": 0, "SKIP": 0}
     for acc in ([account] if account else list(ACCOUNTS)):
-        if not os.environ.get(ACCOUNTS.get(acc, "")):
+        if not key_of(acc):
             print(f"{acc}: its key ({ACCOUNTS.get(acc)}) is not in this environment; not read")
             continue
         for r in rows(acc, days):
