@@ -3872,20 +3872,27 @@ What that settled, and what changed:
 - **Nothing on the live store or the two pages changed.** Calendar: `organic-only-plan`.
 - **To undo:** `git revert` this commit puts both dials back. It does not switch any ad on.
 
-## 2026-11-16, about 13:50 UTC: the sequence and its measures (owner: "Yes, those numbers are fine")
+## 2026-11-16, about 13:50 to 14:10 UTC: the sequence and its measures (one firm, the rest provisional)
 
 The owner, word for word: "Make the masks work, then add paid ads and make them work, then scale to more
 products". Claude proposed a measure for each step and said the numbers were its own picks; the owner answered
-"Yes, those numbers are fine".
+"Yes, those numbers are fine". A moment later: "Wait actually, these are your picks based on what". Claude's
+answer: only "one payment first" rests on anything (nothing has yet proved a stranger can get through the
+checkout); the other numbers are guesses with no benchmark, and 5 organic sales in 14 days may be far too hard at
+today's reach (1,074 paid visitors gave 8 buy taps; the brand's Reels get about 120 views). Offered three
+choices, the owner took: "2, rewrite as provisional then send".
 
-1. **The masks work:** strangers pay through the mask page with no ad running. First one payment, then 5 sales
-   within 14 days.
+**FIRM:** one payment from a stranger through the mask page with no ad running.
+**PROVISIONAL, until the Instagram brand research gives real numbers:** everything else below.
+
+1. **The masks work:** strangers pay through the mask page with no ad running. First one payment (firm), then 5
+   sales within 14 days (provisional).
 2. **Paid ads work:** one ad, on the sales goal, small budget. It works when a sale costs less in ads than the
-   sale earns, for two weeks running. Switching it on is still the owner's, by a new yes (META_AD reads never).
+   sale earns, for two weeks running (the two weeks are provisional). Switching it on is still the owner's, by a new yes (META_AD reads never).
 3. **More products:** the next product goes through the same machine: its own films, its own account, the same
    two tests.
 
-- **Said with it, and not objected to:** if step 1 is not reached by about the end of January 2027, the machine
+- **Said with it, and not objected to (provisional too, a guess from the calendar):** if step 1 is not reached by about the end of January 2027, the machine
   moves to the next product (Christmas orders close December 2 on the page; ski season fades by spring). The
   necklace page stays live and gets no effort meanwhile. The knitting light is parked.
 - **Changed:** one sentence in the META_AD dial's words (the measure). Nothing on the live store or the pages.
