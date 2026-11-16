@@ -594,8 +594,13 @@ the tunes fit and the laughing sounds real is for the owner's ear.
   noon and 8:00 PM US Eastern, and 1 Story, through `python brand_post.py due --commit`** (Meta's API, the AI
   label on, the caption from `caption_of`). Its queue is the six named films, then the other 16 of batch 6.
   The record of what went out is `product data/brand_posts.json`; `python brand_post.py status` reads each
-  film's views and the stop line (30 Reels, none over 10,000 views). A scheduled task on the laptop, "Old Man
-  Winter Reels", runs it at both hours; the laptop must be on and the Claude app open, or that slot is missed.
+  film's views and the stop line (30 Reels, none over 10,000 views). Since 2026-11-16 about 15:20 UTC (owner: "can't it post with my
+  computer closed?", then "sure") a cloud routine posts it with the laptop closed: "Old Man Winter Reels (brand
+  account)", id trig_01FLqd3qgfiscyQt2AVLVXCt, at 17:10 and 01:10 UTC. For that the 22 queued films are in the
+  repo, `brand/reels/old-man-winter/films/` (91,291,657 bytes); a film joins that folder when it joins the tool's
+  queue. The laptop's scheduled task "Old Man Winter Reels" stays as a backup 35 minutes later (19:45 and 03:45
+  Israel time): it posts only if the cloud run did not. NOT YET PROVEN: the cloud routine has not posted once;
+  when it has, by itself, switch the laptop task off.
   The lines below this one are the way it was before.
 - **The way before:** the owner names films; Claude posts each through the owner's Chrome on @oldmanwinterco (the
   create link, the file, the caption from `caption_of`, Instagram's AI switch on, share), at least an hour apart,
