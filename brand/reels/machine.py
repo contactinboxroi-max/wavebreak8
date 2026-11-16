@@ -618,6 +618,44 @@ FILMS = {
              line="Dad said 'we leave at 5.'\nYou, at 5:02:", words=True, loop=True, pops=True, track="sun", hit=(0, 8),
              end=MASK_END, end_beats=4, caption="He will bring this up all day.",
              parts=[P("lot", 10, 3.2, "Two whole minutes.", 8, punch=8, push=0.05)]),
+
+        # Batch 7 (2026-11-16, the owner: "They are pretty short"): the same footage cut long, 11 to 14 seconds,
+        # the shape of the big Reels read that day (docs/instagram-brand-research-2026-11.md, section 3): one
+        # joke in three or four places, a new shot about every 3 seconds. Each ends on the real masks as the last
+        # shot of the joke (end_shot), not on the card. Whether long beats short is not known: they go out turn
+        # and turn about with the short films, and the views decide.
+        dict(name="whole-crew", batch=7, idea="one joke in four places: everybody on the trip is wearing one",
+             line="POV: the whole crew\nbought the ski masks", words=True, loop=True, pops=True, whoosh=True, hit=(3, 4),
+             end_shot="Nobody takes them off.", end_beats=3, caption="It started as a joke. Now it is the uniform.",
+             parts=[P("tap", 6, 0.45), P("local", 7, 1.9, push=0.05), P("bar", 9, 2.4),
+                    P("duo", 8, 1.2, "Nobody takes them off.", 4, punch=4)]),
+        dict(name="trip-days", batch=7, idea="a ski trip counted in days: he puts it on once and it stays on",
+             line="Day 1 of the ski trip", words=True, loop=True, pops=True, track="kidding", hit=(3, 3),
+             end_shot="Still no faces.", end_beats=3, caption="Four days in. Nobody has seen a face.",
+             parts=[P("grin-on", 8, 0.0), P("local", 5, 1.9, line="Day 2", push=0.05), P("bar", 7, 2.4, line="Day 3"),
+                    P("lot", 6, 3.2, "Still haven't seen a face.", 3, line="Day 4", punch=3, push=0.05)]),
+        dict(name="three-faces", batch=7, idea="the pack in two hands, then each face out on the hill, then the crew",
+             line="3 faces in the pack.\nOne ski trip.", words=True, loop=True, pops=True, whoosh=True, hit=(3, 5),
+             end_shot="Worth it.", end_beats=3, caption="Three faces in the pack. Pick yours first.",
+             parts=[P("unpack", 8, 0.2), P("local", 7, 1.9, push=0.05), P("grin", 7, 0.4),
+                    P("duo", 9, 1.2, "Worth it.", 5, punch=5)]),
+        dict(name="local-day", batch=7, idea="a whole day with the grumpy local, told by the clock",
+             line="5 AM: first in the lot", words=True, loop=True, pops=True, track="sun", hit=(2, 5),
+             end_shot="It's a ski mask.", end_beats=3, caption="A full day with the local.",
+             parts=[P("lot", 5, 3.3, push=0.05), P("local", 6, 1.9, line="9 AM: judging your turns", push=0.05),
+                    P("bar", 9, 2.4, line="4 PM: forgot the mask\nat apres")],
+             sfx=[(18, "trombone", 0.5)]),
+        dict(name="started-going", batch=7, idea="how it started, how it is going: the mask goes on, then the trees, then the powder",
+             line="My buddy got a new ski mask.\nHow it started:", words=True, loop=True, pops=True, hit=(2, 0),
+             end_shot="It's a ski mask.", end_beats=3, caption="He says the mask was not the problem.",
+             parts=[P("grin-on", 10, 0.0), P("ski-run", 5, 0.4, line="How it's going:"),
+                    P("fall", 5, 0.0, line="How it's going:", punch=0), P("fall-up", 5, 0.0, line="How it's going:")]),
+        dict(name="every-trip", batch=7, idea="a list every skier can finish: the four people on every trip",
+             line="Every ski trip has the\n'should've been here\nyesterday' guy", words=True, loop=True, pops=True, track="comical", hit=(3, 4),
+             end_shot="It's a ski mask.", end_beats=3, caption="Send it to the one from your trip.",
+             parts=[P("local", 7, 1.9, push=0.05), P("lot", 6, 3.3, line="the 'here since 5' guy", push=0.05),
+                    P("bar", 8, 2.4, line="the apres guy"),
+                    P("duo", 8, 1.2, line="and the friends who\ncan't keep it together", punch=4)]),
     ],
 }
 
@@ -1106,6 +1144,14 @@ def build(brand, film):
     top, bottom = film.get("end", END)
 
     def end(t, over):
+        if film.get("end_shot"):
+            # Owner, 2026-11-16 ("yes 3"): the real masks as the last shot of the joke, about a second, no brand
+            # name and no selling line, with the punchline still on screen. The big Reels read that day never
+            # end on a card, and our own readers said the card "reads as an ad". The real photo stays (goal 7).
+            caption(over, film["end_shot"], 1400, size=84, alpha=ease(t / 0.12))
+            caption(over, "Link in bio", 1508, size=46, name="Inter-Regular.otf", alpha=ease(t / 0.12))
+            tag(over, "Real product photo", y=1700)
+            return still(t)
         k = ease((t - (POP * 2 + 0.1 if film.get("pops") else 0)) / 0.12)     # the words wait for the third mask
         caption(over, top, 1400, size=84, alpha=k)
         caption(over, bottom, 1508, size=60, alpha=k)
@@ -1169,7 +1215,7 @@ def selftest():
                 bad.append(f"{f['name']}: a row of the held line is over {most} letters, so it would be drawn small")
             if f.get("band") and max(line.count("\n") + 1 for line in lines) + any(p["say"] for p in f["parts"]) > 3:
                 bad.append(f"{f['name']}: more than three rows of words do not fit in the band")
-            for text in [*lines, *f.get("end", END), caption_of(brand, f), *(p["say"] for p in f["parts"] if p["say"])]:
+            for text in [*lines, *f.get("end", END), f.get("end_shot", ""), caption_of(brand, f), *(p["say"] for p in f["parts"] if p["say"])]:
                 low = text.lower()
                 bad += [f"{f['name']}: {w!r} is banned for this product" for w in record["honesty"]["banned"] if w.lower() in low]
                 bad += [f"{f['name']}: {pat!r} is banned ({why})" for pat, why in autonomy.copy_violations(text, KEY[brand])

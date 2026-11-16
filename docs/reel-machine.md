@@ -565,6 +565,35 @@ and the lot hold the printed face as it is printed.
   through the eye opening) and said the printed cigarette on the third face may put some people off. Both are
   the product as it ships.
 
+### Batch 7: the same footage cut long (6 films, 2026-11-16, not posted, not in the queue)
+
+The owner, on seeing batch 6: "They are pretty short". The big Reels read the same day run 11 to 14 seconds
+(`docs/instagram-brand-research-2026-11.md`, section 3): one joke in three or four places, a new shot about
+every 3 seconds. Batch 7 is that shape from the scenes already made, with no new footage.
+
+| Film | Length | Held line, then the shots | Last shot's words |
+|---|---|---|---|
+| `whole-crew` | 12.88 s | "POV: the whole crew bought the ski masks": the turn, the lift, the bar, the summit selfie | Nobody takes them off. |
+| `trip-days` | 14.5 s | "Day 1 of the ski trip" to "Day 4": the mask goes on, the lift, the bar, the lot | Still no faces. |
+| `three-faces` | 13.27 s | "3 faces in the pack. One ski trip.": the pack in two hands, each face on the hill, the selfie | Worth it. |
+| `local-day` | 11.5 s | "5 AM: first in the lot", "9 AM: judging your turns", "4 PM: forgot the mask at apres" | It's a ski mask. |
+| `started-going` | 10.93 s | "My buddy got a new ski mask. How it started:" then "How it's going:": the mask goes on, a real ski run, the powder | It's a ski mask. |
+| `every-trip` | 13.71 s | "Every ski trip has" the four people: the lift, the lot, the bar, the selfie | It's a ski mask. |
+
+- **A new ending (owner, 2026-11-16: "yes 3").** The three real masks as the last shot of the joke, about 1.2 to
+  1.5 seconds, with the punchline and "Link in bio" on it: no brand name, no selling line. The real photo and
+  its "Real product photo" mark stay, so charter goal 7 is kept. In the tool: `end_shot`. Batches 1 to 6 keep
+  the card ending until they are rendered again.
+- **Checked:** the tool's check passes on all six, and Claude looked at every film on its read sheet, four
+  frames a second. Three were cut again after that look: `trip-days` said "He lives in it now" over a
+  different man than Day 1; `local-day` and `every-trip` opened on the dark lot shot for 3 seconds
+  (`every-trip` now opens on the lift); and a 1 second last shot was over before the third mask had landed.
+- **Not checked:** the sound (nobody has heard it), and fresh readers. `local-day` still opens on the dark lot
+  shot, the weakest opening of the six. Four of the six are 8.2 to 8.4 MB, over the 8 MB the tool kept before;
+  Meta's own limit for a Reel sent as a file is 300 MB.
+- **Whether long beats short is not known.** The plan put to the owner: short and long go out turn and turn
+  about, and the views decide what the next footage is shot for.
+
 **The lines.** About 30 were drafted with `Skill(hooksmith)` on the first evening for the two characters and
 the pack (`brand/reels/old-man-winter/HOOKS.md`), and more on the second night by the same rules as each new
 shot came in: 33 in all. 22 became the 22 films in the table (the dropped `sick-day-run` shared its line with
