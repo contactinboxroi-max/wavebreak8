@@ -12,7 +12,8 @@ docs/instagram-brand-research-2026-11.md.
 
 How it reaches the account: it asks Meta for the brand Page's key at run time from META_ADS_TOKEN (me/accounts).
 Nothing new is stored, and that key does not expire (docs/marketing/meta.md, 2026-11-16).
-The film is sent as a file (upload_type=resumable), so it needs no public address.
+The film is sent as a file (upload_type=resumable), so it needs no public address. The queued films are in the
+repo (brand/reels/<brand>/films/), so a cloud routine can post with the laptop closed.
 Instagram has no delete for apps: a post is removed by hand in the Instagram app.
 The record is product data/brand_posts.json. Commit it and the journal to master after every post.
 """
@@ -123,6 +124,12 @@ def film_of(brand, name):
     return next(f for f in machine().FILMS[brand] if f["name"] == name)
 
 
+def film_path(brand, name):
+    """The film as committed in the repo, so a cloud routine posts the same bytes the laptop would. A film enters
+    this folder when it enters QUEUE: copy it from footage/reels/<brand>/ and commit it."""
+    return HERE / "brand" / "reels" / brand / "films" / f"{name}.mp4"
+
+
 def slot_of(t):
     """(the US Eastern day, the slot's hour) if t falls inside an open slot, else None."""
     e = t.astimezone(ET)
@@ -163,10 +170,10 @@ def gates(brand, t=None, online=True):
     if len(hist) >= stop and max((p.get("views") or 0) for p in hist) < 10000:
         why.append(f"STOP LINE: {len(hist)} Reels are out and none has passed 10,000 views on the last read "
                    "(python brand_post.py status). Change the films and tell the owner before posting more")
-    path = HERE / "footage" / "reels" / brand / f"{name}.mp4"
+    path = film_path(brand, name)
     if not path.exists():
-        why.append(f"the film is not on this computer: {path.relative_to(HERE)} (the films are in the owner's "
-                   "Google Drive, docs/reel-machine.md)")
+        why.append(f"the film is not on this computer: {path.relative_to(HERE)} (copy it from footage/reels and commit "
+                   "it, docs/reel-machine.md)")
     m = machine()
     caption = m.caption_of(brand, film_of(brand, name))
     if chr(8211) in caption or chr(8212) in caption:
@@ -202,7 +209,7 @@ def post(brand):
     name = next_film(brand)
     m = machine()
     caption = m.caption_of(brand, film_of(brand, name))
-    path = HERE / "footage" / "reels" / brand / f"{name}.mp4"
+    path = film_path(brand, name)
     slot = slot_of(t)
     mid = publish(brand, "REELS", path, caption)
     seen = call(brand, "GET", mid, fields="permalink,is_ai_generated")
