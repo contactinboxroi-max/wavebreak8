@@ -1,0 +1,297 @@
+"""comment_reply.py - read and answer comments on the store's own Facebook Pages and Instagram accounts.
+
+Charter dial COMMENT_REPLY (auto since 2026-11-16, owner: "Yes comment replies without my yes"): a PLAIN
+reply goes out with no yes. A comment about an order, a complaint, a refund, money, or anything angry or
+legal is HELD: this tool will not answer it, and `list` shows it, for the session or routine that runs it to put
+to the owner. Claude writes the
+reply's words in a session (never a model call from here: copy is never routed); this tool only checks and sends.
+
+    python comment_reply.py list [account] [days]        # read-only: every comment, as OPEN, HELD, answered or SKIP
+    python comment_reply.py reply <account> <comment id> "<text>"            # DRY RUN: every gate, nothing sent
+    python comment_reply.py reply <account> <comment id> "<text>" --commit   # sends ONE reply
+    python comment_reply.py delete <account> <reply id> --commit             # takes one of our replies down
+    python comment_reply.py --selftest
+
+Accounts and their keys (a Page key reaches its own Page and the Instagram account linked to it):
+    wavebreak8      META_PAGE_TOKEN
+    oldmanwinterco  META_PAGE_TOKEN_OMW   (made by the owner 2026-11-16, docs/marketing/meta.md)
+
+EVERY GATE RUNS BEFORE A SEND: the dial, the comment found and still unanswered, the comment not HELD, the
+day's cap, and the words (no dash, no banned product word, no figure of money or days, no promise, 300
+characters at most). A send is written to the ledger with the command that deletes it.
+"""
+import datetime as dt
+import glob
+import json
+import os
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).parent
+GRAPH = "https://graph.facebook.com/v21.0/"
+ACCOUNTS = {"wavebreak8": "META_PAGE_TOKEN", "oldmanwinterco": "META_PAGE_TOKEN_OMW"}
+DAILY_CAP = 20   # replies a day, all accounts: a backstop if a session misfires, not a pace
+MAX_CHARS = 300
+
+# A comment that matches is the owner's: an order, a complaint, a refund, money, anger, the law.
+HOLD = re.compile(
+    r"\b(order(ed|s)?|refund(s|ed)?|return(s|ed|ing)?|money back|charge(d|back)?|paypal|paid|payment|"
+    r"track(ing)?|where('?s| is) my|never (came|arrived|received|got|showed)|still waiting|not received|"
+    r"scam(s|mer|mers)?|fraud|fake|rip.?off|stole|stolen|thie(f|ves)|broken|damaged|defective|wrong (item|size|one)|"
+    r"cancel(led|ed)?|complain(t|ts|ing)?|report(ed|ing)?|lawyer|attorney|sue|lawsuit|bbb|dispute)\b", re.I)
+# Words a reply never carries, whatever the product: a figure or a promise belongs to the page, not a comment.
+REPLY_BANS = re.compile(r"(\$\s?\d|\d+\s*(day|days|week|weeks|%)|\bguarantee|\bpromise|\brefund|\bcure|\bbest price)", re.I)
+DASHES = (chr(0x2013), chr(0x2014))   # written as numbers so this file holds no dash itself
+
+
+def banned_words():
+    """Every product's banned claim words, from the product files: a reply may name none of them."""
+    out = set()
+    for f in glob.glob(str(HERE / "product data" / "products" / "*.json")):
+        try:
+            out |= {w.lower() for w in (json.loads(Path(f).read_text(encoding="utf-8")).get("honesty") or {}).get("banned") or []}
+        except (ValueError, OSError):
+            continue
+    return out
+
+
+def held(text):
+    """Why a comment is the owner's to answer, or None when a plain reply may go out."""
+    m = HOLD.search(text or "")
+    return f"names {m.group(0).lower()!r}" if m else None
+
+
+def text_problems(text, bans=None):
+    """Every reason these words may not be sent; an empty list means they may."""
+    out, low = [], (text or "").lower()
+    if not (text or "").strip():
+        out.append("no words")
+    if len(text or "") > MAX_CHARS:
+        out.append(f"{len(text)} characters, at most {MAX_CHARS}")
+    if any(d in (text or "") for d in DASHES):
+        out.append("a dash")
+    m = REPLY_BANS.search(text or "")
+    if m:
+        out.append(f"a figure or a promise ({m.group(0).strip()!r}): point to the page instead")
+    out += [f"banned product word {w!r}" for w in sorted(bans if bans is not None else banned_words())
+            if re.search(r"\b" + re.escape(w) + r"\b", low)]
+    return out
+
+
+def call(account, method, path, **params):
+    import requests
+    env = ACCOUNTS.get(account)
+    if not env:
+        sys.exit(f"no account {account!r}; known: {', '.join(ACCOUNTS)}")
+    if not os.environ.get(env):
+        sys.exit(f"{env} is not in this environment, so {account} cannot be read or answered from here")
+    params["access_token"] = os.environ[env]
+    r = requests.request(method, GRAPH + path, params=params if method == "GET" else None,
+                         data=None if method == "GET" else params, timeout=60)
+    body = r.json() if r.content else {}
+    if r.status_code >= 400 or "error" in body:
+        raise RuntimeError(f"Meta {method} {path}: {(body.get('error') or {}).get('message') or r.status_code}")
+    return body
+
+
+def rows(account, days=30, call=call):
+    """Every comment on the account's posts of the last `days` days, on both networks:
+    dicts of where, post, id, who, text, at, state (OPEN, HELD or answered) and why."""
+    me = call(account, "GET", "me", fields="id,name,instagram_business_account{id,username}")
+    since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
+    out = []
+
+    def add(where, post, c, text, who, at, ours):
+        why = held(text)
+        out.append(dict(where=where, post=post, id=c["id"], who=who or "name hidden", text=text or "", at=at,
+                        state="answered" if ours else "HELD" if why else "OPEN" if (text or "").strip() else "SKIP",
+                        why=why))   # SKIP: no words (a sticker or a picture), nothing to answer
+
+    ig = me.get("instagram_business_account") or {}
+    if ig:
+        media = call(account, "GET", f"{ig['id']}/media", limit=50,
+                     fields="id,caption,timestamp,comments.limit(50){id,text,username,timestamp,replies{username}}")
+        for m in media.get("data") or []:
+            if dt.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")) < since:
+                continue
+            for c in (m.get("comments") or {}).get("data") or []:
+                if c.get("username") == ig.get("username"):
+                    continue   # our own top-level comment
+                ours = any(r.get("username") == ig.get("username") for r in (c.get("replies") or {}).get("data") or [])
+                add("Instagram", (m.get("caption") or "")[:40], c, c.get("text"), c.get("username"), c.get("timestamp"), ours)
+    posts = call(account, "GET", f"{me['id']}/posts", limit=50,
+                 fields="id,message,created_time,comments.limit(50){id,message,from,created_time,comments{from}}")
+    for p in posts.get("data") or []:
+        if dt.datetime.fromisoformat(p["created_time"].replace("+0000", "+00:00")) < since:
+            continue
+        for c in (p.get("comments") or {}).get("data") or []:
+            if (c.get("from") or {}).get("id") == me["id"]:
+                continue
+            ours = any((r.get("from") or {}).get("id") == me["id"] for r in (c.get("comments") or {}).get("data") or [])
+            add("Facebook", (p.get("message") or "")[:40], c, c.get("message"), (c.get("from") or {}).get("name"),
+                c.get("created_time"), ours)
+    return out
+
+
+def show(account=None, days=30):
+    n = {"OPEN": 0, "HELD": 0, "answered": 0, "SKIP": 0}
+    for acc in ([account] if account else list(ACCOUNTS)):
+        if not os.environ.get(ACCOUNTS.get(acc, "")):
+            print(f"{acc}: its key ({ACCOUNTS.get(acc)}) is not in this environment; not read")
+            continue
+        for r in rows(acc, days):
+            n[r["state"]] += 1
+            print(f"{r['state']:8} | {acc} | {r['where']} | {r['at']} | {r['who']} | {r['text']!r} | on {r['post']!r} | "
+                  f"comment id {r['id']}" + (f" | held: {r['why']}" if r["why"] else ""))
+    print(f"{n['OPEN']} open for a plain reply, {n['HELD']} held for the owner, {n['answered']} answered, "
+          f"{n['SKIP']} with no words, last {days} days.")
+    return n
+
+
+def sent_today(journal):
+    day = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    return sum(1 for e in journal.actions(cls="COMMENT_REPLY") if e.get("date") == day and e.get("action") == "reply")
+
+
+def reply(account, comment_id, text, commit=False, call=call, rows=rows, tickets=None, journal=None, bans=None):
+    """Run every gate, then send one reply. Returns (sent, reasons). Nothing is sent on a dry run or a refusal."""
+    if tickets is None:
+        import tickets
+    if journal is None:
+        import journal
+    why = text_problems(text, bans)
+    target = next((r for r in rows(account, 60, call=call) if r["id"] == comment_id), None)
+    if not target:
+        why.append("the comment was not found on this account's posts of the last 60 days")
+    elif target["state"] == "answered":
+        why.append("already answered")
+    elif target["state"] == "HELD":
+        why.append(f"held for the owner ({target['why']})")
+    elif target["state"] == "SKIP":
+        why.append("the comment has no words to answer")
+    if sent_today(journal) >= DAILY_CAP:
+        why.append(f"the day's cap of {DAILY_CAP} replies is reached")
+    if why:
+        return False, why
+    if not commit:
+        return False, [f"DRY RUN, nothing sent. Would answer {target['who']} on {target['where']}: {target['text']!r} with: {text!r}"]
+    ok, reason, _card = tickets.allowed("COMMENT_REPLY", account, comment=comment_id, text=text)
+    if not ok:
+        return False, [reason]
+    edge = "replies" if target["where"] == "Instagram" else "comments"
+    new = call(account, "POST", f"{comment_id}/{edge}", message=text)
+    journal.record("COMMENT_REPLY", account, "reply",
+                   f"plain reply on {target['where']} to {target['who']}: {target['text'][:120]!r}",
+                   f"python comment_reply.py delete {account} {new['id']} --commit",
+                   before=target["text"], after=text)
+    return True, [f"sent, reply id {new['id']}"]
+
+
+def delete(account, reply_id, commit=False, call=call):
+    if not commit:
+        return f"DRY RUN: would delete {reply_id} on {account}"
+    call(account, "DELETE", reply_id)
+    return f"deleted {reply_id} on {account}"
+
+
+def selftest():
+    fails = []
+
+    def want(label, cond):
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        if not cond:
+            fails.append(label)
+
+    want("an order question is held", held("Where is my order?") and held("I want a refund") and held("total scam"))
+    want("a joke is not held", held("lol my dad needs this") is None and held("that moustache though") is None)
+    bans = {"wool", "thermal"}
+    want("plain words pass", text_problems("Ha, he has been waiting since first chair.", bans) == [])
+    want("a dash is refused", text_problems("Yes " + chr(0x2014) + " it is a mask", bans) != [])
+    want("a banned product word is refused", any("wool" in p for p in text_problems("Soft wool, you will love it", bans)))
+    want("a price or a number of days is refused", text_problems("It is $31.99", bans) and text_problems("Arrives in 7 days", bans))
+    want("a promise is refused", text_problems("We guarantee you will laugh", bans) != [])
+    want("too long is refused", text_problems("a" * 301, bans) != [])
+    want("pointing to the page passes", text_problems("The price and the delivery times are on the page in our bio.", bans) == [])
+
+    me = {"id": "P1", "name": "Page", "instagram_business_account": {"id": "I1", "username": "us"}}
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000")
+    media = {"data": [{"id": "m1", "caption": "a film", "timestamp": now, "comments": {"data": [
+        {"id": "c1", "text": "lol tagging my dad", "username": "amy", "timestamp": now},
+        {"id": "c2", "text": "where is my order", "username": "bob", "timestamp": now},
+        {"id": "c3", "text": "nice", "username": "cat", "timestamp": now, "replies": {"data": [{"username": "us"}]}},
+        {"id": "c4", "text": "our own note", "username": "us", "timestamp": now},
+        {"id": "c5", "text": "", "username": "eve", "timestamp": now}]}}]}
+    posts = {"data": [{"id": "p1", "message": "a post", "created_time": now, "comments": {"data": [
+        {"id": "f1", "message": "ha", "from": {"id": "U9", "name": "Dan"}, "created_time": now}]}}]}
+    sent = []
+
+    def fake(account, method, path, **p):
+        if method == "POST":
+            sent.append((path, p["message"]))
+            return {"id": "r1"}
+        return me if path == "me" else media if path.endswith("/media") else posts
+
+    got = {r["id"]: r["state"] for r in rows("wavebreak8", 30, call=fake)}
+    want("comments read as open, held and answered, ours left out",
+         got == {"c1": "OPEN", "c2": "HELD", "c3": "answered", "c5": "SKIP", "f1": "OPEN"})
+    want("a comment with no words is not answered", reply("wavebreak8", "c5", "Thanks!", commit=True, call=fake, rows=rows,
+                                                         tickets=None.__class__, journal=type("J0", (), {"actions": staticmethod(lambda cls=None: [])}), bans=bans)[0] is False)
+
+    class T:
+        ok = True
+
+        @staticmethod
+        def allowed(kind, key, **f):
+            return (T.ok, "the dial says no", None)
+
+    class J:
+        log = []
+
+        @staticmethod
+        def actions(cls=None):
+            return J.log
+
+        @staticmethod
+        def record(cls, key, action, reason, reversal, **k):
+            J.log.append({"date": dt.datetime.now(dt.timezone.utc).date().isoformat(), "action": action, "reversal": reversal})
+
+    k = dict(call=fake, rows=rows, tickets=T, journal=J, bans=bans)
+    want("a dry run sends nothing", reply("wavebreak8", "c1", "Tag him twice.", **k)[0] is False and not sent)
+    want("a held comment is never answered", reply("wavebreak8", "c2", "On its way!", commit=True, **k)[0] is False and not sent)
+    want("an answered comment is not answered again", reply("wavebreak8", "c3", "Thanks!", commit=True, **k)[0] is False and not sent)
+    want("an unknown comment is refused", reply("wavebreak8", "zz", "Thanks!", commit=True, **k)[0] is False and not sent)
+    T.ok = False
+    want("the dial's no stops a send", reply("wavebreak8", "c1", "Tag him twice.", commit=True, **k)[0] is False and not sent)
+    T.ok = True
+    ok, _ = reply("wavebreak8", "c1", "Tag him twice.", commit=True, **k)
+    want("a plain reply goes to Instagram's replies edge and is recorded with its undo",
+         ok and sent == [("c1/replies", "Tag him twice.")] and "delete wavebreak8 r1 --commit" in J.log[-1]["reversal"])
+    reply("wavebreak8", "f1", "Ha indeed.", commit=True, **k)
+    want("a Facebook reply goes to the comments edge", sent[-1] == ("f1/comments", "Ha indeed."))
+    J.log = [{"date": dt.datetime.now(dt.timezone.utc).date().isoformat(), "action": "reply"}] * DAILY_CAP
+    n = len(sent)
+    want("the day's cap stops a send", reply("wavebreak8", "c1", "Tag him twice.", commit=True, **k)[0] is False and len(sent) == n)
+    want("a delete without --commit deletes nothing", delete("wavebreak8", "r1", call=fake).startswith("DRY RUN"))
+    print("comment_reply selftest:", "FAIL " + "; ".join(fails) if fails else "all pass")
+    return not fails
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if not a:
+        sys.exit(__doc__)
+    if a[0] == "--selftest":
+        sys.exit(0 if selftest() else 1)
+    commit = "--commit" in a
+    a = [x for x in a if x != "--commit"]
+    if a[0] == "list":
+        show(next((x for x in a[1:] if x in ACCOUNTS), None), next((int(x) for x in a[1:] if x.isdigit()), 30))
+    elif a[0] == "reply" and len(a) == 4:
+        ok, why = reply(a[1], a[2], a[3], commit)
+        print(("SENT: " if ok else "NOT SENT: ") + "; ".join(why))
+        sys.exit(0 if ok or not commit else 1)
+    elif a[0] == "delete" and len(a) == 3:
+        print(delete(a[1], a[2], commit))
+    else:
+        sys.exit(__doc__)

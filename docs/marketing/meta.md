@@ -396,3 +396,27 @@ What makes an AI ad look professional and sell, and what is wrong with our two n
 2026-11-09): `docs/ai-ads-findings-2026-11-09.md`.
 Which ad to make next (one hand-on-box body, 3 openings by angle, read 2026-11-09):
 `docs/next-ad-research-2026-11-09.md`.
+
+## Answering comments: `comment_reply.py` (built 2026-11-16)
+
+The owner, 2026-11-16: "Yes comment replies without my yes" (charter dial COMMENT_REPLY, ask to auto;
+`docs/owner-decisions.md`). The tool reads every comment on an account's Facebook and Instagram posts and
+sorts each one:
+
+- **OPEN:** a plain comment. Claude writes a reply in a session and the tool sends it with no yes.
+- **HELD:** it names an order, a refund, a return, money, a scam, damage, a complaint or the law. The tool
+  refuses to answer it. It goes to the owner.
+- **answered:** one of ours already sits under it. **SKIP:** no words (a sticker or a picture).
+
+`python comment_reply.py list` reads; `reply <account> <comment id> "<text>"` is a dry run and `--commit`
+sends one. A reply may carry no dash, no banned product word, no figure of money or days, no promise, and
+300 characters at most; a question about price or delivery is answered by pointing to the page. At most 20
+replies a day. Each send is in the ledger with the command that deletes it.
+
+Accounts: `wavebreak8` (key `META_PAGE_TOKEN`) and `oldmanwinterco` (key `META_PAGE_TOKEN_OMW`, the Page Old
+Man Winter Co., id 1506129595908671, Instagram id 17841460421299786; made by the owner 2026-11-16). On
+2026-11-16 the selftest passes (20 checks) and `list` was read live on wavebreak8: one comment in 30 days,
+with no words. **No reply has been sent yet, and oldmanwinterco has not been read with its own key** (the
+session that built this started before the key was saved). The words that hold a comment are a list, so a
+complaint worded another way can read as OPEN: whoever writes a reply reads the comment first.
+

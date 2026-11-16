@@ -24,7 +24,7 @@ versions), and Instagram's own read-back must say the label is on (owner, 2026-1
     python meta_post.py stats [YYYY-MM-DD] [--by-format]  # read-only: clicks and views since that day
                                             # (default: first post); --by-format splits Reels from feed posts
     python meta_post.py comments [days]  # read-only: every comment on the posts of the last 30 days and on the
-                                         # ads in reels/ads/*/meta_spec.json; a reply is one COMMENT_REPLY yes
+                                         # ads in reels/ads/*/meta_spec.json; replies: comment_reply.py
     python meta_post.py claims <key> ...    # read-only: the delivery record and holiday deadline lines today
     python meta_post.py --selftest
 
@@ -703,7 +703,7 @@ def comments(days=30):
                 print(f"{label} | {where} | {r.get('created_time') or r.get('timestamp')} | {name or 'name hidden'} | "
                       f"{r.get(text)!r} | comment id {r['id']}")
     print(f"{n} comment(s) on {len(targets)} post(s) and ad(s) of the last {days} days"
-          + (f"; {unread} could not be read" if unread else "") + ". A reply needs the owner's yes, one each.")
+          + (f"; {unread} could not be read" if unread else "") + ". To answer: python comment_reply.py (plain replies need no yes since 2026-11-16).")
     return n
 
 
