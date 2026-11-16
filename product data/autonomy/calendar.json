@@ -2608,6 +2608,17 @@
    "what": "Mask page: the new first picture is drafted (four worn pictures to swipe, in place of the three studio faces). Get the owner's yes or no",
    "why": "Read 2026-11-16 (docs/first-payment-2026-11-16.md): the page opens on three studio pictures with a pale band over the eyes, where the real mask has an eye opening, and nobody wears it. Every rival page read opens on the product worn or in use, and a visitor from a Reel has just seen the mask on a skier.",
    "then": "Draft: brand/drafts/old-man-winter/first-picture/index.html, before and after in docs/first-payment-first-picture-draft-2026-11-16.jpg (sent to the owner 2026-11-16). It uses only pictures the live page already shows lower down (chair, buyers, reveal, crew) with the same labels; the picture of the faces that ship moves down under the pack tiles; the main button drops to just under the first screen at phone size and the bottom bar shows from the start. On a yes: move the lines marked NEW FIRST PICTURE into cloudflare/pages/public/masks/index.html (not the base line), check at phone width, deploy, update product data/own_page_masks.json. It is a live page change: one yes, as shown. If the new checkout (first-payment-checkout) goes in too, both sets of marked lines go into the same page.",
+   "repeat_days": null,
+   "done": true,
+   "done_note": "LIVE Mon, 16 Nov 2026, about 19:29 UTC, deployment 8ce323e2 (owner \"Yes publish it\"). Checked on the live page at phone width: four pictures with their labels, every picture loads, the three pack choices and the face picker work, the buy links are unchanged, Meta's tracker loads, no error. The read is mask-first-picture-read."
+  },
+  {
+   "id": "mask-first-picture-read",
+   "due": "2026-11-23",
+   "goal": "profit",
+   "what": "Read the mask page's new first picture: packs picked and buy taps for each 100 visitors, before and after 2026-11-16 19:29 UTC",
+   "why": "Owner 'Yes publish it', 2026-11-16: the page now opens on four worn pictures to swipe, and the main button moved from 521 to 821 points down at phone width. Nobody knows yet whether it helps. Paid ads are off, so visits are few: say the count plainly and do not call a winner on a handful.",
+   "then": "python gift_counts.py 2026-11-12 (keys in .env). Compare visits, pick and buy for masks before and after 2026-11-16; the day itself is mixed and holds Claude's own test visits (about 4, no ad mark). Before: 2026-11-14 to 2026-11-16, both pages, 1,239 visits and 15 buy taps, nearly all from ads; after: visitors from Reels, a different crowd. If taps for each 100 visitors fall with a fair count behind it, offer the owner the old top back (git revert of the publish commit, then a deploy). docs/first-payment-2026-11-16.md.",
    "repeat_days": null
   }
  ]

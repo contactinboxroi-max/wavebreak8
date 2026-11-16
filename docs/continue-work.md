@@ -19,7 +19,8 @@ Read `docs/first-payment-2026-11-16.md` before anything else about the mask page
 - **Drafted, not live:** a new checkout in `brand/drafts/old-man-winter/checkout/` (PayPal's buttons on our
   page, the card form included; the function passes its test; no payment has gone through it). It waits for
   the owner's PayPal Business account: calendar `first-payment-checkout`, re-asked every two days.
-- **Next after that:** the page's first picture (calendar `mask-page-first-picture`).
+- **LIVE the same evening (owner "Yes publish it"):** the mask page opens on four worn pictures to swipe,
+  deployment 8ce323e2, about 19:29 UTC. Its read: calendar `mask-first-picture-read` (2026-11-23).
 - **Parked that evening:** ten calendar entries closed, eleven moved to 2026-12-03; the list is in the record.
   Test t5's step (`page-gaps-fill-a`) was left for the owner: do it or skip it.
 - The Reels post by themselves, 2 a day (`brand_post.py`); the first one had 19 views that evening.

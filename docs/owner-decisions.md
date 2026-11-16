@@ -3967,3 +3967,29 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
 - **Nothing on the live store, the two pages or any account changed.** Nothing was deployed.
 - **To undo:** `git revert` this commit puts the calendar back and removes the draft.
 
+## 2026-11-16, about 19:29 UTC: the mask page opens on the mask worn (owner: "Yes publish it")
+
+- **Shown first:** a before and after picture at phone size (`docs/first-payment-first-picture-draft-2026-11-16.jpg`)
+  and these words: today the page opens on three mask faces floating on white, nobody wearing it; the draft opens
+  on the man in the mask on the chairlift with the riders beside him laughing, and a swipe shows three more (the
+  real buyers, the same man with and without the mask, the three friends); no new picture was made, all four are
+  already on the page lower down. Told earlier the same evening: the main button drops from 521 to 821 points
+  down, just under the first screen, and the bottom bar with the price and the button shows from the start; and
+  whether it sells better is not known.
+- **Asked:** "publish new first picture? Yes or Not yet". **Answer:** "Yes publish it".
+- **Before it:** the site folder held nothing uncommitted but this one file, and nothing in it had changed since
+  the deploy of 2026-11-15 (169e11fd).
+- **Done:** `python compose_carousel.py deploy` (wrangler 4.163.0): 1 file uploaded, 680 already there,
+  deployment 8ce323e2. The deploy's own check of all 617 slides was cut short by a time limit; 12 of them were
+  then read and all answered, and no file was removed.
+- **Checked on the live page at phone width:** four pictures with their labels ("AI-made picture" three times,
+  "Real buyers, their own photos" once), every picture on the page loads, the three pack choices and the face
+  picker work (checked on the same file before the deploy), the buy link is the same PayPal button as before,
+  Meta's tracker loads, no error; the necklace page, the gift page, the privacy page and the counter answer.
+  No picture of the live page was taken: the browser pane would not draw one, so this check read the page's
+  own structure.
+- **Not changed:** any word on the page, any price, the buy buttons. The page still sends buyers to the PayPal
+  screen described in `docs/first-payment-2026-11-16.md`; the new checkout waits for the PayPal Business account.
+- **The read:** calendar `mask-first-picture-read`, 2026-11-23.
+- **To undo:** `git revert` this commit, then `python compose_carousel.py deploy`.
+
