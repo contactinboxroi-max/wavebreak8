@@ -1576,57 +1576,6 @@
       "_note": "LIVE 2026-10-07 (offer 303134945011). Built by products.py from product data/products/car-plastic-restorer-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days).)."
     },
     {
-      "itemId": "960029050979",
-      "title": "Baseball Cap Carrier Hard Shell Hat Travel Case Storage Box Organizer Black",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single, $20.99, SKU CAP-CARRIER-CASE-BLACK (offer 303140973011)",
-          "sku": "CAP-CARRIER-CASE-BLACK",
-          "components": [
-            {
-              "name": "Baseball cap carrier, hard shell, black with air holes",
-              "supplierUrl": "https://www.aliexpress.us/item/3256811400991525.html",
-              "isChoice": true,
-              "variantPick": "Color: Black with holes (sku 12000055994544817) (NOT Black rice letters)",
-              "cost": 11.65,
-              "note": "Stone's Store (store 1103576287), item as described 5.0, shipping 4.8, 700+ sold, 106 reviews at 4.9, read 2026-10-07. Option Black with holes, sku 12000055994544817, $10.22, stock 32, freight $1.99 from CN 8 to 12 days. Spec: Brand Name NONE, Material PA+PE. Repriced 2026-10-18 to $20.99 (owner 'Yes 20.99', card e6dcfdcf): the API read that day put this option at $11.65, so cost is $11.65 + $1.99 freight = $13.64 before tax; the cart is still the authority.",
-              "backups": [
-                {
-                  "supplierItem": "1005010113145942",
-                  "supplierUrl": "https://www.aliexpress.us/item/1005010113145942.html",
-                  "option": {
-                    "Color": "Black with holes"
-                  },
-                  "skuId": "12000051187735195",
-                  "cost": 10.39,
-                  "stock": 38,
-                  "photoMatch": "same",
-                  "freight": [
-                    {
-                      "code": "CAINIAO_FULFILLMENT_STD",
-                      "ship_from_country": "CN",
-                      "free_shipping": false,
-                      "shipping_fee_cent": "1.99",
-                      "free_shipping_threshold": null,
-                      "min_delivery_days": 6,
-                      "max_delivery_days": 11
-                    }
-                  ],
-                  "read": "2026-11-02",
-                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
-                  "store": "CHU YU BAG Store",
-                  "sharesStock": true
-                }
-              ]
-            }
-          ],
-          "cartRule": "One Choice cart, one item. $10.22 is over the $10 US free-ship threshold, but the freight read for this option on 2026-10-07 was $1.99; the cost uses $12.21. Plus the buyer-state sales tax at checkout."
-        }
-      ],
-      "_note": "LIVE 2026-10-07 (offer 303140973011). Built by products.py from product data/products/cap-carrier-case-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card d2e099c2 (replaces 92a79a75, approved 'yes 1 to 5', whose title said EVA; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Hard shell cap carrier, black with air holes, look-alike of 377502047365 ($19.49, 3 in 19 days), category 22656. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 12 days; Expedited needs 11 or fewer since 2026-10-07).)."
-    },
-    {
       "itemId": "960036783926",
       "title": "Men's Braided Leather Cross Bracelet Gold Tone Stainless Steel Wristband 21.5 cm",
       "groupKey": "",
