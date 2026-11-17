@@ -1,0 +1,68 @@
+{
+ "job": "purple-bracelet-3",
+ "key": "stone-bead-bracelet-purple-braided",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/purple_bracelet_side.png",
+   "crop": [
+    0.08,
+    0.22,
+    0.98,
+    0.9
+   ],
+   "title": "Stuck on a small gift for her?",
+   "say": "Swipe, I'll show you up close."
+  },
+  {
+   "kind": "statement",
+   "title": "A little color for her wrist",
+   "lines": [
+    "Stone beads in purple, pink and blue, in two braided rows.",
+    "A sliding knot closes it, with no clasp to fiddle with."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/purple_bracelet_open.png",
+   "crop": [
+    0.02,
+    0.3,
+    0.98,
+    0.98
+   ],
+   "fit": "cover",
+   "title": "Putting it on",
+   "steps": [
+    "Slide the knot along the cords",
+    "Slip the bracelet over your hand",
+    "Pull the two cords until it closes"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/purple_bracelet_hero.png",
+   "crop": [
+    0.02,
+    0.2,
+    0.98,
+    0.8
+   ],
+   "fit": "cover",
+   "title": "What you get",
+   "lines": [
+    "In the pack: 1 bracelet",
+    "6.5 in (16.5 cm) long, 4 mm beads",
+    "Small silver tone beads between the rows",
+    "No box or bag. Bead color varies a little."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "12.51",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
