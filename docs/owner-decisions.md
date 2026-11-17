@@ -4169,14 +4169,14 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
 - **To undo:** in Cloudflare roll back to deployment 56a67942 (the checkout stays), or `git revert` this commit
   and deploy.
 
-## 2026-11-17, about 13:40 UTC: the mask page had gone back to the old one for about two and a half hours; put back (deployment a3a5e19c)
+## 2026-11-17, about 13:35 UTC: the mask page had gone back to the old one for about two hours and twenty minutes; put back (deployment a3a5e19c)
 
 - **What the owner saw (screenshots, 15:31 in Israel):** the mask page with the old red button, no swipe hint,
   no PayPal buttons. Owner: "I don't see it".
 - **Cause:** the day's work sat on the branch `claude/paypal-business-setup-dqrvjv`, not on master. Another
   routine deployed the whole site from master (commit 859e50db) at 10:52, 11:12 and 11:13 UTC, for the next
   day's carousel pictures. Each such deploy replaces the whole site, so the page went back to master's copy:
-  the old page, no payment function. The last one stood from 11:13 UTC until about 13:38 UTC.
+  the old page, no payment function. The last one stood from 11:13 UTC until about 13:33 UTC.
 - **Not a broken page:** in that time buyers saw the old red button and the old PayPal screen, as before today.
 - **Fix:** master merged into the branch (the two read ledgers kept every line from both sides), deployed from
   the branch: **deployment a3a5e19c**. Checked live again at 390 and 360 points: PayPal's buttons, one height
