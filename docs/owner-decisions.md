@@ -4246,3 +4246,25 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
   none over 10,000 views.
 - **To undo:** put the old list back in `QUEUE` in `brand_post.py` (git shows it) and `python brand_post.py captions`. A film
   already posted can only be removed by hand in the Instagram app.
+
+## 2026-11-17, about 20:30 UTC: the store's first mask film joins the brand queue as a seventh idea (owner: "what about the first film we made? the film we advertised?", then "Ok do that")
+
+- **Why it was raised:** Claude had left it out of the 18 films queued an hour earlier. It is the only mask film with
+  numbers behind it: as an ad it had the cheapest click of the three mask ads (65.55 shekels for 377 link clicks, read
+  2026-11-15), and on Wavebreak8 it is the most watched Reel (post 204: 286 Instagram views at 72 hours, 9.5 s watched of 20.3).
+  No payment came from any of it.
+- **What was offered and agreed:** three versions. `first-a`: a 13 second cut of its own shots (the chairlift stare, the red
+  light, the party, the mask comes off, the smile), held line "Wear it. Count the double takes." `first-b`: the same cut, line
+  "POV: you wore the ski mask everywhere". `first-film`: the approved 20.28 second file itself, as the owner passed it on
+  2026-11-12.
+- **Where they sit:** one at the end of each round of six, so the order is long, short, medium, long, short, medium, long.
+  21 films in the round; the 21st goes out about 2026-11-28. The read (calendar `batch9-variation-read`) covers all seven ideas.
+- **Checked:** `first-a` and `first-b` pass the Reel tool's check; `first-a` was read frame by frame. A first cut ended on a
+  shot that is not in the approved film (he frowns beside a mask with a pale eye opening); it was replaced by the approved
+  film's own last shot, the smile, before anything was sent. `first-a` was sent to the owner as a file.
+  **Not checked:** the sound; `first-b` frame by frame (it is `first-a` with another line).
+- **Known:** the full film was already posted on @oldmanwinterco on 2026-11-14, so `first-film` is a second posting of the
+  same file. That is the point of it (docs/reel-craft-study-2026-11-17.md). The 13 second cut has the tool's music and no
+  spoken line; the full film keeps its own music and the voice. The third mask in every ending shows a printed cigarette, as
+  the real one does.
+- **To undo:** take the three names out of `QUEUE` in `brand_post.py` and run `python brand_post.py captions`.

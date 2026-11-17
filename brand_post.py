@@ -49,15 +49,24 @@ QUEUE = {"old-man-winter": [
     # repeat them with many variations", then "Yes, post them" on seeing the six main films): three lengths, two
     # ideas at each, each idea three times with only its line changed (brand/reels/machine.py, batch 9). Long,
     # short, medium, turn and turn about; an idea comes round again every six posts, three days later.
-    "whats-funny", "wait-a", "apres-a", "face-a", "peek-a", "buddy-a",
-    "funny-b", "wait-b", "apres-b", "face-b", "peek-b", "buddy-b",
-    "funny-c", "wait-c", "apres-c", "face-c", "peek-c", "buddy-c",
+    "whats-funny", "wait-a", "apres-a", "face-a", "peek-a", "buddy-a", "first-a",
+    "funny-b", "wait-b", "apres-b", "face-b", "peek-b", "buddy-b", "first-b",
+    "funny-c", "wait-c", "apres-c", "face-c", "peek-c", "buddy-c", "first-film",
+    # A seventh idea, added the same evening (owner: "what about the first film we made?", then "Ok do that"): the
+    # store's first mask film. first-a and first-b are a 13 s cut of its own shots with two lines; first-film is the
+    # approved 20 s file itself (PREBUILT below).
     # Then the older films that hold neither thing the owner said no to that evening (a mask "put on" by playing
     # its taking off backwards; drinking through the mask). The eight that hold one are out of the queue:
     # started-going, trip-days, apres-sip, every-trip, local-day, lodge-beer, send-buddy, local-seat.
     "three-faces", "crew-order", "act-normal", "sick-day", "guess-wrong", "caught-up", "last-run-local",
     "singles-local", "stash", "shortcut", "yesterday", "first-chair", "which-one", "watch-this", "dad-502",
     "no-more", "gift-early"]}
+
+
+# A film that is posted as a finished file and is not one of the Reel tool's recipes: its caption is written here.
+# first-film is reels/ads/balaclava-3pack/balaclava-3pack-film.mp4 (owner "It's perfect", 2026-11-12), copied into
+# the films folder under this name.
+PREBUILT = {"old-man-winter": {"first-film": "Wear it. Count the double takes."}}
 
 
 class Stop(Exception):
@@ -156,7 +165,9 @@ def write_captions(brand):
     bad = [b for b in m.selftest() if any(n in b for n in QUEUE[brand])]
     if bad:
         raise Stop("the Reel tool's own check fails: " + "; ".join(bad))
-    out = {n: m.caption_of(brand, film_of(brand, n)) for n in QUEUE[brand]}
+    pre = PREBUILT.get(brand, {})
+    out = {n: f"{pre[n]}\n\n{m.TAIL[brand]}{m.REAL_MASKS_ONLY}{m.TAGS}" if n in pre else m.caption_of(brand, film_of(brand, n))
+           for n in QUEUE[brand]}
     captions_path(brand).write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(out)} captions written to {captions_path(brand).relative_to(HERE)}")
 

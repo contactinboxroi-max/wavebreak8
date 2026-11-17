@@ -147,6 +147,10 @@ SCENES = {
                       shows="he walks into a party in the moustache mask with a tray of drinks; the room cracks up"),
         "mask-off": dict(src=OWN / "shot4_kling40_t3.mp4", a=0, b=5.0, made=AI_OWN,
                          shows="he pulls the hat and the moustache mask off: the same moustache underneath"),
+        # The last shot of the approved film (take 2 of shot 5, the one the owner chose): the mask and hat in his hand
+        # beside his face; he frowns to about 1.5 s, then breaks into a smile from 2 s. Added 2026-11-17 for `first-a`.
+        "smile": dict(src=OWN / "shot5_kling40_t2.mp4", a=0.8, b=4.0, made=AI_OWN,
+                      shows="he holds the hat and the moustache mask beside his own face, frowning, then breaks into a smile"),
         "beside-face": dict(src=OWN / "shot5_kling40_t1.mp4", a=0, b=4.0, made=AI_OWN,
                             shows="he holds the moustache mask up beside his own, identical face"),
         "grin-car": dict(src=SELLER / "seller-A.mp4", a=302 / 30, b=332 / 30, top=100, sharpen=True, made=AI_SELLER,
@@ -733,6 +737,15 @@ _IDEAS = {
              "A full day of this.",
              lambda: [P("tap", 6, 0.45), P("bar-waitress", 14, 1.0, punch=7), P("duo", 9, 1.2, punch=4)], (1, 7),
              ["POV: you wore the ski mask\nall day", "Nobody could keep\na straight face", "The perfect gift for your\nski crew doesn't exis..."]),
+    # long, about 13 s: the store's first film (owner "It's perfect", 2026-11-12; the cheapest click of the three mask
+    # ads and the Wavebreak8 account's most watched Reel), cut shorter from its own five shots: he never reacts,
+    # three sets of people do, then the mask comes off and he smiles. The full 20 s film goes out as `first-film`,
+    # the approved file itself (brand_post.PREBUILT), not a recipe.
+    "first": ("long: the first film cut to 13 s; three double takes, the mask comes off, the smile",
+              "Count the double takes.",
+              lambda: [P("lift-stare", 5, 0), P("red-light", 5, 0.8), P("party", 7, 0.2), P("mask-off", 7, 0.2, punch=5),
+                       P("smile", 6, 0.0)], (4, 3),
+              ["Wear it.\nCount the double takes.", "POV: you wore the ski mask\neverywhere", None]),
 }
 NINE = [f"{k}-{'abc'[i]}" for i in range(3) for k in _IDEAS if _IDEAS[k][4][i]]     # in posting order, by version
 for _k, (_idea, _cap, _parts, _hit, _lines) in _IDEAS.items():
