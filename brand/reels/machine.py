@@ -670,10 +670,10 @@ FILMS = {
         # Batch 8 (2026-11-17, the owner: "Both" to two scripts written from docs/reel-craft-study-2026-11-17.md):
         # the shape of the hits read that day. One line that says what it is, held throughout; the product in two
         # hands first; then other people reacting to it. This one is cut from scenes already made.
-        dict(name="found-it", batch=8, idea="through the finder's eyes: the mask in two hands, it goes on, then the room and a friend react",
+        dict(name="found-it", batch=8, idea="through the finder's eyes: the mask in two hands, then worn on the lift, then the room and a friend react",
              line="POV: you found the\nfunniest ski mask ever", words=True, loop=True, pops=True, whoosh=True, hit=(3, 4),
              end_shot="One for you, two for your crew.", end_beats=3, caption="Found it. Three faces in the pack.",
-             parts=[P("unpack", 6, 0.2), P("grin-on", 8, 0.0), P("bar", 6, 2.4),
+             parts=[P("unpack", 6, 0.2), P("grin", 8, 0.4), P("bar", 6, 2.4),
                     P("duo", 9, 1.2, punch=4)]),
         # The reaction first, the cause held back (the shape of the 5.9 million view cat costume Reel): a man
         # laughing at something we do not see, then what it was, then more people who cannot keep a straight face.

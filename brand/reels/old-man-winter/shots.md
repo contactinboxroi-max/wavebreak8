@@ -429,3 +429,9 @@ second, 10.0 s, with sound): 0 to 1 s his back, 1 to 3 s he turns laughing and p
 laughing), the real masks. 12.4 s, 8.18 MB, passes the tool's check; read by Claude on its sheet, four frames a second. One thing
 seen: at about 7.5 s the local turns his head and the mask's side shows, the same seconds `whole-crew` already uses. Sound not
 heard. Both films were sent to the owner as files. Neither is in the posting queue.
+
+**The owner on the two films, 2026-11-17:** "I like video 2. I don't like the scene in video 1 where he puts on the mask where
+it's actually he takes it off but in reverse". `found-it` was cut again the same hour with `grin` (the same man on the lift, the
+mask on, thumb up, played forwards, 0.4 to 3.5 s) in place of `grin-on`. It passes the check and was looked at on its sheet. The
+reversed scene `grin-on` stays in the older films that use it (`forty-years`, posted; `trip-days`, `started-going` and one more,
+queued): the owner has not said what to do with those.
