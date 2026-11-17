@@ -2177,7 +2177,28 @@
               "isChoice": true,
               "variantPick": "Red, 35-39(24cm)",
               "cost": 5.95,
-              "note": "MZY-Dropshipping Store, product 4.8 stars on 926 reviews, 422 sold, store rated 4.5 to 4.7 (read 2026-10-19). Option Red / 35-39(24cm), sku 12000044139347017, $5.95, stock 302, freight $1.99 from CN 7 to 12 days on the card (2026-10-19). Spec: Brand Name NONE, Wool and Polyamide, knit. Package 23 x 12 x 10 cm, 0.133 kg."
+              "note": "MZY-Dropshipping Store, product 4.8 stars on 926 reviews, 422 sold, store rated 4.5 to 4.7 (read 2026-10-19). Option Red / 35-39(24cm), sku 12000044139347017, $5.95, stock 302, freight $1.99 from CN 7 to 12 days on the card (2026-10-19). Spec: Brand Name NONE, Wool and Polyamide, knit. Package 23 x 12 x 10 cm, 0.133 kg.",
+              "backups": [
+                {
+                  "supplierItem": "1005007987871329",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005007987871329.html",
+                  "option": {
+                    "Size": "35-39(24cm)",
+                    "Color": "Red"
+                  },
+                  "skuId": "12000061289651561",
+                  "cost": 5.65,
+                  "stock": 296,
+                  "photoMatch": "same",
+                  "freight": {
+                    "error": "508: DELIVERY_RATE_LIMIT_FOR_SINGLE_PRODUCT"
+                  },
+                  "read": "2026-11-17",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "Stone's Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One cart, one item. $5.95 is under the $10 US free-ship threshold, so the $1.99 freight is paid and counted in the cost. Plus the buyer-state sales tax at checkout."
@@ -2246,7 +2267,39 @@
               "isChoice": true,
               "variantPick": "Black",
               "cost": 11.05,
-              "note": "YC Moto Parts Store, store rated 4.7 to 4.8, this product 4.9 from 82 reviews, 500+ sold (read 2026-10-20). Option Color Black, sku 12000058938633542, $11.05, stock 974, freight $1.99 from CN 8 to 13 days (card f94da041, 2026-10-20)."
+              "note": "YC Moto Parts Store, store rated 4.7 to 4.8, this product 4.9 from 82 reviews, 500+ sold (read 2026-10-20). Option Color Black, sku 12000058938633542, $11.05, stock 974, freight $1.99 from CN 8 to 13 days (card f94da041, 2026-10-20).",
+              "backups": [
+                {
+                  "supplierItem": "1005012823994861",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012823994861.html",
+                  "option": {
+                    "Color": "1 Set"
+                  },
+                  "skuId": "12000059420017182",
+                  "cost": 9.09,
+                  "stock": 297,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 10
+                    }
+                  ],
+                  "read": "2026-11-17",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.77
+                  },
+                  "store": "Car Interesting Items Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One cart, one item. $11.05 is over the $10 US free-ship threshold on its own, but the card read $1.99 freight for this option and the cost counts it. Plus the buyer-state sales tax at checkout."
@@ -2755,7 +2808,39 @@
               "isChoice": true,
               "variantPick": "Color: Deep Sapphire (sku 12000060990680135)",
               "cost": 11.99,
-              "note": "Item 3256813190499920, option Deep Sapphire (the only option), sku 12000060990680135, $11.99, stock 9988, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-11-03, one shipping method). Spec: Brand Name NONE, Material Plastic, Battery Included no, Assembly Required Yes, Choice yes."
+              "note": "Item 3256813190499920, option Deep Sapphire (the only option), sku 12000060990680135, $11.99, stock 9988, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-11-03, one shipping method). Spec: Brand Name NONE, Material Plastic, Battery Included no, Assembly Required Yes, Choice yes.",
+              "backups": [
+                {
+                  "supplierItem": "1005013251715636",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005013251715636.html",
+                  "option": {
+                    "Color": "A"
+                  },
+                  "skuId": "12000060641519670",
+                  "cost": 13.75,
+                  "stock": 999885,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "10.97",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 17
+                    }
+                  ],
+                  "read": "2026-11-17",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.79
+                  },
+                  "store": "Shop1105855048 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item: $11.99 plus $1.99 freight as read 2026-11-03, plus the buyer-state sales tax at checkout."
