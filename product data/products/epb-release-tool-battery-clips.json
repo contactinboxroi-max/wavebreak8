@@ -172,7 +172,39 @@
               "isChoice": true,
               "variantPick": "Black",
               "cost": 11.05,
-              "note": "YC Moto Parts Store, store rated 4.7 to 4.8, this product 4.9 from 82 reviews, 500+ sold (read 2026-10-20). Option Color Black, sku 12000058938633542, $11.05, stock 974, freight $1.99 from CN 8 to 13 days (card f94da041, 2026-10-20)."
+              "note": "YC Moto Parts Store, store rated 4.7 to 4.8, this product 4.9 from 82 reviews, 500+ sold (read 2026-10-20). Option Color Black, sku 12000058938633542, $11.05, stock 974, freight $1.99 from CN 8 to 13 days (card f94da041, 2026-10-20).",
+              "backups": [
+                {
+                  "supplierItem": "1005012823994861",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012823994861.html",
+                  "option": {
+                    "Color": "1 Set"
+                  },
+                  "skuId": "12000059420017182",
+                  "cost": 9.09,
+                  "stock": 297,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 10
+                    }
+                  ],
+                  "read": "2026-11-17",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.77
+                  },
+                  "store": "Car Interesting Items Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One cart, one item. $11.05 is over the $10 US free-ship threshold on its own, but the card read $1.99 freight for this option and the cost counts it. Plus the buyer-state sales tax at checkout."

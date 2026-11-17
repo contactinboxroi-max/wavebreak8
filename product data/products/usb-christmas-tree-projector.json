@@ -214,7 +214,39 @@
               "isChoice": true,
               "variantPick": "Color: Deep Sapphire (sku 12000060990680135)",
               "cost": 11.99,
-              "note": "Item 3256813190499920, option Deep Sapphire (the only option), sku 12000060990680135, $11.99, stock 9988, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-11-03, one shipping method). Spec: Brand Name NONE, Material Plastic, Battery Included no, Assembly Required Yes, Choice yes."
+              "note": "Item 3256813190499920, option Deep Sapphire (the only option), sku 12000060990680135, $11.99, stock 9988, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-11-03, one shipping method). Spec: Brand Name NONE, Material Plastic, Battery Included no, Assembly Required Yes, Choice yes.",
+              "backups": [
+                {
+                  "supplierItem": "1005013251715636",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005013251715636.html",
+                  "option": {
+                    "Color": "A"
+                  },
+                  "skuId": "12000060641519670",
+                  "cost": 13.75,
+                  "stock": 999885,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_STANDARD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "10.97",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 17
+                    }
+                  ],
+                  "read": "2026-11-17",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.79
+                  },
+                  "store": "Shop1105855048 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item: $11.99 plus $1.99 freight as read 2026-11-03, plus the buyer-state sales tax at checkout."
