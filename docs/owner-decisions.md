@@ -4031,3 +4031,17 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
   and reading "paid" off AliExpress's tracking reply.
 - **To undo:** set ORDER_CONFIRM to ask in `product data/autonomy/charter.json`; `python backups.py undo` does
   not cover this switch (three options on one part), so put back the `replaced` entries in the product file.
+
+## 2026-11-17, later: two more supplier switches after the store-wide search (owner: "switch O-ring and grin mask")
+
+- **Shown first:** `supplier_best.py` compared 95 options and, after a look at each photo pair, left five real
+  cheaper twins. The owner picked two.
+- **O-ring kit, 270 pcs green (960052254421):** AliExpress 3256812533496986 to 3256807605424558, option "270pcs
+  green", $4.39 plus $1.99 shipping, 7 to 13 days, stock 5,161. Recorded cost before tax $7.53 to $6.38.
+- **Single grin mask (960018509670):** Nice Attire Store 3256813129266143 to One Cart Market Store
+  3256813186222034, option A, $2.85 plus $1.99, 8 to 13 days (was 6 to 12). Recorded cost before tax $7.61 to $4.84.
+- **Not changed:** any listing, price, photo or word on eBay. Neither new cost is confirmed by a real cart yet.
+- **Not switched (owner did not pick them):** the windshield wand (saves $1.08), the black cat figurine (stock 5),
+  the fryer basket (stock 2).
+- **To undo:** `python backups.py undo 3256807605424558` and `python backups.py undo 3256813186222034`, then put
+  money.costBeforeTax back in the two product files.

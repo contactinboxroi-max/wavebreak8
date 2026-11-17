@@ -582,6 +582,8 @@ def swap(part, backup, commit):
             # The old part's option and sku are wrong for the new part: order_prep.py reads
             # variantPick first (seen 2026-10-11 on the projector swap).
             c["variantPick"], c["isChoice"] = pick, b.get("isChoice")
+            # The old part's skuId stayed on the component until 2026-11-17 and order_prep.py reads it first.
+            c["skuId"] = b.get("skuId")
             c["note"] = (f"SWAPPED {day} by backups.py from {part} (see `replaced`, do not "
                          f"re-order it). Pick {pick}. Backup read {b['read']}: "
                          f"${b['cost']}, stock {b['stock']}, photos {b['photoMatch']}. "

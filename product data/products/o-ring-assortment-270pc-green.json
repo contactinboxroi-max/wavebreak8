@@ -87,7 +87,7 @@
   "money": {
     "price": "13.49",
     "promotedPct": 0.02,
-    "costBeforeTax": 7.53,
+    "costBeforeTax": 6.38,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
   },
   "honesty": {
@@ -131,15 +131,16 @@
   "parts": [
     {
       "name": "O-ring assortment kit, green rubber, 270 pcs in 18 sizes, with case",
-      "supplierUrl": "https://www.aliexpress.us/item/3256812533496986.html",
-      "option": "Color: 270pcs green (sku 12000059142759603)",
-      "cost": 5.54,
+      "supplierUrl": "https://www.aliexpress.us/item/3256807605424558.html",
+      "option": "Color Name: 270pcs green",
+      "cost": 4.39,
       "isChoice": true,
-      "note": "AE 3256812533496986, Choice item, Shop1105671455 Store (no store ratings yet), 0 reviews, 1 sale (API read 2026-10-11). 270pcs green sku 12000059142759603 $5.54, stock 300, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-11). Spec: rubber, model G358."
+      "note": "SWAPPED 2026-11-17 by backups.py from 3256812533496986 (see `replaced`, do not re-order it). Pick Color Name: 270pcs green (sku 12000042215947354). Backup read 2026-11-17: $4.39, stock 5161, photos different. Choice not read; the cart is the authority.",
+      "skuId": "12000042215947354"
     }
   ],
   "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
-  "cartRule": "One Choice cart, one item. $5.54 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "cartRule": "SINCE 2026-11-17 (owner 'switch O-ring and grin mask'): one Choice cart, one item at AliExpress 3256807605424558. $4.39 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate (read 2026-11-17, 7 to 13 days). Plus the buyer-state sales tax at checkout. Not yet confirmed by a real cart.",
   "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
   "supplierVideo": {
     "urls": [
@@ -165,8 +166,8 @@
         {
           "tier": "Single",
           "price": "13.49",
-          "landed": 8.55,
-          "costBeforeTax": 7.53,
+          "landed": 7.24,
+          "costBeforeTax": 6.38,
           "skus": [
             "O-RING-KIT-270-GREEN"
           ],
@@ -178,7 +179,7 @@
       "promotedPct": 0.02,
       "_note": "LIVE 2026-10-11 (offer 308087328011). Built by products.py from product data/products/o-ring-assortment-270pc-green.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-11 daily batch, card ccdcbbc2 (owner: 'Yes 1 to 5'), at a 2% ad. 270 green O-rings in 18 sizes with case, a look-alike of 365082387785 ($13.99, 89 in 779 days, same count, sizes and colour). Standard shipping by rule (supplier max 14 days).)."
     },
-    "listingsOrder": 45,
+    "listingsOrder": 44,
     "fulfillment": {
       "itemId": "960052254421",
       "title": "270 Piece Green O-Ring Assortment Kit 18 Sizes Seal Washer Set with Case",
@@ -190,11 +191,11 @@
           "components": [
             {
               "name": "O-ring assortment kit, green rubber, 270 pcs in 18 sizes, with case",
-              "supplierUrl": "https://www.aliexpress.us/item/3256812533496986.html",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807605424558.html",
               "isChoice": true,
-              "variantPick": "Color: 270pcs green (sku 12000059142759603)",
-              "cost": 5.54,
-              "note": "AE 3256812533496986, Choice item, Shop1105671455 Store (no store ratings yet), 0 reviews, 1 sale (API read 2026-10-11). 270pcs green sku 12000059142759603 $5.54, stock 300, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-11). Spec: rubber, model G358.",
+              "variantPick": "Color Name: 270pcs green",
+              "cost": 4.39,
+              "note": "SWAPPED 2026-11-17 by backups.py from 3256812533496986 (see `replaced`, do not re-order it). Pick Color Name: 270pcs green (sku 12000042215947354). Backup read 2026-11-17: $4.39, stock 5161, photos different. Choice not read; the cart is the authority.",
               "backups": [
                 {
                   "supplierItem": "1005007791739310",
@@ -226,15 +227,26 @@
                   "store": "Stone's Store",
                   "sharesStock": false
                 }
-              ]
+              ],
+              "replaced": [
+                {
+                  "supplierUrl": "https://www.aliexpress.us/item/3256812533496986.html",
+                  "cost": 5.54,
+                  "note": "AE 3256812533496986, Choice item, Shop1105671455 Store (no store ratings yet), 0 reviews, 1 sale (API read 2026-10-11). 270pcs green sku 12000059142759603 $5.54, stock 300, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-11). Spec: rubber, model G358.",
+                  "variantPick": "Color: 270pcs green (sku 12000059142759603)",
+                  "isChoice": true,
+                  "replaced": "2026-11-17"
+                }
+              ],
+              "skuId": "12000042215947354"
             }
           ],
-          "cartRule": "One Choice cart, one item. $5.54 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+          "cartRule": "SINCE 2026-11-17 (owner 'switch O-ring and grin mask'): one Choice cart, one item at AliExpress 3256807605424558. $4.39 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate (read 2026-11-17, 7 to 13 days). Plus the buyer-state sales tax at checkout. Not yet confirmed by a real cart."
         }
       ],
       "_note": "LIVE 2026-10-11 (offer 308087328011). Built by products.py from product data/products/o-ring-assortment-270pc-green.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-11 daily batch, card ccdcbbc2 (owner: 'Yes 1 to 5'), at a 2% ad. 270 green O-rings in 18 sizes with case, a look-alike of 365082387785 ($13.99, 89 in 779 days, same count, sizes and colour). Standard shipping by rule (supplier max 14 days).)."
     },
-    "fulfillmentOrder": 46
+    "fulfillmentOrder": 45
   },
   "restock": {
     "at": 1,
