@@ -4220,3 +4220,29 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
 - **Not changed:** title, price, photos, ad. The listing photos were not looked at again for this.
 - **To undo:** description_apply.py with the backup file product data/description_backups/funny-face-balaclava-grin_2026-11-17.html
   and its restore option (a new yes), then put the old text back in the product file.
+
+## 2026-11-17, about 20:00 UTC: the brand account posts three lengths, two ideas each, three versions of each (owner: "Post alternating films with different durations, few different concepts of each, and repeat them with many variations", then "Yes, post them")
+
+- **What the owner saw before the second yes:** the six main films as files (`wait-a` 5.5 s, `peek-a` 5.9 s, `apres-a` 7.8 s,
+  `buddy-a` 8.6 s, `whats-funny` 12.5 s, `face-a` 12.5 s), and a table of what happens in each and its line.
+- **What goes out, on @oldmanwinterco, still 2 Reels a day at 12:00 and 20:00 US Eastern (the plan of 2026-11-16 is otherwise
+  unchanged):** 18 films. Six ideas, each cut three times with only the held line changed. Order: long, short, medium, turn and
+  turn about, so one idea comes round every six posts: `whats-funny`, `wait-a`, `apres-a`, `face-a`, `peek-a`, `buddy-a`, then
+  the b versions in the same order (`funny-b` first), then the c versions. The first is due at 01:10 UTC on 2026-11-18.
+- **After the 18:** the 17 older queued films that hold neither thing the owner said no to that evening.
+- **Out of the queue, not deleted from the computer:** `started-going`, `trip-days`, `apres-sip`, `every-trip`, `local-day`,
+  `lodge-beer`, `send-buddy`, `local-seat`. Each holds the mask "put on" by a clip played backwards (owner: "I don't like the
+  scene ... where it's actually he takes it off but in reverse") or the drink through the mask (owner: "I don't like the fact he
+  drinks through the mask"). Two already posted hold one of them and stay up: `forty-years`, `whole-crew`. Taking these eight out
+  is Claude's reading of those two notes, not a thing the owner asked for by name.
+- **New footage in them:** two clips made that evening in the owner's Gemini, `shop-laugh-01` (a man in a ski shop doubled over
+  laughing, no mask in it) and `bar-waitress-01` (he sits still, a waitress cracks up). Records: `brand/reels/old-man-winter/shots.md`.
+- **Checked:** all 18 pass the Reel tool's check; `apres-a`, `face-a` and `whats-funny` were read frame by frame; the captions
+  pass the word check; `python brand_post.py check` names `whats-funny` as the next film. **Not checked:** the sound of any film
+  (nobody here has heard one); `wait-a`, `peek-a`, `buddy-a` and the twelve b and c versions frame by frame (they are shorter
+  cuts and other lines of the same scenes). The hood that turns round (`tap`, in 12 of the 18) is a clip played backwards; the
+  owner was told and liked the film that has it.
+- **Not promised:** views. The read is in the calendar, `batch9-variation-read` (2026-11-27). The stop line stays 30 Reels with
+  none over 10,000 views.
+- **To undo:** put the old list back in `QUEUE` in `brand_post.py` (git shows it) and `python brand_post.py captions`. A film
+  already posted can only be removed by hand in the Instagram app.

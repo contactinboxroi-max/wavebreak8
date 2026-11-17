@@ -12,6 +12,14 @@ owner's yes, as before.
 
 ## Where it stands (2026-11-16)
 
+- **Newer than the lines below, 2026-11-17:** the live numbers are `python brand_post.py status`. That day the
+  hits of five Reels stores were read frame by frame (`docs/reel-craft-study-2026-11-17.md`), two clips were made
+  in which other people react to the mask (`shop-laugh`, `bar-waitress`), and the posting queue was changed to 18
+  films: three lengths, two ideas each, each idea three times with only its line changed (batch 9 in
+  `brand/reels/machine.py`; the owner's yes and the eight films taken out are in `docs/owner-decisions.md`, last
+  entry; the read is calendar `batch9-variation-read`). The owner does not want a mask "put on" by a clip played
+  backwards, or anyone drinking through a mask. A third film of reactions is half made (calendar
+  `double-take-film-clips-2-3`).
 - **49 films in 6 batches, 49 scenes, none posted.** Every film passes the tool's check, picture and sound
   (all 49 rendered on 2026-11-16). The sheets for the eye are `brand/reels/old-man-winter/batch-1-sheet.jpg` to
   `batch-6-sheet.jpg`.

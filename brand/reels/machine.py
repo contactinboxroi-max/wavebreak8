@@ -695,6 +695,51 @@ FILMS = {
 }
 
 
+# Batch 9 (2026-11-17, the owner: "Post alternating films with different durations, few different concepts of
+# each, and repeat them with many variations"). Three lengths, two ideas at each length, and each idea cut three
+# times with ONE thing changed, the held line, so the views can say which line carried it (the big stores post
+# one film again and again: docs/reel-craft-study-2026-11-17.md). No scene played backwards where the motion is
+# the point and nobody drinks through a mask (the owner's two notes of that evening). `whats-funny` (batch 8) is
+# the first version of the long idea "funny"; its other two versions are here.
+def _nine(name, idea, line, caption, parts, hit):
+    return dict(name=name, batch=9, idea=idea, line=line, words=True, loop=True, pops=True, whoosh=len(parts) > 1,
+                hit=hit, end_shot="One for you, two for your crew.", end_beats=3, caption=caption, parts=parts)
+
+
+_IDEAS = {
+    # short, about 5.5 s: one shot, the waitress looks and cracks up
+    "wait": ("short: he sits dead still at the bar; the waitress looks at him and cracks up",
+             "She did her best.", lambda: [P("bar-waitress", 11, 1.2, punch=6)], (0, 6),
+             ["POV: you wore the ski mask\nto apres", "Don't show this to\nyour ski buddy", "She really tried\nnot to laugh"]),
+    # short, about 6 s: the laugh first, then what he saw
+    "peek": ("short: a man in a ski shop doubled over laughing, then the hood turns and it is the mask",
+             "He is still laughing.", lambda: [P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], (1, 0),
+             ["POV: your buddy tried on\nthe ski mask", "The perfect gift for a\nskier doesn't exis...", "Don't let a skier\nsee this"]),
+    # medium, about 8 s: the whole double take at the bar in one shot
+    "apres": ("medium: the whole double take in one shot; she walks in, looks twice, loses it",
+              "He ordered. She lost it.", lambda: [P("bar-waitress", 17, 0.2, punch=9)], (0, 9),
+              ["POV: he kept the ski mask\non at apres", "Don't let your ski crew\nsee this", "She lasted two seconds"]),
+    # medium, about 8.5 s: the laugh, the reveal, then the stare
+    "buddy": ("medium: the laugh in the ski shop, the hood turns, then the grumpy one stares from the next seat",
+              "He found it first.", lambda: [P("shop-laugh", 8, 0.0), P("tap", 6, 0.45), P("local", 5, 1.9, push=0.05)], (1, 0),
+              ["What your buddy saw\nin the ski shop", "Don't show this to\nyour ski crew", "POV: your buddy found the\nfunniest ski mask ever"]),
+    # long, about 12.5 s: the liked film (whats-funny) with two more lines
+    "funny": ("long: reaction first; the laugh in the ski shop, what he saw, the stare, a friend who cannot keep it together",
+              "He has not stopped laughing. Three faces in the pack.",
+              lambda: [P("shop-laugh", 8, 0.0), P("tap", 6, 0.45), P("local", 6, 1.9, push=0.05), P("duo", 9, 1.2, punch=4)], (1, 0),
+              [None, "Don't let your ski buddy\nsee this", "POV: you sent your buddy\nto the ski shop alone"]),
+    # long, about 12.5 s: the mask, then two people in two places who crack up
+    "face": ("long: the hood turns, the waitress loses it at the bar, a friend loses it on the summit",
+             "A full day of this.",
+             lambda: [P("tap", 6, 0.45), P("bar-waitress", 14, 1.0, punch=7), P("duo", 9, 1.2, punch=4)], (1, 7),
+             ["POV: you wore the ski mask\nall day", "Nobody could keep\na straight face", "The perfect gift for your\nski crew doesn't exis..."]),
+}
+NINE = [f"{k}-{'abc'[i]}" for i in range(3) for k in _IDEAS if _IDEAS[k][4][i]]     # in posting order, by version
+for _k, (_idea, _cap, _parts, _hit, _lines) in _IDEAS.items():
+    FILMS["old-man-winter"] += [_nine(f"{_k}-{'abc'[_i]}", f"{_idea} (version {'abc'[_i]}: the line)", _l, _cap, _parts(), _hit)
+                                for _i, _l in enumerate(_lines) if _l]
+
+
 def probe(path):
     """Width, height and frames a second of a video file, from ffmpeg's own description of it."""
     e = subprocess.run([FF, "-i", str(path)], capture_output=True, text=True).stderr

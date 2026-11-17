@@ -2673,6 +2673,14 @@
    "what": "The 'double take' mask film (owner, 2026-11-17: 'I want you to make something better than all the winning videos do'): one man in the mask who never moves, and a stranger who looks twice and cracks up, in three places. Clip 1 of 3 is made and checked (footage/gemini/clips/bar-waitress-01.mp4, the bar). Make clips 2 and 3, then cut the film and send it to the owner",
    "why": "Gemini's five hour window was at 80 in 100 after clip 1 (it reset at 21:53 Israel time on 2026-11-17), so two clips had to wait. The owner disliked the first cut of found-it (a reversed mask-on scene, drinking through the mask, then 'I don't love the video') and liked whats-funny. Records: brand/reels/old-man-winter/shots.md, 'The double take film'.",
    "then": "In the owner's Chrome, Gemini, Create video, Portrait, each from a picture already on disk as the first frame: footage/gemini/stills/lift-stare-02.jpg (the skier in the next chairlift seat leans into the picture, looks, looks away, looks back and cracks up) and footage/gemini/stills/lot-01.jpg (two skiers walk past carrying skis, one stops, nudges the other, both laugh). In both: he never moves, never turns his head; nothing played backwards; no drinking. Look at each clip's printed face close up (machine.py look <clip> 2 x y w h) before cutting. Then a film of the three with one held line, checked, sent to the owner as a file. Nothing joins the posting queue without the owner's yes."
+  },
+  {
+   "id": "batch9-variation-read",
+   "due": "2026-11-27",
+   "goal": "social",
+   "what": "Read the 18 variation films on @oldmanwinterco (owner, 2026-11-17: 'Post alternating films with different durations, few different concepts of each, and repeat them with many variations', then 'Yes, post them'): which length, which idea and which line got the views, and tell the owner",
+   "why": "Six ideas (wait, peek, apres, buddy, funny, face) at three lengths, each cut three times with only the held line changed, went into brand_post.py's queue on 2026-11-17 from the post of 01:10 UTC on 2026-11-18, two a day, so the 18th goes out about 2026-11-26. The big stores read on 2026-11-17 post one proven film again and again (docs/reel-craft-study-2026-11-17.md); this round is how the store finds the film to repeat. The stop line is 30 Reels with none over 10,000 views; 3 were out before this round.",
+   "then": "python brand_post.py status. For each idea, its three versions side by side; for each length, its six films. Views are small numbers on an account with 8 followers, so say plainly when a difference is inside the noise. If one film stands clear, propose to the owner posting it again with a new cover and line, the way @mysantawife does. If none does and the count nears 30, tell the owner before the stop line is met."
   }
  ]
 }

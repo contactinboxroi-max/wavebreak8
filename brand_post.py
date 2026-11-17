@@ -43,13 +43,21 @@ BRANDS = {"old-man-winter": {"page": "1506129595908671", "ig": "1784146042129978
 # The order films go out in.
 # Batches 1 to 5 are not here: they are cut from other sellers' files (docs/reel-machine.md) and wait for a look.
 QUEUE = {"old-man-winter": [
-    # Short and long turn and turn about (owner, 2026-11-16: "Yes, alternate"): the six named films with the six
-    # longer cuts of batch 7 between them, then the rest of batch 6.
-    "forty-years", "whole-crew", "senior", "three-faces", "crew-order", "started-going",
-    "act-normal", "trip-days", "apres-sip", "every-trip", "sick-day", "local-day",
-    "guess-wrong", "caught-up", "last-run-local", "lodge-beer", "singles-local", "send-buddy", "stash",
-    "local-seat", "shortcut", "yesterday", "first-chair", "which-one", "watch-this", "dad-502", "no-more",
-    "gift-early"]}
+    # The three that went out under the plan of 2026-11-16 (short and long turn and turn about).
+    "forty-years", "whole-crew", "senior",
+    # From 2026-11-17 (owner: "Post alternating films with different durations, few different concepts of each, and
+    # repeat them with many variations", then "Yes, post them" on seeing the six main films): three lengths, two
+    # ideas at each, each idea three times with only its line changed (brand/reels/machine.py, batch 9). Long,
+    # short, medium, turn and turn about; an idea comes round again every six posts, three days later.
+    "whats-funny", "wait-a", "apres-a", "face-a", "peek-a", "buddy-a",
+    "funny-b", "wait-b", "apres-b", "face-b", "peek-b", "buddy-b",
+    "funny-c", "wait-c", "apres-c", "face-c", "peek-c", "buddy-c",
+    # Then the older films that hold neither thing the owner said no to that evening (a mask "put on" by playing
+    # its taking off backwards; drinking through the mask). The eight that hold one are out of the queue:
+    # started-going, trip-days, apres-sip, every-trip, local-day, lodge-beer, send-buddy, local-seat.
+    "three-faces", "crew-order", "act-normal", "sick-day", "guess-wrong", "caught-up", "last-run-local",
+    "singles-local", "stash", "shortcut", "yesterday", "first-chair", "which-one", "watch-this", "dad-502",
+    "no-more", "gift-early"]}
 
 
 class Stop(Exception):
