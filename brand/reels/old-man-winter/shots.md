@@ -435,3 +435,9 @@ it's actually he takes it off but in reverse". `found-it` was cut again the same
 mask on, thumb up, played forwards, 0.4 to 3.5 s) in place of `grin-on`. It passes the check and was looked at on its sheet. The
 reversed scene `grin-on` stays in the older films that use it (`forty-years`, posted; `trip-days`, `started-going` and one more,
 queued): the owner has not said what to do with those.
+
+**The owner again, the same evening:** "I don't like the fact he drinks through the mask". `found-it` now uses the bar shot from
+0 to 2.3 s, before the glass leaves the table (it drifts a twentieth closer so it does not read as a still). Passes the check;
+the bar seconds were looked at on the sheet: the glass stays on the table. The drinking is still in older films: `whole-crew`
+(posted), `apres-sip` (the whole joke is the drink) and others that take `bar` from 2.4 s. The owner has not said what to do
+with those.
