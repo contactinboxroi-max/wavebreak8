@@ -28,18 +28,6 @@
     ]
    },
    "ae_multimedia_info_dto": {
-    "ae_video_dtos": {
-     "ae_video_d_t_o": [
-      {
-       "media_status": "approved",
-       "media_type": "video",
-       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3ff6cea5fee24dd2a3b2e0163c180595M.jpg",
-       "ali_member_id": 6004358722,
-       "media_id": 5000482860020,
-       "media_url": "https://video.aliexpress-media.com/play/5000482860020.mp4"
-      }
-     ]
-    },
     "image_urls": "https://ae01.alicdn.com/kf/S9b63bfcc518d40d3a382452b647fad29l.jpg;https://ae01.alicdn.com/kf/S140ba4c1a9a742e1bc2c9d6b3353652e3.jpg;https://ae01.alicdn.com/kf/Sb5763a9848fd4f73a7163dd191e1b5c3K.jpg;https://ae01.alicdn.com/kf/Sd96b16c51bbc4a18aa5f597795a87221B.jpg;https://ae01.alicdn.com/kf/S4cd15d6271b0417bbd888b649d946de0V.jpg;https://ae01.alicdn.com/kf/S8b0bf74639de4918a9d41f117256ed07T.jpg"
    },
    "package_info_dto": {
@@ -129,7 +117,12 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
+<<<<<<< HEAD
   "request_id": "210142ba17948969521942776",
   "_trace_id_": "21013cc017948969521925944e1007"
+=======
+  "request_id": "2101119a17948971467308666",
+  "_trace_id_": "210152bd17948971467284193e0f29"
+>>>>>>> 3333add934c5572caab90e9d72a02498542c479e
  }
 }

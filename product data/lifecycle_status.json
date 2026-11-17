@@ -1,22 +1,32 @@
 {
  "_note": "WRITTEN BY lifecycle.py --live, never by hand. Read it with python lifecycle.py.",
- "read": "2026-11-16",
+ "read": "2026-11-17",
  "listings": {
   "pro-dive-kit": {
    "itemId": "157159947957",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 23 of 28: offer fix, first photo: clean square crop of the supplier's black set photo (was the PRO DIVE KIT banner, product about a sixth of the frame); banner moved to photo 2, its yellow copy dropped; Complete tier only",
-   "age": 494,
+   "words": "step 1 of 3, day 24 of 28: offer fix, first photo: clean square crop of the supplier's black set photo (was the PRO DIVE KIT banner, product about a sixth of the frame); banner moved to photo 2, its yellow copy dropped; Complete tier only",
+   "age": 495,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Adult Snorkel Diving Mask",
-    "total": 3387,
-    "rank": 163
+    "total": 3338,
+    "rank": null,
+    "gap": {
+     "q": "Adult Snorkel Diving",
+     "lacks": [
+      [
+       "scuba",
+       25
+      ]
+     ],
+     "of": 50
+    }
    },
    "last_sale": null,
    "last28": {
-    "views": 4,
-    "impressions": 57
+    "views": 3,
+    "impressions": 56
    },
    "watchers": 15,
    "fixes": 1,
@@ -30,18 +40,23 @@
   "remote-organizer-4": {
    "itemId": "158334005127",
    "stage": "FIXING",
-   "words": "step 2 of 3, day 12 of 28: offer fix, detected by lifecycle.py --live: price '7.99' -> '8.55'",
-   "age": 52,
+   "words": "step 2 of 3, day 13 of 28: offer fix, detected by lifecycle.py --live: price '7.99' -> '8.55'",
+   "age": 53,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Remote Control Holder Compartment",
-    "total": 1494,
-    "rank": 65
+    "total": 1621,
+    "rank": 115,
+    "gap": {
+     "q": "Remote Control Holder",
+     "lacks": [],
+     "of": 43
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 19
+    "impressions": 18
    },
    "watchers": 0,
    "fixes": 2,
@@ -55,18 +70,23 @@
   "curtain-lights-100": {
    "itemId": "158336408318",
    "stage": "FIXING",
-   "words": "step 2 of 3, day 11 of 28: offer fix, photo 4, the supplier's photo of what ships: strings, remote and USB plug (owner: new photos where possible)",
-   "age": 51,
+   "words": "step 2 of 3, day 12 of 28: offer fix, photo 4, the supplier's photo of what ships: strings, remote and USB plug (owner: new photos where possible)",
+   "age": 52,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "LED Curtain Fairy String",
-    "total": 5798,
-    "rank": null
+    "total": 6376,
+    "rank": null,
+    "gap": {
+     "q": "LED Curtain Fairy",
+     "lacks": [],
+     "of": 48
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 2,
-    "impressions": 57
+    "impressions": 55
    },
    "watchers": 0,
    "fixes": 2,
@@ -80,13 +100,18 @@
   "car_seat_gap_filler_2pc_black": {
    "itemId": "158343217704",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 19 of 28: visibility fix, title to the selling twin's search words (card 0d005e12): '2 Pack Car Seat Gap Filler Organizer Universal Seat Gap Storage Strip Black'",
-   "age": 50,
+   "words": "step 1 of 3, day 20 of 28: visibility fix, title to the selling twin's search words (card 0d005e12): '2 Pack Car Seat Gap Filler Organizer Universal Seat Gap Storage Strip Black'",
+   "age": 51,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Car Seat Gap Filler",
-    "total": 8036,
-    "rank": null
+    "total": 8030,
+    "rank": null,
+    "gap": {
+     "q": "Car Seat Gap",
+     "lacks": [],
+     "of": 39
+    }
    },
    "last_sale": null,
    "last28": {
@@ -106,12 +131,17 @@
    "itemId": "158343288196",
    "stage": "FIX DUE",
    "words": "step 2 of 3: visibility fix (2 views, shown 39 times, 0 watcher(s) in 28 days)",
-   "age": 50,
+   "age": 51,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Under Door Draft Stopper",
-    "total": 5014,
-    "rank": null
+    "total": 5476,
+    "rank": null,
+    "gap": {
+     "q": "Under Door Draft",
+     "lacks": [],
+     "of": 29
+    }
    },
    "last_sale": null,
    "last28": {
@@ -131,17 +161,17 @@
    "itemId": "158343614922",
    "stage": "KEEP",
    "words": "sold 2026-09-30, within 56 days",
-   "age": 50,
+   "age": 51,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Manicure Pedicure Stainless Steel",
-    "total": 54567,
-    "rank": 60
+    "total": 54564,
+    "rank": null
    },
    "last_sale": "2026-09-30",
    "last28": {
-    "views": 30,
-    "impressions": 290
+    "views": 27,
+    "impressions": 286
    },
    "watchers": 0,
    "fixes": 1,
@@ -155,18 +185,28 @@
   "knife_sharpener_4stage_red": {
    "itemId": "158343684528",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 20 of 28: offer fix, photo 6, the supplier's hand-held photo (photos 4 and 5 were added 2026-10-26)",
-   "age": 50,
+   "words": "step 1 of 3, day 21 of 28: offer fix, photo 6, the supplier's hand-held photo (photos 4 and 5 were added 2026-10-26)",
+   "age": 51,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Stage Kitchen Knife Sharpener",
-    "total": 2264,
-    "rank": 106
+    "total": 2276,
+    "rank": 94,
+    "gap": {
+     "q": "Stage Kitchen Knife",
+     "lacks": [
+      [
+       "sharpening",
+       26
+      ]
+     ],
+     "of": 46
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 5,
-    "impressions": 60
+    "impressions": 59
    },
    "watchers": 0,
    "fixes": 1,
@@ -180,18 +220,18 @@
   "tool_roll_14pocket_black": {
    "itemId": "158348214966",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 20 of 28: offer fix, price 9.69 -> 9.19 (owner idea 3, card 3f2627af)",
-   "age": 49,
+   "words": "step 1 of 3, day 21 of 28: offer fix, price 9.69 -> 9.19 (owner idea 3, card 3f2627af)",
+   "age": 50,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Pocket Wrench Roll Organizer",
-    "total": 2884,
+    "total": 2986,
     "rank": null
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 165
+    "impressions": 172
    },
    "watchers": 0,
    "fixes": 1,
@@ -205,18 +245,36 @@
   "windshield_wand_4pad_blue": {
    "itemId": "158348238944",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 20 of 28: offer fix, price 9.99 -> 9.94 (owner idea 3, card fdec228b)",
-   "age": 49,
+   "words": "step 1 of 3, day 21 of 28: offer fix, price 9.99 -> 9.94 (owner idea 3, card fdec228b)",
+   "age": 50,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Car Windshield Cleaning Tool",
-    "total": 3537,
-    "rank": null
+    "total": 3348,
+    "rank": null,
+    "gap": {
+     "q": "Car Windshield Cleaning",
+     "lacks": [
+      [
+       "cleaner",
+       26
+      ],
+      [
+       "window",
+       19
+      ],
+      [
+       "wiper",
+       16
+      ]
+     ],
+     "of": 31
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 2,
-    "impressions": 57
+    "impressions": 54
    },
    "watchers": 0,
    "fixes": 1,
@@ -230,13 +288,18 @@
   "bike_mirror_2pack_black": {
    "itemId": "158349639998",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 22 of 28: visibility fix, title to the selling twin's search words (T3 title half, card fa449a77): 'Bike Handlebar Mirror 2 Pack Rotatable Adjustable Rear View Bendable Arm Black'",
-   "age": 49,
+   "words": "step 1 of 3, day 23 of 28: visibility fix, title to the selling twin's search words (T3 title half, card fa449a77): 'Bike Handlebar Mirror 2 Pack Rotatable Adjustable Rear View Bendable Arm Black'",
+   "age": 50,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Bike Handlebar Mirror Rotatable",
-    "total": 2075,
-    "rank": 94
+    "total": 2046,
+    "rank": 116,
+    "gap": {
+     "q": "Bike Handlebar Mirror",
+     "lacks": [],
+     "of": 33
+    }
    },
    "last_sale": null,
    "last28": {
@@ -255,18 +318,23 @@
   "nail_liner_brush_5pc_pink": {
    "itemId": "158349689008",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 19 of 28: visibility fix, title to the selling twin's search words (card ebed1c6a): '5pcs Nail Art Liner Brushes Set Gel Striping Detailing Drawing Brushes Pink'",
-   "age": 49,
+   "words": "step 1 of 3, day 20 of 28: visibility fix, title to the selling twin's search words (card ebed1c6a): '5pcs Nail Art Liner Brushes Set Gel Striping Detailing Drawing Brushes Pink'",
+   "age": 50,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Nail Art Liner Brushes",
-    "total": 3601,
-    "rank": 112
+    "total": 3592,
+    "rank": 132,
+    "gap": {
+     "q": "Nail Art Liner",
+     "lacks": [],
+     "of": 55
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 5,
-    "impressions": 33
+    "impressions": 31
    },
    "watchers": 0,
    "fixes": 1,
@@ -280,18 +348,18 @@
   "heatless-curl-headband-coffee": {
    "itemId": "158362504757",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 21 of 28: offer fix, photos 2 to 4, supplier photos",
-   "age": 47,
+   "words": "step 1 of 3, day 22 of 28: offer fix, photos 2 to 4, supplier photos",
+   "age": 48,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Heatless Curling Headband Overnight",
-    "total": 386,
-    "rank": 3
+    "total": 408,
+    "rank": 22
    },
    "last_sale": null,
    "last28": {
-    "views": 10,
-    "impressions": 109
+    "views": 12,
+    "impressions": 111
    },
    "watchers": 0,
    "fixes": 1,
@@ -305,18 +373,23 @@
   "black-cat-head-figurine": {
    "itemId": "158362741590",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 21 of 28: offer fix, photos 2 to 5, supplier photos",
-   "age": 47,
+   "words": "step 1 of 3, day 22 of 28: offer fix, photos 2 to 5, supplier photos",
+   "age": 48,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Cat Head Figurine Resin",
     "total": 223,
-    "rank": 38
+    "rank": 64,
+    "gap": {
+     "q": "Cat Head Figurine",
+     "lacks": [],
+     "of": 52
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 3,
-    "impressions": 24
+    "impressions": 23
    },
    "watchers": 0,
    "fixes": 1,
@@ -330,18 +403,23 @@
   "balaclava-hood-black": {
    "itemId": "158362744091",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 21 of 28: offer fix, photos 2 to 4, supplier photos",
-   "age": 47,
+   "words": "step 1 of 3, day 22 of 28: offer fix, photos 2 to 4, supplier photos",
+   "age": 48,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Balaclava Hood Full Face",
-    "total": 3680,
-    "rank": null
+    "total": 3727,
+    "rank": null,
+    "gap": {
+     "q": "Balaclava Hood Full",
+     "lacks": [],
+     "of": 48
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 2,
-    "impressions": 27
+    "impressions": 25
    },
    "watchers": 0,
    "fixes": 1,
@@ -355,18 +433,28 @@
   "window-cleaner-magnetic-blue": {
    "itemId": "158368606307",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 21 of 28: offer fix, photos 2 to 4, supplier photos",
-   "age": 46,
+   "words": "step 1 of 3, day 22 of 28: offer fix, photos 2 to 4, supplier photos",
+   "age": 47,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Double Sided Magnetic Window",
-    "total": 1058,
-    "rank": null
+    "total": 1083,
+    "rank": null,
+    "gap": {
+     "q": "Double Sided Magnetic",
+     "lacks": [
+      [
+       "double-sided",
+       33
+      ]
+     ],
+     "of": 56
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 0,
-    "impressions": 68
+    "impressions": 62
    },
    "watchers": 0,
    "fixes": 1,
@@ -380,18 +468,36 @@
   "closet-hanger-5tier-black": {
    "itemId": "158368615328",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 21 of 28: offer fix, photos 2 to 5, supplier photos",
-   "age": 46,
+   "words": "step 1 of 3, day 22 of 28: offer fix, photos 2 to 5, supplier photos",
+   "age": 47,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Tier Space Saving Closet",
-    "total": 3441,
-    "rank": null
+    "total": 3451,
+    "rank": null,
+    "gap": {
+     "q": "Tier Space Saving",
+     "lacks": [
+      [
+       "shoe",
+       38
+      ],
+      [
+       "organizer",
+       26
+      ],
+      [
+       "storage",
+       25
+      ]
+     ],
+     "of": 50
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 0,
-    "impressions": 14
+    "impressions": 13
    },
    "watchers": 0,
    "fixes": 1,
@@ -405,18 +511,32 @@
   "window-squeegee-2in1-green": {
    "itemId": "158368631452",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 21 of 28: offer fix, photos 2 to 5, supplier photos",
-   "age": 46,
+   "words": "step 1 of 3, day 22 of 28: offer fix, photos 2 to 5, supplier photos",
+   "age": 47,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Window Squeegee Sponge Telescopic",
-    "total": 345,
-    "rank": 91
+    "total": 372,
+    "rank": 99,
+    "gap": {
+     "q": "Window Squeegee Sponge",
+     "lacks": [
+      [
+       "cleaner",
+       26
+      ],
+      [
+       "car",
+       23
+      ]
+     ],
+     "of": 46
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 0,
-    "impressions": 12
+    "impressions": 10
    },
    "watchers": 0,
    "fixes": 1,
@@ -430,18 +550,28 @@
   "pants-hanger-multilayer-white": {
    "itemId": "158368670254",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 21 of 28: offer fix, photos 2 to 4, supplier photos",
-   "age": 46,
+   "words": "step 1 of 3, day 22 of 28: offer fix, photos 2 to 4, supplier photos",
+   "age": 47,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Multi Layer Folding Pants",
-    "total": 123,
-    "rank": 103
+    "total": 125,
+    "rank": 104,
+    "gap": {
+     "q": "Multi Layer Folding",
+     "lacks": [
+      [
+       "multi-layer",
+       26
+      ]
+     ],
+     "of": 46
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 11
+    "impressions": 12
    },
    "watchers": 0,
    "fixes": 1,
@@ -455,18 +585,28 @@
   "mop-holder-6-colors": {
    "itemId": "158370028128",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 18 of 28: visibility fix, title to the selling twin's search words (card 4c708028): '6 Pack Broom Holder Wall Mount Mop Gripper Self Adhesive No Drill White Grey'",
-   "age": 46,
+   "words": "step 1 of 3, day 19 of 28: visibility fix, title to the selling twin's search words (card 4c708028): '6 Pack Broom Holder Wall Mount Mop Gripper Self Adhesive No Drill White Grey'",
+   "age": 47,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Broom Holder Wall Mount",
-    "total": 11182,
-    "rank": null
+    "total": 11168,
+    "rank": null,
+    "gap": {
+     "q": "Broom Holder Wall",
+     "lacks": [
+      [
+       "organizer",
+       25
+      ]
+     ],
+     "of": 49
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 2,
-    "impressions": 14
+    "impressions": 13
    },
    "watchers": 0,
    "fixes": 1,
@@ -480,13 +620,18 @@
   "fishing-pliers-colors": {
    "itemId": "158373481301",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 19 of 28: visibility fix, title and item details: Stainless Steel removed, Material ABS, Corrosion Resistant removed (supplier record, owner Yes 2026-10-28)",
-   "age": 45,
+   "words": "step 1 of 3, day 20 of 28: visibility fix, title and item details: Stainless Steel removed, Material ABS, Corrosion Resistant removed (supplier record, owner Yes 2026-10-28)",
+   "age": 46,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Fishing Pliers Split Ring",
-    "total": 2984,
-    "rank": null
+    "total": 2971,
+    "rank": null,
+    "gap": {
+     "q": "Fishing Pliers Split",
+     "lacks": [],
+     "of": 56
+    }
    },
    "last_sale": null,
    "last28": {
@@ -505,18 +650,18 @@
   "peacock-figurine-metal": {
    "itemId": "960003223263",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 16 of 28: offer fix, price 25.5 -> 19.99 (owner idea 3, card a2d369da)",
-   "age": 44,
+   "words": "step 1 of 3, day 17 of 28: offer fix, price 25.5 -> 19.99 (owner idea 3, card a2d369da)",
+   "age": 45,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Metal Peacock Figurine Antique",
-    "total": 105,
+    "total": 107,
     "rank": 1
    },
    "last_sale": null,
    "last28": {
-    "views": 4,
-    "impressions": 101
+    "views": 5,
+    "impressions": 105
    },
    "watchers": 0,
    "fixes": 1,
@@ -530,18 +675,28 @@
   "parrot-eggs-5pc-white": {
    "itemId": "960003421015",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 15 of 28: visibility fix, title to the selling twin's search words (card 8e3d93ea): 'Fake Parrot Eggs 5 Pcs Dummy Bird Eggs Plastic Artificial Nest Egg White 35x25mm'",
-   "age": 44,
+   "words": "step 1 of 3, day 16 of 28: visibility fix, title to the selling twin's search words (card 8e3d93ea): 'Fake Parrot Eggs 5 Pcs Dummy Bird Eggs Plastic Artificial Nest Egg White 35x25mm'",
+   "age": 45,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Fake Parrot Eggs Dummy",
-    "total": 83,
-    "rank": 7
+    "total": 86,
+    "rank": 4,
+    "gap": {
+     "q": "Fake Parrot Eggs",
+     "lacks": [
+      [
+       "hatching",
+       21
+      ]
+     ],
+     "of": 42
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 0,
-    "impressions": 40
+    "impressions": 41
    },
    "watchers": 0,
    "fixes": 1,
@@ -556,17 +711,17 @@
    "itemId": "960007583822",
    "stage": "KEEP",
    "words": "sold 2026-10-17, within 56 days",
-   "age": 43,
+   "age": 44,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Steering Wheel Cover Dark",
-    "total": 19751,
-    "rank": 4
+    "total": 19953,
+    "rank": 57
    },
    "last_sale": "2026-10-17",
    "last28": {
     "views": 13,
-    "impressions": 165
+    "impressions": 161
    },
    "watchers": 0,
    "fixes": 0,
@@ -580,18 +735,28 @@
   "el-wire-3m-7-colors": {
    "itemId": "960009429264",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 15 of 28: visibility fix, title to the selling twin's search words (card c67b659c): 'Neon Light Glow EL Wire String Strip Decor Car Party 3m 9.8ft + Battery Box'",
-   "age": 43,
+   "words": "step 1 of 3, day 16 of 28: visibility fix, title to the selling twin's search words (card c67b659c): 'Neon Light Glow EL Wire String Strip Decor Car Party 3m 9.8ft + Battery Box'",
+   "age": 44,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Neon Light Glow EL",
-    "total": 835,
-    "rank": 200
+    "total": 805,
+    "rank": null,
+    "gap": {
+     "q": "Neon Light Glow",
+     "lacks": [
+      [
+       "led",
+       33
+      ]
+     ],
+     "of": 48
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 9,
-    "impressions": 33
+    "impressions": 34
    },
    "watchers": 0,
    "fixes": 1,
@@ -606,12 +771,17 @@
    "itemId": "960011480439",
    "stage": "FIX DUE",
    "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 3 views, shown 5 times, 0 watcher(s) in 28 days)",
-   "age": 42,
+   "age": 43,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Heart Charm Bracelet Braided",
-    "total": 1601,
-    "rank": 39
+    "total": 1604,
+    "rank": null,
+    "gap": {
+     "q": "Heart Charm Bracelet",
+     "lacks": [],
+     "of": 58
+    }
    },
    "last_sale": null,
    "last28": {
@@ -630,13 +800,27 @@
   "stone-bead-bracelet-multicolor": {
    "itemId": "960011518873",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 11 of 28: visibility fix, title to the selling twin's search words (card cda4b9ec): 'Colorful Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Women Men'",
-   "age": 42,
+   "words": "step 1 of 3, day 12 of 28: visibility fix, title to the selling twin's search words (card cda4b9ec): 'Colorful Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Women Men'",
+   "age": 43,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Colorful Stone Bead Bracelet",
-    "total": 23508,
-    "rank": 94
+    "total": 23801,
+    "rank": 117,
+    "gap": {
+     "q": "Colorful Stone Bead",
+     "lacks": [
+      [
+       "gemstone",
+       42
+      ],
+      [
+       "natural",
+       30
+      ]
+     ],
+     "of": 58
+    }
    },
    "last_sale": null,
    "last28": {
@@ -655,13 +839,23 @@
   "stone-bead-bracelet-purple-braided": {
    "itemId": "960011520781",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 11 of 28: offer fix, photo 6, the supplier's photo of the bracelet on a tube (owner: new photos where possible)",
-   "age": 42,
+   "words": "step 1 of 3, day 12 of 28: offer fix, photo 6, the supplier's photo of the bracelet on a tube (owner: new photos where possible)",
+   "age": 43,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Stone Bead Bracelet Double",
-    "total": 4005,
-    "rank": 52
+    "total": 4065,
+    "rank": 73,
+    "gap": {
+     "q": "Stone Bead Bracelet",
+     "lacks": [
+      [
+       "healing",
+       39
+      ]
+     ],
+     "of": 57
+    }
    },
    "last_sale": null,
    "last28": {
@@ -680,13 +874,18 @@
   "leather-bracelet-tiger-eye-2stone": {
    "itemId": "960011522479",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 11 of 28: visibility fix, title to the selling twin's search words (card 75d0c769): 'Tiger Eye Black Leather Bracelet Men Stone 3 Layer Braided Magnetic Clasp 8.5in'",
-   "age": 42,
+   "words": "step 1 of 3, day 12 of 28: visibility fix, title to the selling twin's search words (card 75d0c769): 'Tiger Eye Black Leather Bracelet Men Stone 3 Layer Braided Magnetic Clasp 8.5in'",
+   "age": 43,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Tiger Eye Leather Bracelet",
-    "total": 1354,
-    "rank": null
+    "total": 1907,
+    "rank": null,
+    "gap": {
+     "q": "Tiger Eye Leather",
+     "lacks": [],
+     "of": 43
+    }
    },
    "last_sale": null,
    "last28": {
@@ -705,18 +904,23 @@
   "leather-bracelet-braided-black-21cm": {
    "itemId": "960011525302",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 11 of 28: offer fix, photo 6, the supplier's photo on a wooden block (owner: new photos where possible)",
-   "age": 42,
+   "words": "step 1 of 3, day 12 of 28: offer fix, photo 6, the supplier's photo on a wooden block (owner: new photos where possible)",
+   "age": 43,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Braided Leather Bracelet Men",
-    "total": 7874,
-    "rank": null
+    "total": 7824,
+    "rank": null,
+    "gap": {
+     "q": "Braided Leather Bracelet",
+     "lacks": [],
+     "of": 53
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 27
+    "impressions": 26
    },
    "watchers": 0,
    "fixes": 1,
@@ -731,17 +935,17 @@
    "itemId": "960018509670",
    "stage": "KEEP",
    "words": "sold 2026-11-09, within 56 days",
-   "age": 41,
+   "age": 42,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Funny Face Balaclava Toothless",
-    "total": 73,
+    "total": 76,
     "rank": 1
    },
    "last_sale": "2026-11-09",
    "last28": {
-    "views": 106,
-    "impressions": 349
+    "views": 99,
+    "impressions": 346
    },
    "watchers": 5,
    "fixes": 0,
@@ -755,18 +959,23 @@
   "steam-hair-brush-3in1-beige": {
    "itemId": "960018570171",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 20 of 28: offer fix, price 49.5 -> 39.99 (owner idea 3, card 4f1132b0)",
-   "age": 41,
+   "words": "step 1 of 3, day 21 of 28: offer fix, price 49.5 -> 39.99 (owner idea 3, card 4f1132b0)",
+   "age": 42,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Electric Steam Hair Brush",
-    "total": 1175,
-    "rank": null
+    "total": 1164,
+    "rank": 32,
+    "gap": {
+     "q": "Electric Steam Hair",
+     "lacks": [],
+     "of": 41
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 2,
-    "impressions": 42
+    "impressions": 43
    },
    "watchers": 0,
    "fixes": 1,
@@ -780,18 +989,28 @@
   "toilet-flapper-vormax-kit": {
    "itemId": "960018601102",
    "stage": "FIXING",
-   "words": "step 2 of 3, day 4 of 28: offer fix, detected by lifecycle.py --live: price '22.78' -> '25.49'",
-   "age": 41,
+   "words": "step 2 of 3, day 5 of 28: offer fix, detected by lifecycle.py --live: price '22.78' -> '25.49'",
+   "age": 42,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Toilet Flapper Replacement American",
-    "total": 652,
-    "rank": null
+    "total": 706,
+    "rank": null,
+    "gap": {
+     "q": "Toilet Flapper Replacement",
+     "lacks": [
+      [
+       "universal",
+       28
+      ]
+     ],
+     "of": 56
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 2,
-    "impressions": 49
+    "impressions": 44
    },
    "watchers": 0,
    "fixes": 2,
@@ -806,12 +1025,17 @@
    "itemId": "960018643329",
    "stage": "FIX DUE",
    "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 2 views, shown 34 times, 0 watcher(s) in 28 days)",
-   "age": 41,
+   "age": 42,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Travel Underwear Storage Bag",
-    "total": 800,
-    "rank": 45
+    "total": 817,
+    "rank": 81,
+    "gap": {
+     "q": "Travel Underwear Storage",
+     "lacks": [],
+     "of": 50
+    }
    },
    "last_sale": null,
    "last28": {
@@ -830,18 +1054,23 @@
   "meatball-spoon-maker-steel": {
    "itemId": "960028931158",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 11 of 28: visibility fix, title to the selling twin's search words (card bf5feb0f): 'Stainless Steel Meatball Spoon Maker Set with Scoop Kitchen Tool'",
-   "age": 39,
+   "words": "step 1 of 3, day 12 of 28: visibility fix, title to the selling twin's search words (card bf5feb0f): 'Stainless Steel Meatball Spoon Maker Set with Scoop Kitchen Tool'",
+   "age": 40,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Stainless Steel Meatball Spoon",
-    "total": 646,
-    "rank": null
+    "total": 838,
+    "rank": null,
+    "gap": {
+     "q": "Stainless Steel Meatball",
+     "lacks": [],
+     "of": 41
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 5,
-    "impressions": 75
+    "impressions": 76
    },
    "watchers": 0,
    "fixes": 1,
@@ -855,18 +1084,18 @@
   "fryer-basket-steel-18cm": {
    "itemId": "960028963995",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 11 of 28: offer fix, first photo: the supplier's in-use photo, basket lifting noodles over a pot (supplier gallery 3), the old first photo moved to 2",
-   "age": 39,
+   "words": "step 1 of 3, day 12 of 28: offer fix, first photo: the supplier's in-use photo, basket lifting noodles over a pot (supplier gallery 3), the old first photo moved to 2",
+   "age": 40,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Stainless Steel Fryer Basket",
-    "total": 16004,
+    "total": 16234,
     "rank": null
    },
    "last_sale": null,
    "last28": {
     "views": 4,
-    "impressions": 102
+    "impressions": 105
    },
    "watchers": 0,
    "fixes": 1,
@@ -880,18 +1109,18 @@
   "car-plastic-restorer-100ml": {
    "itemId": "960029044717",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 11 of 28: offer fix, first photo: the supplier's photo of the box, bottle and sponge in a car (supplier description 4), the old first photo moved to 2",
-   "age": 39,
+   "words": "step 1 of 3, day 12 of 28: offer fix, first photo: the supplier's photo of the box, bottle and sponge in a car (supplier description 4), the old first photo moved to 2",
+   "age": 40,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Car Plastic Restorer Lotion",
-    "total": 199,
-    "rank": 17
+    "total": 190,
+    "rank": 24
    },
    "last_sale": null,
    "last28": {
-    "views": 17,
-    "impressions": 130
+    "views": 15,
+    "impressions": 125
    },
    "watchers": 0,
    "fixes": 1,
@@ -902,46 +1131,26 @@
     "photo": "https://i.ebayimg.com/00/s/MTAwMVgxMDAx/z/mpYAAeSwaYxq7JKu/$_1.PNG?set_id=8800005007"
    }
   },
-  "cap-carrier-case-black": {
-   "itemId": "960029050979",
-   "stage": "FIX DUE",
-   "words": "step 2 of 3: visibility fix (1 views, shown 53 times, 0 watcher(s) in 28 days)",
-   "age": 39,
-   "rank": {
-    "date": "2026-11-10",
-    "q": "Baseball Cap Carrier Hard",
-    "total": 190,
-    "rank": 20
-   },
-   "last_sale": null,
-   "last28": {
-    "views": 1,
-    "impressions": 53
-   },
-   "watchers": 0,
-   "fixes": 1,
-   "snap": {
-    "price": "20.99",
-    "title": "Baseball Cap Carrier Hard Shell Hat Travel Case Storage Box Organizer Black",
-    "category": "14062",
-    "photo": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ZdIAAeSwRWxqxfx2/$_12.PNG?set_id=880000500F"
-   }
-  },
   "cross-leather-bracelet-gold": {
    "itemId": "960036783926",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 23 times, 0 watcher(s) in 28 days)",
-   "age": 38,
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 21 times, 0 watcher(s) in 28 days)",
+   "age": 39,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Braided Leather Cross Bracelet",
-    "total": 1316,
-    "rank": 137
+    "total": 1332,
+    "rank": null,
+    "gap": {
+     "q": "Braided Leather Cross",
+     "lacks": [],
+     "of": 53
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 23
+    "impressions": 21
    },
    "watchers": 0,
    "fixes": 0,
@@ -955,18 +1164,23 @@
   "ocean-wave-projector-usb": {
    "itemId": "960036805175",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 4 of 28: visibility fix, title to the selling twin's search words (card 3b59e078): 'Ocean Wave LED Night Light Projector USB Remote Rotating Color Changing Lamp'",
-   "age": 38,
+   "words": "step 1 of 3, day 5 of 28: visibility fix, title to the selling twin's search words (card 3b59e078): 'Ocean Wave LED Night Light Projector USB Remote Rotating Color Changing Lamp'",
+   "age": 39,
    "rank": {
-    "date": "2026-11-10",
-    "q": "Ocean Wave Night Light",
-    "total": 1675,
-    "rank": null
+    "date": "2026-11-17",
+    "q": "Ocean Wave LED Night",
+    "total": 1095,
+    "rank": null,
+    "gap": {
+     "q": "Ocean Wave LED",
+     "lacks": [],
+     "of": 40
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 2,
-    "impressions": 58
+    "impressions": 55
    },
    "watchers": 0,
    "fixes": 1,
@@ -980,18 +1194,28 @@
   "fan-blade-puller-kit": {
    "itemId": "960036817228",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 2 views, shown 26 times, 0 watcher(s) in 28 days)",
-   "age": 38,
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 2 views, shown 24 times, 0 watcher(s) in 28 days)",
+   "age": 39,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Fan Blade Puller Range",
-    "total": 40,
-    "rank": 7
+    "total": 45,
+    "rank": 10,
+    "gap": {
+     "q": "Fan Blade Puller",
+     "lacks": [
+      [
+       "blower",
+       27
+      ]
+     ],
+     "of": 49
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 2,
-    "impressions": 26
+    "impressions": 24
    },
    "watchers": 0,
    "fixes": 0,
@@ -1005,18 +1229,28 @@
   "ac-service-port-caps-brass-pair": {
    "itemId": "960041332498",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 25 times, 0 watcher(s) in 28 days)",
-   "age": 37,
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 24 times, 0 watcher(s) in 28 days)",
+   "age": 38,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Brass AC Service Port",
-    "total": 385,
-    "rank": 18
+    "total": 369,
+    "rank": 24,
+    "gap": {
+     "q": "Brass AC Service",
+     "lacks": [
+      [
+       "valve",
+       27
+      ]
+     ],
+     "of": 39
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 25
+    "impressions": 24
    },
    "watchers": 0,
    "fixes": 0,
@@ -1030,18 +1264,18 @@
   "heated-steering-wheel-cover-12v-black": {
    "itemId": "960041344764",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: offer fix (no sale in its first 28 days; 6 views, shown 137 times, 0 watcher(s) in 28 days)",
-   "age": 37,
+   "words": "step 1 of 3: offer fix (no sale in its first 28 days; 6 views, shown 130 times, 0 watcher(s) in 28 days)",
+   "age": 38,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Heated Steering Wheel Cover",
-    "total": 2545,
+    "total": 2722,
     "rank": null
    },
    "last_sale": null,
    "last28": {
     "views": 6,
-    "impressions": 137
+    "impressions": 130
    },
    "watchers": 0,
    "fixes": 0,
@@ -1055,18 +1289,28 @@
   "christmas-table-runner-poinsettia-150cm": {
    "itemId": "960047053951",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 0 views, shown 13 times, 0 watcher(s) in 28 days)",
-   "age": 36,
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 0 views, shown 15 times, 0 watcher(s) in 28 days)",
+   "age": 37,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Christmas Table Runner Poinsettia",
-    "total": 1711,
-    "rank": null
+    "total": 1943,
+    "rank": null,
+    "gap": {
+     "q": "Christmas Table Runner",
+     "lacks": [
+      [
+       "inch",
+       36
+      ]
+     ],
+     "of": 58
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 0,
-    "impressions": 13
+    "impressions": 15
    },
    "watchers": 0,
    "fixes": 0,
@@ -1081,12 +1325,17 @@
    "itemId": "960047658881",
    "stage": "FIX DUE",
    "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 2 times, 0 watcher(s) in 28 days)",
-   "age": 36,
+   "age": 37,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "False Nail Tips XXL",
-    "total": 172,
-    "rank": 17
+    "total": 183,
+    "rank": 26,
+    "gap": {
+     "q": "False Nail Tips",
+     "lacks": [],
+     "of": 58
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1105,18 +1354,18 @@
   "meat-scraper-fat-trimmer-2pc": {
    "itemId": "960052237088",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: offer fix (no sale in its first 28 days; 5 views, shown 118 times, 0 watcher(s) in 28 days)",
-   "age": 35,
+   "words": "step 1 of 3: offer fix (no sale in its first 28 days; 5 views, shown 112 times, 0 watcher(s) in 28 days)",
+   "age": 36,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Handheld Meat Scraper Fat",
-    "total": 35,
-    "rank": 2
+    "total": 38,
+    "rank": 3
    },
    "last_sale": null,
    "last28": {
     "views": 5,
-    "impressions": 118
+    "impressions": 112
    },
    "watchers": 0,
    "fixes": 0,
@@ -1131,12 +1380,26 @@
    "itemId": "960052254421",
    "stage": "FIX DUE",
    "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 0 views, shown 9 times, 0 watcher(s) in 28 days)",
-   "age": 35,
+   "age": 36,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "O-Ring Assortment Sizes Seal",
-    "total": 2431,
-    "rank": null
+    "total": 2397,
+    "rank": null,
+    "gap": {
+     "q": "O-Ring Assortment Sizes",
+     "lacks": [
+      [
+       "ring",
+       34
+      ],
+      [
+       "rubber",
+       25
+      ]
+     ],
+     "of": 42
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1155,18 +1418,28 @@
   "drill-bit-size-gauge-29-hole": {
    "itemId": "960052287605",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 12 of 28: offer fix, detected by lifecycle.py --live: price '11.74' -> '11.76'",
-   "age": 35,
+   "words": "step 1 of 3, day 13 of 28: offer fix, detected by lifecycle.py --live: price '11.74' -> '11.76'",
+   "age": 36,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Hole Drill Bit Size",
-    "total": 3127,
-    "rank": null
+    "total": 3208,
+    "rank": null,
+    "gap": {
+     "q": "Hole Drill Bit",
+     "lacks": [
+      [
+       "saw",
+       42
+      ]
+     ],
+     "of": 59
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 0,
-    "impressions": 29
+    "impressions": 26
    },
    "watchers": 0,
    "fixes": 1,
@@ -1180,18 +1453,32 @@
   "iron-powder-rust-remover-100ml": {
    "itemId": "960057014092",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 38 times, 0 watcher(s) in 28 days)",
-   "age": 34,
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 37 times, 0 watcher(s) in 28 days)",
+   "age": 35,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Iron Powder Rust Remover",
-    "total": 412,
-    "rank": null
+    "total": 414,
+    "rank": null,
+    "gap": {
+     "q": "Iron Powder Rust",
+     "lacks": [
+      [
+       "stain",
+       31
+      ],
+      [
+       "out",
+       29
+      ]
+     ],
+     "of": 54
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 38
+    "impressions": 37
    },
    "watchers": 0,
    "fixes": 0,
@@ -1205,20 +1492,20 @@
   "circuit-tester-2in1-black": {
    "itemId": "960061297270",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: offer fix (no sale in its first 28 days; 15 views, shown 224 times, 0 watcher(s) in 28 days)",
-   "age": 33,
+   "words": "step 1 of 3: offer fix (no sale in its first 28 days; 13 views, shown 223 times, 1 watcher(s) in 28 days)",
+   "age": 34,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Automotive Circuit Tester Relay",
-    "total": 1826,
-    "rank": 125
+    "total": 1880,
+    "rank": 169
    },
    "last_sale": null,
    "last28": {
-    "views": 15,
-    "impressions": 224
+    "views": 13,
+    "impressions": 223
    },
-   "watchers": 0,
+   "watchers": 1,
    "fixes": 0,
    "snap": {
     "price": "41.3",
@@ -1230,18 +1517,18 @@
   "donkey-figurine-resin-black": {
    "itemId": "960063207679",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: offer fix (no sale in its first 28 days; 5 views, shown 140 times, 0 watcher(s) in 28 days)",
-   "age": 33,
+   "words": "step 1 of 3: offer fix (no sale in its first 28 days; 5 views, shown 141 times, 0 watcher(s) in 28 days)",
+   "age": 34,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Donkey Figurine Resin Statue",
-    "total": 264,
-    "rank": 2
+    "total": 256,
+    "rank": 10
    },
    "last_sale": null,
    "last28": {
     "views": 5,
-    "impressions": 140
+    "impressions": 141
    },
    "watchers": 0,
    "fixes": 0,
@@ -1255,18 +1542,28 @@
   "manicure-kit-19pc-black": {
    "itemId": "960066229923",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 4 views, shown 94 times, 0 watcher(s) in 28 days)",
-   "age": 32,
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 4 views, shown 83 times, 0 watcher(s) in 28 days)",
+   "age": 33,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Manicure Pedicure Stainless Steel",
-    "total": 54588,
-    "rank": null
+    "total": 54569,
+    "rank": null,
+    "gap": {
+     "q": "Manicure Pedicure Stainless",
+     "lacks": [
+      [
+       "tool",
+       24
+      ]
+     ],
+     "of": 47
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 4,
-    "impressions": 94
+    "impressions": 83
    },
    "watchers": 0,
    "fixes": 0,
@@ -1281,12 +1578,26 @@
    "itemId": "960066232518",
    "stage": "FIX DUE",
    "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 0 views, shown 14 times, 0 watcher(s) in 28 days)",
-   "age": 32,
+   "age": 33,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Electric Nail Clipper Grinder",
-    "total": 2619,
-    "rank": null
+    "total": 2605,
+    "rank": null,
+    "gap": {
+     "q": "Electric Nail Clipper",
+     "lacks": [
+      [
+       "led",
+       24
+      ],
+      [
+       "automatic",
+       23
+      ]
+     ],
+     "of": 41
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1305,18 +1616,28 @@
   "cat-bowl-tilted-steel-stand": {
    "itemId": "960080344477",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 6 views, shown 44 times, 0 watcher(s) in 28 days)",
-   "age": 29,
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 4 views, shown 43 times, 0 watcher(s) in 28 days)",
+   "age": 30,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Raised Cat Bowl Stainless",
-    "total": 2534,
-    "rank": null
+    "total": 2567,
+    "rank": null,
+    "gap": {
+     "q": "Raised Cat Bowl",
+     "lacks": [
+      [
+       "pet",
+       21
+      ]
+     ],
+     "of": 37
+    }
    },
    "last_sale": null,
    "last28": {
-    "views": 6,
-    "impressions": 44
+    "views": 4,
+    "impressions": 43
    },
    "watchers": 0,
    "fixes": 0,
@@ -1330,18 +1651,28 @@
   "laundry-clip-hanger-pink": {
    "itemId": "960081943930",
    "stage": "FIX DUE",
-   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 3 views, shown 42 times, 0 watcher(s) in 28 days)",
-   "age": 29,
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 3 views, shown 45 times, 0 watcher(s) in 28 days)",
+   "age": 30,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Folding Laundry Drying Rack",
-    "total": 6955,
-    "rank": 104
+    "total": 7009,
+    "rank": null,
+    "gap": {
+     "q": "Folding Laundry Drying",
+     "lacks": [
+      [
+       "clothes",
+       36
+      ]
+     ],
+     "of": 48
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 3,
-    "impressions": 42
+    "impressions": 45
    },
    "watchers": 0,
    "fixes": 0,
@@ -1355,18 +1686,18 @@
   "vintage-oval-watch-gold": {
    "itemId": "960087098697",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 12 of 28: offer fix, detected by lifecycle.py --live: first photo replaced",
-   "age": 27,
+   "words": "step 1 of 3, day 13 of 28: offer fix, detected by lifecycle.py --live: first photo replaced",
+   "age": 28,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Vintage Style Oval Dial",
-    "total": 108,
-    "rank": 3
+    "total": 121,
+    "rank": 6
    },
    "last_sale": null,
    "last28": {
-    "views": 121,
-    "impressions": 6750
+    "views": 120,
+    "impressions": 6720
    },
    "watchers": 7,
    "fixes": 1,
@@ -1379,19 +1710,29 @@
   },
   "tiger-eye-bracelet-double-row": {
    "itemId": "960087110107",
-   "stage": "TEST",
-   "words": "day 27 of 28",
-   "age": 27,
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 0 views, shown 2 times, 0 watcher(s) in 28 days)",
+   "age": 28,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Tiger's Eye Bead Bracelet",
-    "total": 25065,
-    "rank": null
+    "total": 25495,
+    "rank": null,
+    "gap": {
+     "q": "Tiger's Eye Bead",
+     "lacks": [
+      [
+       "natural",
+       28
+      ]
+     ],
+     "of": 56
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 0,
-    "impressions": 5
+    "impressions": 2
    },
    "watchers": 0,
    "fixes": 0,
@@ -1404,14 +1745,19 @@
   },
   "slipper-socks-fuzzy-red": {
    "itemId": "960087130010",
-   "stage": "TEST",
-   "words": "day 27 of 28",
-   "age": 27,
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 0 views, shown 32 times, 0 watcher(s) in 28 days)",
+   "age": 28,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Fuzzy Lined Slipper Socks",
-    "total": 1428,
-    "rank": null
+    "total": 1448,
+    "rank": null,
+    "gap": {
+     "q": "Fuzzy Lined Slipper",
+     "lacks": [],
+     "of": 58
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1429,19 +1775,24 @@
   },
   "rope-chain-3mm-gold-16in": {
    "itemId": "960087166772",
-   "stage": "TEST",
-   "words": "day 27 of 28",
-   "age": 27,
+   "stage": "FIX DUE",
+   "words": "step 1 of 3: visibility fix (no sale in its first 28 days; 1 views, shown 22 times, 0 watcher(s) in 28 days)",
+   "age": 28,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Rope Chain Necklace Inch",
-    "total": 98979,
-    "rank": null
+    "total": 98968,
+    "rank": null,
+    "gap": {
+     "q": "Rope Chain Necklace",
+     "lacks": [],
+     "of": 59
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 23
+    "impressions": 22
    },
    "watchers": 0,
    "fixes": 0,
@@ -1455,13 +1806,23 @@
   "quick-effect-car-coating-spray-120ml": {
    "itemId": "960091650234",
    "stage": "TEST",
-   "words": "day 26 of 28",
-   "age": 26,
+   "words": "day 27 of 28",
+   "age": 27,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Quick Effect Car Coating",
-    "total": 1098,
-    "rank": null
+    "total": 1131,
+    "rank": null,
+    "gap": {
+     "q": "Quick Effect Car",
+     "lacks": [
+      [
+       "agent",
+       35
+      ]
+     ],
+     "of": 42
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1480,18 +1841,18 @@
   "epb-release-tool-battery-clips": {
    "itemId": "960091661971",
    "stage": "TEST",
-   "words": "day 26 of 28",
-   "age": 26,
+   "words": "day 27 of 28",
+   "age": 27,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "EPB Release Tool Electronic",
-    "total": 452,
-    "rank": 29
+    "total": 531,
+    "rank": 40
    },
    "last_sale": null,
    "last28": {
-    "views": 9,
-    "impressions": 199
+    "views": 10,
+    "impressions": 201
    },
    "watchers": 0,
    "fixes": 0,
@@ -1505,18 +1866,18 @@
   "grease-fitting-cleaner-tool-m10": {
    "itemId": "960091701745",
    "stage": "TEST",
-   "words": "day 26 of 28",
-   "age": 26,
+   "words": "day 27 of 28",
+   "age": 27,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Grease Fitting Cleaner Tool",
-    "total": 954,
+    "total": 1045,
     "rank": null
    },
    "last_sale": null,
    "last28": {
     "views": 6,
-    "impressions": 138
+    "impressions": 140
    },
    "watchers": 0,
    "fixes": 0,
@@ -1530,13 +1891,18 @@
   "mens-cross-leather-bracelet-gold": {
    "itemId": "960091795702",
    "stage": "TEST",
-   "words": "day 26 of 28",
-   "age": 26,
+   "words": "day 27 of 28",
+   "age": 27,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Cross Braided Leather Bracelet",
-    "total": 1285,
-    "rank": 143
+    "total": 1301,
+    "rank": null,
+    "gap": {
+     "q": "Cross Braided Leather",
+     "lacks": [],
+     "of": 55
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1555,13 +1921,27 @@
   "heatless-curling-headband-gray": {
    "itemId": "960104779022",
    "stage": "TEST",
-   "words": "day 23 of 28",
-   "age": 23,
+   "words": "day 24 of 28",
+   "age": 24,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Heatless Curling Headband Overnight",
-    "total": 386,
-    "rank": 13
+    "total": 406,
+    "rank": 33,
+    "gap": {
+     "q": "Heatless Curling Headband",
+     "lacks": [
+      [
+       "no",
+       29
+      ],
+      [
+       "rod",
+       28
+      ]
+     ],
+     "of": 54
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1580,13 +1960,23 @@
   "heating-pad-60x30-9-level-us-plug": {
    "itemId": "960109459034",
    "stage": "TEST",
-   "words": "day 22 of 28",
-   "age": 22,
+   "words": "day 23 of 28",
+   "age": 23,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Electric Heating Pad Heat",
-    "total": 34889,
-    "rank": null
+    "total": 36762,
+    "rank": null,
+    "gap": {
+     "q": "Electric Heating Pad",
+     "lacks": [
+      [
+       "back",
+       31
+      ]
+     ],
+     "of": 54
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1605,18 +1995,23 @@
   "brass-gentleman-dog-figurine": {
    "itemId": "960117961496",
    "stage": "TEST",
-   "words": "day 20 of 28",
-   "age": 20,
+   "words": "day 21 of 28",
+   "age": 21,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Brass Gentleman Dog Figurine",
-    "total": 17,
-    "rank": 5
+    "total": 16,
+    "rank": 7,
+    "gap": {
+     "q": "Brass Gentleman Dog",
+     "lacks": [],
+     "of": 42
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 24
+    "impressions": 25
    },
    "watchers": 0,
    "fixes": 0,
@@ -1630,18 +2025,23 @@
   "angel-wing-figurine-white": {
    "itemId": "960117963195",
    "stage": "TEST",
-   "words": "day 20 of 28",
-   "age": 20,
+   "words": "day 21 of 28",
+   "age": 21,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Angel Wing Figurine Resin",
-    "total": 1040,
-    "rank": 19
+    "total": 1048,
+    "rank": 34,
+    "gap": {
+     "q": "Angel Wing Figurine",
+     "lacks": [],
+     "of": 48
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 28
+    "impressions": 29
    },
    "watchers": 0,
    "fixes": 0,
@@ -1655,13 +2055,27 @@
   "led-rose-couple-dome": {
    "itemId": "960118070398",
    "stage": "FIXING",
-   "words": "step 1 of 3, day 12 of 28: offer fix, detected by lifecycle.py --live: first photo replaced",
-   "age": 20,
+   "words": "step 1 of 3, day 13 of 28: offer fix, detected by lifecycle.py --live: first photo replaced",
+   "age": 21,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "LED Galaxy Rose Glass",
-    "total": 294,
-    "rank": null
+    "total": 310,
+    "rank": null,
+    "gap": {
+     "q": "LED Galaxy Rose",
+     "lacks": [
+      [
+       "flower",
+       31
+      ],
+      [
+       "light",
+       27
+      ]
+     ],
+     "of": 42
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1680,13 +2094,31 @@
   "copper-magnet-bracelet-hammered": {
    "itemId": "960122054863",
    "stage": "TEST",
-   "words": "day 19 of 28",
-   "age": 19,
+   "words": "day 20 of 28",
+   "age": 20,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Copper Magnetic Cuff Bracelet",
-    "total": 3987,
-    "rank": null
+    "total": 4040,
+    "rank": null,
+    "gap": {
+     "q": "Copper Magnetic Cuff",
+     "lacks": [
+      [
+       "pure",
+       42
+      ],
+      [
+       "arthritis",
+       32
+      ],
+      [
+       "therapy",
+       28
+      ]
+     ],
+     "of": 53
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1704,19 +2136,24 @@
   },
   "leather-cord-cross-necklace-brown": {
    "itemId": "960125985599",
-   "stage": "TEST",
-   "words": "day 18 of 28",
-   "age": 18,
+   "stage": "KEEP",
+   "words": "sold 2026-11-16, within 56 days",
+   "age": 19,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Retro Cross Pendant Necklace",
-    "total": 9832,
-    "rank": 32
+    "total": 9868,
+    "rank": 2,
+    "gap": {
+     "q": "Retro Cross Pendant",
+     "lacks": [],
+     "of": 57
+    }
    },
-   "last_sale": null,
+   "last_sale": "2026-11-16",
    "last28": {
-    "views": 6,
-    "impressions": 51
+    "views": 7,
+    "impressions": 53
    },
    "watchers": 0,
    "fixes": 0,
@@ -1730,20 +2167,20 @@
   "gold-oval-dainty-watch-roman": {
    "itemId": "960125990065",
    "stage": "TEST",
-   "words": "day 18 of 28",
-   "age": 18,
+   "words": "day 19 of 28",
+   "age": 19,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Oval Dainty Wrist Watch",
-    "total": 163,
-    "rank": 6
+    "total": 160,
+    "rank": 9
    },
    "last_sale": null,
    "last28": {
-    "views": 24,
-    "impressions": 375
+    "views": 27,
+    "impressions": 393
    },
-   "watchers": 1,
+   "watchers": 2,
    "fixes": 0,
    "snap": {
     "price": "24.49",
@@ -1755,18 +2192,23 @@
   "milanese-loop-band-ultra-49mm-black": {
    "itemId": "960125991774",
    "stage": "TEST",
-   "words": "day 18 of 28",
-   "age": 18,
+   "words": "day 19 of 28",
+   "age": 19,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Milanese Loop Mesh Band",
-    "total": 1197,
-    "rank": 181
+    "total": 1225,
+    "rank": 200,
+    "gap": {
+     "q": "Milanese Loop Mesh",
+     "lacks": [],
+     "of": 56
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 84
+    "impressions": 83
    },
    "watchers": 0,
    "fixes": 0,
@@ -1780,13 +2222,18 @@
   "brass-squirrel-figurine": {
    "itemId": "960128247430",
    "stage": "TEST",
-   "words": "day 17 of 28",
-   "age": 17,
+   "words": "day 18 of 28",
+   "age": 18,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Brass Squirrel Figurine Miniature",
-    "total": 123,
-    "rank": 6
+    "total": 119,
+    "rank": 8,
+    "gap": {
+     "q": "Brass Squirrel Figurine",
+     "lacks": [],
+     "of": 47
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1805,18 +2252,23 @@
   "grip-strength-trainer-counter-red": {
    "itemId": "960128254996",
    "stage": "TEST",
-   "words": "day 17 of 28",
-   "age": 17,
+   "words": "day 18 of 28",
+   "age": 18,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Hand Grip Strength Trainer",
-    "total": 6802,
-    "rank": null
+    "total": 6815,
+    "rank": null,
+    "gap": {
+     "q": "Hand Grip Strength",
+     "lacks": [],
+     "of": 31
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 0,
-    "impressions": 16
+    "impressions": 18
    },
    "watchers": 0,
    "fixes": 0,
@@ -1830,18 +2282,36 @@
   "blue-zirconia-halo-jewelry-set-3pc": {
    "itemId": "960132667856",
    "stage": "TEST",
-   "words": "day 16 of 28",
-   "age": 16,
+   "words": "day 17 of 28",
+   "age": 17,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Zirconia Halo Jewelry Necklace",
-    "total": 13482,
-    "rank": null
+    "total": 13365,
+    "rank": null,
+    "gap": {
+     "q": "Zirconia Halo Jewelry",
+     "lacks": [
+      [
+       "cubic",
+       37
+      ],
+      [
+       "women",
+       34
+      ],
+      [
+       "wedding",
+       26
+      ]
+     ],
+     "of": 51
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 5
+    "impressions": 6
    },
    "watchers": 0,
    "fixes": 0,
@@ -1855,18 +2325,23 @@
   "car-cup-holder-door-clip-black": {
    "itemId": "960136263732",
    "stage": "TEST",
-   "words": "day 15 of 28",
-   "age": 15,
+   "words": "day 16 of 28",
+   "age": 16,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Universal Car Truck Door",
-    "total": 17505,
-    "rank": 165
+    "total": 17473,
+    "rank": null,
+    "gap": {
+     "q": "Universal Car Truck",
+     "lacks": [],
+     "of": 52
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 1,
-    "impressions": 18
+    "impressions": 20
    },
    "watchers": 0,
    "fixes": 0,
@@ -1880,13 +2355,27 @@
   "magnetic-cuff-bracelet-6-magnets-copper": {
    "itemId": "960140161345",
    "stage": "TEST",
-   "words": "day 14 of 28",
-   "age": 14,
+   "words": "day 15 of 28",
+   "age": 15,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Magnetic Cuff Bracelet Women",
-    "total": 3138,
-    "rank": 74
+    "total": 3152,
+    "rank": null,
+    "gap": {
+     "q": "Magnetic Cuff Bracelet",
+     "lacks": [
+      [
+       "copper",
+       50
+      ],
+      [
+       "pure",
+       36
+      ]
+     ],
+     "of": 55
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1905,13 +2394,23 @@
   "venturi-fertilizer-injector-2in": {
    "itemId": "960148387388",
    "stage": "TEST",
-   "words": "day 12 of 28",
-   "age": 12,
+   "words": "day 13 of 28",
+   "age": 13,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Venturi Fertilizer Injector Mixer",
-    "total": 183,
-    "rank": 13
+    "total": 201,
+    "rank": 29,
+    "gap": {
+     "q": "Venturi Fertilizer Injector",
+     "lacks": [
+      [
+       "inch",
+       21
+      ]
+     ],
+     "of": 38
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1930,18 +2429,28 @@
   "usb-christmas-tree-projector": {
    "itemId": "960148410338",
    "stage": "TEST",
-   "words": "day 12 of 28",
-   "age": 12,
+   "words": "day 13 of 28",
+   "age": 13,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "USB Christmas Tree Projector",
-    "total": 295,
-    "rank": 76
+    "total": 366,
+    "rank": 181,
+    "gap": {
+     "q": "USB Christmas Tree",
+     "lacks": [
+      [
+       "led",
+       19
+      ]
+     ],
+     "of": 34
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 3,
-    "impressions": 53
+    "impressions": 55
    },
    "watchers": 0,
    "fixes": 0,
@@ -1955,13 +2464,18 @@
   "vegetable-peeler-2in1": {
    "itemId": "960161271669",
    "stage": "TEST",
-   "words": "day 9 of 28",
-   "age": 9,
+   "words": "day 10 of 28",
+   "age": 10,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "in- Multifunctional Vegetable Peeler",
-    "total": 4260,
-    "rank": null
+    "total": 4199,
+    "rank": null,
+    "gap": {
+     "q": "in- Multifunctional Vegetable",
+     "lacks": [],
+     "of": 42
+    }
    },
    "last_sale": null,
    "last28": {
@@ -1980,18 +2494,36 @@
   "uv-blacklight-lamp-torch": {
    "itemId": "960161273881",
    "stage": "TEST",
-   "words": "day 9 of 28",
-   "age": 9,
+   "words": "day 10 of 28",
+   "age": 10,
    "rank": {
-    "date": "2026-11-10",
+    "date": "2026-11-17",
     "q": "Handheld UV Blacklight Lamp",
-    "total": 1082,
-    "rank": null
+    "total": 1076,
+    "rank": null,
+    "gap": {
+     "q": "Handheld UV Blacklight",
+     "lacks": [
+      [
+       "flashlight",
+       45
+      ],
+      [
+       "light",
+       43
+      ],
+      [
+       "nm",
+       42
+      ]
+     ],
+     "of": 47
+    }
    },
    "last_sale": null,
    "last28": {
     "views": 0,
-    "impressions": 8
+    "impressions": 10
    },
    "watchers": 0,
    "fixes": 0,
@@ -2005,8 +2537,8 @@
   "daughter-love-knot-necklace-black-card": {
    "itemId": "960165860072",
    "stage": "TEST",
-   "words": "day 8 of 28",
-   "age": 8,
+   "words": "day 9 of 28",
+   "age": 9,
    "rank": {
     "date": "2026-11-12",
     "q": "My Daughter Necklace Dad",
@@ -2020,8 +2552,8 @@
    },
    "last_sale": null,
    "last28": {
-    "views": 757,
-    "impressions": 61
+    "views": 664,
+    "impressions": 70
    },
    "watchers": 0,
    "fixes": 0,
@@ -2035,8 +2567,8 @@
   "silver-jubilee-watch-bracelet-20mm": {
    "itemId": "960169820321",
    "stage": "TEST",
-   "words": "day 7 of 28",
-   "age": 7,
+   "words": "day 8 of 28",
+   "age": 8,
    "rank": {
     "date": "2026-11-12",
     "q": "Stainless Steel Jubilee Watch",
@@ -2064,9 +2596,9 @@
   },
   "funny-face-balaclava-3pack": {
    "itemId": "960176041695",
-   "stage": "TEST",
-   "words": "day 6 of 28",
-   "age": 6,
+   "stage": "KEEP",
+   "words": "sold 2026-11-17, within 56 days",
+   "age": 7,
    "rank": {
     "date": "2026-11-13",
     "q": "Funny Old Man Ski",
@@ -2078,9 +2610,9 @@
      "of": 30
     }
    },
-   "last_sale": null,
+   "last_sale": "2026-11-17",
    "last28": {
-    "views": 5,
+    "views": 8,
     "impressions": 44
    },
    "watchers": 0,
@@ -2095,8 +2627,8 @@
   "christmas-projector-night-light-usb-white": {
    "itemId": "960183833923",
    "stage": "TEST",
-   "words": "day 4 of 28",
-   "age": 4,
+   "words": "day 5 of 28",
+   "age": 5,
    "rank": {
     "date": "2026-11-15",
     "q": "Christmas Projection Night Light",
@@ -2116,7 +2648,7 @@
    "last_sale": null,
    "last28": {
     "views": 0,
-    "impressions": 10
+    "impressions": 11
    },
    "watchers": 0,
    "fixes": 0,
