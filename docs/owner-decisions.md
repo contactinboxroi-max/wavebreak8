@@ -4129,3 +4129,23 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
 - **To undo:** in Cloudflare, Workers and Pages, wavebreak8, Deployments, roll back to 8ce323e2; or delete the
   two PayPal settings and deploy again, which brings the old red button back by itself.
 
+## 2026-11-17, about 10:45 UTC: "create your own pack" is the owner's idea, on HOLD; two page fixes drafted, no yes yet
+
+- **The owner's idea:** "Maybe we can add a custom 'create your own pack'? (Instead of the 5 pack or as an extra
+  option) where you can choose how many masks and which, and we will add more masks from the supplier /
+  suppliers?" Claude answered: possible now that the page's function sets the price; suggested as an extra
+  tile after the test payment, first with the five current faces, new faces later. The owner then said
+  **"Hold it for now, actually."** Nothing was built. Do not raise it again unless the owner does.
+- **Claude's reading, not the owner's words:** the hold is on the custom pack. The two drafts below were not
+  answered either way, so they stay drafts and nothing goes live without a yes.
+- **Draft 1, the swipe hint** (owner: "Add something so that whoever views it knows it's scrollable"): a
+  "1 / 4" label with an arrow on the top pictures and four dots under them that follow the swipe.
+- **Draft 2, no jump** (owner: "It's annoying that whenever I switch form 5 pack to 3 or 1 it's moving"): the 5
+  pack's faces in one row, One Mask's face list beside its line, one fixed height for all three packs. Cost:
+  the 3 pack's buttons sit about 13 points lower; the 5 pack's faces are about 69 points wide, not 100.
+- **Where the drafts are:** `brand/drafts/old-man-winter/page-fixes/` (two small scripts that apply each change
+  to a copy of the page, the one row picture `pack5row.jpg`, and the two pictures shown to the owner). The live
+  page is untouched: deployment 56a67942.
+- **From the owner's own screenshots, about 10:27 UTC, Israel:** PayPal drew three buttons there too, in Hebrew,
+  one of them a card button. It is not the test payment, which is still owed.
+
