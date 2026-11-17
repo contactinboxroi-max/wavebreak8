@@ -1,0 +1,267 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#White",
+      "offer_sale_price": "2.35",
+      "sku_id": "12000061030301453",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "50",
+         "wholesale_price": "2.16",
+         "discount": 0.45
+        },
+        {
+         "min_quantity": "10",
+         "wholesale_price": "2.25",
+         "discount": 0.43
+        },
+        {
+         "min_quantity": "6",
+         "wholesale_price": "2.30",
+         "discount": 0.41
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.96",
+      "offer_bulk_sale_price": "2.35",
+      "sku_available_stock": 31,
+      "id": "14:10#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S3a484e671653465baccbff4437c197017.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#black",
+      "offer_sale_price": "2.35",
+      "sku_id": "12000061030301452",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "50",
+         "wholesale_price": "2.16",
+         "discount": 0.45
+        },
+        {
+         "min_quantity": "10",
+         "wholesale_price": "2.25",
+         "discount": 0.43
+        },
+        {
+         "min_quantity": "6",
+         "wholesale_price": "2.30",
+         "discount": 0.41
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.96",
+      "offer_bulk_sale_price": "2.35",
+      "sku_available_stock": 29,
+      "id": "14:175#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Se60c1c88f766454898be7fcb7b578b5d1.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Brown",
+      "offer_sale_price": "2.35",
+      "sku_id": "12000061030301454",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "50",
+         "wholesale_price": "2.16",
+         "discount": 0.45
+        },
+        {
+         "min_quantity": "10",
+         "wholesale_price": "2.25",
+         "discount": 0.43
+        },
+        {
+         "min_quantity": "6",
+         "wholesale_price": "2.30",
+         "discount": 0.41
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.96",
+      "offer_bulk_sale_price": "2.35",
+      "sku_available_stock": 32,
+      "id": "14:173#Brown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S518f3d4554d54a9291340da8fd3625e3F.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Brown",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9bed6a2a42194fa88dc5db6270bf872f3.jpg;https://ae01.alicdn.com/kf/S90cd8a333fb94330b69b095e402f176d6.jpg;https://ae01.alicdn.com/kf/Sa105ee02ebbe4cec92a17fd5c46e8536o.jpg;https://ae01.alicdn.com/kf/Sd532277ddb984dd0b09bcfcc9648bd74E.jpg;https://ae01.alicdn.com/kf/S983beb25fa784d34b34c11644917045aU.jpg;https://ae01.alicdn.com/kf/S61551eb332cc4256a98fda090fd418d3z.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 7,
+    "package_length": 18,
+    "gross_weight": "0.072",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013413022770,
+    "sub_product_id": "{\"US\":3256813226708018}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7b293a32c67467689cc591b7d7ba0ebz.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8fbaa0ee6f10435b8bafcd0aadf2ab68x.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se60c1c88f766454898be7fcb7b578b5d1.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1a26389e5a4e45ea8f39135cdcf8d76ad.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saec9e29c13fd4f1a987caef3aca55ff6e.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3a484e671653465baccbff4437c197017.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6e97177ba30d4fe294017d0d852ad0982.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1988346f0e0c4ace8c812d420412cd28V.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6f5cf78ccce64746a3b865bc736e1382s.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S938833e469a243fe80e140239299f45aM.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}}]}",
+    "subject": "4 Compartment Remote Control Organizer Creative Desktop Storage Rack Plastic Holder Multi Purpose Desk Organizer",
+    "evaluation_count": "0",
+    "sales_count": "6",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003887,
+    "product_id": 3256813226708018,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7b293a32c67467689cc591b7d7ba0ebz.jpg\" slate-data-type=\"image\" /> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8fbaa0ee6f10435b8bafcd0aadf2ab68x.jpg\" slate-data-type=\"image\" /> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se60c1c88f766454898be7fcb7b578b5d1.jpg\" slate-data-type=\"image\" /> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1a26389e5a4e45ea8f39135cdcf8d76ad.jpg\" slate-data-type=\"image\" /> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saec9e29c13fd4f1a987caef3aca55ff6e.jpg\" slate-data-type=\"image\" /> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3a484e671653465baccbff4437c197017.jpg\" slate-data-type=\"image\" /> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6e97177ba30d4fe294017d0d852ad0982.jpg\" slate-data-type=\"image\" /> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1988346f0e0c4ace8c812d420412cd28V.jpg\" slate-data-type=\"image\" /> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6f5cf78ccce64746a3b865bc736e1382s.jpg\" slate-data-type=\"image\" /> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S938833e469a243fe80e140239299f45aM.jpg\" slate-data-type=\"image\" /> <p><br /></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400093608,
+      "attr_value_id": 23399554847,
+      "attr_name": "Is stain resistant",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 124,
+      "attr_name": "Frame Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100007864,
+      "attr_name": "Use",
+      "attr_value": "Sundries"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 275067263,
+      "attr_value_id": 23399554847,
+      "attr_name": "Assembly Required",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 200009217,
+      "attr_name": "Installation Type",
+      "attr_value": "Floor Type"
+     },
+     {
+      "attr_name_id": 220,
+      "attr_value_id": 200012914,
+      "attr_name": "Classification",
+      "attr_value": "Non-folding Rack"
+     },
+     {
+      "attr_name_id": 200001619,
+      "attr_value_id": 352026,
+      "attr_name": "Applicable Space",
+      "attr_value": "Living room"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014112,
+      "attr_name": "Type",
+      "attr_value": "Storage Holders & Racks"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105873526,
+    "store_name": "Pickavie Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517948964482423112",
+  "_trace_id_": "2151fd2c17948964482416710e0e1a"
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#White",
+      "offer_sale_price": "3.15",
+      "sku_id": "12000059582353691",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.43",
+      "offer_bulk_sale_price": "3.15",
+      "sku_available_stock": 24,
+      "id": "14:10#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb6dd515a88054736a65f5003cce2dc5fb.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#black",
+      "offer_sale_price": "2.92",
+      "sku_id": "12000059582353690",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.97",
+      "offer_bulk_sale_price": "2.92",
+      "sku_available_stock": 19,
+      "id": "14:175#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S90a53358a5874c7b94b11f12ceb60b21r.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9afd9a3cf9f14bf190014dbb0efce7deS.jpg",
+       "ali_member_id": 6004601097,
+       "media_id": 5000583072481,
+       "media_url": "https://video.aliexpress-media.com/play/5000583072481.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S0424421c2ef5409c8188c8dfd9e0e52eC.jpg;https://ae01.alicdn.com/kf/S11e1cd751a1c491db8c115bba5541380e.jpg;https://ae01.alicdn.com/kf/Sf119bdc075df406f9e9b4071461bdf99n.jpg;https://ae01.alicdn.com/kf/Sc0113f7cc2bb47ecac7fc2ff05d310a7E.jpg;https://ae01.alicdn.com/kf/Safeb779424c2433885c0846dc50737d6H.jpg;https://ae01.alicdn.com/kf/Se5d0d4060cbf4655bc6de546f3cde927R.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 9,
+    "package_length": 22,
+    "gross_weight": "0.070",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012872881860,
+    "sub_product_id": "{\"US\":3256812686567108}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb4ae285f138f4b0499be2224a8dbb794u.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S218824b4da0744ac9fd0bcc0b9b7fc1ey.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S90a53358a5874c7b94b11f12ceb60b21r.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5ad990ef2b3e4b4e96e7025fd65430eeI.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S12b3c1451e5d434d9ab351f6e4fed298c.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb6dd515a88054736a65f5003cce2dc5fb.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27132a27a6ad461594da426e3e61621aM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S467d914b8ba14f369971bfae82076383J.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S81b658c7bf78472086cf396ed1708650s.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S33dcb25499ab44c1833939022c208422c.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "4 Compartment Remote Control Organizer Creative Desktop Storage Rack Plastic Holder Multi Purpose Desk Organizer",
+    "evaluation_count": "2",
+    "sales_count": "15",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003887,
+    "product_id": 3256812686567108,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><div><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb4ae285f138f4b0499be2224a8dbb794u.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S218824b4da0744ac9fd0bcc0b9b7fc1ey.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S90a53358a5874c7b94b11f12ceb60b21r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5ad990ef2b3e4b4e96e7025fd65430eeI.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S12b3c1451e5d434d9ab351f6e4fed298c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb6dd515a88054736a65f5003cce2dc5fb.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27132a27a6ad461594da426e3e61621aM.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S467d914b8ba14f369971bfae82076383J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S81b658c7bf78472086cf396ed1708650s.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S33dcb25499ab44c1833939022c208422c.jpg\" slate-data-type=\"image\"/></div></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400093608,
+      "attr_value_id": 24097551176,
+      "attr_name": "Is stain resistant",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 23399620951,
+      "attr_name": "Feature",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 124,
+      "attr_name": "Frame Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100007864,
+      "attr_name": "Use",
+      "attr_value": "Sundries"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 1203,
+      "attr_value_id": 365789,
+      "attr_name": "Plastic Type",
+      "attr_value": "PP"
+     },
+     {
+      "attr_name_id": 275067263,
+      "attr_value_id": 23399554847,
+      "attr_name": "Assembly Required",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 200009217,
+      "attr_name": "Installation Type",
+      "attr_value": "Floor Type"
+     },
+     {
+      "attr_name_id": 220,
+      "attr_value_id": 200012914,
+      "attr_name": "Classification",
+      "attr_value": "Non-folding Rack"
+     },
+     {
+      "attr_name_id": 19253,
+      "attr_value_id": 352684,
+      "attr_name": "No. of Tiers",
+      "attr_value": "SINGLE"
+     },
+     {
+      "attr_name_id": 200001619,
+      "attr_value_id": 352026,
+      "attr_name": "Applicable Space",
+      "attr_value": "Living room"
+     },
+     {
+      "attr_name_id": 5,
+      "attr_value_id": 200004167,
+      "attr_name": "Size",
+      "attr_value": "L"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014112,
+      "attr_name": "Type",
+      "attr_value": "Storage Holders & Racks"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105340566,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105343514 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17948964641466801",
+  "_trace_id_": "214114e317948964641455344e0e65"
+ }
+}

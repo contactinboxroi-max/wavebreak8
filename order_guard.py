@@ -345,16 +345,18 @@ def note(order_id, thing, send, confirm=False):
     else:
         body = note_text(o, thing)
     fields = {"to": o["buyer"], "item": o["items"][0], "body": hashlib.sha256(body.encode()).hexdigest()[:12]}
+    # The confirmed note has its own dial (ORDER_CONFIRM, auto since 2026-11-17); a reply stays MESSAGE, ask.
+    kind = "ORDER_CONFIRM" if confirm else "MESSAGE"
     print(f"To {o['buyer']}, eBay {order_id}, item {o['items'][0]}, subject \"{NOTE_SUBJECT}\":\n  {body}")
     import tickets
     if not send:
         try:
-            c = tickets.propose("MESSAGE", order_id, fields, f"Message buyer {o['buyer']} on eBay {order_id}: {body}")
+            c = tickets.propose(kind, order_id, fields, f"Message buyer {o['buyer']} on eBay {order_id}: {body}")
             print(f"Card {c['id']} waits for the owner's yes: python tickets.py approve {c['id']} --quote \"...\"")
         except tickets.TicketError as e:
             print(e)
         return 0
-    ok, why, card = tickets.allowed("MESSAGE", order_id, **fields)
+    ok, why, card = tickets.allowed(kind, order_id, **fields)
     if not ok:
         sys.exit(f"Not sent: {why}")
     xml = A.trading("AddMemberMessageAAQToPartner", L.mint_access_token(),
@@ -376,9 +378,37 @@ def noted():
     read, so the flag says too much rather than too little."""
     try:
         import tickets
-        return {c["key"] for c in tickets.cards() if c["kind"] == "MESSAGE"}
+        return {c["key"] for c in tickets.cards() if c["kind"] == "MESSAGE" and not _is_confirm(c)}
     except Exception:
         return set()
+
+
+def _is_confirm(c):
+    # The first two confirmed notes (2026-11-17) went out as MESSAGE cards, before the dial existed.
+    return c["kind"] == "ORDER_CONFIRM" or "confirmed and being prepared" in str(c.get("summary"))
+
+
+def confirmed():
+    """eBay orders whose order-confirmed note already has a card, in any state."""
+    try:
+        import tickets
+        return {c["key"] for c in tickets.cards() if _is_confirm(c)}
+    except Exception:
+        return set()
+
+
+def auto_confirm(o, parcels):
+    """Send the order-confirmed note once the owner has PAID the supplier order (owner, 2026-11-17:
+    'from now on, for each order that I pay for, send the confirmation message'). Paid is read off
+    AliExpress: an unpaid order answers 'no tracking data' (code 1001), a paid one answers with its
+    first step, 'Package in preparation'. Never twice, never after tracking is on eBay."""
+    if (o["tracking"] or o["shipped"] or not parcels or any("none" in p or "error" in p for p in parcels)
+            or o["id"] in confirmed()):
+        return None
+    try:
+        return f"order-confirmed note: {'sent' if note(o['id'], 'order', True, confirm=True) == 0 else 'NOT sent'}"
+    except SystemExit as e:
+        return f"order-confirmed note NOT sent: {e}"
 
 
 def check(auto=False):
@@ -425,6 +455,10 @@ def check(auto=False):
     for o, parcels, state, needs, text in rows:
         mark = "  <-- ACTION" if needs else ("  <-- COULD NOT CHECK" if needs is None else "")
         print(f"  {o['id']}  {o['buyer']}  {state}{mark}\n      {text}")
+        if auto:
+            said = auto_confirm(o, parcels)
+            if said:
+                print(f"      {said}")
         if auto and state in ("TRACKING READY", "TRACKING NOT ON EBAY"):
             ok, note = auto_upload(o, parcels)
             print(f"      {note}")

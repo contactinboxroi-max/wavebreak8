@@ -4010,3 +4010,24 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
   test (2026-11-02 to 2026-11-15) is not lost by the skip itself, but arm A's change was due 2026-11-16, so a
   reopened test would need new dates.
 
+
+## 2026-11-17, about 06:00 to 07:00 UTC: the 3 pack moves to One Cart; an order-confirmed note for every paid order (owner, in chat)
+
+- **Supplier switch (owner: "Yes switch"):** the mask 3 pack (960176041695) now buys from One Cart Market Store
+  (AliExpress 3256813186222034, options A, B, C). The first real cart at Nice Attire Store was $22.98 for a $39.99
+  sale, because its $4.63 shipping was charged on each of the three masks; One Cart's cart was $10.61 (owner's
+  screenshot). The owner was told before the yes: delivery quote 8 to 13 days against 6 to 12, a thinner seller
+  record, and photos that show a dark eye opening on the grin and the moustache.
+- **Not changed:** the listing, its price, its photos, and its recorded cost ($13.71 before tax, $15.56 landed),
+  which waits for the owner's yes (calendar `3pack-landed-cost-shipping-x3-2026-11`).
+- **Order-confirmed note (owner: "yes 1 and 2", then "from now on, for each order that I pay for, send the
+  confirmation message"):** new charter dial ORDER_CONFIRM, auto, at most 8 a day. The daily order check
+  (`order_guard.py --auto`) sends the fixed words once AliExpress shows the supplier order paid, once an order,
+  never after tracking is on eBay. Any other message to a buyer is still MESSAGE, ask. The words:
+  "Hi, thank you for your order. Your order is confirmed and being prepared for shipping. We will add the
+  tracking number to your eBay order as soon as it ships. eBay shows it arriving by <eBay's latest date>. If you
+  have any questions, message us here."
+- **Claude's picks, not the owner's words:** the cap of 8 a day, "order" as the item word in the automatic note,
+  and reading "paid" off AliExpress's tracking reply.
+- **To undo:** set ORDER_CONFIRM to ask in `product data/autonomy/charter.json`; `python backups.py undo` does
+  not cover this switch (three options on one part), so put back the `replaced` entries in the product file.
