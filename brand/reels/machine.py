@@ -150,6 +150,10 @@ SCENES = {
                           shows="the moustache mask on a motorcycle at a red light; a driver turns to stare"),
         "party": dict(src=OWN / "shot3_kling40_t1.mp4", a=0, b=4.0, made=AI_OWN,
                       shows="he walks into a party in the moustache mask with a tray of drinks; the room cracks up"),
+        # The party shot again, at its true speed and with its own sound: the room laughing, which the first film
+        # carried (film.py shot3=...+1.6). The owner on a cut without it, 2026-11-17: "just the group laugh missing".
+        "party-laugh": dict(src=OWN / "shot3_kling40_t1.mp4", a=0, b=4.0, smooth=True, sound=True, made=AI_OWN,
+                            shows="he walks into a party in the moustache mask with a tray of drinks; the room cracks up, heard"),
         "mask-off": dict(src=OWN / "shot4_kling40_t3.mp4", a=0, b=5.0, made=AI_OWN,
                          shows="he pulls the hat and the moustache mask off: the same moustache underneath"),
         # The last shot of the approved film (take 2 of shot 5, the one the owner chose): the mask and hat in his hand
@@ -748,7 +752,7 @@ _IDEAS = {
     # the approved file itself (brand_post.PREBUILT), not a recipe.
     "first": ("long: the first film cut to 13 s; three double takes, the mask comes off, the smile",
               "Count the double takes.",
-              lambda: [P("lift-stare", 5, 0), P("red-light", 5, 0.8), P("party", 7, 0.2), P("mask-off", 7, 0.2, punch=5),
+              lambda: [P("lift-stare", 5, 0), P("red-light", 5, 0.8), P("party-laugh", 7, 0.2), P("mask-off", 7, 0.2, punch=5),
                        P("smile", 6, 0.0)], (4, 3),
               ["Wear it.\nCount the double takes.", "POV: you wore the ski mask\neverywhere", None]),
 }
@@ -758,7 +762,7 @@ for _k, (_idea, _cap, _parts, _hit, _lines) in _IDEAS.items():
                                 for _i, _l in enumerate(_lines) if _l]
 for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
     if _f["name"].startswith("first-"):
-        _f.update(track="spring-drop", pops=False, whoosh=False)
+        _f.update(track="spring-drop", pops=False, whoosh=False, nat=-17)      # nat: the room's laughter, loud enough to hear over the tune
 
 
 def probe(path):

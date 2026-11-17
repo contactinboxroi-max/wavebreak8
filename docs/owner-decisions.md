@@ -4274,3 +4274,8 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
   falls at 14.0 s). The tool's pops and whoosh are off for these two. Not the same as the approved film's sound in two ways:
   the cut is 7 seconds shorter, so the earlier beats fall on other shots, and the spoken line ("Three faces. One for you, two
   for your crew.") is only in the full film. Nobody here has heard either. The copies in the queue folder were replaced.
+- **And again (owner, on the new sound: "just the group laugh missing"):** the party shot in `first-a` and `first-b` now
+  carries its own sound, the room laughing, as the approved film did (scene `party-laugh`, at its true speed). Measured, not
+  heard: from 4.0 to 6.5 s the cut is 3 to 8 dB louder than before, the sound tool names "people laughing" in those seconds
+  and nowhere else, and the loudest peak of the finished file is 1.8 dB under full scale. The copies in the queue folder were
+  replaced again.
