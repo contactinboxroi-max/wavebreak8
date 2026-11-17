@@ -467,7 +467,10 @@ def place_plan(o, plan):
                            f"Check its delivery promise: shipping_policy_apply.py"))
     if not items:
         sys.exit("Not placing: nothing unshipped on this order.")
-    body = {"out_order_id": o["orderId"], "logistics_address": addr, "product_items": items}
+    # --redo: AliExpress answers a second create for the same out_order_id with the FIRST order's
+    # number and makes nothing new (seen 2026-11-17, a supplier switch after an unpaid order).
+    body = {"out_order_id": o["orderId"] + ("-2" if "--redo" in sys.argv else ""),
+            "logistics_address": addr, "product_items": items}
     fields = {"payload": hashlib.sha1(json.dumps(body, sort_keys=True).encode()).hexdigest()[:12],
               "items": "; ".join(f"{i['product_id']} {i['sku_attr']} x{i['product_count']} "
                                  f"{i['logistics_service_name']}" for i in items),
@@ -497,7 +500,8 @@ def place(o, plan, commit):
             return 0
         print(f"  card {cid} proposed. On the owner's yes:\n"
               f"    python tickets.py approve {cid} --quote \"<their words>\"\n"
-              f"    python order_prep.py {o['buyer']} --place --commit")
+              f"    python order_prep.py {o['buyer']} --place --commit"
+              + (" --redo" if "--redo" in sys.argv else ""))
         return 0
     ok, why, card = tickets.allowed("SUPPLIER_ORDER", o["orderId"], **fields)
     if not ok:

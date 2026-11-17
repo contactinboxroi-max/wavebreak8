@@ -2645,9 +2645,9 @@
    "id": "3pack-landed-cost-shipping-x3-2026-11",
    "due": "2026-11-18",
    "goal": "profit",
-   "what": "The mask 3 pack (960176041695) is costed at $15.56 landed but its first real cart was $22.98: AliExpress charged shipping on each of the three masks ($4.63 x 3), not once. Propose the corrected cost to the owner before the Black Friday price card (1c18e72d) runs",
-   "why": "Order 22-15418-41803, 2026-11-17: item total $9.09, cart $22.98, nets $10.65 with no ad and $5.85 with the 12% ad fee (product data/order_actuals.jsonl). The 12% floor on $39.99 is $4.80, so today's price holds; a lower sale price may not.",
-   "then": "Show the owner the corrected landed cost and what the approved Black Friday price would net at $22.98; on the yes, update the product file and rebuild (python registry.py build)"
+   "what": "The mask 3 pack (960176041695) moved to One Cart Market Store on 2026-11-17 (owner 'Yes switch'). Its money record still holds the old plan ($13.71 before tax, $15.56 landed). When the owner reports the paid total of AliExpress order 1124091956556963, record it (python order_prep.py heid_9881 --cart=<total>) and propose the corrected cost before the Black Friday price card (1c18e72d) runs",
+   "why": "The old supplier's first real cart was $22.98, not $13.71: shipping was charged on each mask ($4.63 x 3). One Cart quotes $8.62 plus $1.99; whether the $1.99 is charged once is not confirmed. The old unpaid order 1124194316296963 must not be paid.",
+   "then": "Show the owner the real cart, the corrected landed cost and what the Black Friday price would net; on the yes, update the product file and rebuild (python registry.py build). Also ask what the masks look like on arrival: One Cart's photos show a dark eye opening on the grin and the moustache."
   }
  ]
 }

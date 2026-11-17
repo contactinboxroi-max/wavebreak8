@@ -154,6 +154,10 @@ outlived the replacement by a day.
    12-15259-30044) and 2026-10-17 (eBay 08-15312-74280) were both created unpaid. Each reply is
    saved to `product data/ae_api/<order>.order_create.json`, which is gitignored, so it exists only
    where the order was placed.
+   **A second order for the same eBay sale (a supplier switch after an unpaid order) needs `--redo`
+   on both the dry run and the commit (2026-11-17):** without it AliExpress answers with the FIRST
+   order's number and makes nothing new. Remove the old link from `product data/order_links.json`
+   first, and tell the owner not to pay the old order.
    **By hand instead:** Claude drives AliExpress via Chrome MCP from the desktop: open each
    supplierUrl, pick variant, Add to Cart, ship-to = buyer address. **STOP at cart. Do NOT pay.**
 3. **Before the owner pays (since 2026-09-24, owner go):** `python order_prep.py x --cart=<cart
