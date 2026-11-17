@@ -23,6 +23,10 @@ machine that has the keys.
 - **Later the same day, deployment b36d4380 (owner "yes both"):** a swipe hint on the top pictures (a "1 / 4"
   label and dots) and one height for every pack so the buttons no longer move. The owner's "create your own
   pack" idea is on HOLD (owner "Hold it for now, actually"): do not raise it.
+- **TRAP, hit on 2026-11-17:** the checkout and the two fixes are on the branch
+  `claude/paypal-business-setup-dqrvjv`. A deploy from master (the carousel routine) puts the OLD mask page
+  back and removes the payment function. It happened at 11:13 UTC; put back at about 13:38 UTC (deployment
+  a3a5e19c). Until the branch is on master, check the live mask page after every carousel deploy.
 - **Open with the owner:** PayPal drew a third button, "Pay Later", that the owner had not been shown.
 - **Undo:** the two page fixes: roll back to 56a67942. The checkout: roll back to 8ce323e2.
 
