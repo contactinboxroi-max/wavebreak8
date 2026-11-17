@@ -396,3 +396,28 @@ Cost: two pictures, about 8 in 100 of one five hour window. No clip was made.
 **What to try next (not tried):** attach `balaclava_3pack_hero.png` (flat masks) instead of the single face and name the grin in words;
 or draw the picture with the mask held in a hand (shot K's shape, no head in it); or ask for "a person in a plain dark balaclava"
 first and have the print added after. Do not send the same wording a third time.
+
+## Batch 8, 2026-11-17 evening: two scripts in the shape of the hits (owner: "Both")
+
+Written from `docs/reel-craft-study-2026-11-17.md` and shown to the owner in chat; the owner's answer to "Which do you like: 1, 2,
+both, or neither?" was "Both". That is a yes to MAKE them, not to post them: nothing is in `brand_post.py`'s queue.
+
+**Script 1, `found-it`** (the slippers Reel's shape): held line "POV: you found the funniest ski mask ever". As written: two hands
+hold the mask in a parked car, it goes on, a rental queue looks twice, a stranger on the lift cracks up, the three real masks.
+**As cut the same evening, from scenes already made, no new footage:** `unpack` (two hands stretch the grin mask, 0 to 2.3 s),
+`grin-on` (it goes on, on the lift), `bar` (the local drinks in a full bar), `duo` (a friend leans in and bursts out laughing), the
+real masks with "One for you, two for your crew." and "Link in bio". 12.4 s, 8.23 MB, passes the tool's check; read by Claude on
+its sheet (`footage/reels/old-man-winter/found-it-read.jpg`), four frames a second. Sent to the owner as a file. Not as written:
+there is no car, no queue, and the first mask is the grin, not the moustache. Sound not heard.
+
+**Script 2, working name `whats-funny`** (the cat costume Reel's shape): held line "The perfect gift for your ski buddy doesn't
+exis-". A man in a ski shop bent over laughing, the cause unseen; then the buddy in the mask, dead still; the crew; the bar; the
+real masks. Needs one new clip, the laughing man:
+- **Picture `shop-back-01.jpg`** (made, used as a first frame): a ski rental shop aisle, a man in a navy jacket with the hood up
+  seen from behind, no face anywhere. Asked for in Gemini's image tool with no reference picture. It came back right the first time.
+- **Clip `shop-laugh-01`** (asked for in Gemini's own video tool, portrait, about 19:45 Israel time): he turns round already
+  laughing at something behind the camera, points, doubles over, straightens up wiping his eye. The picture holds no bare face,
+  so the tool is asked to draw his face itself, as it did for the friend in `duo-01`. Result: see below when it is in.
+
+Also that evening: the shot K picture asked for earlier (the moustache mask held flat in two hands at a tailgate) did get made;
+it was not looked at closely and is not used. Gemini allowance used that evening: four pictures and one clip.
