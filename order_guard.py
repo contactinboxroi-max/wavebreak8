@@ -18,6 +18,7 @@ this is the check that protects the feedback badge.
         add  --tracking NUMBER --carrier NAME  when the AliExpress read fails or is wrong
     python order_guard.py note <eBay order> --thing balaclava          # drafts the tracking-day note, as a MESSAGE card
     python order_guard.py note <eBay order> --thing balaclava --send   # sends it once the owner's yes is on that card
+    python order_guard.py confirm <eBay order> --thing necklace [--send]   # the same, for the order-confirmed note before tracking
     python order_guard.py --selftest
 
 THE TRACKING-DAY NOTE (owner "Yes all", 2026-10-27). Once tracking is on eBay, the buyer gets one
@@ -321,13 +322,28 @@ def note_text(o, thing="order", rec=None):
     return text + " If anything is wrong when it arrives, message us here first and we'll make it right."
 
 
-def note(order_id, thing, send):
+def confirm_text(o, thing="order"):
+    """The order-confirmed note, word for word as the owner approved it on 2026-11-17 ('yes 1 and 2')."""
+    latest = o["latest"]
+    return (f"Hi, thank you for your order. Your {thing} {'are' if thing.endswith('s') else 'is'} confirmed "
+            f"and being prepared for shipping. We will add the tracking number to your eBay order as soon "
+            f"as it ships. eBay shows it arriving by {latest:%B} {latest.day}. If you have any questions, "
+            f"message us here.")
+
+
+def note(order_id, thing, send, confirm=False):
+    global NOTE_SUBJECT
     o = next((x for x in ebay_orders() if x["id"] == order_id), None)
     if not o:
         sys.exit(f"No eBay order {order_id} in the last {WINDOW_DAYS} days.")
-    if not o["tracking"] or o["delivered"] or not o["latest"] or not o["items"]:
+    if confirm:   # before tracking exists: the order is bought and not yet shipped
+        if o["tracking"] or not o["latest"] or not o["items"] or order_id not in load_links():
+            sys.exit(f"eBay {order_id} needs a linked supplier order, no tracking yet, a latest date and an item. Nothing drafted.")
+        body, NOTE_SUBJECT = confirm_text(o, thing), "Your order is confirmed"
+    elif not o["tracking"] or o["delivered"] or not o["latest"] or not o["items"]:
         sys.exit(f"eBay {order_id} needs tracking on eBay, no arrival yet, a latest date and an item. Nothing drafted.")
-    body = note_text(o, thing)
+    else:
+        body = note_text(o, thing)
     fields = {"to": o["buyer"], "item": o["items"][0], "body": hashlib.sha256(body.encode()).hexdigest()[:12]}
     print(f"To {o['buyer']}, eBay {order_id}, item {o['items'][0]}, subject \"{NOTE_SUBJECT}\":\n  {body}")
     import tickets
@@ -609,6 +625,8 @@ def main():
         return upload(words[1], "--commit" in argv, flag("--tracking"), flag("--carrier"))
     if words[:1] == ["note"] and len(words) == 2:
         return note(words[1], flag("--thing") or "order", "--send" in argv)
+    if words[:1] == ["confirm"] and len(words) == 2:
+        return note(words[1], flag("--thing") or "order", "--send" in argv, confirm=True)
     if words:
         sys.exit(__doc__.split("THE LINK")[0])
     return check("--auto" in argv)
