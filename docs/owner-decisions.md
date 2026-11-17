@@ -4098,3 +4098,34 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
   `PAYPAL_CLIENT_SECRET` as a secret, `VERIFICATION_TOKEN` untouched), or allow the session to write them. Then
   a session deploys and checks the live page (calendar `first-payment-checkout`).
 - **To undo:** `git revert` this commit. Nothing live changed, so nothing live needs undoing.
+
+## 2026-11-17, about 09:55 UTC: the mask page's new checkout is LIVE (owner: "You may copy it")
+
+- **The owner's words:** asked whether the session may copy the two PayPal values to Cloudflare, the owner said
+  "You may copy it". The deploy itself rests on the earlier "Deploy the website with the express checkout".
+- **Copied:** `PAYPAL_CLIENT_ID` (as text) and `PAYPAL_CLIENT_SECRET` (as a secret) to the wavebreak8 Pages
+  project, Production only. Read back by name: both there, `VERIFICATION_TOKEN` still holds its value, the
+  `COUNTS` store still bound. Neither value was printed, logged or committed.
+- **Deployed:** from `cloudflare/pages`, `npx wrangler pages deploy public --project-name wavebreak8 --branch main`,
+  **deployment 56a67942** (2026-11-17T09:55:32Z). The one before it is 8ce323e2.
+- **Checked on the live page at phone width (390 wide), from the cloud session, about 09:56 UTC:** `/pay`
+  answers with the Client ID that was given; PayPal's buttons draw under the pack tiles; the line
+  "3 Pack: $31.99, free US shipping" shows above them; the old red button is hidden; the three steps and the
+  "No PayPal account needed" line read as approved; no sideways scroll; no script error. With PayPal's script
+  blocked the page shows the old red button and its old words, so a buyer is never left with no button.
+  The eBay deletion endpoint still answers 200, and `python site_check.py` passes on the gift page.
+  Picture: `docs/first-payment-checkout-live-2026-11-17.png`.
+- **One thing the owner had not been shown:** PayPal drew THREE buttons, not two: "Pay with PayPal",
+  "Pay Later" and "Debit or Credit Card". "Pay Later" is PayPal's own choice by buyer and country. It was left
+  as PayPal drew it and the owner was told the same day. Taking it out is one word in the page and needs a yes.
+- **NOT checked:** no payment was made and no order was opened (0 requests to open one). So the Secret is
+  unproven, and so are the card form, the seller name PayPal shows, the thank-you page after a payment and the
+  "paid" count. What a buyer in the US or in Israel sees was not read: the buttons above are what PayPal showed
+  this cloud machine.
+- **Owed, the owner's:** one $18.00 payment (One Mask) and its refund, then three answers: does a "Debit or
+  Credit Card" button show, what seller name does PayPal show (it should be Wavebreak8, not an email address),
+  does the thank-you page open. If no card button shows, "No PayPal account needed" comes out of the page.
+  Still owed from before: one tap on the necklace page's old button, and what PayPal shows.
+- **To undo:** in Cloudflare, Workers and Pages, wavebreak8, Deployments, roll back to 8ce323e2; or delete the
+  two PayPal settings and deploy again, which brings the old red button back by itself.
+

@@ -11,24 +11,17 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
-## Added 2026-11-17: the new checkout is approved and in the repo, NOT deployed; it waits for two values in Cloudflare
-- **The owner's yes exists** ("Deploy the website with the express checkout", `docs/owner-decisions.md`,
-  2026-11-17). It covers the words as they stand in `cloudflare/pages/public/masks/index.html` (lines marked
-  NEW CHECKOUT).
-- **In the repo, on branch `claude/paypal-business-setup-dqrvjv`:** `cloudflare/pages/functions/pay.js`, its
-  test `cloudflare/pages/tests/pay.test.mjs` (all pass), and the page lines. The live page is still deployment
-  8ce323e2 with the old red button.
-- **What stopped it:** the cloud session held `PAYPAL_CLIENT_ID` and `PAYPAL_CLIENT_SECRET` (checked by name),
-  but its own safety check refused the step that writes them to the Pages project. No way round was tried.
-- **Next:** the owner adds the two values in Cloudflare (Workers and Pages, wavebreak8, Settings, Variables and
-  Secrets, Production: `PAYPAL_CLIENT_ID` as text, `PAYPAL_CLIENT_SECRET` as a secret; leave
-  `VERIFICATION_TOKEN` alone), or allows the session to write them. Then a session deploys from
-  `cloudflare/pages` (`npx wrangler pages deploy public --project-name wavebreak8 --branch main`), checks the
-  live page at phone width (buttons drawn under the tiles, pack and price line, red button gone, the old
-  button still there if PayPal's script fails), and asks the owner for one $18.00 payment and refund.
-- **Careful:** a deploy sends up the whole `pages` folder. From this branch that includes the checkout. With
-  the values missing the page keeps the old button; with the values present the new buttons show, so check the
-  live page straight after any deploy.
+## Added 2026-11-17: the mask page's new checkout is LIVE; it waits for the owner's one test payment
+- **Live since 2026-11-17 about 09:55 UTC, deployment 56a67942** (owner "Deploy the website with the express
+  checkout", then "You may copy it" for the two PayPal values). Record: `docs/owner-decisions.md`, last entry.
+- **Where it lives:** `cloudflare/pages/functions/pay.js`, its test `node cloudflare/pages/tests/pay.test.mjs`,
+  the page lines marked NEW CHECKOUT in `cloudflare/pages/public/masks/index.html`.
+- **Checked live at phone width:** PayPal's buttons under the pack tiles, the pack and price line, the red
+  button gone, the old button back when PayPal's script is blocked. No payment and no order was made.
+- **Owed by the owner (calendar `first-payment-checkout`):** one $18.00 payment and refund, and three answers:
+  card button, seller name, thank-you page. Then `python gift_counts.py` should show "paid masks-1: 1".
+- **Open with the owner:** PayPal drew a third button, "Pay Later", that the owner had not been shown.
+- **Undo:** roll back to deployment 8ce323e2 in Cloudflare.
 
 ## Added 2026-11-16, evening: the first stranger's payment is the one job (owner "Yes")
 Read `docs/first-payment-2026-11-16.md` before anything else about the mask page.

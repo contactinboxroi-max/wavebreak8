@@ -86,6 +86,10 @@ CHECKOUT lines are in `cloudflare/pages/public/masks/index.html`. The draft fold
 was deployed: the two PayPal values are not on the Cloudflare project yet (`docs/owner-decisions.md`,
 2026-11-17, "stopped at the two values").
 
+**2026-11-17, about 09:55 UTC: LIVE, deployment 56a67942** (owner "You may copy it" for the two values). Checked
+live at phone width; no payment made. What is proven and what is not: `docs/owner-decisions.md`, 2026-11-17,
+"the mask page's new checkout is LIVE". Picture: `docs/first-payment-checkout-live-2026-11-17.png`.
+
 Files, all in `brand/drafts/old-man-winter/checkout/`, a folder no deploy sends up:
 
 | File | What it is |

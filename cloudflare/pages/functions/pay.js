@@ -1,5 +1,5 @@
 // The mask page's checkout (owner, 2026-11-17: "Deploy the website with the express checkout").
-// In the repo since 2026-11-17, NOT yet deployed: docs/owner-decisions.md, 2026-11-17 "stopped at the two values".
+// LIVE since 2026-11-17 about 09:55 UTC (deployment 56a67942): docs/owner-decisions.md.
 // Why it exists: docs/first-payment-2026-11-16.md. Its test: node cloudflare/pages/tests/pay.test.mjs
 //
 // PayPal's Standard Checkout, as its developer page describes it (read 2026-11-16,
