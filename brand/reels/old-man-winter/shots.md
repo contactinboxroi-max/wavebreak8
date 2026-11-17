@@ -381,3 +381,18 @@ Post one of a pair, not both in a row.
   friend who leaned in (`duo-01`).
 - Whether any line is funny to a skier. Fresh readers cannot rank films; only posting can, and nothing is
   posted.
+
+## Run of 2026-11-17, evening: shot J's picture failed twice (nothing used)
+
+Chrome reconnected the same day and Gemini was signed in (Plus, usage 0%, weekly 2%). Shot J's picture request (the toothless
+grin, mustard jacket, hood up, from `kit images/balaclava_3pack_grin.png`, 9:16, P-END without the moustache line) was sent twice
+in one chat:
+- **Try 1:** Gemini drew a REAL man's bare face (skin, grey beard, a gap-toothed mouth, small blood spots) in a yellow hood and plain
+  goggles. Not a printed balaclava at all.
+- **Try 2:** a follow-up saying "that is wrong ... the face is only a PRINT on stretchy polyester, a fabric edge and a seam, no real
+  skin" drew the same real face again.
+Neither picture is used. Neither can be animated (a bare face is refused by both video tools) and neither shows what ships.
+Cost: two pictures, about 8 in 100 of one five hour window. No clip was made.
+**What to try next (not tried):** attach `balaclava_3pack_hero.png` (flat masks) instead of the single face and name the grin in words;
+or draw the picture with the mask held in a hand (shot K's shape, no head in it); or ask for "a person in a plain dark balaclava"
+first and have the print added after. Do not send the same wording a third time.
