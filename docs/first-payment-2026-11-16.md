@@ -79,6 +79,13 @@ a paid extra. Our page's numbers are real and stay real.
 
 ## The new checkout (drafted, tested without money, NOT live)
 
+**2026-11-17, about 09:45 UTC: moved into the site's folder, still NOT live.** The owner said "Deploy the website
+with the express checkout". The function is now `cloudflare/pages/functions/pay.js`, its test
+`cloudflare/pages/tests/pay.test.mjs` (`node cloudflare/pages/tests/pay.test.mjs`, all pass), and the NEW
+CHECKOUT lines are in `cloudflare/pages/public/masks/index.html`. The draft folder named below is gone. Nothing
+was deployed: the two PayPal values are not on the Cloudflare project yet (`docs/owner-decisions.md`,
+2026-11-17, "stopped at the two values").
+
 Files, all in `brand/drafts/old-man-winter/checkout/`, a folder no deploy sends up:
 
 | File | What it is |

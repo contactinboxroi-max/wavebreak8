@@ -89,6 +89,11 @@
   .gal figcaption { position: absolute; left: 8px; bottom: 8px; background: rgba(17,17,17,.72); color: #fff; font-size: 12px; line-height: 1.4; padding: 2px 8px; border-radius: 3px; }
   .top .shot { background: none; border: 0; margin: 0 0 6px; }
   .top .shot img { max-width: 300px; border-radius: 6px; }
+  /* NEW CHECKOUT: what is being bought, above PayPal's own buttons */
+  .total { text-align: center; font-size: 17px; font-weight: bold; color: var(--ink); margin: 0 0 10px; }
+  #pay { min-height: 110px; }
+  .buy[hidden] { display: none; }
+  .payerr { color: var(--red); font-weight: bold; }
 </style>
 </head>
 <body>
@@ -123,11 +128,16 @@
       <option value="laughing">Laughing grandpa</option>
       <option value="stern">Stern moustache</option>
     </select>
+    <!-- NEW CHECKOUT: these three stay hidden, and the old button below stays, until the function says the
+         PayPal account is set up and PayPal's buttons have drawn. -->
+    <p class="total" id="total" hidden></p>
+    <div id="pay" hidden></div>
+    <p class="fine payerr" id="payerr" hidden>The payment did not go through. Please try again, or write to us at hugi.liron@gmail.com.</p>
     <a class="buy" id="buy" data-g="masks-3" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=DLNY5JRL22NKE">GET THE 3 PACK, $39.99 &rarr;</a>
     <p class="fine"><b>Free US shipping. 30 day full refund, and we cover return shipping.</b></p>
     <p class="fine xmas">Order by December 2 for Christmas</p>
-    <ol class="next"><li>Tap the button</li><li>Pay with PayPal or a card</li><li>It comes to your door</li></ol>
-    <p class="fine"><b>No PayPal account needed.</b> On the next screen, tap &ldquo;Pay with Debit or Credit Card&rdquo;.</p>
+    <ol class="next" id="next"><li>Tap the button</li><li>Pay with PayPal or a card</li><li>It comes to your door</li></ol>
+    <p class="fine" id="nopp"><b>No PayPal account needed.</b> On the next screen, tap &ldquo;Pay with Debit or Credit Card&rdquo;.</p>
     <p class="fine"><b>Fastest delivery so far: 7 days.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days.</p>
     <p class="fine">In every pack: polyester balaclavas, one size, each with one wide opening for the eyes. The pictures of the faces are studio pictures, and printed colors can vary a little. The cigarette is printed on the fabric. The masks come on their own: no goggles, hat, helmet or jacket.</p>
     <p class="fine">Buying for one person? You only need one mask. The packs are for a group, or for giving away.</p>
@@ -257,6 +267,7 @@ const show = () => {
   buy2.innerHTML = p.bar + " &rarr;";
   buy.href = buy2.href = p.href;
   buy.dataset.g = "masks-" + pick;
+  document.getElementById("total").textContent = p.tag.replace(/^(\d) pack/, "$1 Pack").replace(" $", ": $") + ", free US shipping";   // NEW CHECKOUT
   document.getElementById("barwhat").textContent = p.tag;
   document.getElementById("what").textContent = p.what;
   shot.src = p.img();
@@ -284,6 +295,7 @@ if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(locatio
     p.text = p.text.replace(was, now);
     p.tag = p.tag.replace(was, now);
     p.usd = s.usd;
+    p.was = was;   // NEW CHECKOUT: tells the thank-you page it was a sale price (thanks.html?p=3s, 5s)
     if (s.id) p.href = p.href.replace(/hosted_button_id=\w+/, "hosted_button_id=" + s.id);
     document.querySelector('.opt input[value="' + n + '"]').parentNode.querySelector("span").innerHTML = "<s>$" + was + "</s>$" + now;
   }
@@ -299,14 +311,53 @@ if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(locatio
 const stepped = new Set();
 function step(e, g) { if (!stepped.has(e + g)) { stepped.add(e + g); tally(e, g); } }
 document.querySelector("details.fine").addEventListener("toggle", t => { if (t.target.open) step("ratings", "masks"); });
-[buy, buy2].forEach(b => b.addEventListener("click", () => {
+const started = () => {
   tally("buy", buy.dataset.g);
   if (window.fbq) fbq("track", "InitiateCheckout", { value: PACKS[pick].usd, currency: "USD", content_name: buy.dataset.g });
-}));
+};
+[buy, buy2].forEach(b => b.addEventListener("click", () => { if (!newPay) started(); }));
+
+// NEW CHECKOUT (draft, 2026-11-16; docs/first-payment-2026-11-16.md). The old button sends the buyer away to a
+// PayPal screen headed "Log in to your PayPal account". This puts PayPal's own buttons on this page instead,
+// one of them "Debit or Credit Card", whose card form opens right here. The function /pay (functions/pay.js)
+// sets the price, opens the order and takes the payment; the page only says which pack and which face.
+// While the PayPal account is not set up /pay answers with no client id and nothing here changes: the old
+// button, its words and the bar stay exactly as they are. PayPal's script is loaded only once it is set up.
+let newPay = false;
+const PAY = location.hostname === "wavebreak8.pages.dev" ? "/pay" : new URL("pay", location.href).href;   // a preview reads the file beside it
+const ask = (what, body) => fetch(PAY + "?do=" + what, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }).then(r => r.json());
+fetch(PAY).then(r => r.json()).then(({ client }) => {
+  if (!client) return;
+  const s = document.createElement("script");
+  s.src = "https://www.paypal.com/sdk/js?client-id=" + encodeURIComponent(client) + "&currency=USD&components=buttons&enable-funding=card";
+  s.onload = () => paypal.Buttons({
+    style: { layout: "vertical", shape: "rect", label: "pay", height: 50 },
+    createOrder: () => {
+      document.getElementById("payerr").hidden = true;
+      started();
+      return ask("create", { pack: pick, face: face.value, src: SRC }).then(o => { if (!o.id) throw new Error(o.why || "no order"); return o.id; });
+    },
+    onApprove: (data, actions) => ask("capture", { id: data.orderID }).then(o => {
+      if (o.ok) location.href = new URL("thanks.html?p=" + o.pack + (PACKS[o.pack].was ? "s" : ""), document.baseURI).href;
+      else if (o.why === "declined") return actions.restart();   // PayPal's own way to let the buyer pick another card
+      else throw new Error(o.why || "not completed");
+    }),
+    onError: () => { document.getElementById("payerr").hidden = false; },
+  }).render("#pay").then(() => {
+    newPay = true;
+    document.getElementById("pay").hidden = document.getElementById("total").hidden = false;
+    buy.hidden = true;
+    buy2.href = location.href.split("#")[0] + "#offer";       // the bar now brings the buyer back up to the buttons
+    document.getElementById("next").innerHTML = "<li>Pick your pack</li><li>Pay by card or PayPal, on this page</li><li>It comes to your door</li>";
+    document.getElementById("nopp").innerHTML = "<b>No PayPal account needed.</b> Tap &ldquo;Debit or Credit Card&rdquo; and type your card right here.";
+    sync();
+  });
+  document.head.appendChild(s);
+}).catch(() => {});
 
 // The bar at the bottom shows only while the main button is out of sight, so the first screen is one offer,
 // not two. Without JavaScript it simply stays.
-const sync = () => { const r = buy.getBoundingClientRect(); bar.hidden = r.bottom > 0 && r.top < innerHeight; };
+const sync = () => { const r = (newPay ? document.getElementById("pay") : buy).getBoundingClientRect(); bar.hidden = r.bottom > 0 && r.top < innerHeight; };
 addEventListener("scroll", sync, { passive: true });
 addEventListener("resize", sync);
 shot.addEventListener("load", sync);   // a taller picture (the 5 pack) moves the button

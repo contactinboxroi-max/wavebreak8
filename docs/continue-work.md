@@ -11,12 +11,31 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-17: the new checkout is approved and in the repo, NOT deployed; it waits for two values in Cloudflare
+- **The owner's yes exists** ("Deploy the website with the express checkout", `docs/owner-decisions.md`,
+  2026-11-17). It covers the words as they stand in `cloudflare/pages/public/masks/index.html` (lines marked
+  NEW CHECKOUT).
+- **In the repo, on branch `claude/paypal-business-setup-dqrvjv`:** `cloudflare/pages/functions/pay.js`, its
+  test `cloudflare/pages/tests/pay.test.mjs` (all pass), and the page lines. The live page is still deployment
+  8ce323e2 with the old red button.
+- **What stopped it:** the cloud session held `PAYPAL_CLIENT_ID` and `PAYPAL_CLIENT_SECRET` (checked by name),
+  but its own safety check refused the step that writes them to the Pages project. No way round was tried.
+- **Next:** the owner adds the two values in Cloudflare (Workers and Pages, wavebreak8, Settings, Variables and
+  Secrets, Production: `PAYPAL_CLIENT_ID` as text, `PAYPAL_CLIENT_SECRET` as a secret; leave
+  `VERIFICATION_TOKEN` alone), or allows the session to write them. Then a session deploys from
+  `cloudflare/pages` (`npx wrangler pages deploy public --project-name wavebreak8 --branch main`), checks the
+  live page at phone width (buttons drawn under the tiles, pack and price line, red button gone, the old
+  button still there if PayPal's script fails), and asks the owner for one $18.00 payment and refund.
+- **Careful:** a deploy sends up the whole `pages` folder. From this branch that includes the checkout. With
+  the values missing the page keeps the old button; with the values present the new buttons show, so check the
+  live page straight after any deploy.
+
 ## Added 2026-11-16, evening: the first stranger's payment is the one job (owner "Yes")
 Read `docs/first-payment-2026-11-16.md` before anything else about the mask page.
 - **Found:** the mask page's buy button opens a PayPal screen headed "Log in to your PayPal account", with the
   owner's personal email address and, as read from Israel, no card button. 15 buy taps, 0 payments, 2026-11-14
   to 2026-11-16. The Reel stores read take the card on their own site.
-- **Drafted, not live:** a new checkout in `brand/drafts/old-man-winter/checkout/` (PayPal's buttons on our
+- **Drafted, not live (moved on 2026-11-17, see the section above):** a new checkout, then in `brand/drafts/old-man-winter/checkout/` (PayPal's buttons on our
   page, the card form included; the function passes its test; no payment has gone through it). It waits for
   the owner's PayPal Business account: calendar `first-payment-checkout`, re-asked every two days.
 - **LIVE the same evening (owner "Yes publish it"):** the mask page opens on four worn pictures to swipe,

@@ -1,6 +1,6 @@
-// DRAFT, NOT DEPLOYED (2026-11-16). The mask page's checkout once the owner's PayPal Business account exists.
-// It becomes cloudflare/pages/functions/pay.js on the owner's yes; until then it lives here, outside the
-// folder a deploy sends up. Why it exists: docs/first-payment-2026-11-16.md.
+// The mask page's checkout (owner, 2026-11-17: "Deploy the website with the express checkout").
+// In the repo since 2026-11-17, NOT yet deployed: docs/owner-decisions.md, 2026-11-17 "stopped at the two values".
+// Why it exists: docs/first-payment-2026-11-16.md. Its test: node cloudflare/pages/tests/pay.test.mjs
 //
 // PayPal's Standard Checkout, as its developer page describes it (read 2026-11-16,
 // developer.paypal.com/studio/checkout/standard/integrate): the page shows PayPal's own buttons, one of them

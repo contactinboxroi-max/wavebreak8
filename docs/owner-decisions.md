@@ -4079,3 +4079,22 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
   on each old button. If no card button shows, the "No PayPal account needed" line comes out.
 - **To undo:** redeploy the mask page from the commit before the checkout went in; the old button is the
   fallback whenever the function answers "not set up".
+
+
+## 2026-11-17, about 09:45 UTC: the checkout is in the repo, NOT deployed; stopped at the two values
+
+- **Read by name only:** the new cloud session held `PAYPAL_CLIENT_ID` (82 characters) and
+  `PAYPAL_CLIENT_SECRET` (80 characters), both clean of spaces and quotes. Neither value was printed.
+- **What stopped it:** the session's own safety check refused the step that writes the two values to the
+  wavebreak8 Pages project ("Unauthorized Access"). Cloudflare itself was never asked. No way round was tried.
+  The project's Production settings read just before: `VERIFICATION_TOKEN` and the `COUNTS` store, nothing else.
+- **Done in the repo, covered by the owner's yes above:** `pay.js` copied to `cloudflare/pages/functions/pay.js`;
+  the NEW CHECKOUT lines moved into `cloudflare/pages/public/masks/index.html` (the draft note, its base line
+  and its "noindex" line left out; no other word, picture or price changed); the test moved to
+  `cloudflare/pages/tests/pay.test.mjs` and passes; the draft folder deleted.
+- **NOT done:** no deploy, no live check, no screenshot. The live mask page is still deployment 8ce323e2 with
+  the old red button. No payment, no order, nothing sent to PayPal.
+- **Next, the owner's:** add the two values in Cloudflare by hand (Production: `PAYPAL_CLIENT_ID` as text,
+  `PAYPAL_CLIENT_SECRET` as a secret, `VERIFICATION_TOKEN` untouched), or allow the session to write them. Then
+  a session deploys and checks the live page (calendar `first-payment-checkout`).
+- **To undo:** `git revert` this commit. Nothing live changed, so nothing live needs undoing.

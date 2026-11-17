@@ -1,8 +1,8 @@
-// node brand/drafts/old-man-winter/checkout/pay.test.mjs
+// node cloudflare/pages/tests/pay.test.mjs
 // Runs pay.js against a pretend PayPal: no key, no network, no money. It checks what the function sends and
 // what it answers, not PayPal itself. The real test is one sandbox payment once the owner's account exists.
 import assert from "node:assert/strict";
-import { onRequestGet, onRequestPost, priceOf } from "./pay.js";
+import { onRequestGet, onRequestPost, priceOf } from "../functions/pay.js";
 
 const ENV = () => ({ PAYPAL_CLIENT_ID: "cid", PAYPAL_CLIENT_SECRET: "sec", COUNTS: kv() });
 const kv = () => { const m = new Map(); return { m, get: async k => m.get(k) ?? null, put: async (k, v) => void m.set(k, v) }; };
