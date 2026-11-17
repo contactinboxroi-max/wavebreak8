@@ -409,3 +409,15 @@ The built-in browser is not signed in to Instagram, so only what a logged-out vi
 
 Three of four stay unread until the owner signs in to Instagram in the built-in browser pane (the owner's step, at the
 computer) or sends them another way (screen recording, the "Saved" export).
+
+### Added the same evening (2026-11-17): the three hidden reels, read in the owner's signed-in Chrome, and a fifth link
+
+Chrome reconnected. All four are `markbuildsbrands`, talk to camera. Caption and counts read for the first three; the fifth was
+read in full from the words written on its picture (131 frames of the caption band, a third of a second apart). No sound heard.
+
+| Link | Read | Pile | Verdict |
+|---|---|---|---|
+| reel/Df0s5-Xs-Vj | Caption only: "none of your metrics exist in a vacuum. they're all connected." 1,065 likes, 455 sends | Have | Ad account reading; no paid ads run since 2026-11-16 |
+| reel/DfP-6GXREkH | Caption only: "you have not yet unlocked run more ads." 384 likes | Have | Same |
+| reel/Dfx6ZNzM7Sm | Caption only: "this is what winning variable extraction actually looks like." 313 likes | A, see the next row | The same idea as the fifth link |
+| reel/DfqSrHjoqkd | Read in full, 44.4 s, "how to create ads that print (variable stacking)", 174 likes. In Claude's words: every ad you launch buys data. Test 100 things; about 90 fail, and each of the 10 that work holds a "winning variable", smaller than a hook, a format or an angle: this one person in this one setting, these three words in the second clip. Be exact about those details. His best ads took about 30 such pieces and stacked them into one. They are not copies of other people's ads | A | Fits what `docs/reel-craft-study-2026-11-17.md` found the same day: the big stores keep the pieces that worked (one line mould, one opening, one place) and build the next film from them. For us: post, read which small piece carried each film, and build one film from the pieces that worked. His numbers are his own and unchecked; he speaks of paid ads, and ours are free posts |
