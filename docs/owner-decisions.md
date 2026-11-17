@@ -4045,3 +4045,19 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
   the fryer basket (stock 2).
 - **To undo:** `python backups.py undo 3256807605424558` and `python backups.py undo 3256813186222034`, then put
   money.costBeforeTax back in the two product files.
+
+## 2026-11-17, about 09:10 UTC: the PayPal Business account is open (owner: "Business account is set up")
+
+- **What the owner did, in the owner's own browser:** registered as an exempt dealer (certificate read from the
+  owner's screenshot: dealer number 213900533, business name WAVEBREAK8, registered 2026-11-15, printed
+  2026-11-17), then converted the existing personal PayPal account to a Business account. Claude said what goes
+  in each field; the owner typed everything and accepted PayPal's terms.
+- **Entered, as advised:** trading name Wavebreak8, the dealer number, date established 2026-11-15, industry
+  "Miscellaneous and Specialty Retail Shops", the certificate's address and not the residential address PayPal
+  had on file. What the owner chose for currency and monthly sales was not shown.
+- **Not checked:** whether the three live buttons (mask page 2, necklace page 1) still open after the
+  conversion. PayPal showed the cloud session a blank screen. The owner is asked to tap each once.
+- **The hold of 2026-11-15** ("Hold on that. I decided to become osek patur.") is NOT lifted by this: the
+  necklace sale button stays held until the owner says so.
+- **Next, the owner's:** the two values for the new checkout (calendar `first-payment-checkout`,
+  `docs/first-payment-2026-11-16.md`). The Secret never goes in chat.
