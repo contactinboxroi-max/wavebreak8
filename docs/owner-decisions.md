@@ -4061,3 +4061,21 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
   necklace sale button stays held until the owner says so.
 - **Next, the owner's:** the two values for the new checkout (calendar `first-payment-checkout`,
   `docs/first-payment-2026-11-16.md`). The Secret never goes in chat.
+
+## 2026-11-17, later: yes to deploy the mask page with the new checkout (owner: "Deploy the website with the express checkout")
+
+- **Shown first, in chat:** the buyer's changed words on the mask page (the three steps "Pick your pack", "Pay by
+  card or PayPal, on this page", "It comes to your door"; "No PayPal account needed. Tap "Debit or Credit Card"
+  and type your card right here."; the pack and price line above the buttons; the error line with the owner's
+  personal email address), and that PayPal's two buttons replace the red button.
+- **Told before the yes:** the error line shows the owner's personal email address to buyers, and "No PayPal
+  account needed" is unproven until a test payment shows the card button to a US buyer. The owner did not ask
+  for either to change. Claude's reading, not the owner's words: the yes covers the words as shown.
+- **The two PayPal values:** the owner made a Live app on developer.paypal.com and put `PAYPAL_CLIENT_ID` and
+  `PAYPAL_CLIENT_SECRET` in the Claude cloud environment's variables (owner: "In the Claude cloud env"), asking
+  that a new cloud session carry on. That session copies them to the wavebreak8 Pages project and deploys.
+  Read 2026-11-17 about 09:40 UTC: the Pages project held neither value yet.
+- **Still owed after the deploy:** one $18.00 payment and refund by the owner as the test, and the owner's tap
+  on each old button. If no card button shows, the "No PayPal account needed" line comes out.
+- **To undo:** redeploy the mask page from the commit before the checkout went in; the old button is the
+  fallback whenever the function answers "not set up".
