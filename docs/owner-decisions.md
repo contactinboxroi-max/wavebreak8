@@ -4193,3 +4193,21 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
 - **Live page:** unchanged by this, deployment a3a5e19c.
 - **Still owed, the owner's:** the $18.00 test payment and refund with the three answers.
 
+
+## 2026-11-17, about 15:40 UTC: the mask 3 pack's cost on record is the real cart, $10.61 (owner: "10.61", then "Yes whatever. Stop asking me trivial things")
+
+- **The fact:** the owner paid $10.61 for AliExpress order 1124091956556963 (eBay order 22-15418-41803), the
+  first 3 pack bought from One Cart Market Store. That is $8.62 for the three masks plus $1.99 shipping, so the
+  shipping is charged once, not on each mask.
+- **Changed, records only:** cost before tax 13.71 to 10.61, landed 15.56 to 12.04, in
+  `product data/products/funny-face-balaclava-3pack.json`, then `python registry.py build`. `verify.py` reads in
+  sync after it. Nothing on eBay changed: not the price, the photos or the words.
+- **What it means:** at $39.99 and a 12% ad the 3 pack nets $15.34 to $18.22 a sale (was $11.82 to $15.12); at
+  the Black Friday price of $33.99, $11.17 to $13.84 (was $7.65 to $10.74). Card 1c18e72d carries only the price
+  and the sale, so it stands as approved; the cost in its words is the old one.
+- **Caveat:** one real cart. The old unpaid AliExpress order 1124194316296963 must not be paid.
+- **The owner's standing word from this:** do not ask for a yes on trivial things. Claude's reading, not the
+  owner's words: a correction to the store's own records that follows from a number the owner just gave, changes
+  nothing a buyer sees and is easy to undo is done and reported in one line. Live eBay writes, money, terms and
+  buyer messages keep their dials.
+- **To undo:** put 13.71 back in `money.costBeforeTax` of the product file and run `python registry.py build`.

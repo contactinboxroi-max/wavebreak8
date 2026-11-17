@@ -2647,7 +2647,19 @@
    "goal": "profit",
    "what": "The mask 3 pack (960176041695) moved to One Cart Market Store on 2026-11-17 (owner 'Yes switch'). Its money record still holds the old plan ($13.71 before tax, $15.56 landed). When the owner reports the paid total of AliExpress order 1124091956556963, record it (python order_prep.py heid_9881 --cart=<total>) and propose the corrected cost before the Black Friday price card (1c18e72d) runs",
    "why": "The old supplier's first real cart was $22.98, not $13.71: shipping was charged on each mask ($4.63 x 3). One Cart quotes $8.62 plus $1.99; whether the $1.99 is charged once is not confirmed. The old unpaid order 1124194316296963 must not be paid.",
-   "then": "Show the owner the real cart, the corrected landed cost and what the Black Friday price would net; on the yes, update the product file and rebuild (python registry.py build). Also ask what the masks look like on arrival: One Cart's photos show a dark eye opening on the grin and the moustache."
+   "then": "Show the owner the real cart, the corrected landed cost and what the Black Friday price would net; on the yes, update the product file and rebuild (python registry.py build). Also ask what the masks look like on arrival: One Cart's photos show a dark eye opening on the grin and the moustache.",
+   "repeat_days": null,
+   "done": true,
+   "last_read": "2026-11-17",
+   "outcome": "PAID 2026-11-17. The owner reported $10.61 paid for AliExpress order 1124091956556963 ($8.62 plus $1.99, so shipping is charged once). Cost before tax 13.71 to 10.61, landed 15.56 to 12.04 (owner 'Yes whatever'). At $39.99 and a 12% ad the 3 pack nets $15.34 to $18.22; at the Black Friday $33.99, $11.17 to $13.84. Card 1c18e72d carries only the price and the sale, so it stands. The arrival question moved to 3pack-one-cart-arrival-look."
+  },
+  {
+   "id": "3pack-one-cart-arrival-look",
+   "due": "2026-12-04",
+   "goal": "orders",
+   "what": "Mask 3 pack, first order from One Cart Market Store (eBay 22-15418-41803, buyer shown delivery by December 4): read its tracking and any buyer message or feedback, and tell the owner whether anything says the masks differ from the listing photos",
+   "why": "One Cart's photos show a dark eye opening on the grin and the moustache; whether the eye area matches the listing photos was not confirmed when the supplier was switched on 2026-11-17. The old unpaid AliExpress order 1124194316296963 must not be paid.",
+   "then": "python order_guard.py for the order's state; read buyer mail. If a buyer says the masks differ, show the owner before any change to the listing."
   }
  ]
 }
