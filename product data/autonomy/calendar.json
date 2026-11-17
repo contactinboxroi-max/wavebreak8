@@ -2069,7 +2069,10 @@
    "why": "Owner 'Pack only', then 'Yes card', 2026-11-09 (card c84c47df, docs/owner-decisions.md). Published 2026-11-09 22:01 UTC at $39.99 beside the single grin mask 960018509670. Not checked before publishing: a supplier cart with three different faces, eBay sales of a three pack, and eBay's duplicate rule for a pack beside the single.",
    "then": "Read its showings, views and sales (analytics_report.py) beside the single's, confirm the volume discount joined (the publish said eBay had not added it yet) and that eBay sent no notice about it. Tell the owner in plain words. If it has an order before then: check the cart with the three skus before the owner pays, and write the real cart cost into the product file. The ad research's open steps and the held title change for the single are in docs/balaclava-ad-research-2026-11-09.md and calendar item balaclava-us-view-read.",
    "repeat_days": null,
-   "goal": "feedback-runway"
+   "goal": "feedback-runway",
+   "done": true,
+   "last_read": "2026-11-17",
+   "outcome": "PAID 2026-11-17. eBay's traffic report, 2026-11-10 to 2026-11-16: the 3 pack had 20 showings, 7 views (3 from outside eBay) and 1 sale; the single grin mask 94 showings, 31 views (25 from outside eBay) and 0 sales. The 3 pack is in the volume discount (dry run 2026-11-17: enrolled 76, missing 0, not among the 8 the guard refuses). NOT checked: whether eBay sent a notice about the pack beside the single. Its first order's real cart ($10.61) is in the product file."
   },
   {
    "id": "balaclava-order-tracking",
@@ -2275,9 +2278,9 @@
   },
   {
    "id": "grin-mask-eye-wording",
-   "due": "2026-11-17",
+   "due": "2026-11-19",
    "goal": "profit",
-   "what": "Propose the eye wording fix on the single grin balaclava (960018509670): it says 'a light fabric panel over the eyes' and the mask has an eye opening",
+   "what": "The eye wording fix on the single grin balaclava (960018509670) is card d4ead294 (COPY, proposed 2026-11-17, draft product data/description_drafts/funny-face-balaclava-grin_2026-11-17.html): 'a light fabric panel over the eyes' becomes 'one wide opening for the eyes', 'polyester, the supplier's material' becomes 'polyester', 'colours' becomes 'colors'. It waits for the owner's yes; a card lasts 3 days, so propose it again if it lapses",
    "why": "Owner 'Let's do it', 2026-11-12 (docs/mark-gaps-2026-11-12.md, fix 2). Test t5 holds this listing to 2026-11-30, so tickets.py refuses a description card before then. The 3 pack's same fix is card 7cca2946. Moved up from 2026-12-01 on 2026-11-16: it waited only for test t5, which held this listing's description, and t5 is closed (owner 'Skip t5', 2026-11-16). It is a truth fix on a mask listing.",
    "then": "After the t5 read: write the corrected description as the 3 pack's was (product data/description_drafts/), python description_apply.py funny-face-balaclava-grin <file> --propose, show the owner the changed words, and on a yes --commit and read it back. Also fix 'colours' and 'the supplier's material', which the copy check refuses.",
    "repeat_days": null
@@ -2447,7 +2450,9 @@
    "why": "Owner 'Pages and 6 listings', 2026-11-15 (docs/owner-decisions.md): a Black Friday sale from Friday 2026-11-27 to Monday 2026-11-30 on the mask page, the necklace page and six eBay listings. eBay's own sale tool and coupon codes need a paid Store plan the account does not have, so on eBay it is a plain lower price with no badge. A card's planned day may be at most 14 days ahead, so the cards for 2026-12-01 could not be made on 2026-11-15.",
    "then": "For each of the six, python tickets.py propose PRICING <key> price=<old> sale=black-friday-2026 --day 2026-12-01: vintage-oval-watch-gold 39.49, daughter-love-knot-necklace-black-card 34.99, christmas-projector-night-light-usb-white 39.49, funny-face-balaclava-3pack 39.99, steering-wheel-cover-38cm-grey 31.59, gold-oval-dainty-watch-roman 24.49. Only for a listing whose cut card (bc53ca67, 4613956d, bd8af70b, 1c18e72d, 24b630bb, 0720948c) the owner approved. The owner's yes already covers them: asked on 2026-11-15 'Yes to the six eBay cuts on Nov 27 and the prices going back on Dec 1?', the answer was 'Yes, all six' (docs/owner-decisions.md), and all six cut cards are approved. So approve each restore card with --quote \"Yes, all six\" the day it is made, exactly at the old price listed here; any other price needs a new yes. listing_events.py sync carries them out on the day (price_set.due).",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-11-17",
+   "outcome": "PAID 2026-11-17. Six PRICING cards for 2026-12-01 made and approved with the owner's 'Yes, all six': 7db0ee59 (oval watch 39.49), c31e5ae3 (black card necklace 34.99), 85f5e773 (night light 39.49), b045ce53 (mask 3 pack 39.99), 5953c3ff (steering cover 31.59), d05a3d0b (dainty watch 24.49). They expire 2026-12-02; black-friday-end-check reads them."
   },
   {
    "id": "black-friday-paypal-buttons",
