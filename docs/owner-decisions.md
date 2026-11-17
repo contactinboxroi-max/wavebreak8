@@ -4185,3 +4185,11 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
 - **Still open:** until this branch is on master, the next deploy from master puts the old page back again.
   Asked the owner the same hour for a yes to put it on master.
 
+## 2026-11-17, about 13:45 UTC: the day's mask page work is on master (owner: "yes, put it on master")
+
+- **Done:** the branch `claude/paypal-business-setup-dqrvjv` pushed to master as it stood (master had nothing
+  newer). Master now holds the checkout (`cloudflare/pages/functions/pay.js`), the swipe hint, the no-jump fix
+  and their records, so a deploy from master carries them and no longer puts the old page back.
+- **Live page:** unchanged by this, deployment a3a5e19c.
+- **Still owed, the owner's:** the $18.00 test payment and refund with the three answers.
+
