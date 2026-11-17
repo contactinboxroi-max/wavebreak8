@@ -234,6 +234,16 @@ SCENES = {
         # played backwards, so that the frame with the face is the picture that was checked: the clip starts on him
         # looking back over his shoulder and he turns away. Backwards: a yellow hood from behind (0.5 s), he turns
         # (1.2 s), the grin (1.2 s). Only the first 2.95 s of the clip are used; no sound (it would run backwards).
+        # 2026-11-17, for the reaction-first shape (docs/reel-craft-study-2026-11-17.md): a man in a ski rental shop
+        # with no mask in the picture at all. The first frame (footage/gemini/stills/shop-back-01.jpg) shows him only
+        # from behind, because neither video tool will move a picture that holds a bare face; Gemini's own video tool
+        # drew the face when he turned. 0 to 1 s his back; 1 to 3 s he turns, laughing, and points past the camera;
+        # 3 to 5 s doubled over, hands on knees; from 5.5 s he wipes his eye. The scene starts as he turns.
+        "shop-laugh": dict(src=GEM / "shop-laugh-01.mp4", a=1.2, b=5.2, smooth=True, sharpen=0.5, sound=True,
+                           made="AI-made by the store in Google's Gemini: a picture of a ski shop with a man seen from "
+                                "behind, set moving by Gemini's video tool. No mask is in it.",
+                           shows="a man in a navy ski jacket in a ski rental shop turns to the camera laughing, points past "
+                                 "it, and doubles over with his hands on his knees"),
         "tap": dict(src=GEM / "tap-turn-01.mp4", a=0, b=2.95, width=720, repeats=True, smooth=True, sharpen=0.5, reverse=True,
                     made=AI_GEM,
                     shows="from behind: a yellow hood on an empty slope, a glove on his shoulder; he turns round and it is the "
@@ -664,6 +674,13 @@ FILMS = {
              line="POV: you found the\nfunniest ski mask ever", words=True, loop=True, pops=True, whoosh=True, hit=(3, 4),
              end_shot="One for you, two for your crew.", end_beats=3, caption="Found it. Three faces in the pack.",
              parts=[P("unpack", 6, 0.2), P("grin-on", 8, 0.0), P("bar", 6, 2.4),
+                    P("duo", 9, 1.2, punch=4)]),
+        # The reaction first, the cause held back (the shape of the 5.9 million view cat costume Reel): a man
+        # laughing at something we do not see, then what it was, then more people who cannot keep a straight face.
+        dict(name="whats-funny", batch=8, idea="reaction first: a man in a ski shop doubled over laughing, then what he saw, then the crew",
+             line="The perfect gift for your\nski buddy doesn't exis...", words=True, loop=True, pops=True, whoosh=True, hit=(1, 0),
+             end_shot="One for you, two for your crew.", end_beats=3, caption="He has not stopped laughing. Three faces in the pack.",
+             parts=[P("shop-laugh", 8, 0.0), P("tap", 6, 0.45), P("local", 6, 1.9, push=0.05),
                     P("duo", 9, 1.2, punch=4)]),
     ],
 }

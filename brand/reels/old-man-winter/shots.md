@@ -421,3 +421,11 @@ real masks. Needs one new clip, the laughing man:
 
 Also that evening: the shot K picture asked for earlier (the moustache mask held flat in two hands at a tailgate) did get made;
 it was not looked at closely and is not used. Gemini allowance used that evening: four pictures and one clip.
+
+**Result, the same evening.** `shop-laugh-01.mp4` came back right on the first try (Gemini's own video tool, 720 by 1280, 24 a
+second, 10.0 s, with sound): 0 to 1 s his back, 1 to 3 s he turns laughing and points past the camera, 3 to 5 s doubled over,
+5.5 to 7.5 s he wipes his eye, then laughs on. No mask is in it and none was asked for. Scene `shop-laugh` is 1.2 to 5.2 s.
+**`whats-funny` is cut:** `shop-laugh` (3.1 s), `tap` (the hood turns: the grin), `local` (the stare), `duo` (a friend bursts out
+laughing), the real masks. 12.4 s, 8.18 MB, passes the tool's check; read by Claude on its sheet, four frames a second. One thing
+seen: at about 7.5 s the local turns his head and the mask's side shows, the same seconds `whole-crew` already uses. Sound not
+heard. Both films were sent to the owner as files. Neither is in the posting queue.
