@@ -1,0 +1,176 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:366#100G",
+      "offer_sale_price": "3.55",
+      "sku_id": "12000056755844960",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.26",
+      "offer_bulk_sale_price": "3.55",
+      "sku_available_stock": 16,
+      "id": "14:366#100G",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa56128f646254312a7dea795eeed80f3W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "100G",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#200G",
+      "offer_sale_price": "5.85",
+      "sku_id": "12000057360278256",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.60",
+      "offer_bulk_sale_price": "5.85",
+      "sku_available_stock": 17,
+      "id": "14:200003699#200G",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/S2ebbfd5a4acc4069b57bb05b25bbf948b.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "200G",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#50G",
+      "offer_sale_price": "2.72",
+      "sku_id": "12000056755844959",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.67",
+      "offer_bulk_sale_price": "2.72",
+      "sku_available_stock": 8,
+      "id": "14:200002984#50G",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf2013c70d73e45739c38dc5db6159eb8W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "50G",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9a06d83e12b74748a395270ac10fb34bB.jpg",
+       "ali_member_id": 2673170030,
+       "media_id": 5000449176028,
+       "media_url": "https://video.aliexpress-media.com/play/5000449176028.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S0aec232dbce04dcc9bc8bf675870e79bx.jpg;https://ae01.alicdn.com/kf/Sd3ae26efb953436881bdfd498f539758E.jpg;https://ae01.alicdn.com/kf/S68fcdd4ad97f43799f1bf0dbd112882eg.jpeg;https://ae01.alicdn.com/kf/Se27d841589b44db08eca9a1a0a2e4a3bV.jpg;https://ae01.alicdn.com/kf/S7f06aee5202441e5a9fcd311765be5bbS.jpg;https://ae01.alicdn.com/kf/S8c086fab70d343aba163ed7c99198436W.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 5,
+    "package_length": 8,
+    "gross_weight": "0.113",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011812548050,
+    "sub_product_id": "{\"US\":3256811626233298}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S202cd761eee246f6b8bed8890ecafc9ds.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc5770808065848afbc08daba3b69467fL.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S610e1232cf084744a199244429d69f6dp.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S032d16a4a6514c80a343b806830c9c7f6.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S22e646da1cdb420d9c81cc8d5bb790813.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfbfed6f7975149338facdddbf370daf3y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S50f5662bed8f48ad981423125751fa69k.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S65cb648fe091468f8706a005c267e912w.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saddb2878c5384b10b7ddc51d2188fec8R.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Auto Plastic Restorer Back To Black Gloss Car Interior Leather & Panel Renewal Wax Coating Agent Auto Polish And Repair Coating",
+    "evaluation_count": "17",
+    "sales_count": "10",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000268,
+    "product_id": 3256811626233298,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S202cd761eee246f6b8bed8890ecafc9ds.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc5770808065848afbc08daba3b69467fL.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S610e1232cf084744a199244429d69f6dp.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S032d16a4a6514c80a343b806830c9c7f6.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S22e646da1cdb420d9c81cc8d5bb790813.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfbfed6f7975149338facdddbf370daf3y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S50f5662bed8f48ad981423125751fa69k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S65cb648fe091468f8706a005c267e912w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Saddb2878c5384b10b7ddc51d2188fec8R.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1981801289,
+      "attr_name": "Brand Name",
+      "attr_value": "MAXxAUTO"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000658,
+      "attr_name": "Item Type",
+      "attr_value": "Plastic & Rubber Care"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "Auto Plastic Leather"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102737045,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "CAR Quality Care Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17948977382844008",
+  "_trace_id_": "2151fd2c17948977382826836e104c"
+ }
+}

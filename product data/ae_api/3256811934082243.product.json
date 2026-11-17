@@ -1,0 +1,128 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:691",
+      "offer_sale_price": "3.79",
+      "sku_id": "12000057567438486",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.58",
+      "offer_bulk_sale_price": "3.79",
+      "sku_available_stock": 14,
+      "id": "14:691",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S05f76eff9b21475d8d2d6920477f4ca61.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#white",
+      "offer_sale_price": "6.19",
+      "sku_id": "12000057567438487",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.38",
+      "offer_bulk_sale_price": "6.19",
+      "sku_available_stock": 40,
+      "id": "14:193#white",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S889e3278cd874f9b875711655c8bb5a0A.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8ad6150ecf09484b92331d33abdd4f17H.jpg;https://ae01.alicdn.com/kf/S3fb29f3767844efbbccc0d95e3c0a37f6.jpg;https://ae01.alicdn.com/kf/S3fee5d94ee9f48d5983722457de7cde8N.jpg;https://ae01.alicdn.com/kf/S99a47eff585f4a26afa67d304ecd3817u.jpg;https://ae01.alicdn.com/kf/Sb764c9c9a5564c0a955c2c628d396de16.jpg;https://ae01.alicdn.com/kf/S889e3278cd874f9b875711655c8bb5a0A.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 4,
+    "package_length": 13,
+    "gross_weight": "0.060",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012120396995,
+    "sub_product_id": "{\"US\":3256811934082243}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"1Pc 28.15-Inch Hat Storage Rack with 8 Clips - Holds 8 Hats, No Drilling Required, Suitable for Storing Various Hats, Underwear, Socks, Etc., Ideal for Home, Dorm, and Closet Organization, Hat Organizer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8ad6150ecf09484b92331d33abdd4f17H.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3fb29f3767844efbbccc0d95e3c0a37f6.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3fee5d94ee9f48d5983722457de7cde8N.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S99a47eff585f4a26afa67d304ecd3817u.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb764c9c9a5564c0a955c2c628d396de16.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf19ffb8869d7455a940fd04d49994b69x.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S98dad7fd98ca40ed855ae3766cc0097dj.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S889e3278cd874f9b875711655c8bb5a0A.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S05f76eff9b21475d8d2d6920477f4ca61.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "Hat Storage Rack with 8 Clips - Holds 8 Hats, Suitable for Storing Various Hats, Underwear, for Home, Dorm, and Closet Organization",
+    "evaluation_count": "9",
+    "sales_count": "49",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201330315,
+    "product_id": 3256811934082243,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size:18px\"><strong>1pc 28.15-inch hat storage rack with 8 clips - holds 8 hats, no drilling required, suitable for storing various hats, underwear, socks, etc., ideal for home, dorm, and closet organization, hat organizer</strong></span></p><p><span style=\"font-size:18px\"><strong></strong></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8ad6150ecf09484b92331d33abdd4f17H.jpg\" slate-data-type=\"image\"><span style=\"font-size:18px\"><strong></strong></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3fb29f3767844efbbccc0d95e3c0a37f6.jpg\" slate-data-type=\"image\"><span style=\"font-size:18px\"><strong></strong></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3fee5d94ee9f48d5983722457de7cde8N.jpg\" slate-data-type=\"image\"><span style=\"font-size:18px\"><strong></strong></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S99a47eff585f4a26afa67d304ecd3817u.jpg\" slate-data-type=\"image\"><span style=\"font-size:18px\"><strong></strong></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb764c9c9a5564c0a955c2c628d396de16.jpg\" slate-data-type=\"image\"><span style=\"font-size:18px\"><strong></strong></span><img src=\"https://ae01.alicdn.com/kf/Sf19ffb8869d7455a940fd04d49994b69x.jpg\" slate-data-type=\"image\"><span style=\"font-size:18px\"><strong></strong></span><img src=\"https://ae01.alicdn.com/kf/S98dad7fd98ca40ed855ae3766cc0097dj.jpg\" slate-data-type=\"image\"><span style=\"font-size:18px\"><strong></strong></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S889e3278cd874f9b875711655c8bb5a0A.jpg\" slate-data-type=\"image\"><span style=\"font-size:18px\"><strong></strong></span><img src=\"https://ae01.alicdn.com/kf/S05f76eff9b21475d8d2d6920477f4ca61.jpg\" slate-data-type=\"image\"><span style=\"font-size:18px\"><strong></strong></span></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103728125,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Shop1103734097 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17948970598914107",
+  "_trace_id_": "2151fd3a17948970598898553e0cca"
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350686#G1 32mm;166:366002#Fertilization",
+      "offer_sale_price": "5.45",
+      "sku_id": "12000056554654856",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.90",
+      "offer_bulk_sale_price": "5.45",
+      "sku_available_stock": 99977,
+      "id": "14:350686#G1 32mm;166:366002#Fertilization",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S2a6c7874d8be4a65b40f7c32c1e8687aA.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "G1 32mm",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "1''",
+         "sku_property_name": "Diameter",
+         "property_value_definition_name": "Fertilization",
+         "property_value_id": 366002,
+         "sku_property_id": 166
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350853#1I2 20mm;166:366002#Fertilization",
+      "offer_sale_price": "4.25",
+      "sku_id": "12000056554654855",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.50",
+      "offer_bulk_sale_price": "4.25",
+      "sku_available_stock": 5,
+      "id": "14:350853#1I2 20mm;166:366002#Fertilization",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd6c8fe1183bc435f88050732a755120aP.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1I2 20mm",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "1''",
+         "sku_property_name": "Diameter",
+         "property_value_definition_name": "Fertilization",
+         "property_value_id": 366002,
+         "sku_property_id": 166
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#3I4 25mm;166:366002#Fertilization",
+      "offer_sale_price": "4.55",
+      "sku_id": "12000056554654854",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.09",
+      "offer_bulk_sale_price": "4.55",
+      "sku_available_stock": 99965,
+      "id": "14:350850#3I4 25mm;166:366002#Fertilization",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/Se812ba02ddcd492cb2591b0067879cb9b.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3I4 25mm",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "1''",
+         "sku_property_name": "Diameter",
+         "property_value_definition_name": "Fertilization",
+         "property_value_id": 366002,
+         "sku_property_id": 166
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sebe6fbd90b674e99a4978aaad7fdeb54n.jpg",
+       "ali_member_id": 2673675762,
+       "media_id": 5000454724198,
+       "media_url": "https://video.aliexpress-media.com/play/5000454724198.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S42e2ec42e26246bfba3c34b90db30dd8r.jpg;https://ae01.alicdn.com/kf/Sdbdaa647e39f4fed934d8301e59190a1i.jpeg;https://ae01.alicdn.com/kf/S6ca89a3b60394177be008ae9c4aae267l.jpeg;https://ae01.alicdn.com/kf/Saa10d8206af94160935d1b8821904bf9P.jpeg;https://ae01.alicdn.com/kf/S3490a66664714f449d1988a953cfb3ccd.jpeg;https://ae01.alicdn.com/kf/Sab785c3543c54c16a27c96fb22cdb1e75.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 3,
+    "package_length": 21,
+    "gross_weight": "0.089",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011787298244,
+    "sub_product_id": "{\"US\":3256811600983492}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"media\",\"data\":{\"mediaId\":5000454720945,\"previewImage\":\"https://ae01.alicdn.com/kf/Sebe6fbd90b674e99a4978aaad7fdeb54n.jpg\"}},{\"type\":\"text\",\"data\":{\"content\":\"Material: PVC\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Usage: Agricultural fertilizer applicator accessories\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"British external thread: G1 '' 3/4 '' 1/2 ''\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Sales unit: 1 Pcs\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S42e2ec42e26246bfba3c34b90db30dd8r.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S372fee4c6b4b469094e970b28b8e8b9bV.jpeg\",\"style\":{\"width\":4096,\"height\":4096}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa2ae11a1dcb74a9bb867c2a86f9fd831q.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6de31163da7c454ba26353372a41cc71A.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2a6c7874d8be4a65b40f7c32c1e8687aA.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se812ba02ddcd492cb2591b0067879cb9b.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd6c8fe1183bc435f88050732a755120aP.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6ca89a3b60394177be008ae9c4aae267l.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S67617aa88c2b471996f39c894d0a1b0f4.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scf3f100994c84ff68e682a61fe088144E.jpeg\",\"style\":{\"width\":4096,\"height\":4096}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3490a66664714f449d1988a953cfb3ccd.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S71b9c9dc34d34472ac347f9fd96d83693.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1271d92d33bd4f6e9774b85a55749fdeP.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5e356a6806c1486eb2af74ac488ac8aci.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S07877774a94245efac6bc7ba8fd5d907W.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S96590434fd554c4681c6ca0253eb1692d.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S21e106d5e64349f68cc9c421cacd5639B.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sab785c3543c54c16a27c96fb22cdb1e75.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S377573b9adf5456fb764cbb8ee9dbba5R.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdbdaa647e39f4fed934d8301e59190a1i.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8a1af5bf6e2c4f9ba14b04368c4980d15.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S19c1c0e770284897ad2ef4434675233d9.jpeg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: PVC\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Usage: Agricultural fertilizer applicator accessories\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"British external thread: G1 '' 3/4 '' 1/2 ''\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Sales unit: 1 Pcs\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "G1/2'' G3/4\" G1'' Irrigation Venturi Fertilizer Mixer Injectors Agriculture Garden Water Tube Garden Hot Tub Spa Ozone Injector",
+    "evaluation_count": "8",
+    "sales_count": "46",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001818,
+    "product_id": 3256811600983492,
+    "detail": "<p><br/><br/></p><br/><div><div class=\"detailmodule_media\"><div class=\"video-container-5000454720945\"><div class=\"detail-video\" id=\"5000454720945\" data-previewUrl=\"https://ae01.alicdn.com/kf/Sebe6fbd90b674e99a4978aaad7fdeb54n.jpg\"></div></div></div></dada-widget:video></div><br/><p><br/></p><p><span style=\"font-size:20px\">Material: PVC</span></p><p><span style=\"font-size:20px\">Usage: Agricultural fertilizer applicator accessories</span></p><p><span style=\"font-size:20px\">British external thread: G1 &#x27;&#x27; 3/4 &#x27;&#x27; 1/2 &#x27;&#x27;</span></p><p><span style=\"font-size:20px\">Sales unit: 1 Pcs</span></p><p><img src=\"https://ae01.alicdn.com/kf/S42e2ec42e26246bfba3c34b90db30dd8r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S372fee4c6b4b469094e970b28b8e8b9bV.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa2ae11a1dcb74a9bb867c2a86f9fd831q.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6de31163da7c454ba26353372a41cc71A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2a6c7874d8be4a65b40f7c32c1e8687aA.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se812ba02ddcd492cb2591b0067879cb9b.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd6c8fe1183bc435f88050732a755120aP.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6ca89a3b60394177be008ae9c4aae267l.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S67617aa88c2b471996f39c894d0a1b0f4.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scf3f100994c84ff68e682a61fe088144E.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3490a66664714f449d1988a953cfb3ccd.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S71b9c9dc34d34472ac347f9fd96d83693.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1271d92d33bd4f6e9774b85a55749fdeP.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5e356a6806c1486eb2af74ac488ac8aci.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S07877774a94245efac6bc7ba8fd5d907W.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S96590434fd554c4681c6ca0253eb1692d.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S21e106d5e64349f68cc9c421cacd5639B.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sab785c3543c54c16a27c96fb22cdb1e75.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S377573b9adf5456fb764cbb8ee9dbba5R.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sdbdaa647e39f4fed934d8301e59190a1i.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8a1af5bf6e2c4f9ba14b04368c4980d15.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S19c1c0e770284897ad2ef4434675233d9.jpeg\" slate-data-type=\"image\"/><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Material: PVC</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Usage: Agricultural fertilizer applicator accessories</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">British external thread: G1 &#x27;&#x27; 3/4 &#x27;&#x27; 1/2 &#x27;&#x27;</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Sales unit: 1 Pcs</span></p><p><br/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 439,
+      "attr_name": "Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 297,
+      "attr_value_id": 1983353406,
+      "attr_name": "Pressure",
+      "attr_value": "\u2265850 kPa"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 366060,
+      "attr_name": "Type",
+      "attr_value": "Garden Water Connectors"
+     },
+     {
+      "attr_name_id": 20689,
+      "attr_value_id": 366029,
+      "attr_name": "Garden Water Connector Type",
+      "attr_value": "Male Connectors"
+     },
+     {
+      "attr_name_id": 200009546,
+      "attr_value_id": 366051,
+      "attr_name": "Standard",
+      "attr_value": "BS"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "BS G1'' 3/4'' 1/2''"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102566645,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "911 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17948987531695994",
+  "_trace_id_": "2151fd3a17948987531675458e0d90"
+ }
+}

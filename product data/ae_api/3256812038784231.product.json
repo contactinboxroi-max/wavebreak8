@@ -1,0 +1,172 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200001034:361181#A971-1",
+      "offer_sale_price": "2.44",
+      "sku_id": "12000057816952338",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.31",
+      "offer_bulk_sale_price": "2.44",
+      "sku_available_stock": 23,
+      "id": "200001034:361181#A971-1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold-color",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbb0d6ecac992406f9562adb936b04306I.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "A971-1",
+         "property_value_id": 361181,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S33bede23b4ab4f3bababc202ff243d73K.jpg;https://ae01.alicdn.com/kf/Sd5bad622829747ab8980760be4e6062fS.jpg;https://ae01.alicdn.com/kf/Se50225841fe0453faa5796485494649f6.jpg;https://ae01.alicdn.com/kf/Sbb0d6ecac992406f9562adb936b04306I.jpg;https://ae01.alicdn.com/kf/Sc95a416de2804cf6b46df2894e4f74551.jpg;https://ae01.alicdn.com/kf/S651bdfbfb426474fb0bf7313f415b2acC.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 1,
+    "package_length": 11,
+    "gross_weight": "0.007",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012225098983,
+    "sub_product_id": "{\"US\":3256812038784231}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S33bede23b4ab4f3bababc202ff243d73K.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd5bad622829747ab8980760be4e6062fS.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se50225841fe0453faa5796485494649f6.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb0d6ecac992406f9562adb936b04306I.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc95a416de2804cf6b46df2894e4f74551.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Fashion Oval Royal Blue Color Dangle Earrings Exquisite Gold Plated Pendant Earrings Elegant Banquet Wedding Jewelry",
+    "evaluation_count": "0",
+    "sales_count": "17",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000168,
+    "product_id": 3256812038784231,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S33bede23b4ab4f3bababc202ff243d73K.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd5bad622829747ab8980760be4e6062fS.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se50225841fe0453faa5796485494649f6.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb0d6ecac992406f9562adb936b04306I.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc95a416de2804cf6b46df2894e4f74551.jpg\" slate-data-type=\"image\"><br></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 200003753,
+      "attr_name": "Material",
+      "attr_value": "Semi-precious stone"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 444,
+      "attr_name": "Metals Type",
+      "attr_value": "Copper"
+     },
+     {
+      "attr_name_id": 200000080,
+      "attr_value_id": 200000880,
+      "attr_name": "Earring Type",
+      "attr_value": "drop earrings"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "A971"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000876,
+      "attr_name": "Item Type",
+      "attr_value": "Earrings"
+     },
+     {
+      "attr_name_id": 200000782,
+      "attr_value_id": 1983123500,
+      "attr_name": "Plating",
+      "attr_value": "KC Golden Plated"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200003768,
+      "attr_name": "Style",
+      "attr_value": "TRENDY"
+     },
+     {
+      "attr_name_id": 200000784,
+      "attr_value_id": 200001255,
+      "attr_name": "Shape\\pattern",
+      "attr_value": "Geometric"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006040,
+      "attr_name": "Gender",
+      "attr_value": "Women"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103831939,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Shop1103835895 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "214125d717948985656245378",
+  "_trace_id_": "2141149b17948985656228959e0f27"
+ }
+}

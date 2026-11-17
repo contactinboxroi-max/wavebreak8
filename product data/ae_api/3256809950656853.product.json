@@ -1,0 +1,188 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:366#100G",
+      "offer_sale_price": "4.25",
+      "sku_id": "12000053538099034",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.85",
+      "offer_bulk_sale_price": "4.25",
+      "sku_available_stock": 19,
+      "id": "14:366#100G",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf0e9ecd07bd547179120a84b2775b234N.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "100G",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#200G",
+      "offer_sale_price": "5.69",
+      "sku_id": "12000057409864548",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.23",
+      "offer_bulk_sale_price": "5.69",
+      "sku_available_stock": 10,
+      "id": "14:200003699#200G",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/S887e812bff3f4557a8ed094c2b1f62cab.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "200G",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200141872#50G",
+      "offer_sale_price": "2.43",
+      "sku_id": "12000051279917994",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.66",
+      "offer_bulk_sale_price": "2.43",
+      "sku_available_stock": 236,
+      "id": "14:200141872#50G",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Deep Purple",
+         "sku_image": "https://ae01.alicdn.com/kf/S72be8f1f3e634b40ad55d88aae5d3ebdw.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "50G",
+         "property_value_id": 200141872,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7623079a61a84826a0a1ef36343ac938k.jpg",
+       "ali_member_id": 2684642049,
+       "media_id": 5000351188519,
+       "media_url": "https://video.aliexpress-media.com/play/5000351188519.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sefbfe41646114e81ac2b6783436d395ar.jpg;https://ae01.alicdn.com/kf/S0bee736f55e34f05988d45a5c8eb6d8av.jpg;https://ae01.alicdn.com/kf/S833f20dbd35049ea9bdb82274f29d6c4u.jpg;https://ae01.alicdn.com/kf/S831ea735ebee4f2fb1c6f89b03a75316f.jpg;https://ae01.alicdn.com/kf/S33ac7fcd075f45118fe607e4877c56bcm.jpg;https://ae01.alicdn.com/kf/S7c81c4db44454f4bb75d701d60b4744cA.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 6,
+    "package_length": 10,
+    "gross_weight": "0.135",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010136971605,
+    "sub_product_id": "{\"US\":3256809950656853}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3b8a7c8592974e83b5239a59ae1a2e1aW.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9d1e969bc8f443b8c23ae7862850cfcw.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S833f20dbd35049ea9bdb82274f29d6c4u.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S85150e6af32a44f3ae89a5d0acf7c38e2.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S831ea735ebee4f2fb1c6f89b03a75316f.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2d5e4c0144fa4d99af17e72b0801a8d0g.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S160b411f7fb44f00b1d12ab1a65b4fbcc.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S91b6964997eb405b86fdf1f21265d3bb7.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7c81c4db44454f4bb75d701d60b4744cA.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0bee736f55e34f05988d45a5c8eb6d8av.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Car Plastic Restorer Back To Black Gloss Auto Interior Leather Panel Clean Renewal Wax Coating Agent Auto Polish Repair Coating",
+    "evaluation_count": "497",
+    "sales_count": "414",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000268,
+    "product_id": 3256809950656853,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3b8a7c8592974e83b5239a59ae1a2e1aW.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9d1e969bc8f443b8c23ae7862850cfcw.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S833f20dbd35049ea9bdb82274f29d6c4u.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S85150e6af32a44f3ae89a5d0acf7c38e2.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S831ea735ebee4f2fb1c6f89b03a75316f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2d5e4c0144fa4d99af17e72b0801a8d0g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S160b411f7fb44f00b1d12ab1a65b4fbcc.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S91b6964997eb405b86fdf1f21265d3bb7.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7c81c4db44454f4bb75d701d60b4744cA.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0bee736f55e34f05988d45a5c8eb6d8av.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1981801289,
+      "attr_name": "Brand Name",
+      "attr_value": "MAXxAUTO"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000658,
+      "attr_name": "Item Type",
+      "attr_value": "Plastic & Rubber Care"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "Plastic renovator for car"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Car plastic refurbishing"
+     },
+     {
+      "attr_name_id": 200000197,
+      "attr_value_id": -1,
+      "attr_name": "Item Volume",
+      "attr_value": "Auto Plastic Leather"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103816241,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Refined Select Supply Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210171a817948977323012347",
+  "_trace_id_": "21013cc617948977322996293e0e95"
+ }
+}

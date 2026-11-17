@@ -1,0 +1,200 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#pink",
+      "offer_sale_price": "8.05",
+      "sku_id": "12000059366300860",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.10",
+      "offer_bulk_sale_price": "8.05",
+      "sku_available_stock": 18,
+      "id": "14:193#pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd229076e7708412a9c5cb5e9effb10997.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "pink",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#white",
+      "offer_sale_price": "8.15",
+      "sku_id": "12000059366300861",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.30",
+      "offer_bulk_sale_price": "8.15",
+      "sku_available_stock": 20,
+      "id": "14:10#white",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sed5f3dc8d4a043a9992f1c7eedb4e9b0o.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "white",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:496#purple",
+      "offer_sale_price": "7.99",
+      "sku_id": "12000059366300862",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.98",
+      "offer_bulk_sale_price": "7.99",
+      "sku_available_stock": 15,
+      "id": "14:496#purple",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd938251436e549e593dca80203050df6b.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "purple",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/play/5000569216870.mp4",
+       "ali_member_id": 6002021063,
+       "media_id": 5000569216870,
+       "media_url": "https://video.aliexpress-media.com/play/5000569216870.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S2a32865deae742e981e1ae03bc00997ed.jpg;https://ae01.alicdn.com/kf/Sb80038b5d783487c850328164ee01881Y.jpg;https://ae01.alicdn.com/kf/S14c522bccd734fc991d0d1b5113fcfc5C.jpg;https://ae01.alicdn.com/kf/Sc2175116a3684f26888de6e8ae49b130h.jpg;https://ae01.alicdn.com/kf/Se42dc238af5246fc9a5d618e22ecfea1B.jpg;https://ae01.alicdn.com/kf/Sabf071a5aac24619b83e6cfd91f481f0N.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 8,
+    "package_length": 28,
+    "gross_weight": "0.255",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012783521192,
+    "sub_product_id": "{\"US\":3256812597206440}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: pink,white,purple\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Relaxing and Rejuvenating Head SPAUnwind and de-stress with this multi-functional massage comb that doubles as an immersive head SPA. Enjoy a professional-grade massage experience that promotes relaxation, reduces tension, and leaves you feeling refreshed and rejuvenated.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. :Gentle Detangling with Round TeethThe soft and flexible round comb teeth easily glide through tangled hair without pulling or tugging. Say goodbye to painful detangling and hello to smooth, manageable hair.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Even Application of Hair ProductsThe spray function evenly distributes hair masks and other treatments, ensuring that every strand gets the nourishment it needs for hair health.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Premium Materials and Design: This high-quality massage comb is crafted with meticulous attention to detail. It providing a comfortable and ergonomic grip for a soothing massage.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Perfect Gift for Hair Care EnthusiastsTreat yourself or someone special to the gift of beautiful, healthy hair. This multifunctional massage comb is an essential tool for any hair care routine and a must-have for achieving salon-worthy results at home.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comments:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. The manual measurement tolerance. Please don't mind.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Due to differences between different monitors, the image may not reflect the actual color of the item. Thank you very much!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. SKU color is the color of the product packaging.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Spray Comb\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"hello, guys, thank you for visiting my store.if you want buy more than we listed, please contact us.Welcome to visit.Hope you have a nice day!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3e1f0af78554975b36fbe6cd1d42282z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S56f10c0e31b44702b8545ae6a8c04dceE.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S831adf77b6cd41c1bbad329021e58bedx.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S61e1b5f708c04acfa540bd39ad852e042.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6837bdf5ba16437e88275096bb8a442dU.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2a32865deae742e981e1ae03bc00997ed.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc2175116a3684f26888de6e8ae49b130h.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S317fdee75f6e43618d36902c051de4016.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S14c522bccd734fc991d0d1b5113fcfc5C.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se42dc238af5246fc9a5d618e22ecfea1B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc441c5bb56544d20a7b716da6d1bd7bfC.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb80038b5d783487c850328164ee01881Y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scadb1090fcea4c8192336fb06413eee1r.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sabf071a5aac24619b83e6cfd91f481f0N.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Electric Spray Hair Brush Rechargeable Water Spray Hair Brush Anti-Static Hair Brush Reduce Frizz Electric Steam Massage Comb",
+    "evaluation_count": "0",
+    "sales_count": "7",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001205,
+    "product_id": 3256812597206440,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">Description:<br><br>Color: pink,white,purple<br><br>Features:<br>1. Relaxing and Rejuvenating Head SPAUnwind and de-stress with this multi-functional massage comb that doubles as an immersive head SPA. Enjoy a professional-grade massage experience that promotes relaxation, reduces tension, and leaves you feeling refreshed and rejuvenated.<br><br>2. :Gentle Detangling with Round TeethThe soft and flexible round comb teeth easily glide through tangled hair without pulling or tugging. Say goodbye to painful detangling and hello to smooth, manageable hair.<br><br>3. Even Application of Hair ProductsThe spray function evenly distributes hair masks and other treatments, ensuring that every strand gets the nourishment it needs for  hair health.<br><br>4. Premium Materials and Design: This high-quality massage comb is crafted with meticulous attention to detail. It providing a comfortable and ergonomic grip for a soothing massage.<br><br>5. Perfect Gift for Hair Care EnthusiastsTreat yourself or someone special to the gift of beautiful, healthy hair. This multifunctional massage comb is an essential tool for any hair care routine and a must-have for achieving salon-worthy results at home.<br><br>Comments:<br>1. The manual measurement tolerance. Please don't mind.<br><br>2. Due to differences between different monitors, the image may not reflect the actual color of the item. Thank you very much!<br><br>3. SKU color is the color of the product packaging.<br><br>Package list<br><br>1 x Spray Comb<br></p>\n\t<div><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3e1f0af78554975b36fbe6cd1d42282z.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S56f10c0e31b44702b8545ae6a8c04dceE.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S831adf77b6cd41c1bbad329021e58bedx.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S61e1b5f708c04acfa540bd39ad852e042.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6837bdf5ba16437e88275096bb8a442dU.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2a32865deae742e981e1ae03bc00997ed.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc2175116a3684f26888de6e8ae49b130h.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S317fdee75f6e43618d36902c051de4016.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S14c522bccd734fc991d0d1b5113fcfc5C.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se42dc238af5246fc9a5d618e22ecfea1B.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc441c5bb56544d20a7b716da6d1bd7bfC.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb80038b5d783487c850328164ee01881Y.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scadb1090fcea4c8192336fb06413eee1r.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sabf071a5aac24619b83e6cfd91f481f0N.jpg\"><br></div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">hello, guys, thank you for visiting my store.if you want buy more than we listed, please contact us.Welcome to visit.Hope you have a nice day!</p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "/"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 4474,
+      "attr_name": "Item Type",
+      "attr_value": "comb"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 491,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "/"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 400093401,
+      "attr_value_id": -1,
+      "attr_name": "Item model number",
+      "attr_value": "/"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104652039,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1104656027 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17948975891701464",
+  "_trace_id_": "214114e317948975891696824e0f8c"
+ }
+}

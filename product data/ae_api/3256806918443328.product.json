@@ -1,0 +1,159 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Red",
+      "offer_sale_price": "5.12",
+      "sku_id": "12000039416345631",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.66",
+      "offer_bulk_sale_price": "5.12",
+      "sku_available_stock": 9,
+      "id": "14:29#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S238b355136e742a3b671008a113158c8y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#Black",
+      "offer_sale_price": "4.42",
+      "sku_id": "12000039416345630",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.03",
+      "offer_bulk_sale_price": "4.42",
+      "sku_available_stock": 16,
+      "id": "14:10#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbfccc6137b714ad480fe966a27f1ceb3s.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb513be3f32e6445db5013bbeb88b6910e.jpg",
+       "ali_member_id": 2671776041,
+       "media_id": 5000432196946,
+       "media_url": "https://video.aliexpress-media.com/play/5000432196946.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sbfccc6137b714ad480fe966a27f1ceb3s.jpg;https://ae01.alicdn.com/kf/S347a61619c2247f5ad36bb1be8169d82Y.jpg;https://ae01.alicdn.com/kf/Sfbf9959f46de443ab65f1889a81007d94.jpg;https://ae01.alicdn.com/kf/Sdc0b7b91dc3441bf90959837e62fa9d4n.jpg;https://ae01.alicdn.com/kf/S238b355136e742a3b671008a113158c8y.jpg;https://ae01.alicdn.com/kf/S0e59be53ab4e410a978b59babab9f6e4V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 4,
+    "package_length": 30,
+    "gross_weight": "0.152",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007104758080,
+    "sub_product_id": "{\"US\":3256806918443328}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbfccc6137b714ad480fe966a27f1ceb3s.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S347a61619c2247f5ad36bb1be8169d82Y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfbf9959f46de443ab65f1889a81007d94.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9f134390b821464099822175475b30b9J.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdc0b7b91dc3441bf90959837e62fa9d4n.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S238b355136e742a3b671008a113158c8y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0e59be53ab4e410a978b59babab9f6e4V.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6c6105da1bc648dea6f5166c0b0ed85f6.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5900155ae5f84e6ba65b469ce6b2a53ea.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S182517a65be74506b3d3d8bc691138688.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sffc48524a77b4a5a909be981701aca19a.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "6V12V24V Car Truck Electrical Tester Automotive Lamp Circuit Tester Probe Test Pen Automotive Circuit Diagnosis Maintenance Tool",
+    "evaluation_count": "37",
+    "sales_count": "186",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000377,
+    "product_id": 3256806918443328,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/Sbfccc6137b714ad480fe966a27f1ceb3s.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S347a61619c2247f5ad36bb1be8169d82Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfbf9959f46de443ab65f1889a81007d94.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9f134390b821464099822175475b30b9J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sdc0b7b91dc3441bf90959837e62fa9d4n.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S238b355136e742a3b671008a113158c8y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0e59be53ab4e410a978b59babab9f6e4V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6c6105da1bc648dea6f5166c0b0ed85f6.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5900155ae5f84e6ba65b469ce6b2a53ea.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S182517a65be74506b3d3d8bc691138688.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sffc48524a77b4a5a909be981701aca19a.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 400083601,
+      "attr_value_id": 1954480462,
+      "attr_name": "Wireless Support",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2467,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 1983352289,
+      "attr_name": "Use",
+      "attr_value": "Not Telecommunication"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102659474,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Shop1102175717 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155f117948980185357461",
+  "_trace_id_": "2140da8b17948980185331032e108a"
+ }
+}

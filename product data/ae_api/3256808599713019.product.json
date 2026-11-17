@@ -1,0 +1,373 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:200002572#Backpack Santa",
+      "offer_sale_price": "2.99",
+      "sku_id": "12000046660268683",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.50",
+      "offer_bulk_sale_price": "2.99",
+      "sku_available_stock": 295,
+      "id": "136:200002572#Backpack Santa",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "changeable",
+         "sku_image": "https://ae01.alicdn.com/kf/S999c0575d3044e53b1b9bd92e854546ed.png",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Backpack Santa",
+         "property_value_id": 200002572,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:173#Dancing Santa",
+      "offer_sale_price": "2.99",
+      "sku_id": "12000046660268682",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.50",
+      "offer_bulk_sale_price": "2.99",
+      "sku_available_stock": 261,
+      "id": "136:173#Dancing Santa",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Scdb97226429e4a129c178ddf9cc80e36n.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Dancing Santa",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:200002573#Christmas Tree",
+      "offer_sale_price": "2.99",
+      "sku_id": "12000046660268685",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.50",
+      "offer_bulk_sale_price": "2.99",
+      "sku_available_stock": 232,
+      "id": "136:200002573#Christmas Tree",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "RGB",
+         "sku_image": "https://ae01.alicdn.com/kf/Se3e1b8bf386b45908722675303d6a0779.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Christmas Tree",
+         "property_value_id": 200002573,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:175#Snowman",
+      "offer_sale_price": "2.79",
+      "sku_id": "12000046660268684",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.07",
+      "offer_bulk_sale_price": "2.79",
+      "sku_available_stock": 234,
+      "id": "136:175#Snowman",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S00e6583985674a25ba6e885e560f3024B.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Snowman",
+         "property_value_id": 175,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S94cdc3eabb424d9d9059d8227b03f2369.jpg",
+       "ali_member_id": 6000026420,
+       "media_id": 5000234048962,
+       "media_url": "https://video.aliexpress-media.com/play/5000234048962.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S748a5fe627ef47aa97f82a20c72999daL.jpg;https://ae01.alicdn.com/kf/S90c44f6a06a74c37804851d400231bc4T.jpg;https://ae01.alicdn.com/kf/S834d2781e0e74c7da6ce360c7b45defdU.jpg;https://ae01.alicdn.com/kf/Saad95e20d167447f8dc8db6a5da32ddfy.jpg;https://ae01.alicdn.com/kf/Sdf162f8e50284e5eaecd7d9e9d873835o.jpg;https://ae01.alicdn.com/kf/Sb1005aff3dea44689ff8bf94b0fb0ebbf.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 6,
+    "package_length": 12,
+    "gross_weight": "0.059",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008786027771,
+    "sub_product_id": "{\"US\":3256808599713019}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S76e095bffc8f4f59876931f91970d9faJ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4725c343dd7c422982b9deb6f4fdef9di.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Why are such good products sold so cheaply?\",\"style\":{\"fontSize\":24,\"color\":\"#f5a623\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Only buy today is the best price\uff0cBecause we are direct sales from the factory, the price difference between the middlemen is eliminated.\\n\\nAbout our factory\\n1\u3001We are factory.  We focus on Night Light for more than ten years\uff1b\\n2\u3001We provide you with quality products, make you unexpected prices, and beyond your expectations of service\uff1b\\n3\u3001We guarantee ship within 24 hours of your order;\\n4\u3001We offer retail, distribution\uff08dropshipping\uff09 and wholesale;\\n5\u3001We look forward to a good and long-term cooperative relationship with you\uff1b\\n6\u3001 If you have any questions, please feel free to contact us.   We will give you a satisfactory reply within 24 hours.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saa75d0f03d5c46c0b504f1c37bb7244f7.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc9a2df234aa04c3f8203b98a742dd540G.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Christmas night light description: \",\"style\":{\"fontSize\":24,\"color\":\"#f5a623\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1: Product name:Christmas pony light \\n2: Lampshade material: transparent ABS plastic night light \\n3: Product process: injection molding \\n4: Power supply: 3 high-capacity button batteries (included and replaceable) \\n5: Light source: 1 simulation blinking LED (warm light) \\n6: Product net weight: about 38g, \\n7: Gross weight of the product: about 58g \\n8: Lampshade color: Default silver-white (as shown in the picture) \\n9: Lampshade pattern: dancing santa/backpack santa/snowman/christmas tree (using printing process)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd3f5270374a0496c93284a42efedd8a1q.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S81699d282ada49cab55b9c6dac61d8d5D.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S90c44f6a06a74c37804851d400231bc4T.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1005aff3dea44689ff8bf94b0fb0ebbf.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Christmas Candle Light Size: \",\"style\":{\"fontSize\":24,\"color\":\"#f5a623\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Approx. 2.3in*3.5in*5in/5.8CM*9CM*12.6CM\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc64c6e9064bf42d388a2392ce9109abdv.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf162f8e50284e5eaecd7d9e9d873835o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Decorative light features: \",\"style\":{\"fontSize\":24,\"color\":\"#f5a623\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1:Switch button to open, easy and simple to operate.\\n2:3pcs button batteries, can be replaced to continue to use, \\n3:Top handle, the top is equipped with a handle, can be hung, can also be carried around\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S91bc13f625d84a3db9d34743f2ca890bl.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff49039e3e144d8c8133548d58e05b34k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Comparison of night light: \",\"style\":{\"fontSize\":24,\"color\":\"#f5a623\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Ours: \\n1: The factory comes with 3 high-capacity button batteries \\n2: The material of the lampshade, choose transparent ABS plastic, highly transparent and translucent benzene, durable and anticorrosive.\\n3: Lampshade printed pattern, very realistic, better effect, better holiday atmosphere.\\n\\nOthers: \\n1: factory does not come with batteries, buyers need to buy their own batteries to use when they receive the goods, increasing costs.\\n2: Lampshade material, choose glass jar, not suitable for transportation, fragile.\\n3: Pure palace lights, the effect of a single, no holiday atmosphere!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se83bfe3c7aa64ad1be0f4884f257aeb8A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S96d2d2f8b6dc44c9aa3b242ddc2ae0e4J.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Applicable scenes: \",\"style\":{\"fontSize\":24,\"color\":\"#f5a623\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Christmas Halloween New Year gifts, bar ghost festival New Year atmosphere and other arrangements.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7b023bb6d5b1405aa76cafe336d5a44bm.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S48d3be3903da47afb15e9340fa0d3442f.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Notice to users:\",\"style\":{\"color\":\"#f90f0f\"}}},{\"type\":\"text\",\"data\":{\"content\":\"When you receive the package, please check it in time, if you have any questions, please feel free to contact us, I will solve it for you in the fastest time.Please no refunds no disputes, thank you.Have a good day!\\n\\n1. Due to manual measurements and slight color variations, please allow 1-3 cm (0.4-1.18 inches) difference to suit different display settings.\\n2. Due to the light and screen difference, the item's color may be slightly different from the pictures. Please understand.\",\"style\":{\"color\":\"#fb5a5a\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list: \",\"style\":{\"fontSize\":24,\"color\":\"#f5a623\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*pony light (built-in 3 button batteries)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"About Packaging: \",\"style\":{\"color\":\"#ed1717\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The product is relatively light, the bottom button battery card holder may be dislodged due to international transportation, if you receive the package is dislodged, please do not worry about it, you can install it back yourself, this is a normal phenomenon, it will not affect the use of the lamps and lanterns and aesthetics, if you are very mindful of this problem, please buy with caution, thank you.\",\"style\":{\"color\":\"#0e15e9\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Feedback:\",\"style\":{\"fontSize\":24,\"color\":\"#f5a623\"}}},{\"type\":\"text\",\"data\":{\"content\":\"If you have any problems about the order,please \\n\\nfeel free to contact us.\\n\\nItem as described \u2606 \u2606 \u2606 \u2606 \u2606 5 STAR\\n\\nCommunication \u2606 \u2606 \u2606 \u2606 \u2606 5 STAR\\n\\nShipping speed \u2606 \u2606 \u2606 \u2606 \u2606 5 STAR\\n\\nIf satisfied with our products,kindly \\n\\nleave a 5-star rating and with your friends.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Payment:\",\"style\":{\"fontSize\":24,\"color\":\"#f5a623\"}}},{\"type\":\"text\",\"data\":{\"content\":\"VISA/Bank Transfer/paypal/WebMoney etc.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Deliver Process:\",\"style\":{\"fontSize\":24,\"color\":\"#f5a623\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Your order\u2794Prepare your order\u2794Pack your good \\n\\nat our warehouse\u2794Transport-Delivery.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S41c065900047434291508ce4e5884811G.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Portable LED Christmas light\uff0c Santa Claus Snowman Lanterns \uff0cIndoor Decor Lights\uff0c Battery Powered for Home Xmas New Year Navidad Ornaments\",\"style\":{\"color\":\"#ffffff\"}}}]}",
+    "subject": "Portable LED Christmas Santa Claus Snowman Lanterns Indoor Decor Lights Battery Powered for Home Xmas New Year Navidad Ornaments",
+    "evaluation_count": "897",
+    "sales_count": "3000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 150403,
+    "product_id": 3256808599713019,
+    "detail": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4725c343dd7c422982b9deb6f4fdef9di.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><p style=\"font-size:24px;color:rgb(245, 166, 35)\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S76e095bffc8f4f59876931f91970d9faJ.jpg\" slate-data-type=\"image\"/>Why are such good products sold so cheaply?</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Only buy today is the best price\uff0cBecause we are direct sales from the factory, the price difference between the middlemen is eliminated.<br/><br/>About our factory<br/>1\u3001We are factory.  We focus on Night Light for more than ten years\uff1b<br/>2\u3001We provide you with quality products, make you unexpected prices, and beyond your expectations of service\uff1b<br/>3\u3001We guarantee ship within 24 hours of your order;<br/>4\u3001We offer retail, distribution\uff08dropshipping\uff09 and wholesale;<br/>5\u3001We look forward to a good and long-term cooperative relationship with you\uff1b<br/>6\u3001 If you have any questions, please feel free to contact us.   We will give you a satisfactory reply within 24 hours.</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saa75d0f03d5c46c0b504f1c37bb7244f7.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc9a2df234aa04c3f8203b98a742dd540G.png\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text\"><p style=\"font-size:24px;color:rgb(245, 166, 35)\">Christmas night light description:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1: Product name:Christmas pony light <br/>2: Lampshade material: transparent ABS plastic night light <br/>3: Product process: injection molding <br/>4: Power supply: 3 high-capacity button batteries (included and replaceable) <br/>5: Light source: 1 simulation blinking LED (warm light) <br/>6: Product net weight: about 38g, <br/>7: Gross weight of the product: about 58g <br/>8: Lampshade color: Default silver-white (as shown in the picture) <br/>9: Lampshade pattern: dancing santa/backpack santa/snowman/christmas tree (using printing process)</p></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd3f5270374a0496c93284a42efedd8a1q.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S81699d282ada49cab55b9c6dac61d8d5D.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S90c44f6a06a74c37804851d400231bc4T.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1005aff3dea44689ff8bf94b0fb0ebbf.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-size:24px;color:rgb(245, 166, 35)\">Christmas Candle Light Size:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Approx. 2.3in*3.5in*5in/5.8CM*9CM*12.6CM</p></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc64c6e9064bf42d388a2392ce9109abdv.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf162f8e50284e5eaecd7d9e9d873835o.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-size:24px;color:rgb(245, 166, 35)\">Decorative light features:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1:Switch button to open, easy and simple to operate.<br/>2:3pcs button batteries, can be replaced to continue to use, <br/>3:Top handle, the top is equipped with a handle, can be hung, can also be carried around</p></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S91bc13f625d84a3db9d34743f2ca890bl.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sff49039e3e144d8c8133548d58e05b34k.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-size:24px;color:rgb(245, 166, 35)\">Comparison of night light:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Ours: <br/>1: The factory comes with 3 high-capacity button batteries <br/>2: The material of the lampshade, choose transparent ABS plastic, highly transparent and translucent benzene, durable and anticorrosive.<br/>3: Lampshade printed pattern, very realistic, better effect, better holiday atmosphere.<br/><br/>Others: <br/>1: factory does not come with batteries, buyers need to buy their own batteries to use when they receive the goods, increasing costs.<br/>2: Lampshade material, choose glass jar, not suitable for transportation, fragile.<br/>3: Pure palace lights, the effect of a single, no holiday atmosphere!</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se83bfe3c7aa64ad1be0f4884f257aeb8A.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S96d2d2f8b6dc44c9aa3b242ddc2ae0e4J.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-size:24px;color:rgb(245, 166, 35)\">Applicable scenes:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Christmas Halloween New Year gifts, bar ghost festival New Year atmosphere and other arrangements.</p></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7b023bb6d5b1405aa76cafe336d5a44bm.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S48d3be3903da47afb15e9340fa0d3442f.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"color:rgb(249, 15, 15)\">Notice to users:</p><p style=\"color:rgb(251, 90, 90)\">When you receive the package, please check it in time, if you have any questions, please feel free to contact us, I will solve it for you in the fastest time.Please no refunds no disputes, thank you.Have a good day!<br/><br/>1. Due to manual measurements and slight color variations, please allow 1-3 cm (0.4-1.18 inches) difference to suit different display settings.<br/>2. Due to the light and screen difference, the item&#x27;s color may be slightly different from the pictures. Please understand.</p></div><div class=\"detailmodule_text\"><p style=\"font-size:24px;color:rgb(245, 166, 35)\">Package list:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1*pony light (built-in 3 button batteries)</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(237, 23, 23)\">About Packaging:</p><p style=\"color:rgb(14, 21, 233)\">The product is relatively light, the bottom button battery card holder may be dislodged due to international transportation, if you receive the package is dislodged, please do not worry about it, you can install it back yourself, this is a normal phenomenon, it will not affect the use of the lamps and lanterns and aesthetics, if you are very mindful of this problem, please buy with caution, thank you.</p></div><div class=\"detailmodule_text\"><p style=\"font-size:24px;color:rgb(245, 166, 35)\">Feedback:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">If you have any problems about the order,please <br/><br/>feel free to contact us.<br/><br/>Item as described \u2606 \u2606 \u2606 \u2606 \u2606 5 STAR<br/><br/>Communication \u2606 \u2606 \u2606 \u2606 \u2606 5 STAR<br/><br/>Shipping speed \u2606 \u2606 \u2606 \u2606 \u2606 5 STAR<br/><br/>If satisfied with our products,kindly <br/><br/>leave a 5-star rating and with your friends.</p></div><div class=\"detailmodule_text\"><p style=\"font-size:24px;color:rgb(245, 166, 35)\">Payment:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">VISA/Bank Transfer/paypal/WebMoney etc.</p></div><div class=\"detailmodule_text\"><p style=\"font-size:24px;color:rgb(245, 166, 35)\">Deliver Process:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Your order\u2794Prepare your order\u2794Pack your good <br/><br/>at our warehouse\u2794Transport-Delivery.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S41c065900047434291508ce4e5884811G.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"color:rgb(255, 255, 255)\">Portable LED Christmas light\uff0c Santa Claus Snowman Lanterns \uff0cIndoor Decor Lights\uff0c Battery Powered for Home Xmas New Year Navidad Ornaments</p></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": 3997,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "1.2V"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 1982300262,
+      "attr_name": "Certification",
+      "attr_value": "RoHs"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351628,
+      "attr_name": "Certification",
+      "attr_value": "RoHS"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 5652,
+      "attr_name": "Certification",
+      "attr_value": "EMC"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002539,
+      "attr_name": "Certification",
+      "attr_value": "EMC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002544,
+      "attr_name": "Certification",
+      "attr_value": "ROHS"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204834,
+      "attr_name": "Luminous Flux",
+      "attr_value": "<60"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 201721821,
+      "attr_name": "Power Source",
+      "attr_value": "Button Battery"
+     },
+     {
+      "attr_name_id": 200000535,
+      "attr_value_id": 349907,
+      "attr_name": "Is Bulbs Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 4411350,
+      "attr_name": "Voltage",
+      "attr_value": "1.2v"
+     },
+     {
+      "attr_name_id": 481,
+      "attr_value_id": 544,
+      "attr_name": "Holiday Name",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 200001241,
+      "attr_value_id": 350525,
+      "attr_name": "Music",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 23399582356,
+      "attr_name": "Frame Material",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": 100002159,
+      "attr_value_id": 2467,
+      "attr_name": "Remote Control",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 200001689,
+      "attr_name": "Use",
+      "attr_value": "HOLIDAY"
+     },
+     {
+      "attr_name_id": 200001259,
+      "attr_value_id": 200007862,
+      "attr_name": "Lighting Distance",
+      "attr_value": "1-5m"
+     },
+     {
+      "attr_name_id": 725,
+      "attr_value_id": 201450663,
+      "attr_name": "Head Number",
+      "attr_value": "1-19 head"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Portable LED Christmas"
+     },
+     {
+      "attr_name_id": 100002145,
+      "attr_value_id": -1,
+      "attr_name": "Features",
+      "attr_value": "Claus Snowman Lanterns"
+     },
+     {
+      "attr_name_id": 12,
+      "attr_value_id": 200002670,
+      "attr_name": "Usage",
+      "attr_value": "HOLIDAY"
+     },
+     {
+      "attr_name_id": 1186,
+      "attr_value_id": 352024,
+      "attr_name": "Occasion",
+      "attr_value": "Bedroom"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 124,
+      "attr_name": "Body Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 200009719,
+      "attr_value_id": 100018975,
+      "attr_name": "Plug The Tail",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000536,
+      "attr_value_id": 349906,
+      "attr_name": "Is Dimmable",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 14,
+      "attr_value_id": 29,
+      "attr_name": "Color",
+      "attr_value": "WHITE"
+     },
+     {
+      "attr_name_id": 272777098,
+      "attr_value_id": 1676,
+      "attr_name": "Battery Type",
+      "attr_value": "Button Cell"
+     },
+     {
+      "attr_name_id": 400038206,
+      "attr_value_id": -1,
+      "attr_name": "Bulb shape size",
+      "attr_value": "LED"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103838595,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "SHZ2638 Lighting Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17948987716342725",
+  "_trace_id_": "2141315917948987716324222e0d50"
+ }
+}

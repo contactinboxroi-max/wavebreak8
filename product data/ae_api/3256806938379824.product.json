@@ -1,0 +1,264 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200001951#Champagne",
+      "offer_sale_price": "3.22",
+      "sku_id": "12000039481241811",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.84",
+      "offer_bulk_sale_price": "3.22",
+      "sku_available_stock": 2,
+      "id": "14:200001951#Champagne",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Champagne",
+         "sku_image": "https://ae01.alicdn.com/kf/S9e72bcc00fcf4277a1e26e89c626b0ae1.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Champagne",
+         "property_value_id": 200001951,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black",
+      "offer_sale_price": "2.99",
+      "sku_id": "12000039481241815",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.36",
+      "offer_bulk_sale_price": "2.99",
+      "sku_available_stock": 5,
+      "id": "14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd82ff6b8ecff417e8fba63e9dab0b3809.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052#Pink",
+      "offer_sale_price": "3.22",
+      "sku_id": "12000039481241814",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.84",
+      "offer_bulk_sale_price": "3.22",
+      "sku_available_stock": 3,
+      "id": "14:1052#Pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S20bab6327736459a98cc43d317c007e93.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Blue",
+      "offer_sale_price": "3.19",
+      "sku_id": "12000039481241813",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.79",
+      "offer_bulk_sale_price": "3.19",
+      "sku_available_stock": 2,
+      "id": "14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S5392d8bf3f0f4c53b13cb0e71bbdfeedE.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202598807#Rose Red",
+      "offer_sale_price": "12.42",
+      "sku_id": "12000039481241812",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "24.85",
+      "offer_bulk_sale_price": "12.42",
+      "sku_available_stock": 2,
+      "id": "14:202598807#Rose Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rose Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S46efece76df046ab8506694827c273314.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Rose Red",
+         "property_value_id": 202598807,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S2021c017805f41359b51faab2b74fb98o.jpg;https://ae01.alicdn.com/kf/S42f5de7b01344d489a0190f1c76841b02.jpg;https://ae01.alicdn.com/kf/Se5a5c9ed9b3c4f3ebc5429446b6fff2ar.jpg;https://ae01.alicdn.com/kf/S8ab45c2b4fb34ca18161a740f70c6451J.jpg;https://ae01.alicdn.com/kf/S8b58f43f5ec04660a3be0cbe6576a226c.jpg;https://ae01.alicdn.com/kf/Sd82ff6b8ecff417e8fba63e9dab0b3809.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 36,
+    "package_height": 5,
+    "package_length": 43,
+    "gross_weight": "0.079",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007124694576,
+    "sub_product_id": "{\"US\":3256806938379824}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Unheated curly headband makes hair soft and shiny. The curler hair styling tool accessory is simple and convenient to use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: \u00a048cm*10cm*3cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weight: 0.050kg\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Sponge\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packaging:\u00a0OPP Bag packaging\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se1b9dc46c90d485a80436fdeb5f5d8ce1.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa8edfb3eb3d144a8b19f85505e5d5459J.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se761a9cf296f49ce8e9ed286929fe4acX.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S647ac3c69fa348ecbc1bb54261330b7cQ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Seec96d0afa6b442b928e864b57a73d63b.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd3cc00bc08fb49ae93f4636f3f7930428.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S40ca0d157d0f4a5494aff33206ac57e7f.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7c1049d6fc9248248dc4f81bd223d55fK.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1b76be06ba814af4968722c329011aa4o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S91e61d5d421f4d99b8f04deac453fcc2R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Notice:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Due to manual measurement, please allow a difference of 1-3cm.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Due to the differences between different monitors, the images may not reflect the actual color of the item.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Images on this page are for illustration only and the design of the actual product may differ.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Channel availability may vary between markets. Local standards and laws may vary, please ensure this product meets local.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Woman Heatless Curling Rod Heatless Hair Curls Headband Make Hair Soft Shiny Hair Curler Hairdressing Tools Accessories Woman.",
+    "evaluation_count": "42",
+    "sales_count": "21",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201303401,
+    "product_id": 3256806938379824,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Features:</p><p>Unheated curly headband makes hair soft and shiny. The curler hair styling tool accessory is simple and convenient to use.</p><p>Specifications:</p><p>Size: \u00a048cm*10cm*3cm</p><p>Weight: 0.050kg</p><p>Material: Sponge</p><p>Packaging:\u00a0OPP Bag packaging</p><p><img src=\"https://ae01.alicdn.com/kf/S2021c017805f41359b51faab2b74fb98o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S42f5de7b01344d489a0190f1c76841b02.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se5a5c9ed9b3c4f3ebc5429446b6fff2ar.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8ab45c2b4fb34ca18161a740f70c6451J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8b58f43f5ec04660a3be0cbe6576a226c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S20bab6327736459a98cc43d317c007e93.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd82ff6b8ecff417e8fba63e9dab0b3809.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9e72bcc00fcf4277a1e26e89c626b0ae1.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S46efece76df046ab8506694827c273314.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5392d8bf3f0f4c53b13cb0e71bbdfeedE.jpg\" slate-data-type=\"image\"/></p><p>Notice:</p><p>*Due to manual measurement, please allow a difference of 1-3cm.</p><p>*Due to the differences between different monitors, the images may not reflect the actual color of the item.</p><p>*Images on this page are for illustration only and the design of the actual product may differ.</p><p>*Channel availability may vary between markets. Local standards and laws may vary, please ensure this product meets local.</p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 494,
+      "attr_name": "Gender",
+      "attr_value": "Women"
+     },
+     {
+      "attr_name_id": 973,
+      "attr_value_id": 287,
+      "attr_name": "Feature",
+      "attr_value": "Multifunction"
+     },
+     {
+      "attr_name_id": 200443303,
+      "attr_value_id": 200010266,
+      "attr_name": "Applicable Season",
+      "attr_value": "Four Seasons"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "ABC-1"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 1982837881,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Not Clothing or Textiles"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 200001561,
+      "attr_name": "Type",
+      "attr_value": "Barrettes"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 200000043,
+      "attr_value_id": 4100,
+      "attr_name": "Department Name",
+      "attr_value": "Adult"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 200006489,
+      "attr_value_id": 100006596,
+      "attr_name": "Applicable Scene",
+      "attr_value": "CASUAL"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001570,
+      "attr_name": "Item Type",
+      "attr_value": "headwear"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103318452,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Wuyue Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17948983287834085",
+  "_trace_id_": "2140d33617948983287818822e0d74"
+ }
+}

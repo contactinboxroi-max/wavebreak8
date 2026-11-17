@@ -1,0 +1,106 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#black",
+      "offer_sale_price": "3.09",
+      "sku_id": "12000059752433146",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.87",
+      "offer_bulk_sale_price": "3.09",
+      "sku_available_stock": 6,
+      "id": "14:193#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S2d3cfba5f8a743daa14218e3811d9ee67.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S5fbdec7ee4af437eb6547916b3746d02b.jpg;https://ae01.alicdn.com/kf/S02d6ec3e4ccc42d4b51e4658c37b6ad5N.jpg;https://ae01.alicdn.com/kf/S1ee63b6157574f46a93a3df9afb562f6o.jpg;https://ae01.alicdn.com/kf/S6d5bc27899a74ef18794d8ba60d5dbf0w.jpg;https://ae01.alicdn.com/kf/Sc9371c0b02b74f9ca636bbefc03b75945.jpg;https://ae01.alicdn.com/kf/S0bb2dc9f301e4df98dfd24ee9ec36f59V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 4,
+    "package_length": 11,
+    "gross_weight": "0.070",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012924879814,
+    "sub_product_id": "{\"US\":3256812738565062}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff4eae532069434c9e51d634ea1097b1o.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1450066b4fcf439eb77bd564dae101c8I.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S38ee95decabb4e4eb516a730ea13ed99z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scad8dde2c2454f0b887845f43d3153c8y.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Hat Storage Rack with 8 Clips - Holds 8 Hats, Suitable for Storing Various Hats, Underwear, for Home, Dorm, and Closet Organizat",
+    "evaluation_count": "16",
+    "sales_count": "175",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201330315,
+    "product_id": 3256812738565062,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sff4eae532069434c9e51d634ea1097b1o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1450066b4fcf439eb77bd564dae101c8I.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S38ee95decabb4e4eb516a730ea13ed99z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scad8dde2c2454f0b887845f43d3153c8y.jpg\" slate-data-type=\"image\"/></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104198077,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Perfet Life Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a36417948970580735268",
+  "_trace_id_": "2141315917948970580716963e0d92"
+ }
+}

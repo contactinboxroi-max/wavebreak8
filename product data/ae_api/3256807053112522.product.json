@@ -1,0 +1,205 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:201800840#300ML",
+      "offer_sale_price": "13.45",
+      "sku_id": "12000040008803779",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.39",
+      "offer_bulk_sale_price": "13.45",
+      "sku_available_stock": 9993,
+      "id": "14:201800840#300ML",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Navy Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Se10dca3e91db44ffbe3904c7cd8724d5B.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "300ML",
+         "property_value_id": 201800840,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#100ML",
+      "offer_sale_price": "4.85",
+      "sku_id": "12000040008803780",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.65",
+      "offer_bulk_sale_price": "4.85",
+      "sku_available_stock": 2,
+      "id": "14:200003699#100ML",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/S308ad1e3ee23495d987657cee595070cD.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "100ML",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#200ML",
+      "offer_sale_price": "9.95",
+      "sku_id": "12000040008803781",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "32.10",
+      "offer_bulk_sale_price": "9.95",
+      "sku_available_stock": 9990,
+      "id": "14:200002984#200ML",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S012398c8d3ca4018b1d4135e522f7806E.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "200ML",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#30ML",
+      "offer_sale_price": "2.65",
+      "sku_id": "12000040008803782",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.55",
+      "offer_bulk_sale_price": "2.65",
+      "sku_available_stock": 9988,
+      "id": "14:366#30ML",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S6dcfca35863c4c929665823e19d15a1eL.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "30ML",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se56c04ed35c94746a61cf5469a9d9aa7r.jpg",
+       "ali_member_id": 6000021734,
+       "media_id": 1100204226590,
+       "media_url": "https://video.aliexpress-media.com/play/1100204226590.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S455f999909e94136ab4f2b18572c8e24C.jpg;https://ae01.alicdn.com/kf/S00ff1171248c43cc96ea9bbe7d5eea61Y.jpg;https://ae01.alicdn.com/kf/S99725b5565614d7683a4be72997e491bT.jpg;https://ae01.alicdn.com/kf/S19f4cc8272af4888b023816edd6b65a0C.jpg;https://ae01.alicdn.com/kf/S5beab855bf604a42ab9657bc33a13172F.jpg;https://ae01.alicdn.com/kf/Sc68c0bcd50544c5784f1d110872f1d4ez.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 9,
+    "package_length": 17,
+    "gross_weight": "0.383",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007239427274,
+    "sub_product_id": "{\"US\":3256807053112522}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9fe3a88699674a5fa4188597854f21e6R.jpg\",\"style\":{\"width\":750,\"height\":745}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9e4248b8ee3a472ab6481de15bad4fbar.jpg\",\"style\":{\"width\":750,\"height\":939}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0ac75a52fcb24558a727f80b695c26460.jpg\",\"style\":{\"width\":750,\"height\":897}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S00ff1171248c43cc96ea9bbe7d5eea61Y.jpg\",\"style\":{\"width\":750,\"height\":810}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1f80508c26be40df8078f5298b7f07b74.jpg\",\"style\":{\"width\":750,\"height\":948}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc2d951a266a8420faf8fdd3d4eed0c11A.jpg\",\"style\":{\"width\":750,\"height\":1082}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb14f4dedc6024f35bef534a4cea330deh.jpg\",\"style\":{\"width\":750,\"height\":962}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7ece702886f246f289e5c4e0863b24fb2.jpg\",\"style\":{\"width\":750,\"height\":921}}}]}",
+    "subject": "Auto Plastic Restorer Back To Black Gloss Car Cleaning Products Autos Polish And Repair Coating Renovator For Cars Detailing",
+    "evaluation_count": "7",
+    "sales_count": "20",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000268,
+    "product_id": 3256807053112522,
+    "detail": "<p>Warm prompt, the degree of luster depends on the amount of this product. If you</p><p>need more luster, please increase the amount or repeat this product once</p><p>more to achieve the desired effect</p><p><br/></p><p>product details:</p><p><br/></p><p>Removes light oxidation, dirt, wax residue and surface film with ease</p><p><br/></p><p>Protects against further deterioration caused by sun, smog, ozone, water</p><p><br/></p><p>Cleans and protects exterior trim of all color. Restores automotive trim</p><p><br/></p><p>Brings back that like-new color</p><p><br/></p><p>TIPS FOR USING:</p><p><br/></p><p>Just spray and wipe. Slowly wiping with a towel can moisturize more fully and have</p><p>a better effect.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9fe3a88699674a5fa4188597854f21e6R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9e4248b8ee3a472ab6481de15bad4fbar.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0ac75a52fcb24558a727f80b695c26460.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S00ff1171248c43cc96ea9bbe7d5eea61Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1f80508c26be40df8078f5298b7f07b74.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc2d951a266a8420faf8fdd3d4eed0c11A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb14f4dedc6024f35bef534a4cea330deh.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7ece702886f246f289e5c4e0863b24fb2.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1981801289,
+      "attr_name": "Brand Name",
+      "attr_value": "MAXxAUTO"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000658,
+      "attr_name": "Item Type",
+      "attr_value": "Plastic & Rubber Care"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "Car plastic repair"
+     },
+     {
+      "attr_name_id": 200000197,
+      "attr_value_id": -1,
+      "attr_name": "Item Volume",
+      "attr_value": "30/100/200/300ML"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103841276,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Grade A Collective Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "214125d717948977362486750",
+  "_trace_id_": "2151fd2c17948977362465229e0f22"
+ }
+}

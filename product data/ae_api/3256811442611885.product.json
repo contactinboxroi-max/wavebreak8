@@ -1,0 +1,138 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#S",
+      "offer_sale_price": "0.98",
+      "sku_id": "12000056101096631",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "50",
+         "wholesale_price": "0.95",
+         "discount": 0.63
+        },
+        {
+         "min_quantity": "10",
+         "wholesale_price": "0.96",
+         "discount": 0.62
+        },
+        {
+         "min_quantity": "5",
+         "wholesale_price": "0.97",
+         "discount": 0.62
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.59",
+      "offer_bulk_sale_price": "0.98",
+      "sku_available_stock": 4996,
+      "id": "14:200006151#S",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S5dbee136498246bfa73246fa0e634a9dv.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "S",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S15d53bf61ac5446d8dfd25e53e0e131bR.jpg;https://ae01.alicdn.com/kf/S9bbef3dde8034968aa3b0da529f24b76R.jpg;https://ae01.alicdn.com/kf/S4bab527ede78462da036bbc8646ca1c5N.jpg;https://ae01.alicdn.com/kf/Se133f680d0b94358b2b086e83286e65ae.jpg;https://ae01.alicdn.com/kf/Scdb17a54df834356b0fa9c03fd447821b.jpg;https://ae01.alicdn.com/kf/S6931b52097c441d4aaf0548344172a7cG.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.020",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011628926637,
+    "sub_product_id": "{\"US\":3256811442611885}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Name:Natural Agate Geodes\\r\\nMaterial:Agate\\r\\nColor:Random\\r\\nShape:Irregular \\r\\nSize:1-3/3-4/4-6cm(0.39-1.18/1.18-1.57/1.57-2.36in)\\r\\nPackage Include:1 Pcs Natural Agate Geodes\\n\\nApply to: collectible specimen, healing stone, DIY jewelry accessory, gift and so on\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6931b52097c441d4aaf0548344172a7cG.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7cdc8c916cd94bd9a23507f7415ecf60b.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa617f9acdff74f42821c30c522a61b65H.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scdb17a54df834356b0fa9c03fd447821b.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4bab527ede78462da036bbc8646ca1c5N.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9bbef3dde8034968aa3b0da529f24b76R.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8a376b63e2bd4e8a8df1b0e8c8ea2d38M.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sed26b8a5fec543199f29b7cb1ccc222cB.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1b8de737501f4e02a22ae5f27a8c9455X.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S15d53bf61ac5446d8dfd25e53e0e131bR.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se133f680d0b94358b2b086e83286e65ae.jpg\",\"style\":{}}}]}",
+    "subject": "Fashion Stone Crafts Natural Agate Geodes Carved DIY Mini Cornucopia Mineral Ore Natural Rough Raw Stone Ornaments Home Decor",
+    "evaluation_count": "1",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200042146,
+    "product_id": 3256811442611885,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Name:Natural Agate Geodes<br>Material:Agate<br>Color:Random<br>Shape:Irregular <br>Size:1-3/3-4/4-6cm(0.39-1.18/1.18-1.57/1.57-2.36in)<br>Package Include:1 Pcs Natural Agate Geodes\n\nApply to: collectible specimen, healing stone, DIY jewelry accessory, gift and so on</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S6931b52097c441d4aaf0548344172a7cG.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S7cdc8c916cd94bd9a23507f7415ecf60b.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/Sa617f9acdff74f42821c30c522a61b65H.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/Scdb17a54df834356b0fa9c03fd447821b.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S4bab527ede78462da036bbc8646ca1c5N.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S9bbef3dde8034968aa3b0da529f24b76R.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S8a376b63e2bd4e8a8df1b0e8c8ea2d38M.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/Sed26b8a5fec543199f29b7cb1ccc222cB.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S1b8de737501f4e02a22ae5f27a8c9455X.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S15d53bf61ac5446d8dfd25e53e0e131bR.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/Se133f680d0b94358b2b086e83286e65ae.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": true,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 275069851,
+      "attr_value_id": 2467,
+      "attr_name": "Is Natural Material",
+      "attr_value": "no"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101857405,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Good Life 164 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17948981653466356",
+  "_trace_id_": "210152bd17948981653442126e0f4a"
+ }
+}

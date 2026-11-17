@@ -1,0 +1,188 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200001034:10#6mm",
+      "offer_sale_price": "1.62",
+      "sku_id": "12000038853634854",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.25",
+      "offer_bulk_sale_price": "1.62",
+      "sku_available_stock": 32,
+      "id": "200001034:10#6mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Saa4d855ae7eb48478ead8f281b9b6da41.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "6mm",
+         "property_value_id": 10,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001034:173#8mm",
+      "offer_sale_price": "1.79",
+      "sku_id": "12000038853634853",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.59",
+      "offer_bulk_sale_price": "1.79",
+      "sku_available_stock": 75,
+      "id": "200001034:173#8mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Saa4d855ae7eb48478ead8f281b9b6da41.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "8mm",
+         "property_value_id": 173,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001034:496#10mm",
+      "offer_sale_price": "2.13",
+      "sku_id": "12000038853634852",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.34",
+      "offer_bulk_sale_price": "2.13",
+      "sku_available_stock": 48,
+      "id": "200001034:496#10mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/Saa4d855ae7eb48478ead8f281b9b6da41.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "10mm",
+         "property_value_id": 496,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S60c375f4fcea4aef93c75a112163613ci.jpg;https://ae01.alicdn.com/kf/S8594c267311047f3941b90ed4decf8f0R.jpg;https://ae01.alicdn.com/kf/S6fcdb99b02a24e43af727c6ac9bc7ff3X.jpg;https://ae01.alicdn.com/kf/S97f4b9b1d6424457b77e2153d24954d4z.jpg;https://ae01.alicdn.com/kf/Sc8eb390573b14449b88d9582f292b1ae3.jpg;https://ae01.alicdn.com/kf/Sc898642f7c924822a1511539de9f92c1n.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 0,
+    "package_length": 7,
+    "gross_weight": "0.014",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006956832834,
+    "sub_product_id": "{\"US\":3256806770518082}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sff07068143b24a4ba6226840bca28ba0g.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7aa82aa14d26444f9b1ea45e1fd9408e5.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa4b18fe23ebb4721b3ddce6480427aa2q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S869a0cf7ab014012a930442617632f4bR.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saa8f1b07c36e4c2396c2bea612bad859M.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1f494791a15d44969e2007cecea27ab4q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Safd0278b18e14153a7b98cf22a8e6c65a.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3f767d39dead4e1c8f79338dcd44edd1T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf5fb90aeabe5490badb9e6f3cef3a5755.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Natural Black Obsidian Hematite Tiger Eye Beads Bracelets Men for Magnetic Health Protection Women Soul Jewelry Pulsera Hombre",
+    "evaluation_count": "606",
+    "sales_count": "900+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000147,
+    "product_id": 3256806770518082,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae01.alicdn.com/kf/Se81115e949b74fbc886dae70afe15ba53.jpg\" slate-data-type=\"image\"><img src=\"https://ae01.alicdn.com/kf/Sea3abca5d50547dd850f939d772d3addV.jpg\" slate-data-type=\"image\"><img src=\"https://ae01.alicdn.com/kf/S75a071e9f4574aaabcc66e00335d9da8D.jpg\" slate-data-type=\"image\"><img src=\"https://ae01.alicdn.com/kf/Sb195a44decd44854b0ecae493c1f1b14W.jpg\" slate-data-type=\"image\"><img src=\"https://ae01.alicdn.com/kf/Sbdd3aa160a344849a41a786bbb4db70eq.jpg\" slate-data-type=\"image\"><img src=\"https://ae01.alicdn.com/kf/S973c4eee2642433d818bdd196606e1dcW.jpg\" slate-data-type=\"image\"><img src=\"https://ae01.alicdn.com/kf/Sb99d3f6d61204368b62ca8e5ac91f08fA.jpg\" slate-data-type=\"image\"><img src=\"https://ae01.alicdn.com/kf/S0eb7ad38380e40f4b83a01f29274bc95z.jpg\" slate-data-type=\"image\"><img src=\"https://ae01.alicdn.com/kf/Sf16d07bdb61a46bea7c53b9b83f9262eO.jpg\" slate-data-type=\"image\"></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203062806,
+      "attr_name": "Brand Name",
+      "attr_value": "other"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000868,
+      "attr_name": "Item Type",
+      "attr_value": "Bracelets"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 350525,
+      "attr_name": "Metals Type",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 200000220,
+      "attr_value_id": 100014216,
+      "attr_name": "Bracelets Type",
+      "attr_value": "Charm Bracelets"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352915,
+      "attr_name": "Material",
+      "attr_value": "Stone"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103840619,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Dropshipping11 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e87717948973821945061",
+  "_trace_id_": "2151fca717948973821934173e0cf9"
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1052#Pink",
+      "offer_sale_price": "2.48",
+      "sku_id": "12000049844082959",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.40",
+      "offer_bulk_sale_price": "2.48",
+      "sku_available_stock": 1035,
+      "id": "14:1052#Pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sab2bd40183ee4c9a99595e6901faf44ai.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Blue",
+      "offer_sale_price": "2.55",
+      "sku_id": "12000049844082958",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.54",
+      "offer_bulk_sale_price": "2.55",
+      "sku_available_stock": 1021,
+      "id": "14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S2d793552c8954137aca67d94e9d0b488a.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#Green",
+      "offer_sale_price": "2.55",
+      "sku_id": "12000049844082957",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.54",
+      "offer_bulk_sale_price": "2.55",
+      "sku_available_stock": 1026,
+      "id": "14:175#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S6c4c654c2ce84106a8c4648a10fcd9e3l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#White",
+      "offer_sale_price": "2.48",
+      "sku_id": "12000049844082956",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.40",
+      "offer_bulk_sale_price": "2.48",
+      "sku_available_stock": 5,
+      "id": "14:29#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc4aa8b731fda4eaca6bc1da436941907w.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black",
+      "offer_sale_price": "2.55",
+      "sku_id": "12000049844082955",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.54",
+      "offer_bulk_sale_price": "2.55",
+      "sku_available_stock": 4,
+      "id": "14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc027ed9bee334a6582ba71509826600fM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9a60366b90a24f4b9fd50b7e894302223.png;https://ae01.alicdn.com/kf/S2813e0c17ed84e74ba468a7c177bc430X.jpg;https://ae01.alicdn.com/kf/Sfdc8b510804444eebbacb9e6b258fbffk.jpg;https://ae01.alicdn.com/kf/Saebabc3d850f4393bfb165b925ca508dX.jpg;https://ae01.alicdn.com/kf/Sca00c87708094024ad5854e5097dc9298.jpg;https://ae01.alicdn.com/kf/S95a9cea078c54fde85a4150f70c7326bw.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 6,
+    "package_length": 16,
+    "gross_weight": "0.080",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009679643535,
+    "sub_product_id": "{\"US\":3256809493328783}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Neck Protection Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The inclined food and water dish is designed to protect your cat's neck, reducing the risk of injury during meals.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Stainless Steel Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted from high-quality stainless steel, this bowl is durable and easy to clean, ensuring longevity and hygiene.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Elevated Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The elevated design of this cat bowl helps prevent neck strain, promoting a healthier eating posture for your feline friend.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Round Shape\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The rounded shape of the bowl makes it easy for your cat to lap up their food or water, enhancing their feeding experience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Chemical-Free Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Made without high-concerned, this bowl ensures your cat's safety while enjoying their meals.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9a60366b90a24f4b9fd50b7e894302223.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5405ab85ccd444ada3ab0529ce49082aZ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sabf5a2167b75427ab748e95f4e9f7d0fa.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S065dfbe37a34413b9f6dbd124f0eebf1A.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5d18ec02d72140deaf471ea03ccb316fm.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S45256373aba945b7b4bb2da6ad33db86S.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S123df837b6ce40eb8a947a8b31642c0dI.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S51d0bf7c9ed04cccaf56fe670981e1fcX.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4474157e5bbf4c9180665bc06ac6ba37n.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "1pc Elevated Stainless Steel Cat Bowl, Inclined Food & Water Dish with Cute Ear Stand, Neck Protection Design for Cats",
+    "evaluation_count": "387",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003694,
+    "product_id": 3256809493328783,
+    "detail": "<p><strong>Neck Protection Design</strong></p><p>The inclined food and water dish is designed to protect your cat&#x27;s neck, reducing the risk of injury during meals.</p><p><strong>Stainless Steel Material</strong></p><p>Crafted from high-quality stainless steel, this bowl is durable and easy to clean, ensuring longevity and hygiene.</p><p><strong>Elevated Design</strong></p><p>The elevated design of this cat bowl helps prevent neck strain, promoting a healthier eating posture for your feline friend.</p><p><strong>Round Shape</strong></p><p>The rounded shape of the bowl makes it easy for your cat to lap up their food or water, enhancing their feeding experience.</p><p><strong>Chemical-Free Material</strong></p><p>Made without high-concerned, this bowl ensures your cat&#x27;s safety while enjoying their meals.</p><p><img width=\"1000\" height=\"1000\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9a60366b90a24f4b9fd50b7e894302223.png\" slate-data-type=\"image\"/><img width=\"1000\" height=\"1000\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5405ab85ccd444ada3ab0529ce49082aZ.jpg\" slate-data-type=\"image\"/><img width=\"1000\" height=\"1000\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sabf5a2167b75427ab748e95f4e9f7d0fa.jpg\" slate-data-type=\"image\"/><img width=\"1000\" height=\"1000\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S065dfbe37a34413b9f6dbd124f0eebf1A.jpg\" slate-data-type=\"image\"/><img width=\"1000\" height=\"1000\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5d18ec02d72140deaf471ea03ccb316fm.jpg\" slate-data-type=\"image\"/><img width=\"1000\" height=\"1000\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S45256373aba945b7b4bb2da6ad33db86S.jpg\" slate-data-type=\"image\"/><img width=\"1000\" height=\"1000\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S123df837b6ce40eb8a947a8b31642c0dI.jpg\" slate-data-type=\"image\"/><img width=\"1000\" height=\"1000\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S51d0bf7c9ed04cccaf56fe670981e1fcX.jpg\" slate-data-type=\"image\"/><img width=\"1000\" height=\"1000\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4474157e5bbf4c9180665bc06ac6ba37n.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 5488,
+      "attr_name": "Shape",
+      "attr_value": "Rounded"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013847,
+      "attr_name": "Type",
+      "attr_value": "cats"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104677250,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1104672274 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155bd17948980806988542",
+  "_trace_id_": "2101611117948980806968950e1007"
+ }
+}

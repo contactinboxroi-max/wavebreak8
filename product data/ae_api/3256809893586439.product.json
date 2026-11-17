@@ -1,0 +1,132 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#1PC",
+      "offer_sale_price": "2.42",
+      "sku_id": "12000051060046928",
+      "wholesale_price_tiers": {
+       "wholesale_price": [
+        {
+         "min_quantity": "100",
+         "wholesale_price": "2.34",
+         "discount": 0.3
+        },
+        {
+         "min_quantity": "50",
+         "wholesale_price": "2.37",
+         "discount": 0.3
+        },
+        {
+         "min_quantity": "10",
+         "wholesale_price": "2.39",
+         "discount": 0.29
+        }
+       ]
+      },
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.39",
+      "offer_bulk_sale_price": "2.42",
+      "sku_available_stock": 999,
+      "id": "14:200006151#1PC",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S19f5acfff4b546ec8bf7993d54bc2ea2V.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S981d3540c65b4b4c82429d709f6768660.jpg;https://ae01.alicdn.com/kf/S07b501c48bf64617a30646646144cf709.jpg;https://ae01.alicdn.com/kf/S4be787d2a92b4b5b928b302e48879e78h.jpg;https://ae01.alicdn.com/kf/S49cd9314cf3e4379a3ada693b364b26cu.jpg;https://ae01.alicdn.com/kf/Sca17f89a7d74400583207d9798781f46O.jpg;https://ae01.alicdn.com/kf/S19f5acfff4b546ec8bf7993d54bc2ea2V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 4,
+    "package_height": 4,
+    "package_length": 4,
+    "gross_weight": "0.042",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010079901191,
+    "sub_product_id": "{\"US\":3256809893586439}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Vintage Brass Frog Statue Miniature Frog Sculpture Antique Animal Figurine Tea Pet Home Office Decor Ideal for Collectors\\nFeatures:\\n1. Vintage Charm: This brass frog statue offers an antique aesthetic that makes it a unique piece of decor. The vintage style brings warmth and personality to any room, making this an ideal choice for those who appreciate both history and charm.\\n2. Quality material: Made of fine, high-quality brass, this frog sculpture offers durability and longevity. Its sturdy build can withstand time and handling, ensuring it continues to captivate as it ages.\\n3. Perfect for Collectors: With its authentic vintage look, this brass frog statue will be a unique piece for collectors who appreciate antiques and exotic decor items. It could also be a great starting point for a new collection, offering plenty of character and room for conversation.\\n4. Versatile Decor: Despite its small size, this miniature frog sculpture can be used to add a personal touch to any space, be it your office, living room, or even your tea table. Its compact size makes it easy to move around and experiment with different spots.\\n5. Unique Gift: Whether for a collector, animal lover, or someone with an eye for unique decor, this vintage brass frog statue makes a thoughtful and interesting gift. Its charm lies in its detail, brass texture, and vintage look, showcasing a level of craftsmanship that makes it the perfect gift for any occasion.\\nSpecifications:\\nMaterial: Brass\\nColor: As shown\\nSize: As shown\\nPackage contains: \\n1pc * Statue\\nNote:\\n1. Please note that the photo does not show actual size, please refer to Description for size details.\\n2. Please allow differences due to manual measurement, thanks.\\n3. Due to the difference between different monitors, the image may not reflect the actual color of the item.\\n\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S981d3540c65b4b4c82429d709f6768660.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S07b501c48bf64617a30646646144cf709.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4be787d2a92b4b5b928b302e48879e78h.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S49cd9314cf3e4379a3ada693b364b26cu.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sca17f89a7d74400583207d9798781f46O.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5a5996303de645c9aa46cb40fd63822ap.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S446561023e4b4453bc70ea7cc3241c34W.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc4f97036db194ab2b4a391c58b2f132ei.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S02c65cd6ca3e4a6c8ff0d75d5d9194e1R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S19f5acfff4b546ec8bf7993d54bc2ea2V.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S438eeb014e2b44239c57678b940dfa3ao.jpg\",\"style\":{\"width\":750,\"height\":998}}}]}",
+    "subject": "Vintage Brass Frog Statue Miniature Frog Sculpture Antique Animal Figurine Tea Pet Home Office Decor Ideal For Collectors.;",
+    "evaluation_count": "1",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200042147,
+    "product_id": 3256809893586439,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size: 16px; font-family: Verdana;\">Vintage Brass Frog Statue Miniature Frog Sculpture Antique Animal Figurine Tea Pet Home Office Decor Ideal for Collectors</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Features:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">1. Vintage Charm: This brass frog statue offers an antique aesthetic that makes it a unique piece of decor. The vintage style brings warmth and personality to any room, making this an ideal choice for those who appreciate both history and charm.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">2. Quality material: Made of fine, high-quality brass, this frog sculpture offers durability and longevity. Its sturdy build can withstand time and handling, ensuring it continues to captivate as it ages.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">3. Perfect for Collectors: With its authentic vintage look, this brass frog statue will be a unique piece for collectors who appreciate antiques and exotic decor items. It could also be a great starting point for a new collection, offering plenty of character and room for conversation.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">4. Versatile Decor: Despite its small size, this miniature frog sculpture can be used to add a personal touch to any space, be it your office, living room, or even your tea table. Its compact size makes it easy to move around and experiment with different spots.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">5. Unique Gift: Whether for a collector, animal lover, or someone with an eye for unique decor, this vintage brass frog statue makes a thoughtful and interesting gift. Its charm lies in its detail, brass texture, and vintage look, showcasing a level of craftsmanship that makes it the perfect gift for any occasion.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Specifications:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Material: Brass</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Color: As shown</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Size: As shown</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Package contains: </span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">1pc * Statue</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Note:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">1. Please note that the photo does not show actual size, please refer to Description for size details.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">2. Please allow differences due to manual measurement, thanks.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">3. Due to the difference between different monitors, the image may not reflect the actual color of the item.</span></p></div></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S981d3540c65b4b4c82429d709f6768660.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S07b501c48bf64617a30646646144cf709.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S4be787d2a92b4b5b928b302e48879e78h.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S49cd9314cf3e4379a3ada693b364b26cu.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/Sca17f89a7d74400583207d9798781f46O.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S5a5996303de645c9aa46cb40fd63822ap.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S446561023e4b4453bc70ea7cc3241c34W.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/Sc4f97036db194ab2b4a391c58b2f132ei.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S02c65cd6ca3e4a6c8ff0d75d5d9194e1R.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S19f5acfff4b546ec8bf7993d54bc2ea2V.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S438eeb014e2b44239c57678b940dfa3ao.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": true,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 1983333406,
+      "attr_name": "Recommend Age",
+      "attr_value": "14+"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101371458,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "WE House Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117948985196647734",
+  "_trace_id_": "2151fce817948985196638232e0d02"
+ }
+}

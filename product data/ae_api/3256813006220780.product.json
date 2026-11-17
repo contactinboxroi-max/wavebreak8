@@ -1,0 +1,118 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "183:581452131#A",
+      "offer_sale_price": "7.95",
+      "sku_id": "12000060543834021",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.56",
+      "offer_bulk_sale_price": "7.95",
+      "sku_available_stock": 3,
+      "id": "183:581452131#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pack of 1",
+         "sku_image": "https://ae01.alicdn.com/kf/S7765369578864f2298ecab4fcc586d50o.jpg",
+         "sku_property_name": "Specification",
+         "property_value_definition_name": "A",
+         "property_value_id": 581452131,
+         "sku_property_id": 183
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/play/5000622106669.mp4",
+       "ali_member_id": 2680489357,
+       "media_id": 5000622106669,
+       "media_url": "https://video.aliexpress-media.com/play/5000622106669.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S7bc7dd31191e4430b05277aefc7c08adR.jpg;https://ae01.alicdn.com/kf/S07e61fe63bc34867a869b4c54c779964A.jpg;https://ae01.alicdn.com/kf/Sfacb2e7b1cfc4341a64d344024a1a5b7x.jpg;https://ae01.alicdn.com/kf/Sa14b57155f0a4e05bfcb0c0a2b8a6edbR.jpg;https://ae01.alicdn.com/kf/S60a66e2ff63549a9a71104e1d4d4d085N.jpg;https://ae01.alicdn.com/kf/S95ef9ac545434e53a07698b630d09863n.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 8,
+    "package_length": 19,
+    "gross_weight": "0.264",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013192535532,
+    "sub_product_id": "{\"US\":3256813006220780}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u3010REDUCE FRICTION\u3011Designed for professional construction workers and DIY home renovators tackling tough concrete demolition. This yellow compound prevents power tool overheating during continuous wall drilling inside dusty basement renovation projects.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010TEMPERATURE STABILITY\u3011Operating reliably from -20 to 200 degrees Celsius, this yellow cylinder grease maintains its protective barrier without melting. It is ideal for high-vibration demolition hammers during freezing winter outdoor work.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010STRONG ADHESION\u3011Formulated with high-strength cling properties, the yellow formula stays on internal gears and piston walls. It will not fling out during high-speed impact drilling, ensuring continuous lubrication.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010NOISE REDUCTION\u3011Protect your valuable power machinery from premature wear. This advanced yellow grease dampens harsh mechanical vibrations and minimizes noisy friction, keeping your workshop quiet and your gear running smoothly.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010VERSATILE MAINTENANCE\u3011Clean the target part before applying a thin layer to the cylinder chamber or connecting rod. Perfect for maintaining rotary hammers, drills, and grinders used in home workshops or busy garages.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x Cylinder lubricant grease\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7765369578864f2298ecab4fcc586d50o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7bc7dd31191e4430b05277aefc7c08adR.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S07e61fe63bc34867a869b4c54c779964A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S83eac1647db54d2d819d3cebb9547bd1Q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfacb2e7b1cfc4341a64d344024a1a5b7x.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/See8cb3dfee9147b4bff2f4b6fd44b0f7g.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf455334c4b74d8681b0a0e9e1df6fc7k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saf8a67378376490db3a6d6bbe822cea5H.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa14b57155f0a4e05bfcb0c0a2b8a6edbR.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S95ef9ac545434e53a07698b630d09863n.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S710d4acac03f4037a7a9ebd8c78436cf7.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf60a6c655c4e45b881ee80f037f7f71aX.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S60a66e2ff63549a9a71104e1d4d4d085N.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S76f617ac344d47859a23516300dffa20R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8a019cac65074a58936189ce27ed811a2.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S347990a5903242bf9e7930f910964202D.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Electric Hammer Demolition Grease High Temperature Resistant Power Tool Lubricant Yellow Grease For Gear Bearing Maintenance",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200004097,
+    "product_id": 3256813006220780,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">\u3010REDUCE FRICTION\u3011Designed for professional construction workers and DIY home renovators tackling tough concrete demolition. This yellow compound prevents power tool overheating during continuous wall drilling inside dusty basement renovation projects.<br>\u3010TEMPERATURE STABILITY\u3011Operating reliably from -20 to 200 degrees Celsius, this yellow cylinder grease maintains its protective barrier without melting. It is ideal for high-vibration demolition hammers during freezing winter outdoor work.<br>\u3010STRONG ADHESION\u3011Formulated with high-strength cling properties, the yellow formula stays on internal gears and piston walls. It will not fling out during high-speed impact drilling, ensuring continuous lubrication.<br>\u3010NOISE REDUCTION\u3011Protect your valuable power machinery from premature wear. This advanced yellow grease dampens harsh mechanical vibrations and minimizes noisy friction, keeping your workshop quiet and your gear running smoothly.<br>\u3010VERSATILE MAINTENANCE\u3011Clean the target part before applying a thin layer to the cylinder chamber or connecting rod. Perfect for maintaining rotary hammers, drills, and grinders used in home workshops or busy garages.<br>Package list:<br>1x Cylinder lubricant grease<br></p>\n\t<div><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7765369578864f2298ecab4fcc586d50o.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7bc7dd31191e4430b05277aefc7c08adR.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S07e61fe63bc34867a869b4c54c779964A.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S83eac1647db54d2d819d3cebb9547bd1Q.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfacb2e7b1cfc4341a64d344024a1a5b7x.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/See8cb3dfee9147b4bff2f4b6fd44b0f7g.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf455334c4b74d8681b0a0e9e1df6fc7k.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saf8a67378376490db3a6d6bbe822cea5H.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa14b57155f0a4e05bfcb0c0a2b8a6edbR.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S95ef9ac545434e53a07698b630d09863n.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S710d4acac03f4037a7a9ebd8c78436cf7.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf60a6c655c4e45b881ee80f037f7f71aX.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S60a66e2ff63549a9a71104e1d4d4d085N.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S76f617ac344d47859a23516300dffa20R.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8a019cac65074a58936189ce27ed811a2.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S347990a5903242bf9e7930f910964202D.jpg\"><br></div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\"><br></p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103653048,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Custom Life Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21410da317948982631072521",
+  "_trace_id_": "214114e317948982631062724e0f4c"
+ }
+}

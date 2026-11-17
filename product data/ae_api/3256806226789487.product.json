@@ -1,0 +1,135 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:202690824#EU",
+      "offer_sale_price": "32.19",
+      "sku_id": "12000037075138049",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "64.38",
+      "offer_bulk_sale_price": "32.19",
+      "sku_available_stock": 4,
+      "id": "14:202690824#EU",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brushed Nickel",
+         "sku_image": "https://ae01.alicdn.com/kf/Saca4e8f1c95b4a2794fbcfc4be337191V.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "EU",
+         "property_value_id": 202690824,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202011806#US",
+      "offer_sale_price": "32.09",
+      "sku_id": "12000037075138048",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "64.18",
+      "offer_bulk_sale_price": "32.09",
+      "sku_available_stock": 1,
+      "id": "14:202011806#US",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Chrome",
+         "sku_image": "https://ae01.alicdn.com/kf/Saca4e8f1c95b4a2794fbcfc4be337191V.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "US",
+         "property_value_id": 202011806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sf499b04db7094214b30e1df9210e62d0q.jpg;https://ae01.alicdn.com/kf/Sff71460c11f0477d8f687ddb9c7122d4L.jpg;https://ae01.alicdn.com/kf/S9553640d09ba4bd1865443999127160b6.jpg;https://ae01.alicdn.com/kf/S8b97ace7d9fc410d8d21670fee843c8fj.jpg;https://ae01.alicdn.com/kf/S224cb236eacf4c4fac360345ff0e0a49r.jpg;https://ae01.alicdn.com/kf/Sa903fbf2d5624cedb3876b4be3e3657eT.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 22,
+    "package_height": 12,
+    "package_length": 27,
+    "gross_weight": "1.022",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006413104239,
+    "sub_product_id": "{\"US\":3256806226789487}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1S7JMcgn.PuJjSZFkq6A_lpXai.jpg\",\"style\":{\"width\":960,\"height\":67}}},{\"type\":\"text\",\"data\":{\"content\":\"This product has no water storage and preheating, to provide a simple and reasonable structure, high efficiency and safety, with reliable performance and long service time. Multifunctional design, with automatic temperature control function, over temperature protections, and leakage protections. Both ends of the waterflow heating channel of the main body are provided with a water inlet joint and a water exiting joint. The value of waterflow through the heating channel is less than the initial value. It will not heat up the waterflow, avoids dry burning and avoids potential safety hazards, prolong the working lifespan, and realize energy saving and high efficiency.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The water heating device is small and compact and does not take up space. Easy to install, IPX4 waterproof, the body is fearless of water droplets splashing, suitable for bathroom, kitchen, and other occasions.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Reinforced stainless steel heating core, high-power heat conduction, fast heating, constant temperature, continuous supplying, more comfortable to use. No need to store water, no need to preheat, no need to repeatedly heat insulation, energy saving and power saving.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"LCD large screen temperature display, the water temperature will be \u00a0displayed in real time, visible temperature is more assured.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Automatic temperature control, the temperature value detected by the sensor exceeds the set temperature range, the enclosure will automatically stop heating, lower than the set temperature, and automatically resume heating.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Separation of water and electricity, internal and external anti-electricity wallx design, water and electricity are not connected, prevents water and electricity leakage, safer to use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Multi-protections design, over-temperature protections (water temperature exceeds 90 degrees intelligent cut off the power supply), dry burning protections (bimetallic mechanical switch prevents the electric heating tube burned out), grounding protections (avoids strong current through the human body when the insulation is damaged).\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Adjustable water temperature, equipped with a water temperature rotary switch to control the water temperature, the more you turn to the right, the higher the temperature is.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Name: Water Heating Device\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: ABS + metal\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Rated power: 3500W\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Rated frequency: 50Hz\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Waterproof grade: IPX4\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Bathing hose length: 1.4m\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Host size: 330 * 125 * 65mm / 12.99 * 4.92 * 2.56in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package size: 210 * 110 * 270mm / 8.27 * 4.33 * 10.63in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package weight: 1100g / 2.43lb\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * Water Heating Device\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * Water Temperature Regulating Valves\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * Shower\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * Hose\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * Bracket\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1TFyLdgMPMeJjy1Xcq6xpppXaI.jpg\",\"style\":{\"width\":960,\"height\":73}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf499b04db7094214b30e1df9210e62d0q.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sff71460c11f0477d8f687ddb9c7122d4L.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9553640d09ba4bd1865443999127160b6.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8b97ace7d9fc410d8d21670fee843c8fj.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S224cb236eacf4c4fac360345ff0e0a49r.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa903fbf2d5624cedb3876b4be3e3657eT.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scb00097b42b242f28c111ffed1027b69H.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4012e64fbc144af3a397d9820f3ced93d.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sec487b19ed764c15b32cacc05caebf939.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S929dc81741ea456291ae6cd209a90a21K.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4c7d23057a8645aa9d1a7ef44f2750ebl.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1ab0466686fa495a838b33595b9d7683q.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S14d9338800134d66b1f8bf7c80148d86a.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1GRBNe.F7MKJjSZFLq6AMBVXad.jpg\",\"style\":{\"width\":960,\"height\":850}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1ZVqPfA.HL1JjSZFuq6x8dXXa5.jpg\",\"style\":{\"width\":960,\"height\":305}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1Z0WLfBcHL1JjSZFBq6yiGXXal.jpg\",\"style\":{\"width\":960,\"height\":398}}}]}",
+    "subject": "Tankless Water Heater Thermostatic Shower Head Set Temperature Adjustable Home Bathroom Waterproof Instant Water Heating Machine",
+    "evaluation_count": "3",
+    "sales_count": "7",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "2.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200233143,
+    "product_id": 3256806226789487,
+    "detail": "<p><kse:widget data-widget-type=\"customText\" id=\"24615780\" type=\"custom\"></kse:widget></p><div style=\"font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:150%\"><div><img width=\"960\" height=\"67\" src=\"http://ae01.alicdn.com/kf/HTB1S7JMcgn.PuJjSZFkq6A_lpXai.jpg\" slate-data-type=\"image\"/></div><div><br/></div><p>This product has no water storage and preheating, to provide a simple and reasonable structure, high efficiency and safety, with reliable performance and long service time. Multifunctional design, with automatic temperature control function, over temperature protections, and leakage protections. Both ends of the waterflow heating channel of the main body are provided with a water inlet joint and a water exiting joint. The value of waterflow through the heating channel is less than the initial value. It will not heat up the waterflow, avoids dry burning and avoids potential safety hazards, prolong the working lifespan, and realize energy saving and high efficiency.<br/><br/><strong>Features:</strong><br/>The water heating device is small and compact and does not take up space. Easy to install, IPX4 waterproof, the body is fearless of water droplets splashing, suitable for bathroom, kitchen, and other occasions.<br/>Reinforced stainless steel heating core, high-power heat conduction, fast heating, constant temperature, continuous supplying, more comfortable to use. No need to store water, no need to preheat, no need to repeatedly heat insulation, energy saving and power saving.<br/>LCD large screen temperature display, the water temperature will be \u00a0displayed in real time, visible temperature is more assured.<br/>Automatic temperature control, the temperature value detected by the sensor exceeds the set temperature range, the enclosure will automatically stop heating, lower than the set temperature, and automatically resume heating.<br/>Separation of water and electricity, internal and external anti-electricity wallx design, water and electricity are not connected, prevents water and electricity leakage, safer to use.<br/>Multi-protections design, over-temperature protections (water temperature exceeds 90 degrees intelligent cut off the power supply), dry burning protections (bimetallic mechanical switch prevents the electric heating tube burned out), grounding protections (avoids strong current through the human body when the insulation is damaged).<br/>Adjustable water temperature, equipped with a water temperature rotary switch to control the water temperature, the more you turn to the right, the higher the temperature is.<br/><br/><strong>Specifications:</strong><br/><br/>Name: Water Heating Device\u00a0<br/>Material: ABS + metal<br/>Rated power: 3500W<br/>Rated frequency: 50Hz<br/>Waterproof grade: IPX4<br/>Bathing hose length: 1.4m<br/>Host size: 330 * 125 * 65mm / 12.99 * 4.92 * 2.56in<br/>Package size: 210 * 110 * 270mm / 8.27 * 4.33 * 10.63in<br/>Package weight: 1100g / 2.43lb<br/><br/><strong>Packing List:</strong><br/><br/>1 * Water Heating Device\u00a0<br/>1 * Water Temperature Regulating Valves<br/>1 * Shower<br/>1 * Hose<br/>1 * Bracket</p><p style=\"margin-bottom:6px;margin-top:6px\"><img width=\"960\" height=\"73\" src=\"http://ae01.alicdn.com/kf/HTB1TFyLdgMPMeJjy1Xcq6xpppXaI.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/Sf499b04db7094214b30e1df9210e62d0q.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sff71460c11f0477d8f687ddb9c7122d4L.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S9553640d09ba4bd1865443999127160b6.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S8b97ace7d9fc410d8d21670fee843c8fj.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S224cb236eacf4c4fac360345ff0e0a49r.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sa903fbf2d5624cedb3876b4be3e3657eT.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Scb00097b42b242f28c111ffed1027b69H.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S4012e64fbc144af3a397d9820f3ced93d.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sec487b19ed764c15b32cacc05caebf939.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S929dc81741ea456291ae6cd209a90a21K.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S4c7d23057a8645aa9d1a7ef44f2750ebl.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S1ab0466686fa495a838b33595b9d7683q.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S14d9338800134d66b1f8bf7c80148d86a.jpg\" slate-data-type=\"image\"/><br/></p><div style=\"margin-top:6px\"><img width=\"960\" height=\"850\" src=\"http://ae01.alicdn.com/kf/HTB1GRBNe.F7MKJjSZFLq6AMBVXad.jpg\" slate-data-type=\"image\"/><br/><img width=\"960\" height=\"305\" src=\"http://ae01.alicdn.com/kf/HTB1ZVqPfA.HL1JjSZFuq6x8dXXa5.jpg\" slate-data-type=\"image\"/><img width=\"960\" height=\"398\" src=\"http://ae01.alicdn.com/kf/HTB1Z0WLfBcHL1JjSZFBq6yiGXXal.jpg\" slate-data-type=\"image\"/></div></div><p><kse:widget data-widget-type=\"customText\" id=\"25126058\" type=\"relation\"></kse:widget></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200007025,
+      "attr_value_id": 200844187,
+      "attr_name": "Installation Method",
+      "attr_value": "Assembly"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102889935,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "ToolYou Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a36417948968398388951",
+  "_trace_id_": "2141149b17948968398367289e0ea4"
+ }
+}

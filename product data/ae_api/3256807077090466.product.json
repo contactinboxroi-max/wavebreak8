@@ -1,0 +1,253 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:193#Black thread",
+      "offer_sale_price": "5.79",
+      "sku_id": "12000039994690869",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.58",
+      "offer_bulk_sale_price": "5.79",
+      "sku_available_stock": 0,
+      "id": "200000182:193#Black thread",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc50cbda471e0448cb6059326e0e73f39A.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Black thread",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:10#Red thread",
+      "offer_sale_price": "5.82",
+      "sku_id": "12000039994690868",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.65",
+      "offer_bulk_sale_price": "5.82",
+      "sku_available_stock": 10,
+      "id": "200000182:10#Red thread",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S1ffeee5ade2846eda8b5b48b4605370fM.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Red thread",
+         "property_value_id": 10,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:173#Blue thread",
+      "offer_sale_price": "5.79",
+      "sku_id": "12000039994690867",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.58",
+      "offer_bulk_sale_price": "5.79",
+      "sku_available_stock": 7,
+      "id": "200000182:173#Blue thread",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S17813a22870349a78162051491a2b0f0B.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Blue thread",
+         "property_value_id": 173,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:366#Yellow thread",
+      "offer_sale_price": "5.85",
+      "sku_id": "12000039994690866",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.70",
+      "offer_bulk_sale_price": "5.85",
+      "sku_available_stock": 2,
+      "id": "200000182:366#Yellow thread",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S20bbf716d7d143f4aa8107fff1488af4E.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Yellow thread",
+         "property_value_id": 366,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sebe0db1fcf3d48029c0adebcef454a51K.jpg",
+       "ali_member_id": 2673387880,
+       "media_id": 5000121774961,
+       "media_url": "https://video.aliexpress-media.com/play/5000121774961.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sebe0db1fcf3d48029c0adebcef454a51K.jpg;https://ae01.alicdn.com/kf/S480d8eefbda8454dae008e4db73ef6917.jpg;https://ae01.alicdn.com/kf/S59d733cb917d455cb9d65f40090a19faW.jpg;https://ae01.alicdn.com/kf/Saa03982167754705b7dad0de1a0b0971n.jpg;https://ae01.alicdn.com/kf/S0a5e7ec4eb884855b4cd9efbb915e1adp.jpg;https://ae01.alicdn.com/kf/Sace6ad3ecd4f411980b7efaf26ab20cbK.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 2,
+    "package_length": 22,
+    "gross_weight": "0.087",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007263405218,
+    "sub_product_id": "{\"US\":3256807077090466}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbc5ebd836a524789adbebb8d2a7e9d5ea.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"text\",\"data\":{\"content\":\"It is recommended that you measure the diameter (outer diameter) of your car's steering wheel. Our products are suitable for standard steering wheels with a diameter of 38cm (15 inch).\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The 38 cm model fits 95 % of cars, including the following:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"For Mercedes Benz, BMW, Audi, Volkswagen, Lada\uff0cChevrolet, Hyundai, Toyota, Honda, Kia, Skoda, Porsche, Volvo, Buick, Mazda, Peugeot, Lexus and Citroen\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se3df1ebd071c4491b42cfae1709f9cb9B.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sef7270da86fd4b5fb2451d334d28318bl.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"text\",\"data\":{\"content\":\"Comfortable and soft hand feeling. The steering wheel cover is stitched with two colors of artificial suede leather. You will enjoy driving when you get it.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Seaf42cc04c56495fa0dc2ded9114aa0fg.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"text\",\"data\":{\"content\":\"Moreover, different steering wheel covers can display your individual features because of good decorative effects.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7e55707f5c074c8699b6e646a7a64b3fj.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S689afb16297d4b4da682283a6c0bd3b8v.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S306510574e864911be0ed2ab0faa4089o.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se07a92529a7543eb861718485368979dj.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd1f903b39728425a8cfe1f1ed8aec4e2R.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "Universal Suede Car Steering Wheel Cover DIY Hand Sewing Soft Leather Braiding Cover For Auto Steering Wheel",
+    "evaluation_count": "285",
+    "sales_count": "800+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000490,
+    "product_id": 3256807077090466,
+    "detail": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Se15f2d9f6814486c9872a619abd893f2k.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">It is recommended that you measure the diameter (outer diameter) of your car&#x27;s steering wheel. Our products are suitable for standard steering wheels with a diameter of 38cm (15 inch).</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">The 38 cm model fits 95 % of cars, including the following:<br/>For Mercedes Benz, BMW, Audi, Volkswagen, Lada\uff0cChevrolet, Hyundai, Toyota, Honda, Kia, Skoda, Porsche, Volvo, Buick, Mazda, Peugeot, Lexus and Citroen</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sac6172c25e204acaa98c5c0ff39312fbs.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S9824c0c3d8d244b0b1621f15479b45ebV.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Comfortable and soft hand feeling. The steering wheel cover is stitched with two colors of artificial suede leather. You will enjoy driving when you get it.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S91f0e2e477af44f9a2ca3bc1847b3a23U.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Moreover, different steering wheel covers can display your individual features because of good decorative effects.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S2873b8f6474b441282d6a0489af97dcb4.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S103a8753f3724a339040a37410fba50a6.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sb7111900d98945c488c9e92de9a6e25be.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sc23f8dd9bb8b45ce8cd23069ecd61d92Y.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S5c2b352698f34f0a8b0b7a98766fa70fM.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><br/></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 114212929,
+      "attr_name": "Brand Name",
+      "attr_value": "Taoleqi"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000645,
+      "attr_name": "Item Type",
+      "attr_value": "Steering Wheels & Steering Wheel Hubs"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "0.08"
+     },
+     {
+      "attr_name_id": 200000196,
+      "attr_value_id": -1,
+      "attr_name": "Item Diameter",
+      "attr_value": "37"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 200001245,
+      "attr_name": "Material",
+      "attr_value": "Faux Leather"
+     },
+     {
+      "attr_name_id": 200000191,
+      "attr_value_id": 2429,
+      "attr_name": "External Testing Certification",
+      "attr_value": "iso9001"
+     },
+     {
+      "attr_name_id": 5,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "M"
+     },
+     {
+      "attr_name_id": 200000192,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "107"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "Protect the original steering whee"
+     },
+     {
+      "attr_name_id": 200000193,
+      "attr_value_id": -1,
+      "attr_name": "Item Width",
+      "attr_value": "10.3"
+     },
+     {
+      "attr_name_id": 200000187,
+      "attr_value_id": -1,
+      "attr_name": "Model Name",
+      "attr_value": "Suede leather steering wheel cover"
+     },
+     {
+      "attr_name_id": 200000194,
+      "attr_value_id": -1,
+      "attr_name": "Item Height",
+      "attr_value": "0.15"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102470066,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Taoleqi Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017948971630418446",
+  "_trace_id_": "21013cc017948971630393056e0e16"
+ }
+}

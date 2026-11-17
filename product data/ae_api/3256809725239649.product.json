@@ -1,0 +1,229 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006155#Red Eye",
+      "offer_sale_price": "5.89",
+      "sku_id": "12000050554584252",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.42",
+      "offer_bulk_sale_price": "5.89",
+      "sku_available_stock": 9999,
+      "id": "14:200006155#Red Eye",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "DARK GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S494296d087684c938db94d7b342ce207r.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red Eye",
+         "property_value_id": 200006155,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#Green Eye",
+      "offer_sale_price": "5.69",
+      "sku_id": "12000050554584250",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.13",
+      "offer_bulk_sale_price": "5.69",
+      "sku_available_stock": 9998,
+      "id": "14:200006153#Green Eye",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S7286fa2483a74b9aaf13cbb6e01c3ceeX.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green Eye",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006154#Purple Eye",
+      "offer_sale_price": "5.75",
+      "sku_id": "12000050554584251",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.21",
+      "offer_bulk_sale_price": "5.75",
+      "sku_available_stock": 9999,
+      "id": "14:200006154#Purple Eye",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc1dfb49d92ae4a6eaa54fd92fcb33f0dP.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Purple Eye",
+         "property_value_id": 200006154,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#Gold Eye",
+      "offer_sale_price": "5.69",
+      "sku_id": "12000050554584248",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.13",
+      "offer_bulk_sale_price": "5.69",
+      "sku_available_stock": 9995,
+      "id": "14:200006151#Gold Eye",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf1a837236b494380bf2d30999a90560cl.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Gold Eye",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#Blue Eye",
+      "offer_sale_price": "5.59",
+      "sku_id": "12000050554584249",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.99",
+      "offer_bulk_sale_price": "5.59",
+      "sku_available_stock": 9999,
+      "id": "14:200006152#Blue Eye",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S8584e1ae0f0f4d70b3cbddc0e4dbb461h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue Eye",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/See02a36ff7304efbb09f05658527201ez.jpg;https://ae01.alicdn.com/kf/Sc6729c63d0524ab8996538f872ec899fB.jpg;https://ae01.alicdn.com/kf/S37c9951fddd2437d8ff906a4b52ee3e7w.jpg;https://ae01.alicdn.com/kf/S0a9ce90ed4854ec297bb3d03d148f6149.jpg;https://ae01.alicdn.com/kf/S3bd9a50f794d4b97835fce15b9addf2b1.jpg;https://ae01.alicdn.com/kf/S5462e5f90f9744ae82be7fb808510889y.png"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.183",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009911554401,
+    "sub_product_id": "{\"US\":3256809725239649}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Brand new and high quality\\r\\nName:Black Cat Sculpture\\r\\nColor: As shown\\r\\nMaterial:Resin\\r\\nSize:7.62*7.62cm/3*3in\\n\\nPackage Included: \\r\\n1Pc \u00d7 Black Cat Sculpture\\r\\nNote: \\r\\n1. The real color of the item may be slightly different from the pictures shown on the website caused by many factors such as brightness of your monitor and light brightness.\\r\\n2. Please allow slight manual measurement deviation for the data. Thank for your understanding.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1e619353266f4bc0a439fefefb68b726X.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S939d29e178f14fee87a1cc106983b244D.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbd2f75bebf4f49f8bd618a2acbfb48c8f.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9bab34118f584b8ca76fcb439fd6960bc.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saa57380dcf9244c3b61038a4f7e72f1aH.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2d58238ecf1d47bda05192997341e50bY.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8a2bfda3b8344804b989eec151537c6dx.jpg\",\"style\":{}}}]}",
+    "subject": "Resin Black Cat Sculpture Home Decor Hand-Carved Luxury Black Cat Figurine Healing Elegant Black Cat Figurine Cats Lovers",
+    "evaluation_count": "1",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200042147,
+    "product_id": 3256809725239649,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Brand new and high quality<br>Name:Black Cat Sculpture<br>Color: As shown<br>Material:Resin<br>Size:7.62*7.62cm/3*3in\n\nPackage Included: <br>1Pc \u00d7 Black Cat Sculpture<br>Note: <br>1. The real color of the item may be slightly different from the pictures shown on the website caused by many factors such as brightness of your monitor and light brightness.<br>2. Please allow slight manual measurement deviation for the data. Thank for your understanding.</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S1e619353266f4bc0a439fefefb68b726X.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S939d29e178f14fee87a1cc106983b244D.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/Sbd2f75bebf4f49f8bd618a2acbfb48c8f.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S9bab34118f584b8ca76fcb439fd6960bc.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/Saa57380dcf9244c3b61038a4f7e72f1aH.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S2d58238ecf1d47bda05192997341e50bY.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S8a2bfda3b8344804b989eec151537c6dx.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 1983333406,
+      "attr_name": "Recommend Age",
+      "attr_value": "14+"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 232976045,
+      "attr_value_id": 111932795,
+      "attr_name": "Finish Type",
+      "attr_value": "Polished"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 506,
+      "attr_name": "Material",
+      "attr_value": "Resin"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103514022,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Warm Home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb49d8517948968648453715",
+  "_trace_id_": "2140d36117948968648445153e0ddb"
+ }
+}
