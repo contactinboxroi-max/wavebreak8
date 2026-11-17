@@ -4149,3 +4149,23 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
 - **From the owner's own screenshots, about 10:27 UTC, Israel:** PayPal drew three buttons there too, in Hebrew,
   one of them a card button. It is not the test payment, which is still owed.
 
+## 2026-11-17, about 10:53 UTC: the swipe hint and the no-jump fix are LIVE on the mask page (owner: "yes both")
+
+- **Shown first, in chat:** a picture of each draft at phone width, what each adds, and the cost (the 3 pack's
+  buttons about 13 points lower plus about 20 for the dots; the 5 pack's faces about 69 points wide, not 100).
+  The owner: "yes both".
+- **What went live, deployment b36d4380** (2026-11-17T10:53:32Z; the one before is 56a67942):
+  the "1 / 4" label with an arrow on the top pictures and four dots that follow the swipe (page lines marked
+  SWIPE HINT); the 5 pack's five faces in one row (`img/pack5row.jpg`, cut from the old two row picture, which
+  is deleted), One Mask's face list beside "You pick the face", one fixed height for all packs (lines marked
+  NO JUMP). No word and no price changed.
+- **Checked on the live page, about 10:54 UTC, from the cloud session:** at 390 and 360 points wide, with
+  PayPal's buttons drawn, the pack and price line sits at the same height for the 3 pack, the 5 pack and One
+  Mask (879 and 850 points down); the same with PayPal's script blocked and the old red button showing; the
+  label and the dots follow the swipe through the four pictures; no sideways scroll; no script error; 0 orders
+  opened. Picture: `docs/mask-page-swipe-nojump-live-2026-11-17.png`.
+- **NOT checked:** a real finger swipe on a real phone, and the test payment, which is still owed.
+- **The drafts folder** `brand/drafts/old-man-winter/page-fixes/` is deleted: the page holds both changes.
+- **To undo:** in Cloudflare roll back to deployment 56a67942 (the checkout stays), or `git revert` this commit
+  and deploy.
+

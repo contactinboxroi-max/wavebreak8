@@ -87,8 +87,24 @@
   .gal figure { flex: 0 0 86%; margin: 0; position: relative; scroll-snap-align: center; }
   .gal img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 4px; background: #111; }
   .gal figcaption { position: absolute; left: 8px; bottom: 8px; background: rgba(17,17,17,.72); color: #fff; font-size: 12px; line-height: 1.4; padding: 2px 8px; border-radius: 3px; }
+  /* SWIPE HINT (owner "Add something so that whoever views it knows it's scrollable", 2026-11-17): a count on
+     the pictures and four dots under them, the lit one following the swipe. */
+  .galwrap { position: relative; max-width: 600px; margin: 0 auto; background: #fff; border-bottom: 1px solid var(--line); }
+  .galwrap .gal { border-bottom: 0; padding-bottom: 6px; }
+  .galn { position: absolute; top: 20px; right: 16px; background: rgba(17,17,17,.72); color: #fff; font-size: 13px; font-weight: bold; line-height: 1.4; padding: 3px 10px; border-radius: 12px; pointer-events: none; }
+  .dots { display: flex; justify-content: center; gap: 8px; padding: 4px 0 12px; }
+  .dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); }
+  .dots i.on { background: var(--deep); }
   .top .shot { background: none; border: 0; margin: 0 0 6px; }
   .top .shot img { max-width: 300px; border-radius: 6px; }
+  /* NO JUMP (owner "It's annoying that whenever I switch form 5 pack to 3 or 1 it's moving", 2026-11-17): the
+     picture box and the line under it keep one height for every pack, so the buttons below stay put. The 5
+     pack's faces sit in one row; One Mask's face list sits beside its line, not under it. */
+  .top .shot { height: 100px; display: flex; align-items: center; justify-content: center; }
+  .top .shot img { max-height: 100%; width: auto; margin: 0; }
+  .pickrow { display: flex; align-items: center; justify-content: center; gap: 10px; height: 48px; margin: 0 0 10px; }
+  .pickrow .what { margin: 0; line-height: 1.3; }
+  .pickrow #face { margin: 0; width: auto; flex: 1 1 auto; min-width: 0; }
   /* NEW CHECKOUT: what is being bought, above PayPal's own buttons */
   .total { text-align: center; font-size: 17px; font-weight: bold; color: var(--ink); margin: 0 0 10px; }
   #pay { min-height: 110px; }
@@ -101,11 +117,15 @@
 <div class="mast">Old Man Winter <span style="color:var(--red)">Co.</span></div>
 
 <!-- The first picture: all four are pictures the page also shows lower down, with the same labels. -->
-<div class="gal">
+<div class="galwrap">
+<div class="gal" id="gal">
   <figure><img style="object-position:50% 30%" src="img/chair.jpg" alt="A man in the toothless grin face mask and goggles on a chairlift, the two riders beside him staring and laughing"><figcaption>AI-made picture</figcaption></figure>
   <figure><img src="img/buyers.jpg" alt="Four buyers' own photos, each wearing an old man face mask with sunglasses or goggles over the eye opening"><figcaption>Real buyers, their own photos</figcaption></figure>
   <figure><img style="object-position:50% 20%" src="img/reveal.jpg" alt="The same young man twice at the bottom of a ski slope: on the left his own face, holding the folded moustache face mask, on the right wearing it"><figcaption>AI-made picture</figcaption></figure>
   <figure><img style="object-position:50% 62%" src="img/crew.jpg" alt="Three friends on a ski slope taking a selfie, each in a different old man face mask with goggles or sunglasses"><figcaption>AI-made picture</figcaption></figure>
+</div>
+<span class="galn" id="galn">1 / 4 &rarr;</span>
+<div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
 </div>
 
 <main class="wrap">
@@ -120,6 +140,7 @@
       <label class="opt"><input type="radio" name="pack" value="1"><b>One Mask</b><span>$18.00</span></label>
     </div>
     <div class="shot"><img id="packimg" src="img/pack3.jpg" alt="The faces in the pack you picked"></div>
+    <div class="pickrow">
     <p class="what" id="what">One of each face</p>
     <select id="face" aria-label="Pick the face" hidden>
       <option value="grin">Toothless grin</option>
@@ -128,6 +149,7 @@
       <option value="laughing">Laughing grandpa</option>
       <option value="stern">Stern moustache</option>
     </select>
+    </div>
     <!-- NEW CHECKOUT: these three stay hidden, and the old button below stays, until the function says the
          PayPal account is set up and PayPal's buttons have drawn. -->
     <p class="total" id="total" hidden></p>
@@ -249,7 +271,7 @@ const PACKS = {
   3: { text: "GET THE 3 PACK, $39.99", bar: "GET THE 3 PACK", tag: "3 pack $39.99", what: "One of each face",
        href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DLNY5JRL22NKE", usd: 39.99, img: () => "img/pack3.jpg" },
   5: { text: "GET THE 5 PACK, $59.99", bar: "GET THE 5 PACK", tag: "5 pack $59.99", what: "Adds the laughing grandpa and the stern moustache",
-       href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=M9DMLFZAUK3UC", usd: 59.99, img: () => "img/pack5.jpg" },
+       href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=M9DMLFZAUK3UC", usd: 59.99, img: () => "img/pack5row.jpg" },
   1: { text: "GET ONE MASK, $18.00", bar: "GET ONE MASK", tag: "One mask $18.00", what: "You pick the face",
        usd: 18.00, img: () => "img/one-" + face.value + ".jpg",
        // The face goes to PayPal as the button's own "Face" option: the names here must equal the names saved
@@ -258,6 +280,17 @@ const PACKS = {
                            + encodeURIComponent(face.options[face.selectedIndex].text); } },
 };
 const buy = document.getElementById("buy"), buy2 = document.getElementById("buy2"), face = document.getElementById("face");
+// SWIPE HINT: the count and the lit dot follow the picture nearest the middle of the strip.
+{
+  const gal = document.getElementById("gal"), figs = [...gal.children], dots = [...document.getElementById("dots").children];
+  gal.addEventListener("scroll", () => {
+    const mid = gal.scrollLeft + gal.clientWidth / 2;
+    let n = 0;
+    figs.forEach((f, k) => { if (Math.abs(f.offsetLeft + f.offsetWidth / 2 - mid) < Math.abs(figs[n].offsetLeft + figs[n].offsetWidth / 2 - mid)) n = k; });
+    dots.forEach((d, k) => d.classList.toggle("on", k === n));
+    document.getElementById("galn").innerHTML = (n + 1) + " / " + figs.length + (n < figs.length - 1 ? " &rarr;" : "");
+  }, { passive: true });
+}
 const bar = document.getElementById("stick"), shot = document.getElementById("packimg");
 let pick = "3";
 const show = () => {
@@ -271,7 +304,8 @@ const show = () => {
   document.getElementById("barwhat").textContent = p.tag;
   document.getElementById("what").textContent = p.what;
   shot.src = p.img();
-  shot.style.aspectRatio = pick === "5" ? "3 / 2" : "3 / 1";   // the 5 pack's picture is two rows
+  shot.style.aspectRatio = pick === "5" ? "5 / 1" : "3 / 1";   // the 5 pack's picture is one row of five
+  shot.style.maxWidth = pick === "5" ? "100%" : "";
   face.hidden = pick !== "1";
 };
 document.querySelectorAll(".opt input").forEach(r => r.addEventListener("change", () => { pick = r.value; show(); step("pick", "masks-" + pick); }));

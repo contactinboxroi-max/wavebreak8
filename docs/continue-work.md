@@ -20,8 +20,11 @@ machine that has the keys.
   button gone, the old button back when PayPal's script is blocked. No payment and no order was made.
 - **Owed by the owner (calendar `first-payment-checkout`):** one $18.00 payment and refund, and three answers:
   card button, seller name, thank-you page. Then `python gift_counts.py` should show "paid masks-1: 1".
+- **Later the same day, deployment b36d4380 (owner "yes both"):** a swipe hint on the top pictures (a "1 / 4"
+  label and dots) and one height for every pack so the buttons no longer move. The owner's "create your own
+  pack" idea is on HOLD (owner "Hold it for now, actually"): do not raise it.
 - **Open with the owner:** PayPal drew a third button, "Pay Later", that the owner had not been shown.
-- **Undo:** roll back to deployment 8ce323e2 in Cloudflare.
+- **Undo:** the two page fixes: roll back to 56a67942. The checkout: roll back to 8ce323e2.
 
 ## Added 2026-11-16, evening: the first stranger's payment is the one job (owner "Yes")
 Read `docs/first-payment-2026-11-16.md` before anything else about the mask page.
