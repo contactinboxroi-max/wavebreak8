@@ -81,6 +81,11 @@ MODEL_SHA = "8dc7edb9ac80ccdc30c3a5dca6616509367f05fbc184ad95b731f05bece96292"
 # measured by reels/ads/balaclava-3pack/music_beats.py and animatic.py; the others by `machine.py beats <file>`.
 # A film names its track (track=None: no music, only the scenes' own sound and the effects) and is cut on its beat.
 TRACKS = {"spring": dict(file=REPO / "reels/music/mixkit-happy-spring-535.mp3", beat=60 / 153.75, hit=34.74),
+          # The same tune placed as the first mask film placed it (reels/ads/balaclava-3pack/animatic.py): the loud
+          # part runs under the double takes and the film's mark lands on the DROP to the quiet piano at 42.54 s,
+          # which is where he smiles. The owner on a cut that used the plain "spring" placement, 2026-11-17: "I
+          # liked the old soundtrack more".
+          "spring-drop": dict(file=REPO / "reels/music/mixkit-happy-spring-535.mp3", beat=60 / 153.75, hit=42.54),
           "comical": dict(file=REPO / "reels/music/mixkit-comical-2.mp3", beat=0.4285, hit=32.99),
           "kidding": dict(file=REPO / "reels/music/mixkit-just-kidding-11.mp3", beat=0.5, hit=24.12),
           "sun": dict(file=REPO / "reels/music/mixkit-under-the-sun-859.mp3", beat=0.5, hit=32.74)}
@@ -751,6 +756,9 @@ NINE = [f"{k}-{'abc'[i]}" for i in range(3) for k in _IDEAS if _IDEAS[k][4][i]] 
 for _k, (_idea, _cap, _parts, _hit, _lines) in _IDEAS.items():
     FILMS["old-man-winter"] += [_nine(f"{_k}-{'abc'[_i]}", f"{_idea} (version {'abc'[_i]}: the line)", _l, _cap, _parts(), _hit)
                                 for _i, _l in enumerate(_lines) if _l]
+for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
+    if _f["name"].startswith("first-"):
+        _f.update(track="spring-drop", pops=False, whoosh=False)
 
 
 def probe(path):

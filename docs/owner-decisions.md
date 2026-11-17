@@ -4268,3 +4268,9 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
   spoken line; the full film keeps its own music and the voice. The third mask in every ending shows a printed cigarette, as
   the real one does.
 - **To undo:** take the three names out of `QUEUE` in `brand_post.py` and run `python brand_post.py captions`.
+- **Later the same hour (owner, on hearing `first-a`: "I liked the old soundtrack more"):** `first-a` and `first-b` now carry
+  the first film's tune as the first film placed it: the loud part under the double takes, and the drop to the quiet piano
+  where he smiles (measured: the drop falls at 10.5 s of the cut, the smile begins at about 10.4 s; in the approved film it
+  falls at 14.0 s). The tool's pops and whoosh are off for these two. Not the same as the approved film's sound in two ways:
+  the cut is 7 seconds shorter, so the earlier beats fall on other shots, and the spoken line ("Three faces. One for you, two
+  for your crew.") is only in the full film. Nobody here has heard either. The copies in the queue folder were replaced.
