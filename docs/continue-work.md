@@ -23,7 +23,7 @@ machine that has the keys.
 - **Later the same day, deployment b36d4380 (owner "yes both"):** a swipe hint on the top pictures (a "1 / 4"
   label and dots) and one height for every pack so the buttons no longer move. The owner's "create your own
   pack" idea is on HOLD (owner "Hold it for now, actually"): do not raise it.
-- **On master since 2026-11-17 about 13:45 UTC (owner "yes, put it on master").** Before that a carousel
+- **On master since 2026-11-17 about 15:15 UTC (owner "yes, put it on master").** Before that a carousel
   deploy from master had put the old page back from 11:13 to about 13:33 UTC (put back, deployment a3a5e19c).
   The lesson: a live page change must reach master the same day, or the next whole-site deploy undoes it.
 - **Open with the owner:** PayPal drew a third button, "Pay Later", that the owner had not been shown.
