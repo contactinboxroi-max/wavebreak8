@@ -4211,3 +4211,12 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
   nothing a buyer sees and is easy to undo is done and reported in one line. Live eBay writes, money, terms and
   buyer messages keep their dials.
 - **To undo:** put 13.71 back in `money.costBeforeTax` of the product file and run `python registry.py build`.
+
+## 2026-11-17, about 16:20 UTC: the single grin mask's eye wording is live (owner: "Yes", to card d4ead294)
+
+- **Changed on eBay (960018509670), description only:** "a light fabric panel over the eyes" now reads "one wide opening
+  for the eyes"; "polyester, the supplier's material" reads "polyester"; "colours" reads "colors". Written and read back
+  by description_apply.py; the product check reads 0 differences and verify.py reads in sync.
+- **Not changed:** title, price, photos, ad. The listing photos were not looked at again for this.
+- **To undo:** description_apply.py with the backup file product data/description_backups/funny-face-balaclava-grin_2026-11-17.html
+  and its restore option (a new yes), then put the old text back in the product file.
