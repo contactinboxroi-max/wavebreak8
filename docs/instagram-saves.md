@@ -394,3 +394,18 @@ Links the owner pastes into a session, one at a time, read the day they arrive.
   four newest Reels Instagram viewers leave in the first 2 to 4 seconds, so the opening test
   comes first).
 - If the owner exports the personal account's saves, sort them the same way into this file.
+
+## The ninth read (2026-11-17, owner sent four reel links from the phone: "my latest saved folder videos on wavebreak8")
+
+The built-in browser is not signed in to Instagram, so only what a logged-out visitor sees could be read. The owner said
+"I allow you everything"; no password was typed and nothing was posted, liked or followed.
+
+| Link | Creator | Read | Pile | Verdict |
+|---|---|---|---|---|
+| reel/Df0s5-Xs-Vj | not shown | Hidden: "People under 17 can't see this content", the account limits who can see it. Not read | unknown | Needs a signed-in session |
+| reel/Dfw9Qr7xfS0 | `morenicksaraev` (the same creator as `nick_saraev`, row 1) | Caption only, not watched: five AI tools that let Claude build, rig and animate 3D models (Blender MCP, Blender Skills, Hunyuan3D 2.1, UniRig, dream-loop). 1,400 likes, 115 comments, 2 days old; the comments are one word asks ("Ai news") | B, not for this store | Nothing here acts on the store's goals; the masks are filmed or drawn as pictures, not 3D models |
+| reel/DfP-6GXREkH | not shown | Hidden, same message. Not read | unknown | Needs a signed-in session |
+| reel/Dfx6ZNzM7Sm | not shown | Hidden, same message. Not read | unknown | Needs a signed-in session |
+
+Three of four stay unread until the owner signs in to Instagram in the built-in browser pane (the owner's step, at the
+computer) or sends them another way (screen recording, the "Saved" export).
