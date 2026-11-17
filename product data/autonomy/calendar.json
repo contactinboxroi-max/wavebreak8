@@ -2640,6 +2640,14 @@
    "what": "Only the owner can do: the short online yearly report of the 2026 sales total for the micro business tax file, due by 2027-03-31. Give the owner the store's 2026 sales total to report",
    "why": "After the tax year a micro business owner reports the year's sales total online, by 31.03 of the year after. Source: Kol Zchut's page on the micro business track (kolzchut.org.il, read 2026-11-16). Not confirmed on the Tax Authority's own site. A web search summary the same day (of a Green Invoice guide, not read first hand) says a micro business that misses the date is moved to the regular track and owes a full yearly report.",
    "then": "Total the 2026 sales from the order records (product data/order_actuals.jsonl, and any payment on the own pages), in dollars and in shekels, show the sum and how it was counted, and remind the owner. The owner files it. Claude does not sign in to the Tax Authority, file anything or type an ID number: these are the owner's. If the owner is unsure, the answer comes from the Tax Authority or a tax adviser, not from Claude."
+  },
+  {
+   "id": "3pack-landed-cost-shipping-x3-2026-11",
+   "due": "2026-11-18",
+   "goal": "profit",
+   "what": "The mask 3 pack (960176041695) is costed at $15.56 landed but its first real cart was $22.98: AliExpress charged shipping on each of the three masks ($4.63 x 3), not once. Propose the corrected cost to the owner before the Black Friday price card (1c18e72d) runs",
+   "why": "Order 22-15418-41803, 2026-11-17: item total $9.09, cart $22.98, nets $10.65 with no ad and $5.85 with the 12% ad fee (product data/order_actuals.jsonl). The 12% floor on $39.99 is $4.80, so today's price holds; a lower sale price may not.",
+   "then": "Show the owner the corrected landed cost and what the approved Black Friday price would net at $22.98; on the yes, update the product file and rebuild (python registry.py build)"
   }
  ]
 }
