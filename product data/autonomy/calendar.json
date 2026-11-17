@@ -1487,14 +1487,14 @@
   },
   {
    "id": "review-watch",
-   "due": "2026-11-17",
+   "due": "2026-11-24",
    "goal": "orders-arrive",
    "repeat_days": 7,
    "what": "Weekly: python review_watch.py (Jev sorts our suppliers' newest buyer reviews) and tell the owner any product it flags for 'not as pictured' reviews",
-   "why": "Owner 'Build all', 2026-11-02: the balaclava's reviews showed 2 of 9 option-2 buyers got the wrong face, a risk nothing else would catch before a buyer of ours complained.",
+   "why": "Owner 'Build all', 2026-11-02: the balaclava's reviews showed 2 of 9 option-2 buyers got the wrong face, a risk nothing else would catch before a buyer of ours complained. 2026-11-17: 91 supplier products read, 9 flagged. One is new and on our own option: a buyer of the purple braided stone bracelet's option (16.5cm, Imperial jasper) wrote on 2026-11-14 that the beads are 2 mm, and our title and description say 4 mm from the supplier's spec; told to the owner with a proposed copy fix. The rest need no change: the curtain lights flags are on the Pink option (we buy Warm White), the copper tone cuff already says zinc alloy, not solid copper, the solar dragon already says it is a small ornament, the tool roll already says tools not included, the cat bowl flags are on the bowl-only option.",
    "then": "For each flagged product: read the flagged reviews and whether they bought our option; if they did, tell the owner in one line and propose the fix (a supplier note, a backup, or ending the listing).",
-   "last_read": "2026-11-10",
-   "outcome": "2026-11-10: 88 supplier products read, 7 flagged. None needs a change: the cat bowl flags are on the bowl-only option (we buy Bowl with Holder), the copper bracelet listing already says zinc alloy, not solid copper, the tool roll listing already says tools not included; the 3 pack's are size and print brightness, already in the research."
+   "last_read": "2026-11-17",
+   "outcome": "2026-11-17: 91 supplier products read, 9 flagged. One is new and on our own option: a buyer of the purple braided stone bracelet's option (16.5cm, Imperial jasper) wrote on 2026-11-14 that the beads are 2 mm, and our title and description say 4 mm from the supplier's spec; told to the owner with a proposed copy fix. The rest need no change: the curtain lights flags are on the Pink option (we buy Warm White), the copper tone cuff already says zinc alloy, not solid copper, the solar dragon already says it is a small ornament, the tool roll already says tools not included, the cat bowl flags are on the bowl-only option."
   },
   {
    "id": "backups-find-weekly",
@@ -2013,14 +2013,14 @@
   },
   {
    "id": "watcher-offers-daily",
-   "due": "2026-11-17",
+   "due": "2026-11-18",
    "goal": "feedback-runway",
    "what": "Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
-   "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3. 2026-11-12: eBay listed 4 as eligible (dry run: 10% off each on the vintage oval watch, green manicure set, gold oval dainty watch, grin balaclava). The send was refused by the cloud session's own permission check, not by the charter; nothing sent. 2026-11-13: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal. 2026-11-14: eBay listed 1 as eligible (960125985599, the brown leather cord cross necklace); the cloud operator sent 10% off, SENT HTTP 200, no refusal. 2026-11-16: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal.",
+   "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3. 2026-11-12: eBay listed 4 as eligible (dry run: 10% off each on the vintage oval watch, green manicure set, gold oval dainty watch, grin balaclava). The send was refused by the cloud session's own permission check, not by the charter; nothing sent. 2026-11-13: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal. 2026-11-14: eBay listed 1 as eligible (960125985599, the brown leather cord cross necklace); the cloud operator sent 10% off, SENT HTTP 200, no refusal. 2026-11-16: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal. 2026-11-17: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal.",
    "then": "Run it once a day. It sends nothing when eBay lists nothing, and logs each offer in the journal, so the daily message reports it. Each offer's result (a sale of that listing within 7 days) is read by test t4 (brand_ab.json). Mark the day read; never send outside it.",
    "repeat_days": 1,
-   "last_read": "2026-11-16",
-   "outcome": "2026-11-13: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal."
+   "last_read": "2026-11-17",
+   "outcome": "2026-11-17: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal."
   },
   {
    "id": "dropoff-reel-72h",
@@ -2295,14 +2295,14 @@
   },
   {
    "id": "comments-daily-read",
-   "due": "2026-11-16",
+   "due": "2026-11-18",
    "goal": "meta-clicks",
    "what": "Read the comments on the last 30 days of posts and on the ads: python meta_post.py comments",
-   "why": "Owner 'Ok', 2026-11-12 (docs/mark-gaps-2026-11-12.md, section 6): Claude reads comments once a day and drafts each reply; each reply is one yes (dial COMMENT_REPLY, ask). First read 2026-11-12: 0 comments on 122 posts and ads of the last 30 days; the reader was proven on 4 older comments, all from the owner's family. 2026-11-13: 0 comments on 124 posts and ads of the last 30 days.",
+   "why": "Owner 'Ok', 2026-11-12 (docs/mark-gaps-2026-11-12.md, section 6): Claude reads comments once a day and drafts each reply; each reply is one yes (dial COMMENT_REPLY, ask). First read 2026-11-12: 0 comments on 122 posts and ads of the last 30 days; the reader was proven on 4 older comments, all from the owner's family. 2026-11-13: 0 comments on 124 posts and ads of the last 30 days. 2026-11-17: 1 comment on 120 posts and ads of the last 30 days, the same one as on 2026-11-15 (Instagram, post 200, taylortheplantguy, no words returned by Meta); nothing new to answer.",
    "then": "Run it (about 2 minutes). For each new comment from a real person outside the store: show the owner the comment and a drafted reply, and wait for the yes. Never reply as a buyer, never invent a customer. Copy the comment's words into docs/marketing/buyer-words.md. Nothing new: say so in one line of the daily message.",
    "repeat_days": 1,
-   "last_read": "2026-11-15",
-   "outcome": "2026-11-15: 1 comment on 120 posts and ads of the last 30 days: Instagram, post 200 (mop holder Reel), 2026-11-13 19:15 UTC, from taylortheplantguy. Meta returned no words for it (the text field came back empty on two reads), so there is nothing to answer or to copy into buyer-words.md. Told to the owner on the decision page."
+   "last_read": "2026-11-17",
+   "outcome": "2026-11-17: 1 comment on 120 posts and ads of the last 30 days, the same one as on 2026-11-15 (Instagram, post 200, taylortheplantguy, no words returned by Meta); nothing new to answer."
   },
   {
    "id": "3pack-eye-cards-attach",
