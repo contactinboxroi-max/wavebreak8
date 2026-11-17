@@ -244,6 +244,15 @@ SCENES = {
                                 "behind, set moving by Gemini's video tool. No mask is in it.",
                            shows="a man in a navy ski jacket in a ski rental shop turns to the camera laughing, points past "
                                  "it, and doubles over with his hands on his knees"),
+        # 2026-11-17, the double take: the bar picture (bar-stare-01.jpg) set moving again in Gemini's own video tool,
+        # this time asked for a stranger and for him never to move. He sits dead still, the glass on the table, for
+        # all 10 s (looked at close up, two a second: the printed face does not change). A waitress with a tray comes
+        # in behind his shoulder at 1.5 s, looks at him from 2 to 4 s, and laughs with her hand over her mouth from
+        # 4.5 to 8.5 s. The tool drew her; the first frame holds no bare face up close.
+        "bar-waitress": dict(src=GEM / "bar-waitress-01.mp4", a=1.0, b=8.0, smooth=True, sharpen=0.5, sound=True,
+                             made=AI_GEM,
+                             shows="the moustache face under goggles sits dead still at a bar table, a beer on the table; a "
+                                   "waitress with a tray walks in behind him, looks at him twice and bursts out laughing"),
         "tap": dict(src=GEM / "tap-turn-01.mp4", a=0, b=2.95, width=720, repeats=True, smooth=True, sharpen=0.5, reverse=True,
                     made=AI_GEM,
                     shows="from behind: a yellow hood on an empty slope, a glove on his shoulder; he turns round and it is the "

@@ -441,3 +441,21 @@ queued): the owner has not said what to do with those.
 the bar seconds were looked at on the sheet: the glass stays on the table. The drinking is still in older films: `whole-crew`
 (posted), `apres-sip` (the whole joke is the drink) and others that take `bar` from 2.4 s. The owner has not said what to do
 with those.
+
+## The double take film (begun 2026-11-17, late evening)
+
+The owner on `found-it`, after two fixes: "I don't love the video", then "I want you to make something better than all the
+winning videos do". Told in reply that nobody can promise that (the same hit film had 26,700 and 9,500,000 views), and what would
+be built instead: the product's own joke, three times over. One man in the mask who never moves; a stranger who looks, looks
+again and cracks up; three places. Nothing played backwards, no drinking, every shot new.
+
+| Clip | First frame (already on disk) | Asked for | State |
+|---|---|---|---|
+| `bar-waitress-01` | `stills/bar-stare-01.jpg` | he never moves or lifts the glass; a waitress with a tray comes in behind his shoulder, looks twice, bursts out laughing, points | MADE, first try, Gemini's video tool, 10.0 s with sound. He is still for all 10 s and the glass stays on the table; she arrives at 1.5 s, looks 2 to 4 s, laughs 4.5 to 8.5 s. Printed face looked at close up, two a second: unchanged. Scene `bar-waitress`, 1.0 to 8.0 s. Sent to the owner raw |
+| lift | `stills/lift-stare-02.jpg` | the skier in the next seat leans into the picture, looks, looks away, looks back, cracks up | not made |
+| lot | `stills/lot-01.jpg` | two skiers walk past carrying skis; one stops, nudges the other, both laugh | not made |
+
+What worked tonight, twice out of twice: start from a picture that holds no bare face close up, and ask the video tool to bring the
+stranger in. What failed twice: asking the image tool to draw the mask on a head from the flat product photo (it drew a real face).
+Gemini's five hour window stood at 80 in 100 after this clip (two clips and five pictures tonight), so the other two wait:
+calendar `double-take-film-clips-2-3`.
