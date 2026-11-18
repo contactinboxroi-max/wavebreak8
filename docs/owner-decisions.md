@@ -4483,3 +4483,14 @@ The first zoom (deployment b596d1bf) opened one picture and doubled it. The owne
   between faces, One Mask opening on the face picked, no sideways overflow, no script error; the earlier
   gesture checks (swipe, pinch, drag, double tap, close) repeated and passed.
 - **To undo:** roll back to deployment b23d3f0f in Cloudflare Pages, then `git revert` this commit.
+
+## 2026-11-18, evening: mask tiles larger again, the 5 pack on two rows, the viewer's arrow fixed (owner: "still too small", "arrow bug", "put it on 2 row", "the 5 pack")
+
+- **Tiles:** the box is 220 px tall for every pack (it was 150). One Mask: 220 px. 5 Pack: three above and two
+  below, 107 px each (they were 64 px in one row). 3 Pack: one row, about 111 px each at phone width, where the
+  screen's width is the limit, and up to about 180 px on a wide screen.
+- **Arrow bug:** the viewer's right arrow was drawn bent and half off the edge. Cause: its class name `next` was
+  also the page's own name for the three steps list, whose rules applied to it. Renamed `znext` and `zprev`.
+- **Deployed:** deployment d898b6df, `pay.test.mjs` passed before it. Checked live at phone and desktop width:
+  tile sizes for each pack, the arrow inside the screen and working, the earlier viewer checks, no script error.
+- **To undo:** roll back to deployment ba39f5e1 in Cloudflare Pages, then `git revert` this commit.

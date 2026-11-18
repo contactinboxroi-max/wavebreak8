@@ -100,11 +100,13 @@
   /* NO JUMP (owner "It's annoying that whenever I switch form 5 pack to 3 or 1 it's moving", 2026-11-17): the
      picture box and the line under it keep one height for every pack, so the buttons below stay put. The 5
      pack's faces sit in one row; One Mask's face list sits beside its line, not under it. */
-  .top .shot { height: 150px; display: flex; align-items: center; justify-content: center; gap: 6px; }
+  .top .shot { height: 220px; display: flex; align-items: center; align-content: center; justify-content: center; gap: 6px; }
+  .top .shot.n5 { flex-wrap: wrap; }                       /* the 5 pack: three above, two below (owner "put it on 2 row", 2026-11-18) */
+  .top .shot.n5 button { flex: 0 0 107px; }
   /* LARGER, ONE TILE A FACE (owner, 2026-11-18: "make the masks' product icons a bit larger"; a pack "zooms
      just on 1 mask" and the rest had to be guessed). Each face that ships is its own picture and its own
-     button: a tap opens that face large. One mask 150 px, three about 112 px each, five about 66 px each. */
-  .top .shot button { flex: 0 1 150px; min-width: 0; padding: 0; border: 0; background: none; cursor: zoom-in; }
+     button: a tap opens that face large. The box is 220 px tall for every pack (owner "still too small"): one mask 220 px, three about 115 px each on a phone, five at 107 px on two rows. */
+  .top .shot button { flex: 0 1 220px; min-width: 0; padding: 0; border: 0; background: none; cursor: zoom-in; }
   .top .shot img { width: 100%; max-width: none; aspect-ratio: 1 / 1; height: auto; margin: 0; }
   .pickrow { display: flex; align-items: center; justify-content: center; gap: 10px; height: 48px; margin: 0 0 10px; }
   .pickrow .what { margin: 0; line-height: 1.3; }
@@ -135,7 +137,7 @@
   #zoom button { position: absolute; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.92); color: #111; font-size: 24px; line-height: 1; cursor: pointer; }
   #zoom .x { top: 10px; right: 10px; }
   #zoom .nav { top: 50%; margin-top: -22px; }
-  #zoom .prev { left: 8px; } #zoom .next { right: 8px; }
+  #zoom .zprev { left: 8px; } #zoom .znext { right: 8px; }   /* not .next: the page's steps list owns that name, and its rules bent the arrow (owner "arrow bug", 2026-11-18) */
   #zoom .nav { background: rgba(255,255,255,.85); box-shadow: 0 1px 6px rgba(0,0,0,.5); }
   /* THE ROW OF SMALL PICTURES (owner, 2026-11-18: "I have to guess I need to scroll"): every picture of the
      group, the one in view outlined; a tap goes to it. With the arrows it shows on every screen size. */
@@ -301,7 +303,7 @@
 <dialog id="zoom" aria-label="Pictures, large">
   <div class="strip"></div>
   <p class="n"></p><p class="lab"></p><p class="how"></p>
-  <button class="nav prev" aria-label="Previous picture">&lsaquo;</button><button class="nav next" aria-label="Next picture">&rsaquo;</button>
+  <button class="nav zprev" aria-label="Previous picture">&lsaquo;</button><button class="nav znext" aria-label="Next picture">&rsaquo;</button>
   <button class="x" aria-label="Close">&times;</button>
   <div class="row"></div>
 </dialog>
@@ -313,7 +315,7 @@
 // zoomed picture. Each picture keeps the label it carries on the page.
 {
   const z = document.getElementById("zoom"), strip = z.querySelector(".strip"), lab = z.querySelector(".lab"),
-        num = z.querySelector(".n"), prev = z.querySelector(".prev"), next = z.querySelector(".next"), row = z.querySelector(".row");
+        num = z.querySelector(".n"), prev = z.querySelector(".zprev"), next = z.querySelector(".znext"), row = z.querySelector(".row");
   z.querySelector(".how").textContent = matchMedia("(hover: none)").matches ? "Pinch or double tap to zoom" : "Double click or scroll to zoom";
   let items = [], cur = 0, s = 1, tx = 0, ty = 0;
   const pic = () => strip.children[cur] && strip.children[cur].firstElementChild;
@@ -466,6 +468,7 @@ const show = () => {
   // The faces that ship, one tile each, in front of the "Zoom" mark.
   const names = Object.fromEntries([...face.options].map(o => [o.value, o.text]));
   shot.querySelectorAll("button").forEach(b => b.remove());
+  shot.classList.toggle("n5", pick === "5");
   shot.prepend(...(IN[pick] || [face.value]).map(v => {
     const b = document.createElement("button"), im = new Image();
     im.src = "img/thumb-" + v + ".jpg"; im.alt = names[v] + " face mask";
