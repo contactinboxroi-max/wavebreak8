@@ -21,8 +21,10 @@ machine that has the keys.
   it is permanent, and it is not needed (Meta accepted the brand Page from the ad account as it is).
 - **TikTok and YouTube Shorts:** wait for the owner to open the two accounts and connect them in Metricool
   (Pinterest only there on 2026-11-18). Calendar `tiktok-shorts-accounts`.
-- **Known gap:** the mask page sends Meta's tracker page views only. An ad on the Sales goal needs a checkout
-  or purchase event on the page first. Not built, not asked.
+- **Corrected the same night:** an earlier note here said the mask page sends Meta's tracker page views only.
+  Wrong (a search that missed the lines). The page sends InitiateCheckout when PayPal's buttons open an order
+  (`index.html`, `started()`), and `thanks.html` sends Purchase; Meta's own count shows InitiateCheckout
+  arriving since 2026-11-13. So an ad on the Sales goal needs no page change, only the owner's yes.
 - The question in the section below is answered ("Both").
 
 ## Added 2026-11-18 (evening): the owner's one job now is TRAFFIC TO THE MASK PAGE

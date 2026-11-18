@@ -4534,3 +4534,10 @@ The first zoom (deployment b596d1bf) opened one picture and doubled it. The owne
 - **The owner's:** tick Meta's AI label, switch the ad on. Claude reads it daily (calendar
   `mask-new-page-ad-read`).
 - **To undo:** leave it paused, or delete campaign 120252338503830383 in Ads Manager; `git revert` this commit.
+
+## 2026-11-18, about 18:20 UTC: a correction to the entries above
+
+The entry of about 17:10 UTC says the mask page sends Meta's tracker page views only. That was wrong: Claude's
+search missed the lines. The page sends InitiateCheckout when a buyer opens an order with PayPal's buttons, and
+the thank-you page sends Purchase. Meta's own count of the tracker shows InitiateCheckout arriving since
+2026-11-13. An ad on the Sales goal needs no page change. The owner was told the same hour.
