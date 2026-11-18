@@ -88,7 +88,7 @@
   .gal img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 4px; background: #111; }
   .gal figcaption { position: absolute; left: 8px; bottom: 8px; background: rgba(17,17,17,.72); color: #fff; font-size: 12px; line-height: 1.4; padding: 2px 8px; border-radius: 3px; }
   /* SWIPE HINT (owner "Add something so that whoever views it knows it's scrollable", 2026-11-17): a count on
-     the pictures and four dots under them, the lit one following the swipe. */
+     the pictures and a dot for each under them, the lit one following the swipe. */
   .galwrap { position: relative; max-width: 600px; margin: 0 auto; background: #fff; border-bottom: 1px solid var(--line); }
   .galwrap .gal { border-bottom: 0; padding-bottom: 6px; }
   .galn { position: absolute; top: 20px; right: 16px; background: rgba(17,17,17,.72); color: #fff; font-size: 13px; font-weight: bold; line-height: 1.4; padding: 3px 10px; border-radius: 12px; pointer-events: none; }
@@ -119,13 +119,14 @@
 <!-- The first picture: all four are pictures the page also shows lower down, with the same labels. -->
 <div class="galwrap">
 <div class="gal" id="gal">
+  <figure><img src="img/chair-laugh.jpg" alt="A man in the grumpy old man moustache face mask and black goggles on a chairlift, staring into the camera, the two friends beside him laughing out loud and pointing at him"><figcaption>AI-made picture</figcaption></figure>
   <figure><img style="object-position:50% 30%" src="img/chair.jpg" alt="A man in the toothless grin face mask and goggles on a chairlift, the two riders beside him staring and laughing"><figcaption>AI-made picture</figcaption></figure>
   <figure><img src="img/buyers.jpg" alt="Four buyers' own photos, each wearing an old man face mask with sunglasses or goggles over the eye opening"><figcaption>Real buyers, their own photos</figcaption></figure>
   <figure><img style="object-position:50% 20%" src="img/reveal.jpg" alt="The same young man twice at the bottom of a ski slope: on the left his own face, holding the folded moustache face mask, on the right wearing it"><figcaption>AI-made picture</figcaption></figure>
   <figure><img style="object-position:50% 62%" src="img/crew.jpg" alt="Three friends on a ski slope taking a selfie, each in a different old man face mask with goggles or sunglasses"><figcaption>AI-made picture</figcaption></figure>
 </div>
-<span class="galn" id="galn">1 / 4 &rarr;</span>
-<div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+<span class="galn" id="galn">1 / 5 &rarr;</span>
+<div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
 </div>
 
 <main class="wrap">

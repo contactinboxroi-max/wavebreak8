@@ -4347,3 +4347,29 @@ What changed:
   `product data/meta_batch.json` (165, 206, 205: they stay there and cannot go out).
 - **Not found:** why the 2026-11-17 post did not go out. Not looked into, since the post is stopped.
 - **To undo:** switch the two routines back on, then `git revert` this commit.
+
+## 2026-11-18, about 13:42 UTC: the mask page opens on the moustache face (owner: "Yes, publish C")
+
+Why: the three paid mask ads and the Reels all lead with the moustache face, and the page opened on the
+toothless grin under the title "The Grumpy Old Man Ski Mask". Read the same day: the ads of 2026-11-13 to
+2026-11-16 gave 11,635 impressions, 999 link clicks, 1,083 counted page visits, 4 to 8 buy taps (two rows of
+2026-11-16 are identical and may be one visitor or a test) and 0 payments. Shown to the owner as draft C beside
+the live picture and draft A (the film's opening frame); the owner answered, word for word: "Yes, publish C".
+
+What changed, and nothing else:
+1. **A new first picture**, `cloudflare/pages/public/masks/img/chair-laugh.jpg`, labelled "AI-made picture": the
+   moustache face on a chairlift in plain black goggles and a green jacket, two bare-faced friends beside him
+   laughing out loud. Made in the owner's Gemini from `kit images/balaclava_3pack_moustache.png`
+   (`brand/reels/old-man-winter/shots.md`, `lift-laugh-02.jpg`), looked at close up beside the listing photo:
+   the seam, the moustache, the frown, nothing in the mouth, no logo, no watermark.
+2. **Five pictures to swipe instead of four:** the grin chairlift picture is second, the buyers' photos third,
+   with and without fourth, the three friends fifth. The count reads "1 / 5" and there are five dots.
+- **Deployed:** from `cloudflare/pages`, `npx wrangler pages deploy public --project-name wavebreak8 --branch main`,
+  deployment af290d3e. `node cloudflare/pages/tests/pay.test.mjs` passed before it.
+- **Checked live at phone width (375 wide):** all five pictures load, the count and dots follow the swipe from
+  1 to 5 and back, no sideways overflow, PayPal's buttons still drawn. No payment and no order was made.
+- **Not changed:** words, prices, the pack tiles, the checkout, the necklace page.
+- **Not known:** whether it sells better. The mask ads are paused and the rule of 2026-11-15 stands (no new paid
+  ad until one real payment), so few visitors will see it soon. The read `mask-first-picture-read` (2026-11-23)
+  now spans two first pictures: before and after 2026-11-18 13:42 UTC as well as 2026-11-16 19:29 UTC.
+- **To undo:** roll back to the deployment before af290d3e in Cloudflare Pages, then `git revert` this commit.
