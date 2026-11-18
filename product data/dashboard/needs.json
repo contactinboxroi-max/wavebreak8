@@ -30,173 +30,203 @@
   "id": 5
  },
  {
+  "kind": "Approved, not done",
+  "text": "PRICING vintage-oval-watch-gold (card 7db0ee59, expires 2026-12-02)",
+  "id": 6
+ },
+ {
+  "kind": "Approved, not done",
+  "text": "PRICING daughter-love-knot-necklace-black-card (card c31e5ae3, expires 2026-12-02)",
+  "id": 7
+ },
+ {
+  "kind": "Approved, not done",
+  "text": "PRICING christmas-projector-night-light-usb-white (card 85f5e773, expires 2026-12-02)",
+  "id": 8
+ },
+ {
+  "kind": "Approved, not done",
+  "text": "PRICING funny-face-balaclava-3pack (card b045ce53, expires 2026-12-02)",
+  "id": 9
+ },
+ {
+  "kind": "Approved, not done",
+  "text": "PRICING steering-wheel-cover-38cm-grey (card 5953c3ff, expires 2026-12-02)",
+  "id": 10
+ },
+ {
+  "kind": "Approved, not done",
+  "text": "PRICING gold-oval-dainty-watch-roman (card d05a3d0b, expires 2026-12-02)",
+  "id": 11
+ },
+ {
+  "kind": "Approved, not done",
+  "text": "COMMENT_REPLY oldmanwinterco (card 21a05618, expires 2026-11-20)",
+  "id": 12
+ },
+ {
+  "kind": "Approved, not done",
+  "text": "COMMENT_REPLY oldmanwinterco (card 4f3cf56a, expires 2026-11-20)",
+  "id": 13
+ },
+ {
+  "kind": "Approved, not done",
+  "text": "COMMENT_REPLY oldmanwinterco (card 425b25a4, expires 2026-11-21)",
+  "id": 14
+ },
+ {
   "kind": "Needs you",
   "text": "Remove Instagram post 61 by hand (cap-carrier-case-black is no longer live; Instagram has no delete for apps): https://www.instagram.com/reel/DePwWg1CZ3h/",
-  "id": 6
+  "id": 15
  },
  {
   "kind": "Needs you",
   "text": "Remove Instagram post 77 by hand (cap-carrier-case-black is no longer live; Instagram has no delete for apps): https://www.instagram.com/p/DeerpPhFxYA/",
-  "id": 7
+  "id": 16
  },
  {
   "kind": "Needs you",
   "text": "Remove Instagram post 100 by hand (cap-carrier-case-black is no longer live; Instagram has no delete for apps): https://www.instagram.com/p/De26mivHBpD/",
-  "id": 8
+  "id": 17
  },
  {
   "kind": "Needs you",
   "text": "Remove Instagram post 162 by hand (ebay-store is no longer live; Instagram has no delete for apps): https://www.instagram.com/reel/DfUvpvBjApk/",
-  "id": 9
- },
- {
-  "kind": "Coming due",
-  "text": "Experiment t3-day28-fix-copy-twin-2026-10 reads after 2026-11-15: python _read_experiments.py",
-  "id": 10
- },
- {
-  "kind": "Coming due",
-  "text": "Experiment t4-watcher-offers-2026-10 reads after 2026-11-15: python _read_experiments.py",
-  "id": 11
- },
- {
-  "kind": "Coming due",
-  "text": "Experiment reels-named-buyer-2026-11 reads after 2026-11-23: python _read_experiments.py",
-  "id": 12
- },
- {
-  "kind": "Coming due",
-  "text": "Experiment reels-no-pitch-2026-11 reads after 2026-11-23: python _read_experiments.py",
-  "id": 13
- },
- {
-  "kind": "Coming due",
-  "text": "Experiment own-page-stills-2026-11 reads after 2026-11-16: python _read_experiments.py",
-  "id": 14
- },
- {
-  "kind": "Coming due",
-  "text": "Life cycle: 21 fix(es) and 0 end(s) due: python lifecycle.py",
-  "id": 15
- },
- {
-  "kind": "Coming due",
-  "text": "Due overdue: Re-run the supplier identity check on the top blast-radius products",
-  "id": 16
- },
- {
-  "kind": "Coming due",
-  "text": "Due overdue: Read the comments on the last 30 days of posts and on the ads: python meta_post.py comments",
-  "id": 17
- },
- {
-  "kind": "Coming due",
-  "text": "Due today: Re-read the footage library for every live product (python footage.py): new buyer photos and videos, new supplier clips",
   "id": 18
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Weekly: python review_watch.py (Jev sorts our suppliers' newest buyer reviews) and tell the owner any product it flags for 'not as pictured' reviews",
+  "text": "Experiment t3-day28-fix-copy-twin-2026-10 reads after 2026-11-15: python _read_experiments.py",
   "id": 19
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Weekly: python backups.py find --api (AliExpress search plus Jev) for every live part without a backup, then python backups.py to list them",
+  "text": "Experiment t4-watcher-offers-2026-10 reads after 2026-11-15: python _read_experiments.py",
   "id": 20
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
+  "text": "Experiment reels-named-buyer-2026-11 reads after 2026-11-23: python _read_experiments.py",
   "id": 21
  },
  {
   "kind": "Coming due",
-  "text": "Due today: First read of the funny face balaclava 3 pack (960176041695), 7 days after it went live",
+  "text": "Experiment reels-no-pitch-2026-11 reads after 2026-11-23: python _read_experiments.py",
   "id": 22
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Propose the eye wording fix on the single grin balaclava (960018509670): it says 'a light fabric panel over the eyes' and the mask has an eye opening",
+  "text": "Experiment own-page-stills-2026-11 reads after 2026-11-16: python _read_experiments.py",
   "id": 23
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Black Friday: make the six cards that put the eBay prices back on 2026-12-01",
+  "text": "Life cycle: 25 fix(es) and 0 end(s) due: python lifecycle.py",
   "id": 24
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-18: Re-read the 3 pack's delivery dates and its supplier's quote: the listing runs with no spare day (owner 'Yes 1 and 2', 2026-11-11)",
+  "text": "Due overdue: Re-run the supplier identity check on the top blast-radius products",
   "id": 25
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-18: Read the masks Reel on @oldmanwinterco 72 hours after it went up, and tell the owner what it shows",
+  "text": "Due today: The owner's change of plan, 2026-11-16: no more paid ads, a few best products, everything into organic content. Get the owner's yes on the charter changes and the one-time connections, then build the unattended content routine",
   "id": 26
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-18: The owner's change of plan, 2026-11-16: no more paid ads, a few best products, everything into organic content. Get the owner's yes on the charter changes and the one-time connections, then build the unattended content routine",
+  "text": "Due today: The mask page's new checkout is LIVE since 2026-11-17 about 09:55 UTC (deployment 56a67942; owner 'Deploy the website with the express checkout', then 'You may copy it'). Owed by the owner: one $18.00 payment (One Mask) and its refund as the test, and three answers: does a 'Debit or Credit Card' button show, what seller name does PayPal show, does the thank-you page open. Also owed: the owner's answer on the 'Pay Later' button PayPal drew (not shown before the yes), and one tap on the necklace page's old button",
   "id": 27
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-18: The mask page's new checkout: ask the owner whether the PayPal Business account is open; when it is, walk the owner through the two values and put the drafted checkout in",
+  "text": "Due today: The 'double take' mask film (owner, 2026-11-17: 'I want you to make something better than all the winning videos do'): one man in the mask who never moves, and a stranger who looks twice and cracks up, in three places. Clip 1 of 3 is made and checked (footage/gemini/clips/bar-waitress-01.mp4, the bar). Make clips 2 and 3, then cut the film and send it to the owner",
   "id": 28
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-18: The mask 3 pack (960176041695) moved to One Cart Market Store on 2026-11-17 (owner 'Yes switch'). Its money record still holds the old plan ($13.71 before tax, $15.56 landed). When the owner reports the paid total of AliExpress order 1124091956556963, record it (python order_prep.py heid_9881 --cart=<total>) and propose the corrected cost before the Black Friday price card (1c18e72d) runs",
+  "text": "Due on 2026-11-19: Plan step 10: re-read the delivery date eBay shows a buyer on the black card listing, weekly, last on 2026-12-04",
   "id": 29
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-19: Plan step 10: re-read the delivery date eBay shows a buyer on the black card listing, weekly, last on 2026-12-04",
+  "text": "Due on 2026-11-19: Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
   "id": 30
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-19: Mask page, LIVE since 2026-11-12 at wavebreak8.pages.dev/masks: weekly re-read of the live facts on it",
+  "text": "Due on 2026-11-19: The eye wording fix on the single grin balaclava (960018509670) is card d4ead294 (COPY, proposed 2026-11-17, draft product data/description_drafts/funny-face-balaclava-grin_2026-11-17.html): 'a light fabric panel over the eyes' becomes 'one wide opening for the eyes', 'polyester, the supplier's material' becomes 'polyester', 'colours' becomes 'colors'. It waits for the owner's yes; a card lasts 3 days, so propose it again if it lapses",
   "id": 31
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-19: The Reel machine's mask films wait for the owner's eye: batch 6 first (22 films from the store's own footage, built 2026-11-16), then the 27 of batches 1 to 5. Ask which to post, or for a standing yes for a number a day",
+  "text": "Due on 2026-11-19: Read the comments on the last 30 days of posts and on the ads: python meta_post.py comments",
   "id": 32
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-19: Reel machine, next footage run: make the shots the eleven unbuilt lines need, in Google Vids first, then Gemini",
+  "text": "Due on 2026-11-19: Mask page, LIVE since 2026-11-12 at wavebreak8.pages.dev/masks: weekly re-read of the live facts on it",
   "id": 33
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-19: Old Man Winter Co. profile: pin three posts once the first views are in; offer the red Highlight covers",
+  "text": "Due on 2026-11-19: The Reel machine's mask films wait for the owner's eye: batch 6 first (22 films from the store's own footage, built 2026-11-16), then the 27 of batches 1 to 5. Ask which to post, or for a standing yes for a number a day",
   "id": 34
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-20: Own page for the necklace, LIVE since 2026-11-12 (new look since 2026-11-13) at wavebreak8.pages.dev/daughter: weekly re-read of the live facts on it, and chase the test payment and the still ads",
+  "text": "Due on 2026-11-19: Reel machine, next footage run: make the shots the eleven unbuilt lines need, in Google Vids first, then Gemini",
   "id": 35
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-20: Masks: re-read One Cart Market Store's price and delivery quote (AliExpress 3256813186222034, our three faces as options A, B, C) against the current supplier and EIEI Store, and tell the owner whether it now quotes 7 days",
+  "text": "Due on 2026-11-19: Old Man Winter Co. profile: pin three posts once the first views are in; offer the red Highlight covers",
   "id": 36
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-20: MASK PAGE DONE: its two sale buttons are in and the site is DEPLOYED (2026-11-15 08:46 UTC, deployment 50ddb27d, owner 'Deploy now'). The sale switches itself on 2026-11-27 05:00 UTC and off 2026-12-01 10:00 UTC. Left: the necklace page's $24.99 button, still on hold.",
+  "text": "Due on 2026-11-20: Own page for the necklace, LIVE since 2026-11-12 (new look since 2026-11-13) at wavebreak8.pages.dev/daughter: weekly re-read of the live facts on it, and chase the test payment and the still ads",
   "id": 37
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-21: Idea 5: draft 'last chance' posts for the black card necklace, the vintage oval watch, the gold oval Roman watch and the LED rose dome on 2026-11-27 (Black Friday), 11-30 (Cyber Monday) and 12-03 to 12-05",
+  "text": "Due on 2026-11-20: Masks: re-read One Cart Market Store's price and delivery quote (AliExpress 3256813186222034, our three faces as options A, B, C) against the current supplier and EIEI Store, and tell the owner whether it now quotes 7 days",
   "id": 38
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-23: Read the mask page's new first picture: packs picked and buy taps for each 100 visitors, before and after 2026-11-16 19:29 UTC",
+  "text": "Due on 2026-11-20: MASK PAGE DONE: its two sale buttons are in and the site is DEPLOYED (2026-11-15 08:46 UTC, deployment 50ddb27d, owner 'Deploy now'). The sale switches itself on 2026-11-27 05:00 UTC and off 2026-12-01 10:00 UTC. Left: the necklace page's $24.99 button, still on hold.",
   "id": 39
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-11-21: Idea 5: draft 'last chance' posts for the black card necklace, the vintage oval watch, the gold oval Roman watch and the LED rose dome on 2026-11-27 (Black Friday), 11-30 (Cyber Monday) and 12-03 to 12-05",
+  "id": 40
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-11-23: Read the mask page's new first picture: packs picked and buy taps for each 100 visitors, before and after 2026-11-16 19:29 UTC",
+  "id": 41
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-11-24: Re-read the footage library for every live product (python footage.py): new buyer photos and videos, new supplier clips",
+  "id": 42
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-11-24: Weekly: python review_watch.py (Jev sorts our suppliers' newest buyer reviews) and tell the owner any product it flags for 'not as pictured' reviews",
+  "id": 43
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-11-24: Weekly: python backups.py find --api (AliExpress search plus Jev) for every live part without a backup, then python backups.py to list them",
+  "id": 44
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-11-25: Re-read the 3 pack's delivery dates and its supplier's quote: the listing runs with no spare day (owner 'Yes 1 and 2', 2026-11-11)",
+  "id": 45
  }
 ]
