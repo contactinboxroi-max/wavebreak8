@@ -4439,3 +4439,15 @@ What changed, and nothing else:
   address), and $16.93 went back to the payer; the $1.07 fee stayed with PayPal. The test is complete and
   calendar entry `first-payment-checkout` is closed. Still open from that entry, moved to no entry: the owner's
   answer on the "Pay Later" button, and one tap on the necklace page's old button.
+
+## 2026-11-18, evening: mask page pictures open large, the brand name is a link (owner: "I want the products' images clickable and zoomable and the name clickable")
+
+- **Pictures:** a tap or click on any picture of the mask page (the five at the top, the pack picture, the
+  pictures in the story) opens it large. A tap on the large picture doubles it, and it can be dragged or
+  pinched; the X, Esc or a tap beside it closes it. The picture's own label ("AI-made picture", "Real buyers,
+  their own photos") shows with it.
+- **Name:** "Old Man Winter Co." at the top of the mask page and of the thank-you page is a link to the mask page.
+- **Deployed:** deployment b596d1bf, `pay.test.mjs` passed before it. Checked live at phone and desktop width:
+  each kind of picture opens and closes, the label follows, the name on the thank-you page opens the mask page,
+  no script error. No words, prices or checkout code changed.
+- **To undo:** roll back to deployment ae37ffee in Cloudflare Pages, then `git revert` this commit.
