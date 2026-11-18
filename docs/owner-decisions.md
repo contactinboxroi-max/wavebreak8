@@ -4575,3 +4575,12 @@ the thank-you page sends Purchase. Meta's own count of the tracker shows Initiat
   followers; TikTok is said to test a new account's videos on viewers in the country it places the account
   in, here Israel (recorded 2026-10-03, never tested by us).
 - Calendar `tiktok-shorts-accounts` stands as written. No money was spent.
+- **About 19:40 UTC, the account exists (owner: "3", then "I'm in"):** the owner's Gmail already held the old
+  TikTok account and TikTok refused a second one on it (also with `+omw` in the address), so the owner chose to
+  reuse the old account and signed in to it in the built-in browser. Claude renamed it: username `wavebreak8`
+  to `oldmanwinterco`, name to "Old Man Winter Co.", bio to "Grumpy old man ski masks. One for you, two for
+  your crew." Read back on tiktok.com/@oldmanwinterco after a reload: all three as written, 5 followers, 0
+  videos. TikTok allows the next username change after 30 days and the next name change after 7. The store no
+  longer has a TikTok under `wavebreak8`. **Not done:** the profile picture (still the old Wavebreak8 one; the
+  built-in browser cannot pick a file, so it is the owner's click: `brand/avatars/old-man-winter.jpg`), and
+  connecting the account in Metricool.
