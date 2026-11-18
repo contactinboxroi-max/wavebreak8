@@ -4394,7 +4394,7 @@ the photo files differed, so the dial SUPPLIER_SWAP made it a proposal. The owne
   black). Each option now swaps to its own.
 - **To undo:** `git revert` this commit; a swap itself: `python backups.py undo <new part>`.
 
-## 2026-11-18, about 16:15 UTC: the mask page opens on One Mask at $18.00 (owner: "Yes, publish")
+## 2026-11-18, about 15:15 UTC: the mask page opens on One Mask at $18.00 (owner: "Yes, publish")
 
 Why: the owner doubted the Reels plan and asked what Mark Builds Brands would say. His method (fix the one step
 where people drop off worst) points at the page, not the content: 11,635 impressions, 999 link clicks, 1,083
