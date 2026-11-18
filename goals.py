@@ -549,6 +549,8 @@ def g_meta_metrics(goal, today, read=None, posted=None, batch=None):
     else:
         state, words = OK, f"{words}; targets not set yet"
     words += MP.gone_note(t)
+    if goal.get("stopped"):   # owner, 2026-11-18: no Wavebreak8 post is owed, so none is counted as missed
+        return state, f"{words}. Posting stopped on {goal['stopped']}"
     if batch is None:
         batch = MP.load(MP.BATCH, {"posts": []})
     end = today - dt.timedelta(days=1)

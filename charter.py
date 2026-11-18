@@ -367,7 +367,10 @@ def selftest():
     want("orders carry a 24-hour pay limit", goal("orders-arrive")["work"]["pay_within_hours"] == 24)
     want("cold emails are stopped and Etsy work is marked stopped (owner 'Yes, stop all four', 2026-11-10)",
          dial("OUTREACH_EMAIL")[0] == "never" and goal("etsy-first-sale").get("stopped") == "2026-11-10"
-         and limit("social_posts_max_per_day") == 1)
+         and limit("social_posts_max_per_day") == 0)
+    want("the Wavebreak8 daily post is stopped and the brand account's dial is not (owner 'no', 2026-11-18)",
+         goal("meta-clicks").get("stopped") == "2026-11-18" and dial("SOCIAL_POST")[0] == "auto"
+         and limit("brand_reels_per_day") == 2)
 
     # The real charter holds no freeze since 2026-10-20, so these read a test freeze.
     fake = json.loads(json.dumps(real))

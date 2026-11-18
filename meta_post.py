@@ -473,6 +473,8 @@ def gates(post, now, history, need_card=True):
         problems.append(f"{post['key']} is frozen for SOCIAL_POST")
     if charter.dial("SOCIAL_POST")[0] == "never":
         problems.append("the SOCIAL_POST dial reads never")
+    if charter.goal("meta-clicks").get("stopped"):
+        problems.append("Wavebreak8 posts stopped on " + charter.goal("meta-clicks")["stopped"] + " (charter goal 7)")
     if p.get("etsy") and charter.goal("etsy-first-sale").get("stopped"):
         problems.append("Etsy posts stopped on " + charter.goal("etsy-first-sale")["stopped"] + " (charter goal 9)")
     if p.get("page"):
@@ -839,7 +841,8 @@ def cmd_check():
 
 
 SLOTS_UTC = (15,)   # the hours a post may be set for: one a day at 15:00 UTC since 2026-11-10 (owner "Yes,
-#   stop all four"; the charter's social_posts_max_per_day is 1). The posting routine runs only after these
+#   stop all four"). Since 2026-11-18 no post goes out at all: the owner stopped the Wavebreak8 daily post
+#   (charter goal 7 "stopped", social_posts_max_per_day 0) and every post is refused; the slot stays for the day it returns. The posting routine runs only after these
 #   hours, so a post set for another hour would wait a day and then be dropped as missed.
 
 
@@ -1028,7 +1031,7 @@ def selftest():
          [f"{t:%m-%d %H}" for t in open_slots(noon, q)] == ["11-12 15"]
          and open_slots(noon + dt.timedelta(hours=4), q[:1]) == [dt.datetime(2026, 11, 12, 15, tzinfo=dt.timezone.utc)]
          and open_slots(noon, q[:1] + [{"when": "2026-11-12T15:00:00Z"}]) == [])
-    want("the slots are the charter's posts a day", len(SLOTS_UTC) == charter.limit("social_posts_max_per_day"))
+    want("the slots are the charter's posts a day", charter.limit("social_posts_max_per_day") in (0, len(SLOTS_UTC)))
     at = dt.datetime(2026, 9, 29, 15, tzinfo=dt.timezone.utc)
     hist = [{"at": "2026-09-29T14:30:00+00:00"}]
     want("30 minutes after the last post is refused", schedule_problems(at, hist, 60, 3) != [])

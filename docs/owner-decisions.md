@@ -4325,3 +4325,25 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
 - **To undo:** the title, `python title_set.py funny-face-balaclava-grin "<the old title>"` under a new card; the
   pause, take `paused_since` and the new sentence out of the charter and the first paragraph out of
   `docs/feedback-batch.md`.
+
+## 2026-11-18, about 12:45 UTC: the Wavebreak8 daily post is stopped (owner: "no")
+
+The daily message showed the Facebook and Instagram post 45 hours late (last one: post 203, fishing pliers,
+2026-11-16 15:08 UTC; the post of 2026-11-17 never went out). Asked "Do you want the Wavebreak8 daily post to
+keep going? If yes, I will find why the job stopped and get the 3 waiting posts out. If no, I will switch it
+off properly so the daily check stops flagging it.", the owner answered, word for word: "no".
+
+What changed:
+1. **Two routines switched off** at 12:45 UTC, before the day's 15:05 run: `wavebreak8 Meta posting (approved
+   batch)` (trig_01Ccf6JMacuuNbtnBaBtWpub) and `wavebreak8 daily carousels` (trig_0149a5yVVDgKUNFGbd1w8z3x). The
+   carousel routine was not named by the owner: it only fills the daily post's queue, so it went with it.
+2. **Charter:** goal 7 (`meta-clicks`) carries `stopped: 2026-11-18`; `social_posts_max_per_day` 1 to 0; the
+   SOCIAL_POST dial stays auto for the brand account and its words say the Wavebreak8 post is stopped.
+3. **Tools:** `meta_post.py` refuses every post while goal 7 is stopped; `goals.py` no longer counts a
+   Wavebreak8 post as missed; `jobs_watch.py` no longer watches the two jobs (its queue reading went with them).
+4. **Calendar:** `last-chance-posts-december` closed, not drafted.
+- **Not changed:** Old Man Winter Co. (2 Reels a day, `brand_post.py`), comment replies, posts already made (they
+  stay up; the two Reel tests are still read on 2026-11-23 from the posts that exist), the 3 approved posts in
+  `product data/meta_batch.json` (165, 206, 205: they stay there and cannot go out).
+- **Not found:** why the 2026-11-17 post did not go out. Not looked into, since the post is stopped.
+- **To undo:** switch the two routines back on, then `git revert` this commit.

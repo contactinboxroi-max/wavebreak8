@@ -14,15 +14,11 @@ Each job's mark is the file it always changes when it works (read from master 20
     python jobs_watch.py --at 2026-10-17T12:00  # as it would have read then (UTC)
     python jobs_watch.py --selftest
 
-A MARK MUST BE SOMETHING THE JOB CHANGES EVERY TIME IT WORKS (2026-11-10). The carousel job read
-"32 hours overdue" on a day it had run twice: with 1 post a day (owner, 2026-11-10) and Reels queued
-ahead, its right answer is often to change nothing, and on other days it changes only the post queue,
-never the carousels folder. So that job is judged by what it is for: it is on time while the queue
-(product data/meta_batch.json) holds a post for the coming day, or it left either file changed. The
-posts job went from 3 a day to 1 the same day, so its 20 hours became 26.
+THE WAVEBREAK8 DAILY POST AND ITS CAROUSEL JOB ARE NOT WATCHED SINCE 2026-11-18: the owner stopped
+that post ("no" to keeping it, docs/owner-decisions.md) and both routines are switched off. The brand
+account's Reels are brand_post.py's and are not watched here.
 """
 import datetime as dt
-import json
 import subprocess
 import sys
 import time
@@ -31,12 +27,7 @@ import time
 JOBS = [
     ("supplier check (daily, 06:24 UTC)", "product data/supplier_status.json", 26),
     ("daily operator's product search (daily, 08:49 UTC)", "product data/batch_log.md", 30),
-    ("carousels (daily, 10:41 UTC)", "product data/carousels", 26),
-    ("Facebook and Instagram post (daily, 15:05 UTC)", "product data/meta_posted.json", 26),
 ]
-QUEUE = "product data/meta_batch.json"
-FED_BY_QUEUE = "carousels"     # the job whose purpose is a filled queue, not a changed folder
-
 
 def last_change(path, before=None):
     """Unix time of the newest commit touching path (at or before `before`), or None."""
@@ -45,42 +36,13 @@ def last_change(path, before=None):
     return int(out) if out.strip() else None
 
 
-def queue_at(now):
-    """The post queue as master held it at `now` (the newest commit at or before it), or None."""
-    rev = subprocess.run(["git", "rev-list", "-1", f"--until={int(now)}", "HEAD"],
-                         capture_output=True, text=True, check=True).stdout.strip()
-    got = subprocess.run(["git", "show", f"{rev}:{QUEUE}"], capture_output=True, text=True, encoding="utf-8")
-    try:
-        return json.loads(got.stdout) if rev and got.returncode == 0 else None
-    except ValueError:
-        return None
-
-
-def queue_covers(batch, now, hours):
-    """True when the queue holds a post, not dropped, due within `hours` after `now`."""
-    for x in (batch or {}).get("posts", []):
-        try:
-            t = dt.datetime.fromisoformat(x["when"].replace("Z", "+00:00")).timestamp()
-        except (KeyError, ValueError, AttributeError):
-            continue
-        if not x.get("dropped") and now < t <= now + hours * 3600:
-            return True
-    return False
-
-
-def readings(now=None, change=None, queue=None):
-    """[(job, hours since its mark or None, allowed hours)] for every job. The queue-fed job reads
-    0 hours while the queue covers the coming day; otherwise the newer of its two files counts."""
+def readings(now=None, change=None):
+    """[(job, hours since its mark or None, allowed hours)] for every job."""
     now = now or time.time()
-    change, queue = change or last_change, queue or queue_at
+    change = change or last_change
     out = []
     for job, path, hours in JOBS:
         t = change(path, now)
-        if job.startswith(FED_BY_QUEUE):
-            if queue_covers(queue(now), now, hours):
-                out.append((job, 0.0, hours))
-                continue
-            t = max([x for x in (t, change(QUEUE, now)) if x is not None], default=None)
         out.append((job, None if t is None else (now - t) / 3600, hours))
     return out
 
@@ -90,32 +52,21 @@ def overdue(rows):
 
 
 def say(age):
-    if age == 0:
-        return "the queue holds the coming day's post"
     return "no mark found" if age is None else f"last ran {age:.0f} hours ago"
 
 
 def selftest():
     now = dt.datetime(2026, 11, 11, 12, 0, tzinfo=dt.timezone.utc).timestamp()
     h = 3600
-    post = lambda when, **k: dict(when=when, **k)
-    full = {"posts": [post("2026-11-11T15:00:00Z")]}
-    empty = {"posts": [post("2026-11-11T15:00:00Z", dropped="x"), post("2026-11-10T15:00:00Z"),
-                       post("2026-11-13T15:00:00Z"), {"when": "bad"}]}
-    old = lambda path, t: now - 40 * h
-    by = lambda rows: {j.split(" (")[0]: (age, hrs) for j, age, hrs in rows}
-    a = by(readings(now, old, lambda t: full))
-    b = by(readings(now, old, lambda t: empty))
-    c = by(readings(now, lambda path, t: now - (5 if path == QUEUE else 40) * h, lambda t: empty))
-    d = by(readings(now, old, lambda t: None))
+    a = {j.split(" (")[0]: age for j, age, _ in readings(now, lambda path, t: now - 40 * h)}
     cases = [
-        ("a filled queue means the carousel job is on time, whatever its folder says", a["carousels"][0], 0.0),
-        ("a dropped, past, far or unreadable post does not fill the queue", round(b["carousels"][0]), 40),
-        ("an empty queue with nothing changed is overdue", "carousels" in str(overdue(readings(now, old, lambda t: empty))), True),
-        ("a run that changed only the queue still counts", round(c["carousels"][0]), 5),
-        ("an unreadable queue falls back to the files", round(d["carousels"][0]), 40),
-        ("the other jobs still go by their own file", round(a["supplier check"][0]), 40),
-        ("one post a day is given 26 hours", a["Facebook and Instagram post"][1], 26),
+        ("a job goes by its own file", round(a["supplier check"]), 40),
+        ("40 hours is overdue, 5 is not",
+         (len(overdue(readings(now, lambda path, t: now - 40 * h))), overdue(readings(now, lambda path, t: now - 5 * h))),
+         (len(JOBS), [])),
+        ("a file with no commit is overdue", len(overdue(readings(now, lambda path, t: None))), len(JOBS)),
+        ("the stopped Wavebreak8 post and its carousels are not watched",
+         any("post" in j or "carousel" in j for j, _, _ in JOBS), False),
         ("every job names a file and a limit", all(p and hrs > 0 for _, p, hrs in JOBS), True),
     ]
     for n, got, want in cases:
