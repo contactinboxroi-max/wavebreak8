@@ -4575,7 +4575,7 @@ the thank-you page sends Purchase. Meta's own count of the tracker shows Initiat
   followers; TikTok is said to test a new account's videos on viewers in the country it places the account
   in, here Israel (recorded 2026-10-03, never tested by us).
 - Calendar `tiktok-shorts-accounts` stands as written. No money was spent.
-- **About 19:40 UTC, the account exists (owner: "3", then "I'm in"):** the owner's Gmail already held the old
+- **About 19:15 UTC (the record was committed at 19:18), the account exists (owner: "3", then "I'm in"):** the owner's Gmail already held the old
   TikTok account and TikTok refused a second one on it (also with `+omw` in the address), so the owner chose to
   reuse the old account and signed in to it in the built-in browser. Claude renamed it: username `wavebreak8`
   to `oldmanwinterco`, name to "Old Man Winter Co.", bio to "Grumpy old man ski masks. One for you, two for
@@ -4584,3 +4584,22 @@ the thank-you page sends Purchase. Meta's own count of the tracker shows Initiat
   longer has a TikTok under `wavebreak8`. **Not done:** the profile picture (still the old Wavebreak8 one; the
   built-in browser cannot pick a file, so it is the owner's click: `brand/avatars/old-man-winter.jpg`), and
   connecting the account in Metricool.
+- **About 19:30 UTC: connected.** The owner signed in to Metricool in the built-in browser and connected TikTok;
+  Metricool's own list then read Pinterest and TikTok "Old Man Winter Co.", with the brand picture.
+- **About 19:38 UTC: the posting plan (owner: "Yes, plan").** As shown: the same finished mask films as the brand
+  Instagram in the same order from the first; 2 a day at 12:00 noon and 8:00 PM US Eastern; each film's
+  Instagram caption word for word (none of them says "Link in bio"); TikTok's AI-generated label and its
+  own-brand promotional label on every film; after 10 films read where the viewers are, and under half in the
+  US means stop and tell the owner; $0. In the charter as `tiktok_films_per_day` and
+  `tiktok_us_viewers_read_after`.
+- **Where the files are:** the 41 films and captions.json were uploaded to a side branch of the store's
+  Cloudflare Pages project (`wrangler pages deploy films --project-name wavebreak8 --branch films`, deployment
+  aa58c52a), which answers at films.wavebreak8.pages.dev. The store's own pages were not deployed or changed.
+  Metricool copied the film to its own storage when the post was made.
+- **Scheduled, 19:40 UTC:** forty-years, Metricool post 433316273, for 2026-11-19 01:00 UTC (8:00 PM US Eastern
+  on 2026-11-18), public, AI label on, own-brand label on. Metricool asked for a TikTok title: it is the
+  caption's first line. **Not yet known:** whether Metricool's free plan publishes it by itself. The other
+  films are not scheduled until this one is seen live (calendar `tiktok-shorts-accounts`, record
+  `product data/tiktok_posts.json`).
+- **To undo:** delete the post in Metricool's planner before it goes out; a film already out is removed in the
+  TikTok app.
