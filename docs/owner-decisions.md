@@ -4555,3 +4555,23 @@ the thank-you page sends Purchase. Meta's own count of the tracker shows Initiat
   written without a clock read. They now carry the times of their commits.
 - **Later the same evening:** Meta asked the owner for an identity check on the ad account (an alert naming a
   December date). The owner did it and reported it passed ("A"). Claude did not see Meta's confirmation.
+
+## 2026-11-18, about 19:06 UTC: TikTok Shop is out, a TikTok brand account is in (owner: "No. Let's get a TikTok brand building")
+
+- **Asked:** the owner wanted to open a TikTok Shop. Told that TikTok Shop US needs a US-based representative
+  with US ID and a US tax number (read that hour on third-party seller guides, not on TikTok's own seller
+  pages; the same wall as the entry of 2026-10-03), and asked whether a US person would do it. The owner: "No".
+- **Chosen instead:** a TikTok account for Old Man Winter Co. as a free channel to the mask page.
+- **Read that hour, logged out:** tiktok.com/@oldmanwinterco answers "Couldn't find this account", so the name
+  looks free. The owner's old account @wavebreak8 has 5 followers, 0 likes and the old general-store bio.
+  Metricool still holds Pinterest only.
+- **The owner's part:** open the account in the TikTok app (name, password, code and terms are the owner's),
+  set the picture `brand/avatars/old-man-winter.jpg` and the bio, connect it in Metricool. TikTok's bio holds
+  80 characters, so the bio is the first two sentences of the Instagram one: "Grumpy old man ski masks. One
+  for you, two for your crew."
+- **Not decided yet:** how many films a day and the stop line. Nothing posts to TikTok and no charter line
+  exists until the account is connected and the owner says yes to the plan as shown.
+- **Known limits, said to the owner:** a personal TikTok account gets a clickable profile link only at 1,000
+  followers; TikTok is said to test a new account's videos on viewers in the country it places the account
+  in, here Israel (recorded 2026-10-03, never tested by us).
+- Calendar `tiktok-shorts-accounts` stands as written. No money was spent.
