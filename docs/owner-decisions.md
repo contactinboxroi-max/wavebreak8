@@ -4282,3 +4282,21 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
 - **Heard and passed (owner, 2026-11-18, about 07:00 UTC, on `first-a` with the laugh back: "The video is good."):** this is
   the first time anyone has heard the sound of `first-a`, and the owner passed it as it is. No change was made. `first-b` has
   the same sound and another line on screen; the owner was not sent it.
+
+## 2026-11-18, about 08:30 UTC: when a second brand may start (owner: "When should I scale to more product brands?", then "Yes, and start scouting candidates")
+
+- **What was shown:** Claude's answer, "Not yet", with three points in order, labelled as Claude's proposal:
+  the read of 2026-11-27 (calendar `batch9-variation-read`); one Reel over 10,000 views by the 30th Reel (the stop
+  line of 2026-11-16, about 2026-11-30 at two a day); and "at least 3 mask sales in 14 days that arrive through the
+  brand's own link, so they can be told apart from eBay search sales". Then: "start one more brand, not several".
+  The third point was offered as the answer to the sales measure left open on 2026-11-16. The owner: "Yes, and
+  start scouting candidates".
+- **Changed:** two new limits in the charter, `second_brand_min_sales` 3 and `second_brand_sales_window_days` 14.
+  Nothing else: the posting plan, the stop line and the queue are as they were.
+- **The numbers on the day:** 4 Reels out on @oldmanwinterco, the most seen 167 views; the 3 pack 1 sale
+  (2026-11-17, $39.99), its source not known.
+- **Not built:** a count of sales that came through the brand's link. No tool reads it yet, so nothing can say the
+  third point is met until one does. Where the profile's link points was not read today.
+- **Not covered by this yes:** opening an account, publishing a listing or making films for a second brand. Scouting
+  is reading only; each of those is its own yes when the time comes.
+- **To undo:** take the two limits out of `product data/autonomy/charter.json`.
