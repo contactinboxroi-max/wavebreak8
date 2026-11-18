@@ -4420,3 +4420,17 @@ What changed, and nothing else:
 - **Not known:** whether it sells better. A buyer of one mask pays $18.00 where the page used to ask $31.99.
   The ads are paused, so few visitors will see it soon. The read of 2026-11-23 now spans this change too.
 - **To undo:** roll back to deployment af290d3e in Cloudflare Pages, then `git revert` this commit.
+
+## 2026-11-18, 18:14 Israel time: the first payment through the mask page's new checkout (a test, by the owner's partner)
+
+- **What the owner sent:** the thank-you page ("Thank You. Your Order Is In."), and the PayPal account's home:
+  "Payment from Hadar Elul", Completed, $18.00 USD, 18/11/2026 18:14; available balance US$16.93. The owner:
+  "hadar elul is my partner", "16.93$ refunded".
+- **Read by Claude the same hour:** `python gift_counts.py` shows `paid masks-1: 1` on 2026-11-18. So the page
+  took the order, PayPal took the money, the function recorded it and the thank-you page opened.
+- **PayPal's fee on it:** $18.00 less $16.93 is $1.07.
+- **It is a test, not a sale.** No order goes to the supplier. It does not lift the rule of 2026-11-15 (no new
+  paid ad until one real payment): that waits for a stranger.
+- **Not yet known:** whether the payer used a card or a PayPal account, the seller name PayPal showed the payer,
+  and whether the refund is finished (the balance still read $16.93 in the picture). Calendar entry
+  `first-payment-checkout` stays open for those.
