@@ -4495,7 +4495,7 @@ The first zoom (deployment b596d1bf) opened one picture and doubled it. The owne
   tile sizes for each pack, the arrow inside the screen and working, the earlier viewer checks, no script error.
 - **To undo:** roll back to deployment ba39f5e1 in Cloudflare Pages, then `git revert` this commit.
 
-## 2026-11-18, about 17:10 UTC: visitors to the mask page by both ways (owner: "Both")
+## 2026-11-18, about 16:49 UTC: visitors to the mask page by both ways (owner: "Both")
 
 - **Asked:** which way to bring visitors to the mask page: one small Meta test of $25, the films on TikTok and
   YouTube Shorts as well, or both. The owner: "Both".
@@ -4518,7 +4518,7 @@ The first zoom (deployment b596d1bf) opened one picture and doubled it. The owne
   2341108009998555, in no ad, spends nothing). No claim is needed. The draft spec now names the brand Page.
   Still not built: it waits for the owner's yes to the ad as shown.
 
-## 2026-11-18, about 17:50 UTC: the $25 mask page ad is built PAUSED (owner: "Yes, build paused")
+## 2026-11-18, about 16:56 UTC: the $25 mask page ad is built PAUSED (owner: "Yes, build paused")
 
 - **Shown before the yes:** the approved film; the words "Pull it on. Say nothing. Count the double takes. The
   grumpy old man ski mask. One mask $18.00, and you pick the face. Free US shipping, 30 day full refund."; the
@@ -4535,9 +4535,21 @@ The first zoom (deployment b596d1bf) opened one picture and doubled it. The owne
   `mask-new-page-ad-read`).
 - **To undo:** leave it paused, or delete campaign 120252338503830383 in Ads Manager; `git revert` this commit.
 
-## 2026-11-18, about 18:20 UTC: a correction to the entries above
+## 2026-11-18, about 17:00 UTC: a correction to the entries above
 
-The entry of about 17:10 UTC says the mask page sends Meta's tracker page views only. That was wrong: Claude's
+The entry of about 16:49 UTC says the mask page sends Meta's tracker page views only. That was wrong: Claude's
 search missed the lines. The page sends InitiateCheckout when a buyer opens an order with PayPal's buttons, and
 the thank-you page sends Purchase. Meta's own count of the tracker shows InitiateCheckout arriving since
 2026-11-13. An ad on the Sales goal needs no page change. The owner was told the same hour.
+
+## 2026-11-18, about 17:06 UTC: the owner switched the mask page ad ON ("its on")
+
+- **Read from Meta at 17:06 UTC:** campaign 120252338503830383 ACTIVE, ad set 120252338504010383 ACTIVE, ad
+  120252338504590383 ACTIVE and in Meta's review. Budget 7907 agorot for the whole run and the dates
+  (2026-11-19 17:00 UTC to 2026-11-22 17:00 UTC) are as built. The owner's edit for the AI label made a new
+  creative, 4529174293997843, with the same film, words, headline, button, link, Page and Instagram.
+- **Asked before switching on, and answered:** whether $25 is too little (enough for a yes or no on the page at
+  about 475 visitors if a click costs what it did, too little for the Sales goal), what $35 would add (little),
+  and Claude's guess of the odds (about 1 in 4 that it pays for itself; a guess, no number of ours behind it).
+- **Time stamps corrected:** the three entries above first carried times about 20 to 80 minutes too late,
+  written without a clock read. They now carry the times of their commits.
