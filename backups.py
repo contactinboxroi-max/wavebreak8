@@ -524,19 +524,8 @@ def tier_map(prod, listing):
     return out
 
 
-def swap(part, backup, commit):
-    ful, lst = load(FULFILLMENT), load(LISTINGS)
-    live = {str(r["itemId"]): r for r in lst["listings"]}
-    hits = list(components(ful, part))
-    if not hits:
-        print(f"{part} is not a part of any live listing.")
-        return 1
-    bs = hits[0][2].get("backups", [])
-    b = next((x for x in bs if x["supplierItem"] == backup), None) if backup else (bs[0] if bs else None)
-    if b is None:
-        print(f"No backup {'named ' + backup if backup else ''} on record for {part}. "
-              f"Add one with: python backups.py add {part} <candidate>")
-        return 1
+def _swap_group(part, b, group, live, commit, edits, by_hand):
+    """Print, and with commit make, the swap of the components in group to their backup b."""
     import clock
     day, _ = clock.today_str()
     pick = b.get("variantPick")   # set by undo: the option text from before the swap
@@ -557,8 +546,7 @@ def swap(part, backup, commit):
     if b["photoMatch"] != "same":
         print("   PHOTOS ARE NOT THE SAME FILES. Check the listing's gallery and copy against the "
               "backup before swapping; a frozen kit cannot change its gallery.")
-    edits, by_hand = [], []
-    for prod, tier, c in hits:
+    for prod, tier, c in group:
         listing = live[str(prod["itemId"])]
         delta = round(b["cost"] - float(c.get("cost") or 0), 2)
         tm = tier_map(prod, listing)
@@ -590,6 +578,31 @@ def swap(part, backup, commit):
                          f"Choice not read; the cart is the authority.")
             c["backups"] = [x for x in c.get("backups", [])
                             if x["supplierItem"] != b["supplierItem"]]
+
+
+def swap(part, backup, commit):
+    ful, lst = load(FULFILLMENT), load(LISTINGS)
+    live = {str(r["itemId"]): r for r in lst["listings"]}
+    hits = list(components(ful, part))
+    if not hits:
+        print(f"{part} is not a part of any live listing.")
+        return 1
+    # Each component swaps to ITS OWN backup. Until 2026-11-18 every component took the first
+    # component's backup, which would have pointed the blue pliers at a black item.
+    def own(c):
+        bs = c.get("backups", [])
+        return next((x for x in bs if x["supplierItem"] == backup), None) if backup else (bs[0] if bs else None)
+    groups = {}
+    for h in hits:
+        b = own(h[2])
+        if b is None:
+            print(f"No backup {'named ' + backup + ' ' if backup else ''}on record for {part} in "
+                  f"{h[1].get('tier', '')[:40]}. Add one with: python backups.py add {part} <candidate>")
+            return 1
+        groups.setdefault((b["supplierItem"], b.get("skuId")), (b, []))[1].append(h)
+    edits, by_hand = [], []
+    for b, group in groups.values():
+        _swap_group(part, b, group, live, commit, edits, by_hand)
     if by_hand:
         print("   listings.json NOT changed for (order and listing tiers do not map one to one): "
               + "; ".join(by_hand) + ". Edit costBeforeTax and landed there by hand.")
