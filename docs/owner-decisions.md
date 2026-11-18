@@ -4373,3 +4373,23 @@ What changed, and nothing else:
   ad until one real payment), so few visitors will see it soon. The read `mask-first-picture-read` (2026-11-23)
   now spans two first pictures: before and after 2026-11-18 13:42 UTC as well as 2026-11-16 19:29 UTC.
 - **To undo:** roll back to the deployment before af290d3e in Cloudflare Pages, then `git revert` this commit.
+
+## 2026-11-18, about 15:00 UTC: a dead part swaps to a backup Claude has compared by eye (owner: "Yes")
+
+Why: the fishing pliers' supplier removed the two options the listing buys (N05 black, N06 blue, AliExpress
+3256812556642215). Each colour had a backup on record from the same store, the same tool by photo, cheaper, but
+the photo files differed, so the dial SUPPLIER_SWAP made it a proposal. The owner said yes to the swap, then:
+"I feel like it was a trivial question". Shown the new rule in plain words, the owner answered: "Yes".
+
+- **The swap made (owner "Yes"):** black to 3256806910822548 "Black 1 piece" (cost before tax $5.52 to $4.20),
+  blue to 3256806808847972 "Blue" ($5.42 to $3.90). Records only, nothing changed on eBay. After it,
+  `suppliers.py --live` read 85 of 85 parts alive.
+- **The rule changed (charter, SUPPLIER_SWAP):** a dead part swaps without a per-swap yes when the backup is the
+  same product, in stock, read alive, and every tier keeps the 12% floor. "Same product" was the same photo
+  files only; it now also covers photos Claude compared with the listing's in a session and found to show the
+  same product. Reported after. If any condition fails, it is still a proposal that waits.
+- **How:** `python backups.py auto --seen <backup id>[,<backup id>]`. Unattended runs carry no `--seen`, so they
+  still swap on identical photo files only.
+- **Also fixed:** `backups.py swap` gave every option the first option's backup (blue would have been bought as
+  black). Each option now swaps to its own.
+- **To undo:** `git revert` this commit; a swap itself: `python backups.py undo <new part>`.

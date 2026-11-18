@@ -644,10 +644,12 @@ def margins_after(part, b):
     return out
 
 
-def ready_backups(info, state, today):
+def ready_backups(info, state, today, seen=()):
     """The backups of one part that an unattended swap may use, cheapest first: the SAME photo
     files (so the listing's gallery and copy stay true), read ALIVE, and read within
-    suppliers.STALE_DAYS. Anything else is a proposal for the owner, never a swap."""
+    suppliers.STALE_DAYS. `seen` names backups whose photos Claude compared in a session and
+    found to be the same product (owner 'Yes', 2026-11-18): they count like same photo files.
+    Anything else is a proposal for the owner, never a swap."""
     import suppliers as S
     from datetime import date
     from supplier_audit import canon
@@ -659,11 +661,11 @@ def ready_backups(info, state, today):
         except (KeyError, ValueError, TypeError):
             return False
         return row.get("status") == S.ALIVE and 0 <= age <= S.STALE_DAYS
-    return sorted((b for b in info["backups"].values() if b["photoMatch"] == "same" and fresh(b)),
+    return sorted((b for b in info["backups"].values() if (b["photoMatch"] == "same" or b["supplierItem"] in seen) and fresh(b)),
                   key=lambda b: b["cost"])
 
 
-def auto():
+def auto(seen=()):
     """Swap every DEAD part whose same-photo backup is ALIVE, through the autonomy gate.
 
     The charter dial SUPPLIER_SWAP and the 12% floor decide; a refusal leaves the swap as a
@@ -681,7 +683,7 @@ def auto():
     for pid, info in sorted(S.parts()[0].items()):
         if state.get(pid, {}).get("status") != S.DEAD:
             continue
-        ready = ready_backups(info, state, today)
+        ready = ready_backups(info, state, today, seen)
         print(f"DEAD {pid}  {info['name'][:50]}")
         if not ready:
             print("   PROPOSAL ONLY: no same-photo backup read ALIVE in the last "
@@ -689,7 +691,8 @@ def auto():
             continue
         b = ready[0]
         margins = margins_after(pid, b)
-        action = f"swap part {pid} -> {b['supplierItem']} (${b['cost']}, photos same)"
+        how = "photos same" if b["photoMatch"] == "same" else "photos compared by Claude, same product"
+        action = f"swap part {pid} -> {b['supplierItem']} (${b['cost']}, {how})"
         refusals = []
         for key, mg in margins.items():
             if mg is None:
@@ -705,10 +708,12 @@ def auto():
                 print(f"   refused: {r}")
             print(f"   To make it after a yes: python backups.py swap {pid} {b['supplierItem']} --commit")
             continue
-        swap(pid, b["supplierItem"], True)
+        if swap(pid, b["supplierItem"], True):
+            print("   PROPOSAL ONLY: the swap did not go through (see above).")
+            continue
         for key, mg in margins.items():
             journal.record("SUPPLIER_SWAP", key, action,
-                           f"part read DEAD ({state[pid]['reason']}); backup same photos, "
+                           f"part read DEAD ({state[pid]['reason']}); backup {how}, "
                            f"margin after {mg:.1%}", f"python backups.py undo {b['supplierItem']}",
                            before=pid, after=b["supplierItem"], play="dead-part-swap")
         print(f"   SWAPPED without a per-swap yes (dial SUPPLIER_SWAP=auto): {action}")
@@ -747,6 +752,8 @@ def main():
     ap.add_argument("other", nargs="?")
     ap.add_argument("--option", help="text that picks one option, e.g. orange")
     ap.add_argument("--commit", action="store_true")
+    ap.add_argument("--seen", default="", help="auto: backup ids, comma separated, whose photos you "
+                    "compared with the listing's and found to be the same product")
     ap.add_argument("--api", action="store_true", help="find through the search API and Jev (works from the cloud)")
     a = ap.parse_args()
     if a.cmd == "add":
@@ -756,7 +763,7 @@ def main():
     if a.cmd == "find":
         return find_api(a.part) if a.api else find(a.part)
     if a.cmd == "auto":
-        return auto()
+        return auto(tuple(x for x in a.seen.split(",") if x))
     if a.cmd == "undo":
         if not a.part:
             ap.error("undo needs <new part>")
