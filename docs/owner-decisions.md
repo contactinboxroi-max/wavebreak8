@@ -4393,3 +4393,30 @@ the photo files differed, so the dial SUPPLIER_SWAP made it a proposal. The owne
 - **Also fixed:** `backups.py swap` gave every option the first option's backup (blue would have been bought as
   black). Each option now swaps to its own.
 - **To undo:** `git revert` this commit; a swap itself: `python backups.py undo <new part>`.
+
+## 2026-11-18, about 16:15 UTC: the mask page opens on One Mask at $18.00 (owner: "Yes, publish")
+
+Why: the owner doubted the Reels plan and asked what Mark Builds Brands would say. His method (fix the one step
+where people drop off worst) points at the page, not the content: 11,635 impressions, 999 link clicks, 1,083
+page visits, 4 to 8 buy taps, 0 payments (2026-11-13 to 2026-11-16). Claude read the live page at phone width as
+a first-time buyer and listed what would make one hesitate. The owner: "I want you to fix all the reasons for
+buyer hesitation", then, shown the draft and what could not be fixed honestly: "Yes, publish".
+
+What changed, and nothing else:
+1. **One Mask, $18.00, opens the page**, with the big white moustache (the ads' face) picked. The tiles read One
+   Mask, 3 Pack, 5 Pack. The main button and the bar follow it; without JavaScript they stay on One Mask.
+2. **The buyers' own photos are the second picture** in the strip (they were third).
+3. **The page ends on the refund**, a new block after the unhappy buyers' block (which is unchanged, word for
+   word): "If It Is Not For You, Send It Back", the 30 day refund, free US shipping, a link up to the offer.
+4. The small line "Buying for one person? You only need one mask..." became "Buying for a group, or giving them
+   away? The 3 pack has one of each face."
+- **Deployed:** `npx wrangler pages deploy public --project-name wavebreak8 --branch main`, deployment ae37ffee.
+  `node cloudflare/pages/tests/pay.test.mjs` passed before it.
+- **Checked live at phone width:** opens on One Mask with PayPal's buttons drawn, tapping each tile changes the
+  total, the bar and the picture (One mask $18.00, 3 Pack $31.99, 5 Pack $47.99 on sale), every picture loads,
+  no sideways overflow, no script error. No payment and no order was made.
+- **Not changed, and said to the owner:** delivery (up to 19 days is the supplier's real time), the "AI-made
+  picture" labels (the pictures are AI-made; real photos of a person in the mask would be the fix), prices.
+- **Not known:** whether it sells better. A buyer of one mask pays $18.00 where the page used to ask $31.99.
+  The ads are paused, so few visitors will see it soon. The read of 2026-11-23 now spans this change too.
+- **To undo:** roll back to deployment af290d3e in Cloudflare Pages, then `git revert` this commit.
