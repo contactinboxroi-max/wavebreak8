@@ -100,8 +100,12 @@
   /* NO JUMP (owner "It's annoying that whenever I switch form 5 pack to 3 or 1 it's moving", 2026-11-17): the
      picture box and the line under it keep one height for every pack, so the buttons below stay put. The 5
      pack's faces sit in one row; One Mask's face list sits beside its line, not under it. */
-  .top .shot { height: 100px; display: flex; align-items: center; justify-content: center; }
-  .top .shot img { max-height: 100%; width: auto; margin: 0; }
+  .top .shot { height: 150px; display: flex; align-items: center; justify-content: center; gap: 6px; }
+  /* LARGER, ONE TILE A FACE (owner, 2026-11-18: "make the masks' product icons a bit larger"; a pack "zooms
+     just on 1 mask" and the rest had to be guessed). Each face that ships is its own picture and its own
+     button: a tap opens that face large. One mask 150 px, three about 112 px each, five about 66 px each. */
+  .top .shot button { flex: 0 1 150px; min-width: 0; padding: 0; border: 0; background: none; cursor: zoom-in; }
+  .top .shot img { width: 100%; max-width: none; aspect-ratio: 1 / 1; height: auto; margin: 0; }
   .pickrow { display: flex; align-items: center; justify-content: center; gap: 10px; height: 48px; margin: 0 0 10px; }
   .pickrow .what { margin: 0; line-height: 1.3; }
   .pickrow #face { margin: 0; width: auto; flex: 1 1 auto; min-width: 0; }
@@ -114,9 +118,9 @@
      version: "it feels lazy"). A tap on any picture opens a full screen viewer: swipe or arrow between the
      pictures of its group, pinch, double tap, double click or the wheel to zoom, drag to move. The product
      picture opens the large studio picture of each face that ships (img/big-*.jpg, 1000 px). */
-  .gal img, #packimg, img.frame { cursor: zoom-in; }
-  .top .shot { position: relative; cursor: zoom-in; }
-  .shot .zm { position: absolute; right: 8px; bottom: 8px; display: flex; align-items: center; gap: 5px; background: rgba(17,17,17,.72); color: #fff; font: 12px/1 Arial, sans-serif; padding: 5px 8px; border-radius: 3px; pointer-events: none; }
+  .gal img, img.frame { cursor: zoom-in; }
+  .top .shot { position: relative; }
+  .shot .zm { position: absolute; right: 0; bottom: 0; display: flex; align-items: center; gap: 5px; background: rgba(17,17,17,.72); color: #fff; font: 12px/1 Arial, sans-serif; padding: 5px 8px; border-radius: 3px; pointer-events: none; }
   #zoom { border: 0; padding: 0; margin: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; background: #0d0d0d; overflow: hidden; color: #fff; font: 13px/1.4 Arial, sans-serif; }
   #zoom::backdrop { background: #0d0d0d; }
   #zoom[open] { animation: zin .2s ease-out; }
@@ -131,12 +135,17 @@
   #zoom button { position: absolute; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.92); color: #111; font-size: 24px; line-height: 1; cursor: pointer; }
   #zoom .x { top: 10px; right: 10px; }
   #zoom .nav { top: 50%; margin-top: -22px; }
-  #zoom .prev { left: 12px; } #zoom .next { right: 12px; }
-  @media (hover: none) { #zoom .nav { display: none; } }
+  #zoom .prev { left: 8px; } #zoom .next { right: 8px; }
+  #zoom .nav { background: rgba(255,255,255,.85); box-shadow: 0 1px 6px rgba(0,0,0,.5); }
+  /* THE ROW OF SMALL PICTURES (owner, 2026-11-18: "I have to guess I need to scroll"): every picture of the
+     group, the one in view outlined; a tap goes to it. With the arrows it shows on every screen size. */
+  #zoom .row { position: absolute; left: 0; right: 0; bottom: 10px; display: flex; justify-content: center; gap: 6px; }
+  #zoom .row button { position: static; width: 46px; height: 46px; border-radius: 4px; padding: 0; background: #222 center / cover; opacity: .55; box-shadow: none; }
+  #zoom .row button.on { opacity: 1; outline: 2px solid #fff; outline-offset: 1px; }
   #zoom p { position: absolute; margin: 0; background: rgba(17,17,17,.72); padding: 3px 9px; border-radius: 3px; pointer-events: none; }
   #zoom .n { top: 20px; left: 12px; }
-  #zoom .lab { left: 12px; bottom: 42px; max-width: calc(100% - 24px); }
-  #zoom .how { left: 12px; bottom: 12px; color: #bbb; }
+  #zoom .lab { left: 50%; transform: translateX(-50%); bottom: 68px; max-width: calc(100% - 24px); white-space: nowrap; }
+  #zoom .how { left: 50%; transform: translateX(-50%); top: 20px; color: #bbb; white-space: nowrap; }
   #zoom [hidden] { display: none; }
 </style>
 </head>
@@ -168,7 +177,7 @@
       <label class="opt"><input type="radio" name="pack" value="3"><b>3 Pack</b><span>$39.99</span></label>
       <label class="opt"><input type="radio" name="pack" value="5"><b>5 Pack</b><span>$59.99</span></label>
     </div>
-    <div class="shot"><img id="packimg" src="img/one-moustache.jpg" alt="The faces in the pack you picked"><span class="zm" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M21 21l-5.5-5.5M10 7v6M7 10h6"/></svg>Zoom</span></div>
+    <div class="shot" id="shot"><button aria-label="Big white moustache, open large"><img src="img/thumb-moustache.jpg" alt="Big white moustache face mask"></button><span class="zm" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M21 21l-5.5-5.5M10 7v6M7 10h6"/></svg>Zoom</span></div>
     <div class="pickrow">
     <p class="what" id="what">You pick the face</p>
     <select id="face" aria-label="Pick the face">
@@ -294,6 +303,7 @@
   <p class="n"></p><p class="lab"></p><p class="how"></p>
   <button class="nav prev" aria-label="Previous picture">&lsaquo;</button><button class="nav next" aria-label="Next picture">&rsaquo;</button>
   <button class="x" aria-label="Close">&times;</button>
+  <div class="row"></div>
 </dialog>
 
 <script>
@@ -303,7 +313,7 @@
 // zoomed picture. Each picture keeps the label it carries on the page.
 {
   const z = document.getElementById("zoom"), strip = z.querySelector(".strip"), lab = z.querySelector(".lab"),
-        num = z.querySelector(".n"), prev = z.querySelector(".prev"), next = z.querySelector(".next");
+        num = z.querySelector(".n"), prev = z.querySelector(".prev"), next = z.querySelector(".next"), row = z.querySelector(".row");
   z.querySelector(".how").textContent = matchMedia("(hover: none)").matches ? "Pinch or double tap to zoom" : "Double click or scroll to zoom";
   let items = [], cur = 0, s = 1, tx = 0, ty = 0;
   const pic = () => strip.children[cur] && strip.children[cur].firstElementChild;
@@ -327,6 +337,7 @@
     lab.textContent = items[cur].label || ""; lab.hidden = !items[cur].label;
     num.textContent = (cur + 1) + " / " + items.length; num.hidden = items.length < 2;
     prev.hidden = cur === 0; next.hidden = cur === items.length - 1;
+    [...row.children].forEach((b, k) => b.classList.toggle("on", k === cur));
   };
   const go = k => { if (k < 0 || k >= items.length) return; reset(); strip.scrollTo({ left: k * strip.clientWidth, behavior: "smooth" }); };
   strip.addEventListener("scroll", () => {
@@ -336,6 +347,8 @@
   const open = (list, k) => {
     items = list; cur = k; strip.innerHTML = "";
     list.forEach(it => { const d = document.createElement("div"), im = new Image(); im.src = it.src; im.alt = it.alt || ""; im.draggable = false; d.appendChild(im); strip.appendChild(d); });
+    row.innerHTML = ""; row.hidden = list.length < 2;
+    list.forEach((it, n) => { const b = document.createElement("button"); b.style.backgroundImage = 'url("' + (it.thumb || it.src) + '")'; b.setAttribute("aria-label", "Picture " + (n + 1)); b.addEventListener("click", () => go(n)); row.appendChild(b); });
     z.showModal(); strip.scrollLeft = k * strip.clientWidth; reset(); show();
   };
 
@@ -394,11 +407,10 @@
     all.forEach((im, k) => im.addEventListener("click", () => open(all.map(i => ({ src: i.currentSrc || i.src, alt: i.alt, label: capOf(i) })), k))); };
   group(".gal img", i => i.closest("figure").querySelector("figcaption").textContent);
   group("img.frame", i => i.nextElementSibling && i.nextElementSibling.matches(".cap") ? i.nextElementSibling.textContent : "");
-  const IN = { 3: ["grin", "moustache", "cigarette"], 5: ["grin", "moustache", "cigarette", "laughing", "stern"] };
-  document.querySelector(".top .shot").addEventListener("click", () => {
-    const faces = [...face.options], ids = IN[pick] || faces.map(o => o.value);
-    open(ids.map(v => ({ src: "img/big-" + v + ".jpg", alt: faces.find(o => o.value === v).text + " face mask, studio picture",
-                         label: faces.find(o => o.value === v).text + " (studio picture)" })), pick === "1" ? ids.indexOf(face.value) : 0);
+  document.getElementById("shot").addEventListener("click", e => {
+    const faces = [...face.options], ids = IN[pick] || faces.map(o => o.value), hit = e.target.closest("button");
+    open(ids.map(v => ({ src: "img/big-" + v + ".jpg", thumb: "img/thumb-" + v + ".jpg", alt: faces.find(o => o.value === v).text + " face mask, studio picture",
+                         label: faces.find(o => o.value === v).text + " (studio picture)" })), Math.max(0, ids.indexOf(hit ? hit.dataset.face : face.value)));
   });
 }
 
@@ -413,14 +425,14 @@ tally("visit", "masks");
 document.querySelectorAll(".go").forEach(b => b.addEventListener("click", () => tally("see", "masks")));
 
 // The pack picker: the main button and the bar's button both follow the choice. Without JavaScript they stay
-// on One Mask, the moustache face. The picture always shows exactly the faces that ship: three, five, or the one face picked.
+// on One Mask, the moustache face. The tiles always show exactly the faces that ship: three, five, or the one face picked.
 const PACKS = {
   3: { text: "GET THE 3 PACK, $39.99", bar: "GET THE 3 PACK", tag: "3 pack $39.99", what: "One of each face",
-       href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DLNY5JRL22NKE", usd: 39.99, img: () => "img/pack3.jpg" },
+       href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DLNY5JRL22NKE", usd: 39.99 },
   5: { text: "GET THE 5 PACK, $59.99", bar: "GET THE 5 PACK", tag: "5 pack $59.99", what: "Adds the laughing grandpa and the stern moustache",
-       href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=M9DMLFZAUK3UC", usd: 59.99, img: () => "img/pack5row.jpg" },
+       href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=M9DMLFZAUK3UC", usd: 59.99 },
   1: { text: "GET ONE MASK, $18.00", bar: "GET ONE MASK", tag: "One mask $18.00", what: "You pick the face",
-       usd: 18.00, img: () => "img/one-" + face.value + ".jpg",
+       usd: 18.00,
        // The face goes to PayPal as the button's own "Face" option: the names here must equal the names saved
        // in the PayPal button, letter for letter.
        get href() { return "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9YRMH7HP5P8EW&on0=Face&os0="
@@ -438,7 +450,8 @@ const buy = document.getElementById("buy"), buy2 = document.getElementById("buy2
     document.getElementById("galn").innerHTML = (n + 1) + " / " + figs.length + (n < figs.length - 1 ? " &rarr;" : "");
   }, { passive: true });
 }
-const bar = document.getElementById("stick"), shot = document.getElementById("packimg");
+const bar = document.getElementById("stick"), shot = document.getElementById("shot");
+const IN = { 3: ["grin", "moustache", "cigarette"], 5: ["grin", "moustache", "cigarette", "laughing", "stern"] };   // the faces in each pack
 let pick = "1";   // One Mask opens the page since 2026-11-18: the ads show one face, and 1,083 ad visitors gave 4 to 8 buy taps on a page that opened on the 3 pack
 const show = () => {
   const p = PACKS[pick];
@@ -450,9 +463,15 @@ const show = () => {
   document.getElementById("total").textContent = p.tag.replace(/^(\d) pack/, "$1 Pack").replace(" $", ": $") + ", free US shipping";   // NEW CHECKOUT
   document.getElementById("barwhat").textContent = p.tag;
   document.getElementById("what").textContent = p.what;
-  shot.src = p.img();
-  shot.style.aspectRatio = pick === "5" ? "5 / 1" : "3 / 1";   // the 5 pack's picture is one row of five
-  shot.style.maxWidth = pick === "5" ? "100%" : "";
+  // The faces that ship, one tile each, in front of the "Zoom" mark.
+  const names = Object.fromEntries([...face.options].map(o => [o.value, o.text]));
+  shot.querySelectorAll("button").forEach(b => b.remove());
+  shot.prepend(...(IN[pick] || [face.value]).map(v => {
+    const b = document.createElement("button"), im = new Image();
+    im.src = "img/thumb-" + v + ".jpg"; im.alt = names[v] + " face mask";
+    b.dataset.face = v; b.setAttribute("aria-label", names[v] + ", open large"); b.appendChild(im);
+    return b;
+  }));
   face.hidden = pick !== "1";
 };
 document.querySelectorAll(".opt input").forEach(r => r.addEventListener("change", () => { pick = r.value; show(); step("pick", "masks-" + pick); }));
@@ -541,7 +560,6 @@ fetch(PAY).then(r => r.json()).then(({ client }) => {
 const sync = () => { const r = (newPay ? document.getElementById("pay") : buy).getBoundingClientRect(); bar.hidden = r.bottom > 0 && r.top < innerHeight; };
 addEventListener("scroll", sync, { passive: true });
 addEventListener("resize", sync);
-shot.addEventListener("load", sync);   // a taller picture (the 5 pack) moves the button
 sync();
 
 // META'S TRACKER (the "wavebreak8 pages" pixel, made 2026-11-12 on the owner's word; the privacy page names

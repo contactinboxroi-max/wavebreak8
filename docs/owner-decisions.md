@@ -4468,3 +4468,18 @@ The first zoom (deployment b596d1bf) opened one picture and doubled it. The owne
   phone width (open, swipe, pinch, drag, edge pull, double tap, close) and with the mouse at desktop width
   (arrows, keys, wheel, double click, Esc): all as described, no script error.
 - **To undo:** roll back to deployment b596d1bf (the plain zoom) or ae37ffee (none), then `git revert`.
+
+## 2026-11-18, evening: larger face tiles, and the viewer shows what else there is (owner: "make the masks' product icons a bit larger", "it just zooms on 1 and I have to 'guess' I need to scroll")
+
+- **The product pictures on the page:** each face that ships is now its own tile and its own button (it was one
+  strip picture). One Mask: one tile, 150 px (the mask was about 100 px tall). 3 Pack: three tiles, about 111 px
+  each at phone width. 5 Pack: five tiles, about 64 px each. The box keeps one height (150 px) for every pack, so
+  nothing below it moves when the pack changes. Files: `img/thumb-<face>.jpg`, 360 px, cut from `img/big-*.jpg`.
+- **A tap on a tile opens that face**, not always the first one.
+- **In the viewer, on every screen size:** arrows on the left and right edges (they were desktop only), and a row
+  of small pictures of the whole group along the bottom, the one in view outlined; a tap on one goes to it.
+- **Deployed:** deployment ba39f5e1, `pay.test.mjs` passed before it. Checked live at phone width: the tiles for
+  each pack, the third tile of the 3 pack opening "3 / 3 Cigarette", the arrow and the small pictures moving
+  between faces, One Mask opening on the face picked, no sideways overflow, no script error; the earlier
+  gesture checks (swipe, pinch, drag, double tap, close) repeated and passed.
+- **To undo:** roll back to deployment b23d3f0f in Cloudflare Pages, then `git revert` this commit.
