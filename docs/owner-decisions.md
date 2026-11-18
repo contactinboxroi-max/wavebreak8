@@ -4553,3 +4553,5 @@ the thank-you page sends Purchase. Meta's own count of the tracker shows Initiat
   and Claude's guess of the odds (about 1 in 4 that it pays for itself; a guess, no number of ours behind it).
 - **Time stamps corrected:** the three entries above first carried times about 20 to 80 minutes too late,
   written without a clock read. They now carry the times of their commits.
+- **Later the same evening:** Meta asked the owner for an identity check on the ad account (an alert naming a
+  December date). The owner did it and reported it passed ("A"). Claude did not see Meta's confirmation.
