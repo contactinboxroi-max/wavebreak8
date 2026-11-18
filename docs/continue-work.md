@@ -11,6 +11,30 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-18 (evening): the owner's one job now is TRAFFIC TO THE MASK PAGE
+- **The owner, word for word:** "now we are only focusing on traffic to the mask page". Leave the other upkeep
+  alone unless it threatens an order. The owner then asked to continue in a local session.
+- **The question left open, not yet answered:** which way to get visitors. Offered: (1) lift the rule of
+  2026-11-15 (no new paid ad until one real payment) for ONE small Meta test, $25, the moustache ad, to the new
+  page; (2) post the 41 finished films on TikTok and YouTube Shorts as well; (3) both. Paying for an ad and
+  opening accounts are the owner's. The owner declined a check of which social accounts are connected in vidIQ:
+  do not run it again unasked.
+- **The mask page today (all on master, live deployment d898b6df):** opens on One Mask, $18.00, moustache face;
+  the buyers' photos second; ends on the refund; a full screen picture viewer (swipe, pinch, arrows, small
+  pictures); a 220 px tile for each face, the 5 pack on two rows; the brand name links to the page. The owner:
+  "looks good". Records: `docs/owner-decisions.md`, the entries of 2026-11-18.
+- **The checkout is PROVEN:** a test payment by the owner's partner, $18.00 by card with no PayPal account,
+  seller shown as Wavebreak8, $16.93 refunded. It was a test, not a sale.
+- **Why the page was changed:** the funnel of 2026-11-13 to 2026-11-16 read 11,635 impressions, 999 clicks,
+  1,083 visits, 4 to 8 buy taps, 0 payments. Nobody has yet seen the new page in numbers: about 16 to 37
+  visits a day come without ads, and the four brand Reels have 145 to 195 views each.
+- **Also done 2026-11-18:** fishing pliers now bought from their backups; charter SUPPLIER_SWAP widened
+  (`backups.py auto --seen`). The owner wrote to Mark Builds Brands on Instagram and waits for a reply.
+- **Seen, not acted on:** angel-wing-figurine-white and peacock-figurine-metal read 0 spare days (supplier 12 to
+  13 days) in `suppliers.py --live` on 2026-11-18.
+- **On the laptop:** 109 loose files from other sessions sit in a git stash (owner "Set them aside");
+  `git stash pop` brings them back.
+
 ## Added 2026-11-17: the mask page's new checkout is LIVE; it waits for the owner's one test payment
 - **Live since 2026-11-17 about 09:55 UTC, deployment 56a67942** (owner "Deploy the website with the express
   checkout", then "You may copy it" for the two PayPal values). Record: `docs/owner-decisions.md`, last entry.
