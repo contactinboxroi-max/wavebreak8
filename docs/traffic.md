@@ -252,3 +252,26 @@ Pinterest together brought 21 clicks in about 6 weeks, so at today's rates they 
 year. The necklace ad's 106 eBay views make about 0.54 sales expected at 0.51%, so its 0 so far proves nothing
 yet (its stop rules decide it, read 2026-11-10). What this does NOT say: that a sale cannot come from these channels
 (eBay does not say where a buyer came from), nor what Instagram's account-level taps did beyond the 18.
+
+## WHERE THE TWO MASK LISTINGS SIT IN eBAY SEARCH, MEASURED 2026-11-18 (owner: "Yes, work on the masks' eBay search position first")
+**Method.** Browse search, Best Match order, fixed price and new only, the first 200 results of each of 12
+searches (`ctr_scout.search`, `ctr_scout.our_rank`), about 08:50 UTC. Then one search, "funny old man ski mask"
+(1,059 results), read again with a US buyer's context (zip 60601) for each result's price plus shipping, item
+location, latest delivery date, seller feedback and title. Browse is the page without ads or personal history,
+not a screenshot of what a buyer sees.
+**The 3 pack (960176041695, $39.99):** place 140 of 1,059 for "funny old man ski mask" (138 on the second read),
+181 of 1,130 for "old man balaclava", 42 of 1,480 for "funny old man ski mask 3 pack", 11 of 73 for "funny
+balaclava 3 pack". Not in the first 200 for the other eight.
+**The single grin mask (960018509670, $18.00): not in the first 200 for any of the 12**, though it is the mask
+that sold 3. Its title, "Funny Face Balaclava Toothless Grin Ski Mask Full Face Halloween Costume Adult", says
+neither "Old Man" nor "Realistic".
+**The 200 listings in that search:** 198 titles say "old man", 164 "realistic", 186 "3D". Item location: 167 US,
+14 CN, 13 PK, 1 IL (ours), 5 others. Single masks (188): middle price $10.42, from $2.55 to $43.95. Sellers'
+feedback count: middle 383.5 (top 20: 1,023.5); ours 30 at 84.6%. Latest delivery date shown: 2026-11-28 on 63,
+11-30 or 12-01 on 51; ours 2026-12-07. Packs of several in the first 100: nine, $13.25 to $43.39; some are
+"1-3x" listings whose shown price may be for one mask.
+**What it says.** The grin mask is missing the two words nearly every rival carries: a title fix, card f81e1739
+(COPY, proposed 2026-11-18). The 3 pack already carries them and still sits at 140, so words alone do not reach
+page one: against it are price (singles near $10 from US stock), a later delivery date, and the seller record
+(finding 3 of 2026-11-08 above). **Not proven:** which of those three weighs most; eBay does not publish it.
+The pack searches are the ones where we are near the top (11 of 73).
