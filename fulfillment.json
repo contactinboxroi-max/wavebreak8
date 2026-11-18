@@ -933,39 +933,23 @@
           "components": [
             {
               "name": "Fishing pliers, black handle, pliers only (no lanyard)",
-              "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
-              "isChoice": true,
-              "variantPick": "Color: N05 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
-              "cost": 3.53,
-              "note": "Same store as fishing-pliers. sku 12000059227188229, stock 29, freight $1.99, 6 to 12 days, read 2026-10-01.",
-              "backups": [
+              "supplierUrl": "https://www.aliexpress.us/item/3256806910822548.html",
+              "isChoice": null,
+              "variantPick": "Color: Black 1 piece (sku 12000039391496531)",
+              "cost": 2.21,
+              "note": "SWAPPED 2026-11-18 by backups.py from 3256812556642215 (see `replaced`, do not re-order it). Pick Color: Black 1 piece (sku 12000039391496531). Backup read 2026-11-18: $2.21, stock 8, photos different. Choice not read; the cart is the authority.",
+              "backups": [],
+              "replaced": [
                 {
-                  "supplierItem": "3256806910822548",
-                  "supplierUrl": "https://www.aliexpress.us/item/3256806910822548.html",
-                  "option": {
-                    "Color": "Black 1 piece"
-                  },
-                  "skuId": "12000039391496531",
-                  "cost": 2.21,
-                  "stock": 8,
-                  "photoMatch": "different",
-                  "freight": [
-                    {
-                      "code": "CAINIAO_FULFILLMENT_STD",
-                      "ship_from_country": "CN",
-                      "free_shipping": false,
-                      "shipping_fee_cent": "1.99",
-                      "free_shipping_threshold": null,
-                      "min_delivery_days": 6,
-                      "max_delivery_days": 12
-                    }
-                  ],
-                  "read": "2026-11-18",
-                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
-                  "store": "Stone's Store",
-                  "sharesStock": false
+                  "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
+                  "cost": 3.53,
+                  "note": "Same store as fishing-pliers. sku 12000059227188229, stock 29, freight $1.99, 6 to 12 days, read 2026-10-01.",
+                  "variantPick": "Color: N05 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
+                  "isChoice": true,
+                  "replaced": "2026-11-18"
                 }
-              ]
+              ],
+              "skuId": "12000039391496531"
             }
           ],
           "cartRule": "One Choice cart, one item: $3.53 (black) or $3.43 (blue) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
@@ -976,39 +960,23 @@
           "components": [
             {
               "name": "Fishing pliers, blue handle, pliers only (no lanyard)",
-              "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
-              "isChoice": true,
-              "variantPick": "Color: N06 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
-              "cost": 3.43,
-              "note": "Same store as fishing-pliers. sku 12000059227188230, stock 13, freight $1.99, 6 to 12 days, read 2026-10-01.",
-              "backups": [
+              "supplierUrl": "https://www.aliexpress.us/item/3256806808847972.html",
+              "isChoice": null,
+              "variantPick": "Color: Blue (sku 12000038985470862)",
+              "cost": 1.91,
+              "note": "SWAPPED 2026-11-18 by backups.py from 3256812556642215 (see `replaced`, do not re-order it). Pick Color: Blue (sku 12000038985470862). Backup read 2026-11-18: $1.91, stock 6, photos different. Choice not read; the cart is the authority.",
+              "backups": [],
+              "replaced": [
                 {
-                  "supplierItem": "3256806808847972",
-                  "supplierUrl": "https://www.aliexpress.us/item/3256806808847972.html",
-                  "option": {
-                    "Color": "Blue"
-                  },
-                  "skuId": "12000038985470862",
-                  "cost": 1.91,
-                  "stock": 6,
-                  "photoMatch": "different",
-                  "freight": [
-                    {
-                      "code": "CAINIAO_FULFILLMENT_STD",
-                      "ship_from_country": "CN",
-                      "free_shipping": false,
-                      "shipping_fee_cent": "1.99",
-                      "free_shipping_threshold": null,
-                      "min_delivery_days": 6,
-                      "max_delivery_days": 12
-                    }
-                  ],
-                  "read": "2026-11-18",
-                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
-                  "store": "Stone's Store",
-                  "sharesStock": false
+                  "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
+                  "cost": 3.43,
+                  "note": "Same store as fishing-pliers. sku 12000059227188230, stock 13, freight $1.99, 6 to 12 days, read 2026-10-01.",
+                  "variantPick": "Color: N06 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
+                  "isChoice": true,
+                  "replaced": "2026-11-18"
                 }
-              ]
+              ],
+              "skuId": "12000038985470862"
             }
           ],
           "cartRule": "One Choice cart, one item: $3.53 (black) or $3.43 (blue) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
