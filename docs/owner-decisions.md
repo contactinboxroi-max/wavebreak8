@@ -4511,3 +4511,9 @@ The first zoom (deployment b596d1bf) opened one picture and doubled it. The owne
   goal has nothing to learn from until the page sends one.
 - **TikTok and YouTube Shorts:** no account exists and Metricool holds Pinterest only. Opening the two accounts
   and connecting them is the owner's. Calendar `tiktok-shorts-accounts`.
+- **Later the same evening (owner: "shouldn't I advertise from the oldmanwinterco account?", then "test it"):**
+  the ad will run as Old Man Winter Co. Meta's screen to claim the ad account into the oldmanwinterco business
+  portfolio is permanent, so the owner was told to go back, and a free test was run first: Meta accepted a
+  draft creative under the brand Page and @oldmanwinterco from the ad account as it is (creative
+  2341108009998555, in no ad, spends nothing). No claim is needed. The draft spec now names the brand Page.
+  Still not built: it waits for the owner's yes to the ad as shown.
