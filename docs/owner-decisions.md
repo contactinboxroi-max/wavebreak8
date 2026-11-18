@@ -4300,3 +4300,28 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
 - **Not covered by this yes:** opening an account, publishing a listing or making films for a second brand. Scouting
   is reading only; each of those is its own yes when the time comes.
 - **To undo:** take the two limits out of `product data/autonomy/charter.json`.
+
+## 2026-11-18, about 09:30 UTC: the daily general search is paused and the masks' place in eBay search becomes the work (owner: "Yes, work on the masks' eBay search position first", then "Yes both")
+
+- **What was shown:** the measurement in `docs/traffic.md` (section of 2026-11-18), and two things to say yes to.
+  One, card f81e1739: the single grin mask's title from "Funny Face Balaclava Toothless Grin Ski Mask Full Face
+  Halloween Costume Adult" to "Funny Old Man Ski Mask Realistic Face Balaclava Toothless Grin Full Face Adult".
+  Two, goal 3's wording: "The daily work behind it: at least 40 products checked each day, and every product that
+  passes offered as a card, up to 5 a day." becomes "The daily work behind it: the mask listings' place in eBay
+  search, read each week, and one change at a time to lift it. The daily search for new general products is paused
+  from 2026-11-18 and comes back on the owner's word." The owner: "Yes both".
+- **Why it was raised:** 7 orders in 90 days, 4 of them masks; the 79 general listings made 3; the daily search
+  checked 14 products on 2026-11-17 and 18 on 2026-11-18 and passed none.
+- **Changed, live:** the grin mask's title on eBay (960018509670), read back, `verify.py` in sync after it. In the
+  28 days before, eBay showed it 333 times and it was opened 98 times.
+- **Changed, records:** the charter's goal 3 (`plain`, and `work.paused_since`); `goals.py` reads the pause and no
+  longer marks the unsearched day as behind; `docs/feedback-batch.md` opens with the pause; calendar
+  `mask-search-rank-read`, weekly from 2026-11-25.
+- **Not changed:** the goal itself (20 sales by 2026-12-07), the profit floor, the general listings (all stay live),
+  any price.
+- **Not done here:** the cloud operator routine's own instructions were not edited from this session. It follows
+  `docs/feedback-batch.md`, which now says not to run the search; whether it obeys is seen on 2026-11-19.
+- **Not promised:** a place on page one or a sale. The 3 pack has the same words and sits at place 140.
+- **To undo:** the title, `python title_set.py funny-face-balaclava-grin "<the old title>"` under a new card; the
+  pause, take `paused_since` and the new sentence out of the charter and the first paragraph out of
+  `docs/feedback-batch.md`.

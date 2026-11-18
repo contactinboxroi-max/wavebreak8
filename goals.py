@@ -176,6 +176,9 @@ def g_work(goal, today, lines=None, cards=None):
     the last `pass_rate_days` together. Yesterday, because the batch runs through the day and
     today's count is still growing. The pass-rate test waits until the log covers its window."""
     w = goal["work"]
+    if w.get("paused_since"):   # owner "Yes both", 2026-11-18: the general search stops, the masks' search place is the work
+        return OK, (f"The daily search for new general products is paused since {w['paused_since']} (the owner's "
+                    f"word); the work is the mask listings' place in eBay search")
     if lines is None:
         try:
             lines = BATCH_LOG.read_text(encoding="utf-8").splitlines()
@@ -761,6 +764,8 @@ def selftest():
     want("a product listed the same day (LIVE) counts as passed", batch_day(log, "2026-09-24") == (1, 1))
     wg = {"work": {"checked_per_day": 40, "pass_min": 1, "pass_rate_days": 7}}
     card = {"kind": "NEW_LISTING", "state": "redeemed", "closed": "2026-09-26"}
+    want("a paused search is not counted as behind",
+         g_work({"work": dict(wg["work"], paused_since="2026-11-18")}, d(2026, 11, 19), [], [])[0] == OK)
     st, words = g_work(wg, d(2026, 9, 27), log, [card, dict(card, kind="COPY")])
     want(f"2 checked against a target of 40 is behind, one listing published ({words})",
          st == BEHIND and "2 products checked (target 40), 1 passed, 1 published" in words)

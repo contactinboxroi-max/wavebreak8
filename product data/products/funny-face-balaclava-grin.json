@@ -16,7 +16,7 @@
     "_deliveryNote": "Supplier slowed: its freight read 15 days max on 2026-11-03 (was 14 on file), so it stays on Standard 424678066022, which still covers it."
   },
   "listing": {
-    "title": "Funny Face Balaclava Toothless Grin Ski Mask Full Face Halloween Costume Adult",
+    "title": "Funny Old Man Ski Mask Realistic Face Balaclava Toothless Grin Full Face Adult",
     "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
     "descriptionHtml": "<h2>Funny Face Balaclava, Toothless Grin</h2><p>A full face balaclava printed with a grinning, gap-toothed bearded face. It covers the head, face and neck, with one wide opening for the eyes. A laugh on the ski hill, at a Halloween party or in a costume.</p><ul><li>In the pack: 1 balaclava</li><li>Print: the toothless grin face shown</li><li>Size: one size, fits most adults, stretchy</li><li>Material: polyester</li><li>Covers: head, face and neck</li></ul><p>The mask comes on its own: no goggles, hat or jacket. Printed colors can vary a little from the photos.</p>",
     "aspects": {
@@ -156,7 +156,7 @@
     "listing": {
       "key": "funny-face-balaclava-grin",
       "itemId": "960018509670",
-      "title": "Funny Face Balaclava Toothless Grin Ski Mask Full Face Halloween Costume Adult",
+      "title": "Funny Old Man Ski Mask Realistic Face Balaclava Toothless Grin Full Face Adult",
       "groupKey": "",
       "tiers": [
         {
@@ -173,7 +173,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-05 (offer 298976578011). Built by products.py from product data/products/funny-face-balaclava-grin.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 401ac4e3 (owner: 'Yes 1 to 5', then '12%, in the test' for the ad), in the 12% arm of the ad test. Funny face balaclava, toothless grin print, category 62175; the supplier's own option photo sells on eBay (237098796918 $18.50; 377533339322 $19.99, 10 in 5 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days).)."
+      "_note": "LIVE 2026-10-05 (offer 298976578011). Built by products.py from product data/products/funny-face-balaclava-grin.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 401ac4e3 (owner: 'Yes 1 to 5', then '12%, in the test' for the ad), in the 12% arm of the ad test. Funny face balaclava, toothless grin print, category 62175; the supplier's own option photo sells on eBay (237098796918 $18.50; 377533339322 $19.99, 10 in 5 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 14 days).).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-18",
+            "kind": "visibility",
+            "what": "title to the selling twin's search words (card f81e1739): 'Funny Old Man Ski Mask Realistic Face Balaclava Toothless Grin Full Face Adult'",
+            "before": {
+              "views": 98,
+              "impressions": 333
+            },
+            "before_window": "2026-10-21..2026-11-17"
+          }
+        ]
+      }
     },
     "listingsOrder": 29,
     "fulfillment": {

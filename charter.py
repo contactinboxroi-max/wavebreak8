@@ -347,8 +347,9 @@ def selftest():
     bad = json.loads(json.dumps(real))
     bad["dials"]["PRICING"]["dial"] = "sometimes"
     want("a dial outside auto/batch/ask/never is refused", bool(check(bad)))
-    want("the sales goal carries its daily work target: 40 checked, 1 pass over 7 days",
-         goal("feedback-runway")["work"] == {"checked_per_day": 40, "pass_min": 1, "pass_rate_days": 7})
+    want("the sales goal keeps its daily work target (40 checked, 1 pass over 7 days), paused since 2026-11-18",
+         goal("feedback-runway")["work"] == {"checked_per_day": 40, "pass_min": 1, "pass_rate_days": 7,
+                                             "paused_since": "2026-11-18"})
     want("the new-card floor is $3.00 through 2026-11-09 and $7.00 from 2026-11-10",
          limit("new_product_min_net_usd", "2026-11-09") == 3.0
          and limit("new_product_min_net_usd", "2026-11-10") == 7.0)

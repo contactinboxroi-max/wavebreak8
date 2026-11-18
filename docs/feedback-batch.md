@@ -1,5 +1,11 @@
 # The daily feedback-product batch (owner decision 2026-09-24)
 
+**PAUSED since 2026-11-18 (owner: "Yes both"). Do not run the daily search: no `scout.py daily`, no new
+NEW_LISTING cards from it.** The charter's goal 3 carries `work.paused_since`, and `goals.py` reads the pause. The work
+behind the sales goal is now the mask listings' place in eBay search (`docs/traffic.md`, the section of
+2026-11-18; calendar `mask-search-rank-read`). It comes back only on the owner's word: take `paused_since` out of
+the charter and delete this paragraph. Everything below is kept as it was for that day.
+
 **What it is for.** About 20 sales by 2026-12-07 (the date moved from 2026-11-15 on 2026-10-19,
 owner "Yes", with the target left at 20; `docs/owner-decisions.md`), because the supporting
 positives age out between 2026-11-27 and 2026-12-30 (count and dates as of now: `docs/account-standing.md`; the "8 of
