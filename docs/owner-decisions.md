@@ -4279,3 +4279,6 @@ What was done on it the same evening (`docs/first-payment-2026-11-16.md` is the 
   heard: from 4.0 to 6.5 s the cut is 3 to 8 dB louder than before, the sound tool names "people laughing" in those seconds
   and nowhere else, and the loudest peak of the finished file is 1.8 dB under full scale. The copies in the queue folder were
   replaced again.
+- **Heard and passed (owner, 2026-11-18, about 07:00 UTC, on `first-a` with the laugh back: "The video is good."):** this is
+  the first time anyone has heard the sound of `first-a`, and the owner passed it as it is. No change was made. `first-b` has
+  the same sound and another line on screen; the owner was not sent it.
