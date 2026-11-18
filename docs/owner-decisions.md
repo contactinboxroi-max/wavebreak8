@@ -4494,3 +4494,20 @@ The first zoom (deployment b596d1bf) opened one picture and doubled it. The owne
 - **Deployed:** deployment d898b6df, `pay.test.mjs` passed before it. Checked live at phone and desktop width:
   tile sizes for each pack, the arrow inside the screen and working, the earlier viewer checks, no script error.
 - **To undo:** roll back to deployment ba39f5e1 in Cloudflare Pages, then `git revert` this commit.
+
+## 2026-11-18, about 17:10 UTC: visitors to the mask page by both ways (owner: "Both")
+
+- **Asked:** which way to bring visitors to the mask page: one small Meta test of $25, the films on TikTok and
+  YouTube Shorts as well, or both. The owner: "Both".
+- **Read that hour:** the brand Instagram has 10 followers and 4 Reels of 145 to 197 views; since 2026-11-14 it
+  had 25 profile visits and 1 tap on the page link. The page had 23 visits on 2026-11-17 and 40 on 2026-11-18
+  with no ad (the second figure includes the test payment and our own checks).
+- **The ad is DRAFTED, not built:** `reels/ads/balaclava-3pack/meta_spec_new_page.json`. The approved film, US
+  men 35 to 64, 79.07 shekels ($25.00) for the whole run, the same goal and Page as its first run, so only the
+  page it opens is new. The charter dial META_AD still reads never: the build waits for the owner's yes to the
+  ad as shown and to a one-time exception. Calendar `mask-new-page-ad-card`.
+- **Found:** the ad account can advertise for the Wavebreak8 Page only, so the ad would run under that name.
+  The mask page sends Meta's tracker page views only, no checkout or purchase event, so an ad on the Sales
+  goal has nothing to learn from until the page sends one.
+- **TikTok and YouTube Shorts:** no account exists and Metricool holds Pinterest only. Opening the two accounts
+  and connecting them is the owner's. Calendar `tiktok-shorts-accounts`.

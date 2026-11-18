@@ -2700,6 +2700,22 @@
    "what": "Weekly: read where the two mask listings sit in eBay search (the 12 searches of docs/traffic.md, section of 2026-11-18) and tell the owner the places beside the first read: 3 pack 140 for 'funny old man ski mask', the single grin mask outside the first 200 for all 12. The grin mask's title changed on 2026-11-18 (card f81e1739); in the 28 days before, eBay showed it 333 times and it was opened 98 times",
    "why": "Owner 'Yes, work on the masks' eBay search position first', then 'Yes both', 2026-11-18: this replaced the daily search for general products as the work behind the sales goal.",
    "then": "One change at a time. Next in line: what a lower 3 pack price would leave per sale (python verify.py --full for the figures), shown to the owner before any card. After each read, move this item's due date on 7 days."
+  },
+  {
+   "id": "mask-new-page-ad-card",
+   "due": "2026-11-20",
+   "goal": "feedback-runway",
+   "what": "The $25 Meta test of the new mask page is DRAFTED, not built: reels/ads/balaclava-3pack/meta_spec_new_page.json (the approved film, US men 35 to 64, 79.07 shekels for the whole run, opens the mask page). It waits for the owner's yes to the ad as shown and to a one-time exception on the charter dial META_AD (never since 2026-11-16). Ask again if no answer",
+   "why": "Owner, 2026-11-18: 'now we are only focusing on traffic to the mask page', then 'Both' (one small Meta test, and TikTok and YouTube Shorts).",
+   "then": "On a yes: write the one-time exception into the charter, python meta_ad.py build on the spec (PAUSED), the owner ticks the AI label and switches it on; read gift_counts.py daily for visits tagged meta-film; pause and put the dial back to never when the 79.07 shekels are spent."
+  },
+  {
+   "id": "tiktok-shorts-accounts",
+   "due": "2026-11-20",
+   "goal": "feedback-runway",
+   "what": "TikTok and YouTube Shorts for Old Man Winter Co. (owner 'Both', 2026-11-18): the 41 finished mask films go there too. Waiting on the owner: open a TikTok account and a YouTube channel under the brand name, put the mask page link in each profile, and connect both in Metricool (Metricool held Pinterest only on 2026-11-18). Ask again if not done",
+   "why": "Since 2026-11-14 the brand Instagram brought 25 profile visits and 1 tap on the page link from 4 Reels of 145 to 197 views: one account is too few chances for a film to catch.",
+   "then": "Once connected: schedule 2 films a day on each through Metricool, in the order Instagram posts them, each with the AI label; read views and profile link taps weekly."
   }
  ]
 }

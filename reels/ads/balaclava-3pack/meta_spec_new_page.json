@@ -1,0 +1,47 @@
+{
+ "campaign": "Mask page, new page test, film 2026-11-19",
+ "_note": "DRAFT, NOT BUILT. Owner, 2026-11-18: 'now we are only focusing on traffic to the mask page', then 'Both' to one small Meta test of $25 plus TikTok and YouTube Shorts. The charter dial META_AD reads never: nothing is built until the owner says yes to the card (this ad as shown, and the one-time charter exception). One ad, the approved film, the same audience, goal and Page as the film's run of 2026-11-13 to 2026-11-18, so the only thing changed is the page it opens.",
+ "link": "https://wavebreak8.pages.dev/masks/?src=meta-film",
+ "margin_key": "funny-face-balaclava-3pack",
+ "page_id": "995117643693711",
+ "instagram_user_id": "17841445624740969",
+ "_identityNote": "Runs as Wavebreak8, as the last run did: on 2026-11-18 the ad account lists only the Wavebreak8 Page (promote_pages). Running it as Old Man Winter Co. needs the owner to give the ad account that Page in Meta Business settings.",
+ "title": "The Grumpy Old Man Ski Mask",
+ "message": "Pull it on. Say nothing. Count the double takes.\n\nThe grumpy old man ski mask. One mask $18.00, and you pick the face. Free US shipping, 30 day full refund.",
+ "lifetime_budget": 7907,
+ "_budgetNote": "7907 agorot (79.07 shekels, $25.00 at 3.1629 shekels to the dollar, product data/outside_spend.json) for the whole run, not a day. A whole-run budget cannot spend past it. About $8.33 a day over 3 days.",
+ "targeting": {
+  "geo_locations": {
+   "countries": [
+    "US"
+   ],
+   "location_types": [
+    "home",
+    "recent"
+   ]
+  },
+  "age_min": 35,
+  "age_max": 64,
+  "genders": [
+   1
+  ],
+  "targeting_automation": {
+   "advantage_audience": 0
+  }
+ },
+ "_targetingNote": "US men 35 to 64, unchanged from the film's first run.",
+ "start_time": "2026-11-19T17:00:00+00:00",
+ "end_time": "2026-11-22T17:00:00+00:00",
+ "_datesNote": "Proposed, not agreed. Built PAUSED; switching on is the owner's, and so is ticking Meta's AI label.",
+ "opt_out_from_creative": "2686157908533455",
+ "_stopRule": "The budget is the stop: 79.07 shekels in all. Pause at once on any PayPal notice about a limit. A sale is read from PayPal's notices to the owner and from gift_counts.py ('paid masks-N').",
+ "_measure": "Old page, film ad, 2026-11-13 to 2026-11-18: 566 link clicks for 93.84 shekels (0.166 a click). All three ads, 2026-11-13 to 2026-11-16: 1,083 visits, 4 to 8 buy taps, 0 payments, on the PayPal screen that asked for a log in. New page read: buy taps and payments for each 100 visits tagged meta-film from the start time on.",
+ "ads": [
+  {
+   "name": "Film, new page",
+   "video": "reels/ads/balaclava-3pack/balaclava-3pack-film.mp4",
+   "cta": "SHOP_NOW",
+   "_kind": "the approved film (owner \"It's perfect\", 2026-11-12), unchanged. AI-made: the owner ticks Meta's AI label. Its ending shows the cigarette face; Meta let it run on 2026-11-13."
+  }
+ ]
+}
