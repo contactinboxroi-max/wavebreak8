@@ -1,0 +1,30 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "CAINIAO_STANDARD",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 17,
+      "tracking": true,
+      "shipping_fee_format": "$9.46",
+      "delivery_date_desc": "Nov. 29 - Dec. 05",
+      "company": "AliExpress standard shipping",
+      "ship_from_country": "CN",
+      "min_delivery_days": 11,
+      "shipping_fee_cent": "9.46"
+     }
+    ]
+   }
+  },
+  "request_id": "d742e9b117949907958363093",
+  "_trace_id_": "2101611117949907958345981e0fe6"
+ }
+}

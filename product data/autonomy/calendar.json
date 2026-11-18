@@ -2681,6 +2681,14 @@
    "what": "Read the 18 variation films on @oldmanwinterco (owner, 2026-11-17: 'Post alternating films with different durations, few different concepts of each, and repeat them with many variations', then 'Yes, post them'): which length, which idea and which line got the views, and tell the owner",
    "why": "Six ideas (wait, peek, apres, buddy, funny, face) at three lengths, each cut three times with only the held line changed, went into brand_post.py's queue on 2026-11-17 from the post of 01:10 UTC on 2026-11-18, two a day, so the 18th goes out about 2026-11-26. The big stores read on 2026-11-17 post one proven film again and again (docs/reel-craft-study-2026-11-17.md); this round is how the store finds the film to repeat. The stop line is 30 Reels with none over 10,000 views; 3 were out before this round.",
    "then": "python brand_post.py status. For each idea, its three versions side by side; for each length, its six films. Views are small numbers on an account with 8 followers, so say plainly when a difference is inside the noise. If one film stands clear, propose to the owner posting it again with a new cover and line, the way @mysantawife does. If none does and the count nears 30, tell the owner before the stop line is met."
+  },
+  {
+   "id": "second-brand-scout-step2",
+   "due": "2026-11-27",
+   "goal": "meta-clicks",
+   "what": "Second brand, scouting step 2 (owner 'Yes, and start scouting candidates', 2026-11-18): for the top three of docs/second-brand-scout-2026-11-18.md (rolling ball for cats, grinning muzzle for dogs, bare feet slippers) read what the stores selling them charge, look at each supplier's photos beside those stores' Reels, read the supplier reviews and any safety question, and bring the owner one pick with its cost and price",
+   "why": "The first pass found suppliers and costs but no selling price, so no margin. Due with the first read of the mask films (batch9-variation-read), which says whether the method is worth repeating at all.",
+   "then": "python aliexpress_api.py --product <id> for a fresh cost. Reading only: no account, listing or film before the charter's gate (second_brand_min_sales) is met and the owner says yes."
   }
  ]
 }

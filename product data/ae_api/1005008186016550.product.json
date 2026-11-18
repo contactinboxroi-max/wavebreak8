@@ -1,0 +1,224 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:771#Barefoot Slippers;200000124:200001058",
+      "offer_sale_price": "8.87",
+      "sku_id": "12000044163672227",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.87",
+      "offer_bulk_sale_price": "8.87",
+      "sku_available_stock": 9,
+      "id": "14:771#Barefoot Slippers;200000124:200001058",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S15279d3e29834702b813737bfaeb315eD.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Barefoot Slippers",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "ONE SIZE",
+         "sku_property_name": "Shoe Size",
+         "property_value_id": 200001058,
+         "sku_property_id": 200000124
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Green;200000124:200001058",
+      "offer_sale_price": "8.87",
+      "sku_id": "12000044198762543",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.87",
+      "offer_bulk_sale_price": "8.87",
+      "sku_available_stock": 32,
+      "id": "14:193#Green;200000124:200001058",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd39384b0d79e4f1294d4e8815ad21a072.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "ONE SIZE",
+         "sku_property_name": "Shoe Size",
+         "property_value_id": 200001058,
+         "sku_property_id": 200000124
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3e7c640a5788423490f7ef44db28dbadz.jpg",
+       "ali_member_id": 232881066,
+       "media_id": 5000503854083,
+       "media_url": "https://video.aliexpress-media.com/play/5000503854083.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S06d69d7cde7043d7aa44b0b9c89d741cj.jpg;https://ae01.alicdn.com/kf/Se273171025c94def8c1ccfb617b26457p.jpg;https://ae01.alicdn.com/kf/S15279d3e29834702b813737bfaeb315eD.jpg;https://ae01.alicdn.com/kf/S75ebeae8032d46739ce33ce6bfd449de1.jpg;https://ae01.alicdn.com/kf/Se74e04d7d06f4c08857b11349dd4b1adc.jpg;https://ae01.alicdn.com/kf/Sd7482fbc052d40c58936115b5bf0f441V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 6,
+    "package_length": 20,
+    "gross_weight": "0.268",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008186016550,
+    "sub_product_id": "{\"US\":3256807999701798}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S797b1c740cc44e0b8c710ecbf10d35a6O.jpg\",\"style\":{\"width\":1455,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se273171025c94def8c1ccfb617b26457p.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S06d69d7cde7043d7aa44b0b9c89d741cj.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S815ce4fd632b443d9a0cad2e08e6e387f.jpg\",\"style\":{\"width\":1500,\"height\":1489}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa6b984fd78d84f99a5604109da96c4a02.jpg\",\"style\":{\"width\":1374,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa08998165a3747738e3b4f4f64e2f0a3I.jpg\",\"style\":{\"width\":1500,\"height\":1406}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd7482fbc052d40c58936115b5bf0f441V.jpg\",\"style\":{\"width\":1500,\"height\":1461}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S75ebeae8032d46739ce33ce6bfd449de1.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb0c6a9ae3f1540d0b3e7c4105c759456u.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S15279d3e29834702b813737bfaeb315eD.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se74e04d7d06f4c08857b11349dd4b1adc.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Barefoot Funny Feet Slippers Women Men Hilarious Big Foot Prank Shoes Simulat Five-Finger Toe Bigfoot Slippers Fairy Spoof Shoes",
+    "evaluation_count": "3",
+    "sales_count": "58",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.7",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200132144,
+    "product_id": 1005008186016550,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S797b1c740cc44e0b8c710ecbf10d35a6O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se273171025c94def8c1ccfb617b26457p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S06d69d7cde7043d7aa44b0b9c89d741cj.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S815ce4fd632b443d9a0cad2e08e6e387f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa6b984fd78d84f99a5604109da96c4a02.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa08998165a3747738e3b4f4f64e2f0a3I.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/Sd7482fbc052d40c58936115b5bf0f441V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S75ebeae8032d46739ce33ce6bfd449de1.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb0c6a9ae3f1540d0b3e7c4105c759456u.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S15279d3e29834702b813737bfaeb315eD.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se74e04d7d06f4c08857b11349dd4b1adc.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400024206,
+      "attr_value_id": 1982207216,
+      "attr_name": "Upper fixing method",
+      "attr_value": "Others (fill in by yourself)"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006038,
+      "attr_name": "Gender",
+      "attr_value": "Men"
+     },
+     {
+      "attr_name_id": 200198261,
+      "attr_value_id": 12070113864,
+      "attr_name": "Shoes Type",
+      "attr_value": "Bathroom Slippers"
+     },
+     {
+      "attr_name_id": 200000874,
+      "attr_value_id": 202225810,
+      "attr_name": "Applicable Place",
+      "attr_value": "Outside"
+     },
+     {
+      "attr_name_id": 200000043,
+      "attr_value_id": 4100,
+      "attr_name": "Department Name",
+      "attr_value": "Adult"
+     },
+     {
+      "attr_name_id": 200001154,
+      "attr_value_id": 439,
+      "attr_name": "Outsole Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 281,
+      "attr_value_id": 200005928,
+      "attr_name": "Season",
+      "attr_value": "Spring/Autumn"
+     },
+     {
+      "attr_name_id": 20698,
+      "attr_value_id": 123,
+      "attr_name": "Upper Material",
+      "attr_value": "Rubber"
+     },
+     {
+      "attr_name_id": 200044261,
+      "attr_value_id": 201632808,
+      "attr_name": "Fit",
+      "attr_value": "True to Size"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002446,
+      "attr_name": "Item Type",
+      "attr_value": "slippers"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101284596,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "littleW Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b8deea517949907776193245",
+  "_trace_id_": "2141315917949907776172594e0cab"
+ }
+}

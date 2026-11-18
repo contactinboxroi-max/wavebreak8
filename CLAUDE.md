@@ -66,6 +66,7 @@ more easily: accuracy wins.
 | Posting the finished films to a brand Instagram account (2 Reels a day, the stop line) | `brand_post.py`; the yes: `docs/owner-decisions.md`, 2026-11-16 "yes plan" |
 | Making Reels in batches from moving footage: scenes, recipes, the checks a film must pass, each batch's record | `docs/reel-machine.md`; `brand/reels/machine.py` |
 | How Reels-only stores that hold no stock are run: nine read first hand, the posting plan, what the API can do | `docs/instagram-brand-research-2026-11.md` |
+| A second brand: when it may start, and the products scouted for it | charter `second_brand_min_sales`; `docs/second-brand-scout-2026-11-18.md` |
 | Ideas from the owner's Instagram saves, and their verdicts | `docs/instagram-saves.md` |
 | Pinterest pins: stopped 2026-11-10, the record | `docs/marketing/growth_sop.md`, `docs/marketing/pinterest_pins.md`; pin search words: `Skill(pinterest-seo)` |
 | The gift page (wavebreak8.pages.dev/gifts): no longer a sales path since 2026-11-06; its history and the first Meta ad | `docs/shop.md` |
