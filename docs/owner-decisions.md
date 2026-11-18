@@ -4434,3 +4434,8 @@ What changed, and nothing else:
 - **Not yet known:** whether the payer used a card or a PayPal account, the seller name PayPal showed the payer,
   and whether the refund is finished (the balance still read $16.93 in the picture). Calendar entry
   `first-payment-checkout` stays open for those.
+- **The owner's answers, same evening:** "Card, Wavebreak8, refunded already. not in full of because of fee."
+  So: the payer typed a card with no PayPal account, PayPal showed the seller as Wavebreak8 (not the email
+  address), and $16.93 went back to the payer; the $1.07 fee stayed with PayPal. The test is complete and
+  calendar entry `first-payment-checkout` is closed. Still open from that entry, moved to no entry: the owner's
+  answer on the "Pay Later" button, and one tap on the necklace page's old button.
