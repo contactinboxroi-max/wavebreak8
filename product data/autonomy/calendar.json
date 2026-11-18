@@ -2702,12 +2702,12 @@
    "then": "One change at a time. Next in line: what a lower 3 pack price would leave per sale (python verify.py --full for the figures), shown to the owner before any card. After each read, move this item's due date on 7 days."
   },
   {
-   "id": "mask-new-page-ad-card",
-   "due": "2026-11-20",
+   "id": "mask-new-page-ad-read",
+   "due": "2026-11-19",
    "goal": "feedback-runway",
-   "what": "The $25 Meta test of the new mask page is DRAFTED, not built: reels/ads/balaclava-3pack/meta_spec_new_page.json (the approved film, US men 35 to 64, 79.07 shekels for the whole run, opens the mask page). It waits for the owner's yes to the ad as shown and to a one-time exception on the charter dial META_AD (never since 2026-11-16). Ask again if no answer",
+   "what": "The $25 Meta test of the new mask page is BUILT PAUSED (2026-11-18, owner 'Yes, build paused'): campaign 120252338503830383, ad set 120252338504010383, ad 120252338504590383, the approved film as Old Man Winter Co., 79.07 shekels for the whole run, 2026-11-19 17:00 UTC to 2026-11-22 17:00 UTC. The owner ticks Meta's AI label and switches it on. Each day to 2026-11-23: python meta_ad.py status 120252338504590383 (did Meta's review pass, is it on), python meta_ad.py read 120252338503830383, and python gift_counts.py 2026-11-19 for visits tagged meta-film, buy taps and 'paid masks-N'; tell the owner the day's numbers",
    "why": "Owner, 2026-11-18: 'now we are only focusing on traffic to the mask page', then 'Both' (one small Meta test, and TikTok and YouTube Shorts).",
-   "then": "On a yes: write the one-time exception into the charter, python meta_ad.py build on the spec (PAUSED), the owner ticks the AI label and switches it on; read gift_counts.py daily for visits tagged meta-film; pause and put the dial back to never when the 79.07 shekels are spent."
+   "then": "When the run ends or the 79.07 shekels are spent: pause the campaign, take the one exception out of the charter's META_AD entry so it reads never with no exception, and give the owner the read: visits, buy taps and payments for each 100 visits, beside the old page's 1,083 visits, 4 to 8 buy taps, 0 payments. The unused test creative 2341108009998555 sits in no ad and spends nothing."
   },
   {
    "id": "tiktok-shorts-accounts",

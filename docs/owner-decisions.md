@@ -4517,3 +4517,20 @@ The first zoom (deployment b596d1bf) opened one picture and doubled it. The owne
   draft creative under the brand Page and @oldmanwinterco from the ad account as it is (creative
   2341108009998555, in no ad, spends nothing). No claim is needed. The draft spec now names the brand Page.
   Still not built: it waits for the owner's yes to the ad as shown.
+
+## 2026-11-18, about 17:50 UTC: the $25 mask page ad is built PAUSED (owner: "Yes, build paused")
+
+- **Shown before the yes:** the approved film; the words "Pull it on. Say nothing. Count the double takes. The
+  grumpy old man ski mask. One mask $18.00, and you pick the face. Free US shipping, 30 day full refund."; the
+  headline "The Grumpy Old Man Ski Mask"; the button Shop now; US men 35 to 64; 79.07 shekels ($25.00) for the
+  whole run, 2026-11-19 to 2026-11-22; the clicks goal; run as Old Man Winter Co.; the charter kept at "no paid
+  ads" with this one ad as the only exception.
+- **Built and read back from Meta:** campaign 120252338503830383, ad set 120252338504010383 (lifetime budget
+  7907 agorot, 2026-11-19 17:00 UTC to 2026-11-22 17:00 UTC), ad 120252338504590383, all PAUSED. The creative
+  names the brand Page and @oldmanwinterco. Meta added "frequently in" the US to the audience's location rule
+  by itself. The film and thumbnail are the uploads of 2026-11-13.
+- **Charter:** META_AD still reads never; its text now opens with this one exception. It comes out when the
+  run ends.
+- **The owner's:** tick Meta's AI label, switch the ad on. Claude reads it daily (calendar
+  `mask-new-page-ad-read`).
+- **To undo:** leave it paused, or delete campaign 120252338503830383 in Ads Manager; `git revert` this commit.

@@ -11,6 +11,20 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-18 (night, local session): the owner chose BOTH ways; the $25 ad is BUILT PAUSED
+- **The ad:** campaign 120252338503830383 (ad 120252338504590383), the approved film, run as Old Man Winter
+  Co., 79.07 shekels ($25.00) for the whole run, 2026-11-19 17:00 UTC to 2026-11-22 17:00 UTC, clicks goal, US
+  men 35 to 64, link tagged meta-film. Spec: `reels/ads/balaclava-3pack/meta_spec_new_page.json`. The owner
+  ticks the AI label and switches it on. The charter's META_AD still reads never, with this one ad as the only
+  exception; take the exception out when the run ends. Daily read: calendar `mask-new-page-ad-read`.
+- **Do not let the owner claim the ad account into the oldmanwinterco business portfolio:** Meta's screen says
+  it is permanent, and it is not needed (Meta accepted the brand Page from the ad account as it is).
+- **TikTok and YouTube Shorts:** wait for the owner to open the two accounts and connect them in Metricool
+  (Pinterest only there on 2026-11-18). Calendar `tiktok-shorts-accounts`.
+- **Known gap:** the mask page sends Meta's tracker page views only. An ad on the Sales goal needs a checkout
+  or purchase event on the page first. Not built, not asked.
+- The question in the section below is answered ("Both").
+
 ## Added 2026-11-18 (evening): the owner's one job now is TRAFFIC TO THE MASK PAGE
 - **The owner, word for word:** "now we are only focusing on traffic to the mask page". Leave the other upkeep
   alone unless it threatens an order. The owner then asked to continue in a local session.

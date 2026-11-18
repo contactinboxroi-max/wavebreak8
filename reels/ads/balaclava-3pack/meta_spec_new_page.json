@@ -1,6 +1,6 @@
 {
  "campaign": "Mask page, new page test, film 2026-11-19",
- "_note": "DRAFT, NOT BUILT. Owner, 2026-11-18: 'now we are only focusing on traffic to the mask page', then 'Both' to one small Meta test of $25 plus TikTok and YouTube Shorts. The charter dial META_AD reads never: nothing is built until the owner says yes to the card (this ad as shown, and the one-time charter exception). One ad, the approved film, the same audience and goal as the film's run of 2026-11-13 to 2026-11-18, so what changed is the page it opens and the name it runs under.",
+ "_note": "BUILT PAUSED 2026-11-18 (owner \"Yes, build paused\"). Owner, 2026-11-18: 'now we are only focusing on traffic to the mask page', then 'Both' to one small Meta test of $25 plus TikTok and YouTube Shorts. The charter dial META_AD reads never: nothing is built until the owner says yes to the card (this ad as shown, and the one-time charter exception). One ad, the approved film, the same audience and goal as the film's run of 2026-11-13 to 2026-11-18, so what changed is the page it opens and the name it runs under.",
  "link": "https://wavebreak8.pages.dev/masks/?src=meta-film",
  "margin_key": "funny-face-balaclava-3pack",
  "page_id": "1506129595908671",
@@ -32,7 +32,7 @@
  "_targetingNote": "US men 35 to 64, unchanged from the film's first run.",
  "start_time": "2026-11-19T17:00:00+00:00",
  "end_time": "2026-11-22T17:00:00+00:00",
- "_datesNote": "Proposed, not agreed. Built PAUSED; switching on is the owner's, and so is ticking Meta's AI label.",
+ "_datesNote": "Owner \"Yes, build paused\", 2026-11-18, to the dates as shown. Built PAUSED; switching on is the owner's, and so is ticking Meta's AI label.",
  "opt_out_from_creative": "2686157908533455",
  "_stopRule": "The budget is the stop: 79.07 shekels in all. Pause at once on any PayPal notice about a limit. A sale is read from PayPal's notices to the owner and from gift_counts.py ('paid masks-N').",
  "_measure": "Old page, film ad, 2026-11-13 to 2026-11-18: 566 link clicks for 93.84 shekels (0.166 a click). All three ads, 2026-11-13 to 2026-11-16: 1,083 visits, 4 to 8 buy taps, 0 payments, on the PayPal screen that asked for a log in. New page read: buy taps and payments for each 100 visits tagged meta-film from the start time on.",
@@ -41,7 +41,14 @@
    "name": "Film, new page",
    "video": "reels/ads/balaclava-3pack/balaclava-3pack-film.mp4",
    "cta": "SHOP_NOW",
-   "_kind": "the approved film (owner \"It's perfect\", 2026-11-12), unchanged. AI-made: the owner ticks Meta's AI label. Its ending shows the cigarette face; Meta let it run on 2026-11-13."
+   "_kind": "the approved film (owner \"It's perfect\", 2026-11-12), unchanged. AI-made: the owner ticks Meta's AI label. Its ending shows the cigarette face; Meta let it run on 2026-11-13.",
+   "video_id": "4693767544192891",
+   "image_hash": "b904635bfde0129f4be13e93e6169d16",
+   "_reuse": "The film and its thumbnail are the ones uploaded for the first run on 2026-11-13, not uploaded again.",
+   "adset_id": "120252338504010383",
+   "creative_id": "2118536888857981",
+   "ad_id": "120252338504590383"
   }
- ]
+ ],
+ "campaign_id": "120252338503830383"
 }
