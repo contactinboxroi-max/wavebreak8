@@ -110,16 +110,34 @@
   #pay { min-height: 110px; }
   .buy[hidden] { display: none; }
   .payerr { color: var(--red); font-weight: bold; }
-  /* ZOOM (owner, 2026-11-18: "I want the products' images clickable and zoomable"): a tap on any picture opens
-     it large with its own label; a tap on the large picture doubles it, and it can be dragged or pinched. */
+  /* VIEWER (owner, 2026-11-18: "I want the products' images clickable and zoomable", then of the first, plain
+     version: "it feels lazy"). A tap on any picture opens a full screen viewer: swipe or arrow between the
+     pictures of its group, pinch, double tap, double click or the wheel to zoom, drag to move. The product
+     picture opens the large studio picture of each face that ships (img/big-*.jpg, 1000 px). */
   .gal img, #packimg, img.frame { cursor: zoom-in; }
-  #zoom { border: 0; padding: 0; margin: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; background: rgba(17,17,17,.94); }
-  #zoom::backdrop { background: #111; }
-  #zoom .pane { width: 100%; height: 100%; overflow: auto; display: flex; touch-action: pan-x pan-y pinch-zoom; }
-  #zoom img { margin: auto; max-width: 100%; max-height: 100%; display: block; cursor: zoom-in; }
-  #zoom.big img { max-width: none; max-height: none; width: 200%; cursor: zoom-out; }
-  #zoom .x { position: fixed; top: 10px; right: 10px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.9); color: #111; font-size: 24px; line-height: 1; cursor: pointer; }
-  #zoom .lab { position: fixed; left: 10px; bottom: 10px; margin: 0; background: rgba(17,17,17,.72); color: #fff; font-size: 13px; padding: 3px 9px; border-radius: 3px; }
+  .top .shot { position: relative; cursor: zoom-in; }
+  .shot .zm { position: absolute; right: 8px; bottom: 8px; display: flex; align-items: center; gap: 5px; background: rgba(17,17,17,.72); color: #fff; font: 12px/1 Arial, sans-serif; padding: 5px 8px; border-radius: 3px; pointer-events: none; }
+  #zoom { border: 0; padding: 0; margin: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; background: #0d0d0d; overflow: hidden; color: #fff; font: 13px/1.4 Arial, sans-serif; }
+  #zoom::backdrop { background: #0d0d0d; }
+  #zoom[open] { animation: zin .2s ease-out; }
+  @keyframes zin { from { opacity: 0; transform: scale(.96); } }
+  #zoom .strip { display: flex; width: 100%; height: 100%; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; touch-action: pan-x; overscroll-behavior: contain; }
+  #zoom .strip::-webkit-scrollbar { display: none; }
+  #zoom .strip > div { flex: 0 0 100%; height: 100%; display: flex; align-items: center; justify-content: center; scroll-snap-align: center; scroll-snap-stop: always; overflow: hidden; }
+  #zoom .strip img { max-width: 100%; max-height: 100%; display: block; transition: transform .18s ease-out; will-change: transform; user-select: none; -webkit-user-drag: none; cursor: zoom-in; }
+  #zoom.big .strip { overflow-x: hidden; touch-action: none; }
+  #zoom.big .strip img { cursor: grab; }
+  #zoom.live .strip img { transition: none; }
+  #zoom button { position: absolute; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.92); color: #111; font-size: 24px; line-height: 1; cursor: pointer; }
+  #zoom .x { top: 10px; right: 10px; }
+  #zoom .nav { top: 50%; margin-top: -22px; }
+  #zoom .prev { left: 12px; } #zoom .next { right: 12px; }
+  @media (hover: none) { #zoom .nav { display: none; } }
+  #zoom p { position: absolute; margin: 0; background: rgba(17,17,17,.72); padding: 3px 9px; border-radius: 3px; pointer-events: none; }
+  #zoom .n { top: 20px; left: 12px; }
+  #zoom .lab { left: 12px; bottom: 42px; max-width: calc(100% - 24px); }
+  #zoom .how { left: 12px; bottom: 12px; color: #bbb; }
+  #zoom [hidden] { display: none; }
 </style>
 </head>
 <body>
@@ -150,7 +168,7 @@
       <label class="opt"><input type="radio" name="pack" value="3"><b>3 Pack</b><span>$39.99</span></label>
       <label class="opt"><input type="radio" name="pack" value="5"><b>5 Pack</b><span>$59.99</span></label>
     </div>
-    <div class="shot"><img id="packimg" src="img/one-moustache.jpg" alt="The faces in the pack you picked"></div>
+    <div class="shot"><img id="packimg" src="img/one-moustache.jpg" alt="The faces in the pack you picked"><span class="zm" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M21 21l-5.5-5.5M10 7v6M7 10h6"/></svg>Zoom</span></div>
     <div class="pickrow">
     <p class="what" id="what">You pick the face</p>
     <select id="face" aria-label="Pick the face">
@@ -271,22 +289,117 @@
   <a class="get" id="buy2" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=9YRMH7HP5P8EW&amp;on0=Face&amp;os0=Big%20white%20moustache">GET ONE MASK &rarr;</a>
 </div>
 
-<dialog id="zoom" aria-label="Picture, large"><div class="pane"><img alt=""></div><p class="lab"></p><button class="x" aria-label="Close">&times;</button></dialog>
+<dialog id="zoom" aria-label="Pictures, large">
+  <div class="strip"></div>
+  <p class="n"></p><p class="lab"></p><p class="how"></p>
+  <button class="nav prev" aria-label="Previous picture">&lsaquo;</button><button class="nav next" aria-label="Next picture">&rsaquo;</button>
+  <button class="x" aria-label="Close">&times;</button>
+</dialog>
 
 <script>
-// ZOOM: any picture opens large in a dialog (Esc, the X or a tap beside the picture closes it). The label that
-// sits on or under the picture ("AI-made picture", "Real buyers, their own photos") goes with it.
+// VIEWER: the pictures of one group open full screen, one to a screen, in a strip the browser itself swipes
+// (scroll snap). Zoom is a transform on the picture in view: two fingers pinch, a double tap or double click
+// goes to 2.5 times at that spot and back, the wheel zooms on a desktop, one finger or the mouse drags a
+// zoomed picture. Each picture keeps the label it carries on the page.
 {
-  const z = document.getElementById("zoom"), zi = z.querySelector("img"), lab = z.querySelector(".lab");
-  document.querySelectorAll(".gal img, #packimg, img.frame").forEach(im => im.addEventListener("click", () => {
-    const cap = im.closest("figure") ? im.closest("figure").querySelector("figcaption") : (im.nextElementSibling && im.nextElementSibling.matches(".cap") ? im.nextElementSibling : null);
-    zi.src = im.currentSrc || im.src; zi.alt = im.alt;
-    lab.textContent = cap ? cap.textContent : ""; lab.hidden = !cap;
-    z.classList.remove("big");
-    z.showModal();
-  }));
-  zi.addEventListener("click", e => { e.stopPropagation(); z.classList.toggle("big"); });
-  z.addEventListener("click", () => z.close());
+  const z = document.getElementById("zoom"), strip = z.querySelector(".strip"), lab = z.querySelector(".lab"),
+        num = z.querySelector(".n"), prev = z.querySelector(".prev"), next = z.querySelector(".next");
+  z.querySelector(".how").textContent = matchMedia("(hover: none)").matches ? "Pinch or double tap to zoom" : "Double click or scroll to zoom";
+  let items = [], cur = 0, s = 1, tx = 0, ty = 0;
+  const pic = () => strip.children[cur] && strip.children[cur].firstElementChild;
+  const apply = () => {
+    const im = pic(); if (!im) return;
+    const mx = Math.max(0, (im.offsetWidth * s - strip.clientWidth) / 2), my = Math.max(0, (im.offsetHeight * s - strip.clientHeight) / 2);
+    tx = Math.max(-mx, Math.min(mx, tx)); ty = Math.max(-my, Math.min(my, ty));
+    im.style.transform = s === 1 ? "" : "translate(" + tx + "px," + ty + "px) scale(" + s + ")";
+    z.classList.toggle("big", s > 1);
+  };
+  const reset = () => { s = 1; tx = ty = 0; [...strip.children].forEach(d => d.firstElementChild.style.transform = ""); z.classList.remove("big"); };
+  // Zoom to ns keeping the spot under (cx, cy) where it is.
+  const zoomAt = (ns, cx, cy) => {
+    ns = Math.max(1, Math.min(4, ns));
+    const r = strip.getBoundingClientRect(), px = cx - r.left - r.width / 2, py = cy - r.top - r.height / 2;
+    tx = px - (px - tx) * ns / s; ty = py - (py - ty) * ns / s; s = ns;
+    if (s === 1) tx = ty = 0;
+    apply();
+  };
+  const show = () => {
+    lab.textContent = items[cur].label || ""; lab.hidden = !items[cur].label;
+    num.textContent = (cur + 1) + " / " + items.length; num.hidden = items.length < 2;
+    prev.hidden = cur === 0; next.hidden = cur === items.length - 1;
+  };
+  const go = k => { if (k < 0 || k >= items.length) return; reset(); strip.scrollTo({ left: k * strip.clientWidth, behavior: "smooth" }); };
+  strip.addEventListener("scroll", () => {
+    const k = Math.round(strip.scrollLeft / strip.clientWidth);
+    if (k !== cur && k >= 0 && k < items.length) { reset(); cur = k; show(); }
+  }, { passive: true });
+  const open = (list, k) => {
+    items = list; cur = k; strip.innerHTML = "";
+    list.forEach(it => { const d = document.createElement("div"), im = new Image(); im.src = it.src; im.alt = it.alt || ""; im.draggable = false; d.appendChild(im); strip.appendChild(d); });
+    z.showModal(); strip.scrollLeft = k * strip.clientWidth; reset(); show();
+  };
+
+  // Touch: pinch with two fingers, drag a zoomed picture with one. An unzoomed one-finger swipe is the browser's.
+  let t0 = null, over = 0;
+  const gap = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+  strip.addEventListener("touchstart", e => {
+    z.classList.add("live");
+    t0 = e.touches.length === 2 ? { d: gap(e.touches), s } : { x: e.touches[0].clientX, y: e.touches[0].clientY, tx, ty };
+  }, { passive: true });
+  strip.addEventListener("touchmove", e => {
+    if (!t0) return;
+    if (e.touches.length === 2 && t0.d) {
+      e.preventDefault();
+      zoomAt(t0.s * gap(e.touches) / t0.d, (e.touches[0].clientX + e.touches[1].clientX) / 2, (e.touches[0].clientY + e.touches[1].clientY) / 2);
+    } else if (e.touches.length === 1 && s > 1 && t0.x != null) {
+      e.preventDefault();
+      const want = t0.tx + e.touches[0].clientX - t0.x;
+      tx = want; ty = t0.ty + e.touches[0].clientY - t0.y; apply();
+      over = want - tx;   // how far the finger pulled past the picture's edge
+    }
+  }, { passive: false });
+  strip.addEventListener("touchend", e => {
+    t0 = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, tx, ty } : null;
+    if (!e.touches.length) {
+      z.classList.remove("live");
+      if (s < 1.08) zoomAt(1, 0, 0);
+      // STILL SWIPEABLE WHEN ZOOMED (owner, 2026-11-18): a pull past the edge of a zoomed picture turns the page.
+      if (Math.abs(over) > 60) go(cur + (over < 0 ? 1 : -1));
+      over = 0;
+    }
+  });
+  // Mouse: drag a zoomed picture, wheel to zoom.
+  let m0 = null, dragged = false;
+  strip.addEventListener("mousedown", e => { if (s > 1) { m0 = { x: e.clientX, y: e.clientY, tx, ty }; dragged = false; z.classList.add("live"); e.preventDefault(); } });
+  addEventListener("mousemove", e => { if (m0) { tx = m0.tx + e.clientX - m0.x; ty = m0.ty + e.clientY - m0.y; if (Math.abs(e.clientX - m0.x) + Math.abs(e.clientY - m0.y) > 4) dragged = true; apply(); } });
+  addEventListener("mouseup", () => { m0 = null; z.classList.remove("live"); });
+  strip.addEventListener("wheel", e => { e.preventDefault(); zoomAt(s * (e.deltaY < 0 ? 1.25 : 0.8), e.clientX, e.clientY); }, { passive: false });
+  // Two taps or clicks close together zoom in at that spot, or back out. One tap beside the picture closes.
+  let last = 0;
+  strip.addEventListener("click", e => {
+    if (dragged) { dragged = false; return; }
+    const now = Date.now();
+    if (now - last < 320) { last = 0; zoomAt(s > 1 ? 1 : 2.5, e.clientX, e.clientY); return; }
+    last = now;
+    if (e.target.tagName !== "IMG" && s === 1) z.close();
+  });
+  prev.addEventListener("click", () => go(cur - 1));
+  next.addEventListener("click", () => go(cur + 1));
+  z.querySelector(".x").addEventListener("click", () => z.close());
+  z.addEventListener("keydown", e => { if (e.key === "ArrowLeft") go(cur - 1); if (e.key === "ArrowRight") go(cur + 1); });
+
+  // The groups. Top strip: its five pictures. The story: its pictures. The product picture: the large studio
+  // picture of every face in the pack picked (One Mask: all five to look through, starting at the face picked).
+  const group = (sel, capOf) => { const all = [...document.querySelectorAll(sel)];
+    all.forEach((im, k) => im.addEventListener("click", () => open(all.map(i => ({ src: i.currentSrc || i.src, alt: i.alt, label: capOf(i) })), k))); };
+  group(".gal img", i => i.closest("figure").querySelector("figcaption").textContent);
+  group("img.frame", i => i.nextElementSibling && i.nextElementSibling.matches(".cap") ? i.nextElementSibling.textContent : "");
+  const IN = { 3: ["grin", "moustache", "cigarette"], 5: ["grin", "moustache", "cigarette", "laughing", "stern"] };
+  document.querySelector(".top .shot").addEventListener("click", () => {
+    const faces = [...face.options], ids = IN[pick] || faces.map(o => o.value);
+    open(ids.map(v => ({ src: "img/big-" + v + ".jpg", alt: faces.find(o => o.value === v).text + " face mask, studio picture",
+                         label: faces.find(o => o.value === v).text + " (studio picture)" })), pick === "1" ? ids.indexOf(face.value) : 0);
+  });
 }
 
 // Plain daily totals, as on the gift page (functions/count.js): visits, taps on the bar's "other packs" link

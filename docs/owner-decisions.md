@@ -4451,3 +4451,20 @@ What changed, and nothing else:
   each kind of picture opens and closes, the label follows, the name on the thank-you page opens the mask page,
   no script error. No words, prices or checkout code changed.
 - **To undo:** roll back to deployment ae37ffee in Cloudflare Pages, then `git revert` this commit.
+
+## 2026-11-18, evening: the mask page's zoom rebuilt as a picture viewer (owner: "it feels lazy", "the scrollable images should stay scrollable in the zoomed state as well")
+
+The first zoom (deployment b596d1bf) opened one picture and doubled it. The owner's two remarks are quoted above.
+- **Now:** a full screen viewer. Swipe (or the arrows, or the arrow keys) between the pictures of the group
+  that was tapped, with a count ("2 / 5"). Pinch, double tap, double click or the mouse wheel zooms up to 4
+  times at the spot touched; a zoomed picture is dragged with a finger or the mouse; a pull past its edge turns
+  to the next picture. The X, Esc or a tap beside the picture closes. Each picture keeps its label.
+- **The product picture** (under the pack tiles, now with a small "Zoom" mark) opens the large studio picture
+  of every face in the pack picked: One Mask shows all five starting at the face picked, the 3 pack its
+  three, the 5 pack its five, each named. The five files are `img/big-<face>.jpg`, 1000 px, the supplier's own
+  option pictures for the five skus in `product data/own_page_masks.json` (AliExpress 3256813129266143, read
+  2026-11-18), looked at: no logo, no watermark, the same studio pictures the page already shows small.
+- **Deployed:** deployment b23d3f0f, `pay.test.mjs` passed before it. Checked live with real touch gestures at
+  phone width (open, swipe, pinch, drag, edge pull, double tap, close) and with the mouse at desktop width
+  (arrows, keys, wheel, double click, Esc): all as described, no script error.
+- **To undo:** roll back to deployment b596d1bf (the plain zoom) or ae37ffee (none), then `git revert`.
