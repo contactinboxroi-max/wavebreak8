@@ -488,3 +488,11 @@ the "Animate image" button, which sends "animate this image into a GIF" at once:
 
 **Still wanted:** a moving shot of a mask leaving the box that stays the face that ships. Two ways not yet tried: ask
 only for a slow push on the open box with nothing lifted, or lift the mask a hand's width and keep it in the middle.
+
+**Third cut, the same evening** (the owner, asked whether to queue it: "Fix it first"). The held frame is replaced by a
+push on the checked picture at its full size: `clips/box-masks-push-01.mp4`, 2.2 s, made by
+`python brand/reels/push_still.py footage/gemini/stills/box-masks-01.jpg <out.mp4>` (ease out, a little hand shake),
+from the whole picture to the three masks filling the width. It is labelled "AI-made picture". No video tool had
+allowance: Gemini at 76 in 100 until 23:53, and Google Vids offered 3 s ("Exceeds your remaining quota" above that)
+and then refused even those ("You've hit your limits for generating videos in Vids"). `crew-drop` is 10.4 s, passes
+the check, read on its sheet. Sent to the owner. Not in the posting queue.

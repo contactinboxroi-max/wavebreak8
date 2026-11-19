@@ -302,7 +302,11 @@ SCENES = {
         # looked at full size against the listing: three faces as they ship, flat and empty, on a clear bag. In
         # the clip made from it only 0 to 0.4 s is used (a glove comes in). From 0.5 s the sleeves turn blue, and
         # from 1.5 s the grin mask is lifted out and redrawn as another face (grey hair, a collar): in no scene.
-        "box-masks": dict(src=GEM / "box-masks-01.mp4", a=0, b=0.4, smooth=True, sharpen=0.5, made=AI_GEM,
+        # No video tool had allowance left that evening (Gemini at 76 in 100, Vids "You've hit your limits"), so
+        # the shot is the checked picture itself at its full 1536 by 2752, pushed in the way a hand moves a phone
+        # closer: 2.2 s from the whole picture to the three masks filling the width (`box-masks-push-01.mp4`, made
+        # by a short script: ease out, a little hand shake, 30 a second). Labelled as a picture.
+        "box-masks": dict(src=GEM / "box-masks-push-01.mp4", a=0, b=2.2, label="AI-made picture", made=AI_GEM,
                           shows="the open box on the snow from above: the three masks lie inside on a clear bag, the "
                                 "moustache, the toothless grin and the third face"),
         # A man at home in a hoodie and pyjama trousers, the grin mask and goggles on, a Christmas tree behind, an
@@ -651,7 +655,7 @@ FILMS = {
         dict(name="crew-drop", batch=10, idea="crew-order with a spectacle opening: the order falls off a chairlift (pair with crew-order)",
              line="POV: you ordered ski masks\nfor the whole crew", words=True, loop=True, pops=True, hit=(3, 4),
              end=LOCAL_END, end_beats=4, caption="Nobody asked. Everybody wore one.",
-             parts=[P("box-fall", 8, 0.0), P("box-open", 3, 0.0), P("box-masks", 5, 0.0, hold=True),
+             parts=[P("box-fall", 8, 0.0), P("box-open", 3, 0.0), P("box-masks", 5, 0.0),
                     P("duo", 8, 1.6, "Worth it.", 4, punch=4)]),
         dict(name="act-normal", batch=6, idea="the summit selfie: two friends dead serious, a third who cannot hold it in",
              line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
