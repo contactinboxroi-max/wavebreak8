@@ -285,6 +285,26 @@ SCENES = {
                        row=110, made=AI_GEM,
                        shows="two bare hands hold the empty toothless grin mask up over a wooden lodge table and stretch its eye "
                              "opening wide; the other two masks lie below it beside a torn clear bag"),
+        # The spectacle opening (2026-11-19, the owner: "Should we try using viral hooks like the one in this video?",
+        # a streetwear Reel that opens on a truck spilling boxes and hands one to an unboxing). One Gemini clip from
+        # a picture of a chairlift carrying stacks of plain boxes, seen from a skier's own skis. 0 to 3.2 s the
+        # nearest stack tips, the boxes fall and one slides to a stop between the ski tips. 3.2 to 8.2 s the box
+        # sits and two black gloves settle on it: in no scene (nothing moves). 8.2 to 9.4 s the gloves pull the
+        # flaps open. After 9.4 s the inside shows as empty cardboard: in no scene. No mask and no face in it.
+        "box-fall": dict(src=GEM / "box-lift-01.mp4", a=0, b=3.2, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                         shows="from a skier's own skis: a chairlift carrying stacks of plain cardboard boxes; the nearest "
+                               "stack tips, the boxes fall on the slope and one slides to a stop between the ski tips"),
+        "box-open": dict(src=GEM / "box-lift-01.mp4", a=8.2, b=9.4, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                         shows="two black ski gloves pull the flaps of the plain box open on the snow"),
+        # The same box a moment later, flaps open, the three masks inside (the owner on the first cut, which went
+        # from the flaps to the lodge table: "the mask should be inside the box what the hell and I don't like that
+        # cut"). The picture is the clip's own frame at 9.4 s, edited in Gemini with the listing photo attached;
+        # looked at full size against the listing: three faces as they ship, flat and empty, on a clear bag. In
+        # the clip made from it only 0 to 0.4 s is used (a glove comes in). From 0.5 s the sleeves turn blue, and
+        # from 1.5 s the grin mask is lifted out and redrawn as another face (grey hair, a collar): in no scene.
+        "box-masks": dict(src=GEM / "box-masks-01.mp4", a=0, b=0.4, smooth=True, sharpen=0.5, made=AI_GEM,
+                          shows="the open box on the snow from above: the three masks lie inside on a clear bag, the "
+                                "moustache, the toothless grin and the third face"),
         # A man at home in a hoodie and pyjama trousers, the grin mask and goggles on, a Christmas tree behind, an
         # open box at his feet: 0 to 6 s two thumbs up and a small proud dance, from 6.5 s his arms spread wide.
         # His head sits where the held line goes, so a film sets this scene in the band layout (rows 300 down).
@@ -626,6 +646,13 @@ FILMS = {
              line="POV: you ordered ski masks\nfor the whole crew", words=True, loop=True, pops=True, hit=(1, 4),
              end=LOCAL_END, end_beats=4, caption="Nobody asked. Everybody wore one.",
              parts=[P("unpack", 6, 0.3), P("duo", 8, 1.6, "Worth it.", 4, punch=4)]),
+        # Batch 10 (2026-11-19): `crew-order` again with ONE thing changed, a spectacle in front of it: the order
+        # falls off a chairlift and slides to the skier's feet, gloves open the box, then the same two shots.
+        dict(name="crew-drop", batch=10, idea="crew-order with a spectacle opening: the order falls off a chairlift (pair with crew-order)",
+             line="POV: you ordered ski masks\nfor the whole crew", words=True, loop=True, pops=True, hit=(3, 4),
+             end=LOCAL_END, end_beats=4, caption="Nobody asked. Everybody wore one.",
+             parts=[P("box-fall", 8, 0.0), P("box-open", 3, 0.0), P("box-masks", 5, 0.0, hold=True),
+                    P("duo", 8, 1.6, "Worth it.", 4, punch=4)]),
         dict(name="act-normal", batch=6, idea="the summit selfie: two friends dead serious, a third who cannot hold it in",
              line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
              end=MASK_END, end_beats=4, caption="They lasted until the first photo.",

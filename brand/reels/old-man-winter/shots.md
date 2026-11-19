@@ -461,3 +461,30 @@ What worked tonight, twice out of twice: start from a picture that holds no bare
 stranger in. What failed twice: asking the image tool to draw the mask on a head from the flat product photo (it drew a real face).
 Gemini's five hour window stood at 80 in 100 after this clip (two clips and five pictures tonight), so the other two wait:
 calendar `double-take-film-clips-2-3`.
+
+## The spectacle opening: a viral hook remade for skiers (2026-11-19)
+
+The owner sent a streetwear Reel (instagram.com/reel/De0X31PSRWb, veyraarchives, 11,192 likes on an account of 5,114
+followers; watched as 40 frames, sound not heard): a truck spills boxes on a highway, one lands at the camera's feet, a
+hand opens it, the product is inside, then the product worn. The owner: "I want to take already viral hooks like the
+truck and remake them" for the store's own audience, "must stay free of course", and "I don't have to send you viral
+reels, you can just watch them yourself". Paid hook packs were read and set aside: three Gumroad packs state no usage
+rights, and the one example shown is a stranger's phone video. Creatify puts a product into set openings, free only with
+a watermark.
+
+| File | Tool | From | Asked for | What came back | State |
+|---|---|---|---|---|---|
+| `stills/box-lift-01.jpg` | Gemini picture | words only | a skier's own view up a slope, every chair of the lift carrying a stack of plain boxes | as asked, nobody in it | **used**: first frame of `box-lift-01` |
+| `clips/box-lift-01.mp4` | Gemini video | `box-lift-01.jpg` | the stack tips, boxes fall, one slides to the ski tips, gloves open it | 0 to 3.2 s the fall and the slide; 3.2 to 8.2 s the box sits (the owner: "It takes too long for the box to be opened"); 8.2 to 9.4 s the flaps open; after that an empty inside | **used** 0 to 3.2 s as `box-fall`, 8.2 to 9.4 s as `box-open` |
+| `stills/box-masks-01.jpg` | Gemini picture | the clip's frame at 9.4 s and `kit images/balaclava_3pack_hero.png` | the same box, flaps open, the three masks inside | looked at full size against the listing: three faces as they ship, flat, empty, pale edge on the eye opening, a clear bag | **used**: first frame of `box-masks-01` |
+| `clips/box-masks-01.mp4` | Gemini video | `box-masks-01.jpg` | the gloves lift the grin mask out and hold it up | 0 to 0.4 s right. From 0.5 s the sleeves turn blue. From 1.5 s the lifted mask is redrawn as another face (grey hair at the sides, a collar, other teeth) | **used** 0 to 0.4 s as `box-masks`, held. **Not used after**: not the face that ships |
+
+**The film `crew-drop`** (batch 10): `box-fall`, `box-open`, `box-masks` (held, drifting closer), `duo`, the real masks.
+10.4 s, passes the tool's check, read by Claude on its sheet four frames a second. Its pair is `crew-order` (batch 6: the
+lodge table, then `duo`), which has no spectacle. The first cut went from the flaps to the lodge table; the owner: "the
+mask should be inside the box what the hell and I don't like that cut". Sound not heard. Neither is in the posting queue.
+Gemini's five hour window stood at 76 in 100 after this (three pictures, two clips, one stopped GIF made by mistake by
+the "Animate image" button, which sends "animate this image into a GIF" at once: do not press it).
+
+**Still wanted:** a moving shot of a mask leaving the box that stays the face that ships. Two ways not yet tried: ask
+only for a slow push on the open box with nothing lifted, or lift the mask a hand's width and keep it in the middle.
