@@ -2716,6 +2716,12 @@
    "what": "TikTok for Old Man Winter Co. is OPEN and connected in Metricool (2026-11-18, @oldmanwinterco, the owner's old account renamed). Owner 'Yes, plan': 2 films a day at 12:00 and 20:00 US Eastern, Instagram's order and captions, AI label and own-brand label on, stop and tell the owner if under half the viewers are in the US after 10 films. The first film (forty-years) is scheduled in Metricool as post 433316273 for 2026-11-19 01:00 UTC. TO DO: read that it went live on tiktok.com/@oldmanwinterco with both labels. If yes, schedule the next films in brand_post.py's QUEUE order (films answer at https://films.wavebreak8.pages.dev/<name>.mp4, captions in brand/reels/old-man-winter/films/captions.json, the TikTok title is the caption's first line) and add each to product data/tiktok_posts.json. If no, tell the owner what Metricool said. YouTube Shorts still waits on the owner opening a channel",
    "why": "Since 2026-11-14 the brand Instagram brought 25 profile visits and 1 tap on the page link from 4 Reels of 145 to 197 views: one account is too few chances for a film to catch.",
    "then": "After 10 films: read the viewers' countries in TikTok's or Metricool's numbers (charter tiktok_us_viewers_read_after) and give the owner the read. Weekly: views and profile visits."
+  },
+  {
+   "id": "viral-hook-remakes",
+   "due": "2026-11-20",
+   "goal": "feedback-runway",
+   "what": "Viral hooks remade for skiers (owner 2026-11-19: take already viral hooks like the truck and remake them, free; Claude finds and watches them itself). Done: crew-drop (boxes fall off a chairlift, the masks are in the box), sent to the owner, not in the posting queue; record in brand/reels/old-man-winter/shots.md. TO DO: get the owner's word on crew-drop; find and watch the next viral visual hooks (Instagram in the browser; virlo.ai/data/viral-hooks/ecom); make a moving shot of a mask leaving the box that stays the face that ships (Gemini's window was at 76 in 100, reset 23:53 Israel time on 2026-11-19); two clips a window at most."
   }
  ]
 }
