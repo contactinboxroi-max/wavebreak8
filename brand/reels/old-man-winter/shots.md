@@ -519,3 +519,12 @@ button (it sends "animate this image into a GIF" at once).
 masks: 12.4 s, 8.09 MB, passes the check, read on its sheet four frames a second. One thing seen: from about 6 to
 8.5 s the held line sits over the top of the lifted mask (its forehead; the eye opening and the grin are clear). The
 push on a still (`push_still.py`) is deleted. Sent to the owner. Not in the posting queue. Flow credits left: about 220.
+
+**Fifth cut: one unbroken shot** (the owner on the fourth: "I hate it. I want it continuous"; on the raw preview of this
+one: "good"). A third Flow clip, `clips/box-bridge-01.mp4` (12 credits, 4 s), runs from the fall clip's own frame 84
+(`stills/box-landed-frame-84.jpg`, the box landed and closed) to `box-masks-01.jpg`: the gloves take the box at 0.5 s and
+the flaps open on the three masks by 2.5 s. So the chain is fall, bridge, grab, stretch, each clip starting on the frame
+the one before ends on; the frames either side of each join were compared (mean difference 2.5 to 7 in 255). Each clip
+is left in its resting tail, where nothing moves. `box-open` is gone. `crew-drop` is 14.3 s, 8.31 MB, passes the
+check, read on its sheet: box lands 3.0 s, gloves 3.5 s, masks seen 6 s, lifted 8 s, stretched 10 s, the crew 11 s.
+The one cut left is to the crew on the summit. Sent to the owner. Not in the posting queue. Flow credits used: 54 of 250.

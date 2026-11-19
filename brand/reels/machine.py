@@ -289,13 +289,19 @@ SCENES = {
         # a streetwear Reel that opens on a truck spilling boxes and hands one to an unboxing). One Gemini clip from
         # a picture of a chairlift carrying stacks of plain boxes, seen from a skier's own skis. 0 to 3.2 s the
         # nearest stack tips, the boxes fall and one slides to a stop between the ski tips. 3.2 to 8.2 s the box
-        # sits and two black gloves settle on it: in no scene (nothing moves). 8.2 to 9.4 s the gloves pull the
-        # flaps open. After 9.4 s the inside shows as empty cardboard: in no scene. No mask and no face in it.
-        "box-fall": dict(src=GEM / "box-lift-01.mp4", a=0, b=3.2, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+        # sits and two black gloves settle on it, then open it on empty cardboard: in no scene. No mask and no
+        # face in it. The scene ends on the clip's frame 84 (3.5 s), which is the first frame of `box-bridge`.
+        "box-fall": dict(src=GEM / "box-lift-01.mp4", a=0, b=3.5, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
                          shows="from a skier's own skis: a chairlift carrying stacks of plain cardboard boxes; the nearest "
                                "stack tips, the boxes fall on the slope and one slides to a stop between the ski tips"),
-        "box-open": dict(src=GEM / "box-lift-01.mp4", a=8.2, b=9.4, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
-                         shows="two black ski gloves pull the flaps of the plain box open on the snow"),
+        # The owner on the cut that went fall, flaps, grab, stretch as four shots: "I hate it. I want it
+        # continuous". So the four clips are one chain, each beginning on the exact frame the one before ends on
+        # (measured: the frames either side of each join differ by 2.5 to 7 in 255 on average, the grain of two
+        # encodes). The bridge, Flow, 4 s: first frame the fall clip's frame 84, last frame `box-masks-01.jpg`.
+        # 0.5 to 1.5 s two black gloves take the box, 1.75 to 2.5 s the flaps open on the three masks, from 3 s
+        # it rests on the picture. A film cuts each clip in its resting tail, where nothing moves.
+        "box-bridge": dict(src=GEM / "box-bridge-01.mp4", a=0, b=4.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                           shows="two black ski gloves open the box on the snow: the three masks lie inside"),
         # The same box a moment later, flaps open, the three masks inside (the owner on the first cut, which went
         # from the flaps to the lodge table: "the mask should be inside the box what the hell and I don't like that
         # cut"). Two pictures were drawn in Gemini first, each with the listing photo attached and each looked at
@@ -661,10 +667,11 @@ FILMS = {
         # Batch 10 (2026-11-19): `crew-order` again with ONE thing changed, a spectacle in front of it: the order
         # falls off a chairlift and slides to the skier's feet, gloves open the box, then the same two shots.
         dict(name="crew-drop", batch=10, idea="crew-order with a spectacle opening: the order falls off a chairlift (pair with crew-order)",
-             line="POV: you ordered ski masks\nfor the whole crew", words=True, loop=True, pops=True, hit=(2, 4),
+             line="POV: you ordered ski masks\nfor the whole crew", words=True, loop=True, pops=True, hit=(1, 6),
              end=LOCAL_END, end_beats=4, caption="Nobody asked. Everybody wore one.",
-             parts=[P("box-fall", 7, 0.3), P("box-open", 3, 0.0), P("box-grab", 7, 0.6), P("box-stretch", 5, 0.15),
-                    P("duo", 7, 1.6, "Worth it.", 3, punch=3)]),
+             # one unbroken shot until the crew: each part starts where the last one ended, to the frame
+             parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
+                    P("box-stretch", 5, 0.1), P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
         dict(name="act-normal", batch=6, idea="the summit selfie: two friends dead serious, a third who cannot hold it in",
              line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
              end=MASK_END, end_beats=4, caption="They lasted until the first photo.",
