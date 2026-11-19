@@ -16,7 +16,7 @@ this is the check that protects the feedback badge.
     python order_guard.py upload <eBay order>            # DRY RUN: the tracking it would add
     python order_guard.py upload <eBay order> --commit   # adds it on eBay when the charter allows (FULFILMENT).
         add  --tracking NUMBER --carrier NAME  when the AliExpress read fails or is wrong
-    python order_guard.py note <eBay order> --thing balaclava          # drafts the tracking-day note, as a MESSAGE card
+    python order_guard.py note <eBay order> --thing balaclava          # drafts the tracking-day note, as a TRACKING_NOTE card
     python order_guard.py note <eBay order> --thing balaclava --send   # sends it once the owner's yes is on that card
     python order_guard.py confirm <eBay order> --thing necklace [--send]   # the same, for the order-confirmed note before tracking
     python order_guard.py --selftest
@@ -345,8 +345,9 @@ def note(order_id, thing, send, confirm=False):
     else:
         body = note_text(o, thing)
     fields = {"to": o["buyer"], "item": o["items"][0], "body": hashlib.sha256(body.encode()).hexdigest()[:12]}
-    # The confirmed note has its own dial (ORDER_CONFIRM, auto since 2026-11-17); a reply stays MESSAGE, ask.
-    kind = "ORDER_CONFIRM" if confirm else "MESSAGE"
+    # Each fixed note has its own dial (ORDER_CONFIRM, auto since 2026-11-17; TRACKING_NOTE, auto since
+    # 2026-11-19, the owner on the tracking-day note: "yes. dont ask that again"); a reply stays MESSAGE, ask.
+    kind = "ORDER_CONFIRM" if confirm else "TRACKING_NOTE"
     print(f"To {o['buyer']}, eBay {order_id}, item {o['items'][0]}, subject \"{NOTE_SUBJECT}\":\n  {body}")
     import tickets
     if not send:
@@ -378,7 +379,8 @@ def noted():
     read, so the flag says too much rather than too little."""
     try:
         import tickets
-        return {c["key"] for c in tickets.cards() if c["kind"] == "MESSAGE" and not _is_confirm(c)}
+        return {c["key"] for c in tickets.cards()      # MESSAGE: the notes sent before the dial existed
+                if c["kind"] in ("MESSAGE", "TRACKING_NOTE") and not _is_confirm(c)}
     except Exception:
         return set()
 
@@ -438,8 +440,9 @@ def check(auto=False):
             state, needs, text = verdict
             if (state == "IN TRANSIT" and o["shipped"] and now - o["shipped"] <= timedelta(days=NOTE_DAYS)
                     and o["id"] not in carded):
+                o["note_only"] = not needs       # the note is all this order waits for
                 needs = True
-                text += (f"\n      No tracking-day note card yet (owner 2026-10-27): "
+                text += (f"\n      No tracking-day note yet (owner 2026-10-27; `--auto` sends it): "
                          f"python order_guard.py note {o['id']} --thing <word for the item>")
             rows.append((o, parcels, state, needs, text))
     record_arrivals(rows, now)
@@ -459,6 +462,16 @@ def check(auto=False):
             said = auto_confirm(o, parcels)
             if said:
                 print(f"      {said}")
+        if auto and "note_only" in o:
+            try:
+                done = note(o["id"], "order", True) == 0
+            except SystemExit as e:
+                done = False
+                print(f"      tracking-day note NOT sent: {e}")
+            if done:
+                print("      tracking-day note: sent")
+                if o["note_only"]:
+                    sent.add(o["id"])
         if auto and state in ("TRACKING READY", "TRACKING NOT ON EBAY"):
             ok, note = auto_upload(o, parcels)
             print(f"      {note}")

@@ -4603,3 +4603,16 @@ the thank-you page sends Purchase. Meta's own count of the tracker shows Initiat
   `product data/tiktok_posts.json`).
 - **To undo:** delete the post in Metricool's planner before it goes out; a film already out is removed in the
   TikTok app.
+
+## 2026-11-19, about 19:36 UTC: the tracking-day note goes out without a yes (owner: "yes. dont ask that again")
+
+- **What happened:** the owner said the 3 pack order had shipped. Tracking 1MCAINIXX0002176810 was put on eBay order
+  22-15418-41803 under FULFILMENT (auto) and read back. The tracking-day note was shown and the owner answered
+  "yes. dont ask that again". The note was sent (card 30ded2e6, eBay Ack Success).
+- **The change:** new charter dial TRACKING_NOTE, auto, at most 8 a day. The daily order check
+  (`order_guard.py --auto`) now sends the fixed words of 2026-10-27 once tracking is on eBay, once an order, within
+  3 days of the ship date. Any other message to a buyer is still MESSAGE, ask.
+- **Claude's reading, not the owner's words:** that "that" means the tracking-day note and no other buyer message; the
+  cap of 8 a day; "order" as the item word in the automatic note ("your order is on its way").
+- **Not changed:** the words of the note, the MESSAGE dial, the ORDER_CONFIRM dial.
+- **To undo:** set TRACKING_NOTE to ask in `product data/autonomy/charter.json`.
