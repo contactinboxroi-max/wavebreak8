@@ -565,3 +565,9 @@ commercial", "product reveal transition") gave agency demos at 61K likes and und
 Claude's pick for the next film: the car reveal's shape. Frame one an extreme close-up of the grin's printed teeth and
 beard (odd from the first frame), the camera pulls back and it is a ski mask on a rider on a ridge. A clean shot that
 does not pretend to be a phone video; the product is in every frame.
+
+**`pull-back` made (2026-11-19, late; the owner: "Yes, build it").** Pictures `stills/ridge-grin-01.jpg` and
+`stills/ridge-mouth-01.jpg` (Flow, each checked beside the listing photo), clip `clips/ridge-pullback-01.mp4` (Flow, 15
+credits, first and last frame). Film 5.9 s: 0 to 1.5 s the printed mouth, 2 s the goggles, 4 s the rider on the ridge,
+4.75 s the three real masks, "It's a ski mask." No line over the reveal. 5.09 MB, passes the check, read on its sheet.
+Sound not heard. Sent to the owner; not in the posting queue. Flow credits used tonight: about 111 of 250.

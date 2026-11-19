@@ -323,6 +323,15 @@ SCENES = {
                             made=AI_GEM,
                             shows="two black gloves hold the toothless grin mask up over the box, shake it and stretch "
                                   "its eye opening wide; the other two masks lie in the box"),
+        # The pull-back reveal (2026-11-19; the shape of a 402,000 like Reel on the owner's Explore page,
+        # dtc_driven `Dd7ff4GTfoy`: a car shown in close detail, the camera pulls back, the whole car). Two pictures
+        # drawn in Flow, each set beside the listing photo: the rider on a ridge (`ridge-grin-01.jpg`) and an
+        # extreme close-up of the printed mouth (`ridge-mouth-01.jpg`, the same gaps, the fabric weave showing).
+        # One Flow clip between them, 5 s: one steady move back, no cuts; the teeth keep their pattern all the way
+        # out (looked at 8 a second); no frame jump. A clean shot that does not pretend to be a phone video.
+        "ridge-pull": dict(src=GEM / "ridge-pullback-01.mp4", a=0, b=5.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                           shows="an extreme close-up of the toothless grin print; the camera pulls back and it is a ski "
+                                 "mask on a skier in a yellow jacket standing on a snowy ridge"),
         # A man at home in a hoodie and pyjama trousers, the grin mask and goggles on, a Christmas tree behind, an
         # open box at his feet: 0 to 6 s two thumbs up and a small proud dance, from 6.5 s his arms spread wide.
         # His head sits where the held line goes, so a film sets this scene in the band layout (rows 300 down).
@@ -672,6 +681,10 @@ FILMS = {
              # one unbroken shot until the crew: each part starts where the last one ended, to the frame
              parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
                     P("box-stretch", 5, 0.1), P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
+        # Batch 12 (2026-11-19): the pull-back reveal, one shot, no line over it; the end card says what it is.
+        dict(name="pull-back", batch=12, idea="a 402K reveal shape: the printed mouth fills the screen, the camera pulls back to the rider on a ridge",
+             line="", loop=True, pops=True, hit=(0, 11), end=MASK_END, end_beats=4,
+             caption="Look closer. Three faces in the pack.", parts=[P("ridge-pull", 12, 0.1)]),
         dict(name="act-normal", batch=6, idea="the summit selfie: two friends dead serious, a third who cannot hold it in",
              line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
              end=MASK_END, end_beats=4, caption="They lasted until the first photo.",
