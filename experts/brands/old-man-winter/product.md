@@ -24,5 +24,11 @@ Method: `../../02_product/METHOD.md`.
 - Never warm, thermal, windproof or waterproof; never goggles included (record's `honesty`).
 - A made image of a face is checked against the listing photo before use.
 
+## What real buyers say it is like (supplier reviews, 2026-11-19; see `audience.md`)
+- Reads best with goggles or glasses on: "It looks better when worn with glasses."
+- Fit varies with head size; on some heads the printed mouth sits low. A film shows it on a head where it sits right
+  and never claims "fits everyone".
+- Some reviewers call it warm or fleece-lined; the record says polyester and bans "warm": never say it.
+
 ## The offer
 - One for you, two for your crew (the 3 pack).
