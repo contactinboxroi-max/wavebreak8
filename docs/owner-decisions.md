@@ -4603,3 +4603,29 @@ the thank-you page sends Purchase. Meta's own count of the tracker shows Initiat
   `product data/tiktok_posts.json`).
 - **To undo:** delete the post in Metricool's planner before it goes out; a film already out is removed in the
   TikTok app.
+
+## 2026-11-19, about 14:00 UTC: "Yes 1, 3, 4, 5, 6" (more clicks to the mask page)
+Asked "how do we start getting more clicks?", Claude listed six things. The owner answered "Yes 1, 3, 4, 5, 6".
+Number 2 (a closing caption line saying where to buy, and the same line pinned as a comment on the Reels
+already out) got no yes: captions stay as they are.
+- **1, a link on the TikTok profile: the owner's.** Read 2026-11-19 on tiktok.com/@oldmanwinterco: no link on
+  the profile, so a TikTok viewer has nowhere to click. In the TikTok app: switch to a Business account and add
+  wavebreak8.pages.dev/masks as the website. Not confirmed that TikTok offers the field on this account.
+- **3, more films a day: 4 a day on each account.** The owner gave no number; Claude's item named 4 a day, so
+  4 it is (say a different number and it changes). Charter `brand_reels_per_day` and `tiktok_films_per_day`
+  2 to 4; hours 8:00 AM, noon, 4:00 PM and 8:00 PM US Eastern (`brand_post.py` SLOTS_ET). TikTok runs at 4 a
+  day from 2026-11-20 (four films scheduled in Metricool, `product data/tiktok_posts.json`). **Instagram does
+  not yet:** its Reels go out from the laptop's scheduled task at two hours, and this change sits on branch
+  `claude/serene-hypatia-o04o1q`, which a cloud session cannot put on master. It needs the branch on master
+  and two more hours (8:00 AM and 4:00 PM US Eastern) in the laptop's task. At 4 a day the stop line (30 Reels,
+  none over 10,000 views) is reached about 2026-11-25.
+- **4, the 'double take' film:** yes to making it. Clips 2 and 3 need Gemini in the owner's Chrome; no
+  computer was attached to the session of 2026-11-19, so nothing was made that day (calendar
+  `double-take-film-clips-2-3`).
+- **5, raise the ad if it brings payments:** a yes in principle only. No sum was named, the charter's META_AD
+  still reads never with the one $25 ad as its exception, and raising a budget is the owner's act. After the
+  run ends on 2026-11-22 17:00 UTC: give the owner the payments and the cost, and ask for the sum.
+- **6, YouTube Shorts:** the owner opens the account and connects it in Metricool; then the same films go there
+  (calendar `tiktok-shorts-accounts`).
+- **To undo 3:** set the two charter numbers back to 2 and SLOTS_ET to (12, 20); delete the 8:00 AM and
+  4:00 PM posts in Metricool's planner.

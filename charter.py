@@ -370,7 +370,7 @@ def selftest():
          and limit("social_posts_max_per_day") == 0)
     want("the Wavebreak8 daily post is stopped and the brand account's dial is not (owner 'no', 2026-11-18)",
          goal("meta-clicks").get("stopped") == "2026-11-18" and dial("SOCIAL_POST")[0] == "auto"
-         and limit("brand_reels_per_day") == 2)
+         and limit("brand_reels_per_day") == 4)
 
     # The real charter holds no freeze since 2026-10-20, so these read a test freeze.
     fake = json.loads(json.dumps(real))

@@ -36,7 +36,7 @@ load_dotenv(HERE / ".env")
 GRAPH = "https://graph.facebook.com/v21.0/"
 RECORD = HERE / "product data" / "brand_posts.json"
 ET = zoneinfo.ZoneInfo("America/New_York")
-SLOTS_ET = (12, 20)      # the hours a Reel may go out, US Eastern (owner "yes plan", 2026-11-16)
+SLOTS_ET = (8, 12, 16, 20)   # the hours a Reel may go out, US Eastern (owner "Yes 1, 3, 4, 5, 6", 2026-11-19: 4 a day; 12 and 20 are the "yes plan" of 2026-11-16)
 SLOT_OPEN_HOURS = 3      # a slot stays open this long, so a laptop that wakes late still posts
 BRANDS = {"old-man-winter": {"page": "1506129595908671", "ig": "17841460421299786", "handle": "oldmanwinterco",
                              "key": "funny-face-balaclava-3pack"}}      # key: the product record the posts belong to
@@ -270,7 +270,7 @@ def post(brand):
                    f"remove by hand in the Instagram app (no delete for apps): {entry['url']}",
                    metric="views", window_days=3)
     print(f"POSTED {name}: {entry['url']}" + ("" if entry["ai_label"] else "  WITHOUT the AI label: add it in the app now"))
-    if slot[1] == SLOTS_ET[0]:                                                    # the day's Story: the noon Reel again
+    if slot[1] == 12:                                                    # the day's Story: the noon Reel again
         try:
             entry["story"] = publish(brand, "STORIES", path)
             print(f"STORY out: {entry['story']}")
@@ -376,13 +376,13 @@ def selftest():
         want("summer time moves the slot with the clock: 16:10 UTC in July is 12:10 Eastern",
              slot_of(dt.datetime(2026, 7, 1, 16, 10, tzinfo=utc)) == ("2026-07-01", 12))
         want("with nothing posted, a film and a caption on file, a Reel may go out at noon", gates(brand, noon, online=False) == [])
-        want("outside the two slots nothing goes out", said("no slot is open", dt.datetime(2026, 11, 16, 15, 0, tzinfo=utc)))
+        want("outside the four slots nothing goes out", said("no slot is open", dt.datetime(2026, 11, 16, 11, 30, tzinfo=utc)))
         hist[:] = [row(QUEUE[brand][0], noon - dt.timedelta(minutes=5), ("2026-11-16", 12))]
         want("a slot that has its Reel takes no second one", said("already has its Reel"))
         want("a Reel under 60 minutes after the last one is refused", said("minutes ago"))
         hist[:] = [row(QUEUE[brand][0], noon, ("2026-11-16", 12))]
         want("the evening slot of the same day is free after the noon Reel", gates(brand, night, online=False) == [])
-        hist[:] = [row(QUEUE[brand][0], noon, ("2026-11-16", 12)), row(QUEUE[brand][1], noon + dt.timedelta(hours=2), ("2026-11-16", 12))]
+        hist[:] = [row(QUEUE[brand][i], noon + dt.timedelta(hours=i), ("2026-11-16", 12)) for i in range(charter.limit("brand_reels_per_day"))]
         want("the charter's number of Reels a day is the cap", said("already went out today", night))
         charter.limit = lambda name, today=None: 1 if name == "brand_reels_per_day" else real_limit(name, today)
         hist[:] = [row(QUEUE[brand][0], noon, ("2026-11-16", 12))]
@@ -436,7 +436,7 @@ def selftest():
     caps = {n: caption_for(brand, n) for n in left}
     want("every film still to post has its caption on file", all(caps.values()))
     want("no caption on file holds a dash", not any(chr(8211) in (c or "") or chr(8212) in (c or "") for c in caps.values()))
-    want("the two slots are noon and 8 PM US Eastern, the owner's 'yes plan'", SLOTS_ET == (12, 20))
+    want("the four slots are 8 AM, noon, 4 PM and 8 PM US Eastern (owner, 2026-11-19)", SLOTS_ET == (8, 12, 16, 20))
     print("brand_post selftest: " + ("all pass" if ok else "FAILED"))
     return ok
 
