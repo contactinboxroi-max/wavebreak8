@@ -553,3 +553,6 @@ clips that meet on the middle one (`clips/liftline-fall-02.mp4`, `liftline-walku
 "it came out so sloppy... don't try to force or fake authenticity", then "don't redo it". Seen in the frames: he lets
 go, raises his arms and sits down while the board balances by itself; the "walk up" glides like a drone; the prompts had
 asked for a friend's handheld phone video and a POV line. Recipe and scenes removed; the files stay on disk.
+**"Would you wear this?" dropped before rendering (2026-11-19, late).** A question held over four shots already posted
+(126 to 256 views each), opening on a man seen from behind: no scroll stopper in frame one and no new moment. Claude
+advised against it; the owner: "yes" to dropping it and finding a new hook.

@@ -672,15 +672,6 @@ FILMS = {
              # one unbroken shot until the crew: each part starts where the last one ended, to the frame
              parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
                     P("box-stretch", 5, 0.1), P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
-        # "Be honest. Would you wear this?" (uniqsevenclo, `DFdms5-BoyH`, 236,000 likes and 952 comments: the
-        # question held over a person posing in the clothes, then the other designs, cut to cut). Here the question
-        # is held over the store's own checked scenes: the grin revealed, the grin on the lift, the moustache
-        # face, then both with a friend laughing. Cuts, as in the Reel it follows. No new footage.
-        dict(name="would-you-wear", batch=11, idea="a question to the viewer, the shape of a 236K clothing Reel: would you wear this",
-             line="Be honest.\nWould you wear this?", words=True, loop=True, pops=True, whoosh=True, hit=(0, 3),
-             end=MASK_END, end_beats=4, caption="Be honest. Three faces in the pack, pick yours.",
-             parts=[P("tap", 6, 0.45, punch=3), P("grin", 6, 0.4), P("local", 6, 1.9, push=0.05),
-                    P("duo", 8, 1.2, "Tell us in the comments.", 4, punch=4)]),
         dict(name="act-normal", batch=6, idea="the summit selfie: two friends dead serious, a third who cannot hold it in",
              line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
              end=MASK_END, end_beats=4, caption="They lasted until the first photo.",
