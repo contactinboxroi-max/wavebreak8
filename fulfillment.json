@@ -2863,6 +2863,32 @@
                   },
                   "store": "Shop1105855048 Store",
                   "sharesStock": false
+                },
+                {
+                  "supplierItem": "1005013314370817",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005013314370817.html",
+                  "option": {
+                    "Color": "Christmas series"
+                  },
+                  "skuId": "12000060833410499",
+                  "cost": 16.59,
+                  "stock": 7,
+                  "photoMatch": "unknown",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 13
+                    }
+                  ],
+                  "read": "2026-11-19",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "Shop1105360271 Store",
+                  "sharesStock": false
                 }
               ]
             }
