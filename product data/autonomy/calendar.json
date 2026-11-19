@@ -1743,10 +1743,10 @@
   },
   {
    "id": "black-card-delivery-date",
-   "due": "2026-11-19",
+   "due": "2026-11-26",
    "goal": "orders-arrive",
    "what": "Plan step 10: re-read the delivery date eBay shows a buyer on the black card listing, weekly, last on 2026-12-04",
-   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). eBay counts business days, so the order-by date in the ad can drift.",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). eBay counts business days, so the order-by date in the ad can drift. 2026-11-19: eBay shows a US buyer Expedited, 2026-12-03 to 2026-12-07 (18 days to the latest date); meta_post.order_by for Christmas reads 2026-12-04, one day earlier than the Dec 5 in use since 2026-11-07. Told the owner in the daily message; no ad or post changed (each change needs its own card).",
    "then": "Read the date a US buyer sees; if it moved, correct any ad or post that names an order-by date (each change on its own card). Move due on 7 days; mark done after the 2026-12-04 read.",
    "repeat_days": 7,
    "done": false
@@ -2014,14 +2014,14 @@
   },
   {
    "id": "watcher-offers-daily",
-   "due": "2026-11-19",
+   "due": "2026-11-20",
    "goal": "feedback-runway",
    "what": "Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
-   "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3. 2026-11-12: eBay listed 4 as eligible (dry run: 10% off each on the vintage oval watch, green manicure set, gold oval dainty watch, grin balaclava). The send was refused by the cloud session's own permission check, not by the charter; nothing sent. 2026-11-13: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal. 2026-11-14: eBay listed 1 as eligible (960125985599, the brown leather cord cross necklace); the cloud operator sent 10% off, SENT HTTP 200, no refusal. 2026-11-16: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal. 2026-11-17: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal. 2026-11-18: eBay listed 1 as eligible (960018509670, the single grin balaclava); the cloud operator sent 10% off, SENT HTTP 200, no refusal.",
+   "why": "Owner, 2026-11-08: GROWTH dial auto, up to 5 a day, at most 10% off (charter offer_max_pct), every option kept at the 6% margin floor. On 2026-11-08 eBay listed none as eligible (find_eligible_items 204), though the vintage oval watch had 5 watchers and the balaclava 3. 2026-11-12: eBay listed 4 as eligible (dry run: 10% off each on the vintage oval watch, green manicure set, gold oval dainty watch, grin balaclava). The send was refused by the cloud session's own permission check, not by the charter; nothing sent. 2026-11-13: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal. 2026-11-14: eBay listed 1 as eligible (960125985599, the brown leather cord cross necklace); the cloud operator sent 10% off, SENT HTTP 200, no refusal. 2026-11-16: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal. 2026-11-17: eBay listed 0 as eligible (find_eligible_items 204) in the cloud operator's run; nothing to send, no refusal. 2026-11-18: eBay listed 1 as eligible (960018509670, the single grin balaclava); the cloud operator sent 10% off, SENT HTTP 200, no refusal. 2026-11-19: eBay listed 1 as eligible (960125990065, the gold oval dainty watch); the cloud operator sent 10% off, SENT HTTP 200, no refusal.",
    "then": "Run it once a day. It sends nothing when eBay lists nothing, and logs each offer in the journal, so the daily message reports it. Each offer's result (a sale of that listing within 7 days) is read by test t4 (brand_ab.json). Mark the day read; never send outside it.",
    "repeat_days": 1,
-   "last_read": "2026-11-18",
-   "outcome": "2026-11-18: eBay listed 1 as eligible (960018509670, the single grin balaclava); the cloud operator sent 10% off, SENT HTTP 200, no refusal."
+   "last_read": "2026-11-19",
+   "outcome": "2026-11-19: eBay listed 1 as eligible (960125990065, the gold oval dainty watch); the cloud operator sent 10% off, SENT HTTP 200, no refusal."
   },
   {
    "id": "dropoff-reel-72h",
@@ -2299,14 +2299,14 @@
   },
   {
    "id": "comments-daily-read",
-   "due": "2026-11-19",
+   "due": "2026-11-20",
    "goal": "meta-clicks",
    "what": "Read the comments on the last 30 days of posts and on the ads: python meta_post.py comments",
-   "why": "Owner 'Ok', 2026-11-12 (docs/mark-gaps-2026-11-12.md, section 6): Claude reads comments once a day and drafts each reply; each reply is one yes (dial COMMENT_REPLY, ask). First read 2026-11-12: 0 comments on 122 posts and ads of the last 30 days; the reader was proven on 4 older comments, all from the owner's family. 2026-11-13: 0 comments on 124 posts and ads of the last 30 days. 2026-11-17: 1 comment on 120 posts and ads of the last 30 days, the same one as on 2026-11-15 (Instagram, post 200, taylortheplantguy, no words returned by Meta); nothing new to answer. 2026-11-18: 1 comment on 119 posts and ads of the last 30 days, the same one as on 2026-11-15 (Instagram, post 200, taylortheplantguy, no words returned by Meta); nothing new to answer.",
+   "why": "Owner 'Ok', 2026-11-12 (docs/mark-gaps-2026-11-12.md, section 6): Claude reads comments once a day and drafts each reply; each reply is one yes (dial COMMENT_REPLY, ask). First read 2026-11-12: 0 comments on 122 posts and ads of the last 30 days; the reader was proven on 4 older comments, all from the owner's family. 2026-11-13: 0 comments on 124 posts and ads of the last 30 days. 2026-11-17: 1 comment on 120 posts and ads of the last 30 days, the same one as on 2026-11-15 (Instagram, post 200, taylortheplantguy, no words returned by Meta); nothing new to answer. 2026-11-18: 1 comment on 119 posts and ads of the last 30 days, the same one as on 2026-11-15 (Instagram, post 200, taylortheplantguy, no words returned by Meta); nothing new to answer. 2026-11-19: 1 comment on 117 posts and ads of the last 30 days, the same one as on 2026-11-15 (Instagram, post 200, taylortheplantguy, no words returned by Meta); nothing new to answer.",
    "then": "Run it (about 2 minutes). For each new comment from a real person outside the store: show the owner the comment and a drafted reply, and wait for the yes. Never reply as a buyer, never invent a customer. Copy the comment's words into docs/marketing/buyer-words.md. Nothing new: say so in one line of the daily message.",
    "repeat_days": 1,
-   "last_read": "2026-11-18",
-   "outcome": "2026-11-18: 1 comment on 119 posts and ads of the last 30 days, the same one as on 2026-11-15 (Instagram, post 200, taylortheplantguy, no words returned by Meta); nothing new to answer."
+   "last_read": "2026-11-19",
+   "outcome": "2026-11-19: 1 comment on 117 posts and ads of the last 30 days, the same one as on 2026-11-15 (Instagram, post 200, taylortheplantguy, no words returned by Meta); nothing new to answer."
   },
   {
    "id": "3pack-eye-cards-attach",
@@ -2343,10 +2343,10 @@
   },
   {
    "id": "mask-page-publish-checks",
-   "due": "2026-11-19",
+   "due": "2026-11-26",
    "goal": "profit",
    "what": "Mask page, LIVE since 2026-11-12 at wavebreak8.pages.dev/masks: weekly re-read of the live facts on it",
-   "why": "Owner 'Yes, publish', 2026-11-12 (docs/owner-decisions.md). The page quotes numbers that can go stale: the supplier's ratings, a rival's price, the Christmas order-by date, the delivery record, our eBay ratings, and it sells five faces whose stock and price sit at the supplier. Its record is product data/own_page_masks.json.",
+   "why": "Owner 'Yes, publish', 2026-11-12 (docs/owner-decisions.md). The page quotes numbers that can go stale: the supplier's ratings, a rival's price, the Christmas order-by date, the delivery record, our eBay ratings, and it sells five faces whose stock and price sit at the supplier. Its record is product data/own_page_masks.json. 2026-11-19 read by the cloud operator: all five face skus in stock at the filed costs (grin 2.99 stock 8351, moustache 2.95 stock 9607, cigarette 3.15 stock 9977, laughing 3.15 stock 925, stern 3.09 stock 9955), freight $4.63 YunExpress 6 to 13 days; rating 4.6 from 279 ratings, 3000+ sold (the page says 256); record_line reads 7, 9 and 12 days (the page's line was 7, 12 and 13); the 3 pack's latest date is 18 days out; order_by Christmas reads 2026-12-04, the page stays at December 2; runway counts 21 ratings with 2 negative; the single mask is $18.00. Not re-read: the rival's price (6), no way to open its funnel from the cloud. The two changed figures were shown to the owner; no deploy without a yes.",
    "then": "Weekly while the page is live: (1) the supplier item 3256813129266143 must still be sold with all five face skus in stock, at about the prices in own_page_masks.json, and its freight must still read about $4.63 (aliexpress_api product and freight); if a face is gone, take it out of the menu and the 5 pack the same day and tell the owner; (2) its rating line: re-read the average and the count, and change '4.6 from 256 buyer ratings' (256 since the 2026-11-14 publish, 237 before) and 'More than 3,000 sold' if they moved; the '183 of 200' figures are a dated reading (2026-10-19 to 2026-11-10) and stay as dated; (3) meta_post.order_by for Christmas on funny-face-balaclava-3pack read 2026-12-04 on 2026-11-14 while the page still says December 2 (left at the earlier, safer date at the name publish, since the owner's yes covered the name only: ask the owner before moving it later), else change ORDER_BY and both date lines; (4) meta_post.record_line() must still read 7, 12 and 13 days, and eBay's latest date for the 3 pack must still be at most 19 days; (5) python scorecard.py runway must still count 21 ratings as seller with 2 negative; (6) the rival's price line ($47.88 delivered on 2026-11-12, zenblux.com's funnel reached through its article's button): re-read it, and change the figure and its date or remove the line; (7) the eBay single mask must still be $18.00 (verify.py), since the page's saving lines rest on it. A change to the page goes live only by a deploy (docs/ebay-api.md, the wrangler line) on the owner's yes. Move due 7 days; mark done when the page is taken down.",
    "repeat_days": 7
   },
@@ -2703,10 +2703,10 @@
   },
   {
    "id": "mask-new-page-ad-read",
-   "due": "2026-11-19",
+   "due": "2026-11-20",
    "goal": "feedback-runway",
    "what": "The $25 Meta test of the new mask page is ON since 2026-11-18 17:06 UTC (owner 'its on'; built on 'Yes, build paused'), in Meta's review when last read: campaign 120252338503830383, ad set 120252338504010383, ad 120252338504590383, the approved film as Old Man Winter Co., 79.07 shekels for the whole run, 2026-11-19 17:00 UTC to 2026-11-22 17:00 UTC. Each day to 2026-11-23: python meta_ad.py status 120252338504590383 (did Meta's review pass, is it on), python meta_ad.py read 120252338503830383, and python gift_counts.py 2026-11-19 for visits tagged meta-film, buy taps and 'paid masks-N'; tell the owner the day's numbers",
-   "why": "Owner, 2026-11-18: 'now we are only focusing on traffic to the mask page', then 'Both' (one small Meta test, and TikTok and YouTube Shorts).",
+   "why": "Owner, 2026-11-18: 'now we are only focusing on traffic to the mask page', then 'Both' (one small Meta test, and TikTok and YouTube Shorts). 2026-11-19 09:15 UTC: the ad reads ACTIVE (Meta's review passed); the run starts 17:00 UTC today, so meta_ad.py read shows no spend yet; gift_counts.py 2026-11-19: 2 visits from other, 0 tagged meta-film, no taps.",
    "then": "When the run ends or the 79.07 shekels are spent: pause the campaign, take the one exception out of the charter's META_AD entry so it reads never with no exception, and give the owner the read: visits, buy taps and payments for each 100 visits, beside the old page's 1,083 visits, 4 to 8 buy taps, 0 payments. The unused test creative 2341108009998555 sits in no ad and spends nothing."
   },
   {
