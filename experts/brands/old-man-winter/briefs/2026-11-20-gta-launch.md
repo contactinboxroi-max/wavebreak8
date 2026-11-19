@@ -40,7 +40,7 @@ Not from copying the game's pictures.
 **Open for the owner:** whether this is the idea. Execution (how the 2013 shot shows young faces when the video tools
 refuse to move bare faces, the look, the cost) is talked about after a yes on the idea.
 
-**Owner's yes:** on the idea, 2026-11-20 ("yes idea"). Not yet on the execution below.
+**Owner's yes:** on the idea, 2026-11-20 ("yes idea"); on execution A, 2026-11-20 ("A, young then old").
 
 **Execution, proposed.** The hard part is the 2013 shot: the video tools refuse to set a bare face moving
 (`brand/reels/old-man-winter/shots.md`, `trio-01`), but they do draw one as a still.

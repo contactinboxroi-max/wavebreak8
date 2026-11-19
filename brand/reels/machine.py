@@ -332,6 +332,16 @@ SCENES = {
         "ridge-pull": dict(src=GEM / "ridge-pullback-01.mp4", a=0, b=5.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
                            shows="an extreme close-up of the toothless grin print; the camera pulls back and it is a ski "
                                  "mask on a skier in a yellow jacket standing on a snowy ridge"),
+        # GTA 6 launch week (2026-11-20, brief `experts/brands/old-man-winter/briefs/2026-11-20-gta-launch.md`,
+        # execution A): 2013, three young friends on a chairlift, a still drawn in Flow (bare faces, so it is held,
+        # not set moving); 2026, the same picture with the three masks on, set moving in Flow: the friend on the
+        # left pinches the moustache mask's cheek and the print stretches with the fabric.
+        "lift-2013": dict(photo=REPO / "footage/gemini/stills/lift-2013-01.jpg", seconds=1.6, label="AI-made picture",
+                          made="AI-made by the store in Google Flow from words only (2026-11-20)",
+                          shows="2013: three young friends in neon ski jackets on a chairlift, grinning at the camera"),
+        "lift-2026": dict(src=GEM / "lift-2026-03.mp4", a=0, b=4.7, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                          shows="the same three on the same chairlift in the same jackets, now in the grin, the moustache "
+                                "and the old woman masks; the friend on the left pinches and stretches the moustache mask"),
         # A man at home in a hoodie and pyjama trousers, the grin mask and goggles on, a Christmas tree behind, an
         # open box at his feet: 0 to 6 s two thumbs up and a small proud dance, from 6.5 s his arms spread wide.
         # His head sits where the held line goes, so a film sets this scene in the band layout (rows 300 down).
@@ -685,6 +695,13 @@ FILMS = {
         dict(name="pull-back", batch=12, idea="a 402K reveal shape: the printed mouth fills the screen, the camera pulls back to the rider on a ridge",
              line="", loop=True, pops=True, hit=(0, 11), end=MASK_END, end_beats=4,
              caption="Look closer. Three faces in the pack.", parts=[P("ridge-pull", 12, 0.1)]),
+        # Batch 13 (2026-11-20): GTA 6 launch week. The week's own format (2013 vs 2026) and its joke (we got old
+        # waiting); the game is named only in the words, nothing of Rockstar's is shown.
+        dict(name="gta-13", batch=13, idea="GTA 6 launch week: 2013 the young crew on the lift, 2026 the same crew aged waiting",
+             line="2013:\nGTA 6 coming soon", loop=True, pops=True, hit=(1, 0), end=MASK_END, end_beats=4,
+             caption="13 years on the same chairlift. Tag the two who waited with you.",
+             tags="#gta6 #gtavi #skimask #skiing #snowboarding",
+             parts=[P("lift-2013", 4, 0.0), P("lift-2026", 12, 0.0, line="2026:\nGTA 6 finally came out")]),
         dict(name="act-normal", batch=6, idea="the summit selfie: two friends dead serious, a third who cannot hold it in",
              line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
              end=MASK_END, end_beats=4, caption="They lasted until the first photo.",

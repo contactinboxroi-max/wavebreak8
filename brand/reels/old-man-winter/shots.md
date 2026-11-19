@@ -583,3 +583,15 @@ Rejected by the owner the same hour: "The video looks like shit", "Cheap game lo
 we're talking about GTA 6?", "it looks lazily done". Its scene and recipe were taken out of `machine.py`; the clip
 stays in `clips/` as a record. Then: "study first. get the idea first". The study and the new idea:
 `experts/brands/old-man-winter/evidence.md` (GTA 6 launch week) and the brief, version 3 (proposed).
+
+## GTA 6 launch film, `gta-13` (2026-11-20; brief version 3, execution A, the owner: "yes idea", "A, young then old")
+| File | Made with | From | What came back | Used |
+|---|---|---|---|---|
+| `stills/lift-2013-01.jpg` | Flow, Nano Banana 2.1, words only | | three young friends on a chairlift facing the camera, lime, orange and blue jackets, beanies, goggles up, wired earbuds, the middle one holds a phone; a real photo look; no logo | **used** as `lift-2013`, held 1.6 s (bare faces, so never set moving) |
+| `stills/lift-2026-01.jpg` | Flow, Nano Banana 2.1, an edit of the picture above | the 3-pack listing photo | the same picture, the three now in the grin, the moustache and the old woman (cigarette as printed); real eyes in the eye openings, the seam between the eyes. Looked at beside the listing photo | first frame of the clips below |
+| `clips/lift-2026-01.mp4` | Flow, Omni 1.2 Flash, 24 credits (later shown "failed, refunded" in Flow though it downloaded) | `lift-2026-01.jpg` | 3.25 to 3.75 s the pinch and stretch; but the printed mouths move like real faces (the grin laughs, the woman's mouth opens) and heads turn | not used |
+| `clips/lift-2026-02.mp4` | Flow, 24 credits | Flow's agent took the 2013 picture by itself | a bare young cheek stretched: nothing of ours in it. Shows Flow does set bare faces moving | not used |
+| `clips/lift-2026-03.mp4` | Flow, 24 credits | `lift-2026-01.jpg`, attached by hand and checked | 0 to 1 s still; 1.5 s the glove reaches; 2.5 to 3.0 s the moustache mask pulled far out to the side, the print stretching with the fabric; 3.5 s back; from 4 s all three face the camera. Printed faces hold (looked at 12 times across the clip). A goggle maker's "O" on the right strap 2.0 to 3.5 s: left, by the owner's ruling of 2026-11-15 ("The logo if fine man") | **used** 0 to 4.7 s as `lift-2026` |
+
+Credits: 130 before, 82 after the three clips (pictures cost none). Lesson: in Flow's agent panel attach the first frame
+by hand on every request and check its preview; "the same first frame" let it pick another picture.
