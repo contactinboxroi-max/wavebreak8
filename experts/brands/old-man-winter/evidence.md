@@ -10,6 +10,8 @@ silent. Earlier reads (2026-11-14 to 17): `../../../docs/reel-craft-study-2026-1
 | instagram.com/p/DFdms5-BoyH | 236K, 952 comments | beside (clothing) | "Be honest. Would you wear this?" held over a person posing in the clothes, then the back prints | not used: our version lacked a first-frame stopper |
 | instagram.com/p/DNTdLJliEDP | 122K | niche | a reaction face over a snowy slope; line: barely scraping by, added to the group chat for the ski trip | not used |
 | instagram.com/p/DBbEI6JIYo6 | 100K | niche | "Snowboarding with Friends", three riders hit one jump at dusk | not used |
+| instagram.com/p/DfmthFAobUo | 1M likes, 9,090 comments (2026-11-20) | beside (gaming) | a streamer, sad and still, over game footage: goodbye to the old game, 13 years waiting | the mood of `gta-launch` |
+| instagram.com/p/Df5nu65hwb1 | 503K, 2,879 comments (2026-11-20) | beside (gaming) | a deadpan reaction face in a car at night; one POV line about going to work on launch day | `gta-launch` |
 | instagram.com/reel/De0X31PSRWb | 11K (same account's plain Reel: 83) | beside (streetwear) | truck spills boxes; one lands at the camera; hands open it; product inside; worn | `crew-drop` |
 
 ## Shapes lost
