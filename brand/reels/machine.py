@@ -298,17 +298,25 @@ SCENES = {
                          shows="two black ski gloves pull the flaps of the plain box open on the snow"),
         # The same box a moment later, flaps open, the three masks inside (the owner on the first cut, which went
         # from the flaps to the lodge table: "the mask should be inside the box what the hell and I don't like that
-        # cut"). The picture is the clip's own frame at 9.4 s, edited in Gemini with the listing photo attached;
-        # looked at full size against the listing: three faces as they ship, flat and empty, on a clear bag. In
-        # the clip made from it only 0 to 0.4 s is used (a glove comes in). From 0.5 s the sleeves turn blue, and
-        # from 1.5 s the grin mask is lifted out and redrawn as another face (grey hair, a collar): in no scene.
-        # No video tool had allowance left that evening (Gemini at 76 in 100, Vids "You've hit your limits"), so
-        # the shot is the checked picture itself at its full 1536 by 2752, pushed in the way a hand moves a phone
-        # closer: 2.2 s from the whole picture to the three masks filling the width (`box-masks-push-01.mp4`, made
-        # by a short script: ease out, a little hand shake, 30 a second). Labelled as a picture.
-        "box-masks": dict(src=GEM / "box-masks-push-01.mp4", a=0, b=2.2, label="AI-made picture", made=AI_GEM,
-                          shows="the open box on the snow from above: the three masks lie inside on a clear bag, the "
-                                "moustache, the toothless grin and the third face"),
+        # cut"). Two pictures were drawn in Gemini first, each with the listing photo attached and each looked at
+        # full size against it: the three masks lying in the box (`box-masks-01.jpg`, an edit of the clip's own
+        # frame at 9.4 s) and two black gloves holding the grin mask up over the box (`box-lift-grin-01.jpg`).
+        # Google Flow (the owner's plan, 250 credits of its own) then made two clips that meet on the second
+        # picture. Asked only to lift a mask out, with no picture of it held up, Gemini's tool had redrawn the
+        # lifted mask as another face (`box-masks-01.mp4` from 1.5 s: in no scene).
+        # The grab, 4 s, first frame the three masks, last frame the held mask: 0 to 0.7 s the masks lie there,
+        # 0.75 to 1.75 s the gloves reach in, 2 to 2.75 s the grin mask comes up, then it is held. Looked at close
+        # up, 4 a second: the three faces as they ship throughout, black sleeves.
+        "box-grab": dict(src=GEM / "box-grab-01.mp4", a=0, b=4.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                         shows="the open box on the snow from above, the three masks inside; two black gloves reach in "
+                               "and lift the toothless grin mask up out of it"),
+        # The stretch, 6 s, from the held mask: 0.4 to 0.9 s one shake, 1.25 to 1.8 s and 3 to 3.75 s the gloves
+        # pull the top apart and the eye opening stretches wide, the print stretching with the fabric. Looked at
+        # close up, 4 a second: the same face throughout; the two masks in the box do not change.
+        "box-stretch": dict(src=GEM / "box-lift-grin-01.mp4", a=0, b=6.0, smooth=True, sharpen=0.5, sound=True,
+                            made=AI_GEM,
+                            shows="two black gloves hold the toothless grin mask up over the box, shake it and stretch "
+                                  "its eye opening wide; the other two masks lie in the box"),
         # A man at home in a hoodie and pyjama trousers, the grin mask and goggles on, a Christmas tree behind, an
         # open box at his feet: 0 to 6 s two thumbs up and a small proud dance, from 6.5 s his arms spread wide.
         # His head sits where the held line goes, so a film sets this scene in the band layout (rows 300 down).
@@ -653,10 +661,10 @@ FILMS = {
         # Batch 10 (2026-11-19): `crew-order` again with ONE thing changed, a spectacle in front of it: the order
         # falls off a chairlift and slides to the skier's feet, gloves open the box, then the same two shots.
         dict(name="crew-drop", batch=10, idea="crew-order with a spectacle opening: the order falls off a chairlift (pair with crew-order)",
-             line="POV: you ordered ski masks\nfor the whole crew", words=True, loop=True, pops=True, hit=(3, 4),
+             line="POV: you ordered ski masks\nfor the whole crew", words=True, loop=True, pops=True, hit=(2, 4),
              end=LOCAL_END, end_beats=4, caption="Nobody asked. Everybody wore one.",
-             parts=[P("box-fall", 8, 0.0), P("box-open", 3, 0.0), P("box-masks", 5, 0.0),
-                    P("duo", 8, 1.6, "Worth it.", 4, punch=4)]),
+             parts=[P("box-fall", 7, 0.3), P("box-open", 3, 0.0), P("box-grab", 7, 0.6), P("box-stretch", 5, 0.15),
+                    P("duo", 7, 1.6, "Worth it.", 3, punch=3)]),
         dict(name="act-normal", batch=6, idea="the summit selfie: two friends dead serious, a third who cannot hold it in",
              line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
              end=MASK_END, end_beats=4, caption="They lasted until the first photo.",

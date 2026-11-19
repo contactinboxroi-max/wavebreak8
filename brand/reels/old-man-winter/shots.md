@@ -496,3 +496,26 @@ from the whole picture to the three masks filling the width. It is labelled "AI-
 allowance: Gemini at 76 in 100 until 23:53, and Google Vids offered 3 s ("Exceeds your remaining quota" above that)
 and then refused even those ("You've hit your limits for generating videos in Vids"). `crew-drop` is 10.4 s, passes
 the check, read on its sheet. Sent to the owner. Not in the posting queue.
+
+**Fourth cut, the moving version** (the owner: "wait for the moving version. figure out how to make the best video.
+re-render the whole thing if needed", then "no other free ways?"). Checked that evening: Meta AI, signed in as
+wavebreak8, answers "Video generation is not available to you"; Higgsfield 0 credits; vidIQ 0 until 2026-12-03; Vids
+refused. **Google Flow** (flow.google.com) is on the owner's plan with 250 credits of its own, apart from Gemini's
+(they reset 2026-11-21 10:35). The owner clicked its first-use window and its "Rights to use this image, I agree"
+window; no later upload asked again. A clip there costs 18 credits (6 s, first frame) or 12 (4 s, first and last
+frame), model Omni 1.2 Flash, 720 by 1280 at 24 a second with sound, saved from the clip's page (download, 720p).
+
+| File | Tool | From | Asked for | What came back | State |
+|---|---|---|---|---|---|
+| `stills/box-lift-grin-01.jpg` | Gemini picture | `box-masks-01.jpg` and `kit images/balaclava_3pack_grin.png` | two black gloves hold the grin mask up over the box, two masks left inside | refused once ("I'm having a hard time fulfilling your request"), drawn when told plainly it is a fabric product nobody wears; beside the listing photo: the same seam, spots, beard, teeth, pale edge | **used**: first frame of the stretch, last frame of the grab |
+| `clips/box-lift-grin-01.mp4` | Flow, 18 credits | `box-lift-grin-01.jpg` | one shake, then the eye opening stretched wide twice | as asked for all 6 s; close up 4 a second: the same face, the print stretching with the fabric | **used** as `box-stretch` |
+| `clips/box-grab-01.mp4` | Flow, 12 credits | first frame `box-masks-01.jpg`, last frame `box-lift-grin-01.jpg` | the gloves reach in and lift the grin mask out | the first wording was refused ("might violate our policies about generating sexual content", credits refunded); reworded as a product unboxing of printed ski balaclavas it came back right: reach 0.75 to 1.75 s, lift 2 to 2.75 s, three faces as they ship, black sleeves | **used** as `box-grab` |
+
+What this taught: a video tool keeps a face it is SHOWN and redraws one it must enlarge. So draw the end of a move as a
+picture first, check it against the listing, and give the tool both ends. And do not press Gemini's "Animate image"
+button (it sends "animate this image into a GIF" at once).
+
+`crew-drop` is now `box-fall` (0.3 s on, 7 beats), `box-open`, `box-grab` (from 0.6 s), `box-stretch`, `duo`, the real
+masks: 12.4 s, 8.09 MB, passes the check, read on its sheet four frames a second. One thing seen: from about 6 to
+8.5 s the held line sits over the top of the lifted mask (its forehead; the eye opening and the grin are clear). The
+push on a still (`push_still.py`) is deleted. Sent to the owner. Not in the posting queue. Flow credits left: about 220.
