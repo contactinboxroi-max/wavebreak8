@@ -49,7 +49,10 @@ QUEUE = {"old-man-winter": [
     # repeat them with many variations", then "Yes, post them" on seeing the six main films): three lengths, two
     # ideas at each, each idea three times with only its line changed (brand/reels/machine.py, batch 9). Long,
     # short, medium, turn and turn about; an idea comes round again every six posts, three days later.
-    "whats-funny", "wait-a", "apres-a", "face-a", "peek-a", "buddy-a", "first-a",
+    "whats-funny", "wait-a", "apres-a", "face-a",
+    # The pull-back reveal (batch 12; owner "Yes, queue it", 2026-11-19), put in next.
+    "pull-back",
+    "peek-a", "buddy-a", "first-a",
     "funny-b", "wait-b", "apres-b", "face-b", "peek-b", "buddy-b", "first-b",
     "funny-c", "wait-c", "apres-c", "face-c", "peek-c", "buddy-c", "first-film",
     # A seventh idea, added the same evening (owner: "what about the first film we made?", then "Ok do that"): the
