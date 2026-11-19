@@ -528,3 +528,21 @@ the one before ends on; the frames either side of each join were compared (mean 
 is left in its resting tail, where nothing moves. `box-open` is gone. `crew-drop` is 14.3 s, 8.31 MB, passes the
 check, read on its sheet: box lands 3.0 s, gloves 3.5 s, masks seen 6 s, lifted 8 s, stretched 10 s, the crew 11 s.
 The one cut left is to the crew on the summit. Sent to the owner. Not in the posting queue. Flow credits used: 54 of 250.
+
+## Which viral hooks to remake next (2026-11-19, late evening; the owner: "find the best one's FOR ME ... it needs to go viral in MY NICHE means my TARGET AUDIENCE. so think about that first", and "I'm not saying it has to be ski reels")
+
+Read that evening, likes off each Reel's own page, 12 to 24 frames each, no sound heard. Likes are not views.
+
+| Reel | Likes | What it does | In the ski niche |
+|---|---|---|---|
+| `DcfLdwgJEPM` skeezy.storee, 8.1 s | 660K | 0 to 3.5 s a snowboarder in a lift line tips back and falls flat in front of the crowd; cut; the same rider lands a big jump. No words | yes |
+| `DFdms5-BoyH` uniqsevenclo, 11.1 s | 236K, 952 comments | "Be honest. Would you wear this?" over a person posing in the clothes, then the back prints | no |
+| `DNTdLJliEDP` whiteroot.wax, 6.4 s | 122K | a meme: a famous actor's interview face over a snowy slope, the line "When you're barely scraping by and get added to the group chat 'Japan Ski-Trip 2025'" | yes |
+| `DBbEI6JIYo6` slopy.mov, 7 s | 100K | "Snowboarding with Friends >>>", three riders hit one jump together at dusk | yes |
+| `C92f2CiInsu` y.g.studios, 11.1 s | 46K | a bagged hoodie is thrown into frame, hands tear it open and lay it out | no |
+| `DZ_edNngHUH` memobottle, 14.7 s | 39K | a plain paper wall; a blade slits it from behind; a hand bursts through with the offer written on its palm | no |
+| `DdUO0sKPset` cozmoz.store, 12.2 s | 13K | a jacket folds and changes by itself, stop motion | no |
+| `De0X31PSRWb` veyraarchives, 15.1 s | 11K (its plain talking Reel: 83) | the truck and the boxes: remade as `crew-drop` | no |
+
+What the three ski hits share (Claude's reading of three films, thin): the crew or friends are in it or named; a
+crash or a money-and-trip joke every skier knows; 6 to 8 seconds; a phone's look; at most one line at the top.
