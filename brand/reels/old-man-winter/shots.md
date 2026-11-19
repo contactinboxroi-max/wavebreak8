@@ -556,3 +556,12 @@ asked for a friend's handheld phone video and a POV line. Recipe and scenes remo
 **"Would you wear this?" dropped before rendering (2026-11-19, late).** A question held over four shots already posted
 (126 to 256 views each), opening on a man seen from behind: no scroll stopper in frame one and no new moment. Claude
 advised against it; the owner: "yes" to dropping it and finding a new hook.
+
+**More hooks read the same night** (owner: find hooks for the niche, no low likes). Ad-maker searches ("cgi ad", "ai product
+commercial", "product reveal transition") gave agency demos at 61K likes and under. The owner's Explore page, 100K and up:
+| `Dd7ff4GTfoy` dtc_driven, 9.8 s | 402K | a hand opens a car door, close; the camera pulls back and the whole car is revealed; no words |
+| `Dd1tc-JJHDV` coolacloy, 8.2 s | 306K | openly computer-made: a glowing figure in a meadow under a planet; no product |
+| `DcJv7COMi3t` gegraev | 694K | a car launch (not watched) |
+Claude's pick for the next film: the car reveal's shape. Frame one an extreme close-up of the grin's printed teeth and
+beard (odd from the first frame), the camera pulls back and it is a ski mask on a rider on a ridge. A clean shot that
+does not pretend to be a phone video; the product is in every frame.
