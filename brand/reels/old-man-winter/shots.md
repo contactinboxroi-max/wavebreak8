@@ -546,3 +546,10 @@ Read that evening, likes off each Reel's own page, 12 to 24 frames each, no soun
 
 What the three ski hits share (Claude's reading of three films, thin): the crew or friends are in it or named; a
 crash or a money-and-trip joke every skier knows; 6 to 8 seconds; a phone's look; at most one line at the top.
+
+**The lift line fall, made and dropped (2026-11-19, late).** Remade from the 660K lift line Reel in Flow: three pictures
+(`stills/liftline-stand-02.jpg`, `liftline-flat-01.jpg`, `liftline-down-02.jpg`, each checked beside the listing) and two
+clips that meet on the middle one (`clips/liftline-fall-02.mp4`, `liftline-walkup-01.mp4`). The owner on the raw preview:
+"it came out so sloppy... don't try to force or fake authenticity", then "don't redo it". Seen in the frames: he lets
+go, raises his arms and sits down while the board balances by itself; the "walk up" glides like a drone; the prompts had
+asked for a friend's handheld phone video and a POV line. Recipe and scenes removed; the files stay on disk.
