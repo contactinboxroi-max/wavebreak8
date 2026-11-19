@@ -14,6 +14,19 @@ silent. Earlier reads (2026-11-14 to 17): `../../../docs/reel-craft-study-2026-1
 | instagram.com/p/Df5nu65hwb1 | 503K, 2,879 comments (2026-11-20) | beside (gaming) | a deadpan reaction face in a car at night; one POV line about going to work on launch day | `gta-launch` |
 | instagram.com/reel/De0X31PSRWb | 11K (same account's plain Reel: 83) | beside (streetwear) | truck spills boxes; one lands at the camera; hands open it; product inside; worn | `crew-drop` |
 
+## GTA 6 launch week (read 2026-11-20, the day after launch; likes off each post's own page)
+| Reference | Numbers | Shape | What it teaches |
+|---|---|---|---|
+| instagram.com/reel/DfoFHimSmrn (uekan2b) | 2M likes, 6,398 comments, 398K sends | openly AI, film-real (not game look): a boy in 2013 says goodbye on a pier; 2026, the boy grown, in tears. "Thank you for 13 years." Uses the game's characters (we may not) | the launch emotion is time passed; a real-film look, not a game render |
+| instagram.com/p/Df5nu65hwb1 | 508K | deadpan face, one POV line about launch day | already in the table above |
+| instagram.com/reel/Df5KO4EPSrQ (more.vertex) | 534K | openly AI news spectacle: hundreds of police jet skis form "VI" off Miami at a pink sunset, a "Vice City" blimp, "LIVE" banner | GTA read from pink sunset, police lights and "VI"; uses Rockstar's lettering on the blimp |
+| instagram.com/p/DfyLZsLJXJb | 119K | "Buying GTA in 2013 vs 2026" | the 2013 vs 2026 frame is the week's format |
+| instagram.com/p/DfpG-e_RBzX | 207K | a clothing brand: "2013 vs 2026", a to-do list, then the product | a brand can ride the frame with its own product |
+| instagram.com/p/DfCgy5zzL8d | 223K | "a message to all fully grown men who plan on playing GTA 6" | growing old waiting is the joke |
+| X, "Me and the boys when GTA 6 finally comes out" over a photo of old men | over 700K views (second-hand, via LA Mag) | old men = us by the time it ships | the joke our product already is |
+Outside reads (a research pass, 2026-11-20): AI clips imitating GTA's look got millions of views and the comment "GTA 6 but from Temu"; brands that copied the Vice City colours (Burger King, Hyundai, BMW, others, Sept 2026) were called "parasite" in comments; Take-Two acts on its logo, real assets, names and anything read as a partnership, not on the WASTED meme or the loading-screen art style (no case found).
+
 ## Shapes lost
+- A video game look made by AI (gta-chase-01, 2026-11-20): "looks like shit", "cheap game look", "lazily done" (owner).
 - A made "friend's phone video" of a fall: read as fake (owner, 2026-11-19).
 - A question over reused shots with no first-frame stopper: dropped before posting.

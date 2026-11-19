@@ -571,3 +571,15 @@ does not pretend to be a phone video; the product is in every frame.
 credits, first and last frame). Film 5.9 s: 0 to 1.5 s the printed mouth, 2 s the goggles, 4 s the rider on the ridge,
 4.75 s the three real masks, "It's a ski mask." No line over the reveal. 5.09 MB, passes the check, read on its sheet.
 Sound not heard. Sent to the owner; not in the posting queue. Flow credits used tonight: about 111 of 250.
+
+## GTA 6 launch film, `gta-trip` (2026-11-20; brief `experts/brands/old-man-winter/briefs/2026-11-20-gta-launch.md`)
+The owner: "Yes, GTA VI film", "make something crazier", "Make the visuals GTA-6 like". First frame
+`stills/gta-chase-03.jpg` (Flow, Nano Banana 2.1, a game render; two earlier drafts redrawn: helmets and a bare-faced
+driver, then five people). Clip `clips/gta-chase-01.mp4` (Flow, Omni 1.2 Flash, 24 credits, 8 s, first frame only):
+0 to 4.25 s the three race at the camera, the patrol snowmobile behind; 4.5 s they hit a ledge; 6.5 s they fly over the
+camera; from 7 s the snowmobile sits stopped on the ledge. Faces looked at close up at 0, 1.5, 3, 4, 5.25 and 6 s: the
+grin, the moustache and the old woman stay as printed. No logo, no text, no game interface.
+Rejected by the owner the same hour: "The video looks like shit", "Cheap game look", "how are people supposed to know
+we're talking about GTA 6?", "it looks lazily done". Its scene and recipe were taken out of `machine.py`; the clip
+stays in `clips/` as a record. Then: "study first. get the idea first". The study and the new idea:
+`experts/brands/old-man-winter/evidence.md` (GTA 6 launch week) and the brief, version 3 (proposed).

@@ -5,6 +5,10 @@ One job: pick a proven shape, move it into the audience's world, and test it aga
 ## The five things a film must earn
 1. **Stop**: the first frame, silent, makes a thumb pause. Something odd, someone recognisable, or a question.
 2. **Hold**: something unresolved keeps them watching; the payoff lands late enough to be waited for, early enough not to lose them.
+   Write the film as a chain of questions: every shot raises one, the next answers it and raises the next, and there is
+   no moment with no open question; when the questions run out, so do the reasons to watch. A film is checked by
+   writing its chain out (question, answer, next question) before anything is made. (A teaching Reel the owner sent,
+   instagram.com/reel/DfgwAuTT8Ec, 16K likes, 2026-11-08, heard 2026-11-20.)
 3. **Send**: the viewer thinks of one person while watching. The film is a message to that person.
 4. **Replay**: the end invites the start again, or rewards a second look.
 5. **Speak**: there is something easy to say back (a choice, a guess, a name).
