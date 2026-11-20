@@ -2889,6 +2889,25 @@
                   "via": "backups.py add (aliexpress_api product.get + freight.query)",
                   "store": "Shop1105360271 Store",
                   "sharesStock": false
+                },
+                {
+                  "supplierItem": "3256813180887823",
+                  "supplierUrl": "https://www.aliexpress.us/item/3256813180887823.html",
+                  "option": {
+                    "Color": "one",
+                    "Size": "1 piece"
+                  },
+                  "skuId": "12000060907297418",
+                  "cost": 16.69,
+                  "stock": 999,
+                  "photoMatch": "unknown",
+                  "freight": {
+                    "error": "508: DELIVERY_RATE_LIMIT_FOR_SINGLE_PRODUCT"
+                  },
+                  "read": "2026-11-20",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "XMAS FUN 1 Store",
+                  "sharesStock": false
                 }
               ]
             }

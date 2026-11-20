@@ -1653,3 +1653,9 @@
 {"date": "2026-11-20", "fields": {"items": "3256813186222034 5:200003528#One size;14:771#A x1 CAINIAO_FULFILLMENT_STD", "payload": "25bbbd3182df", "price": 2.95}, "id": "76dce882", "key": "05-15461-14492", "kind": "SUPPLIER_ORDER", "summary": "Create an UNPAID AliExpress order for eBay 05-15461-14492: 3256813186222034 5:200003528#One size;14:771#A x1 CAINIAO_FULFILLMENT_STD, items $2.95, to the buyer's eBay address as the dry run showed (the address is not stored here). The owner pays it in AliExpress.", "type": "card"}
 {"card": "76dce882", "date": "2026-11-20", "expires": "2026-11-23", "quote": "charter dial SUPPLIER_ORDER=auto", "type": "approve"}
 {"card": "76dce882", "date": "2026-11-20", "type": "redeem"}
+{"date": "2026-11-20", "fields": {"body": "a1bc5afa59bb", "item": 960018509670.0, "to": "bu_42407"}, "id": "ca3fb02f", "key": "05-15461-14492", "kind": "ORDER_CONFIRM", "summary": "Under the charter dial ORDER_CONFIRM=auto.", "type": "card"}
+{"card": "ca3fb02f", "date": "2026-11-20", "expires": "2026-11-23", "quote": "charter dial ORDER_CONFIRM=auto", "type": "approve"}
+{"card": "ca3fb02f", "date": "2026-11-20", "type": "redeem"}
+{"date": "2026-11-20", "fields": {"tracking": "1MCAINIXX0002187736"}, "id": "296dc196", "key": "05-15461-14492", "kind": "FULFILMENT", "summary": "Under the charter dial FULFILMENT=auto.", "type": "card"}
+{"card": "296dc196", "date": "2026-11-20", "expires": "2026-11-23", "quote": "charter dial FULFILMENT=auto", "type": "approve"}
+{"card": "296dc196", "date": "2026-11-20", "type": "redeem"}
