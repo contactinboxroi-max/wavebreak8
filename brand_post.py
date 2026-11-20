@@ -59,18 +59,22 @@ QUEUE = {"old-man-winter": [
     # (https://claude.ai/artifact/MixtmKDoUG9urdxDuyN4yk); the other 21 versions are out of the queue.
     # The GTA 6 launch-week film (owner "Queue it", 2026-11-20), next while the week is on.
     "gta-skip",
-    "peek-a", "buddy-a", "first-a",
-    "face-b",
-    "funny-c", "wait-c", "apres-c",
-    # A seventh idea, added the same evening (owner: "what about the first film we made?", then "Ok do that"): the
-    # store's first mask film. first-a and first-b are a 13 s cut of its own shots with two lines; first-film is the
-    # approved 20 s file itself (PREBUILT below).
-    # Then the older films that hold neither thing the owner said no to that evening (a mask "put on" by playing
-    # its taking off backwards; drinking through the mask). The eight that hold one are out of the queue:
-    # started-going, trip-days, apres-sip, every-trip, local-day, lodge-beer, send-buddy, local-seat.
-    "three-faces", "crew-drop", "act-normal", "sick-day", "guess-wrong", "caught-up", "last-run-local",
-    "singles-local", "stash", "shortcut", "yesterday", "which-one", "watch-this", "dad-502",
-    "gift-early",
+    "peek-a",
+    # Owner, 2026-11-20 night ("Yes, do that"): the 19 posts left before the stop line go to different films, one per
+    # picture. First the eight whose opening picture is not posted yet and not shared with another queued film; a new
+    # film (pull-back-crew, would-you-wear, briefs of 2026-11-20) goes in above the repeats when it is made.
+    "sick-day", "crew-drop", "gift-early", "first-a", "shortcut", "three-faces", "act-normal",
+    "dad-502",
+    # NEW FILMS GO HERE.
+    # Repeats, moved down the same night: buddy-a and funny-c open on peek-a's shop scene, face-b on face-a's, wait-c
+    # on wait-a's, apres-c on apres-a's, caught-up on whole-crew's hooded back, guess-wrong on senior's picture (its goggles-off reveal is new, its opening is not); which-one opens on three-faces' pack
+    # in hands; watch-this is shortcut's footage; the last four are sick-day's chairlift shot with another line.
+    # A seventh idea, added 2026-11-20 evening (owner: "what about the first film we made?", then "Ok do that"):
+    # first-a is a 13 s cut of the store's first mask film. The eight older films that hold a mask "put on" by
+    # playing its taking off backwards, or drinking through the mask, are out of the queue: started-going,
+    # trip-days, apres-sip, every-trip, local-day, lodge-beer, send-buddy, local-seat.
+    "caught-up", "guess-wrong", "which-one", "watch-this", "buddy-a", "funny-c", "face-b", "wait-c", "apres-c",
+    "last-run-local", "singles-local", "stash", "yesterday",
     # LAST: batches 1 to 5, the 27 films cut partly from other sellers' listing videos (owner, 2026-11-20: "older
     # films should join the queue lastly. if we make better videos, they get queued first"). A new film goes in
     # ABOVE this line. None plays a clip backwards or shows drinking through the mask.

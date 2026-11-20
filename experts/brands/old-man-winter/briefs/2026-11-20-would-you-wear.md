@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-20
-status: proposed
+status: yes   # on the idea; execution not yet agreed
 ---
 # Brief: would-you-wear
 
@@ -37,8 +37,15 @@ two hands, "Or this one? Or this one?"; end card "It's a ski mask. Pick yours."
 | Virality | the 236K honest-question shape; stop: grin close-up; hold: three questions; send: "you would"; speak: "left one", "never" |
 | Platform | Instagram Reels, about 6 s, AI label on the made shots |
 
-**Execution, after a yes on the idea:** talked about then.
+**Execution, proposed (needs the owner's yes before any credit is spent):**
+- Picture 1 (Gemini, free): the grin mask filling the frame in a lift line, goggles up on the forehead.
+- Picture 2 (Gemini, free): the same wearer, wider, in the lift line, a rider behind him staring.
+- Clip (Flow, first frame picture 1, last frame picture 2): the pull back, about 3 s.
+- The three faces in two hands: the existing `unpack` shot (already made, in three-faces and which-one); here it is
+  beat 3, not the opening, so the one-picture-per-opening rule holds.
+- Words drawn by our machine: "Be honest. Would you wear this on the lift?", then "Or this one? Or this one?".
+- Cost: 12 to 20 Flow credits a try, at most two retries: 12 to 60. About 6 s with the card.
 
-**Owner's yes:**
+**Owner's yes:** on the idea, 2026-11-20 ("Yes, do that", to the plan that puts this film in a freed slot of the 19 posts before the stop line).
 
 **After posting:**

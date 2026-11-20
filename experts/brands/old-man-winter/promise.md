@@ -16,6 +16,7 @@ variation of one.
 | B | Old faces, young places | the strange sight of an old face doing what young riders do | the printed face itself stops a thumb |
 | C | This week's moment, 40 years older | the week's trend or news, told with old faces | trends lend reach (GTA 6 launch week, `evidence.md`) |
 | D | The double take | strangers' reactions to the face | reaction films are a large proven genre; the owner's own idea of 2026-11-17 |
+| E | "Your vote" | answer a one-word question about the faces | the 236K "Be honest. Would you wear this?" post drew 952 comments (`evidence.md`); added 2026-11-20 by the brief `briefs/2026-11-20-would-you-wear.md` |
 
 **What every candidate keeps (the only fixed parts):** the mask as it ships, a real reason the viewer would send it,
 the four answers (`../../../03_virality/METHOD.md`).

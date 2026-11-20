@@ -4676,3 +4676,19 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   `brand_post.QUEUE` (peek-b, peek-c, wait-if, wait-bleep, wait-b, buddy-b, buddy-c, first-b, first-film, funny-b,
   apres-b, face-c, crew-order, send-this-mask, dad-sleep-in, real-people, gift-nobody, husband, first-chair,
   no-more, singles-real). This ends the batch 9 line test early: the picks are judgment, not measured.
+
+## 2026-11-20, night: the 19 posts left before the stop line go to different films (owner: "Yes, do that")
+
+- **What was shown:** with 11 Reels out, the stop line (30 Reels, none over 10,000 views) leaves 19 posts. The next
+  19 in the queue held 10 that repeat a picture (5 open on a scene already posted, 4 more on sick-day's chairlift
+  shot, watch-this on shortcut's footage). Instagram's skip rate (swiped away in the first 3 seconds) is 39.4% to
+  62.3% on the 11; viewers who stay mostly watch to the end, so the opening decides most of it. Asked: "Spend the 19
+  remaining tries on different films, one per picture, with the two new briefs in the freed slots?"
+- **Done:** `brand_post.QUEUE` now runs sick-day, crew-drop, gift-early, first-a, shortcut, three-faces, act-normal,
+  dad-502 (each opening on a picture not posted yet), then the new films when made, then the repeats (caught-up,
+  guess-wrong, which-one, watch-this, buddy-a, funny-c, face-b, wait-c, apres-c, last-run-local, singles-local,
+  stash, yesterday), then batches 1 to 5 last as before. On a closer look three more open on a posted picture and
+  went down too: caught-up (whole-crew's hooded back), guess-wrong (senior's picture), which-one (three-faces' pack).
+- **The yes covers the ideas** of the briefs `pull-back-crew` and `would-you-wear`
+  (`experts/brands/old-man-winter/briefs/`); how each is made, and its cost, is put to the owner before any credit
+  is spent.

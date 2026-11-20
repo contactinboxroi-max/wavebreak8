@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-20
-status: proposed
+status: yes   # on the idea; execution not yet agreed
 ---
 # Brief: pull-back-crew
 
@@ -36,8 +36,17 @@ three of them (3 to 4.5 s) / which one is me? (card, then the comments).
 | Virality | pull-back shape (402K, our 386 and 6 shares); stop: unreadable close-up; hold: each step asks a new question; send: "this is us"; speak: "which one are you" |
 | Platform | Instagram Reels, about 6 s, no words until the card, AI label on |
 
-**Execution, after a yes on the idea:** talked about then (how the pull is made, Flow credits or a still, the cost).
+**Execution, proposed (needs the owner's yes before any credit is spent):** the way pull-back was made
+(`brand/reels/old-man-winter/shots.md`, 2026-11-19).
+- Picture 1 (Gemini, free): the moustache mask's printed wrinkles and moustache filling the frame, too close to read.
+- Picture 2 (Gemini, free): three riders on a chairlift from the front, moustache in the middle, the grin and the
+  third face either side, goggles on, all three looking ahead. Each face checked beside the listing photo.
+- Clip 1 (Flow, first frame picture 1, last frame picture 2): the pull back, about 4 s.
+- Clip 2 (Gemini Create video, no Flow credits): from picture 2, the three turn their heads to the camera at once.
+  Checked a quarter second apart: a printed mouth that moves like a real one is refused (it happened in
+  `lift-2026-01`).
+- Cost: 12 to 20 Flow credits a try, at most two retries: 12 to 60. About 6 s with the card.
 
-**Owner's yes:**
+**Owner's yes:** on the idea, 2026-11-20 ("Yes, do that", to the plan that puts this film in a freed slot of the 19 posts before the stop line).
 
 **After posting:**
