@@ -4657,7 +4657,7 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
 - **The measure:** of the research's section 8 proposals the owner chose the reach gauge only: by the 30th Reel, at
   least one Reel has passed 10,000 views. It is the charter's `brand_reels_stop_line` (30) as it already stands. The
   other two proposals (sales judged at 100,000 total views; an ad judged by money spent) were not chosen and are not
-  in force; no ad runs since 2026-11-16 either way.
+  in force. (Corrected the same hour: one ad does run, the $25 mask page test of 2026-11-19 to 2026-11-22, calendar `mask-new-page-ad-read`.)
 - **The 27 films of batches 1 to 5** (cut partly from other sellers' listing videos, makers unknown) join the posting
   queue LAST, after every other film (`brand_post.py` QUEUE). A new and better film is queued above them. None plays a
   clip backwards or shows drinking through the mask.
