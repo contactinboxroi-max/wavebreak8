@@ -59,4 +59,13 @@ refuse to move bare faces, the look, the cost) is talked about after a yes on th
   about 130 left. About 6 to 7 s. No music from the tools (posting by API cannot add the app's tracks); the clip's own
   lift and wind sound.
 
+**Made, not posted.** `gta-13` (`footage/reels/old-man-winter/gta-13.mp4`, 7.8 s). Owner, 2026-11-20, on seeing it:
+"What's the joke here? What's the hook? What's the payoff? What viral hook is it integrating to our audience?" My
+honest answers: the joke ("we got old waiting for GTA 6") was borrowed but the meme's punchline frame (the old faces)
+came second, after a setup frame of three ordinary young men with two lines to read, so no hook; the line "2013: GTA 6
+coming soon" is wrong (2013 was GTA 5's launch); the stretch ("it's a mask") undercut "they got old" instead of
+topping it, two half payoffs; the skiing link was the chairlift only. My recut offer (old faces first, "Me and the
+boys when GTA 6 finally dropped"): "No. Learn directives". The four answers are now a gate in
+`../../../03_virality/METHOD.md` and in the brief template.
+
 **After posting:**

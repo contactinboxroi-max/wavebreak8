@@ -2,6 +2,18 @@
 
 One job: pick a proven shape, move it into the audience's world, and test it against the five things a film must earn.
 
+## The four answers, before anything is made or shown
+A film is not made, and a made film is not shown, until each of these has a one-line answer that survives an honest read.
+If one answer is weak, say so and fix the idea; never let the owner be the first to ask.
+1. **Joke**: the one thing that is funny or true, said in a sentence. A borrowed joke names where it was borrowed from.
+2. **Hook**: what the first frame shows, silent, and why a thumb stops on it. The strongest, strangest frame goes
+   first; a setup frame that only makes sense after the next one is not a hook.
+3. **Payoff**: one payoff, on the product. It must top the joke, never undercut it: two half punchlines that cancel
+   each other are no payoff.
+4. **Viral hook, moved to the audience**: the proven reference (post, measured numbers), which part of it is kept,
+   and how it is set in this audience's own world. A setting alone (a place, a prop) is not the move.
+Every fact in the on-screen words is checked: a line that the trend's own audience knows to be wrong loses them.
+
 ## The five things a film must earn
 1. **Stop**: the first frame, silent, makes a thumb pause. Something odd, someone recognisable, or a question.
 2. **Hold**: something unresolved keeps them watching; the payoff lands late enough to be waited for, early enough not to lose them.

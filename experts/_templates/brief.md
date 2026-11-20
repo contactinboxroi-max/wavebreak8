@@ -7,6 +7,12 @@ status: proposed   # proposed | yes | made | posted | dropped
 
 **Script, one line:** {what the viewer sees, first frame to last}
 
+**The four answers** (`03_virality/METHOD.md`):
+- Joke: {one sentence; where it was borrowed from}
+- Hook: {the first frame, silent, and why a thumb stops}
+- Payoff: {the one payoff, on the product, and how it tops the joke}
+- Viral hook, moved: {reference with numbers; what is kept; how it is set in this audience's world}
+
 | Lens | Answer |
 |---|---|
 | Audience | {who feels "that's me/him", which of buyer/recipient/sharer, whom they send it to} |

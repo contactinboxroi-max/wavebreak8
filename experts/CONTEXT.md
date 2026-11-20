@@ -14,7 +14,9 @@ One brief per idea, copied from `_templates/brief.md` into `brands/<b>/briefs/<d
 questions in a line each plus a one-line script. This is the edit surface: the owner reads it, edits it, says yes or no.
 
 ## Human gate
-The owner's yes on the brief, quoted in the brief, before any paid or allowance-limited generation.
+The owner's yes on the brief, quoted in the brief, before any paid or allowance-limited generation. The brief
+carries the four answers (joke, hook, payoff, viral hook moved to the audience) and they are re-read against the
+finished film before it is shown: a film that no longer answers them goes back, not to the owner.
 
 ## After it posts
 The film's numbers are written back into the brief and into `results.md`. A shape that wins earns variations; a shape
