@@ -65,7 +65,7 @@ QUEUE = {"old-man-winter": [
     # Then the older films that hold neither thing the owner said no to that evening (a mask "put on" by playing
     # its taking off backwards; drinking through the mask). The eight that hold one are out of the queue:
     # started-going, trip-days, apres-sip, every-trip, local-day, lodge-beer, send-buddy, local-seat.
-    "three-faces", "crew-order", "act-normal", "sick-day", "guess-wrong", "caught-up", "last-run-local",
+    "three-faces", "crew-order", "crew-drop", "act-normal", "sick-day", "guess-wrong", "caught-up", "last-run-local",
     "singles-local", "stash", "shortcut", "yesterday", "first-chair", "which-one", "watch-this", "dad-502",
     "no-more", "gift-early",
     # LAST: batches 1 to 5, the 27 films cut partly from other sellers' listing videos (owner, 2026-11-20: "older
