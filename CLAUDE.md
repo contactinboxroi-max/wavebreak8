@@ -67,6 +67,7 @@ more easily: accuracy wins.
 | Which stage a listing is in (test, fix, keep, end) | `lifecycle.py`; the rule: `docs/owner-decisions.md` TENTH amendment, fix kind as of 2026-10-28 |
 | Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)`; gift buyers' worries in their own words: `docs/marketing/buyer-words.md` |
 | Posting the finished films to a brand Instagram account (2 Reels a day, the stop line) | `brand_post.py`; the yes: `docs/owner-decisions.md`, 2026-11-16 "yes plan" |
+| Running a brand's social account: the loop (who, promise, bets, signal, learn) above deciding, making and posting | `social/CLAUDE.md` |
 | Deciding what film to make and why it should travel (audience, product, virality, platform) | `experts/CLAUDE.md` |
 | Making Reels in batches from moving footage: scenes, recipes, the checks a film must pass, each batch's record | `docs/reel-machine.md`; `brand/reels/machine.py` |
 | How Reels-only stores that hold no stock are run: nine read first hand, the posting plan, what the API can do | `docs/instagram-brand-research-2026-11.md` |

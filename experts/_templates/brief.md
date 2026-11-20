@@ -7,6 +7,8 @@ status: proposed   # proposed | yes | made | posted | dropped
 
 **Promise kept:** {the line from `../promise.md` this film is one instance of}
 
+**Learned:** {the dated `../results.md` entry this builds on, and what it changes; or why it is ignored}
+
 **Script, one line:** {what the viewer sees, first frame to last}
 
 **The four answers** (`03_virality/METHOD.md`):
