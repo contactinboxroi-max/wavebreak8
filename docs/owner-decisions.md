@@ -4629,3 +4629,10 @@ the thank-you page sends Purchase. Meta's own count of the tracker shows Initiat
   the cloud routine is the only poster.
 - **Not changed:** the stop line (30 Reels, none over 10,000 views), the 1 hour gap, 1 Story a day.
 - **To undo:** set both limits back to 2, SLOTS_ET back to (12, 20), and the routine's cron back to `10 1,17 * * *`.
+- **TikTok, the same hour (owner: "Yes, do it" to scheduling TikTok's next films, gta-skip first):** Metricool showed
+  films 1 to 3 published (both labels on) and 4 to 7 pending at 4 a day (15:00, 19:00, 23:00 and 03:00 Israel time),
+  scheduled on 2026-11-19 by a session that left no record. Claude deployed the films folder to the films branch
+  (deployment bfc0fa7a; the store's pages untouched) and scheduled gta-skip, pull-back and peek-a for 2026-11-21 at
+  15:00, 19:00 and 23:00 Israel time (Metricool 435439326, 435439396, 435439442), public, AI label and own-brand label
+  on. That makes 10: the viewer read of the charter comes next (calendar `tiktok-shorts-accounts`, 2026-11-22).
+  All 10 are now in `product data/tiktok_posts.json`. The charter's TikTok times are set to the slots Metricool holds.
