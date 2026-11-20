@@ -1,5 +1,9 @@
 # The flow: from an idea to a film worth making
 
+Above every film sits the account: who it is for, its one-line promise (why they follow), posts as bets, the signal
+(shares, saves, watch time, comments), and what was learned. The promise lives in `brands/<b>/promise.md`; every brief
+names the promise it keeps, and an idea that keeps none is not made.
+
 Four lenses, always in this order, each answering one question. An idea that fails a lens stops there.
 
 | Order | Lens | The question | Reads |

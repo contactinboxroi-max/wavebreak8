@@ -5,6 +5,8 @@ status: proposed   # proposed | yes | made | posted | dropped
 ---
 # Brief: {slug}
 
+**Promise kept:** {the line from `../promise.md` this film is one instance of}
+
 **Script, one line:** {what the viewer sees, first frame to last}
 
 **The four answers** (`03_virality/METHOD.md`):
