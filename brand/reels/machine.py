@@ -66,7 +66,7 @@ import imageio_ffmpeg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-from studio import FPS, H, HERE, REPO, SR, W, Clip, Sound, Still, caption, check, ease, music, render, sequence, tag
+from studio import FPS, H, HERE, REPO, SR, W, Clip, Sound, Still, caption, check, ease, font, music, render, sequence, tag
 
 sys.path.insert(0, str(REPO / "reels/ads/balaclava-3pack"))
 
@@ -341,8 +341,9 @@ SCENES = {
         # one Veo 3.1 Fast clip (20 credits; its first 4 s are not used: he touches his face and a chair passes
         # overhead where the words go). The first cut held the phone and the empty seat as stills; the owner:
         # "Why are the first and third scenes stale?", then "Make the flow make sense. Animate it all", so both
-        # were set moving in Gemini (no Flow credits).
-        "waiter-phone": dict(src=GEM / "waiter-02.mp4", a=0.0, b=2.6, smooth=True, sharpen=0.5, sound=True,
+        # were set moving in Gemini (no Flow credits). The phone shot starts as the phone lights (0.75 s in the
+        # clip): the first 0.75 s held no question, so the film's first frame was setup.
+        "waiter-phone": dict(src=GEM / "waiter-02.mp4", a=0.75, b=3.2, smooth=True, sharpen=0.5, sound=True,
                              made="AI-made by the store in Google's Gemini from its own Flow picture (2026-11-20)",
                              shows="a chairlift seen straight on in late sun: two friends with goggles and neck warmers; "
                                    "the moustache mask in the middle looks down, his phone lights, he looks up at the lens"),
@@ -350,10 +351,26 @@ SCENES = {
                              made="AI-made by the store in Google Flow (Veo 3.1 Fast) between two of its own pictures (2026-11-20)",
                              shows="the camera pushes in on the moustache mask until the face fills the screen, staring "
                                    "straight into the lens; the printed face holds still"),
-        "waiter-gone": dict(src=GEM / "waiter-03.mp4", a=0.6, b=3.6, smooth=True, sharpen=0.5, sound=True,
-                            made="AI-made by the store in Google's Gemini from its own Flow picture (2026-11-20)",
-                            shows="the same chairlift moving, the middle seat empty with skis and poles left in it, the "
-                                  "two friends turn to the seat"),
+        # Owner: "I want to 'see' the person disappearing". One Veo 3.1 Fast clip (20 credits) from the wide stare
+        # (a frame of waiter-02) to the empty seat; the first wording ("bursts into a cloud") failed in Flow and was
+        # not charged. After 4.75 s another chair passes overhead where the words go.
+        "waiter-vanish": dict(src=GEM / "waiter-04.mp4", a=0.9, b=4.5, smooth=True, sharpen=0.5, sound=True,
+                              made="AI-made by the store in Google Flow (Veo 3.1 Fast) between two of its own pictures (2026-11-20)",
+                              shows="wide on the lift, the moustache mask stares at the camera, then vanishes in a burst of "
+                                    "snow; his skis and poles drop into the empty seat and the two friends turn to it"),
+        # The GTA 6 film, version 5 (experts/brands/old-man-winter/briefs/2026-11-20-gta-v5.md, idea 2): the crew's chat
+        # drawn by brand/reels/chat.py (no AI), then one plain clip of the one who skipped the trip.
+        # drawn=True: a drawn clip holds still between messages on purpose, so its repeated frames are kept
+        "skip-chat": dict(src=GEM / "chat-skip.mp4", a=0.0, b=4.0, label="", drawn=True, sound=True,
+                          made="drawn by the store's own code (brand/reels/chat.py), 2026-11-20",
+                          shows="a group chat, SKI TRIP: Mike, Jake and Dave; Dave is not coming because GTA 6 is out"),
+        # One Veo 3.1 Lite clip (10 credits) from a free Flow picture made from the moustache listing photo (the first
+        # draw had a black rim round the eye opening and a garbled lift ticket; both fixed before the clip). Its
+        # first 2 s have a head shift and a hand move; from 2 s he sits still, the TV light moves, one real blink.
+        "skip-couch": dict(src=GEM / "skip-couch-01.mp4", a=2.0, b=5.2, smooth=True, sharpen=0.5, sound=True,
+                           made="AI-made by the store in Google Flow (Veo 3.1 Lite) from its own picture (2026-11-20)",
+                           shows="the moustache mask on a couch in a dark room lit by a TV off screen, a controller in "
+                                 "his hands, his ski jacket on and his helmet beside him, not moving"),
         "lift-2013": dict(photo=REPO / "footage/gemini/stills/lift-2013-01.jpg", seconds=1.6, label="AI-made picture",
                           made="AI-made by the store in Google Flow from words only (2026-11-20)",
                           shows="2013: three young friends in neon ski jackets on a chairlift, grinning at the camera"),
@@ -715,14 +732,28 @@ FILMS = {
              caption="Look closer. Three faces in the pack.", parts=[P("ridge-pull", 12, 0.1)]),
         # Batch 13 (2026-11-20): GTA 6 launch week. The week's own format (2013 vs 2026) and its joke (we got old
         # waiting); the game is named only in the words, nothing of Rockstar's is shown.
+        # Owner, 2026-11-20, after the first cut: the viewer must understand enough of each step to be forced to the
+        # question meant ("YES. that sounds perfect" to this version): the chat says where, who, what he skips, why
+        # and for how long; "Dave right now:" ties the shot to the chat; the crew keeps pinging and he does not move.
+        dict(name="gta-skip", batch=13, idea="every ski crew has a Dave: he skips the first day of the season because GTA 6 is out",
+             line="", quiet=True, quiet_size=84, track=None, loop=True, pops=True, hit=(1, 0),
+             # the iPhone tri-tone on every message and ping (beats of 0.39 s: 0, 1.0, 1.8, 2.8, 4.4 and 5.3 s)
+             sfx=[(0.0, "tritone", 0.3), (2.56, "tritone", 0.3), (4.61, "tritone", 0.3), (7.18, "tritone", 0.3),
+                  (11.28, "tritone", 0.3), (13.58, "tritone", 0.3)],
+             # the pings sit over his legs: higher, they hid the controller in his hands
+             cards=[("Mike", "DAVE", 4.4, 7.0, 1480), ("Jake", "bro it's a powder day", 5.3, 7.0, 1665)],
+             end=("It's a ski mask.", "Tag your Dave."), end_beats=4, end_sound="skip-couch",
+             caption="Every ski crew has a Dave. Tag yours.",
+             tags="#gta6 #gtavi #skiing #snowboarding #skimask",
+             parts=[P("skip-chat", 10, 0.0, push=0.10), P("skip-couch", 8, 0.0, line="Dave right now:")]),
         dict(name="gta-waiter", batch=13, idea="every ski crew has one: the one who waited 13 years for GTA 6 and will "
-             "not wait one more lift ride", line="Every ski crew has one", quiet=True, card=("It's out.", 0.8, 4.25),
-             track=None, sfx=[(2.05, "ding", 0.35)], loop=True, pops=True, hit=(1, 0),
+             "not wait one more lift ride", line="Every ski crew has one", quiet=True, cards=[("now", "It's out.", -0.2, 3.5, 1290)],
+             track=None, sfx=[(0.0, "tritone", 0.35), (9.56, "whoosh", 0.35)], end_sound="waiter-phone", loop=True, pops=True, hit=(1, 0),
              end=("It's a ski mask.", "Tag the one who left."), end_beats=4,
              caption="13 years of waiting. Not one more lift ride. Tag him.",
              tags="#gta6 #gtavi #skiing #snowboarding #skimask",
-             parts=[P("waiter-phone", 6, 0.0), P("waiter-stare", 5, 0.0),
-                    P("waiter-gone", 7, 0.0, line="Every ski crew has one\nthe one who's been waiting\nfor GTA 6 since 2013")]),
+             parts=[P("waiter-phone", 4, 0.0), P("waiter-stare", 5, 0.0), P("waiter-vanish", 3, 0.0),
+                    P("waiter-vanish", 6, 1.17, line="Every ski crew has one\nthe one who waited\n13 years for GTA 6")]),
         dict(name="gta-13", batch=13, idea="GTA 6 launch week: 2013 the young crew on the lift, 2026 the same crew aged waiting",
              line="2013:\nGTA 6 coming soon", loop=True, pops=True, hit=(1, 0), end=MASK_END, end_beats=4,
              caption="13 years on the same chairlift. Tag the two who waited with you.",
@@ -1173,7 +1204,7 @@ def cut_scenes(look=False, only=()):
                                     "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
             moving = "photo" not in spec and not spec.get("still")
             seq = shots()
-            if moving and (not spec.get("smooth") or spec.get("repeats")):
+            if moving and not spec.get("drawn") and (not spec.get("smooth") or spec.get("repeats")):
                 # a frame the source repeats would show as a stutter: leave it out (seller A repeats three; the gift
                 # film is 24 pictures a second in a 30 a second file, so it loses one in five)
                 seq = unique(seq)
@@ -1285,13 +1316,14 @@ def quiet_words(over, rows, y=170, size=58):
         caption(over, row, y + round(size * 1.3) * i, size=size, edge=False)
 
 
-def phone_card(over, text, k, y=1290):
+def phone_card(over, label, text, k, y=1290):
     """A plain phone notification drawn sharp by the machine (a video tool garbles writing on a screen): no app
-    name, no logo. k from 0 to 1 is how far it has come in."""
+    name, no logo; the small grey label above the words ("now", or who sent it). k from 0 to 1 is how far it has
+    come in."""
     k = ease(k)
     if k <= 0:
         return
-    cw, ch = 640, 170
+    cw, ch = max(640, round(ImageDraw.Draw(over).textlength(text, font=font("Inter-SemiBold.otf", 60))) + 110), 170
     x0, y0 = (W - cw) // 2, round(y + 40 * (1 - k))
     card = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(card)
@@ -1300,7 +1332,7 @@ def phone_card(over, text, k, y=1290):
     d = ImageDraw.Draw(card)
     d.rounded_rectangle((x0, y0, x0 + cw, y0 + ch), 44, fill=(250, 250, 250, round(240 * k)))
     over.alpha_composite(card)
-    caption(over, "now", y0 + 30, size=34, fill=(130, 130, 130), name="Inter-Regular.otf", x=x0 + 52, edge=False, alpha=k)
+    caption(over, label, y0 + 30, size=34, fill=(130, 130, 130), name="Inter-Regular.otf", x=x0 + 52, edge=False, alpha=k)
     caption(over, text, y0 + 76, size=60, fill=(15, 15, 15), x=x0 + 52, edge=False, alpha=k)
 
 
@@ -1375,11 +1407,12 @@ def build(brand, film):
                     caption(over, p["say"], y + 96 * len(rows), size=76, fill=(20, 20, 20), name="InterDisplay-Bold.otf", edge=False, upto=said)
                 tag(over, label, y=BAND + W - 60)
                 return pic
-            if film.get("card"):          # (text, second in the film it comes in, second it leaves)
-                text, cin, cout = film["card"]
-                phone_card(over, text, min((t0 + t - cin) / 0.18, (cout - t0 - t) / 0.12))
+            # phone notifications: (label, words, second in the film it comes in, second it leaves, row on screen)
+            for who, text, cin, cout, cy in film.get("cards", []):
+                phone_card(over, who, text, min((t0 + t - cin) / 0.18, (cout - t0 - t) / 0.12), cy)
             if film.get("quiet"):
-                quiet_words(over, rows)
+                if any(rows):                 # a part with no words (a drawn phone screen) gets no shade either
+                    quiet_words(over, rows, size=film.get("quiet_size", 58))
                 tag(over, label)
                 return pic
             for i, row in enumerate(rows):
@@ -1413,7 +1446,10 @@ def build(brand, film):
     if film.get("pops"):
         fx += [(edge[-2] / FPS + POP * i, "pop", 0.22) for i in range(3)]
     if nat and film.get("track", "spring") is None:      # no music: the last scene's own sound carries on under the masks
-        nat.append((edge[-2] / FPS, nat[-1][1], 0.0, (edge[-1] - edge[-2]) / FPS))
+        # end_sound names another scene for it, when the last one's sound holds an event (gta-waiter: the snow burst
+        # would play a second time under the masks)
+        bed = scene_file(brand, film["end_sound"]).with_suffix(".wav") if film.get("end_sound") else nat[-1][1]
+        nat.append((edge[-2] / FPS, bed, 0.0, (edge[-1] - edge[-2]) / FPS))
     frame, starts, total = sequence(parts)
     hit = film["hit"] if isinstance(film["hit"], tuple) else (film["hit"], 0)
     fx += [(b * beat, name, vol) for b, name, vol in film.get("sfx", [])]
@@ -1516,7 +1552,6 @@ def batch_sheet(brand, batch, rows):
     tw, th, pad = 216, 384, 6
     sheet = Image.new("RGB", (6 * (tw + pad) + 470, len(rows) * (th + 34) + pad), "white")
     d = ImageDraw.Draw(sheet)
-    from studio import font
     for r, (film, mp4, res) in enumerate(rows):
         y = pad + r * (th + 34)
         for c in range(6):
@@ -1540,7 +1575,6 @@ def batch_sheet(brand, batch, rows):
 def read_sheets(only):
     """What a cold reader gets: the film as time-stamped frames, nothing else. A reader is an AI model with no word of
     context, so this catches a film nobody can follow; it does not predict a hit (docs/reel-study-2026-11-14.md)."""
-    from studio import font
     for brand, films in FILMS.items():
         for film in films:
             mp4 = FILM_DIR / brand / f"{film['name']}.mp4"
@@ -1583,7 +1617,6 @@ def look(path, rate=4.0, x=None, y=0, bw=0, bh=0, cols=8, tw=200):
     x, y, bw, bh: only that window of the picture, drawn large (sheets named -close-). Why: on 2026-11-16 the fall
     clip closed and then opened the mask's printed mouth, and on the whole-frame sheets the face was too small
     to show it. Every new clip's faces are now looked at this way, a quarter second apart."""
-    from studio import font
     path = REPO / path if not os.path.isabs(path) else type(REPO)(path)
     e = subprocess.run([FF, "-i", str(path)], capture_output=True, text=True, encoding="utf-8", errors="replace").stderr
     print("\n".join(line.strip() for line in e.splitlines() if re.search(r"Duration|Stream", line)))

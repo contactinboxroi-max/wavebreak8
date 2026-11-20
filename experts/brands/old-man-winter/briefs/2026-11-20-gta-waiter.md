@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-20
-status: made   # film footage/reels/old-man-winter/gta-waiter.mp4, 8.6 s, every shot moving, check problems none; not posted
+status: made   # film footage/reels/old-man-winter/gta-waiter.mp4, 7.8 s, every shot moving, check problems none; not posted
 ---
 # Brief: gta-waiter (the GTA 6 film, version 4)
 
@@ -62,6 +62,13 @@ lettering, logo or look.
 | 0.0 to 2.3 s | Chairlift from the front, the picture of `gta-13` kept: the two friends now in goggles down and neck warmers up (no face shows); the middle one in the moustache mask, phone in his glove. The phone lights; a plain notification card pops over it, "It's out." He turns his head slowly and stares into the camera. | top: "Every ski crew has one" | lift hum, wind, one phone ping |
 | 2.3 to 4.6 s | Same frame, same light. The middle seat is empty: his two skis lie across it, one pole, no phone. The two friends turn to the empty seat, then to each other. | top, the line finishes: "the one who's been waiting for GTA 6 since 2013" | lift hum, wind |
 | 4.6 to 6.0 s | The approved ending: the three real masks cut out over the blurred last frame | "It's a ski mask. Tag the one who left." | |
+
+Changed after the first cuts (owner, "Change something", then "yes and also make the notification sound the iphone
+notification sound"): the film opens as the phone lights, the card on screen from the first frame; the payoff line
+is "the one who waited 13 years for GTA 6"; the notification sound is ElevenLabs' iPhone-style tri-tone (`reels/sfx/tritone.mp3`; owner:
+"change it to the iphone notification sound", "yes you can download"; caption credits elevenlabs.io). Then, owner: "I want to
+"see" the person disappearing ... add a disappearing sound too": he vanishes in a burst of snow on the wide shot, a whoosh
+under it, and the friends turn to the empty seat. About 8.6 s.
 
 Caption: "13 years of waiting. Not one more lift ride. Tag him." Tags: #gta6 #gtavi #skiing #snowboarding #skimask.
 The notification card is drawn by the machine, not by the video tool (AI-drawn screen text comes out garbled).

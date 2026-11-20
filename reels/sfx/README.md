@@ -13,6 +13,9 @@ recipe), downloaded 2026-11-15 from Mixkit (mixkit.co, Envato). Each is the file
 | ding.mp3 | Attention bell ding | .../sfx/586/586-preview.mp3 | 1.52 s | only where a recipe names it |
 | rimshot.mp3 | Drum joke accent | .../sfx/579/579-preview.mp3 | 2.48 s | only where a recipe names it |
 | trombone.mp3 | Trombone disappoint | .../sfx/744/744-preview.mp3 | 2.65 s | only where a recipe names it |
+| tritone.mp3 | iPhone "Tri-tone" text alert (Apple's sms-received1.caf, listed as "Tri-Tone" by theapplewiki.com, UISounds) | the Internet Archive item "IOS 4.2.1 Sounds Rip", https://archive.org/download/sms-received2/sms-received1.caf, downloaded 2026-11-20 (38,528 bytes), converted to mp3 | 0.78 s | only where a recipe names it (`gta-skip`'s chat) |
+
+The owner asked for the real iPhone notification sound (2026-11-20: "change it to the iphone notification sound", "just download it online"). This is Apple's own recording, ripped from iOS by someone else; Apple holds its rights and the owner chose to use it. ElevenLabs' imitation, used for an hour before it, is gone.
 
 Nobody chose these by ear: Claude cannot hear. They were picked by Mixkit's own titles, and each file's start and
 loudest moment were measured so the tool can land the loud part on the picture's moment (`LEAD` in the tool).

@@ -52,6 +52,8 @@ QUEUE = {"old-man-winter": [
     "whats-funny", "wait-a", "apres-a", "face-a",
     # The pull-back reveal (batch 12; owner "Yes, queue it", 2026-11-19), put in next.
     "pull-back",
+    # The GTA 6 launch-week film (owner "Queue it", 2026-11-20), next while the week is on.
+    "gta-skip",
     "peek-a", "buddy-a", "first-a",
     "funny-b", "wait-b", "apres-b", "face-b", "peek-b", "buddy-b", "first-b",
     "funny-c", "wait-c", "apres-c", "face-c", "peek-c", "buddy-c", "first-film",

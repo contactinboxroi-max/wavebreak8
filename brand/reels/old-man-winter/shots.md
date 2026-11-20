@@ -608,10 +608,24 @@ it pick another picture. Owner on the film: "What's the joke here? What's the ho
 
 | `stills/gta-sb-04.jpg` | Flow, Nano Banana 2.1, an edit | `gta-sb-01.jpg` | the middle seat empty, skis and poles leaning in it; both friends exactly as in `gta-sb-01` (the helmet kept) | first frame of `waiter-03` |
 | `clips/waiter-02.mp4` | Gemini, Create video, 9:16 (no Flow credits) | `gta-sb-01.jpg` uploaded | locked-off camera, the lift sways; eyes down to 1.75 s, the phone glows 0.75 to 1 s, eyes up to the lens at 2 s and held; printed face steady (looked at a quarter second apart), hands stay on the phone | **used** 0 to 2.6 s as `waiter-phone` |
-| `clips/waiter-03.mp4` | Gemini, Create video, 9:16 (no Flow credits) | `gta-sb-04.jpg` uploaded | the lift moves, the seat stays empty, the friends turn to it 1 to 2.5 s and shift; no printed face in it | **used** 0.6 to 3.6 s as `waiter-gone` |
+| `clips/waiter-03.mp4` | Gemini, Create video, 9:16 (no Flow credits) | `gta-sb-04.jpg` uploaded | the lift moves, the seat stays empty, the friends turn to it 1 to 2.5 s and shift; no printed face in it | used 0.6 to 3.6 s as `waiter-gone` until the vanish clip below replaced it; not used now |
+| `stills/gta-sb-05.jpg` | a frame of `waiter-02.mp4` at 2.6 s | | wide, the moustache mask staring at the camera | first frame of `waiter-04` |
+| `clips/waiter-04.mp4` | Flow, Veo 3.1 Fast, 720p, 20 credits (a first try, "his whole body bursts into a cloud of sparkling powder snow", failed and was not charged) | first `gta-sb-05.jpg`, last `gta-sb-04.jpg`, uploaded and attached by hand | 0 to 1.1 s he stares, printed face steady (looked at 8 a second); 1.12 s he bursts into snow, his skis and poles fly up and drop into the empty seat; 3.25 to 4.25 s the friends turn to the seat; from 4.75 s another chair passes overhead | **used** 0.9 to 4.5 s as `waiter-vanish` (owner: "I want to 'see' the person disappearing") |
 
 The first cut held `gta-sb-01` and `gta-sb-03` as stills with a slow push; the owner: "Why are the first and third
 scenes stale?", then "Make the flow make sense. Animate it all".
 
-Credits: 58 before, 38 after. Flow's agent read the prices that day for an 8 s 9:16 clip with first and last frame:
+Credits: 58 before, 38 after the stare, 18 after the vanish. Flow's agent read the prices that day for an 8 s 9:16 clip with first and last frame:
 Omni 1.2 Flash 24 (720p), Veo 3.1 Lite 10, Fast 20, Quality 100; every one 720p at most. Pictures 0.
+
+## GTA 6 film, version 5, `gta-skip` (2026-11-20; brief `2026-11-20-gta-v5.md`, idea 2; owner: "make it")
+Started from scratch after the owner called `gta-waiter` "AI slop". One made shot only; the chat is drawn by our code.
+| File | Made with | From | What came back | Used |
+|---|---|---|---|---|
+| `clips/chat-skip.mp4` | `brand/reels/chat.py` (no AI) | | the SKI TRIP group chat: Mike, Jake, Dave typing, "Not coming.", "It's OPENING DAY", "GTA 6 is out." | **used** as `skip-chat` |
+| `stills/skip-couch-01.jpg` | Flow, Nano Banana 2.1, words plus the moustache listing photo (`kit images/balaclava_life_moustache_ski.png`, uploaded) | | dark room, TV glow, the moustache mask on a couch with a controller, ski jacket on, helmet beside him. First draw had a black rim round the eye opening (fixed by an edit: thin pale edge, real eyes) and a garbled lift ticket ("SKI UFT TICKET") | not used |
+| `stills/skip-couch-02.jpg` | Flow, Nano Banana 2.1, an edit | `skip-couch-01.jpg` | the same with the ticket and paper scraps removed: no writing anywhere | first frame of the clip |
+| `clips/skip-couch-01.mp4` | Flow, Veo 3.1 Lite, 720p, 10 credits (Gemini's video allowance was used up) | `skip-couch-02.jpg`, uploaded and attached by hand | locked off, the TV light moves; 1 to 1.5 s a small head shift and a hand move; printed face steady (looked at a quarter second apart), one real blink at 4.75 s | **used** 2.0 to 5.2 s as `skip-couch` |
+
+Sound: the iPhone tri-tone on each message is Apple's own file (`reels/sfx/tritone.mp3`, source in `reels/sfx/README.md`).
+Credits: 18 before, 8 after.
