@@ -336,24 +336,24 @@ SCENES = {
         # execution A): 2013, three young friends on a chairlift, a still drawn in Flow (bare faces, so it is held,
         # not set moving); 2026, the same picture with the three masks on, set moving in Flow: the friend on the
         # left pinches the moustache mask's cheek and the print stretches with the fabric.
-        # The GTA 6 film, version 4 (experts/brands/old-man-winter/briefs/2026-11-20-gta-waiter.md): three pictures
-        # drawn free in Google Flow from lift-2026-01 (friends' faces covered, commercial light), one Veo 3.1 Fast
-        # clip between the first two (20 credits). Its first 4 s are not used: he touches his face and a chair
-        # passes overhead where the words go.
-        "waiter-phone": dict(photo=REPO / "footage/gemini/stills/gta-sb-01.jpg", seconds=1.7, label="AI-made picture",
-                             sound=(GEM / "waiter-01.mp4", 0.0),
-                             made="AI-made by the store in Google Flow from its own earlier picture (2026-11-20)",
-                             shows="a chairlift seen straight on in late sun: two friends with goggles and neck warmers, "
-                                   "the moustache mask in the middle looking down at his phone"),
+        # The GTA 6 film, version 4 (experts/brands/old-man-winter/briefs/2026-11-20-gta-waiter.md): pictures drawn
+        # free in Google Flow from lift-2026-01 (friends' faces covered, commercial light), set moving. The stare is
+        # one Veo 3.1 Fast clip (20 credits; its first 4 s are not used: he touches his face and a chair passes
+        # overhead where the words go). The first cut held the phone and the empty seat as stills; the owner:
+        # "Why are the first and third scenes stale?", then "Make the flow make sense. Animate it all", so both
+        # were set moving in Gemini (no Flow credits).
+        "waiter-phone": dict(src=GEM / "waiter-02.mp4", a=0.0, b=2.6, smooth=True, sharpen=0.5, sound=True,
+                             made="AI-made by the store in Google's Gemini from its own Flow picture (2026-11-20)",
+                             shows="a chairlift seen straight on in late sun: two friends with goggles and neck warmers; "
+                                   "the moustache mask in the middle looks down, his phone lights, he looks up at the lens"),
         "waiter-stare": dict(src=GEM / "waiter-01.mp4", a=4.75, b=6.75, smooth=True, sharpen=0.5, sound=True,
                              made="AI-made by the store in Google Flow (Veo 3.1 Fast) between two of its own pictures (2026-11-20)",
                              shows="the camera pushes in on the moustache mask until the face fills the screen, staring "
                                    "straight into the lens; the printed face holds still"),
-        "waiter-gone": dict(photo=REPO / "footage/gemini/stills/gta-sb-03.jpg", seconds=2.6, label="AI-made picture",
-                            sound=(GEM / "waiter-01.mp4", 1.0),
-                            made="AI-made by the store in Google Flow from its own earlier picture (2026-11-20)",
-                            shows="the same chairlift, the middle seat empty with skis and poles left on it, the two "
-                                  "friends turned toward it"),
+        "waiter-gone": dict(src=GEM / "waiter-03.mp4", a=0.6, b=3.6, smooth=True, sharpen=0.5, sound=True,
+                            made="AI-made by the store in Google's Gemini from its own Flow picture (2026-11-20)",
+                            shows="the same chairlift moving, the middle seat empty with skis and poles left in it, the "
+                                  "two friends turn to the seat"),
         "lift-2013": dict(photo=REPO / "footage/gemini/stills/lift-2013-01.jpg", seconds=1.6, label="AI-made picture",
                           made="AI-made by the store in Google Flow from words only (2026-11-20)",
                           shows="2013: three young friends in neon ski jackets on a chairlift, grinning at the camera"),
@@ -716,13 +716,13 @@ FILMS = {
         # Batch 13 (2026-11-20): GTA 6 launch week. The week's own format (2013 vs 2026) and its joke (we got old
         # waiting); the game is named only in the words, nothing of Rockstar's is shown.
         dict(name="gta-waiter", batch=13, idea="every ski crew has one: the one who waited 13 years for GTA 6 and will "
-             "not wait one more lift ride", line="Every ski crew has one", quiet=True, card=("It's out.", 0.45, 3.5),
-             track=None, sfx=[(1.1, "ding", 0.35)], loop=True, pops=True, hit=(1, 0),
+             "not wait one more lift ride", line="Every ski crew has one", quiet=True, card=("It's out.", 0.8, 4.25),
+             track=None, sfx=[(2.05, "ding", 0.35)], loop=True, pops=True, hit=(1, 0),
              end=("It's a ski mask.", "Tag the one who left."), end_beats=4,
              caption="13 years of waiting. Not one more lift ride. Tag him.",
              tags="#gta6 #gtavi #skiing #snowboarding #skimask",
-             parts=[P("waiter-phone", 4, 0.0), P("waiter-stare", 5, 0.0),
-                    P("waiter-gone", 6, 0.0, line="Every ski crew has one\nthe one who's been waiting\nfor GTA 6 since 2013")]),
+             parts=[P("waiter-phone", 6, 0.0), P("waiter-stare", 5, 0.0),
+                    P("waiter-gone", 7, 0.0, line="Every ski crew has one\nthe one who's been waiting\nfor GTA 6 since 2013")]),
         dict(name="gta-13", batch=13, idea="GTA 6 launch week: 2013 the young crew on the lift, 2026 the same crew aged waiting",
              line="2013:\nGTA 6 coming soon", loop=True, pops=True, hit=(1, 0), end=MASK_END, end_beats=4,
              caption="13 years on the same chairlift. Tag the two who waited with you.",
@@ -1207,11 +1207,8 @@ def cut_scenes(look=False, only=()):
             enc.wait()
             sound = bool(spec.get("sound")) and not spec.get("reverse")
             if sound:       # the shot's own sound (wind, a lift, a room), cut to the same seconds, for the film to lay under it
-                # a photo scene names the clip whose sound runs under it: sound=(file, second to start at)
-                src, a = spec["sound"] if "photo" in spec else (spec["src"], spec["a"])
-                secs = spec["seconds"] if "photo" in spec else spec["b"] - spec["a"]
-                subprocess.run([FF, "-y", "-loglevel", "error", "-ss", f"{a:.4f}", "-t", f"{secs:.4f}", "-i",
-                                str(src), "-vn", "-ac", "1", "-ar", str(SR), str(out.with_suffix(".wav"))], check=True)
+                subprocess.run([FF, "-y", "-loglevel", "error", "-ss", f"{spec['a']:.4f}", "-t", f"{spec['b'] - spec['a']:.4f}", "-i",
+                                str(spec["src"]), "-vn", "-ac", "1", "-ar", str(SR), str(out.with_suffix(".wav"))], check=True)
             note.write_text(json.dumps({"stamp": stamp, "frames": done, "seconds": round(done / FPS, 3), "sound": sound}))
             print(f"{brand}/{name}: {done} frames, {done / FPS:.2f} s" + (" (sharpened)" if spec.get("sharpen") else "")
                   + (" (true speed)" if spec.get("smooth") else "") + (" (with its sound)" if sound else ""), flush=True)

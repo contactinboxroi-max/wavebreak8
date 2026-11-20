@@ -606,5 +606,12 @@ it pick another picture. Owner on the film: "What's the joke here? What's the ho
 | `stills/gta-sb-03.jpg` | Flow, Nano Banana 2.1, an edit | `gta-sb-02.jpg` | the middle seat empty, skis and poles standing in it, the friends turned to it. The left friend's helmet became a cap with goggles | **used** as `waiter-gone` |
 | `clips/waiter-01.mp4` | Flow, Veo 3.1 Fast, 720p, 20 credits | first `gta-sb-01.jpg`, last `gta-sb-02.jpg`, both uploaded and attached by hand | 0 to 2 s he lifts a glove to his face; 1.25 to 3.5 s another chair passes overhead (where the words go); 3.5 to 6.75 s a push in to a close stare, the printed face steady (looked at a quarter second apart: moustache and mouth never move, the eye opening's pale edge stays); 7 s it jumps back out to the last frame | **used** 4.25 to 6.75 s as `waiter-stare` |
 
+| `stills/gta-sb-04.jpg` | Flow, Nano Banana 2.1, an edit | `gta-sb-01.jpg` | the middle seat empty, skis and poles leaning in it; both friends exactly as in `gta-sb-01` (the helmet kept) | first frame of `waiter-03` |
+| `clips/waiter-02.mp4` | Gemini, Create video, 9:16 (no Flow credits) | `gta-sb-01.jpg` uploaded | locked-off camera, the lift sways; eyes down to 1.75 s, the phone glows 0.75 to 1 s, eyes up to the lens at 2 s and held; printed face steady (looked at a quarter second apart), hands stay on the phone | **used** 0 to 2.6 s as `waiter-phone` |
+| `clips/waiter-03.mp4` | Gemini, Create video, 9:16 (no Flow credits) | `gta-sb-04.jpg` uploaded | the lift moves, the seat stays empty, the friends turn to it 1 to 2.5 s and shift; no printed face in it | **used** 0.6 to 3.6 s as `waiter-gone` |
+
+The first cut held `gta-sb-01` and `gta-sb-03` as stills with a slow push; the owner: "Why are the first and third
+scenes stale?", then "Make the flow make sense. Animate it all".
+
 Credits: 58 before, 38 after. Flow's agent read the prices that day for an 8 s 9:16 clip with first and last frame:
 Omni 1.2 Flash 24 (720p), Veo 3.1 Lite 10, Fast 20, Quality 100; every one 720p at most. Pictures 0.
