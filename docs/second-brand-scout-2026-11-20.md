@@ -66,8 +66,29 @@ then checks who advertises on Meta and what the supplier charges. Sources:
 20 orders a day at $50. The first brand's most seen Reel is 318 views (2026-11-20). The product is proven; the
 traffic is not. A product does not make $1,000 a day by itself.
 
+## Follow-up the same day: the smoker's real cost and Meta's rule (owner: "Let's do it")
+- **Supplier, API read (M)** (`aliexpress_api.py --product`, ship to US; raw in `product data/ae_api/`). The search
+  card prices were new-shopper prices; the API prices run about double:
+  - 3256808785765916, 4,000 orders, rated 4.9: 4 wood chips set $22.49 plus $1.99 shipping = $24.48, 10 to 16
+    days, stock 1,889. With stones $23.79 plus $1.99. The 6 chip options have 5 in stock.
+  - 3256811805510564, electric, no butane: $16.25 plus $13.55 shipping = $29.80, 11 to 17 days, stock 986.
+  - 3256804607122943, torch kit with a US warehouse option: US stock 0 on all three US options.
+  - 3256809489199238 ($10.55 to $11.09) has 4 to 11 in stock. 3256808741682484's cheap option has 2.
+  - Left over before payment fees and ads (arithmetic): $25.47 at $49.95, $35.47 at DrinkSmoked's $59.95, on the
+    $24.48 kit. The cost per sale of ads is not known.
+  - No cart read: the cart needs a signed-in browser. Butane is not in any torch kit read.
+- **Meta, read on transparency.meta.com today (M):** an alcohol accessory may be advertised without the alcohol
+  rules only if the ad shows no alcohol and no drinking. A smoking glass of whiskey is an alcohol ad: in the US,
+  people 21 or older only. A gift buyer audience is over 21 anyway.
+
+## TikTok Shop for this brand (owner asked the same day)
+Sources read are third-party guides (S), not TikTok's own pages: a US TikTok Shop needs a US company, a US based
+representative, a US bank account, and orders shipped from inside the US; shipping from China is not allowed
+there. So not from Israel with AliExpress stock as things stand. TikTok itself (posting films with a link out) is
+a different thing and is already in the calendar (`tiktok-shorts-accounts`).
+
 ## Not done
-- No AliExpress product page or cart read, so no landed cost is claimed and no margin.
+- No AliExpress cart read, so the landed cost above is the API's, not the cart's.
 - No sample, no photo compared, no review read.
 - Meta's policy on alcohol accessories not checked.
 - Amazon's live "bought in past month" badges not read (Amazon refused the read).
