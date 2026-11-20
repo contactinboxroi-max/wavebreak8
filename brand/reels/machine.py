@@ -1458,7 +1458,7 @@ def build(brand, film):
     parts.append(((edge[-1] - edge[-2]) / FPS, end))
     if film.get("pops"):
         fx += [(edge[-2] / FPS + POP * i, "pop", 0.22) for i in range(3)]
-    if nat and film.get("track", "spring") is None:      # no music: the last scene's own sound carries on under the masks
+    if nat and (film.get("track", "spring") is None or film.get("bare")):      # no music: the last scene's own sound carries on under the masks
         # end_sound names another scene for it, when the last one's sound holds an event (gta-waiter: the snow burst
         # would play a second time under the masks)
         bed = scene_file(brand, film["end_sound"]).with_suffix(".wav") if film.get("end_sound") else nat[-1][1]
@@ -1524,14 +1524,30 @@ def selftest():
     return bad
 
 
-def make_films(only):
+def make_films(only, bare=False):
+    """bare: the film with no music, only its scenes' own sound and the effects, cut on the same beat, written to
+    <brand>/bare/ for a trending sound to be added in the Instagram or TikTok app (owner, 2026-11-20)."""
     problems = selftest()
     if problems:
         raise SystemExit("\n".join(problems))
     for brand, films in FILMS.items():
         rows = []
-        (FILM_DIR / brand).mkdir(parents=True, exist_ok=True)
+        (FILM_DIR / brand / ("bare" if bare else "")).mkdir(parents=True, exist_ok=True)
         for film in films:
+            if bare:
+                if film["name"] in only:
+                    film = dict(film, bare=True)
+                    mp4 = FILM_DIR / brand / "bare" / f"{film['name']}.mp4"
+                    frame, starts, total, music_from, nat, fx = build(brand, film)
+                    sound = Sound(total)
+                    for at, wav, off, secs in nat:
+                        music(sound, wav, at=at, start=off, seconds=secs, fade_in=0.04, fade_out=0.10, level=-21)
+                    for at, name, vol in fx:
+                        music(sound, SFX[name], at=max(0.0, at - LEAD.get(name, 0)), vol=vol, fade_in=0.001, fade_out=0.03)
+                    render(mp4, total, frame, sound, [round(0.1 + k * (total - 0.4) / 7, 2) for k in range(8)])
+                    problems = check(mp4, cuts=starts[1:])
+                    print("  " + ("; ".join(problems) if problems else "passes the check"), flush=True)
+                continue
             mp4 = FILM_DIR / brand / f"{film['name']}.mp4"
             if not only or film["name"] in only:
                 frame, starts, total, music_from, nat, fx = build(brand, film)
@@ -1663,7 +1679,7 @@ if __name__ == "__main__":
     elif verb == "scenes":
         cut_scenes(look="--look" in sys.argv, only=[a for a in sys.argv[2:] if not a.startswith("--")])
     elif verb == "films":
-        make_films(sys.argv[2:])
+        make_films([a for a in sys.argv[2:] if a != "--bare"], bare="--bare" in sys.argv)
     elif verb == "read":
         read_sheets(sys.argv[2:])
     elif verb == "selftest":
