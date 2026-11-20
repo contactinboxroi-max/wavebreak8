@@ -14,6 +14,19 @@ If one answer is weak, say so and fix the idea; never let the owner be the first
    and how it is set in this audience's own world. A setting alone (a place, a prop) is not the move.
 Every fact in the on-screen words is checked: a line that the trend's own audience knows to be wrong loses them.
 
+How each answer is tested (from the vendored hook craft, `.claude/skills/hooksmith/references/`):
+- **Cut test.** Delete the first beat. If the film still works, that beat was throat-clearing; delete the second
+  beat, same. A setup beat survives only if the punchline needs it.
+- **Result first.** Show the strange result and withhold its cause; the cause is the open loop, the product is how it
+  closes. Never explain before the viewer has a reason to want the explanation.
+- **Words and picture do different jobs.** The picture shows what is strange; the words name the viewer's situation
+  ("me and the boys when ..."). Words that only caption the picture are wasted.
+- **No stranger without a stake.** The viewer must see themselves or the person they will send it to in the first
+  second; three faces they have never met are only that.
+- **The payoff justifies the setup.** The last beat raises the joke (bigger, or turned on its head), never explains it
+  away. A reveal that makes the first laugh untrue is a payoff too small.
+- **Rehook inside 3 to 10 seconds**: a scene change, an object reveal, a before and after.
+
 ## The five things a film must earn
 1. **Stop**: the first frame, silent, makes a thumb pause. Something odd, someone recognisable, or a question.
 2. **Hold**: something unresolved keeps them watching; the payoff lands late enough to be waited for, early enough not to lose them.

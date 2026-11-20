@@ -35,6 +35,9 @@ in plain words, get a yes, commit it to master the same day. History: `docs/owne
 - A follow-up goes in `product data/autonomy/calendar.json` (`due.py` shows it), a timed post in Metricool or
   the posting routine. Never a chat-session reminder (`send_later`): 9 of 9 died with their session (2026-10).
 - Quote prices and margins from `verify.py` and `listings.json`, never from prose.
+- Before making or showing any film, answer in one honest line each: the joke, the hook (first frame, silent), the
+  one payoff on the product, and the proven viral hook moved into our audience's world
+  (`experts/03_virality/METHOD.md`). A weak answer is fixed or said first, never left for the owner to find.
 - Build a new tool, rule or test when it saves the owner time or waiting (no new Jev round unless
   asked). Delete old code it replaces. Approved work goes to master with no second yes.
 - Send work that classifies, filters, extracts or summarises many items to `route.py` when you
