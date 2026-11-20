@@ -13,10 +13,11 @@ wrong about 2013, and "it's a mask" undercut "they got old". This one is built t
 **Learned:** `../results.md` entry 2026-11-20: 8 Reels, 0 to 4 shares and saves each, none made to a crew type. This
 is the first crew-type film, so it is read against those 8.
 
-**Script, one line:** on a chairlift, one grumpy old face between two friends in goggles and neck warmers, "Every ski
-crew has one"; "the one who's been waiting for GTA 6 since 2013"; his phone lights up "GTA 6 is out", he looks
-straight at the camera; cut: his seat is empty, his skis still on the chair, the two friends turn to look; the three
-real masks, "It's a ski mask. Tag the one who left."
+**Script, one line (revised the same day: version 1 had a dead beat, see the chain):** on a chairlift, one grumpy old
+face between two friends in goggles and neck warmers; the phone in his glove lights up "It's out.", he turns slowly
+and stares at the camera; words "Every ski crew has one"; cut: his seat is empty, his skis still on the chair, the
+two friends turn to look; the words finish "the one who's been waiting for GTA 6 since 2013"; the three real masks,
+"It's a ski mask. Tag the one who left." About 5.5 s.
 
 **The four answers** (`../../../03_virality/METHOD.md`):
 - Joke: he waited 13 years for GTA 6 and got old doing it, and the day it comes out he will not wait one more lift
@@ -29,29 +30,32 @@ real masks, "It's a ski mask. Tag the one who left."
   Moved: into the niche's own sharing habit, the tag ("every crew has one", the @name strings under the 122K and 100K
   ski Reels), and into a clash every skier in the crew knows this week: opening weekend against launch day.
 
-**Question chain:**
-1. Old face between two young riders, "Every ski crew has one". Question: one what?
-2. "the one who's been waiting for GTA 6 since 2013". Answer: he aged waiting. Question: and now it is out?
-3. The phone lights up, he looks at the camera. Question: what is he going to do?
-4. Empty seat, skis still there, the friends turn (the rehook, about second 5). Answer: gone. Question: who do I know
-   like that?
-5. The masks, "Tag the one who left". The question goes to the comments as a name.
+**Question chain.** Version 1 failed it: beat 2 ("waiting since 2013") told the whole joke and asked nothing, and
+once the phone lit up "GTA 6 is out" everyone could guess he would leave. Revised: withhold what is out and why he
+cares, and answer everything at once with the payoff.
+1. (0 to 2 s) Old face on the lift, phone lights "It's out.", he stares at the camera, "Every ski crew has one".
+   Questions, several at once: why is grandpa on the lift? what is out? one what? what is he going to do?
+2. (2 to 4 s) Empty seat, skis still on the chair, the friends turn; "the one who's been waiting for GTA 6 since
+   2013". Every question answered in one beat, and the answer is the laugh. New question: who do I know like that?
+3. (4 to 5.5 s) The masks, "Tag the one who left". The question goes to the comments as a name. The empty seat loops
+   back to the full one: replay.
 
-**Cut test:** without beat 1 nobody knows whose crew; without beat 2 there is no joke; without beat 4 there is no
-payoff. No beat is spare.
+**Cut test:** without beat 1 nothing is withheld; without beat 2 there is no joke and no payoff; without beat 3 no tag
+and no product. No beat is spare.
 
 **Facts in the words:** GTA 6 came out on 2026-11-19 (`../evidence.md`, read the day after); GTA 5 came out in 2013,
-so "waiting since 2013" is the week's own "13 years". The notification is plain text, no game lettering, logo or look.
+so "waiting since 2013" is the week's own "13 years". The notification is plain text ("It's out."), no game
+lettering, logo or look.
 
 | Lens | Answer |
 |---|---|
 | Audience | the ski crew of 25 to 35 who were teenagers at GTA 5; send-to: the friend who will skip the trip to play |
 | Product | the grin or moustache face is the joke, worn on the lift; ends on the three real masks |
-| Virality | stop: the old face on the lift; hold: the notification; send: "this is you"; speak: a tag; replay: the empty seat |
-| Platform | Instagram Reels and TikTok, about 7 s; the game named only in words and #gta6; AI label on |
+| Virality | stop: the old face on the lift; hold: "It's out." and the stare, withheld; send: "this is you"; speak: a tag; replay: the empty seat |
+| Platform | Instagram Reels and TikTok, about 5.5 s; the game named only in words and #gta6; AI label on |
 
 **Execution, after a yes on the idea:** the lift picture and the empty seat picture are free (Flow pictures); one Flow
-clip for beat 3, 24 credits, at most two retries (24 to 72 of the 82 left; they reset on 2026-11-21 at 10:35). Every
+clip for beat 1 (phone lights, the turn and stare), 24 credits, at most two retries (24 to 72 of the 82 left; they reset on 2026-11-21 at 10:35). Every
 frame attached by hand.
 
 **Owner's yes:**
