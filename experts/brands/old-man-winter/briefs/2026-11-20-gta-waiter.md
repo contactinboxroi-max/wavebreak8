@@ -8,7 +8,8 @@ status: proposed
 Version 3 (`2026-11-20-gta-launch.md`, film `gta-13`) failed the four answers: its first frame was setup, its line was
 wrong about 2013, and "it's a mask" undercut "they got old". This one is built to the promise and the four answers first.
 
-**Promise kept:** "Every ski crew has one." (`../promise.md`): the one who has been waiting for GTA 6 since 2013.
+**Candidate tested:** A, "Every ski crew has one", and C, this week's moment (`../promise.md`): the one who has
+been waiting for GTA 6 since 2013.
 
 **Learned:** `../results.md` entry 2026-11-20: 8 Reels, 0 to 4 shares and saves each, none made to a crew type. This
 is the first crew-type film, so it is read against those 8.

@@ -1,31 +1,30 @@
 ---
 brand: old-man-winter
 date: 2026-11-20
-status: yes   # proposed | yes
+status: wide   # wide (candidates tested side by side) | narrowed (one promise, owner's yes)
 ---
-# Old Man Winter Co.: the account's promise
+# Old Man Winter Co.: why people would follow (candidates)
 
-**Promise:** "Every ski crew has one." Each Reel is one type from a ski crew, played by an old face.
+Owner, 2026-11-20, a few hours after saying yes to A alone: "I want to make the rules more abstract in the beginning so
+we don't narrow down on things that are wrong to begin with". So no promise is fixed yet. These are guesses, tested
+side by side (`../../../social/CLAUDE.md`, "wide before narrow"). Each is a different reason to follow, not a
+variation of one.
 
-**Why this one** (`audience.md`, read 2026-11-19):
-- In this niche, sharing means tagging: the top comments under the 122K and 100K Reels are strings of @names. "Every
-  crew has one" asks the viewer to tag the one.
-- Their humour is deadpan roasting of their own crew and their own skill.
-- Buyers buy several masks "for my friends so we could snowboard together". The 3 pack is the crew.
-- The product's change (40 years older) is in every frame, never pasted on at the end.
-- It is a series: a follower knows what the next post will be, which is the reason to follow.
+| | Candidate | The reason to follow | The guess it rests on |
+|---|---|---|---|
+| A | "Every ski crew has one" | tag the friend who is that type | the niche shares by tagging (@name strings under the 122K and 100K ski Reels, `audience.md`) |
+| B | Old faces, young places | the strange sight of an old face doing what young riders do | the printed face itself stops a thumb |
+| C | This week's moment, 40 years older | the week's trend or news, told with old faces | trends lend reach (GTA 6 launch week, `evidence.md`) |
+| D | The double take | strangers' reactions to the face | reaction films are a large proven genre; the owner's own idea of 2026-11-17 |
 
-**What every post keeps:** one crew type (the one who plans the trip, the one who says "last run" and never stops,
-the one who is always late to the lift, the one with the expensive gear and no skill, the one who only comes for
-the après); a moment from their world (lift line, chairlift, group chat, crash, après); the mask on; the words name
-the type; the caption asks for the tag.
+**What every candidate keeps (the only fixed parts):** the mask as it ships, a real reason the viewer would send it,
+the four answers (`../../../03_virality/METHOD.md`).
 
-**Options not picked:**
-- "Your ski crew, 40 years older": the same crew, but no type to tag, so a weaker send.
-- "Grandpa shreds": old faces doing young tricks. Spectacle, but it needs real riding footage the store does not have.
+**Evidence so far:** none for any candidate. 8 Reels posted before this file, 145 to 256 views each, none made to a
+candidate (`results.md`, 2026-11-20). Judged at the owner's stop line (30 Reels, none over 10,000 views).
 
-**What it cannot claim:** no data backs any promise yet. 8 Reels posted, 145 to 256 views each (`brand_post.py
-status`, 2026-11-20), and no real viewer has commented. This is a bet on the audience's own behaviour, judged at the
-owner's stop line (30 Reels, none over 10,000 views).
+**Narrowing:** a candidate is dropped or made the promise only on the owner's yes, after a lead that is more than a
+handful (`results.md`).
 
-**Owner's yes:** 2026-11-20 ("Yes").
+**Owner's words:** 2026-11-20 "Yes" to A as the promise; the same day, the rules made wide (quoted above), so A stands
+as one candidate.

@@ -5,7 +5,7 @@ status: proposed   # proposed | yes | made | posted | dropped
 ---
 # Brief: {slug}
 
-**Promise kept:** {the line from `../promise.md` this film is one instance of}
+**Candidate tested:** {the line from `../promise.md` this film tests, or a new candidate it proposes}
 
 **Learned:** {the dated `../results.md` entry this builds on, and what it changes; or why it is ignored}
 

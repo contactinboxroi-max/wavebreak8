@@ -1,18 +1,19 @@
 ---
 brand:
 date:
-status: proposed   # proposed | yes
+status: wide   # wide (candidates tested side by side) | narrowed (one promise, owner's yes)
 ---
-# {Brand}: the account's promise
+# {Brand}: why people would follow (candidates)
 
-**Promise:** {one line: why this audience follows; every post is one instance of it}
+A new account starts wide (`../../../social/CLAUDE.md`). Each candidate is a different reason to follow, not a
+variation of one.
 
-**Why this one:** {from `audience.md`: how they share, their humour, what the product changes; source and date each}
+| | Candidate | The reason to follow | The guess it rests on (source, date) |
+|---|---|---|---|
+| A | {line} | {why they would follow} | {from `audience.md` or `evidence.md`} |
 
-**What every post keeps:** {the fixed parts of the series}
+**What every candidate keeps:** {only what is true of the product and the method, nothing guessed}
 
-**Options not picked:** {and why}
+**Evidence so far:** {by candidate, from `results.md`; "none" until posted}
 
-**What it cannot claim:** {the evidence it rests on, and its limit}
-
-**Owner's yes:** {quote and date}
+**Narrowing:** {the owner's yes, date, and the lead it rests on; empty while wide}

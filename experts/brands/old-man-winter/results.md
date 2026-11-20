@@ -13,6 +13,6 @@ Method: `../../04_platforms/METHOD.md`.
 - 2026-11-20 (first learn entry, `brand_post.py status` at about 08:00 UTC): 8 Reels, 145 to 256 views, 114 to 183
   reached. Shares and saves for each 100 reached: face-a 3.4 (0 shares, 4 saves), apres-a 2.6, pull-back 1.8,
   whole-crew 1.6, senior 0.9, whats-funny 0.6, forty-years 0, wait-a 0. The counts are 0 to 4 per film: a lead, not a
-  finding. Comment counts include the owner's own accounts, so they say nothing. None of the 8 was made to a promise
-  (the promise "Every ski crew has one" was agreed today). **What the next briefs change:** each plays one crew type,
-  and the next entry compares crew types against these 8 as the baseline.
+  finding. Comment counts include the owner's own accounts, so they say nothing. None of the 8 was made to a candidate
+  promise (`promise.md`, made wide the same day). **What the next briefs change:** each names the candidate it tests,
+  posts are spread across candidates A to D, and the next entry compares candidates against these 8 as the baseline.

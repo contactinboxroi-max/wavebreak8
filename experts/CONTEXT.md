@@ -1,7 +1,8 @@
 # The flow: from an idea to a film worth making
 
-This folder is step 3a of the account loop (`../social/CLAUDE.md`). Every brief names the promise it keeps
-(`brands/<b>/promise.md`) and what it learned (`brands/<b>/results.md`); an idea that keeps no promise is not made.
+This folder is step 3a of the account loop (`../social/CLAUDE.md`). Every brief names the candidate promise
+it tests (`brands/<b>/promise.md`) and what it learned (`brands/<b>/results.md`); an idea that tests none either
+proposes a new candidate or is not made.
 
 Four lenses, always in this order, each answering one question. An idea that fails a lens stops there.
 
