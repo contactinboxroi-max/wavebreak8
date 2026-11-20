@@ -1,11 +1,11 @@
 ---
 brand: old-man-winter
 date: 2026-11-20
-status: proposed   # proposed | yes
+status: yes   # proposed | yes
 ---
 # Old Man Winter Co.: the account's promise
 
-**Promise (proposed):** "Every ski crew has one." Each Reel is one type from a ski crew, played by an old face.
+**Promise:** "Every ski crew has one." Each Reel is one type from a ski crew, played by an old face.
 
 **Why this one** (`audience.md`, read 2026-11-19):
 - In this niche, sharing means tagging: the top comments under the 122K and 100K Reels are strings of @names. "Every
@@ -28,4 +28,4 @@ the type; the caption asks for the tag.
 status`, 2026-11-20), and no real viewer has commented. This is a bet on the audience's own behaviour, judged at the
 owner's stop line (30 Reels, none over 10,000 views).
 
-**Owner's yes:**
+**Owner's yes:** 2026-11-20 ("Yes").
