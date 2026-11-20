@@ -17,11 +17,13 @@ Method: `../../04_platforms/METHOD.md`.
   promise (`promise.md`, made wide the same day). **What the next briefs change:** each names the candidate it tests,
   posts are spread across candidates A to D, and the next entry compares candidates against these 8 as the baseline.
 - 2026-11-20 (second entry, `brand_post.py status` about 21:30 UTC, now with skip rate and average watch time per
-  film): 11 Reels, 145 to 386 views. **Where viewers leave:** skip rate 39.4% to 62.3%. The two lowest skips are
-  the two films that open on the printed face filling the frame, pull-back 39.5% and peek-a 39.4%, and they have the
-  most views (386 and 257); the highest skip, senior 62.3%, has the fewest (145). **Length:** films of 5.5 to 6.2 s
-  are watched 73% to 81% through on average; films of 12.5 to 12.8 s only 45% to 52%. **Sending:** a low skip did
-  not bring sends by itself: peek-a 0 shares 0 saves, pull-back 6 shares (the reveal that it is a mask).
-  11 films and counts of 0 to 6 sends: a lead, not a finding. **What the next briefs change:** each brief answers
-  two things apart, the first frame (does the face fill it) and the send reason (the payoff), and says which one the
-  film tests; the next entry checks whether close-face openings keep the lower skip.
+  film; corrected the same evening after looking at each film's first frame): 11 Reels, 145 to 386 views.
+  **Where viewers leave:** skip rate 39.4% to 62.3%. No first-frame pattern: the two lowest skips open on opposite
+  frames (pull-back 39.5% on a mouth too close to read, peek-a 39.4% on a wide shop shot with no mask in view), the
+  highest (senior 62.3%) opens on the mask face, and whats-funny opens on almost the same shop frame as peek-a yet
+  skipped 54.6%. Two near-identical openings 15 points apart says the noise at this count is larger than any
+  first-frame difference. **Length:** films of 5.5 to 6.2 s are watched 73% to 81% through on average; films of
+  12.5 to 12.8 s only 45% to 52% (partly arithmetic: a short film is easier to finish). **Sending:** pull-back 6
+  shares (the reveal that it is a mask), gta-skip-safe 3 shares and 3 saves; peek-a 0. 11 films, counts of 0 to 6:
+  a lead, not a finding. **What the next briefs change:** each brief still says its first frame and its send reason
+  apart, so later entries can test them; no queue reorder on first frames, since nothing here backs one.
