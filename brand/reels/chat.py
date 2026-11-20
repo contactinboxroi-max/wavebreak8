@@ -32,8 +32,9 @@ CHATS = {
 }
 
 BUBBLE, NAME, BG = (38, 38, 40), (150, 150, 155), (0, 0, 0)
-SIZE, PAD_X, PAD_Y, GAP, LEFT, TOP = 64, 38, 26, 20, 130, 250   # LEFT 130 (48 until 2026-11-20): a tall phone cuts ~97 px off each side     # TOP: where the chat starts, so it sits mid screen
-LINE = 78                                                           # from one wrapped line of a message to the next
+SIZE, PAD_X, PAD_Y, GAP, LEFT, TOP = 56, 34, 22, 16, 130, 150   # 2026-11-20: LEFT 130 (was 48), a tall phone cuts ~97 px
+# off each side; smaller and higher (was 64 at 250) so the last message ends above y 1320, where Instagram's caption starts     # TOP: where the chat starts, so it sits mid screen
+LINE = 68                                                           # from one wrapped line of a message to the next
 
 
 def wrap(d, text, f, width):
@@ -58,9 +59,9 @@ def frame(chat, t):
     d.ellipse((W // 2 - 60, TOP, W // 2 + 60, TOP + 120), fill=(70, 70, 76))
     caption(im, "\U0001F3BF", TOP + 28, size=60, edge=False)
     caption(im, chat["group"], TOP + 140, size=48, edge=False)
-    caption(im, chat["members"], TOP + 206, size=32, fill=NAME, name="Inter-Regular.otf", edge=False)
-    d.line((0, TOP + 274, W, TOP + 274), fill=(30, 30, 32), width=2)
-    y, last = TOP + 324, None
+    caption(im, chat["members"], TOP + 200, size=32, fill=NAME, name="Inter-Regular.otf", edge=False)
+    d.line((0, TOP + 258, W, TOP + 258), fill=(30, 30, 32), width=2)
+    y, last = TOP + 296, None
     events = chat["events"]
     for i, (at, who, text) in enumerate(events):
         if t < at:
@@ -70,7 +71,7 @@ def frame(chat, t):
         k = ease((t - at) / 0.14)                     # a bubble lands a little small and settles
         if who != last:
             d.text((LEFT + 26, y), who, font=font("Inter-Regular.otf", 34), fill=NAME)
-            y += 48
+            y += 44
         f = font("Inter-SemiBold.otf", SIZE)
         rows = [] if text is None else wrap(d, text, f, W - 2 * LEFT - 2 * PAD_X - 60)
         w = 3 * 34 if text is None else max(d.textlength(r, font=f) for r in rows)

@@ -740,8 +740,8 @@ FILMS = {
              # the iPhone tri-tone on every message and ping (beats of 0.39 s: 0, 1.0, 1.8, 2.8, 4.4 and 5.3 s)
              sfx=[(0.0, "tritone", 0.3), (2.56, "tritone", 0.3), (4.61, "tritone", 0.3), (7.18, "tritone", 0.3),
                   (11.28, "tritone", 0.3), (13.58, "tritone", 0.3)],
-             # the pings sit over his legs: higher, they hid the controller in his hands
-             cards=[("Mike", "DAVE", 4.4, 7.0, 900), ("Jake", "bro it's a powder day", 5.3, 7.0, 1095)],
+             # the pings sit under the top line, one replacing the other: lower, they hid his hands or fell under Instagram's buttons (2026-11-20)
+             cards=[("Mike", "DAVE", 4.4, 5.3, 310), ("Jake", "bro it's a powder day", 5.3, 7.0, 310)],
              end=("It's a ski mask.", "Tag your Dave."), end_beats=4, end_sound="skip-couch",
              caption="Every ski crew has a Dave. Tag yours.",
              tags="#gta6 #gtavi #skiing #snowboarding #skimask",
