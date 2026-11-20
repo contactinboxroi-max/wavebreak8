@@ -67,7 +67,15 @@ QUEUE = {"old-man-winter": [
     # started-going, trip-days, apres-sip, every-trip, local-day, lodge-beer, send-buddy, local-seat.
     "three-faces", "crew-order", "act-normal", "sick-day", "guess-wrong", "caught-up", "last-run-local",
     "singles-local", "stash", "shortcut", "yesterday", "first-chair", "which-one", "watch-this", "dad-502",
-    "no-more", "gift-early"]}
+    "no-more", "gift-early",
+    # LAST: batches 1 to 5, the 27 films cut partly from other sellers' listing videos (owner, 2026-11-20: "older
+    # films should join the queue lastly. if we make better videos, they get queued first"). A new film goes in
+    # ABOVE this line. None plays a clip backwards or shows drinking through the mask.
+    "send-this-mask", "send-this-stare", "pov-dad", "count", "not-his-face", "dont-buy", "spot", "nothing-changed",
+    "bar-down", "dad-sleep-in", "lodge-round", "catfish", "lot-local",
+    "reviews", "real-people",
+    "gift-story", "gift-nobody", "crew-laughs", "apres-cabin", "summer-ride", "reviews-turn",
+    "singles-real", "singles-wave", "pov-wife", "husband", "last-run", "guess-age"]}
 
 
 # A film that is posted as a finished file and is not one of the Reel tool's recipes: its caption is written here.

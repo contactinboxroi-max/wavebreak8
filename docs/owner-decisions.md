@@ -4648,3 +4648,16 @@ carousel (`docs/instagram-saves.md`, p/Df8YYzoEeiu). The owner: "Yes both". Done
   line without the curse). Reference: Dollar Shave Club's bleeped "Our Blades Are F***ing Great", about 28 million
   YouTube views by 2023. Whether Instagram shows a cursing Reel to fewer people is not known here.
 Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait-bleep after first-a.
+
+## 2026-11-20, afternoon: the grin mask's eye wording, the reach measure, the older films (owner: "yes 1, one reel pass 10000 views by the 30th reel, older films should join the queue lastly. if we make better videos, they get queued first")
+
+- **Card d4ead294 (COPY), the single grin mask 960018509670:** approved and applied. "A light fabric panel over the
+  eyes" became "one wide opening for the eyes"; material "polyester"; "colors". Written and read back through
+  `description_apply.py`; backup `funny-face-balaclava-grin_2026-11-20.html`.
+- **The measure:** of the research's section 8 proposals the owner chose the reach gauge only: by the 30th Reel, at
+  least one Reel has passed 10,000 views. It is the charter's `brand_reels_stop_line` (30) as it already stands. The
+  other two proposals (sales judged at 100,000 total views; an ad judged by money spent) were not chosen and are not
+  in force; no ad runs since 2026-11-16 either way.
+- **The 27 films of batches 1 to 5** (cut partly from other sellers' listing videos, makers unknown) join the posting
+  queue LAST, after every other film (`brand_post.py` QUEUE). A new and better film is queued above them. None plays a
+  clip backwards or shows drinking through the mask.
