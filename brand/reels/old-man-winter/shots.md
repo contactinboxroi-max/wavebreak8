@@ -454,7 +454,7 @@ again and cracks up; three places. Nothing played backwards, no drinking, every 
 | Clip | First frame (already on disk) | Asked for | State |
 |---|---|---|---|
 | `bar-waitress-01` | `stills/bar-stare-01.jpg` | he never moves or lifts the glass; a waitress with a tray comes in behind his shoulder, looks twice, bursts out laughing, points | MADE, first try, Gemini's video tool, 10.0 s with sound. He is still for all 10 s and the glass stays on the table; she arrives at 1.5 s, looks 2 to 4 s, laughs 4.5 to 8.5 s. Printed face looked at close up, two a second: unchanged. Scene `bar-waitress`, 1.0 to 8.0 s. Sent to the owner raw |
-| lift | `stills/lift-stare-02.jpg` | the skier in the next seat leans into the picture, looks, looks away, looks back, cracks up | not made |
+| `lift-laugh-01` | `stills/lift-stare-02.jpg` | the skier in the next seat leans into the picture, looks, looks away, looks back, cracks up | MADE 2026-11-20, first try, Gemini's video tool (clean-shot wording, no phone or POV words), 10.0 s, 720 by 1280 at 24 a second, with sound. He never moves; the skier leans in at 1.25 s, looks 1.5 to 2.25 s, looks away 2.5 to 3.75 s, looks back 4 to 5 s, laughs 5.25 s to the end. Printed face looked at close up two a second: unchanged. Flaw: a small white logo on the skier's helmet at about 4.0 to 4.75 s (paint it out or cut round it). Not yet a scene |
 | lot | `stills/lot-01.jpg` | two skiers walk past carrying skis; one stops, nudges the other, both laugh | not made |
 
 What worked tonight, twice out of twice: start from a picture that holds no bare face close up, and ask the video tool to bring the
