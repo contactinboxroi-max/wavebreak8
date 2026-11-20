@@ -14,6 +14,7 @@ recipe), downloaded 2026-11-15 from Mixkit (mixkit.co, Envato). Each is the file
 | rimshot.mp3 | Drum joke accent | .../sfx/579/579-preview.mp3 | 2.48 s | only where a recipe names it |
 | trombone.mp3 | Trombone disappoint | .../sfx/744/744-preview.mp3 | 2.65 s | only where a recipe names it |
 | tritone.mp3 | iPhone "Tri-tone" text alert (Apple's sms-received1.caf, listed as "Tri-Tone" by theapplewiki.com, UISounds) | the Internet Archive item "IOS 4.2.1 Sounds Rip", https://archive.org/download/sms-received2/sms-received1.caf, downloaded 2026-11-20 (38,528 bytes), converted to mp3 | 0.78 s | only where a recipe names it (`gta-skip`'s chat) |
+| bleep.mp3 | none: made here | a 1,000 Hz tone, 0.55 s, drawn by ffmpeg's own sine generator on 2026-11-20 | 0.55 s | only where a recipe names it (`wait-bleep`) |
 
 The owner asked for the real iPhone notification sound (2026-11-20: "change it to the iphone notification sound", "just download it online"). This is Apple's own recording, ripped from iOS by someone else; Apple holds its rights and the owner chose to use it. ElevenLabs' imitation, used for an hour before it, is gone.
 

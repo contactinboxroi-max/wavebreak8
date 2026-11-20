@@ -4636,3 +4636,15 @@ the thank-you page sends Purchase. Meta's own count of the tracker shows Initiat
   15:00, 19:00 and 23:00 Israel time (Metricool 435439326, 435439396, 435439442), public, AI label and own-brand label
   on. That makes 10: the viewer read of the charter comes next (calendar `tiktok-shorts-accounts`, 2026-11-22).
   All 10 are now in `product data/tiktok_posts.json`. The charter's TikTok times are set to the slots Metricool holds.
+
+## 2026-11-20: two hooks from Mark's carousel, tested ("Yes both")
+
+Asked: test (1) an if-then qualifier as the opening line and (2) a bleeped curse, both from markbuildsbrands' hook
+carousel (`docs/instagram-saves.md`, p/Df8YYzoEeiu). The owner: "Yes both". Done the same day as two versions of the
+"wait" film (batch 14 in `brand/reels/machine.py`), each with one thing changed:
+- `wait-if`: "Skiers: if you go to apres, don't wear this". Compare with wait-a and wait-b. No measured reference
+  was found for this shape.
+- `wait-bleep`: "She tried so f***ing hard not to laugh", a bleep in the first second. Compare with wait-c (the same
+  line without the curse). Reference: Dollar Shave Club's bleeped "Our Blades Are F***ing Great", about 28 million
+  YouTube views by 2023. Whether Instagram shows a cursing Reel to fewer people is not known here.
+Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait-bleep after first-a.

@@ -893,6 +893,19 @@ NINE = [f"{k}-{'abc'[i]}" for i in range(3) for k in _IDEAS if _IDEAS[k][4][i]] 
 for _k, (_idea, _cap, _parts, _hit, _lines) in _IDEAS.items():
     FILMS["old-man-winter"] += [_nine(f"{_k}-{'abc'[_i]}", f"{_idea} (version {'abc'[_i]}: the line)", _l, _cap, _parts(), _hit)
                                 for _i, _l in enumerate(_lines) if _l]
+# Batch 14 (2026-11-20, owner "Yes both" to two hooks from markbuildsbrands' carousel, docs/instagram-saves.md
+# p/Df8YYzoEeiu): the "wait" idea again (wait-a, the most seen Reel so far), one thing changed each time.
+# wait-if: a Gary Halbert if-then qualifier names who it is for (compare with wait-a and wait-b). No measured
+# reference was found for this shape; it is tested because it costs one line.
+# wait-bleep: wait-c's line with a curse in it, bleeped in the first second (compare with wait-c). Reference: Dollar
+# Shave Club, "Our Blades Are F***ing Great" (YouTube, March 2012), about 28 million views by 2023, bleeped word.
+_w = _IDEAS["wait"]
+FILMS["old-man-winter"] += [
+    {**_nine("wait-if", f"{_w[0]} (batch 14: the if-then qualifier)", "Skiers: if you go to\napres, don't wear this",
+             _w[1], _w[2](), _w[3]), "batch": 14},
+    {**_nine("wait-bleep", f"{_w[0]} (batch 14: a bleeped curse, pair with wait-c)", "She tried so f***ing hard\nnot to laugh",
+             _w[1], _w[2](), _w[3]), "batch": 14, "sfx": [(0.6, "bleep", 0.35)]},
+]
 for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
     if _f["name"].startswith("first-"):
         _f.update(track="spring-drop", pops=False, whoosh=False, nat=-17)      # nat: the room's laughter, loud enough to hear over the tune
