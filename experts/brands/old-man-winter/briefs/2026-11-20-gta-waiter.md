@@ -55,6 +55,17 @@ lettering, logo or look.
 | Virality | stop: the old face on the lift; hold: "It's out." and the stare, withheld; send: "this is you"; speak: a tag; replay: the empty seat |
 | Platform | Instagram Reels and TikTok, about 5.5 s; the game named only in words and #gta6; AI label on |
 
+**Shot script** (owner, 2026-11-20: "Script the gta 6 film and show me"):
+
+| Time | Picture | On screen | Sound |
+|---|---|---|---|
+| 0.0 to 2.3 s | Chairlift from the front, the picture of `gta-13` kept: the two friends now in goggles down and neck warmers up (no face shows); the middle one in the moustache mask, phone in his glove. The phone lights; a plain notification card pops over it, "It's out." He turns his head slowly and stares into the camera. | top: "Every ski crew has one" | lift hum, wind, one phone ping |
+| 2.3 to 4.6 s | Same frame, same light. The middle seat is empty: his two skis lie across it, one pole, no phone. The two friends turn to the empty seat, then to each other. | top, the line finishes: "the one who's been waiting for GTA 6 since 2013" | lift hum, wind |
+| 4.6 to 6.0 s | The approved ending: the three real masks cut out over the blurred last frame | "It's a ski mask. Tag the one who left." | |
+
+Caption: "13 years of waiting. Not one more lift ride. Tag him." Tags: #gta6 #gtavi #skiing #snowboarding #skimask.
+The notification card is drawn by the machine, not by the video tool (AI-drawn screen text comes out garbled).
+
 **Execution, after a yes on the idea:** the lift picture and the empty seat picture are free (Flow pictures); one Flow
 clip for beat 1 (phone lights, the turn and stare), 24 credits, at most two retries (24 to 72 of the 82 left; they reset on 2026-11-21 at 10:35). Every
 frame attached by hand.
