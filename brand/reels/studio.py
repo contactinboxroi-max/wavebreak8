@@ -102,7 +102,7 @@ class Sound:
         return (self.out / max(1.0, np.abs(self.out).max() / 0.9)).astype(np.float32)
 
 
-LOUD = -14.0     # the loudness a film is set to, in LUFS: about where Instagram and TikTok level a post
+LOUD = -21.0     # the loudness a film is set to, in LUFS. Owner picked -21 by ear on 2026-11-20 (from -19, -21, -23); was -14, "too loud"
 
 
 def loudness(path):

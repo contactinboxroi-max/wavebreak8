@@ -1536,11 +1536,11 @@ def make_films(only):
             if not only or film["name"] in only:
                 frame, starts, total, music_from, nat, fx = build(brand, film)
                 sound, track = Sound(total), film.get("track", "spring")
-                # The mix, by numbers (nobody here can hear it): music at an average of -20 dB; a scene's own sound 7
+                # The mix, by numbers (nobody here can hear it): music at an average of -23 dB (-20 until the owner found the films too loud, 2026-11-20); a scene's own sound 4
                 # under it, or at -21 when the film has no music; effects by their volume. render() then sets the
                 # whole film to the same loudness.
                 if track:
-                    music(sound, TRACKS[track]["file"], start=music_from, fade_in=0.15, fade_out=1.0, level=film.get("music", -20))
+                    music(sound, TRACKS[track]["file"], start=music_from, fade_in=0.15, fade_out=1.0, level=film.get("music", -23))
                 for at, wav, off, secs in nat:
                     music(sound, wav, at=at, start=off, seconds=secs, fade_in=0.04, fade_out=0.10, level=film.get("nat", -27 if track else -21))
                 for at, name, vol in fx:
