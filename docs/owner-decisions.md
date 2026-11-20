@@ -4661,3 +4661,18 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
 - **The 27 films of batches 1 to 5** (cut partly from other sellers' listing videos, makers unknown) join the posting
   queue LAST, after every other film (`brand_post.py` QUEUE). A new and better film is queued above them. None plays a
   clip backwards or shows drinking through the mask.
+
+## 2026-11-20, evening: sound, word placement, and one version per idea (owner: "too loud", "-21", "Yes, fix it", "Only your picks")
+- **Loudness:** films were set to -14 LUFS with almost no dynamics. The owner heard -19, -21 and -23 and picked
+  -21 (`studio.LOUD`); music sits 3 dB lower. All films remade.
+- **Words in the safe zone:** on the owner's screenshots of gta-skip, Instagram's own buttons covered the low chat
+  cards and a tall phone cut the left edge. `studio.SAFE` = (120, 100, 960, 1320); the film check refuses any word
+  outside it. All queued films remade. gta-skip was remade and posted again by hand beside the original (owner:
+  keep the old one, "post it now"): https://www.instagram.com/reel/Df9_hYaMaHB/
+- **Trending sounds:** they can only be added in the phone app; instagram.com has no music, and Meta Business
+  Suite adds music to Facebook only. `machine.py films --bare <names>` writes music-free cuts for that.
+- **One version per idea:** the queue page (https://claude.ai/artifact/MixtmKDoUG9urdxDuyN4yk) showed 64 queued
+  films as 43 ideas with Claude's pick for each. The owner chose "Only your picks": the other 21 versions left
+  `brand_post.QUEUE` (peek-b, peek-c, wait-if, wait-bleep, wait-b, buddy-b, buddy-c, first-b, first-film, funny-b,
+  apres-b, face-c, crew-order, send-this-mask, dad-sleep-in, real-people, gift-nobody, husband, first-chair,
+  no-more, singles-real). This ends the batch 9 line test early: the picks are judgment, not measured.
