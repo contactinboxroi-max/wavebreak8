@@ -305,7 +305,7 @@ def _runs(text):
 # 2026-11-20: a tall phone fills its screen with the film and cuts about 97 px off each side; Instagram's back
 # arrow covers the top corners; from about y 1350 down, the "Add a thought" bubble, the account name and the
 # caption cover the film. Every word a film draws must sit inside; render() lists any that do not.
-SAFE = (120, 150, W - 120, 1320)
+SAFE = (120, 100, W - 120, 1320)    # top 100: Instagram covers only the corners up there (back arrow, +)
 OUTSIDE = set()
 
 
