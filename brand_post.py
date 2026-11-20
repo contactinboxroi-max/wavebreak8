@@ -22,6 +22,7 @@ The record is product data/brand_posts.json. Commit it and the journal to master
 import datetime as dt
 import json
 import os
+import subprocess
 import sys
 import time
 import zoneinfo
@@ -343,13 +344,24 @@ def status(brand):
     rows = data.get(brand, [])
     for p in rows:
         try:
-            got = call(brand, "GET", f"{p['id']}/insights", metric="views,reach,shares,saved,likes,comments")
+            got = call(brand, "GET", f"{p['id']}/insights",
+                       metric="views,reach,shares,saved,likes,comments,ig_reels_avg_watch_time,reels_skip_rate")
             p.update({d["name"]: (d.get("values") or [{}])[0].get("value") for d in got.get("data", [])})
             p["read_at"] = now().isoformat()
         except Exception as e:
             p["read_error"] = str(e)
-        print(f"{p['at'][:16]}  {p['film']:<16} views {p.get('views')}  reach {p.get('reach')}  shares {p.get('shares')}  "
-              f"saves {p.get('saved')}  likes {p.get('likes')}  comments {p.get('comments')}  {p.get('url')}")
+        if "length_s" not in p:
+            try:
+                import imageio_ffmpeg
+                p["length_s"] = round(imageio_ffmpeg.count_frames_and_secs(str(film_path(brand, p["film"])))[1], 1)
+            except Exception:
+                pass
+        watch = p.get("ig_reels_avg_watch_time")
+        watch = f"{watch / 1000:.1f}s of {p.get('length_s', '?')}s" if watch is not None else "?"
+        kept = (p.get("shares") or 0) + (p.get("saved") or 0)
+        print(f"{p['at'][:16]}  {p['film']:<16} views {p.get('views')}  reach {p.get('reach')}  "
+              f"skip {p.get('reels_skip_rate')}%  watch {watch}  shares {p.get('shares')}  saves {p.get('saved')}  "
+              f"sent+kept/100 {100 * kept / (p.get('reach') or 1):.1f}  comments {p.get('comments')}  {p.get('url')}")
     if rows:
         RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
     best = max((p.get("views") or 0 for p in rows), default=0)
