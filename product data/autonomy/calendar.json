@@ -37,9 +37,9 @@
   },
   {
    "id": "supplier-identity-recheck",
-   "due": "2026-11-16",
+   "due": "2027-02-18",
    "what": "Re-run the supplier identity check on the top blast-radius products",
-   "why": "Supplier link rot is a documented recurring failure here and it ALWAYS fails silently: the page still loads. The neck fan and the Beach v3 BOM both died this way. Last checked by hand 2026-08-16, 4 products covering 10 of 16 kits, all passing on identity.",
+   "why": "Supplier link rot is a documented recurring failure here and it ALWAYS fails silently: the page still loads. The neck fan and the Beach v3 BOM both died this way. Last checked by hand 2026-08-16, 4 products covering 10 of 16 kits, all passing on identity. 2026-11-20 (local session): read through the AliExpress API instead of a phone browser (the API answers by item id in dollars with US ship-to, so the Japanese storefront problem does not arise). All four ids answer with the expected product. (1) grin balaclava 3256813186222034: A $2.95, B $2.89, C $2.95, stock 389 to 727, recorded 2.85 and 2.92. (2) pro-dive 3256804453967780: Black Set Mount $29.58 stock 4, White Set Mount $30.74 stock 2, Black Mask Mount $22.75 stock 4, White Mask Mount $23.82 stock 78, all now $1.99 shipping (was free 2026-07-17, item 28.98 and 22.18): cost up about $1 to $2.60 a kit and low stock on black. (3) pink hanger 3256805874581735: $7.07, stock 213, as recorded. (4) windshield wand 3256806707426679, Blue and 3pcs Rag: $3.36 (recorded 3.21), stock 488. Told the owner.",
    "then": "python supplier_check.py --checklist --top 4, run from a phone browser. Confirm region United States and currency USD first: the .us links redirected to the Japanese storefront last time.",
    "repeat_days": 90,
    "done": false,
