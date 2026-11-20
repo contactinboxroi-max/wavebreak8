@@ -14,6 +14,9 @@ If one answer is weak, say so and fix the idea; never let the owner be the first
    and how it is set in this audience's own world. A setting alone (a place, a prop) is not the move.
 Every fact in the on-screen words is checked: a line that the trend's own audience knows to be wrong loses them.
 
+The opening words must also pass `../00_bets/METHOD.md` bet 3 (contrast, an open loop or a small commitment; never
+name what the picture is about to reveal), and the film must avoid what the platform shows less (bet 4).
+
 How each answer is tested (from the vendored hook craft, `.claude/skills/hooksmith/references/`):
 - **Cut test.** Delete the first beat. If the film still works, that beat was throat-clearing; delete the second
   beat, same. A setup beat survives only if the punchline needs it.

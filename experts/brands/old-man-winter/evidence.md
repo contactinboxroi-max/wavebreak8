@@ -14,6 +14,13 @@ silent. Earlier reads (2026-11-14 to 17): `../../../docs/reel-craft-study-2026-1
 | instagram.com/p/Df5nu65hwb1 | 503K, 2,879 comments (2026-11-20) | beside (gaming) | a deadpan reaction face in a car at night; one POV line about going to work on launch day | `gta-launch` |
 | instagram.com/reel/De0X31PSRWb | 11K (same account's plain Reel: 83) | beside (streetwear) | truck spills boxes; one lands at the camera; hands open it; product inside; worn | `crew-drop` |
 
+## This exact mask on TikTok (read 2026-11-21 by Claude, frames drawn from each video in the built-in browser, sound not heard)
+| Reference | Numbers | Shape, beat by beat | What it teaches |
+|---|---|---|---|
+| tiktok.com/@roberta.hanna0/video/7696979919263272206 | 4.8M plays, 18.5K likes, 10,200 shares, 3,933 saves, 421 comments; 28 s; AI label; account of 1,665 followers; posted 2026-10-15 | 0 to 12.5 s a crew of snowplow workers in hi-vis by orange plows, every face an old-man mask, the front one talking to camera (words not heard); 16.5 s close-up, cigarette in the toothless printed mouth; 21 s a hand stretches the fabric at the chin; 26.5 s the mask comes up and a young smiling face is under it | a whole crew of old faces in a working world nobody expects; the proof (stretch, then the young face) comes last and tops it |
+| tiktok.com/@shopaholicconfessions101/video/7697842974981410079 | 3.6M plays, 23.7K likes, 6,366 shares, 707 comments; 13.7 s; AI label; 10,200 followers; posted 2026-10-18 | one line held the whole film, "POV: You found the Best mask for winter activities"; 0.1 s the mask held up in a ski shop; 0.5 s a woman pulls it on; 1 to 2.2 s a man in it, thumbs up; 3 s he bends over laughing; 4 s a couple by a shelf of the masks; 5.5 s a hand stretches it by the lift; 7 s the stretched face close; 9 s worn with goggles; 11 s a crew of four in masks on the slope; 12.7 s the crew dancing | about ten cuts in 13 s, the product in hands in the first frame, proof (stretch) in the middle, the crew at the end; our films are one scene and a card |
+Top buyer comments under the 4.8M film (research pass, not re-read): "Until it is just a picture of the mask without ai no buy", "a month for shipping?", "What do they really look like tho".
+
 ## GTA 6 launch week (read 2026-11-20, the day after launch; likes off each post's own page)
 | Reference | Numbers | Shape | What it teaches |
 |---|---|---|---|

@@ -7,12 +7,13 @@ its product record. The method never names a brand, a product or a platform's cu
 ## Where things live
 | Layer | Path | Changes |
 |---|---|---|
+| The bets every craft is checked against (copy, marketing, brand, product, content, social, production) | `00_bets/METHOD.md`; evidence `../docs/best-bets-research-2026-11-21.md` | when a bet is won or lost |
 | The flow (how the four combine) | `CONTEXT.md` | rarely |
 | Method: who it is for | `01_audience/METHOD.md` | rarely |
 | Method: what is true | `02_product/METHOD.md` | rarely |
 | Method: why it spreads | `03_virality/METHOD.md` | rarely |
 | Method: where it runs | `04_platforms/METHOD.md` | rarely |
-| A brand's knowledge | `brands/<brand>/` (copy `_templates/brand/`) | every week |
+| A brand's knowledge | `brands/<brand>/` (copy `_templates/brand/`); its standing on each bet: `brands/<brand>/bets.md` | every week |
 | A film idea awaiting a yes | `brands/<brand>/briefs/` | every film |
 
 ## Where to go

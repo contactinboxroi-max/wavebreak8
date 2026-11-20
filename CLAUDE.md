@@ -69,6 +69,7 @@ more easily: accuracy wins.
 | Posting the finished films to a brand Instagram account (2 Reels a day, the stop line) | `brand_post.py`; the yes: `docs/owner-decisions.md`, 2026-11-16 "yes plan" |
 | Running a brand's social account: the loop (who, promise, bets, signal, learn) above deciding, making and posting | `social/CLAUDE.md` |
 | Deciding what film to make and why it should travel (audience, product, virality, platform) | `experts/CLAUDE.md` |
+| The best bets of the giants in copy, marketing, brand, product, content, social, production, and Mark's rules, as one chain | `experts/00_bets/METHOD.md`; evidence `docs/best-bets-research-2026-11-21.md` |
 | Making Reels in batches from moving footage: scenes, recipes, the checks a film must pass, each batch's record | `docs/reel-machine.md`; `brand/reels/machine.py` |
 | How Reels-only stores that hold no stock are run: nine read first hand, the posting plan, what the API can do | `docs/instagram-brand-research-2026-11.md` |
 | A second brand: when it may start, and the products scouted for it | charter `second_brand_min_sales`; `docs/second-brand-scout-2026-11-18.md` |
