@@ -593,5 +593,18 @@ stays in `clips/` as a record. Then: "study first. get the idea first". The stud
 | `clips/lift-2026-02.mp4` | Flow, 24 credits | Flow's agent took the 2013 picture by itself | a bare young cheek stretched: nothing of ours in it. Shows Flow does set bare faces moving | not used |
 | `clips/lift-2026-03.mp4` | Flow, 24 credits | `lift-2026-01.jpg`, attached by hand and checked | 0 to 1 s still; 1.5 s the glove reaches; 2.5 to 3.0 s the moustache mask pulled far out to the side, the print stretching with the fabric; 3.5 s back; from 4 s all three face the camera. Printed faces hold (looked at 12 times across the clip). A goggle maker's "O" on the right strap 2.0 to 3.5 s: left, by the owner's ruling of 2026-11-15 ("The logo if fine man") | **used** 0 to 4.7 s as `lift-2026` |
 
-Credits: 130 before, 82 after the three clips (pictures cost none). Lesson: in Flow's agent panel attach the first frame
-by hand on every request and check its preview; "the same first frame" let it pick another picture.
+Credits: 130 before, 58 after the three clips (pictures cost none). Corrected 2026-11-20: this line first said 82,
+counting the "refunded" label on clip 1; Flow's agent read 58 left later that day, so clip 1 was charged. Lesson: in
+Flow's agent panel attach the first frame by hand on every request and check its preview; "the same first frame" let
+it pick another picture. Owner on the film: "What's the joke here? What's the hook? What's the payoff?"; not posted.
+
+## GTA 6 film, version 4, `gta-waiter` (2026-11-20; brief `2026-11-20-gta-waiter.md`; owner: "Make the film")
+| File | Made with | From | What came back | Used |
+|---|---|---|---|---|
+| `stills/gta-sb-01.jpg` | Flow, Nano Banana 2.1, two edits | `lift-2026-01.jpg` | the friends left and right in goggles down and black neck warmers (no face shows), then a commercial look: centred, warm late sun, black gloves; the moustache mask looks down at his phone | **used** as `waiter-phone`; first frame of the clip |
+| `stills/gta-sb-02.jpg` | Flow, Nano Banana 2.1, an edit | `gta-sb-01.jpg` | the same, he looks toward the camera, the phone screen glowing | last frame of the clip |
+| `stills/gta-sb-03.jpg` | Flow, Nano Banana 2.1, an edit | `gta-sb-02.jpg` | the middle seat empty, skis and poles standing in it, the friends turned to it. The left friend's helmet became a cap with goggles | **used** as `waiter-gone` |
+| `clips/waiter-01.mp4` | Flow, Veo 3.1 Fast, 720p, 20 credits | first `gta-sb-01.jpg`, last `gta-sb-02.jpg`, both uploaded and attached by hand | 0 to 2 s he lifts a glove to his face; 1.25 to 3.5 s another chair passes overhead (where the words go); 3.5 to 6.75 s a push in to a close stare, the printed face steady (looked at a quarter second apart: moustache and mouth never move, the eye opening's pale edge stays); 7 s it jumps back out to the last frame | **used** 4.25 to 6.75 s as `waiter-stare` |
+
+Credits: 58 before, 38 after. Flow's agent read the prices that day for an 8 s 9:16 clip with first and last frame:
+Omni 1.2 Flash 24 (720p), Veo 3.1 Lite 10, Fast 20, Quality 100; every one 720p at most. Pictures 0.

@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-20
-status: proposed
+status: made   # film footage/reels/old-man-winter/gta-waiter.mp4, 7.4 s, check problems none; not posted
 ---
 # Brief: gta-waiter (the GTA 6 film, version 4)
 

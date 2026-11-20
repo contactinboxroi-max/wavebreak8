@@ -336,6 +336,24 @@ SCENES = {
         # execution A): 2013, three young friends on a chairlift, a still drawn in Flow (bare faces, so it is held,
         # not set moving); 2026, the same picture with the three masks on, set moving in Flow: the friend on the
         # left pinches the moustache mask's cheek and the print stretches with the fabric.
+        # The GTA 6 film, version 4 (experts/brands/old-man-winter/briefs/2026-11-20-gta-waiter.md): three pictures
+        # drawn free in Google Flow from lift-2026-01 (friends' faces covered, commercial light), one Veo 3.1 Fast
+        # clip between the first two (20 credits). Its first 4 s are not used: he touches his face and a chair
+        # passes overhead where the words go.
+        "waiter-phone": dict(photo=REPO / "footage/gemini/stills/gta-sb-01.jpg", seconds=1.7, label="AI-made picture",
+                             sound=(GEM / "waiter-01.mp4", 0.0),
+                             made="AI-made by the store in Google Flow from its own earlier picture (2026-11-20)",
+                             shows="a chairlift seen straight on in late sun: two friends with goggles and neck warmers, "
+                                   "the moustache mask in the middle looking down at his phone"),
+        "waiter-stare": dict(src=GEM / "waiter-01.mp4", a=4.75, b=6.75, smooth=True, sharpen=0.5, sound=True,
+                             made="AI-made by the store in Google Flow (Veo 3.1 Fast) between two of its own pictures (2026-11-20)",
+                             shows="the camera pushes in on the moustache mask until the face fills the screen, staring "
+                                   "straight into the lens; the printed face holds still"),
+        "waiter-gone": dict(photo=REPO / "footage/gemini/stills/gta-sb-03.jpg", seconds=2.6, label="AI-made picture",
+                            sound=(GEM / "waiter-01.mp4", 1.0),
+                            made="AI-made by the store in Google Flow from its own earlier picture (2026-11-20)",
+                            shows="the same chairlift, the middle seat empty with skis and poles left on it, the two "
+                                  "friends turned toward it"),
         "lift-2013": dict(photo=REPO / "footage/gemini/stills/lift-2013-01.jpg", seconds=1.6, label="AI-made picture",
                           made="AI-made by the store in Google Flow from words only (2026-11-20)",
                           shows="2013: three young friends in neon ski jackets on a chairlift, grinning at the camera"),
@@ -697,6 +715,14 @@ FILMS = {
              caption="Look closer. Three faces in the pack.", parts=[P("ridge-pull", 12, 0.1)]),
         # Batch 13 (2026-11-20): GTA 6 launch week. The week's own format (2013 vs 2026) and its joke (we got old
         # waiting); the game is named only in the words, nothing of Rockstar's is shown.
+        dict(name="gta-waiter", batch=13, idea="every ski crew has one: the one who waited 13 years for GTA 6 and will "
+             "not wait one more lift ride", line="Every ski crew has one", quiet=True, card=("It's out.", 0.45, 3.5),
+             track=None, sfx=[(1.1, "ding", 0.35)], loop=True, pops=True, hit=(1, 0),
+             end=("It's a ski mask.", "Tag the one who left."), end_beats=4,
+             caption="13 years of waiting. Not one more lift ride. Tag him.",
+             tags="#gta6 #gtavi #skiing #snowboarding #skimask",
+             parts=[P("waiter-phone", 4, 0.0), P("waiter-stare", 5, 0.0),
+                    P("waiter-gone", 6, 0.0, line="Every ski crew has one\nthe one who's been waiting\nfor GTA 6 since 2013")]),
         dict(name="gta-13", batch=13, idea="GTA 6 launch week: 2013 the young crew on the lift, 2026 the same crew aged waiting",
              line="2013:\nGTA 6 coming soon", loop=True, pops=True, hit=(1, 0), end=MASK_END, end_beats=4,
              caption="13 years on the same chairlift. Tag the two who waited with you.",
@@ -1181,8 +1207,11 @@ def cut_scenes(look=False, only=()):
             enc.wait()
             sound = bool(spec.get("sound")) and not spec.get("reverse")
             if sound:       # the shot's own sound (wind, a lift, a room), cut to the same seconds, for the film to lay under it
-                subprocess.run([FF, "-y", "-loglevel", "error", "-ss", f"{spec['a']:.4f}", "-t", f"{spec['b'] - spec['a']:.4f}", "-i",
-                                str(spec["src"]), "-vn", "-ac", "1", "-ar", str(SR), str(out.with_suffix(".wav"))], check=True)
+                # a photo scene names the clip whose sound runs under it: sound=(file, second to start at)
+                src, a = spec["sound"] if "photo" in spec else (spec["src"], spec["a"])
+                secs = spec["seconds"] if "photo" in spec else spec["b"] - spec["a"]
+                subprocess.run([FF, "-y", "-loglevel", "error", "-ss", f"{a:.4f}", "-t", f"{secs:.4f}", "-i",
+                                str(src), "-vn", "-ac", "1", "-ar", str(SR), str(out.with_suffix(".wav"))], check=True)
             note.write_text(json.dumps({"stamp": stamp, "frames": done, "seconds": round(done / FPS, 3), "sound": sound}))
             print(f"{brand}/{name}: {done} frames, {done / FPS:.2f} s" + (" (sharpened)" if spec.get("sharpen") else "")
                   + (" (true speed)" if spec.get("smooth") else "") + (" (with its sound)" if sound else ""), flush=True)
@@ -1239,6 +1268,43 @@ def ending(brand, film, last_clip, last_t):
 
 
 POP = 0.2       # seconds between the three masks landing at the end of a film with pops=True
+
+
+def quiet_words(over, rows, y=170, size=58):
+    """Small clean words over a soft shade at the top, for a film made to look like a commercial (owner,
+    2026-11-20: "I want it to look super high end"): one size, no hard edge round each letter. The first cut at 50
+    and a lighter shade read faint on a pale sky."""
+    shade = Image.new("L", (1, 520))
+    shade.putdata([int(175 * (1 - k / 520) ** 1.4) for k in range(520)])
+    top = Image.new("RGBA", (W, 520), (0, 0, 0, 255))
+    top.putalpha(shade.resize((W, 520)))
+    over.alpha_composite(top)
+    words = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    for i, row in enumerate(rows):
+        caption(words, row, y + round(size * 1.3) * i, size=size, fill=(0, 0, 0), edge=False)
+    over.alpha_composite(Image.merge("RGBA", (*words.split()[:3], words.split()[3].point(lambda a: a * 0.8)))
+                         .filter(ImageFilter.GaussianBlur(5)))
+    for i, row in enumerate(rows):
+        caption(over, row, y + round(size * 1.3) * i, size=size, edge=False)
+
+
+def phone_card(over, text, k, y=1290):
+    """A plain phone notification drawn sharp by the machine (a video tool garbles writing on a screen): no app
+    name, no logo. k from 0 to 1 is how far it has come in."""
+    k = ease(k)
+    if k <= 0:
+        return
+    cw, ch = 640, 170
+    x0, y0 = (W - cw) // 2, round(y + 40 * (1 - k))
+    card = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(card)
+    d.rounded_rectangle((x0, y0 + 12, x0 + cw, y0 + ch + 12), 44, fill=(0, 0, 0, round(70 * k)))
+    card = card.filter(ImageFilter.GaussianBlur(18))
+    d = ImageDraw.Draw(card)
+    d.rounded_rectangle((x0, y0, x0 + cw, y0 + ch), 44, fill=(250, 250, 250, round(240 * k)))
+    over.alpha_composite(card)
+    caption(over, "now", y0 + 30, size=34, fill=(130, 130, 130), name="Inter-Regular.otf", x=x0 + 52, edge=False, alpha=k)
+    caption(over, text, y0 + 76, size=60, fill=(15, 15, 15), x=x0 + 52, edge=False, alpha=k)
 
 
 def zoomed(pic, z, band):
@@ -1311,6 +1377,13 @@ def build(brand, film):
                 if said:
                     caption(over, p["say"], y + 96 * len(rows), size=76, fill=(20, 20, 20), name="InterDisplay-Bold.otf", edge=False, upto=said)
                 tag(over, label, y=BAND + W - 60)
+                return pic
+            if film.get("card"):          # (text, second in the film it comes in, second it leaves)
+                text, cin, cout = film["card"]
+                phone_card(over, text, min((t0 + t - cin) / 0.18, (cout - t0 - t) / 0.12))
+            if film.get("quiet"):
+                quiet_words(over, rows)
+                tag(over, label)
                 return pic
             for i, row in enumerate(rows):
                 caption(over, row, 250 + 86 * i, size=66)
