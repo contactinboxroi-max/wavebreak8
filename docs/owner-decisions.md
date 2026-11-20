@@ -4616,3 +4616,16 @@ the thank-you page sends Purchase. Meta's own count of the tracker shows Initiat
   cap of 8 a day; "order" as the item word in the automatic note ("your order is on its way").
 - **Not changed:** the words of the note, the MESSAGE dial, the ORDER_CONFIRM dial.
 - **To undo:** set TRACKING_NOTE to ask in `product data/autonomy/charter.json`.
+
+## 2026-11-20, about 11:30 UTC: 4 Reels a day per platform (Old Man Winter Co.)
+- **The owner's words:** "i thought I asked for 4 a day per platform". No earlier record of 4 was found (owner
+  decisions, tickets, calendar, past session transcripts); the plan on record was 2 a day ("yes plan", 2026-11-16).
+  Claude showed the change and what it costs (the queue empties twice as fast; the stop line of 30 Reels comes in
+  about 5 to 6 days instead of 11). The owner: "yes. does that mean today's film posts sooner?"
+- **Changed:** charter `brand_reels_per_day` 2 to 4 and `tiktok_films_per_day` 2 to 4; the SOCIAL_POST dial's text;
+  `brand_post.py` slots (9, 12, 17, 20) US Eastern, the Story still the noon Reel; the cloud routine "Old Man Winter
+  Reels (brand account)" (trig_01FLqd3qgfiscyQt2AVLVXCt) now runs at 14:10, 17:10, 22:10 and 01:10 UTC.
+- **Found:** the laptop's backup task "Old Man Winter Reels" (docs/reel-machine.md) no longer exists on this laptop;
+  the cloud routine is the only poster.
+- **Not changed:** the stop line (30 Reels, none over 10,000 views), the 1 hour gap, 1 Story a day.
+- **To undo:** set both limits back to 2, SLOTS_ET back to (12, 20), and the routine's cron back to `10 1,17 * * *`.
