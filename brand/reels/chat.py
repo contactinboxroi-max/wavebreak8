@@ -32,7 +32,7 @@ CHATS = {
 }
 
 BUBBLE, NAME, BG = (38, 38, 40), (150, 150, 155), (0, 0, 0)
-SIZE, PAD_X, PAD_Y, GAP, LEFT, TOP = 64, 38, 26, 20, 48, 250     # TOP: where the chat starts, so it sits mid screen
+SIZE, PAD_X, PAD_Y, GAP, LEFT, TOP = 64, 38, 26, 20, 130, 250   # LEFT 130 (48 until 2026-11-20): a tall phone cuts ~97 px off each side     # TOP: where the chat starts, so it sits mid screen
 LINE = 78                                                           # from one wrapped line of a message to the next
 
 

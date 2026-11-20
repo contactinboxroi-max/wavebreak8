@@ -741,13 +741,13 @@ FILMS = {
              sfx=[(0.0, "tritone", 0.3), (2.56, "tritone", 0.3), (4.61, "tritone", 0.3), (7.18, "tritone", 0.3),
                   (11.28, "tritone", 0.3), (13.58, "tritone", 0.3)],
              # the pings sit over his legs: higher, they hid the controller in his hands
-             cards=[("Mike", "DAVE", 4.4, 7.0, 1480), ("Jake", "bro it's a powder day", 5.3, 7.0, 1665)],
+             cards=[("Mike", "DAVE", 4.4, 7.0, 900), ("Jake", "bro it's a powder day", 5.3, 7.0, 1095)],
              end=("It's a ski mask.", "Tag your Dave."), end_beats=4, end_sound="skip-couch",
              caption="Every ski crew has a Dave. Tag yours.",
              tags="#gta6 #gtavi #skiing #snowboarding #skimask",
              parts=[P("skip-chat", 10, 0.0, push=0.10), P("skip-couch", 8, 0.0, line="Dave right now:")]),
         dict(name="gta-waiter", batch=13, idea="every ski crew has one: the one who waited 13 years for GTA 6 and will "
-             "not wait one more lift ride", line="Every ski crew has one", quiet=True, cards=[("now", "It's out.", -0.2, 3.5, 1290)],
+             "not wait one more lift ride", line="Every ski crew has one", quiet=True, cards=[("now", "It's out.", -0.2, 3.5, 1140)],
              track=None, sfx=[(0.0, "tritone", 0.35), (9.56, "whoosh", 0.35)], end_sound="waiter-phone", loop=True, pops=True, hit=(1, 0),
              end=("It's a ski mask.", "Tag the one who left."), end_beats=4,
              caption="13 years of waiting. Not one more lift ride. Tag him.",
@@ -1279,8 +1279,8 @@ def ending(brand, film, last_clip, last_t):
         last = last.crop((0, BAND, W, BAND + W)).resize((H, H), Image.LANCZOS).crop(((H - W) // 2, 0, (H + W) // 2, H))
     back = last.filter(ImageFilter.GaussianBlur(28))
     back = Image.blend(back, Image.new("RGB", (W, H), (0, 0, 0)), 0.45)
-    masks = cut_out(KIT / "balaclava_3pack_hero.png").resize((1000, 1000), Image.LANCZOS)
-    x0, y0 = (W - 1000) // 2, 360
+    masks = cut_out(KIT / "balaclava_3pack_hero.png").resize((760, 760), Image.LANCZOS)
+    x0, y0 = (W - 760) // 2, 250        # 760 at 250 (1000 at 360 until 2026-11-20): the words under it must clear Instagram's own buttons
     whole = back.copy()
     whole.paste(masks, (x0, y0), masks)
     path = FILM_DIR / brand / f"{film['name']}-end.png"
@@ -1329,7 +1329,7 @@ def quiet_words(over, rows, y=170, size=58):
         caption(over, row, y + round(size * 1.3) * i, size=size, edge=False)
 
 
-def phone_card(over, label, text, k, y=1290):
+def phone_card(over, label, text, k, y=1140):
     """A plain phone notification drawn sharp by the machine (a video tool garbles writing on a screen): no app
     name, no logo; the small grey label above the words ("now", or who sent it). k from 0 to 1 is how far it has
     come in."""
@@ -1418,7 +1418,7 @@ def build(brand, film):
                     caption(over, row, y + 96 * i, size=76, fill=(20, 20, 20), name="InterDisplay-Bold.otf", edge=False)
                 if said:
                     caption(over, p["say"], y + 96 * len(rows), size=76, fill=(20, 20, 20), name="InterDisplay-Bold.otf", edge=False, upto=said)
-                tag(over, label, y=BAND + W - 60)
+                tag(over, label)
                 return pic
             # phone notifications: (label, words, second in the film it comes in, second it leaves, row on screen)
             for who, text, cin, cout, cy in film.get("cards", []):
@@ -1445,15 +1445,15 @@ def build(brand, film):
             # Owner, 2026-11-16 ("yes 3"): the real masks as the last shot of the joke, about a second, no brand
             # name and no selling line, with the punchline still on screen. The big Reels read that day never
             # end on a card, and our own readers said the card "reads as an ad". The real photo stays (goal 7).
-            caption(over, film["end_shot"], 1400, size=84, alpha=ease(t / 0.12))
-            caption(over, "Link in bio", 1508, size=46, name="Inter-Regular.otf", alpha=ease(t / 0.12))
-            tag(over, "Real product photo", y=1700)
+            caption(over, film["end_shot"], 1060, size=84, alpha=ease(t / 0.12))
+            caption(over, "Link in bio", 1158, size=46, name="Inter-Regular.otf", alpha=ease(t / 0.12))
+            tag(over, "Real product photo")
             return still(t)
         k = ease((t - (POP * 2 + 0.1 if film.get("pops") else 0)) / 0.12)     # the words wait for the third mask
-        caption(over, top, 1400, size=84, alpha=k)
-        caption(over, bottom, 1508, size=60, alpha=k)
-        caption(over, "Link in bio", 1604, size=46, name="Inter-Regular.otf", alpha=k)
-        tag(over, "Real product photo", y=1700)
+        caption(over, top, 1030, size=84, alpha=k)
+        caption(over, bottom, 1128, size=60, alpha=k)
+        caption(over, "Link in bio", 1212, size=46, name="Inter-Regular.otf", alpha=k)
+        tag(over, "Real product photo")
         return still(t)
     parts.append(((edge[-1] - edge[-2]) / FPS, end))
     if film.get("pops"):

@@ -122,6 +122,7 @@ def render(mp4, seconds, frame, sound, sheet_at):
     """Draw every frame, add the sound, write the film and a sheet of eight of its frames. The sound is set to
     LOUD by one fixed gain (no pumping), with a limiter that holds the peaks near -2 dB (the AAC coding then adds up to a decibel)."""
     mp4 = Path(mp4)
+    OUTSIDE.clear()                  # filled by caption() and tag() while the frames are drawn; check() reads it
     mp4.parent.mkdir(parents=True, exist_ok=True)
     only_sheet = "--sheet" in sys.argv
     shots, ff, wav = {}, None, mp4.with_suffix(".wav")
@@ -194,6 +195,8 @@ def check(mp4, cuts=None):
         out.append(f"{seconds:.1f} s long (4 to 20 wanted)")
     if mb >= 10:
         out.append(f"{mb:.2f} MB (Instagram's web upload takes under 10)")
+    if OUTSIDE:
+        out.append("words outside the safe zone (studio.SAFE): " + "; ".join(sorted(OUTSIDE)[:4]))
     return out + check_sound(mp4)
 
 
@@ -298,6 +301,19 @@ def _runs(text):
     return out + [(cur, emo)] if cur else out
 
 
+# Where words can be read on a phone (left, top, right, bottom), measured on the owner's screenshots of gta-skip,
+# 2026-11-20: a tall phone fills its screen with the film and cuts about 97 px off each side; Instagram's back
+# arrow covers the top corners; from about y 1350 down, the "Add a thought" bubble, the account name and the
+# caption cover the film. Every word a film draws must sit inside; render() lists any that do not.
+SAFE = (120, 150, W - 120, 1320)
+OUTSIDE = set()
+
+
+def _note(text, x0, y0, x1, y1):
+    if x0 < SAFE[0] or y0 < SAFE[1] or x1 > SAFE[2] or y1 > SAFE[3]:
+        OUTSIDE.add(f"{text.strip()[:30]!r} at y {round(y0)}")
+
+
 def caption(over, text, y, size=64, fill=(255, 255, 255), name="Inter-SemiBold.otf", alpha=1.0, x=None, edge=True, upto=None):
     """Words the way a phone app writes them on a video: white, a soft dark edge, emoji in color. edge=False draws
     the words alone, for dark words on a plain light band. upto: draw only that many words (an emoji counts as
@@ -306,10 +322,12 @@ def caption(over, text, y, size=64, fill=(255, 255, 255), name="Inter-SemiBold.o
     while True:
         runs = [(s, font(EMOJI if e else name, int(size * 0.92) if e else size), e) for s, e in _runs(text)]
         total = sum(d.textlength(s, font=f) for s, f, _ in runs)
-        if total <= W - 70 or size <= 30:
+        if total <= SAFE[2] - SAFE[0] or size <= 30:
             break
         size -= 2
     px = (W - total) / 2 if x is None else x
+    if alpha > 0 and text.strip():
+        _note(text, px, y, px + total, y + size * 1.15)
     a = int(255 * min(max(alpha, 0), 1))
     seen = 0
     for run, f, e in runs:
@@ -328,10 +346,11 @@ def caption(over, text, y, size=64, fill=(255, 255, 255), name="Inter-SemiBold.o
             px += d.textlength(s, font=f)
 
 
-def tag(over, text, y=1500, x=48, size=30):
-    """A small honest label in the corner: what kind of footage this is."""
+def tag(over, text, y=1280, x=SAFE[0], size=30):
+    """A small honest label in the corner: what kind of footage this is. It sits at the foot of the safe zone."""
     d = ImageDraw.Draw(over)
     f = font("Inter-Regular.otf", size - 4)
+    _note(text, x, y, x + d.textlength(text, font=f), y + size)
     d.text((x, y), text, font=f, fill=(255, 255, 255, 215), stroke_width=2, stroke_fill=(0, 0, 0, 150))
 
 
