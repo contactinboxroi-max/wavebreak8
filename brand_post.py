@@ -2,13 +2,13 @@
 
 The owner's yes, 2026-11-16 ("yes plan", docs/owner-decisions.md): on @oldmanwinterco, 4 Reels a day (2 until 2026-11-20) at
 9:00 AM, 12:00 noon, 5:00 PM and 8:00 PM US Eastern, 1 Story a day (the noon Reel shared again), nothing else. The numbers live in the
-charter (SOCIAL_POST dial, limits brand_reels_per_day and brand_reels_stop_line). The research behind them:
+charter (SOCIAL_POST dial, limit brand_reels_per_day). The research behind them:
 docs/instagram-brand-research-2026-11.md.
 
     python brand_post.py check            read-only: the key, the account, Meta's quota, the next film, every gate
     python brand_post.py due              what would go out now, and why not if nothing would
     python brand_post.py due --commit     post at most ONE Reel if a slot is open, then the day's Story
-    python brand_post.py status           every posted film with its views, and where the stop line stands
+    python brand_post.py status           every posted film with its views
     python brand_post.py captions         laptop only: write the queued films' captions beside the films
     python brand_post.py story <card.jpg> [more] [--commit]   Story cards for the profile's Highlights, one each
 
@@ -37,8 +37,9 @@ load_dotenv(HERE / ".env")
 GRAPH = "https://graph.facebook.com/v21.0/"
 RECORD = HERE / "product data" / "brand_posts.json"
 ET = zoneinfo.ZoneInfo("America/New_York")
-SLOTS_ET = (9, 12, 17, 20)   # the hours a Reel may go out, US Eastern (owner "yes plan", 2026-11-16: 12 and 20;
-                             # owner "yes" to 4 a day per platform, 2026-11-20: 9 and 17 added)
+SLOTS_ET = (9, 12, 15, 17, 20, 22)   # the hours a Reel may go out, US Eastern (owner "yes plan", 2026-11-16: 12 and
+                             # 20; owner "yes" to 4 a day, 2026-11-20: 9 and 17; owner "I also want 6 reels a day from
+                             # now on", 2026-11-21: 15 and 22)
 STORY_ET = 12                # the day's Story is the noon Reel shared again
 SLOT_OPEN_HOURS = 3      # a slot stays open this long, so a laptop that wakes late still posts
 BRANDS = {"old-man-winter": {"page": "1506129595908671", "ig": "17841460421299786", "handle": "oldmanwinterco",
@@ -220,8 +221,8 @@ def film_path(brand, name):
 def slot_of(t):
     """(the US Eastern day, the slot's hour) if t falls inside an open slot, else None."""
     e = t.astimezone(ET)
-    for h in SLOTS_ET:
-        if h <= e.hour < h + SLOT_OPEN_HOURS:
+    for h in reversed(SLOTS_ET):        # the latest slot that has begun: slots now sit 2 hours apart, inside the
+        if h <= e.hour < h + SLOT_OPEN_HOURS:   # 3 hours one stays open
             return e.date().isoformat(), h
     return None
 
@@ -253,10 +254,6 @@ def gates(brand, t=None, online=True):
     gap = charter.limit("social_post_min_gap_minutes")
     if hist and (t - dt.datetime.fromisoformat(hist[-1]["at"])).total_seconds() < gap * 60:
         why.append(f"the last Reel went out under {gap} minutes ago")
-    stop = charter.limit("brand_reels_stop_line")
-    if len(hist) >= stop and max((p.get("views") or 0) for p in hist) < 10000:
-        why.append(f"STOP LINE: {len(hist)} Reels are out and none has passed 10,000 views on the last read "
-                   "(python brand_post.py status). Change the films and tell the owner before posting more")
     path = film_path(brand, name)
     if not path.exists():
         why.append(f"the film is not on this computer: {path.relative_to(HERE)} (copy it from footage/reels and commit "
@@ -386,13 +383,12 @@ def status(brand):
     if rows:
         RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
     best = max((p.get("views") or 0 for p in rows), default=0)
-    print(f"{len(rows)} of {len(QUEUE[brand])} films posted; the most seen has {best} views; the stop line is "
-          f"{charter.limit('brand_reels_stop_line')} Reels with none over 10,000")
+    print(f"{len(rows)} of {len(QUEUE[brand])} films posted; the most seen has {best} views")
 
 
 def selftest():
     """The rules this tool holds while it posts with no yes, checked with no network and no post: the two slots,
-    one Reel a slot, the charter's number a day, the gap, the stop line, the caption, the dial, the AI label,
+    one Reel a slot, the charter's number a day, the gap, the caption, the dial, the AI label,
     and that every film still waiting in the queue is in the repo with its caption."""
     ok = True
 
@@ -440,14 +436,12 @@ def selftest():
         want("the cap is read from the charter, not written here: at 1 a day the evening Reel is refused",
              said("already went out today", night))
         charter.limit = real_limit
-        stop = charter.limit("brand_reels_stop_line")
-        days = [noon - dt.timedelta(days=d + 1) for d in range(stop)]
+        days = [noon - dt.timedelta(days=d + 1) for d in range(60)]
         hist[:] = [row(f"old-{i}", d, (d.astimezone(ET).date().isoformat(), 12), views=9999) for i, d in enumerate(days)]
-        want("the stop line: the charter's count of Reels with none at 10,000 views stops the posting", said("STOP LINE"))
-        hist[0]["views"] = 10001
-        want("one Reel past 10,000 views lifts the stop line", not said("STOP LINE"))
-        hist[:] = hist[1:]
-        want("one Reel short of the count, the stop line does not fire", not said("STOP LINE"))
+        want("no stop line: 60 Reels under 10,000 views do not stop the posting (owner, 2026-11-21: \"We are not stopping "
+             "until we get the bag\")", gates(brand, noon, online=False) == [])
+        want("each of the six slots is its own: 15:10 Eastern is the 15:00 slot, not the noon one",
+             slot_of(dt.datetime(2026, 11, 16, 20, 10, tzinfo=utc)) == ("2026-11-16", 15))
         hist[:] = []
         g["caption_for"] = lambda b, n: "The local " + chr(8212) + " link in bio"
         want("a caption with a dash is refused", said("holds a dash"))
@@ -487,7 +481,16 @@ def selftest():
     caps = {n: caption_for(brand, n) for n in left}
     want("every film still to post has its caption on file", all(caps.values()))
     want("no caption on file holds a dash", not any(chr(8211) in (c or "") or chr(8212) in (c or "") for c in caps.values()))
-    want("the four slots are 9 AM, noon, 5 PM and 8 PM US Eastern (owner 'yes', 2026-11-20)", SLOTS_ET == (9, 12, 17, 20))
+    want("the six slots are 9 AM, noon, 3 PM, 5 PM, 8 PM and 10 PM US Eastern (owner, 2026-11-21: \"6 reels a day\")",
+         SLOTS_ET == (9, 12, 15, 17, 20, 22))
+    for brand in QUEUE:     # the poster refuses a caption already live, so two queued films opening alike stall the queue
+        heads = {}
+        for n in QUEUE[brand]:
+            cap = caption_for(brand, n)
+            if cap:
+                heads.setdefault(" ".join(cap.split())[:60], []).append(n)
+        same = [names for names in heads.values() if len(names) > 1]
+        want(f"no two films in {brand}'s queue open their captions alike (found: {same})", not same)
     print("brand_post selftest: " + ("all pass" if ok else "FAILED"))
     return ok
 

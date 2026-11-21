@@ -4734,6 +4734,18 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   in the app (the API cannot make one). Once it exists, every Reel caption gets one line pointing to it, and comment
   replies point there (charter COMMENT_REPLY).
 
+## 2026-11-21 evening: no stop line, 6 Reels a day, the verdict plan (owner: "Raise the stop line. We are not stopping until we get the bag. I also want 6 reels a day from now on. Yes plan, start making.")
+- **No stop line.** The rule "30 Reels with none over 10,000 views stops the posting" is gone from the charter and
+  from `brand_post.py`; posting goes on until the masks sell.
+- **6 Reels a day** on @oldmanwinterco (charter `brand_reels_per_day` 6, dial SOCIAL_POST): 9:00 AM, 12:00 noon,
+  3:00 PM, 5:00 PM, 8:00 PM and 10:00 PM US Eastern; the cloud routine runs at those times. TikTok stays at 4 a day
+  (`tiktok_films_per_day`; the word was Reels).
+- **The verdict plan** (`experts/brands/old-man-winter/briefs/2026-11-21-verdict-tree.md`): yes, including new films
+  taking the places of the queue's filler as each read comes in. The 2 a day proposal is replaced by the 6 a day.
+- **Found the same hour, fixed:** peek-c and peek-b opened their captions like the live peek-a, and the poster refuses a
+  caption already live, so the queue would have stalled at peek-c from the 5 PM slot; seven more queued films had the
+  same clash. Each now has its own caption, and `brand_post.py selftest` fails if two queued films open alike.
+
 ## 2026-11-21 evening: film endings may change (owner: "Endings don't have to stay. If you have a case against that, remove it")
 - Replaces "The film endings stay as they are" in the proof entry above. An ending is now changed like any other part
   of a film: on a case, tested one change at a time. In the verdict plan

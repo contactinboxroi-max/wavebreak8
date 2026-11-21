@@ -693,7 +693,7 @@ FILMS = {
                     P("gift-board", 4, 0.3, "he will wear it all trip"), P("gift-crew", 5, 0.6, "then the crew wants one")]),
         dict(name="crew-laughs", batch=4, band=True, idea="the share line on the shots where his friends are laughing",
              line="Send this to the friend\nwho wears it all trip", hit=4, end=LOCAL_END, end_beats=4,
-             caption="You know exactly who this is for.",
+             caption="His friends were no help at all.",
              parts=[P("crew-selfie", 3), P("cabin-door", 3), P("crew-lodge", 3), P("crew-board", 3)]),
         dict(name="apres-cabin", batch=4, band=True, idea="the apres joke where it belongs: a cabin door, a room that gasps",
              line="When you forget to take\nyour ski mask off\nat apres", hit=1, end=LOCAL_END, end_beats=4,
@@ -727,7 +727,7 @@ FILMS = {
                     P("grin-goggles", 9, 0, f"relax. it is a ski mask {GRIN}", 3)]),
         dict(name="pov-wife", batch=5, band=True, idea="the unpacking, seen as the one who gets it (pair with husband)",
              line="POV: your wife got you\na new ski mask", hit=3, tags=GIFT_TAGS,
-             caption="The gift nobody sees coming. For Christmas, order by December 2.",
+             caption="She knew exactly who it was for. For Christmas, order by December 2.",
              parts=[P("unbox-walk", 3, 0.2), P("unbox-bag", 2), P("unbox-pull", 2, 0, "3 faces in the pack"),
                     P("grin-wave", 4, 0, "so you wear it"), P("grin-car", 2, 0, "everywhere"), *proof("buyer-grin")]),
         dict(name="husband", batch=5, band=True, idea="the same shots as a warning to the one who gives it (pair with pov-wife)",
@@ -760,7 +760,7 @@ FILMS = {
              parts=[P("local", 6, 1.9, "He heard that.", 1, punch=3, push=0.05)]),
         dict(name="singles-local", batch=6, idea="the singles line joke, on the seat you got",
              line="POV: you took\nthe singles line", words=True, loop=True, pops=True, track="sun", hit=(0, 3),
-             end=MASK_END, end_beats=4, caption="Every singles line has one.",
+             end=MASK_END, end_beats=4, caption="The singles line always has one.",
              parts=[P("local", 6, 1.9, "And got paired with him.", 1, punch=3, push=0.05)]),
         dict(name="yesterday", batch=6, idea="the line every local says, on the face that would say it",
              line="Every chairlift\nhas this guy", words=True, loop=True, pops=True, hit=(0, 4),
@@ -1060,28 +1060,28 @@ def _nine(name, idea, line, caption, parts, hit):
 _IDEAS = {
     # short, about 5.5 s: one shot, the waitress looks and cracks up
     "wait": ("short: he sits dead still at the bar; the waitress looks at him and cracks up",
-             "She did her best.", lambda: [P("bar-waitress", 11, 1.2, punch=6)], (0, 6),
+             ("She did her best.", "She was not ready for this.", "She lasted about a second."), lambda: [P("bar-waitress", 11, 1.2, punch=6)], (0, 6),
              ["POV: you wore the ski mask\nto apres", "Don't show this to\nyour ski buddy", "She really tried\nnot to laugh"]),
     # short, about 6 s: the laugh first, then what he saw
     "peek": ("short: a man in a ski shop doubled over laughing, then the hood turns and it is the mask",
-             "He is still laughing.", lambda: [P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], (1, 0),
+             ("He is still laughing.", "He came in for goggles.", "The ski shop has not recovered."), lambda: [P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], (1, 0),
              ["POV: your buddy tried on\nthe ski mask", "The perfect gift for a\nskier doesn't exis...", "Don't let a skier\nsee this"]),
     # medium, about 8 s: the whole double take at the bar in one shot
     "apres": ("medium: the whole double take in one shot; she walks in, looks twice, loses it",
-              "He ordered. She lost it.", lambda: [P("bar-waitress", 17, 0.2, punch=9)], (0, 9),
+              ("He ordered. She lost it.", "Table for one grump.", "Two seconds. That is all she had."), lambda: [P("bar-waitress", 17, 0.2, punch=9)], (0, 9),
               ["POV: he kept the ski mask\non at apres", "Don't let your ski crew\nsee this", "She lasted two seconds"]),
     # medium, about 8.5 s: the laugh, the reveal, then the stare
     "buddy": ("medium: the laugh in the ski shop, the hood turns, then the grumpy one stares from the next seat",
-              "He found it first.", lambda: [P("shop-laugh", 8, 0.0), P("tap", 6, 0.45), P("local", 5, 1.9, push=0.05)], (1, 0),
+              ("He found it first.", "He saw it first. He called dibs.", "Never send your buddy shopping alone."), lambda: [P("shop-laugh", 8, 0.0), P("tap", 6, 0.45), P("local", 5, 1.9, push=0.05)], (1, 0),
               ["What your buddy saw\nin the ski shop", "Don't show this to\nyour ski crew", "POV: your buddy found the\nfunniest ski mask ever"]),
     # long, about 12.5 s: the liked film (whats-funny) with two more lines
     "funny": ("long: reaction first; the laugh in the ski shop, what he saw, the stare, a friend who cannot keep it together",
-              "He has not stopped laughing. Three faces in the pack.",
+              ("He has not stopped laughing. Three faces in the pack.", "He still has not stopped laughing.", "Sent him to the ski shop alone. Big mistake."),
               lambda: [P("shop-laugh", 8, 0.0), P("tap", 6, 0.45), P("local", 6, 1.9, push=0.05), P("duo", 9, 1.2, punch=4)], (1, 0),
               [None, "Don't let your ski buddy\nsee this", "POV: you sent your buddy\nto the ski shop alone"]),
     # long, about 12.5 s: the mask, then two people in two places who crack up
     "face": ("long: the hood turns, the waitress loses it at the bar, a friend loses it on the summit",
-             "A full day of this.",
+             ("A full day of this.", "Nobody kept a straight face all day.", "Every lift. Every lodge. All day."),
              lambda: [P("tap", 6, 0.45), P("bar-waitress", 14, 1.0, punch=7), P("duo", 9, 1.2, punch=4)], (1, 7),
              ["POV: you wore the ski mask\nall day", "Nobody could keep\na straight face", "The perfect gift for your\nski crew doesn't exis..."]),
     # long, about 13 s: the store's first film (owner "It's perfect", 2026-11-12; the cheapest click of the three mask
@@ -1089,14 +1089,16 @@ _IDEAS = {
     # three sets of people do, then the mask comes off and he smiles. The full 20 s film goes out as `first-film`,
     # the approved file itself (brand_post.PREBUILT), not a recipe.
     "first": ("long: the first film cut to 13 s; three double takes, the mask comes off, the smile",
-              "Count the double takes.",
+              ("Count the double takes.", "He never says a word.", "Count the double takes, again."),
               lambda: [P("lift-stare", 5, 0), P("red-light", 5, 0.8), P("party-laugh", 7, 0.2), P("mask-off", 7, 0.2, punch=5),
                        P("smile", 6, 0.0)], (4, 3),
               ["Wear it.\nCount the double takes.", "POV: you wore the ski mask\neverywhere", None]),
 }
 NINE = [f"{k}-{'abc'[i]}" for i in range(3) for k in _IDEAS if _IDEAS[k][4][i]]     # in posting order, by version
 for _k, (_idea, _cap, _parts, _hit, _lines) in _IDEAS.items():
-    FILMS["old-man-winter"] += [_nine(f"{_k}-{'abc'[_i]}", f"{_idea} (version {'abc'[_i]}: the line)", _l, _cap, _parts(), _hit)
+    # each version its own caption (2026-11-21: three versions sharing one caption meant the second could never post,
+    # the poster refusing a caption already live)
+    FILMS["old-man-winter"] += [_nine(f"{_k}-{'abc'[_i]}", f"{_idea} (version {'abc'[_i]}: the line)", _l, _cap[_i], _parts(), _hit)
                                 for _i, _l in enumerate(_lines) if _l]
 # Batch 14 (2026-11-20, owner "Yes both" to two hooks from markbuildsbrands' carousel, docs/instagram-saves.md
 # p/Df8YYzoEeiu): the "wait" idea again (wait-a, the most seen Reel so far), one thing changed each time.
