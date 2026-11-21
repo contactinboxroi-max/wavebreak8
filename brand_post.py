@@ -63,7 +63,11 @@ QUEUE = {"old-man-winter": [
     # Owner, 2026-11-20 night ("Yes, do that"): the 19 posts left before the stop line go to different films, one per
     # picture. First the eight whose opening picture is not posted yet and not shared with another queued film; a new
     # film (pull-back-crew, would-you-wear, briefs of 2026-11-20) goes in above the repeats when it is made.
-    "sick-day", "crew-drop", "gift-early", "first-a", "shortcut", "three-faces", "act-normal",
+    "sick-day", "crew-drop", "gift-early",
+    # Owner, 2026-11-21: "try a few ideas. queue the best ones. double down on the one's that did best." peek-a drew
+    # 1,163 views and a 30.5% skip after 21 hours, the next best 439 (pull-back), the rest 144 to 260: its two other
+    # lines go up, one in about every two posts, and the new films made in its shape go in among them (NEW FILMS).
+    "peek-c", "first-a", "peek-b", "shortcut", "three-faces", "act-normal",
     "dad-502",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"
     # NEW FILMS GO HERE.
@@ -74,8 +78,7 @@ QUEUE = {"old-man-winter": [
     # first-a is a 13 s cut of the store's first mask film. The eight older films that hold a mask "put on" by
     # playing its taking off backwards, or drinking through the mask, are out of the queue: started-going,
     # trip-days, apres-sip, every-trip, local-day, lodge-beer, send-buddy, local-seat.
-    "caught-up", "guess-wrong", "which-one", "watch-this", "buddy-a", "funny-c", "face-b", "wait-c", "apres-c",
-    "last-run-local", "singles-local", "stash", "yesterday",
+    "buddy-a", "caught-up", "guess-wrong", "which-one", "watch-this", "funny-c", "face-b", "wait-c", "apres-c",
     # LAST: batches 1 to 5, the 27 films cut partly from other sellers' listing videos (owner, 2026-11-20: "older
     # films should join the queue lastly. if we make better videos, they get queued first"). A new film goes in
     # ABOVE this line. None plays a clip backwards or shows drinking through the mask.
@@ -83,7 +86,10 @@ QUEUE = {"old-man-winter": [
     "bar-down", "lodge-round", "catfish", "lot-local",
     "reviews",
     "gift-story", "crew-laughs", "apres-cabin", "summer-ride", "reviews-turn",
-    "singles-wave", "pov-wife", "last-run", "guess-age"]}
+    "singles-wave", "pov-wife", "last-run", "guess-age",
+    # Last of all since 2026-11-21 (double down, above): sick-day's chairlift shot under four other lines; sick-day
+    # drew the worst skip so far, 76.1%.
+    "last-run-local", "singles-local", "stash", "yesterday"]}
 
 
 # A film that is posted as a finished file and is not one of the Reel tool's recipes: its caption is written here.
