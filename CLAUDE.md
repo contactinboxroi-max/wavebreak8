@@ -66,7 +66,7 @@ more easily: accuracy wins.
 | Traffic, ads, delivery estimate | `docs/traffic.md`, `docs/delivery.md` |
 | Which stage a listing is in (test, fix, keep, end) | `lifecycle.py`; the rule: `docs/owner-decisions.md` TENTH amendment, fix kind as of 2026-10-28 |
 | Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)`; gift buyers' worries in their own words: `docs/marketing/buyer-words.md` |
-| Posting the finished films to a brand Instagram account (2 Reels a day, the stop line) | `brand_post.py`; the yes: `docs/owner-decisions.md`, 2026-11-16 "yes plan" |
+| Posting the finished films to a brand Instagram account (how many a day: charter `brand_reels_per_day`) | `brand_post.py`; the yes: `docs/owner-decisions.md`, 2026-11-16 "yes plan", 2026-11-21 "6 reels a day" |
 | Running a brand's social account: the loop (who, promise, bets, signal, learn) above deciding, making and posting | `social/CLAUDE.md` |
 | Deciding what film to make and why it should travel (audience, product, virality, platform) | `experts/CLAUDE.md` |
 | The best bets of the giants in copy, marketing, brand, product, content, social, production, and Mark's rules, as one chain | `experts/00_bets/METHOD.md`; evidence `docs/best-bets-research-2026-11-21.md` |

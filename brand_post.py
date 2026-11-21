@@ -302,7 +302,7 @@ def post(brand):
     data.setdefault(brand, []).append(entry)
     RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")       # saved before anything else can fail
     journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted Reel {name} on @{BRANDS[brand]['handle']}: {entry['url']}",
-                   "owner 'yes plan' 2026-11-16: 2 Reels a day on the brand account",
+                   "owner 'yes plan' 2026-11-16; how many a day: charter brand_reels_per_day",
                    f"remove by hand in the Instagram app (no delete for apps): {entry['url']}",
                    metric="views", window_days=3)
     print(f"POSTED {name}: {entry['url']}" + ("" if entry["ai_label"] else "  WITHOUT the AI label: add it in the app now"))
