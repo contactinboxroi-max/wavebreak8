@@ -72,8 +72,9 @@ QUEUE = {"old-man-winter": [
     # has a wierd cut in it. wife laugh is wierd as well."
     # Owner, 2026-11-21 evening: "2" (more films like crew-drop, which drew 1,310 views and the most non-followers,
     # 1,074, in its first 2.5 hours), then "Yes" to the box landing already open. Batch 19: heli-drop and drone-drop,
-    # crew-drop with only the carrier changed, one each among peek-a's lines.
-    "peek-c", "heli-drop", "lift-laugh", "peek-b", "drone-drop", "door-laugh", "first-a", "shortcut", "three-faces",
+    # crew-drop with only the carrier changed, one each among peek-a's lines. Both pulled the same evening on the
+    # owner's look: "the box scene ... is too smooth and has wierd sounds and also it has cuts that make it not flow".
+    "peek-c", "lift-laugh", "peek-b", "door-laugh", "first-a", "shortcut", "three-faces",
     "act-normal",
     "dad-502",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"
