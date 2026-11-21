@@ -257,6 +257,14 @@ SCENES = {
                                 "behind, set moving by Gemini's video tool. No mask is in it.",
                            shows="a man in a navy ski jacket in a ski rental shop turns to the camera laughing, points past "
                                  "it, and doubles over with his hands on his knees"),
+        # 2026-11-21, double down on peek-a (briefs/2026-11-21-double-down.md): shop-laugh's shape moved to a home at
+        # Christmas, from words alone in Gemini's video tool, right the first time. 0 to 2.3 s her back, chopping;
+        # 2.5 s she turns; 3 to 4 s points past the camera laughing; 4 to 5.5 s a hand over her mouth, crying with
+        # laughter; 6 to 7 s doubled over the counter; 7.5 s straightens. The scene starts as she turns.
+        "wife-laugh": dict(src=GEM / "wife-laugh-01.mp4", a=2.4, b=7.8, smooth=True, sharpen=0.5, sound=True,
+                           made="AI-made by the store in Google's Gemini, its video tool, from words alone. No mask is in it.",
+                           shows="a woman in a cream sweater in a kitchen at Christmas turns from the counter laughing, points "
+                                 "past the camera, covers her mouth and doubles over"),
         # 2026-11-17, the double take: the bar picture (bar-stare-01.jpg) set moving again in Gemini's own video tool,
         # this time asked for a stranger and for him never to move. He sits dead still, the glass on the table, for
         # all 10 s (looked at close up, two a second: the printed face does not change). A waitress with a tray comes
@@ -904,6 +912,15 @@ FILMS = {
              end_shot="One for you, two for your crew.", end_beats=3, caption="He has not stopped laughing. Three faces in the pack.",
              parts=[P("shop-laugh", 8, 0.0), P("tap", 6, 0.45), P("local", 6, 1.9, push=0.05),
                     P("duo", 9, 1.2, punch=4)]),
+        # Batch 18 (2026-11-21, owner: "try a few ideas. queue the best ones. double down on the one's that did
+        # best"): peek-a (1,163 views, skip 30.5%; the rest 144 to 439) with ONE thing changed, who laughs and where.
+        # Everything else is peek-a's: about 6 s, the laugh 7 beats, the mask 5, the real masks as the last shot.
+        # Brief: experts/brands/old-man-winter/briefs/2026-11-21-double-down.md.
+        dict(name="wife-laugh", batch=18, band=True, idea="peek-a at home at Christmas: his wife cracks up in the kitchen, then him in the mask by the tree",
+             line="POV: you showed your wife\nthe ski mask", words=True, loop=True, pops=True, whoosh=True, hit=(1, 0),
+             end_shot="One for you, two for your crew.", end_beats=3, tags=GIFT_TAGS,
+             caption="She is still laughing. For Christmas, order by December 2.",
+             parts=[P("wife-laugh", 7, 0.0), P("home", 5, 6.0)]),
     ],
 }
 
