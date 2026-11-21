@@ -29,8 +29,8 @@ faces show (2.4 s heli, 2.7 s drone). Also read: comments' words, saves, mask pa
 | S4 | both 400 to 899 | the chairlift (a ski place) was the hook, or viewers tired of crew-drop's second half | F6 (place), F7 (a new second half) |
 | S5 | both under 400 and skip over 45% | crew-drop was luck; drops do not stop a thumb here | no more drops; the Nov 23 read of the laugh films decides; ask the owner about real footage |
 | S6 | views fine, average watch before the faces | the reveal comes too late | F8, F1 |
-| S7 | three or more comments doubt it is real or call it AI | the AI doubt (`proof.md`, doubt 1) | answered one stop later as agreed (highlight, replies); F9 only on the owner's word, since "endings stay" |
-| S8 | views up, Instagram visits to the mask page still 3 a day or fewer | views are not reaching the page | F3; and the owner's choice of where the bio link points |
+| S7 | three or more comments doubt it is real or call it AI | the AI doubt (`proof.md`, doubt 1) | F9 (a buyer's photo ends the film); the highlight and replies as now |
+| S8 | views up, Instagram visits to the mask page still 3 a day or fewer | views are not reaching the page | F3 and F9 (price against proof); and the owner's choice of where the bio link points |
 | S9 | a stranger pays through the page | the one job is done | every free slot to that film's shape: F1 and F2 of it |
 
 ## The films
@@ -47,7 +47,7 @@ the others need new Flow clips (credits 152, renewing 21 Dec). Each with its fou
 | F5 drone-crew | three drones each drop a box at three skiers' feet, one for each face (the drone's family: delivery) | after, S1 or S3 | 24 |
 | F6 chair-seat | the box rides up the chairlift on the seat beside you and opens there (the ski place) | after, S4 | 24 to 36 |
 | F7 heli-spill | the box bursts on landing and the three masks slide out face up on the snow, no gloves | after, S4 | 12 |
-| F9 heli-real | the end card's studio photo swapped for a buyer's own photo, eyes covered (as `act-normal-real`) | only on the owner's word | free |
+| F9 heli-real | the end card's studio photo swapped for a buyer's own photo, eyes covered (as `act-normal-real`) | before | free |
 
 Four answers (joke; hook, first frame silent; payoff on the product; the proven hook moved):
 - F1: the crew's order dropped by helicopter; the helicopter and net over the run; the three faces in the box, then the
@@ -72,3 +72,9 @@ Black Friday (the sale runs Nov 27 to Dec 1, Christmas orders close Dec 2). Two 
    repeats) as each read comes in.
 2. From Nov 23, 2 Reels a day instead of 4, so the last slots fall in Black Friday week (`brand_reels_per_day`,
    a charter number).
+
+## Endings (owner, the same evening: "Endings don't have to stay. If you have a case against that, remove it")
+No number shows the end card costing views, and it is the only real, not AI, look at the masks in an all-AI film, so
+it stays by default; F3 and F9 test the two changes to it that answer a doubt (what it costs and when it comes; is it
+real). The case against a buyer's photo there, from the first try on act-normal: a still of another man indoors right
+after the joke, his face behind goggles, and the loop broken. F9 is judged on the same numbers as the rest.

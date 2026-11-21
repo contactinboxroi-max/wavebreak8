@@ -4734,6 +4734,15 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   in the app (the API cannot make one). Once it exists, every Reel caption gets one line pointing to it, and comment
   replies point there (charter COMMENT_REPLY).
 
+## 2026-11-21 evening: film endings may change (owner: "Endings don't have to stay. If you have a case against that, remove it")
+- Replaces "The film endings stay as they are" in the proof entry above. An ending is now changed like any other part
+  of a film: on a case, tested one change at a time. In the verdict plan
+  (`experts/brands/old-man-winter/briefs/2026-11-21-verdict-tree.md`) the buyer's-photo ending (F9) and the price
+  card (F3) no longer wait for the owner's word.
+- Claude's case, the same evening: no number shows the end card costing views (it cannot be told apart from the rest
+  of a film), and it is the only real, not AI, look at the three masks in an all-AI film; so it stays by default and
+  each change to it is a test film, not a change to every film.
+
 ## 2026-11-21: brings-this, a montage of never-posted scenes, takes the first repeat's slot (owner: "Yes, write it", then "Yes, make it")
 - 11 of the 18 posts left before the stop line reused footage already posted. The brief
   (`experts/brands/old-man-winter/briefs/2026-11-21-brings-this.md`) copies the 3.6M TikTok's shape: nine cuts, the

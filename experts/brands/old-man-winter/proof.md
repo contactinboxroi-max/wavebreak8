@@ -31,7 +31,9 @@ the top comment.
 How we know it worked: fewer "is it real / AI / what does it look like" comments as a share of comments; sends per 100
 reached no lower than the joke films; profile visits and link taps per view up; sales per 1,000 views.
 
-## Where each doubt is answered (owner, 2026-11-21: "Yes, highlight": endings stay, proof one stop after)
+## Where each doubt is answered (owner, 2026-11-21: "Yes, highlight": proof one stop after)
+Endings were to stay as they were; the owner lifted that the same evening ("Endings don't have to stay"): an ending
+changes like any other part of a film, on a case, one change at a time.
 Owner, 2026-11-21: "Photos only for now" (no real pack bought; the real buyers' photos stand in for a real clip).
 Two endings made on act-normal, not queued (`brand/reels/old-man-winter/fix-sheets/proof-endings.jpg`):
 `act-normal-proof` (a beat of a buyer's photo, then the usual card) and `act-normal-real` (the card's studio photo
