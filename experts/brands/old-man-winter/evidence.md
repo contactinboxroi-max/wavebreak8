@@ -51,3 +51,6 @@ Outside reads (a research pass, 2026-11-20): AI clips imitating GTA's look got m
 - A montage of AI clips from different sellers (brings-this, 2026-11-21, nine cuts in the 3.6M TikTok's shape):
   "oh my god I hate this", "Looks like AI slop" (owner). A new man, light and look every 1.5 s reads as a cheap
   compilation; the more AI cuts side by side, the plainer the AI. The 3.6M's shape works there with one look throughout.
+- A posed AI group in one room (no-gag-gifts, 2026-11-21: Gemini stills and a Flow clip, five people in the masks on a
+  Christmas sofa, a camera move and a hold): "It looks AI and uncanny, and it's not funny" (owner). Near-identical
+  photoreal masked men sitting still read as uncanny; a pose with a camera move has no event and no reaction.
