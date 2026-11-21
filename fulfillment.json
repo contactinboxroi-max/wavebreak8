@@ -2901,10 +2901,18 @@
                   "cost": 16.69,
                   "stock": 999,
                   "photoMatch": "unknown",
-                  "freight": {
-                    "error": "508: DELIVERY_RATE_LIMIT_FOR_SINGLE_PRODUCT"
-                  },
-                  "read": "2026-11-20",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 10,
+                      "max_delivery_days": 15
+                    }
+                  ],
+                  "read": "2026-11-21",
                   "via": "backups.py add (aliexpress_api product.get + freight.query)",
                   "store": "XMAS FUN 1 Store",
                   "sharesStock": false
