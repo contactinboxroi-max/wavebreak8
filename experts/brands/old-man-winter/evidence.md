@@ -64,3 +64,6 @@ himself, the brand's open character (gift-early's caption, 2026-11-21).
 - A posed AI group in one room (no-gag-gifts, 2026-11-21: Gemini stills and a Flow clip, five people in the masks on a
   Christmas sofa, a camera move and a hold): "It looks AI and uncanny, and it's not funny" (owner). Near-identical
   photoreal masked men sitting still read as uncanny; a pose with a camera move has no event and no reaction.
+- A pull-back remade with another face from a Flow first-and-last-frame clip (pull-stache, 2026-11-21): the
+  interpolation melted one picture into another at 1.1 s ("a wierd cut"); cut to start after it, 4.3 s: "It's not
+  good enough" (owner). A laugh, then the mask cut in from a different-looking clip (wife-laugh): "wierd" (owner).

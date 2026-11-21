@@ -72,3 +72,6 @@ Owner on the re-cut pull-stache: "it's still not fixed what the hell". The real 
 and the jump check cannot see. Re-cut from 1.4 s and read every frame; waits for the owner's look. lift-laugh and
 door-laugh read every frame too: lift-laugh's last half second had the moustache turning his head with the mask's
 side warping, cut out; door-laugh clean.
+
+Owner on the every-frame-checked re-cut: "It's not good enough". pull-stache is dropped, not queued. Of batch 18,
+lift-laugh and door-laugh stay queued; wife-laugh and pull-stache are out.
