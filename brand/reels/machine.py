@@ -1042,6 +1042,44 @@ FILMS = {
              parts=[P("drone-fall", 8, 9 / 30, gain=-6), P("drone-lift", 10, 0.0, gain=0),
                     P("box-stretch-raw", 5, 0.0, gain=0),
                     P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
+        # Batch 20 (2026-11-21, owner: "Yes plan, start making"): the verdict films of
+        # experts/brands/old-man-winter/briefs/2026-11-21-verdict-tree.md, each heli-drop with ONE thing changed, made
+        # before the first read and queued only when a read calls for one.
+        # F1: the length. The drop, the faces, the gloves reaching in, then the crew: about 7 s.
+        dict(name="heli-short", batch=20, idea="heli-drop cut to about 7 s: drop, faces, the crew",
+             line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(1, 0),
+             end=LOCAL_END, end_beats=4, caption="The group order, express.",
+             parts=[P("heli-fall", 6, 7 / 30, gain=-8), P("open-lift", 3, 6 / 30, gain=0),
+                    P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
+        # F2: the line names a friend type (the GTA films' crew joke, our most sent), the rest as heli-drop.
+        dict(name="heli-friend", batch=20, idea="heli-drop with a line about the friend who orders for everyone",
+             line="When one guy in the group chat\nsays he'll order for everyone", words=True, loop=True, pops=True,
+             hit=(1, 0), end=LOCAL_END, end_beats=4, caption="He said he would handle the group order.",
+             parts=[P("heli-fall", 6, 7 / 30, gain=-8), P("open-lift", 9.5, 6 / 30, gain=0),
+                    P("box-stretch-raw", 4.5, 4 / 30, gain=0), P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
+        # F3: the end card says what it costs and when to order, from the live mask page on 2026-11-21: the 3 pack
+        # $31.99 in its sale (20% off, "Ends Monday, November 30"), order by December 2 for Christmas. Posts only
+        # before the sale ends (the page goes back to $39.99 on 2026-12-01 10:00 UTC): re-read the page first.
+        dict(name="heli-price", batch=20, idea="heli-drop with the price and the Christmas date on the end card",
+             line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(1, 0),
+             end=("3 faces. $31.99", "20% off until Nov 30."), end_beats=5,
+             caption="Three faces in the pack, 20% off until November 30. For Christmas, order by December 2.",
+             parts=[P("heli-fall", 6, 7 / 30, gain=-8), P("open-lift", 9.5, 6 / 30, gain=0),
+                    P("box-stretch-raw", 4.5, 4 / 30, gain=0), P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
+        # F8: the faces sooner. Starts as the boxes fall from the net (heli-fall from 0.8 s), the faces at about 1.6 s.
+        dict(name="heli-soon", batch=20, idea="heli-drop starting as the boxes fall, so the faces show sooner",
+             line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(1, 0),
+             end=LOCAL_END, end_beats=4, caption="Straight to the good part.",
+             parts=[P("heli-fall", 4.5, 24 / 30, gain=-8), P("open-lift", 9.5, 6 / 30, gain=0),
+                    P("box-stretch-raw", 5, 4 / 30, gain=0), P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
+        # F9: the end card's studio photo swapped for a real buyer's own photo (eyes covered, HOOKS.md), the doubt
+        # "without ai no buy" (proof.md); the owner lifted "endings stay" the same evening.
+        dict(name="heli-real", batch=20, idea="heli-drop ending on a real buyer's own photo of the mask",
+             line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(1, 0),
+             end=("A real buyer. The real mask.", "One for you, two for your crew."), end_photo="buyer-moustache",
+             end_beats=4, caption="The real one, on a real buyer. Three faces in the pack.",
+             parts=[P("heli-fall", 6, 7 / 30, gain=-8), P("open-lift", 9.5, 6 / 30, gain=0),
+                    P("box-stretch-raw", 4.5, 4 / 30, gain=0), P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
     ],
 }
 

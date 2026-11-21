@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-21
-status: plan, waiting for the owner's yes   # owner: "think of every possibility that may happen as a result of posting
+status: approved, making   # owner: "Yes plan, start making."   # owner: "think of every possibility that may happen as a result of posting
                                             # these films and create more films for each scenario ... Show me your plan first"
 ---
 # What heli-drop and drone-drop can show, and the film each result calls for
@@ -72,15 +72,11 @@ Four answers (joke; hook, first frame silent; payoff on the product; the proven 
   drop, a new end.
 - F9: as heli-drop; as heli-drop; a real buyer in the real mask; `proof.md`, the doubt "without ai no buy".
 
-## Slots
-16 posts are left before the stop line (30 Reels with none over 10,000). At 4 a day they run out on Nov 25 (three on
-Nov 25, four a day before). The mask page's own sale (20% off the packs) has run since Nov 16 and ends Dec 1 10:00 UTC;
-eBay's 15% sale runs Nov 27 to Dec 1; Christmas orders close Dec 2; NRF: 64% likely to shop most over Thanksgiving
-weekend, Nov 26 to 30 (`../bets.md`, bet 11). Two owner calls:
-1. Verdict films take the places of the queue's filler (first-a, shortcut, three-faces, act-normal, dad-502 and the
-   repeats) as each read comes in.
-2. From Nov 23, 2 Reels a day instead of 4, so the last slots fall in Black Friday week (`brand_reels_per_day`,
-   a charter number).
+## Slots (owner, the same evening: "Raise the stop line. We are not stopping until we get the bag. I also want 6 reels a day from now on.")
+No stop line, 6 Reels a day (9, 12, 3, 5, 8 and 10 US Eastern; the routine changed at 20:11 UTC). So heli-drop goes
+out in the 8 PM ET slot tonight (about 01:10 UTC Nov 22) and drone-drop in the noon slot of Nov 22 (about 17:10 UTC):
+the reads move with them (calendar `batch-19-verdict-reads`). Verdict films take the places of the queue's filler as
+each read comes in (owner's yes).
 
 ## Endings (owner, the same evening: "Endings don't have to stay. If you have a case against that, remove it")
 No number shows the end card costing views, and it is the only real, not AI, look at the masks in an all-AI film, so

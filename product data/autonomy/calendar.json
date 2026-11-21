@@ -2757,6 +2757,15 @@
    "then": "python brand_post.py status. For each with 24 hours up: views and skip, peek-a's shape against peek-a and crew-drop's shape against crew-drop. If two or more of a shape beat 500 views or a 40% skip, make more in that shape and move them up the queue; if none do, say plainly that the hit looks like one lucky post and tell the owner before more are made. Write the reading in experts/brands/old-man-winter/results.md.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "batch-19-verdict-reads",
+   "due": "2026-11-22",
+   "goal": "social",
+   "what": "Read heli-drop and drone-drop at 3 hours and 24 hours and act on the verdict plan (experts/brands/old-man-winter/briefs/2026-11-21-verdict-tree.md)",
+   "why": "Owner, 2026-11-21: 'think of every possibility that may happen as a result of posting these films and create more films for each scenario', then 'Yes plan, start making'. With 6 Reels a day from that evening, heli-drop goes out in the 8 PM ET slot of 2026-11-21 (about 01:10 UTC 2026-11-22) and drone-drop in the noon slot of 2026-11-22 (about 17:10 UTC). The five free verdict films (heli-short, heli-friend, heli-price, heli-soon, heli-real) are made and wait outside the queue.",
+   "then": "python brand_post.py status at about 04:15 UTC and 01:15 UTC 2026-11-23 for heli-drop, 20:15 UTC 2026-11-22 and 17:15 UTC 2026-11-23 for drone-drop. Place each in its band (the plan's Bands), name the scenario (S1 to S9) and put that scenario's films into QUEUE in place of the filler (owner's yes), committing captions and films. Credit films (F4 to F7) only when a scenario calls for them. Write the reading into experts/brands/old-man-winter/results.md and tell the owner the scenario in one line. heli-price posts only before 2026-12-01 10:00 UTC and only after re-reading the live page price.",
+   "repeat_days": null
   }
  ]
 }
