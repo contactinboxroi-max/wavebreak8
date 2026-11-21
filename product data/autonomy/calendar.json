@@ -2736,6 +2736,15 @@
    "why": "Owner 'Yes', 2026-11-20: build the account layer (social/CLAUDE.md) with a learn step that runs on a date. Before it, the numbers came back but nothing fed them into the next brief.",
    "then": "Per film posted since the last entry: reach, shares and saves for each 100 reached, candidate promise tested (promise.md). Say which candidate led and the counts; a handful is a lead, not a finding. Write what the next briefs change. Tell the owner in two lines.",
    "repeat_days": 7
+  },
+  {
+   "id": "real-buyers-highlight-caption",
+   "due": "2026-11-22",
+   "goal": "social",
+   "what": "Is the Real buyers highlight up on @oldmanwinterco? If yes, add the caption line that points to it",
+   "why": "Owner 'Yes, highlight', 2026-11-21: proof goes one stop after the film (experts/brands/old-man-winter/proof.md). The 11 cards went out as Stories that day; the API cannot make a highlight, so the owner adds them in the app.",
+   "then": "Ask the owner (or look at the profile) whether the highlight exists. If yes: add one plain line to the caption tail in brand/reels/machine.py saying the real buyers' photos are in the Real buyers highlight, run python brand_post.py captions, selftest, commit. If no: remind the owner once; the Stories stay in the archive after 24 hours, so the highlight can still be made from there.",
+   "repeat_days": null
   }
  ]
 }
