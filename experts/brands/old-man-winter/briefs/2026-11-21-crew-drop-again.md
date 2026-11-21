@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-21
-status: queued   # owner, offered "Fix the mask page" or "More crew-drop films": "2"
+status: pulled, re-cut   # owner, offered "Fix the mask page" or "More crew-drop films": "2"
 ---
 # crew-drop again: the same film, another way the boxes arrive
 
@@ -55,3 +55,9 @@ Made and queued: `heli-drop` 11.7 s and `drone-drop` 12.5 s, each one unbroken s
 Queue after the noon post: peek-c, heli-drop, lift-laugh, peek-b, drone-drop, door-laugh. Clip record:
 `../../../../brand/reels/old-man-winter/shots.md`, batch 19. Read against crew-drop on 2026-11-23 (calendar
 batch-18-double-down-read).
+
+Owner on the two films: "Something's off about the films. Specifically the box scene. It's too smooth and has wierd
+sounds and also it has cuts that make it not flow." Pulled from the queue. Found and fixed (the record:
+`../../../../brand/reels/old-man-winter/shots.md`, batch 19): the clips' own made-up sounds jumped at every join (now
+none, music only); the clips were redrawn at 30 a second (now Flow's own pictures); each join went still and then
+jumped a frame (now cut on measured frames, still stretches hurried). Re-cut, waiting for the owner's look.

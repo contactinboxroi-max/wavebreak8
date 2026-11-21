@@ -346,6 +346,16 @@ SCENES = {
                             made=AI_GEM,
                             shows="two black gloves hold the toothless grin mask up over the box, shake it and stretch "
                                   "its eye opening wide; the other two masks lie in the box"),
+        # Owner on heli-drop and drone-drop, 2026-11-21: "Something's off about the films. Specifically the box scene.
+        # It's too smooth and has wierd sounds and also it has cuts that make it not flow." Found on the films: each
+        # Flow clip carried its own made-up sound (a loud engine hum that dropped to near silence at the next clip,
+        # music and bangs in the drone clip), so the sound jumped at every join; at each join the picture went still
+        # for 0.3 to 0.6 s and then jumped a frame. So these scenes play Flow's own 24 pictures a second with no
+        # frames drawn in between (no `smooth`, a quarter quicker), carry no sound of their own, and each join is cut
+        # on the pair of frames measured to match best. `box-stretch-raw` is crew-drop's stretch the same way.
+        "box-stretch-raw": dict(src=GEM / "box-lift-grin-01.mp4", a=0, b=6.0, sharpen=0.5, made=AI_GEM,
+                                shows="two black gloves hold the toothless grin mask up over the box, shake it and stretch "
+                                      "its eye opening wide; the other two masks lie in the box"),
         # crew-drop again (2026-11-21, owner "2" to more films like crew-drop, then "Yes" to the box landing already
         # open, "he just has to reveal it"): brief experts/brands/old-man-winter/briefs/2026-11-21-crew-drop-again.md.
         # One thing changed in the opening: what drops the boxes. Gemini pictures `heli-drop-01.jpg` and
@@ -356,7 +366,7 @@ SCENES = {
         # open on the three faces as they ship (frame 62 kept as `stills/heli-open-frame-62.jpg`). From 2.7 s the
         # gloves come in as warped dark shapes and a yellow patch flashes on one cuff: in no scene. (heli-drop-01,
         # 12 credits, started on the landed box instead of the helicopter: not used.)
-        "heli-fall": dict(src=GEM / "heli-drop-02.mp4", a=0, b=2.6, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+        "heli-fall": dict(src=GEM / "heli-drop-02.mp4", a=0, b=2.6, sharpen=0.5, made=AI_GEM,
                           shows="from a skier's own skis: a helicopter over the run lets down a net of cardboard boxes; they "
                                 "scatter, it climbs away, one box slides to the ski tips and its flaps open on three masks"),
         # open-lift-01: first frame `heli-open-frame-62.jpg`, last frame `box-lift-grin-01.jpg` (the first frame of
@@ -368,17 +378,17 @@ SCENES = {
         # behind the first and the two overlap (they part again, each with its box); 1.5 s the box drops, the near
         # drone climbs over the camera; 2 s the box lands at the ski tips, 2.3 s its flaps open on the three faces;
         # from 3 s it rests on the picture.
-        "drone-fall": dict(src=GEM / "drone-drop-01.mp4", a=0, b=4.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+        "drone-fall": dict(src=GEM / "drone-drop-01.mp4", a=0, b=4.0, sharpen=0.5, hurry=[(3.0, 4.0, 3)], made=AI_GEM,
                            shows="from a skier's own skis: delivery drones carrying boxes fly down the run; the nearest drops "
                                  "its box, which lands at the ski tips and opens on three masks"),
         # The drone clip ends with the side flaps splayed wide, not on `heli-open-frame-62` as asked, so `open-lift`
         # snapped the flaps in at the join (the jump check let it through; seen on the every-frame sheet). Its own
         # lift instead: drone-lift-01, first frame its last frame (`stills/drone-open-frame-95.jpg`), last frame
         # `box-lift-grin-01.jpg`, 12 credits. 0.8 to 1.1 s the gloves come in, 2.5 to 3.4 s the grin comes up.
-        "drone-lift": dict(src=GEM / "drone-lift-01.mp4", a=0, b=4.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+        "drone-lift": dict(src=GEM / "drone-lift-01.mp4", a=0, b=4.0, sharpen=0.5, hurry=[(0, 0.75, 3)], made=AI_GEM,
                            shows="the open box between the skis, three masks inside; two black gloves come in, reach in and "
                                  "lift the toothless grin mask up over the box"),
-        "open-lift": dict(src=GEM / "open-lift-01.mp4", a=0, b=4.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+        "open-lift": dict(src=GEM / "open-lift-01.mp4", a=0, b=4.0, sharpen=0.5, made=AI_GEM,
                           shows="the open box between the skis, three masks inside; two black gloves come in, reach in and "
                                 "lift the toothless grin mask up over the box"),
         # The pull-back reveal (2026-11-19; the shape of a 402,000 like Reel on the owner's Explore page,
@@ -1007,12 +1017,17 @@ FILMS = {
         dict(name="heli-drop", batch=19, idea="crew-drop again: a helicopter drops the crew's order on the run and the box lands open",
              line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(1, 0),
              end=LOCAL_END, end_beats=4, caption="The group order came in loud this year.",
-             parts=[P("heli-fall", 6, 0.24), P("open-lift", 9, 0.0), P("box-stretch", 5, 0.1),
+             # every join on its measured frames (see box-stretch-raw): heli-fall 3 to 61, open-lift 3 to 95,
+             # box-stretch-raw from 2; each pair differs no more than two neighbouring frames of the clip
+             parts=[P("heli-fall", 5, 3 / 30), P("open-lift", 8, 3 / 30), P("box-stretch-raw", 5, 2 / 30),
                     P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
         dict(name="drone-drop", batch=19, idea="crew-drop again: delivery drones fly the crew's order down the run and the box lands open",
              line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(0, 5),
              end=LOCAL_END, end_beats=4, caption="I said no gifts this year. The drones did not listen.",
-             parts=[P("drone-fall", 8, 0.4), P("drone-lift", 9, 0.0), P("box-stretch", 5, 0.1),
+             # the open box sat still 1.3 s between the landing and the gloves: those stretches go by 3 times
+             # quicker (`hurry`). drone-fall from its 10th picture to the end (source 93), drone-lift from its 2nd
+             # (source 6) to the end (source 95), box-stretch-raw from 0: each pair measured to match
+             parts=[P("drone-fall", 6, 10 / 30), P("drone-lift", 7, 2 / 30), P("box-stretch-raw", 5, 0.0),
                     P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
     ],
 }
@@ -1445,6 +1460,12 @@ def cut_scenes(look=False, only=()):
                 if spec.get("reverse"):
                     raw.reverse()
                 seq = retime(raw, rate, FPS, mid) if abs(rate - FPS) > 0.5 else raw
+            elif spec.get("hurry"):
+                # (from, to, k) in the source's seconds: only every k-th picture there, so a stretch where nothing
+                # moves goes by k times quicker and the shot stays one shot (owner, 2026-11-21, on a box that sat
+                # still for a second between two moves: "cuts that make it not flow")
+                spans = [(round((t0 - spec["a"]) * fps), round((t1 - spec["a"]) * fps), k) for t0, t1, k in spec["hurry"]]
+                seq = (f for i, f in enumerate(seq) if all(not lo <= i < hi or (i - lo) % k == 0 for lo, hi, k in spans))
             done = 0
             for f in seq:
                 if "photo" not in spec:

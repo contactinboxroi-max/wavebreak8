@@ -683,3 +683,18 @@ every-frame sheet showed it.
 Films, each one unbroken shot to the crew, every frame read, joins compared on a sheet: `heli-drop` 11.7 s (the box
 opens on the faces at 2.4 s), `drone-drop` 12.5 s (2.7 s). Both queued, one each among peek-a's lines. Flow credits:
 224 before, 164 after (five clips).
+
+Owner on the two films the same evening: "Something's off about the films. Specifically the box scene. It's too
+smooth and has wierd sounds and also it has cuts that make it not flow." Both pulled from the queue. Found:
+- Sound: every Flow clip carried its own made-up sound (heard with `hear.py`): the helicopter clip a loud engine hum
+  (minus 17 to 20 dB) that fell to near silence (minus 57 dB) where the lift clip began; the drone clip music and
+  bangs; the lift clips a faint rustle. So the sound jumped at every join.
+- Smooth: each 24 a second Flow clip was redrawn at 30 a second by the interpolation network (`smooth`), on top of
+  Flow's own eased motion between two pictures.
+- Flow: frame-to-frame change showed the picture going still for 0.3 to 0.6 s at each join and then jumping one
+  frame (helicopter film 5.8 s); in the drone film the open box sat still 1.3 s before the gloves.
+Fixed: the five box scenes carry no sound of their own and play Flow's own pictures (no `smooth`, a quarter
+quicker); every join is cut on the pair of frames measured to match best; the drone film's still stretches go by 3
+times quicker (`hurry`, new in the Reel tool). Now: no frame step over 20 except the cut to the crew and the end card,
+a 0.4 s hold on the open box in each, music only under the box. heli-drop 10.9 s, drone-drop 10.9 s. Out of the
+queue until the owner has looked.
