@@ -67,9 +67,10 @@ QUEUE = {"old-man-winter": [
     # Owner, 2026-11-21: "try a few ideas. queue the best ones. double down on the one's that did best." peek-a drew
     # 1,163 views and a 30.5% skip after 21 hours, the next best 439 (pull-back), the rest 144 to 260: its two other
     # lines go up, one in about every two posts, and the new films made in its shape go in among them (NEW FILMS):
-    # batch 18, peek-a's shape with another person laughing (wife-laugh, door-laugh) and pull-back with the
-    # moustache (pull-stache).
-    "peek-c", "pull-stache", "door-laugh", "peek-b", "wife-laugh", "first-a", "shortcut", "three-faces", "act-normal",
+    # batch 18, peek-a's shape with another person laughing (lift-laugh, door-laugh, wife-laugh) and pull-back with
+    # the moustache (pull-stache).
+    "peek-c", "lift-laugh", "pull-stache", "peek-b", "door-laugh", "wife-laugh", "first-a", "shortcut", "three-faces",
+    "act-normal",
     "dad-502",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"
     # NEW FILMS GO HERE.

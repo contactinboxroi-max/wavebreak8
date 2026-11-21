@@ -641,3 +641,19 @@ Flow credits). Made in the owner's Chrome (Claude in Chrome); the built-in brows
 Gemini's "Animate image" button on a picture asks for a GIF, not a video: started by mistake and cancelled. Film 5.5 s,
 "We said no gag gifts / this year", the kidding track, the approved card; passes the check, no Gemini star. Flow
 credits used: 12. Sent to the owner; not in the posting queue.
+
+## Double down, batch 18 (2026-11-21; brief `experts/brands/old-man-winter/briefs/2026-11-21-double-down.md`)
+Owner: "try a few ideas. queue the best ones. double down on the one's that did best." peek-a had 1,163 views and a
+30.5% skip, pull-back 439 and 6 shares, the other ten 144 to 260. Made in the owner's Chrome (Claude in Chrome).
+| File | Tool | Asked for | Came back | Verdict |
+|---|---|---|---|---|
+| `clips/wife-laugh-01.mp4` | Gemini, Create video, 9:16, words only (free) | a woman at a kitchen counter at Christmas, back to the camera, turns and bursts out laughing at something behind it, points, covers her mouth, doubles over | right the first time: 10 s, 720 by 1280; 2.5 s she turns, 3 to 4 s points laughing, 4 to 5.5 s hand over mouth crying with laughter, 6 to 7 s doubled over | **used** 2.4 to 7.8 s as `wife-laugh` |
+| `clips/door-laugh-01.mp4` | Gemini, Create video, 9:16, words only (free); the first try "encountered an error", the second came back | a man on his snowy front step at dawn with a ski bag and helmet turns, sees something in the driveway, bursts out laughing, drops the helmet, doubles over | drawn wide; 3.8 s laughing, 4.8 s points, 5.3 s drops the helmet, from 6 s doubled over; the ski bag moves from his side to his back near 6 s (left in) | **used** 3.8 to 7.8 s, a closer window (432 of 720 columns), as `door-laugh` |
+| `clips/lift-laugh-01.mp4` | Gemini, Create video, 9:16, words only (free); one try failed while two ran at once | a lift operator in a red jacket at the loading station turns, bursts out laughing at something behind the camera, points, grabs the rail | drawn wide; 1.5 s he turns, 2 to 4 s laughs and points, 4.5 to 5 s leans on the rail, 6 s wipes his eyes; Gemini printed "I'm having a hard time fulfilling your request" beside the finished clip | **used** 1.6 to 5.6 s, a closer window (450 of 720 columns), as `lift-laugh` |
+| `stills/` (in Flow only) | Flow, Nano Banana 2.1, edits | `ridge-grin-01.jpg` with the moustache from `kit images/balaclava_3pack_moustache.png`; an extreme close-up of the printed moustache | the rider on the ridge in the moustache, goggles, mustard jacket; the close-up first showed the listing photo's white band over the eyes, fixed by an edit (the goggles' lower rim at the top) | first and last frames of the clip |
+| `clips/stache-pullback-01.mp4` | Flow, Omni 1.1 Flash, 720p, 4 s, first and last frame, 7 credits | one smooth pull-back from the moustache to the rider | 0 to 0.9 s the white band, which the real mask does not have; at 3.3 s his hood vanishes | not used |
+| `clips/stache-pullback-02.mp4` | Flow, the same, 7 credits | the same from the fixed close-up, hood down throughout | one steady move back, goggles throughout, hood down, moustache and mouth steady (looked at 6 a second) | **used** 0.05 to 3.95 s as `stache-pull` |
+Gemini's video tool refused two requests made at the same moment ("I seem to be encountering an error"; then "I'm
+getting a lot of requests right now"): ask for one clip at a time. Films, each passing the tool's check and read at 4
+frames a second: `wife-laugh` 5.9 s, `door-laugh` 5.9 s (the crop moved up once: the held line sat on his face),
+`pull-stache` 5.5 s, `lift-laugh` 5.9 s (the moustache on the chair after it: one place). All four queued. Flow credits: 238 before, 224 after.

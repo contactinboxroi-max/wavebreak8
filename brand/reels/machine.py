@@ -269,6 +269,13 @@ SCENES = {
                            sound=True, made="AI-made by the store in Google's Gemini, its video tool, from words alone. No mask is in it.",
                            shows="a man in black ski clothes on his snowy front step at dawn turns laughing, points past the "
                                  "camera, drops his helmet and doubles over"),
+        # The same at a lift's loading station (Gemini's video tool, words alone; it came back with "I'm having a hard
+        # time fulfilling your request" printed beside a finished clip). Drawn wide: the scene keeps a closer window.
+        # 1.5 s he turns; 2 to 4 s laughs and points past the camera; 4.5 to 5 s leans on the rail; 6 s wipes his eyes.
+        "lift-laugh": dict(src=GEM / "lift-laugh-01.mp4", a=1.6, b=5.6, box=(190, 60, 450, 800), smooth=True, sharpen=0.5,
+                           sound=True, made="AI-made by the store in Google's Gemini, its video tool, from words alone. No mask is in it.",
+                           shows="a lift operator in a red jacket at a chairlift's loading station turns laughing, points past "
+                                 "the camera and leans on the rail"),
         "wife-laugh": dict(src=GEM / "wife-laugh-01.mp4", a=2.4, b=7.8, smooth=True, sharpen=0.5, sound=True,
                            made="AI-made by the store in Google's Gemini, its video tool, from words alone. No mask is in it.",
                            shows="a woman in a cream sweater in a kitchen at Christmas turns from the counter laughing, points "
@@ -942,6 +949,10 @@ FILMS = {
              line="POV: you picked up your\nbuddy in the ski mask", words=True, loop=True, pops=True, whoosh=True, hit=(1, 0),
              end_shot="One for you, two for your crew.", end_beats=3, caption="He has not stopped laughing since the driveway.",
              parts=[P("door-laugh", 7, 0.0), P("lot", 5, 0.5, push=0.05)]),
+        dict(name="lift-laugh", batch=18, idea="peek-a at the lift: the operator cracks up, then the moustache stares from the chair",
+             line="POV: the lift guy saw\nyour ski mask", words=True, loop=True, pops=True, whoosh=True, hit=(1, 0),
+             end_shot="One for you, two for your crew.", end_beats=3, caption="The lift line has never moved this slow.",
+             parts=[P("lift-laugh", 7, 0.0), P("local", 5, 1.9, push=0.05)]),
         # pull-back (the second most seen) with ONE thing changed, the face: the moustache instead of the grin.
         dict(name="pull-stache", batch=18, idea="pull-back again with the moustache face: the printed moustache fills the screen, the camera pulls back to the rider",
              line="", loop=True, pops=True, hit=(0, 9), end=MASK_END, end_beats=4,

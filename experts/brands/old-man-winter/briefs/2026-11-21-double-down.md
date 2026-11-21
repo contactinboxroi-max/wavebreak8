@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-21
-status: making   # owner: "try a few ideas. queue the best ones. double down on the one's that did best."
+status: queued   # owner: "try a few ideas. queue the best ones. double down on the one's that did best."
 ---
 # Double down on peek-a
 
@@ -52,3 +52,10 @@ judged as a rough cut at phone size: dropped if the laugh looks fake or the face
 ## Judging and queueing
 Queued only if, at phone size: the laugh reads as real, no face melts, the cut lands on the mask in under 3 s.
 Queued films go in turn with peek-c and peek-b, one in about every two posts.
+
+## Result (2026-11-21)
+Made and queued, each passing the tool's check and read at 4 frames a second: `lift-laugh` (5.9 s; the mask shot is
+`local`, the moustache on the chair, so the film stays at the lift), `door-laugh` (5.9 s), `wife-laugh` (5.9 s) and
+`pull-stache` (5.5 s, pull-back with the moustache, Flow 14 credits for two tries). Order after gift-early: peek-c,
+lift-laugh, pull-stache, peek-b, door-laugh, wife-laugh. Judged by views and skip against peek-a once each has 24
+hours (`python brand_post.py status`). Shot record: `../../../../brand/reels/old-man-winter/shots.md`, batch 18.
