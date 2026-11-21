@@ -4735,7 +4735,7 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   replies point there (charter COMMENT_REPLY).
 
 ## 2026-11-21 evening: the mask page's first screen remade (owner: "Yes, make them", on Hormozi's landing page framework, then Mark's documents)
-- **What changed** on wavebreak8.pages.dev/masks (deployed about 21:45 UTC, deployment fc4bab11): the headline is
+- **What changed** on wavebreak8.pages.dev/masks (deployed about 20:35 UTC, deployment fc4bab11): the headline is
   "One for you. Two for your crew." with "The grumpy old man ski mask. Three faces in the pack." under it; three
   lines right under the buy button answer the three biggest doubts (`experts/brands/old-man-winter/proof.md`): Real
   (the pictures marked "Real buyers" are buyers' own photos), In time (arrives in 7 to 19 days, the Christmas
@@ -4746,7 +4746,7 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   17:00 UTC) still opens on the ad's chairlift picture and One Mask, as since 2026-11-18. Everyone else (Instagram's bio
   link, untagged) opens on the real buyers' photos and the 3 pack, which the films sell (Mark: the page must match the
   ad). Before: 1,083 ad visitors gave 4 to 8 buy taps on the 3 pack; 256 gave 1 on One Mask (2026-11-19 to 21).
-- **Test visits:** two by Claude at about 21:50 UTC, one untagged and one with `src=meta-film`; each adds 1 to the
+- **Test visits:** two by Claude at about 20:37 UTC, one untagged and one with `src=meta-film`; each adds 1 to the
   page's counts for 2026-11-21.
 
 ## 2026-11-21 evening: no stop line, 6 Reels a day, the verdict plan (owner: "Raise the stop line. We are not stopping until we get the bag. I also want 6 reels a day from now on. Yes plan, start making.")
