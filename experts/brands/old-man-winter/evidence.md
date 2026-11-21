@@ -44,6 +44,16 @@ two biggest posts of the week (2M, 1.5M) are about time passing for real people,
 
 Outside reads (a research pass, 2026-11-20): AI clips imitating GTA's look got millions of views and the comment "GTA 6 but from Temu"; brands that copied the Vice City colours (Burger King, Hyundai, BMW, others, Sept 2026) were called "parasite" in comments; Take-Two acts on its logo, real assets, names and anything read as a partnership, not on the WASTED meme or the loading-screen art style (no case found).
 
+## Native ads (Mark's swipe file, forwarded to the brand's DMs 2026-11-21; 3 of its 78 Ad Library links read)
+| Reference | Numbers | Shape | What it teaches |
+|---|---|---|---|
+| facebook.com/ads/library/?id=1052973153866837 ("Ashley Carter" for Emmafy) | running since 2026-07-22, still on 2026-11-21 | a mom's long first-person story (her daughter at college bans the "mom bag"; she empties it, 61 items, and cries); the bag is named only near the end; link headline "My daughter banned my mom bag / She was right. Barely." | a feeling the reader lived first, exact small details, the product late, the headline a line from the story |
+| "Miles Turner" for Wild Bear Tools; "Cynthia Davis" for Luhxe | the pages show about 1,700 and 500 ads | "I'm Glenn", an F-150 story; "SCAMMERS!" opening; "My name is Monica, co-founder of Luhxe" | the same pattern from made-up names |
+
+Not copied as is: the storyteller is made up and passed off as a buyer, which the charter forbids ("never people presented
+as real buyers") as does the US FTC rule on fake reviews and testimonials. Used as: a story told by Old Man Winter
+himself, the brand's open character (gift-early's caption, 2026-11-21).
+
 ## Shapes lost
 - A video game look made by AI (gta-chase-01, 2026-11-20): "looks like shit", "cheap game look", "lazily done" (owner).
 - A made "friend's phone video" of a fall: read as fake (owner, 2026-11-19).

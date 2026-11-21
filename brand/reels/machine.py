@@ -722,9 +722,29 @@ FILMS = {
              line="Her: no more dumb\nski stuff this year", words=True, loop=True, pops=True, hit=(0, 2),
              end=MASK_END, end_beats=4, caption="Every house has one.", tags=GIFT_TAGS,
              parts=[P("home", 7, 5.6, "Him:", 0, punch=2)]),
+        # Caption, 2026-11-21 (owner "Yes, write one"): a story told by Old Man Winter himself, the craft of the native
+        # ads in Mark's swipe file (a lived feeling first, exact small details, the product late; evidence.md) without
+        # their made-up buyer: the narrator is the brand's own open character, and nobody in it is said to have bought.
         dict(name="gift-early", batch=6, band=True, idea="the same shot as a Christmas gift found early (pair with no-more)",
              line="POV: he found his\nChristmas gift early", words=True, loop=True, pops=True, track="kidding", hit=(0, 2),
-             end=MASK_END, end_beats=4, caption="The gift nobody sees coming. For Christmas, order by December 2.", tags=GIFT_TAGS,
+             end=MASK_END, end_beats=4, tags=GIFT_TAGS,
+             caption=("\"Don't get me anything. I don't need anything.\"\n\n"
+                      "I'm Old Man Winter. Every December I hear that sentence in a million kitchens.\n\n"
+                      "Here's what I know about the man who says it.\n\n"
+                      "He has worn the same ski jacket since 2009. He owns six pairs of gift socks, still in the plastic. "
+                      "He reads the snow report before the news. He says \"one more run\" four times before lunch and "
+                      "means it every time.\n\n"
+                      "And he's telling the truth. He doesn't need anything.\n\n"
+                      "But I've watched him on the hill. The kids are faster than him now. The crew that used to fill "
+                      "two chairs fits on one. Somewhere along the way he stopped being the loud one on the lift and "
+                      "became the one who holds everyone's gloves.\n\n"
+                      "He doesn't need a thing. He needs a reason to be the loud one again.\n\n"
+                      "So give him my face. A full face ski mask printed with a grumpy old man. Three faces in the pack "
+                      "(the toothless grin, the big white moustache and one more), so the rest of his crew can't hide "
+                      "either.\n\n"
+                      "One warning, from someone who has seen it happen: if he finds it early, he will not take it off. "
+                      "Hide it well.\n\n"
+                      "For Christmas, order by December 2."),
              parts=[P("home", 6, 5.5, "He will not take it off.", 2, punch=2)]),
         dict(name="which-one", batch=6, idea="the pack in two hands, and a question to answer in the comments",
              line="3 faces in the pack.\nWhich one are you?", words=True, loop=True, pops=True, hit=(0, 3),
