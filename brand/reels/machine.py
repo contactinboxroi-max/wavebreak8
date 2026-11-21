@@ -767,6 +767,17 @@ FILMS = {
              line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
              end=MASK_END, end_beats=4, caption="They lasted until the first photo.",
              parts=[P("duo", 7, 1.2, "They lied.", 1, punch=4)]),
+        # Batch 15 (2026-11-21, owner "Photos only for now"): where the proof goes (experts/brands/old-man-winter/proof.md).
+        # proof: a separate beat of a real buyer's photo before the usual card; real: the card's studio photo swapped
+        # for that buyer's photo, so the joke ends on the real thing with no extra step. Shown to the owner, not queued.
+        dict(name="act-normal-proof", batch=15, idea="act-normal, then a real buyer's photo as its own beat, then the card",
+             line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
+             end=MASK_END, end_beats=4, caption="They lasted until the first photo.",
+             parts=[P("duo", 7, 1.2, "They lied.", 1, punch=4), P("buyer-moustache", 2, 0.0, line="It's a real ski mask.")]),
+        dict(name="act-normal-real", batch=15, idea="act-normal ending on a real buyer's photo in place of the studio photo",
+             line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
+             end=("It's a real ski mask.", "One for you, two for your crew."), end_photo="buyer-moustache", end_beats=4,
+             caption="They lasted until the first photo.", parts=[P("duo", 7, 1.2, "They lied.", 1, punch=4)]),
         dict(name="send-buddy", batch=6, idea="the most seen ad's own line over four of the store's shots, cut on the beat",
              line=f"Send this to your ski buddy {EYES}", words=True, loop=True, pops=True, whoosh=True, hit=2,
              end=MASK_END, end_beats=4, caption="You know exactly who this is for.",
@@ -1315,6 +1326,16 @@ def ending(brand, film, last_clip, last_t):
     2026-11-15 called the card "abrupt" and "static"; from then on it is the same card."""
     import cv2
     from animatic import KIT, cut_out
+    if film.get("end_photo"):
+        # A real buyer's own photo in place of the studio photo (experts/brands/old-man-winter/proof.md, doubt 1: the
+        # joke ends on the real thing; owner 2026-11-21, "Photos only for now"). It fills the screen, top kept: the face.
+        ph = Image.open(SCENES[brand][film["end_photo"]]["photo"]).convert("RGB")
+        k = max(W / ph.width, H / ph.height)
+        ph = ph.resize((round(ph.width * k), round(ph.height * k)), Image.LANCZOS)
+        ph = ph.crop(((ph.width - W) // 2, 0, (ph.width - W) // 2 + W, H))
+        path = FILM_DIR / brand / f"{film['name']}-end.png"
+        ph.save(path)
+        return Still(path, 1.0, 1.05, 0.5, 0.42, 2.4).at
     last = last_clip.at(last_t)
     last = Image.fromarray(unspark(last) if getattr(last_clip, "spark", False) else last)
     if film.get("band"):                  # only the picture, not the white band, behind the masks
@@ -1487,6 +1508,14 @@ def build(brand, film):
     top, bottom = film.get("end", END)
 
     def end(t, over):
+        if film.get("end_photo"):
+            # the words go where the held line sits, above the buyer's head: lower, they covered his face
+            k = ease(t / 0.12)
+            caption(over, top, 250, size=84, alpha=k)
+            caption(over, bottom, 350, size=60, alpha=k)
+            caption(over, "Link in bio", 1212, size=46, name="Inter-Regular.otf", alpha=k)
+            tag(over, "A real buyer's own photo")
+            return still(t)
         if film.get("end_shot"):
             # Owner, 2026-11-16 ("yes 3"): the real masks as the last shot of the joke, about a second, no brand
             # name and no selling line, with the punchline still on screen. The big Reels read that day never
@@ -1495,14 +1524,15 @@ def build(brand, film):
             caption(over, "Link in bio", 1158, size=46, name="Inter-Regular.otf", alpha=ease(t / 0.12))
             tag(over, "Real product photo")
             return still(t)
-        k = ease((t - (POP * 2 + 0.1 if film.get("pops") else 0)) / 0.12)     # the words wait for the third mask
+        masks = film.get("pops") and not film.get("end_photo")
+        k = ease((t - (POP * 2 + 0.1 if masks else 0)) / 0.12)     # the words wait for the third mask
         caption(over, top, 1030, size=84, alpha=k)
         caption(over, bottom, 1128, size=60, alpha=k)
         caption(over, "Link in bio", 1212, size=46, name="Inter-Regular.otf", alpha=k)
-        tag(over, "Real product photo")
+        tag(over, "A real buyer's own photo" if film.get("end_photo") else "Real product photo")
         return still(t)
     parts.append(((edge[-1] - edge[-2]) / FPS, end))
-    if film.get("pops"):
+    if film.get("pops") and not film.get("end_photo"):
         fx += [(edge[-2] / FPS + POP * i, "pop", 0.22) for i in range(3)]
     if nat and (film.get("track", "spring") is None or film.get("bare")):      # no music: the last scene's own sound carries on under the masks
         # end_sound names another scene for it, when the last one's sound holds an event (gta-waiter: the snow burst
@@ -1525,6 +1555,8 @@ def caption_of(brand, film):
         real = "AI-made scenes. The chairlift clip is real stock video, the buyers' photos are real, and the three masks at the end are the real ones.\n\n"
     else:
         real = AI_WITH_STOCK if stock else REAL_WITH_BUYERS if photos == 2 else REAL_WITH_BUYERS.replace("two ", "") if photos else REAL_MASKS_ONLY
+    if film.get("end_photo"):
+        real = "AI-made scenes. The last picture is a real buyer's own photo of this mask.\n\n"
     # a stock scene says what it is (what="ski clip"); without that it is the chairlift ride
     what = next((s.get("what", "chairlift clip") for s in scenes if s.get("stock")), "chairlift clip")
     return f"{film['caption']}\n\n{TAIL[brand]}{real.replace('chairlift clip', what)}{film.get('tags', TAGS)}"
