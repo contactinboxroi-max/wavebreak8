@@ -48,3 +48,6 @@ Outside reads (a research pass, 2026-11-20): AI clips imitating GTA's look got m
 - A video game look made by AI (gta-chase-01, 2026-11-20): "looks like shit", "cheap game look", "lazily done" (owner).
 - A made "friend's phone video" of a fall: read as fake (owner, 2026-11-19).
 - A question over reused shots with no first-frame stopper: dropped before posting.
+- A montage of AI clips from different sellers (brings-this, 2026-11-21, nine cuts in the 3.6M TikTok's shape):
+  "oh my god I hate this", "Looks like AI slop" (owner). A new man, light and look every 1.5 s reads as a cheap
+  compilation; the more AI cuts side by side, the plainer the AI. The 3.6M's shape works there with one look throughout.
