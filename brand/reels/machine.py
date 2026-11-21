@@ -781,6 +781,15 @@ FILMS = {
              line="POV: your friends promised\nto act normal this trip", words=True, loop=True, pops=True, track="kidding", hit=(0, 4),
              end=("It's a real ski mask.", "One for you, two for your crew."), end_photo="buyer-moustache", end_beats=4,
              caption="They lasted until the first photo.", parts=[P("duo", 7, 1.2, "They lied.", 1, punch=4)]),
+        # Batch 16 (2026-11-21, owner "Yes, make it" to experts/brands/old-man-winter/briefs/2026-11-21-brings-this.md):
+        # the 3.6M TikTok's shape (about ten cuts, the mask in hands first, proof in the middle, the crew last), moved to
+        # promise A, cut only from scenes never posted. The one real beat is a seller's own video of the real mask.
+        dict(name="brings-this", batch=16, idea="a montage: the friend who brings this, the room, the real mask, the whole crew by day 3",
+             line="Every ski trip has the one\nwho brings this", words=True, loop=True, pops=True, whoosh=True, track="spring",
+             hit=(8, 0), end=MASK_END, end_beats=4, caption="By day 3 it was the whole crew.",
+             parts=[P("grin-held", 3, 0.42), P("gift-opens", 5, 0.4), P("party", 4, 1.0), P("grin-car", 2, 0.1),
+                    P("beside-face", 4, 1.0), P("real-turn", 3, 0.2, "the real one", 0),
+                    P("waiter-stare", 3, 0.5), P("fall", 3, 0.5), P("gift-crew", 5, 0.5, "by day 3, the whole crew", 1, punch=3)]),
         dict(name="send-buddy", batch=6, idea="the most seen ad's own line over four of the store's shots, cut on the beat",
              line=f"Send this to your ski buddy {EYES}", words=True, loop=True, pops=True, whoosh=True, hit=2,
              end=MASK_END, end_beats=4, caption="You know exactly who this is for.",
@@ -1560,6 +1569,8 @@ def caption_of(brand, film):
         real = AI_WITH_STOCK if stock else REAL_WITH_BUYERS if photos == 2 else REAL_WITH_BUYERS.replace("two ", "") if photos else REAL_MASKS_ONLY
     if film.get("end_photo"):
         real = "AI-made scenes. The last picture is a real buyer's own photo of this mask.\n\n"
+    if not all(s.get("photo") or s.get("real") for s in scenes) and any(s.get("real") and not s.get("stock") for s in scenes):
+        real = real.replace("AI-made scenes.", "AI-made scenes, and one seller's own video of the real mask.")     # real-turn among AI scenes
     # a stock scene says what it is (what="ski clip"); without that it is the chairlift ride
     what = next((s.get("what", "chairlift clip") for s in scenes if s.get("stock")), "chairlift clip")
     return f"{film['caption']}\n\n{TAIL[brand]}{real.replace('chairlift clip', what)}{PROOF.get(brand, '')}{film.get('tags', TAGS)}"

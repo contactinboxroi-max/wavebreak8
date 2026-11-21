@@ -65,6 +65,9 @@ QUEUE = {"old-man-winter": [
     # film (pull-back-crew, would-you-wear, briefs of 2026-11-20) goes in above the repeats when it is made.
     "sick-day", "crew-drop", "gift-early", "first-a", "shortcut", "three-faces", "act-normal",
     "dad-502",
+    # Owner, 2026-11-21 ("Yes, make it"): the montage of nine never-posted scenes, in caught-up's slot
+    # (experts/brands/old-man-winter/briefs/2026-11-21-brings-this.md)
+    "brings-this",
     # NEW FILMS GO HERE.
     # Repeats, moved down the same night: buddy-a and funny-c open on peek-a's shop scene, face-b on face-a's, wait-c
     # on wait-a's, apres-c on apres-a's, caught-up on whole-crew's hooded back, guess-wrong on senior's picture (its goggles-off reveal is new, its opening is not); which-one opens on three-faces' pack

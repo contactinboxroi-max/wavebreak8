@@ -4733,3 +4733,11 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   @oldmanwinterco, 10:16 to 10:22 UTC (`product data/brand_stories.json`). The highlight itself is the owner's tap
   in the app (the API cannot make one). Once it exists, every Reel caption gets one line pointing to it, and comment
   replies point there (charter COMMENT_REPLY).
+
+## 2026-11-21: brings-this, a montage of never-posted scenes, takes the first repeat's slot (owner: "Yes, write it", then "Yes, make it")
+- 11 of the 18 posts left before the stop line reused footage already posted. The brief
+  (`experts/brands/old-man-winter/briefs/2026-11-21-brings-this.md`) copies the 3.6M TikTok's shape: nine cuts, the
+  mask in hands first, the one real video of the real mask in the middle, the crew last; line "Every ski trip has the
+  one who brings this". No credits.
+- Made and queued 8th (`brand_post.QUEUE`), before caught-up; it goes out 2026-11-22 at 8:00 PM US Eastern. The 18th
+  post (singles-local, a repeat) falls past the stop line.

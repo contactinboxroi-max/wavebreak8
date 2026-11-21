@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-21
-status: proposed   # needs the owner's yes before the film is rendered or queued
+status: yes
 ---
 # Brief: brings-this
 
@@ -48,6 +48,7 @@ beside-face, real-turn, waiter-stare, fall, gift-crew; then the approved card. F
 render. Queue: in place of `caught-up` (8th of the 18 posts left, the first repeat), so it goes out 2026-11-22 at
 8:00 PM US Eastern.
 
-**Owner's yes:** not yet.
+**Owner's yes:** 2026-11-21, "Yes, make it". Made the same day: 14.03 s, every check passes, no Gemini star; the first
+shot starts 0.42 s in so the printed face is in the first frame (it entered at 0.5 s). Queued 8th, in caught-up's slot.
 
 **After posting:**
