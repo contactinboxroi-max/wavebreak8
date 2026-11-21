@@ -4713,3 +4713,10 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
 - **Comments (dial COMMENT_REPLY, charter):** a comment that asks for real photos or says it looks AI-made gets the
   real buyers' photos: the reply points to the highlight, and the photos go in a private reply where Instagram's key
   allows one. Only photos from the approved set, each labelled as a buyer's own.
+- **The highlight, made the same day:** 10 Story cards and a cover in
+  `brand/reels/old-man-winter/highlight-real-buyers/`, each "A real buyer's own photo" with the review's country and
+  month; how they were chosen from 220 AliExpress review photos, and each one's source, in its `sources.json`. Of the
+  first picks, three moustache photos were the wrong mask (a cigarette or cigar, which ours does not have) and went.
+  Instagram's API cannot make a highlight: the cards go up as Stories and the owner adds them to a highlight in the
+  app. The Meta key has no Instagram messaging permission, so a private reply with the photos cannot be sent yet;
+  a comment reply points to the highlight.
