@@ -954,8 +954,11 @@ FILMS = {
              end_shot="One for you, two for your crew.", end_beats=3, caption="The lift line has never moved this slow.",
              parts=[P("lift-laugh", 7, 0.0), P("local", 5, 1.9, push=0.05)]),
         # pull-back (the second most seen) with ONE thing changed, the face: the moustache instead of the grin.
+        # loop=False (owner, 2026-11-21: "pull-stache has a wierd cut in it"): with loop=True the card sat over the
+        # film's FIRST frame, blurred, so after the camera had pulled all the way back the picture snapped in again to
+        # the moustache close-up behind the masks. Now the card sits over the last frame, the rider on the ridge.
         dict(name="pull-stache", batch=18, idea="pull-back again with the moustache face: the printed moustache fills the screen, the camera pulls back to the rider",
-             line="", loop=True, pops=True, hit=(0, 9), end=MASK_END, end_beats=4,
+             line="", loop=False, pops=True, hit=(0, 9), end=MASK_END, end_beats=4,
              caption="Look closer. The moustache is one of three faces in the pack.", parts=[P("stache-pull", 10, 0.05)]),
     ],
 }

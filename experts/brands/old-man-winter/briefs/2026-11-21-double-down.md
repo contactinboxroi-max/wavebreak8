@@ -59,3 +59,10 @@ Made and queued, each passing the tool's check and read at 4 frames a second: `l
 `pull-stache` (5.5 s, pull-back with the moustache, Flow 14 credits for two tries). Order after gift-early: peek-c,
 lift-laugh, pull-stache, peek-b, door-laugh, wife-laugh. Judged by views and skip against peek-a once each has 24
 hours (`python brand_post.py status`). Shot record: `../../../../brand/reels/old-man-winter/shots.md`, batch 18.
+
+Owner on seeing the four the same hour: "pull-stache has a wierd cut in it. wife laugh is wierd as well." Both pulled
+from the queue. pull-stache: the end card sat over the blurred FIRST frame (loop=True), so after the pull-back the
+picture snapped in again to the moustache close-up; re-cut with the card over the last frame, waiting for the
+owner's look before it goes back in. wife-laugh: dropped, not patched. Claude's read, not confirmed by the owner:
+her shot and his are two different looks (a warm cinematic kitchen, then a cluttered living room from another
+clip, him posing with arms out), and it is the only one of the four in the white band layout.
