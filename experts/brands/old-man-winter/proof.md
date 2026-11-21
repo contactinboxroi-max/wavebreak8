@@ -37,6 +37,7 @@ Two endings made on act-normal, not queued (`brand/reels/old-man-winter/fix-shee
 `act-normal-proof` (a beat of a buyer's photo, then the usual card) and `act-normal-real` (the card's studio photo
 swapped for the buyer's photo, `end_photo` in `brand/reels/machine.py`). Every buyer photo used has the buyer's own
 eyes covered by dark glasses or mirrored goggles (`HOOKS.md`).
+
 | Doubt | Stop | How | What it needs |
 |---|---|---|---|
 | 1 | the film's last second | the joke ends on the real thing: best, a 2 to 4 second phone clip of the real mask stretched in real hands and pulled on a real head; until then, a real buyer's photo in the same face, labelled as theirs | the clip: one real pack in the owner's hands (or a buyer's own clip); the photo: free, `highlight-real-buyers/` |
