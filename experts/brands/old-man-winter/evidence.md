@@ -54,6 +54,21 @@ Not copied as is: the storyteller is made up and passed off as a buyer, which th
 as real buyers") as does the US FTC rule on fake reviews and testimonials. Used as: a story told by Old Man Winter
 himself, the brand's open character (gift-early's caption, 2026-11-21).
 
+## A rival store of printed-face ski masks on Instagram (read 2026-11-21 by Claude, 12 frames drawn from each film in the built-in browser, sound not heard)
+headlabber.us: 1,795 followers, 185 posts. Views read off its Reels grid for the 99 newest Reels: middle one 2,647
+(ours: about 170), three over 1M, one at 68.7K, the rest under 18K. Its masks print a famous athlete's face, which we
+may not do; only the shape is read here.
+| Reference | Numbers | Shape, beat by beat | What it teaches |
+|---|---|---|---|
+| instagram.com/reel/De-48Uajhgc | 1.5M views, 55.2K likes, 516 comments, 2K reposts, 135.3K sends (the post's own page); 12.4 s; posted 2026-10-26 | one line held the whole film, "Send this to a [the athlete] fan.."; 0 s from the chairlift seat, gloved hands hold the mask face up over the skis; 2 s worn on the chair, side on; 3 s a man by the lodge holds it under his chin, 4 s pulls it on and sets his goggles; 6 s three friends in it; 7 s a snowboard selfie in it; 9 s the crew round a snow table; 11 s walking at the base | the line names WHO to send it to and 9 in 100 viewers sent it; the product is in hands in the first frame; one sunny ski day, one look, about ten cuts; the comments are "I need one", "Where do I order this", none about AI |
+| instagram.com/reel/De8RitRj9-q | 1.3M views, 64K likes, 580 comments; 13.4 s; 2026-10-25 | the same scenes, opening on the mask in its clear bag in gloved hands on the chair, then pulled on | the same film with another first shot travelled again a day later |
+| instagram.com/reel/De24jW4EmVA | 1M views, 86K likes, 290 comments; 14.3 s; 2026-10-23 | the same scenes, opening on him pulling it on, on the chair; ends on goggles lifted off the printed eyes | a third order of the same scenes, a third hit in four days |
+| instagram.com/reel/DfWsxn5FILS | 68.7K views, 1,209 likes; 11.2 s; 2026-11-05 | the same line and shape moved to a basketball arena | off the ski hill the same shape drew a twentieth |
+| instagram.com/reel/DevRbCnj2zM | 28K likes, 51 comments; 13.1 s; 2026-10-20 | opens on a shop wall of the masks under a furniture chain's sign, a hand takes one; then the same ski scenes | the shop shelf opening (as the 3.6M TikTok); it uses another company's name, which we may not |
+
+Not copied: the famous face (ours is our own old man), the other company's sign, any scene of theirs. What their stopper has
+that ours lacks: a face the viewer already knows.
+
 ## Shapes lost
 - A video game look made by AI (gta-chase-01, 2026-11-20): "looks like shit", "cheap game look", "lazily done" (owner).
 - A made "friend's phone video" of a fall: read as fake (owner, 2026-11-19).
