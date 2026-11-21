@@ -4720,3 +4720,16 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   Instagram's API cannot make a highlight: the cards go up as Stories and the owner adds them to a highlight in the
   app. The Meta key has no Instagram messaging permission, so a private reply with the photos cannot be sent yet;
   a comment reply points to the highlight.
+
+## 2026-11-21: proof goes one stop after the film, in a Real buyers highlight (owner: "Yes, that's it" to the definition, "Photos only for now", then "Yes, highlight")
+- **The definition** of the proof problem (three doubts, the stops where proof waits) is in
+  `experts/brands/old-man-winter/proof.md`.
+- **No real pack for now:** the real buyers' photos stand in for a real clip of the real mask.
+- **The film endings stay as they are.** Two endings on a buyer's photo were made and shown (`act-normal-proof`,
+  `act-normal-real`, not queued); judged weak: a still of another man indoors after the joke, the face hidden by the
+  goggles, and the loop broken. With 114 to 290 reached a film and no real comment yet, the loss is in the first 3
+  seconds, not in belief.
+- **Done:** the 11 cards (`brand/reels/old-man-winter/highlight-real-buyers/`) went out as Stories on
+  @oldmanwinterco, 10:16 to 10:22 UTC (`product data/brand_stories.json`). The highlight itself is the owner's tap
+  in the app (the API cannot make one). Once it exists, every Reel caption gets one line pointing to it, and comment
+  replies point there (charter COMMENT_REPLY).

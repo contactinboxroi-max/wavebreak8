@@ -306,7 +306,7 @@ def post(brand):
 STORIES = HERE / "product data" / "brand_stories.json"     # its own file, so it never collides with the Reels' record
 
 
-def story(brand, picture, commit=False):
+def story(brand, picture, commit=False, why="owner 'Yes, go ahead' 2026-11-16: the profile kit's Story cards, for the Highlights"):
     """One Story card (a JPEG from brand/drafts/<brand>/instagram/) as a 5 second still film, sent as a file.
     Meta takes a Story picture only from a public web address, and a film from the file itself, so the card
     goes up as a film. No AI label: the cards are words and the real product photo. For the profile's Highlights
@@ -337,7 +337,7 @@ def story(brand, picture, commit=False):
     done.setdefault(brand, []).append({"card": src.name, "at": now().isoformat(), "id": mid})
     STORIES.write_text(json.dumps(done, indent=1) + "\n", encoding="utf-8")
     journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted Story card {src.name} on @{BRANDS[brand]['handle']} (id {mid})",
-                   "owner 'Yes, go ahead' 2026-11-16: the profile kit's Story cards, for the Highlights",
+                   why,
                    "a Story leaves by itself after 24 hours; sooner, remove it by hand in the Instagram app")
     print(f"STORY out: {src.name} ({mid})")
     return mid
@@ -485,8 +485,9 @@ def main():
     if cmd == "captions":
         return write_captions(brand)
     if cmd == "story":
+        why = next((x[6:] for x in sys.argv if x.startswith("--why=")), None)     # the yes behind these cards, for the ledger
         for pic in [x for x in sys.argv[2:] if not x.startswith("--")]:
-            story(brand, pic, "--commit" in sys.argv)
+            story(brand, pic, "--commit" in sys.argv, **({"why": why} if why else {}))
         return 0
     if cmd == "check":
         me = call(brand, "GET", "me", fields="name,instagram_business_account{username,followers_count,media_count}")

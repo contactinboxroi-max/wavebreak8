@@ -31,7 +31,7 @@ the top comment.
 How we know it worked: fewer "is it real / AI / what does it look like" comments as a share of comments; sends per 100
 reached no lower than the joke films; profile visits and link taps per view up; sales per 1,000 views.
 
-## Proposed: where each doubt is answered (not yet agreed)
+## Where each doubt is answered (owner, 2026-11-21: "Yes, highlight": endings stay, proof one stop after)
 Owner, 2026-11-21: "Photos only for now" (no real pack bought; the real buyers' photos stand in for a real clip).
 Two endings made on act-normal, not queued (`brand/reels/old-man-winter/fix-sheets/proof-endings.jpg`):
 `act-normal-proof` (a beat of a buyer's photo, then the usual card) and `act-normal-real` (the card's studio photo
@@ -40,9 +40,9 @@ eyes covered by dark glasses or mirrored goggles (`HOOKS.md`).
 
 | Doubt | Stop | How | What it needs |
 |---|---|---|---|
-| 1 | the film's last second | the joke ends on the real thing: best, a 2 to 4 second phone clip of the real mask stretched in real hands and pulled on a real head; until then, a real buyer's photo in the same face, labelled as theirs | the clip: one real pack in the owner's hands (or a buyer's own clip); the photo: free, `highlight-real-buyers/` |
-| 1, 2 | the profile | the "Real buyers" highlight | 11 cards made 2026-11-21; posting them as Stories needs the owner's yes, adding them to a highlight is the owner's tap |
-| 1, 2 | the caption | one plain line on every Reel: real buyers' photos are in the highlight | a change to the caption tail |
+| 1 | the film's last second (later: only with a real clip) | the joke ends on the real thing: best, a 2 to 4 second phone clip of the real mask stretched in real hands and pulled on a real head; until then, a real buyer's photo in the same face, labelled as theirs | the clip: one real pack in the owner's hands (or a buyer's own clip); the photo: free, `highlight-real-buyers/` |
+| 1, 2 | the profile | the "Real buyers" highlight | 11 cards posted as Stories 2026-11-21; adding them to a highlight is the owner's tap |
+| 1, 2 | the caption | one plain line on every Reel: real buyers' photos are in the highlight | turned on once the highlight exists |
 | 1, 2 | the comments | a reply that points to the highlight (charter COMMENT_REPLY); when a real comment asks, a reply film of the real photos, the comment shown as asked | a real comment, never an invented one |
 | 3 | the listing and gift captions | the true order-by date (gift films already carry it); US stock is the lasting answer (`../../../docs/trust-delivery-plan-2026-11.md`) | owner on stock |
 
