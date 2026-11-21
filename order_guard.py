@@ -473,8 +473,8 @@ def check(auto=False):
                 if o["note_only"]:
                     sent.add(o["id"])
         if auto and state in ("TRACKING READY", "TRACKING NOT ON EBAY"):
-            ok, note = auto_upload(o, parcels)
-            print(f"      {note}")
+            ok, said = auto_upload(o, parcels)
+            print(f"      {said}")
             if ok:
                 sent.add(o["id"])
     # A row this run just finished is no longer an action. A row it FAILED to finish still is,
