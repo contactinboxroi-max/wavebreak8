@@ -74,7 +74,9 @@ QUEUE = {"old-man-winter": [
     # 1,074, in its first 2.5 hours), then "Yes" to the box landing already open. Batch 19: heli-drop and drone-drop,
     # crew-drop with only the carrier changed, one each among peek-a's lines. Both pulled the same evening on the
     # owner's look: "the box scene ... is too smooth and has wierd sounds and also it has cuts that make it not flow".
-    "peek-c", "lift-laugh", "peek-b", "door-laugh", "first-a", "shortcut", "three-faces",
+    # Re-cut twice (true speed, each clip's own sound at its own size) and put back the same night, owner: "It's much
+    # better", then "Sure" to queueing both as they are.
+    "peek-c", "heli-drop", "lift-laugh", "peek-b", "drone-drop", "door-laugh", "first-a", "shortcut", "three-faces",
     "act-normal",
     "dad-502",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"
