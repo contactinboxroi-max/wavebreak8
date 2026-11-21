@@ -4692,3 +4692,24 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
 - **The yes covers the ideas** of the briefs `pull-back-crew` and `would-you-wear`
   (`experts/brands/old-man-winter/briefs/`); how each is made, and its cost, is put to the owner before any credit
   is spent.
+
+## 2026-11-21: three of the six film fixes, a highlight for real buyers' photos, and real photos for "is it AI" comments (owner: "Show me each first", then "No. I think we should add that as a highlight instead. and also, we need to find better review images. apply the rest of the fixes 2 4 5", then "if people as for real image reviews or say stuff about AI just send them the real buyers images. find the best ones out there.")
+- **What was shown:** six fixes from `experts/00_bets/METHOD.md`, each with a before and after picture
+  (`brand/reels/old-man-winter/fix-sheets/`). Looking closer corrected three earlier claims: Gemini's sparkle was in 6
+  queued films, not 4; only 2 of the next 8 opening lines broke bet 3, not 8; no queued film asked for a tag.
+- **Fix 2, yes:** the Reel tool takes Gemini's visible star out of the seven scenes it was seen in (`SPARKED` and
+  `unspark` in `brand/reels/machine.py`, the star's strength in `brand/reels/sparkle-alpha.png`). Nine queued films
+  re-rendered: crew-drop, three-faces, act-normal, caught-up, guess-wrong, which-one, buddy-a, funny-c, face-b. The
+  owner can turn the mark off for new clips in Gemini: Settings, Media Watermark, Off (August 2026).
+- **Fix 4, yes:** crew-drop opens on "The crew's group order just landed" (was "POV: you ordered ski masks for the
+  whole crew", which named the masks while the box was shut); three-faces on "Bought these as a joke. Then the ski
+  trip started." (was "3 faces in the pack. One ski trip."). The other six of the next eight keep their lines.
+- **Fix 5, yes:** no "tag" ask on a card or in a caption (`brand/reels/old-man-winter/HOOKS.md`, CTA rules); the
+  unqueued gta-waiter and gta-13 recipes lost theirs. Instagram's words also cover asking outright for shares and
+  comments; which-one's "Tell us in the comments." (10th of the 18 posts left) is put to the owner separately.
+- **Fix 3, dropped:** gift-early in full frame puts the words across his face, the reason it was set in the band.
+- **Fix 6, no:** `reviews` stays where it is in the queue. Instead the real buyers' photos become an Instagram Story
+  highlight on @oldmanwinterco, after better photos are found ("find the best ones out there").
+- **Comments (dial COMMENT_REPLY, charter):** a comment that asks for real photos or says it looks AI-made gets the
+  real buyers' photos: the reply points to the highlight, and the photos go in a private reply where Instagram's key
+  allows one. Only photos from the approved set, each labelled as a buyer's own.

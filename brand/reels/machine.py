@@ -752,14 +752,15 @@ FILMS = {
         dict(name="gta-waiter", batch=13, idea="every ski crew has one: the one who waited 13 years for GTA 6 and will "
              "not wait one more lift ride", line="Every ski crew has one", quiet=True, cards=[("now", "It's out.", -0.2, 3.5, 1140)],
              track=None, sfx=[(0.0, "tritone", 0.35), (9.56, "whoosh", 0.35)], end_sound="waiter-phone", loop=True, pops=True, hit=(1, 0),
-             end=("It's a ski mask.", "Tag the one who left."), end_beats=4,
-             caption="13 years of waiting. Not one more lift ride. Tag him.",
+             # no "tag" ask on the card or in the caption (owner, 2026-11-21; brand/reels/old-man-winter/HOOKS.md)
+             end=("It's a ski mask.", "Every crew has one."), end_beats=4,
+             caption="13 years of waiting. Not one more lift ride.",
              tags="#gta6 #gtavi #skiing #snowboarding #skimask",
              parts=[P("waiter-phone", 4, 0.0), P("waiter-stare", 5, 0.0), P("waiter-vanish", 3, 0.0),
                     P("waiter-vanish", 6, 1.17, line="Every ski crew has one\nthe one who waited\n13 years for GTA 6")]),
         dict(name="gta-13", batch=13, idea="GTA 6 launch week: 2013 the young crew on the lift, 2026 the same crew aged waiting",
              line="2013:\nGTA 6 coming soon", loop=True, pops=True, hit=(1, 0), end=MASK_END, end_beats=4,
-             caption="13 years on the same chairlift. Tag the two who waited with you.",
+             caption="13 years on the same chairlift.",
              tags="#gta6 #gtavi #skimask #skiing #snowboarding",
              parts=[P("lift-2013", 4, 0.0), P("lift-2026", 12, 0.0, line="2026:\nGTA 6 finally came out")]),
         dict(name="act-normal", batch=6, idea="the summit selfie: two friends dead serious, a third who cannot hold it in",

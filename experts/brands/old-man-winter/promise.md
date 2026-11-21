@@ -12,7 +12,7 @@ variation of one.
 
 | | Candidate | The reason to follow | The guess it rests on |
 |---|---|---|---|
-| A | "Every ski crew has one" | tag the friend who is that type | the niche shares by tagging (@name strings under the 122K and 100K ski Reels, `audience.md`) |
+| A | "Every ski crew has one" | tag the friend who is that type (the viewer's own idea: the film never asks for the tag, owner 2026-11-21) | the niche shares by tagging (@name strings under the 122K and 100K ski Reels, `audience.md`) |
 | B | Old faces, young places | the strange sight of an old face doing what young riders do | the printed face itself stops a thumb |
 | C | This week's moment, 40 years older | the week's trend or news, told with old faces | trends lend reach (GTA 6 launch week, `evidence.md`) |
 | D | The double take | strangers' reactions to the face | reaction films are a large proven genre; the owner's own idea of 2026-11-17 |

@@ -29,8 +29,10 @@ A vertical Reel of 5 to 9 seconds with no voice: one held line at the top from t
 first second, a second line that lands on the beat, the three real masks at the end.
 
 ## CTA Rules
-A small yes that fits the joke: send this, tag the friend, guess. "Link in bio" on the last card only. Never
-"buy now" on the picture.
+A small yes that fits the joke: send this, guess, an open question ("which one are you"). Never ask for a tag, on
+the picture or in the caption (owner, 2026-11-21): Instagram does not recommend posts that "explicitly ask for
+engagement through shares, comments, tags" (its creators' video, June 2024, `docs/best-bets-research-2026-11-21.md`).
+"Link in bio" on the last card only. Never "buy now" on the picture.
 
 ## Forbidden Claims
 - Warm, wool, fleece, thermal, windproof, waterproof, UV, anti-fog, goggles included (the product's own bans).
