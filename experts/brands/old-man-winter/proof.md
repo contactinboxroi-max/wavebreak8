@@ -52,3 +52,20 @@ Evidence for the shape: demonstration as the entertainment (Blendtec "Will It Bl
 the company's own account, not audited); answering objections in video replies (Brevite, Glossy: a 200% sales lift by
 the brand's account, one case, not verified); AI imagery cost purchase intent in apparel only, slightly, when
 disclosed (St. Mary's University, 2025, a student study). All lore or weak: our own numbers decide.
+
+## Buyer photos on the snow: searched 2026-11-21 evening (owner: "can you find better buyer images please? scan everywhere, try finding them on the snow")
+- **AliExpress:** every review photo in 214 listings of printed-face masks the store's searches had found: 53
+  listings had photos, 512 different photos, each looked at on numbered sheets. **No real buyer on snow.** Every snow
+  photo (and most outdoor ones) comes from one listing, `1005013310694475`: 92 "buyer photos" in template English
+  ("Super funny balaclava! Got so many laughs on the ski slope, 5 stars!"), dated in clusters (18 on Oct 14, 19 on Oct
+  24) weeks before the ski season, mostly at the image generators' sizes (1280 x 1712, 1344 x 1792), two carrying the
+  mark "Doubao AI generated" in Chinese, several with a cigarette on the moustache face. Planted by the seller, AI-made:
+  never used. The same listing's real-looking reviews (phone selfies, no template, our highlight's cards 01, 05, 07)
+  stay.
+- **Best real ones outdoors (no snow):** Belarus, 2026-11-15, moustache face, sunglasses, a car park (an honest mixed
+  review); Brazil, 2026-10-29, the grin, sunglasses, a yard.
+- **Amazon:** refuses AI agents outright ("Access restricted ... unauthorized AI agent"), not entered. **Etsy:** the
+  listings open in the owner's Chrome but their review photos did not load. **Instagram:** the search returns sellers'
+  own posts, not buyers.
+- **Where real snow photos can come from:** skiers who posted themselves in this mask (their permission first), the
+  store's own mask buyers asked for a photo with no reward, or a real pack worn on a real slope.
