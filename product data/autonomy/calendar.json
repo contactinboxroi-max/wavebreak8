@@ -2743,7 +2743,7 @@
    "goal": "social",
    "what": "Is the Real buyers highlight up on @oldmanwinterco? If yes, add the caption line that points to it",
    "why": "Owner 'Yes, highlight', 2026-11-21: proof goes one stop after the film (experts/brands/old-man-winter/proof.md). The 11 cards went out as Stories that day; the API cannot make a highlight, so the owner adds them in the app.",
-   "then": "Ask the owner (or look at the profile) whether the highlight exists. If yes: add one plain line to the caption tail in brand/reels/machine.py saying the real buyers' photos are in the Real buyers highlight, run python brand_post.py captions, selftest, commit. If no: remind the owner once; the Stories stay in the archive after 24 hours, so the highlight can still be made from there.",
+   "then": "Ask the owner (or look at the profile) whether the REAL BUYERS highlight exists. Making it is the owner's tap in the Instagram app: instagram.com cannot see Stories posted through the API (empty picker and archive, tried 2026-11-21), and if the account's Story archive is off the Stories are gone after 10:16 UTC 2026-11-22. If it exists: add one plain line to the caption tail in brand/reels/machine.py saying the real buyers' photos are in the REAL BUYERS highlight, run python brand_post.py captions, selftest, commit. If the Stories expired with no highlight: post the 11 cards again (brand_post.py story) only on the owner's word.",
    "repeat_days": null
   }
  ]
