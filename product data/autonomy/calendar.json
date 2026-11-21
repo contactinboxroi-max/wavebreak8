@@ -2747,6 +2747,16 @@
    "repeat_days": null,
    "done": true,
    "outcome": "2026-11-21: the owner made the REAL BUYERS highlight in the app ('Done, it's up'), seen on the profile; every Reel caption now ends with the line pointing to it (brand/reels/machine.py PROOF)"
+  },
+  {
+   "id": "batch-18-double-down-read",
+   "due": "2026-11-23",
+   "goal": "social",
+   "what": "Read the double-down films against peek-a: peek-c, lift-laugh, pull-stache, peek-b, door-laugh, wife-laugh",
+   "why": "Owner, 2026-11-21: 'try a few ideas. queue the best ones. double down on the one's that did best.' peek-a had 1,163 views and a 30.5% skip after 21 hours, pull-back 439; the rest 144 to 260. Those six were queued to test whether the laugh-first shape (and the pull-back) carries, or peek-a was one lucky post (experts/brands/old-man-winter/briefs/2026-11-21-double-down.md).",
+   "then": "python brand_post.py status. For each of the six with 24 hours up: views and skip against peek-a. If two or more beat 500 views or a 40% skip, make more in that shape and move them up the queue; if none do, say plainly that peek-a looks like one lucky post and tell the owner before more are made. Write the reading in experts/brands/old-man-winter/results.md.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
