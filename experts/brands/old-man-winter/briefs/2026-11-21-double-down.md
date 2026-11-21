@@ -66,3 +66,9 @@ picture snapped in again to the moustache close-up; re-cut with the card over th
 owner's look before it goes back in. wife-laugh: dropped, not patched. Claude's read, not confirmed by the owner:
 her shot and his are two different looks (a warm cinematic kitchen, then a cluttered living room from another
 clip, him posing with arms out), and it is the only one of the four in the white band layout.
+
+Owner on the re-cut pull-stache: "it's still not fixed what the hell". The real fault was inside the Flow clip: from
+1.1 to 1.3 s it dissolves one picture into another (not a camera move), which 4 and 6 frame a second sheets skipped
+and the jump check cannot see. Re-cut from 1.4 s and read every frame; waits for the owner's look. lift-laugh and
+door-laugh read every frame too: lift-laugh's last half second had the moustache turning his head with the mask's
+side warping, cut out; door-laugh clean.

@@ -360,8 +360,12 @@ SCENES = {
         # listing photo, and a close-up of the printed moustache with the goggles' lower rim at the top (the first
         # try showed the listing photo's white band there and lost the hood mid-move: not used, 7 credits). Clip
         # `stache-pullback-02` (Flow, Omni 1.1 Flash, 720p, 4 s, first and last frame, 7 credits): one steady
-        # move back, hood down, moustache and mouth steady (looked at 6 a second).
-        "stache-pull": dict(src=GEM / "stache-pullback-02.mp4", a=0, b=4.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+        # move back, hood down, moustache and mouth steady (looked at 6 a second). NOT one move, owner the same hour
+        # ("pull-stache has a wierd cut in it", then "it's still not fixed"): from 1.1 to 1.3 s Flow dissolves the
+        # close-up into another picture (a broad moustache melts into a curled one, the jacket fades in), which 4 and
+        # 6 a second sheets skipped and the jump check cannot see. Every frame read: clean from 1.35 s. The scene
+        # starts at 1.4 s.
+        "stache-pull": dict(src=GEM / "stache-pullback-02.mp4", a=1.4, b=4.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
                             shows="an extreme close-up of the white moustache print under goggles; the camera pulls back and "
                                   "it is a ski mask on a skier in a yellow jacket standing on a snowy ridge"),
         # Christmas one take (2026-11-21, experts/brands/old-man-winter/briefs/2026-11-21-three-ideas.md, idea 1): two
@@ -952,14 +956,16 @@ FILMS = {
         dict(name="lift-laugh", batch=18, idea="peek-a at the lift: the operator cracks up, then the moustache stares from the chair",
              line="POV: the lift guy saw\nyour ski mask", words=True, loop=True, pops=True, whoosh=True, hit=(1, 0),
              end_shot="One for you, two for your crew.", end_beats=3, caption="The lift line has never moved this slow.",
-             parts=[P("lift-laugh", 7, 0.0), P("local", 5, 1.9, push=0.05)]),
+             # local from 1.2 s, not 1.9: from 3.3 s he turns his head and the mask's side warps (read frame by
+             # frame after the owner caught pull-stache's dissolve, 2026-11-21); the part now ends at 3.15 s
+             parts=[P("lift-laugh", 7, 0.0), P("local", 5, 1.2, push=0.05)]),
         # pull-back (the second most seen) with ONE thing changed, the face: the moustache instead of the grin.
         # loop=False (owner, 2026-11-21: "pull-stache has a wierd cut in it"): with loop=True the card sat over the
         # film's FIRST frame, blurred, so after the camera had pulled all the way back the picture snapped in again to
         # the moustache close-up behind the masks. Now the card sits over the last frame, the rider on the ridge.
         dict(name="pull-stache", batch=18, idea="pull-back again with the moustache face: the printed moustache fills the screen, the camera pulls back to the rider",
-             line="", loop=False, pops=True, hit=(0, 9), end=MASK_END, end_beats=4,
-             caption="Look closer. The moustache is one of three faces in the pack.", parts=[P("stache-pull", 10, 0.05)]),
+             line="", loop=False, pops=True, hit=(0, 5), end=MASK_END, end_beats=5,
+             caption="Look closer. The moustache is one of three faces in the pack.", parts=[P("stache-pull", 6, 0.0)]),
     ],
 }
 
