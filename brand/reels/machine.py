@@ -720,8 +720,11 @@ FILMS = {
              parts=[P("unpack", 6, 0.3), P("duo", 8, 1.6, "Worth it.", 4, punch=4)]),
         # Batch 10 (2026-11-19): `crew-order` again with ONE thing changed, a spectacle in front of it: the order
         # falls off a chairlift and slides to the skier's feet, gloves open the box, then the same two shots.
+        # Owner, 2026-11-21 ("apply the rest of the fixes 2 4 5"): the line no longer says "ski masks" while the box is
+        # still shut, which answered the question the opening asks (experts/00_bets/METHOD.md, bet 3); crew-order
+        # keeps the old line.
         dict(name="crew-drop", batch=10, idea="crew-order with a spectacle opening: the order falls off a chairlift (pair with crew-order)",
-             line="POV: you ordered ski masks\nfor the whole crew", words=True, loop=True, pops=True, hit=(1, 6),
+             line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(1, 6),
              end=LOCAL_END, end_beats=4, caption="Nobody asked. Everybody wore one.",
              # one unbroken shot until the crew: each part starts where the last one ended, to the frame
              parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
@@ -800,7 +803,9 @@ FILMS = {
              parts=[P("grin-on", 8, 0.0), P("local", 5, 1.9, line="Day 2", push=0.05), P("bar", 7, 2.4, line="Day 3"),
                     P("lot", 6, 3.2, "Still haven't seen a face.", 3, line="Day 4", punch=3, push=0.05)]),
         dict(name="three-faces", batch=7, idea="the pack in two hands, then each face out on the hill, then the crew",
-             line="3 faces in the pack.\nOne ski trip.", words=True, loop=True, pops=True, whoosh=True, hit=(3, 5),
+             # Owner, 2026-11-21: the old line ("3 faces in the pack. One ski trip.") only said what the picture
+             # shows; this one opens a question the trip answers (bet 3)
+             line="Bought these as a joke.\nThen the ski trip started.", words=True, loop=True, pops=True, whoosh=True, hit=(3, 5),
              end_shot="Worth it.", end_beats=3, caption="Three faces in the pack. Pick yours first.",
              parts=[P("unpack", 8, 0.2), P("local", 7, 1.9, push=0.05), P("grin", 7, 0.4),
                     P("duo", 9, 1.2, "Worth it.", 5, punch=5)]),
@@ -1135,6 +1140,41 @@ def scene_file(brand, name):
     return SCENE_DIR / brand / f"{name}.mp4"
 
 
+# Gemini's visible mark: a white four point star laid at about 30% over every clip its app made, in the same place
+# of the 1080 x 1920 scene (centre about 900, 1740). Instagram shows watermarked Reels less (experts/00_bets/METHOD.md,
+# bet 4). Owner, 2026-11-21 ("apply the rest of the fixes 2 4 5"): the films take it out. The star's own strength,
+# pixel by pixel, was measured on the dark duo clip (sparkle-alpha.png, 255 = fully white); taking it out is the
+# blend run backwards, and the star's thin rim, where the sharpening left a halo, is filled from round it. Google's
+# invisible mark and our own "AI-made scene" label and caption stay. The owner can turn the mark off for new clips
+# in Gemini's own settings (Media Watermark, August 2026).
+SPARK_BOX = (840, 1680, 960, 1800)
+
+
+def spark_alpha():
+    if not hasattr(spark_alpha, "a"):
+        spark_alpha.a = np.asarray(Image.open(HERE / "sparkle-alpha.png"), np.float32) / 255
+    return spark_alpha.a
+
+
+# The scenes the star was seen in, frame by frame, 2026-11-21. A list and not a detector: by brightness or by shape a
+# detector also picked box-stretch and real-9 (a real product photo), which have no star, and taking out a star that
+# is not there draws a dark one. Clips made after the owner turns the mark off have none; one made before joins here.
+SPARKED = {"bar", "duo", "grin", "grin-on", "home", "tap", "unpack"}
+
+
+def unspark(pic):
+    """The picture with Gemini's star taken out (see SPARK_BOX)."""
+    import cv2
+    a = spark_alpha()
+    x0, y0, x1, y1 = SPARK_BOX
+    out = pic.copy()
+    box = np.clip((out[y0:y1, x0:x1].astype(np.float32) - a[..., None] * 255) / np.maximum(1 - a[..., None], 0.05), 0, 255)
+    inner = cv2.erode((a > 0.22 * 0.96).astype(np.uint8), np.ones((3, 3), np.uint8))
+    rim = cv2.dilate((a > 0.005).astype(np.uint8), np.ones((7, 7), np.uint8)) & (1 - inner)
+    out[y0:y1, x0:x1] = cv2.inpaint(box.astype(np.uint8), rim, 3, cv2.INPAINT_TELEA)
+    return out
+
+
 def unmark(f, box, shade=(0, 75), reach=48):
     """A frame with a pale mark on a goggle strap painted out, inside the window box (x0, y0, x1, y1) of the frame.
     Why: the video tool draws a goggle maker's logo on the strap when a head turns, though the picture it started
@@ -1274,7 +1314,8 @@ def ending(brand, film, last_clip, last_t):
     2026-11-15 called the card "abrupt" and "static"; from then on it is the same card."""
     import cv2
     from animatic import KIT, cut_out
-    last = Image.fromarray(last_clip.at(last_t))
+    last = last_clip.at(last_t)
+    last = Image.fromarray(unspark(last) if getattr(last_clip, "spark", False) else last)
     if film.get("band"):                  # only the picture, not the white band, behind the masks
         last = last.crop((0, BAND, W, BAND + W)).resize((H, H), Image.LANCZOS).crop(((H - W) // 2, 0, (H + W) // 2, H))
     back = last.filter(ImageFilter.GaussianBlur(28))
@@ -1395,9 +1436,13 @@ def build(brand, film):
             cut = "" if spec.get("shape") == "square" else f"crop={W}:{W}:0:{420 if 'photo' in spec else spec.get('row', 150)},"
             clip.vf = f"{cut}pad={W}:{H}:0:{BAND}:white"
         first = first or clip
+        # the band layout's square stops above the star, so only a full frame picture needs it taken out
+        spark = clip.spark = not film.get("band") and p["scene"] in SPARKED
 
-        def draw(t, over, clip=clip, p=p, t0=t0, n=n, label=SCENES[brand][p["scene"]].get("label", "AI-made scene")):
+        def draw(t, over, clip=clip, p=p, t0=t0, n=n, label=SCENES[brand][p["scene"]].get("label", "AI-made scene"), spark=spark):
             pic, z = clip.at(0 if p["hold"] else t), 1.0
+            if spark:
+                pic = unspark(pic)
             if p["hold"]:                 # a held frame drifts closer, so the freeze is never one frame repeated
                 z = 1.04 + 0.06 * t * FPS / n
             elif p["push"]:
