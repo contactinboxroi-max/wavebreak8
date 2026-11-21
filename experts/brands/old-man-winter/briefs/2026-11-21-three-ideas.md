@@ -16,6 +16,8 @@ moves, no cigarette face, no "phone video" look, nothing passed off as real; the
 a full rough cut at phone size before it is offered for the queue.
 
 ## 1. Christmas morning, one take (best for the gift weekend, Nov 26 to 30)
+**Made 2026-11-21 as `no-gag-gifts`** (owner "Yes, start with 1"): Flow drew a cut at 1.17 s instead of one move, so it
+is two shots (the box, then the sofa pull-back); `brand/reels/old-man-winter/shots.md`. Not queued until the owner has watched it.
 **Line:** "We said no gag gifts\nthis year"
 **Film (one living room, one slow camera move, about 8 s):** close on a gift box in tissue paper on a lap; two hands
 lift out the moustache mask (0 to 2 s). The camera pulls back slowly: the man holding it is already wearing one (2 to

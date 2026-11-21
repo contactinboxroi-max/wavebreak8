@@ -629,3 +629,15 @@ Started from scratch after the owner called `gta-waiter` "AI slop". One made sho
 
 Sound: the iPhone tri-tone on each message is Apple's own file (`reels/sfx/tritone.mp3`, source in `reels/sfx/README.md`).
 Credits: 18 before, 8 after.
+
+## Christmas one take, `no-gag-gifts` (2026-11-21; brief `experts/brands/old-man-winter/briefs/2026-11-21-three-ideas.md`, idea 1)
+Owner: "make some actually good films instead", then "Yes, start with 1", then "Yes, go ahead" (downloads, up to 40
+Flow credits). Made in the owner's Chrome (Claude in Chrome); the built-in browser is not signed in to Google.
+| File | Tool | Asked for | Came back | Verdict |
+|---|---|---|---|---|
+| `stills/christmas-sofa-01.jpg` | Gemini, Create image, 9:16, `balaclava_3pack_moustache.png` and `_grin.png` attached | five adults in plaid Christmas pyjamas on one sofa, two in the moustache, three in the grin, dead still, the middle one holding an open gift box | 1536 by 2752; at full size every print as listed, pale-edged eye opening, real eyes in it, moustache mouths shut, no cigarette | **used** (last frame) |
+| `stills/christmas-box-01.jpg` | Gemini, same chat | close up, looking down into the same box: the moustache mask flat on the tissue, face up | the printed face staring up out of the box | **used** (first frame) |
+| `clips/christmas-pull-01.mp4` | Flow agent, Omni 1.2 Flash, 720p, first and last frame, 12 credits (it first offered 360p for 4) | one continuous pull-back from the box to the sofa | 4 s, 24 a second, with sound; not one take: a cut at 1.17 s (frames 27 to 28) from the box to the man on the sofa, then a smooth pull-back to the last frame and a 1.5 s hold; faces looked at close up after the cut: the prints hold | **used** as `xmas-box` (0 to 1.05 s) and `xmas-sofa` (1.17 to 4 s); its own sound left out (a loud swell 1 to 2.5 s, not heard) |
+Gemini's "Animate image" button on a picture asks for a GIF, not a video: started by mistake and cancelled. Film 5.5 s,
+"We said no gag gifts / this year", the kidding track, the approved card; passes the check, no Gemini star. Flow
+credits used: 12. Sent to the owner; not in the posting queue.

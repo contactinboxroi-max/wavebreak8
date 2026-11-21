@@ -332,6 +332,19 @@ SCENES = {
         "ridge-pull": dict(src=GEM / "ridge-pullback-01.mp4", a=0, b=5.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
                            shows="an extreme close-up of the toothless grin print; the camera pulls back and it is a ski "
                                  "mask on a skier in a yellow jacket standing on a snowy ridge"),
+        # Christmas one take (2026-11-21, experts/brands/old-man-winter/briefs/2026-11-21-three-ideas.md, idea 1): two
+        # Gemini pictures from the listing photos (`footage/gemini/stills/christmas-box-01.jpg`, `christmas-sofa-01.jpg`)
+        # and one Flow clip between them (Omni 1.2 Flash, 720p, 12 credits). Flow drew a cut at 1.17 s instead of one
+        # move, so it is two scenes; the frames before the cut and the whip into it are left out. Faces looked at close
+        # up: the prints hold, nothing melts, no printed mouth moves. Its own sound is left out: a loud swell from 1 s
+        # to 2.5 s that nobody here has heard.
+        "xmas-box": dict(src=GEM / "christmas-pull-01.mp4", a=0, b=1.05, smooth=True, sharpen=0.5, made=AI_GEM,
+                         shows="looking down into an open cardboard gift box on a lap in red plaid pyjamas: the moustache "
+                               "mask lies flat on white tissue paper, its printed face staring straight up"),
+        "xmas-sofa": dict(src=GEM / "christmas-pull-01.mp4", a=1.17, b=4.0, smooth=True, sharpen=0.5, made=AI_GEM,
+                          shows="a man on a sofa in red plaid pyjamas, holding the open box, wearing the toothless grin; the "
+                                "camera pulls back: five people in matching pyjamas, all in the masks (two moustache, three "
+                                "grin), sitting dead still in front of the Christmas tree and staring at the camera"),
         # GTA 6 launch week (2026-11-20, brief `experts/brands/old-man-winter/briefs/2026-11-20-gta-launch.md`,
         # execution A): 2013, three young friends on a chairlift, a still drawn in Flow (bare faces, so it is held,
         # not set moving); 2026, the same picture with the three masks on, set moving in Flow: the friend on the
@@ -790,6 +803,11 @@ FILMS = {
              parts=[P("grin-held", 3, 0.42), P("gift-opens", 5, 0.4), P("party", 4, 1.0), P("grin-car", 2, 0.1),
                     P("beside-face", 4, 1.0), P("real-turn", 3, 0.2, "the real one", 0),
                     P("waiter-stare", 3, 0.5), P("fall", 3, 0.5), P("gift-crew", 5, 0.5, "by day 3, the whole crew", 1, punch=3)]),
+        # Batch 17 (2026-11-21, owner "Yes, start with 1", then "Yes, go ahead"): one world from one pair of pictures.
+        dict(name="no-gag-gifts", batch=17, idea="Christmas morning: a face stares up out of a gift box, then the whole family on the sofa is already in the masks",
+             line="We said no gag gifts\nthis year", loop=True, pops=True, track="kidding", hit=(1, 3),
+             end=MASK_END, end_beats=4, caption="The rule lasted until the first box. For Christmas, order by December 2.",
+             tags=GIFT_TAGS, parts=[P("xmas-box", 2, 0.0), P("xmas-sofa", 5, 0.0)]),
         dict(name="send-buddy", batch=6, idea="the most seen ad's own line over four of the store's shots, cut on the beat",
              line=f"Send this to your ski buddy {EYES}", words=True, loop=True, pops=True, whoosh=True, hit=2,
              end=MASK_END, end_beats=4, caption="You know exactly who this is for.",
