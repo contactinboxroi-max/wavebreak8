@@ -2752,9 +2752,9 @@
    "id": "batch-18-double-down-read",
    "due": "2026-11-23",
    "goal": "social",
-   "what": "Read the double-down films against peek-a: peek-c, lift-laugh, pull-stache, peek-b, door-laugh, wife-laugh",
-   "why": "Owner, 2026-11-21: 'try a few ideas. queue the best ones. double down on the one's that did best.' peek-a had 1,163 views and a 30.5% skip after 21 hours, pull-back 439; the rest 144 to 260. Those six were queued to test whether the laugh-first shape (and the pull-back) carries, or peek-a was one lucky post (experts/brands/old-man-winter/briefs/2026-11-21-double-down.md).",
-   "then": "python brand_post.py status. For each of the six with 24 hours up: views and skip against peek-a. If two or more beat 500 views or a 40% skip, make more in that shape and move them up the queue; if none do, say plainly that peek-a looks like one lucky post and tell the owner before more are made. Write the reading in experts/brands/old-man-winter/results.md.",
+   "what": "Read the double-down films against peek-a and crew-drop: peek-c, lift-laugh, peek-b, door-laugh (peek-a's shape) and heli-drop, drone-drop (crew-drop's)",
+   "why": "Owner, 2026-11-21: 'try a few ideas. queue the best ones. double down on the one's that did best.' peek-a had 1,163 views and a 30.5% skip after 21 hours, pull-back 439; the rest 144 to 260. Those six were queued to test whether the laugh-first shape (and the pull-back) carries, or peek-a was one lucky post (experts/brands/old-man-winter/briefs/2026-11-21-double-down.md). pull-stache and wife-laugh were dropped the same day on the owner's look. The same evening crew-drop drew 1,310 views and reach 1,074 in 2.5 hours, and the owner chose more films like it ('2', then 'Yes' to the box landing already open): heli-drop and drone-drop, crew-drop with only the carrier changed (briefs/2026-11-21-crew-drop-again.md).",
+   "then": "python brand_post.py status. For each with 24 hours up: views and skip, peek-a's shape against peek-a and crew-drop's shape against crew-drop. If two or more of a shape beat 500 views or a 40% skip, make more in that shape and move them up the queue; if none do, say plainly that the hit looks like one lucky post and tell the owner before more are made. Write the reading in experts/brands/old-man-winter/results.md.",
    "repeat_days": null,
    "done": false
   }

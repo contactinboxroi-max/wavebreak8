@@ -346,6 +346,41 @@ SCENES = {
                             made=AI_GEM,
                             shows="two black gloves hold the toothless grin mask up over the box, shake it and stretch "
                                   "its eye opening wide; the other two masks lie in the box"),
+        # crew-drop again (2026-11-21, owner "2" to more films like crew-drop, then "Yes" to the box landing already
+        # open, "he just has to reveal it"): brief experts/brands/old-man-winter/briefs/2026-11-21-crew-drop-again.md.
+        # One thing changed in the opening: what drops the boxes. Gemini pictures `heli-drop-01.jpg` and
+        # `drone-drop-01.jpg`, both edits of crew-drop's own first picture (the run, trees and skis kept). Flow,
+        # Omni 1.2 Flash, 720p, 4 s, first and last frame, 12 credits each. Every frame read.
+        # heli-drop-02: first frame the helicopter, last frame `box-masks-01.jpg`. 0 to 2.6 s right: the net comes
+        # down, the boxes scatter, the helicopter climbs out of frame, one box slides to the ski tips and its flaps
+        # open on the three faces as they ship (frame 62 kept as `stills/heli-open-frame-62.jpg`). From 2.7 s the
+        # gloves come in as warped dark shapes and a yellow patch flashes on one cuff: in no scene. (heli-drop-01,
+        # 12 credits, started on the landed box instead of the helicopter: not used.)
+        "heli-fall": dict(src=GEM / "heli-drop-02.mp4", a=0, b=2.6, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                          shows="from a skier's own skis: a helicopter over the run lets down a net of cardboard boxes; they "
+                                "scatter, it climbs away, one box slides to the ski tips and its flaps open on three masks"),
+        # open-lift-01: first frame `heli-open-frame-62.jpg`, last frame `box-lift-grin-01.jpg` (the first frame of
+        # `box-stretch`). 0.6 to 1 s two black gloves come in from the bottom, 1.5 to 2.5 s they reach in, 2.2 to 3 s
+        # the grin comes up, then it is held. The flaps fold out wider as the camera comes overhead. The three faces
+        # hold throughout.
+        # drone-drop-01: first frame `drone-drop-01.jpg`, last frame `heli-open-frame-62.jpg`, so it meets `open-lift`
+        # like the helicopter does. 0 to 1 s the drones come down the run; 1.2 to 1.5 s a second drone flies right
+        # behind the first and the two overlap (they part again, each with its box); 1.5 s the box drops, the near
+        # drone climbs over the camera; 2 s the box lands at the ski tips, 2.3 s its flaps open on the three faces;
+        # from 3 s it rests on the picture.
+        "drone-fall": dict(src=GEM / "drone-drop-01.mp4", a=0, b=4.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                           shows="from a skier's own skis: delivery drones carrying boxes fly down the run; the nearest drops "
+                                 "its box, which lands at the ski tips and opens on three masks"),
+        # The drone clip ends with the side flaps splayed wide, not on `heli-open-frame-62` as asked, so `open-lift`
+        # snapped the flaps in at the join (the jump check let it through; seen on the every-frame sheet). Its own
+        # lift instead: drone-lift-01, first frame its last frame (`stills/drone-open-frame-95.jpg`), last frame
+        # `box-lift-grin-01.jpg`, 12 credits. 0.8 to 1.1 s the gloves come in, 2.5 to 3.4 s the grin comes up.
+        "drone-lift": dict(src=GEM / "drone-lift-01.mp4", a=0, b=4.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                           shows="the open box between the skis, three masks inside; two black gloves come in, reach in and "
+                                 "lift the toothless grin mask up over the box"),
+        "open-lift": dict(src=GEM / "open-lift-01.mp4", a=0, b=4.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                          shows="the open box between the skis, three masks inside; two black gloves come in, reach in and "
+                                "lift the toothless grin mask up over the box"),
         # The pull-back reveal (2026-11-19; the shape of a 402,000 like Reel on the owner's Explore page,
         # dtc_driven `Dd7ff4GTfoy`: a car shown in close detail, the camera pulls back, the whole car). Two pictures
         # drawn in Flow, each set beside the listing photo: the rider on a ridge (`ridge-grin-01.jpg`) and an
@@ -966,6 +1001,19 @@ FILMS = {
         dict(name="pull-stache", batch=18, idea="pull-back again with the moustache face: the printed moustache fills the screen, the camera pulls back to the rider",
              line="", loop=False, pops=True, hit=(0, 5), end=MASK_END, end_beats=5,
              caption="Look closer. The moustache is one of three faces in the pack.", parts=[P("stache-pull", 6, 0.0)]),
+        # Batch 19 (2026-11-21): crew-drop again with ONE thing changed in the opening, what drops the boxes, and the
+        # box landing already open (owner: "he just has to reveal it"). One unbroken shot to the crew: each clip
+        # starts on the frame the one before ends on. crew-drop's line, so only the picture differs.
+        dict(name="heli-drop", batch=19, idea="crew-drop again: a helicopter drops the crew's order on the run and the box lands open",
+             line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(1, 0),
+             end=LOCAL_END, end_beats=4, caption="The group order came in loud this year.",
+             parts=[P("heli-fall", 6, 0.24), P("open-lift", 9, 0.0), P("box-stretch", 5, 0.1),
+                    P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
+        dict(name="drone-drop", batch=19, idea="crew-drop again: delivery drones fly the crew's order down the run and the box lands open",
+             line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(0, 5),
+             end=LOCAL_END, end_beats=4, caption="I said no gifts this year. The drones did not listen.",
+             parts=[P("drone-fall", 8, 0.4), P("drone-lift", 9, 0.0), P("box-stretch", 5, 0.1),
+                    P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
     ],
 }
 

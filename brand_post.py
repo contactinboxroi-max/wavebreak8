@@ -70,7 +70,10 @@ QUEUE = {"old-man-winter": [
     # batch 18, peek-a's shape with another person laughing (lift-laugh, door-laugh, wife-laugh) and pull-back with
     # the moustache (pull-stache). pull-stache and wife-laugh were pulled the same day on the owner's look: "pull-stache
     # has a wierd cut in it. wife laugh is wierd as well."
-    "peek-c", "lift-laugh", "peek-b", "door-laugh", "first-a", "shortcut", "three-faces",
+    # Owner, 2026-11-21 evening: "2" (more films like crew-drop, which drew 1,310 views and the most non-followers,
+    # 1,074, in its first 2.5 hours), then "Yes" to the box landing already open. Batch 19: heli-drop and drone-drop,
+    # crew-drop with only the carrier changed, one each among peek-a's lines.
+    "peek-c", "heli-drop", "lift-laugh", "peek-b", "drone-drop", "door-laugh", "first-a", "shortcut", "three-faces",
     "act-normal",
     "dad-502",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"

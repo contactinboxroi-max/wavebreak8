@@ -657,3 +657,29 @@ Gemini's video tool refused two requests made at the same moment ("I seem to be 
 getting a lot of requests right now"): ask for one clip at a time. Films, each passing the tool's check and read at 4
 frames a second: `wife-laugh` 5.9 s, `door-laugh` 5.9 s (the crop moved up once: the held line sat on his face),
 `pull-stache` 5.5 s, `lift-laugh` 5.9 s (the moustache on the chair after it: one place). All four queued. Flow credits: 238 before, 224 after.
+
+## crew-drop again, batch 19 (2026-11-21 evening)
+
+The owner, offered "Fix the mask page" or "More crew-drop films": "2"; then, asked whether the box should land already
+open ("he just has to reveal it"): "Yes". crew-drop had 1,310 views and reach 1,074 (the most non-followers of any post)
+2.5 hours after posting. Brief: `experts/brands/old-man-winter/briefs/2026-11-21-crew-drop-again.md`. One thing changed:
+what drops the boxes. The stretch (`box-stretch`), the crew (`duo`) and the real masks are crew-drop's own.
+
+| File | Tool | From | Asked for | What came back | State |
+|---|---|---|---|---|---|
+| `stills/heli-drop-01.jpg` | Gemini picture | `box-lift-01.jpg` | the same run, trees and skis; the chairlift swapped for a red and white helicopter with a cargo net of boxes | as asked, a pilot only as a speck in the cockpit | **used**: first frame of `heli-drop-02` |
+| `stills/drone-drop-01.jpg` | Gemini picture | `box-lift-01.jpg` | the same, with six delivery drones each carrying a box down the run | as asked, no logo | **used**: first frame of `drone-drop-01` |
+| `clips/heli-drop-01.mp4` | Flow, 12 credits | `heli-drop-01.jpg`, `box-landed-frame-84.jpg` | the drop ending on crew-drop's landed box | started on the landed box (the pictures were attached in the wrong order), tilted up to the drop, back down | not used |
+| `clips/heli-drop-02.mp4` | Flow, 12 credits | first `heli-drop-01.jpg`, last `box-masks-01.jpg` | the drop, the box lands and opens, gloves at the flaps | 0 to 2.6 s right (net down, boxes scatter, helicopter climbs away, the box slides to the tips and opens on the three faces); from 2.7 s the gloves come in as warped dark shapes and a yellow patch flashes on a cuff | **used** 0 to 2.6 s as `heli-fall`; frame 62 kept as `stills/heli-open-frame-62.jpg` |
+| `clips/open-lift-01.mp4` | Flow, 12 credits | first `heli-open-frame-62.jpg`, last `box-lift-grin-01.jpg` | gloves come in and lift the grin | as asked, every frame read: gloves as gloves, the three faces hold, the flaps fold out wider as the camera comes overhead | **used** as `open-lift` |
+| `clips/drone-drop-01.mp4` | Flow, 12 credits | first `drone-drop-01.jpg`, last `heli-open-frame-62.jpg` | a drone drops its box, it lands and opens | right, except 1.2 to 1.5 s a second drone flies right behind the first and they overlap, then part; it ended with the side flaps splayed wide, not on the asked frame | **used** as `drone-fall`; last frame kept as `stills/drone-open-frame-95.jpg` |
+| `clips/drone-lift-01.mp4` | Flow, 12 credits | first `drone-open-frame-95.jpg`, last `box-lift-grin-01.jpg` | the same lift from the drone's own last frame | as asked, every frame read | **used** as `drone-lift` |
+
+Learned: Flow takes the pictures in the order they are attached, whatever the words say; attach the first frame first
+and say it again in the words. And it may not land on the last frame asked for: draw the next clip from the frame it
+really ends on. Open-lift at the drone's end snapped the flaps in at the join; the jump check let it through, the
+every-frame sheet showed it.
+
+Films, each one unbroken shot to the crew, every frame read, joins compared on a sheet: `heli-drop` 11.7 s (the box
+opens on the faces at 2.4 s), `drone-drop` 12.5 s (2.7 s). Both queued, one each among peek-a's lines. Flow credits:
+224 before, 164 after (five clips).
