@@ -1,0 +1,74 @@
+---
+brand: old-man-winter
+date: 2026-11-21
+status: plan, waiting for the owner's yes   # owner: "think of every possibility that may happen as a result of posting
+                                            # these films and create more films for each scenario ... Show me your plan first"
+---
+# What heli-drop and drone-drop can show, and the film each result calls for
+
+## The test
+heli-drop posts 2026-11-22 9:00 AM ET, drone-drop 8:00 PM ET. Each is crew-drop with one thing changed (what drops the
+boxes) and the box landing open. The control is crew-drop: 1,359 views, reach 1,127, skip 34.2%, average watch 7.8 s
+of 14.8 s, 3 shares, 5 saves (`python brand_post.py status`, 2026-11-21 about 19:50 UTC).
+
+Read each at 3 hours and at 24 hours. crew-drop had 96% of its views by 2.5 hours (1,310 of 1,359), but peek-a gained
+another 281 between its 21st and 24th hour, so the 3-hour read prepares and the 24-hour read decides. Two posts are a
+small sample: one result is a lean, the same result on two or three posts is a verdict.
+
+Bands (views at 24 hours): breakout 10,000 or more (the stop line); above 2,000 to 9,999; same 900 to 1,999; weak 400
+to 899; none under 400. Skip holds at 38% or less, fails above 45%. Watch is short when the average falls before the
+faces show (2.4 s heli, 2.7 s drone). Also read: comments' words, saves, mask page visits from Instagram
+(`python gift_counts.py`, source "other"), sales.
+
+## Scenarios
+| # | What happens | What it would mean | Films |
+|---|---|---|---|
+| S1 | either film 10,000 or more | the shape can travel; the stop line is passed | F2, F4 or F5 (more of the winner), F3; same film to TikTok |
+| S2 | both 900 to 1,999, skip 38% or less | the drop opening wins the first push 3 times out of 3; the carrier does not matter; something stops it after | F1, F2, F3 (one variable each) |
+| S3 | one 2,000 or more, the other 900 to 1,999 | the carrier matters | F4 if the helicopter won, F5 if the drone did; F1 of the winner |
+| S4 | both 400 to 899 | the chairlift (a ski place) was the hook, or viewers tired of crew-drop's second half | F6 (place), F7 (a new second half) |
+| S5 | both under 400 and skip over 45% | crew-drop was luck; drops do not stop a thumb here | no more drops; the Nov 23 read of the laugh films decides; ask the owner about real footage |
+| S6 | views fine, average watch before the faces | the reveal comes too late | F8, F1 |
+| S7 | three or more comments doubt it is real or call it AI | the AI doubt (`proof.md`, doubt 1) | answered one stop later as agreed (highlight, replies); F9 only on the owner's word, since "endings stay" |
+| S8 | views up, Instagram visits to the mask page still 3 a day or fewer | views are not reaching the page | F3; and the owner's choice of where the bio link points |
+| S9 | a stranger pays through the page | the one job is done | every free slot to that film's shape: F1 and F2 of it |
+
+## The films
+One thing changes in each against its parent, so its numbers can be read. Free films are edits of footage on file;
+the others need new Flow clips (credits 152, renewing 21 Dec). Each with its four answers.
+
+| Film | Change | Made | Cost |
+|---|---|---|---|
+| F1 heli-short | 7 s: drop, faces, the crew, the card (no lift, no stretch) | before the first read | free |
+| F2 heli-friend | the line names a friend type: "When one guy in the group chat / says he'll order for everyone" | before | free |
+| F3 heli-price | the end card says the pack, the price and the Christmas date, read from the listing that day | before | free |
+| F8 heli-soon | starts as the net lets go, so the faces show at about 1.6 s | before | free |
+| F4 snowcat-drop | a snow groomer tips a load of boxes down the run (the helicopter's family: bigger spectacle) | after, S1 or S3 | 24 |
+| F5 drone-crew | three drones each drop a box at three skiers' feet, one for each face (the drone's family: delivery) | after, S1 or S3 | 24 |
+| F6 chair-seat | the box rides up the chairlift on the seat beside you and opens there (the ski place) | after, S4 | 24 to 36 |
+| F7 heli-spill | the box bursts on landing and the three masks slide out face up on the snow, no gloves | after, S4 | 12 |
+| F9 heli-real | the end card's studio photo swapped for a buyer's own photo, eyes covered (as `act-normal-real`) | only on the owner's word | free |
+
+Four answers (joke; hook, first frame silent; payoff on the product; the proven hook moved):
+- F1: the crew's order dropped by helicopter; the helicopter and net over the run; the three faces in the box, then the
+  crew in them; crew-drop's opening cut to peek-a's length (5.9 s, our most watched to the end).
+- F2: the friend who orders for the whole group chat unasked; the same; the same; the GTA films' crew joke (sent 4.7 and
+  4.8 per 100 reached, our most sent) on crew-drop's opening.
+- F3: the same as heli-drop; the same; the faces, then what it costs and when to order; crew-drop's opening, with the
+  price and date bet 10 says the buyer looks for.
+- F8: the same; the net already falling; the faces sooner; crew-drop's opening, cut to the moment.
+- F4: a groomer dumping a whole season of boxes; a groomer's blade full of boxes at the top of the run; the same box, the
+  faces; crew-drop's spill, bigger.
+- F5: one box for each friend; three drones over three skiers; three boxes, three faces; the drone opening, made a crew.
+- F6: the order rides the lift with you; a box alone on the chair beside you; the faces on the seat; crew-drop's chairlift.
+- F7: the masks staring up at you from the snow; the helicopter and net; three faces face up in the snow; crew-drop's
+  drop, a new end.
+- F9: as heli-drop; as heli-drop; a real buyer in the real mask; `proof.md`, the doubt "without ai no buy".
+
+## Slots
+16 posts are left before the stop line (30 Reels with none over 10,000). At 4 a day they run out on Nov 25, before
+Black Friday (the sale runs Nov 27 to Dec 1, Christmas orders close Dec 2). Two owner calls:
+1. Verdict films take the places of the queue's filler (first-a, shortcut, three-faces, act-normal, dad-502 and the
+   repeats) as each read comes in.
+2. From Nov 23, 2 Reels a day instead of 4, so the last slots fall in Black Friday week (`brand_reels_per_day`,
+   a charter number).
