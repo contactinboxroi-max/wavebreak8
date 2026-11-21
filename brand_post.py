@@ -68,8 +68,9 @@ QUEUE = {"old-man-winter": [
     # 1,163 views and a 30.5% skip after 21 hours, the next best 439 (pull-back), the rest 144 to 260: its two other
     # lines go up, one in about every two posts, and the new films made in its shape go in among them (NEW FILMS):
     # batch 18, peek-a's shape with another person laughing (lift-laugh, door-laugh, wife-laugh) and pull-back with
-    # the moustache (pull-stache).
-    "peek-c", "lift-laugh", "pull-stache", "peek-b", "door-laugh", "wife-laugh", "first-a", "shortcut", "three-faces",
+    # the moustache (pull-stache). pull-stache and wife-laugh were pulled the same day on the owner's look: "pull-stache
+    # has a wierd cut in it. wife laugh is wierd as well."
+    "peek-c", "lift-laugh", "peek-b", "door-laugh", "first-a", "shortcut", "three-faces",
     "act-normal",
     "dad-502",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"
