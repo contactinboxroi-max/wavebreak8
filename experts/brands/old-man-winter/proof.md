@@ -43,7 +43,7 @@ eyes covered by dark glasses or mirrored goggles (`HOOKS.md`).
 | Doubt | Stop | How | What it needs |
 |---|---|---|---|
 | 1 | the film's last second (later: only with a real clip) | the joke ends on the real thing: best, a 2 to 4 second phone clip of the real mask stretched in real hands and pulled on a real head; until then, a real buyer's photo in the same face, labelled as theirs | the clip: one real pack in the owner's hands (or a buyer's own clip); the photo: free, `highlight-real-buyers/` |
-| 1, 2 | the profile | the "Real buyers" highlight | 8 cards, the second set, posted as Stories 2026-11-21 at 22:30 to 22:34 UTC, no marketplace named on them; the first 13 were deleted that night and the highlight went with them; making the highlight again from the 8 is the owner's tap in the app |
+| 1, 2 | the profile | the "Real buyers" highlight | 8 cards, the second set, posted as Stories 2026-11-21 at 22:30 to 22:34 UTC, no marketplace named on them; the first 13 were deleted that night and the highlight went with them; the owner made the REAL BUYERS highlight again that night with 6 of the 8 (Brazil, Russia on the motorbike, Belarus, South Korea, and the two other Russia cards; UK and Israel are not in it) |
 | 1, 2 | the caption | one plain line on every Reel: real buyers' photos are in the highlight | turned on once the highlight exists |
 | 1, 2 | the comments | a reply that points to the highlight (charter COMMENT_REPLY); when a real comment asks, a reply film of the real photos, the comment shown as asked | a real comment, never an invented one |
 | 3 | the listing and gift captions | the true order-by date (gift films already carry it); US stock is the lasting answer (`../../../docs/trust-delivery-plan-2026-11.md`) | owner on stock |
