@@ -4734,6 +4734,20 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   in the app (the API cannot make one). Once it exists, every Reel caption gets one line pointing to it, and comment
   replies point there (charter COMMENT_REPLY).
 
+## 2026-11-21 night: the real buyer Stories remade with no marketplace named (owner: "remove all the real buyer stories, upload the new best ones without 'aliexpress' mentioned")
+- **Removed:** all 13 real buyer cards (`real-buyers-01` to `13`), each of which said "AliExpress review" under the
+  photo, deleted one by one on instagram.com at about 22:20 to 22:30 UTC, each looked at before it went (apps cannot
+  delete a Story). Nothing else was deleted. The REAL BUYERS highlight held only those cards, so it went with them;
+  the "REAL BUYERS" title card is still up as a Story until about 10:16 UTC on 2026-11-22.
+- **Posted:** 8 new cards (`real-buyers-v2-01` to `08`) at 22:30 to 22:34 UTC: Brazil, Russia on the motorbike, UK,
+  Belarus, South Korea, Israel, and two from Russia. They are the best photos shown to the owner that evening, less
+  Hungary (384 pixels wide, too blurry at card size). Each card reads "A real buyer's own photo", the country and
+  month, and the face; no marketplace.
+- **Left for the owner:** making the REAL BUYERS highlight again from the 8 new Stories, in the Instagram app.
+- **What the cards no longer say:** that these buyers bought from other sellers of this same mask, not from us. The
+  record of each photo's listing and review stays in
+  `brand/reels/old-man-winter/highlight-real-buyers/sources.json`.
+
 ## 2026-11-21 night: three outdoor buyer photos on the mask page and in the highlight (owner: "Yes")
 - **Asked:** "Should I add the three new outdoor photos (Belarus, Brazil, Russia on the motorbike) to the page and the
   highlight, or not yet?" after the snow search found no real buyer on snow
