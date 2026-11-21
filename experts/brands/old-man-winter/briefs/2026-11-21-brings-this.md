@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-21
-status: yes
+status: pulled   # owner on the film, 2026-11-21: "oh my god I hate this"
 ---
 # Brief: brings-this
 

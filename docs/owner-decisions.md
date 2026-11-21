@@ -4741,3 +4741,5 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   one who brings this". No credits.
 - Made and queued 8th (`brand_post.QUEUE`), before caught-up; it goes out 2026-11-22 at 8:00 PM US Eastern. The 18th
   post (singles-local, a repeat) falls past the stop line.
+- **Pulled the same day:** on seeing the film the owner said "oh my god I hate this"; brings-this is out of the queue
+  and caught-up is back in the 8th slot. The film stays on file, not queued.
