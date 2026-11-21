@@ -261,6 +261,14 @@ SCENES = {
         # Christmas, from words alone in Gemini's video tool, right the first time. 0 to 2.3 s her back, chopping;
         # 2.5 s she turns; 3 to 4 s points past the camera laughing; 4 to 5.5 s a hand over her mouth, crying with
         # laughter; 6 to 7 s doubled over the counter; 7.5 s straightens. The scene starts as she turns.
+        # The same, at a front door at dawn (Gemini's video tool, words alone, second try: the first "encountered an
+        # error"). Drawn wide, so the scene keeps a closer window (432 of 720 columns). 3.8 s he has turned, laughing;
+        # 4.8 s points past the camera; 5.3 s drops his helmet; from 6 s doubled over. His ski bag moves from his
+        # side to his back around 6 s: seen at 6 a second, left in.
+        "door-laugh": dict(src=GEM / "door-laugh-01.mp4", a=3.8, b=7.8, box=(144, 90, 432, 768), smooth=True, sharpen=0.5,
+                           sound=True, made="AI-made by the store in Google's Gemini, its video tool, from words alone. No mask is in it.",
+                           shows="a man in black ski clothes on his snowy front step at dawn turns laughing, points past the "
+                                 "camera, drops his helmet and doubles over"),
         "wife-laugh": dict(src=GEM / "wife-laugh-01.mp4", a=2.4, b=7.8, smooth=True, sharpen=0.5, sound=True,
                            made="AI-made by the store in Google's Gemini, its video tool, from words alone. No mask is in it.",
                            shows="a woman in a cream sweater in a kitchen at Christmas turns from the counter laughing, points "
@@ -340,6 +348,15 @@ SCENES = {
         "ridge-pull": dict(src=GEM / "ridge-pullback-01.mp4", a=0, b=5.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
                            shows="an extreme close-up of the toothless grin print; the camera pulls back and it is a ski "
                                  "mask on a skier in a yellow jacket standing on a snowy ridge"),
+        # 2026-11-21, double down on pull-back (the second most seen film, 439 views, 6 shares): the same shot with
+        # ONE thing changed, the moustache face. Flow pictures: ridge-grin-01 edited to the moustache from its
+        # listing photo, and a close-up of the printed moustache with the goggles' lower rim at the top (the first
+        # try showed the listing photo's white band there and lost the hood mid-move: not used, 7 credits). Clip
+        # `stache-pullback-02` (Flow, Omni 1.1 Flash, 720p, 4 s, first and last frame, 7 credits): one steady
+        # move back, hood down, moustache and mouth steady (looked at 6 a second).
+        "stache-pull": dict(src=GEM / "stache-pullback-02.mp4", a=0, b=4.0, smooth=True, sharpen=0.5, sound=True, made=AI_GEM,
+                            shows="an extreme close-up of the white moustache print under goggles; the camera pulls back and "
+                                  "it is a ski mask on a skier in a yellow jacket standing on a snowy ridge"),
         # Christmas one take (2026-11-21, experts/brands/old-man-winter/briefs/2026-11-21-three-ideas.md, idea 1): two
         # Gemini pictures from the listing photos (`footage/gemini/stills/christmas-box-01.jpg`, `christmas-sofa-01.jpg`)
         # and one Flow clip between them (Omni 1.2 Flash, 720p, 12 credits). Flow drew a cut at 1.17 s instead of one
@@ -921,6 +938,14 @@ FILMS = {
              end_shot="One for you, two for your crew.", end_beats=3, tags=GIFT_TAGS,
              caption="She is still laughing. For Christmas, order by December 2.",
              parts=[P("wife-laugh", 7, 0.0), P("home", 5, 6.0)]),
+        dict(name="door-laugh", batch=18, idea="peek-a at dawn: the buddy on his front step cracks up, then the moustache on the tailgate of the ride",
+             line="POV: you picked up your\nbuddy in the ski mask", words=True, loop=True, pops=True, whoosh=True, hit=(1, 0),
+             end_shot="One for you, two for your crew.", end_beats=3, caption="He has not stopped laughing since the driveway.",
+             parts=[P("door-laugh", 7, 0.0), P("lot", 5, 0.5, push=0.05)]),
+        # pull-back (the second most seen) with ONE thing changed, the face: the moustache instead of the grin.
+        dict(name="pull-stache", batch=18, idea="pull-back again with the moustache face: the printed moustache fills the screen, the camera pulls back to the rider",
+             line="", loop=True, pops=True, hit=(0, 9), end=MASK_END, end_beats=4,
+             caption="Look closer. The moustache is one of three faces in the pack.", parts=[P("stache-pull", 10, 0.05)]),
     ],
 }
 
