@@ -43,7 +43,7 @@ eyes covered by dark glasses or mirrored goggles (`HOOKS.md`).
 | Doubt | Stop | How | What it needs |
 |---|---|---|---|
 | 1 | the film's last second (later: only with a real clip) | the joke ends on the real thing: best, a 2 to 4 second phone clip of the real mask stretched in real hands and pulled on a real head; until then, a real buyer's photo in the same face, labelled as theirs | the clip: one real pack in the owner's hands (or a buyer's own clip); the photo: free, `highlight-real-buyers/` |
-| 1, 2 | the profile | the "Real buyers" highlight | 11 cards posted as Stories 2026-11-21; adding them to a highlight is the owner's tap |
+| 1, 2 | the profile | the "Real buyers" highlight | 14 cards posted as Stories 2026-11-21 (the cover and 10 in the morning, 3 outdoor ones at 21:45 UTC); adding them to a highlight is the owner's tap |
 | 1, 2 | the caption | one plain line on every Reel: real buyers' photos are in the highlight | turned on once the highlight exists |
 | 1, 2 | the comments | a reply that points to the highlight (charter COMMENT_REPLY); when a real comment asks, a reply film of the real photos, the comment shown as asked | a real comment, never an invented one |
 | 3 | the listing and gift captions | the true order-by date (gift films already carry it); US stock is the lasting answer (`../../../docs/trust-delivery-plan-2026-11.md`) | owner on stock |
@@ -63,7 +63,14 @@ disclosed (St. Mary's University, 2025, a student study). All lore or weak: our 
   never used. The same listing's real-looking reviews (phone selfies, no template, our highlight's cards 01, 05, 07)
   stay.
 - **Best real ones outdoors (no snow):** Belarus, 2026-11-15, moustache face, sunglasses, a car park (an honest mixed
-  review); Brazil, 2026-10-29, the grin, sunglasses, a yard.
+  review, 3 stars: "Not bad for a joke. But not great", the forehead seam "stitched tightly but very clumsily"); Brazil,
+  2026-10-29, the grin, sunglasses, a yard; Russia, 2026-10-28, the grin under a motorbike helmet's visor (listing
+  `1005013310694475`, the one with the planted photos; this one is a phone photo with a plain line, "A very funny
+  balaclava.", not the template).
+- **Used since 2026-11-21 evening (owner: "Yes"):** the three are cards 11, 12 and 13 of the highlight
+  (`brand/reels/old-man-winter/highlight-real-buyers/sources.json`, each with its review) and, with the
+  mirrored-goggles moustache from the old collage, the mask page's "Real buyers" picture
+  (`cloudflare/pages/public/masks/img/buyers.jpg`). The page says "outdoors", never "on the snow".
 - **Amazon:** refuses AI agents outright ("Access restricted ... unauthorized AI agent"), not entered. **Etsy:** the
   listings open in the owner's Chrome but their review photos did not load. **Instagram:** the search returns sellers'
   own posts, not buyers.

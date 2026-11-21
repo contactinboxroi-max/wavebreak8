@@ -4734,6 +4734,17 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   in the app (the API cannot make one). Once it exists, every Reel caption gets one line pointing to it, and comment
   replies point there (charter COMMENT_REPLY).
 
+## 2026-11-21 night: three outdoor buyer photos on the mask page and in the highlight (owner: "Yes")
+- **Asked:** "Should I add the three new outdoor photos (Belarus, Brazil, Russia on the motorbike) to the page and the
+  highlight, or not yet?" after the snow search found no real buyer on snow
+  (`experts/brands/old-man-winter/proof.md`). Owner: "Yes".
+- **The page** (wavebreak8.pages.dev/masks, deployment 5d7de6f2, live about 21:44 UTC): the "Real buyers" picture is
+  now four buyers' own photos, three of them outdoors (Brazil, Belarus, Russia under a motorbike helmet) and the
+  mirrored-goggles moustache kept from the old one; eyes covered in all four. The words on the page did not change;
+  only the picture's description for screen readers did.
+- **The highlight:** cards 11, 12 and 13 went out as Stories on @oldmanwinterco at 21:45 to 21:47 UTC
+  (`product data/brand_stories.json`). Adding them to the "Real buyers" highlight is the owner's tap in the app.
+
 ## 2026-11-21 evening: the mask page's first screen remade (owner: "Yes, make them", on Hormozi's landing page framework, then Mark's documents)
 - **What changed** on wavebreak8.pages.dev/masks (deployed about 20:35 UTC, deployment fc4bab11): the headline is
   "One for you. Two for your crew." with "The grumpy old man ski mask. Three faces in the pack." under it; three
