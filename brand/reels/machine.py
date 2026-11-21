@@ -469,6 +469,9 @@ END = ("Three faces.", "One for you, two for your crew.")       # the owner's ap
 KEY = {"old-man-winter": "funny-face-balaclava-3pack"}          # brand -> the product record whose bans bind its words
 # What every caption of a brand ends on: its line, that the film is AI-made (the mask page's own wording), hashtags.
 TAIL = {"old-man-winter": "Grumpy old man ski masks. One for you, two for your crew.\n\n"}
+# Right after the AI line, where the doubt starts: where the real buyers' photos are (owner, 2026-11-21: "Done, it's up";
+# experts/brands/old-man-winter/proof.md, doubts 1 and 2, one stop after the film)
+PROOF = {"old-man-winter": "Real buyers' own photos: the REAL BUYERS highlight on our profile.\n\n"}
 REAL_WITH_BUYERS = "AI-made scenes. The two buyers' photos and the three masks at the end are real.\n\n"
 REAL_MASKS_ONLY = "AI-made scenes. The three masks at the end are the real ones.\n\n"   # the mask page's own wording
 ALL_REAL = ("Nothing here is AI-made. Real buyers at our supplier took these photos of their own masks; "
@@ -1559,7 +1562,7 @@ def caption_of(brand, film):
         real = "AI-made scenes. The last picture is a real buyer's own photo of this mask.\n\n"
     # a stock scene says what it is (what="ski clip"); without that it is the chairlift ride
     what = next((s.get("what", "chairlift clip") for s in scenes if s.get("stock")), "chairlift clip")
-    return f"{film['caption']}\n\n{TAIL[brand]}{real.replace('chairlift clip', what)}{film.get('tags', TAGS)}"
+    return f"{film['caption']}\n\n{TAIL[brand]}{real.replace('chairlift clip', what)}{PROOF.get(brand, '')}{film.get('tags', TAGS)}"
 
 
 def selftest():
