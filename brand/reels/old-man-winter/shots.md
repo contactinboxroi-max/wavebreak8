@@ -698,3 +698,16 @@ quicker); every join is cut on the pair of frames measured to match best; the dr
 times quicker (`hurry`, new in the Reel tool). Now: no frame step over 20 except the cut to the crew and the end card,
 a 0.4 s hold on the open box in each, music only under the box. heli-drop 10.9 s, drone-drop 10.9 s. Out of the
 queue until the owner has looked.
+
+Owner on that re-cut: "helli film: between second 2-3 the video feels like it's going from fast motion to regular
+motion which comes off looking bad. drone film: same kind of problem, little bit different. also, I didn't want you
+to completely remove the sound effects, I just wanted them to fit exactly what's going on in the video because they
+came off wierdly." Found: playing Flow's 24 pictures a second at 30 ran every box scene a quarter fast, and the drone
+film's still stretches ran 3 times fast; heard moment by moment (`hear.py` with labels for rotor, drone, thud,
+cardboard, gloves), every clip's own sound sat on its picture (the rotor while the helicopter is in view, a thud at
+2.05 s where the box lands, the drones' buzz, the gloves' rustle); what made it weird was the Reel tool setting each
+clip to the same loudness, up to 40 times louder, so a faint rustle came out as loud as the engine. Fixed: true speed
+drawn in between as crew-drop is (`smooth`), each clip's own sound kept at its own size with a part's `gain`, joins
+on measured frames, and for the drone a new lift (`clips/drone-lift-02.mp4`, Flow, 12 credits, from
+`stills/drone-open-frame-82.jpg`, gloves in by 0.3 s) in place of the one that sat still 0.8 s. heli-drop 11.7 s,
+drone-drop 12.9 s; both pass the check; no frame step except the cut to the crew and the end card. Flow credits: 152.

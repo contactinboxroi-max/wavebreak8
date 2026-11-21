@@ -353,7 +353,7 @@ SCENES = {
         # for 0.3 to 0.6 s and then jumped a frame. So these scenes play Flow's own 24 pictures a second with no
         # frames drawn in between (no `smooth`, a quarter quicker), carry no sound of their own, and each join is cut
         # on the pair of frames measured to match best. `box-stretch-raw` is crew-drop's stretch the same way.
-        "box-stretch-raw": dict(src=GEM / "box-lift-grin-01.mp4", a=0, b=6.0, sharpen=0.5, made=AI_GEM,
+        "box-stretch-raw": dict(src=GEM / "box-lift-grin-01.mp4", a=0, b=6.0, sharpen=0.5, smooth=True, sound=True, made=AI_GEM,
                                 shows="two black gloves hold the toothless grin mask up over the box, shake it and stretch "
                                       "its eye opening wide; the other two masks lie in the box"),
         # crew-drop again (2026-11-21, owner "2" to more films like crew-drop, then "Yes" to the box landing already
@@ -366,7 +366,7 @@ SCENES = {
         # open on the three faces as they ship (frame 62 kept as `stills/heli-open-frame-62.jpg`). From 2.7 s the
         # gloves come in as warped dark shapes and a yellow patch flashes on one cuff: in no scene. (heli-drop-01,
         # 12 credits, started on the landed box instead of the helicopter: not used.)
-        "heli-fall": dict(src=GEM / "heli-drop-02.mp4", a=0, b=2.6, sharpen=0.5, made=AI_GEM,
+        "heli-fall": dict(src=GEM / "heli-drop-02.mp4", a=0, b=2.6, sharpen=0.5, smooth=True, sound=True, made=AI_GEM,
                           shows="from a skier's own skis: a helicopter over the run lets down a net of cardboard boxes; they "
                                 "scatter, it climbs away, one box slides to the ski tips and its flaps open on three masks"),
         # open-lift-01: first frame `heli-open-frame-62.jpg`, last frame `box-lift-grin-01.jpg` (the first frame of
@@ -378,17 +378,21 @@ SCENES = {
         # behind the first and the two overlap (they part again, each with its box); 1.5 s the box drops, the near
         # drone climbs over the camera; 2 s the box lands at the ski tips, 2.3 s its flaps open on the three faces;
         # from 3 s it rests on the picture.
-        "drone-fall": dict(src=GEM / "drone-drop-01.mp4", a=0, b=4.0, sharpen=0.5, hurry=[(3.0, 4.0, 3)], made=AI_GEM,
+        "drone-fall": dict(src=GEM / "drone-drop-01.mp4", a=0, b=4.0, sharpen=0.5, smooth=True, sound=True, made=AI_GEM,
                            shows="from a skier's own skis: delivery drones carrying boxes fly down the run; the nearest drops "
                                  "its box, which lands at the ski tips and opens on three masks"),
         # The drone clip ends with the side flaps splayed wide, not on `heli-open-frame-62` as asked, so `open-lift`
         # snapped the flaps in at the join (the jump check let it through; seen on the every-frame sheet). Its own
         # lift instead: drone-lift-01, first frame its last frame (`stills/drone-open-frame-95.jpg`), last frame
         # `box-lift-grin-01.jpg`, 12 credits. 0.8 to 1.1 s the gloves come in, 2.5 to 3.4 s the grin comes up.
-        "drone-lift": dict(src=GEM / "drone-lift-01.mp4", a=0, b=4.0, sharpen=0.5, hurry=[(0, 0.75, 3)], made=AI_GEM,
+        # drone-lift-02 (the same day, 12 credits): drone-lift-01 began with the box sitting still for 0.8 s before
+        # the gloves, a lull the owner read as the film stopping ("same kind of problem"). This one starts on the
+        # drone clip's frame 82 (`stills/drone-open-frame-82.jpg`, the box open, the camera settled) with the gloves
+        # in by 0.3 s; it lifts the grin by 2.9 s. Every frame read: gloves as gloves, the three faces hold.
+        "drone-lift": dict(src=GEM / "drone-lift-02.mp4", a=0, b=4.0, sharpen=0.5, smooth=True, sound=True, made=AI_GEM,
                            shows="the open box between the skis, three masks inside; two black gloves come in, reach in and "
                                  "lift the toothless grin mask up over the box"),
-        "open-lift": dict(src=GEM / "open-lift-01.mp4", a=0, b=4.0, sharpen=0.5, made=AI_GEM,
+        "open-lift": dict(src=GEM / "open-lift-01.mp4", a=0, b=4.0, sharpen=0.5, smooth=True, sound=True, made=AI_GEM,
                           shows="the open box between the skis, three masks inside; two black gloves come in, reach in and "
                                 "lift the toothless grin mask up over the box"),
         # The pull-back reveal (2026-11-19; the shape of a 402,000 like Reel on the owner's Explore page,
@@ -547,15 +551,19 @@ for _name in ("lift-stare", "red-light", "party", "mask-off", "beside-face", "gi
     SCENES["old-man-winter"][_name]["sharpen"] = 0.5
 
 
-def P(scene, beats, at=0.0, say=None, after=0, line=None, hold=False, punch=None, push=0.0):
+def P(scene, beats, at=0.0, say=None, after=0, line=None, hold=False, punch=None, push=0.0, gain=None):
     """One part of a film: a scene, its length in beats, where in the scene it starts (seconds), a second line of
     words that appears `after` that many beats, and its own held line when the film's line changes with the shot.
     hold: the one frame at `at`, held for the whole part while the picture drifts closer (a freeze on the reveal).
     punch: the beat inside the part where the picture jumps a tenth closer and settles back.
     push: how much closer the picture drifts over the whole part (0.05: a twentieth), for a shot where the man
     sits still: five cold readers of 2026-11-16 said of such a shot that "nothing moves", and a shot that still
-    reads to the check as a frame repeated."""
-    return dict(scene=scene, beats=beats, at=at, say=say, after=after, line=line, hold=hold, punch=punch, push=push)
+    reads to the check as a frame repeated.
+    gain: the scene's own sound kept at its own loudness, moved by this many dB, instead of set to the film's level
+    (a chain of clips whose sounds must keep their sizes: a helicopter loud, a glove's rustle quiet; owner,
+    2026-11-21: the sounds should "fit exactly what's going on in the video")."""
+    return dict(scene=scene, beats=beats, at=at, say=say, after=after, line=line, hold=hold, punch=punch, push=push,
+                gain=gain)
 
 
 GRIN, EYES, CRY, TREE, SHOCK, FISH = "\U0001F602", "\U0001F440", "\U0001F62D", "\U0001F384", "\U0001F633", "\U0001F41F"
@@ -1017,17 +1025,22 @@ FILMS = {
         dict(name="heli-drop", batch=19, idea="crew-drop again: a helicopter drops the crew's order on the run and the box lands open",
              line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(1, 0),
              end=LOCAL_END, end_beats=4, caption="The group order came in loud this year.",
-             # every join on its measured frames (see box-stretch-raw): heli-fall 3 to 61, open-lift 3 to 95,
-             # box-stretch-raw from 2; each pair differs no more than two neighbouring frames of the clip
-             parts=[P("heli-fall", 5, 3 / 30), P("open-lift", 8, 3 / 30), P("box-stretch-raw", 5, 2 / 30),
+             # true speed (`smooth`, as crew-drop), each join on the frames measured to match (no larger a step than
+             # the clip's own): heli-fall to its last frame, open-lift 6 to 116 (most of its still start left out),
+             # box-stretch-raw from 4; half beats where a join needs them, the cut to the crew on a beat. Each
+             # clip's own sound at its own size (owner, 2026-11-21: "fit exactly what's going on"): the rotor and
+             # the box's thud 8 dB down, the gloves' rustle as it is.
+             parts=[P("heli-fall", 6, 7 / 30, gain=-8), P("open-lift", 9.5, 6 / 30, gain=0),
+                    P("box-stretch-raw", 4.5, 4 / 30, gain=0),
                     P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
         dict(name="drone-drop", batch=19, idea="crew-drop again: delivery drones fly the crew's order down the run and the box lands open",
-             line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(0, 5),
+             line="The crew's group order\njust landed", words=True, loop=True, pops=True, hit=(0, 7),
              end=LOCAL_END, end_beats=4, caption="I said no gifts this year. The drones did not listen.",
-             # the open box sat still 1.3 s between the landing and the gloves: those stretches go by 3 times
-             # quicker (`hurry`). drone-fall from its 10th picture to the end (source 93), drone-lift from its 2nd
-             # (source 6) to the end (source 95), box-stretch-raw from 0: each pair measured to match
-             parts=[P("drone-fall", 6, 10 / 30), P("drone-lift", 7, 2 / 30), P("box-stretch-raw", 5, 0.0),
+             # true speed, as heli-drop (the stretches played 3 times quicker read as fast motion, owner): drone-fall
+             # 9 to 102, drone-lift (drone-lift-02, which starts on that frame) 0 to 116, box-stretch-raw from 0,
+             # each join measured. The drones' buzz and the box's thud 6 dB down, the gloves as they are.
+             parts=[P("drone-fall", 8, 9 / 30, gain=-6), P("drone-lift", 10, 0.0, gain=0),
+                    P("box-stretch-raw", 5, 0.0, gain=0),
                     P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
     ],
 }
@@ -1460,12 +1473,6 @@ def cut_scenes(look=False, only=()):
                 if spec.get("reverse"):
                     raw.reverse()
                 seq = retime(raw, rate, FPS, mid) if abs(rate - FPS) > 0.5 else raw
-            elif spec.get("hurry"):
-                # (from, to, k) in the source's seconds: only every k-th picture there, so a stretch where nothing
-                # moves goes by k times quicker and the shot stays one shot (owner, 2026-11-21, on a box that sat
-                # still for a second between two moves: "cuts that make it not flow")
-                spans = [(round((t0 - spec["a"]) * fps), round((t1 - spec["a"]) * fps), k) for t0, t1, k in spec["hurry"]]
-                seq = (f for i, f in enumerate(seq) if all(not lo <= i < hi or (i - lo) % k == 0 for lo, hi, k in spans))
             done = 0
             for f in seq:
                 if "photo" not in spec:
@@ -1620,7 +1627,7 @@ def build(brand, film):
         assert start + (1 if p["hold"] else n) <= note["frames"], \
             f"{film['name']}: {p['scene']} has {note['frames']} frames, the part wants {start} to {start + n}"
         if note.get("sound") and not p["hold"]:
-            nat.append((t0, scene_file(brand, p["scene"]).with_suffix(".wav"), start / FPS, n / FPS))
+            nat.append((t0, scene_file(brand, p["scene"]).with_suffix(".wav"), start / FPS, n / FPS, p.get("gain")))
         if k and film.get("whoosh"):
             fx.append((t0, "whoosh", 0.22))
         if p["say"]:
@@ -1719,7 +1726,7 @@ def build(brand, film):
         # end_sound names another scene for it, when the last one's sound holds an event (gta-waiter: the snow burst
         # would play a second time under the masks)
         bed = scene_file(brand, film["end_sound"]).with_suffix(".wav") if film.get("end_sound") else nat[-1][1]
-        nat.append((edge[-2] / FPS, bed, 0.0, (edge[-1] - edge[-2]) / FPS))
+        nat.append((edge[-2] / FPS, bed, 0.0, (edge[-1] - edge[-2]) / FPS, None))
     frame, starts, total = sequence(parts)
     hit = film["hit"] if isinstance(film["hit"], tuple) else (film["hit"], 0)
     fx += [(b * beat, name, vol) for b, name, vol in film.get("sfx", [])]
@@ -1801,8 +1808,9 @@ def make_films(only, bare=False):
                     mp4 = FILM_DIR / brand / "bare" / f"{film['name']}.mp4"
                     frame, starts, total, music_from, nat, fx = build(brand, film)
                     sound = Sound(total)
-                    for at, wav, off, secs in nat:
-                        music(sound, wav, at=at, start=off, seconds=secs, fade_in=0.04, fade_out=0.10, level=-21)
+                    for at, wav, off, secs, gain in nat:
+                        music(sound, wav, at=at, start=off, seconds=secs, fade_in=0.04, fade_out=0.10,
+                              **(dict(vol=10 ** (gain / 20)) if gain is not None else dict(level=-21)))
                     for at, name, vol in fx:
                         music(sound, SFX[name], at=max(0.0, at - LEAD.get(name, 0)), vol=vol, fade_in=0.001, fade_out=0.03)
                     render(mp4, total, frame, sound, [round(0.1 + k * (total - 0.4) / 7, 2) for k in range(8)])
@@ -1818,8 +1826,9 @@ def make_films(only, bare=False):
                 # whole film to the same loudness.
                 if track:
                     music(sound, TRACKS[track]["file"], start=music_from, fade_in=0.15, fade_out=1.0, level=film.get("music", -23))
-                for at, wav, off, secs in nat:
-                    music(sound, wav, at=at, start=off, seconds=secs, fade_in=0.04, fade_out=0.10, level=film.get("nat", -27 if track else -21))
+                for at, wav, off, secs, gain in nat:
+                    music(sound, wav, at=at, start=off, seconds=secs, fade_in=0.04, fade_out=0.10,
+                          **(dict(vol=10 ** (gain / 20)) if gain is not None else dict(level=film.get("nat", -27 if track else -21))))
                 for at, name, vol in fx:
                     music(sound, SFX[name], at=max(0.0, at - LEAD.get(name, 0)), vol=vol, fade_in=0.001, fade_out=0.03)
                 marks = sorted({0.1, *(s + 0.3 for s in starts[1:]), total - 0.3})
