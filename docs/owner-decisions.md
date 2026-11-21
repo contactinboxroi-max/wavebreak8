@@ -4743,7 +4743,7 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   Belarus, South Korea, Israel, and two from Russia. They are the best photos shown to the owner that evening, less
   Hungary (384 pixels wide, too blurry at card size). Each card reads "A real buyer's own photo", the country and
   month, and the face; no marketplace.
-- **The highlight:** the owner made REAL BUYERS again in the app that night ("Ok done"). Seen on the profile at about 22:50 UTC: 6 cards (Brazil, Russia on the motorbike, Belarus, South Korea, Russia with the goggles, Russia in the car). The UK and Israel cards are out as Stories but not in it.
+- **The highlight:** the owner made REAL BUYERS again in the app that night ("Ok done"). Seen on the profile at about 22:39 UTC: 6 cards (Brazil, Russia on the motorbike, Belarus, South Korea, Russia with the goggles, Russia in the car). The UK and Israel cards are out as Stories but not in it.
 - **What the cards no longer say:** that these buyers bought from other sellers of this same mask, not from us. The
   record of each photo's listing and review stays in
   `brand/reels/old-man-winter/highlight-real-buyers/sources.json`.
