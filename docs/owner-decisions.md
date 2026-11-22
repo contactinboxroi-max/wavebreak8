@@ -4917,8 +4917,9 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   these fix the last step while most visitors leave before it; and "best in the world" is not promised.
 - **Open, on the owner's word "publish" plus the same message's plan:** the small print under the payment buttons
   folded into rows that open on a tap, and the remaining 8 phone screens checked the same way; each shown before
-  it goes live. The 8 screens were checked the same hour at 375 points: no further fault. The rows are a draft in
-  commit 0153fabf (base file and Lodge draft), shown to the owner, not answered, not live.
+  it goes live. The 8 screens were checked the same hour at 375 points: no further fault. The rows were a draft in
+  commit 0153fabf (base file and Lodge draft), shown to the owner. **Owner: "no, leave it".** Dropped: the small
+  print under the payment buttons stays as it is, in the open, and is not raised again.
 - **The row again, live 16:04 UTC, deployment d89af597 (owner: "the real buyers images under 'meet the regulars'
   don't carouselle by themselves", then "publish"):** the first version did move untouched in Chrome's, Safari's and
   Firefox's engines at phone size, but stood still 5 to 6 seconds after any tap (measured) and rested 2.5 seconds
