@@ -775,3 +775,14 @@ over the eye opening, "no real skin or hair shows anywhere", one plain colour ja
   One fix request made the lenses solid black (01 showed faint eye shapes through them). Cut into five tiles,
   `cloudflare/pages/drafts/masks-v2/face-<name>.jpg`. The LIVE page still shows the studio pictures with the white
   area. Two more pictures of the Gemini allowance.
+- **Corrected the same hour, on the owner's eye.** (1) `lift-portrait-02.jpg` was NOT clean: the middle skier showed
+  the white band under his sunglasses (owner sent the crop). Sunglasses are smaller than the eye opening, so the
+  tool drew the studio's white inside around them. `lift-portrait-03.jpg`: one fix request, ski goggles pulled down
+  over the whole opening on all three ("completely cover the wide eye hole ... edge to edge. No white fabric");
+  looked at close up, no white on any of the three. Always ask for goggles, never sunglasses. (2) The display heads
+  (`heads-row-*`) are dropped: owner "what the hell is this?" (heads on a shelf; a worn mask close up goes weird).
+  (3) Owner's choice for the faces section, "mix as above": real buyers' photos for the grin and the moustache
+  (`buyer-grin.jpg`, `buyer-moustache.jpg`, whole photos from the approved set), and for the cigarette, laughing and
+  stern faces the supplier's flat picture with the eye opening cut out as a real hole by code (`flat-<name>.png`,
+  no AI), shown on a dark tile. The AI chairlift photo stays as the top picture, labelled.
+
