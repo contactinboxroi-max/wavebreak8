@@ -4917,4 +4917,13 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   these fix the last step while most visitors leave before it; and "best in the world" is not promised.
 - **Open, on the owner's word "publish" plus the same message's plan:** the small print under the payment buttons
   folded into rows that open on a tap, and the remaining 8 phone screens checked the same way; each shown before
-  it goes live.
+  it goes live. The 8 screens were checked the same hour at 375 points: no further fault. The rows are a draft in
+  commit 0153fabf (base file and Lodge draft), shown to the owner, not answered, not live.
+- **The row again, live 16:04 UTC, deployment d89af597 (owner: "the real buyers images under 'meet the regulars'
+  don't carouselle by themselves", then "publish"):** the first version did move untouched in Chrome's, Safari's and
+  Firefox's engines at phone size, but stood still 5 to 6 seconds after any tap (measured) and rested 2.5 seconds
+  between steps, so it read as still. Now it glides without stopping, one buyer's width every 3.5 seconds, waits
+  only while a finger is on it and 1.5 seconds after, and comes round again after the fifth (read on the live
+  address in all three engines, counters and Meta's tracker blocked, so no visit was counted). It still stays
+  still for a visitor whose device asks for less motion; the owner was told. Which of the causes the owner saw is
+  not known.

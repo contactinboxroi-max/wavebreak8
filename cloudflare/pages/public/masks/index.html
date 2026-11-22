@@ -267,25 +267,37 @@
       <figure><span><img loading="lazy" src="img/buyer-stern.jpg" alt="A real buyer wearing the stern moustache face mask, their own photo"><em>Real buyer of this face</em></span><b>Frank</b><i>Stern moustache</i></figure>
     </div>
     <script>
-    // One buyer further every 2.5 seconds, round and round. The five are copied once behind themselves; on reaching
-    // the copies the row jumps back by exactly five places, which looks the same, so the loop has no visible end.
-    // It waits while a visitor touches or scrolls the row (5 seconds), while the row is off screen, and it never
-    // starts for a visitor whose phone asks for less motion. Without JavaScript the row is swiped by hand, as before.
+    // The row glides without stopping, one buyer's width every 3.5 seconds, round and round. The five are copied once
+    // behind themselves; past the fifth the row steps back by exactly five places, which looks the same, so the loop
+    // has no visible end. The first version (one step every 2.5 seconds, 5 seconds of rest after any touch, click or
+    // wheel turn over the row) read as standing still (owner, the same day: "don't carouselle by themselves"), and
+    // its smooth step relied on the browser's own scrolling, which snap points can cancel. This one moves the row
+    // itself, a little each frame, with the snap points off. It waits only while a finger is on the row and 1.5
+    // seconds after, or after a sideways swipe on a trackpad; it rests off screen; it never starts for a visitor
+    // whose device asks for less motion. Without JavaScript the row is swiped by hand, as before.
     (() => {
       const row = document.querySelector(".regs"), n = row.children.length;
-      if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       [...row.children].forEach(f => { const c = f.cloneNode(true); c.setAttribute("aria-hidden", "true"); row.appendChild(c); });
-      let seen = false, held = 0;
-      const hold = () => { held = Date.now() + 5000; };
-      ["pointerdown", "touchstart", "wheel"].forEach(e => row.addEventListener(e, hold, { passive: true }));
-      new IntersectionObserver(es => { seen = es.some(e => e.isIntersecting); }).observe(row);
-      setInterval(() => {
-        if (!seen || document.hidden || Date.now() < held) return;
+      row.style.scrollSnapType = "none";
+      let seen = true, down = false, wait = 0, last = 0, x = 0;
+      if ("IntersectionObserver" in window) new IntersectionObserver(es => { seen = es[es.length - 1].isIntersecting; }).observe(row);
+      const lift = () => { down = false; wait = performance.now() + 1500; };
+      row.addEventListener("touchstart", () => { down = true; }, { passive: true });
+      row.addEventListener("touchend", lift);
+      row.addEventListener("touchcancel", lift);
+      row.addEventListener("wheel", e => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) wait = performance.now() + 1500; }, { passive: true });
+      const tick = t => {
+        requestAnimationFrame(tick);
+        const dt = Math.min(t - last, 1000);   // by the clock, not by the frame: a slow screen moves in bigger steps, at the same speed
+        last = t;
+        if (!seen || down || t < wait) { x = row.scrollLeft; return; }
         const s = row.children[1].offsetLeft - row.children[0].offsetLeft;
-        let i = Math.round(row.scrollLeft / s);
-        if (i >= n) { i -= n; row.scrollTo({ left: i * s, behavior: "auto" }); }
-        row.scrollTo({ left: (i + 1) * s, behavior: "smooth" });
-      }, 2500);
+        x += dt * s / 3500;
+        if (x >= s * n) x -= s * n;
+        row.scrollLeft = x;
+      };
+      requestAnimationFrame(tick);
     })();
     </script>
     <p class="fine">Hank and Frank are buyers of the same printed face from another seller. The other three bought from our supplier.</p>
