@@ -4,7 +4,7 @@
 
 Reads cloudflare/pages/public/masks/index.html (the live page: its checkout, counters, picture viewer and the
 "7 reasons" story are not touched) and writes cloudflare/pages/drafts/<look>/index.html with the look's colours,
-letters, top strip, logo line, first picture, product tiles and a row of real buyers. Every replaced piece must be
+letters, top strip, logo line, first picture and a row of real buyers. The product tiles are not touched. Every replaced piece must be
 found exactly once, or the build stops: a silent miss would ship half a look.
 The draft carries <base href="../../public/masks/"> so its pictures and links resolve in a preview
 (python -m http.server from cloudflare/pages). To publish, copy it over the live file and take the <base> line out.
@@ -101,15 +101,9 @@ def build(name):
              '<figure><img src="img/lift.jpg" alt="Three skiers sitting stiff on a chairlift like a family portrait, each in a different old man face mask with ski goggles over the eye opening"><figcaption>AI-made picture</figcaption></figure>')
     t = once(t, "    <h1>One for you. Two for your crew.</h1>",
              f'    <p class="kick">{L["kicker"]}</p>\n    <h1>One for you. Two for your crew.</h1>')
-    # product tiles: the studio pictures with the background and the white inside of the hood taken out
-    t = once(t, '<img src="img/thumb-moustache.jpg" alt="Big white moustache face mask">',
-             '<img src="img/pthumb-moustache.jpg" alt="Big white moustache face mask">')
-    t = once(t, 'src: "img/big-" + v + ".jpg", thumb: "img/thumb-" + v + ".jpg"', 'src: "img/pbig-" + v + ".jpg", thumb: "img/pthumb-" + v + ".jpg"')
-    # the campaign photo opens the page for every visitor (owner "first image bug", 2026-11-22); the buyers' photos come second
+    # the product tiles stay the live page's own studio pictures, untouched (owner, 2026-11-22: "I never asked for
+    # that to be swapped"). Only the campaign photo opens the page for every visitor; the buyers' photos come second.
     t = once(t, 'if (!AD) document.getElementById("gal").prepend(document.getElementById("fig-buyers"));', '')
-    t = once(t, 'im.src = "img/thumb-" + v + ".jpg";', 'im.src = "img/pthumb-" + v + ".jpg";')
-    t = once(t, "The pictures of the faces are studio pictures, and printed colors can vary a little.",
-             "The pictures of the faces are studio pictures; the dark area is the eye opening. Printed colors can vary a little.")
     figs = "\n".join(
         f'      <figure><span><img loading="lazy" src="img/buyer-{v}.jpg" alt="A real buyer wearing the {face.lower()} face mask, their own photo"><em>{tag}</em></span><b>{nick}</b><i>{face}</i></figure>'
         for v, nick, face, tag in REGULARS)
