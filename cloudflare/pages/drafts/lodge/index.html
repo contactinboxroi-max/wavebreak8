@@ -92,13 +92,7 @@
   .next { list-style: none; display: flex; gap: 8px; padding: 0; margin: 14px 0 0; counter-reset: n; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: var(--ink); }
   .next li { flex: 1; text-align: center; counter-increment: n; line-height: 1.3; }
   .next li::before { content: counter(n); display: block; width: 28px; height: 28px; line-height: 28px; margin: 0 auto 5px; border-radius: 50%; background: var(--deep); color: #fff; font-weight: bold; }
-  .rows { margin: 16px 0 0; border-bottom: 1px solid var(--line); }
-  .row { border-top: 1px solid var(--line); }
-  .row summary { list-style: none; cursor: pointer; padding: 13px 2px; font-size: 15px; font-weight: bold; color: var(--ink); display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-  .row summary::-webkit-details-marker { display: none; }
-  .row summary::after { content: "+"; font-size: 21px; font-weight: normal; line-height: 1; color: var(--soft); }
-  .row[open] summary::after { content: "\2212"; }
-  .row p { margin: 0 2px 14px; font-size: 14px; color: var(--soft); }
+  details.fine summary { cursor: pointer; text-decoration: underline; }
   /* The first picture (owner "Yes publish it", 2026-11-16): the mask worn, four pictures to swipe, the next one
      peeking in at the edge. The picture of the faces that ship sits beside the pack tiles, smaller. */
   .gal { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 12px 16px; max-width: 600px; margin: 0 auto; background: #fff; border-bottom: 1px solid var(--line); scrollbar-width: none; }
@@ -256,16 +250,11 @@
     </ul>
     <ol class="next" id="next"><li>Tap the button</li><li>Pay with PayPal or a card</li><li>It comes to your door</li></ol>
     <p class="fine" id="nopp"><b>No PayPal account needed.</b> On the next screen, tap &ldquo;Pay with Debit or Credit Card&rdquo;.</p>
-    <p class="fine">The masks come on their own: no goggles, hat, helmet or jacket.</p>
+    <p class="fine"><b>Fastest delivery so far: 7 days.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days.</p>
+    <p class="fine">In every pack: polyester balaclavas, one size, each with one wide opening for the eyes. The pictures of the faces are studio pictures, and printed colors can vary a little. The cigarette is printed on the fabric. The masks come on their own: no goggles, hat, helmet or jacket.</p>
+    <p class="fine">Buying for a group, or giving them away? The 3 pack has one of each face.</p>
     <p class="fine">The same three faces from a store that advertises them came to $47.88 delivered on November 12, 2026. <span id="here">Here the 3 pack is $39.99.</span></p>
-    <!-- THE SMALL PRINT IN ROWS (2026-11-22, owner "Make it the best landing page in the world", then "publish" on the
-         plan): the same words as before, behind a tap, so the buyers' photos come sooner. What must be seen before
-         paying stays in the open above: the days to arrive, the refund, no PayPal account needed, masks only. -->
-    <div class="rows">
-      <details class="row"><summary>Delivery: fastest so far 7 days</summary><p>Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days.</p></details>
-      <details class="row"><summary>What is in the pack</summary><p>Polyester balaclavas, one size, each with one wide opening for the eyes. The pictures of the faces are studio pictures, and printed colors can vary a little. The cigarette is printed on the fabric. Buying for a group, or giving them away? The 3 pack has one of each face.</p></details>
-      <details class="row" id="rat"><summary>About the ratings</summary><p>The newest 200 from buyers of this same mask at our supplier, in all its faces, October 19 to November 10, 2026, read November 12. Most were written in Russian and are shown in translation. Our own shop has 19 positive eBay ratings of 21, under the name wavebreak8.</p></details>
-    </div>
+    <details class="fine"><summary>About the ratings</summary><p class="fine">the newest 200 from buyers of this same mask at our supplier, in all its faces, October 19 to November 10, 2026, read November 12. Most were written in Russian and are shown in translation. Our own shop has 19 positive eBay ratings of 21, under the name wavebreak8.</p></details>
   </section>
 
   <section id="regulars">
@@ -279,25 +268,37 @@
       <figure><span><img loading="lazy" src="img/buyer-stern.jpg" alt="A real buyer wearing the stern moustache face mask, their own photo"><em>Real buyer of this face</em></span><b>Frank</b><i>Stern moustache</i></figure>
     </div>
     <script>
-    // One buyer further every 2.5 seconds, round and round. The five are copied once behind themselves; on reaching
-    // the copies the row jumps back by exactly five places, which looks the same, so the loop has no visible end.
-    // It waits while a visitor touches or scrolls the row (5 seconds), while the row is off screen, and it never
-    // starts for a visitor whose phone asks for less motion. Without JavaScript the row is swiped by hand, as before.
+    // The row glides without stopping, one buyer's width every 3.5 seconds, round and round. The five are copied once
+    // behind themselves; past the fifth the row steps back by exactly five places, which looks the same, so the loop
+    // has no visible end. The first version (one step every 2.5 seconds, 5 seconds of rest after any touch, click or
+    // wheel turn over the row) read as standing still (owner, the same day: "don't carouselle by themselves"), and
+    // its smooth step relied on the browser's own scrolling, which snap points can cancel. This one moves the row
+    // itself, a little each frame, with the snap points off. It waits only while a finger is on the row and 1.5
+    // seconds after, or after a sideways swipe on a trackpad; it rests off screen; it never starts for a visitor
+    // whose device asks for less motion. Without JavaScript the row is swiped by hand, as before.
     (() => {
       const row = document.querySelector(".regs"), n = row.children.length;
-      if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       [...row.children].forEach(f => { const c = f.cloneNode(true); c.setAttribute("aria-hidden", "true"); row.appendChild(c); });
-      let seen = false, held = 0;
-      const hold = () => { held = Date.now() + 5000; };
-      ["pointerdown", "touchstart", "wheel"].forEach(e => row.addEventListener(e, hold, { passive: true }));
-      new IntersectionObserver(es => { seen = es.some(e => e.isIntersecting); }).observe(row);
-      setInterval(() => {
-        if (!seen || document.hidden || Date.now() < held) return;
+      row.style.scrollSnapType = "none";
+      let seen = true, down = false, wait = 0, last = 0, x = 0;
+      if ("IntersectionObserver" in window) new IntersectionObserver(es => { seen = es[es.length - 1].isIntersecting; }).observe(row);
+      const lift = () => { down = false; wait = performance.now() + 1500; };
+      row.addEventListener("touchstart", () => { down = true; }, { passive: true });
+      row.addEventListener("touchend", lift);
+      row.addEventListener("touchcancel", lift);
+      row.addEventListener("wheel", e => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) wait = performance.now() + 1500; }, { passive: true });
+      const tick = t => {
+        requestAnimationFrame(tick);
+        const dt = Math.min(t - last, 1000);   // by the clock, not by the frame: a slow screen moves in bigger steps, at the same speed
+        last = t;
+        if (!seen || down || t < wait) { x = row.scrollLeft; return; }
         const s = row.children[1].offsetLeft - row.children[0].offsetLeft;
-        let i = Math.round(row.scrollLeft / s);
-        if (i >= n) { i -= n; row.scrollTo({ left: i * s, behavior: "auto" }); }
-        row.scrollTo({ left: (i + 1) * s, behavior: "smooth" });
-      }, 2500);
+        x += dt * s / 3500;
+        if (x >= s * n) x -= s * n;
+        row.scrollLeft = x;
+      };
+      requestAnimationFrame(tick);
     })();
     </script>
     <p class="fine">Hank and Frank are buyers of the same printed face from another seller. The other three bought from our supplier.</p>
@@ -627,7 +628,7 @@ if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(locatio
 // page, so it would be one more write for every visit and say nothing.
 const stepped = new Set();
 function step(e, g) { if (!stepped.has(e + g)) { stepped.add(e + g); tally(e, g); } }
-document.getElementById("rat").addEventListener("toggle", t => { if (t.target.open) step("ratings", "masks"); });
+document.querySelector("details.fine").addEventListener("toggle", t => { if (t.target.open) step("ratings", "masks"); });
 const started = () => {
   tally("buy", buy.dataset.g);
   if (window.fbq) fbq("track", "InitiateCheckout", { value: PACKS[pick].usd, currency: "USD", content_name: buy.dataset.g });
