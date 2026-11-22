@@ -434,7 +434,9 @@
 // and taps on a buy button (the main one or the bar's) for each pack size, by the ad the visitor came from.
 // No cookie, no identifier; the buttons work the same if the count fails.
 const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks", "ig"];   // "thanks": came back from the thank you page's crew offer
-const from = new URLSearchParams(location.search).get("src") || "";
+// Instagram adds utm_source=ig to the profile link by itself (read 2026-11-22), so that counts as "ig" with no tag of ours.
+const qs = new URLSearchParams(location.search);
+const from = qs.get("src") || (qs.get("utm_source") === "ig" ? "ig" : "");
 const SRC = ADS.includes(from) ? from : "";
 // Only a visitor from a paid ad opens on the ad's own screen (owner, 2026-11-21). "ig" and "thanks" are counted
 // apart but see what an untagged visitor sees: the buyers' photos and the 3 pack.

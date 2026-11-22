@@ -7,7 +7,7 @@ Reads cloudflare/pages/drafts/base/index.html (the page before any look: its che
 letters, top strip, logo line, first picture and a row of real buyers. The product tiles are not touched. Every replaced piece must be
 found exactly once, or the build stops: a silent miss would ship half a look.
 The draft carries <base href="../../public/masks/"> so its pictures and links resolve in a preview
-(python -m http.server from cloudflare/pages). To publish, copy it over the live file and take the <base> line out.
+(python -m http.server from cloudflare/pages). To publish on the owner's yes: add --publish (it writes the live file), then deploy.
 Owner, 2026-11-22: "start with 1 Lodge then move on to 2 Loud then 3 Clinic" (docs/owner-decisions.md).
 """
 import io
@@ -117,5 +117,23 @@ def build(name):
     print("wrote", out)
 
 
+def publish(name):
+    """Write the built look over the live file, without the draft's three head lines. Deploying is a separate step."""
+    t = io.open(HERE / name / "index.html", encoding="utf-8").read()
+    for line in (f'<!-- DRAFT of the look "{name}", built by drafts/build_look.py. Not published. -->\n',
+                 '<base href="../../public/masks/">\n', '<meta name="robots" content="noindex">\n'):
+        t = once(t, line, "")
+    t = once(t, '<meta name="viewport" content="width=device-width, initial-scale=1">\n',
+             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+             f'<!-- THE LOOK "{name}", live. Built by cloudflare/pages/drafts/build_look.py from drafts/base/index.html;\n'
+             '     change those, not only this file. -->\n')
+    live = HERE.parent / "public" / "masks" / "index.html"
+    io.open(live, "w", encoding="utf-8", newline="\n").write(t)
+    print("wrote", live)
+
+
 if __name__ == "__main__":
-    build(sys.argv[1] if len(sys.argv) > 1 else "lodge")
+    look = sys.argv[1] if len(sys.argv) > 1 else "lodge"
+    build(look)
+    if "--publish" in sys.argv:      # only on the owner's yes for that look
+        publish(look)
