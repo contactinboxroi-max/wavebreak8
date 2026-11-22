@@ -9,7 +9,7 @@ are new. Each still names the proven one it copies (`swipes`) and the candidate 
     python brand/reels/stills.py <name> ... render only those
 
 Nothing here posts. Every word passes the same bans as the films (the product record's honesty block, the store's
-copy rules, no dash)."""
+copy rules, no dash). A still is cut only once its piece has passed stages 1 to 3 (experts/CONTEXT.md, pieces.py)."""
 import json
 import sys
 from pathlib import Path
@@ -22,6 +22,7 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(REPO))
 sys.path.insert(0, str(REPO / "reels/ads/balaclava-3pack"))
 from studio import font                     # noqa: E402
+import pieces                               # noqa: E402  (the stage checks, experts/CONTEXT.md)
 
 W, H = 1080, 1350                           # Instagram's tallest feed picture, 4:5
 GEM = REPO / "footage/gemini/stills"
@@ -124,8 +125,16 @@ def main(names):
             bad = words_bad(brand, s)
             if bad:
                 raise SystemExit(f"{s['name']}: " + "; ".join(bad))
+            # A still made after 2026-11-22 is cut only once its piece has passed stages 1 to 3 (experts/CONTEXT.md)
+            # and its picture is listed in its 3-shots.md; stills made before are in before-stages.txt.
+            staged = pieces.gate(brand, s["name"], 3) + pieces.unlisted(brand, s["name"], [s["photo"]] if s.get("photo") else [])
+            if staged:
+                print(f"{s['name']}: NOT CUT, its stages 1 to 3 are not done (experts/CONTEXT.md): " + "; ".join(staged))
+                continue
             im = render(s)
             im.save(out / f"{s['name']}.jpg", quality=92)
+            pieces.write_cut(brand, s["name"], "brand/reels/stills.py", out / f"{s['name']}.jpg", [],
+                             f"{W} by {H}, the words passed the product's bans")
             done.append(im)
             print(out / f"{s['name']}.jpg")
         if done:

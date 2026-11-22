@@ -293,6 +293,10 @@ def gates(brand, t=None, online=True):
     if not path.exists():
         why.append(f"the film is not on this computer: {path.relative_to(HERE)} (copy it from footage/reels and commit "
                    "it, docs/reel-machine.md)")
+    import pieces          # the piece stages (experts/CONTEXT.md); only the words are read, footage is not in git
+    staged = pieces.gate(brand, name, 6, on_disk=False)
+    if staged:
+        why.append(f"{name} has not passed its six stages (experts/CONTEXT.md): " + "; ".join(staged))
     caption = caption_for(brand, name)
     if not caption:
         return why + [f"no caption on file for {name}: run python brand_post.py captions on the laptop and commit it"]
@@ -536,6 +540,11 @@ def selftest():
     caps = {n: caption_for(brand, n) for n in left}
     want("every film still to post has its caption on file", all(caps.values()))
     want("no caption on file holds a dash", not any(chr(8211) in (c or "") or chr(8212) in (c or "") for c in caps.values()))
+    import pieces          # the piece stages (experts/CONTEXT.md): a piece made since 2026-11-22 posts only after all six
+    unstaged = {n: pieces.gate(brand, n, 6, on_disk=False) for n in left}
+    unstaged = {n: v for n, v in unstaged.items() if v}
+    want(f"every piece still to post has passed its six stages or was made before them (not yet: {sorted(unstaged)})",
+         not unstaged)
     want("the six slots are 9 AM, noon, 3 PM, 5 PM, 8 PM and 10 PM US Eastern (owner, 2026-11-21: \"6 reels a day\")",
          SLOTS_ET == (9, 12, 15, 17, 20, 22))
     for brand in QUEUE:     # the poster refuses a caption already live, so two queued films opening alike stall the queue

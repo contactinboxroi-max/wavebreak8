@@ -1911,6 +1911,21 @@ def selftest():
     return bad
 
 
+def stage_tool():
+    """pieces.py at the repo root: the piece stages (experts/CONTEXT.md)."""
+    sys.path.insert(0, str(REPO))
+    import pieces as p
+    return p
+
+
+def staged_problems(brand, film):
+    """A film made after 2026-11-22 is cut only once its piece has passed stages 1 to 3 (experts/CONTEXT.md) and
+    every shot it uses is listed in its 3-shots.md. Films made before are in before-stages.txt and cut as they are."""
+    p = stage_tool()
+    used = [SCENES[brand][x["scene"]].get("src") or SCENES[brand][x["scene"]].get("photo") for x in film["parts"]]
+    return p.gate(brand, film["name"], 3) + p.unlisted(brand, film["name"], [u for u in used if u])
+
+
 def make_films(only, bare=False):
     """bare: the film with no music, only its scenes' own sound and the effects, cut on the same beat, written to
     <brand>/bare/ for a trending sound to be added in the Instagram or TikTok app (owner, 2026-11-20)."""
@@ -1938,6 +1953,11 @@ def make_films(only, bare=False):
                 continue
             mp4 = FILM_DIR / brand / f"{film['name']}.mp4"
             if not only or film["name"] in only:
+                staged = staged_problems(brand, film)
+                if staged:
+                    print(f"{film['name']}: NOT CUT, its stages 1 to 3 are not done (experts/CONTEXT.md): "
+                          + "; ".join(staged), flush=True)
+                    continue
                 frame, starts, total, music_from, nat, fx = build(brand, film)
                 sound, track = Sound(total), film.get("track", "spring")
                 # The mix, by numbers (nobody here can hear it): music at an average of -23 dB (-20 until the owner found the films too loud, 2026-11-20); a scene's own sound 4
@@ -1959,6 +1979,8 @@ def make_films(only, bare=False):
                 print("  " + ("; ".join(problems) if problems else "passes the check"), flush=True)
                 mp4.with_suffix(".check.json").write_text(json.dumps({"problems": problems, "seconds": round(total, 2),
                                                                       "mb": round(mp4.stat().st_size / 1e6, 2)}))
+                stage_tool().write_cut(brand, film["name"], "brand/reels/machine.py", mp4, problems,
+                                   f"{total:.2f} s, {mp4.stat().st_size / 1e6:.2f} MB")
             if mp4.exists() and mp4.with_suffix(".check.json").exists():   # not a film another run is still writing
                 rows.append((film, mp4, json.loads(mp4.with_suffix(".check.json").read_text())))
         for batch in sorted({film.get("batch", 1) for film, _, _ in rows}):

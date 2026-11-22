@@ -72,3 +72,7 @@ All four made as rough cuts (`brand/reels/old-man-winter/shots.md`, batch 21). O
 the most clean. this-guy came out the wierdest, then lift-crew." group-chat (A) and ski-trip (C) are queued next
 (`brand_post.QUEUE`); lift-crew (B) and this-guy (D) are not queued. Judged by views and skip against peek-a once
 each has 24 hours.
+
+The chains as the films were cut, and each one's stages, live in the piece folders since the same day:
+`../pieces/group-chat/`, `../pieces/ski-trip/`, `../pieces/lift-crew/` (experts/CONTEXT.md). D (this-guy) was made
+before the stages and is not queued.

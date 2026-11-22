@@ -68,6 +68,7 @@ more easily: accuracy wins.
 | Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)`; gift buyers' worries in their own words: `docs/marketing/buyer-words.md` |
 | Posting the finished films to a brand Instagram account (how many a day: charter `brand_reels_per_day`) | `brand_post.py`; the yes: `docs/owner-decisions.md`, 2026-11-16 "yes plan", 2026-11-21 "6 reels a day" |
 | Running a brand's social account: the loop (who, promise, bets, signal, learn) above deciding, making and posting | `social/CLAUDE.md` |
+| Deciding and making one film or still: its six stages (idea, chain, shots, cut, check, yes), each a file the next one needs | `experts/CONTEXT.md`; `python pieces.py` |
 | Deciding what film to make and why it should travel (audience, product, virality, platform) | `experts/CLAUDE.md` |
 | The best bets of the giants in copy, marketing, brand, product, content, social, production, and Mark's rules, as one chain | `experts/00_bets/METHOD.md`; evidence `docs/best-bets-research-2026-11-21.md` |
 | Making Reels in batches from moving footage: scenes, recipes, the checks a film must pass, each batch's record | `docs/reel-machine.md`; `brand/reels/machine.py` |

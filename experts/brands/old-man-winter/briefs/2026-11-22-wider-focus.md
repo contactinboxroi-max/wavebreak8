@@ -96,3 +96,4 @@ not stop a thumb, and this candidate is about trust more than reach. It may earn
 - `f-three-white`: the three real masks cut out of the listing photo on white, the most run still structure for this
   mask (`../evidence.md`, Ad Library 2026-11-22), with no price badge. Labelled "Real product photo".
 Not posted: `brand_post.py` cannot post a still yet (an image post needs a public picture address).
+`f-giftbox` is queued (owner "Gift box"); its stages: `../pieces/f-giftbox/`.
