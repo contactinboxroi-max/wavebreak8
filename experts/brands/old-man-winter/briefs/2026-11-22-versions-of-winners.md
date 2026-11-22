@@ -9,10 +9,10 @@ Owner, 2026-11-22: asked whether our ideas rest on research as Mark's do (four d
 his tests are versions of proven winners, 20 in 100 new ideas, `../../../docs/mark-gaps-2026-11-12.md` section 9),
 then "yes" to rebuilding the next ideas that way. Every film here opens with its chain of questions (what the viewer
 asks, what answers it, what it raises), with a buildup: one question that grows before it is answered.
-Numbers: `python brand_post.py status`, 2026-11-22 about 04:30 UTC.
+Numbers: `python brand_post.py status`, 2026-11-22 about 07:35 UTC.
 
 ## A. The box (version of our own peek-a: the reaction first, the cause hidden)
-Proven by: peek-a 1,499 views, skip 30.9%; peek-c 987; lift-laugh skip 28.3% three hours in (our lowest); against it,
+Proven by: peek-a 1,499 views, skip 30.9%; peek-c 987; lift-laugh skip 28.3% four hours in (our lowest); against it,
 whats-funny 218 on the same opening. Line "The group chat said / matching gear this year".
 Traced: "group ski trips planned in a group chat" (`../audience.md`, their world); buyers buy several "for my friends
 so we could snowboard together" (supplier reviews); gta-skip-safe, a group chat joke, is our most sent film (4.8 per
@@ -64,5 +64,5 @@ nearer and faster each shot; he stops under the lift and looks up: the old face.
 
 ## Order proposed
 A, B, C, D. A rests on the only lead we have seen more than once.
-Not proven by anything here: crew-drop's shape. heli-drop, its first repeat, had 129 views about three hours in
-(crew-drop had 1,310 by then); the 24 hour read is on the calendar.
+Not proven by anything here: crew-drop's shape. heli-drop, its first repeat, had 129 views about six hours in
+(crew-drop had 1,310 at two and a half hours); the 24 hour read is on the calendar.
