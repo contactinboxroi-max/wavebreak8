@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-22
-status: proposed   # waits for the owner's yes; no credits spent
+status: approved, making   # owner, 2026-11-22: "make all of them. go"
 ---
 # Versions of what already won, each line traced to a source
 
