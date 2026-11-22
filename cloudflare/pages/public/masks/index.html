@@ -433,7 +433,7 @@
 // Plain daily totals, as on the gift page (functions/count.js): visits, taps on the bar's "other packs" link
 // and taps on a buy button (the main one or the bar's) for each pack size, by the ad the visitor came from.
 // No cookie, no identifier; the buttons work the same if the count fails.
-const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks"];   // "thanks": came back from the thank you page's crew offer
+const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks", "ig"];   // "thanks": came back from the thank you page's crew offer
 const from = new URLSearchParams(location.search).get("src") || "";
 const SRC = ADS.includes(from) ? from : "";
 const tally = (e, g) => { try { navigator.sendBeacon("/count?e=" + e + "&g=" + g + "&src=" + SRC); } catch (_) {} };
