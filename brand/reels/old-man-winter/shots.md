@@ -738,3 +738,16 @@ him) is gone; the lift operator clip of 2026-11-21 was saved over it under the s
 A mistake by Claude at about 08:17 UTC: a shell line moved the newest video in the owner's Downloads folder (an
 unrelated file of 2026-05-30, 2,017,574 bytes) into the footage folder; it was not opened, and was moved back at once
 as `Downloads/moved-back-2026-05-30-video.mp4`. Its first name is not known.
+
+**The same day, after the owner's look** (`experts/brands/old-man-winter/evidence.md`, "Shapes lost"): group-chat and
+ski-trip queued; lift-crew and this-guy judged weird. Downloads from Flow came back once the owner allowed automatic
+downloads for flow.google.com in Chrome's site settings.
+- **The film check learned the join fault** (`brand/reels/studio.py`, `check`): a planned cut that steps between 12
+  and 48, more than four times the motion round it, with the picture alike on both sides (over 0.7) is a problem. It
+  fails the first lift-crew (step 25, alike 0.78) and passes group-chat, ski-trip and crew-drop.
+- **lift-crew made again as ONE shot:** `clips/crew-pinch-01.mp4`, Flow, 18 credits, 6 s, from
+  `stills/wb8-crew-goggles-first-frame.jpg`, uploaded by hand so Flow could not take the other picture. Goggles on
+  throughout, nothing comes off; the glove pulls the cheek out and the print stretches like cloth (frames 58 to 76
+  read close up, one a frame). Film 6.2 s, passes the check; `rough/lift-crew-rough-2.mp4`. Not queued.
+- **this-guy not made again:** the idea needs a masked skier skiing, and the AI skiing is what failed.
+- Flow clips in all: nine at 12 and one at 18, so 126 credits if Flow charged as quoted (202 before; not re-read).

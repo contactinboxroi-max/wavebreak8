@@ -191,6 +191,21 @@ def check(mp4, cuts=None):
         out += [f"two jumps {b - a:.2f} s apart at {a:.2f} s: a shot too short to see" for a, b in zip(jumps, jumps[1:]) if b - a < 0.2]
     else:
         out += [f"a jump at {j:.2f} s that is not a planned cut" for j in jumps if all(abs(j - c) > 1.5 / FPS for c in cuts)]
+        # A planned cut between two shots that look like ONE shot (owner on lift-crew, 2026-11-22: "transition between
+        # these two frames is inconsistnet": two clips made from the same first picture, cut together, so the hut
+        # stayed and a man behind jumped from bent over to standing). Such a cut steps too little to be a cut (24.9
+        # there; real cuts 51 to 122) and far more than the motion round it, with the picture alike on both sides
+        # (0.78 there; real cuts under 0.7, a punch-in to a closer window 0.52). A seamless join steps like its
+        # neighbours and passes.
+        for c in cuts:
+            i = round(c * FPS)
+            if 1 <= i < len(fr):
+                near = np.concatenate([d[max(0, i - 9):i - 1], d[i:i + 8]])
+                a, b = fr[i - 1] - fr[i - 1].mean(), fr[i] - fr[i].mean()
+                alike = float((a * b).sum() / np.sqrt(float((a * a).sum()) * float((b * b).sum()) + 1e-9))
+                if len(near) and 12 < d[i - 1] <= 48 and d[i - 1] > 4 * np.median(near) and alike > 0.7:
+                    out.append(f"the cut at {c:.2f} s joins two shots that look like one shot and the picture jumps "
+                               f"(step {d[i - 1]:.0f}, alike {alike:.2f}): make it one clip, or a plain cut to another view")
     if not 4 <= seconds <= 20:
         out.append(f"{seconds:.1f} s long (4 to 20 wanted)")
     if mb >= 10:

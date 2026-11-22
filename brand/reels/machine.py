@@ -419,18 +419,17 @@ SCENES = {
         "chair-trio": dict(src=GEM / "chair-trio-01.mp4", a=0, b=4.0, box=(40, 100, 640, 1138), sharpen=0.5, made=AI_GEM,
                            shows="three riders on a sunny chairlift in the three faces, goggles on, dead still; the middle one "
                                  "raises a thumb"),
-        # Film B. Both Flow clips (12 credits each) start on the first lift crew picture, which Flow drew as the front
-        # operator's own outstretched-arm shot (the corrected picture was asked for; Flow used the first).
-        # crew-station-01: the front operator stares, the one behind shovels and stops, the third at the hut window.
-        "crew-station": dict(src=GEM / "crew-station-01.mp4", a=0, b=4.0, sharpen=0.5, made=AI_GEM,
-                             shows="three lift operators in red jackets at a loading station at dawn, the front one in the "
-                                   "moustache face close to us, goggles up, one shovelling behind, one at the hut window"),
-        # crew-reveal-01: the picture comes closer; 0.75 to 1.75 s a glove pulls the mask out at the chin; 2.0 s the
-        # goggles go up; frames 62 to 66 the glove drags the eye opening down over his face to under the chin and a
-        # young face is in it (every frame 56 to 71 read: one motion, no melt); from 2.9 s he grins.
-        "crew-reveal": dict(src=GEM / "crew-reveal-01.mp4", a=0.4, b=4.0, sharpen=0.5, made=AI_GEM,
-                            shows="the front operator pulls his mask out at the chin, lifts his goggles and drags the eye "
-                                  "opening down under his chin: a young man grinning"),
+        # Film B, second making (2026-11-22). The first cut joined two Flow clips that both started from one picture
+        # (owner: "transition between these two frames is inconsistnet") and ended on the mask dragged off under the
+        # chin (owner: "the way he takes the mask off is unrealistic"; the real mask cannot). Those two clips
+        # (`crew-station-01`, `crew-reveal-01`) are in no scene. crew-pinch-01: Flow, 18 credits, 6 s, ONE shot from
+        # `stills/wb8-crew-goggles-first-frame.jpg` (set beside the listing photo first: the three faces as they
+        # ship, goggles on). He swings the chair 0 to 1.2 s, the glove comes up 1.4 s, pinches the cheek and pulls
+        # the print out like cloth 2.4 to 3.2 s (frames 58 to 76, each read close up), lets go, hand back on the bar
+        # 4 s. Goggles on throughout, nothing comes off.
+        "crew-pinch": dict(src=GEM / "crew-pinch-01.mp4", a=0, b=6.0, sharpen=0.5, sound=True, made=AI_GEM,
+                           shows="three lift operators in red jackets at a loading station at dawn, each in one face, "
+                                 "goggles on; the front one pinches the cheek of his mask and the print stretches like cloth"),
         # Film C. chair-stretch-01 (Flow, 12): from the rider's own seat, gloves hold the moustache mask limp over
         # the run, shake it (0.25 to 0.6 s) and stretch it wide (0.9 to 1.3 s, 2.3 to 2.9 s); the face holds.
         "chair-stretch": dict(src=GEM / "chair-stretch-01.mp4", a=0, b=4.0, sharpen=0.5, made=AI_GEM,
@@ -1146,10 +1145,10 @@ FILMS = {
              parts=[P("parcel-freeze", 4.5, 0.0), P("parcel-crew", 6, 0.0), P("parcel-lift", 5, 0.4),
                     P("chair-trio", 4, 1.6, push=0.04)]),
         # B: the 4.8M TikTok's shape (a crew of old faces at work, the young face last), moved to the lift crew.
-        dict(name="lift-crew", batch=21, idea="the lift crew is eighty today; the front one stretches his face and a young operator is under it",
-             line="Who's running the lift\ntoday?", words=True, loop=False, pops=True, hit=(1, 5),
+        dict(name="lift-crew", batch=21, idea="the lift crew is eighty today; the front one pinches his cheek and the face stretches like cloth",
+             line="Who's running the lift\ntoday?", words=True, loop=False, pops=True, hit=(0, 5),
              end=MASK_END, end_beats=4, caption="Lift's running. Staff's fine. Probably.",
-             parts=[P("crew-station", 4, 0.0, push=0.04), P("crew-reveal", 7, 0.0)]),
+             parts=[P("crew-pinch", 12, 0.0, gain=0)]),
         # C: the 3.6M TikTok's and the rival's shape (the mask in hands first, the crew last), one overcast day.
         dict(name="ski-trip", batch=21, idea="from the chair: the mask in gloves, stretched wide, then the three in it look back and ski off",
              line="We need to do this\non the ski trip", words=True, loop=True, pops=True, hit=(1, 0),
