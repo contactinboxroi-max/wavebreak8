@@ -27,6 +27,7 @@ import time
 JOBS = [
     ("supplier check (daily, 06:24 UTC)", "product data/supplier_status.json", 26),
     ("daily operator's product search (daily, 08:49 UTC)", "product data/batch_log.md", 30),
+    ("research machine (every 3 hours)", "research/findings", 9),
 ]
 
 def last_change(path, before=None):

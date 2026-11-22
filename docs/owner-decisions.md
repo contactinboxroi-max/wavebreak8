@@ -4886,7 +4886,7 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   From 2026-11-23 a new film or still's stage 1 names the finding it rests on (`pieces.py`). `hundred.py` counts each
   day's primary actions against 100; the daily message carries both lines.
 - **The routine (owner's choices in the question of 2026-11-22):** `wavebreak8 research machine (every 3 hours)`,
-  trig_01YU5zoKmyiuj8LvW2w6yWAj, cron 35 */3 * * * UTC, model claude-sonnet-5-5, connector vidIQ only. It reads and
+  trig_01YU5zoKmyiuj8LvW2w6yWAj, cron 35 */3 * * * UTC, model claude-sonnet-5-5, no connectors (vidIQ is off by the owner's word). It reads and
   writes notes and commits them; it never posts, pays, messages or changes a listing, a price or the charter.
   Switched on after the first research wave of the same day landed, so it does not repeat those questions.
 - **Not decided:** raising any posting limit toward 100 a day. The limits stay as the charter has them until the

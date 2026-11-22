@@ -1443,3 +1443,14 @@ listings: median $2.58; at 5% off 82 still net $0.50 or more, at 10% off 69.
 sells unrelated items, so no natural second purchase; thin margins make a second-item discount cost most of the
 profit. **Why it is not the constraint now:** at 4 orders in 45 days, raising order value by half adds about $11.52
 over 45 days. It matters once orders come in volume or traffic is bought per click.
+
+## THE MASKS' PRICE AND THE CHRISTMAS WINDOW, READ 2026-11-22 (research/findings/2026-11-22-q-0007.md, research/findings/2026-11-22-q-0008.md)
+**Price against the field (q-0007):** listings ranked above ours sell one mask at a middle $9.06 to $10.53
+delivered, mostly from US stock; US 3 packs in the top 10 of "funny balaclava 3 pack" ask $21.99 to $43.39. Ours,
+from `verify.py --full`: grin $18.00, net $7.15 (39.7%, worst $6.61); 3 pack $39.99, net $16.54 (41.4%, worst
+$15.34). Net at lower prices, same fee model and 12% ad: grin $14.99 $4.97, $12.99 $3.52; 3 pack $34.99 $12.91,
+$29.99 $9.29, $24.99 $5.67. No price change is proposed: the one change put to the owner (grin to Expedited 5d)
+costs $0.00. **The window (q-0008):** China stock makes Christmas only on sales up to Tuesday Dec 8, and in 2025
+60.7% of the Nov 22 to Dec 24 Wikipedia interest in white elephant gift exchanges came after Dec 8 (peak Dec 17).
+So money or price moves aimed at Christmas gifts pay only until Dec 8; after it the masks sell as winter wear or
+as a late gift.

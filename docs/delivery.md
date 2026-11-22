@@ -221,3 +221,14 @@ search)**, so the first moves were read on Browse and the rest were confirmed on
 2026-10-28 (calendar `expedited-5day-reread`). Both listings with a video (travel bag, cap carrier) kept it,
 because their videoIds live on the inventory record; `verify.py` IN SYNC, `order_path_audit.py` exit 0. The
 26 singles with 14-day suppliers stay on Standard: the 5-day policy would leave them 1 spare day.
+
+## CHRISTMAS 2026: THE LAST MASK ORDER DAY IS TUESDAY DECEMBER 8 (read 2026-11-22, research/findings/2026-11-22-q-0008.md)
+Both masks ship from China on "AliExpress Selection Standard" (supplier quote today: grin 8 to 13 days, 3 pack's
+slowest face 9 to 15; guaranteed_delivery_days 60, so an estimate). A sale on Dec 8 reaches Dec 24 on the 3 pack's
+rule (1 day to buy + 15) and on the store rule for the grin (2 to buy + 13 + 1 spare). eBay shows today: 3 pack
+2026-12-04 to 2026-12-08 (16 days), grin on Standard 2026-12-03 to 2026-12-22 (30 days), so the grin's shown latest
+date passes Dec 24 from about Nov 24 or 25 while its real delivery would still make it until about Dec 8 to 10.
+USPS 2026 (contiguous US, delivery before Dec 25): Ground Advantage and First-Class Dec 17, Priority Mail Dec 18,
+Priority Mail Express Dec 19; it matters only if USPS carries the last leg, which was not read. Owner decisions
+waiting: the grin to Expedited 5d (2026-11-22-q-0007.md), and one plain line on both listings from Dec 9 that an
+order will most likely arrive after Christmas.

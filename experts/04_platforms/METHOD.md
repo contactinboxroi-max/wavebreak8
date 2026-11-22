@@ -18,4 +18,32 @@ One job: keep a dated, sourced picture of each platform's rules and rewards, and
 Platform facts are written once, here below, dated. A brand's results live in `brands/<b>/results.md`.
 
 ## Platform facts
-(none recorded yet; add each as: fact, source, date read)
+Each line: the fact, its source, the date read, and the finding that holds the evidence.
+
+**Instagram**
+- Publishing limit: 100 posts by API per account in a 24-hour moving period, a carousel counts as one. The same page's carousel section and the content_publishing_limit reference still say 50. A live account's endpoint returned quota_total 100, quota_duration 86400. No limit is published for app posting. https://developers.facebook.com/docs/instagram-platform/content-publishing/ and https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/content_publishing_limit, read 2026-11-22 (research/findings/2026-11-22-q-0003.md)
+- Trial Reels: shown to non-followers first. Metrics arrive after about 24 hours. Optional sharing to followers if views in the first 72 hours are good. Can be posted by API with trial_params (MANUAL or SS_PERFORMANCE). No daily limit stated. https://creators.instagram.com/blog/instagram-trial-reels (2024-12-10), read 2026-11-22 (research/findings/2026-11-22-q-0003.md)
+- Reuse: of two or more identical posts, only the original is recommended. Accounts that keep posting others' content lose recommendations. Having no visible watermark is a factor. Since 2026-04-30 this also covers photos and carousels, and an account is judged over a month. https://creators.instagram.com/blog/recommendations-and-originality (2024-04-30) and https://petapixel.com/2026/04/30/new-instagram-policies-target-reposted-content/, read 2026-11-22 (research/findings/2026-11-22-q-0003.md)
+- Frequency, measured: Buffer, 2.1 million posts from 102,000 accounts, each account compared with itself. Against 1 to 2 posts a week, reach per post was +12% at 3 to 5 a week, +18% at 6 to 9, +24% at 10 or more. No band above 10 a week. https://buffer.com/resources/how-often-to-post-on-instagram/ (2025-08-13), read 2026-11-22 (research/findings/2026-11-22-q-0003.md)
+- Frequency, claimed: Mosseri, reported by Routenote, says there is no single right number, some successful accounts post five Reels a day, and posting more brings more reach. The Reel itself was not watched. https://routenote.com/blog/how-often-you-should-post-on-instagram/ (2024-12-06), read 2026-11-22 (research/findings/2026-11-22-q-0003.md)
+
+**Meta (Instagram and Facebook)**
+- Spam: posting at very high frequencies, by hand or by machine, is banned, with no number given. Lower frequency can be restricted with other signs, such as repetitive content. https://transparency.meta.com/policies/community-standards/spam/, read 2026-11-22 (research/findings/2026-11-22-q-0003.md)
+
+**Facebook**
+- Reels by API: 30 per Page in a 24-hour moving period. 3 to 90 seconds, at least 540 by 960, 24 to 60 frames a second. https://developers.facebook.com/docs/video-api/guides/reels-publishing, read 2026-11-22 (research/findings/2026-11-22-q-0004.md)
+- Own content: the same content may be shared on any of your own Pages and profiles. Duplicates of others' videos get less distribution. Accounts that keep reusing others' content lose monetization and reach. https://creators.facebook.com/blog/combating-unoriginal-content (2025-07-14), read 2026-11-22 (research/findings/2026-11-22-q-0004.md)
+
+**TikTok**
+- Publishing limit, API only: Direct Post has a cap per creator account in 24 hours, usually about 15 posts a day, shared by all API clients. An unaudited client may post only private (SELF_ONLY) videos, for at most 5 users a day. No cap is published for app or web uploads. https://developers.tiktok.com/doc/content-sharing-guidelines (updated 2026-08-04), read 2026-11-22 (research/findings/2026-11-22-q-0003.md)
+- API errors and rate: 6 upload starts a minute per user token. spam_risk_too_many_posts means the API's daily cap is reached; spam_risk_user_banned_from_posting also exists. https://developers.tiktok.com/doc/content-posting-api-reference-direct-post (updated 2026-10-27), read 2026-11-22 (research/findings/2026-11-22-q-0003.md)
+- Rules: unoriginal or reused material with nothing new added is not shown in the For You feed. Several accounts are allowed if not used to deceive. Automation tools, scripts or tricks designed to bypass TikTok's systems are banned. https://www.tiktok.com/community-guidelines/en/integrity-authenticity (effective 2026-09-24), read 2026-11-22 (research/findings/2026-11-22-q-0003.md)
+- Frequency, measured: Buffer, 11.4 million posts from 150,000+ accounts, each account compared with itself. Against 1 a week, views per post were +17% at 2 to 5 a week, +29% at 6 to 10, +34% at 11 or more. The middle post held at 459 to 506 views; the 90th percentile rose from 3,722 to 14,401. No band above 11 a week. https://buffer.com/resources/how-often-should-you-post-on-tiktok/ (2025-10-08), read 2026-11-22 (research/findings/2026-11-22-q-0003.md)
+
+**YouTube**
+- Uploads by API: 1 unit in the Video Uploads quota bucket, 100 calls a day. Videos from unverified projects are not restricted to private. Each channel also has a daily upload limit across desktop, mobile and API, with no number published. https://developers.google.com/youtube/v3/docs/videos/insert and https://support.google.com/youtube/answer/57407, read 2026-11-22 (research/findings/2026-11-22-q-0004.md)
+- Shorts average over 200 billion daily views (Neal Mohan, Cannes 2025, official). https://blog.youtube/news-and-events/neal-mohan-cannes-2025/, seen 2026-11-22 (research/findings/2026-11-22-q-0004.md)
+
+**Across platforms**
+- Clipping marketplaces: brands pay other people's accounts per 1,000 views. Content Rewards states $18M+ paid, 600,000+ creators posting, 6,000+ funded campaigns and 1,900+ brands (self-reported). https://contentrewards.com/about (updated 2026-11-18), read 2026-11-22 (research/findings/2026-11-22-q-0004.md)
+- Volume, Hormozi's rule of 100, in his own videos: 100 primary actions a day per person until the goal, first set at 90 days. Outreach counts in people reached (100), content in minutes of making (100), ads in dollars ($100) plus 100 minutes of ad work. https://www.youtube.com/watch?v=UR9dO1jZemE (00:00:49 to 00:05:31) and https://www.youtube.com/watch?v=vhOV_Od0A3M (04:21:23), read 2026-11-22 (research/findings/2026-11-22-q-0005.md)

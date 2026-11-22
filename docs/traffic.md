@@ -275,3 +275,18 @@ feedback count: middle 383.5 (top 20: 1,023.5); ours 30 at 84.6%. Latest deliver
 page one: against it are price (singles near $10 from US stock), a later delivery date, and the seller record
 (finding 3 of 2026-11-08 above). **Not proven:** which of those three weighs most; eBay does not publish it.
 The pack searches are the ones where we are near the top (11 of 73).
+
+## THE TWO MASKS IN eBAY SEARCH, READ AGAIN 2026-11-22 (research/findings/2026-11-22-q-0007.md)
+Same method as 2026-11-18 (Browse, Best Match, fixed price and new, buyer zip 60601), up to 1,000 deep.
+**Ranks (grin 960018509670 $18.00 / 3 pack 960176041695 $39.99):** funny balaclava 347 / 913 of 2,758; ski mask
+funny 166 / 369 of 1,395; old man ski mask 161 / 477 of 1,188; funny old man ski mask 160 / 280 (was not in 200 /
+140); old man balaclava 193 / 272 (was not in 200 / 181); funny old man ski mask 3 pack 225 / 51 (was 42); funny
+balaclava 3 pack: grin not in the 83 / 18 (was 11 of 73). The grin rose after its 2026-11-18 title; the 3 pack fell.
+**Not shown at all for "old man mask", "white elephant gift" or "gag gift for men".** "old man mask" is a category
+wall: 922 of its first 1,000 sit in 116724 (Costume Masks & Eye Masks) and none in 62175 (Hats & Headwear), where
+both masks sit; the same search limited to our store finds 0. "ski mask funny" is the reverse (199 of 200 in
+62175). The two gift searches need gift words our titles lack, and are led by gag gifts in 19257.
+**Above us:** delivered middle $9.06 to $10.53, latest delivery middle 11 to 12 days, 80.7% to 86.9% from the US;
+ours $18.00 and $39.99, latest 30 days (grin, Standard) and 16 days (3 pack, Expedited 5d), from IL. Title words
+are near parity on what buyers type. **Owner decision waiting:** move the grin to Expedited 5d, $0.00 in margin
+(the finding has the case and the risk: handling 2 to 5 days).

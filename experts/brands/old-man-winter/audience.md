@@ -61,3 +61,28 @@ Russia, Korea, Europe, few US); the top comments under three of the niche's larg
 - Who the four single grin buyers bought for.
 - Comments from real viewers of our own Reels (none yet).
 - US-only voices: most supplier reviews are from outside the US.
+
+## Who sends the mask films to whom, from comments (research 2026-11-22, research/findings/2026-11-22-q-0006.md)
+333 comments read under 15 films: 9 Instagram Reels of funny printed face masks (646K to 5.2M views, 93 comments,
+6 to 12 shown per film to a logged-out reader) and 6 YouTube films of old man and funny masks (256,257 to 14,584,893
+views, the top 40 each). The four TikToks of this exact mask (4.8M, 3.6M, 819,900, 384,300) could not be read.
+- Counted (Instagram / YouTube): tags a friend 10 / 0 (YouTube has no tagging); "this is you" or names a person
+  2 / 5; gift intent 1 / 0; wants one in their own words 5 / 0; types the "Comment X" keyword 17 / 0; AI complaint
+  3 / 0; shipping or quality complaint 0 / 0; pure laugh or emoji 28 / 54; GIF only 7 / 0; other 20 / 181.
+  (comments, 2026-11-22)
+- The sharer sends it friend to friend, to the one who would wear it: 4 of the 5 tags with words are a tease or a
+  plan ("this is you", "hope to see you one day in this", "go with this rather than Lego"); the fifth is "I've got
+  your Xmas gift" to someone not named as anything. None names a wife, husband or partner. (comments, 2026-11-22)
+- The caption decides: under captions that ask who, or say tag or send, 11 of 43 shown comments carry an @; under
+  "Comment X for the link", 2 of 38 do and 17 are the keyword. (comments, 2026-11-22)
+- Most sending is private: 135.3K sends against 516 comments on the 1.5M Reel; 10,200 shares against 421 comments
+  on the 4.8M TikTok. Tags are the visible tip. (post pages, 2026-11-21)
+- On YouTube the old man face is tied to a man in the family: step dad, uncle, "Papa is that you?", watched with
+  "my wife and kids" (5 of 240); its viewers' own joke is the senior discount (3) and other uses for an old face
+  (11 in all). (comments, 2026-11-22)
+- Where the printed mouth moves like a real one, viewers call it AI: 3 of the 8 shown under the grandpa biker mask
+  Reel, and 2 more ask if the mouth opens. (comments, 2026-11-22)
+- Gift intent showed once in 333, and the wife to husband path not at all; that path still rests only on the 64
+  TikTok Shop reviews. Of the 93 Instagram comments, 15 are not in English. (comments, 2026-11-22)
+- Plain conclusion: make the films to be sent by a friend to the friend who would wear it, and ask for that tag
+  or send in the caption, not a link keyword. The gift and partner sends are not yet seen in comments.

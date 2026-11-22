@@ -1,18 +1,254 @@
 {
  "_note": "The research queue (research/CLAUDE.md, python research.py). A question's state is worked out from research/findings/, never stored here.",
  "questions": [
-  {"id": "q-0001", "areas": ["films"], "question": "Which short films with 100K+ views in the last 60 days, on TikTok and Instagram, show a novelty face mask, a funny disguise or a gag gift worn or given in a group, and what is each one's shape beat by beat?", "done_when": "At least 15 references, each with its link, views or likes read off its own page, post date, the shape in beats (first frame silent, the turn, the payoff), niche or beside; checked against evidence.md so none is already there and at least 3 shapes we have not tried.", "why": "Owner 2026-11-22: the best content stems from research, and as many shots at going viral as possible. Every film idea must start from a proven shape (owner standard, 100K+ references only).", "p": 1, "asked": "2026-11-22"},
-  {"id": "q-0002", "areas": ["films"], "question": "Which white elephant, Secret Santa and terrible-gift reveal films got 500K+ views in November and December 2025 and so far in November 2026, and how could the mask be the gift in each shape?", "done_when": "At least 8 references with links and numbers read off their pages, the shape of each in beats, and for each one line on how the mask carries it without claiming anything the product record does not show.", "why": "The mask's buyers name Christmas gifts and laughs with family (old-man-mask-wide-research-2026-11-22.md); white elephant searching surges in December.", "p": 1, "asked": "2026-11-22"},
-  {"id": "q-0003", "areas": ["platforms"], "question": "What are the hard posting limits and the spam signals for one Instagram account and one TikTok account posting many Reels a day: the API publishing limit per 24 hours, posts per day before reach per post drops, and reposting the same film across accounts?", "done_when": "Instagram's publishing limit quoted from Meta's developer docs with the URL; TikTok's from TikTok's own docs or help pages; every claim about frequency and reach labelled official, measured (with sample size) or claimed.", "why": "Owner 2026-11-22: as many shots at going viral as possible, the rule of 100 applied to daily actions. The ceiling the platforms set must be known before the pace is raised.", "p": 1, "asked": "2026-11-22"},
-  {"id": "q-0004", "areas": ["platforms"], "question": "How do Reels-first product brands and faceless meme pages run 20 or more shots a day (several accounts, YouTube Shorts, Facebook Reels, reposting winners), and what did it do to their reach and sales?", "done_when": "At least 5 named accounts or written case studies with their numbers and links, what each posts a day and on how many accounts, and what is known about the result; claims labelled as claims.", "why": "Owner 2026-11-22: a lot of the best content. Today the brand posts 6 Reels and 2 stills on Instagram and 6 films on TikTok a day (charter).", "p": 1, "asked": "2026-11-22"},
-  {"id": "q-0005", "areas": ["platforms"], "question": "What is Alex Hormozi's rule of 100 in his own words, what counts as one primary action for content and for outreach, and how is it applied with automation?", "done_when": "His own words with the source (book page or video link and minute); the list of primary actions he names; at least 2 documented cases of someone applying it with numbers.", "why": "Owner 2026-11-22: 'I want to apply the rule of 100 of Alex Hormozi on as many daily actions as I can with your automations.'", "p": 1, "asked": "2026-11-22"},
-  {"id": "q-0006", "areas": ["audience"], "question": "What do the comments under the 10 biggest funny mask and old man mask films say: who tags whom, gift intent, 'this is so you', complaints (AI, shipping, quality)?", "done_when": "At least 200 comments read across 10 films with links, counted by kind, with short quotes for the top kinds, and what that says about who sends the films to whom.", "why": "Who shares decides what travels (social/CLAUDE.md signal order); the audience file rests on 64 reviews and two ad reads.", "p": 1, "asked": "2026-11-22"},
-  {"id": "q-0007", "areas": ["ebay-search", "profit"], "question": "Where do our two mask listings rank this week for the searches buyers use (old man mask, funny balaclava, ski mask funny, white elephant gift, gag gift for men), and what price, delivery and title words do the listings above them use?", "done_when": "Rank of both listings read live for each search; the top 10 per search with delivered price, delivery days, ships from, sold count where shown; one concrete change proposed as a card or an owner line, with its cost in margin.", "why": "Goal 3 is behind (8 of 20 by 2026-12-07); the owner made the masks' place in eBay search the work (2026-11-18).", "p": 1, "asked": "2026-11-22"},
-  {"id": "q-0008", "areas": ["profit", "orders"], "question": "Christmas 2026: the last order dates for each shipping service our mask listings use to arrive by December 24, and how buyer searches for gag gifts and white elephant gifts move from late November to December?", "done_when": "USPS and the supplier's service cutoffs with sources; the search trend read from a public source with dates; the date after which our listings should say so, as an owner line or a card.", "why": "The window is short and the 3 pack ships with no spare day (calendar balaclava-3pack-shipping-watch).", "p": 1, "asked": "2026-11-22"},
-  {"id": "q-0009", "areas": ["pages"], "question": "What do the best one-product gag gift pages put on the first screen, and how does the mask page compare on phone?", "done_when": "At least 5 live pages read on desktop and phone with links, their first screen described, and the gaps on our mask page listed in order of size.", "why": "Mark: the page and its research foundation decide what the content can sell.", "p": 2, "asked": "2026-11-22"},
-  {"id": "q-0010", "areas": ["products"], "question": "Which other winter gag gifts under $20 had films with 1M+ views on TikTok in the last 60 days and can be bought from a supplier with real photos?", "done_when": "At least 5 products with the film links and numbers, a supplier link each with real photos, landed cost, and the net at a sellable price against the $7 floor.", "why": "Second brand scouting is allowed before its sales gate (charter second_brand_min_sales).", "p": 2, "asked": "2026-11-22"},
-  {"id": "q-0011", "areas": ["suppliers", "orders"], "question": "Which suppliers hold the funny face balaclava 3 pack in a US warehouse with delivery under 7 days, at what landed cost?", "done_when": "At least 3 candidates with links, real photos matching ours, US ship-from proof, landed cost and delivery days read off the page.", "why": "eBay's median delivered price is $10.97 and 545 of 693 listings ship from the US (old-man-mask-wide-research-2026-11-22.md).", "p": 2, "asked": "2026-11-22"},
-  {"id": "q-0012", "areas": ["standing"], "question": "Has eBay changed what counts toward seller level for late shipment, tracking or holiday handling for the 2026 season?", "done_when": "eBay's own seller standards and holiday pages read with links and dates, and anything that differs from docs/account-standing.md named.", "why": "Goal 4 rests on a read from 2026-10-20.", "p": 3, "asked": "2026-11-22"},
-  {"id": "q-0013", "areas": ["audience", "films"], "question": "What do women of about 30 to 55 who buy gifts for their husbands share on Instagram and TikTok in November and December, in which formats and words?", "done_when": "At least 10 posts with 100K+ views and links, their format and first line, and the words that repeat.", "why": "Wives buying for husbands is the most repeated pattern in the 64 US reviews (old-man-mask-wide-research-2026-11-22.md).", "p": 2, "asked": "2026-11-22"}
+  {
+   "id": "q-0001",
+   "areas": [
+    "films"
+   ],
+   "question": "Which short films with 100K+ views in the last 60 days, on TikTok and Instagram, show a novelty face mask, a funny disguise or a gag gift worn or given in a group, and what is each one's shape beat by beat?",
+   "done_when": "At least 15 references, each with its link, views or likes read off its own page, post date, the shape in beats (first frame silent, the turn, the payoff), niche or beside; checked against evidence.md so none is already there and at least 3 shapes we have not tried.",
+   "why": "Owner 2026-11-22: the best content stems from research, and as many shots at going viral as possible. Every film idea must start from a proven shape (owner standard, 100K+ references only).",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0002",
+   "areas": [
+    "films"
+   ],
+   "question": "Which white elephant, Secret Santa and terrible-gift reveal films got 500K+ views in November and December 2025 and so far in November 2026, and how could the mask be the gift in each shape?",
+   "done_when": "At least 8 references with links and numbers read off their pages, the shape of each in beats, and for each one line on how the mask carries it without claiming anything the product record does not show.",
+   "why": "The mask's buyers name Christmas gifts and laughs with family (old-man-mask-wide-research-2026-11-22.md); white elephant searching surges in December.",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0003",
+   "areas": [
+    "platforms"
+   ],
+   "question": "What are the hard posting limits and the spam signals for one Instagram account and one TikTok account posting many Reels a day: the API publishing limit per 24 hours, posts per day before reach per post drops, and reposting the same film across accounts?",
+   "done_when": "Instagram's publishing limit quoted from Meta's developer docs with the URL; TikTok's from TikTok's own docs or help pages; every claim about frequency and reach labelled official, measured (with sample size) or claimed.",
+   "why": "Owner 2026-11-22: as many shots at going viral as possible, the rule of 100 applied to daily actions. The ceiling the platforms set must be known before the pace is raised.",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0004",
+   "areas": [
+    "platforms"
+   ],
+   "question": "How do Reels-first product brands and faceless meme pages run 20 or more shots a day (several accounts, YouTube Shorts, Facebook Reels, reposting winners), and what did it do to their reach and sales?",
+   "done_when": "At least 5 named accounts or written case studies with their numbers and links, what each posts a day and on how many accounts, and what is known about the result; claims labelled as claims.",
+   "why": "Owner 2026-11-22: a lot of the best content. Today the brand posts 6 Reels and 2 stills on Instagram and 6 films on TikTok a day (charter).",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0005",
+   "areas": [
+    "platforms"
+   ],
+   "question": "What is Alex Hormozi's rule of 100 in his own words, what counts as one primary action for content and for outreach, and how is it applied with automation?",
+   "done_when": "His own words with the source (book page or video link and minute); the list of primary actions he names; at least 2 documented cases of someone applying it with numbers.",
+   "why": "Owner 2026-11-22: 'I want to apply the rule of 100 of Alex Hormozi on as many daily actions as I can with your automations.'",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0006",
+   "areas": [
+    "audience"
+   ],
+   "question": "What do the comments under the 10 biggest funny mask and old man mask films say: who tags whom, gift intent, 'this is so you', complaints (AI, shipping, quality)?",
+   "done_when": "At least 200 comments read across 10 films with links, counted by kind, with short quotes for the top kinds, and what that says about who sends the films to whom.",
+   "why": "Who shares decides what travels (social/CLAUDE.md signal order); the audience file rests on 64 reviews and two ad reads.",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0007",
+   "areas": [
+    "ebay-search",
+    "profit"
+   ],
+   "question": "Where do our two mask listings rank this week for the searches buyers use (old man mask, funny balaclava, ski mask funny, white elephant gift, gag gift for men), and what price, delivery and title words do the listings above them use?",
+   "done_when": "Rank of both listings read live for each search; the top 10 per search with delivered price, delivery days, ships from, sold count where shown; one concrete change proposed as a card or an owner line, with its cost in margin.",
+   "why": "Goal 3 is behind (8 of 20 by 2026-12-07); the owner made the masks' place in eBay search the work (2026-11-18).",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0008",
+   "areas": [
+    "profit",
+    "orders"
+   ],
+   "question": "Christmas 2026: the last order dates for each shipping service our mask listings use to arrive by December 24, and how buyer searches for gag gifts and white elephant gifts move from late November to December?",
+   "done_when": "USPS and the supplier's service cutoffs with sources; the search trend read from a public source with dates; the date after which our listings should say so, as an owner line or a card.",
+   "why": "The window is short and the 3 pack ships with no spare day (calendar balaclava-3pack-shipping-watch).",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0009",
+   "areas": [
+    "pages"
+   ],
+   "question": "What do the best one-product gag gift pages put on the first screen, and how does the mask page compare on phone?",
+   "done_when": "At least 5 live pages read on desktop and phone with links, their first screen described, and the gaps on our mask page listed in order of size.",
+   "why": "Mark: the page and its research foundation decide what the content can sell.",
+   "p": 2,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0010",
+   "areas": [
+    "products"
+   ],
+   "question": "Which other winter gag gifts under $20 had films with 1M+ views on TikTok in the last 60 days and can be bought from a supplier with real photos?",
+   "done_when": "At least 5 products with the film links and numbers, a supplier link each with real photos, landed cost, and the net at a sellable price against the $7 floor.",
+   "why": "Second brand scouting is allowed before its sales gate (charter second_brand_min_sales).",
+   "p": 2,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0011",
+   "areas": [
+    "suppliers",
+    "orders"
+   ],
+   "question": "Which suppliers hold the funny face balaclava 3 pack in a US warehouse with delivery under 7 days, at what landed cost?",
+   "done_when": "At least 3 candidates with links, real photos matching ours, US ship-from proof, landed cost and delivery days read off the page.",
+   "why": "eBay's median delivered price is $10.97 and 545 of 693 listings ship from the US (old-man-mask-wide-research-2026-11-22.md).",
+   "p": 2,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0012",
+   "areas": [
+    "standing"
+   ],
+   "question": "Has eBay changed what counts toward seller level for late shipment, tracking or holiday handling for the 2026 season?",
+   "done_when": "eBay's own seller standards and holiday pages read with links and dates, and anything that differs from docs/account-standing.md named.",
+   "why": "Goal 4 rests on a read from 2026-10-20.",
+   "p": 3,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0013",
+   "areas": [
+    "audience",
+    "films"
+   ],
+   "question": "What do women of about 30 to 55 who buy gifts for their husbands share on Instagram and TikTok in November and December, in which formats and words?",
+   "done_when": "At least 10 posts with 100K+ views and links, their format and first line, and the words that repeat.",
+   "why": "Wives buying for husbands is the most repeated pattern in the 64 US reviews (old-man-mask-wide-research-2026-11-22.md).",
+   "p": 2,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0014",
+   "areas": [
+    "audience"
+   ],
+   "question": "What do the top 40 comments by likes under each of the four TikToks of this exact mask (4.8M, 3.6M, 819,900, 384,300 plays) say, counted by the kinds of research/findings/2026-11-22-q-0006.md?",
+   "done_when": "160 or more comments read and counted by kind, through a route that needs no paid tool and no workaround of a refusal; if none exists, the finding says so and names the route that would work.",
+   "why": "q-0006 could not read the biggest films of this mask: vidIQ is off and TikTok pages return an empty shell.",
+   "p": 2,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0015",
+   "areas": [
+    "films",
+    "audience"
+   ],
+   "question": "Across the 20 biggest funny mask Reels, do captions that ask for a tag or a send draw more tag comments and more sends than captions that say Comment X for the link?",
+   "done_when": "20 Reels read, each with its caption type, the share of shown comments carrying an @, and sends where the page shows them.",
+   "why": "q-0006: tag or send captions drew 11 @ of 43 shown comments, keyword captions 2 of 38; our captions decide what viewers do.",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0016",
+   "areas": [
+    "audience"
+   ],
+   "question": "Who do US buyers tag under Christmas gag gift films in December: partner, dad or friend?",
+   "done_when": "At least 100 tag comments with words read under 5 or more gag gift films with 100K+ views posted after 2026-12-01, the relationship they state counted.",
+   "why": "q-0006 found 0 wives sending to husbands in 333 comments; the partner path rests only on 64 reviews.",
+   "p": 2,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0017",
+   "areas": [
+    "platforms"
+   ],
+   "question": "Can the brand Page's Meta key post Facebook Reels, and what views per Reel do the same films get there beside Instagram?",
+   "done_when": "The key's permissions read (no write made); if it can, the owner line to try 6 a day for 14 days; after a yes, 14 days of Facebook Reel views recorded beside the same films' Instagram views.",
+   "why": "research/findings/2026-11-22-q-0004.md ranks Facebook Reels first for shots gained per risk: Meta allows the same content across your own Pages.",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0018",
+   "areas": [
+    "platforms"
+   ],
+   "question": "What does TikTok's Content Posting API audit require, and how long does it take for one brand account posting its own films?",
+   "done_when": "TikTok's audit page read with its link, the requirements listed, and an owner line giving the work it costs.",
+   "why": "research/findings/2026-11-22-q-0003.md: our TikTok posts go up by browser; the sanctioned route above 6 a day is an audited API client.",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0019",
+   "areas": [
+    "platforms",
+    "films"
+   ],
+   "question": "Do Instagram Trial Reels (shown to non-followers only) reach more non-followers per Reel than main grid Reels for a small brand account?",
+   "done_when": "Published studies or Meta's own pages read with links; if none, the 14-day test design (4 a day, 40+ Trial Reels, reach and non-follower share against main grid) as an owner line.",
+   "why": "research/findings/2026-11-22-q-0003.md: Trial Reels are the one way to add Instagram shots without crowding the grid.",
+   "p": 2,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0020",
+   "areas": [
+    "ebay-search"
+   ],
+   "question": "Would moving one mask to category 116724 (Costume Masks) put it into the search old man mask, and what would it lose in ski mask funny?",
+   "done_when": "eBay's rule on changing a category after a sale read from eBay's help pages with links; the test design as an owner line; after a yes, before and after ranks read live within 48 hours.",
+   "why": "research/findings/2026-11-22-q-0007.md: 922 of the first 1,000 results for old man mask sit in 116724 and none in 62175, where both masks sit.",
+   "p": 1,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0021",
+   "areas": [
+    "ebay-search"
+   ],
+   "question": "Which mask searches do US buyers type most on eBay?",
+   "done_when": "A dated source with numbers (Terapeak search terms or a public keyword volume tool) covers at least 6 of the searches in research/findings/2026-11-22-q-0007.md.",
+   "why": "q-0007 ranked 7 searches but could not say which ones carry the buyers.",
+   "p": 2,
+   "asked": "2026-11-22"
+  },
+  {
+   "id": "q-0022",
+   "areas": [
+    "orders",
+    "suppliers"
+   ],
+   "question": "Which carrier does the last leg for AliExpress Selection Standard, and how long did the new supplier's first order (1124091956556963, paid 2026-11-17) take from payment to door?",
+   "done_when": "Its tracking events read, the carrier named, days from payment to door counted.",
+   "why": "research/findings/2026-11-22-q-0008.md: the Christmas cutoff of Dec 8 rests on a quote, not on this supplier's record.",
+   "p": 2,
+   "asked": "2026-11-22"
+  }
  ]
 }
