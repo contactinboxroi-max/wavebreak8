@@ -655,7 +655,8 @@ def ready_backups(info, state, today, seen=()):
     from supplier_audit import canon
 
     def fresh(b):
-        row = state.get(canon(b["supplierItem"])) or {}
+        # The read of a backup is stored under the id as recorded (1005... or 3256...): look under both.
+        row = state.get(canon(b["supplierItem"])) or state.get(b["supplierItem"]) or {}
         try:
             age = (today - date.fromisoformat(row["read"])).days
         except (KeyError, ValueError, TypeError):

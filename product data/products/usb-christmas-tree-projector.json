@@ -185,8 +185,8 @@
         {
           "tier": "Single",
           "price": "36.48",
-          "landed": 15.87,
-          "costBeforeTax": 13.98,
+          "landed": 21.09,
+          "costBeforeTax": 18.58,
           "skus": [
             "USB-XMAS-TREE-PROJECTOR"
           ],
@@ -210,11 +210,11 @@
           "components": [
             {
               "name": "USB Christmas tree projector, Deep Sapphire option",
-              "supplierUrl": "https://www.aliexpress.us/item/3256813190499920.html",
-              "isChoice": true,
-              "variantPick": "Color: Deep Sapphire (sku 12000060990680135)",
-              "cost": 11.99,
-              "note": "Item 3256813190499920, option Deep Sapphire (the only option), sku 12000060990680135, $11.99, stock 9988, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-11-03, one shipping method). Spec: Brand Name NONE, Material Plastic, Battery Included no, Assembly Required Yes, Choice yes.",
+              "supplierUrl": "https://www.aliexpress.us/item/1005013314370817.html",
+              "isChoice": null,
+              "variantPick": "Color: Christmas series (sku 12000060833410499)",
+              "cost": 16.59,
+              "note": "SWAPPED 2026-11-22 by backups.py from 3256813190499920 (see `replaced`, do not re-order it). Pick Color: Christmas series (sku 12000060833410499). Backup read 2026-11-19: $16.59, stock 7, photos unknown. Choice not read; the cart is the authority.",
               "backups": [
                 {
                   "supplierItem": "1005013251715636",
@@ -247,32 +247,6 @@
                   "sharesStock": false
                 },
                 {
-                  "supplierItem": "1005013314370817",
-                  "supplierUrl": "https://www.aliexpress.us/item/1005013314370817.html",
-                  "option": {
-                    "Color": "Christmas series"
-                  },
-                  "skuId": "12000060833410499",
-                  "cost": 16.59,
-                  "stock": 7,
-                  "photoMatch": "unknown",
-                  "freight": [
-                    {
-                      "code": "CAINIAO_FULFILLMENT_STD",
-                      "ship_from_country": "CN",
-                      "free_shipping": false,
-                      "shipping_fee_cent": "1.99",
-                      "free_shipping_threshold": null,
-                      "min_delivery_days": 7,
-                      "max_delivery_days": 13
-                    }
-                  ],
-                  "read": "2026-11-19",
-                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
-                  "store": "Shop1105360271 Store",
-                  "sharesStock": false
-                },
-                {
                   "supplierItem": "3256813180887823",
                   "supplierUrl": "https://www.aliexpress.us/item/3256813180887823.html",
                   "option": {
@@ -299,7 +273,18 @@
                   "store": "XMAS FUN 1 Store",
                   "sharesStock": false
                 }
-              ]
+              ],
+              "replaced": [
+                {
+                  "supplierUrl": "https://www.aliexpress.us/item/3256813190499920.html",
+                  "cost": 11.99,
+                  "note": "Item 3256813190499920, option Deep Sapphire (the only option), sku 12000060990680135, $11.99, stock 9988, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 14 days (read 2026-11-03, one shipping method). Spec: Brand Name NONE, Material Plastic, Battery Included no, Assembly Required Yes, Choice yes.",
+                  "variantPick": "Color: Deep Sapphire (sku 12000060990680135)",
+                  "isChoice": true,
+                  "replaced": "2026-11-22"
+                }
+              ],
+              "skuId": "12000060833410499"
             }
           ],
           "cartRule": "One Choice cart, one item: $11.99 plus $1.99 freight as read 2026-11-03, plus the buyer-state sales tax at checkout."
