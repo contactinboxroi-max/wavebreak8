@@ -4863,4 +4863,14 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
 - **The Lodge page** is built from the live page's own code by `cloudflare/pages/drafts/build_look.py` (checkout,
   counters, viewer and the "7 reasons" story untouched): `cloudflare/pages/drafts/lodge/index.html`. A DRAFT until
   the owner says publish.
+- **LIVE the same day (owner "A. publish lodge"), about 13:55 UTC, deployment 24a53c46.** What the owner corrected
+  before the yes: the campaign photo opens the page for every visitor ("first image bug"), and the showcase under
+  the pack picker stays the page's own studio pictures, untouched ("I never asked for that to be swapped, I was
+  only referring to this AI image's grandpa"; four swaps of them by Claude were each rejected). Checked on the live
+  address at phone width: the Lodge look, the 3 pack picked, the total line, PayPal's two buttons drawn, no errors.
+  No payment was made. The page before any look is kept in `cloudflare/pages/drafts/base/index.html`; the next looks
+  are built from it. Read due 2026-11-29 (calendar `mask-lodge-look-read`).
+- **Also live that day:** visits from the brand Instagram profile link are counted apart (`?src=ig`, deployments
+  9b6d1197 and 4bd69c80, asked for by the content session on the owner's yes); only a paid ad visitor opens on the
+  ad's screen. The profile link itself is the owner's tap in Instagram's app.
 

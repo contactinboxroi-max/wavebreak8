@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- THE LODGE LOOK, live since 2026-11-22 (owner "publish lodge"): look 1 of 3 tested one after another. Built by
+     cloudflare/pages/drafts/build_look.py from drafts/base/index.html; change those, not only this file. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <title>7 Reasons Skiers Are Ditching Boring Ski Masks For This Grumpy Old Man Balaclava | Old Man Winter Co.</title>
 <meta name="description" content="A full face ski mask printed with a grumpy old man's face. 183 of its newest 200 buyer ratings are 5 stars. 3 pack $39.99, free US shipping, 30 day full refund.">
 <meta property="og:title" content="7 Reasons Skiers Are Ditching Boring Ski Masks For This Grumpy Old Man Balaclava">
@@ -22,13 +27,14 @@
      supplier's rating count was 259 on 2026-11-15. Faces 4 and 5 are the owner's pick (A and B, 2026-11-12).
      The page's record is product data/own_page_masks.json. -->
 <style>
-  :root { --paper:#FBF9F5; --card:#FFFFFF; --deep:#22262B; --red:#C8102E; --ink:#1C2430; --soft:#6B7280; --line:#E8E2D6; --star:#D9A514; }
+  :root { --paper:#F3E9D2; --card:#FFFDF6; --deep:#24352B; --red:#C4551F; --ink:#24352B; --soft:#6A6455; --line:#DCCFAE; --star:#C4551F; }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  body { font-family: Arial, Helvetica, sans-serif; margin: 0; color: var(--ink); line-height: 1.65; font-size: 17px; background: var(--paper); padding-bottom: 80px; }
+  body { font-family: "Work Sans", Arial, Helvetica, sans-serif; margin: 0; color: var(--ink); line-height: 1.65; font-size: 17px; background: var(--paper); padding-bottom: 80px; }
   .wrap { max-width: 600px; margin: 0 auto; padding: 0 22px; }
   .mast { text-align: center; font-family: Impact, "Arial Narrow", Arial, sans-serif; font-size: 20px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--deep); padding: 16px 0; border-bottom: 1px solid var(--line); }
-  h1, h2, .num, .stat { font-family: Georgia, "Times New Roman", serif; color: #111; font-weight: normal; }
+  h1, h2, .regs b { font-family: "Alfa Slab One", Georgia, serif; color: var(--deep); font-weight: normal; }
+  .num, .stat { font-family: Georgia, "Times New Roman", serif; color: var(--deep); font-weight: normal; }
   h1 { font-size: clamp(26px, 7vw, 36px); line-height: 1.2; margin: 16px 0 4px; text-wrap: balance; }
   .lede { font-size: 16px; margin: 0 0 6px; }
   .why3 { list-style: none; padding: 0; margin: 14px 0 0; font-size: 15px; }
@@ -154,19 +160,45 @@
   #zoom .lab { left: 50%; transform: translateX(-50%); bottom: 68px; max-width: calc(100% - 24px); white-space: nowrap; }
   #zoom .how { left: 50%; transform: translateX(-50%); top: 20px; color: #bbb; white-space: nowrap; }
   #zoom [hidden] { display: none; }
+
+  /* THE REGULARS: one real buyer's photo for each face (owner "find a real buyer image", "use all three", 2026-11-22). */
+  .regs { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -22px; padding: 4px 22px 12px; scrollbar-width: none; }
+  .regs::-webkit-scrollbar { display: none; }
+  .regs figure { flex: 0 0 44%; margin: 0; scroll-snap-align: center; text-align: center; }
+  .regs span { position: relative; display: block; }
+  .regs img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 10px; border: 3px solid var(--deep); }
+  .regs em { position: absolute; left: 8px; bottom: 8px; background: rgba(17,17,17,.75); color: #fff; font: 600 11px Arial, sans-serif; font-style: normal; padding: 2px 7px; border-radius: 3px; }
+  .regs b { display: block; font-size: 19px; margin-top: 8px; }
+  .regs i { font-style: normal; font-size: 13.5px; color: var(--soft); }
+
+  .shipbar { background: var(--deep); color: var(--paper); font-weight: 600; letter-spacing: .6px; }
+  .mast { font-family: "Alfa Slab One", Georgia, serif; text-transform: none; letter-spacing: .3px; font-size: 24px; padding: 14px 0 10px; border-bottom: 5px solid var(--red); }
+  .mast small { display: block; font: 800 10.5px "Work Sans", Arial, sans-serif; letter-spacing: 3px; text-transform: uppercase; color: var(--red); margin-top: 2px; }
+  .gal, .galwrap { background: var(--paper); }
+  .gal img { border-radius: 10px; }
+  h1 { letter-spacing: .2px; }
+  .kick { font: italic 600 15px "Work Sans", Arial, sans-serif; color: var(--red); margin: 18px 0 0; }
+  .buy, .stick .get { border-radius: 8px; border-bottom: 4px solid #8E3A12; letter-spacing: 1px; }
+  .opt { border-width: 2px; border-radius: 10px; }
+  .opt.on { background: #FFF6DD; }
+  .top .shot img { border-radius: 10px; }
+  .know { border-color: var(--deep); }
+  blockquote { border-left: 4px solid var(--red); }
+  .stat { color: var(--red); font-family: "Alfa Slab One", Georgia, serif; }
+  .next li::before { background: var(--red); }
 </style>
 </head>
 <body>
 
 <!-- Shipping strip (owner "add it anyway", 2026-11-22). Both facts are the page's own, said again lower down. -->
-<p class="shipbar">Free US shipping on every order &middot; 30 day full refund</p>
-<a class="mast" href="./" style="display:block;text-decoration:none">Old Man Winter <span style="color:var(--red)">Co.</span></a>
+<p class="shipbar">Free US shipping &middot; 30 day full refund &middot; No funny business</p>
+<a class="mast" href="./" style="display:block;text-decoration:none">Old Man Winter Co.<small>Grumpy since this morning</small></a>
 
 <!-- The first picture matches the ads; the buyers' own photos come second (2026-11-18), ahead of the other AI-made pictures. All five are pictures the page also shows lower down, with the same labels.
      Since 2026-11-21 the script puts the buyers' photos first for every visitor who did not come from the ad. -->
 <div class="galwrap">
 <div class="gal" id="gal">
-  <figure><img src="img/chair-laugh.jpg" alt="A man in the grumpy old man moustache face mask and black goggles on a chairlift, staring into the camera, the two friends beside him laughing out loud and pointing at him"><figcaption>AI-made picture</figcaption></figure>
+  <figure><img src="img/lift.jpg" alt="Three skiers sitting stiff on a chairlift like a family portrait, each in a different old man face mask with ski goggles over the eye opening"><figcaption>AI-made picture</figcaption></figure>
   <figure id="fig-buyers"><img src="img/buyers.jpg" alt="Four buyers' own photos, three of them outdoors, each wearing an old man face mask with sunglasses, goggles or a helmet visor over the eye opening"><figcaption>Real buyers, their own photos</figcaption></figure>
   <figure><img loading="lazy" style="object-position:50% 30%" src="img/chair.jpg" alt="A man in the toothless grin face mask and goggles on a chairlift, the two riders beside him staring and laughing"><figcaption>AI-made picture</figcaption></figure>
   <figure><img loading="lazy" style="object-position:50% 20%" src="img/reveal.jpg" alt="The same young man twice at the bottom of a ski slope: on the left his own face, holding the folded moustache face mask, on the right wearing it"><figcaption>AI-made picture</figcaption></figure>
@@ -180,6 +212,7 @@
   <section class="top" id="offer">
     <!-- 2026-11-21 (owner "Yes, make them", on Hormozi's landing page framework and Mark's documents): the headline
          is the outcome the films sell, the product named under it. -->
+    <p class="kick">&ldquo;Back in my day, we walked up the mountain.&rdquo;</p>
     <h1>One for you. Two for your crew.</h1>
     <p class="lede">The grumpy old man ski mask. Three faces in the pack.</p>
     <p class="meta"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 259 buyer ratings &middot; More than 3,000 sold</p>
@@ -219,6 +252,19 @@
     <p class="fine">Buying for a group, or giving them away? The 3 pack has one of each face.</p>
     <p class="fine">The same three faces from a store that advertises them came to $47.88 delivered on November 12, 2026. <span id="here">Here the 3 pack is $39.99.</span></p>
     <details class="fine"><summary>About the ratings</summary><p class="fine">the newest 200 from buyers of this same mask at our supplier, in all its faces, October 19 to November 10, 2026, read November 12. Most were written in Russian and are shown in translation. Our own shop has 19 positive eBay ratings of 21, under the name wavebreak8.</p></details>
+  </section>
+
+  <section id="regulars">
+    <h2>Meet The Regulars</h2>
+    <p>Five faces. All of them have seen things. These are buyers' own photos, not ours.</p>
+    <div class="regs">
+      <figure><span><img loading="lazy" src="img/buyer-grin.jpg" alt="A real buyer wearing the toothless grin face mask, their own photo"><em>Real buyer</em></span><b>Earl</b><i>Toothless grin</i></figure>
+      <figure><span><img loading="lazy" src="img/buyer-moustache.jpg" alt="A real buyer wearing the big white moustache face mask, their own photo"><em>Real buyer</em></span><b>Walt</b><i>Big white moustache</i></figure>
+      <figure><span><img loading="lazy" src="img/buyer-cigarette.jpg" alt="A real buyer wearing the cigarette face mask, their own photo"><em>Real buyer of this face</em></span><b>Hank</b><i>Cigarette</i></figure>
+      <figure><span><img loading="lazy" src="img/buyer-laughing.jpg" alt="A real buyer wearing the laughing grandpa face mask, their own photo"><em>Real buyer</em></span><b>Gus</b><i>Laughing grandpa</i></figure>
+      <figure><span><img loading="lazy" src="img/buyer-stern.jpg" alt="A real buyer wearing the stern moustache face mask, their own photo"><em>Real buyer of this face</em></span><b>Frank</b><i>Stern moustache</i></figure>
+    </div>
+    <p class="fine">Hank and Frank are buyers of the same printed face from another seller. The other three bought from our supplier.</p>
   </section>
 
   <h2 class="story">7 Reasons Skiers Are Ditching Boring Ski Masks For This Grumpy Old Man Balaclava</h2>
@@ -458,7 +504,7 @@ const PACKS = {
                            + encodeURIComponent(face.options[face.selectedIndex].text); } },
 };
 const buy = document.getElementById("buy"), buy2 = document.getElementById("buy2"), face = document.getElementById("face");
-if (!AD) document.getElementById("gal").prepend(document.getElementById("fig-buyers"));
+
 {
   const v = document.querySelector("video.film");
   const load = () => { if (!v.src) { v.src = v.dataset.src; v.play().catch(() => {}); } };

@@ -2766,6 +2766,14 @@
    "why": "Owner, 2026-11-21: 'think of every possibility that may happen as a result of posting these films and create more films for each scenario', then 'Yes plan, start making'. With 6 Reels a day from that evening, heli-drop goes out in the 8 PM ET slot of 2026-11-21 (about 01:10 UTC 2026-11-22) and drone-drop in the noon slot of 2026-11-22 (about 17:10 UTC). The five free verdict films (heli-short, heli-friend, heli-price, heli-soon, heli-real) are made and wait outside the queue.",
    "then": "python brand_post.py status at about 04:15 UTC and 01:15 UTC 2026-11-23 for heli-drop, 20:15 UTC 2026-11-22 and 17:15 UTC 2026-11-23 for drone-drop. Place each in its band (the plan's Bands), name the scenario (S1 to S9) and put that scenario's films into QUEUE in place of the filler (owner's yes), committing captions and films. Credit films (F4 to F7) only when a scenario calls for them. Write the reading into experts/brands/old-man-winter/results.md and tell the owner the scenario in one line. heli-price posts only before 2026-12-01 10:00 UTC and only after re-reading the live page price.",
    "repeat_days": null
+  },
+  {
+   "id": "mask-lodge-look-read",
+   "due": "2026-11-29",
+   "goal": "profit",
+   "what": "Read look 1 of 3 on the mask page (The Lodge, live since 2026-11-22 about 13:55 UTC, deployment 24a53c46): visits, packs picked, buy taps and payments for each 100 visitors, by where they came from (ig, other, thanks)",
+   "why": "Owner, 2026-11-22: 'I want to test all ... start with 1 Lodge then move on to 2 Loud then 3 Clinic'. Each look needs about 300 visits before it can be read; without ads the page had 3 to 14 a day, so say the count plainly and do not call a winner on a handful. The owner's profile link tap (?src=ig) decides how fast this fills.",
+   "then": "python gift_counts.py 2026-11-22 (keys in .env). The day 2026-11-22 is mixed (the old look until about 13:55 UTC, and Claude's own test visits: 1 from ig, about 3 untagged). Tell the owner the count so far. At about 300 visits, or sooner on the owner's word: python cloudflare/pages/drafts/build_look.py needs a 'loud' entry in LOOKS (the look is drawn in drafts/masks-v2/directions.html), show the owner the draft, publish on a yes, and move this entry to the next look. Fewer than 300: move due 7 days."
   }
  ]
 }

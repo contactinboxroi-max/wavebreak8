@@ -2,7 +2,7 @@
 
     python cloudflare/pages/drafts/build_look.py lodge
 
-Reads cloudflare/pages/public/masks/index.html (the live page: its checkout, counters, picture viewer and the
+Reads cloudflare/pages/drafts/base/index.html (the page before any look: its checkout, counters, picture viewer and the
 "7 reasons" story are not touched) and writes cloudflare/pages/drafts/<look>/index.html with the look's colours,
 letters, top strip, logo line, first picture and a row of real buyers. The product tiles are not touched. Every replaced piece must be
 found exactly once, or the build stops: a silent miss would ship half a look.
@@ -15,7 +15,7 @@ import pathlib
 import sys
 
 HERE = pathlib.Path(__file__).parent
-LIVE = HERE.parent / "public" / "masks" / "index.html"
+LIVE = HERE / "base" / "index.html"   # the page before any look (saved 2026-11-22, when the Lodge went live); a change to the checkout or the story goes here AND to the live file
 
 REGULARS = [  # face value, nickname, the page's own name for the face, the tag on the photo
     ("grin", "Earl", "Toothless grin", "Real buyer"),
