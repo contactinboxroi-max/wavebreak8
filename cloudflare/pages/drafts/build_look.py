@@ -58,14 +58,40 @@ LOOKS = {
 
 SHARED_CSS = """
   /* THE REGULARS: one real buyer's photo for each face (owner "find a real buyer image", "use all three", 2026-11-22). */
-  .regs { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -22px; padding: 4px 22px 12px; scrollbar-width: none; }
+  .regs { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 22px; margin: 0 -22px; padding: 4px 22px 12px; scrollbar-width: none; }
   .regs::-webkit-scrollbar { display: none; }
-  .regs figure { flex: 0 0 44%; margin: 0; scroll-snap-align: center; text-align: center; }
+  .regs figure { flex: 0 0 44%; margin: 0; scroll-snap-align: start; text-align: center; }
   .regs span { position: relative; display: block; }
   .regs img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 10px; border: 3px solid var(--deep); }
   .regs em { position: absolute; left: 8px; bottom: 8px; background: rgba(17,17,17,.75); color: #fff; font: 600 11px Arial, sans-serif; font-style: normal; padding: 2px 7px; border-radius: 3px; }
   .regs b { display: block; font-size: 19px; margin-top: 8px; }
   .regs i { font-style: normal; font-size: 13.5px; color: var(--soft); }
+"""
+
+
+# THE REGULARS MOVE ON THEIR OWN (owner, 2026-11-22: "I want these to move circularily so it shows each of them").
+REGS_JS = """    <script>
+    // One buyer further every 2.5 seconds, round and round. The five are copied once behind themselves; on reaching
+    // the copies the row jumps back by exactly five places, which looks the same, so the loop has no visible end.
+    // It waits while a visitor touches or scrolls the row (5 seconds), while the row is off screen, and it never
+    // starts for a visitor whose phone asks for less motion. Without JavaScript the row is swiped by hand, as before.
+    (() => {
+      const row = document.querySelector(".regs"), n = row.children.length;
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+      [...row.children].forEach(f => { const c = f.cloneNode(true); c.setAttribute("aria-hidden", "true"); row.appendChild(c); });
+      let seen = false, held = 0;
+      const hold = () => { held = Date.now() + 5000; };
+      ["pointerdown", "touchstart", "wheel"].forEach(e => row.addEventListener(e, hold, { passive: true }));
+      new IntersectionObserver(es => { seen = es.some(e => e.isIntersecting); }).observe(row);
+      setInterval(() => {
+        if (!seen || document.hidden || Date.now() < held) return;
+        const s = row.children[1].offsetLeft - row.children[0].offsetLeft;
+        let i = Math.round(row.scrollLeft / s);
+        if (i >= n) { i -= n; row.scrollTo({ left: i * s, behavior: "auto" }); }
+        row.scrollTo({ left: (i + 1) * s, behavior: "smooth" });
+      }, 2500);
+    })();
+    </script>
 """
 
 
@@ -108,7 +134,7 @@ def build(name):
         f'      <figure><span><img loading="lazy" src="img/buyer-{v}.jpg" alt="A real buyer wearing the {face.lower()} face mask, their own photo"><em>{tag}</em></span><b>{nick}</b><i>{face}</i></figure>'
         for v, nick, face, tag in REGULARS)
     t = once(t, '  <h2 class="story">7 Reasons',
-             f'  <section id="regulars">\n    <h2>{L["regulars_title"]}</h2>\n    <p>{L["regulars_line"]}</p>\n    <div class="regs">\n{figs}\n    </div>\n'
+             f'  <section id="regulars">\n    <h2>{L["regulars_title"]}</h2>\n    <p>{L["regulars_line"]}</p>\n    <div class="regs">\n{figs}\n    </div>\n' + REGS_JS +
              '    <p class="fine">Hank and Frank are buyers of the same printed face from another seller. The other three bought from our supplier.</p>\n  </section>\n\n'
              '  <h2 class="story">7 Reasons')
     out = HERE / name / "index.html"

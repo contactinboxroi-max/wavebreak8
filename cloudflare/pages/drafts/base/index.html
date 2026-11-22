@@ -67,6 +67,7 @@
   .opt b { display: block; font-size: 16px; }
   .opt span { font-size: 16px; color: var(--deep); }
   .opt s { display: block; font-size: 13px; color: var(--soft); }
+  .opt small { display: block; font-size: 12px; color: var(--soft); margin-top: 2px; }   /* the price a mask (owner "yes", 2026-11-22) */
   .sale { text-align: center; font-weight: bold; font-size: 15px; color: var(--red); margin: 12px 0 0; }
   #face { width: 100%; font-size: 16px; padding: 12px 10px; border: 1px solid var(--soft); border-radius: 6px; background: #fff; margin: 0 0 10px; }
   .buy, .stick .get { display: block; background: var(--red); color: #fff; border-radius: 6px; padding: 17px 10px; font-size: 15px; font-weight: bold; letter-spacing: 1.2px; text-align: center; text-decoration: none; }
@@ -106,8 +107,9 @@
      picture box and the line under it keep one height for every pack, so the buttons below stay put. The 5
      pack's faces sit in one row; One Mask's face list sits beside its line, not under it. */
   .top .shot { height: 220px; display: flex; align-items: center; align-content: center; justify-content: center; gap: 6px; }
+  .top .shot.n3 { height: auto; }                          /* the 3 pack: one row of faces with no blank band, so both pay buttons fit one phone screen (2026-11-22) */
   .top .shot.n5 { flex-wrap: wrap; }                       /* the 5 pack: three above, two below (owner "put it on 2 row", 2026-11-18) */
-  .top .shot.n5 button { flex: 0 0 107px; }
+  .top .shot.n5 button { flex: 0 0 calc((100% - 12px) / 3); max-width: 107px; }   /* three always fit a row: at 375 px and narrower a fixed 107 px wrapped 2, 2, 1 and ran over the pack tiles (found 2026-11-22) */
   /* LARGER, ONE TILE A FACE (owner, 2026-11-18: "make the masks' product icons a bit larger"; a pack "zooms
      just on 1 mask" and the rest had to be guessed). Each face that ships is its own picture and its own
      button: a tap opens that face large. The box is 220 px tall for every pack (owner "still too small"): one mask 220 px, three about 115 px each on a phone, five at 107 px on two rows. */
@@ -187,8 +189,8 @@
     <p class="sale" id="sale" hidden>Early Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.</p>
     <div class="packs">
       <label class="opt on"><input type="radio" name="pack" value="1" checked><b>One Mask</b><span>$18.00</span></label>
-      <label class="opt"><input type="radio" name="pack" value="3"><b>3 Pack</b><span>$39.99</span></label>
-      <label class="opt"><input type="radio" name="pack" value="5"><b>5 Pack</b><span>$59.99</span></label>
+      <label class="opt"><input type="radio" name="pack" value="3"><b>3 Pack</b><span>$39.99</span><small id="each3">$13.33 a mask</small></label>
+      <label class="opt"><input type="radio" name="pack" value="5"><b>5 Pack</b><span>$59.99</span><small id="each5">$12.00 a mask</small></label>
     </div>
     <div class="shot" id="shot"><button aria-label="Big white moustache, open large"><img src="img/thumb-moustache.jpg" alt="Big white moustache face mask"></button><span class="zm" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M21 21l-5.5-5.5M10 7v6M7 10h6"/></svg>Zoom</span></div>
     <div class="pickrow">
@@ -491,7 +493,9 @@ const show = () => {
   buy2.innerHTML = p.bar + " &rarr;";
   buy.href = buy2.href = p.href;
   buy.dataset.g = "masks-" + pick;
-  document.getElementById("total").textContent = p.tag.replace(/^(\d) pack/, "$1 Pack").replace(" $", ": $") + ", free US shipping";   // NEW CHECKOUT
+  document.getElementById("total").textContent = p.tag.replace(/^(\d) pack/, "$1 Pack").replace(" $", ": $")
+    + (p.was ? ", you save $" + (p.was - p.usd).toFixed(2) : "") + ", free US shipping";   // NEW CHECKOUT; the saving shows only in a sale
+  shot.classList.toggle("n3", pick === "3");
   document.getElementById("barwhat").textContent = p.tag;
   document.getElementById("what").textContent = p.what;
   // The faces that ship, one tile each, in front of the "Zoom" mark.
@@ -530,6 +534,7 @@ if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(locatio
     p.was = was;   // NEW CHECKOUT: tells the thank-you page it was a sale price (thanks.html?p=3s, 5s)
     if (s.id) p.href = p.href.replace(/hosted_button_id=\w+/, "hosted_button_id=" + s.id);
     document.querySelector('.opt input[value="' + n + '"]').parentNode.querySelector("span").innerHTML = "<s>$" + was + "</s>$" + now;
+    document.getElementById("each" + n).textContent = "$" + (s.usd / n).toFixed(2) + " a mask";   // the price a mask follows the sale price
   }
   document.getElementById("sale").hidden = false;
   document.getElementById("here").textContent = "Here the 3 pack is $" + SALE[3].usd.toFixed(2) + " until the end of Monday, November 30.";
