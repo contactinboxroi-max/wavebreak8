@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- DRAFT of the look "lodge", built by drafts/build_look.py. Not published. -->
+<base href="../../public/masks/">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<title>7 Reasons Skiers Are Ditching Boring Ski Masks For This Grumpy Old Man Balaclava | Old Man Winter Co.</title>
+<meta name="description" content="A full face ski mask printed with a grumpy old man's face. 183 of its newest 200 buyer ratings are 5 stars. 3 pack $39.99, free US shipping, 30 day full refund.">
+<meta property="og:title" content="7 Reasons Skiers Are Ditching Boring Ski Masks For This Grumpy Old Man Balaclava">
+<meta property="og:description" content="Three old man faces, one of each. 3 pack $39.99, free US shipping.">
+<meta property="og:image" content="https://wavebreak8.pages.dev/masks/img/hero.jpg">
+<!-- LIVE. The rival's "7 reasons" layout (docs/balaclava-ad-research-2026-11-09.md, "Rival landing pages"),
+     pared down on the owner's word ("simplify, make it more elegant"). Since 2026-11-15 (owner "Yes",
+     docs/owner-decisions.md) the offer opens the page: the picture of the pack, the pack picker, the one main
+     button and the refund line. The "7 reasons" story follows, and the bar fixed to the bottom buys the picked
+     pack once the main button is out of sight. One picker and one main button (owner, 2026-11-12: too many
+     "pick your pack"). Why it moved: on 2026-11-15, by about 07:05 UTC, 180 visitors had come from the three
+     ads, 10 had scrolled far enough to see the buy button and none had tapped it.
+     Since 2026-11-16 (owner "Yes publish it", docs/owner-decisions.md) the page opens on four worn pictures
+     to swipe (the chairlift, the real buyers, the reveal, the crew), as the Reel stores' pages do
+     (docs/first-payment-2026-11-16.md); the picture of the faces that ship moved under the pack tiles.
+     Every number and quote is real. Re-read them, the rival's price included, whenever the page changes: the
+     supplier's rating count was 259 on 2026-11-15. Faces 4 and 5 are the owner's pick (A and B, 2026-11-12).
+     The page's record is product data/own_page_masks.json. -->
+<style>
+  :root { --paper:#F3E9D2; --card:#FFFDF6; --deep:#24352B; --red:#C4551F; --ink:#24352B; --soft:#6A6455; --line:#DCCFAE; --star:#C4551F; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Work Sans", Arial, Helvetica, sans-serif; margin: 0; color: var(--ink); line-height: 1.65; font-size: 17px; background: var(--paper); padding-bottom: 80px; }
+  .wrap { max-width: 600px; margin: 0 auto; padding: 0 22px; }
+  .mast { text-align: center; font-family: Impact, "Arial Narrow", Arial, sans-serif; font-size: 20px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--deep); padding: 16px 0; border-bottom: 1px solid var(--line); }
+  h1, h2, .regs b { font-family: "Alfa Slab One", Georgia, serif; color: var(--deep); font-weight: normal; }
+  .num, .stat { font-family: Georgia, "Times New Roman", serif; color: var(--deep); font-weight: normal; }
+  h1 { font-size: clamp(26px, 7vw, 36px); line-height: 1.2; margin: 16px 0 4px; text-wrap: balance; }
+  .lede { font-size: 16px; margin: 0 0 6px; }
+  .why3 { list-style: none; padding: 0; margin: 14px 0 0; font-size: 15px; }
+  .why3 li { margin: 6px 0; padding-left: 22px; position: relative; }
+  .why3 li::before { content: "\2713"; position: absolute; left: 0; color: var(--red); font-weight: bold; }
+  .story { font-size: clamp(27px, 6.8vw, 36px); line-height: 1.2; margin: 44px 0 10px; text-wrap: balance; }
+  .shot { background: #fff; border-bottom: 1px solid var(--line); }
+  .shot img { width: 100%; max-width: 600px; aspect-ratio: 3 / 1; display: block; margin: 0 auto; }
+  section.top { padding: 0; }
+  .top .meta { margin: 0; }
+  .packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 14px 0 8px; }
+  .what { font-size: 15px; color: var(--soft); text-align: center; margin: 0 0 10px; }
+  .meta { font-size: 14px; color: var(--soft); margin: 0 0 22px; }
+  .meta .st { color: var(--star); letter-spacing: 2px; }
+  .frame { width: 100%; max-width: 400px; aspect-ratio: 1 / 1; object-fit: cover; display: block; margin: 0 auto; border-radius: 4px; background: #111; }
+  .film { width: 100%; max-width: 300px; aspect-ratio: 9 / 16; display: block; margin: 0 auto; border-radius: 4px; background: #111; }
+  .cap { font-size: 14px; color: var(--soft); margin: 8px 0 0; text-align: center; }
+  .lead { font-size: 19px; margin: 24px 0 0; }
+  section { padding: 44px 0 0; }
+  .num { display: block; font-size: 15px; font-style: italic; color: var(--deep); margin: 22px 0 4px; }
+  h2 { font-size: 25px; line-height: 1.25; margin: 0 0 12px; }
+  p { margin: 0 0 14px; }
+  blockquote { margin: 18px 0; padding: 0 0 0 16px; border-left: 2px solid var(--deep); font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 18px; }
+  blockquote small { display: block; font-family: Arial, Helvetica, sans-serif; font-style: normal; font-size: 14px; color: var(--soft); margin-top: 6px; }
+  .stat { font-size: 64px; line-height: 1; color: var(--deep); margin: 0; }
+  .stat small { display: block; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: var(--soft); margin-top: 8px; }
+  ol.steps { margin: 0 0 14px; padding-left: 22px; }
+  ol.steps li { margin-bottom: 8px; }
+  .know { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 44px; padding: 28px 0 16px; }
+  .know h2 { font-size: 21px; }
+  .know p { font-size: 15.5px; }
+  .opt { position: relative; display: block; text-align: center; padding: 10px 4px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); cursor: pointer; line-height: 1.3; }
+  .opt.on { border-color: var(--deep); box-shadow: inset 0 0 0 1px var(--deep); }
+  .opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .opt:focus-within { outline: 2px solid var(--deep); outline-offset: 2px; }
+  .opt b { display: block; font-size: 16px; }
+  .opt span { font-size: 16px; color: var(--deep); }
+  .opt s { display: block; font-size: 13px; color: var(--soft); }
+  .sale { text-align: center; font-weight: bold; font-size: 15px; color: var(--red); margin: 12px 0 0; }
+  #face { width: 100%; font-size: 16px; padding: 12px 10px; border: 1px solid var(--soft); border-radius: 6px; background: #fff; margin: 0 0 10px; }
+  .buy, .stick .get { display: block; background: var(--red); color: #fff; border-radius: 6px; padding: 17px 10px; font-size: 15px; font-weight: bold; letter-spacing: 1.2px; text-align: center; text-decoration: none; }
+  .fine { font-size: 14px; color: var(--soft); margin: 14px 0 0; }
+  .fine b { color: var(--ink); }
+  footer { text-align: center; padding: 40px 16px 30px; color: var(--soft); font-size: 14px; }
+  footer a { color: var(--deep); }
+  .shipbar { background: var(--deep); color: #fff; text-align: center; font-size: 14px; letter-spacing: .3px; padding: 7px 12px; margin: 0; }
+  .stick { position: fixed; left: 0; right: 0; bottom: 0; background: var(--card); border-top: 1px solid var(--line); padding: 10px 16px; display: flex; align-items: center; justify-content: center; gap: 16px; z-index: 5; }
+  .stick[hidden] { display: none; }
+  .stick .p { font-size: 15px; line-height: 1.25; color: var(--ink); text-decoration: none; }
+  .stick .p b { display: block; font-size: 17px; color: var(--deep); }
+  .stick .p u { color: var(--soft); }
+  .stick .get { padding: 14px 18px; font-size: 14px; letter-spacing: .8px; white-space: nowrap; flex: 0 0 auto; }
+  .next { list-style: none; display: flex; gap: 8px; padding: 0; margin: 14px 0 0; counter-reset: n; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: var(--ink); }
+  .next li { flex: 1; text-align: center; counter-increment: n; line-height: 1.3; }
+  .next li::before { content: counter(n); display: block; width: 28px; height: 28px; line-height: 28px; margin: 0 auto 5px; border-radius: 50%; background: var(--deep); color: #fff; font-weight: bold; }
+  details.fine summary { cursor: pointer; text-decoration: underline; }
+  /* The first picture (owner "Yes publish it", 2026-11-16): the mask worn, four pictures to swipe, the next one
+     peeking in at the edge. The picture of the faces that ship sits beside the pack tiles, smaller. */
+  .gal { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 12px 16px; max-width: 600px; margin: 0 auto; background: #fff; border-bottom: 1px solid var(--line); scrollbar-width: none; }
+  .gal::-webkit-scrollbar { display: none; }
+  .gal figure { flex: 0 0 86%; margin: 0; position: relative; scroll-snap-align: center; }
+  .gal img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 4px; background: #111; }
+  .gal figcaption { position: absolute; left: 8px; bottom: 8px; background: rgba(17,17,17,.72); color: #fff; font-size: 12px; line-height: 1.4; padding: 2px 8px; border-radius: 3px; }
+  /* SWIPE HINT (owner "Add something so that whoever views it knows it's scrollable", 2026-11-17): a count on
+     the pictures and a dot for each under them, the lit one following the swipe. */
+  .galwrap { position: relative; max-width: 600px; margin: 0 auto; background: #fff; border-bottom: 1px solid var(--line); }
+  .galwrap .gal { border-bottom: 0; padding-bottom: 6px; }
+  .galn { position: absolute; top: 20px; right: 16px; background: rgba(17,17,17,.72); color: #fff; font-size: 13px; font-weight: bold; line-height: 1.4; padding: 3px 10px; border-radius: 12px; pointer-events: none; }
+  .dots { display: flex; justify-content: center; gap: 8px; padding: 4px 0 12px; }
+  .dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); }
+  .dots i.on { background: var(--deep); }
+  .top .shot { background: none; border: 0; margin: 0 0 6px; }
+  .top .shot img { max-width: 300px; border-radius: 6px; }
+  /* NO JUMP (owner "It's annoying that whenever I switch form 5 pack to 3 or 1 it's moving", 2026-11-17): the
+     picture box and the line under it keep one height for every pack, so the buttons below stay put. The 5
+     pack's faces sit in one row; One Mask's face list sits beside its line, not under it. */
+  .top .shot { height: 220px; display: flex; align-items: center; align-content: center; justify-content: center; gap: 6px; }
+  .top .shot.n5 { flex-wrap: wrap; }                       /* the 5 pack: three above, two below (owner "put it on 2 row", 2026-11-18) */
+  .top .shot.n5 button { flex: 0 0 107px; }
+  /* LARGER, ONE TILE A FACE (owner, 2026-11-18: "make the masks' product icons a bit larger"; a pack "zooms
+     just on 1 mask" and the rest had to be guessed). Each face that ships is its own picture and its own
+     button: a tap opens that face large. The box is 220 px tall for every pack (owner "still too small"): one mask 220 px, three about 115 px each on a phone, five at 107 px on two rows. */
+  .top .shot button { flex: 0 1 220px; min-width: 0; padding: 0; border: 0; background: none; cursor: zoom-in; }
+  .top .shot img { width: 100%; max-width: none; aspect-ratio: 1 / 1; height: auto; margin: 0; }
+  .pickrow { display: flex; align-items: center; justify-content: center; gap: 10px; height: 48px; margin: 0 0 10px; }
+  .pickrow .what { margin: 0; line-height: 1.3; }
+  .pickrow #face { margin: 0; width: auto; flex: 1 1 auto; min-width: 0; }
+  /* NEW CHECKOUT: what is being bought, above PayPal's own buttons */
+  .total { text-align: center; font-size: 17px; font-weight: bold; color: var(--ink); margin: 0 0 10px; }
+  #pay { min-height: 110px; }
+  .buy[hidden] { display: none; }
+  .payerr { color: var(--red); font-weight: bold; }
+  /* VIEWER (owner, 2026-11-18: "I want the products' images clickable and zoomable", then of the first, plain
+     version: "it feels lazy"). A tap on any picture opens a full screen viewer: swipe or arrow between the
+     pictures of its group, pinch, double tap, double click or the wheel to zoom, drag to move. The product
+     picture opens the large studio picture of each face that ships (img/big-*.jpg, 1000 px). */
+  .gal img, img.frame { cursor: zoom-in; }
+  .top .shot { position: relative; }
+  .shot .zm { position: absolute; right: 0; bottom: 0; display: flex; align-items: center; gap: 5px; background: rgba(17,17,17,.72); color: #fff; font: 12px/1 Arial, sans-serif; padding: 5px 8px; border-radius: 3px; pointer-events: none; }
+  #zoom { border: 0; padding: 0; margin: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; background: #0d0d0d; overflow: hidden; color: #fff; font: 13px/1.4 Arial, sans-serif; }
+  #zoom::backdrop { background: #0d0d0d; }
+  #zoom[open] { animation: zin .2s ease-out; }
+  @keyframes zin { from { opacity: 0; transform: scale(.96); } }
+  #zoom .strip { display: flex; width: 100%; height: 100%; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; touch-action: pan-x; overscroll-behavior: contain; }
+  #zoom .strip::-webkit-scrollbar { display: none; }
+  #zoom .strip > div { flex: 0 0 100%; height: 100%; display: flex; align-items: center; justify-content: center; scroll-snap-align: center; scroll-snap-stop: always; overflow: hidden; }
+  #zoom .strip img { max-width: 100%; max-height: 100%; display: block; transition: transform .18s ease-out; will-change: transform; user-select: none; -webkit-user-drag: none; cursor: zoom-in; }
+  #zoom.big .strip { overflow-x: hidden; touch-action: none; }
+  #zoom.big .strip img { cursor: grab; }
+  #zoom.live .strip img { transition: none; }
+  #zoom button { position: absolute; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.92); color: #111; font-size: 24px; line-height: 1; cursor: pointer; }
+  #zoom .x { top: 10px; right: 10px; }
+  #zoom .nav { top: 50%; margin-top: -22px; }
+  #zoom .zprev { left: 8px; } #zoom .znext { right: 8px; }   /* not .next: the page's steps list owns that name, and its rules bent the arrow (owner "arrow bug", 2026-11-18) */
+  #zoom .nav { background: rgba(255,255,255,.85); box-shadow: 0 1px 6px rgba(0,0,0,.5); }
+  /* THE ROW OF SMALL PICTURES (owner, 2026-11-18: "I have to guess I need to scroll"): every picture of the
+     group, the one in view outlined; a tap goes to it. With the arrows it shows on every screen size. */
+  #zoom .row { position: absolute; left: 0; right: 0; bottom: 10px; display: flex; justify-content: center; gap: 6px; }
+  #zoom .row button { position: static; width: 46px; height: 46px; border-radius: 4px; padding: 0; background: #222 center / cover; opacity: .55; box-shadow: none; }
+  #zoom .row button.on { opacity: 1; outline: 2px solid #fff; outline-offset: 1px; }
+  #zoom p { position: absolute; margin: 0; background: rgba(17,17,17,.72); padding: 3px 9px; border-radius: 3px; pointer-events: none; }
+  #zoom .n { top: 20px; left: 12px; }
+  #zoom .lab { left: 50%; transform: translateX(-50%); bottom: 68px; max-width: calc(100% - 24px); white-space: nowrap; }
+  #zoom .how { left: 50%; transform: translateX(-50%); top: 20px; color: #bbb; white-space: nowrap; }
+  #zoom [hidden] { display: none; }
+
+  /* THE REGULARS: one real buyer's photo for each face (owner "find a real buyer image", "use all three", 2026-11-22). */
+  .regs { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -22px; padding: 4px 22px 12px; scrollbar-width: none; }
+  .regs::-webkit-scrollbar { display: none; }
+  .regs figure { flex: 0 0 44%; margin: 0; scroll-snap-align: center; text-align: center; }
+  .regs span { position: relative; display: block; }
+  .regs img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 10px; border: 3px solid var(--deep); cursor: zoom-in; }
+  .regs em { position: absolute; left: 8px; bottom: 8px; background: rgba(17,17,17,.75); color: #fff; font: 600 11px Arial, sans-serif; font-style: normal; padding: 2px 7px; border-radius: 3px; }
+  .regs b { display: block; font-size: 19px; margin-top: 8px; }
+  .regs i { font-style: normal; font-size: 13.5px; color: var(--soft); }
+
+  .shipbar { background: var(--deep); color: var(--paper); font-weight: 600; letter-spacing: .6px; }
+  .mast { font-family: "Alfa Slab One", Georgia, serif; text-transform: none; letter-spacing: .3px; font-size: 24px; padding: 14px 0 10px; border-bottom: 5px solid var(--red); }
+  .mast small { display: block; font: 800 10.5px "Work Sans", Arial, sans-serif; letter-spacing: 3px; text-transform: uppercase; color: var(--red); margin-top: 2px; }
+  .gal, .galwrap { background: var(--paper); }
+  .gal img { border-radius: 10px; }
+  h1 { letter-spacing: .2px; }
+  .kick { font: italic 600 15px "Work Sans", Arial, sans-serif; color: var(--red); margin: 18px 0 0; }
+  .buy, .stick .get { border-radius: 8px; border-bottom: 4px solid #8E3A12; letter-spacing: 1px; }
+  .opt { border-width: 2px; border-radius: 10px; }
+  .opt.on { background: #FFF6DD; }
+  .top .shot img { border-radius: 10px; }
+  .tick { background: #E0B23A; color: var(--deep); font: 400 15px "Alfa Slab One", Georgia, serif; text-align: center; padding: 9px 10px; letter-spacing: .3px; }
+  .know { border-color: var(--deep); }
+  blockquote { border-left: 4px solid var(--red); }
+  .stat { color: var(--red); font-family: "Alfa Slab One", Georgia, serif; }
+  .next li::before { background: var(--red); }
+</style>
+</head>
+<body>
+
+<!-- Shipping strip (owner "add it anyway", 2026-11-22). Both facts are the page's own, said again lower down. -->
+<p class="shipbar">Free US shipping &middot; 30 day full refund &middot; No funny business</p>
+<a class="mast" href="./" style="display:block;text-decoration:none">Old Man Winter Co.<small>Grumpy since this morning</small></a>
+
+<!-- The first picture matches the ads; the buyers' own photos come second (2026-11-18), ahead of the other AI-made pictures. All five are pictures the page also shows lower down, with the same labels.
+     Since 2026-11-21 the script puts the buyers' photos first for every visitor who did not come from the ad. -->
+<div class="galwrap">
+<div class="gal" id="gal">
+  <figure><img src="img/lift.jpg" alt="Three skiers sitting stiff on a chairlift like a family portrait, each in a different old man face mask with ski goggles over the eye opening"><figcaption>AI-made picture</figcaption></figure>
+  <figure id="fig-buyers"><img src="img/buyers.jpg" alt="Four buyers' own photos, three of them outdoors, each wearing an old man face mask with sunglasses, goggles or a helmet visor over the eye opening"><figcaption>Real buyers, their own photos</figcaption></figure>
+  <figure><img loading="lazy" style="object-position:50% 30%" src="img/chair.jpg" alt="A man in the toothless grin face mask and goggles on a chairlift, the two riders beside him staring and laughing"><figcaption>AI-made picture</figcaption></figure>
+  <figure><img loading="lazy" style="object-position:50% 20%" src="img/reveal.jpg" alt="The same young man twice at the bottom of a ski slope: on the left his own face, holding the folded moustache face mask, on the right wearing it"><figcaption>AI-made picture</figcaption></figure>
+  <figure><img loading="lazy" style="object-position:50% 62%" src="img/crew.jpg" alt="Three friends on a ski slope taking a selfie, each in a different old man face mask with goggles or sunglasses"><figcaption>AI-made picture</figcaption></figure>
+</div>
+<span class="galn" id="galn">1 / 5 &rarr;</span>
+<div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+</div>
+
+<main class="wrap">
+  <section class="top" id="offer">
+    <!-- 2026-11-21 (owner "Yes, make them", on Hormozi's landing page framework and Mark's documents): the headline
+         is the outcome the films sell, the product named under it. -->
+    <p class="kick">&ldquo;Back in my day, we walked up the mountain.&rdquo;</p>
+    <h1>One for you. Two for your crew.</h1>
+    <p class="lede">The grumpy old man ski mask. Three faces in the pack.</p>
+    <p class="meta"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 259 buyer ratings &middot; More than 3,000 sold</p>
+
+    <p class="sale" id="sale" hidden>Early Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.</p>
+    <div class="packs">
+      <label class="opt on"><input type="radio" name="pack" value="1" checked><b>One Mask</b><span>$18.00</span></label>
+      <label class="opt"><input type="radio" name="pack" value="3"><b>3 Pack</b><span>$39.99</span></label>
+      <label class="opt"><input type="radio" name="pack" value="5"><b>5 Pack</b><span>$59.99</span></label>
+    </div>
+    <div class="shot" id="shot"><button aria-label="Big white moustache, open large"><img src="img/lthumb-moustache.jpg" alt="Big white moustache face mask"></button><span class="zm" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M21 21l-5.5-5.5M10 7v6M7 10h6"/></svg>Zoom</span></div>
+    <div class="pickrow">
+    <p class="what" id="what">You pick the face</p>
+    <select id="face" aria-label="Pick the face">
+      <option value="moustache">Big white moustache</option>
+      <option value="grin">Toothless grin</option>
+      <option value="cigarette">Cigarette</option>
+      <option value="laughing">Laughing grandpa</option>
+      <option value="stern">Stern moustache</option>
+    </select>
+    </div>
+    <!-- NEW CHECKOUT: these three stay hidden, and the old button below stays, until the function says the
+         PayPal account is set up and PayPal's buttons have drawn. -->
+    <p class="total" id="total" hidden></p>
+    <div id="pay" hidden></div>
+    <p class="fine payerr" id="payerr" hidden>The payment did not go through. Please try again, or write to us at hugi.liron@gmail.com.</p>
+    <a class="buy" id="buy" data-g="masks-1" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=9YRMH7HP5P8EW&amp;on0=Face&amp;os0=Big%20white%20moustache">GET ONE MASK, $18.00 &rarr;</a>
+    <ul class="why3">
+      <li><b>Real:</b> the pictures marked &ldquo;Real buyers&rdquo; are buyers&rsquo; own photos.</li>
+      <li><b>In time:</b> arrives in 7 to 19 days. <span class="xmas">Order by December 2 for Christmas</span></li>
+      <li><b>Safe:</b> 30 day full refund, and we cover return shipping. Free US shipping.</li>
+    </ul>
+    <ol class="next" id="next"><li>Tap the button</li><li>Pay with PayPal or a card</li><li>It comes to your door</li></ol>
+    <p class="fine" id="nopp"><b>No PayPal account needed.</b> On the next screen, tap &ldquo;Pay with Debit or Credit Card&rdquo;.</p>
+    <p class="fine"><b>Fastest delivery so far: 7 days.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days.</p>
+    <p class="fine">In every pack: polyester balaclavas, one size, each with one wide opening for the eyes. The pictures of the faces are studio pictures with the background taken out: the dark slot is the eye opening. Printed colors can vary a little. The cigarette is printed on the fabric. The masks come on their own: no goggles, hat, helmet or jacket.</p>
+    <p class="fine">Buying for a group, or giving them away? The 3 pack has one of each face.</p>
+    <p class="fine">The same three faces from a store that advertises them came to $47.88 delivered on November 12, 2026. <span id="here">Here the 3 pack is $39.99.</span></p>
+    <details class="fine"><summary>About the ratings</summary><p class="fine">the newest 200 from buyers of this same mask at our supplier, in all its faces, October 19 to November 10, 2026, read November 12. Most were written in Russian and are shown in translation. Our own shop has 19 positive eBay ratings of 21, under the name wavebreak8.</p></details>
+  </section>
+
+  <p class="tick" style="margin:36px -22px 0">More than 3,000 sold &middot; 183 of the newest 200 ratings are 5 stars</p>
+  <section id="regulars">
+    <h2>Meet The Regulars</h2>
+    <p>Five faces. All of them have seen things. These are buyers' own photos, not ours.</p>
+    <div class="regs">
+      <figure><span><img loading="lazy" src="img/buyer-grin.jpg" alt="A real buyer wearing the toothless grin face mask, their own photo"><em>Real buyer</em></span><b>Earl</b><i>Toothless grin</i></figure>
+      <figure><span><img loading="lazy" src="img/buyer-moustache.jpg" alt="A real buyer wearing the big white moustache face mask, their own photo"><em>Real buyer</em></span><b>Walt</b><i>Big white moustache</i></figure>
+      <figure><span><img loading="lazy" src="img/buyer-cigarette.jpg" alt="A real buyer wearing the cigarette face mask, their own photo"><em>Real buyer of this face</em></span><b>Hank</b><i>Cigarette</i></figure>
+      <figure><span><img loading="lazy" src="img/buyer-laughing.jpg" alt="A real buyer wearing the laughing grandpa face mask, their own photo"><em>Real buyer</em></span><b>Gus</b><i>Laughing grandpa</i></figure>
+      <figure><span><img loading="lazy" src="img/buyer-stern.jpg" alt="A real buyer wearing the stern moustache face mask, their own photo"><em>Real buyer of this face</em></span><b>Frank</b><i>Stern moustache</i></figure>
+    </div>
+    <p class="fine">Hank and Frank are buyers of the same printed face from another seller. The other three bought from our supplier.</p>
+  </section>
+
+  <h2 class="story">7 Reasons Skiers Are Ditching Boring Ski Masks For This Grumpy Old Man Balaclava</h2>
+  <p class="meta">By Old Man Winter Co. &middot; November 14, 2026</p>
+
+  <video class="film" data-src="img/film.mp4" poster="img/film-poster.jpg" controls muted loop playsinline preload="none"></video>
+  <p class="cap">AI-made film. The three masks at the end are the real ones.</p>
+
+  <p class="lead">Look down any ski lift. Black helmets, bright jackets, and the same plain face mask on everybody.</p>
+  <p class="lead"><b>Now picture one grumpy old man with a huge white moustache, staring straight ahead.</b> That is the one people point at. It could be you.</p>
+
+  <section>
+    <img loading="lazy" class="frame" style="object-position:50% 30%" src="img/chair.jpg" alt="A man in the toothless grin face mask and goggles on a chairlift, the two riders beside him staring and laughing">
+    <p class="cap">AI-made picture</p>
+    <span class="num">Reason 1</span>
+    <h2>It Turns A Chairlift Ride Into A Comedy Show</h2>
+    <p>You do not have to say a word. You sit down, you look ahead, and the person next to you does the rest.</p>
+    <blockquote>"Brilliant fun product, good quality."<small>A buyer of this mask, UK, October 2026</small></blockquote>  </section>
+
+  <section>
+    <img loading="lazy" class="frame" src="img/buyers.jpg" alt="Four buyers' own photos, three of them outdoors, each wearing an old man face mask with sunglasses, goggles or a helmet visor over the eye opening">
+    <p class="cap">Real buyers, their own photos</p>
+    <span class="num">Reason 2</span>
+    <h2>It Looks This Good On A Real Head</h2>
+    <p>A printed face can look great in a studio and silly on a person. So do not trust the studio. These photos are from buyers, not from us.</p>
+    <blockquote>"The mask is awesome, very detailed, I thought it would be much worse."<small>A buyer of this mask, Russia, October 2026 (translated)</small></blockquote>  </section>
+
+  <section>
+    <img loading="lazy" class="frame" style="object-position:50% 22%" src="img/gift.jpg" alt="Christmas morning: a man on a sofa wearing the moustache face mask and sunglasses, torn wrapping paper on his lap, his family laughing beside him">
+    <p class="cap">AI-made picture</p>
+    <span class="num">Reason 3</span>
+    <h2>It Is The Gift Nobody Sees Coming</h2>
+    <p>Socks get a thank you. This gets pulled on before the wrapping paper hits the floor. <b class="xmas-line">For Christmas, order by December 2.</b></p>
+    <blockquote>"worth the fun"<small>An eBay buyer of our toothless grin mask, October 2026</small></blockquote>  </section>
+
+  <section>
+    <img loading="lazy" class="frame" style="object-position:50% 62%" src="img/crew.jpg" alt="Three friends on a ski slope taking a selfie, each in a different old man face mask with goggles or sunglasses">
+    <p class="cap">AI-made picture</p>
+    <span class="num">Reason 4</span>
+    <h2>One Is Funny. A Whole Crew Is Funnier.</h2>
+    <p>One old man on the slope is a joke. Three in a row is the photo of the trip. That is why we sell packs: one for you, the rest for your crew.</p>
+    <blockquote>"I bought some different balaclavas for fun for my friends so we could snowboard together"<small>A buyer of this mask, Russia, November 2026 (translated)</small></blockquote>  </section>
+
+  <section>
+    <img loading="lazy" class="frame" style="object-position:50% 28%" src="img/bike.jpg" alt="A man in the moustache face mask, sunglasses and a helmet on a motorcycle at a red light, seen from the next car">
+    <p class="cap">AI-made picture</p>
+    <span class="num">Reason 5</span>
+    <h2>It Is Not Just For The Slopes</h2>
+    <p>Wear it anywhere a stranger can look twice. It covers the head, face and neck, and it stretches to fit most adults.</p>
+    <blockquote>"I'll get on my bike and scare people"<small>A buyer of this mask, Russia, November 2026 (translated)</small></blockquote>  </section>
+
+  <section>
+    <p class="stat">183 of 200<small>of this mask's newest buyer ratings are 5 stars</small></p>
+    <span class="num">Reason 6</span>
+    <h2>The People Who Bought It Love It</h2>
+    <p>We sell this mask, so do not take our word for it. Those are the newest 200 ratings from buyers of this same mask, in all its faces.</p>
+    <blockquote>"Funny hood of good quality, thick and well-made, I recommend it."<small>A buyer of this mask, France, October 2026 (translated)</small></blockquote>  </section>
+
+  <section>
+    <img loading="lazy" class="frame" style="aspect-ratio:900 / 1195" src="img/reveal.jpg" alt="The same young man twice at the bottom of a ski slope: on the left his own face, holding the folded moustache face mask; on the right wearing it, with ski goggles over the eye opening">
+    <p class="cap">AI-made picture</p>
+    <span class="num">Reason 7</span>
+    <h2>It Takes Three Steps</h2>
+    <ol class="steps">
+      <li><b>Pull it on.</b> Line up the eye opening.</li>
+      <li><b>Cover your eyes.</b> Your own sunglasses or goggles go on top, as in the buyers' photos.</li>
+      <li><b>Turn around.</b> Say nothing. Count the double takes.</li>
+    </ol>
+  </section>
+
+  <div class="know">
+    <h2>Before You Buy: What Unhappy Buyers Said</h2>
+    <p>17 of the 200 ratings were under 5 stars. Here is why.</p>
+    <p><b>The fit.</b> 6 buyers found it too big or hard to line up. 5 said it fit well. It is one size, made for a grown head, not a child's.</p>
+    <p><b>The print.</b> 3 said it is less bright than the studio pictures. The buyer photos above show the real thing.</p>
+    <p><b>The rest.</b> 1 found the fabric thick and hard to breathe in. 2 named a smell when new, and one of them said it washed out. 1 US buyer wrote that the parcel did not arrive.</p>
+  </div>
+
+  <div class="know">
+    <h2>If It Is Not For You, Send It Back</h2>
+    <p><b>30 day full refund, and we cover return shipping.</b> Free US shipping on every order.</p>
+    <p><a class="go" href="#offer">Pick your mask &uarr;</a></p>
+  </div>
+
+</main>
+
+<footer>
+  Old Man Winter Co. is a name of the Wavebreak8 shop, a small online shop &middot; <a href="../privacy.html">Privacy and contact</a>
+</footer>
+
+<div class="stick" id="stick">
+  <a class="p go" href="#offer"><b id="barwhat">One mask $18.00</b><u>packs</u></a>
+  <a class="get" id="buy2" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=9YRMH7HP5P8EW&amp;on0=Face&amp;os0=Big%20white%20moustache">GET ONE MASK &rarr;</a>
+</div>
+
+<dialog id="zoom" aria-label="Pictures, large">
+  <div class="strip"></div>
+  <p class="n"></p><p class="lab"></p><p class="how"></p>
+  <button class="nav zprev" aria-label="Previous picture">&lsaquo;</button><button class="nav znext" aria-label="Next picture">&rsaquo;</button>
+  <button class="x" aria-label="Close">&times;</button>
+  <div class="row"></div>
+</dialog>
+
+<script>
+// VIEWER: the pictures of one group open full screen, one to a screen, in a strip the browser itself swipes
+// (scroll snap). Zoom is a transform on the picture in view: two fingers pinch, a double tap or double click
+// goes to 2.5 times at that spot and back, the wheel zooms on a desktop, one finger or the mouse drags a
+// zoomed picture. Each picture keeps the label it carries on the page.
+{
+  const z = document.getElementById("zoom"), strip = z.querySelector(".strip"), lab = z.querySelector(".lab"),
+        num = z.querySelector(".n"), prev = z.querySelector(".zprev"), next = z.querySelector(".znext"), row = z.querySelector(".row");
+  z.querySelector(".how").textContent = matchMedia("(hover: none)").matches ? "Pinch or double tap to zoom" : "Double click or scroll to zoom";
+  let items = [], cur = 0, s = 1, tx = 0, ty = 0;
+  const pic = () => strip.children[cur] && strip.children[cur].firstElementChild;
+  const apply = () => {
+    const im = pic(); if (!im) return;
+    const mx = Math.max(0, (im.offsetWidth * s - strip.clientWidth) / 2), my = Math.max(0, (im.offsetHeight * s - strip.clientHeight) / 2);
+    tx = Math.max(-mx, Math.min(mx, tx)); ty = Math.max(-my, Math.min(my, ty));
+    im.style.transform = s === 1 ? "" : "translate(" + tx + "px," + ty + "px) scale(" + s + ")";
+    z.classList.toggle("big", s > 1);
+  };
+  const reset = () => { s = 1; tx = ty = 0; [...strip.children].forEach(d => d.firstElementChild.style.transform = ""); z.classList.remove("big"); };
+  // Zoom to ns keeping the spot under (cx, cy) where it is.
+  const zoomAt = (ns, cx, cy) => {
+    ns = Math.max(1, Math.min(4, ns));
+    const r = strip.getBoundingClientRect(), px = cx - r.left - r.width / 2, py = cy - r.top - r.height / 2;
+    tx = px - (px - tx) * ns / s; ty = py - (py - ty) * ns / s; s = ns;
+    if (s === 1) tx = ty = 0;
+    apply();
+  };
+  const show = () => {
+    lab.textContent = items[cur].label || ""; lab.hidden = !items[cur].label;
+    num.textContent = (cur + 1) + " / " + items.length; num.hidden = items.length < 2;
+    prev.hidden = cur === 0; next.hidden = cur === items.length - 1;
+    [...row.children].forEach((b, k) => b.classList.toggle("on", k === cur));
+  };
+  const go = k => { if (k < 0 || k >= items.length) return; reset(); strip.scrollTo({ left: k * strip.clientWidth, behavior: "smooth" }); };
+  strip.addEventListener("scroll", () => {
+    const k = Math.round(strip.scrollLeft / strip.clientWidth);
+    if (k !== cur && k >= 0 && k < items.length) { reset(); cur = k; show(); }
+  }, { passive: true });
+  const open = (list, k) => {
+    items = list; cur = k; strip.innerHTML = "";
+    list.forEach(it => { const d = document.createElement("div"), im = new Image(); im.src = it.src; im.alt = it.alt || ""; im.draggable = false; d.appendChild(im); strip.appendChild(d); });
+    row.innerHTML = ""; row.hidden = list.length < 2;
+    list.forEach((it, n) => { const b = document.createElement("button"); b.style.backgroundImage = 'url("' + (it.thumb || it.src) + '")'; b.setAttribute("aria-label", "Picture " + (n + 1)); b.addEventListener("click", () => go(n)); row.appendChild(b); });
+    z.showModal(); strip.scrollLeft = k * strip.clientWidth; reset(); show();
+  };
+
+  // Touch: pinch with two fingers, drag a zoomed picture with one. An unzoomed one-finger swipe is the browser's.
+  let t0 = null, over = 0;
+  const gap = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+  strip.addEventListener("touchstart", e => {
+    z.classList.add("live");
+    t0 = e.touches.length === 2 ? { d: gap(e.touches), s } : { x: e.touches[0].clientX, y: e.touches[0].clientY, tx, ty };
+  }, { passive: true });
+  strip.addEventListener("touchmove", e => {
+    if (!t0) return;
+    if (e.touches.length === 2 && t0.d) {
+      e.preventDefault();
+      zoomAt(t0.s * gap(e.touches) / t0.d, (e.touches[0].clientX + e.touches[1].clientX) / 2, (e.touches[0].clientY + e.touches[1].clientY) / 2);
+    } else if (e.touches.length === 1 && s > 1 && t0.x != null) {
+      e.preventDefault();
+      const want = t0.tx + e.touches[0].clientX - t0.x;
+      tx = want; ty = t0.ty + e.touches[0].clientY - t0.y; apply();
+      over = want - tx;   // how far the finger pulled past the picture's edge
+    }
+  }, { passive: false });
+  strip.addEventListener("touchend", e => {
+    t0 = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, tx, ty } : null;
+    if (!e.touches.length) {
+      z.classList.remove("live");
+      if (s < 1.08) zoomAt(1, 0, 0);
+      // STILL SWIPEABLE WHEN ZOOMED (owner, 2026-11-18): a pull past the edge of a zoomed picture turns the page.
+      if (Math.abs(over) > 60) go(cur + (over < 0 ? 1 : -1));
+      over = 0;
+    }
+  });
+  // Mouse: drag a zoomed picture, wheel to zoom.
+  let m0 = null, dragged = false;
+  strip.addEventListener("mousedown", e => { if (s > 1) { m0 = { x: e.clientX, y: e.clientY, tx, ty }; dragged = false; z.classList.add("live"); e.preventDefault(); } });
+  addEventListener("mousemove", e => { if (m0) { tx = m0.tx + e.clientX - m0.x; ty = m0.ty + e.clientY - m0.y; if (Math.abs(e.clientX - m0.x) + Math.abs(e.clientY - m0.y) > 4) dragged = true; apply(); } });
+  addEventListener("mouseup", () => { m0 = null; z.classList.remove("live"); });
+  strip.addEventListener("wheel", e => { e.preventDefault(); zoomAt(s * (e.deltaY < 0 ? 1.25 : 0.8), e.clientX, e.clientY); }, { passive: false });
+  // Two taps or clicks close together zoom in at that spot, or back out. One tap beside the picture closes.
+  let last = 0;
+  strip.addEventListener("click", e => {
+    if (dragged) { dragged = false; return; }
+    const now = Date.now();
+    if (now - last < 320) { last = 0; zoomAt(s > 1 ? 1 : 2.5, e.clientX, e.clientY); return; }
+    last = now;
+    if (e.target.tagName !== "IMG" && s === 1) z.close();
+  });
+  prev.addEventListener("click", () => go(cur - 1));
+  next.addEventListener("click", () => go(cur + 1));
+  z.querySelector(".x").addEventListener("click", () => z.close());
+  z.addEventListener("keydown", e => { if (e.key === "ArrowLeft") go(cur - 1); if (e.key === "ArrowRight") go(cur + 1); });
+
+  // The groups. Top strip: its five pictures. The story: its pictures. The product picture: the large studio
+  // picture of every face in the pack picked (One Mask: all five to look through, starting at the face picked).
+  const group = (sel, capOf) => { const all = [...document.querySelectorAll(sel)];
+    all.forEach((im, k) => im.addEventListener("click", () => open(all.map(i => ({ src: i.currentSrc || i.src, alt: i.alt, label: capOf(i) })), k))); };
+  group(".gal img", i => i.closest("figure").querySelector("figcaption").textContent);
+  group("img.frame", i => i.nextElementSibling && i.nextElementSibling.matches(".cap") ? i.nextElementSibling.textContent : "");
+  document.getElementById("shot").addEventListener("click", e => {
+    const faces = [...face.options], ids = IN[pick] || faces.map(o => o.value), hit = e.target.closest("button");
+    open(ids.map(v => ({ src: "img/lbig-" + v + ".jpg", thumb: "img/lthumb-" + v + ".jpg", alt: faces.find(o => o.value === v).text + " face mask, studio picture",
+                         label: faces.find(o => o.value === v).text + " (studio picture)" })), Math.max(0, ids.indexOf(hit ? hit.dataset.face : face.value)));
+  });
+}
+
+// Plain daily totals, as on the gift page (functions/count.js): visits, taps on the bar's "other packs" link
+// and taps on a buy button (the main one or the bar's) for each pack size, by the ad the visitor came from.
+// No cookie, no identifier; the buttons work the same if the count fails.
+const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks"];   // "thanks": came back from the thank you page's crew offer
+const from = new URLSearchParams(location.search).get("src") || "";
+const SRC = ADS.includes(from) ? from : "";
+const tally = (e, g) => { try { navigator.sendBeacon("/count?e=" + e + "&g=" + g + "&src=" + SRC); } catch (_) {} };
+tally("visit", "masks");
+document.querySelectorAll(".go").forEach(b => b.addEventListener("click", () => tally("see", "masks")));
+
+// The pack picker: the main button and the bar's button both follow the choice. Without JavaScript they stay
+// on One Mask, the moustache face. The tiles always show exactly the faces that ship: three, five, or the one face picked.
+const PACKS = {
+  3: { text: "GET THE 3 PACK, $39.99", bar: "GET THE 3 PACK", tag: "3 pack $39.99", what: "One of each face",
+       href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DLNY5JRL22NKE", usd: 39.99 },
+  5: { text: "GET THE 5 PACK, $59.99", bar: "GET THE 5 PACK", tag: "5 pack $59.99", what: "Adds the laughing grandpa and the stern moustache",
+       href: "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=M9DMLFZAUK3UC", usd: 59.99 },
+  1: { text: "GET ONE MASK, $18.00", bar: "GET ONE MASK", tag: "One mask $18.00", what: "You pick the face",
+       usd: 18.00,
+       // The face goes to PayPal as the button's own "Face" option: the names here must equal the names saved
+       // in the PayPal button, letter for letter.
+       get href() { return "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9YRMH7HP5P8EW&on0=Face&os0="
+                           + encodeURIComponent(face.options[face.selectedIndex].text); } },
+};
+const buy = document.getElementById("buy"), buy2 = document.getElementById("buy2"), face = document.getElementById("face");
+if (!SRC) document.getElementById("gal").prepend(document.getElementById("fig-buyers"));
+{
+  const v = document.querySelector("video.film");
+  const load = () => { if (!v.src) { v.src = v.dataset.src; v.play().catch(() => {}); } };
+  if ("IntersectionObserver" in window) new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { load(); o.disconnect(); } }, { rootMargin: "400px" }).observe(v);
+  else load();
+}
+// SWIPE HINT: the count and the lit dot follow the picture nearest the middle of the strip.
+{
+  const gal = document.getElementById("gal"), figs = [...gal.children], dots = [...document.getElementById("dots").children];
+  gal.addEventListener("scroll", () => {
+    const mid = gal.scrollLeft + gal.clientWidth / 2;
+    let n = 0;
+    figs.forEach((f, k) => { if (Math.abs(f.offsetLeft + f.offsetWidth / 2 - mid) < Math.abs(figs[n].offsetLeft + figs[n].offsetWidth / 2 - mid)) n = k; });
+    dots.forEach((d, k) => d.classList.toggle("on", k === n));
+    document.getElementById("galn").innerHTML = (n + 1) + " / " + figs.length + (n < figs.length - 1 ? " &rarr;" : "");
+  }, { passive: true });
+}
+const bar = document.getElementById("stick"), shot = document.getElementById("shot");
+const IN = { 3: ["grin", "moustache", "cigarette"], 5: ["grin", "moustache", "cigarette", "laughing", "stern"] };   // the faces in each pack
+// Which pack opens the page. One Mask since 2026-11-18 for the ads, which show one face (1,083 ad visitors had given 4
+// to 8 buy taps on a page that opened on the 3 pack; 256 gave 1 on One Mask, 2026-11-19 to 21). Since 2026-11-21 every
+// other visitor (the Instagram films sell three faces, "One for you, two for your crew") opens on the 3 pack.
+let pick = SRC ? "1" : "3";
+const show = () => {
+  const p = PACKS[pick];
+  document.querySelectorAll(".opt").forEach(o => { const i = o.querySelector("input"); i.checked = i.value === pick; o.classList.toggle("on", i.checked); });
+  buy.innerHTML = p.text + " &rarr;";
+  buy2.innerHTML = p.bar + " &rarr;";
+  buy.href = buy2.href = p.href;
+  buy.dataset.g = "masks-" + pick;
+  document.getElementById("total").textContent = p.tag.replace(/^(\d) pack/, "$1 Pack").replace(" $", ": $") + ", free US shipping";   // NEW CHECKOUT
+  document.getElementById("barwhat").textContent = p.tag;
+  document.getElementById("what").textContent = p.what;
+  // The faces that ship, one tile each, in front of the "Zoom" mark.
+  const names = Object.fromEntries([...face.options].map(o => [o.value, o.text]));
+  shot.querySelectorAll("button").forEach(b => b.remove());
+  shot.classList.toggle("n5", pick === "5");
+  shot.prepend(...(IN[pick] || [face.value]).map(v => {
+    const b = document.createElement("button"), im = new Image();
+    im.src = "img/lthumb-" + v + ".jpg"; im.alt = names[v] + " face mask";
+    b.dataset.face = v; b.setAttribute("aria-label", names[v] + ", open large"); b.appendChild(im);
+    return b;
+  }));
+  face.hidden = pick !== "1";
+};
+document.querySelectorAll(".opt input").forEach(r => r.addEventListener("change", () => { pick = r.value; show(); step("pick", "masks-" + pick); }));
+face.addEventListener("change", () => { show(); step("face", "masks"); });
+
+// BLACK FRIDAY 2026 (owner "Pages and 6 listings", 2026-11-15): 20% off the two packs. It starts EARLY on this
+// page (owner "yes, monday", 2026-11-15: the mask ads bring visitors until 2026-11-18 and none are promised on
+// Black Friday itself), so the line says "Early Black Friday": from Monday November 16,
+// 00:00 US Eastern, to Tuesday December 1, 10:00 UTC, which is past the end of Monday in every US time zone
+// and after the eBay prices have gone back. PayPal holds each price in its button, so each sale price needs a
+// button of its own, made by the owner, with the return address thanks.html?p=3s or ?p=5s: while either id
+// below is empty nothing changes. Outside the dates, and without JavaScript, this is the usual page. A local
+// preview shows the sale with ?sale in the address; the published page ignores that. Delete this block, the
+// .sale line and its two styles once the sale is over.
+const SALE = { from: Date.UTC(2026, 10, 16, 5), to: Date.UTC(2026, 11, 1, 10),
+               3: { usd: 31.99, id: "44T4VC9QF9HDE" }, 5: { usd: 47.99, id: "W88NLHJMSYM2L" } };   // the owner's, 2026-11-15
+if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(location.search).has("sale")) ||
+    (Date.now() >= SALE.from && Date.now() < SALE.to && SALE[3].id && SALE[5].id)) {
+  for (const n of [3, 5]) {
+    const s = SALE[n], p = PACKS[n], was = p.usd.toFixed(2), now = s.usd.toFixed(2);
+    p.text = p.text.replace(was, now);
+    p.tag = p.tag.replace(was, now);
+    p.usd = s.usd;
+    p.was = was;   // NEW CHECKOUT: tells the thank-you page it was a sale price (thanks.html?p=3s, 5s)
+    if (s.id) p.href = p.href.replace(/hosted_button_id=\w+/, "hosted_button_id=" + s.id);
+    document.querySelector('.opt input[value="' + n + '"]').parentNode.querySelector("span").innerHTML = "<s>$" + was + "</s>$" + now;
+  }
+  document.getElementById("sale").hidden = false;
+  document.getElementById("here").textContent = "Here the 3 pack is $" + SALE[3].usd.toFixed(2) + " until the end of Monday, November 30.";
+  show();
+}
+
+// The small steps before the buy tap, each counted once a visit: a pack chosen, a face chosen, the ratings
+// note opened (owner "A", 2026-11-14: see where visitors stop). Few on purpose: the counter's store takes
+// 1,000 writes a day. "offer" (the buy button coming into view) is no longer sent: the button now opens the
+// page, so it would be one more write for every visit and say nothing.
+const stepped = new Set();
+function step(e, g) { if (!stepped.has(e + g)) { stepped.add(e + g); tally(e, g); } }
+document.querySelector("details.fine").addEventListener("toggle", t => { if (t.target.open) step("ratings", "masks"); });
+const started = () => {
+  tally("buy", buy.dataset.g);
+  if (window.fbq) fbq("track", "InitiateCheckout", { value: PACKS[pick].usd, currency: "USD", content_name: buy.dataset.g });
+};
+[buy, buy2].forEach(b => b.addEventListener("click", () => { if (!newPay) started(); }));
+
+// NEW CHECKOUT (draft, 2026-11-16; docs/first-payment-2026-11-16.md). The old button sends the buyer away to a
+// PayPal screen headed "Log in to your PayPal account". This puts PayPal's own buttons on this page instead,
+// one of them "Debit or Credit Card", whose card form opens right here. The function /pay (functions/pay.js)
+// sets the price, opens the order and takes the payment; the page only says which pack and which face.
+// While the PayPal account is not set up /pay answers with no client id and nothing here changes: the old
+// button, its words and the bar stay exactly as they are. PayPal's script is loaded only once it is set up.
+let newPay = false;
+const PAY = location.hostname === "wavebreak8.pages.dev" ? "/pay" : new URL("pay", location.href).href;   // a preview reads the file beside it
+const ask = (what, body) => fetch(PAY + "?do=" + what, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }).then(r => r.json());
+fetch(PAY).then(r => r.json()).then(({ client }) => {
+  if (!client) return;
+  const s = document.createElement("script");
+  s.src = "https://www.paypal.com/sdk/js?client-id=" + encodeURIComponent(client) + "&currency=USD&components=buttons&enable-funding=card";
+  s.onload = () => paypal.Buttons({
+    style: { layout: "vertical", shape: "rect", label: "pay", height: 50 },
+    createOrder: () => {
+      document.getElementById("payerr").hidden = true;
+      started();
+      return ask("create", { pack: pick, face: face.value, src: SRC }).then(o => { if (!o.id) throw new Error(o.why || "no order"); return o.id; });
+    },
+    onApprove: (data, actions) => ask("capture", { id: data.orderID }).then(o => {
+      if (o.ok) location.href = new URL("thanks.html?p=" + o.pack + (PACKS[o.pack].was ? "s" : ""), document.baseURI).href;
+      else if (o.why === "declined") return actions.restart();   // PayPal's own way to let the buyer pick another card
+      else throw new Error(o.why || "not completed");
+    }),
+    onError: () => { document.getElementById("payerr").hidden = false; },
+  }).render("#pay").then(() => {
+    newPay = true;
+    document.getElementById("pay").hidden = document.getElementById("total").hidden = false;
+    buy.hidden = true;
+    buy2.href = location.href.split("#")[0] + "#offer";       // the bar now brings the buyer back up to the buttons
+    document.getElementById("next").innerHTML = "<li>Pick your pack</li><li>Pay by card or PayPal, on this page</li><li>It comes to your door</li>";
+    document.getElementById("nopp").innerHTML = "<b>No PayPal account needed.</b> Tap &ldquo;Debit or Credit Card&rdquo; and type your card right here.";
+    sync();
+  });
+  document.head.appendChild(s);
+}).catch(() => {});
+
+// The bar at the bottom shows only while the main button is out of sight, so the first screen is one offer,
+// not two. Without JavaScript it simply stays.
+const sync = () => { const r = (newPay ? document.getElementById("pay") : buy).getBoundingClientRect(); bar.hidden = r.bottom > 0 && r.top < innerHeight; };
+addEventListener("scroll", sync, { passive: true });
+addEventListener("resize", sync);
+sync();
+
+// META'S TRACKER (the "wavebreak8 pages" pixel, made 2026-11-12 on the owner's word; the privacy page names
+// it). It runs only on the published page, never on a local preview: a page view here, a checkout start on
+// the buy button, and a purchase on the thank-you page.
+if (location.hostname === "wavebreak8.pages.dev") {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+  s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+  fbq("init", "1117156737882380");
+  fbq("track", "PageView");
+}
+
+// The Christmas order-by date is the store's own rule read live off the 3 pack's eBay listing
+// (meta_post.order_by, read 2026-11-12: December 2). Re-read it on the publish day and whenever it moves.
+// After the date both Christmas lines go.
+const ORDER_BY = new Date(2026, 11, 2);
+const now = new Date();
+const left = Math.round((ORDER_BY - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+if (left < 0) { document.querySelector(".xmas").remove(); document.querySelector(".xmas-line").remove(); }
+else document.querySelector(".xmas").textContent = left === 0 ? "Last day to order for Christmas"
+  : left + (left === 1 ? " day" : " days") + " left to order for Christmas";
+</script>
+</body>
+</html>
