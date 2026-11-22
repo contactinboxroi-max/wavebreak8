@@ -587,11 +587,25 @@ def live_lookalikes(*titles):
     reg = json.loads((HERE / "listings.json").read_text(encoding="utf-8"))["listings"]
     found = []
     for r in reg:
-        lw = _words(r.get("title") or "")
-        best = max(((w & lw) for w in map(_words, titles)), key=len, default=set())
-        if len(best) >= 4 and len(best) >= 0.6 * min(len(lw), *(len(_words(t)) for t in titles)):
-            found.append((r["key"], r["title"], sorted(best)))
+        for own in _own_titles(r):
+            lw = _words(own)
+            best = max(((w & lw) for w in map(_words, titles)), key=len, default=set())
+            if len(best) >= 4 and len(best) >= 0.6 * min(len(lw), *(len(_words(t)) for t in titles)):
+                found.append((r["key"], r["title"], sorted(best)))
+                break
     return found
+
+
+def _own_titles(r):
+    """The live eBay title, and the product file's own name for the item. A title written for search words drifts
+    from what the product is (2026-11-22: the grin's eBay title took in "Gag Gift White Elephant" and lost "Realistic
+    Face"), so a look-alike is matched against both."""
+    out = [r.get("title") or ""]
+    f = HERE / "product data" / "products" / f"{r.get('key')}.json"
+    if f.exists():
+        out.append(((json.loads(f.read_text(encoding="utf-8")).get("registry") or {}).get("fulfillment") or {})
+                   .get("title") or "")
+    return [t for t in out if t]
 
 
 def live_sheet(key, best, looks):
