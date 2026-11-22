@@ -47,3 +47,6 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 **Across platforms**
 - Clipping marketplaces: brands pay other people's accounts per 1,000 views. Content Rewards states $18M+ paid, 600,000+ creators posting, 6,000+ funded campaigns and 1,900+ brands (self-reported). https://contentrewards.com/about (updated 2026-11-18), read 2026-11-22 (research/findings/2026-11-22-q-0004.md)
 - Volume, Hormozi's rule of 100, in his own videos: 100 primary actions a day per person until the goal, first set at 90 days. Outreach counts in people reached (100), content in minutes of making (100), ads in dollars ($100) plus 100 minutes of ad work. https://www.youtube.com/watch?v=UR9dO1jZemE (00:00:49 to 00:05:31) and https://www.youtube.com/watch?v=vhOV_Od0A3M (04:21:23), read 2026-11-22 (research/findings/2026-11-22-q-0005.md)
+
+**TikTok API audit (2026-11-22)**
+- Unaudited API clients post private only (SELF_ONLY) and serve up to 5 users in 24 hours; public posting needs an audit, whose duration TikTok does not state; audited creators are capped at typically around 15 posts a day. Official: https://developers.tiktok.com/doc/content-sharing-guidelines (research/findings/2026-11-22-q-0018.md)

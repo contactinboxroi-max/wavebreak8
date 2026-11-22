@@ -160,3 +160,5 @@ young man dressed as an old man charming a grandmother (tiktok.com/@graysworld/v
 loading...", the partner talked into wearing it, the split screen recreation, the label costume. Rated strongest for
 the mask with q-0002's: "White elephant, but every gift is the same face"; "How dads act 0.01 seconds after
 putting on the old face"; "Who got my white elephant gift?".
+
+- 2026-11-22 caption asks and tags: tag or send asks drew 11 @ in 43 shown comments, keyword asks 2 in 38, no ask 0 in 12; two plain balaclava Reels with link captions 0 in 22. Small sample, 11 Reels not 20 (research/findings/2026-11-22-q-0015.md)

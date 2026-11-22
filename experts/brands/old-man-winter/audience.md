@@ -86,3 +86,5 @@ views, the top 40 each). The four TikToks of this exact mask (4.8M, 3.6M, 819,90
   TikTok Shop reviews. Of the 93 Instagram comments, 15 are not in English. (comments, 2026-11-22)
 - Plain conclusion: make the films to be sent by a friend to the friend who would wear it, and ask for that tag
   or send in the caption, not a link keyword. The gift and partner sends are not yet seen in comments.
+
+- 2026-11-22: the caption sets what viewers do: a tag ask draws tags (11 of 43 shown comments), a keyword ask draws the keyword (2 of 38 with @). Send counts are shown for only one Reel (research/findings/2026-11-22-q-0015.md)
