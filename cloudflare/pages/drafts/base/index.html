@@ -126,7 +126,7 @@
      pack's faces sit in one row; One Mask's face list sits beside its line, not under it. */
   .top .shot { height: 220px; display: flex; align-items: center; align-content: center; justify-content: center; gap: 6px; }
   .top .shot.n3 { height: auto; }                          /* the 3 pack: one row of faces with no blank band, so both pay buttons fit one phone screen (2026-11-22) */
-  .top .shot.n5 { flex-wrap: wrap; }                       /* the 5 pack: three above, two below (owner "put it on 2 row", 2026-11-18) */
+  .top .shot.n5 { flex-wrap: wrap; padding: 0 max(0px, calc((100% - 333px) / 2)); }   /* the 5 pack: three above, two below (owner "put it on 2 row", 2026-11-18). The side padding keeps the row three faces wide on a computer screen too, where four fitted and the fifth sat alone (owner "3 and 2 instead of 4 and 1", 2026-11-22) */
   .top .shot.n5 button { flex: 0 0 calc((100% - 12px) / 3); max-width: 107px; }   /* three always fit a row: at 375 px and narrower a fixed 107 px wrapped 2, 2, 1 and ran over the pack tiles (found 2026-11-22) */
   /* LARGER, ONE TILE A FACE (owner, 2026-11-18: "make the masks' product icons a bit larger"; a pack "zooms
      just on 1 mask" and the rest had to be guessed). Each face that ships is its own picture and its own

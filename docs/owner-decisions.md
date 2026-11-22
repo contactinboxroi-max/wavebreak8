@@ -4959,3 +4959,7 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   drew, no errors.
 - **The "Fastest delivery" line stays inside the arrival question (owner: "a", shown both ways side by side).** So
   the earlier "no, leave it" stands for the rest of the small print, and this one line is the owner's exception.
+- **The 5 pack's faces, three above and two below on a computer screen too (owner, with a screenshot: "can you
+  reorganise them as 3 and 2 instead of 4 and 1?").** Live about 20:49 UTC, deployment ce025b9d. On a wide screen
+  four faces fitted the first row and the fifth sat alone; the row is now held to three faces wide at every width.
+  Measured 3 and 2 at 320, 375, 768 and 1024 points wide (the last on the live page); phones were already 3 and 2.
