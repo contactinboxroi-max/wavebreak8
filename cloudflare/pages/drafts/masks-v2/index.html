@@ -50,7 +50,7 @@
 
   .faces { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -18px; padding: 4px 18px 14px; }
   .face { flex: 0 0 62%; scroll-snap-align: center; background: var(--card); border-radius: 18px; padding: 12px 12px 14px; text-align: center; box-shadow: 0 2px 10px rgba(20,23,28,.07); }
-  .face img { border-radius: 12px; }
+  .face img { border-radius: 12px; aspect-ratio: 3/4; object-fit: cover; object-position: 50% 20%; }
   .face b { display: block; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 20px; text-transform: uppercase; letter-spacing: .5px; margin-top: 10px; }
   .face i { font-style: normal; color: var(--soft); font-size: 13.5px; }
 
@@ -138,13 +138,13 @@
   <h2 class="h">Five faces. All of them have seen things.</h2>
   <p class="lead">Swipe to pick yours. The 3 pack has the first three.</p>
   <div class="faces">
-    <div class="face"><img src="../../public/masks/img/thumb-moustache.jpg" alt="Big white moustache face mask"><b>The Moustache</b><i>Big white moustache</i></div>
-    <div class="face"><img src="../../public/masks/img/thumb-grin.jpg" alt="Toothless grin face mask"><b>The Grin</b><i>Toothless grin</i></div>
-    <div class="face"><img src="../../public/masks/img/thumb-cigarette.jpg" alt="Cigarette face mask"><b>The Smoker</b><i>The cigarette is printed on</i></div>
-    <div class="face"><img src="../../public/masks/img/thumb-laughing.jpg" alt="Laughing grandpa face mask"><b>The Laugh</b><i>Laughing grandpa</i></div>
-    <div class="face"><img src="../../public/masks/img/thumb-stern.jpg" alt="Stern face mask"><b>The Stare</b><i>Stern moustache</i></div>
+    <div class="face"><img src="face-moustache.jpg" alt="Big white moustache face mask"><b>The Moustache</b><i>Big white moustache</i></div>
+    <div class="face"><img src="face-grin.jpg" alt="Toothless grin face mask"><b>The Grin</b><i>Toothless grin</i></div>
+    <div class="face"><img src="face-cigarette.jpg" alt="Cigarette face mask"><b>The Smoker</b><i>The cigarette is printed on</i></div>
+    <div class="face"><img src="face-laughing.jpg" alt="Laughing grandpa face mask"><b>The Laugh</b><i>Laughing grandpa</i></div>
+    <div class="face"><img src="face-stern.jpg" alt="Stern face mask"><b>The Stare</b><i>Stern moustache</i></div>
   </div>
-  <p class="cap">Studio pictures. Printed colors can vary a little.</p>
+  <p class="cap">AI-made pictures of the five real faces, with goggles over the eye opening. Printed colors can vary a little.</p>
 </section>
 
 <section id="packs">

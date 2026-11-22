@@ -767,4 +767,11 @@ over the eye opening, "no real skin or hair shows anywhere", one plain colour ja
   up. Used in the page drafts (`cloudflare/pages/drafts/masks-v2/`). Not on the live page.
 - Cost: two pictures of the owner's Gemini allowance, no money. Download: the picture's download button, or the
   button in the large view; the file takes about 20 seconds to reach Downloads.
-
+- `footage/gemini/campaign/heads-row-01.jpg`, `heads-row-02.jpg` (owner, the same day: "The grandpa mask shows a
+  blank fabric in the eye area", about the supplier's studio pictures used as face tiles). The five faces on plain
+  white display heads, goggles over the eye opening, 16:9, with `pack5row.jpg` and `buyers.jpg` attached. The words
+  that did it: "the white area across the eyes is NOT fabric, it is only the empty inside of the hood seen through
+  the hole ... goggles ... cover it completely". First try right; set beside `pack5row.jpg`, all five prints match.
+  One fix request made the lenses solid black (01 showed faint eye shapes through them). Cut into five tiles,
+  `cloudflare/pages/drafts/masks-v2/face-<name>.jpg`. The LIVE page still shows the studio pictures with the white
+  area. Two more pictures of the Gemini allowance.
