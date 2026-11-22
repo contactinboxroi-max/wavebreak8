@@ -27,3 +27,8 @@ Method: `../../04_platforms/METHOD.md`.
   shares (the reveal that it is a mask), gta-skip-safe 3 shares and 3 saves; peek-a 0. 11 films, counts of 0 to 6:
   a lead, not a finding. **What the next briefs change:** each brief still says its first frame and its send reason
   apart, so later entries can test them; no queue reorder on first frames, since nothing here backs one.
+- 2026-11-22 (TikTok read for the first time, through Metricool, videos of 2026-11-19 to 2026-11-21): 8 videos, 136 to
+  1,303 views, 15 likes, 0 comments, 1 share in all. The most seen is "Step one: pull it on. There is no step two."
+  (1,303). The same range as Instagram (17 Reels, 132 to 1,499). Slot and length across the 17 Reels show no visible
+  difference (`briefs/2026-11-22-marketing-tests.md`, "Measured today"). **What the next briefs change:** each learn
+  entry reads both platforms; tests run as twins that differ in one thing.
