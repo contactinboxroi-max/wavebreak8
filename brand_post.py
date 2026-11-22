@@ -86,7 +86,11 @@ QUEUE = {"old-man-winter": [
     # all of them. go"). Of the four rough cuts the owner said: "ski-trip and group-chat came out the most clean.
     # this-guy came out the wierdest, then lift-crew." The two clean ones go in next; the other two are not queued.
     # lift-crew was made again as one shot, goggles on, nothing taken off (owner the same day: "Lift-crew now better").
-    "peek-c", "heli-drop", "lift-laugh", "group-chat", "ski-trip", "lift-crew", "f-giftbox", "peek-b", "drone-drop", "door-laugh", "first-a",
+    "peek-c", "heli-drop", "lift-laugh", "group-chat", "ski-trip", "lift-crew", "f-giftbox", "peek-b",
+    # Batch 22 (2026-11-22, brief experts/brands/old-man-winter/briefs/2026-11-22-research-shapes.md, idea 3; owner "Yes,
+    # queue it"): a gift film from the research, after peek-b so candidates F and D alternate, out before Dec 8.
+    "who-got-it",
+    "drone-drop", "door-laugh", "first-a",
     "shortcut", "three-faces",
     "act-normal",
     "dad-502",
