@@ -19,7 +19,7 @@
     "minLatestDays": 16
   },
   "listing": {
-    "title": "Funny Old Man Ski Mask 3 Pack Realistic Face Balaclava Set 3 Faces Full Face",
+    "title": "Funny Old Man Ski Mask 3 Pack Balaclava Gag Gift White Elephant 3 Faces Set",
     "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
     "descriptionHtml": "<h2>Funny Face Balaclavas, 3 Pack: Three Different Faces</h2><p>Three full face balaclavas, each printed with a different realistic face: a toothless grin, a big white moustache, and a grey haired face with a printed cigarette. One for you and two for your crew, on the ski hill or at a costume party.</p><ul><li>In the pack: 3 balaclavas, one of each face shown</li><li>Faces: toothless grin, moustache, cigarette (all printed on the fabric)</li><li>Covers: head, face and neck, with one wide opening for the eyes</li><li>Material: polyester</li></ul><p>Before you buy: one size, fits most adults, stretchy. The masks come on their own: no goggles, hat or jacket. Printed colors can vary a little from the photos.</p><p>Not happy within 30 days? Full refund, and we cover return shipping.</p>",
     "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The returns line, word for word (owner \"Yes all\", 2026-10-27; products.py check refuses a new record without it): \"Not happy within 30 days? Full refund, and we cover return shipping.\" 6. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
@@ -202,7 +202,7 @@
     "listing": {
       "key": "funny-face-balaclava-3pack",
       "itemId": "960176041695",
-      "title": "Funny Old Man Ski Mask 3 Pack Realistic Face Balaclava Set 3 Faces Full Face",
+      "title": "Funny Old Man Ski Mask 3 Pack Balaclava Gag Gift White Elephant 3 Faces Set",
       "groupKey": "",
       "tiers": [
         {
@@ -219,7 +219,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-11-10 (offer 351622304011). Built by products.py from product data/products/funny-face-balaclava-3pack.json, which holds the copy, the honesty bans and the evidence (Three pack of the funny face balaclavas, one of each of the three faces every competitor shows together (owner \"Pack only\", 2026-11-09). The single grin mask 960018509670 stays live beside it. Evidence is the ad market's bundles (3 for $49.98 to $57.90 on store sites), not eBay sales of a three pack, which were not read.)."
+      "_note": "LIVE 2026-11-10 (offer 351622304011). Built by products.py from product data/products/funny-face-balaclava-3pack.json, which holds the copy, the honesty bans and the evidence (Three pack of the funny face balaclavas, one of each of the three faces every competitor shows together (owner \"Pack only\", 2026-11-09). The single grin mask 960018509670 stays live beside it. Evidence is the ad market's bundles (3 for $49.98 to $57.90 on store sites), not eBay sales of a three pack, which were not read.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-22",
+            "kind": "visibility",
+            "what": "title to the selling twin's search words (card c8b2ccb6): 'Funny Old Man Ski Mask 3 Pack Balaclava Gag Gift White Elephant 3 Faces Set'",
+            "before": {
+              "views": 12,
+              "impressions": 93
+            },
+            "before_window": "2026-10-25..2026-11-21"
+          }
+        ]
+      }
     },
     "listingsOrder": 81,
     "fulfillment": {
