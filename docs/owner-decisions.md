@@ -4952,3 +4952,9 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   the open on their word.
 - **Checked live at 375 points:** all five there, nothing runs off the side, PayPal's two buttons drew, no errors.
   Claude's two test visits (untagged) are on the calendar entry.
+- **Owner, the same evening: "It's too crowded", then "C"** (C was: drop both the buyer's words and the four short
+  facts above the packs). Off since about 19:40 UTC, deployment b816f0f9: the top is as it was that morning and the
+  packs are back where they were (799 points down at 375 wide). Staying live from the five: the new top strip, the
+  four questions under the buy button, the table near the end. Read back live at 375 points: PayPal's two buttons
+  drew, no errors. The question about the "Fastest delivery" line (in the open, or inside the arrival question) is
+  still the owner's to answer.

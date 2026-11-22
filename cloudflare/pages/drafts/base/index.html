@@ -86,13 +86,8 @@
   .next li { flex: 1; text-align: center; counter-increment: n; line-height: 1.3; }
   .next li::before { content: counter(n); display: block; width: 28px; height: 28px; line-height: 28px; margin: 0 auto 5px; border-radius: 50%; background: var(--deep); color: #fff; font-weight: bold; }
   details.fine summary { cursor: pointer; text-decoration: underline; }
-  /* FIVE FIXES (owner "build these five", 2026-11-22, from three product pages read that day): a buyer's words and
-     four short facts above the packs, the buyer's questions under the button, and the mask against a plain one. */
-  .said { font-size: 14.5px; font-style: italic; color: var(--ink); margin: 6px 0 0; }
-  .said small { font-style: normal; color: var(--soft); font-size: 12.5px; white-space: nowrap; }
-  .perks { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; padding: 0; margin: 10px 0 0; font-size: 13.5px; line-height: 1.3; }
-  .perks li { padding-left: 18px; position: relative; }
-  .perks li::before { content: "\2713"; position: absolute; left: 0; color: var(--red); font-weight: bold; }
+  /* FIVE FIXES (owner "build these five", 2026-11-22, from three product pages read that day): the buyer's questions under the button, and the mask against a plain one.
+     A buyer's words and four short facts above the packs were live for about an hour and came off: owner "It's too crowded". */
   .faqs { margin: 16px 0 0; border-top: 1px solid var(--line); }
   .faq { border-bottom: 1px solid var(--line); }
   .faq summary { cursor: pointer; list-style: none; padding: 12px 28px 12px 0; position: relative; font-size: 15.5px; font-weight: bold; color: var(--ink); }
@@ -208,8 +203,6 @@
     <h1>One for you. Two for your crew.</h1>
     <p class="lede">The grumpy old man ski mask. Three faces in the pack.</p>
     <p class="meta"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 259 buyer ratings &middot; More than 3,000 sold</p>
-    <p class="said">&ldquo;Brilliant fun product, good quality.&rdquo; <small>A buyer of this mask, UK, October 2026</small></p>
-    <ul class="perks"><li>Covers head, face and neck</li><li>One size, stretches to fit most adults</li><li>Your goggles or sunglasses go on top</li><li>Five faces to pick from</li></ul>
 
     <p class="sale" id="sale" hidden>Early Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.</p>
     <div class="packs">
