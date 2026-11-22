@@ -4804,3 +4804,14 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   post (singles-local, a repeat) falls past the stop line.
 - **Pulled the same day:** on seeing the film the owner said "oh my god I hate this"; brings-this is out of the queue
   and caught-up is back in the 8th slot. The film stays on file, not queued.
+
+## 2026-11-22: stills on @oldmanwinterco as free posts, many tests, and no stop line for the test posts
+- **Stills** (owner, after Mark's AI image ad handout: "Free posts, for now. Stills made the right way. Put many tests
+  out there and double down on what works. Follow marks rules and our own research."). Lifts "no carousels and no
+  photos" of 2026-11-16 for the brand account. No paid ad: META_AD stays as it reads.
+- **No stop line for the test posts** (owner: "Lift the stop line for the test posts"). Already true since
+  2026-11-21 (the entry "no stop line, 6 Reels a day" above; `brand_post.py` selftest asserts it); the cloud brief
+  `experts/brands/old-man-winter/briefs/2026-11-22-marketing-tests.md` still read 30 Reels and is corrected.
+- **Order** (owner: "make candidate F as stills first"): candidate F of
+  `experts/brands/old-man-winter/briefs/2026-11-22-wider-focus.md` (the gift he did not ask for), as stills.
+- lift-crew queued after group-chat and ski-trip (owner: "Lift-crew now better").

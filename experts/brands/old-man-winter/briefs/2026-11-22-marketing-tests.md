@@ -49,8 +49,8 @@ every one must first be made on the laptop. Tests 1 to 3 have buyer evidence beh
 guesses and follow.
 
 ## For the owner (said first, not left to be found)
-- **The stop line comes before the tests end.** It reads 30 Reels with none over 10,000 views
-  (`../../../docs/owner-decisions.md`, 2026-11-16 and 2026-11-20). 17 are out, so 13 remain: about 2 days at 6 a day.
-  56 test posts do not fit inside it. Moving or lifting it is the owner's word and a charter change.
-- **Stills were ruled out on 2026-11-16** ("no carousels and no photos"). The owner's "Stills made the right way"
-  of 2026-11-22 reads as lifting that; it is not yet written in `owner-decisions.md`.
+- **No stop line.** The line above was stale: the owner lifted the stop line on 2026-11-21 ("We are not stopping until
+  we get the bag"), and again for the test posts on 2026-11-22 ("Lift the stop line for the test posts").
+- **Stills are allowed** as free posts (owner, 2026-11-22: "Free posts, for now. Stills made the right way."),
+  recorded in `../../../docs/owner-decisions.md`. `brand_post.py` posts Reels and Stories only; a still post needs
+  the tool to learn image posts first.
