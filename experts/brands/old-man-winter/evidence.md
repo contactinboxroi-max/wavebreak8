@@ -89,3 +89,11 @@ that ours lacks: a face the viewer already knows.
   close to the lens at arm's length, eyes showing in the opening, peeled off in shot (lift-crew). Claude had ranked
   lift-crew first and ski-trip last: the owner's eye went the other way. Claude's reading, not the owner's words: the
   mask reads clean at a distance with goggles on, and weird close up or in fast motion.
+- The owner's own words on the two weird ones, 2026-11-22. lift-crew: "transition between these two frames is
+  inconsistnet" (measured: at 1.57 s, frame 47, the picture changes 28.6 against a usual 3.8: Claude joined two Flow
+  clips that both start from one picture, so the man with the shovel jumps from bent over to standing and his face
+  changes) and "the way he takes the mask off is unrealistic" (he drags the eye opening under his chin; the real mask
+  cannot). this-guy: "both scenes are off. the skiing part doesn't look at all realistic and also there's no 'skiing
+  sound' on it. and the two friends at the lift scene is just slop as well" (the Flow clip's own sound was left out by
+  Claude's rule for chained clips). Lost here: AI skiing; a mask taken off in shot; two clips from one first picture
+  cut together as if one shot; an AI clip of two people reacting to nothing we see, with speech.
