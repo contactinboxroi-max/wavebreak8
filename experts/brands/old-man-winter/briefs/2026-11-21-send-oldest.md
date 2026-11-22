@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-21
-status: proposed   # waits for the owner's yes; no credits spent
+status: dropped   # owner, 2026-11-21: "I think our product will not perfom as well as his from that angle." His line rides a face people already know; ours is a stranger's. Nothing made.
 ---
 # send-oldest: the rival's million-view shape, moved to our old man
 
