@@ -419,6 +419,38 @@ SCENES = {
         "chair-trio": dict(src=GEM / "chair-trio-01.mp4", a=0, b=4.0, box=(40, 100, 640, 1138), sharpen=0.5, made=AI_GEM,
                            shows="three riders on a sunny chairlift in the three faces, goggles on, dead still; the middle one "
                                  "raises a thumb"),
+        # Film B. Both Flow clips (12 credits each) start on the first lift crew picture, which Flow drew as the front
+        # operator's own outstretched-arm shot (the corrected picture was asked for; Flow used the first).
+        # crew-station-01: the front operator stares, the one behind shovels and stops, the third at the hut window.
+        "crew-station": dict(src=GEM / "crew-station-01.mp4", a=0, b=4.0, sharpen=0.5, made=AI_GEM,
+                             shows="three lift operators in red jackets at a loading station at dawn, the front one in the "
+                                   "moustache face close to us, goggles up, one shovelling behind, one at the hut window"),
+        # crew-reveal-01: the picture comes closer; 0.75 to 1.75 s a glove pulls the mask out at the chin; 2.0 s the
+        # goggles go up; frames 62 to 66 the glove drags the eye opening down over his face to under the chin and a
+        # young face is in it (every frame 56 to 71 read: one motion, no melt); from 2.9 s he grins.
+        "crew-reveal": dict(src=GEM / "crew-reveal-01.mp4", a=0.4, b=4.0, sharpen=0.5, made=AI_GEM,
+                            shows="the front operator pulls his mask out at the chin, lifts his goggles and drags the eye "
+                                  "opening down under his chin: a young man grinning"),
+        # Film C. chair-stretch-01 (Flow, 12): from the rider's own seat, gloves hold the moustache mask limp over
+        # the run, shake it (0.25 to 0.6 s) and stretch it wide (0.9 to 1.3 s, 2.3 to 2.9 s); the face holds.
+        "chair-stretch": dict(src=GEM / "chair-stretch-01.mp4", a=0, b=4.0, sharpen=0.5, made=AI_GEM,
+                              shows="from a chairlift seat, two black gloves hold the moustache mask empty over the run, "
+                                    "shake it and stretch it wide twice"),
+        # ski-away-01 (Flow, 12; first frame `stills/skiers-back-01.jpg`): the three look back at us to 1.2 s, turn
+        # at 1.4 to 1.9 s and ski off down the run.
+        "ski-away": dict(src=GEM / "ski-away-01.mp4", a=0, b=4.0, sharpen=0.5, made=AI_GEM,
+                         shows="three skiers in the three faces look back over their shoulders, turn and ski away"),
+        # Film D. chair-point-01 (Gemini, words alone): he looks down at 1 s, points at 2 s, both stare open mouthed
+        # 3.5 to 5 s, laugh from 5.5 s. What they see is never shown.
+        "chair-point": dict(src=GEM / "chair-point-01.mp4", a=1.5, b=6.0, sharpen=0.5, sound=True,
+                            made="AI-made by the store in Google's Gemini, its video tool, from words alone. No mask is in it.",
+                            shows="two riders on a sunny chairlift: one looks down, points, both stare down amazed"),
+        # mogul-run-01 (Flow, 12; first frame `stills/under-lift-far-01.jpg`, last `stills/under-lift-01.jpg`): from
+        # the chair, a skier in green comes down the bumps, stops in a burst of snow at 2.3 to 3 s and looks up from
+        # 3 s: the moustache. Drawn wide, so the scene keeps a closer window; he is inside it from 1.2 s.
+        "mogul-run": dict(src=GEM / "mogul-run-01.mp4", a=1.2, b=4.0, box=(160, 180, 450, 800), sharpen=0.5, made=AI_GEM,
+                          shows="from a chairlift, a skier in green comes down the bumps, stops in a burst of snow right "
+                                "below and looks up: the moustache face, goggles on"),
         # The pull-back reveal (2026-11-19; the shape of a 402,000 like Reel on the owner's Explore page,
         # dtc_driven `Dd7ff4GTfoy`: a car shown in close detail, the camera pulls back, the whole car). Two pictures
         # drawn in Flow, each set beside the listing photo: the rider on a ridge (`ridge-grin-01.jpg`) and an
@@ -1113,6 +1145,21 @@ FILMS = {
              end_shot="One for you, two for your crew.", end_beats=3, caption="Motion passed. Nobody voted against.",
              parts=[P("parcel-freeze", 4.5, 0.0), P("parcel-crew", 6, 0.0), P("parcel-lift", 5, 0.4),
                     P("chair-trio", 4, 1.6, push=0.04)]),
+        # B: the 4.8M TikTok's shape (a crew of old faces at work, the young face last), moved to the lift crew.
+        dict(name="lift-crew", batch=21, idea="the lift crew is eighty today; the front one stretches his face and a young operator is under it",
+             line="Who's running the lift\ntoday?", words=True, loop=False, pops=True, hit=(1, 5),
+             end=MASK_END, end_beats=4, caption="Lift's running. Staff's fine. Probably.",
+             parts=[P("crew-station", 4, 0.0, push=0.04), P("crew-reveal", 7, 0.0)]),
+        # C: the 3.6M TikTok's and the rival's shape (the mask in hands first, the crew last), one overcast day.
+        dict(name="ski-trip", batch=21, idea="from the chair: the mask in gloves, stretched wide, then the three in it look back and ski off",
+             line="We need to do this\non the ski trip", words=True, loop=True, pops=True, hit=(1, 0),
+             end_shot="One for you, two for your crew.", end_beats=3, caption="Group chat, this is the plan.",
+             parts=[P("chair-stretch", 7, 0.0), P("ski-away", 7.5, 0.0)]),
+        # D: the one new idea. Two riders on the chair spot something below (the cause hidden), then him.
+        dict(name="this-guy", batch=21, idea="two riders on the chair stare at something below; a skier rips the bumps, stops under the lift and looks up: the old face",
+             line="Every mountain has\nthis guy", words=True, loop=True, pops=True, hit=(1, 3),
+             end=LOCAL_END, end_beats=4, caption="He was here before the lift was.",
+             parts=[P("chair-point", 7, 0.0), P("mogul-run", 5.5, 0.0, push=0.04)]),
     ],
 }
 
