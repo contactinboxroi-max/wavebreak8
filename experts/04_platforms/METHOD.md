@@ -50,3 +50,6 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 
 **TikTok API audit (2026-11-22)**
 - Unaudited API clients post private only (SELF_ONLY) and serve up to 5 users in 24 hours; public posting needs an audit, whose duration TikTok does not state; audited creators are capped at typically around 15 posts a day. Official: https://developers.tiktok.com/doc/content-sharing-guidelines (research/findings/2026-11-22-q-0018.md)
+
+**Facebook Reels key check (2026-11-22)**
+- The Old Man Winter Co. Page key (from `me/accounts`) holds `pages_show_list`, `pages_read_engagement`, `pages_manage_posts` and the CREATE_CONTENT task, which Meta's Reels doc asks for; never expires; not tested by a real post. The stored `META_PAGE_TOKEN_OMW` expired 2026-11-16. The Page has 1 follower and 0 Reels. Owner line: try 6 Facebook Reels a day for 14 days? (research/findings/2026-11-22-q-0017.md)
