@@ -81,7 +81,7 @@ QUEUE = {"old-man-winter": [
     # all of them. go"). Of the four rough cuts the owner said: "ski-trip and group-chat came out the most clean.
     # this-guy came out the wierdest, then lift-crew." The two clean ones go in next; the other two are not queued.
     # lift-crew was made again as one shot, goggles on, nothing taken off (owner the same day: "Lift-crew now better").
-    "peek-c", "heli-drop", "lift-laugh", "group-chat", "ski-trip", "lift-crew", "peek-b", "drone-drop", "door-laugh", "first-a",
+    "peek-c", "heli-drop", "lift-laugh", "group-chat", "ski-trip", "lift-crew", "f-giftbox", "peek-b", "f-three-white", "drone-drop", "door-laugh", "first-a",
     "shortcut", "three-faces",
     "act-normal",
     "dad-502",
@@ -112,6 +112,34 @@ QUEUE = {"old-man-winter": [
 # first-film is reels/ads/balaclava-3pack/balaclava-3pack-film.mp4 (owner "It's perfect", 2026-11-12), copied into
 # the films folder under this name.
 PREBUILT = {"old-man-winter": {"first-film": "Wear it. Count the double takes."}}
+
+
+# Stills (owner, 2026-11-22: "Free posts, for now. Stills made the right way. Put many tests out there and double down on
+# what works."). A still goes out as an Instagram picture post. Meta takes a picture only from a public web address, so
+# each still is copied into films/ beside the films and served from FILMS_URL; after adding one, deploy the folder:
+# from brand/reels/<brand>, `npx wrangler pages deploy films --project-name wavebreak8 --branch films` (key from .env).
+# Made by brand/reels/stills.py, which names the proven still each one copies.
+FILMS_URL = "https://films.wavebreak8.pages.dev"
+GIFT_TAGS = "#skimask #giftsforhim #christmasgifts #skiing #snowboarding"
+STILLS = {"old-man-winter": {
+    # Candidate F (experts/brands/old-man-winter/briefs/2026-11-22-wider-focus.md). The order-by date is the live mask
+    # page's own ("Order by December 2 for Christmas", read 2026-11-22).
+    "f-giftbox": dict(ai=True, caption="He said he wanted nothing for Christmas. For Christmas, order by December 2.",
+                      label="AI-made picture. The print on it is copied from our real product photo."),
+    "f-three-white": dict(ai=False, caption="He said he wanted nothing for Christmas. Three faces in the pack. "
+                                            "For Christmas, order by December 2.",
+                          label="Real product photo: the three masks as they ship."),
+}}
+
+
+def is_still(brand, name):
+    return name in STILLS.get(brand, {})
+
+
+def still_caption(brand, name):
+    s = STILLS[brand][name]
+    return (f"{s['caption']}\n\nGrumpy old man ski masks. One for you, two for your crew.\n\n{s['label']}\n\n"
+            f"Real buyers' own photos: the REAL BUYERS highlight on our profile.\n\n{GIFT_TAGS}")
 
 
 class Stop(Exception):
@@ -207,12 +235,13 @@ def caption_for(brand, name):
 def write_captions(brand):
     """Laptop only: every queued film's caption, written out after the Reel tool's own word check passes."""
     m = machine()
-    bad = [b for b in m.selftest() if any(n in b for n in QUEUE[brand])]
+    bad = [b for b in m.selftest() if any(n in b for n in QUEUE[brand] if not is_still(brand, n))]
     if bad:
         raise Stop("the Reel tool's own check fails: " + "; ".join(bad))
     pre = PREBUILT.get(brand, {})
-    out = {n: f"{pre[n]}\n\n{m.TAIL[brand]}{m.REAL_MASKS_ONLY}{m.TAGS}" if n in pre else m.caption_of(brand, film_of(brand, n))
-           for n in QUEUE[brand]}
+    out = {n: still_caption(brand, n) if is_still(brand, n)
+           else f"{pre[n]}\n\n{m.TAIL[brand]}{m.REAL_MASKS_ONLY}{m.TAGS}" if n in pre
+           else m.caption_of(brand, film_of(brand, n)) for n in QUEUE[brand]}
     captions_path(brand).write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(out)} captions written to {captions_path(brand).relative_to(HERE)}")
 
@@ -220,7 +249,7 @@ def write_captions(brand):
 def film_path(brand, name):
     """The film as committed in the repo, so a cloud routine posts the same bytes the laptop would. A film enters
     this folder when it enters QUEUE: copy it from footage/reels/<brand>/ and commit it."""
-    return HERE / "brand" / "reels" / brand / "films" / f"{name}.mp4"
+    return HERE / "brand" / "reels" / brand / "films" / f"{name}.{'jpg' if is_still(brand, name) else 'mp4'}"
 
 
 def slot_of(t):
@@ -268,6 +297,12 @@ def gates(brand, t=None, online=True):
         return why + [f"no caption on file for {name}: run python brand_post.py captions on the laptop and commit it"]
     if chr(8211) in caption or chr(8212) in caption:
         why.append("the caption holds a dash")
+    if online and not why and is_still(brand, name):
+        import urllib.request
+        try:
+            urllib.request.urlopen(urllib.request.Request(f"{FILMS_URL}/{name}.jpg", method="HEAD"), timeout=20)
+        except Exception as e:
+            why.append(f"the still does not answer at {FILMS_URL}/{name}.jpg ({e}): deploy the films folder (see STILLS)")
     if online and not why:
         used = (call(brand, "GET", f"{BRANDS[brand]['ig']}/content_publishing_limit",
                      fields="quota_usage,config").get("data") or [{}])[0]
@@ -281,9 +316,15 @@ def gates(brand, t=None, online=True):
     return why
 
 
-def publish(brand, kind, path, caption=None):
-    """One Reel or one Story from a local file, with the AI label. Returns Meta's id for it."""
+def publish(brand, kind, path, caption=None, ai=True):
+    """One Reel or one Story from a local file, or one picture post from its public address, with the AI label when
+    the picture is AI-made. Returns Meta's id for it."""
     ig = BRANDS[brand]["ig"]
+    if kind == "IMAGE":
+        box = call(brand, "POST", f"{ig}/media", image_url=f"{FILMS_URL}/{path.name}", caption=caption,
+                   is_ai_generated="true" if ai else "false")["id"]
+        wait(brand, box)
+        return call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
     extra = {"caption": caption, "share_to_feed": "true"} if kind == "REELS" else {}
     box = call(brand, "POST", f"{ig}/media", media_type=kind, upload_type="resumable",
                is_ai_generated="true", **extra)["id"]
@@ -299,19 +340,22 @@ def post(brand):
     caption = caption_for(brand, name)
     path = film_path(brand, name)
     slot = slot_of(t)
-    mid = publish(brand, "REELS", path, caption)
+    still = is_still(brand, name)
+    mid = (publish(brand, "IMAGE", path, caption, ai=STILLS[brand][name]["ai"]) if still
+           else publish(brand, "REELS", path, caption))
     seen = call(brand, "GET", mid, fields="permalink,is_ai_generated")
     entry = {"film": name, "at": t.isoformat(), "slot": list(slot), "id": mid, "url": seen.get("permalink"),
-             "ai_label": seen.get("is_ai_generated") is True}
+             "ai_label": seen.get("is_ai_generated") is True, "kind": "still" if still else "reel"}
     data = load()
     data.setdefault(brand, []).append(entry)
     RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")       # saved before anything else can fail
-    journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted Reel {name} on @{BRANDS[brand]['handle']}: {entry['url']}",
+    journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted {'still' if still else 'Reel'} {name} on @{BRANDS[brand]['handle']}: {entry['url']}",
                    "owner 'yes plan' 2026-11-16; how many a day: charter brand_reels_per_day",
                    f"remove by hand in the Instagram app (no delete for apps): {entry['url']}",
                    metric="views", window_days=3)
-    print(f"POSTED {name}: {entry['url']}" + ("" if entry["ai_label"] else "  WITHOUT the AI label: add it in the app now"))
-    if slot[1] == STORY_ET:                                                       # the day's Story: the noon Reel again
+    print(f"POSTED {name}: {entry['url']}" + ("" if entry["ai_label"] or (still and not STILLS[brand][name]["ai"])
+                                             else "  WITHOUT the AI label: add it in the app now"))
+    if slot[1] == STORY_ET and not still:                                                       # the day's Story: the noon Reel again
         try:
             entry["story"] = publish(brand, "STORIES", path)
             print(f"STORY out: {entry['story']}")
@@ -368,12 +412,13 @@ def status(brand):
     for p in rows:
         try:
             got = call(brand, "GET", f"{p['id']}/insights",
-                       metric="views,reach,shares,saved,likes,comments,ig_reels_avg_watch_time,reels_skip_rate")
+                       metric="views,reach,shares,saved,likes,comments" if p.get("kind") == "still"
+                       else "views,reach,shares,saved,likes,comments,ig_reels_avg_watch_time,reels_skip_rate")
             p.update({d["name"]: (d.get("values") or [{}])[0].get("value") for d in got.get("data", [])})
             p["read_at"] = now().isoformat()
         except Exception as e:
             p["read_error"] = str(e)
-        if "length_s" not in p:
+        if "length_s" not in p and p.get("kind") != "still":
             try:
                 import imageio_ffmpeg
                 p["length_s"] = round(imageio_ffmpeg.count_frames_and_secs(str(film_path(brand, p["film"])))[1], 1)
@@ -422,8 +467,12 @@ def selftest():
     try:
         want("12:10 US Eastern is the noon slot of that day", slot_of(noon) == ("2026-11-16", 12))
         want("01:10 UTC is the 8 PM slot of the day before, as US Eastern counts it", slot_of(night) == ("2026-11-16", 20))
-        want("a slot is open for 3 hours and no longer", slot_of(noon + dt.timedelta(hours=2, minutes=45)) is not None
-             and slot_of(noon + dt.timedelta(hours=3)) is None)
+        # Six slots a day since 2026-11-21 sit 2 to 3 hours apart, so a slot now stays open until the next begins;
+        # the 3 hours only show after the last one (22:00) and before the first (9:00).
+        want("a slot stays open until the next one begins: 13:55 US Eastern is still the noon slot",
+             slot_of(noon + dt.timedelta(hours=1, minutes=45)) == ("2026-11-16", 12))
+        want("no slot is open in the small hours: 03:10 US Eastern",
+             slot_of(dt.datetime(2026, 11, 16, 8, 10, tzinfo=utc)) is None)
         want("summer time moves the slot with the clock: 16:10 UTC in July is 12:10 Eastern",
              slot_of(dt.datetime(2026, 7, 1, 16, 10, tzinfo=utc)) == ("2026-07-01", 12))
         want("with nothing posted, a film and a caption on file, a Reel may go out at noon", gates(brand, noon, online=False) == [])
