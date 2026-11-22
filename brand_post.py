@@ -77,7 +77,11 @@ QUEUE = {"old-man-winter": [
     # owner's look: "the box scene ... is too smooth and has wierd sounds and also it has cuts that make it not flow".
     # Re-cut twice (true speed, each clip's own sound at its own size) and put back the same night, owner: "It's much
     # better", then "Sure" to queueing both as they are.
-    "peek-c", "heli-drop", "lift-laugh", "peek-b", "drone-drop", "door-laugh", "first-a", "shortcut", "three-faces",
+    # Batch 21 (2026-11-22, brief experts/brands/old-man-winter/briefs/2026-11-22-versions-of-winners.md; owner "make
+    # all of them. go"). Of the four rough cuts the owner said: "ski-trip and group-chat came out the most clean.
+    # this-guy came out the wierdest, then lift-crew." The two clean ones go in next; the other two are not queued.
+    "peek-c", "heli-drop", "lift-laugh", "group-chat", "ski-trip", "peek-b", "drone-drop", "door-laugh", "first-a",
+    "shortcut", "three-faces",
     "act-normal",
     "dad-502",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"

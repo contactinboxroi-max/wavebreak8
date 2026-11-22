@@ -66,3 +66,9 @@ nearer and faster each shot; he stops under the lift and looks up: the old face.
 A, B, C, D. A rests on the only lead we have seen more than once.
 Not proven by anything here: crew-drop's shape. heli-drop, its first repeat, had 129 views about six hours in
 (crew-drop had 1,310 at two and a half hours); the 24 hour read is on the calendar.
+
+## Result (2026-11-22)
+All four made as rough cuts (`brand/reels/old-man-winter/shots.md`, batch 21). Owner: "ski-trip and group-chat came out
+the most clean. this-guy came out the wierdest, then lift-crew." group-chat (A) and ski-trip (C) are queued next
+(`brand_post.QUEUE`); lift-crew (B) and this-guy (D) are not queued. Judged by views and skip against peek-a once
+each has 24 hours.

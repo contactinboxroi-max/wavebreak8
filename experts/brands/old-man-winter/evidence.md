@@ -82,3 +82,10 @@ that ours lacks: a face the viewer already knows.
 - A pull-back remade with another face from a Flow first-and-last-frame clip (pull-stache, 2026-11-21): the
   interpolation melted one picture into another at 1.1 s ("a wierd cut"); cut to start after it, 4.3 s: "It's not
   good enough" (owner). A laugh, then the mask cut in from a different-looking clip (wife-laugh): "wierd" (owner).
+- Batch 21's four rough cuts, 2026-11-22 (owner: "ski-trip and group-chat came out the most clean. this-guy came out
+  the wierdest, then lift-crew."). Clean: the mask in gloves and three riders seen whole, standing or sitting, goggles
+  on (ski-trip); bare-faced people laughing in one unbroken shot, the mask only in a hand and on a far chair
+  (group-chat). Weird: an AI skier coming down bumps toward us, the masked face small (this-guy); the masked face
+  close to the lens at arm's length, eyes showing in the opening, peeled off in shot (lift-crew). Claude had ranked
+  lift-crew first and ski-trip last: the owner's eye went the other way. Claude's reading, not the owner's words: the
+  mask reads clean at a distance with goggles on, and weird close up or in fast motion.
