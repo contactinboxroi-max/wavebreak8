@@ -29,6 +29,7 @@ DASHES = (chr(8211), chr(8212))
 QUOTED = re.compile(r'"[^"\n]{2,}"|“[^”\n]{2,}”')
 DATED = re.compile(r"20\d\d-\d\d-\d\d")
 BLANK = re.compile(r"\{[^{}\n]*\}")
+RESEARCH_FROM = "2026-11-23"
 
 
 def folder(brand, piece):
@@ -83,6 +84,11 @@ def stage_problems(brand, piece, n, on_disk=True):
         ref = s.get("Proven reference", "")
         if ref and not (re.search(r"\d", ref) or ref.lower().startswith("new idea")):
             bad.append(f"{name}: the proven reference carries no numbers (or say 'New idea' and why)")
+        # The best content stems from the research (owner, 2026-11-22): from 2026-11-23 a new piece names the
+        # finding it rests on (python research.py for films). Pieces dated before then pass as they are.
+        made = re.search(r"^date: *(20\d\d-\d\d-\d\d)", text, re.M)
+        if made and made.group(1) >= RESEARCH_FROM and "research/findings/" not in s.get("Research", ""):
+            bad.append(f"{name}: 'Research' names no research/findings/ file (python research.py for films)")
         go = s.get("Go", "")
         if go and not (QUOTED.search(go) and DATED.search(go)):
             bad.append(f"{name}: the go is not the owner's words, quoted and dated")
@@ -236,6 +242,10 @@ def selftest():
         want("a go not quoted and dated fails", broken("1-idea.md", good["1-idea.md"].replace('"go" (owner, 2026-11-22)', "go")))
         want("a reference without numbers fails", broken("1-idea.md", good["1-idea.md"].replace("1,499 views", "a hit")))
         want("'New idea' needs no numbers", not broken("1-idea.md", good["1-idea.md"].replace("peek-a, 1,499 views", "New idea: x")))
+        want("a piece dated from 2026-11-23 must cite a finding", broken("1-idea.md", "date: 2026-11-23\n" + good["1-idea.md"]))
+        want("citing a finding passes", not broken("1-idea.md", "date: 2026-11-23\n" + good["1-idea.md"].replace(
+            "(reviews)", "(reviews, research/findings/2026-11-22-q-0001.md)")))
+        want("an older piece needs no finding", not broken("1-idea.md", "date: 2026-11-22\n" + good["1-idea.md"]))
         want("two beats are too few", broken("2-chain.md", good["2-chain.md"].replace("| 2 s | d | who: e | send it |\n", "")))
         want("a beat with an empty cell fails", broken("2-chain.md", good["2-chain.md"].replace("| who: e |", "|  |")))
         want("a chain with no hook read off it fails", broken("2-chain.md", good["2-chain.md"].replace("- Hook: h\n", "")))

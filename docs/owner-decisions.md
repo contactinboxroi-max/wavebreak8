@@ -4874,3 +4874,20 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   9b6d1197 and 4bd69c80, asked for by the content session on the owner's yes); only a paid ad visitor opens on the
   ad's screen. The profile link itself is the owner's tap in Instagram's app.
 
+
+## 2026-11-22: a research machine that never stops, and the rule of 100 counted daily
+- **The owner's words:** "Let's research like there's no tomorrow. I want a non stop machine. integrate all the
+  research into all other areas of the business", then "I want to post the best possible content and mark said it
+  stems from the research. I want to take as many shots at going viral, so I want to put the best content out there,
+  and a lot of it. I want to apply the rule of 100 of alex hormozi on as many daily actions as I can with your
+  automations." Asked what the routine does, then "yes" to switching it on.
+- **Built:** `research.py` and `research/` (a queue of questions over ten areas, one finding file per answer, and a
+  check that each finding lands in the file where that area's work is decided, or goes to the owner as a decision).
+  From 2026-11-23 a new film or still's stage 1 names the finding it rests on (`pieces.py`). `hundred.py` counts each
+  day's primary actions against 100; the daily message carries both lines.
+- **The routine (owner's choices in the question of 2026-11-22):** `wavebreak8 research machine (every 3 hours)`,
+  trig_01YU5zoKmyiuj8LvW2w6yWAj, cron 35 */3 * * * UTC, model claude-sonnet-5-5, connector vidIQ only. It reads and
+  writes notes and commits them; it never posts, pays, messages or changes a listing, a price or the charter.
+  Switched on after the first research wave of the same day landed, so it does not repeat those questions.
+- **Not decided:** raising any posting limit toward 100 a day. The limits stay as the charter has them until the
+  owner's yes to numbers shown from the platform research (`research/findings/2026-11-22-q-0003.md` and q-0004).

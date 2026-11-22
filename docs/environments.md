@@ -250,6 +250,8 @@ encrypted with a key derived from `PINTEREST_APP_SECRET`, and every run takes th
 it expires later than its own. First save and a fresh run reading it back: 2026-10-18.
 **2026-11-10: three routines' instructions were corrected to the owner's decisions of that day** (the operator: one search run a day by `docs/feedback-batch.md`, the dead supplier proof, a last step proving its commits are on master; the carousels: one slot a day, `python meta_post.py slots` first, no Etsy or gift page post; the posting routine: 15:05, 17:05 and 20:05 UTC). Why and what was found: `docs/workflow-trace-2026-11.md`. The dated lines below are history.
 
+**2026-11-22: the research machine routine** (owner "yes"; `docs/owner-decisions.md` 2026-11-22): `wavebreak8 research machine (every 3 hours)` trig_01YU5zoKmyiuj8LvW2w6yWAj, cron 35 */3 * * * UTC, claude-sonnet-5-5, vidIQ the only connector. One question or two a run from `python research.py next`, landed and committed to master; method `research/CLAUDE.md`. Watched by `jobs_watch.py` (mark: `research/findings`, 9 hours).
+
 **CCR ROUTINES, AS OF 2026-09-24 EVENING: ONE DAILY OPERATOR (efficiency item 4, owner go).** The
 live list is the routines tool's answer (`list_triggers`), never this paragraph. What was done:
 - `wavebreak8 daily operator` trig_01TM3ttuNw46bpuQhgo41Gqp, daily 08:49 UTC, push + email, default

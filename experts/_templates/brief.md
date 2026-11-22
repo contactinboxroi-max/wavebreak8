@@ -9,6 +9,8 @@ status: proposed   # proposed | yes | made | posted | dropped
 
 **Learned:** {the dated `../results.md` entry this builds on, and what it changes; or why it is ignored}
 
+**Research:** {the research/findings/ files this batch rests on (python research.py for films, for audience, for platforms)}
+
 **Script, one line:** {what the viewer sees, first frame to last}
 
 **The four answers** (`03_virality/METHOD.md`):

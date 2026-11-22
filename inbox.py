@@ -283,6 +283,19 @@ def main():
         jobs = f"could not read the job marks ({type(e).__name__})"
     print(f"\nSCHEDULED JOBS\n- {jobs[:1].upper() + jobs[1:]}." if view is render_owner
           else f"\nJOBS       {jobs}")
+    try:   # the research machine (research/CLAUDE.md): what it answered, and what waits on the owner
+        import research
+        decide = [f"- {rest}" for _, rest in research.owner_lines(research.findings())]
+        print(f"\nRESEARCH\n- {research.summary(today)}" + "".join("\n" + d for d in decide[:5])
+              if view is render_owner else f"RESEARCH   {research.summary(today)}")
+    except Exception as e:   # could not read: say so, never read it as fine
+        print(f"RESEARCH   could not read ({type(e).__name__})")
+    try:   # the rule of 100 (owner, 2026-11-22): yesterday's primary actions against 100
+        import hundred
+        said = hundred.line(str(today - dt.timedelta(days=1)))
+    except Exception as e:
+        said = f"could not count ({type(e).__name__})"
+    print(f"\nRULE OF 100\n- {said}" if view is render_owner else f"RULE OF 100  {said}")
     if any(state == G.UNKNOWN for _, state, _ in results):
         return 1
     behind = any(state == G.BEHIND for _, state, _ in results)

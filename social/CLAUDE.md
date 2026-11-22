@@ -19,6 +19,7 @@ a rule that names a specific is written only after that specific has won.
 | 3c. Post | Put it out on the agreed pace | `brand_post.py` (Instagram); TikTok through Metricool |
 | 4. Signal | Did it travel? | `python brand_post.py status` |
 | 5. Learn | Which candidate is leading, and what changes next? | `experts/brands/<b>/results.md` |
+| 6. Research | What do we not know that would make the next pieces better? Ask it; the research machine answers it and lands it in steps 1 to 3 | `research/CLAUDE.md`; `python research.py ask films,audience "..."`; read with `python research.py for films` |
 
 ## Rules of the loop
 - Posts are bets. Many small, different ones beat one polished one. While wide, spread posts across the candidates

@@ -1,5 +1,7 @@
 # The daily feedback-product batch (owner decision 2026-09-24)
 
+Before a run, `python research.py for products` (the research machine's latest answers on new products, 2026-11-22).
+
 **PAUSED since 2026-11-18 (owner: "Yes both"). Do not run the daily search: no `scout.py daily`, no new
 NEW_LISTING cards from it.** The charter's goal 3 carries `work.paused_since`, and `goals.py` reads the pause. The work
 behind the sales goal is now the mask listings' place in eBay search (`docs/traffic.md`, the section of
