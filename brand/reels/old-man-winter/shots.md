@@ -751,3 +751,20 @@ downloads for flow.google.com in Chrome's site settings.
   read close up, one a frame). Film 6.2 s, passes the check; `rough/lift-crew-rough-2.mp4`. Not queued.
 - **this-guy not made again:** the idea needs a masked skier skiing, and the AI skiing is what failed.
 - Flow clips in all: nine at 12 and one at 18, so 126 credits if Flow charged as quoted (202 before; not re-read).
+
+## Campaign pictures for the mask page (2026-11-22, owner: "find a way to make realistic AI photos")
+Asked for as an advertising photograph, not a phone snapshot. Gemini, Create image, with TWO pictures attached:
+`kit images/balaclava_3pack_hero.png` (the flat masks) and `cloudflare/pages/public/masks/img/buyers.jpg` (how the
+real mask sits on real heads). The words that did it: "A professional advertising campaign photograph ... full frame
+camera with a 135mm lens ... photographed straight on from the front at a distance so we see all three full bodies",
+"exactly as worn in the second attached picture of real buyers: you can tell it is printed fabric", dark eyewear
+over the eye opening, "no real skin or hair shows anywhere", one plain colour jacket each, no logos, no text.
+- `footage/gemini/campaign/lift-portrait-01.jpg`: three skiers on a chairlift, sitting like a family portrait.
+  First try. Faults: the right skier showed the studio's white eye panel, a mark on the yellow sleeve, a letter on
+  a glove.
+- `footage/gemini/campaign/lift-portrait-02.jpg`: the same picture after one fix request in the same chat ("Keep
+  this exact photograph ... Change only three things"). All three faults gone, nothing else moved. Looked at close
+  up. Used in the page drafts (`cloudflare/pages/drafts/masks-v2/`). Not on the live page.
+- Cost: two pictures of the owner's Gemini allowance, no money. Download: the picture's download button, or the
+  button in the large view; the file takes about 20 seconds to reach Downloads.
+
