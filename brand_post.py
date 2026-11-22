@@ -81,7 +81,7 @@ QUEUE = {"old-man-winter": [
     # all of them. go"). Of the four rough cuts the owner said: "ski-trip and group-chat came out the most clean.
     # this-guy came out the wierdest, then lift-crew." The two clean ones go in next; the other two are not queued.
     # lift-crew was made again as one shot, goggles on, nothing taken off (owner the same day: "Lift-crew now better").
-    "peek-c", "heli-drop", "lift-laugh", "group-chat", "ski-trip", "lift-crew", "f-giftbox", "peek-b", "f-three-white", "drone-drop", "door-laugh", "first-a",
+    "peek-c", "heli-drop", "lift-laugh", "group-chat", "ski-trip", "lift-crew", "f-giftbox", "peek-b", "drone-drop", "door-laugh", "first-a",
     "shortcut", "three-faces",
     "act-normal",
     "dad-502",
@@ -126,6 +126,7 @@ STILLS = {"old-man-winter": {
     # page's own ("Order by December 2 for Christmas", read 2026-11-22).
     "f-giftbox": dict(ai=True, caption="He said he wanted nothing for Christmas. For Christmas, order by December 2.",
                       label="AI-made picture. The print on it is copied from our real product photo."),
+    # f-three-white is made and on the films host but not queued (owner, asked which stills go out: "Gift box").
     "f-three-white": dict(ai=False, caption="He said he wanted nothing for Christmas. Three faces in the pack. "
                                             "For Christmas, order by December 2.",
                           label="Real product photo: the three masks as they ship."),

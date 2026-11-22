@@ -4815,3 +4815,6 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
 - **Order** (owner: "make candidate F as stills first"): candidate F of
   `experts/brands/old-man-winter/briefs/2026-11-22-wider-focus.md` (the gift he did not ask for), as stills.
 - lift-crew queued after group-chat and ski-trip (owner: "Lift-crew now better").
+- **Which F stills go out** (asked: gift box, stocking, or the three real masks on white): owner "Gift box". Only
+  `f-giftbox` is queued (after lift-crew); the other two stay made and unposted. Still posting built and in the queue
+  (owner "Yes").
