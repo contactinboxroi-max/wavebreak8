@@ -4830,3 +4830,14 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   Claude in TikTok's own web upload in the owner's Chrome, in Instagram's order, Reels only. The one post already in
   Metricool (wait-bleep, 15:00 Israel time today) stays.
 - **Said to the owner, not acted on:** TikTok does have photo posts; the owner chose Reels only there.
+
+## 2026-11-22: the mask page gets a shipping strip and a crew offer on the thank you page
+- **Owner's words:** sent a Reel listing eight things the best stores have, then "I want to be in the top 1%", then
+  "Don't wait for real buyers. add it anyway".
+- **Added, deployment 0c019986:** a strip on top of the mask page ("Free US shipping on every order, 30 day full
+  refund", both already on the page), and on the thank you page an offer of one more order at the page's own prices
+  (no new price), its link tagged `src=thanks` so `python gift_counts.py` shows its visits and buy taps as "from thanks".
+- **Not added:** emails to buyers. The page collects no email and there is no sending service; opening one is the
+  owner's.
+- **Said to the owner first:** the page has 0 payments from strangers (350 ad visits on the new page, 1 buy tap), so
+  these two pieces cannot bring the first sale by themselves.

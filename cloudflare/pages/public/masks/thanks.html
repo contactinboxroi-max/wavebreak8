@@ -18,6 +18,10 @@
   h2 { font-size: 22px; margin: 30px 0 10px; }
   ol { padding-left: 22px; margin: 0 0 14px; }
   li { margin-bottom: 10px; }
+  .crew { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 4px 20px 20px; margin-top: 30px; }
+  .crew h2 { margin-top: 18px; }
+  .crew img { width: 100%; border-radius: 8px; display: block; margin-bottom: 12px; }
+  .crew .btn { display: block; text-align: center; background: #C8102E; color: #fff; text-decoration: none; font-weight: bold; padding: 14px; border-radius: 8px; letter-spacing: .5px; }
   .fine { font-size: 14px; color: var(--soft); }
   a { color: var(--deep); }
 </style>
@@ -35,6 +39,16 @@
     <li><b>Then it travels.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days.</li>
   </ol>
 
+  <!-- Crew offer (owner "add it anyway", 2026-11-22): one more order at the page's own prices, no new price here.
+       The link is tagged so the visits and buy taps it brings can be read (python gift_counts.py, "from thanks"). -->
+  <section class="crew">
+    <h2 id="crewh">One Is Funny. A Whole Crew Is Funnier.</h2>
+    <img src="img/buyers.jpg" alt="Four buyers' own photos, each wearing an old man face mask">
+    <p id="crewp">Three old men in a row is the photo of the trip. The 3 pack has one of each face.</p>
+    <a class="btn" href="./?src=thanks#offer">GET MASKS FOR YOUR CREW &rarr;</a>
+    <p class="fine">A new order, at the prices on the page. Free US shipping and the same 30 day refund. It ships as its own parcel.</p>
+  </section>
+
   <h2>If Anything Is Wrong</h2>
   <p>Wrong face, a fault, or it is just not funny in real life? Write to us within 30 days for a full refund. We cover return shipping.</p>
   <p><a href="mailto:hugi.liron@gmail.com">hugi.liron@gmail.com</a></p>
@@ -47,6 +61,11 @@
 // 3s and 5s are the Black Friday 2026 buttons (thanks.html?p=3s, ?p=5s), so the sale price is what is counted.
 const USD = { 1: 18.00, 3: 39.99, 5: 59.99, "3s": 31.99, "5s": 47.99 };
 const p = new URLSearchParams(location.search).get("p");
+// A buyer who already has a pack is offered one for somebody else, not the same pack again.
+if (p && p !== "1") {
+  document.getElementById("crewh").textContent = "Know Another Crew?";
+  document.getElementById("crewp").textContent = "Your pack is on its way. A second one makes a gift nobody sees coming.";
+}
 let seen = false;
 try { seen = sessionStorage.getItem("masks-thanks") === "1"; sessionStorage.setItem("masks-thanks", "1"); } catch (_) {}
 if (location.hostname === "wavebreak8.pages.dev" && USD[p] && !seen) {

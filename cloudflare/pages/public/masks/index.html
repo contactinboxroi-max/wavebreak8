@@ -74,6 +74,7 @@
   .fine b { color: var(--ink); }
   footer { text-align: center; padding: 40px 16px 30px; color: var(--soft); font-size: 14px; }
   footer a { color: var(--deep); }
+  .shipbar { background: var(--deep); color: #fff; text-align: center; font-size: 14px; letter-spacing: .3px; padding: 7px 12px; margin: 0; }
   .stick { position: fixed; left: 0; right: 0; bottom: 0; background: var(--card); border-top: 1px solid var(--line); padding: 10px 16px; display: flex; align-items: center; justify-content: center; gap: 16px; z-index: 5; }
   .stick[hidden] { display: none; }
   .stick .p { font-size: 15px; line-height: 1.25; color: var(--ink); text-decoration: none; }
@@ -157,6 +158,8 @@
 </head>
 <body>
 
+<!-- Shipping strip (owner "add it anyway", 2026-11-22). Both facts are the page's own, said again lower down. -->
+<p class="shipbar">Free US shipping on every order &middot; 30 day full refund</p>
 <a class="mast" href="./" style="display:block;text-decoration:none">Old Man Winter <span style="color:var(--red)">Co.</span></a>
 
 <!-- The first picture matches the ads; the buyers' own photos come second (2026-11-18), ahead of the other AI-made pictures. All five are pictures the page also shows lower down, with the same labels.
@@ -430,7 +433,7 @@
 // Plain daily totals, as on the gift page (functions/count.js): visits, taps on the bar's "other packs" link
 // and taps on a buy button (the main one or the bar's) for each pack size, by the ad the visitor came from.
 // No cookie, no identifier; the buttons work the same if the count fails.
-const ADS = ["meta-film", "meta-still1", "meta-still2"];
+const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks"];   // "thanks": came back from the thank you page's crew offer
 const from = new URLSearchParams(location.search).get("src") || "";
 const SRC = ADS.includes(from) ? from : "";
 const tally = (e, g) => { try { navigator.sendBeacon("/count?e=" + e + "&g=" + g + "&src=" + SRC); } catch (_) {} };
