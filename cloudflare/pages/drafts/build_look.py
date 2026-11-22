@@ -31,7 +31,7 @@ LOOKS = {
         "vars": "--paper:#F3E9D2; --card:#FFFDF6; --deep:#24352B; --red:#C4551F; --ink:#24352B; --soft:#6A6455; --line:#DCCFAE; --star:#C4551F;",
         "body_font": '"Work Sans", Arial, Helvetica, sans-serif',
         "head_font": '"Alfa Slab One", Georgia, serif',
-        "strip": "Free US shipping &middot; 30 day full refund &middot; No funny business",
+        "strip": "Free US shipping &middot; Arrives in 7 to 19 days &middot; 30 day full refund",
         "tagline": "Grumpy since this morning",
         "kicker": "&ldquo;Back in my day, we walked up the mountain.&rdquo;",
         "regulars_title": "Meet The Regulars",

@@ -4928,3 +4928,27 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   address in all three engines, counters and Meta's tracker blocked, so no visit was counted). It still stays
   still for a visitor whose device asks for less motion; the owner was told. Which of the causes the owner saw is
   not known.
+
+## 2026-11-22 evening: five product page fixes on the mask page (owner: "build these five and put them live now on my yes", then "Yes")
+
+- **Where they came from:** three Reels the owner sent in chat (rows in `docs/instagram-saves.md`), and the product
+  pages one of them names, read on a phone screen top to bottom: bleame.com, solawave.co, resilia.shop; only the
+  top of trimmerboss.com. Six more names on that Reel's list are hidden behind the speaker and were not read.
+- **Live about 18:59 UTC, deployment 76ed1c4b:** (1) the top strip reads "Free US shipping, Arrives in 7 to 19 days,
+  30 day full refund" ("No funny business" gave up its place; `build_look.py` carries the new strip for the Lodge);
+  (2) one buyer's words under the stars, the UK quote the page already shows lower down; (3) four short facts above
+  the packs (covers head, face and neck; one size, stretches to fit most adults; goggles or sunglasses go on top;
+  five faces to pick from); (4) four questions that open on a tap, under the buy button (fit, pictures, arrival,
+  refund); (5) a small table near the end, the old man against a plain ski mask. Every claim is one the page already
+  made. The same edits are in `cloudflare/pages/drafts/base/index.html` for the next two looks.
+- **Not copied:** countdown clocks, order counters, a fixed "arrives by" date, a free gift with the bigger pack
+  (that one costs money and is the owner's to decide).
+- **Said to the owner first:** the pack boxes sit about 138 points lower on a phone; the Lodge look's read
+  (calendar `mask-lodge-look-read`) gets muddier, because the page changed again the day the look went live.
+- **A conflict Claude found only after the deploy:** the owner said "no, leave it" earlier the same day to folding
+  the small print under the payment buttons into rows that open on a tap. Fix 4 moved one of those lines ("Fastest
+  delivery so far: 7 days ...") into the arrival question. The owner's yes was to the change as shown, with that
+  move named, but the earlier "no" was not put beside it. Told to the owner the same hour; the line goes back in
+  the open on their word.
+- **Checked live at 375 points:** all five there, nothing runs off the side, PayPal's two buttons drew, no errors.
+  Claude's two test visits (untagged) are on the calendar entry.

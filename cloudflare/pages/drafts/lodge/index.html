@@ -93,6 +93,29 @@
   .next li { flex: 1; text-align: center; counter-increment: n; line-height: 1.3; }
   .next li::before { content: counter(n); display: block; width: 28px; height: 28px; line-height: 28px; margin: 0 auto 5px; border-radius: 50%; background: var(--deep); color: #fff; font-weight: bold; }
   details.fine summary { cursor: pointer; text-decoration: underline; }
+  /* FIVE FIXES (owner "build these five", 2026-11-22, from three product pages read that day): a buyer's words and
+     four short facts above the packs, the buyer's questions under the button, and the mask against a plain one. */
+  .said { font-size: 14.5px; font-style: italic; color: var(--ink); margin: 6px 0 0; }
+  .said small { font-style: normal; color: var(--soft); font-size: 12.5px; white-space: nowrap; }
+  .perks { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; padding: 0; margin: 10px 0 0; font-size: 13.5px; line-height: 1.3; }
+  .perks li { padding-left: 18px; position: relative; }
+  .perks li::before { content: "\2713"; position: absolute; left: 0; color: var(--red); font-weight: bold; }
+  .faqs { margin: 16px 0 0; border-top: 1px solid var(--line); }
+  .faq { border-bottom: 1px solid var(--line); }
+  .faq summary { cursor: pointer; list-style: none; padding: 12px 28px 12px 0; position: relative; font-size: 15.5px; font-weight: bold; color: var(--ink); }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: 4px; top: 9px; font-size: 20px; font-weight: normal; color: var(--red); }
+  .faq[open] summary::after { content: "\2212"; }
+  .faq p { font-size: 14.5px; color: var(--soft); margin: 0 0 12px; }
+  .faq p b { color: var(--ink); }
+  .faq p a { color: var(--deep); }
+  .versus { margin-top: 44px; }
+  .versus table { width: 100%; border-collapse: collapse; font-size: 15px; margin-top: 12px; }
+  .versus th, .versus td { padding: 10px 6px; border-bottom: 1px solid var(--line); text-align: center; vertical-align: middle; }
+  .versus th { font-size: 13.5px; line-height: 1.25; }
+  .versus td:first-child, .versus th:first-child { text-align: left; }
+  .versus .us { background: var(--card); font-weight: bold; color: var(--deep); }
+  .versus .y { color: var(--red); font-weight: bold; }
   /* The first picture (owner "Yes publish it", 2026-11-16): the mask worn, four pictures to swipe, the next one
      peeking in at the edge. The picture of the faces that ship sits beside the pack tiles, smaller. */
   .gal { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 12px 16px; max-width: 600px; margin: 0 auto; background: #fff; border-bottom: 1px solid var(--line); scrollbar-width: none; }
@@ -194,7 +217,7 @@
 <body>
 
 <!-- Shipping strip (owner "add it anyway", 2026-11-22). Both facts are the page's own, said again lower down. -->
-<p class="shipbar">Free US shipping &middot; 30 day full refund &middot; No funny business</p>
+<p class="shipbar">Free US shipping &middot; Arrives in 7 to 19 days &middot; 30 day full refund</p>
 <a class="mast" href="./" style="display:block;text-decoration:none">Old Man Winter Co.<small>Grumpy since this morning</small></a>
 
 <!-- The first picture matches the ads; the buyers' own photos come second (2026-11-18), ahead of the other AI-made pictures. All five are pictures the page also shows lower down, with the same labels.
@@ -219,6 +242,8 @@
     <h1>One for you. Two for your crew.</h1>
     <p class="lede">The grumpy old man ski mask. Three faces in the pack.</p>
     <p class="meta"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 259 buyer ratings &middot; More than 3,000 sold</p>
+    <p class="said">&ldquo;Brilliant fun product, good quality.&rdquo; <small>A buyer of this mask, UK, October 2026</small></p>
+    <ul class="perks"><li>Covers head, face and neck</li><li>One size, stretches to fit most adults</li><li>Your goggles or sunglasses go on top</li><li>Five faces to pick from</li></ul>
 
     <p class="sale" id="sale" hidden>Early Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.</p>
     <div class="packs">
@@ -250,7 +275,12 @@
     </ul>
     <ol class="next" id="next"><li>Tap the button</li><li>Pay with PayPal or a card</li><li>It comes to your door</li></ol>
     <p class="fine" id="nopp"><b>No PayPal account needed.</b> On the next screen, tap &ldquo;Pay with Debit or Credit Card&rdquo;.</p>
-    <p class="fine"><b>Fastest delivery so far: 7 days.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days.</p>
+    <div class="faqs">
+      <details class="faq"><summary>Will it fit me?</summary><p>One size, made for a grown head, not a child&rsquo;s. It stretches to fit most adults. <a href="#know">What buyers said about the fit, good and bad &darr;</a></p></details>
+      <details class="faq"><summary>Does it look like the pictures?</summary><p>The pictures of the faces are studio pictures, and the print on the real mask can be a little less bright. The photos marked &ldquo;Real buyers&rdquo; are the real thing.</p></details>
+      <details class="faq"><summary>When does it arrive?</summary><p><b>Fastest delivery so far: 7 days.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days. Free US shipping.</p></details>
+      <details class="faq"><summary>What if I do not like it?</summary><p>Send it back. 30 day full refund, and we cover return shipping.</p></details>
+    </div>
     <p class="fine">In every pack: polyester balaclavas, one size, each with one wide opening for the eyes. The pictures of the faces are studio pictures, and printed colors can vary a little. The cigarette is printed on the fabric. The masks come on their own: no goggles, hat, helmet or jacket.</p>
     <p class="fine">Buying for a group, or giving them away? The 3 pack has one of each face.</p>
     <p class="fine">The same three faces from a store that advertises them came to $47.88 delivered on November 12, 2026. <span id="here">Here the 3 pack is $39.99.</span></p>
@@ -372,7 +402,18 @@
     </ol>
   </section>
 
-  <div class="know">
+  <div class="versus">
+    <h2>The Old Man Against A Plain Ski Mask</h2>
+    <table>
+      <tr><th></th><th class="us">The old man</th><th>A plain black one</th></tr>
+      <tr><td>Covers head, face and neck</td><td class="us y">&#10003;</td><td>&#10003;</td></tr>
+      <tr><td>Goggles or sunglasses go on top</td><td class="us y">&#10003;</td><td>&#10003;</td></tr>
+      <tr><td>A face printed on it</td><td class="us">5 to pick from</td><td>None</td></tr>
+      <tr><td>Gets a second look on the lift</td><td class="us y">&#10003;</td><td>Not once</td></tr>
+    </table>
+  </div>
+
+  <div class="know" id="know">
     <h2>Before You Buy: What Unhappy Buyers Said</h2>
     <p>17 of the 200 ratings were under 5 stars. Here is why.</p>
     <p><b>The fit.</b> 6 buyers found it too big or hard to line up. 5 said it fit well. It is one size, made for a grown head, not a child's.</p>
