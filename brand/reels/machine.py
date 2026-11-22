@@ -1242,8 +1242,12 @@ FILMS["old-man-winter"] += [
 # run all round, after the real buyers' photos). He taps the thermostat 1.25 to 2.75 s, turns to us 4.75 to 5.5 s and
 # holds the look; the rim holds and the printed mouth stays still (read 4 a second, close up).
 SCENES["old-man-winter"].update({
-    "dad-on": dict(src=GEM / "dad-instant-01.mp4", a=0.0, b=3.75, sharpen=0.5, made=AI_GEM,
-                   shows="a dad in his kitchen holds the grin mask up, pulls it on over his head and puts his glasses on over it"),
+    # dad-instant-03 (the remake, 2026-11-22 evening, after the owner on dad-instant-01: "That is not how you put a
+    # mask"): Gemini's video tool, 10 s, first frame `stills/dad-instant-06.jpg` (from behind, the neck opening over the
+    # top of his head, the face on the far side). He pulls it straight down 0 to 1.75 s and tugs the neck 2 to 2.4 s.
+    # From 2.75 s, turned round, the mask has become his own bald face, no print, no eye opening: in no scene.
+    "dad-on": dict(src=GEM / "dad-instant-03.mp4", a=0.0, b=2.4, sharpen=0.5, made=AI_GEM,
+                   shows="a dad seen from behind in his kitchen pulls the grin mask down over his head by its neck opening"),
     "dad-thermo": dict(src=GEM / "dad-instant-02.mp4", a=1.0, b=7.5, sharpen=0.5,
                        made="AI-made by the store in Google's Flow: a picture drawn from the store's own listing photo of this face, then set moving",
                        shows="bent over, hands behind his back, he turns the thermostat down, then turns and stares at us"),
@@ -1254,15 +1258,21 @@ SCENES["old-man-winter"].update({
 # crumpled); three identical faces held side by side 4 to 8 s, the printed teeth the same in every frame (read 4 a
 # second, close up). One mask stays in the middle box, as in the first frame. Idea 1 of the same brief
 # (research/findings/2026-11-22-q-0002.md), after "White elephant, but the boss bought all the gifts", 4.8M plays.
+# same-face-02 (the remake, 2026-11-22 evening, after the owner on same-face-01: "the mask just transitions from her to
+# him", "3 hands of the same person holding the masks"): Gemini's video tool, 10 s, the same first frame. She keeps
+# her one mask throughout. 1 to 3 s: two people both reach into the middle box and two masks come out of a box that
+# held one; that part is in no scene. From 3.25 s three people, one mask each, own sleeves (beige cardigan, black
+# sleeve, a man's bare hand), the three faces still and the teeth as printed (read 4 a second, close up). The left
+# holder also has red nails, like the centre woman: said to the owner, not passed. The middle box sits empty from
+# 2.5 s and a mask reappears in it at 6.75 s, so the scene ends at 6.5 s.
 SCENES["old-man-winter"]["same-face"] = dict(
-    src=GEM / "same-face-01.mp4", a=0.0, b=7.5, sharpen=0.5,
-    made="AI-made by the store in Google's Flow: a picture drawn from the store's own listing photo of this face, then set moving",
-    shows="an office white elephant table: hands lift the same printed face out of every gift box until three hang side by side")
+    src=GEM / "same-face-02.mp4", a=3.25, b=6.5, sharpen=0.5, made=AI_GEM,
+    shows="an office white elephant table: three coworkers each hold up the same printed face from their own gift box")
 FILMS["old-man-winter"].append(
     dict(name="same-face", batch=22, idea="white elephant, but every gift is the same face",
          line="White elephant, but every\ngift is the same face", words=True, loop=False, pops=True,
-         track="comical", hit=(0, 9), end=END, end_beats=3, caption="Nobody stole anything. Nobody could.",
-         parts=[P("same-face", 13, 0.0)]))
+         track="comical", hit=(0, 1), end=END, end_beats=4, caption="Nobody stole anything. Nobody could.",
+         parts=[P("same-face", 6, 0.0)]))
 # who-got-it-01: Flow (Omni 1.2 Flash, 24 credits, 8 s), first frame `stills/who-got-it-01.jpg` (Gemini, from the grin
 # listing photo: a family white elephant circle, the open box with the face in it, everyone chest down). The box is
 # snatched across the circle 0 to 2.9 s (a visible grab at 0.9 s, a reach back at 2.4 s); from 3 s up to five hands
@@ -1290,8 +1300,8 @@ FILMS["old-man-winter"].append(
 FILMS["old-man-winter"].append(
     dict(name="dad-instant", batch=22, idea="the skull cap trend moved to dads: the mask goes on and he is ninety at once",
          line="How dads act 0.01 seconds\nafter putting on the old face", words=True, loop=False, pops=True,
-         track="comical", hit=(0, 2), end=END, end_beats=3, caption="The thermostat is not up for discussion.",
-         parts=[P("dad-on", 7, 0.0), P("dad-thermo", 12, 0.0)]))
+         track="comical", hit=(1, 0), end=END, end_beats=3, caption="The thermostat is not up for discussion.",
+         parts=[P("dad-on", 4, 0.0), P("dad-thermo", 12, 0.0)]))
 for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
     if _f["name"].startswith("first-"):
         _f.update(track="spring-drop", pops=False, whoosh=False, nat=-17)      # nat: the room's laughter, loud enough to hear over the tune
