@@ -711,3 +711,30 @@ drawn in between as crew-drop is (`smooth`), each clip's own sound kept at its o
 on measured frames, and for the drone a new lift (`clips/drone-lift-02.mp4`, Flow, 12 credits, from
 `stills/drone-open-frame-82.jpg`, gloves in by 0.3 s) in place of the one that sat still 0.8 s. heli-drop 11.7 s,
 drone-drop 12.9 s; both pass the check; no frame step except the cut to the crew and the end card. Flow credits: 152.
+
+## Versions of winners, batch 21 (2026-11-22; brief `experts/brands/old-man-winter/briefs/2026-11-22-versions-of-winners.md`; owner: "make all of them. go")
+Made in the owner's Chrome. Gemini: two clips from words alone (free; the second came on a redo after "I encountered an
+error"). Flow (project "Nov 22 - 09:48"): pictures by Nano Banana 2.1 from the listing photos (no credits), clips by
+Omni 1.2 Flash, 720p, 4 s, 12 credits each. Flow credits: 202 before; 178 after the first two clips (read on Flow's
+own page); seven clips approved in all by 08:26 UTC, so 118 if each took 12 (not re-read).
+| File | Tool | Asked for | Came back | State |
+|---|---|---|---|---|
+| `clips/parcel-laugh-01.mp4` | Gemini video, words alone | a man in a ski cabin doorway looks into an open parcel, freezes, looks up, back in; two friends lean in, all three laugh; the inside never seen | as asked, first try: freeze 0.5 s, looks up 1.5 to 2.2 s, friends 5.0 s, laughing 6 to 8 s | **used**: `parcel-freeze`, `parcel-crew` |
+| `stills/chair-trio-01.jpg` | Flow picture, hero photo | three riders on a sunny chairlift, one face each, black goggles | the three faces as they ship, looked at close up | first frame of `chair-trio-01` |
+| (in Flow) parcel box, parcel lift | Flow pictures, hero photo | looking down into the parcel, three masks inside; then a hand holding the moustache up | as asked; the lift picture shows two hands on the box and a third arm lifting | first and last frame of `parcel-lift-01`; not yet saved to disk |
+| `clips/parcel-lift-01.mp4` | Flow, 12 | the hand reaches in and lifts the moustache | reach 0.6 to 2 s, lift 2.1 to 2.9 s, read 8 a second; the third arm is in it | **used** as `parcel-lift`, the window leaving out the right 15 in 100 |
+| `clips/chair-trio-01.mp4` | Flow, 12 | the three sit dead still, the middle one raises a thumb | as asked, thumb at 3.1 s, read 8 a second; drawn a little wider than its first frame | **used** as `chair-trio` |
+| `clips/chair-point-01.mp4` | Gemini video, words alone | two riders on a chairlift spot something below, point, laugh; never shown | as asked: points 2 s, both stare 3.5 to 5 s, laughing 5.5 s on | for film D, not yet a scene |
+| `clips/chair-stretch-01.mp4` | Flow, 12 | from the rider's seat, gloves hold the moustache mask limp, shake it, stretch it wide twice | as asked: shake 0.25 to 0.6 s, stretched 0.9 to 1.3 s and 2.3 to 2.9 s; the face holds, read 8 a second | for film C, not yet a scene |
+| `stills/under-lift-01.jpg` | Flow picture | from the chair, a skier stopped on the bumps below looks up, the moustache | as asked | last frame of the mogul clip |
+| (in Flow, not saved) three skiers look back; ski away clip; far skier picture; mogul clip; lift crew picture; lift crew clip; reveal clip | Flow | films C, D, B | made or being made; Chrome stopped saving files from Flow after 08:16 UTC (seven saves had worked), so none of these is on disk or looked at frame by frame | waits for the owner to allow downloads from flow.google.com in Chrome |
+
+Film `group-chat` (A): 8.8 s, passes the check, read on its sheet 4 a second; a copy for the owner's eye at
+`rough/group-chat-rough-1.mp4`. Not in the posting queue.
+
+Found the same day: `clips/lift-laugh-01.mp4` of 2026-11-20 (the chairlift double take, the moustache and the skier beside
+him) is gone; the lift operator clip of 2026-11-21 was saved over it under the same name. Only its sheets remain.
+
+A mistake by Claude at about 08:17 UTC: a shell line moved the newest video in the owner's Downloads folder (an
+unrelated file of 2026-05-30, 2,017,574 bytes) into the footage folder; it was not opened, and was moved back at once
+as `Downloads/moved-back-2026-05-30-video.mp4`. Its first name is not known.

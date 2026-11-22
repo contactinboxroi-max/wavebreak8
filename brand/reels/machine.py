@@ -395,6 +395,30 @@ SCENES = {
         "open-lift": dict(src=GEM / "open-lift-01.mp4", a=0, b=4.0, sharpen=0.5, smooth=True, sound=True, made=AI_GEM,
                           shows="the open box between the skis, three masks inside; two black gloves come in, reach in and "
                                 "lift the toothless grin mask up over the box"),
+        # Batch 21 (2026-11-22, brief experts/brands/old-man-winter/briefs/2026-11-22-versions-of-winners.md, film A).
+        # parcel-laugh-01: Gemini's video tool, words alone, first try, 10 s. 0.5 s he looks into the parcel and
+        # freezes; 1.5 to 2.2 s looks up at us; 2.5 s back into the box, smiling; 5.0 s two friends lean in; 6 to 8 s
+        # all three laughing, one points into the box. The inside is never seen. Two scenes of it, the second a
+        # closer window, so the cut between them reads as a punch-in and the 2 s where he only smiles is left out.
+        "parcel-freeze": dict(src=GEM / "parcel-laugh-01.mp4", a=0.5, b=2.9, sharpen=0.5, sound=True,
+                              made="AI-made by the store in Google's Gemini, its video tool, from words alone. No mask is in it.",
+                              shows="a man in a grey sweater in a ski cabin doorway looks into an open parcel, freezes, looks up "
+                                    "at us and back into the box"),
+        "parcel-crew": dict(src=GEM / "parcel-laugh-01.mp4", a=4.9, b=8.0, box=(72, 150, 576, 1024), sharpen=0.5, sound=True,
+                            made="AI-made by the store in Google's Gemini, its video tool, from words alone. No mask is in it.",
+                            shows="two friends lean in over the parcel and all three burst out laughing, one pointing into it"),
+        # parcel-lift-01: Flow, 12 credits, first frame `stills/parcel-masks-01.jpg`, last `stills/parcel-lift-01.jpg`
+        # (both drawn in Flow from the listing photo). The hand reaches in 0.6 to 2 s, lifts the moustache 2.1 to
+        # 2.9 s, holds. Two hands hold the box AND a third arm in the same sweater lifts: the window leaves out the
+        # right 15 in 100 of the picture, where the second holding hand is, so it reads as one man's two hands.
+        "parcel-lift": dict(src=GEM / "parcel-lift-01.mp4", a=0, b=4.0, box=(0, 96, 612, 1088), sharpen=0.5, made=AI_GEM,
+                            shows="looking down into the open parcel, the three masks inside; a hand reaches in and lifts the "
+                                  "moustache mask up toward us"),
+        # chair-trio-01: Flow, 12 credits, first frame `stills/chair-trio-01.jpg` (Flow, from the listing photo: the
+        # three faces as they ship, black goggles). They sit dead still; the middle one's thumb comes up at 3.1 s.
+        "chair-trio": dict(src=GEM / "chair-trio-01.mp4", a=0, b=4.0, box=(40, 100, 640, 1138), sharpen=0.5, made=AI_GEM,
+                           shows="three riders on a sunny chairlift in the three faces, goggles on, dead still; the middle one "
+                                 "raises a thumb"),
         # The pull-back reveal (2026-11-19; the shape of a 402,000 like Reel on the owner's Explore page,
         # dtc_driven `Dd7ff4GTfoy`: a car shown in close detail, the camera pulls back, the whole car). Two pictures
         # drawn in Flow, each set beside the listing photo: the rider on a ridge (`ridge-grin-01.jpg`) and an
@@ -1080,6 +1104,15 @@ FILMS = {
              end_beats=4, caption="The real one, on a real buyer. Three faces in the pack.",
              parts=[P("heli-fall", 6, 7 / 30, gain=-8), P("open-lift", 9.5, 6 / 30, gain=0),
                     P("box-stretch-raw", 4.5, 4 / 30, gain=0), P("duo", 6, 1.6, "Worth it.", 3, punch=3)]),
+        # Batch 21 (2026-11-22; owner "make all of them. go"; brief 2026-11-22-versions-of-winners.md). Each film is a
+        # version of a shape that already won, written as a chain of questions first.
+        # A: peek-a's shape (the reaction first, the cause hidden) with a buildup: one freezes, three lose it, the
+        # face comes out of the box, then the pack on the lift.
+        dict(name="group-chat", batch=21, idea="the parcel: one friend freezes over it, the crew loses it, an old face comes out, the three on the lift",
+             line="The group chat said\nmatching gear this year", words=True, loop=True, pops=True, hit=(2, 3),
+             end_shot="One for you, two for your crew.", end_beats=3, caption="Motion passed. Nobody voted against.",
+             parts=[P("parcel-freeze", 4.5, 0.0), P("parcel-crew", 6, 0.0), P("parcel-lift", 5, 0.4),
+                    P("chair-trio", 4, 1.6, push=0.04)]),
     ],
 }
 
