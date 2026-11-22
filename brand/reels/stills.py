@@ -1,0 +1,140 @@
+"""Still posts for a brand account: one picture, a held line, a small line under it, the true label in the corner.
+
+Owner, 2026-11-22: "Free posts, for now. Stills made the right way. Put many tests out there and double down on what
+works. Follow marks rules and our own research." Mark's rule (docs/mark-gaps-2026-11-12.md, section 9): copy the
+structure of a still that has run 7 days or more, change the brand, product and words; most tests are copies, a few
+are new. Each still names the proven one it copies (`swipes`) and the candidate it tests (`tests`).
+
+    python brand/reels/stills.py            render every still into brand/reels/<brand>/stills/, and a sheet of them
+    python brand/reels/stills.py <name> ... render only those
+
+Nothing here posts. Every word passes the same bans as the films (the product record's honesty block, the store's
+copy rules, no dash)."""
+import json
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parent.parent
+sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(REPO))
+sys.path.insert(0, str(REPO / "reels/ads/balaclava-3pack"))
+from studio import font                     # noqa: E402
+
+W, H = 1080, 1350                           # Instagram's tallest feed picture, 4:5
+GEM = REPO / "footage/gemini/stills"
+KIT = REPO / "kit images"
+AI = "AI-made picture"
+REAL = "Real product photo"
+KEY = {"old-man-winter": "funny-face-balaclava-3pack"}
+DASHES = (chr(8211), chr(8212))
+
+STILLS = {"old-man-winter": [
+    # F, the gift he did not ask for (brief experts/brands/old-man-winter/briefs/2026-11-22-wider-focus.md).
+    dict(name="f-giftbox", tests="F", photo=GEM / "f-giftbox-01.jpg", label=AI,
+         swipes="Mark's 'big benefit' still: one picture, one line; the gift box is F2's own first frame",
+         line="He said he wanted\nnothing for Christmas.", under="One for him. Two for whoever laughs first."),
+    dict(name="f-stocking", tests="F", photo=GEM / "f-stocking-01.jpg", label=AI, drop=230,
+         swipes="the brief's F1: a stocking with an old face looking out of the top",
+         line="He said he wanted\nnothing for Christmas.", under="One for him. Two for whoever laughs first."),
+    # The proven structure for this mask: the three masks cut out on white, one line (several sellers, Meta Ad Library
+    # read 2026-11-22, running since Oct 12 to Nov 20). Theirs carry a "50% OFF" badge; ours carries no price claim.
+    dict(name="f-three-white", tests="F", masks=True, label=REAL,
+         swipes="the three masks on white, the most run still for this mask (Ad Library 2026-11-22)",
+         line="He said he wanted\nnothing for Christmas.", under="One for him. Two for whoever laughs first."),
+]}
+
+
+def fit(im, w, h):
+    k = max(w / im.width, h / im.height)
+    im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+    return im.crop(((im.width - w) // 2, (im.height - h) // 2, (im.width - w) // 2 + w, (im.height - h) // 2 + h))
+
+
+def shade(im, top, bottom):
+    """Darken a soft band at the top (`top` px) and the bottom (`bottom` px), so white words read on any picture."""
+    mask = Image.new("L", (W, H), 0)
+    d = ImageDraw.Draw(mask)
+    for y in range(top):
+        d.line([(0, y), (W, y)], fill=round(150 * (1 - y / top)))
+    for y in range(H - bottom, H):
+        d.line([(0, y), (W, y)], fill=round(170 * (y - (H - bottom)) / bottom))
+    return Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), im, mask)
+
+
+def centred(d, top, text, f, fill, shadow):
+    y = top
+    for row in text.split("\n"):
+        w = d.textlength(row, font=f)
+        if shadow:
+            d.text((W / 2 - w / 2 + 3, y + 3), row, font=f, fill=(0, 0, 0, 170))
+        d.text((W / 2 - w / 2, y), row, font=f, fill=fill)
+        y += f.size + 10
+
+
+def render(s):
+    if s.get("masks"):
+        from animatic import cut_out
+        im = Image.new("RGB", (W, H), (250, 248, 244))
+        m = cut_out(KIT / "balaclava_3pack_hero.png")
+        m = m.resize((900, round(900 * m.height / m.width)), Image.LANCZOS)
+        im.paste(m, ((W - 900) // 2, 330), m)
+        ink, sh, small = (25, 25, 25), False, (90, 90, 90)
+    else:
+        im = fit(Image.open(s["photo"]).convert("RGB"), W, H)
+        if s.get("drop"):           # push the picture down so the words clear the face; the gap above is the
+            from PIL import ImageFilter     # picture's own top row of pixels, stretched and blurred
+            top = im.crop((0, 0, W, 40)).resize((W, s["drop"] + 40)).filter(ImageFilter.GaussianBlur(30))
+            low = im.crop((0, 0, W, H - s["drop"]))
+            im = Image.new("RGB", (W, H))
+            im.paste(top, (0, 0))
+            im.paste(low, (0, s["drop"]))
+        im = shade(im, 380, 260)
+        ink, sh, small = (255, 255, 255), True, (255, 255, 255, 200)
+    d = ImageDraw.Draw(im, "RGBA")
+    centred(d, 70, s["line"], font("Inter-SemiBold.otf", 74), ink, sh)
+    centred(d, H - 140, s["under"], font("Inter-SemiBold.otf", 46), ink, sh)
+    d.text((28, H - 44), s["label"], font=font("Inter-Regular.otf", 24), fill=small)
+    return im
+
+
+def words_bad(brand, s):
+    import autonomy
+    record = json.loads((REPO / "product data/products" / f"{KEY[brand]}.json").read_text(encoding="utf-8"))
+    bad = []
+    for text in (s["line"], s["under"]):
+        low = text.lower()
+        bad += [f"{w!r} is banned for this product" for w in record["honesty"]["banned"] if w.lower() in low]
+        bad += [f"{pat!r} ({why})" for pat, why in autonomy.copy_violations(text, KEY[brand]) if pat != "repeated line"]
+        bad += [f"a dash in {text!r}" for c in DASHES if c in text]
+        bad += [f"a row over 30 letters: {row!r}" for row in text.split("\n") if len(row) > 44]
+    return bad
+
+
+def main(names):
+    for brand, items in STILLS.items():
+        out = HERE / brand / "stills"
+        out.mkdir(exist_ok=True)
+        done = []
+        for s in items:
+            if names and s["name"] not in names:
+                continue
+            bad = words_bad(brand, s)
+            if bad:
+                raise SystemExit(f"{s['name']}: " + "; ".join(bad))
+            im = render(s)
+            im.save(out / f"{s['name']}.jpg", quality=92)
+            done.append(im)
+            print(out / f"{s['name']}.jpg")
+        if done:
+            sheet = Image.new("RGB", (360 * len(done), 450), "white")
+            for i, im in enumerate(done):
+                sheet.paste(im.resize((360, 450), Image.LANCZOS), (360 * i, 0))
+            sheet.save(out / "sheet.jpg", quality=85)
+            print(out / "sheet.jpg")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

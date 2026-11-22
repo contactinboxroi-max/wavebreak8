@@ -85,3 +85,14 @@ not stop a thumb, and this candidate is about trust more than reach. It may earn
 - One measured reference for F and H from Instagram or TikTok (gift posts, reaction posts) so answer 4 is not a guess.
 - Reddit and comment reads for men of 35 to 64 and for work crews: their own jokes and words.
 - Each still made the right way (the owner's word and Mark's handout), checked against the listing photo.
+
+## F as stills, made 2026-11-22 (owner: "make candidate F as stills first")
+`brand/reels/stills.py`, out in `brand/reels/old-man-winter/stills/` (sheet `sheet.jpg`). All three carry the line
+"He said he wanted nothing for Christmas." and under it "One for him. Two for whoever laughs first.":
+- `f-giftbox`: the moustache mask face up in tissue in a gift box on pyjama legs by a tree (Flow picture from the
+  listing photo, set beside it: same print, pale eye opening). Labelled "AI-made picture".
+- `f-stocking`: the moustache mask peeking out of a stocking on a mantel. Weak: the empty mask holds a round head shape
+  it could not have. Labelled "AI-made picture".
+- `f-three-white`: the three real masks cut out of the listing photo on white, the most run still structure for this
+  mask (`../evidence.md`, Ad Library 2026-11-22), with no price badge. Labelled "Real product photo".
+Not posted: `brand_post.py` cannot post a still yet (an image post needs a public picture address).

@@ -97,3 +97,17 @@ that ours lacks: a face the viewer already knows.
   sound' on it. and the two friends at the lift scene is just slop as well" (the Flow clip's own sound was left out by
   Claude's rule for chained clips). Lost here: AI skiing; a mask taken off in shot; two clips from one first picture
   cut together as if one shot; an AI clip of two people reacting to nothing we see, with speech.
+
+## Still ads for this mask now running (Meta Ad Library, signed out, US, active, images only, read 2026-11-22)
+Search "funny ski mask", sorted by Meta's own order (impressions):
+- **Coparim Gift**, three ads since 2026-10-12 (41 days, so past Mark's 7 day line): a grid of six selfies, every face
+  in one of the masks, on the slopes. Body copy a first person story of the ski lift reactions, then bullets that call
+  it windproof and insulated (claims our record bans). Headline "The Funniest Mask On The Mountain", "50% OFF".
+- **"Group photo on the slope? Everyone wore these. Looked like a retirement home field trip."**: the same words and
+  picture run by six advertisers (Colaborateam, Bamaxisboon, Whollysame, Kindynature and others), started 2026-11-06 to
+  2026-11-20. Copied that widely, it is read here as working for them; how well is not shown.
+- **The three masks on white with a "50% OFF" badge**, and a **Black Friday "mega sale"** card: several sellers.
+- **"1. Pick your face 2. Pull it on 3. Start the fun"**: three steps down one still.
+- **BeeGift**, since 2026-11-18: "We came for a ski trip. We left looking like we own the lodge." (a crew, not a gift.)
+No gift still for this mask was found (search "funny gift for him mask": the same ads). So candidate F's stills copy the
+structures above (the masks on white; one picture and one line), not a gift still.
