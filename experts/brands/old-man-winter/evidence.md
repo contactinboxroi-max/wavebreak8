@@ -97,6 +97,7 @@ that ours lacks: a face the viewer already knows.
   sound' on it. and the two friends at the lift scene is just slop as well" (the Flow clip's own sound was left out by
   Claude's rule for chained clips). Lost here: AI skiing; a mask taken off in shot; two clips from one first picture
   cut together as if one shot; an AI clip of two people reacting to nothing we see, with speech.
+- Batch 22's first cuts, 2026-11-22 (owner, on the rough cuts): same-face "the mask just transitions from her to him" (Flow slid one mask out of a woman's hands into a man's, no pass) and "3 hands of the same person holding the masks" (three held masks, every hand with the same red nails); dad-instant "That is not how you put a mask" (he pressed the flat mask on his face and pulled the top back over his head; the real one goes on over the top of the head through the neck opening). Claude had read those frames and let them pass. Count hands by sleeve and nails, follow every object from hand to hand, and check a put on against how the real hood goes on.
 
 ## Still ads for this mask now running (Meta Ad Library, signed out, US, active, images only, read 2026-11-22)
 Search "funny ski mask", sorted by Meta's own order (impressions):
