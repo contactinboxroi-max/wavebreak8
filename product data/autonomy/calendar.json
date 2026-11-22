@@ -2774,6 +2774,15 @@
    "what": "Read look 1 of 3 on the mask page (The Lodge, live since 2026-11-22 about 13:55 UTC, deployment 24a53c46): visits, packs picked, buy taps and payments for each 100 visitors, by where they came from (ig, other, thanks)",
    "why": "Owner, 2026-11-22: 'I want to test all ... start with 1 Lodge then move on to 2 Loud then 3 Clinic'. Each look needs about 300 visits before it can be read; without ads the page had 3 to 14 a day, so say the count plainly and do not call a winner on a handful. The owner's profile link tap (?src=ig) decides how fast this fills.",
    "then": "python gift_counts.py 2026-11-22 (keys in .env). The day 2026-11-22 is mixed (the old look until about 13:55 UTC, and Claude's own test visits: 1 from ig, about 3 untagged). Tell the owner the count so far. At about 300 visits, or sooner on the owner's word: python cloudflare/pages/drafts/build_look.py needs a 'loud' entry in LOOKS (the look is drawn in drafts/masks-v2/directions.html), show the owner the draft, publish on a yes, and move this entry to the next look. Fewer than 300: move due 7 days."
+  },
+  {
+   "id": "routine-preapproval-check",
+   "due": "2026-11-23",
+   "goal": "social",
+   "what": "Confirm the pre-approved posting commands work in the Instagram routines: the stills run at 15:40 UTC 2026-11-22 and the Reels run at 17:10 UTC 2026-11-22 should run python brand_post.py due --commit with no permission_denied line",
+   "why": "Owner, 2026-11-22: the 14:10 UTC Reels run was refused by the cloud auto mode classifier ('Destructive or Unwanted Actions') and posted nothing until a manual rerun; owner asked for a real fix and said 'Yes, pre-approve them'. Both routines (trig_01FLqd3qgfiscyQt2AVLVXCt Reels, trig_014FTa6BkmmDeAf5e59BeYmq stills) now list Bash(python brand_post.py due --commit) in allowed_tools, the Reels one also Bash(python comment_reply.py reply oldmanwinterco:*). Not yet seen working.",
+   "then": "RemoteTrigger list_runs then get_run_log for each routine's runs since 2026-11-22 15:00 UTC. If brand_post.py ran with no permission_denied, tell the owner in one line and close this entry. If a denial still appears, tell the owner the allow rule did not take and fall back to the local backup task (old-man-winter-reels) covering every slot.",
+   "repeat_days": null
   }
  ]
 }
