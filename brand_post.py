@@ -42,6 +42,11 @@ SLOTS_ET = (9, 12, 15, 17, 20, 22)   # the hours a Reel may go out, US Eastern (
                              # now on", 2026-11-21: 15 and 22)
 STORY_ET = 12                # the day's Story is the noon Reel shared again
 SLOT_OPEN_HOURS = 3      # a slot stays open this long, so a laptop that wakes late still posts
+# The two stills a day (owner, 2026-11-22: "I'm thinking about going 8 per day, 6 reels + 2 stills on Instagram";
+# charter brand_stills_per_day): 10:40 AM and 6:40 PM US Eastern, each 90 minutes from the Reels either side, open an
+# hour. A still slot posts the queue's next still; a Reel slot skips stills.
+STILL_SLOTS_ET = ((10, 40), (18, 40))
+STILL_OPEN_MINUTES = 60
 BRANDS = {"old-man-winter": {"page": "1506129595908671", "ig": "17841460421299786", "handle": "oldmanwinterco",
                              "key": "funny-face-balaclava-3pack"}}      # key: the product record the posts belong to
 # The order films go out in.
@@ -262,33 +267,62 @@ def slot_of(t):
     return None
 
 
-def next_film(brand):
+def still_slot_of(t):
+    """(the US Eastern day, "HH:MM") if t falls inside a still's slot, else None."""
+    e = t.astimezone(ET)
+    for h, m in STILL_SLOTS_ET:
+        start = e.replace(hour=h, minute=m, second=0, microsecond=0)
+        if start <= e < start + dt.timedelta(minutes=STILL_OPEN_MINUTES):
+            return e.date().isoformat(), f"{h}:{m:02d}"
+    return None
+
+
+def turn(t):
+    """Whose turn it is: ("still", slot) inside a still's slot, ("reel", slot) inside a Reel's, (None, None) outside."""
+    s = still_slot_of(t)
+    if s:
+        return "still", s
+    r = slot_of(t)
+    return ("reel", r) if r else (None, None)
+
+
+def kind_of(p):
+    return p.get("kind") or "reel"        # posts recorded before stills began carry no kind: they are all Reels
+
+
+def next_film(brand, still=False):
+    """The queue's next piece not yet posted: the next still when still is True, else the next Reel."""
     done = {p["film"] for p in posted(brand)}
-    return next((n for n in QUEUE[brand] if n not in done), None)
+    return next((n for n in QUEUE[brand] if n not in done and is_still(brand, n) == still), None)
 
 
 def gates(brand, t=None, online=True):
-    """Every reason a Reel may not go out now, as a list (empty: it may). The film is the queue's next."""
+    """Every reason nothing may go out now, as a list (empty: it may). A Reel slot posts the queue's next Reel, a
+    still slot its next still."""
     t = t or now()
     why = []
     hist = posted(brand)
-    name = next_film(brand)
+    kind, slot = turn(t)
+    still = kind == "still"
+    what = "still" if still else "Reel"
+    name = next_film(brand, still)
     if charter.dial("SOCIAL_POST")[0] == "never":
         why.append("the SOCIAL_POST dial reads never")
     if not name:
-        return why + ["the queue is empty: every film in QUEUE has been posted"]
-    slot = slot_of(t)
+        return why + [f"the queue is empty: every {what} in QUEUE has been posted"]
     if not slot:
         why.append(f"no slot is open: it is {t.astimezone(ET):%H:%M} US Eastern and Reels go out at "
-                   + " and ".join(f"{h}:00" for h in SLOTS_ET))
+                   + " and ".join(f"{h}:00" for h in SLOTS_ET) + ", stills at "
+                   + " and ".join(f"{h}:{m:02d}" for h, m in STILL_SLOTS_ET))
     elif any(p.get("slot") == list(slot) for p in hist):
-        why.append(f"the {slot[1]}:00 slot of {slot[0]} already has its Reel")
+        why.append(f"the {slot[1] if still else str(slot[1]) + ':00'} slot of {slot[0]} already has its {what}")
     day = t.astimezone(ET).date().isoformat()
-    if sum(p.get("slot", [None])[0] == day for p in hist) >= charter.limit("brand_reels_per_day"):
-        why.append(f"{charter.limit('brand_reels_per_day')} Reels already went out today (the charter's number)")
+    cap = charter.limit("brand_stills_per_day" if still else "brand_reels_per_day")
+    if sum(p.get("slot", [None])[0] == day and kind_of(p) == ("still" if still else "reel") for p in hist) >= cap:
+        why.append(f"{cap} {what}s already went out today (the charter's number)")
     gap = charter.limit("social_post_min_gap_minutes")
     if hist and (t - dt.datetime.fromisoformat(hist[-1]["at"])).total_seconds() < gap * 60:
-        why.append(f"the last Reel went out under {gap} minutes ago")
+        why.append(f"the last post went out under {gap} minutes ago")
     path = film_path(brand, name)
     if not path.exists():
         why.append(f"the film is not on this computer: {path.relative_to(HERE)} (copy it from footage/reels and commit "
@@ -341,10 +375,10 @@ def publish(brand, kind, path, caption=None, ai=True):
 def post(brand):
     import journal
     t = now()
-    name = next_film(brand)
+    kind, slot = turn(t)
+    name = next_film(brand, kind == "still")
     caption = caption_for(brand, name)
     path = film_path(brand, name)
-    slot = slot_of(t)
     still = is_still(brand, name)
     mid = (publish(brand, "IMAGE", path, caption, ai=STILLS[brand][name]["ai"]) if still
            else publish(brand, "REELS", path, caption))
@@ -502,6 +536,19 @@ def selftest():
         want("each of the six slots is its own: 15:10 Eastern is the 15:00 slot, not the noon one",
              slot_of(dt.datetime(2026, 11, 16, 20, 10, tzinfo=utc)) == ("2026-11-16", 15))
         hist[:] = []
+        early = dt.datetime(2026, 11, 16, 15, 45, tzinfo=utc)          # 10:45 US Eastern
+        late = dt.datetime(2026, 11, 16, 23, 45, tzinfo=utc)           # 18:45 US Eastern
+        want("10:45 and 18:45 US Eastern are the two stills' slots (owner, 2026-11-22: \"6 reels + 2 stills\")",
+             turn(early) == ("still", ("2026-11-16", "10:40")) and turn(late) == ("still", ("2026-11-16", "18:40")))
+        want("a still slot takes the queue's next still, a Reel slot never does",
+             is_still(brand, next_film(brand, True) or "") and not is_still(brand, next_film(brand, False) or ""))
+        want("with a still queued and nothing posted, a still may go out at 10:45", gates(brand, early, online=False) == [])
+        hist[:] = [dict(row("an-older-still", early - dt.timedelta(minutes=70), ("2026-11-16", "10:40")), kind="still")]
+        want("a still's slot that has its still takes no second one", said("already has its still", early))
+        hist[:] = [dict(row(f"s{i}", early - dt.timedelta(hours=9 + i), ("2026-11-16", f"x{i}")), kind="still") for i in range(2)]
+        want("the charter's number of stills a day is their cap", said("stills already went out today", late))
+        want("stills do not count against the Reels' cap", gates(brand, noon, online=False) == [])
+        hist[:] = []
         g["caption_for"] = lambda b, n: "The local " + chr(8212) + " link in bio"
         want("a caption with a dash is refused", said("holds a dash"))
         g["caption_for"] = lambda b, n: None
@@ -579,7 +626,7 @@ def main():
         print(f"KEY ok: Page {me.get('name')}, Instagram {acct.get('username')} "
               f"({acct.get('followers_count')} followers, {acct.get('media_count')} posts)")
     why = gates(brand)
-    name = next_film(brand)
+    name = next_film(brand, turn(now())[0] == "still")
     if why:
         print(f"NOTHING GOES OUT (next film: {name}):")
         for w in why:

@@ -4818,3 +4818,15 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
 - **Which F stills go out** (asked: gift box, stocking, or the three real masks on white): owner "Gift box". Only
   `f-giftbox` is queued (after lift-crew); the other two stay made and unposted. Still posting built and in the queue
   (owner "Yes").
+
+## 2026-11-22: 8 posts a day on Instagram (6 Reels, 2 stills), 6 Reels a day on TikTok through the browser
+- **Owner's words:** "Yes but Metricool won't upload more than 20 per month so it needs to be uploaded by you through
+  the browser." Then: "And also I want more than 4 a day. I'm thinking about going 8 per day, 6 reels + 2 stills on
+  Instagram. And I'm pretty sure there's no stills on TikTok so leave it at 6 reels."
+- **Instagram:** 6 Reels a day as before, plus 2 stills (charter `brand_stills_per_day` 2) at 10:40 AM and 6:40 PM US
+  Eastern (17:40 and 01:40 Israel time). `brand_post.py` posts the queue's next still in a still slot and skips stills
+  in a Reel slot. A second routine posts the stills.
+- **TikTok:** 6 Reels a day (charter `tiktok_films_per_day` 6), half an hour after each Instagram Reel, scheduled by
+  Claude in TikTok's own web upload in the owner's Chrome, in Instagram's order, Reels only. The one post already in
+  Metricool (wait-bleep, 15:00 Israel time today) stays.
+- **Said to the owner, not acted on:** TikTok does have photo posts; the owner chose Reels only there.
