@@ -625,7 +625,7 @@ GRIN, EYES, CRY, TREE, SHOCK, FISH = "\U0001F602", "\U0001F440", "\U0001F62D", "
 END = ("Three faces.", "One for you, two for your crew.")       # the owner's approved closing line
 KEY = {"old-man-winter": "funny-face-balaclava-3pack"}          # brand -> the product record whose bans bind its words
 # What every caption of a brand ends on: its line, that the film is AI-made (the mask page's own wording), hashtags.
-TAIL = {"old-man-winter": "Grumpy old man ski masks. One for you, two for your crew.\n\n"}
+TAIL = {"old-man-winter": "Grumpy old man ski masks. One for you, two for your crew. Link in bio.\n\n"}
 # Right after the AI line, where the doubt starts: where the real buyers' photos are (owner, 2026-11-21: "Done, it's up";
 # experts/brands/old-man-winter/proof.md, doubts 1 and 2, one stop after the film)
 PROOF = {"old-man-winter": "Real buyers' own photos: the REAL BUYERS highlight on our profile.\n\n"}

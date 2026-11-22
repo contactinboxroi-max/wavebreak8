@@ -144,7 +144,7 @@ def is_still(brand, name):
 
 def still_caption(brand, name):
     s = STILLS[brand][name]
-    return (f"{s['caption']}\n\nGrumpy old man ski masks. One for you, two for your crew.\n\n{s['label']}\n\n"
+    return (f"{s['caption']}\n\nGrumpy old man ski masks. One for you, two for your crew. Link in bio.\n\n{s['label']}\n\n"
             f"Real buyers' own photos: the REAL BUYERS highlight on our profile.\n\n{GIFT_TAGS}")
 
 
