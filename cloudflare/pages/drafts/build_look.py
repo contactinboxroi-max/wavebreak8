@@ -4,7 +4,7 @@
 
 Reads cloudflare/pages/public/masks/index.html (the live page: its checkout, counters, picture viewer and the
 "7 reasons" story are not touched) and writes cloudflare/pages/drafts/<look>/index.html with the look's colours,
-letters, top strip, logo line, first picture and product tiles (real buyers' own photos). Every replaced piece must be
+letters, top strip, logo line, first picture, product tiles and a row of real buyers. Every replaced piece must be
 found exactly once, or the build stops: a silent miss would ship half a look.
 The draft carries <base href="../../public/masks/"> so its pictures and links resolve in a preview
 (python -m http.server from cloudflare/pages). To publish, copy it over the live file and take the <base> line out.
@@ -17,6 +17,14 @@ import sys
 HERE = pathlib.Path(__file__).parent
 LIVE = HERE.parent / "public" / "masks" / "index.html"
 
+REGULARS = [  # face value, nickname, the page's own name for the face, the tag on the photo
+    ("grin", "Earl", "Toothless grin", "Real buyer"),
+    ("moustache", "Walt", "Big white moustache", "Real buyer"),
+    ("cigarette", "Hank", "Cigarette", "Real buyer of this face"),
+    ("laughing", "Gus", "Laughing grandpa", "Real buyer"),
+    ("stern", "Frank", "Stern moustache", "Real buyer of this face"),
+]
+
 LOOKS = {
     "lodge": {
         "fonts": "family=Alfa+Slab+One&family=Work+Sans:wght@400;600;800",
@@ -26,6 +34,8 @@ LOOKS = {
         "strip": "Free US shipping &middot; 30 day full refund &middot; No funny business",
         "tagline": "Grumpy since this morning",
         "kicker": "&ldquo;Back in my day, we walked up the mountain.&rdquo;",
+        "regulars_title": "Meet The Regulars",
+        "regulars_line": "Five faces. All of them have seen things. These are buyers' own photos, not ours.",
         "extra_css": """
   .shipbar { background: var(--deep); color: var(--paper); font-weight: 600; letter-spacing: .6px; }
   .mast { font-family: "Alfa Slab One", Georgia, serif; text-transform: none; letter-spacing: .3px; font-size: 24px; padding: 14px 0 10px; border-bottom: 5px solid var(--red); }
@@ -47,7 +57,15 @@ LOOKS = {
 }
 
 SHARED_CSS = """
-  .top .shot img { object-fit: cover; }
+  /* THE REGULARS: one real buyer's photo for each face (owner "find a real buyer image", "use all three", 2026-11-22). */
+  .regs { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -22px; padding: 4px 22px 12px; scrollbar-width: none; }
+  .regs::-webkit-scrollbar { display: none; }
+  .regs figure { flex: 0 0 44%; margin: 0; scroll-snap-align: center; text-align: center; }
+  .regs span { position: relative; display: block; }
+  .regs img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 10px; border: 3px solid var(--deep); }
+  .regs em { position: absolute; left: 8px; bottom: 8px; background: rgba(17,17,17,.75); color: #fff; font: 600 11px Arial, sans-serif; font-style: normal; padding: 2px 7px; border-radius: 3px; }
+  .regs b { display: block; font-size: 19px; margin-top: 8px; }
+  .regs i { font-style: normal; font-size: 13.5px; color: var(--soft); }
 """
 
 
@@ -71,7 +89,7 @@ def build(name):
              "  :root { " + L["vars"] + " }")
     t = once(t, "body { font-family: Arial, Helvetica, sans-serif;", "body { font-family: " + L["body_font"] + ";")
     t = once(t, 'h1, h2, .num, .stat { font-family: Georgia, "Times New Roman", serif; color: #111; font-weight: normal; }',
-             "h1, h2 { font-family: " + L["head_font"] + "; color: var(--deep); font-weight: normal; }\n"
+             "h1, h2, .regs b { font-family: " + L["head_font"] + "; color: var(--deep); font-weight: normal; }\n"
              '  .num, .stat { font-family: Georgia, "Times New Roman", serif; color: var(--deep); font-weight: normal; }')
     t = once(t, "</style>\n</head>", SHARED_CSS + L["extra_css"] + "</style>\n</head>")
     t = once(t, '<p class="shipbar">Free US shipping on every order &middot; 30 day full refund</p>',
@@ -85,15 +103,20 @@ def build(name):
              f'    <p class="kick">{L["kicker"]}</p>\n    <h1>One for you. Two for your crew.</h1>')
     # product tiles: the studio pictures with the background and the white inside of the hood taken out
     t = once(t, '<img src="img/thumb-moustache.jpg" alt="Big white moustache face mask">',
-             '<img src="img/bthumb-moustache.jpg" alt="A real buyer wearing the big white moustache face mask">')
-    t = once(t, 'src: "img/big-" + v + ".jpg", thumb: "img/thumb-" + v + ".jpg"', 'src: "img/bbig-" + v + ".jpg", thumb: "img/bthumb-" + v + ".jpg"')
-    t = once(t, '.text + " face mask, studio picture",', '.text + " face mask on a real buyer, their own photo",')
-    t = once(t, '.text + " (studio picture)" }))', '.text + " (a real buyer, their own photo)" }))')
+             '<img src="img/pthumb-moustache.jpg" alt="Big white moustache face mask">')
+    t = once(t, 'src: "img/big-" + v + ".jpg", thumb: "img/thumb-" + v + ".jpg"', 'src: "img/pbig-" + v + ".jpg", thumb: "img/pthumb-" + v + ".jpg"')
     # the campaign photo opens the page for every visitor (owner "first image bug", 2026-11-22); the buyers' photos come second
     t = once(t, 'if (!AD) document.getElementById("gal").prepend(document.getElementById("fig-buyers"));', '')
-    t = once(t, 'im.src = "img/thumb-" + v + ".jpg";', 'im.src = "img/bthumb-" + v + ".jpg";')
+    t = once(t, 'im.src = "img/thumb-" + v + ".jpg";', 'im.src = "img/pthumb-" + v + ".jpg";')
     t = once(t, "The pictures of the faces are studio pictures, and printed colors can vary a little.",
-             "The pictures of the faces are real buyers' own photos, with their own sunglasses over the eye opening. The cigarette and stern moustache photos are from buyers of the same printed face at another seller. Printed colors can vary a little.")
+             "The pictures of the faces are studio pictures; the dark area is the eye opening. Printed colors can vary a little.")
+    figs = "\n".join(
+        f'      <figure><span><img loading="lazy" src="img/buyer-{v}.jpg" alt="A real buyer wearing the {face.lower()} face mask, their own photo"><em>{tag}</em></span><b>{nick}</b><i>{face}</i></figure>'
+        for v, nick, face, tag in REGULARS)
+    t = once(t, '  <h2 class="story">7 Reasons',
+             f'  <section id="regulars">\n    <h2>{L["regulars_title"]}</h2>\n    <p>{L["regulars_line"]}</p>\n    <div class="regs">\n{figs}\n    </div>\n'
+             '    <p class="fine">Hank and Frank are buyers of the same printed face from another seller. The other three bought from our supplier.</p>\n  </section>\n\n'
+             '  <h2 class="story">7 Reasons')
     out = HERE / name / "index.html"
     out.parent.mkdir(exist_ok=True)
     io.open(out, "w", encoding="utf-8", newline="\n").write(t)
