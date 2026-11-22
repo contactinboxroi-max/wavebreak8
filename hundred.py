@@ -21,12 +21,13 @@ DATA = HERE / "product data"
 TARGET = 100
 
 
-def _brand_rows(name, field):
+def _brand_rows(name, field, only=None):
     try:
         d = json.loads((DATA / name).read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return None
-    return [(r.get(field) or "")[:10] for rows in d.values() if isinstance(rows, list) for r in rows]
+    return [(r.get(field) or "")[:10] for rows in d.values() if isinstance(rows, list) for r in rows
+            if only is None or r.get(only)]
 
 
 def _journal(kind):
@@ -50,6 +51,7 @@ def counts(day, sources=None):
         import research
         sources = {
             "Instagram posts (Reels and stills)": _brand_rows("brand_posts.json", "at"),
+            "Facebook Reels": _brand_rows("brand_posts.json", "at", only="fb"),
             "TikTok films": _brand_rows("tiktok_posts.json", "scheduled_for"),
             "Instagram Stories": _brand_rows("brand_stories.json", "at"),
             "comment replies": _journal("COMMENT_REPLY"),

@@ -4963,3 +4963,15 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   reorganise them as 3 and 2 instead of 4 and 1?").** Live about 20:49 UTC, deployment ce025b9d. On a wide screen
   four faces fitted the first row and the fifth sat alone; the row is now held to three faces wide at every width.
   Measured 3 and 2 at 320, 375, 768 and 1024 points wide (the last on the live page); phones were already 3 and 2.
+
+## 2026-11-22 (late): the first research decisions, one by one
+- **Titles:** both mask titles add "Gag Gift White Elephant" (owner "Yes"; research/findings/2026-11-22-q-0007.md),
+  cards c146d991 and c8b2ccb6, live and read back the same night.
+- **Prices:** kept as they are (owner "Keep as they are"), because the titles changed the same day and the rule of
+  2026-09-28 is one change per listing per 28 days; the approved Black Friday sale on the 3 pack (Nov 27 to Dec 1,
+  $33.99) still runs. Options shown: grin $14.99 (worst case $4.52 a sale) or $12.99 ($3.13); 3 pack $29.99 ($8.39)
+  or $24.99 ($4.92).
+- **Facebook Reels:** a 14 day test of the same films as Facebook Reels on the Old Man Winter Co. Page, at most 6 a
+  day (owner "Yes"; research/findings/2026-11-22-q-0004.md). `brand_post.py` posts each one right after its Instagram
+  Reel in the same run, with the same caption; charter `facebook_reels_per_day` 6, review 2026-12-06. The Page key
+  holds pages_manage_posts, pages_read_engagement and pages_show_list (read the same night; no test post was made).

@@ -16,7 +16,7 @@ a rule that names a specific is written only after that specific has won.
 | 2. Promise | Why would they follow? While wide: several candidate lines; when narrowed: one. | `experts/brands/<b>/promise.md` |
 | 3a. Decide | Which piece next, which candidate does it test, why should it travel, what does the viewer ask at each beat? | stages 1 and 2 of the piece (`experts/CONTEXT.md`), a brief in `experts/brands/<b>/briefs/` for a batch |
 | 3b. Make | Build the film or still and pass its checks | stages 3 to 6 of the piece (`experts/CONTEXT.md`); `docs/reel-machine.md`, `brand/reels/machine.py`, `brand/reels/stills.py` |
-| 3c. Post | Put it out on the agreed pace | `brand_post.py` (Instagram); TikTok through Metricool |
+| 3c. Post | Put it out on the agreed pace | `brand_post.py` (Instagram, and the same films as Facebook Reels on the Page since 2026-11-22); TikTok through the browser |
 | 4. Signal | Did it travel? | `python brand_post.py status` |
 | 5. Learn | Which candidate is leading, and what changes next? | `experts/brands/<b>/results.md` |
 | 6. Research | What do we not know that would make the next pieces better? Ask it; the research machine answers it and lands it in steps 1 to 3 | `research/CLAUDE.md`; `python research.py ask films,audience "..."`; read with `python research.py for films` |

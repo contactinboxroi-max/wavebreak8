@@ -2794,6 +2794,24 @@
    "repeat_days": null,
    "done": true,
    "outcome": "PAID 2026-11-22 about 23:15 Israel time. same-face remade from same-face-02.mp4 (Gemini): one mask per person, cut to 3.25 to 6.5 s because two masks came out of one box before and a mask reappeared after; dad-instant's put on remade from behind through the neck opening (dad-instant-03.mp4, Gemini), cut to 2.4 s because the mask became his own face after. Both sent to the owner as rough cuts with their doubts (red nails on the left holder; the glasses appearing across the cut). Not queued until the owner's yes."
+  },
+  {
+   "id": "facebook-reels-first-check",
+   "due": "2026-11-23",
+   "goal": "social",
+   "what": "Check that the first Facebook Reels went out: product data/brand_posts.json, the newest Reels' 'fb' (a video id) or 'fb_error'.",
+   "why": "The Facebook Reel step was added on 2026-11-22 (owner 'Yes') with no test post; its first live run is the cloud Reels routine's next slot.",
+   "then": "If 'fb' ids are there, open one on the Page and confirm it is public and carries the caption. If 'fb_error', read the message, fix brand_post.facebook_reel and tell the owner in one line.",
+   "repeat_days": null
+  },
+  {
+   "id": "facebook-reels-read",
+   "due": "2026-12-06",
+   "goal": "social",
+   "what": "Read the 14 day Facebook Reels test: views of each Facebook Reel beside the same film's Instagram views, and say to the owner whether it stays.",
+   "why": "Owner 'Yes', 2026-11-22, to a 14 day test (charter facebook_reels_per_day, review 2026-12-06).",
+   "then": "Views per Facebook video from the Graph API with the Page key, beside python brand_post.py status; a dated entry in experts/brands/old-man-winter/results.md; the owner decides keep, change or stop.",
+   "repeat_days": null
   }
  ]
 }

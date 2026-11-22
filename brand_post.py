@@ -204,10 +204,10 @@ def call(brand, method, path, **params):
     return body
 
 
-def send_file(brand, container, path):
+def send_file(brand, container, path, route="ig-api-upload"):
     import requests
     data = Path(path).read_bytes()
-    r = requests.post(f"https://rupload.facebook.com/ig-api-upload/v21.0/{container}", data=data, timeout=300,
+    r = requests.post(f"https://rupload.facebook.com/{route}/v21.0/{container}", data=data, timeout=300,
                       headers={"Authorization": f"OAuth {token(brand)}", "offset": "0", "file_size": str(len(data))})
     body = r.json() if r.content else {}
     if r.status_code >= 400 or "error" in body:
@@ -381,6 +381,24 @@ def publish(brand, kind, path, caption=None, ai=True):
     return call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
 
 
+def facebook_reel(brand, path, caption):
+    """The same film as a Facebook Reel on the brand Page (owner "Yes", 2026-11-22, a 14 day test after
+    research/findings/2026-11-22-q-0004.md: Meta allows the same content on your own Pages). Meta's three steps:
+    start, upload the file, finish with the caption. Returns Facebook's id for the video."""
+    page = BRANDS[brand]["page"]
+    vid = call(brand, "POST", f"{page}/video_reels", upload_phase="start")["video_id"]
+    send_file(brand, vid, path, route="video-upload")
+    call(brand, "POST", f"{page}/video_reels", upload_phase="finish", video_id=vid, video_state="PUBLISHED",
+         description=caption)
+    return vid
+
+
+def facebook_room(rows, day):
+    """Whether one more Facebook Reel fits today (US Eastern), under the charter's facebook_reels_per_day."""
+    return sum(1 for p in rows if p.get("fb") and (p.get("slot") or [None])[0] == day) < \
+        charter.limit("facebook_reels_per_day")
+
+
 def post(brand):
     import journal
     t = now()
@@ -403,6 +421,20 @@ def post(brand):
                    metric="views", window_days=3)
     print(f"POSTED {name}: {entry['url']}" + ("" if entry["ai_label"] or (still and not STILLS[brand][name]["ai"])
                                              else "  WITHOUT the AI label: add it in the app now"))
+    if not still and facebook_room(data[brand], slot[0]):                       # the Instagram Reel is live either way
+        try:
+            entry["fb"] = facebook_reel(brand, path, caption)
+            print(f"FACEBOOK REEL out: video {entry['fb']}")
+            journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted Facebook Reel {name} on the Page "
+                           f"{BRANDS[brand]['page']} (video {entry['fb']})",
+                           "owner 'Yes', 2026-11-22: the same films as Facebook Reels, a 14 day test; how many a day: "
+                           "charter facebook_reels_per_day",
+                           f"delete video {entry['fb']} on the Page (Meta Business Suite, or DELETE /{entry['fb']} with "
+                           "the Page key)", metric="views", window_days=3)
+        except Exception as e:
+            entry["fb_error"] = str(e)
+            print(f"The Facebook Reel did not go out: {e}")
+        RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
     if slot[1] == STORY_ET and not still:                                                       # the day's Story: the noon Reel again
         try:
             entry["story"] = publish(brand, "STORIES", path)
@@ -574,7 +606,7 @@ def selftest():
         hist[:] = []
         sent = []
         g["call"] = lambda b, method, path, **p: sent.append((method, path, p)) or {"id": "x1"}
-        g["send_file"] = lambda b, box, path: None
+        g["send_file"] = lambda b, box, path, route="ig-api-upload": sent.append(("UPLOAD", route, {"to": box}))
         g["wait"] = lambda b, box: None
         publish(brand, "REELS", "film.mp4", "a caption")
         made = next(p for m, path, p in sent if path.endswith("/media"))
@@ -584,6 +616,18 @@ def selftest():
         publish(brand, "STORIES", "film.mp4")
         want("the day's Story of a Reel carries the AI label too",
              next(p for m, path, p in sent if path.endswith("/media")).get("is_ai_generated") == "true")
+        sent.clear()
+        g["call"] = lambda b, method, path, **p: sent.append((method, path, p)) or {"id": "x1", "video_id": "v9"}
+        vid = facebook_reel(brand, "film.mp4", "a caption")
+        steps = [(m, path, p.get("upload_phase")) for m, path, p in sent]
+        want("a Facebook Reel is started, uploaded to Facebook's own video route, then finished with its caption",
+             vid == "v9" and steps[0][2] == "start" and steps[1] == ("UPLOAD", "video-upload", None)
+             and steps[2][2] == "finish" and sent[2][2].get("description") == "a caption"
+             and sent[2][2].get("video_state") == "PUBLISHED")
+        fb_cap = charter.limit("facebook_reels_per_day")
+        day_rows = [dict(row(f"f{i}", noon, ("2026-11-16", 12)), fb=f"v{i}") for i in range(fb_cap)]
+        want("the charter's facebook_reels_per_day is the Facebook cap", not facebook_room(day_rows, "2026-11-16")
+             and facebook_room(day_rows[:-1], "2026-11-16") and facebook_room(day_rows, "2026-11-17"))
     finally:
         g.update(real)
         charter.dial, charter.limit = real_dial, real_limit
