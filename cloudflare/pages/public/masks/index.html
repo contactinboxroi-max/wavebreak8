@@ -436,6 +436,9 @@
 const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks", "ig"];   // "thanks": came back from the thank you page's crew offer
 const from = new URLSearchParams(location.search).get("src") || "";
 const SRC = ADS.includes(from) ? from : "";
+// Only a visitor from a paid ad opens on the ad's own screen (owner, 2026-11-21). "ig" and "thanks" are counted
+// apart but see what an untagged visitor sees: the buyers' photos and the 3 pack.
+const AD = SRC.startsWith("meta");
 const tally = (e, g) => { try { navigator.sendBeacon("/count?e=" + e + "&g=" + g + "&src=" + SRC); } catch (_) {} };
 tally("visit", "masks");
 document.querySelectorAll(".go").forEach(b => b.addEventListener("click", () => tally("see", "masks")));
@@ -455,7 +458,7 @@ const PACKS = {
                            + encodeURIComponent(face.options[face.selectedIndex].text); } },
 };
 const buy = document.getElementById("buy"), buy2 = document.getElementById("buy2"), face = document.getElementById("face");
-if (!SRC) document.getElementById("gal").prepend(document.getElementById("fig-buyers"));
+if (!AD) document.getElementById("gal").prepend(document.getElementById("fig-buyers"));
 {
   const v = document.querySelector("video.film");
   const load = () => { if (!v.src) { v.src = v.dataset.src; v.play().catch(() => {}); } };
@@ -478,7 +481,7 @@ const IN = { 3: ["grin", "moustache", "cigarette"], 5: ["grin", "moustache", "ci
 // Which pack opens the page. One Mask since 2026-11-18 for the ads, which show one face (1,083 ad visitors had given 4
 // to 8 buy taps on a page that opened on the 3 pack; 256 gave 1 on One Mask, 2026-11-19 to 21). Since 2026-11-21 every
 // other visitor (the Instagram films sell three faces, "One for you, two for your crew") opens on the 3 pack.
-let pick = SRC ? "1" : "3";
+let pick = AD ? "1" : "3";
 const show = () => {
   const p = PACKS[pick];
   document.querySelectorAll(".opt").forEach(o => { const i = o.querySelector("input"); i.checked = i.value === pick; o.classList.toggle("on", i.checked); });
