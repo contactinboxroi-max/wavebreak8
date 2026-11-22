@@ -4956,5 +4956,6 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   facts above the packs). Off since about 19:40 UTC, deployment b816f0f9: the top is as it was that morning and the
   packs are back where they were (799 points down at 375 wide). Staying live from the five: the new top strip, the
   four questions under the buy button, the table near the end. Read back live at 375 points: PayPal's two buttons
-  drew, no errors. The question about the "Fastest delivery" line (in the open, or inside the arrival question) is
-  still the owner's to answer.
+  drew, no errors.
+- **The "Fastest delivery" line stays inside the arrival question (owner: "a", shown both ways side by side).** So
+  the earlier "no, leave it" stands for the rest of the small print, and this one line is the owner's exception.
