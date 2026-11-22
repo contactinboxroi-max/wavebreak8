@@ -4841,3 +4841,26 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   owner's.
 - **Said to the owner first:** the page has 0 payments from strangers (350 ad visits on the new page, 1 buy tap), so
   these two pieces cannot bring the first sale by themselves.
+
+## 2026-11-22: the mask page gets a new look, three looks tested one after another, real buyers for every face
+- **Owner's words, in order:** "This still doesn't look like 1%" (of the strip and the thank you offer), "still
+  doesn't look like top 1% if i'm being honest" (of a new layout), "unless, we create realistic enough AI. go all 3
+  find a way to make realistic AI photos", "The grandpa mask shows a blank fabric in the eye area", "what the hell
+  is this?" (of AI display heads, dropped), "mix as above" (real buyers where we have them), "find a real buyer
+  image", "use all three", "I want to test all ... start with 1 Lodge then move on to 2 Loud then 3 Clinic",
+  "make sure they belong in the top 1% according to that video. and that they still answer mark's lander rules".
+- **What was read:** Pit Viper, Goodr, Liquid Death, Magic Spoon and Shinesty, phone size, the same day. What
+  makes them look top is one striking photo, a logo, letters and colours of their own, and a joke in every corner.
+- **Three looks** (`cloudflare/pages/drafts/masks-v2/directions.html`): 1 The Lodge, 2 Loud, 3 The Clinic. Tested
+  one after another, the Lodge first. Each needs about 300 visits to be read; without ads the page gets 3 to 14 a
+  day, so the content session was told, on the owner's yes, to point film viewers at the page.
+- **Pictures:** the top picture is an AI-made campaign photo from the owner's Gemini, labelled
+  (`footage/gemini/campaign/lift-portrait-03.jpg`; method and its two corrections in
+  `brand/reels/old-man-winter/shots.md`). The faces are real buyers' own photos, one a face: three from our
+  supplier's listing, and the cigarette and stern faces from two other sellers' listings of the same print, said so
+  on the page (`footage/funny-face-balaclava-3pack/other-sellers-buyers/record.json`). The product tiles are the
+  studio pictures with the background and the white inside of the hood cut out by code.
+- **The Lodge page** is built from the live page's own code by `cloudflare/pages/drafts/build_look.py` (checkout,
+  counters, viewer and the "7 reasons" story untouched): `cloudflare/pages/drafts/lodge/index.html`. A DRAFT until
+  the owner says publish.
+

@@ -48,7 +48,6 @@ LOOKS = {
   .opt { border-width: 2px; border-radius: 10px; }
   .opt.on { background: #FFF6DD; }
   .top .shot img { border-radius: 10px; }
-  .tick { background: #E0B23A; color: var(--deep); font: 400 15px "Alfa Slab One", Georgia, serif; text-align: center; padding: 9px 10px; letter-spacing: .3px; }
   .know { border-color: var(--deep); }
   blockquote { border-left: 4px solid var(--red); }
   .stat { color: var(--red); font-family: "Alfa Slab One", Georgia, serif; }
@@ -63,7 +62,7 @@ SHARED_CSS = """
   .regs::-webkit-scrollbar { display: none; }
   .regs figure { flex: 0 0 44%; margin: 0; scroll-snap-align: center; text-align: center; }
   .regs span { position: relative; display: block; }
-  .regs img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 10px; border: 3px solid var(--deep); cursor: zoom-in; }
+  .regs img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 10px; border: 3px solid var(--deep); }
   .regs em { position: absolute; left: 8px; bottom: 8px; background: rgba(17,17,17,.75); color: #fff; font: 600 11px Arial, sans-serif; font-style: normal; padding: 2px 7px; border-radius: 3px; }
   .regs b { display: block; font-size: 19px; margin-top: 8px; }
   .regs i { font-style: normal; font-size: 13.5px; color: var(--soft); }
@@ -113,7 +112,6 @@ def build(name):
         f'      <figure><span><img loading="lazy" src="img/buyer-{v}.jpg" alt="A real buyer wearing the {face.lower()} face mask, their own photo"><em>{tag}</em></span><b>{nick}</b><i>{face}</i></figure>'
         for v, nick, face, tag in REGULARS)
     t = once(t, '  <h2 class="story">7 Reasons',
-             f'  <p class="tick" style="margin:36px -22px 0">More than 3,000 sold &middot; 183 of the newest 200 ratings are 5 stars</p>\n'
              f'  <section id="regulars">\n    <h2>{L["regulars_title"]}</h2>\n    <p>{L["regulars_line"]}</p>\n    <div class="regs">\n{figs}\n    </div>\n'
              '    <p class="fine">Hank and Frank are buyers of the same printed face from another seller. The other three bought from our supplier.</p>\n  </section>\n\n'
              '  <h2 class="story">7 Reasons')
