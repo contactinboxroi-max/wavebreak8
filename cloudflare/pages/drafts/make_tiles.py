@@ -1,5 +1,5 @@
-"""The mask page's product tiles: the supplier's studio picture of each face, on the page's card colour, with the
-white inside of the hood (seen through the eye opening) drawn as the shadowed inside it is when the mask is empty
+"""The mask page's product tiles: the supplier's studio picture of each face as it is, with the
+white inside of the hood (seen through the eye opening) filled plain black, nothing else changed
 (owner, 2026-11-22: "blank fabric in the eye area", then "The black fabric in the showcase is fine").
     python cloudflare/pages/drafts/make_tiles.py <sheet.jpg>   writes public/masks/img/pthumb-*.jpg and pbig-*.jpg
 """
@@ -47,19 +47,9 @@ def tile(name, bg=(255,253,246)):
     poly=[(int(x),float(t)) for x,t in zip(xs,T)]+[(int(x),float(b)) for x,b in zip(xs[::-1],B[::-1])]
     hm=Image.new('L',(w,h),0); ImageDraw.Draw(hm).polygon(poly,fill=255)
     hole=hm.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(1.6))
-    y0,y1=int(T.min()),int(B.max())
-    grad=np.zeros((h,w,3),'uint8')
-    for y in range(h):
-        k=min(1,max(0,(y-y0)/max(1,y1-y0))); grad[y,:]=(int(22+34*k),int(19+30*k),int(18+27*k))
-    inner=Image.fromarray(grad)
-    rim=ImageChops.subtract(hm, ImageChops.offset(hm,0,14)).filter(ImageFilter.GaussianBlur(9))
-    inner=Image.composite(Image.new('RGB',(w,h),(8,7,7)), inner, rim.point(lambda v:int(v*.9)))
-    face=Image.composite(inner, im, hole)
-    fgm=Image.fromarray(((~bgm)*255).astype('uint8')).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1))
-    out=Image.new('RGB',(w,h),bg)
-    sh=Image.new('L',(w,h),0); sh.paste(fgm.point(lambda v:int(v*.38)),(0,26)); sh=sh.filter(ImageFilter.GaussianBlur(22))
-    out=Image.composite(Image.new('RGB',(w,h),(60,45,25)), out, sh)
-    out.paste(face,(0,0),fgm)
+    # the original studio picture, untouched, with only the eye opening filled black (owner, 2026-11-22: "put the
+    # originals instead (with the black fabric where the eye area is)"; the shaded version read as creepy)
+    out=Image.composite(Image.new('RGB',(w,h),(20,20,20)), im, hole)
     out.save(IMG+f'pbig-{name}.jpg',quality=88); out.resize((360,360),Image.LANCZOS).save(IMG+f'pthumb-{name}.jpg',quality=88)
     return out
 row=Image.new('RGB',(5*500,500),(243,233,210))
