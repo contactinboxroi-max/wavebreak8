@@ -4891,3 +4891,30 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   Switched on after the first research wave of the same day landed, so it does not repeat those questions.
 - **Not decided:** raising any posting limit toward 100 a day. The limits stay as the charter has them until the
   owner's yes to numbers shown from the platform research (`research/findings/2026-11-22-q-0003.md` and q-0004).
+
+## 2026-11-22 afternoon: the mask page's buy box and the Regulars row (owner: "publish")
+- **Owner's words, in order:** sent a Reel on cart drawers (`docs/instagram-saves.md`, sent in chat 2026-11-22), "yes
+  but, are you sure we are doing everything in that video the right way?", of the Regulars row "I want these to move
+  circularily so it shows each of them", "Make it the best landing page in the world", then, shown the five changes
+  as a draft, "publish".
+- **Live 15:51 UTC, deployment 8b898750** (`python cloudflare/pages/drafts/build_look.py lodge --publish`, then the
+  deploy; the base file carries the buy box changes for the next two looks):
+  1. The Regulars row moves on its own, one buyer every 2.5 seconds, in a loop with no visible end; it waits 5
+     seconds after a touch, stops off screen, and never starts for a visitor who asks for less motion.
+  2. A price a mask on the two packs, worked out from the pack's own price: $10.66 and $9.60 in the sale
+     (31.99 / 3, 47.99 / 5 = 9.598), $13.33 and $12.00 after it (59.99 / 5 = 11.998).
+  3. The total line names the sale's saving ("3 Pack: $31.99, you save $8.00, free US shipping"; $12.00 on the 5
+     pack), only while the sale runs.
+  4. No blank band around the 3 pack's faces, so both payment buttons fit one 812 point phone screen.
+  5. A fault found that day and live since 2026-11-18: on a phone 375 points wide or narrower the 5 pack's five
+     face pictures wrapped 2, 2, 1 and ran over the pack tiles. Three now always fit a row.
+- **Checked on the live address at 375 points:** each pack tapped, the faces in place, the total line, PayPal's two
+  buttons drawn and both on the screen after the bar's tap, the row looping 0 to 5 and round again, no errors. No
+  payment made. Claude's test visits are on the calendar entry `mask-lodge-look-read`.
+- **Not copied from the Reel:** a "cart reserved" timer, a list of buyers' first names, a Trustpilot banner, a
+  discount code box (reasons in the saves row).
+- **Said to the owner first:** 360 visitors from the mask ad since 2026-11-19 gave 1 buy tap and 0 payments, so
+  these fix the last step while most visitors leave before it; and "best in the world" is not promised.
+- **Open, on the owner's word "publish" plus the same message's plan:** the small print under the payment buttons
+  folded into rows that open on a tap, and the remaining 8 phone screens checked the same way; each shown before
+  it goes live.
