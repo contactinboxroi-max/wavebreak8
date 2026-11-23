@@ -5121,3 +5121,8 @@ were shown; the owner answered **"yes 1 and 0"**, corrected at once to **"and 2"
   `cloudflare/pages/drafts/base/index.html` and to `SOURCES` in `cloudflare/pages/functions/count.js`;
   `node --test cloudflare/pages/tests/pay.test.mjs` passes. Until the site is deployed a visit tagged `tt` is not
   counted at all, so the tagged address goes on the profile only after the deploy.
+- **Owner, the same day: "Yes, publish".** The whole site was deployed from the cloud session (wrangler deployment
+  142b70e5) about 12:20 UTC and read back: https://wavebreak8.pages.dev/masks/ answers 200 and its `ADS` list ends
+  `"dm", "tt"`. No test visit tagged `tt` was sent, so the counter's side is read from the code, not from a count.
+- **Still open, the owner's or a laptop session's:** the TikTok profile itself. In Edit profile, the Website field
+  takes `https://wavebreak8.pages.dev/masks?src=tt`; name, picture and bio stay as they are.
