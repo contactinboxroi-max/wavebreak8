@@ -2868,6 +2868,14 @@
    "what": "Black Friday share prompt still (bf-airdrop): check it went out on @oldmanwinterco in the 10:40 AM US Eastern still slot (python brand_post.py status), with the owner's caption word for word",
    "why": "Owner, 2026-11-23: 'yes' to the still with the three masks in colour, its caption and Sunday 2026-11-29 (docs/owner-decisions.md). It is a dated still: brand_post.py posts it only on that US Eastern day.",
    "then": "If it did not go out by the 6:40 PM slot, read python brand_post.py due for the reason and tell the owner the same day; the sale ends Monday 2026-11-30. After the sale, delete bf-receipt and bf-airdrop from brand_post.py and brand/reels/stills.py with the sale block."
+  },
+  {
+   "id": "unreasonable-week-2026-11",
+   "due": "2026-11-24",
+   "goal": "sales",
+   "what": "The owner's week, 2026-11-23 to 2026-11-29: do so much free work that a buy tap or a sale on the mask page or the mask listings is the expected result. No ad money. Count it daily with python hundred.py and tell the owner the count",
+   "why": "Owner, 2026-11-23: 'ok. so in the next week I want to do so much that it is unreasonable for no one to buy or click buy', after 'I am thinking about ads again', 'I don't know what to do' and a yes to one week with no new money. On 2026-11-22 hundred.py counted 23 of 100: Facebook Reels 1 of 6, Stories 0, comment replies 0, offers to watchers 0.",
+   "then": "Each day: (1) python hundred.py for yesterday, and close the kinds that read 0 or under their ceiling (Facebook Reels, Stories, comment replies with the approved cards, python watchers_send.py --eligible); (2) every film and still that goes out says where to buy; (3) new films open the way dad-instant, peek-a, crew-drop and peek-c do; (4) python gift_counts.py for the mask page's visits, pack picks, buy taps and payments, said to the owner as numbers. Also prepare, on paper only, a small picture ad test (3 texts by 3 pictures, from the routine in docs/instagram-saves.md, reel DfpDWE1zVgQ): nothing switched on, META_AD reads never. On 2026-11-29, with the Lodge look's read: did a free visitor tap buy or pay? Then the owner decides about ads. Volume does not promise a sale; say the count and the result plainly."
   }
  ]
 }

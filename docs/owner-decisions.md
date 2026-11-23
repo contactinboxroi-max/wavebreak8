@@ -5265,3 +5265,15 @@ about 16:34 UTC and its first scheduled run came about 16:40 UTC (a new schedule
 - **Off switch:** `python cloudflare/dm-worker/deploy.py --off --commit`.
 - The posting run still sends too (`brand_post.messages`); Meta lets one message through for a comment, so no
   viewer gets two.
+
+## 2026-11-23: one week of free work at full volume, no ad money, then the ads question (owner: "ok")
+
+- **The owner's words, in order:** "I am thinking about ads again"; "watch these videos" (three Reels, rows in
+  `docs/instagram-saves.md`); "I don't know what to do"; then, to Claude's plan of one week with no new money and a
+  decision on 2026-11-29: "ok. so in the next week I want to do so much that it is unreasonable for no one to buy or
+  click buy".
+- **What it means in work:** calendar `unreasonable-week-2026-11`. Every free kind of action at its ceiling every
+  day, counted with `python hundred.py` (23 of 100 on 2026-11-22), every post saying where to buy, new films opening
+  like the four that travelled, the mask page's numbers read daily. A small picture ad test is prepared on paper only.
+- **Not changed:** META_AD stays never. No ceiling in the charter was raised; raising one is the owner's.
+- **Said to the owner:** volume does not promise a sale.
