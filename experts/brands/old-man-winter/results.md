@@ -48,3 +48,11 @@ Method: `../../04_platforms/METHOD.md`.
   queued films left on peek-a's shop opening, move up (`brand_post.py` QUEUE); nothing new is made in crew-drop's
   shape before drone-drop's 24 hour read (2026-11-24); the Facebook Reels (first three out, 64 and 249 views read)
   say "Link in bio" where Facebook has no bio, put to the owner.
+- 2026-11-23 (leak 1 measured, Meta's account numbers for 2026-11-16 to 2026-11-23): 10,092 Reel views, **55
+  profile visits**, 11 followers; the page counted 3 visits tagged from Instagram on 2026-11-22 and 2026-11-23 (the
+  tag is read since 2026-11-22). So the drop is between the Reel and the profile: about 5 profile visits for each
+  1,000 views. The bio and its link are in order (the mask page, "Early Black Friday: 20% off packs"). Every film's
+  end card says "Link in bio" in its smallest line, with no price and no offer, and 30% to 76% of viewers skip
+  before any end card. Meta gives no profile visits for a single Reel, so a change can only be read on the
+  account's daily profile visits and the page's `ig` visits. The store's key has no permission to send messages
+  (`instagram_manage_messages` is not granted), so "comment a word, get the link" cannot run today.
