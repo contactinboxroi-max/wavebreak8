@@ -2812,6 +2812,16 @@
    "why": "Owner 'Yes', 2026-11-22, to a 14 day test (charter facebook_reels_per_day, review 2026-12-06).",
    "then": "Views per Facebook video from the Graph API with the Page key, beside python brand_post.py status; a dated entry in experts/brands/old-man-winter/results.md; the owner decides keep, change or stop.",
    "repeat_days": null
+  },
+  {
+   "id": "mask-page-christmas-line-deploy",
+   "due": "2026-11-24",
+   "goal": "",
+   "what": "Deploy the mask page: after the sale ends (2026-12-01 10:00 UTC) the red line above the packs must read 'For Christmas, order by December 8.' The change is on master since 2026-11-23 (owner 'Yes 2 and 3', docs/owner-decisions.md) but NOT deployed: the cloud session's deploy command was refused by its permission guard",
+   "why": "Owner 'Yes 2 and 3', 2026-11-23. Until the site is deployed the page shows no red line after the sale. Nothing is wrong on the live page before 2026-12-01 10:00 UTC",
+   "then": "From cloudflare/pages: node --test tests/pay.test.mjs, then npx wrangler pages deploy public --project-name wavebreak8 --branch main. Read back https://wavebreak8.pages.dev/masks/ and confirm it holds 'For Christmas, order by December 8.' in its script. Must be done before 2026-12-01 10:00 UTC. Write the deployment id into docs/owner-decisions.md under 2026-11-23.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
