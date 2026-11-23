@@ -4975,3 +4975,16 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   day (owner "Yes"; research/findings/2026-11-22-q-0004.md). `brand_post.py` posts each one right after its Instagram
   Reel in the same run, with the same caption; charter `facebook_reels_per_day` 6, review 2026-12-06. The Page key
   holds pages_manage_posts, pages_read_engagement and pages_show_list (read the same night; no test post was made).
+
+## 2026-11-23: four research decisions, answered by number
+- **No Christmas line on the mask listings (owner "No").** Offered: from 2026-12-09 both listings say "Ordered after
+  December 8? It will most likely arrive after Christmas." Nothing is added; eBay's own dates keep speaking
+  (research/findings/2026-11-22-q-0008.md).
+- **No test listing in Costume Masks, category 116724 (owner "No").** Both masks stay in 62175
+  (research/findings/2026-11-23-q-0020.md).
+- **A logged-in read of Instagram is allowed (owner "Yes").** For reading view counts on other accounts' Reels
+  only, as film references: no posting, liking, following or messaging from that session, and the password never
+  goes into chat or the repo. It needs the owner's own logged-in browser; a cloud session has none
+  (research/findings/2026-11-23-q-0024.md, the read is q-0033).
+- **TikTok's audit: not yet (owner "Not yet").** No developer app and no application for now
+  (research/findings/2026-11-22-q-0018.md).
