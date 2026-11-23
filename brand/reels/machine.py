@@ -1354,6 +1354,13 @@ FILMS["old-man-winter"] += [
          line="wtf is this", words=True, loop=True, pops=True, whoosh=True, hit=(1, 0), ask="A",
          caption="Nobody in the ski shop is okay.",
          parts=[P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)]),
+    # F3 on pull-back's reveal, not on peek's footage a fifth time (dusan_here: one picture with new lines is one idea)
+    dict(name="didnt-know", batch=23, idea="yipeng_4's 'sell the why I didn't know this existed' over pull-back's reveal",
+         line="Why did nobody tell me\nthese existed", words=True, loop=True, pops=True, hit=(0, 11), ask="B",
+         caption="Every ski trip until now was missing something.", parts=[P("ridge-pull", 12, 0.1)]),
+    dict(name="life-with", batch=23, idea="ksltos's 'Life with a (person)' over ski-trip's footage",
+         line="Life with a ski buddy\nwho owns this mask", words=True, loop=True, pops=True, hit=(1, 0), ask="C",
+         caption="He packs it before the skis.", parts=[P("chair-stretch", 7, 0.0), P("ski-away", 7.5, 0.0)]),
 ]
 for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
     if _f["name"].startswith("first-"):
