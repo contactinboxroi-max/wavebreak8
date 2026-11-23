@@ -2719,11 +2719,12 @@
   },
   {
    "id": "tiktok-shorts-accounts",
-   "due": "2026-11-22",
+   "due": "2026-11-26",
    "goal": "feedback-runway",
    "what": "TikTok @oldmanwinterco: read where the viewers are after the 10th film (charter tiktok_us_viewers_read_after). State 2026-11-20 (Metricool read): films 1 to 3 PUBLISHED with both labels, 4 to 7 pending; on 2026-11-20 Claude scheduled 8 to 10 (gta-skip, pull-back, peek-a) for 2026-11-21 at 15:00, 19:00 and 23:00 Israel time, 4 a day (owner 'yes', 2026-11-20). The 10th goes out 2026-11-21 21:00 UTC. Record: product data/tiktok_posts.json. Films answer at https://films.wavebreak8.pages.dev/<name>.mp4 (deploy: from brand/reels/old-man-winter, wrangler pages deploy films --project-name wavebreak8 --branch films, with CLOUDFLARE_API_TOKEN from .env).",
    "why": "Since 2026-11-14 the brand Instagram brought 25 profile visits and 1 tap on the page link from 4 Reels of 145 to 197 views: one account is too few chances for a film to catch.",
-   "then": "Read the viewers' countries in TikTok's or Metricool's numbers and give the owner the read. Half or more in the US: schedule the next films in brand_post.py QUEUE order at 4 a day (15:00, 19:00, 23:00, 03:00 Israel), skipping films already on TikTok, and add each to the record. Under half: schedule nothing and tell the owner."
+   "then": "Read the viewers' countries in TikTok's or Metricool's numbers and give the owner the read. Half or more in the US: schedule the next films in brand_post.py QUEUE order at 4 a day (15:00, 19:00, 23:00, 03:00 Israel), skipping films already on TikTok, and add each to the record. Under half: schedule nothing and tell the owner.",
+   "next": "2026-11-23 (Metricool read): 11 videos live, 0 to 1,303 views (1,303, 407, 389, 349, 342, 339, 266, 252, 221, 158, and one at 0 posted 2026-11-22 17:30), 21 likes, 1 share, 8 followers. Nothing is scheduled in Metricool any more. Viewers' countries CANNOT be read: Metricool only offers followers by country and returned no rows (8 followers). So by the rule nothing new is scheduled. OWNER: in the TikTok app open one video, Analytics, Viewers, and say what share is United States; or say to post without that read. One live TikTok caption (posted 2026-11-22) still says 'order by December 2'; TikTok captions cannot be edited after posting. EARLIER: "
   },
   {
    "id": "viral-hook-remakes",
@@ -2783,12 +2784,13 @@
   },
   {
    "id": "routine-preapproval-check",
-   "due": "2026-11-23",
+   "due": "2026-11-24",
    "goal": "social",
    "what": "Confirm the pre-approved posting commands work in the Instagram routines: the stills run at 15:40 UTC 2026-11-22 and the Reels run at 17:10 UTC 2026-11-22 should run python brand_post.py due --commit with no permission_denied line",
    "why": "Owner, 2026-11-22: the 14:10 UTC Reels run was refused by the cloud auto mode classifier ('Destructive or Unwanted Actions') and posted nothing until a manual rerun; owner asked for a real fix and said 'Yes, pre-approve them'. Both routines (trig_01FLqd3qgfiscyQt2AVLVXCt Reels, trig_014FTa6BkmmDeAf5e59BeYmq stills) now list Bash(python brand_post.py due --commit) in allowed_tools, the Reels one also Bash(python comment_reply.py reply oldmanwinterco:*). Not yet seen working.",
    "then": "RemoteTrigger list_runs then get_run_log for each routine's runs since 2026-11-22 15:00 UTC. If brand_post.py ran with no permission_denied, tell the owner in one line and close this entry. If a denial still appears, tell the owner the allow rule did not take and fall back to the local backup task (old-man-winter-reels) covering every slot.",
-   "repeat_days": null
+   "repeat_days": null,
+   "next": "2026-11-23: REELS routine fine: it posted in all six slots from 2026-11-22 14:10 UTC to 2026-11-23 03:10 UTC (group-chat, ski-trip, lift-crew, dad-instant, peek-b, who-got-it), every run 'succeeded'. STILLS routine (trig_014FTa6BkmmDeAf5e59BeYmq) is BROKEN, and not by a permission: its run of 2026-11-22 23:40 UTC ended in 18 seconds with 'could not read Username for https://github.com' and 'GitHub access to this repository is not enabled for this session'; the routine has no repository attached and no add_repo tool. No still has ever gone out (f-giftbox waits). OWNER: open the routine 'Old Man Winter stills (brand account)' in Claude's routines and add the repository contactinboxroi-max/wavebreak8. Then check the 15:40 or 23:40 UTC run posted f-giftbox."
   },
   {
    "id": "batch22-remakes",
