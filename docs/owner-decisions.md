@@ -5081,3 +5081,10 @@ were shown; the owner answered **"yes 1 and 0"**, corrected at once to **"and 2"
   messages" (subcode 2534041). So the permission question is not reached yet: @oldmanwinterco's own setting
   "Allow access to messages" is off. Owner's step, in the Instagram app on that account. Then the same test again;
   the Page's address answered clearly, so try it first.
+- **Second test, after the owner turned message access on:** still nothing sent. The Page's address now answers
+  "(#230) Requires instagram_manage_messages permission to manage the object"; the Instagram account's address
+  still answers "(#1) An unknown error occurred". So the store's key does need `instagram_manage_messages`, as
+  first thought: the requirements table on Meta's page did not hold for this key. Adding a permission means making
+  the key again, which is the owner's. Meta's pages also say a message to people with no role on the app needs
+  Advanced Access (App Review and Business Verification), with one line saying no review is needed for messages
+  on your own Page; which applies here is not known until a test with the permission.

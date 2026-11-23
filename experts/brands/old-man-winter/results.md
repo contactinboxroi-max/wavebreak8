@@ -58,7 +58,7 @@ Method: `../../04_platforms/METHOD.md`.
   version of this line said the store's key cannot send a message to a commenter. Meta's own page (Instagram
   Platform, "Send a Private Reply to a Commenter", read 2026-11-23) lists, for a Page key, `instagram_basic`,
   `instagram_manage_comments` and `pages_read_engagement`, which the key holds; `instagram_manage_messages` is named
-  only for another kind of key. Not tried: no message has been sent, so whether it works is unknown until one test.
+  only for another kind of key. Not tried: no message has been sent, so whether it works is unknown until one test. TRIED the same day, twice (docs/owner-decisions.md): refused, "(#230) Requires instagram_manage_messages permission". The first reading was right; Meta's table did not hold for this key.
 - 2026-11-23 (how others close the gap between a Reel and the page; owner: "Check what people who already solved this
   do, check what mark does, check what successful brands do"). **The stores (measured, first hand):** three captions
   read again today on the public embed pages: @mysantawife "Get yours now!" with a pointing finger (38K followers),
