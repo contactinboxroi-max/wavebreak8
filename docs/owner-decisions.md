@@ -5097,3 +5097,7 @@ were shown; the owner answered **"yes 1 and 0"**, corrected at once to **"and 2"
 - **Owner, the same day: "it arrived and the link works".** The page counted 3 visits tagged dm that day. Left:
   the test on a stranger's comment (calendar `mask-message-stranger-test`). The routine's step is built
   (`comment_reply.py dm-due`) and sends nothing while `DM_LIVE` is False.
+- **Fourth test:** the owner commented "Mask" as eveningstitchco, an account the app is not connected to (the key
+  lists only oldmanwinterco and wavebreak8). `comment_reply.py dm ... --test --commit` answered SENT with a
+  message id. It is the owner's own account all the same, so a true stranger is not yet proven; waiting for the
+  owner's word that it arrived.
