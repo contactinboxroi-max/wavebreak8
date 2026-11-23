@@ -5160,3 +5160,22 @@ you what I want". Taken as the instruction it is; no further yes was asked.
   20 sales target, its date and the approved Black Friday prices stand. No live listing was touched.
 - **For the next session:** do not ask the owner to confirm a wording after a plain instruction like this one.
   Record it and act.
+
+## 2026-11-23: the link message within a minute, built and NOT published; the on-film ask, three wordings shown
+Owner, on four fixes shown for the Reel to profile leak: "1. Messages should be sent at the same moment. Not an hour
+later. No manychat. 2. don't say comment mask for the link. Say something like this [a Reel with 'Comment "TENT" if
+you want yours' in big letters over the film] and test different variations. 4. I'm not doing that. You can do it
+yourself in a computer session." Fix 3 (a public answer under each MASK comment) was not answered, so not done.
+- **1, why not truly instant:** Meta's instant notice for comments needs the app Live with Advanced Access, which is
+  App Review and business verification (developers.facebook.com/documentation/instagram-platform/webhooks/setup,
+  read 2026-11-23). So the build asks Meta for new comments once a minute: `cloudflare/dm-worker/worker.js`, with the
+  rules of `comment_reply.py` (the word, the hold-back list, 7 days, 50 a day). Meta's limits allow it (4,800 calls a
+  day for each impression). `comment_reply.dm_due` reads what it sent into the ledger.
+- **1, state:** NOT PUBLISHED. The session's safety check refused the publish (a program that sends messages, with
+  its key stored on Cloudflare). The step is `python cloudflare/dm-worker/deploy.py --commit`. Until it runs,
+  messages still go out at the six posting runs.
+- **2, state:** three wordings shown to the owner on buddy-a's last live scene: A 'Comment "MASK" if you want
+  yours', B 'Want one? Comment "MASK"', C 'Comment "MASK" to get yours'. No film changed. The other session's work
+  the same day changed the words under the post and the end card's small line, not a big line over the film.
+- **4, state:** not done. The laptop LAPTOP-T02ET8CU offered none of its three folders to this cloud session again,
+  so no signed-in browser could be reached. A session started on the laptop itself can edit the five captions.

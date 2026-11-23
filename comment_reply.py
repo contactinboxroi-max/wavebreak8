@@ -282,12 +282,36 @@ def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, s
     return True, [f"sent, message id {new.get('message_id')}"]
 
 
+def worker_sent():
+    """What cloudflare/dm-worker sent or was refused, read from its Cloudflare storage. Empty when this machine
+    holds no Cloudflare key or the sender is not published: dm_due then sends as it always did."""
+    import requests
+    acct, key = os.environ.get("CLOUDFLARE_ACCOUNT_ID"), os.environ.get("CLOUDFLARE_API_TOKEN")
+    if not (acct and key):
+        return {}
+    try:
+        base, head = f"https://api.cloudflare.com/client/v4/accounts/{acct}/storage/kv/namespaces", {"Authorization": "Bearer " + key}
+        ns = next((n["id"] for n in requests.get(base, headers=head, timeout=30).json().get("result") or [] if n["title"] == "wb8-dm"), None)
+        r = requests.get(f"{base}/{ns}/values/done", headers=head, timeout=30) if ns else None
+        return r.json() if r is not None and r.status_code == 200 else {}
+    except Exception:
+        return {}
+
+
 def dm_due(account, commit=False, rows=rows, journal=None, send=None, tickets=None):
     """Every Instagram comment of the last 7 days that holds the word and has no message yet gets one. For the
     routine: python comment_reply.py dm-due oldmanwinterco --commit. Sends nothing while DM_LIVE is False."""
     if journal is None:
         import journal
     done = {str(e.get("action", ""))[3:] for e in journal.actions(cls="COMMENT_REPLY") if str(e.get("action", "")).startswith("dm ")}
+    if commit and send is None:
+        for cid, d in worker_sent().items():       # what the every-minute sender on Cloudflare did goes into the ledger
+            if cid not in done and d.get("state") in ("sent", "refused"):
+                done.add(cid)
+                if d["state"] == "sent":
+                    journal.record("COMMENT_REPLY", account, f"dm {cid}", f"the link by message to {d.get('who')} for the "
+                                   f"comment {d.get('text', '')!r}, sent by cloudflare/dm-worker at {d.get('at')}", None,
+                                   before=d.get("text"), after=DM_TEXT)
     todo = [r for r in rows(account, 7) if r["where"] == "Instagram" and DM_WORD.search(r["text"])
             and r["state"] != "HELD" and r["id"] not in done]
     out = []
