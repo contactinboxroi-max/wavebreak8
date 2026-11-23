@@ -90,7 +90,7 @@ QUEUE = {"old-man-winter": [
     "peek-c", "heli-drop", "lift-laugh", "group-chat", "ski-trip", "lift-crew",
     # Batch 22 (owner "Both", 2026-11-22, the remakes): dad-instant next while the skull cap trend peaks (candidate C).
     "dad-instant",
-    "f-giftbox", "peek-b",
+    "f-giftbox", "bf-receipt", "bf-airdrop", "peek-b",      # the two bf stills are dated (STILLS): Nov 27 and Nov 29 only
     # Batch 22 (2026-11-22, brief experts/brands/old-man-winter/briefs/2026-11-22-research-shapes.md, idea 3; owner "Yes,
     # queue it"): a gift film from the research, after peek-b so candidates F and D alternate, out before Dec 8.
     "who-got-it",
@@ -151,6 +151,18 @@ STILLS = {"old-man-winter": {
     "f-three-white": dict(ai=False, caption="He said he wanted nothing for Christmas. Three faces in the pack. "
                                             "For Christmas, order by December 2.",
                           label="Real product photo: the three masks as they ship."),
+    # The Black Friday receipt (owner "Yes reciept", then "Yes" to this caption and to Friday, 2026-11-23; the shape is
+    # dusan_here's "receipt ad", docs/instagram-saves.md). `day`: it goes out only on that US Eastern day, ahead of the
+    # undated stills. `whole`: the caption is the owner's, word for word, so no ask, sale line or tags are added.
+    # Every number is the mask page's own sale (masks/index.html, SALE). Delete with the sale block below.
+    "bf-receipt": dict(ai=False, whole=True, day="2026-11-27",
+                       caption="Black Friday at Old Man Winter Co. 3 pack $39.99, now $31.99. 5 pack $59.99, now $47.99. "
+                               "Free US shipping. Ends Monday, November 30. Link in bio."),
+    # The Black Friday share prompt, the same way (owner "yes" to this caption and to Sunday, 2026-11-23). The masks
+    # in it are the real product photo; the backdrop is an AI-made picture blurred to plain colour, so no AI label.
+    "bf-airdrop": dict(ai=False, whole=True, day="2026-11-29",
+                       caption="Grandpa sent you something. 3 pack $39.99, now $31.99. Free US shipping. "
+                               "Ends Monday, November 30. Link in bio."),
 }}
 
 
@@ -160,6 +172,8 @@ def is_still(brand, name):
 
 def still_caption(brand, name):
     s = STILLS[brand][name]
+    if s.get("whole"):
+        return s["caption"]
     return (f"{s['caption']}\n\nGrumpy old man ski masks. One for you, two for your crew. Link in bio.\n\n{s['label']}\n\n"
             f"Real buyers' own photos: the REAL BUYERS highlight on our profile.\n\n{GIFT_TAGS}")
 
@@ -251,6 +265,8 @@ def caption_for(brand, name):
     tool: on 2026-11-16 the first cloud run crashed on its imports (No module named 'soundfile') before any
     gate ran, and nothing went out."""
     f = captions_path(brand)
+    if STILLS.get(brand, {}).get(name, {}).get("whole"):
+        return (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)
     return with_sale(ask_first((json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)))
 
 
@@ -339,10 +355,16 @@ def kind_of(p):
     return p.get("kind") or "reel"        # posts recorded before stills began carry no kind: they are all Reels
 
 
-def next_film(brand, still=False):
-    """The queue's next piece not yet posted: the next still when still is True, else the next Reel."""
+def next_film(brand, still=False, t=None):
+    """The queue's next piece not yet posted: the next still when still is True, else the next Reel. A still with a
+    `day` goes out only on that US Eastern day, and first on it."""
     done = {p["film"] for p in posted(brand)}
-    return next((n for n in QUEUE[brand] if n not in done and is_still(brand, n) == still), None)
+    left = [n for n in QUEUE[brand] if n not in done and is_still(brand, n) == still]
+    if still:
+        today = (t or now()).astimezone(ET).date().isoformat()
+        day = {n: STILLS[brand][n].get("day") for n in left}
+        left = [n for n in left if day[n] == today] + [n for n in left if not day[n]]
+    return left[0] if left else None
 
 
 def gates(brand, t=None, online=True):
@@ -354,7 +376,7 @@ def gates(brand, t=None, online=True):
     kind, slot = turn(t)
     still = kind == "still"
     what = "still" if still else "Reel"
-    name = next_film(brand, still)
+    name = next_film(brand, still, t)
     if charter.dial("SOCIAL_POST")[0] == "never":
         why.append("the SOCIAL_POST dial reads never")
     if not name:
@@ -388,7 +410,9 @@ def gates(brand, t=None, online=True):
     if online and not why and is_still(brand, name):
         import urllib.request
         try:
-            urllib.request.urlopen(urllib.request.Request(f"{FILMS_URL}/{name}.jpg", method="HEAD"), timeout=20)
+            # The host answers 403 to Python's own name (read 2026-11-23: no still had gone out), 200 to a browser's.
+            urllib.request.urlopen(urllib.request.Request(f"{FILMS_URL}/{name}.jpg", method="HEAD",
+                                                          headers={"User-Agent": "Mozilla/5.0"}), timeout=20)
         except Exception as e:
             why.append(f"the still does not answer at {FILMS_URL}/{name}.jpg ({e}): deploy the films folder (see STILLS)")
     if online and not why:
@@ -691,7 +715,17 @@ def selftest():
     want("every film still to post has its caption on file", all(caps.values()))
     want("a Facebook caption carries the mask page's address in place of the ask, and every caption to post opens on the ask",
          facebook_caption(f"{ASK}\n\nJoke.\n\nLabel.") == f"{FB_LINK}\n\nJoke.\n\nLabel."
-         and all((c or ASK).startswith(ASK) for c in caps.values()))
+         and all((c or ASK).startswith(ASK) for n, c in caps.items() if not STILLS[brand].get(n, {}).get("whole")))
+    fri = dt.datetime(2026, 11, 27, 15, 45, tzinfo=dt.timezone.utc)      # 10:45 AM US Eastern on Black Friday
+    want("the receipt still is the next still on Black Friday only, and its caption is the owner's, word for word",
+         "bf-receipt" in done or (next_film(brand, True, fri) == "bf-receipt"
+                                  and next_film(brand, True, fri - dt.timedelta(days=1)) != "bf-receipt"
+                                  and next_film(brand, True, fri + dt.timedelta(days=1)) != "bf-receipt"
+                                  and caption_for(brand, "bf-receipt") == STILLS[brand]["bf-receipt"]["caption"]))
+    want("the share prompt still is the next still on Sunday November 29 only",
+         "bf-airdrop" in done or (next_film(brand, True, fri + dt.timedelta(days=2)) == "bf-airdrop"
+                                  and next_film(brand, True, fri) != "bf-airdrop"
+                                  and next_film(brand, True, fri + dt.timedelta(days=3)) != "bf-airdrop"))
     want("a caption opens on the ask, keeps the film's line, the AI line and the tags, and drops the rest",
          ask_first("Joke.\n\nMasks. Link in bio.\n\nAI-made.\n\nReal buyers' own photos: x.\n\n#a") == f"{ASK}\n\nJoke.\n\nAI-made.\n\n#a"
          and ask_first("No ask here.") == "No ask here." and ask_first(None) is None)

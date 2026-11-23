@@ -170,3 +170,5 @@ putting on the old face"; "Who got my white elephant gift?".
 - 2026-11-23: of 8 mask or gag TikToks read at 100K+, 5 carry bare tag captions and 4 show another person meeting the mask (reaction); only 3 are inside the last 60 days, so the window is thin. The biggest: 60.7M plays, 0.23% shares per play, 20 s, tag-only caption, posted 2026-05-19. Frames not watched (research/findings/2026-11-23-q-0031.md)
 
 - 2026-11-23 first 2 seconds watched frame by frame (5 old-face or mask films, 3M to 60.7M plays): the face or the mask-off is on screen from frame 1, filmed on a phone in one place, a second person present who reacts; text in 2 of 4 (a POV line or the payoff named); the product is never packshot-first. Our opening: the old man face already on a real wearer in front of a reactor within 1 s (research/findings/2026-11-23-q-0032.md, 2026-11-23-q-0033.md)
+
+- 2026-11-23 (research/findings/2026-11-23-q-0036.md): of the 3 viral prank shapes, film the wearer with a bystander and the staged sleeping partner (adults who agreed, face on by second 2); do not film the child in a cart.

@@ -5224,6 +5224,34 @@ Owner: "Publish the sender. Change the film tool so it doesn't add the end card.
   The storage `wb8-dm` exists and holds the two test comments as answered. Owner's step: in Cloudflare, My Profile,
   API Tokens, edit that token and add the permission Account, Workers Scripts, Edit. Then
   `python cloudflare/dm-worker/deploy.py --commit`. Until then links go out at the six posting runs.
+## 2026-11-23: a Black Friday receipt still goes out on Friday 2026-11-27 (owner: "Yes reciept", then "Yes")
+- **Shown:** two drafts made after dusan_here's Reel of four Black Friday ad shapes (`docs/instagram-saves.md`,
+  reel/Dff-AkhIkRd): a receipt and a phone share prompt ("AirDrop"). Files: `brand/drafts/old-man-winter/black-friday/`.
+- **Owner:** "Yes reciept No airdrop. Use a clearer image so I can actually tell what the product is". Claude read
+  that as "drop the AirDrop, change the receipt's picture" and was corrected: "I told you yes on the original reciept
+  and wanted you to swap the image on the airdrop to a clearer one so the customers can see the product". The receipt
+  is the first one, unchanged. The AirDrop draft now shows the three masks in colour; it has no yes to post.
+- **Asked:** yes to the caption "Black Friday at Old Man Winter Co. 3 pack $39.99, now $31.99. 5 pack $59.99, now
+  $47.99. Free US shipping. Ends Monday, November 30. Link in bio." and to Friday 2026-11-27. Owner: "Yes".
+- **Done:** the still is the piece `bf-receipt` (six stages, `experts/brands/old-man-winter/pieces/bf-receipt/`), in
+  the queue as a dated still: `brand_post.py` posts it only on 2026-11-27 US Eastern, in a still slot (10:40 AM, or
+  6:40 PM if the first is missed), with that caption word for word. Not added to it: the "Comment MASK" opening and
+  the sale line every other caption carries (owner "yes 1 and 2", "Yes 2 and 3", the same day), since the yes was to
+  these exact words. The picture is on the films host. Check: calendar `bf-receipt-posted-check`.
+- **Found on the way:** no still had ever gone out. The films host answers 403 to the posting tool's picture check
+  (it names itself Python) and 200 to a browser, so the gift box still (owner "Gift box", 2026-11-22) was refused at
+  every slot. The check now names a browser; the gift box goes out at the next still slot.
+
+## 2026-11-23: the Black Friday share prompt still goes out on Sunday 2026-11-29 (owner: "yes")
+- **Asked:** "Proposed: Sunday 2026-11-29, caption 'Grandpa sent you something. 3 pack $39.99, now $31.99. Free US
+  shipping. Ends Monday, November 30. Link in bio.' Yes, or change?", with the still showing the three masks in
+  colour. Owner: "yes".
+- **Done:** the piece `bf-airdrop` (six stages, `experts/brands/old-man-winter/pieces/bf-airdrop/`), a dated still:
+  `brand_post.py` posts it only on 2026-11-29 US Eastern, in a still slot, with that caption word for word (no
+  "Comment MASK" opening, no added sale line). No AI label: the masks are the real product photo, and the AI-made
+  chairlift picture is only a blurred backdrop with no shape left. The word "AirDrop" is Apple's; the prompt is
+  drawn, a parody, said to the owner before the yes. Check: calendar `bf-airdrop-posted-check`.
+
 
 ## 2026-11-23: the link sender is PUBLISHED and running (owner: "Publish the sender", then "done" on the key)
 The owner added Account, Workers Scripts, Edit to the Cloudflare key `wavebreak8_privacy`. `wb8-dm` was published
