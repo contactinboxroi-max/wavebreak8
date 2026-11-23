@@ -5126,3 +5126,23 @@ were shown; the owner answered **"yes 1 and 0"**, corrected at once to **"and 2"
   `"dm", "tt"`. No test visit tagged `tt` was sent, so the counter's side is read from the code, not from a count.
 - **Still open, the owner's or a laptop session's:** the TikTok profile itself. In Edit profile, the Website field
   takes `https://wavebreak8.pages.dev/masks?src=tt`; name, picture and bio stay as they are.
+
+## 2026-11-23: the queued films end on "Comment MASK for the link" ("yes all")
+
+The owner watched one sample (drone-drop) and answered **"yes all"**. All 42 Reels still waiting in the queue had
+their last small line, "Link in bio", changed to "Comment MASK for the link", in the letters of the line above it
+(Inter SemiBold, size 62). Nothing else in any film was touched; sound is copied as it was.
+
+- **How, with no source footage:** the old line's strip was filled from its own surroundings in the film's last
+  frame (the end card is a blurred picture), laid on from the frame the old line first shows, and the new line
+  drawn over it, coming in when the old one did. Frames are counted from the film's first frame.
+- **Checked:** every patched film against its original, every frame, at full size in the strip: the same number of
+  frames, and no frame before the end card differs beyond re-encoding (one film, spot, read 2.59 against a limit
+  of 2.5 on a busy scene frame 100 frames before the card). Claude then looked at the two frames before the
+  change, the next four, the line fully on and the last frame of all 42. It took six passes: the first five each
+  left a flaw on some films (a visible patch, the old line for a moment, a rectangle on one scene frame, a length
+  one frame off), found by looking, not by the machine check.
+- **New films** end on the same line (`brand/reels/machine.py`, `END_ASK`).
+- **Not changed:** the 23 films already posted, and the one queued still (f-giftbox), which has no such line.
+- **TikTok, the same day:** the owner added the mask page's address to the TikTok profile; the public page shows
+  `https://wavebreak8.pages.dev/masks?src=tt`, and the mask page counts `tt` visits on their own line.
