@@ -5297,4 +5297,5 @@ about 16:34 UTC and its first scheduled run came about 16:40 UTC (a new schedule
   laptop I allow that"):** the picture is `brand/avatars/old-man-winter.jpg` (the one Instagram uses), the bio reads
   "Funny old man ski masks. 3 faces. One for you, two for your crew. Free US shipping. 30 day refund.", the website
   is the mask page with src=fb. Read back on the Page. Facebook was switched back to the owner's own profile after.
-  Still empty: the cover photo (not asked for).
+  The cover followed on the owner's "yes": `brand/covers/old-man-winter-facebook.jpg`, the mask page's chairlift
+  picture cut wide, with "AI-made picture" in its corner as on the page. Read back on the Page.
