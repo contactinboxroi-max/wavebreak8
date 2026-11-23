@@ -5179,3 +5179,18 @@ yourself in a computer session." Fix 3 (a public answer under each MASK comment)
   the same day changed the words under the post and the end card's small line, not a big line over the film.
 - **4, state:** not done. The laptop LAPTOP-T02ET8CU offered none of its three folders to this cloud session again,
   so no signed-in browser could be reached. A session started on the laptop itself can edit the five captions.
+
+## 2026-11-23: "drop the end card for good", the ask over the last scene: 41 trial films made, none swapped in
+Owner, on seeing the end card of a posted film: "I don't think the end card is necessary. Maybe just the comment mask
+line at the end scene and just drop the end card for good."
+- **Made, in a scratch folder only:** all 41 queued films cut at the last live frame, with one of three asks over
+  the last scene (A 'Comment "MASK" if you want yours', B 'Want one? Comment "MASK"', C 'Comment "MASK" to get
+  yours', turn and turn about). The tool and the plan are in `brand/reels/old-man-winter/ask_cut/` (patch.py,
+  all.py, plan.json: frames kept and the frame the ask starts on). The films in `films/` are NOT changed.
+- **Found by looking at two late frames of each:** 14 of the 41 come out under 4 seconds (2 under 3: same-face,
+  which-one); on about 19 the ask sits across the mask's mouth (the close-up buyer videos and the films with a
+  white band); which-one already says "Tell us in the comments".
+- **Not yet done:** the words under each post still say "The three masks at the end are the real ones", which is
+  false for a film with no end card; `machine.py` still builds the card into new films; the TikTok copies already
+  scheduled keep the card.
+- **What goes with the card:** the only real product photo in each film. What is left is the AI-made mask.
