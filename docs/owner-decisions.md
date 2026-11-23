@@ -5327,3 +5327,11 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   Still on the old address: the Instagram, TikTok and Facebook profile links.
 - **A stray item:** wrangler's "pages project create" made a Worker named oldmanwinterco (an address with the
   owner's name in it, linked from nowhere) instead of a Pages project. Left in place; deleting it is the owner's yes.
+- **Owner, after that list: "fix everything needs fixing".** Done: the stray Worker oldmanwinterco deleted
+  (wb8-dm and the front door untouched, the front door still answers); the Facebook Page's website is now
+  https://oldmanwinterco.pages.dev/?src=fb (in the owner's Chrome, read back on the Page); the four ledger lines
+  from two sends Meta refused are out of `tickets.jsonl`. **Not fixed: TikTok.** The owner's Chrome was signed in to
+  @oldmanwinterco when the bio save was pressed, and signed out when Claude came back minutes later. Whether the
+  save attempt caused that is not known. The bio there is unchanged; signing in again is the owner's. Still the
+  owner's: the Instagram and TikTok profile links (Instagram's is locked on the web), and the PayPal secret for a
+  full move to the new address.
