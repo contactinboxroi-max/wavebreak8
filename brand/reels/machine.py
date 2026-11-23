@@ -1313,6 +1313,9 @@ FILMS["old-man-winter"].append(
 # the printed mouth and the rim hold (read 4 a second, close up). Idea 3 of the same brief
 # (research/findings/2026-11-22-q-0002.md), after "Who got my white elephant gift?", 15.4M plays.
 SCENES["old-man-winter"].update({
+    "aisle": dict(src=GEM / "aisle-stare-01.mp4", a=0.0, b=6.0, sharpen=0.5,
+                  made="AI-made by the store in Google's Flow: a picture drawn from the store's own listing photo of this face, then set moving",
+                  shows="a ski shop aisle: a shopper takes goggles, looks at the man in the old face, looks again and laughs behind his hand; the old man flexes his gloves"),
     "wg-snatch": dict(src=GEM / "who-got-it-01.mp4", a=0.0, b=2.9, sharpen=0.5,
                       made="AI-made by the store in Google's Flow: a picture drawn from the store's own listing photo of this face, then set moving",
                       shows="a family white elephant circle: the open box with the old face in it is snatched from hand to hand"),
@@ -1358,6 +1361,12 @@ FILMS["old-man-winter"] += [
     dict(name="didnt-know", batch=23, idea="yipeng_4's 'sell the why I didn't know this existed' over pull-back's reveal",
          line="Why did nobody tell me\nthese existed", words=True, loop=True, pops=True, hit=(0, 11), ask="B",
          caption="Every ski trip until now was missing something.", parts=[P("ridge-pull", 12, 0.1)]),
+    # F7, new footage (owner "You have my go", 2026-11-23): picture aisle-stare-02 (Gemini, from the moustache listing
+    # photo, redrawn once: the first drew the face as his own, side on, with bare-faced shoppers behind), clip
+    # aisle-stare-01 (Flow, Omni 1.2 Flash, 18 credits). No clip sound, no smooth (owner, 2026-11-21).
+    dict(name="aisle-stare", batch=23, idea="kantonstampley's 'shocked in store' in a ski shop: a shopper's double take, the old face does not react",
+         line="Ski shop on a Saturday", words=True, loop=False, pops=True, track="comical", hit=(0, 8), ask="B",
+         caption="He only came in for gloves.", parts=[P("aisle", 14, 0.0)]),
     dict(name="life-with", batch=23, idea="ksltos's 'Life with a (person)' over ski-trip's footage",
          line="Life with a ski buddy\nwho owns this mask", words=True, loop=True, pops=True, hit=(1, 0), ask="C",
          caption="He packs it before the skis.", parts=[P("chair-stretch", 7, 0.0), P("ski-away", 7.5, 0.0)]),

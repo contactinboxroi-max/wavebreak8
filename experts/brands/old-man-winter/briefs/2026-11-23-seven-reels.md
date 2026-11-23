@@ -133,3 +133,7 @@ owner: "Queue all four". In `brand_post.QUEUE` right after same-face (im-84, don
 films after funny-c so the peek footage is not posted back to back. Piece folders: `../pieces/<name>/`, six of six.
 Still to make: F3, F6 (lines over posted footage), F7, F8 (new footage, the owner's go on the idea first), T1, T2,
 C1, C2 (the carousel step in `brand_post.py` first), and S1 is live from 2026-11-24.
+Later the same night (owner "You have my go"): F3 `didnt-know` (moved onto pull-back's reveal) and F6 `life-with` made
+and sent, not queued. F7 `aisle-stare`: picture in Gemini (redrawn once), clip in Flow (18 credits; 48 left), the
+printed face read close up and holding. F8 `ticket-window`: picture made (two faces, not three: the cigarette face
+stays out of shots); its clip waits for Gemini's video tool, which refused twice that night at no cost.
