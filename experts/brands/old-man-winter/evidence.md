@@ -172,3 +172,5 @@ putting on the old face"; "Who got my white elephant gift?".
 - 2026-11-23 first 2 seconds watched frame by frame (5 old-face or mask films, 3M to 60.7M plays): the face or the mask-off is on screen from frame 1, filmed on a phone in one place, a second person present who reacts; text in 2 of 4 (a POV line or the payoff named); the product is never packshot-first. Our opening: the old man face already on a real wearer in front of a reactor within 1 s (research/findings/2026-11-23-q-0032.md, 2026-11-23-q-0033.md)
 
 - 2026-11-23 (research/findings/2026-11-23-q-0036.md): of the 3 viral prank shapes, film the wearer with a bystander and the staged sleeping partner (adults who agreed, face on by second 2); do not film the child in a cart.
+
+- 2026-11-23 (research/findings/2026-11-23-q-0039.md): end card arms for the next batch briefs: A today's card, B offer and price first, C "Link in bio" over the last live scene; about 4,300 views per arm to read a doubling of profile visits. Instagram references stay at 10 of 15 (research/findings/2026-11-23-q-0035.md: the logged-in read needs a session on the owner's computer; none exists in a cloud run).

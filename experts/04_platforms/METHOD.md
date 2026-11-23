@@ -60,3 +60,6 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 
 **Instagram, view to profile visit (2026-11-23)**
 - No public source measures profile visits or link clicks per 1,000 Reel views, or any mechanism's lift, so "low or normal" cannot be said. Ours: 5.5 profile visits and 7.0 page visits per 1,000 views, 11 followers from 55 visits (20%; Flick claims 13.5% average). Meta gives no per-Reel visits, so test by a change on the account's daily profile visits and the page's tagged visits. Evidence: research/findings/2026-11-23-q-0038.md
+
+**Instagram, end card test plan (2026-11-23)**
+- Three arms (today's end card; price and offer first; "Link in bio" written over the last live scene), run in day-blocks and read on account daily profile visits per Reel view. Views per arm to see a doubling of 5.5 per 1,000: about 4,300 (about 9 days for all three at 1,440 views a day); to see +50%: about 14,300. "Comment WORD" is not testable while the message permission is refused. Evidence: research/findings/2026-11-23-q-0039.md.

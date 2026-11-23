@@ -457,6 +457,29 @@
    "why": "q-0036 could not read these pages (404); needed before posting prank shapes",
    "p": 2,
    "asked": "2026-11-23"
+  },
+  {
+   "id": "q-0041",
+   "areas": [
+    "films",
+    "audience"
+   ],
+   "question": "Which TikTok videos from the last 60 days with 100K+ plays show novelty masks, balaclavas or gag gifts whose end or caption carries a price, offer or comment word, and what do their ask lines say?",
+   "done_when": "At least 5 video pages read with plays and the exact ask wording, and how many comments each drew",
+   "why": "Gives arm B and C wordings real references (q-0039)",
+   "p": 2,
+   "asked": "2026-11-23"
+  },
+  {
+   "id": "q-0042",
+   "areas": [
+    "platforms"
+   ],
+   "question": "Does Instagram's insights export give profile visits per day split by Reels, so the q-0039 day-block test can be read without guessing?",
+   "done_when": "The official field name and its limits, read from Meta docs, and whether our key holds it",
+   "why": "q-0039 depends on a daily profile visits read",
+   "p": 2,
+   "asked": "2026-11-23"
   }
  ]
 }
