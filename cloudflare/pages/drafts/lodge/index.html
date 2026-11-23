@@ -553,6 +553,8 @@
 const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks", "ig", "fb", "dm", "tt"];   // "thanks": came back from the thank you page's crew offer
 // Instagram adds utm_source=ig to the profile link by itself (read 2026-11-22), so that counts as "ig" with no tag of ours.
 const qs = new URLSearchParams(location.search);
+// The published page answers on two addresses since 2026-11-23: the shop's and the brand's own (functions/_middleware.js).
+const LIVE_HOST = ["wavebreak8.pages.dev", "oldmanwinterco.pages.dev"].includes(location.hostname);
 const from = qs.get("src") || (qs.get("utm_source") === "ig" ? "ig" : "");
 const SRC = ADS.includes(from) ? from : "";
 // "fb": the link in the brand Page's Facebook Reels (owner "yes Facebook link", 2026-11-23).
@@ -643,7 +645,7 @@ face.addEventListener("change", () => { show(); step("face", "masks"); });
 // .sale line and its two styles once the Christmas order day (ORDER_BY, below) has passed: the Christmas line reuses them.
 const SALE = { from: Date.UTC(2026, 10, 16, 5), to: Date.UTC(2026, 11, 1, 10),
                3: { usd: 31.99, id: "44T4VC9QF9HDE" }, 5: { usd: 47.99, id: "W88NLHJMSYM2L" } };   // the owner's, 2026-11-15
-if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(location.search).has("sale")) ||
+if ((!LIVE_HOST && new URLSearchParams(location.search).has("sale")) ||
     (Date.now() >= SALE.from && Date.now() < SALE.to && SALE[3].id && SALE[5].id)) {
   for (const n of [3, 5]) {
     const s = SALE[n], p = PACKS[n], was = p.usd.toFixed(2), now = s.usd.toFixed(2);
@@ -683,7 +685,7 @@ const started = () => {
 // While the PayPal account is not set up /pay answers with no client id and nothing here changes: the old
 // button, its words and the bar stay exactly as they are. PayPal's script is loaded only once it is set up.
 let newPay = false;
-const PAY = location.hostname === "wavebreak8.pages.dev" ? "/pay" : new URL("pay", location.href).href;   // a preview reads the file beside it
+const PAY = LIVE_HOST ? "/pay" : new URL("pay", location.href).href;   // a preview reads the file beside it
 const ask = (what, body) => fetch(PAY + "?do=" + what, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }).then(r => r.json());
 fetch(PAY).then(r => r.json()).then(({ client }) => {
   if (!client) return;
@@ -724,7 +726,7 @@ sync();
 // META'S TRACKER (the "wavebreak8 pages" pixel, made 2026-11-12 on the owner's word; the privacy page names
 // it). It runs only on the published page, never on a local preview: a page view here, a checkout start on
 // the buy button, and a purchase on the thank-you page.
-if (location.hostname === "wavebreak8.pages.dev") {
+if (LIVE_HOST) {
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
   if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
   s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");

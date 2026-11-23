@@ -110,7 +110,7 @@ tested live 2026-10-02; the owner switched the exemption OFF and saved the endpo
 on save) and eBay's test notification was sent. The verification token is the project's production variable VERIFICATION_TOKEN (Cloudflare
 dashboard, Workers & Pages, wavebreak8, Settings), never in the repo or chat. The site's two pages (`public/`: the
 July brand page, and the privacy page, which since 2026-10-02 also covers the eBay tools) MUST be in every deployment, which replaces
-the whole site: from `cloudflare/pages`, `npx wrangler pages deploy public --project-name wavebreak8 --branch main`
+the whole site: `bash cloudflare/pages/deploy.sh wavebreak8`, and since 2026-11-23 also `bash cloudflare/pages/deploy.sh oldmanwinterco` whenever the mask page or the checkout changed (the same thing by hand: from `cloudflare/pages`, `npx wrangler pages deploy public --project-name wavebreak8 --branch main`)
 (wrangler finds `functions/` in the folder it runs from). A notice needs action only if the store holds that user's
 data, so no eBay user's username is kept. Since 2026-10-02 the tools no longer save them: scout.py (its log line,
 card summary and eye sheet name the item number instead; `shop_learn` removed), demand_scan.py, lane_deep.py,

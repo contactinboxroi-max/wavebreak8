@@ -72,7 +72,7 @@ if (p && p !== "1") {
 }
 let seen = false;
 try { seen = sessionStorage.getItem("masks-thanks") === "1"; sessionStorage.setItem("masks-thanks", "1"); } catch (_) {}
-if (location.hostname === "wavebreak8.pages.dev" && USD[p] && !seen) {
+if (["wavebreak8.pages.dev", "oldmanwinterco.pages.dev"].includes(location.hostname) && USD[p] && !seen) {
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
   if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
   s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");

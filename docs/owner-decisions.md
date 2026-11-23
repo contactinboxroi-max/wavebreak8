@@ -5335,3 +5335,22 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   save attempt caused that is not known. The bio there is unchanged; signing in again is the owner's. Still the
   owner's: the Instagram and TikTok profile links (Instagram's is locked on the web), and the PayPal secret for a
   full move to the new address.
+
+## 2026-11-23 night: the mask page lives on the brand's own address (owner: "walk me through 3", then "done")
+
+- **The owner's part, done by the owner in Cloudflare:** on the Pages project oldmanwinterco, PAYPAL_CLIENT_ID (text),
+  PAYPAL_CLIENT_SECRET (secret) and the storage COUNTS (wb8-gift-counts, the shop's own counters). Claude's attempt to
+  copy those settings itself was refused by the session's safety check, so the walk through had three entries.
+  The client id was pasted with a space after it; `functions/pay.js` now trims both keys, so it works as typed.
+- **Live:** https://oldmanwinterco.pages.dev opens the mask page and the address stays in the bar
+  (`functions/_middleware.js`: "/" goes to /masks/ with the visitor's tag kept; without a PayPal secret the brand
+  address would send visitors on to wavebreak8.pages.dev instead). Read at 375 points with src=dm: the offer at the
+  top, the 3 pack picked, PayPal's two buttons drawn, no errors, no broken pictures.
+- **One site, two projects, from now on:** `bash cloudflare/pages/deploy.sh wavebreak8` (the whole site) AND
+  `bash cloudflare/pages/deploy.sh oldmanwinterco` (the mask page, the privacy page and the functions only: the first
+  try to send all 82 MB to the new project failed five times on a slow connection). `public/_routes.json` keeps the
+  functions off every static file. The forwarding page `cloudflare/front-door/` is deleted: this replaces it.
+- **Not proven:** that the secret is the right one. The buttons draw when a secret is present; PayPal only checks it
+  when a buyer taps. The owner's test: tap the PayPal button on the new address and see PayPal's window open with
+  $31.99, then close it. The older PayPal buttons' thank-you return still goes to wavebreak8.pages.dev.
+- **eBay's deletion notice address stays** https://wavebreak8.pages.dev/ebay-deletion (answers as before).

@@ -46,7 +46,7 @@ const json = (body, status = 200) =>
 async function token(env) {
   const r = await fetch((env.PAYPAL_API || LIVE) + "/v1/oauth2/token", {
     method: "POST",
-    headers: { authorization: "Basic " + btoa(env.PAYPAL_CLIENT_ID + ":" + env.PAYPAL_CLIENT_SECRET),
+    headers: { authorization: "Basic " + btoa(clean(env.PAYPAL_CLIENT_ID) + ":" + clean(env.PAYPAL_CLIENT_SECRET)),
                "content-type": "application/x-www-form-urlencoded" },
     body: "grant_type=client_credentials",
   });
@@ -104,12 +104,15 @@ async function capture(env, body, now) {
   return json({ ok: true, pack: (gift || "").replace("masks-", "") });
 }
 
+// A key pasted into Cloudflare with a space or a line break after it (found 2026-11-23, on the brand project) still works.
+const clean = (v) => (v || "").trim();
+
 export async function onRequestGet({ env }) {
-  return json({ client: env.PAYPAL_CLIENT_ID && env.PAYPAL_CLIENT_SECRET ? env.PAYPAL_CLIENT_ID : "" });
+  return json({ client: clean(env.PAYPAL_CLIENT_ID) && clean(env.PAYPAL_CLIENT_SECRET) ? clean(env.PAYPAL_CLIENT_ID) : "" });
 }
 
 export async function onRequestPost({ request, env }) {
-  if (!env.PAYPAL_CLIENT_ID || !env.PAYPAL_CLIENT_SECRET) return json({ ok: false, why: "not set up" }, 503);
+  if (!clean(env.PAYPAL_CLIENT_ID) || !clean(env.PAYPAL_CLIENT_SECRET)) return json({ ok: false, why: "not set up" }, 503);
   let body = {};
   try { body = await request.json(); } catch (_) {}
   const what = new URL(request.url).searchParams.get("do");
