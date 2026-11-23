@@ -897,3 +897,5 @@ itself a lead.** The standing price is 3 to 9 times the promo, which leaves noth
 costs to be wrong: `python aliexpress_api.py --product <id>` prints `ONE-PER-BUYER PROMO (limit 1)` beside
 the price, so the check is one command. The products in that file that were not re-read today are not
 ruled out, they are unread.
+
+- 2026-11-23: q-0010 (TikTok 1M+ winter gag gifts under $20): 0 of 5 found; TikTok pages unreadable here and no archive names a gag product. Only unverified lead is a cold-feet slipper film at 15.7M views. See research/findings/2026-11-23-q-0010.md.
