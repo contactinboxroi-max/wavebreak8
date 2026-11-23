@@ -164,3 +164,5 @@ putting on the old face"; "Who got my white elephant gift?".
 - 2026-11-22 caption asks and tags: tag or send asks drew 11 @ in 43 shown comments, keyword asks 2 in 38, no ask 0 in 12; two plain balaclava Reels with link captions 0 in 22. Small sample, 11 Reels not 20 (research/findings/2026-11-22-q-0015.md)
 
 - 2026-11-23 skull cap trend, 5 TikTok posts claimed at 7.4M to 12.8M views by Know Your Meme (not read on TikTok, not watched): plain face, cap on at the beat drop, hard stare, one sound; the trend is past its peak in new posts (research/findings/2026-11-23-q-0023.md)
+
+- 2026-11-23: the two biggest films of this exact mask (4.8M and 3.7M plays) have bare hashtag captions, no ask and no link line, on accounts of 1,693 and 10,200 followers; shares per play 0.21% and 0.17%. The ad on this mask has 682K plays and 313 shares (0.046%). Comment text still unread (research/findings/2026-11-23-q-0026.md)

@@ -53,3 +53,5 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 
 **Facebook Reels key check (2026-11-22)**
 - The Old Man Winter Co. Page key (from `me/accounts`) holds `pages_show_list`, `pages_read_engagement`, `pages_manage_posts` and the CREATE_CONTENT task, which Meta's Reels doc asks for; never expires; not tested by a real post. The stored `META_PAGE_TOKEN_OMW` expired 2026-11-16. The Page has 1 follower and 0 Reels. Owner line: try 6 Facebook Reels a day for 14 days? (research/findings/2026-11-22-q-0017.md)
+
+- 2026-11-23: a TikTok video page read with a plain request carries caption, plays, likes, comments, shares, saves, follower count, AI label and paid-ad flag with no login; oEmbed and tag pages give none of that; comments are not in the page (research/findings/2026-11-23-q-0026.md)
