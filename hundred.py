@@ -45,6 +45,12 @@ def _journal(kind):
     return out
 
 
+def _join(*parts):
+    """Rows from several records; None only when none of them could be read."""
+    read = [p for p in parts if p is not None]
+    return None if not read else [d for p in read for d in p]
+
+
 def counts(day, sources=None):
     """{kind: count or None when its record could not be read} for one day."""
     if sources is None:
@@ -53,7 +59,9 @@ def counts(day, sources=None):
             "Instagram posts (Reels and stills)": _brand_rows("brand_posts.json", "at"),
             "Facebook Reels": _brand_rows("brand_posts.json", "at", only="fb"),
             "TikTok films": _brand_rows("tiktok_posts.json", "scheduled_for"),
-            "Instagram Stories": _brand_rows("brand_stories.json", "at"),
+            # the day's Story (the noon Reel shared again) is recorded on its Reel's row; profile cards in their own file
+            "Instagram Stories": _join(_brand_rows("brand_stories.json", "at"),
+                                       _brand_rows("brand_posts.json", "at", only="story")),
             "comment replies": _journal("COMMENT_REPLY"),
             "offers to watchers": _journal("GROWTH"),
             "research findings": [f["date"] for f in research.findings()],
