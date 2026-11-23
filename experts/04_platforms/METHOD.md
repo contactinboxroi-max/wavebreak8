@@ -57,3 +57,6 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 - 2026-11-23: a TikTok video page read with a plain request carries caption, plays, likes, comments, shares, saves, follower count, AI label and paid-ad flag with no login; oEmbed and tag pages give none of that; comments are not in the page (research/findings/2026-11-23-q-0026.md)
 
 - 2026-11-23: TikTok discover and tag pages hold no video list, so finding films to read needs a link first (search or the owner's saves); counts then read off the video page (research/findings/2026-11-23-q-0031.md)
+
+**Instagram, view to profile visit (2026-11-23)**
+- No public source measures profile visits or link clicks per 1,000 Reel views, or any mechanism's lift, so "low or normal" cannot be said. Ours: 5.5 profile visits and 7.0 page visits per 1,000 views, 11 followers from 55 visits (20%; Flick claims 13.5% average). Meta gives no per-Reel visits, so test by a change on the account's daily profile visits and the page's tagged visits. Evidence: research/findings/2026-11-23-q-0038.md
