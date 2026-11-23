@@ -2603,7 +2603,7 @@
    "goal": "meta-clicks",
    "what": "Old Man Winter Co. profile: the sale ends 2026-12-01 10:00 UTC and Christmas orders close December 8 on the mask page and the f-giftbox still (owner 'Dec 8', 2026-11-23; the profile's FAQ shipping card still says December 2). Take the sale and the Christmas words off the profile",
    "why": "The bio's last line ('Early Black Friday: 20% off packs'), the SALE Highlight and the FAQ shipping card's small line ('For Christmas 2026, order by December 2') are true only until then (product data/own_page_masks.json, sale.to). A stale offer on the profile is a claim the page no longer makes.",
-   "then": "Ask the owner to delete the SALE Highlight and the bio's last line on 2026-12-01, and after December 2 to swap the FAQ shipping card: change the card in brand/render/omw_profile.py (drop the Christmas line), build, post it with python brand_post.py story, and the owner puts it in the FAQ Highlight in place of the old one.",
+   "then": "NOTE 2026-11-23: the bio's last line is now 'Comment MASK on any Reel. 20% off packs' with a pointing finger (owner, the same day). On 2026-12-01 ask the owner to cut only '20% off packs' from it, not the whole line. Ask the owner to delete the SALE Highlight and the bio's last line on 2026-12-01, and after December 2 to swap the FAQ shipping card: change the card in brand/render/omw_profile.py (drop the Christmas line), build, post it with python brand_post.py story, and the owner puts it in the FAQ Highlight in place of the old one.",
    "repeat_days": null,
    "done": false
   },
