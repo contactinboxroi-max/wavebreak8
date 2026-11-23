@@ -4985,6 +4985,6 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
 - **A logged-in read of Instagram is allowed (owner "Yes").** For reading view counts on other accounts' Reels
   only, as film references: no posting, liking, following or messaging from that session, and the password never
   goes into chat or the repo. It needs the owner's own logged-in browser; a cloud session has none
-  (research/findings/2026-11-23-q-0024.md, the read is q-0033).
+  (research/findings/2026-11-23-q-0024.md, the read is q-0035).
 - **TikTok's audit: not yet (owner "Not yet").** No developer app and no application for now
   (research/findings/2026-11-22-q-0018.md).
