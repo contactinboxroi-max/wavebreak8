@@ -5350,7 +5350,7 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   `bash cloudflare/pages/deploy.sh oldmanwinterco` (the mask page, the privacy page and the functions only: the first
   try to send all 82 MB to the new project failed five times on a slow connection). `public/_routes.json` keeps the
   functions off every static file. The forwarding page `cloudflare/front-door/` is deleted: this replaces it.
-- **Not proven:** that the secret is the right one. The buttons draw when a secret is present; PayPal only checks it
+- **Proven by the owner the same night ("all works. i pressed the buy button a few times"):** PayPal's window opens from the new address, so the secret is the right one. Written before that: **Not proven:** that the secret is the right one. The buttons draw when a secret is present; PayPal only checks it
   when a buyer taps. The owner's test: tap the PayPal button on the new address and see PayPal's window open with
   $31.99, then close it. The older PayPal buttons' thank-you return still goes to wavebreak8.pages.dev.
 - **eBay's deletion notice address stays** https://wavebreak8.pages.dev/ebay-deletion (answers as before).
