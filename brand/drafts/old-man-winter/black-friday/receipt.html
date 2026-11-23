@@ -13,10 +13,7 @@
   .name { font-family: Anton, Impact, sans-serif; font-weight: normal; font-size: 64px; letter-spacing: 3px; text-align: center; line-height: 1; }
   .sub { text-align: center; font-size: 24px; margin: 10px 0 0; }
   hr { border: 0; border-top: 3px dashed #1d1d1b; margin: 26px 0; }
-  img { width: 100%; display: block; }
-  img.a { mix-blend-mode: multiply; }
-  img.b { height: 400px; object-fit: cover; object-position: 100% 12%; }
-  .paper.b { padding-top: 44px; padding-bottom: 60px; }
+  img { width: 100%; display: block; mix-blend-mode: multiply; filter: grayscale(1) contrast(1.15); }
   .row { display: flex; justify-content: space-between; font-size: 30px; line-height: 1.55; }
   .row.off { color: #C4551F; }
   .total { font-size: 54px; margin-top: 4px; }
@@ -27,9 +24,9 @@
   <div class="name">OLD MAN WINTER CO.</div>
   <p class="sub">CASHIER: OLD MAN &nbsp; MOOD: GRUMPY</p>
   <hr>
-  <img id="pic" class="a" src="../../../../cloudflare/pages/public/masks/img/pack3.jpg" alt="">
+  <img src="../../../../cloudflare/pages/public/masks/img/pack3.jpg" alt="">
   <hr>
-  <div class="row"><span>3 SKI MASKS, 1 OF EACH FACE</span><span>$39.99</span></div>
+  <div class="row"><span>3 PACK, ONE OF EACH FACE</span><span>$39.99</span></div>
   <div class="row off"><span>BLACK FRIDAY 20% OFF</span><span>-$8.00</span></div>
   <div class="row"><span>US SHIPPING</span><span>FREE</span></div>
   <hr>
@@ -38,10 +35,3 @@
   <p class="note">5 PACK: $59.99 NOW $47.99<br>30 DAY FULL REFUND</p>
   <div class="big">ENDS MONDAY, NOVEMBER 30</div>
 </div>
-<script>
-// ?v=b shows the worn picture (the page's chairlift photo) in place of the three masks.
-if (new URLSearchParams(location.search).get("v") === "b") {
-  const i = document.getElementById("pic"); i.className = "b"; i.src = "../../../../cloudflare/pages/public/masks/img/chair.jpg";
-  document.querySelector(".paper").classList.add("b");
-}
-</script>
