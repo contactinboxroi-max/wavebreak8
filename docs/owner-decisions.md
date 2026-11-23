@@ -5031,3 +5031,7 @@ options were shown; the owner answered **"Yes 2 and 3"**. Option 1 (a live count
   it under a new name. From then to the last order day the red line above the packs on the mask page reads "For
   Christmas, order by December 8." ("Last day to order for Christmas." on the day), then goes. A Christmas price
   would be a new pricing decision; none was asked for.
+- **Owner, the same morning: "Yes publish".** Asked with it and included: from Black Friday itself (November 27,
+  00:00 US Eastern) the mask page's sale line drops the word "Early". The whole site was deployed from the cloud
+  session (wrangler deployment bdbdacd3) and read back: the mask page holds both new lines, and the home, privacy,
+  necklace, gift and thank-you pages answer.
