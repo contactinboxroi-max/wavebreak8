@@ -5075,3 +5075,9 @@ were shown; the owner answered **"yes 1 and 0"**, corrected at once to **"and 2"
   (`comment_reply.py dm`). No message goes out until the owner comments MASK from their own account and the one
   test message arrives. Only then does the ask change to the comment word and the routine start sending.
 - Fix 3 (the ask over the last scene of new films) was not chosen.
+- **The test, the same day:** the owner commented "Mask" as liron.hugi on dad-instant (comment 17929423254447480).
+  Nothing was sent. Meta refused twice: through the Instagram account's address with "(#1) An unknown error
+  occurred", and through the Page's address with "(#200) The account owner has disabled access to instagram direct
+  messages" (subcode 2534041). So the permission question is not reached yet: @oldmanwinterco's own setting
+  "Allow access to messages" is off. Owner's step, in the Instagram app on that account. Then the same test again;
+  the Page's address answered clearly, so try it first.
