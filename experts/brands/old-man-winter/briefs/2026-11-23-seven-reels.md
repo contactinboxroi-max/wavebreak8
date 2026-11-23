@@ -126,3 +126,10 @@ idea, since new AI footage is where batches 19 and 21 failed.
 
 **After posting:** views, skip and sends at 24 h for each film against peek-a's 1,500; for the stills and the Story,
 taps to the page (`gift_counts.py`, src ig and dm).
+
+## Made and queued (2026-11-23)
+F1 `im-84`, F4 `dont-send`, F5 `giver-wins`, F2 `wtf-is` made from footage that travelled, no credits; rough cuts sent;
+owner: "Queue all four". In `brand_post.QUEUE` right after same-face (im-84, dont-send, giver-wins), and wtf-is two
+films after funny-c so the peek footage is not posted back to back. Piece folders: `../pieces/<name>/`, six of six.
+Still to make: F3, F6 (lines over posted footage), F7, F8 (new footage, the owner's go on the idea first), T1, T2,
+C1, C2 (the carousel step in `brand_post.py` first), and S1 is live from 2026-11-24.

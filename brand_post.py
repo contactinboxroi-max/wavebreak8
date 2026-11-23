@@ -98,12 +98,17 @@ QUEUE = {"old-man-winter": [
     "who-got-it",
     "drone-drop",
     # Batch 22 (owner "Both"): same-face, the third gift film, after drone-drop so the F films stay apart.
-    "same-face", "door-laugh", "first-a",
+    "same-face",
+    # Batch 23 (2026-11-23, owner "Queue all four"; brief experts/brands/old-man-winter/briefs/2026-11-23-seven-reels.md):
+    # new lines over footage that travelled, put first (owner, 2026-11-20: "if we make better videos, they get queued
+    # first"). wtf-is is on peek's shop footage like buddy-a and funny-c, so it goes after them, not beside them.
+    "im-84", "dont-send", "giver-wins",
+    "door-laugh", "first-a",
     # Read of 2026-11-23 (calendar batch-18-double-down-read; owner, 2026-11-21: "double down on the one's that did
     # best"): every film on peek-a's shop opening that has posted passed 800 views (peek-a 1,500, peek-c 1,305, peek-b
     # 845 in 9.5 hours) against 107 to 261 for most others, so the two left on that opening move up from the repeats.
     "buddy-a", "funny-c",
-    "shortcut", "three-faces",
+    "shortcut", "three-faces", "wtf-is",
     "act-normal",
     "dad-502",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"
