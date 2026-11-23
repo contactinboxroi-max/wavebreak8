@@ -5374,3 +5374,9 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   headline (edward.builds) waits for the Lodge look's read on 2026-11-29; the countdown card (psychologyofads) suits
   long talks, not 4 to 15 second films; POV and "pass out" openings fake a real phone moment (owner, 2026-11-19);
   carousels are outside the brand account's plan (SOCIAL_POST: no carousels).
+- **Carousels again on the brand account (owner, the same evening: "Carousels: not in the brand account's plan I don't
+  mind retrying").** Recorded and acted on without a further yes (the rule of the 2026-11-23 "all effort" entry). The
+  SOCIAL_POST dial's "no carousels and no single photos" now reads that carousels are allowed again from 2026-11-23,
+  each in one of the brand_stills_per_day picture slots, so no daily number went up. Said to the owner: the Wavebreak8
+  carousels of October reached 0 to 4 accounts each against 109 to 124 for its Reels. Two carousels are in the brief
+  (C1 meet-the-crew, C2 which-one-are-you); `brand_post.py` gets a carousel step with the batch.

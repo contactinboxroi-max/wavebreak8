@@ -32,7 +32,7 @@ both peek footage, posting tonight: if they fall under 400 views at 24 hours, th
 
 Not applied: the page headline (edward.builds; waits for the Lodge read, 2026-11-29); the countdown card
 (psychologyofads; our films are 4 to 15 s); POV and "pass out" openings (they fake a real phone moment, owner
-2026-11-19); carousels (not in the brand account's plan).
+2026-11-19). Carousels were on this list until the owner's "I don't mind retrying" the same evening: see below.
 
 ## Films (Reels): new lines over footage that travelled
 
@@ -94,6 +94,21 @@ picture is used if it fits a phone screen.
 
 **T3 `real-buyers`.** psychologyofads "proof for those who know you". The page's five real buyers' own photos, each
 labelled as a buyer's own photo, the rating line as the page says it (4.6 from 259 buyer ratings, the supplier's).
+
+## Carousels (owner, 2026-11-23: "Carousels: not in the brand account's plan I don't mind retrying")
+dusan_here's format lesson, tried again. Each takes one of the two daily picture slots. Honest baseline: the
+Wavebreak8 carousels of October reached 0 to 4 accounts each against 109 to 124 for its Reels (charter, goal 7).
+Posting one on the brand account needs a carousel step in `brand_post.py` (the old one is `meta_post.py`'s, for
+Wavebreak8); it is built with this batch.
+
+**C1 `meet-the-crew`** (replaces T3). Slide 1 "Meet the crew" over the three faces; slides 2 to 4 one real buyer's
+own photo each (moustache, grin, cigarette, each labelled), its face's name; slide 5 "One of each in the 3 pack",
+the price from the page record, "Comment MASK for the link". Proof for those who know us (psychologyofads), plain
+words (edward.builds).
+
+**C2 `which-one-are-you`.** A swipe that asks for an answer (Mark's micro commitments, row 144): slide 1 "Which one
+is your ski buddy?"; slides 2 to 4 the three faces, each with one line of who he is on the hill; slide 5 the pack and
+"Tag him". Asks for a comment and a tag, both of which travel.
 
 ## S1 The daily Story (for followers)
 A real buyer's own photo (from `cloudflare/pages/public/masks/img/buyer-*.jpg`, one a day in turn), labelled "A real
