@@ -645,6 +645,31 @@ LOCAL_END = ("Old Man Winter Co.", "One for you, two for your crew.")
 # too, in the letters of the line above it. Until then: "Link in bio", size 46, regular. The films already
 # finished had the line swapped in place (docs/owner-decisions.md, 2026-11-23).
 END_ASK = "Comment MASK for the link"
+# Owner, 2026-11-23: "drop the end card for good", "just the comment mask line at the end scene", in the words of
+# the Reel shown that day ('Comment "TENT" if you want yours'), "and test different variations". A film made from now
+# on (a batch after CARD_UNTIL) ends on its last scene with one of these over it; a recipe picks with ask="B".
+# The older films keep their card unless they are among the 27 cut on 2026-11-23 (ask_cut/plan.json): 14 would
+# fall under 4 seconds without it (owner: "Keep"). A recipe can force either way with card=True or card=False.
+ASKS = {"A": ('Comment "MASK" if', "you want yours"), "B": ("Want one?", 'Comment "MASK"'), "C": ('Comment "MASK"', "to get yours")}
+CARD_UNTIL = 22
+
+
+def cut_plan(brand):
+    f = HERE / brand / "ask_cut" / "plan.json"
+    return {n: v for n, v in json.loads(f.read_text(encoding="utf-8")).items() if v.get("swapped_in")} if f.exists() else {}
+
+
+def has_card(brand, film):
+    if "card" in film:
+        return bool(film["card"])
+    return film["name"] not in cut_plan(brand) and (film.get("batch") or 0) <= CARD_UNTIL
+
+
+def ask_of(brand, film):
+    """The ask's rows for a film with no card, and whether it goes as one small low line (a white-band film, or a
+    close-up where two rows would cover the mask's mouth: ask_low=True)."""
+    cut = cut_plan(brand).get(film["name"], {})
+    return ASKS[film.get("ask") or cut.get("ask") or "A"], bool(film.get("band") or film.get("ask_low") or "one line" in cut.get("layout", ""))
 MASK_END = ("It's a ski mask.", "One for you, two for your crew.")
 GIFT_TAGS = "#skimask #giftsforhim #christmasgifts #skiing #snowboarding"
 TAGS = "#skimask #balaclava #skiing #snowboarding #skitrip"
@@ -1814,8 +1839,12 @@ def build(brand, film):
     mark, parts, nat, fx, first = [0], [], [], [], None
     for p in film["parts"]:
         mark.append(mark[-1] + p["beats"])
-    mark.append(mark[-1] + film.get("end_beats", 5))
+    card = has_card(brand, film)
+    if card:
+        mark.append(mark[-1] + film.get("end_beats", 5))
     edge = [round(b * beat * FPS) for b in mark]                 # each cut as a whole frame
+    # no card: the ask comes in with the last scene, at least 1.5 seconds before the end, never in the first third
+    ask_from = max(min(edge[-2], edge[-1] - 45), edge[-1] // 3) / FPS
     for k, p in enumerate(film["parts"]):
         note = json.loads(scene_file(brand, p["scene"]).with_suffix(".json").read_text())
         start, n, t0 = round(p["at"] * FPS), edge[k + 1] - edge[k], edge[k] / FPS
@@ -1884,55 +1913,61 @@ def build(brand, film):
                 caption(over, p["say"], 262 + 86 * len(rows), size=62, upto=said)
             tag(over, label)
             return pic
+        if not card:
+            def draw(t, over, inner=draw, t0=t0):
+                pic = inner(t, over)
+                a = ease((t0 + t - ask_from) / 0.15)
+                if a > 0:
+                    rows, low = ask_of(brand, film)
+                    if low:
+                        caption(over, " ".join(rows), 1240, size=58, alpha=a)
+                    else:
+                        for i, row in enumerate(rows):
+                            caption(over, row, 1120 + 92 * i, size=76, alpha=a)
+                return pic
         parts.append((n / FPS, draw))
-    # loop=True: the masks at the end sit over the film's own first frame, blurred, so when the Reel starts again the
-    # picture behind them comes into focus instead of jumping. The last frame is still the real product photo.
-    still = ending(brand, film, first if film.get("loop") else clip, 0 if film.get("loop") or p["hold"] else (n - 1) / FPS)
-    top, bottom = film.get("end", END)
+    if card:
+        # loop=True: the masks at the end sit over the film's own first frame, blurred, so when the Reel starts again the
+        # picture behind them comes into focus instead of jumping. The last frame is still the real product photo.
+        still = ending(brand, film, first if film.get("loop") else clip, 0 if film.get("loop") or p["hold"] else (n - 1) / FPS)
+        top, bottom = film.get("end", END)
 
-    def end(t, over):
-        if film.get("end_photo"):
-            # the words go where the held line sits, above the buyer's head: lower, they covered his face
-            k = ease(t / 0.12)
-            caption(over, top, 250, size=84, alpha=k)
-            caption(over, bottom, 350, size=60, alpha=k)
+        def end(t, over):
+            if film.get("end_photo"):
+                # the words go where the held line sits, above the buyer's head: lower, they covered his face
+                k = ease(t / 0.12)
+                caption(over, top, 250, size=84, alpha=k)
+                caption(over, bottom, 350, size=60, alpha=k)
+                caption(over, END_ASK, 1206, size=62, alpha=k)
+                tag(over, "A real buyer's own photo")
+                return still(t)
+            if film.get("end_shot"):
+                # Owner, 2026-11-16 ("yes 3"): the real masks as the last shot of the joke, about a second, no brand
+                # name and no selling line, with the punchline still on screen. The big Reels read that day never
+                # end on a card, and our own readers said the card "reads as an ad". The real photo stays (goal 7).
+                caption(over, film["end_shot"], 1060, size=84, alpha=ease(t / 0.12))
+                caption(over, END_ASK, 1152, size=62, alpha=ease(t / 0.12))
+                tag(over, "Real product photo")
+                return still(t)
+            masks = film.get("pops") and not film.get("end_photo")
+            k = ease((t - (POP * 2 + 0.1 if masks else 0)) / 0.12)     # the words wait for the third mask
+            caption(over, top, 1030, size=84, alpha=k)
+            caption(over, bottom, 1128, size=60, alpha=k)
             caption(over, END_ASK, 1206, size=62, alpha=k)
-            tag(over, "A real buyer's own photo")
+            tag(over, "A real buyer's own photo" if film.get("end_photo") else "Real product photo")
             return still(t)
-        if film.get("end_shot"):
-            # Owner, 2026-11-16 ("yes 3"): the real masks as the last shot of the joke, about a second, no brand
-            # name and no selling line, with the punchline still on screen. The big Reels read that day never
-            # end on a card, and our own readers said the card "reads as an ad". The real photo stays (goal 7).
-            caption(over, film["end_shot"], 1060, size=84, alpha=ease(t / 0.12))
-            caption(over, END_ASK, 1152, size=62, alpha=ease(t / 0.12))
-            tag(over, "Real product photo")
-            return still(t)
-        masks = film.get("pops") and not film.get("end_photo")
-        k = ease((t - (POP * 2 + 0.1 if masks else 0)) / 0.12)     # the words wait for the third mask
-        caption(over, top, 1030, size=84, alpha=k)
-        caption(over, bottom, 1128, size=60, alpha=k)
-        caption(over, END_ASK, 1206, size=62, alpha=k)
-        tag(over, "A real buyer's own photo" if film.get("end_photo") else "Real product photo")
-        return still(t)
-    parts.append(((edge[-1] - edge[-2]) / FPS, end))
-    if film.get("pops") and not film.get("end_photo"):
-        fx += [(edge[-2] / FPS + POP * i, "pop", 0.22) for i in range(3)]
-    if nat and (film.get("track", "spring") is None or film.get("bare")):      # no music: the last scene's own sound carries on under the masks
-        # end_sound names another scene for it, when the last one's sound holds an event (gta-waiter: the snow burst
-        # would play a second time under the masks)
-        bed = scene_file(brand, film["end_sound"]).with_suffix(".wav") if film.get("end_sound") else nat[-1][1]
-        nat.append((edge[-2] / FPS, bed, 0.0, (edge[-1] - edge[-2]) / FPS, None))
+        parts.append(((edge[-1] - edge[-2]) / FPS, end))
+        if film.get("pops") and not film.get("end_photo"):
+            fx += [(edge[-2] / FPS + POP * i, "pop", 0.22) for i in range(3)]
+        if nat and (film.get("track", "spring") is None or film.get("bare")):      # no music: the last scene's own sound carries on under the masks
+            # end_sound names another scene for it, when the last one's sound holds an event (gta-waiter: the snow burst
+            # would play a second time under the masks)
+            bed = scene_file(brand, film["end_sound"]).with_suffix(".wav") if film.get("end_sound") else nat[-1][1]
+            nat.append((edge[-2] / FPS, bed, 0.0, (edge[-1] - edge[-2]) / FPS, None))
     frame, starts, total = sequence(parts)
     hit = film["hit"] if isinstance(film["hit"], tuple) else (film["hit"], 0)
     fx += [(b * beat, name, vol) for b, name, vol in film.get("sfx", [])]
     return frame, starts, total, TRACKS[film.get("track") or "spring"]["hit"] - (mark[hit[0]] + hit[1]) * beat, nat, fx
-
-
-# Films whose end card was cut off on 2026-11-23 (owner: "drop the end card for good"; old-man-winter/ask_cut/plan.json):
-# the words under the post no longer name masks at the end, because there are none.
-def no_card_films(brand):
-    f = HERE / brand / "ask_cut" / "plan.json"
-    return {n for n, v in json.loads(f.read_text(encoding="utf-8")).items() if v.get("swapped_in")} if f.exists() else set()
 
 
 def no_card(text):
@@ -1945,7 +1980,7 @@ def no_card(text):
 
 def caption_of(brand, film):
     """The words that go under the post."""
-    if film["name"] in no_card_films(brand):
+    if not has_card(brand, film):
         return no_card(_caption_of(brand, film))
     return _caption_of(brand, film)
 
@@ -1982,7 +2017,7 @@ def selftest():
             if f.get("track", "spring") not in (None, *TRACKS):
                 bad.append(f"{f['name']}: no track named {f['track']}")
                 continue
-            seconds = (sum(p["beats"] for p in f["parts"]) + f.get("end_beats", 5)) * beat_of(f)
+            seconds = (sum(p["beats"] for p in f["parts"]) + (f.get("end_beats", 5) if has_card(brand, f) else 0)) * beat_of(f)
             if not 4 <= seconds <= 20:
                 bad.append(f"{f['name']}: {seconds:.1f} s long (4 to 20 wanted)")
             # a sound effect the rules will reach for must be on disk, or the film would be quietly missing it

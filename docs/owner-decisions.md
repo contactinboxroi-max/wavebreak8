@@ -5209,3 +5209,18 @@ they keep the end card. The other 27 were swapped into `brand/reels/old-man-wint
 - **Open:** `machine.py` still builds the end card into NEW films; the TikTok copies already scheduled in Metricool
   keep the card; with the card gone these 27 films show no real product photo.
 - **Read:** calendar `ask-wording-test-read`, 2026-11-30.
+
+## 2026-11-23: the film tool no longer adds the end card; the sender's publish is stopped by Cloudflare's key
+Owner: "Publish the sender. Change the film tool so it doesn't add the end card."
+- **Film tool (`brand/reels/machine.py`):** a film of a batch after 22 (`CARD_UNTIL`) ends on its last scene with
+  the ask over it (`ASKS`, wording A unless the recipe says `ask="B"` or `"C"`; one small low line on white-band
+  films or with `ask_low=True`). Its words under the post leave out the masks at the end, and its length is
+  counted without the card, so the tool's own check refuses a new film under 4 seconds. Older films keep their
+  card, but the 27 cut the same day would be rebuilt without it (`ask_cut/plan.json`). `card=True` or `card=False`
+  in a recipe overrides. Tested in the cloud with the footage stubbed out (frame counts and the ask's place agree
+  with the 27 cut films); NOT tested by building a real film, which needs the laptop's footage.
+- **Sender:** the session's safety check let the publish through on the owner's word; Cloudflare refused it: "No
+  access to the specified resource". The key in `CLOUDFLARE_API_TOKEN` may edit Pages and storage, not Workers.
+  The storage `wb8-dm` exists and holds the two test comments as answered. Owner's step: in Cloudflare, My Profile,
+  API Tokens, edit that token and add the permission Account, Workers Scripts, Edit. Then
+  `python cloudflare/dm-worker/deploy.py --commit`. Until then links go out at the six posting runs.
