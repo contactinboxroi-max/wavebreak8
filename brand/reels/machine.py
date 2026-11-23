@@ -641,6 +641,10 @@ AI_WITH_STOCK = "AI-made scenes. The chairlift clip is real stock video. The thr
 LOCAL_END = ("Old Man Winter Co.", "One for you, two for your crew.")
 # For a film where the mask never comes off: about half of the 22 cold readers of batch 6 took the printed face for
 # the man's own, or for a filter, at least at first. The three real masks then land as the answer, under these words.
+# The last line of every film (owner "yes all", 2026-11-23): the captions ask for the comment word, so the film does
+# too, in the letters of the line above it. Until then: "Link in bio", size 46, regular. The films already
+# finished had the line swapped in place (docs/owner-decisions.md, 2026-11-23).
+END_ASK = "Comment MASK for the link"
 MASK_END = ("It's a ski mask.", "One for you, two for your crew.")
 GIFT_TAGS = "#skimask #giftsforhim #christmasgifts #skiing #snowboarding"
 TAGS = "#skimask #balaclava #skiing #snowboarding #skitrip"
@@ -1892,7 +1896,7 @@ def build(brand, film):
             k = ease(t / 0.12)
             caption(over, top, 250, size=84, alpha=k)
             caption(over, bottom, 350, size=60, alpha=k)
-            caption(over, "Link in bio", 1212, size=46, name="Inter-Regular.otf", alpha=k)
+            caption(over, END_ASK, 1206, size=62, alpha=k)
             tag(over, "A real buyer's own photo")
             return still(t)
         if film.get("end_shot"):
@@ -1900,14 +1904,14 @@ def build(brand, film):
             # name and no selling line, with the punchline still on screen. The big Reels read that day never
             # end on a card, and our own readers said the card "reads as an ad". The real photo stays (goal 7).
             caption(over, film["end_shot"], 1060, size=84, alpha=ease(t / 0.12))
-            caption(over, "Link in bio", 1158, size=46, name="Inter-Regular.otf", alpha=ease(t / 0.12))
+            caption(over, END_ASK, 1152, size=62, alpha=ease(t / 0.12))
             tag(over, "Real product photo")
             return still(t)
         masks = film.get("pops") and not film.get("end_photo")
         k = ease((t - (POP * 2 + 0.1 if masks else 0)) / 0.12)     # the words wait for the third mask
         caption(over, top, 1030, size=84, alpha=k)
         caption(over, bottom, 1128, size=60, alpha=k)
-        caption(over, "Link in bio", 1212, size=46, name="Inter-Regular.otf", alpha=k)
+        caption(over, END_ASK, 1206, size=62, alpha=k)
         tag(over, "A real buyer's own photo" if film.get("end_photo") else "Real product photo")
         return still(t)
     parts.append(((edge[-1] - edge[-2]) / FPS, end))
