@@ -4988,3 +4988,17 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   (research/findings/2026-11-23-q-0024.md, the read is q-0035).
 - **TikTok's audit: not yet (owner "Not yet").** No developer app and no application for now
   (research/findings/2026-11-22-q-0018.md).
+
+## 2026-11-23: the Christmas order-by date moves from December 2 to December 8
+- **The f-giftbox still (owner: "Change the date to December 8").** Its caption now ends "For Christmas, order by
+  December 8." On master before its 10:40 US Eastern slot.
+- **The mask page (owner: "Dec 8", asked whether the page should also change or the still go back).** The two
+  Christmas lines and the date they disappear after say December 8, in the live file and in drafts/base and
+  drafts/lodge. **NOT DEPLOYED when this was written:** the deploy command was refused by the session's permission
+  check, so the live page still says December 2 until a deploy runs.
+- **Told to the owner first:** December 2 was the store's own rule with spare days (read 2026-11-12); December 8 is
+  the last eBay order day for December 24 with no spare day, on a supplier estimate of 9 to 15 days
+  (research/findings/2026-11-22-q-0008.md). The page also says "arrives in 7 to 19 days", and 19 days from December 8
+  is December 27.
+- **Left at December 2:** the captions of dont-buy, gift-story and pov-wife, the profile's FAQ shipping card, and
+  the necklace page (December 3, its own product).
