@@ -5108,3 +5108,16 @@ were shown; the owner answered **"yes 1 and 0"**, corrected at once to **"and 2"
   link can take hours. The routine's own text could not be changed from a session (it was made outside one), so
   the step lives in the tool; its reports do not name the messages unless the owner adds that to the routine. Both test messages went to the owner's own accounts; the first
   stranger's comment is the real proof.
+
+## 2026-11-23: the TikTok profile link (owner: "do 1 yourself on a local session"): not set yet, the page is ready
+- **Asked:** put `https://wavebreak8.pages.dev/masks?src=tt` in the Website field of the TikTok profile
+  @oldmanwinterco, in the owner's signed-in Chrome on the laptop. Read publicly the same day by a cloud session:
+  the bio reads "Grumpy old man ski masks. One for you, two for your crew." and the link field is empty.
+- **Not done, and why:** the task ran in a cloud session again, not on the laptop. The laptop LAPTOP-T02ET8CU lists
+  three folders for Remote Control (Me, diagnostics, wavebreak8) and offered none of them to the cloud session
+  ("that computer does not offer it to cloud sessions and did not say why"), so no signed-in Chrome could be
+  reached. Nothing on the TikTok profile was changed. Whether TikTok shows a Website field at all is still unknown.
+- **Done in the repository:** the source `tt` is added to `ADS` in `cloudflare/pages/public/masks/index.html` and
+  `cloudflare/pages/drafts/base/index.html` and to `SOURCES` in `cloudflare/pages/functions/count.js`;
+  `node --test cloudflare/pages/tests/pay.test.mjs` passes. Until the site is deployed a visit tagged `tt` is not
+  counted at all, so the tagged address goes on the profile only after the deploy.
