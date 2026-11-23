@@ -5354,3 +5354,23 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   when a buyer taps. The owner's test: tap the PayPal button on the new address and see PayPal's window open with
   $31.99, then close it. The older PayPal buttons' thank-you return still goes to wavebreak8.pages.dev.
 - **eBay's deletion notice address stays** https://wavebreak8.pages.dev/ebay-deletion (answers as before).
+
+## 2026-11-23 evening: a new film batch from seven Reels, and a selling Story for followers (owner: "Batch plus Story")
+
+- **The owner's words:** after seven Reels sent in chat and read (`docs/instagram-saves.md`, the rows of 2026-11-23
+  from reel/DfuGHLAoU7K on), and Claude's offer of "batch only, or batch plus the new Story": "Batch plus Story but
+  are you sure you are applying everything you've learned in the videos??"
+- **The batch:** brief `experts/brands/old-man-winter/briefs/2026-11-23-seven-reels.md`. Each piece names the Reel
+  lesson it applies. Rough cuts are shown to the owner before anything is queued (stages 5 and 6).
+- **The Story:** the daily Story stops being the noon Reel shared again and becomes a selling card for people who
+  already follow (psychologyofads: proof and a reason to act now for those who know the brand): a real buyer's own
+  photo, labelled as one; plain words; the 3 pack price read from `product data/own_page_masks.json` (the sale price
+  while the sale runs, the usual price after); the sale's real end; "Comment MASK". Not live yet: the card is shown to
+  the owner first, then `brand_post.py` changes and the SOCIAL_POST dial's words ("1 Story a day (the noon Reel shared
+  again)") change with it on master the same day.
+- **The owner's question answered plainly:** the first plan (films and the Story) did not apply every lesson. Added
+  after the check: a reason other than the joke (the deal, the giver), other formats (stills in the two empty daily
+  still slots), proof for people who know the brand, a "didn't know this existed" line. Not applied, with why: the page
+  headline (edward.builds) waits for the Lodge look's read on 2026-11-29; the countdown card (psychologyofads) suits
+  long talks, not 4 to 15 second films; POV and "pass out" openings fake a real phone moment (owner, 2026-11-19);
+  carousels are outside the brand account's plan (SOCIAL_POST: no carousels).
