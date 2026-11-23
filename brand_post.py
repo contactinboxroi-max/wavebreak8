@@ -250,7 +250,24 @@ def caption_for(brand, name):
     tool: on 2026-11-16 the first cloud run crashed on its imports (No module named 'soundfile') before any
     gate ran, and nothing went out."""
     f = captions_path(brand)
-    return with_sale((json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name))
+    return with_sale(ask_first((json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)))
+
+
+# The caption opens on the ask (owner "yes 1 and 2", 2026-11-23; experts/brands/old-man-winter/results.md, the entry
+# of that day: the big stores' captions are the ask and nothing else, ours hid "Link in bio" behind "more"). The
+# ask is the first line; the film's own line stays under it so no two captions read alike, which the guard against
+# posting a film twice needs; the "Grumpy old man ski masks ... Link in bio." paragraph and the buyers' photos line
+# go; the AI line and the hashtags stay. When the comment word works (comment_reply.py dm), ASK becomes that ask.
+ASK = "Get yours: link in bio \U0001F447"
+HEAD = 200   # how much of a caption the double-post guard compares: past the ask and the sale line, into the film's own line
+
+
+def ask_first(caption):
+    paras = (caption or "").split("\n\n")
+    k = next((i for i, x in enumerate(paras) if "Link in bio." in x), None)
+    if k is None:
+        return caption
+    return "\n\n".join([ASK] + paras[:k] + [x for x in paras[k + 1:] if not x.startswith("Real buyers' own photos")])
 
 
 # Black Friday 2026 (owner "Yes 2 and 3", 2026-11-23, after j.han7's guide, docs/instagram-saves.md): from Black
@@ -378,9 +395,9 @@ def gates(brand, t=None, online=True):
                      fields="quota_usage,config").get("data") or [{}])[0]
         if int(used.get("quota_usage") or 0) >= int((used.get("config") or {}).get("quota_total") or 1):
             why.append("Meta's own daily posting limit is used up")
-        head = " ".join(caption.split())[:60]
+        head = " ".join(caption.split())[:HEAD]
         live = call(brand, "GET", f"{BRANDS[brand]['ig']}/media", fields="caption", limit=50).get("data") or []
-        if any(" ".join((x.get("caption") or "").split())[:60] == head for x in live):
+        if any(" ".join((x.get("caption") or "").split())[:HEAD] == head for x in live):
             why.append(f"a post with this caption is already live on @{BRANDS[brand]['handle']}: {name} may have "
                        "gone out without being recorded. Look at the account before posting again")
     return why
@@ -403,13 +420,13 @@ def publish(brand, kind, path, caption=None, ai=True):
     return call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
 
 
-FB_LINK = "Get yours: https://wavebreak8.pages.dev/masks?src=fb"
+FB_LINK = "Get yours: https://wavebreak8.pages.dev/masks?src=fb"   # takes the place of ASK on Facebook
 
 
 def facebook_caption(caption):
     """Facebook has no bio, and a Reel's description there may carry a real link (owner "yes Facebook link",
-    2026-11-23): "Link in bio." becomes the mask page's address, tagged fb so its visits are counted apart."""
-    return (caption or "").replace("Link in bio.", FB_LINK)
+    2026-11-23): the ask becomes the mask page's address, tagged fb so its visits are counted apart."""
+    return (caption or "").replace(ASK, FB_LINK)
 
 
 def facebook_reel(brand, path, caption):
@@ -671,9 +688,12 @@ def selftest():
     want(f"every film still to post is in the repo ({len(left)} left)", all(film_path(brand, n).exists() for n in left))
     caps = {n: caption_for(brand, n) for n in left}
     want("every film still to post has its caption on file", all(caps.values()))
-    want("a Facebook caption carries the mask page's address in place of 'Link in bio.', and every caption on file has it to swap",
-         facebook_caption("Joke.\n\nMasks. Link in bio.\n\nLabel.") == f"Joke.\n\nMasks. {FB_LINK}\n\nLabel."
-         and all("Link in bio." in (c or "Link in bio.") for c in caps.values()))
+    want("a Facebook caption carries the mask page's address in place of the ask, and every caption to post opens on the ask",
+         facebook_caption(f"{ASK}\n\nJoke.\n\nLabel.") == f"{FB_LINK}\n\nJoke.\n\nLabel."
+         and all((c or ASK).startswith(ASK) for c in caps.values()))
+    want("a caption opens on the ask, keeps the film's line, the AI line and the tags, and drops the rest",
+         ask_first("Joke.\n\nMasks. Link in bio.\n\nAI-made.\n\nReal buyers' own photos: x.\n\n#a") == f"{ASK}\n\nJoke.\n\nAI-made.\n\n#a"
+         and ask_first("No ask here.") == "No ask here." and ask_first(None) is None)
     want("no caption on file holds a dash", not any(chr(8211) in (c or "") or chr(8212) in (c or "") for c in caps.values()))
     day = lambda d, h: dt.datetime(2026, 11 if d < 31 else 12, d if d < 31 else d - 30, h, tzinfo=dt.timezone.utc)
     want("a caption carries the Black Friday line as its second paragraph on the sale days, and not before or after",
@@ -692,7 +712,7 @@ def selftest():
         for n in QUEUE[brand]:
             cap = caption_for(brand, n)
             if cap:
-                heads.setdefault(" ".join(cap.split())[:60], []).append(n)
+                heads.setdefault(" ".join(cap.split())[:HEAD], []).append(n)
         same = [names for names in heads.values() if len(names) > 1]
         want(f"no two films in {brand}'s queue open their captions alike (found: {same})", not same)
     print("brand_post selftest: " + ("all pass" if ok else "FAILED"))

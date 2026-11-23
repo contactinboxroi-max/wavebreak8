@@ -5058,3 +5058,20 @@ Found the same day: the Reels that go to the brand's Facebook Page carried the I
 - Today's three script changes on the live mask page (the sale line without "Early", the Christmas line after
   the sale, the fb tag) were also copied into `cloudflare/pages/drafts/base/index.html`, the file the next look is
   built from, so publishing look 2 does not undo them.
+
+## 2026-11-23: captions open on the ask, and a comment word that sends the link ("yes 1 and 2")
+
+The owner asked to fix the gap between Reel views and page visits (10,092 views, 55 profile visits in 7 days), then:
+"Check what people who already solved this do, check what mark does, check what successful brands do, and then the
+fix / fixes." The findings are in `experts/brands/old-man-winter/results.md`, the entries of 2026-11-23. Three fixes
+were shown; the owner answered **"yes 1 and 0"**, corrected at once to **"and 2"**.
+
+- **2, done the same day:** every caption `brand_post.py` posts opens on "Get yours: link in bio" and a pointing
+  finger (`brand_post.ask_first`). On Facebook the ask is the mask page's address. Under it: the film's own line
+  (kept so the guard against posting a film twice still tells captions apart; the owner was shown the caption
+  without it and told), the AI line, the hashtags. Gone: "Grumpy old man ski masks. One for you, two for your
+  crew. Link in bio." and the buyers' photos line.
+- **1, built, waiting for one test:** a viewer comments MASK and gets the link by message
+  (`comment_reply.py dm`). No message goes out until the owner comments MASK from their own account and the one
+  test message arrives. Only then does the ask change to the comment word and the routine start sending.
+- Fix 3 (the ask over the last scene of new films) was not chosen.
