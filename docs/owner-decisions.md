@@ -5293,3 +5293,8 @@ about 16:34 UTC and its first scheduled run came about 16:40 UTC (a new schedule
 - **The Facebook Page, not done:** Meta refused the description, the website and the picture ("Requires
   pages_manage_metadata permission"): the key Meta hands this tool cannot change a Page's own fields. Handed to the
   owner with the words and the picture file (`brand/avatars/old-man-winter.jpg`).
+- **The Facebook Page, done the same evening in the owner's Chrome (owner: "just do it on the chrome dude im on my
+  laptop I allow that"):** the picture is `brand/avatars/old-man-winter.jpg` (the one Instagram uses), the bio reads
+  "Funny old man ski masks. 3 faces. One for you, two for your crew. Free US shipping. 30 day refund.", the website
+  is the mask page with src=fb. Read back on the Page. Facebook was switched back to the owner's own profile after.
+  Still empty: the cover photo (not asked for).
