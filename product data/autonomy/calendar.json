@@ -2822,7 +2822,7 @@
    "then": "From cloudflare/pages: node --test tests/pay.test.mjs, then npx wrangler pages deploy public --project-name wavebreak8 --branch main. Read back https://wavebreak8.pages.dev/masks/ and confirm it holds 'For Christmas, order by December 8.' in its script. Must be done before 2026-12-01 10:00 UTC. Write the deployment id into docs/owner-decisions.md under 2026-11-23.",
    "repeat_days": null,
    "done": true,
-   "outcome": "Deployed 2026-11-23 about 08:50 UTC from the cloud session (owner 'Yes publish'), deployment bdbdacd3; the live mask page read back with the Christmas line and the Black Friday line without 'Early'."
+   "outcome": "Deployed 2026-11-23, before 10:29 UTC, from the cloud session (owner 'Yes publish'), deployment bdbdacd3; the live mask page read back with the Christmas line and the Black Friday line without 'Early'."
   }
  ]
 }
