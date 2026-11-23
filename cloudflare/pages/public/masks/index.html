@@ -650,6 +650,9 @@ if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(locatio
     document.querySelector('.opt input[value="' + n + '"]').parentNode.querySelector("span").innerHTML = "<s>$" + was + "</s>$" + now;
     document.getElementById("each" + n).textContent = "$" + (s.usd / n).toFixed(2) + " a mask";   // the price a mask follows the sale price
   }
+  // From Black Friday itself, 00:00 US Eastern, the line drops "Early" (owner "Yes publish", 2026-11-23).
+  if (Date.now() >= Date.UTC(2026, 10, 27, 5))
+    document.getElementById("sale").textContent = "Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.";
   document.getElementById("sale").hidden = false;
   document.getElementById("here").textContent = "Here the 3 pack is $" + SALE[3].usd.toFixed(2) + " until the end of Monday, November 30.";
   show();
