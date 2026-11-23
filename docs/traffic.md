@@ -290,3 +290,6 @@ both masks sit; the same search limited to our store finds 0. "ski mask funny" i
 ours $18.00 and $39.99, latest 30 days (grin, Standard) and 16 days (3 pack, Expedited 5d), from IL. Title words
 are near parity on what buyers type. **Owner decision waiting:** move the grin to Expedited 5d, $0.00 in margin
 (the finding has the case and the risk: handling 2 to 5 days).
+
+## CATEGORY MOVE FOR "old man mask", READ 2026-11-23 (research/findings/2026-11-23-q-0020.md)
+eBay's pages disagree on moving a category after a sale: the help page allows it, the Trading API says a sold multi-quantity listing cannot change category. Ours are multi-quantity. Safest route is a second listing in 116724, not a move; nothing read says what it would lose in "ski mask funny" or win in "old man mask". **Owner decision waiting:** whether to list one copy in 116724 (test design in the finding).

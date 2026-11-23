@@ -162,3 +162,5 @@ the mask with q-0002's: "White elephant, but every gift is the same face"; "How 
 putting on the old face"; "Who got my white elephant gift?".
 
 - 2026-11-22 caption asks and tags: tag or send asks drew 11 @ in 43 shown comments, keyword asks 2 in 38, no ask 0 in 12; two plain balaclava Reels with link captions 0 in 22. Small sample, 11 Reels not 20 (research/findings/2026-11-22-q-0015.md)
+
+- 2026-11-23 skull cap trend, 5 TikTok posts claimed at 7.4M to 12.8M views by Know Your Meme (not read on TikTok, not watched): plain face, cap on at the beat drop, hard stare, one sound; the trend is past its peak in new posts (research/findings/2026-11-23-q-0023.md)
