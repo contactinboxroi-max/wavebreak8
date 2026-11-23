@@ -469,7 +469,7 @@
 // Plain daily totals, as on the gift page (functions/count.js): visits, taps on the bar's "other packs" link
 // and taps on a buy button (the main one or the bar's) for each pack size, by the ad the visitor came from.
 // No cookie, no identifier; the buttons work the same if the count fails.
-const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks", "ig"];   // "thanks": came back from the thank you page's crew offer
+const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks", "ig", "fb"];   // "thanks": came back from the thank you page's crew offer
 // Instagram adds utm_source=ig to the profile link by itself (read 2026-11-22), so that counts as "ig" with no tag of ours.
 const qs = new URLSearchParams(location.search);
 const from = qs.get("src") || (qs.get("utm_source") === "ig" ? "ig" : "");
@@ -555,7 +555,7 @@ face.addEventListener("change", () => { show(); step("face", "masks"); });
 // button of its own, made by the owner, with the return address thanks.html?p=3s or ?p=5s: while either id
 // below is empty nothing changes. Outside the dates, and without JavaScript, this is the usual page. A local
 // preview shows the sale with ?sale in the address; the published page ignores that. Delete this block, the
-// .sale line and its two styles once the sale is over.
+// .sale line and its two styles once the Christmas order day (ORDER_BY, below) has passed: the Christmas line reuses them.
 const SALE = { from: Date.UTC(2026, 10, 16, 5), to: Date.UTC(2026, 11, 1, 10),
                3: { usd: 31.99, id: "44T4VC9QF9HDE" }, 5: { usd: 47.99, id: "W88NLHJMSYM2L" } };   // the owner's, 2026-11-15
 if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(location.search).has("sale")) ||
@@ -570,6 +570,9 @@ if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(locatio
     document.querySelector('.opt input[value="' + n + '"]').parentNode.querySelector("span").innerHTML = "<s>$" + was + "</s>$" + now;
     document.getElementById("each" + n).textContent = "$" + (s.usd / n).toFixed(2) + " a mask";   // the price a mask follows the sale price
   }
+  // From Black Friday itself, 00:00 US Eastern, the line drops "Early" (owner "Yes publish", 2026-11-23).
+  if (Date.now() >= Date.UTC(2026, 10, 27, 5))
+    document.getElementById("sale").textContent = "Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.";
   document.getElementById("sale").hidden = false;
   document.getElementById("here").textContent = "Here the 3 pack is $" + SALE[3].usd.toFixed(2) + " until the end of Monday, November 30.";
   show();
@@ -653,6 +656,13 @@ const left = Math.round((ORDER_BY - new Date(now.getFullYear(), now.getMonth(), 
 if (left < 0) { document.querySelector(".xmas").remove(); document.querySelector(".xmas-line").remove(); }
 else document.querySelector(".xmas").textContent = left === 0 ? "Last day to order for Christmas"
   : left + (left === 1 ? " day" : " days") + " left to order for Christmas";
+// Once the sale is over the red line above the packs carries the Christmas deadline, to the last order day
+// (owner "Yes 2 and 3", 2026-11-23: no renamed, extended sale; the true deadline leads instead).
+if (left >= 0 && Date.now() >= SALE.to) {
+  const top = document.getElementById("sale");
+  top.textContent = left === 0 ? "Last day to order for Christmas." : "For Christmas, order by December 8.";
+  top.hidden = false;
+}
 </script>
 </body>
 </html>

@@ -403,11 +403,21 @@ def publish(brand, kind, path, caption=None, ai=True):
     return call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
 
 
+FB_LINK = "Get yours: https://wavebreak8.pages.dev/masks?src=fb"
+
+
+def facebook_caption(caption):
+    """Facebook has no bio, and a Reel's description there may carry a real link (owner "yes Facebook link",
+    2026-11-23): "Link in bio." becomes the mask page's address, tagged fb so its visits are counted apart."""
+    return (caption or "").replace("Link in bio.", FB_LINK)
+
+
 def facebook_reel(brand, path, caption):
     """The same film as a Facebook Reel on the brand Page (owner "Yes", 2026-11-22, a 14 day test after
     research/findings/2026-11-22-q-0004.md: Meta allows the same content on your own Pages). Meta's three steps:
     start, upload the file, finish with the caption. Returns Facebook's id for the video."""
     page = BRANDS[brand]["page"]
+    caption = facebook_caption(caption)
     vid = call(brand, "POST", f"{page}/video_reels", upload_phase="start")["video_id"]
     send_file(brand, vid, path, route="video-upload")
     call(brand, "POST", f"{page}/video_reels", upload_phase="finish", video_id=vid, video_state="PUBLISHED",
@@ -661,6 +671,9 @@ def selftest():
     want(f"every film still to post is in the repo ({len(left)} left)", all(film_path(brand, n).exists() for n in left))
     caps = {n: caption_for(brand, n) for n in left}
     want("every film still to post has its caption on file", all(caps.values()))
+    want("a Facebook caption carries the mask page's address in place of 'Link in bio.', and every caption on file has it to swap",
+         facebook_caption("Joke.\n\nMasks. Link in bio.\n\nLabel.") == f"Joke.\n\nMasks. {FB_LINK}\n\nLabel."
+         and all("Link in bio." in (c or "Link in bio.") for c in caps.values()))
     want("no caption on file holds a dash", not any(chr(8211) in (c or "") or chr(8212) in (c or "") for c in caps.values()))
     day = lambda d, h: dt.datetime(2026, 11 if d < 31 else 12, d if d < 31 else d - 30, h, tzinfo=dt.timezone.utc)
     want("a caption carries the Black Friday line as its second paragraph on the sale days, and not before or after",
