@@ -45,6 +45,15 @@ STILLS = {"old-man-winter": [
     dict(name="f-three-white", tests="F", masks=True, label=REAL,
          swipes="the three masks on white, the most run still for this mask (Ad Library 2026-11-22)",
          line="He said he wanted\nnothing for Christmas.", under="One for him. Two for whoever laughs first."),
+    # The Black Friday receipt (owner "Yes reciept", 2026-11-23). `made`: a finished picture, drawn as a page
+    # (brand/drafts/old-man-winter/black-friday/receipt.html) and saved as it is; `line` and `under` are the words on
+    # it, for the same bans. Every number is the mask page's own sale. Delete once the sale is over.
+    dict(name="bf-receipt", tests="Black Friday sale", label=REAL,
+         made=REPO / "brand/drafts/old-man-winter/black-friday/receipt.png",
+         swipes="dusan_here's 'receipt ad': the whole picture is a receipt with the discount (docs/instagram-saves.md)",
+         line="OLD MAN WINTER CO.\nCASHIER: OLD MAN MOOD: GRUMPY\n3 PACK, ONE OF EACH FACE $39.99\n"
+              "BLACK FRIDAY 20% OFF -$8.00\nUS SHIPPING FREE\nTOTAL $31.99",
+         under="5 PACK: $59.99 NOW $47.99\n30 DAY FULL REFUND\nENDS MONDAY, NOVEMBER 30"),
 ]}
 
 
@@ -76,6 +85,8 @@ def centred(d, top, text, f, fill, shadow):
 
 
 def render(s):
+    if s.get("made"):
+        return fit(Image.open(s["made"]).convert("RGB"), W, H)
     if s.get("masks"):
         from animatic import cut_out
         im = Image.new("RGB", (W, H), (250, 248, 244))
@@ -127,7 +138,7 @@ def main(names):
                 raise SystemExit(f"{s['name']}: " + "; ".join(bad))
             # A still made after 2026-11-22 is cut only once its piece has passed stages 1 to 3 (experts/CONTEXT.md)
             # and its picture is listed in its 3-shots.md; stills made before are in before-stages.txt.
-            staged = pieces.gate(brand, s["name"], 3) + pieces.unlisted(brand, s["name"], [s["photo"]] if s.get("photo") else [])
+            staged = pieces.gate(brand, s["name"], 3) + pieces.unlisted(brand, s["name"], [s[k] for k in ("photo", "made") if s.get(k)])
             if staged:
                 print(f"{s['name']}: NOT CUT, its stages 1 to 3 are not done (experts/CONTEXT.md): " + "; ".join(staged))
                 continue
