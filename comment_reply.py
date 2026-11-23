@@ -10,6 +10,7 @@ reply's words in a session (never a model call from here: copy is never routed);
     python comment_reply.py reply <account> <comment id> "<text>"            # DRY RUN: every gate, nothing sent
     python comment_reply.py reply <account> <comment id> "<text>" --commit   # sends ONE reply
     python comment_reply.py delete <account> <reply id> --commit             # takes one of our replies down
+    python comment_reply.py dm <account> <comment id> [--test] [--commit]    # the link by message to one comment that says MASK
     python comment_reply.py --selftest
 
 Accounts and their keys (a Page key reaches its own Page and the Instagram account linked to it):
@@ -207,6 +208,54 @@ def reply(account, comment_id, text, commit=False, call=call, rows=rows, tickets
     return True, [f"sent, reply id {new['id']}"]
 
 
+# "Comment MASK and we send the link" (owner "yes 1 and 2", 2026-11-23, docs/owner-decisions.md). Meta's "Send a Private
+# Reply to a Commenter": one message for each comment, within 7 days of it, POST <ig id>/messages with the comment's id.
+# Until one test message has arrived (to the owner's own comment), DM_LIVE stays False and only --test sends.
+DM_WORD = re.compile(r"\bmasks?\b", re.I)
+DM_TEXT = "Old Man Winter here. Your masks: https://wavebreak8.pages.dev/masks?src=dm"
+DM_LIVE = False
+DM_DAILY_CAP = 50
+
+
+def dm(account, comment_id, commit=False, test=False, call=call, rows=rows, journal=None):
+    """Run every gate, then send the link once to the writer of one Instagram comment that holds the word."""
+    if journal is None:
+        import journal
+    why = text_problems(DM_TEXT.split("https://")[0])
+    target = next((r for r in rows(account, 7, call=call) if r["id"] == comment_id), None)
+    done = [e for e in journal.actions(cls="COMMENT_REPLY") if str(e.get("action", "")).startswith("dm ")]
+    day = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    if not target:
+        why.append("the comment was not found on this account's posts of the last 7 days")
+    else:
+        if target["where"] != "Instagram":
+            why.append("only an Instagram comment can be messaged this way")
+        if not DM_WORD.search(target["text"]):
+            why.append("the comment does not hold the word MASK")
+        if target["state"] == "HELD":
+            why.append(f"held for the owner ({target['why']})")
+        if (dt.datetime.now(dt.timezone.utc)
+                - dt.datetime.fromisoformat(target["at"].replace("+0000", "+00:00"))).days >= 7:
+            why.append("the comment is 7 days old or more")
+    if any(e.get("action") == f"dm {comment_id}" for e in done):
+        why.append("this comment already got its message")
+    if sum(1 for e in done if e.get("date") == day) >= DM_DAILY_CAP:
+        why.append(f"the day's cap of {DM_DAILY_CAP} messages is reached")
+    if not (DM_LIVE or test):
+        why.append("messages are not switched on yet: only the one test (--test) may send")
+    if why:
+        return False, why
+    if not commit:
+        return False, [f"DRY RUN, nothing sent. Would message {target['who']} for {target['text']!r}: {DM_TEXT!r}"]
+    me = call(account, "GET", "me", fields="instagram_business_account{id}")
+    new = call(account, "POST", f"{me['instagram_business_account']['id']}/messages",
+               recipient=json.dumps({"comment_id": comment_id}), message=json.dumps({"text": DM_TEXT}))
+    journal.record("COMMENT_REPLY", account, f"dm {comment_id}",
+                   f"the link by message to {target['who']} for the comment {target['text'][:120]!r}", None,
+                   before=target["text"], after=DM_TEXT)
+    return True, [f"sent, message id {new.get('message_id')}"]
+
+
 def delete(account, reply_id, commit=False, call=call):
     if not commit:
         return f"DRY RUN: would delete {reply_id} on {account}"
@@ -291,6 +340,16 @@ def selftest():
     J.log = [{"date": dt.datetime.now(dt.timezone.utc).date().isoformat(), "action": "reply"}] * DAILY_CAP
     n = len(sent)
     want("the day's cap stops a send", reply("wavebreak8", "c1", "Tag him twice.", commit=True, **k)[0] is False and len(sent) == n)
+    J.log = []
+    mrows = lambda a, d, call=None: [dict(where="Instagram", post="p", id="m1", who="x", text="MASK please", at=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000"), state="OPEN", why=None),
+                                     dict(where="Instagram", post="p", id="m2", who="y", text="lol", at="2026-11-23T00:00:00+0000", state="OPEN", why=None)]
+    mk = dict(call=fake, rows=mrows, journal=J)
+    want("no message goes out while messages are switched off, unless it is the test",
+         dm("wavebreak8", "m1", commit=True, **mk)[0] is False and dm("wavebreak8", "m1", commit=False, test=True, **mk)[1][0].startswith("DRY RUN"))
+    want("a comment without the word gets no message", any("MASK" in w for w in dm("wavebreak8", "m2", commit=True, test=True, **mk)[1]))
+    want("the message is recorded and never sent twice for one comment",
+         dm("wavebreak8", "m1", commit=True, test=True, **mk)[0] and J.log[-1]["action"] == "dm m1"
+         and dm("wavebreak8", "m1", commit=True, test=True, **mk)[0] is False)
     want("a delete without --commit deletes nothing", delete("wavebreak8", "r1", call=fake).startswith("DRY RUN"))
     print("comment_reply selftest:", "FAIL " + "; ".join(fails) if fails else "all pass")
     return not fails
@@ -303,11 +362,16 @@ if __name__ == "__main__":
     if a[0] == "--selftest":
         sys.exit(0 if selftest() else 1)
     commit = "--commit" in a
-    a = [x for x in a if x != "--commit"]
+    test = "--test" in a
+    a = [x for x in a if x not in ("--commit", "--test")]
     if a[0] == "list":
         show(next((x for x in a[1:] if x in ACCOUNTS), None), next((int(x) for x in a[1:] if x.isdigit()), 30))
     elif a[0] == "reply" and len(a) == 4:
         ok, why = reply(a[1], a[2], a[3], commit)
+        print(("SENT: " if ok else "NOT SENT: ") + "; ".join(why))
+        sys.exit(0 if ok or not commit else 1)
+    elif a[0] == "dm" and len(a) == 3:
+        ok, why = dm(a[1], a[2], commit, test)
         print(("SENT: " if ok else "NOT SENT: ") + "; ".join(why))
         sys.exit(0 if ok or not commit else 1)
     elif a[0] == "delete" and len(a) == 3:
