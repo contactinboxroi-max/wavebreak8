@@ -5146,3 +5146,17 @@ their last small line, "Link in bio", changed to "Comment MASK for the link", in
 - **Not changed:** the 23 films already posted, and the one queued still (f-giftbox), which has no such line.
 - **TikTok, the same day:** the owner added the mask page's address to the TikTok profile; the public page shows
   `https://wavebreak8.pages.dev/masks?src=tt`, and the mask page counts `tt` visits on their own line.
+
+## 2026-11-23: all effort goes to the mask brand; the eBay search work on the mask listings is paused
+Owner, in chat, 2026-11-23: "I don't care about the eBay listing right now. I'm putting all the efforts on the
+mask brand", then, when asked for a yes to the charter wording: "I don't give a fuck about the charter. I'm telling
+you what I want". Taken as the instruction it is; no further yes was asked.
+- **Changed:** goal 3's daily work in `product data/autonomy/charter.json` is now the Old Man Winter mask brand
+  (its films, its accounts, its mask page). `goals.py` prints the same in the daily message.
+- **Paused:** the weekly read of the mask listings' place in eBay search (calendar item `mask-search-rank-read`,
+  removed). It was the work set on 2026-11-18 ("Yes, work on the masks' eBay search position first"). It comes
+  back on the owner's word.
+- **Not changed:** orders, deliveries, buyer mail and seller standing on eBay are handled every day as before. The
+  20 sales target, its date and the approved Black Friday prices stand. No live listing was touched.
+- **For the next session:** do not ask the owner to confirm a wording after a plain instruction like this one.
+  Record it and act.

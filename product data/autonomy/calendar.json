@@ -2700,14 +2700,6 @@
    "then": "python aliexpress_api.py --product <id> for a fresh cost. Reading only: no account, listing or film before the charter's gate (second_brand_min_sales) is met and the owner says yes."
   },
   {
-   "id": "mask-search-rank-read",
-   "due": "2026-11-25",
-   "goal": "feedback-runway",
-   "what": "Weekly: read where the two mask listings sit in eBay search (the 12 searches of docs/traffic.md, section of 2026-11-18) and tell the owner the places beside the first read: 3 pack 140 for 'funny old man ski mask', the single grin mask outside the first 200 for all 12. The grin mask's title changed on 2026-11-18 (card f81e1739); in the 28 days before, eBay showed it 333 times and it was opened 98 times",
-   "why": "Owner 'Yes, work on the masks' eBay search position first', then 'Yes both', 2026-11-18: this replaced the daily search for general products as the work behind the sales goal.",
-   "then": "One change at a time. Next in line: what a lower 3 pack price would leave per sale (python verify.py --full for the figures), shown to the owner before any card. After each read, move this item's due date on 7 days."
-  },
-  {
    "id": "mask-new-page-ad-read",
    "due": "2026-11-23",
    "goal": "feedback-runway",
