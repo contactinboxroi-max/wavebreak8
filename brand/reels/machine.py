@@ -1331,6 +1331,30 @@ FILMS["old-man-winter"].append(
          line="How dads act 0.01 seconds\nafter putting on the old face", words=True, loop=False, pops=True,
          track="comical", hit=(1, 0), end=END, end_beats=3, caption="The thermostat is not up for discussion.",
          parts=[P("dad-on", 4, 0.0), P("dad-thermo", 12, 0.0)]))
+# Batch 23 (2026-11-23; owner "Batch plus Story", then "Yes, start"; brief
+# experts/brands/old-man-winter/briefs/2026-11-23-seven-reels.md, F1 F4 F5 F2): lines proven in other niches, or a
+# gift told from the giver's side, over footage that already travelled. No new footage, no credits. Each is the
+# source film with its line changed (and its caption, which the poster needs unique); no end card (CARD_UNTIL), the
+# ask over the last scene, the three wordings spread across them.
+FILMS["old-man-winter"] += [
+    dict(name="im-84", batch=23, idea="ksltos's 'I'm (age). Not (age)' on dad-instant's footage: 34 the moment before the face goes on",
+         line="I'm 34.", words=False, loop=False, pops=True, track="comical", hit=(1, 0), ask="B",
+         caption="34 on paper. 84 at the thermostat.",
+         parts=[P("dad-on", 4, 0.0, line="I'm 34."), P("dad-thermo", 12, 0.0, line="I'm 34.\nNot 84.")]),
+    dict(name="dont-send", batch=23, idea="kantonstampley's 'do not send this to a (person)' on crew-drop's footage",
+         line="Do not send this\nto your ski crew", words=True, loop=True, pops=True, hit=(1, 6), ask="A",
+         caption="You were warned. Now the whole crew is eighty.",
+         parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
+                P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)]),
+    dict(name="giver-wins", batch=23, idea="yipeng_4's gift rule, the giver as the hero, on who-got-it's footage",
+         line="When you bring the gift\nnobody can top", words=True, loop=False, pops=True, track="comical", hit=(1, 0),
+         ask="C", tags=GIFT_TAGS, caption="Bring it once. Win the white elephant for good.",
+         parts=[P("wg-snatch", 5, 0.0), P("wg-grandpa", 6, 0.0)]),
+    dict(name="wtf-is", batch=23, idea="ksltos's 'wtf is (item)' over peek's ski shop footage",
+         line="wtf is this", words=True, loop=True, pops=True, whoosh=True, hit=(1, 0), ask="A",
+         caption="Nobody in the ski shop is okay.",
+         parts=[P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)]),
+]
 for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
     if _f["name"].startswith("first-"):
         _f.update(track="spring-drop", pops=False, whoosh=False, nat=-17)      # nat: the room's laughter, loud enough to hear over the tune
