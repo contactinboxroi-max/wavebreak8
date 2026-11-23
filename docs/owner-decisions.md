@@ -5017,3 +5017,17 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
 - **So:** no Apple Pay or Google Pay button can be added on this PayPal account. Nothing was built.
 - **Owner, the same morning: "Just leave it for now".** No Venmo test and no research into other payment companies.
   Do not raise a checkout change again unasked; the read of the Lodge look on 2026-11-29 is the next evidence.
+
+## 2026-11-23: two pieces of a Black Friday guide applied ("Yes 2 and 3")
+
+The owner sent `j.han7`'s reel (docs/instagram-saves.md, "Sent in chat 2026-11-23") and asked how to apply it. Three
+options were shown; the owner answered **"Yes 2 and 3"**. Option 1 (a live countdown on the mask page) was not chosen.
+
+- **2, the sale line on posts.** From Black Friday, November 27, 00:00 US Eastern, to the end of Monday, November 30,
+  every caption `brand_post.py` posts on @oldmanwinterco and its Facebook Page carries, as its second paragraph:
+  "Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30." (`brand_post.with_sale`, with its own
+  selftest line). The mask page's sale price runs 5 hours past the caption's last hour.
+- **3, no renamed, extended sale.** The sale ends on December 1, 10:00 UTC as set on 2026-11-15, and nothing follows
+  it under a new name. From then to the last order day the red line above the packs on the mask page reads "For
+  Christmas, order by December 8." ("Last day to order for Christmas." on the day), then goes. A Christmas price
+  would be a new pricing decision; none was asked for.

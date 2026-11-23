@@ -246,7 +246,23 @@ def caption_for(brand, name):
     tool: on 2026-11-16 the first cloud run crashed on its imports (No module named 'soundfile') before any
     gate ran, and nothing went out."""
     f = captions_path(brand)
-    return (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)
+    return with_sale((json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name))
+
+
+# Black Friday 2026 (owner "Yes 2 and 3", 2026-11-23, after j.han7's guide, docs/instagram-saves.md): from Black
+# Friday 00:00 to the end of Monday November 30, US Eastern, every caption carries the mask page's own sale line
+# as its second paragraph. The page's sale runs 5 hours longer (masks/index.html, SALE), so the line is never
+# out while the price is not. Delete this block and its selftest lines once the sale is over.
+SALE_LINE = "Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30."
+SALE_FROM = dt.datetime(2026, 11, 27, 5, tzinfo=dt.timezone.utc)
+SALE_TO = dt.datetime(2026, 12, 1, 5, tzinfo=dt.timezone.utc)
+
+
+def with_sale(caption, t=None):
+    if not caption or not SALE_FROM <= (t or now()) < SALE_TO:
+        return caption
+    first, _, rest = caption.partition("\n\n")
+    return f"{first}\n\n{SALE_LINE}" + (f"\n\n{rest}" if rest else "")
 
 
 def write_captions(brand):
@@ -642,6 +658,11 @@ def selftest():
     caps = {n: caption_for(brand, n) for n in left}
     want("every film still to post has its caption on file", all(caps.values()))
     want("no caption on file holds a dash", not any(chr(8211) in (c or "") or chr(8212) in (c or "") for c in caps.values()))
+    day = lambda d, h: dt.datetime(2026, 11 if d < 31 else 12, d if d < 31 else d - 30, h, tzinfo=dt.timezone.utc)
+    want("a caption carries the Black Friday line as its second paragraph on the sale days, and not before or after",
+         with_sale("Joke.\n\nRest.", day(27, 5)) == f"Joke.\n\n{SALE_LINE}\n\nRest."
+         and with_sale("Joke.\n\nRest.", day(27, 4)) == "Joke.\n\nRest." == with_sale("Joke.\n\nRest.", day(31, 5))
+         and with_sale(None, day(28, 0)) is None)
     import pieces          # the piece stages (experts/CONTEXT.md): a piece made since 2026-11-22 posts only after all six
     unstaged = {n: pieces.gate(brand, n, 6, on_disk=False) for n in left}
     unstaged = {n: v for n, v in unstaged.items() if v}

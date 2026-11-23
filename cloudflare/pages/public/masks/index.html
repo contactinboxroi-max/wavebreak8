@@ -635,7 +635,7 @@ face.addEventListener("change", () => { show(); step("face", "masks"); });
 // button of its own, made by the owner, with the return address thanks.html?p=3s or ?p=5s: while either id
 // below is empty nothing changes. Outside the dates, and without JavaScript, this is the usual page. A local
 // preview shows the sale with ?sale in the address; the published page ignores that. Delete this block, the
-// .sale line and its two styles once the sale is over.
+// .sale line and its two styles once the Christmas order day (ORDER_BY, below) has passed: the Christmas line reuses them.
 const SALE = { from: Date.UTC(2026, 10, 16, 5), to: Date.UTC(2026, 11, 1, 10),
                3: { usd: 31.99, id: "44T4VC9QF9HDE" }, 5: { usd: 47.99, id: "W88NLHJMSYM2L" } };   // the owner's, 2026-11-15
 if ((location.hostname !== "wavebreak8.pages.dev" && new URLSearchParams(location.search).has("sale")) ||
@@ -733,6 +733,13 @@ const left = Math.round((ORDER_BY - new Date(now.getFullYear(), now.getMonth(), 
 if (left < 0) { document.querySelector(".xmas").remove(); document.querySelector(".xmas-line").remove(); }
 else document.querySelector(".xmas").textContent = left === 0 ? "Last day to order for Christmas"
   : left + (left === 1 ? " day" : " days") + " left to order for Christmas";
+// Once the sale is over the red line above the packs carries the Christmas deadline, to the last order day
+// (owner "Yes 2 and 3", 2026-11-23: no renamed, extended sale; the true deadline leads instead).
+if (left >= 0 && Date.now() >= SALE.to) {
+  const top = document.getElementById("sale");
+  top.textContent = left === 0 ? "Last day to order for Christmas." : "For Christmas, order by December 8.";
+  top.hidden = false;
+}
 </script>
 </body>
 </html>
