@@ -5015,3 +5015,5 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   same day): 36 countries named for each, Israel not among them; no way to ask for access from another country is
   described.
 - **So:** no Apple Pay or Google Pay button can be added on this PayPal account. Nothing was built.
+- **Owner, the same morning: "Just leave it for now".** No Venmo test and no research into other payment companies.
+  Do not raise a checkout change again unasked; the read of the Lodge look on 2026-11-29 is the next evidence.
