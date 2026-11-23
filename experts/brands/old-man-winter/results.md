@@ -54,5 +54,24 @@ Method: `../../04_platforms/METHOD.md`.
   1,000 views. The bio and its link are in order (the mask page, "Early Black Friday: 20% off packs"). Every film's
   end card says "Link in bio" in its smallest line, with no price and no offer, and 30% to 76% of viewers skip
   before any end card. Meta gives no profile visits for a single Reel, so a change can only be read on the
-  account's daily profile visits and the page's `ig` visits. The store's key has no permission to send messages
-  (`instagram_manage_messages` is not granted), so "comment a word, get the link" cannot run today.
+  account's daily profile visits and the page's `ig` visits. CORRECTED the same day: an earlier
+  version of this line said the store's key cannot send a message to a commenter. Meta's own page (Instagram
+  Platform, "Send a Private Reply to a Commenter", read 2026-11-23) lists, for a Page key, `instagram_basic`,
+  `instagram_manage_comments` and `pages_read_engagement`, which the key holds; `instagram_manage_messages` is named
+  only for another kind of key. Not tried: no message has been sent, so whether it works is unknown until one test.
+- 2026-11-23 (how others close the gap between a Reel and the page; owner: "Check what people who already solved this
+  do, check what mark does, check what successful brands do"). **The stores (measured, first hand):** three captions
+  read again today on the public embed pages: @mysantawife "Get yours now!" with a pointing finger (38K followers),
+  @bigfooties.co "LINK TO GET" and the shop's address (171,802 likes, 2,355 comments), @rollymewofficial "Comment
+  'rolly' if you want one!" (11,504 likes, 181 comments). From `docs/instagram-brand-research-2026-11.md` and
+  `docs/reel-craft-study-2026-11-17.md`: the caption is the ask and nothing else; the ask is also written over the
+  last live scene ("Link in Bio", "Comment "CAT" if you need one"); no end card, no price. Ryze (a seller's own
+  count): 28 of 33 stores ask for a one word comment and a tool sends the link by message; captions with a comment
+  word had a middle of 12,800 plays against 7,200 without, which it says proves no cause. **Their rate is tiny
+  too:** 181 comments on 6,100,000 views, 2,355 on 8,800,000. They close the gap with a few huge Reels, not a high
+  rate. **Mark (`docs/mark-videos-findings-2026-11-07.md`):** paid ads, where the link is a button on the film; a
+  page before the product page; every comment answered. Our own $25 run his way: 336 link clicks on 2,706
+  impressions, 124 for each 1,000, at 0.234 shekels a click, against about 7 page visits for each 1,000 free
+  views. **Ours against theirs:** our caption opens on the joke and says "Link in bio" at the end of its second
+  paragraph; our film ends on a product card with "Link in bio" as its smallest line; no comment word. No
+  measured benchmark for views to profile visits was found (vendor blogs give 2% to 8% with no method shown).
