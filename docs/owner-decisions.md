@@ -5043,3 +5043,18 @@ Not a new decision: the owner's terms of 2026-11-18 said Claude pauses the ad at
 run ended 2026-11-22 17:00 UTC; the campaign is paused. Read: 78.66 of 79.07 shekels spent, 2,706 impressions, 336
 link clicks, 369 visits to the mask page, 1 buy tap, 0 payments (the old page: 1,083 visits, 4 to 8 buy taps, 0
 payments). The charter entry now opens with that read and holds no exception.
+
+## 2026-11-23: Facebook Reels carry the mask page's address ("yes Facebook link")
+
+Found the same day: the Reels that go to the brand's Facebook Page carried the Instagram caption word for word,
+"Link in bio" included, and a Facebook Reel has no bio. Asked, the owner answered **"yes Facebook link"**.
+
+- On Facebook only, "Link in bio." becomes "Get yours: https://wavebreak8.pages.dev/masks?src=fb"
+  (`brand_post.facebook_caption`, with its own selftest line). The Instagram caption is unchanged. The three
+  Facebook Reels already out keep their old text.
+- The mask page and its counter take the tag `fb`, so `python gift_counts.py` shows those visits on their own line;
+  an fb visitor sees the same page as any visitor without an ad. Deployed the same day (wrangler deployment
+  dd18ddd8), read back.
+- Today's three script changes on the live mask page (the sale line without "Early", the Christmas line after
+  the sale, the fb tag) were also copied into `cloudflare/pages/drafts/base/index.html`, the file the next look is
+  built from, so publishing look 2 does not undo them.
