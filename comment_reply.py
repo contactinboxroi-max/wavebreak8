@@ -306,7 +306,7 @@ def dm_due(account, commit=False, rows=rows, journal=None, send=None, tickets=No
     done = {str(e.get("action", ""))[3:] for e in journal.actions(cls="COMMENT_REPLY") if str(e.get("action", "")).startswith("dm ")}
     if commit and send is None:
         for cid, d in worker_sent().items():       # what the every-minute sender on Cloudflare did goes into the ledger
-            if cid not in done and d.get("state") in ("sent", "refused"):
+            if cid not in done and d.get("state") in ("sent", "refused", "answered"):
                 done.add(cid)
                 if d["state"] == "sent":
                     journal.record("COMMENT_REPLY", account, f"dm {cid}", f"the link by message to {d.get('who')} for the "

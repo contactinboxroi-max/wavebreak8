@@ -5224,3 +5224,16 @@ Owner: "Publish the sender. Change the film tool so it doesn't add the end card.
   The storage `wb8-dm` exists and holds the two test comments as answered. Owner's step: in Cloudflare, My Profile,
   API Tokens, edit that token and add the permission Account, Workers Scripts, Edit. Then
   `python cloudflare/dm-worker/deploy.py --commit`. Until then links go out at the six posting runs.
+
+## 2026-11-23: the link sender is PUBLISHED and running (owner: "Publish the sender", then "done" on the key)
+The owner added Account, Workers Scripts, Edit to the Cloudflare key `wavebreak8_privacy`. `wb8-dm` was published
+about 16:34 UTC and its first scheduled run came about 16:40 UTC (a new schedule takes some minutes to start).
+- **Seen working:** the run read Meta's comments, found two viewers' MASK comments of 14:33 UTC and tried both.
+  Meta answered "The comment you are trying to reply to, already has a reply": the posting run had sent them first.
+  The sender now records that answer as done instead of trying again.
+- **Not yet seen:** a message sent by the sender itself. The first new MASK comment is that proof; it shows in
+  `python comment_reply.py dm-due oldmanwinterco --commit` as a ledger line "sent by cloudflare/dm-worker".
+- **How to see it is alive:** the storage key `last` in `wb8-dm` reads "ok", or the error, written when it changes.
+- **Off switch:** `python cloudflare/dm-worker/deploy.py --off --commit`.
+- The posting run still sends too (`brand_post.messages`); Meta lets one message through for a comment, so no
+  viewer gets two.

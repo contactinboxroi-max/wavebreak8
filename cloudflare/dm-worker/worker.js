@@ -52,7 +52,10 @@ export async function run(env, now = Date.now()) {
     const body = await r.json().catch(() => ({}));
     const at = new Date(now).toISOString();
     if (r.ok && !body.error) done[c.id] = { state: "sent", who: c.username, text: (c.text || "").slice(0, 120), at, message: body.message_id };
-    else {
+    else if (/already has a reply/i.test((body.error || {}).message || "")) {
+      // Meta's words when comment_reply.py (the posting run) got there first: answered, nothing to retry
+      done[c.id] = { state: "answered", who: c.username, text: (c.text || "").slice(0, 120), at };
+    } else {
       const tries = ((done[c.id] || {}).tries || 0) + 1;
       done[c.id] = { state: tries >= TRIES ? "refused" : "retry", tries, who: c.username, text: (c.text || "").slice(0, 120), at, why: ((body.error || {}).message || String(r.status)).slice(0, 200) };
     }
@@ -64,6 +67,13 @@ export async function run(env, now = Date.now()) {
 }
 
 export default {
-  async scheduled(event, env, ctx) { ctx.waitUntil(run(env).catch((e) => console.log("dm-worker: " + e.message))); },
+  // "last" in KV says whether the newest run worked, written only when that changes (KV's free plan takes 1,000
+  // writes a day, and there are 1,440 runs): comment_reply.py reads it, so a silent failure shows.
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil((async () => {
+      const state = await run(env).then((r) => (r === "off" ? "off" : "ok"), (e) => "error: " + e.message.slice(0, 300));
+      if (state !== (await env.DM.get("last"))) await env.DM.put("last", state);
+    })());
+  },
   async fetch() { return new Response("ok"); },
 };
