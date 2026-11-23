@@ -5103,7 +5103,8 @@ were shown; the owner answered **"yes 1 and 0"**, corrected at once to **"and 2"
   owner's word that it arrived.
 - **Owner, the same day: "it arrived, switch it on".** Done: `comment_reply.DM_LIVE` is True; every caption opens
   on "Comment MASK if you want one" and a pointing finger (Facebook keeps the mask page's address); the charter's
-  COMMENT_REPLY entry says the word MASK gets one fixed message with the link; the Reels routine
-  (trig_01FLqd3qgfiscyQt2AVLVXCt) runs `python comment_reply.py dm-due oldmanwinterco --commit` before its
-  replies, 6 times a day, so a link can take hours. Both test messages went to the owner's own accounts; the first
+  COMMENT_REPLY entry says the word MASK gets one fixed message with the link; `python brand_post.py due --commit`,
+  which the Reels routine runs 6 times a day, now also sends the waiting messages (`brand_post.messages`), so a
+  link can take hours. The routine's own text could not be changed from a session (it was made outside one), so
+  the step lives in the tool; its reports do not name the messages unless the owner adds that to the routine. Both test messages went to the owner's own accounts; the first
   stranger's comment is the real proof.

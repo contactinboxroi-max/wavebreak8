@@ -7,7 +7,8 @@ docs/instagram-brand-research-2026-11.md.
 
     python brand_post.py check            read-only: the key, the account, Meta's quota, the next film, every gate
     python brand_post.py due              what would go out now, and why not if nothing would
-    python brand_post.py due --commit     post at most ONE Reel if a slot is open, then the day's Story
+    python brand_post.py due --commit     post at most ONE Reel if a slot is open, then the day's Story, then the link
+                                          by message to every comment that says MASK and waits for it
     python brand_post.py status           every posted film with its views
     python brand_post.py captions         laptop only: write the queued films' captions beside the films
     python brand_post.py story <card.jpg> [more] [--commit]   Story cards for the profile's Highlights, one each
@@ -719,6 +720,20 @@ def selftest():
     return ok
 
 
+def messages(brand):
+    """The captions ask viewers to comment MASK; every committed run also sends the link to the comments that wait
+    for it (comment_reply.dm_due; owner "it arrived, switch it on", 2026-11-23). It lives here because the Reels
+    routine's own text can only be changed by the owner, and that routine already runs this command six times a
+    day and pushes the ledger afterwards. Meta takes one message for a comment, so a lost ledger line cannot send
+    twice. A failure here never stops or fails the posting."""
+    try:
+        import comment_reply
+        for line in comment_reply.dm_due(BRANDS[brand]["handle"], commit=True):
+            print("MESSAGES: " + line)
+    except Exception as e:
+        print(f"MESSAGES: could not run: {e}")
+
+
 def main():
     if "--selftest" in sys.argv:
         return 0 if selftest() else 1
@@ -744,9 +759,12 @@ def main():
         print(f"NOTHING GOES OUT (next film: {name}):")
         for w in why:
             print("  - " + w)
+        if cmd == "due" and "--commit" in sys.argv:
+            messages(brand)
         return 0
     if cmd == "due" and "--commit" in sys.argv:
         post(brand)
+        messages(brand)
         return 0
     print(f"WOULD POST {name} now to @{BRANDS[brand]['handle']} (dry run; --commit posts it)")
     print(caption_for(brand, name))
