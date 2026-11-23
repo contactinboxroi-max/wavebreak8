@@ -113,8 +113,11 @@ is your ski buddy?"; slides 2 to 4 the three faces, each with one line of who he
 ## S1 The daily Story (for followers)
 A real buyer's own photo (from `cloudflare/pages/public/masks/img/buyer-*.jpg`, one a day in turn), labelled "A real
 buyer's own photo"; the words "Funny old man ski mask. 3 pack $31.99, free US shipping"; while the sale runs "Black
-Friday: 20% off. Ends Monday, November 30."; and "Comment MASK on any Reel for the link". The price and the sale
+Friday: 20% off. Ends Monday, November 30."; and "Reply MASK to this Story for the link". The price and the sale
 line come from the page record when the card is made, so the card never shows a price the page does not.
+LIVE from the noon slot of 2026-11-24 (owner "Yes, go live"; "Reply MASK, auto link"): `brand/render/omw_story.py`
+draws it, `brand_post.py` posts it with the noon Reel, and the link sender (`cloudflare/dm-worker`) answers a reply
+that says MASK with the link within a minute. Instagram's API cannot put a link sticker on a Story, hence the reply.
 
 ## Order
 S1 first (no credits, reaches the warmest people). Then T1 to T3 into the still slots. Then F1, F4, F5, F2 (lines over

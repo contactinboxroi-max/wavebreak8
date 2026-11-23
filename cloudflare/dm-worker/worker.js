@@ -4,6 +4,9 @@
 // asks Meta for the newest comments once a minute instead. The rules are the ones of comment_reply.py: the word,
 // the hold-back list, 7 days, 50 a day, one message for a comment. What it sent is kept in KV under "done";
 // comment_reply.dm_due reads that into the ledger.
+// Since 2026-11-23 (owner "Reply MASK, auto link"): a message that says MASK, such as a reply to the daily Story
+// ("Reply MASK to this Story for the link"), gets the same link the same way. Instagram lets a business answer a
+// message within 24 hours of it; its record in "done" is keyed "m:<message id>" so the ledger tells it from a comment.
 const GRAPH = "https://graph.facebook.com/v21.0/";
 const ACCOUNT = "oldmanwinterco";
 const TEXT = "Old Man Winter here. Your masks: https://oldmanwinterco.pages.dev/?src=dm";
@@ -25,6 +28,29 @@ export function due(comments, done, now, account = ACCOUNT) {
     if (now - Date.parse((c.timestamp || "").replace("+0000", "Z")) >= WEEK) continue;
     if (left-- <= 0) break;
     out.push(c);
+  }
+  return out;
+}
+
+// Which messages get the link now: in each conversation, the newest message from the other person, if it says the
+// word, is not held, is under 24 hours old and has no message of ours after it. Pure, so the test can run it.
+export function dueMessages(convs, done, now, account = ACCOUNT) {
+  const today = new Date(now).toISOString().slice(0, 10);
+  let left = DAY_CAP - Object.values(done).filter((d) => d.state === "sent" && (d.at || "").slice(0, 10) === today).length;
+  const out = [];
+  for (const conv of convs) {
+    const msgs = ((conv.messages || {}).data || []);                     // newest first, as Meta gives them
+    const first = msgs.findIndex((m) => ((m.from || {}).username || "").toLowerCase() !== account);
+    if (first < 0) continue;
+    if (msgs.slice(0, first).length) continue;                           // we already wrote after it
+    const m = msgs[first];
+    const d = done["m:" + m.id];
+    if (d && (d.state !== "retry" || d.tries >= TRIES)) continue;
+    if (!WORD.test(m.message || "") || HOLD.test(m.message || "")) continue;
+    if (now - Date.parse((m.created_time || "").replace("+0000", "Z")) >= 86400e3) continue;
+    if (!(m.from || {}).id) continue;
+    if (left-- <= 0) break;
+    out.push(m);
   }
   return out;
 }
@@ -70,8 +96,30 @@ export async function run(env, now = Date.now()) {
     }
     changed = true;
   }
+  // Messages: a Story reply or any message that says the word (owner "Reply MASK, auto link", 2026-11-23).
+  // A failure here must not lose what the comments loop already sent (it would be sent again a minute later):
+  // the record is saved first and the error raised after.
+  let convs = { data: [] }, msgError = null;
+  try {
+    convs = await get(page.id + "/conversations?platform=instagram&limit=25&fields=messages.limit(5){id,created_time,from,message,story}", page.access_token);
+  } catch (e) { msgError = e; }
+  for (const m of dueMessages(convs.data || [], done, now)) {
+    const r = await fetch(GRAPH + page.id + "/messages?access_token=" + encodeURIComponent(page.access_token), {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ recipient: { id: m.from.id }, message: { text: TEXT } }),
+    });
+    const body = await r.json().catch(() => ({}));
+    const at = new Date(now).toISOString(), key = "m:" + m.id, kind = m.story ? "story reply" : "message";
+    if (r.ok && !body.error) done[key] = { state: "sent", kind, who: m.from.username, text: (m.message || "").slice(0, 120), at, message: body.message_id };
+    else {
+      const tries = ((done[key] || {}).tries || 0) + 1;
+      done[key] = { state: tries >= TRIES ? "refused" : "retry", kind, tries, who: m.from.username, text: (m.message || "").slice(0, 120), at, why: ((body.error || {}).message || String(r.status)).slice(0, 200) };
+    }
+    changed = true;
+  }
   for (const [id, d] of Object.entries(done)) if (now - Date.parse(d.at) > WEEK + 2 * 86400e3) { delete done[id]; changed = true; }
   if (changed) await env.DM.put("done", JSON.stringify(done));
+  if (msgError) throw new Error("messages not read (comments done): " + msgError.message);
   return changed ? "changed" : "nothing new";
 }
 

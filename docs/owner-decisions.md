@@ -5380,3 +5380,15 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   each in one of the brand_stills_per_day picture slots, so no daily number went up. Said to the owner: the Wavebreak8
   carousels of October reached 0 to 4 accounts each against 109 to 124 for its Reels. Two carousels are in the brief
   (C1 meet-the-crew, C2 which-one-are-you); `brand_post.py` gets a carousel step with the batch.
+- **The selling Story goes live (owner "Yes, go live" on the card shown, then, asked how viewers get the link since
+  Instagram's API cannot put a link sticker on a Story: "Reply MASK, auto link").** From the noon slot of 2026-11-24 US
+  Eastern the day's Story is the card drawn by `brand/render/omw_story.py` (one of the three 3 pack faces' real buyer
+  photos a day in turn, the 3 pack price from `product data/own_page_masks.json` through `brand_post.price_tag`, the
+  sale line only while the record's sale price applies, "Reply MASK to this Story for the link"); no price on record
+  means no card. The link sender `cloudflare/dm-worker` (published again the same evening, `deploy.py --commit`) now
+  also answers a message that says MASK, a Story reply included, with the same fixed link message, within 24 hours of
+  it, once, inside the same 50 a day; its record keys such a message "m:<id>" and `comment_reply.dm_due` writes it to
+  the ledger as a Story reply or message. Charter: the SOCIAL_POST and COMMENT_REPLY dials' words say both. Tests:
+  `node --test cloudflare/dm-worker/worker.test.mjs` (6 pass), `python brand_post.py --selftest` (all pass). Not yet
+  seen on a real Story reply: the first one will show it. Undo: the Story step in `brand_post.post()` back to
+  `publish(brand, "STORIES", path)`; the sender to its version before `dueMessages`, then `deploy.py --commit`.

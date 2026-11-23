@@ -309,8 +309,9 @@ def dm_due(account, commit=False, rows=rows, journal=None, send=None, tickets=No
             if cid not in done and d.get("state") in ("sent", "refused", "answered"):
                 done.add(cid)
                 if d["state"] == "sent":
+                    what = d.get("kind") or "message" if cid.startswith("m:") else "comment"   # m: a Story reply or message (2026-11-23)
                     journal.record("COMMENT_REPLY", account, f"dm {cid}", f"the link by message to {d.get('who')} for the "
-                                   f"comment {d.get('text', '')!r}, sent by cloudflare/dm-worker at {d.get('at')}", None,
+                                   f"{what} {d.get('text', '')!r}, sent by cloudflare/dm-worker at {d.get('at')}", None,
                                    before=d.get("text"), after=DM_TEXT)
     todo = [r for r in rows(account, 7) if r["where"] == "Instagram" and DM_WORD.search(r["text"])
             and r["state"] != "HELD" and r["id"] not in done]

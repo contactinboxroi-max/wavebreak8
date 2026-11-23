@@ -1,7 +1,8 @@
 """brand_post.py: post the Reel machine's finished films to a brand Instagram account.
 
 The owner's yes, 2026-11-16 ("yes plan", docs/owner-decisions.md): on @oldmanwinterco, 4 Reels a day (2 until 2026-11-20) at
-9:00 AM, 12:00 noon, 5:00 PM and 8:00 PM US Eastern, 1 Story a day (the noon Reel shared again), nothing else. The numbers live in the
+9:00 AM, 12:00 noon, 5:00 PM and 8:00 PM US Eastern, 1 Story a day (the noon Reel shared again until
+2026-11-23; since then the selling card, owner "Yes, go live"), nothing else. The numbers live in the
 charter (SOCIAL_POST dial, limit brand_reels_per_day). The research behind them:
 docs/instagram-brand-research-2026-11.md.
 
@@ -42,7 +43,7 @@ ET = zoneinfo.ZoneInfo("America/New_York")
 SLOTS_ET = (9, 12, 15, 17, 20, 22)   # the hours a Reel may go out, US Eastern (owner "yes plan", 2026-11-16: 12 and
                              # 20; owner "yes" to 4 a day, 2026-11-20: 9 and 17; owner "I also want 6 reels a day from
                              # now on", 2026-11-21: 15 and 22)
-STORY_ET = 12                # the day's Story is the noon Reel shared again
+STORY_ET = 12                # the day's Story goes out with the noon Reel: the selling card (story_card)
 SLOT_OPEN_HOURS = 3      # a slot stays open this long, so a laptop that wakes late still posts
 # The two stills a day (owner, 2026-11-22: "I'm thinking about going 8 per day, 6 reels + 2 stills on Instagram";
 # charter brand_stills_per_day): 10:40 AM and 6:40 PM US Eastern, each 90 minutes from the Reels either side, open an
@@ -330,6 +331,28 @@ def with_sale(caption, t=None):
     return f"{first}\n\n{SALE_LINE}" + (f"\n\n{rest}" if rest else "")
 
 
+# The daily Story card's sale line, shown only while the page record's sale price is the one price_tag reads (its
+# window, own_page_masks.json "sale"). Delete with the block above once the sale is over.
+STORY_SALE_LINE = "20% off until Monday, November 30."
+
+
+def story_card(t=None, out=None):
+    """The day's selling Story card as a JPEG (brand/render/omw_story.py), or None when the page record gives no
+    price: no card is better than a wrong price."""
+    import tempfile
+    sys.path.insert(0, str(HERE / "brand" / "render"))
+    import omw_story
+    t = t or now()
+    tag = price_tag(t)
+    if not tag:
+        return None
+    usual = price_tag(dt.datetime(2100, 1, 1, tzinfo=dt.timezone.utc))      # a date past any sale: the usual price
+    out = Path(out or Path(tempfile.gettempdir()) / f"story-{t.astimezone(ET).date()}.jpg")
+    omw_story.card(omw_story.face_for(t.astimezone(ET).date()), tag,
+                   STORY_SALE_LINE if tag != usual else None).save(out, quality=92)
+    return out
+
+
 def write_captions(brand):
     """Laptop only: every queued film's caption, written out after the Reel tool's own word check passes."""
     m = machine()
@@ -536,10 +559,13 @@ def post(brand):
             entry["fb_error"] = str(e)
             print(f"The Facebook Reel did not go out: {e}")
         RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
-    if slot[1] == STORY_ET and not still:                                                       # the day's Story: the noon Reel again
+    if slot[1] == STORY_ET and not still:              # the day's Story: the selling card (owner "Yes, go live", 2026-11-23)
         try:
-            entry["story"] = publish(brand, "STORIES", path)
-            print(f"STORY out: {entry['story']}")
+            card = story_card(t)
+            if card is None:
+                raise Stop("no price in the page record, so no card")
+            entry["story"], entry["story_card"] = send_story(brand, still_film(card)), card.name
+            print(f"STORY out: the selling card {card.name} ({entry['story']})")
         except Exception as e:                                                    # the Reel is live either way
             entry["story_error"] = str(e)
             print(f"The Story did not go out: {e}")
@@ -550,14 +576,33 @@ def post(brand):
 STORIES = HERE / "product data" / "brand_stories.json"     # its own file, so it never collides with the Reels' record
 
 
+def still_film(src):
+    """A JPEG as a 5 second still film: Meta takes a Story picture only from a public web address, and a film from
+    the file itself."""
+    import tempfile
+    import imageio_ffmpeg
+    film = Path(tempfile.gettempdir()) / (Path(src).stem + ".mp4")
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-loop", "1", "-i", str(src),
+                    "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100", "-t", "5", "-r", "30",
+                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", "-movflags", "+faststart",
+                    str(film)], check=True)
+    return film
+
+
+def send_story(brand, film):
+    """One Story from a film file, with no AI label (the cards are words and real photos). Returns Meta's id."""
+    ig = BRANDS[brand]["ig"]
+    box = call(brand, "POST", f"{ig}/media", media_type="STORIES", upload_type="resumable")["id"]
+    send_file(brand, box, film)
+    wait(brand, box)
+    return call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
+
+
 def story(brand, picture, commit=False, why="owner 'Yes, go ahead' 2026-11-16: the profile kit's Story cards, for the Highlights"):
     """One Story card (a JPEG from brand/drafts/<brand>/instagram/) as a 5 second still film, sent as a file.
     Meta takes a Story picture only from a public web address, and a film from the file itself, so the card
     goes up as a film. No AI label: the cards are words and the real product photo. For the profile's Highlights
-    (owner, 2026-11-16: "Yes, go ahead"); the day's Story of a Reel is post()'s."""
-    import subprocess
-    import tempfile
-    import imageio_ffmpeg
+    (owner, 2026-11-16: "Yes, go ahead"); the day's selling Story is post()'s."""
     import journal
     src = Path(picture)
     done = json.loads(STORIES.read_text(encoding="utf-8")) if STORIES.exists() else {}
@@ -568,16 +613,7 @@ def story(brand, picture, commit=False, why="owner 'Yes, go ahead' 2026-11-16: t
     if not commit:
         print(f"WOULD POST the Story card {src.name} to @{BRANDS[brand]['handle']} (dry run; --commit posts it)")
         return None
-    film = Path(tempfile.gettempdir()) / (src.stem + ".mp4")
-    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-loop", "1", "-i", str(src),
-                    "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100", "-t", "5", "-r", "30",
-                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", "-movflags", "+faststart",
-                    str(film)], check=True)
-    ig = BRANDS[brand]["ig"]
-    box = call(brand, "POST", f"{ig}/media", media_type="STORIES", upload_type="resumable")["id"]
-    send_file(brand, box, film)
-    wait(brand, box)
-    mid = call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
+    mid = send_story(brand, still_film(src))
     done.setdefault(brand, []).append({"card": src.name, "at": now().isoformat(), "id": mid})
     STORIES.write_text(json.dumps(done, indent=1) + "\n", encoding="utf-8")
     journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted Story card {src.name} on @{BRANDS[brand]['handle']} (id {mid})",
@@ -785,6 +821,27 @@ def selftest():
                 heads.setdefault(" ".join(cap.split())[:HEAD], []).append(n)
         same = [names for names in heads.values() if len(names) > 1]
         want(f"no two films in {brand}'s queue open their captions alike (found: {same})", not same)
+    # The daily selling Story (owner "Yes, go live", 2026-11-23): drawn from the page record's price, no card without it.
+    import tempfile
+    tmp = Path(tempfile.gettempdir())
+    try:
+        on = story_card(dt.datetime(2026, 11, 25, 17, tzinfo=dt.timezone.utc), tmp / "selftest-story-sale.jpg")
+        off = story_card(dt.datetime(2026, 12, 2, 17, tzinfo=dt.timezone.utc), tmp / "selftest-story-after.jpg")
+        want("the daily Story card draws, in the sale and after it", on and off and on.exists() and off.exists())
+    except Exception as e:
+        want(f"the daily Story card draws ({e})", False)
+    g["price_tag"], real = (lambda t=None, facts=None: None), g["price_tag"]
+    try:
+        want("no price in the record means no Story card", story_card(dt.datetime(2026, 11, 25, 17, tzinfo=dt.timezone.utc)) is None)
+    finally:
+        g["price_tag"] = real
+    sys.path.insert(0, str(HERE / "brand" / "render"))
+    import omw_story
+    want("the Story photos are the three faces of the 3 pack, one a day in turn",
+         set(omw_story.FACES) == {"moustache", "grin", "cigarette"}
+         and len({omw_story.face_for(dt.date(2026, 11, d)) for d in (24, 25, 26)}) == 3)
+    want("the Story card asks for a reply, the word the link sender answers",
+         "Reply MASK" in omw_story.ASK.replace("\n", " "))
     print("brand_post selftest: " + ("all pass" if ok else "FAILED"))
     return ok
 
