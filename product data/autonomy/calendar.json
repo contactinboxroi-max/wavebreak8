@@ -2715,7 +2715,7 @@
    "goal": "feedback-runway",
    "what": "TikTok @oldmanwinterco: read where the viewers are after the 10th film (charter tiktok_us_viewers_read_after). State 2026-11-20 (Metricool read): films 1 to 3 PUBLISHED with both labels, 4 to 7 pending; on 2026-11-20 Claude scheduled 8 to 10 (gta-skip, pull-back, peek-a) for 2026-11-21 at 15:00, 19:00 and 23:00 Israel time, 4 a day (owner 'yes', 2026-11-20). The 10th goes out 2026-11-21 21:00 UTC. Record: product data/tiktok_posts.json. Films answer at https://films.wavebreak8.pages.dev/<name>.mp4 (deploy: from brand/reels/old-man-winter, wrangler pages deploy films --project-name wavebreak8 --branch films, with CLOUDFLARE_API_TOKEN from .env).",
    "why": "Since 2026-11-14 the brand Instagram brought 25 profile visits and 1 tap on the page link from 4 Reels of 145 to 197 views: one account is too few chances for a film to catch.",
-   "then": "Read the viewers' countries in TikTok's or Metricool's numbers and give the owner the read. Half or more in the US: schedule the next films in brand_post.py QUEUE order at 4 a day (15:00, 19:00, 23:00, 03:00 Israel), skipping films already on TikTok, and add each to the record. Under half: schedule nothing and tell the owner.",
+   "then": "Read the viewers' countries in TikTok's or Metricool's numbers and give the owner the read. Half or more in the US: schedule the next films in brand_post.py QUEUE order at 4 a day (15:00, 19:00, 23:00, 03:00 Israel), skipping films already on TikTok, and add each to the record. Under half: schedule nothing and tell the owner. Every TikTok caption scheduled from 2026-11-23 opens with the mask page's price line (python -c \"import brand_post as b; print(b.price_tag())\"; owner '5. yes', 2026-11-23).",
    "next": "2026-11-23 (Metricool read): 11 videos live, 0 to 1,303 views (1,303, 407, 389, 349, 342, 339, 266, 252, 221, 158, and one at 0 posted 2026-11-22 17:30), 21 likes, 1 share, 8 followers. Nothing is scheduled in Metricool any more. Viewers' countries CANNOT be read: Metricool only offers followers by country and returned no rows (8 followers). So by the rule nothing new is scheduled. OWNER: in the TikTok app open one video, Analytics, Viewers, and say what share is United States; or say to post without that read. One live TikTok caption (posted 2026-11-22) still says 'order by December 2'; TikTok captions cannot be edited after posting. EARLIER: "
   },
   {
@@ -2876,6 +2876,14 @@
    "what": "The owner's week, 2026-11-23 to 2026-11-29: do so much free work that a buy tap or a sale on the mask page or the mask listings is the expected result. No ad money. Count it daily with python hundred.py and tell the owner the count",
    "why": "Owner, 2026-11-23: 'ok. so in the next week I want to do so much that it is unreasonable for no one to buy or click buy', after 'I am thinking about ads again', 'I don't know what to do' and a yes to one week with no new money. On 2026-11-22 hundred.py counted 23 of 100: Facebook Reels 1 of 6, Stories 0, comment replies 0, offers to watchers 0.",
    "then": "Each day: (1) python hundred.py for yesterday, and close the kinds that read 0 or under their ceiling (Facebook Reels, Stories, comment replies with the approved cards, python watchers_send.py --eligible); (2) every film and still that goes out says where to buy; (3) new films open the way dad-instant, peek-a, crew-drop and peek-c do; (4) python gift_counts.py for the mask page's visits, pack picks, buy taps and payments, said to the owner as numbers. Also prepare, on paper only, a small picture ad test (3 texts by 3 pictures, from the routine in docs/instagram-saves.md, reel DfpDWE1zVgQ): nothing switched on, META_AD reads never. On 2026-11-29, with the Lodge look's read: did a free visitor tap buy or pay? Then the owner decides about ads. Volume does not promise a sale; say the count and the result plainly."
+  },
+  {
+   "id": "bio-price-after-sale",
+   "due": "2026-12-01",
+   "goal": "sales",
+   "what": "The sale ends 2026-12-01 10:00 UTC: the Instagram bio's last line still says '3 pack $31.99, 20% off' and must go to the usual price",
+   "why": "Owner '5. yes', 2026-11-23: the price in the bios. Captions change by themselves (brand_post.price_tag); a bio is typed text and does not.",
+   "then": "In the owner's Chrome, instagram.com/accounts/edit as oldmanwinterco: last line 'Comment MASK on any Reel. 3 pack $39.99' and the pointing finger. If the TikTok bio carries a price by then, the same there. Tell the owner in a line."
   }
  ]
 }

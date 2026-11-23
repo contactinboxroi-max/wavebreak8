@@ -472,7 +472,7 @@ def publish(brand, kind, path, caption=None, ai=True):
     return call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
 
 
-FB_LINK = "Get yours: https://wavebreak8.pages.dev/masks?src=fb"   # takes the place of ASK on Facebook
+FB_LINK = "Get yours: https://oldmanwinterco.pages.dev/?src=fb"   # takes the place of ASK on Facebook
 
 
 def facebook_caption(caption):

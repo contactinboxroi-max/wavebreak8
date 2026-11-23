@@ -474,7 +474,8 @@ const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks", "ig", "fb", "d
 const qs = new URLSearchParams(location.search);
 const from = qs.get("src") || (qs.get("utm_source") === "ig" ? "ig" : "");
 const SRC = ADS.includes(from) ? from : "";
-// Only a visitor from a paid ad opens on the ad's own screen (owner, 2026-11-21). "ig" and "thanks" are counted
+// "fb": the link in the brand Page's Facebook Reels (owner "yes Facebook link", 2026-11-23).
+// Only a visitor from a paid ad opens on the ad's own screen (owner, 2026-11-21). "ig", "fb" and "thanks" are counted
 // apart but see what an untagged visitor sees: the buyers' photos and the 3 pack.
 const AD = SRC.startsWith("meta");
 const tally = (e, g) => { try { navigator.sendBeacon("/count?e=" + e + "&g=" + g + "&src=" + SRC); } catch (_) {} };
@@ -545,6 +546,9 @@ const show = () => {
   face.hidden = pick !== "1";
 };
 document.querySelectorAll(".opt input").forEach(r => r.addEventListener("change", () => { pick = r.value; show(); step("pick", "masks-" + pick); }));
+// A visitor from the MASK message already asked for one (owner "yes", 2026-11-23): the page opens on the offer, the
+// headline, the packs and the buy button on one phone screen, the 3 pack picked as for every visitor not from the ad.
+if (from === "dm") addEventListener("load", () => document.getElementById("offer").scrollIntoView({ block: "start", behavior: "instant" }));
 face.addEventListener("change", () => { show(); step("face", "masks"); });
 
 // BLACK FRIDAY 2026 (owner "Pages and 6 listings", 2026-11-15): 20% off the two packs. It starts EARLY on this

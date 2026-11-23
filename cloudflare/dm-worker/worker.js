@@ -6,7 +6,8 @@
 // comment_reply.dm_due reads that into the ledger.
 const GRAPH = "https://graph.facebook.com/v21.0/";
 const ACCOUNT = "oldmanwinterco";
-const TEXT = "Old Man Winter here. Your masks: https://wavebreak8.pages.dev/masks?src=dm";
+const TEXT = "Old Man Winter here. Your masks: https://oldmanwinterco.pages.dev/?src=dm";
+const PUBLIC = "Sent. Check your messages.";
 const WORD = /\bmasks?\b/i;
 const HOLD = /\b(order(ed|s)?|refund(s|ed)?|return(s|ed|ing)?|money back|charge(d|back)?|paypal|paid|payment|track(ing)?|where('?s| is) my|never (came|arrived|received|got|showed)|still waiting|not received|scam(s|mer|mers)?|fraud|fake|rip.?off|stole|stolen|thie(f|ves)|broken|damaged|defective|wrong (item|size|one)|cancel(led|ed)?|complain(t|ts|ing)?|report(ed|ing)?|lawyer|attorney|sue|lawsuit|bbb|dispute)\b/i;
 const DAY_CAP = 50, WEEK = 7 * 86400e3, TRIES = 5;
@@ -51,7 +52,15 @@ export async function run(env, now = Date.now()) {
     });
     const body = await r.json().catch(() => ({}));
     const at = new Date(now).toISOString();
-    if (r.ok && !body.error) done[c.id] = { state: "sent", who: c.username, text: (c.text || "").slice(0, 120), at, message: body.message_id };
+    if (r.ok && !body.error) {
+      done[c.id] = { state: "sent", who: c.username, text: (c.text || "").slice(0, 120), at, message: body.message_id };
+      // A public answer under the comment, so the next viewer sees the word works (owner "4. yes", 2026-11-23).
+      // It never holds up or undoes the message: a refusal is only written down.
+      const p = await fetch(GRAPH + c.id + "/replies?access_token=" + encodeURIComponent(page.access_token), {
+        method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ message: PUBLIC }),
+      }).then((x) => x.json()).catch((e) => ({ error: { message: String(e) } }));
+      if (p.id) done[c.id].reply = p.id; else done[c.id].replyWhy = ((p.error || {}).message || "no id").slice(0, 200);
+    }
     else if (/already has a reply/i.test((body.error || {}).message || "")) {
       // Meta's words when comment_reply.py (the posting run) got there first: answered, nothing to retry
       done[c.id] = { state: "answered", who: c.username, text: (c.text || "").slice(0, 120), at };

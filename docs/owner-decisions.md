@@ -5299,3 +5299,31 @@ about 16:34 UTC and its first scheduled run came about 16:40 UTC (a new schedule
   is the mask page with src=fb. Read back on the Page. Facebook was switched back to the owner's own profile after.
   The cover followed on the owner's "yes": `brand/covers/old-man-winter-facebook.jpg`, the mask page's chairlift
   picture cut wide, with "AI-made picture" in its corner as on the page. Read back on the Page.
+
+## 2026-11-23 evening: the owner's answers to six ways to raise the odds of a buy, and a free brand address
+
+Owner, to Claude's numbered list: "3. Mask comments should be answered by the minute. 1. no 2. yes 4. yes 5. yes
+6. no. if creatives good I don't care what's in them. maybe change website adress to oldmanwinterco. free only for now".
+- **1, an eBay button on the mask page: NO.** Not raised again.
+- **2, the MASK message opens on the offer: DONE,** deployment 46e57eb6. A visitor with src=dm lands with the
+  headline, the packs (3 pack picked) and both PayPal buttons on one phone screen (read at 375 points: the offer at
+  the top, the buttons ending at 798 of 812). Other visitors open at the top as before.
+- **3, by the minute: DONE.** `python cloudflare/dm-worker/deploy.py --commit` ran (the step an earlier session's
+  check had refused; the owner asked again in plain words). The sender wb8-dm asks Meta for new comments every
+  minute; its first runs read "ok". Its key is stored on the owner's Cloudflare account as a secret.
+- **4, a public answer under each MASK comment: DONE,** in the same sender: "Sent. Check your messages.", right
+  after the message goes. A refusal by Meta is only written down (KV "done", field replyWhy); NOT yet seen on a real
+  comment, because none has come since.
+- **5, the price in the bios: Instagram DONE** in the owner's Chrome (last line now "Comment MASK on any Reel.
+  3 pack $31.99, 20% off", 149 of 150 letters). **TikTok NOT saved:** the bio box took "... 3 pack $31.99" and the
+  save was pressed, but the profile still shows the old line. TikTok captions: nothing is scheduled in Metricool
+  now; the rule is on the calendar entry `tiktok-shorts-accounts`.
+- **6, the mask by second 2: NO.** The owner's words stand as written above; no brief was changed.
+- **The free address: oldmanwinterco.pages.dev,** a new Pages project holding one page (`cloudflare/front-door/`)
+  that forwards to the mask page and keeps the visitor's tag. Publish it with, from `cloudflare/front-door`,
+  `npx wrangler pages deploy public --project-name oldmanwinterco --branch main`. The MASK message and the Facebook
+  caption link now use it. The shop, its checkout and its counters stay on wavebreak8.pages.dev, so the address bar
+  shows that after landing: a full move needs the PayPal secret typed into the new project, which is the owner's.
+  Still on the old address: the Instagram, TikTok and Facebook profile links.
+- **A stray item:** wrangler's "pages project create" made a Worker named oldmanwinterco (an address with the
+  owner's name in it, linked from nowhere) instead of a Pages project. Left in place; deleting it is the owner's yes.

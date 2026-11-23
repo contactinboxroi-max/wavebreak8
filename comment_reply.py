@@ -212,7 +212,7 @@ def reply(account, comment_id, text, commit=False, call=call, rows=rows, tickets
 # Reply to a Commenter": one message for each comment, within 7 days of it, POST <ig id>/messages with the comment's id.
 # DM_LIVE False stops every send but a --test one. The dial is COMMENT_REPLY (tickets.allowed), as for a reply.
 DM_WORD = re.compile(r"\bmasks?\b", re.I)
-DM_TEXT = "Old Man Winter here. Your masks: https://wavebreak8.pages.dev/masks?src=dm"
+DM_TEXT = "Old Man Winter here. Your masks: https://oldmanwinterco.pages.dev/?src=dm"
 DM_LIVE = True    # owner "it arrived, switch it on", 2026-11-23, after two test messages arrived
 DM_DAILY_CAP = 50
 
