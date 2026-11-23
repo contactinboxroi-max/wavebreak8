@@ -5094,3 +5094,6 @@ were shown; the owner answered **"yes 1 and 0"**, corrected at once to **"and 2"
   the comment "Mask", through the Page's message address. Still open: whether it arrived with a working link (the
   owner's look), and whether Meta sends to a commenter with no role in the app, which is in development mode. The
   tool stays off (`DM_LIVE` False) until a stranger's comment has been answered.
+- **Owner, the same day: "it arrived and the link works".** The page counted 3 visits tagged dm that day. Left:
+  the test on a stranger's comment (calendar `mask-message-stranger-test`). The routine's step is built
+  (`comment_reply.py dm-due`) and sends nothing while `DM_LIVE` is False.

@@ -277,6 +277,21 @@ def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, s
     return True, [f"sent, message id {new.get('message_id')}"]
 
 
+def dm_due(account, commit=False, rows=rows, journal=None, send=None):
+    """Every Instagram comment of the last 7 days that holds the word and has no message yet gets one. For the
+    routine: python comment_reply.py dm-due oldmanwinterco --commit. Sends nothing while DM_LIVE is False."""
+    if journal is None:
+        import journal
+    done = {str(e.get("action", ""))[3:] for e in journal.actions(cls="COMMENT_REPLY") if str(e.get("action", "")).startswith("dm ")}
+    todo = [r for r in rows(account, 7) if r["where"] == "Instagram" and DM_WORD.search(r["text"])
+            and r["state"] != "HELD" and r["id"] not in done]
+    out = []
+    for r in todo:
+        ok, why = dm(account, r["id"], commit, rows=lambda a, d, call=None: todo, journal=journal, send=send)
+        out.append(f"{'SENT' if ok else 'NOT SENT'} to {r['who']} for {r['text'][:60]!r}: {'; '.join(why)}")
+    return out or ["no comment with the word is waiting for its message"]
+
+
 def delete(account, reply_id, commit=False, call=call):
     if not commit:
         return f"DRY RUN: would delete {reply_id} on {account}"
@@ -371,6 +386,9 @@ def selftest():
     want("the message is recorded and never sent twice for one comment",
          dm("wavebreak8", "m1", commit=True, test=True, **mk)[0] and J.log[-1]["action"] == "dm m1"
          and dm("wavebreak8", "m1", commit=True, test=True, **mk)[0] is False)
+    J.log = []
+    want("the routine's run messages only the waiting comment with the word, and nothing while switched off",
+         dm_due("wavebreak8", commit=True, rows=mrows, journal=J, send=mk["send"])[0].startswith("NOT SENT to x") and len(dm_due("wavebreak8", rows=mrows, journal=J)) == 1)
     want("a delete without --commit deletes nothing", delete("wavebreak8", "r1", call=fake).startswith("DRY RUN"))
     print("comment_reply selftest:", "FAIL " + "; ".join(fails) if fails else "all pass")
     return not fails
@@ -391,6 +409,8 @@ if __name__ == "__main__":
         ok, why = reply(a[1], a[2], a[3], commit)
         print(("SENT: " if ok else "NOT SENT: ") + "; ".join(why))
         sys.exit(0 if ok or not commit else 1)
+    elif a[0] == "dm-due" and len(a) == 2:
+        print("\n".join(dm_due(a[1], commit)))
     elif a[0] == "dm" and len(a) == 3:
         ok, why = dm(a[1], a[2], commit, test)
         print(("SENT: " if ok else "NOT SENT: ") + "; ".join(why))

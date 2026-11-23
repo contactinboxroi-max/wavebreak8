@@ -2833,6 +2833,16 @@
    "repeat_days": null,
    "done": true,
    "outcome": "Deployed 2026-11-23, before 10:29 UTC, from the cloud session (owner 'Yes publish'), deployment bdbdacd3; the live mask page read back with the Christmas line and the Black Friday line without 'Early'."
+  },
+  {
+   "id": "mask-message-stranger-test",
+   "due": "2026-11-25",
+   "goal": "social",
+   "what": "Comment MASK, get the link by message: the test on a stranger's comment, then switch it on",
+   "why": "Owner 'yes 1 and 2', 2026-11-23 (docs/owner-decisions.md). The message reached the owner's own comment and its link opened the mask page (3 visits counted as dm). The app is in development mode, so Meta may refuse a commenter with no role in it.",
+   "then": "When the owner says a friend with no role in the app commented MASK: python comment_reply.py list oldmanwinterco 7 to find it, then python comment_reply.py dm oldmanwinterco <comment id> --test --commit. If SENT and the friend got it: set DM_LIVE True in comment_reply.py and ASK in brand_post.py to 'Comment MASK if you want one' with the pointing finger, add 'python comment_reply.py dm-due oldmanwinterco --commit' to the Reels routine's comment step (trig_01FLqd3qgfiscyQt2AVLVXCt), check META_DM_TOKEN is in the routine's environment, and tell the owner. If Meta refuses: tell the owner the choice is Meta's app review or a ready tool such as ManyChat, and leave the captions on 'Get yours: link in bio'. If the owner has not answered, ask once and move this 3 days.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
