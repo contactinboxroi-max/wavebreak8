@@ -5088,3 +5088,9 @@ were shown; the owner answered **"yes 1 and 0"**, corrected at once to **"and 2"
   the key again, which is the owner's. Meta's pages also say a message to people with no role on the app needs
   Advanced Access (App Review and Business Verification), with one line saying no review is needed for messages
   on your own Page; which applies here is not known until a test with the permission.
+- **Third test, with a new key:** the owner added `instagram_manage_messages` to the app, made a second key and
+  saved it as `META_DM_TOKEN` (the posting key `META_ADS_TOKEN` is untouched). Meta answered 200 with a message id:
+  the message "Old Man Winter here. Your masks: https://wavebreak8.pages.dev/masks?src=dm" went to liron.hugi for
+  the comment "Mask", through the Page's message address. Still open: whether it arrived with a working link (the
+  owner's look), and whether Meta sends to a commenter with no role in the app, which is in development mode. The
+  tool stays off (`DM_LIVE` False) until a stranger's comment has been answered.

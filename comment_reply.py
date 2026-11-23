@@ -217,7 +217,30 @@ DM_LIVE = False
 DM_DAILY_CAP = 50
 
 
-def dm(account, comment_id, commit=False, test=False, call=call, rows=rows, journal=None):
+def send_dm(account, comment_id):
+    """Meta's send, as it worked on 2026-11-23: the Page's own message address with the Page key that Meta hands out
+    for META_DM_TOKEN, the one key that holds instagram_manage_messages (the posting key does not, and the
+    Instagram account's address answered "(#1) An unknown error" with either key)."""
+    import requests
+    user = os.environ.get("META_DM_TOKEN")
+    if not user:
+        raise RuntimeError("META_DM_TOKEN is not in this environment, so no message can be sent from here")
+    acc = requests.get(GRAPH + "me/accounts", timeout=60,
+                       params={"access_token": user, "limit": 50,
+                               "fields": "id,access_token,instagram_business_account{username}"}).json()
+    page = next((a for a in acc.get("data") or []
+                 if (a.get("instagram_business_account") or {}).get("username") == account), None)
+    if not page:
+        raise RuntimeError(f"META_DM_TOKEN does not reach the Page of {account}")
+    r = requests.post(GRAPH + f"{page['id']}/messages", params={"access_token": page["access_token"]}, timeout=60,
+                      json={"recipient": {"comment_id": comment_id}, "message": {"text": DM_TEXT}})
+    body = r.json() if r.content else {}
+    if r.status_code >= 400 or "error" in body:
+        raise RuntimeError(f"Meta POST messages: {(body.get('error') or {}).get('message') or r.status_code}")
+    return body
+
+
+def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, send=None, call=call):
     """Run every gate, then send the link once to the writer of one Instagram comment that holds the word."""
     if journal is None:
         import journal
@@ -247,9 +270,7 @@ def dm(account, comment_id, commit=False, test=False, call=call, rows=rows, jour
         return False, why
     if not commit:
         return False, [f"DRY RUN, nothing sent. Would message {target['who']} for {target['text']!r}: {DM_TEXT!r}"]
-    me = call(account, "GET", "me", fields="instagram_business_account{id}")
-    new = call(account, "POST", f"{me['instagram_business_account']['id']}/messages",
-               recipient=json.dumps({"comment_id": comment_id}), message=json.dumps({"text": DM_TEXT}))
+    new = (send or send_dm)(account, comment_id)
     journal.record("COMMENT_REPLY", account, f"dm {comment_id}",
                    f"the link by message to {target['who']} for the comment {target['text'][:120]!r}", None,
                    before=target["text"], after=DM_TEXT)
@@ -343,7 +364,7 @@ def selftest():
     J.log = []
     mrows = lambda a, d, call=None: [dict(where="Instagram", post="p", id="m1", who="x", text="MASK please", at=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000"), state="OPEN", why=None),
                                      dict(where="Instagram", post="p", id="m2", who="y", text="lol", at="2026-11-23T00:00:00+0000", state="OPEN", why=None)]
-    mk = dict(call=fake, rows=mrows, journal=J)
+    mk = dict(call=fake, rows=mrows, journal=J, send=lambda a, c: {"message_id": "x"})
     want("no message goes out while messages are switched off, unless it is the test",
          dm("wavebreak8", "m1", commit=True, **mk)[0] is False and dm("wavebreak8", "m1", commit=False, test=True, **mk)[1][0].startswith("DRY RUN"))
     want("a comment without the word gets no message", any("MASK" in w for w in dm("wavebreak8", "m2", commit=True, test=True, **mk)[1]))
