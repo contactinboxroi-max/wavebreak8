@@ -137,8 +137,10 @@ FILMS_URL = "https://films.wavebreak8.pages.dev"
 GIFT_TAGS = "#skimask #giftsforhim #christmasgifts #skiing #snowboarding"
 STILLS = {"old-man-winter": {
     # Candidate F (experts/brands/old-man-winter/briefs/2026-11-22-wider-focus.md). The order-by date is the live mask
-    # page's own ("Order by December 2 for Christmas", read 2026-11-22).
-    "f-giftbox": dict(ai=True, caption="He said he wanted nothing for Christmas. For Christmas, order by December 2.",
+    # page's own ("Order by December 2 for Christmas", read 2026-11-22) on f-three-white. f-giftbox says December 8
+    # (owner, 2026-11-23: "Change the date to December 8"): the last eBay order day for December 24 with no spare day
+    # (research/findings/2026-11-22-q-0008.md). The live mask page still says December 2.
+    "f-giftbox": dict(ai=True, caption="He said he wanted nothing for Christmas. For Christmas, order by December 8.",
                       label="AI-made picture. The print on it is copied from our real product photo."),
     # f-three-white is made and on the films host but not queued (owner, asked which stills go out: "Gift box").
     "f-three-white": dict(ai=False, caption="He said he wanted nothing for Christmas. Three faces in the pack. "
