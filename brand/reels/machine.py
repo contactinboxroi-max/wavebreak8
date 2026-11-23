@@ -1928,8 +1928,29 @@ def build(brand, film):
     return frame, starts, total, TRACKS[film.get("track") or "spring"]["hit"] - (mark[hit[0]] + hit[1]) * beat, nat, fx
 
 
+# Films whose end card was cut off on 2026-11-23 (owner: "drop the end card for good"; old-man-winter/ask_cut/plan.json):
+# the words under the post no longer name masks at the end, because there are none.
+def no_card_films(brand):
+    f = HERE / brand / "ask_cut" / "plan.json"
+    return {n for n, v in json.loads(f.read_text(encoding="utf-8")).items() if v.get("swapped_in")} if f.exists() else set()
+
+
+def no_card(text):
+    """The same words with the end card's masks taken out of the honesty line."""
+    for a, b in ((" and the three masks at the end are real.", " are real."), ("; the three masks at the end are the real ones.", "."),
+                 (" The three masks at the end are the real ones.", "")):
+        text = text.replace(a, b)
+    return text
+
+
 def caption_of(brand, film):
     """The words that go under the post."""
+    if film["name"] in no_card_films(brand):
+        return no_card(_caption_of(brand, film))
+    return _caption_of(brand, film)
+
+
+def _caption_of(brand, film):
     scenes = [SCENES[brand][p["scene"]] for p in film["parts"]]
     photos, stock = sum(bool(s.get("photo")) for s in scenes), any(s.get("stock") for s in scenes)
     if all(s.get("photo") or s.get("real") for s in scenes):

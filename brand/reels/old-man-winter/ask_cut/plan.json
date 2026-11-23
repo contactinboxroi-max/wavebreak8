@@ -2,206 +2,262 @@
  "same-face": {
   "ask": "A",
   "frames": 77,
-  "ask_from": 25
+  "ask_from": 25,
+  "swapped_in": false
  },
  "door-laugh": {
   "ask": "B",
   "frames": 140,
-  "ask_from": 82
+  "ask_from": 82,
+  "swapped_in": true
  },
  "first-a": {
   "ask": "C",
   "frames": 351,
-  "ask_from": 281
+  "ask_from": 281,
+  "swapped_in": true
  },
  "buddy-a": {
   "ask": "A",
   "frames": 222,
-  "ask_from": 164
+  "ask_from": 164,
+  "swapped_in": true
  },
  "funny-c": {
   "ask": "B",
   "frames": 340,
-  "ask_from": 234
+  "ask_from": 234,
+  "swapped_in": true
  },
  "shortcut": {
   "ask": "C",
   "frames": 105,
-  "ask_from": 47
+  "ask_from": 47,
+  "swapped_in": false
  },
  "three-faces": {
   "ask": "A",
   "frames": 363,
-  "ask_from": 258
+  "ask_from": 258,
+  "swapped_in": true
  },
  "act-normal": {
   "ask": "B",
   "frames": 105,
-  "ask_from": 35
+  "ask_from": 35,
+  "swapped_in": false
  },
  "dad-502": {
   "ask": "C",
   "frames": 150,
-  "ask_from": 50
+  "ask_from": 50,
+  "swapped_in": true
  },
  "caught-up": {
   "ask": "A",
   "frames": 129,
-  "ask_from": 70
+  "ask_from": 70,
+  "swapped_in": true
  },
  "guess-wrong": {
   "ask": "B",
   "frames": 135,
-  "ask_from": 45
+  "ask_from": 45,
+  "swapped_in": true
  },
  "which-one": {
   "ask": "C",
   "frames": 82,
-  "ask_from": 27
+  "ask_from": 27,
+  "swapped_in": false
  },
  "watch-this": {
   "ask": "A",
   "frames": 94,
-  "ask_from": 35
+  "ask_from": 35,
+  "swapped_in": false
  },
  "face-b": {
   "ask": "B",
   "frames": 340,
-  "ask_from": 234
+  "ask_from": 234,
+  "swapped_in": true
  },
  "wait-c": {
   "ask": "C",
   "frames": 129,
-  "ask_from": 43
+  "ask_from": 43,
+  "swapped_in": true
  },
  "apres-c": {
   "ask": "A",
   "frames": 199,
-  "ask_from": 66
+  "ask_from": 66,
+  "swapped_in": true
  },
  "send-this-stare": {
   "ask": "B",
   "frames": 258,
-  "ask_from": 213
+  "ask_from": 213,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "pov-dad": {
   "ask": "C",
   "frames": 258,
-  "ask_from": 213
+  "ask_from": 213,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "count": {
   "ask": "A",
   "frames": 211,
-  "ask_from": 166
+  "ask_from": 166,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "not-his-face": {
   "ask": "B",
   "frames": 258,
-  "ask_from": 213
+  "ask_from": 213,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "dont-buy": {
   "ask": "C",
   "frames": 304,
-  "ask_from": 259
+  "ask_from": 259,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "spot": {
   "ask": "A",
   "frames": 269,
-  "ask_from": 224
+  "ask_from": 224,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "nothing-changed": {
   "ask": "B",
   "frames": 152,
-  "ask_from": 107
+  "ask_from": 107,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "bar-down": {
   "ask": "C",
   "frames": 94,
-  "ask_from": 31
+  "ask_from": 31,
+  "swapped_in": false
  },
  "lodge-round": {
   "ask": "A",
   "frames": 94,
-  "ask_from": 31
+  "ask_from": 31,
+  "swapped_in": false
  },
  "catfish": {
   "ask": "B",
   "frames": 140,
-  "ask_from": 46
+  "ask_from": 46,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "lot-local": {
   "ask": "C",
   "frames": 140,
-  "ask_from": 59
+  "ask_from": 59,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "reviews": {
   "ask": "A",
   "frames": 211,
-  "ask_from": 166
+  "ask_from": 166,
+  "layout": "one line at 1140",
+  "swapped_in": true
  },
  "gift-story": {
   "ask": "B",
   "frames": 187,
-  "ask_from": 129
+  "ask_from": 129,
+  "swapped_in": true
  },
  "crew-laughs": {
   "ask": "C",
   "frames": 140,
-  "ask_from": 95
+  "ask_from": 95,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "apres-cabin": {
   "ask": "A",
   "frames": 105,
-  "ask_from": 60
+  "ask_from": 60,
+  "swapped_in": false
  },
  "summer-ride": {
   "ask": "B",
   "frames": 94,
-  "ask_from": 31
+  "ask_from": 31,
+  "swapped_in": false
  },
  "reviews-turn": {
   "ask": "C",
   "frames": 199,
-  "ask_from": 154
+  "ask_from": 154,
+  "layout": "one line at 1140",
+  "swapped_in": true
  },
  "singles-wave": {
   "ask": "A",
   "frames": 176,
-  "ask_from": 70
+  "ask_from": 70,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "pov-wife": {
   "ask": "B",
   "frames": 199,
-  "ask_from": 154
+  "ask_from": 154,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "last-run": {
   "ask": "C",
   "frames": 105,
-  "ask_from": 35
+  "ask_from": 35,
+  "swapped_in": false
  },
  "guess-age": {
   "ask": "A",
   "frames": 152,
-  "ask_from": 50
+  "ask_from": 50,
+  "layout": "one line at 1240",
+  "swapped_in": true
  },
  "last-run-local": {
   "ask": "B",
   "frames": 90,
-  "ask_from": 30
+  "ask_from": 30,
+  "swapped_in": false
  },
  "singles-local": {
   "ask": "C",
   "frames": 90,
-  "ask_from": 30
+  "ask_from": 30,
+  "swapped_in": false
  },
  "stash": {
   "ask": "A",
   "frames": 94,
-  "ask_from": 31
+  "ask_from": 31,
+  "swapped_in": false
  },
  "yesterday": {
   "ask": "B",
   "frames": 94,
-  "ask_from": 31
+  "ask_from": 31,
+  "swapped_in": false
  }
 }

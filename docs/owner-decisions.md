@@ -5194,3 +5194,18 @@ line at the end scene and just drop the end card for good."
   false for a film with no end card; `machine.py` still builds the card into new films; the TikTok copies already
   scheduled keep the card.
 - **What goes with the card:** the only real product photo in each film. What is left is the AI-made mask.
+
+## 2026-11-23: 27 queued films lose the end card and carry the ask over the last scene ("Keep" for the 14 short ones)
+Asked what to do with the 14 films that would fall under 4 seconds without the card, the owner answered **"Keep"**:
+they keep the end card. The other 27 were swapped into `brand/reels/old-man-winter/films/` the same day.
+- **The 27:** cut at the last live frame, sound faded over the last 0.12 s, the ask from the start of the last scene.
+  12 carry it as two large lines; 15 (close-up buyer videos, white-band films, the two review films) as one smaller
+  line lower down, because two lines covered the mask's mouth. Wordings A, B, C turn and turn about
+  (`ask_cut/plan.json`). Claude looked at the last frame of all 27; frame counts match the plan.
+- **The words under the post** of those 27 no longer say the three masks at the end are real
+  (`machine.no_card`, `films/captions.json`); the rest of each honesty line stands.
+- **Kept as they were:** the 14 short films (end card with "Comment MASK for the link"), the still f-giftbox, the
+  23 films already posted.
+- **Open:** `machine.py` still builds the end card into NEW films; the TikTok copies already scheduled in Metricool
+  keep the card; with the card gone these 27 films show no real product photo.
+- **Read:** calendar `ask-wording-test-read`, 2026-11-30.
