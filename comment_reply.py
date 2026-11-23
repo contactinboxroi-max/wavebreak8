@@ -210,10 +210,10 @@ def reply(account, comment_id, text, commit=False, call=call, rows=rows, tickets
 
 # "Comment MASK and we send the link" (owner "yes 1 and 2", 2026-11-23, docs/owner-decisions.md). Meta's "Send a Private
 # Reply to a Commenter": one message for each comment, within 7 days of it, POST <ig id>/messages with the comment's id.
-# Until one test message has arrived (to the owner's own comment), DM_LIVE stays False and only --test sends.
+# DM_LIVE False stops every send but a --test one. The dial is COMMENT_REPLY (tickets.allowed), as for a reply.
 DM_WORD = re.compile(r"\bmasks?\b", re.I)
 DM_TEXT = "Old Man Winter here. Your masks: https://wavebreak8.pages.dev/masks?src=dm"
-DM_LIVE = False
+DM_LIVE = True    # owner "it arrived, switch it on", 2026-11-23, after two test messages arrived
 DM_DAILY_CAP = 50
 
 
@@ -240,7 +240,7 @@ def send_dm(account, comment_id):
     return body
 
 
-def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, send=None, call=call):
+def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, send=None, call=call, tickets=None):
     """Run every gate, then send the link once to the writer of one Instagram comment that holds the word."""
     if journal is None:
         import journal
@@ -270,6 +270,11 @@ def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, s
         return False, why
     if not commit:
         return False, [f"DRY RUN, nothing sent. Would message {target['who']} for {target['text']!r}: {DM_TEXT!r}"]
+    if tickets is None:
+        import tickets
+    ok, reason, _card = tickets.allowed("COMMENT_REPLY", account, comment=comment_id, text=DM_TEXT)
+    if not ok:
+        return False, [reason]
     new = (send or send_dm)(account, comment_id)
     journal.record("COMMENT_REPLY", account, f"dm {comment_id}",
                    f"the link by message to {target['who']} for the comment {target['text'][:120]!r}", None,
@@ -277,7 +282,7 @@ def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, s
     return True, [f"sent, message id {new.get('message_id')}"]
 
 
-def dm_due(account, commit=False, rows=rows, journal=None, send=None):
+def dm_due(account, commit=False, rows=rows, journal=None, send=None, tickets=None):
     """Every Instagram comment of the last 7 days that holds the word and has no message yet gets one. For the
     routine: python comment_reply.py dm-due oldmanwinterco --commit. Sends nothing while DM_LIVE is False."""
     if journal is None:
@@ -287,7 +292,7 @@ def dm_due(account, commit=False, rows=rows, journal=None, send=None):
             and r["state"] != "HELD" and r["id"] not in done]
     out = []
     for r in todo:
-        ok, why = dm(account, r["id"], commit, rows=lambda a, d, call=None: todo, journal=journal, send=send)
+        ok, why = dm(account, r["id"], commit, rows=lambda a, d, call=None: todo, journal=journal, send=send, tickets=tickets)
         out.append(f"{'SENT' if ok else 'NOT SENT'} to {r['who']} for {r['text'][:60]!r}: {'; '.join(why)}")
     return out or ["no comment with the word is waiting for its message"]
 
@@ -379,7 +384,9 @@ def selftest():
     J.log = []
     mrows = lambda a, d, call=None: [dict(where="Instagram", post="p", id="m1", who="x", text="MASK please", at=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000"), state="OPEN", why=None),
                                      dict(where="Instagram", post="p", id="m2", who="y", text="lol", at="2026-11-23T00:00:00+0000", state="OPEN", why=None)]
-    mk = dict(call=fake, rows=mrows, journal=J, send=lambda a, c: {"message_id": "x"})
+    mk = dict(call=fake, rows=mrows, journal=J, send=lambda a, c: {"message_id": "x"}, tickets=T)
+    live = DM_LIVE
+    globals()["DM_LIVE"] = False
     want("no message goes out while messages are switched off, unless it is the test",
          dm("wavebreak8", "m1", commit=True, **mk)[0] is False and dm("wavebreak8", "m1", commit=False, test=True, **mk)[1][0].startswith("DRY RUN"))
     want("a comment without the word gets no message", any("MASK" in w for w in dm("wavebreak8", "m2", commit=True, test=True, **mk)[1]))
@@ -388,7 +395,12 @@ def selftest():
          and dm("wavebreak8", "m1", commit=True, test=True, **mk)[0] is False)
     J.log = []
     want("the routine's run messages only the waiting comment with the word, and nothing while switched off",
-         dm_due("wavebreak8", commit=True, rows=mrows, journal=J, send=mk["send"])[0].startswith("NOT SENT to x") and len(dm_due("wavebreak8", rows=mrows, journal=J)) == 1)
+         dm_due("wavebreak8", commit=True, rows=mrows, journal=J, send=mk["send"], tickets=T)[0].startswith("NOT SENT to x") and len(dm_due("wavebreak8", rows=mrows, journal=J)) == 1)
+    globals()["DM_LIVE"] = True
+    want("switched on, the routine's run sends to the waiting comment once and to nobody the second time",
+         dm_due("wavebreak8", commit=True, rows=mrows, journal=J, send=mk["send"], tickets=T)[0].startswith("SENT to x")
+         and dm_due("wavebreak8", commit=True, rows=mrows, journal=J, send=mk["send"], tickets=T)[0].startswith("no comment"))
+    globals()["DM_LIVE"] = live
     want("a delete without --commit deletes nothing", delete("wavebreak8", "r1", call=fake).startswith("DRY RUN"))
     print("comment_reply selftest:", "FAIL " + "; ".join(fails) if fails else "all pass")
     return not fails

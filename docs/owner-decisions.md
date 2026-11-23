@@ -5101,3 +5101,9 @@ were shown; the owner answered **"yes 1 and 0"**, corrected at once to **"and 2"
   lists only oldmanwinterco and wavebreak8). `comment_reply.py dm ... --test --commit` answered SENT with a
   message id. It is the owner's own account all the same, so a true stranger is not yet proven; waiting for the
   owner's word that it arrived.
+- **Owner, the same day: "it arrived, switch it on".** Done: `comment_reply.DM_LIVE` is True; every caption opens
+  on "Comment MASK if you want one" and a pointing finger (Facebook keeps the mask page's address); the charter's
+  COMMENT_REPLY entry says the word MASK gets one fixed message with the link; the Reels routine
+  (trig_01FLqd3qgfiscyQt2AVLVXCt) runs `python comment_reply.py dm-due oldmanwinterco --commit` before its
+  replies, 6 times a day, so a link can take hours. Both test messages went to the owner's own accounts; the first
+  stranger's comment is the real proof.

@@ -257,8 +257,8 @@ def caption_for(brand, name):
 # of that day: the big stores' captions are the ask and nothing else, ours hid "Link in bio" behind "more"). The
 # ask is the first line; the film's own line stays under it so no two captions read alike, which the guard against
 # posting a film twice needs; the "Grumpy old man ski masks ... Link in bio." paragraph and the buyers' photos line
-# go; the AI line and the hashtags stay. When the comment word works (comment_reply.py dm), ASK becomes that ask.
-ASK = "Get yours: link in bio \U0001F447"
+# go; the AI line and the hashtags stay. Since the comment word works (owner "it arrived, switch it on", 2026-11-23) the ask is the word.
+ASK = "Comment MASK if you want one \U0001F447"   # until 2026-11-23: "Get yours: link in bio"; the word is answered by comment_reply.py dm-due
 HEAD = 200   # how much of a caption the double-post guard compares: past the ask and the sale line, into the film's own line
 
 
