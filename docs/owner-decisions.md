@@ -5004,3 +5004,14 @@ Both were put in the posting queue (`brand_post.py`): wait-if after peek-a, wait
   is December 27.
 - **Left at December 2:** the captions of dont-buy, gift-story and pov-wife, the profile's FAQ shipping card, and
   the necklace page (December 3, its own product).
+
+## 2026-11-23: Apple Pay on the mask page, asked and checked: the PayPal account cannot take it
+- **Owner: "Apple Pay"** (offered: Venmo, Apple Pay and Google Pay through PayPal, Stripe, Shop Pay).
+- **Read from PayPal itself, 2026-11-23, with the page's own public client id, nothing changed:** PayPal's script
+  loaded with `components=applepay,googlepay,card-fields`; `paypal.Applepay().config()` answered merchantCountry
+  "IL", isEligible false; `paypal.Googlepay().config()` threw "Not Eligible for GooglePay Payments"; card fields
+  (PayPal's advanced card form) isEligible false.
+- **PayPal's pages** (developer.paypal.com/docs/checkout/apm/apple-pay/ and /google-pay/, read through a summary the
+  same day): 36 countries named for each, Israel not among them; no way to ask for access from another country is
+  described.
+- **So:** no Apple Pay or Google Pay button can be added on this PayPal account. Nothing was built.
