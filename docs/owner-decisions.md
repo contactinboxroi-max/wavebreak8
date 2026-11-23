@@ -5035,3 +5035,11 @@ options were shown; the owner answered **"Yes 2 and 3"**. Option 1 (a live count
   00:00 US Eastern) the mask page's sale line drops the word "Early". The whole site was deployed from the cloud
   session (wrangler deployment bdbdacd3) and read back: the mask page holds both new lines, and the home, privacy,
   necklace, gift and thank-you pages answer.
+
+## 2026-11-23: the one paid ad exception is closed (the charter's META_AD reads never, no exception)
+
+Not a new decision: the owner's terms of 2026-11-18 said Claude pauses the ad at the end of its run, and the plan
+(`docs/continue-work.md`, calendar `mask-new-page-ad-read`) said the exception comes out of the charter then. The
+run ended 2026-11-22 17:00 UTC; the campaign is paused. Read: 78.66 of 79.07 shekels spent, 2,706 impressions, 336
+link clicks, 369 visits to the mask page, 1 buy tap, 0 payments (the old page: 1,083 visits, 4 to 8 buy taps, 0
+payments). The charter entry now opens with that read and holds no exception.

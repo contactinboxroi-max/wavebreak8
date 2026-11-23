@@ -32,3 +32,19 @@ Method: `../../04_platforms/METHOD.md`.
   (1,303). The same range as Instagram (17 Reels, 132 to 1,499). Slot and length across the 17 Reels show no visible
   difference (`briefs/2026-11-22-marketing-tests.md`, "Measured today"). **What the next briefs change:** each learn
   entry reads both platforms; tests run as twins that differ in one thing.
+- 2026-11-23 (the double-down read, `brand_post.py status` about 10:45 UTC; 23 Reels posted): views fall in two
+  groups with nothing between them: 107 to 443 for 18 films, and 845 to 1,745 for five: dad-instant 1,745 (12.5 hours
+  old, skip 29.6%), peek-a 1,500 (31%), crew-drop 1,370 (34.4%), peek-c 1,305 (51.8%), peek-b 845 (9.5 hours old,
+  41.8%). **peek-a's shape:** all three films on its shop opening are in the upper group, three of three; the
+  laugh film on a new picture, lift-laugh, is not (159 views, though its skip, 27.8%, is the lowest of all), and
+  whats-funny, on almost the same shop frame, drew 218 on 2026-11-18. So the opening scene repeats; the "another
+  person laughs" idea is not shown yet (door-laugh has not posted). **crew-drop's shape:** heli-drop 132 views at 33
+  hours, skip 43.6%, average watch 4.3 s of 11.7 s: the band "none". drone-drop has not posted (9 AM ET slot today),
+  so no scenario of the verdict plan is named yet; one weak post is a lean. **dad-instant** (the trend remake) is the
+  most seen film so far. **Sending:** the five most seen films drew 0 to 3 shares each; the films people send
+  (gta-skip 6, pull-back 6) are not the ones Instagram shows widely. **The page:** visits to the mask page with no
+  ad mark were 14, 35 and 11 (so far) on 2026-11-21 to 2026-11-23, 3 of them tagged from Instagram, 0 buy taps:
+  about 5,900 views on the five films, a few dozen visits at most. **What changes:** buddy-a and funny-c, the two
+  queued films left on peek-a's shop opening, move up (`brand_post.py` QUEUE); nothing new is made in crew-drop's
+  shape before drone-drop's 24 hour read (2026-11-24); the Facebook Reels (first three out, 64 and 249 views read)
+  say "Link in bio" where Facebook has no bio, put to the owner.

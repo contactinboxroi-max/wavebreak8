@@ -7,7 +7,9 @@
    "name": "Orders arrive safely",
    "plain": "Every order ships on time with tracking and arrives before the latest date eBay promised the buyer. The work behind it, for each order: the supplier order paid within 24 hours of the sale, and tracking on eBay before the ship-by date eBay sets. The daily check shows each open order's hours since the sale against the 24.",
    "gauge": "orders",
-   "work": {"pay_within_hours": 24},
+   "work": {
+    "pay_within_hours": 24
+   },
    "why": "Both lifetime negatives are fulfilment failures (a cancellation and 'Never got it'). The July 2026 order shipped with no tracking. The 24 hours (added 2026-09-28): most listings promise to ship within 2 days (4 on Expedited), and the supplier needs time to ship and produce tracking, so paying on day one leaves day two. Paying is the owner's step, so this measures the owner's work as well as Claude's.",
    "playbook": "docs/map/processes/fulfil-order.md",
    "source": "owner, chat 2026-09-24 (goal order confirmed); pay limit: THIRTEENTH amendment, owner 'yes 1, 6 and 7', 2026-09-28",
@@ -33,7 +35,12 @@
    "target": 20,
    "since": "2026-09-24",
    "by": "2026-12-07",
-   "work": {"checked_per_day": 40, "pass_min": 1, "pass_rate_days": 7, "paused_since": "2026-11-18"},
+   "work": {
+    "checked_per_day": 40,
+    "pass_min": 1,
+    "pass_rate_days": 7,
+    "paused_since": "2026-11-18"
+   },
    "why": "8 of the 10 supporting positives age out between 2026-11-27 and 2026-12-30, and only about half of buyers leave feedback (29 feedbacks on 56 items sold). The work target measures what goes in as well as what comes out, so a day with too little searching shows the next morning instead of as a missing sale weeks later. 40 is under every full day logged before it (48, 48 and 83 checked on 2026-09-25 to 27) and under eBay's 5,000-call daily search limit, which the batch hit on 2026-09-24 (batch_log.md). THE DATE MOVED FROM 2026-11-15 TO 2026-12-07 ON 2026-10-19 (owner \"Yes\"), AND THE TARGET OF 20 DID NOT, because 20 is what the badge needs: at about half of buyers leaving feedback it is roughly 10 new positives, which turns the January window from 2 positives against 2 negatives (about 50%) into about 86%. A lower target buys a worse badge. The old date could not be reached: measured on 2026-10-19, 3 sales over 1,225 listing-days is one sale per 408, and 67 listings were published in 25 days (2.68 a day, but 1.38 a day over the last 8 as the pass rate fell), so the trend gives about 9 or 10 sales by 2026-11-15 and reaches 20 on 2026-12-17 at the recent pace or 2026-12-07 at the average pace. 2026-12-07 is therefore only reachable if publishing returns to a pace the store has already held for three weeks, which is the stretch, and it still lands while the old positives age out (2026-11-27 to 2026-12-30). Checkpoint on the calendar as sales-pace-check, due 2026-11-15: under 10 by then means the publishing pace is the problem and it is said that day, not in December.",
    "playbook": "docs/feedback-batch.md",
    "source": "docs/owner-decisions.md FIFTH amendment, 2026-09-24; order confirmed by the owner 2026-09-24; daily work target: TWELFTH amendment, owner 'yes', 2026-09-28; new channel ideas held to 2026-11-15: owner 'yes 2', chat 2026-10-03; date moved to 2026-12-07 with the target left at 20: owner 'Yes', chat 2026-10-19; daily general search paused and the work moved to the masks' place in eBay search: owner 'Yes both', chat 2026-11-18 (docs/owner-decisions.md)",
@@ -60,7 +67,16 @@
    "plain": "The store makes $250 profit a month by 2027-04-30 and $1,000 a month by 2027-10-31, on a straight line from $0 on 2026-10-01. Profit for a month is what eBay paid on that month's sales after its own fees, minus its ad fees, minus the product record's cost for what sold, minus what was spent outside eBay to sell that month: Meta ads (read from Meta, in dollars at the rate on file) and the tool costs listed in product data/outside_spend.json (AI video and voice credits, Etsy's fees). The Claude plan and the owner's time are still not subtracted. Each morning the daily check shows the last full month against the line, and this month so far, each as eBay profit, spent outside eBay, and kept. The targets are flexible (owner) and reviewed each quarter.",
    "gauge": "profit",
    "since": "2026-10-01",
-   "steps": [{"by": "2027-04-30", "usd": 250}, {"by": "2027-10-31", "usd": 1000}],
+   "steps": [
+    {
+     "by": "2027-04-30",
+     "usd": 250
+    },
+    {
+     "by": "2027-10-31",
+     "usd": 1000
+    }
+   ],
    "why": "None of the other goals measured money: on 2026-10-20 six of eight read on track while 30 days made about $16.81 estimated profit. The cost side is the product record's landed cost, not the AliExpress receipt, because no receipt amount is stored; the owner confirmed on 2026-10-20 that the 3 orders cost what the records say. The owner's own costs (the Claude plan, $20 a month, and about 1.5 hours a day) are not subtracted. From 2026-11-10 money spent outside eBay to sell is subtracted, so the goal is judged on what the store kept: the 2026-11-10 structure audit found 146.90 shekels of Meta ads and about $10.77 of AI video in November that the reading did not show (docs/structure-audit-2026-11-10.md, card 1).",
    "playbook": "docs/owner-decisions.md, 2026-10-20 entry",
    "source": "owner, chat 2026-10-20 ('$250 a month by April 2027 and $1000 a month by October 2027. Flexible.', then 'Yes 1 to 3'). It takes rank 5 from the kit verdict, which the owner decided the same day. Outside spend subtracted: owner, chat 2026-11-10 ('Card 1, true profit', then 'Yes, as shown').",
@@ -74,9 +90,14 @@
    "plain": "STOPPED 2026-11-18 (owner 'no' to keeping the Wavebreak8 daily post): nothing new goes to the Wavebreak8 Facebook Page or the wavebreak8 Instagram, the posting routine and the carousel routine are switched off, and the 3 approved posts still in the queue do not go out. Posts already made stay up and the daily check still reads their views and clicks. The brand account Old Man Winter Co. is not part of this and keeps its own number, brand_reels_per_day (dial SOCIAL_POST). It comes back on the owner's word. As it ran until then: Posts go to the Wavebreak8 Facebook Page and Instagram 1 time a day from 2026-11-10, the eBay post at 15:00 UTC (owner \"Yes, stop all four\": the Etsy design post stopped; 2 times a day from 2026-11-08, owner \"yes 1\": 147 posts from 2026-09-29 brought 18 clicks and no traced sale, docs/traffic.md; until the eBay listings sell to at least 1 visitor in 100, then the owner decides; 6 a day from 2026-10-25, 3 a day from 2026-10-04): every week's posts are approved in one reply, each post is labelled with the one thing it tests, and posts go out at least 1 hour apart. The work behind it: 1 post a day, and the daily check shows posts made in the last 7 days against those scheduled. A Reel only when a supplier video that shows exactly what ships is on file; every other product gets a carousel (docs/marketing/carousel.md), from 2026-10-04. Photo Reels were allowed on 2026-11-02 and turned off the same day (owner \"photo Reels off\": the first one read as a slideshow). AI-made footage may be used for scenes that do not show a product: settings and mood (a cozy room, snow, a wrapped box before it is opened), backgrounds, and the mascot. From 2026-11-04 it may also show a product, but only by animating that product's own real listing photo (a camera move, light on it, a lid closing), matching the photo exactly in size, colour, parts and any printed words, never showing anything that does not ship; Claude checks every frame against the product's record and drops any clip that changes something (owner \"yes rule\", 2026-11-04). From 2026-11-06 it may also show people, in ads and in posts (a dad handing over a gift, a daughter opening it; owner \"I allow AI people\", then \"Yes, ads and posts\", 2026-11-06). From 2026-11-07 AI may also make the product itself, for any product, in ads and posts, and people may hold or wear it (owner \"allow ai made necklace and products in general\", then \"Yes, with your limits\", 2026-11-07): it must look like the real product at a glance (the same kind of item, colour and metal or material look, and nothing it does not have, such as gold, extra parts or a different box); printed words come only from the real photo and are never AI-written; and every ad or post that shows an AI-made product ends on that product's real photo. Claude checks every frame against the product's record and drops a clip that fails. Never people presented as real buyers, reviews or reactions from our customers; never in eBay listings or the gift page's product photos; every post that uses it is labelled as AI-made on Facebook, Instagram and Pinterest (owner \"Yes both optional decisions\", 2026-11-02). From 2026-10-25 to 2026-11-10 one of the daily posts was an Etsy design that linked to its Etsy listing (owner \"Yes 1 to 7 plus drafts\", 2026-10-24; stopped by owner \"Yes, stop all four\", 2026-11-10). The main number is clicks through to the store's eBay and Etsy listings, with views supporting it, both read from Meta's own statistics. The first 14 days only measured; the targets set on day 14 (owner, 2026-10-13): 40 clicks and 2,500 views by 2026-11-15, counted from the first post on 2026-09-29. If 28 days of posting bring fewer than 10 clicks, one thing about the posts changes; if the next 28 days also bring fewer than 10, the channel stops. No kit posts until 2026-11-15, and no paid boosting. From 2026-10-25, Reels first (owner \"Yes 1 to 4\", 2026-10-25): carousels reached 0 to 4 accounts each while Reels reached 109 to 124, so one of the daily posts is a Reel on every day a product with usable footage has not had one in 7 days, from new cuts Claude makes each week and the owner watches in one go; with 4 such products (mop holder, closet hanger, travel bag, fishing pliers) that is up to 4 Reels a week. Every Instagram caption from 2026-10-26 carries 3 to 5 plain hashtags. From 2026-10-26 any live listing that is not frozen may be posted, each at most once in 7 days (owner, 2026-10-25), not only the topics of 2026-10-02 to 2026-10-14. From 2026-11-02 to 2026-11-21 one post a day may be one of the five gifts that were on the gift page (owner 'Yes 2-5', 2026-11-01); from 2026-11-06 it links to that gift's eBay listing, not the gift page, which stopped being a sales path (owner \"1\", 2026-11-06: 0 taps to eBay from 92 visits after 2026-11-04). Its clicks count here like any other. From 2026-11-15 (owner 'All 8', decision 4 of the 2026-11-15 page): the 40 clicks target was missed (18) and is dropped; 1 post a day stays, and the account is judged on views and on visits to the two own pages, looked at again on 2026-12-13. The 28 day rule above was not part of that decision and stands.",
    "gauge": "meta_metrics",
    "measure_days": 14,
-   "targets": {"views": 2500},
+   "targets": {
+    "views": 2500
+   },
    "by": "2026-12-13",
-   "rule": {"clicks": 10, "days": 28},
+   "rule": {
+    "clicks": 10,
+    "days": 28
+   },
    "why": "Owner, 2026-09-28: a second outside channel, run for many fast feedback loops. The accounts have no history, so any target set now would be a guess; the first 14 days set the baseline, the way 98 views and 1 click set goal 6's. Since 2026-09-30 (owner 'Yes') the goal reads Meta's statistics live: clicks (Facebook link clicks plus Instagram bio link taps), each post's views, and posts made in the last 7 days against those scheduled (goals.g_meta_metrics, meta_post.stats). Targets from the 14-day read of 2026-10-13: 18 clicks and 858 views from 38 posts, but 16 clicks in days 1 to 7 and only 2 in days 8 to 14; 40 clicks asks for about 4.7 a week, more than twice the recent rate, and 2,500 views about 352 a week, a little above the recent 331.",
    "playbook": "docs/marketing/meta.md",
    "source": "owner, chat 2026-09-28 (EIGHTH amendment, docs/owner-decisions.md); 3-a-day cap and weekly work target: THIRTEENTH amendment, owner 'At most 3 a day, no minimum', 2026-09-28; gauge moved to Meta statistics: owner 'Yes', 2026-09-30; 3 times a day, and a carousel for every product without a supplier video that shows what ships: owner 'Yes, one' and 'yes, two as well', 2026-10-04; targets 40 clicks and 2,500 views by 2026-11-15: owner 'Yes targets', 2026-10-13; a gift post a day via the gift page to 2026-11-21: owner 'Yes 2-5', 2026-11-01; 1 post a day and no Etsy post: owner 'Yes, stop all four', 2026-11-10; clicks target dropped by owner 'All 8', chat 2026-11-15",
@@ -101,7 +122,10 @@
  "limits": {
   "new_product_min_net_usd": {
    "value": 3.0,
-   "from": {"date": "2026-11-10", "value": 7.0},
+   "from": {
+    "date": "2026-11-10",
+    "value": 7.0
+   },
    "plain": "From 2026-11-10 a new single product must make at least $7.00 net per sale (until then $3.00) at the price that actually sells, with the ad included, even for a buyer at the highest US sales tax (buyer_tax_ceiling). That tax is added to the supplier's item and shipping AND to eBay's fee basis. It applies to new cards only: live listings are not judged by it. On Amazon a $1.00 floor holds (set 2026-09-30, not part of the 2026-10-13 or 2026-11-06 raise), with Amazon's fees ($0.99 per item on the Individual plan plus the category referral fee) in place of eBay's.",
    "source": "owner \"Yes, $7, Nov 10\", chat 2026-11-06, after a read of the 42 products that passed 2026-10-13 to 2026-11-06 (docs/owner-decisions.md, 2026-11-06). Was 3.0 from owner \"yes 3$\", chat 2026-10-13, after Claude's read of the batch log: 30 of the 58 products that passed 2026-09-25 to 2026-10-13 make $3.00 or more at a 2% ad (docs/owner-decisions.md, 2026-10-13). Was 1.0: docs/owner-decisions.md FIFTH amendment rule 1, 2026-09-24; worst-case tax added by owner go 2026-09-24; Amazon: owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries)",
    "review_on": "2026-12-08"
@@ -120,7 +144,10 @@
   },
   "new_product_fallback_ad": {
    "value": 0.02,
-   "from": {"date": "2026-11-10", "value": 0.12},
+   "from": {
+    "date": "2026-11-10",
+    "value": 0.12
+   },
    "plain": "The ad a card goes out at when it misses the floor at new_product_default_ad. From 2026-11-10 it equals that default, so there is no 2% fallback: a product that misses the floor at 12% fails.",
    "source": "owner \"Yes, $7, Nov 10\", chat 2026-11-06, after a read of the 42 products that passed 2026-10-13 to 2026-11-06 (docs/owner-decisions.md, 2026-11-06); 2% listings drew 2 clicks from 2,473 showings against 59 from 19,996 at 12%, 2026-10-22 to 2026-11-03 (docs/traffic.md)",
    "review_on": "2026-12-08"
@@ -155,13 +182,48 @@
    "source": "owner, chat 2026-11-08: 'yes but I allow 10% at most, not 5%'",
    "review_on": "2026-12-08"
   },
-  "brand_reels_per_day": {"value": 6, "plain": "At most this many Reels go out in one day on a brand Instagram account (Old Man Winter Co.), at 9:00 AM, 12:00 noon, 3:00 PM, 5:00 PM, 8:00 PM and 10:00 PM US Eastern (2 a day at noon and 8:00 PM from 2026-11-16 to 2026-11-20, 4 a day from 2026-11-20 to 2026-11-21). Separate from social_posts_max_per_day, which is the Wavebreak8 account's number. From the research of 2026-11-16: the middle store of nine read posts 12.9 Reels a week. There is no stop line (owner, 2026-11-21: \"Raise the stop line. We are not stopping until we get the bag\"; it was: 30 Reels with none over 10,000 views stops the posting).", "source": "owner 'yes plan', chat 2026-11-16; docs/instagram-brand-research-2026-11.md section 9; 4 a day: owner 'yes', chat 2026-11-20 (docs/owner-decisions.md); 6 a day and no stop line: owner, chat 2026-11-21 (\"I also want 6 reels a day from now on\")", "review_on": "2026-12-15"},
-  "tiktok_films_per_day": {"value": 6, "plain": "At most this many films go out in one day on the brand TikTok account (@oldmanwinterco), half an hour after each Instagram Reel: 9:30 AM, 12:30, 3:30 PM, 5:30 PM, 8:30 PM and 10:30 PM US Eastern (16:30, 19:30, 22:30, 00:30, 03:30 and 05:30 Israel time). Scheduled by Claude in TikTok's own web upload in the owner's Chrome (Metricool takes no more than 20 a month): the same films in the same order as the brand Instagram, Reels only, each with TikTok's AI-generated label and its own-brand promotional label.", "source": "owner 'Yes, plan', chat 2026-11-18; 4 a day: owner 'yes', chat 2026-11-20; 6 Reels a day through the browser: owner, chat 2026-11-22 ('Metricool won't upload more than 20 per month so it needs to be uploaded by you through the browser', 'leave it at 6 reels'); docs/owner-decisions.md", "review_on": "2026-12-15"},
-  "brand_stills_per_day": {"value": 2, "plain": "At most this many still posts (a picture, not a Reel) go out in one day on a brand Instagram account (Old Man Winter Co.), at 10:40 AM and 6:40 PM US Eastern (17:40 and 01:40 Israel time), besides the Reels of brand_reels_per_day. Each still has passed its six stages (experts/CONTEXT.md).", "source": "owner, chat 2026-11-22: 'I'm thinking about going 8 per day, 6 reels + 2 stills on Instagram'; docs/owner-decisions.md", "review_on": "2026-12-15"},
-  "facebook_reels_per_day": {"value": 6, "plain": "At most this many Facebook Reels go out in one day on the brand's Facebook Page (Old Man Winter Co.): the same films as the brand Instagram's Reels, each posted right after its Instagram Reel by the same run, with the same caption and its AI-made line. A 14 day test from 2026-11-22: on 2026-12-06 the Facebook views are read beside the same films' Instagram views (calendar facebook-reels-read) and the owner decides whether it stays.", "source": "owner 'Yes', chat 2026-11-22, to a 14 day test of the same 6 films a day as Facebook Reels (research/findings/2026-11-22-q-0004.md; the Page key's permissions read the same night); docs/owner-decisions.md", "review_on": "2026-12-06"},
-  "tiktok_us_viewers_read_after": {"value": 10, "plain": "After this many films on the brand TikTok account, read where the viewers are. If fewer than half are in the United States, stop scheduling and tell the owner.", "source": "owner 'Yes, plan', chat 2026-11-18; docs/owner-decisions.md, entry of 2026-11-18 about 19:06 UTC", "review_on": "2026-12-15"},
-  "second_brand_min_sales": {"value": 3, "plain": "A second brand Instagram account is not started until the first brand (Old Man Winter Co.) has made at least this many sales, inside second_brand_sales_window_days, that arrive through the brand's own link, so they can be told apart from eBay search sales. Two things come first: the read of 2026-11-27 (calendar batch9-variation-read) and one Reel over 10,000 views by the 30th Reel. When all three are met: one more brand, not several. Scouting a product for it may start earlier and commits nothing.", "source": "owner 'Yes, and start scouting candidates', chat 2026-11-18, to Claude's proposal of the same hour; docs/owner-decisions.md 2026-11-18", "review_on": "2026-12-15"},
-  "second_brand_sales_window_days": {"value": 14, "plain": "The number of days in which the second_brand_min_sales sales must fall.", "source": "owner 'Yes, and start scouting candidates', chat 2026-11-18, to Claude's proposal of the same hour; docs/owner-decisions.md 2026-11-18", "review_on": "2026-12-15"},
+  "brand_reels_per_day": {
+   "value": 6,
+   "plain": "At most this many Reels go out in one day on a brand Instagram account (Old Man Winter Co.), at 9:00 AM, 12:00 noon, 3:00 PM, 5:00 PM, 8:00 PM and 10:00 PM US Eastern (2 a day at noon and 8:00 PM from 2026-11-16 to 2026-11-20, 4 a day from 2026-11-20 to 2026-11-21). Separate from social_posts_max_per_day, which is the Wavebreak8 account's number. From the research of 2026-11-16: the middle store of nine read posts 12.9 Reels a week. There is no stop line (owner, 2026-11-21: \"Raise the stop line. We are not stopping until we get the bag\"; it was: 30 Reels with none over 10,000 views stops the posting).",
+   "source": "owner 'yes plan', chat 2026-11-16; docs/instagram-brand-research-2026-11.md section 9; 4 a day: owner 'yes', chat 2026-11-20 (docs/owner-decisions.md); 6 a day and no stop line: owner, chat 2026-11-21 (\"I also want 6 reels a day from now on\")",
+   "review_on": "2026-12-15"
+  },
+  "tiktok_films_per_day": {
+   "value": 6,
+   "plain": "At most this many films go out in one day on the brand TikTok account (@oldmanwinterco), half an hour after each Instagram Reel: 9:30 AM, 12:30, 3:30 PM, 5:30 PM, 8:30 PM and 10:30 PM US Eastern (16:30, 19:30, 22:30, 00:30, 03:30 and 05:30 Israel time). Scheduled by Claude in TikTok's own web upload in the owner's Chrome (Metricool takes no more than 20 a month): the same films in the same order as the brand Instagram, Reels only, each with TikTok's AI-generated label and its own-brand promotional label.",
+   "source": "owner 'Yes, plan', chat 2026-11-18; 4 a day: owner 'yes', chat 2026-11-20; 6 Reels a day through the browser: owner, chat 2026-11-22 ('Metricool won't upload more than 20 per month so it needs to be uploaded by you through the browser', 'leave it at 6 reels'); docs/owner-decisions.md",
+   "review_on": "2026-12-15"
+  },
+  "brand_stills_per_day": {
+   "value": 2,
+   "plain": "At most this many still posts (a picture, not a Reel) go out in one day on a brand Instagram account (Old Man Winter Co.), at 10:40 AM and 6:40 PM US Eastern (17:40 and 01:40 Israel time), besides the Reels of brand_reels_per_day. Each still has passed its six stages (experts/CONTEXT.md).",
+   "source": "owner, chat 2026-11-22: 'I'm thinking about going 8 per day, 6 reels + 2 stills on Instagram'; docs/owner-decisions.md",
+   "review_on": "2026-12-15"
+  },
+  "facebook_reels_per_day": {
+   "value": 6,
+   "plain": "At most this many Facebook Reels go out in one day on the brand's Facebook Page (Old Man Winter Co.): the same films as the brand Instagram's Reels, each posted right after its Instagram Reel by the same run, with the same caption and its AI-made line. A 14 day test from 2026-11-22: on 2026-12-06 the Facebook views are read beside the same films' Instagram views (calendar facebook-reels-read) and the owner decides whether it stays.",
+   "source": "owner 'Yes', chat 2026-11-22, to a 14 day test of the same 6 films a day as Facebook Reels (research/findings/2026-11-22-q-0004.md; the Page key's permissions read the same night); docs/owner-decisions.md",
+   "review_on": "2026-12-06"
+  },
+  "tiktok_us_viewers_read_after": {
+   "value": 10,
+   "plain": "After this many films on the brand TikTok account, read where the viewers are. If fewer than half are in the United States, stop scheduling and tell the owner.",
+   "source": "owner 'Yes, plan', chat 2026-11-18; docs/owner-decisions.md, entry of 2026-11-18 about 19:06 UTC",
+   "review_on": "2026-12-15"
+  },
+  "second_brand_min_sales": {
+   "value": 3,
+   "plain": "A second brand Instagram account is not started until the first brand (Old Man Winter Co.) has made at least this many sales, inside second_brand_sales_window_days, that arrive through the brand's own link, so they can be told apart from eBay search sales. Two things come first: the read of 2026-11-27 (calendar batch9-variation-read) and one Reel over 10,000 views by the 30th Reel. When all three are met: one more brand, not several. Scouting a product for it may start earlier and commits nothing.",
+   "source": "owner 'Yes, and start scouting candidates', chat 2026-11-18, to Claude's proposal of the same hour; docs/owner-decisions.md 2026-11-18",
+   "review_on": "2026-12-15"
+  },
+  "second_brand_sales_window_days": {
+   "value": 14,
+   "plain": "The number of days in which the second_brand_min_sales sales must fall.",
+   "source": "owner 'Yes, and start scouting candidates', chat 2026-11-18, to Claude's proposal of the same hour; docs/owner-decisions.md 2026-11-18",
+   "review_on": "2026-12-15"
+  },
   "social_post_min_gap_minutes": {
    "value": 60,
    "plain": "Facebook and Instagram posts go out at least this many minutes apart. It spaces the posts through the day; social_posts_max_per_day sets how many.",
@@ -207,31 +269,177 @@
  },
  "freezes": [],
  "dials": {
-  "PRICING": {"dial": "ask", "daily_cap": 10, "plain": "Change a live listing's price or volume-pricing tiers.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-12-15"},
-  "VOLUME_JOIN": {"dial": "auto", "plain": "Add a live listing to the existing buy-more-save-more volume discount, without a yes, when the volume guard passes it (at 10% off for 3, each unit still nets at least $0.50 and the order nets at least as much as one sale, for a buyer at the highest US tax). Joining only: never removing a listing, never changing the discount's tiers, never any other price. Reported after it runs. A freeze on PRICING still wins.", "source": "owner, chat 2026-10-02: \"it seems unnecessary for me to 'yes' volume listings. make it automatic\"", "review_on": "2026-12-15"},
-  "PROMO": {"dial": "ask", "daily_cap": 25, "plain": "Change a promoted bid, or enrol or remove an ad.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-12-15"},
-  "COPY": {"dial": "ask", "daily_cap": 75, "plain": "Rewrite a live title, aspect, description or cross-link. Exception (owner, 2026-10-07): fixing a live title that is over 80 characters or names something the supplier record does not back needs no separate yes; it is recorded on a card under that decision and reported after. Daily cap 75 from 2026-11-03 (owner \"Increase the limit and finish all products now\"; was 25).", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-12-15"},
-  "LISTING": {"dial": "ask", "daily_cap": 5, "plain": "End, republish or change the policy on a live listing.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-12-15"},
-  "LISTING_END_DEAD_SUPPLIER": {"dial": "auto", "plain": "End a live listing whose supplier is dead (will not ship, gone, or out of stock) when no backup that keeps the listing honest and over the floor can be found, then tell the owner. A kits freeze still wins: a frozen kit is reported, not ended.", "source": "owner, chat 2026-10-01: \"from now on, for every live listing: if there's a problem with the supplier and you can't find a backup, you have permission to stop the listing\"", "review_on": "2026-12-15"},
-  "RESTOCK": {"dial": "auto", "plain": "When a sale brings a live listing whose product file sets a restock rule down to its restock level on eBay, set its eBay stock back to the rule's number, without a yes. Stock only, never price or copy, and reported after it runs.", "source": "owner, chat 2026-10-01: \"keep stock at 2. Restock when it reaches 1\" (the manicure set), then \"add the restock dial\"", "review_on": "2026-12-15"},
-  "NEW_LISTING": {"dial": "batch", "plain": "Publish a NEW listing from a card the owner approved. One reply may approve several cards; each is published one at a time. The yes covers exactly what the card showed. Exception (owner, 2026-10-07): Claude fixes a card's title itself when it is over eBay's 80 characters or names something the supplier record does not back, keeping the product, price, cost and ad the same; the fixed card is approved under this decision and reported to the owner after. No card for a product whose supplier pictures are all computer-made, with no real photo or video of the item itself, because then nothing shows what ships (owner, 2026-10-18, 'yes 8b'; a supplier with no reviews is still allowed, since 2 of the 3 sales from 2026-09-24 to 2026-10-18 came from one).", "source": "docs/owner-decisions.md FIFTH amendment rule 2, 2026-09-24", "review_on": "2026-12-15"},
-  "MEDIA": {"dial": "auto", "daily_cap": 40, "until": "2026-12-15", "plain": "Compose and attach gallery images or video, without a per-listing yes. The owner's yes after watching a video is also the yes to upload and attach it (owner, 2026-10-01). Every other check still runs, and the kits freeze still wins.", "source": "owner, 2026-09-19, the brand re-skin (was autonomy.SCOPED_GRANTS['reskin-2026-09']); extended to 2026-12-15 by owner 'All 8', chat 2026-11-15 (decision 8 of the 2026-11-15 page)", "review_on": "2026-12-15"},
-  "FULFILMENT": {"dial": "auto", "daily_cap": 50, "after_first_yes": true, "plain": "Upload tracking to eBay as soon as the supplier issues it, with no yes for each order. Order prep and delivery checks are reads and always run. Paying is still never.", "source": "owner, chat 2026-10-01: yes to arming it, with the first upload watched by a human before the rest run unattended; no end date: owner 'extend 1 with no end', 2026-10-04", "review_on": "2026-12-15"},
-  "SUPPLIER_ORDER": {"dial": "auto", "after_first_yes": true, "plain": "Create an UNPAID AliExpress order for an eBay sale (order_prep.py --place --commit), exactly as the dry run showed. The owner pays it in AliExpress; paying is still never.", "source": "owner, chat 2026-10-01: \"yes, build it\", one yes per order to start", "review_on": "2026-12-15"},
-  "MESSAGE": {"dial": "ask", "daily_cap": 8, "plain": "Reply to a buyer.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-12-15"},
-  "ORDER_CONFIRM": {"dial": "auto", "daily_cap": 8, "plain": "Send each buyer the order-confirmed note, in the fixed words the owner approved on 2026-11-17, once the owner has paid that order's supplier order and before it ships. One note an order. Any other message to a buyer is MESSAGE and still needs a yes.", "source": "owner, chat 2026-11-17: 'from now on, for each order that I pay for, send the confirmation message'; the words: 'yes 1 and 2' the same day", "review_on": "2026-12-15"},
-  "TRACKING_NOTE": {"dial": "auto", "daily_cap": 8, "plain": "Send each buyer the tracking-day note, in the fixed words the owner approved on 2026-10-27, once the tracking is on eBay. One note an order. Any other message to a buyer is MESSAGE and still needs a yes.", "source": "owner, chat 2026-11-19, on the tracking-day note for order 22-15418-41803: 'yes. dont ask that again'", "review_on": "2026-12-15"},
-  "OUTREACH_EMAIL": {"dial": "never", "daily_cap": 10, "plain": "STOPPED 2026-11-10 (owner 'Yes, stop all four'): no cold email is sent, no reminder goes out and no routine is created. Nobody already emailed is emailed again; the list stays in product data/outreach.json. As it ran from 2026-11-04 to 2026-11-10: Claude finds gift guide writers, creators and newsletter writers, writes each a personal email about one of the store's gifts and sends it from the owner's Gmail without a yes, then tells the owner who was emailed and who replied. At most 10 new emails a day, plus one reminder 7 days later and never again; anyone who says no is never emailed again. Only addresses the writer publishes; never shoppers, eBay buyers, bought or guessed lists; no free samples; prices and dates read live; every email says it will not write again if it is not a fit. Stops itself after 60 emails with no reply. The list is product data/outreach.json, the plan docs/shop.md section 4.", "source": "owner \"Yes automatic\", chat 2026-11-04, past goal 3's hold on new channels to 2026-11-15 and without the lawyer check Claude recommended on Israel's anti-spam law (the owner's risk); stopped: owner 'Yes, stop all four', 2026-11-10", "review_on": "2026-12-15"},
-  "GROWTH": {"dial": "auto", "daily_cap": 5, "plain": "Send a one-time offer to a listing's watchers without a yes, up to 5 a day, only on listings eBay itself lists as able to take an offer, at most offer_max_pct off (10%), and only at a depth that keeps every option at offer_min_margin (6%) or more for a buyer at the highest US tax. No counteroffers, no automated repeat offers. Claude reports each offer after it goes out (the daily message). A freeze still wins.", "noUndo": "An offer cannot be withdrawn through eBay's API; it expires by itself after 2 days (watchers_send.OFFER_DURATION_DAYS) and only ever lowers the price for a buyer who accepts it.", "source": "owner, chat 2026-11-08: 'I permit you to send offers', 'I permit you to send more than 1-a-day', then on the shown rule 'yes but I allow 10% at most, not 5%' (was ask, 1 a day, docs/rules/growth-send.md 2026-07-28)", "review_on": "2026-12-08"},
-  "SUPPLIER_EMAIL": {"dial": "batch", "plain": "Email suppliers asking for prices and terms, after the owner OKs the supplier list AND the email text. Never accepts terms, signs up or pays.", "source": "docs/owner-decisions.md FIFTH amendment rule 3, 2026-09-24", "review_on": "2026-12-15"},
-  "SUPPLIER_SWAP": {"dial": "auto", "daily_cap": 20, "plain": "When a part a live listing uses reads DEAD, swap it to its recorded backup without a per-swap yes, but only when the backup is the SAME product (the same photo files, or, since 2026-11-18 on the owner's yes, photos that Claude compared with the listing's in a session and found to show the same product: python backups.py auto --seen <backup id>), in stock, read ALIVE within 14 days, and every price tier it touches keeps at least the autonomous_min_margin (12%) after the swap. Anything else is proposed and waits. It changes our records only, never eBay, and is reported after it runs. No end date, so it takes effect when supervision ends (autonomy.ACTIVATION, 2026-10-17).", "source": "owner, 2026-09-28 in chat, chose 12%: docs/owner-decisions.md NINTH amendment", "review_on": "2026-12-15"},
-  "SOCIAL_POST": {"dial": "auto", "plain": "Since 2026-11-18 only the brand account posts: the Wavebreak8 accounts' daily post is stopped (owner 'no', goal 7), and meta_post.py refuses every post. What follows about the Wavebreak8 accounts is how it ran. Claude writes the Facebook and Instagram posts and they go out without a yes. Every check still runs: the product's banned words, the price on file, one of the listing's own photos (our own card rather than the catalog photo), at least 1 hour apart, at most 2 a day, Meta's own limit, and no posts about the frozen kits. Claude reports each post after it goes out. Paid boosting is not included. Since 2026-11-16 (owner 'yes plan') the brand account Old Man Winter Co. (@oldmanwinterco) is included, with its own numbers: 6 Reels a day (2 until 2026-11-20, 4 until 2026-11-21, owner's word each time), at 9:00 AM, 12:00 noon, 3:00 PM, 5:00 PM, 8:00 PM and 10:00 PM US Eastern, and 1 Story a day (the noon Reel shared again); no carousels and no single photos; masks only. The Reels are the Reel machine's finished films (docs/reel-machine.md), each with Instagram's AI label on and the caption the tool writes. Every check still runs: the product's banned words, at least 1 hour apart, at most brand_reels_per_day a day, Meta's own limit. No stop line (owner, 2026-11-21: \"We are not stopping until we get the bag\"). The tool is brand_post.py.", "source": "docs/owner-decisions.md EIGHTH amendment, 2026-09-28; batch to auto, owner 'Yes', 2026-09-29; any of the listing's own photos, owner 'Yes to all', 2026-10-02; the brand account and its 2 Reels a day, owner 'yes plan', 2026-11-16 (docs/instagram-brand-research-2026-11.md)", "review_on": "2026-12-15"},
-  "COMMENT_REPLY": {"dial": "auto", "plain": "Reply to a comment on a post of the store's own Facebook and Instagram accounts (Wavebreak8, and the brand accounts such as Old Man Winter Co. once a key reaches them) without a yes, for plain replies: thanks, a joke answered in the brand's voice, a question the product's record or the live page answers. Never a claim the record does not show, never another buyer's story, never a promise about delivery beyond the page's own words. A comment about an order, a complaint, a refund, money, or anything angry or legal is not answered: it goes to the owner in the daily message. Every reply is reported after. Was ask until 2026-11-16. From 2026-11-21 (owner): a comment that asks for real photos or says the films or the mask look AI-made gets the real buyers' photos: the reply points to the account's real buyers highlight, and the photos themselves go to that person in a private reply where Instagram's key allows one. Only photos from the approved real buyers set, each labelled as a buyer's own photo, never one of ours passed off as a buyer's.", "source": "docs/owner-decisions.md EIGHTH amendment, 2026-09-28; ask to auto, owner 'Yes comment replies without my yes', 2026-11-16; real buyers' photos for 'is it AI' comments, owner 2026-11-21", "review_on": "2026-12-15"},
-  "AMAZON": {"dial": "ask", "plain": "Any change to the Amazon store: a new listing, a price, copy, or a buyer reply. One yes each. On the Individual plan Claude prepares it and the owner enters it by hand.", "source": "owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries)", "review_on": "2026-12-15"},
-  "META_AD": {"dial": "never", "plain": "ONE EXCEPTION, 2026-11-18 (owner 'Both', then 'Yes, build paused'): one ad for the mask page, the approved film, run as Old Man Winter Co., 79.07 shekels ($25.00) for the whole run, 2026-11-19 to 2026-11-22, built PAUSED from reels/ads/balaclava-3pack/meta_spec_new_page.json. The owner switches it on and ticks the AI label. Claude reads it daily and pauses it at the end; no budget raise, no new dates, no second ad. Everything else here stands. STOPPED 2026-11-16 (owner: 'Change in plans: no more paid ads', then 'Paid ads can resume once I'm getting consistent sales.'). No ad is built, proposed or switched on, and the Black Friday ad built paused on 2026-11-15 stays off. All three campaigns were paused on the owner's word that day. Reading the old campaigns' numbers is still allowed. Resuming is the owner's call, once sales are consistent; the dial then goes back by a new yes. The measure, agreed by the owner on 2026-11-16: FIRM, one payment from a stranger through the mask page with no ad running. PROVISIONAL (Claude's guesses with no benchmark behind them, said so to the owner, who chose 'rewrite as provisional'; to be replaced by the numbers of the Instagram brand research): then 5 sales within 14 days with no ad; then one ad on the sales goal, which works when a sale costs less in ads than it earns, two weeks running. As it ran from 2026-11-04 to 2026-11-16: Build the store's Meta ads (the necklace test of 2026-11-05, then the ads of docs/meta-one-necklace-plan.md, owner \"Yes, start it\" 2026-11-06, then one ad for the funny face balaclava 3 pack, item 960176041695, $5 a day for 7 days, owner \"yes both\" 2026-11-11, docs/ad-tests-2026-11-11.md, then one Black Friday ad for the mask page, the approved film with sale words, $35.00 for the whole run, 2026-11-27 to 2026-12-01, owner \"Yes, build paused\" 2026-11-15, reels/ads/balaclava-3pack/meta_spec_black_friday.json) in the owner's Ads Manager with status PAUSED (campaign, ad set, ads, audience, budget, dates, link), read its results every day and report them, and pause it when it reaches the stop rule ($35 spent with 0 sales, or a sale costing more than that listing's worst-case net). Never turn an ad on, never raise a budget or extend its dates, never add a payment method: starting and paying stay the owner's (PURCHASE never). Needs the owner to give the Meta key ads_management.", "source": "owner \"Yes rule\", chat 2026-11-04; stopped, owner 'no more paid ads', 2026-11-16 (docs/owner-decisions.md)", "review_on": "2026-12-15"},
-  "PURCHASE": {"dial": "never", "plain": "Pay for anything.", "source": "docs/rules/every-write.md and autonomy.py, owner-only with no exception", "review_on": null},
-  "TERMS": {"dial": "never", "plain": "Accept eBay, AliExpress or other terms or policy changes.", "source": "docs/rules/every-write.md, owner-only with no exception", "review_on": null},
-  "CREDENTIAL": {"dial": "never", "plain": "Rotate or replace an API credential.", "source": "autonomy.py, owner-only", "review_on": null},
-  "ACCOUNT": {"dial": "never", "plain": "Change return, payment or fulfilment policy or the store subscription.", "source": "autonomy.py, owner-only", "review_on": null}
+  "PRICING": {
+   "dial": "ask",
+   "daily_cap": 10,
+   "plain": "Change a live listing's price or volume-pricing tiers.",
+   "source": "docs/rules/every-write.md, per-action confirm",
+   "review_on": "2026-12-15"
+  },
+  "VOLUME_JOIN": {
+   "dial": "auto",
+   "plain": "Add a live listing to the existing buy-more-save-more volume discount, without a yes, when the volume guard passes it (at 10% off for 3, each unit still nets at least $0.50 and the order nets at least as much as one sale, for a buyer at the highest US tax). Joining only: never removing a listing, never changing the discount's tiers, never any other price. Reported after it runs. A freeze on PRICING still wins.",
+   "source": "owner, chat 2026-10-02: \"it seems unnecessary for me to 'yes' volume listings. make it automatic\"",
+   "review_on": "2026-12-15"
+  },
+  "PROMO": {
+   "dial": "ask",
+   "daily_cap": 25,
+   "plain": "Change a promoted bid, or enrol or remove an ad.",
+   "source": "docs/rules/every-write.md, per-action confirm",
+   "review_on": "2026-12-15"
+  },
+  "COPY": {
+   "dial": "ask",
+   "daily_cap": 75,
+   "plain": "Rewrite a live title, aspect, description or cross-link. Exception (owner, 2026-10-07): fixing a live title that is over 80 characters or names something the supplier record does not back needs no separate yes; it is recorded on a card under that decision and reported after. Daily cap 75 from 2026-11-03 (owner \"Increase the limit and finish all products now\"; was 25).",
+   "source": "docs/rules/every-write.md, per-action confirm",
+   "review_on": "2026-12-15"
+  },
+  "LISTING": {
+   "dial": "ask",
+   "daily_cap": 5,
+   "plain": "End, republish or change the policy on a live listing.",
+   "source": "docs/rules/every-write.md, per-action confirm",
+   "review_on": "2026-12-15"
+  },
+  "LISTING_END_DEAD_SUPPLIER": {
+   "dial": "auto",
+   "plain": "End a live listing whose supplier is dead (will not ship, gone, or out of stock) when no backup that keeps the listing honest and over the floor can be found, then tell the owner. A kits freeze still wins: a frozen kit is reported, not ended.",
+   "source": "owner, chat 2026-10-01: \"from now on, for every live listing: if there's a problem with the supplier and you can't find a backup, you have permission to stop the listing\"",
+   "review_on": "2026-12-15"
+  },
+  "RESTOCK": {
+   "dial": "auto",
+   "plain": "When a sale brings a live listing whose product file sets a restock rule down to its restock level on eBay, set its eBay stock back to the rule's number, without a yes. Stock only, never price or copy, and reported after it runs.",
+   "source": "owner, chat 2026-10-01: \"keep stock at 2. Restock when it reaches 1\" (the manicure set), then \"add the restock dial\"",
+   "review_on": "2026-12-15"
+  },
+  "NEW_LISTING": {
+   "dial": "batch",
+   "plain": "Publish a NEW listing from a card the owner approved. One reply may approve several cards; each is published one at a time. The yes covers exactly what the card showed. Exception (owner, 2026-10-07): Claude fixes a card's title itself when it is over eBay's 80 characters or names something the supplier record does not back, keeping the product, price, cost and ad the same; the fixed card is approved under this decision and reported to the owner after. No card for a product whose supplier pictures are all computer-made, with no real photo or video of the item itself, because then nothing shows what ships (owner, 2026-10-18, 'yes 8b'; a supplier with no reviews is still allowed, since 2 of the 3 sales from 2026-09-24 to 2026-10-18 came from one).",
+   "source": "docs/owner-decisions.md FIFTH amendment rule 2, 2026-09-24",
+   "review_on": "2026-12-15"
+  },
+  "MEDIA": {
+   "dial": "auto",
+   "daily_cap": 40,
+   "until": "2026-12-15",
+   "plain": "Compose and attach gallery images or video, without a per-listing yes. The owner's yes after watching a video is also the yes to upload and attach it (owner, 2026-10-01). Every other check still runs, and the kits freeze still wins.",
+   "source": "owner, 2026-09-19, the brand re-skin (was autonomy.SCOPED_GRANTS['reskin-2026-09']); extended to 2026-12-15 by owner 'All 8', chat 2026-11-15 (decision 8 of the 2026-11-15 page)",
+   "review_on": "2026-12-15"
+  },
+  "FULFILMENT": {
+   "dial": "auto",
+   "daily_cap": 50,
+   "after_first_yes": true,
+   "plain": "Upload tracking to eBay as soon as the supplier issues it, with no yes for each order. Order prep and delivery checks are reads and always run. Paying is still never.",
+   "source": "owner, chat 2026-10-01: yes to arming it, with the first upload watched by a human before the rest run unattended; no end date: owner 'extend 1 with no end', 2026-10-04",
+   "review_on": "2026-12-15"
+  },
+  "SUPPLIER_ORDER": {
+   "dial": "auto",
+   "after_first_yes": true,
+   "plain": "Create an UNPAID AliExpress order for an eBay sale (order_prep.py --place --commit), exactly as the dry run showed. The owner pays it in AliExpress; paying is still never.",
+   "source": "owner, chat 2026-10-01: \"yes, build it\", one yes per order to start",
+   "review_on": "2026-12-15"
+  },
+  "MESSAGE": {
+   "dial": "ask",
+   "daily_cap": 8,
+   "plain": "Reply to a buyer.",
+   "source": "docs/rules/every-write.md, per-action confirm",
+   "review_on": "2026-12-15"
+  },
+  "ORDER_CONFIRM": {
+   "dial": "auto",
+   "daily_cap": 8,
+   "plain": "Send each buyer the order-confirmed note, in the fixed words the owner approved on 2026-11-17, once the owner has paid that order's supplier order and before it ships. One note an order. Any other message to a buyer is MESSAGE and still needs a yes.",
+   "source": "owner, chat 2026-11-17: 'from now on, for each order that I pay for, send the confirmation message'; the words: 'yes 1 and 2' the same day",
+   "review_on": "2026-12-15"
+  },
+  "TRACKING_NOTE": {
+   "dial": "auto",
+   "daily_cap": 8,
+   "plain": "Send each buyer the tracking-day note, in the fixed words the owner approved on 2026-10-27, once the tracking is on eBay. One note an order. Any other message to a buyer is MESSAGE and still needs a yes.",
+   "source": "owner, chat 2026-11-19, on the tracking-day note for order 22-15418-41803: 'yes. dont ask that again'",
+   "review_on": "2026-12-15"
+  },
+  "OUTREACH_EMAIL": {
+   "dial": "never",
+   "daily_cap": 10,
+   "plain": "STOPPED 2026-11-10 (owner 'Yes, stop all four'): no cold email is sent, no reminder goes out and no routine is created. Nobody already emailed is emailed again; the list stays in product data/outreach.json. As it ran from 2026-11-04 to 2026-11-10: Claude finds gift guide writers, creators and newsletter writers, writes each a personal email about one of the store's gifts and sends it from the owner's Gmail without a yes, then tells the owner who was emailed and who replied. At most 10 new emails a day, plus one reminder 7 days later and never again; anyone who says no is never emailed again. Only addresses the writer publishes; never shoppers, eBay buyers, bought or guessed lists; no free samples; prices and dates read live; every email says it will not write again if it is not a fit. Stops itself after 60 emails with no reply. The list is product data/outreach.json, the plan docs/shop.md section 4.",
+   "source": "owner \"Yes automatic\", chat 2026-11-04, past goal 3's hold on new channels to 2026-11-15 and without the lawyer check Claude recommended on Israel's anti-spam law (the owner's risk); stopped: owner 'Yes, stop all four', 2026-11-10",
+   "review_on": "2026-12-15"
+  },
+  "GROWTH": {
+   "dial": "auto",
+   "daily_cap": 5,
+   "plain": "Send a one-time offer to a listing's watchers without a yes, up to 5 a day, only on listings eBay itself lists as able to take an offer, at most offer_max_pct off (10%), and only at a depth that keeps every option at offer_min_margin (6%) or more for a buyer at the highest US tax. No counteroffers, no automated repeat offers. Claude reports each offer after it goes out (the daily message). A freeze still wins.",
+   "noUndo": "An offer cannot be withdrawn through eBay's API; it expires by itself after 2 days (watchers_send.OFFER_DURATION_DAYS) and only ever lowers the price for a buyer who accepts it.",
+   "source": "owner, chat 2026-11-08: 'I permit you to send offers', 'I permit you to send more than 1-a-day', then on the shown rule 'yes but I allow 10% at most, not 5%' (was ask, 1 a day, docs/rules/growth-send.md 2026-07-28)",
+   "review_on": "2026-12-08"
+  },
+  "SUPPLIER_EMAIL": {
+   "dial": "batch",
+   "plain": "Email suppliers asking for prices and terms, after the owner OKs the supplier list AND the email text. Never accepts terms, signs up or pays.",
+   "source": "docs/owner-decisions.md FIFTH amendment rule 3, 2026-09-24",
+   "review_on": "2026-12-15"
+  },
+  "SUPPLIER_SWAP": {
+   "dial": "auto",
+   "daily_cap": 20,
+   "plain": "When a part a live listing uses reads DEAD, swap it to its recorded backup without a per-swap yes, but only when the backup is the SAME product (the same photo files, or, since 2026-11-18 on the owner's yes, photos that Claude compared with the listing's in a session and found to show the same product: python backups.py auto --seen <backup id>), in stock, read ALIVE within 14 days, and every price tier it touches keeps at least the autonomous_min_margin (12%) after the swap. Anything else is proposed and waits. It changes our records only, never eBay, and is reported after it runs. No end date, so it takes effect when supervision ends (autonomy.ACTIVATION, 2026-10-17).",
+   "source": "owner, 2026-09-28 in chat, chose 12%: docs/owner-decisions.md NINTH amendment",
+   "review_on": "2026-12-15"
+  },
+  "SOCIAL_POST": {
+   "dial": "auto",
+   "plain": "Since 2026-11-18 only the brand account posts: the Wavebreak8 accounts' daily post is stopped (owner 'no', goal 7), and meta_post.py refuses every post. What follows about the Wavebreak8 accounts is how it ran. Claude writes the Facebook and Instagram posts and they go out without a yes. Every check still runs: the product's banned words, the price on file, one of the listing's own photos (our own card rather than the catalog photo), at least 1 hour apart, at most 2 a day, Meta's own limit, and no posts about the frozen kits. Claude reports each post after it goes out. Paid boosting is not included. Since 2026-11-16 (owner 'yes plan') the brand account Old Man Winter Co. (@oldmanwinterco) is included, with its own numbers: 6 Reels a day (2 until 2026-11-20, 4 until 2026-11-21, owner's word each time), at 9:00 AM, 12:00 noon, 3:00 PM, 5:00 PM, 8:00 PM and 10:00 PM US Eastern, and 1 Story a day (the noon Reel shared again); no carousels and no single photos; masks only. The Reels are the Reel machine's finished films (docs/reel-machine.md), each with Instagram's AI label on and the caption the tool writes. Every check still runs: the product's banned words, at least 1 hour apart, at most brand_reels_per_day a day, Meta's own limit. No stop line (owner, 2026-11-21: \"We are not stopping until we get the bag\"). The tool is brand_post.py.",
+   "source": "docs/owner-decisions.md EIGHTH amendment, 2026-09-28; batch to auto, owner 'Yes', 2026-09-29; any of the listing's own photos, owner 'Yes to all', 2026-10-02; the brand account and its 2 Reels a day, owner 'yes plan', 2026-11-16 (docs/instagram-brand-research-2026-11.md)",
+   "review_on": "2026-12-15"
+  },
+  "COMMENT_REPLY": {
+   "dial": "auto",
+   "plain": "Reply to a comment on a post of the store's own Facebook and Instagram accounts (Wavebreak8, and the brand accounts such as Old Man Winter Co. once a key reaches them) without a yes, for plain replies: thanks, a joke answered in the brand's voice, a question the product's record or the live page answers. Never a claim the record does not show, never another buyer's story, never a promise about delivery beyond the page's own words. A comment about an order, a complaint, a refund, money, or anything angry or legal is not answered: it goes to the owner in the daily message. Every reply is reported after. Was ask until 2026-11-16. From 2026-11-21 (owner): a comment that asks for real photos or says the films or the mask look AI-made gets the real buyers' photos: the reply points to the account's real buyers highlight, and the photos themselves go to that person in a private reply where Instagram's key allows one. Only photos from the approved real buyers set, each labelled as a buyer's own photo, never one of ours passed off as a buyer's.",
+   "source": "docs/owner-decisions.md EIGHTH amendment, 2026-09-28; ask to auto, owner 'Yes comment replies without my yes', 2026-11-16; real buyers' photos for 'is it AI' comments, owner 2026-11-21",
+   "review_on": "2026-12-15"
+  },
+  "AMAZON": {
+   "dial": "ask",
+   "plain": "Any change to the Amazon store: a new listing, a price, copy, or a buyer reply. One yes each. On the Individual plan Claude prepares it and the owner enters it by hand.",
+   "source": "owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries)",
+   "review_on": "2026-12-15"
+  },
+  "META_AD": {
+   "dial": "never",
+   "plain": "The one exception of 2026-11-18 (one $25.00 ad for the new mask page, 2026-11-19 to 2026-11-22) has ENDED: paused 2026-11-23, 78.66 of 79.07 shekels spent, 336 link clicks, 369 page visits, 1 buy tap, 0 payments. No exception stands. STOPPED 2026-11-16 (owner: 'Change in plans: no more paid ads', then 'Paid ads can resume once I'm getting consistent sales.'). No ad is built, proposed or switched on, and the Black Friday ad built paused on 2026-11-15 stays off. All three campaigns were paused on the owner's word that day. Reading the old campaigns' numbers is still allowed. Resuming is the owner's call, once sales are consistent; the dial then goes back by a new yes. The measure, agreed by the owner on 2026-11-16: FIRM, one payment from a stranger through the mask page with no ad running. PROVISIONAL (Claude's guesses with no benchmark behind them, said so to the owner, who chose 'rewrite as provisional'; to be replaced by the numbers of the Instagram brand research): then 5 sales within 14 days with no ad; then one ad on the sales goal, which works when a sale costs less in ads than it earns, two weeks running. As it ran from 2026-11-04 to 2026-11-16: Build the store's Meta ads (the necklace test of 2026-11-05, then the ads of docs/meta-one-necklace-plan.md, owner \"Yes, start it\" 2026-11-06, then one ad for the funny face balaclava 3 pack, item 960176041695, $5 a day for 7 days, owner \"yes both\" 2026-11-11, docs/ad-tests-2026-11-11.md, then one Black Friday ad for the mask page, the approved film with sale words, $35.00 for the whole run, 2026-11-27 to 2026-12-01, owner \"Yes, build paused\" 2026-11-15, reels/ads/balaclava-3pack/meta_spec_black_friday.json) in the owner's Ads Manager with status PAUSED (campaign, ad set, ads, audience, budget, dates, link), read its results every day and report them, and pause it when it reaches the stop rule ($35 spent with 0 sales, or a sale costing more than that listing's worst-case net). Never turn an ad on, never raise a budget or extend its dates, never add a payment method: starting and paying stay the owner's (PURCHASE never). Needs the owner to give the Meta key ads_management.",
+   "source": "owner \"Yes rule\", chat 2026-11-04; stopped, owner 'no more paid ads', 2026-11-16 (docs/owner-decisions.md)",
+   "review_on": "2026-12-15"
+  },
+  "PURCHASE": {
+   "dial": "never",
+   "plain": "Pay for anything.",
+   "source": "docs/rules/every-write.md and autonomy.py, owner-only with no exception",
+   "review_on": null
+  },
+  "TERMS": {
+   "dial": "never",
+   "plain": "Accept eBay, AliExpress or other terms or policy changes.",
+   "source": "docs/rules/every-write.md, owner-only with no exception",
+   "review_on": null
+  },
+  "CREDENTIAL": {
+   "dial": "never",
+   "plain": "Rotate or replace an API credential.",
+   "source": "autonomy.py, owner-only",
+   "review_on": null
+  },
+  "ACCOUNT": {
+   "dial": "never",
+   "plain": "Change return, payment or fulfilment policy or the store subscription.",
+   "source": "autonomy.py, owner-only",
+   "review_on": null
+  }
  }
 }

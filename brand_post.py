@@ -96,6 +96,10 @@ QUEUE = {"old-man-winter": [
     "drone-drop",
     # Batch 22 (owner "Both"): same-face, the third gift film, after drone-drop so the F films stay apart.
     "same-face", "door-laugh", "first-a",
+    # Read of 2026-11-23 (calendar batch-18-double-down-read; owner, 2026-11-21: "double down on the one's that did
+    # best"): every film on peek-a's shop opening that has posted passed 800 views (peek-a 1,500, peek-c 1,305, peek-b
+    # 845 in 9.5 hours) against 107 to 261 for most others, so the two left on that opening move up from the repeats.
+    "buddy-a", "funny-c",
     "shortcut", "three-faces",
     "act-normal",
     "dad-502",
@@ -108,7 +112,7 @@ QUEUE = {"old-man-winter": [
     # first-a is a 13 s cut of the store's first mask film. The eight older films that hold a mask "put on" by
     # playing its taking off backwards, or drinking through the mask, are out of the queue: started-going,
     # trip-days, apres-sip, every-trip, local-day, lodge-beer, send-buddy, local-seat.
-    "buddy-a", "caught-up", "guess-wrong", "which-one", "watch-this", "funny-c", "face-b", "wait-c", "apres-c",
+    "caught-up", "guess-wrong", "which-one", "watch-this", "face-b", "wait-c", "apres-c",
     # LAST: batches 1 to 5, the 27 films cut partly from other sellers' listing videos (owner, 2026-11-20: "older
     # films should join the queue lastly. if we make better videos, they get queued first"). A new film goes in
     # ABOVE this line. None plays a clip backwards or shows drinking through the mask.
