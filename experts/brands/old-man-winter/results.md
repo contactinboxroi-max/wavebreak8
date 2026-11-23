@@ -44,7 +44,7 @@ Method: `../../04_platforms/METHOD.md`.
   most seen film so far. **Sending:** the five most seen films drew 0 to 3 shares each; the films people send
   (gta-skip 6, pull-back 6) are not the ones Instagram shows widely. **The page:** visits to the mask page with no
   ad mark were 14, 35 and 11 (so far) on 2026-11-21 to 2026-11-23, 3 of them tagged from Instagram, 0 buy taps:
-  about 5,900 views on the five films, a few dozen visits at most. **What changes:** buddy-a and funny-c, the two
+  6,765 views on the five films (10,092 on all 23), a few dozen visits at most (corrected the same day: first written as about 5,900). **What changes:** buddy-a and funny-c, the two
   queued films left on peek-a's shop opening, move up (`brand_post.py` QUEUE); nothing new is made in crew-drop's
   shape before drone-drop's 24 hour read (2026-11-24); the Facebook Reels (first three out, 64 and 249 views read)
   say "Link in bio" where Facebook has no bio, put to the owner.
