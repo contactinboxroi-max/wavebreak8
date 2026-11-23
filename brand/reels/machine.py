@@ -1365,8 +1365,8 @@ FILMS["old-man-winter"] += [
     # photo, redrawn once: the first drew the face as his own, side on, with bare-faced shoppers behind), clip
     # aisle-stare-01 (Flow, Omni 1.2 Flash, 18 credits). No clip sound, no smooth (owner, 2026-11-21).
     dict(name="aisle-stare", batch=23, idea="kantonstampley's 'shocked in store' in a ski shop: a shopper's double take, the old face does not react",
-         line="Ski shop on a Saturday", words=True, loop=False, pops=True, track="comical", hit=(0, 8), ask="B",
-         caption="He only came in for gloves.", parts=[P("aisle", 14, 0.0)]),
+         line="Ski shop on a Saturday", words=True, loop=False, pops=True, track="comical", hit=(0, 6), ask="B",
+         caption="He only came in for gloves.", parts=[P("aisle", 11, 0.0)]),     # 4.8 s: the 24 a second clip at 30
     dict(name="life-with", batch=23, idea="ksltos's 'Life with a (person)' over ski-trip's footage",
          line="Life with a ski buddy\nwho owns this mask", words=True, loop=True, pops=True, hit=(1, 0), ask="C",
          caption="He packs it before the skis.", parts=[P("chair-stretch", 7, 0.0), P("ski-away", 7.5, 0.0)]),
