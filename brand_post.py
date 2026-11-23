@@ -23,6 +23,7 @@ The record is product data/brand_posts.json. Commit it and the journal to master
 import datetime as dt
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -267,7 +268,7 @@ def caption_for(brand, name):
     f = captions_path(brand)
     if STILLS.get(brand, {}).get(name, {}).get("whole"):
         return (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)
-    return with_sale(ask_first((json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)))
+    return with_sale(with_price(ask_first((json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name))))
 
 
 # The caption opens on the ask (owner "yes 1 and 2", 2026-11-23; experts/brands/old-man-winter/results.md, the entry
@@ -276,7 +277,7 @@ def caption_for(brand, name):
 # posting a film twice needs; the "Grumpy old man ski masks ... Link in bio." paragraph and the buyers' photos line
 # go; the AI line and the hashtags stay. Since the comment word works (owner "it arrived, switch it on", 2026-11-23) the ask is the word.
 ASK = "Comment MASK if you want one \U0001F447"   # until 2026-11-23: "Get yours: link in bio"; the word is answered by comment_reply.py dm-due
-HEAD = 200   # how much of a caption the double-post guard compares: past the ask and the sale line, into the film's own line
+HEAD = 240   # how much of a caption the double-post guard compares: past the ask, the price and the sale line, into the film's own line
 
 
 def ask_first(caption):
@@ -285,6 +286,32 @@ def ask_first(caption):
     if k is None:
         return caption
     return "\n\n".join([ASK] + paras[:k] + [x for x in paras[k + 1:] if not x.startswith("Real buyers' own photos")])
+
+
+# The price shows before the page (owner "fix No price anywhere before the page", 2026-11-23: a stranger met no
+# price in the film, the caption or the bio). It rides on the ask's own line, the one line a Reel shows before
+# "more", and is read each time from the mask page's own record, so it is the sale price exactly while the page's
+# sale runs and the usual price after. No record or an unreadable date: no price, never a guessed one.
+PAGE_FACTS = HERE / "product data" / "own_page_masks.json"
+
+
+def price_tag(t=None, facts=None):
+    try:
+        d = facts or json.loads(PAGE_FACTS.read_text(encoding="utf-8"))
+        usual, sale = d["offers"]["3"]["price"], d.get("sale") or {}
+        when = [dt.datetime.strptime(re.match(r"\d{4}-\d\d-\d\d \d\d:\d\d(?= UTC)", sale[k]).group(0), "%Y-%m-%d %H:%M")
+                .replace(tzinfo=dt.timezone.utc) for k in ("from", "to")] if sale else None
+        price = sale["3"]["price"] if when and when[0] <= (t or now()) < when[1] else usual
+        return f"3 pack ${float(price):.2f}, free US shipping"
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return None
+
+
+def with_price(caption, t=None, facts=None):
+    tag = price_tag(t, facts)
+    if not caption or not tag or not caption.startswith(ASK):
+        return caption
+    return f"{ASK} {tag}{caption[len(ASK):]}"
 
 
 # Black Friday 2026 (owner "Yes 2 and 3", 2026-11-23, after j.han7's guide, docs/instagram-saves.md): from Black
@@ -451,7 +478,7 @@ FB_LINK = "Get yours: https://wavebreak8.pages.dev/masks?src=fb"   # takes the p
 def facebook_caption(caption):
     """Facebook has no bio, and a Reel's description there may carry a real link (owner "yes Facebook link",
     2026-11-23): the ask becomes the mask page's address, tagged fb so its visits are counted apart."""
-    return (caption or "").replace(ASK, FB_LINK)
+    return (caption or "").replace(ASK + " 3 pack", FB_LINK + "\n3 pack").replace(ASK, FB_LINK)   # the price takes its own line under the link
 
 
 def facebook_reel(brand, path, caption):
@@ -735,6 +762,14 @@ def selftest():
          with_sale("Joke.\n\nRest.", day(27, 5)) == f"Joke.\n\n{SALE_LINE}\n\nRest."
          and with_sale("Joke.\n\nRest.", day(27, 4)) == "Joke.\n\nRest." == with_sale("Joke.\n\nRest.", day(31, 5))
          and with_sale(None, day(28, 0)) is None)
+    facts = {"offers": {"3": {"price": "39.99"}}, "sale": {"from": "2026-11-16 05:00 UTC (moved)", "to": "2026-12-01 10:00 UTC", "3": {"price": "31.99"}}}
+    want("the first caption line carries the mask page's own 3 pack price: the sale price while the page's sale runs, the usual one after, none when the record cannot be read",
+         with_price(f"{ASK}\n\nJoke.", day(23, 12), facts) == f"{ASK} 3 pack $31.99, free US shipping\n\nJoke."
+         and with_price(f"{ASK}\n\nJoke.", dt.datetime(2026, 12, 1, 10, tzinfo=dt.timezone.utc), facts) == f"{ASK} 3 pack $39.99, free US shipping\n\nJoke."
+         and with_price(f"{ASK}\n\nJoke.", day(23, 12), {"offers": {}}) == f"{ASK}\n\nJoke."
+         and with_price(f"{ASK}\n\nJoke.", day(23, 12), {"offers": {"3": {"price": "39.99"}}, "sale": {"from": "soon", "to": "later", "3": {"price": "1"}}}) == f"{ASK}\n\nJoke."
+         and with_price("A whole caption.", day(23, 12), facts) == "A whole caption." and with_price(None) is None
+         and facebook_caption(with_price(f"{ASK}\n\nJoke.", day(23, 12), facts)) == f"{FB_LINK}\n3 pack $31.99, free US shipping\n\nJoke.")
     import pieces          # the piece stages (experts/CONTEXT.md): a piece made since 2026-11-22 posts only after all six
     unstaged = {n: pieces.gate(brand, n, 6, on_disk=False) for n in left}
     unstaged = {n: v for n, v in unstaged.items() if v}

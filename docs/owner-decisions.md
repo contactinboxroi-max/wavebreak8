@@ -5277,3 +5277,19 @@ about 16:34 UTC and its first scheduled run came about 16:40 UTC (a new schedule
   like the four that travelled, the mask page's numbers read daily. A small picture ad test is prepared on paper only.
 - **Not changed:** META_AD stays never. No ceiling in the charter was raised; raising one is the owner's.
 - **Said to the owner:** volume does not promise a sale.
+
+## 2026-11-23: the price shows before the page; the Facebook Page still has no picture or description (owner: "fix")
+
+- **The owner's words:** "fix No price anywhere before the page. and Facebook Page has no picture and no
+  description." Both came out of Claude's walk through the accounts as a stranger the same day (logged out,
+  Instagram, TikTok and Facebook), where the price was found in no film, caption or bio.
+- **The price, done:** `brand_post.py` puts the mask page's own 3 pack price on the first caption line, after the
+  ask: "Comment MASK if you want one (finger) 3 pack $31.99, free US shipping". On Facebook it sits on its own line
+  under the link. It is read each time from `product data/own_page_masks.json`: the sale price while the page's sale
+  runs (to 2026-12-01 10:00 UTC), $39.99 after, and no price at all if the record cannot be read. From the next
+  Reel and still that the routine posts. Self test added.
+- **Not covered:** TikTok's captions (posted another way, not read today), the films themselves, the Instagram and
+  TikTok bios (the owner's to type in the apps).
+- **The Facebook Page, not done:** Meta refused the description, the website and the picture ("Requires
+  pages_manage_metadata permission"): the key Meta hands this tool cannot change a Page's own fields. Handed to the
+  owner with the words and the picture file (`brand/avatars/old-man-winter.jpg`).
