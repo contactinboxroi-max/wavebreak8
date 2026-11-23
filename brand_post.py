@@ -90,7 +90,7 @@ QUEUE = {"old-man-winter": [
     "peek-c", "heli-drop", "lift-laugh", "group-chat", "ski-trip", "lift-crew",
     # Batch 22 (owner "Both", 2026-11-22, the remakes): dad-instant next while the skull cap trend peaks (candidate C).
     "dad-instant",
-    "f-giftbox", "bf-receipt", "peek-b",      # bf-receipt: a dated still (STILLS), Black Friday only
+    "f-giftbox", "bf-receipt", "bf-airdrop", "peek-b",      # the two bf stills are dated (STILLS): Nov 27 and Nov 29 only
     # Batch 22 (2026-11-22, brief experts/brands/old-man-winter/briefs/2026-11-22-research-shapes.md, idea 3; owner "Yes,
     # queue it"): a gift film from the research, after peek-b so candidates F and D alternate, out before Dec 8.
     "who-got-it",
@@ -158,6 +158,11 @@ STILLS = {"old-man-winter": {
     "bf-receipt": dict(ai=False, whole=True, day="2026-11-27",
                        caption="Black Friday at Old Man Winter Co. 3 pack $39.99, now $31.99. 5 pack $59.99, now $47.99. "
                                "Free US shipping. Ends Monday, November 30. Link in bio."),
+    # The Black Friday share prompt, the same way (owner "yes" to this caption and to Sunday, 2026-11-23). The masks
+    # in it are the real product photo; the backdrop is an AI-made picture blurred to plain colour, so no AI label.
+    "bf-airdrop": dict(ai=False, whole=True, day="2026-11-29",
+                       caption="Grandpa sent you something. 3 pack $39.99, now $31.99. Free US shipping. "
+                               "Ends Monday, November 30. Link in bio."),
 }}
 
 
@@ -717,6 +722,10 @@ def selftest():
                                   and next_film(brand, True, fri - dt.timedelta(days=1)) != "bf-receipt"
                                   and next_film(brand, True, fri + dt.timedelta(days=1)) != "bf-receipt"
                                   and caption_for(brand, "bf-receipt") == STILLS[brand]["bf-receipt"]["caption"]))
+    want("the share prompt still is the next still on Sunday November 29 only",
+         "bf-airdrop" in done or (next_film(brand, True, fri + dt.timedelta(days=2)) == "bf-airdrop"
+                                  and next_film(brand, True, fri) != "bf-airdrop"
+                                  and next_film(brand, True, fri + dt.timedelta(days=3)) != "bf-airdrop"))
     want("a caption opens on the ask, keeps the film's line, the AI line and the tags, and drops the rest",
          ask_first("Joke.\n\nMasks. Link in bio.\n\nAI-made.\n\nReal buyers' own photos: x.\n\n#a") == f"{ASK}\n\nJoke.\n\nAI-made.\n\n#a"
          and ask_first("No ask here.") == "No ask here." and ask_first(None) is None)

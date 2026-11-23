@@ -5241,3 +5241,13 @@ Owner: "Publish the sender. Change the film tool so it doesn't add the end card.
 - **Found on the way:** no still had ever gone out. The films host answers 403 to the posting tool's picture check
   (it names itself Python) and 200 to a browser, so the gift box still (owner "Gift box", 2026-11-22) was refused at
   every slot. The check now names a browser; the gift box goes out at the next still slot.
+
+## 2026-11-23: the Black Friday share prompt still goes out on Sunday 2026-11-29 (owner: "yes")
+- **Asked:** "Proposed: Sunday 2026-11-29, caption 'Grandpa sent you something. 3 pack $39.99, now $31.99. Free US
+  shipping. Ends Monday, November 30. Link in bio.' Yes, or change?", with the still showing the three masks in
+  colour. Owner: "yes".
+- **Done:** the piece `bf-airdrop` (six stages, `experts/brands/old-man-winter/pieces/bf-airdrop/`), a dated still:
+  `brand_post.py` posts it only on 2026-11-29 US Eastern, in a still slot, with that caption word for word (no
+  "Comment MASK" opening, no added sale line). No AI label: the masks are the real product photo, and the AI-made
+  chairlift picture is only a blurred backdrop with no shape left. The word "AirDrop" is Apple's; the prompt is
+  drawn, a parody, said to the owner before the yes. Check: calendar `bf-airdrop-posted-check`.

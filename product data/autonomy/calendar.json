@@ -2860,6 +2860,14 @@
    "what": "Black Friday receipt still (bf-receipt): check it went out on @oldmanwinterco in the 10:40 AM US Eastern still slot (python brand_post.py status), with the owner's caption word for word",
    "why": "Owner, 2026-11-23: 'Yes reciept', then 'Yes' to the caption and to Friday 2026-11-27 (docs/owner-decisions.md). It is a dated still: brand_post.py posts it only on that US Eastern day. No still had ever gone out before 2026-11-23 (the picture host refused the tool's check), so this is among the first.",
    "then": "If it did not go out by the 6:40 PM slot, read python brand_post.py due for the reason and tell the owner the same day; the sale ends Monday 2026-11-30. After the sale, delete bf-receipt from brand_post.py and brand/reels/stills.py with the sale block."
+  },
+  {
+   "id": "bf-airdrop-posted-check",
+   "due": "2026-11-29",
+   "goal": "meta-clicks",
+   "what": "Black Friday share prompt still (bf-airdrop): check it went out on @oldmanwinterco in the 10:40 AM US Eastern still slot (python brand_post.py status), with the owner's caption word for word",
+   "why": "Owner, 2026-11-23: 'yes' to the still with the three masks in colour, its caption and Sunday 2026-11-29 (docs/owner-decisions.md). It is a dated still: brand_post.py posts it only on that US Eastern day.",
+   "then": "If it did not go out by the 6:40 PM slot, read python brand_post.py due for the reason and tell the owner the same day; the sale ends Monday 2026-11-30. After the sale, delete bf-receipt and bf-airdrop from brand_post.py and brand/reels/stills.py with the sale block."
   }
  ]
 }

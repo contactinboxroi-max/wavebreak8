@@ -54,6 +54,12 @@ STILLS = {"old-man-winter": [
          line="OLD MAN WINTER CO.\nCASHIER: OLD MAN MOOD: GRUMPY\n3 PACK, ONE OF EACH FACE $39.99\n"
               "BLACK FRIDAY 20% OFF -$8.00\nUS SHIPPING FREE\nTOTAL $31.99",
          under="5 PACK: $59.99 NOW $47.99\n30 DAY FULL REFUND\nENDS MONDAY, NOVEMBER 30"),
+    # The Black Friday share prompt (owner "yes", 2026-11-23), made and checked the same way. Delete with the receipt.
+    dict(name="bf-airdrop", tests="Black Friday sale", label=REAL,
+         made=REPO / "brand/drafts/old-man-winter/black-friday/airdrop.png",
+         swipes="dusan_here's 'AirDrop ad': the sale arrives as a phone's share prompt (docs/instagram-saves.md)",
+         line="AirDrop\n\"Grandpa\" would like to share\na Black Friday deal.\nDecline Accept",
+         under="Old man ski masks, 3 pack $39.99 $31.99\nFree US shipping. Ends Monday, November 30."),
 ]}
 
 
