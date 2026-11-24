@@ -211,3 +211,11 @@ Not copied: its ending, "COMMENT Viral" for a list (comment-for-link is banned i
   of market pioneers failed (Golder and Tellis 1993). The one idea to own: **old** (pull it on and you are the old
   man). Since other sellers have the same print for less, the idea has to ride on the name: the face is Old Man
   Winter. The name is in none of the 35 film check files' frames. Its three tests are in the finding.
+- **Thinking, Fast and Slow** (research/findings/2026-11-24-q-0052.md): two ideas hold up and fit a short film.
+  Peak and end, not length: a short experience is remembered by its strongest and its last moment, its length barely
+  counts (174 effect sizes, peak-end r = 0.581, length about nil, Alaybek et al. 2022), so cut what does not build to
+  the laugh and end on it. Anchoring: $39.99 beside $31.99 is a real, honest anchor (prices r = 0.267 over 53 studies).
+  Weaker than its fame: loss-framed messages have not beaten gain-framed ones on average (33 studies, r = -0.020), so
+  the loss-line and Black Friday tests should show a small difference at most. Failed to replicate: the priming
+  chapter; build nothing on it. Also from the book: with 28 Reels, extremes are mostly luck, and a winner's twin
+  usually does worse. Its three tests are in the finding.

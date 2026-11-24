@@ -199,3 +199,12 @@ show helmet fit, so neither may be claimed.
 | References must have measured numbers vs wait-if had none | 03_virality:42, owner-decisions:4645 | keep the rule; wait-if is already out of the queue |
 | Loudness -14 vs the owner's -21 | reel-machine:164, owner-decisions:4666 | the owner's -21 stands (the later word) |
 | Hook share of copy 60% vs 70 to 80% | instagram-saves:429, ai-ads-findings:52 | both lore; the point is the words carry most of the hook |
+
+## 10. Gaps filled, 2026-11-24 (owner: "fill the gaps")
+Three classic books the 2026-11-21 study had not read, each researched at its sources (the papers and the authors'
+own material; the books' full text was not read): Kahneman, research/findings/2026-11-24-q-0052.md; Made to Stick,
+q-0053; Positioning, q-0054. What they add, landed in `experts/brands/old-man-winter/evidence.md` ("The classic
+books, 2026-11-24"): end a film on its peak and cut the middle (measured); the real usual price as the anchor
+(measured); one simple idea, kept for years, on the brand's name (held up as memory, not as "being different");
+a curiosity gap closed by the product (measured in the lab). Weaker than told: loss framing in messages (no average
+gain over 33 studies). Failed: priming.
