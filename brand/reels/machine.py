@@ -1424,7 +1424,8 @@ FILMS["old-man-winter"] += [
 # and bare chins in the line). From behind he pulls the hood down 0 to 1.25 s, two hands; the red skier looks at him
 # at 2.2 s and holds a glove over his mouth from 3.0 s to the end. The printed face is never seen.
 SCENES["old-man-winter"].update({
-    "mirror": dict(src=GEM / "mirror-turn-01.mp4", a=0.0, b=2.65, sharpen=0.5, reverse=True,
+    # The whole clip since the owner's "you can use a bare face" (2026-11-24, on the rough cut that froze on the face).
+    "mirror": dict(src=GEM / "mirror-turn-01.mp4", a=0.0, b=6.0, sharpen=0.5, reverse=True,
                    made="AI-made by the store in Google's Flow: a picture drawn from the store's own listing photo of this face, then set moving",
                    shows="a ski resort parking lot: a skier at his car fixes his goggles, then turns round to us: the toothless grin under goggles"),
     "lift-pull": dict(src=GEM / "line-pull-01.mp4", a=0.0, b=6.0, sharpen=0.5,
@@ -1433,9 +1434,9 @@ SCENES["old-man-winter"].update({
 })
 FILMS["old-man-winter"] += [
     dict(name="mirror-turn", batch=24, idea="im-84's line on a new first picture: a skier at his car turns round, the old face",
-         line="I'm 34.", words=False, loop=False, pops=True, track="comical", hit=(1, 0), ask="B",
+         line="I'm 34.", words=False, loop=False, pops=True, track="comical", hit=(0, 9), ask="B",
          caption="34 in the parking lot. 84 on the first chair.",
-         parts=[P("mirror", 4, 0.37, line="I'm 34."), P("mirror", 6, 2.1, hold=True, soft=True, line="I'm 34.\nNot 84.")]),
+         parts=[P("mirror", 11, 0.0, say="Not 84.", after=9)]),
     dict(name="line-pull", batch=24, idea="dad-instant's line on a new first picture: the pull on in a lift line, a stranger's reaction",
          line="How dads act 0.01 seconds\nafter putting on the old face", words=True, loop=False, pops=True,
          track="comical", hit=(0, 5), ask="A", caption="The lift line went very quiet.",
@@ -1461,10 +1462,12 @@ FILMS["old-man-winter"] += [
 # to q-0054): each one change on a film that already travelled. Written in a cloud session, NOT YET CUT.
 FILMS["old-man-winter"] += [
     # Kahneman, peak and end: dont-send (13.3 s, 1,317 views) without its two middle scenes, the same line. The box
-    # shots were one unbroken take; the laptop may keep box-bridge if the jump reads as a mistake, and says so.
+    # shots were one unbroken take; the laptop may keep box-bridge if the jump reads as a mistake, and says so. It did
+    # (2026-11-24, the cut read at 6 a second): from box-fall straight to box-stretch the closed box turned at once into
+    # a wider open one with the grin in the gloves, on other skis. So box-bridge stays in; only box-grab is out.
     dict(name="send-short", batch=26, idea="dont-send cut to the drop and the crew: the middle out, the peak and the end kept",
          line="Do not send this\nto your ski crew", ask="A", caption="Short warning. Same crew.",
-         parts=[P("box-fall", 8, 0.33), P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **_BOX),
+         parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **_BOX),
     # Positioning: the name in the line, on dad-instant's picture.
     dict(name="old-man-name", batch=26, idea="dad-instant's line with the brand's name: he becomes Old Man Winter",
          line="How dads act 0.01 seconds\nafter becoming Old Man Winter", ask="B",
@@ -1474,6 +1477,45 @@ FILMS["old-man-winter"] += [
     dict(name="laughing-at", batch=26, idea="a gap the picture opens and the mask closes: what is he laughing at",
          line="What is he\nlaughing at?", ask="C", caption="The ski shop found out.",
          parts=[P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], **_SHOP),
+]
+# Batch 27 (numbered 25 on the laptop before batches 25 and 26 came from the cloud; owner, 2026-11-24: "I want some variations of the boxes film. same boxes, same lift, same flow, different
+# durations, box opening, sound."): crew-drop's line on its own chain, one thing changed in each. The fall, the bridge,
+# the grab and the stretch stay one unbroken shot: each join is cut in a clip's resting tail (the bridge rests from
+# 3.0 s, the grab until 0.7 s and from 2.75 s, the stretch until 0.4 s), so a part can end or start anywhere in those.
+_CREW = dict(_BOX, line="The crew's group order\njust landed", ask="A")
+FILMS["old-man-winter"] += [
+    # durations: the chain as crew-drop, the stretch and the crew shorter or longer
+    dict(name="box-tight", batch=27, idea="crew-drop cut short: one shake of the mask, a glimpse of the crew",
+         caption="The whole crew, sorted in one drop.",
+         parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 6, 0.6),
+                P("box-stretch", 2, 0.1), P("duo", 3, 1.6, punch=1)], **_CREW),
+    dict(name="box-long", batch=27, idea="crew-drop cut long: both stretches of the mask, the crew longer",
+         caption="One box off the lift. Three new faces.",
+         parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
+                P("box-stretch", 10, 0.1), P("duo", 6, 1.6, punch=3)], **_CREW),
+    # the box opening: a punch and a ding as the flaps open, or a longer look at the three faces in the box
+    dict(name="box-pop", batch=27, idea="crew-drop with the opening marked: the picture jumps closer and a ding as the flaps open",
+         caption="Delivered by chairlift.", sfx=[(13, "ding", 0.4)],
+         parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0, punch=5), P("box-grab", 7, 0.6),
+                P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **_CREW),
+    # (a push on the bridge left it a sixteenth closer than the grab's first frame: the check caught the jump)
+    dict(name="box-peek", batch=27, idea="crew-drop with a longer look into the open box: both resting tails, about a second more",
+         caption="Open it on the slope. Regret nothing.",
+         parts=[P("box-fall", 8, 0.33), P("box-bridge", 9, 0.0), P("box-grab", 8, 0.21),
+                P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **_CREW),
+    # the sound: crew-drop's chain on each of the other three tunes, the parts refitted to the tune's beat
+    dict(name="box-comical", batch=27, idea="crew-drop on the comical tune",
+         caption="First chair, first delivery.", track="comical",
+         parts=[P("box-fall", 8, 0.02), P("box-bridge", 7, 0.0), P("box-grab", 6, 0.6),
+                P("box-stretch", 5, 0.1), P("duo", 5, 1.6, punch=2)], **dict(_CREW, hit=(1, 5))),
+    dict(name="box-kidding", batch=27, idea="crew-drop on the just kidding tune",
+         caption="The crew's order took the scenic route.", track="kidding",
+         parts=[P("box-fall", 6, 0.45), P("box-bridge", 6, 0.0), P("box-grab", 6, 0.6),
+                P("box-stretch", 4, 0.1), P("duo", 5, 1.6, punch=2)], **dict(_CREW, hit=(1, 4))),
+    dict(name="box-sun", batch=27, idea="crew-drop on the under the sun tune",
+         caption="Three faces. One box. Zero patience.", track="sun",
+         parts=[P("box-fall", 6, 0.45), P("box-bridge", 6, 0.0), P("box-grab", 6, 0.6),
+                P("box-stretch", 4, 0.1), P("duo", 5, 1.6, punch=2)], **dict(_CREW, hit=(1, 4))),
 ]
 for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
     if _f["name"].startswith("first-"):
