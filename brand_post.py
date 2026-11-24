@@ -349,11 +349,34 @@ SALE_FROM = dt.datetime(2026, 11, 27, 5, tzinfo=dt.timezone.utc)
 SALE_TO = dt.datetime(2026, 12, 1, 5, tzinfo=dt.timezone.utc)
 
 
+# The loss or gain test (owner "Yes", 2026-11-24, after yuv.mehta's "fear edition" carousel, docs/instagram-saves.md):
+# on the sale days half the posts carry the gain line above, half the same true deadline as a loss, the usual price
+# read from the page record. Which one a post gets is fixed by its US Eastern day and hour, so each wording goes out at
+# every hour across the four days; post() writes it on the post's row ("sale_frame", "story_frame"). Read on
+# 2026-12-01 (calendar bf-loss-gain-read). Delete with the block above once the sale is over.
+def usual_price():
+    """The 3 pack's usual price as written on the page record ("$39.99"), or None when it cannot be read."""
+    m = re.search(r"\$[\d.]+", price_tag(dt.datetime(2100, 1, 1, tzinfo=dt.timezone.utc)) or "")
+    return m.group(0) if m else None
+
+
+def sale_frame(t=None):
+    """None outside the sale days; else "loss" or "gain", by the US Eastern day and hour of t."""
+    t = t or now()
+    if not SALE_FROM <= t < SALE_TO:
+        return None
+    e = t.astimezone(ET)
+    return "loss" if (e.date().toordinal() + e.hour) % 2 and usual_price() else "gain"
+
+
 def with_sale(caption, t=None):
-    if not caption or not SALE_FROM <= (t or now()) < SALE_TO:
+    frame = sale_frame(t)
+    if not caption or not frame:
         return caption
+    line = f"Black Friday ends Monday. On Tuesday the 3 pack goes back to {usual_price()}." if frame == "loss" \
+        else SALE_LINE
     first, _, rest = caption.partition("\n\n")
-    return f"{first}\n\n{SALE_LINE}" + (f"\n\n{rest}" if rest else "")
+    return f"{first}\n\n{line}" + (f"\n\n{rest}" if rest else "")
 
 
 # The daily Story card's sale line, shown only while the page record's sale price is the one price_tag reads (its
@@ -374,7 +397,8 @@ def story_card(t=None, out=None):
     usual = price_tag(dt.datetime(2100, 1, 1, tzinfo=dt.timezone.utc))      # a date past any sale: the usual price
     out = Path(out or Path(tempfile.gettempdir()) / f"story-{t.astimezone(ET).date()}.jpg")
     omw_story.card(omw_story.face_for(t.astimezone(ET).date()), tag,
-                   STORY_SALE_LINE if tag != usual else None).save(out, quality=92)
+                   None if tag == usual else f"Back to {usual_price()} on Tuesday." if sale_frame(t) == "loss"
+                   else STORY_SALE_LINE).save(out, quality=92)
     return out
 
 
@@ -569,6 +593,8 @@ def post(brand):
     seen = call(brand, "GET", mid, fields="permalink,is_ai_generated")
     entry = {"film": name, "at": t.isoformat(), "slot": list(slot), "id": mid, "url": seen.get("permalink"),
              "ai_label": seen.get("is_ai_generated") is True, "kind": "still" if still else "reel"}
+    if sale_frame(t):
+        entry["sale_frame"] = sale_frame(t)                                     # the loss or gain test, on its row
     data = load()
     data.setdefault(brand, []).append(entry)
     RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")       # saved before anything else can fail
@@ -612,6 +638,8 @@ def post(brand):
             if card is None:
                 raise Stop("no price in the page record, so no card")
             entry["story"], entry["story_card"] = send_story(brand, still_film(card)), card.name
+            if sale_frame(t):
+                entry["story_frame"] = sale_frame(t)
             print(f"STORY out: the selling card {card.name} ({entry['story']})")
         except Exception as e:                                                    # the Reel is live either way
             entry["story_error"] = str(e)
@@ -851,10 +879,18 @@ def selftest():
          and ask_first("No ask here.") == "No ask here." and ask_first(None) is None)
     want("no caption on file holds a dash", not any(chr(8211) in (c or "") or chr(8212) in (c or "") for c in caps.values()))
     day = lambda d, h: dt.datetime(2026, 11 if d < 31 else 12, d if d < 31 else d - 30, h, tzinfo=dt.timezone.utc)
-    want("a caption carries the Black Friday line as its second paragraph on the sale days, and not before or after",
-         with_sale("Joke.\n\nRest.", day(27, 5)) == f"Joke.\n\n{SALE_LINE}\n\nRest."
+    loss_line = f"Black Friday ends Monday. On Tuesday the 3 pack goes back to {usual_price()}."
+    both = {with_sale("Joke.\n\nRest.", day(27, h)) for h in (5, 6)}
+    want("a caption carries a Black Friday line as its second paragraph on the sale days, and not before or after",
+         both == {f"Joke.\n\n{SALE_LINE}\n\nRest.", f"Joke.\n\n{loss_line}\n\nRest."}
          and with_sale("Joke.\n\nRest.", day(27, 4)) == "Joke.\n\nRest." == with_sale("Joke.\n\nRest.", day(31, 5))
          and with_sale(None, day(28, 0)) is None)
+    reel_slots = [dt.datetime(2026, 11, d, h, 5, tzinfo=ET) for d in (27, 28, 29, 30) for h in SLOTS_ET]
+    frames = [sale_frame(x) for x in reel_slots]
+    want("the loss and the gain line each go out 12 times in the 24 sale-day Reel slots, each hour both ways, the "
+         "loss line naming the page record's usual price", frames.count("loss") == frames.count("gain") == 12
+         and all({sale_frame(dt.datetime(2026, 11, d, h, 5, tzinfo=ET)) for d in (27, 28, 29, 30)} == {"loss", "gain"}
+                 for h in SLOTS_ET) and usual_price() == "$39.99" and "\u2014" not in loss_line)
     facts = {"offers": {"3": {"price": "39.99"}}, "sale": {"from": "2026-11-16 05:00 UTC (moved)", "to": "2026-12-01 10:00 UTC", "3": {"price": "31.99"}}}
     want("the first caption line carries the mask page's own 3 pack price: the sale price while the page's sale runs, the usual one after, none when the record cannot be read",
          with_price(f"{ASK}\n\nJoke.", day(23, 12), facts) == f"{ASK} 3 pack $31.99, free US shipping\n\nJoke."
