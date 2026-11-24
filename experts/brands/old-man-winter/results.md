@@ -75,3 +75,11 @@ Method: `../../04_platforms/METHOD.md`.
   views. **Ours against theirs:** our caption opens on the joke and says "Link in bio" at the end of its second
   paragraph; our film ends on a product card with "Link in bio" as its smallest line; no comment word. No
   measured benchmark for views to profile visits was found (vendor blogs give 2% to 8% with no method shown).
+- 2026-11-24 (`brand_post.py status` about 05:00 UTC, 28 Reels with numbers): **the opening picture decides whether a
+  film travels.** Every film over 800 views opens on one of three scenes: dad-on (im-84 2,096, dad-instant 1,769),
+  shop-laugh (peek-a 1,500, peek-c 1,306, peek-b 883) and box-fall (crew-drop 1,372, dont-send 1,317). Every other
+  opening drew 89 to 443. The same line on another picture fell flat ("The crew's group order just landed": 1,372 on
+  box-fall, 156 on drone-fall, 132 on heli-fall); on the same picture the line moved views by up to about 1.7 times.
+  One post per line, on a growing account at different hours: a reading, not proof. Acted on: the brief
+  `briefs/2026-11-24-copy-and-stoppers.md` (owner, the same day, after a post by Mark: "copy and visual scroll
+  stopper ... I want to test more of them").

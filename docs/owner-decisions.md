@@ -5444,3 +5444,14 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
 - **First one:** real-buyers, 2026-11-24 10:40 AM US Eastern. Not yet seen live on the Page: the first run will show it.
 - **Not done:** f-giftbox, posted before this, stays on Instagram only.
 - **To undo:** take the `if still:` Facebook step out of `post()`; a posted photo is deleted on the Page.
+
+## 2026-11-24: test more copy and more scroll stoppers (owner, after a post by Mark)
+- **The owner's words:** "I saw a post by Mark saying that the main part of the creatives are copy and visual scroll
+  stopper and that I should be focusing on that most of the time. I want to test more of them."
+- **What our own numbers say, written to `experts/brands/old-man-winter/results.md` (entry of 2026-11-24):** every
+  film over 800 views opens on one of three pictures (dad-on, shop-laugh, box-fall); the line moves views up to about
+  1.7 times on the same picture, and the same line on another picture fell from 1,372 to 132.
+- **Proposed, waiting on the owner's yes:** `experts/brands/old-man-winter/briefs/2026-11-24-copy-and-stoppers.md`:
+  nine new lines on the three pictures that work (no credits), and two new opening pictures that start on a person,
+  carrying lines that already worked (new footage, the owner's go first). Made on the laptop, where the scenes are.
+- **Mark's post itself was not read here:** the owner's summary of it is the record.
