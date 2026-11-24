@@ -219,3 +219,5 @@ Not copied: its ending, "COMMENT Viral" for a list (comment-for-link is banned i
   the loss-line and Black Friday tests should show a small difference at most. Failed to replicate: the priming
   chapter; build nothing on it. Also from the book: with 28 Reels, extremes are mostly luck, and a winner's twin
   usually does worse. Its three tests are in the finding.
+
+- 2026-11-24 (research/findings/2026-11-24-q-0057.md): no new 100K+ old man mask post found; re-read counts of the two known films are 4,800,000 plays (roberta.hanna0) and 3,800,000 (shopaholicconfessions101, flagged ad and AI by the page); seller product posts stay near 40K. Search cannot list posts, so references need owner-pasted URLs.
