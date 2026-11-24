@@ -1,3 +1,3 @@
 # 6. Yes: since-2009
 
-{the owner's words saying this piece may go out, quoted, with the date}
+"Yes all" (owner, 2026-11-24), to "Which of the six go in the queue?", after the rough cuts of batches 25 and 26 (socks-again, since-2009, same-photos, send-short, old-man-name, laughing-at) were sent with their notes: send-short keeps box-bridge, since-2009 shows no black mask, same-photos shows no photo, old-man-name's second line is drawn a little smaller.
