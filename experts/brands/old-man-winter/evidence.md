@@ -196,3 +196,12 @@ brief uses one, find a post in that shape with large measured numbers (METHOD, S
 | Behind the scenes | 11.9 to 20 s two people hold a white sheet against a wall, line "Wait... that actually worked?"; the finished shot: a blade slits the sheet, a hand bursts through holding a yellow card; 22.5 s card "This is a Behind-the-scenes Hook" | the setup is itself strange, and the line opens the loop; breaks the rule "a setup frame is not a hook" only because the words carry the question | Showing how our films are made shows AI, which the owner's readers called uncanny (memory "AI films hit a ceiling"); only worth it with real footage of the real mask, for example a box opened and the face pulled on for the first time. Not before the owner has real footage |
 
 Not copied: its ending, "COMMENT Viral" for a list (comment-for-link is banned in our captions).
+
+## The classic books, 2026-11-24 (owner: "fill the gaps" in the best-bets study, `../../00_bets/METHOD.md`)
+- **Made to Stick** (research/findings/2026-11-24-q-0053.md): a framework from hand-picked cases, not a tested
+  formula; the studies under it are real and small. Measured at the source: one named person drew $2.38 against $1.14
+  for statistics and $1.43 for both together (Small, Loewenstein, Slovic 2007); urban legends were passed on more for
+  interest, surprise, real-seeming characters and disgust, less for complex plots (Heath, Bell, Sternberg 2001);
+  people recalled 28.5% of ad ideas made on proven templates against 14.8% without (Goldenberg et al. 1999). For us:
+  one line, one joke, one payoff on the mask; a twist that does not land on the mask is a gimmick. Its three tests are
+  in the finding.
