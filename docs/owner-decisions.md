@@ -5400,15 +5400,17 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   Calendar `tiktok-shorts-accounts` now holds the daily scheduling step, due 2026-11-25.
 - **Done, from a cloud session:** the owner's Chrome could not be reached (no TikTok account on Higgsfield or vidIQ,
   the laptop's folders not offered to cloud sessions), so the films went through Metricool, which holds the TikTok
-  account. 11 scheduled, 6 on 2026-11-24 and 5 on 2026-11-25, at the charter's TikTok times (half an hour after each
+  account. 12 scheduled, 6 on 2026-11-24 and 6 on 2026-11-25, at the charter's TikTok times (half an hour after each
   Instagram Reel), in QUEUE order, skipping films already on TikTok: peek-c, heli-drop, lift-laugh, group-chat,
   ski-trip, lift-crew, dad-instant, peek-b, who-got-it, drone-drop, same-face (Metricool 439806996 to 439807442).
   Each is public with the AI label and the own-brand label on. The caption opens with the page's price line and
   "Link in bio." (the TikTok bio holds the mask page), then the Instagram caption's line, AI line and tags; no
   "Comment MASK" ask, since the link sender reads Instagram only. Each film on the host was checked byte for byte
   against the repo copy. Record: `product data/tiktok_posts.json`.
-- **Not known yet:** whether all 11 publish. Metricool accepted every one, which makes 23 TikTok posts through it in
+- **Not known yet:** whether all 12 publish. Metricool accepted every one, which makes 24 TikTok posts through it in
   November against the owner's figure of 20 a month.
-- **Not done:** im-84 (the 12th) is not on the films host; it goes after the next films deploy.
+- **im-84, the 12th:** it was not on the films host; after the films deploy of the same morning (23416621) it was
+  scheduled for 2026-11-25 10:30 PM US Eastern (Metricool 439812429). That makes 24 TikTok posts through Metricool
+  in November.
 - **Said to the owner:** the films still end on "Comment MASK" on screen, which nothing answers on TikTok.
 - **To undo:** delete the pending posts in Metricool's planner; one already out is removed in the TikTok app.

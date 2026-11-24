@@ -171,6 +171,17 @@ STILLS = {"old-man-winter": {
                                "Free US shipping. Ends Monday, November 30. Link in bio."),
     # The Black Friday share prompt, the same way (owner "yes" to this caption and to Sunday, 2026-11-23). The masks
     # in it are the real product photo; the backdrop is an AI-made picture blurred to plain colour, so no AI label.
+    # Made 2026-11-24 for the empty still slots (owner "Fill empty slots"; brief 2026-11-23-seven-reels.md, T2, T3,
+    # C2 as one picture each; brand/reels/stills.py). All real photos, so no AI label.
+    "real-buyers": dict(ai=False, caption="4.6 stars from 259 buyer ratings, and these are some of their own photos. "
+                                          "Three faces in the 3 pack: the grin, the moustache and the cigarette.",
+                        label="Buyers' own photos. The rating is from our supplier's listing."),
+    "buddy-pick": dict(ai=False, caption="Which one is your ski buddy? Tag him. One of each face comes in the 3 pack.",
+                       label="Real product photo."),
+    "vs-plain": dict(ai=False, caption="Your ski mask. His ski mask. The 3 pack has his moustache, the grin and the "
+                                       "cigarette.", label="Real product photos."),
+    "vs-plain-grin": dict(ai=False, caption="Your ski mask. His ski mask. The 3 pack has his grin, the moustache and "
+                                            "the cigarette.", label="Real product photos."),
     "bf-airdrop": dict(ai=False, whole=True, day="2026-11-29",
                        caption="Grandpa sent you something. 3 pack $39.99, now $31.99. Free US shipping. "
                                "Ends Monday, November 30. Link in bio."),
