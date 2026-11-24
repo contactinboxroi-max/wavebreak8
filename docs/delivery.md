@@ -232,3 +232,7 @@ USPS 2026 (contiguous US, delivery before Dec 25): Ground Advantage and First-Cl
 Priority Mail Express Dec 19; it matters only if USPS carries the last leg, which was not read. Owner decisions
 waiting: the grin to Expedited 5d (2026-11-22-q-0007.md), and one plain line on both listings from Dec 9 that an
 order will most likely arrive after Christmas.
+
+## 2026-11-24: what rival 3 packs promise (research/findings/2026-11-24-q-0011.md)
+Of 558 US-located old man mask listings read on eBay, 17 promise arrival by Nov 29 and 157 by Dec 2 (to New York 10001);
+13 three packs with the fastest dates ask $28.59 to $41.44, against our $39.99.

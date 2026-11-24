@@ -356,3 +356,9 @@ Service and ShipMonk, returns cost, whether the owner's Amazon account is usable
   - **Reading:** no US wholesale or dropship source of the old man mask was found in any catalogue that could be
     searched. What is new: CJ is a second source of the same mask (from China, quoted 5 to 11 days), and Fanpeng
     is the one supplier seen to keep this kind of mask in a US warehouse.
+
+## 2026-11-24: research q-0011, a fresh read of who holds the mask in the US (research/findings/2026-11-24-q-0011.md)
+Still no wholesale or dropship source with US stock. eBay, 558 listings located in the US, 274 sellers, delivery to
+New York: 17 listings (11 sellers) promise arrival by Nov 29, 157 by Dec 2; the 196 Chicago (606) listings promise
+Dec 1 to 3. Three resellers show Nov 25 to 28 with free shipping (ros-store NY, samihf0 FL, academi0 PA); they are
+sellers, not suppliers, and their real stock was not tested.
