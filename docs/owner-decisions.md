@@ -5472,3 +5472,16 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   the mask page, privacy and functions). Before it the live mask page was read and matched git byte for byte. After
   it both addresses show December 5 (read with a fresh request; the brand address's root forwards to /masks/).
 - **To undo:** the same three lines and `ORDER_BY` back to December 8, then deploy both projects.
+
+## 2026-11-24: three tests from yuv.mehta's "fear edition" carousel (owner: "Yes")
+- **The owner's words:** "Study this carouselle and tell me what we can test", then, on the plain version of three
+  tests and the December 5 date: "Yes". The carousel and its verdict: `docs/instagram-saves.md`, 2026-11-24.
+- **Test 1, loss lines on the three pictures that travel:** batch 25 in `brand/reels/machine.py` (socks-again,
+  since-2009, same-photos; self test passes), piece folders at stage 2; cut on the laptop (calendar `loss-lines-batch`).
+- **Test 2, Black Friday loss or gain (2026-11-27 to 30):** `brand_post.py` gives half the captions the loss line
+  ("Black Friday ends Monday. On Tuesday the 3 pack goes back to $39.99.", the usual price read from the page record)
+  and half the gain line, by US Eastern day and hour, 12 and 12 over the 24 Reel slots; the Story card alternates by
+  day ("Back to $39.99 on Tuesday." or "20% off until Monday, November 30."). Each post's row records which. Self test
+  passes. Read 2026-12-01 (calendar `bf-loss-gain-read`).
+- **Test 3, a yellow text card in front of a proven film:** `brand/reels/card_open.py` made card-dad (1.8 s card, then
+  dad-instant as posted, 9.95 s); stages 1 to 5 done; sent to the owner for a look. Not queued until the owner's yes.

@@ -1441,6 +1441,22 @@ FILMS["old-man-winter"] += [
          track="comical", hit=(0, 5), ask="A", caption="The lift line went very quiet.",
          parts=[P("lift-pull", 11, 0.0)]),
 ]
+# Batch 25 (2026-11-24; owner "Yes" to test 1 from yuv.mehta's "fear edition" carousel, docs/instagram-saves.md):
+# the line opens on what is lost (the boring gift, the boring mask, the same photos) and the picture that already
+# travels closes it with the face. Each is its batch 24 sibling with only the line and the caption changed. Written in
+# a cloud session, NOT YET CUT: the scenes are on the laptop.
+FILMS["old-man-winter"] += [
+    dict(name="socks-again", batch=25, idea="the loss: the third Christmas of socks; the box lands and the crew is the fix",
+         line="Socks again.\nThree Christmases in a row.", ask="A", tags=GIFT_TAGS, caption="This year he opens a face.",
+         parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
+                P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **_BOX),
+    dict(name="since-2009", batch=25, idea="the loss: the same black ski mask for years; the old face goes on",
+         line="Same black ski mask\nsince 2009", ask="B", caption="Retired the black one. Finally.",
+         parts=[P("dad-on", 4, 0.0), P("dad-thermo", 12, 0.0)], **_DAD),
+    dict(name="same-photos", batch=25, idea="the loss: every ski photo of the crew looks the same; the laugh in the shop",
+         line="Your crew's ski photos\nall look the same", ask="C", caption="Not this year.",
+         parts=[P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], **_SHOP),
+]
 for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
     if _f["name"].startswith("first-"):
         _f.update(track="spring-drop", pops=False, whoosh=False, nat=-17)      # nat: the room's laughter, loud enough to hear over the tune
