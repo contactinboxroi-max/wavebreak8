@@ -90,3 +90,5 @@ views, the top 40 each). The four TikToks of this exact mask (4.8M, 3.6M, 819,90
 - 2026-11-22: the caption sets what viewers do: a tag ask draws tags (11 of 43 shown comments), a keyword ask draws the keyword (2 of 38 with @). Send counts are shown for only one Reel (research/findings/2026-11-22-q-0015.md)
 
 - 2026-11-24 (research/findings/2026-11-24-q-0013.md): 12 TikToks of wives and husbands at Christmas, 110.6K to 8.2M plays, fall in 4 shapes: husband's stocking haul (4), funny couple gift moment (5), men's gift guide (2), one 10 second joke. No wife in them gives a gag wearable; the mask as a wife's gift to her husband is still a guess. Instagram gave 0 readable posts.
+
+- 2026-11-24 (research/findings/2026-11-24-q-0047.md): the one wife-buys-husband wearable shape seen at 100K+ is the same-shirt prank (shares 7,230 on 1.6M and 13,400 on 229.6K plays, about 4.5 and 58 per 1,000). A wife-gift mask film is untested in November or December.
