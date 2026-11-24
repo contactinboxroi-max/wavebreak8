@@ -1533,7 +1533,7 @@ FILMS["old-man-winter"] += [
 # starts, on 0.1 s beats, so the film sits on the reference's own timing. A cut with someone else's sound is a
 # rough cut for the owner; posted, it goes up bare from the app with "Use audio" on the reference (owner, 2026-11-20).
 STEAL = REPO / "footage/steal/audio"
-for _code, _key, _from in (("DgGPiTdtxKO", "ref-paths", 3.2), ("DfZLB0xyibY", "ref-forklift", 0.0),
+for _code, _key, _from in (("DgGPiTdtxKO", "ref-paths", 0.0), ("DfZLB0xyibY", "ref-forklift", 0.0),
                            ("DdPT58SOFeK", "ref-both", 4.6), ("DdpRkkJxtJJ", "ref-surprise", 5.8),
                            ("DgBRUo9SHgU", "ref-mandy", 0.0), ("DdXH9PSPTQ5", "ref-hot", 6.6),
                            ("Df7ucEqO4w0", "ref-dopamine", 0.0)):
@@ -1583,35 +1583,40 @@ FILMS["old-man-winter"] += [
          ask="A", caption="He has not taken it off since.",
          parts=[P("stretch-close", 5, 0.4), P("dad-on", 4, 0.0), P("dad-thermo", 10, 0.0)]),
     # 2. our half of the paths stitch: the one who ran off is the old face (shop-laugh's turn, then the lift)
-    dict(name="paths", batch=28, idea="our half of the paths stitch: the dropout became Old Man Winter",
-         line="Old Man Winter", track="ref-paths", ask="A", caption="He took the other path.",
+    # made whole on 2026-11-24 (owner: "find a way to do this yourself"): the Remix needs the app, so the paths
+    # cartoon became our own words, the "My friends: ... Me:" shape, over the same turn
+    dict(name="paths", batch=28, idea="the paths joke in our own words: the friends took careers, he took the old face",
+         line="My friends: doctor,\nengineer, consultant.\nMe:", track="ref-paths", ask="A",
+         caption="He took the other path.\n\nSound: @diegjjjj",
          parts=[P("tap", 29, 0.0), P("grin", 20, 0.4)], **_REF),
     # 3. the tutorial: a stunt under the word tutorial, then the real put on at home
     dict(name="mask-tutorial", batch=28, idea="a tutorial label over a backflip, then the real put on",
-         line="how to put on a ski mask:", track="ref-forklift", ask="A", caption="Step one is optional.",
+         line="how to put on a ski mask:", track="ref-forklift", ask="A", caption="Step one is optional.\n\nSound: @wreckitbar",
          parts=[P("tut-flip", 16, 0.0), P("dad-on", 19, 0.0), P("dad-thermo", 34, 0.0)], **_REF),
     # 4. "I'm both": the reference's own voice asks the question, the old face answers it
     dict(name="im-both", batch=28, idea="earnest hero posing in the old face, the reference's voice, I'm both",
-         line="34 or 84?", track="ref-both", ask="A", caption="Both. Obviously.", music=-18,
+         line="34 or 84?", track="ref-both", ask="A", caption="Both. Obviously.\n\nSound: @spiderboy522", music=-18,
          parts=[P("ib-bowed", 58, 0.0), P("ib-up", 23, 0.0, say="I'm both.", after=4), P("ib-crouch", 23, 0.0)],
          **_REF),
     # 5. our half of the surprise stitch: the trend's line on line-pull
     dict(name="surprise-line", batch=28, idea="our half of the surprise stitch: the lift line gets the new face",
          line="Surprising the lift line\nwith my new face", track="ref-surprise", ask="A",
-         caption="They were not ready.", parts=[P("lift-pull", 43, 0.2), P("lift-turn", 26, 0.0)], **_REF),
+         caption="They were not ready.\n\nSound: @ogchuckmundy", parts=[P("lift-pull", 43, 0.2), P("lift-turn", 26, 0.0)], **_REF),
     # 6. the build up: quotes stack over an empty doorway, the old face walks in
     dict(name="new-instructor", batch=28, idea="quotes build up a hot new instructor; the old face is him",
-         line=_Q[0], track="ref-mandy", ask="A", caption="Lessons start at 9.",
+         line=_Q[0], track="ref-mandy", ask="A", caption="Lessons start at 9.\n\nSound: @twitch.tverniethehuncho",
          parts=[P("ins-empty", 14, 0.0, line=_Q[0]), P("ins-empty", 15, 1.4, line="\n".join(_Q[:2])),
                 P("ins-empty", 15, 2.9, line="\n".join(_Q[:3])), P("ins-empty", 20, 4.4, line="\n".join(_Q)),
                 P("ins-in", 11, 0.0, line="\n".join(_Q)), P("ins-close", 21, 0.0, line="\n".join(_Q))], **_REF),
     # 7. our half of the hot and knows it stitch: three deadpan stares
-    dict(name="knows-hot", batch=28, idea="our half of the stitch: the old face is sure he is the hot one",
-         line="", track="ref-hot", ask="A", caption="Some of us were born like this.",
+    # made whole the same way: the stitched complaint became our own line, her voice left out of the sound
+    dict(name="knows-hot", batch=28, idea="the complaint as our own line, then the old face sure he is the hot one",
+         line="She said the worst men are\nthe hot ones who know it", track="ref-hot", ask="A",
+         caption="Some of us were born like this.\n\nSound: @gustavburton",
          parts=[P("kh-lift", 15, 0.0), P("kh-tub", 15, 0.0), P("kh-bar", 15, 0.0)], **_REF),
     # 8. fake vs real dopamine: the best ski day is fake, the crew in the faces is real
     dict(name="dopamine", batch=28, idea="the flip: a perfect ski day is fake dopamine, the crew in the faces is real",
-         line="Fake dopamine 🤢", track="ref-dopamine", ask="A", caption="Science.",
+         line="Fake dopamine 🤢", track="ref-dopamine", ask="A", real_note="AI-made scene at the end. The three ski clips before it are real stock video.\n\n", caption="Science.\n\nSound: @orellryan",
          parts=[P("lift-blue", 15, 0.4), P("ski-run", 14, 0.3), P("lift-ride", 14, 0.4),
                 P("duo", 47, 0.0, line="Real dopamine 😍")], **_REF),
 ]
@@ -2289,7 +2294,8 @@ def _caption_of(brand, film):
         real = real.replace("AI-made scenes.", "AI-made scenes, and one seller's own video of the real mask.")     # real-turn among AI scenes
     # a stock scene says what it is (what="ski clip"); without that it is the chairlift ride
     what = next((s.get("what", "chairlift clip") for s in scenes if s.get("stock")), "chairlift clip")
-    return f"{film['caption']}\n\n{TAIL[brand]}{real.replace('chairlift clip', what)}{PROOF.get(brand, '')}{film.get('tags', TAGS)}"
+    real = film.get("real_note") or real.replace("chairlift clip", what)     # a film with more than one stock clip says so
+    return f"{film['caption']}\n\n{TAIL[brand]}{real}{PROOF.get(brand, '')}{film.get('tags', TAGS)}"
 
 
 def selftest():
