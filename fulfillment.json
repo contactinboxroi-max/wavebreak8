@@ -965,7 +965,34 @@
               "variantPick": "Color: Blue (sku 12000038985470862)",
               "cost": 1.91,
               "note": "SWAPPED 2026-11-18 by backups.py from 3256812556642215 (see `replaced`, do not re-order it). Pick Color: Blue (sku 12000038985470862). Backup read 2026-11-18: $1.91, stock 6, photos different. Choice not read; the cart is the authority.",
-              "backups": [],
+              "backups": [
+                {
+                  "supplierItem": "1005012196114135",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012196114135.html",
+                  "option": {
+                    "Color": "Yellow"
+                  },
+                  "skuId": "12000057722357616",
+                  "cost": 4.49,
+                  "stock": 2,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 12
+                    }
+                  ],
+                  "read": "2026-11-24",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "Bingwu05 Store",
+                  "sharesStock": true
+                }
+              ],
               "replaced": [
                 {
                   "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
@@ -1074,7 +1101,35 @@
               "isChoice": true,
               "variantPick": "O Shape Black",
               "cost": 9.92,
-              "note": "Stone's Store (store 1103576287; item as described 5.0, communication 4.8, shipping speed 4.8); the item is rated 4.9 from 2270 reviews, 5000+ sold. Choice item. Option O Shape Black (a dark grey suede cover with a darker grey stitched mark, checked by eye on the option photo, the colour grid and the supplier's video), sku 12000038988200545, $9.00, stock 21, freight $1.99 from CN 6 to 12 days, read 2026-10-03. Spec: Brand Name NONE, Material Top layer leather, Item Diameter 38, Special Features Breathable, Wear-resistant, Non-slip, Origin Mainland China; title: Cowhide Suede, 37-38cm; description: Product material Suede, a steering wheel cover, not a steering wheel. Re-read 2026-10-17 for order 08-15312-74280: $9.92 (list $19.85), stock 24, freight $1.99 CAINIAO_FULFILLMENT_STD 6 to 11 days; cart paid $12.75 with tax."
+              "note": "Stone's Store (store 1103576287; item as described 5.0, communication 4.8, shipping speed 4.8); the item is rated 4.9 from 2270 reviews, 5000+ sold. Choice item. Option O Shape Black (a dark grey suede cover with a darker grey stitched mark, checked by eye on the option photo, the colour grid and the supplier's video), sku 12000038988200545, $9.00, stock 21, freight $1.99 from CN 6 to 12 days, read 2026-10-03. Spec: Brand Name NONE, Material Top layer leather, Item Diameter 38, Special Features Breathable, Wear-resistant, Non-slip, Origin Mainland China; title: Cowhide Suede, 37-38cm; description: Product material Suede, a steering wheel cover, not a steering wheel. Re-read 2026-10-17 for order 08-15312-74280: $9.92 (list $19.85), stock 24, freight $1.99 CAINIAO_FULFILLMENT_STD 6 to 11 days; cart paid $12.75 with tax.",
+              "backups": [
+                {
+                  "supplierItem": "1005013370575120",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005013370575120.html",
+                  "option": {
+                    "Color Name": "O Shape Black"
+                  },
+                  "skuId": "12000060949493899",
+                  "cost": 11.15,
+                  "stock": 11,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 12
+                    }
+                  ],
+                  "read": "2026-11-24",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "TaoTaocar Official Store",
+                  "sharesStock": true
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item. $9.00 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
@@ -1677,7 +1732,35 @@
               "variantPick": "Emitting Color: Blue (sku 12000039307588158)",
               "cost": 4.99,
               "note": "SWAPPED 2026-11-24 by backups.py from 3256808473832030 (see `replaced`, do not re-order it). Pick Emitting Color: Blue (sku 12000039307588158). Backup read 2026-10-11: $4.99, stock 69, photos same. Choice not read; the cart is the authority.",
-              "backups": [],
+              "backups": [
+                {
+                  "supplierItem": "1005008660146782",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008660146782.html",
+                  "option": {
+                    "Emitting Color": "Blue",
+                    "Ships From": "China Mainland"
+                  },
+                  "skuId": "12000046136059104",
+                  "cost": 5.09,
+                  "stock": 98,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 12
+                    }
+                  ],
+                  "read": "2026-11-24",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "Stone's Store",
+                  "sharesStock": false
+                }
+              ],
               "replaced": [
                 {
                   "supplierUrl": "https://www.aliexpress.us/item/3256806884023853.html",
@@ -1763,7 +1846,39 @@
               "isChoice": true,
               "variantPick": "the only option (sku 12000059719213218)",
               "cost": 10.37,
-              "note": "SolidRide Auto Parts Store (store 1105663429), item as described 4.5, shipping 4.7, communication 4.6, 2 sold, no reviews, read 2026-10-09. sku 12000059719213218 $10.37 (list $20.75), stock 24 (40 on the card read), freight $1.99 AliExpress Selection Standard from CN 9 to 14 days. Spec: Brand NONE; text: plush, 39 cm, 1.5 m cable, 1 cover."
+              "note": "SolidRide Auto Parts Store (store 1105663429), item as described 4.5, shipping 4.7, communication 4.6, 2 sold, no reviews, read 2026-10-09. sku 12000059719213218 $10.37 (list $20.75), stock 24 (40 on the card read), freight $1.99 AliExpress Selection Standard from CN 9 to 14 days. Spec: Brand NONE; text: plush, 39 cm, 1.5 m cable, 1 cover.",
+              "backups": [
+                {
+                  "supplierItem": "1005010653553093",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005010653553093.html",
+                  "option": {
+                    "Color Name": "1pcs"
+                  },
+                  "skuId": "12000053087190845",
+                  "cost": 9.45,
+                  "stock": 98,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 9,
+                      "max_delivery_days": 14
+                    }
+                  ],
+                  "read": "2026-11-24",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.6
+                  },
+                  "store": "Daily Harvest Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item. $10.37 is just over the $10 US free-ship threshold; the cost on file counts the $1.99 shipping anyway (the freight read quotes it), so the landed cost is not understated. Plus the buyer-state sales tax at checkout."
@@ -1928,29 +2043,6 @@
         }
       ],
       "_note": "LIVE 2026-10-11 (offer 308092245011). Built by products.py from product data/products/drill-bit-size-gauge-29-hole.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-11 daily batch, card 906fb1e3 (owner: 'Yes 1 to 5'), at a 2% ad. 29 hole fractional drill gauge, silver, a look-alike of 351312507778 ($12.04, 1672 in 4259 days) and 336643267388 ($19.96, 8 in 116 days). Standard shipping by rule (supplier max 14 days).)."
-    },
-    {
-      "itemId": "960057014092",
-      "title": "Iron Powder Rust Remover Spray 100ml Car Wheel Rust Cleaner with Sponge & Cloth",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single, $18.49, SKU IRON-REMOVER-100ML (offer 309352138011)",
-          "sku": "IRON-REMOVER-100ML",
-          "components": [
-            {
-              "name": "Iron powder remover spray, 100 ml, with sponge and towel",
-              "supplierUrl": "https://www.aliexpress.us/item/3256812257377599.html",
-              "isChoice": true,
-              "variantPick": "Color: 100ml (sku 12000058402434722)",
-              "cost": 5.33,
-              "note": "AE 3256812257377599, Choice item, CareSelect Store (as described 4.4, communication 4.6, shipping 4.6), 0 reviews, 3 sales (API read 2026-10-12). 100ml sku 12000058402434722 $5.33, stock 997, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-12). Other options: 30ml $3.42, 2pcs $9.01, 3pcs $13.28, 5pcs $28.13. Shipment includes 1 spray, 1 sponge, 1 towel."
-            }
-          ],
-          "cartRule": "One Choice cart, one item. $5.33 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
-        }
-      ],
-      "_note": "LIVE 2026-10-12 (offer 309352138011). Built by products.py from product data/products/iron-powder-rust-remover-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-12 daily batch, card 4a8e94ca (owner: 'yes 2' to card 21332738; title shortened to 79 characters under the 2026-10-07 decision), at a 2% ad. Iron powder remover spray, 100 ml, with sponge and towel, a look-alike of 178155324859 ($18.99, 12 in 143 days). Standard shipping by rule (supplier max 14 days).)."
     },
     {
       "itemId": "960061297270",
