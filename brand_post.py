@@ -122,8 +122,10 @@ QUEUE = {"old-man-winter": [
     # Read of 2026-11-23 (calendar batch-18-double-down-read; owner, 2026-11-21: "double down on the one's that did
     # best"): every film on peek-a's shop opening that has posted passed 800 views (peek-a 1,500, peek-c 1,305, peek-b
     # 845 in 9.5 hours) against 107 to 261 for most others, so the two left on that opening move up from the repeats.
-    "buddy-a", "im-both", "send-short", "new-instructor", "didnt-know", "surprise-line", "old-man-name",
-    "mask-tutorial", "funny-c", "paths", "shortcut", "knows-hot", "same-photos", "three-faces", "wtf-is",
+    # surprise-line, paths and knows-hot are out until they are real stitches (owner, 2026-11-24: "This isn't what I
+    # asked for. I told you to find a way")
+    "buddy-a", "im-both", "send-short", "new-instructor", "didnt-know", "old-man-name",
+    "mask-tutorial", "funny-c", "shortcut", "same-photos", "three-faces", "wtf-is",
     "act-normal", "laughing-at", "life-with",
     "dad-502",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"
