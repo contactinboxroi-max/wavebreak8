@@ -205,3 +205,9 @@ Not copied: its ending, "COMMENT Viral" for a list (comment-for-link is banned i
   people recalled 28.5% of ad ideas made on proven templates against 14.8% without (Goldenberg et al. 1999). For us:
   one line, one joke, one payoff on the mask; a twist that does not land on the mask is a gimmick. Its three tests are
   in the finding.
+- **Positioning** (research/findings/2026-11-24-q-0054.md): the memory part held up (one simple idea per message,
+  kept for years, hooked on what the buyer knows); the "buyers pick what they see as different" part did not: in 17
+  categories only 11% of a brand's own users called it "different" (Romaniuk, Sharp, Ehrenberg 2007), and about half
+  of market pioneers failed (Golder and Tellis 1993). The one idea to own: **old** (pull it on and you are the old
+  man). Since other sellers have the same print for less, the idea has to ride on the name: the face is Old Man
+  Winter. The name is in none of the 35 film check files' frames. Its three tests are in the finding.
