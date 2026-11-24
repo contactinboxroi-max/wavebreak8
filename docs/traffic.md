@@ -293,3 +293,6 @@ are near parity on what buyers type. **Owner decision waiting:** move the grin t
 
 ## CATEGORY MOVE FOR "old man mask", READ 2026-11-23 (research/findings/2026-11-23-q-0020.md)
 eBay's pages disagree on moving a category after a sale: the help page allows it, the Trading API says a sold multi-quantity listing cannot change category. Ours are multi-quantity. Safest route is a second listing in 116724, not a move; nothing read says what it would lose in "ski mask funny" or win in "old man mask". **Owner decision waiting:** whether to list one copy in 116724 (test design in the finding).
+
+## SEARCH VOLUME AND SOLD LOCK, READ 2026-11-24 (research/findings/2026-11-24-q-0021.md, research/findings/2026-11-24-q-0030.md)
+No public source gives eBay search counts for our searches (eBay publishes none; paid tools show Google volumes). eBay's suggestion box is the only official signal and is not a count. Both masks have sold (grin 4, 3 pack 1, read via Trading API and Browse), so by eBay's API rule neither title nor category can be revised; a change means a new listing.
