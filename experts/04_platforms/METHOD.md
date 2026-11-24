@@ -63,3 +63,6 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 
 **Instagram, end card test plan (2026-11-23)**
 - Three arms (today's end card; price and offer first; "Link in bio" written over the last live scene), run in day-blocks and read on account daily profile visits per Reel view. Views per arm to see a doubling of 5.5 per 1,000: about 4,300 (about 9 days for all three at 1,440 views a day); to see +50%: about 14,300. "Comment WORD" is not testable while the message permission is refused. Evidence: research/findings/2026-11-23-q-0039.md.
+
+**Instagram, Trial Reels reach (2026-11-24)**
+- No study compares non-follower reach of Trial Reels with grid Reels. Public tests are tiny and point both ways (Kapwing 2 Reels: 2,258 against 949, and 802 against 836; Buffer's audio test: trials near 180 views against 1,500 to 5,000). Instagram's 80% is a share of creators, claimed. Our own Trial Reels so far: 0. The 14-day test design is the answer; owner decides. research/findings/2026-11-24-q-0019.md
