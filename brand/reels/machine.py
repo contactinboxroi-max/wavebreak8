@@ -1527,6 +1527,94 @@ FILMS["old-man-winter"] += [
          parts=[P("box-fall", 6, 0.45), P("box-bridge", 6, 0.0), P("box-grab", 6, 0.6),
                 P("box-stretch", 4, 0.1), P("duo", 5, 1.6, punch=2)], **dict(_CREW, hit=(1, 4))),
 ]
+# Batch 28 (owner "All eight" and "yes 1 and 2", 2026-11-24; brief experts/brands/old-man-winter/briefs/
+# 2026-11-24-steal-formats.md): eight reels' formats moved into our world. Each reference's own sound is a track
+# (downloaded on the owner's yes, footage/steal/audio/, not in git), its hit the second in that sound where our film
+# starts, on 0.1 s beats, so the film sits on the reference's own timing. A cut with someone else's sound is a
+# rough cut for the owner; posted, it goes up bare from the app with "Use audio" on the reference (owner, 2026-11-20).
+STEAL = REPO / "footage/steal/audio"
+for _code, _key, _from in (("DgGPiTdtxKO", "ref-paths", 3.2), ("DfZLB0xyibY", "ref-forklift", 0.0),
+                           ("DdPT58SOFeK", "ref-both", 4.6), ("DdpRkkJxtJJ", "ref-surprise", 5.8),
+                           ("DgBRUo9SHgU", "ref-mandy", 0.0), ("DdXH9PSPTQ5", "ref-hot", 6.6),
+                           ("Df7ucEqO4w0", "ref-dopamine", 0.0)):
+    TRACKS[_key] = dict(file=STEAL / f"{_code}.wav", beat=0.1, hit=_from)
+_STILL = "AI-made by the store in Google's Gemini: a picture drawn from the store's own listing photo of this face (2026-11-24)"
+_STILLS = REPO / "footage/gemini/stills"
+SCENES["old-man-winter"].update({
+    "lift-blue": dict(src=REPO / "footage/stock/pexels_36178469.mp4", a=0.5, b=3.7, real=True, stock=True,
+                      what="chairlift clip", label="Stock video",
+                      made="real stock video from Pexels (id 36178469), a chairlift on a bluebird day; not the store's",
+                      shows="orange chairs on a chairlift under a deep blue sky over a bright piste"),
+    # the stretch close up (Mark's "car crash effect"): crew-drop's stretch, a window on the mask and the gloves
+    "stretch-close": dict(src=GEM / "box-lift-grin-01.mp4", a=0.9, b=4.0, box=(200, 180, 360, 640), smooth=True,
+                          sharpen=0.5, made=AI_GEM,
+                          shows="close up: two black gloves pull the toothless grin mask out of shape, its eye opening stretched wide"),
+    "kh-lift": dict(photo=_STILLS / "knows-hot-lift.jpg", seconds=1.8, label="AI-made picture", made=_STILL,
+                    shows="on a chairlift, the grin mask stares into the lens, dead calm"),
+    "kh-tub": dict(photo=_STILLS / "knows-hot-tub.jpg", seconds=1.8, label="AI-made picture", made=_STILL,
+                   shows="in a steaming hot tub at a ski lodge, the grin mask stares into the lens, arms spread"),
+    "kh-bar": dict(photo=_STILLS / "knows-hot-bar.jpg", seconds=1.8, label="AI-made picture", made=_STILL,
+                   shows="at the apres bar, a beer, the grin mask stares into the lens over his shoulder"),
+    "ib-bowed": dict(photo=_STILLS / "im-both-bowed.jpg", seconds=6.0, label="AI-made picture", made=_STILL,
+                     shows="on a lift station roof at dusk, a man in the grin mask, head bowed: the seam and the spots"),
+    "ib-up": dict(photo=_STILLS / "im-both-up-close.jpg", seconds=2.4, label="AI-made picture", made=_STILL,
+                  shows="the same man lifts his head: the grin, dead serious, a hero's stare"),
+    "ib-crouch": dict(photo=_STILLS / "im-both-crouch.jpg", seconds=2.4, label="AI-made picture", made=_STILL,
+                      shows="the same man in a superhero landing crouch on the snowy roof, staring into the lens"),
+    "ins-empty": dict(photo=_STILLS / "instructor-empty.jpg", seconds=6.6, label="AI-made picture",
+                      made="AI-made by the store in Google's Gemini from words only (2026-11-24)",
+                      shows="a ski school locker room, an empty doorway at the end, snow outside"),
+    "ins-in": dict(photo=_STILLS / "instructor-in.jpg", seconds=1.2, label="AI-made picture", made=_STILL,
+                   shows="the same room: a man in the grin mask stands in the doorway"),
+    "ins-close": dict(photo=_STILLS / "instructor-close.jpg", seconds=2.2, label="AI-made picture", made=_STILL,
+                      shows="the same man close up in the same room, the grin, a proud stare"),
+    "tut-flip": dict(photo=_STILLS / "tutorial-flip.jpg", seconds=1.8, punch=True, label="AI-made picture", made=_STILL,
+                     shows="a skier upside down in a backflip off a kicker against a blue sky, in the grin mask"),
+})
+_REF = dict(words=False, loop=False, pops=False, hit=(0, 0))
+# the quotes pile up one at a time, as in the reference: four parts on the same still, each starting where the last
+# ended, so the picture runs on unbroken and only the words change
+_Q = ["“Omg the new instructor!”", "“Everyone says he's so hot”", "“That has to be him”",
+      "“Yup that's definitely him”"]
+FILMS["old-man-winter"] += [
+    # 1. Mark's car crash effect: the stretch close up under the reviewed ad's own line, then dad wears it
+    dict(name="car-crash", batch=28, idea="Mark's car crash hook: the grin pulled out of shape, the ad's line, then dad in it",
+         line="Look what this fake face\ndid to my dad", words=True, loop=False, pops=True, track="comical", hit=(1, 0),
+         ask="A", caption="He has not taken it off since.",
+         parts=[P("stretch-close", 5, 0.4), P("dad-on", 4, 0.0), P("dad-thermo", 10, 0.0)]),
+    # 2. our half of the paths stitch: the one who ran off is the old face (shop-laugh's turn, then the lift)
+    dict(name="paths", batch=28, idea="our half of the paths stitch: the dropout became Old Man Winter",
+         line="Old Man Winter", track="ref-paths", ask="A", caption="He took the other path.",
+         parts=[P("tap", 29, 0.0), P("grin", 20, 0.4)], **_REF),
+    # 3. the tutorial: a stunt under the word tutorial, then the real put on at home
+    dict(name="mask-tutorial", batch=28, idea="a tutorial label over a backflip, then the real put on",
+         line="how to put on a ski mask:", track="ref-forklift", ask="A", caption="Step one is optional.",
+         parts=[P("tut-flip", 16, 0.0), P("dad-on", 19, 0.0), P("dad-thermo", 34, 0.0)], **_REF),
+    # 4. "I'm both": the reference's own voice asks the question, the old face answers it
+    dict(name="im-both", batch=28, idea="earnest hero posing in the old face, the reference's voice, I'm both",
+         line="34 or 84?", track="ref-both", ask="A", caption="Both. Obviously.", music=-18,
+         parts=[P("ib-bowed", 58, 0.0), P("ib-up", 23, 0.0, say="I'm both.", after=4), P("ib-crouch", 23, 0.0)],
+         **_REF),
+    # 5. our half of the surprise stitch: the trend's line on line-pull
+    dict(name="surprise-line", batch=28, idea="our half of the surprise stitch: the lift line gets the new face",
+         line="Surprising the lift line\nwith my new face", track="ref-surprise", ask="A",
+         caption="They were not ready.", parts=[P("lift-pull", 43, 0.2), P("lift-turn", 26, 0.0)], **_REF),
+    # 6. the build up: quotes stack over an empty doorway, the old face walks in
+    dict(name="new-instructor", batch=28, idea="quotes build up a hot new instructor; the old face is him",
+         line=_Q[0], track="ref-mandy", ask="A", caption="Lessons start at 9.",
+         parts=[P("ins-empty", 14, 0.0, line=_Q[0]), P("ins-empty", 15, 1.4, line="\n".join(_Q[:2])),
+                P("ins-empty", 15, 2.9, line="\n".join(_Q[:3])), P("ins-empty", 20, 4.4, line="\n".join(_Q)),
+                P("ins-in", 11, 0.0, line="\n".join(_Q)), P("ins-close", 21, 0.0, line="\n".join(_Q))], **_REF),
+    # 7. our half of the hot and knows it stitch: three deadpan stares
+    dict(name="knows-hot", batch=28, idea="our half of the stitch: the old face is sure he is the hot one",
+         line="", track="ref-hot", ask="A", caption="Some of us were born like this.",
+         parts=[P("kh-lift", 15, 0.0), P("kh-tub", 15, 0.0), P("kh-bar", 15, 0.0)], **_REF),
+    # 8. fake vs real dopamine: the best ski day is fake, the crew in the faces is real
+    dict(name="dopamine", batch=28, idea="the flip: a perfect ski day is fake dopamine, the crew in the faces is real",
+         line="Fake dopamine 🤢", track="ref-dopamine", ask="A", caption="Science.",
+         parts=[P("lift-blue", 15, 0.4), P("ski-run", 14, 0.3), P("lift-ride", 14, 0.4),
+                P("duo", 47, 0.0, line="Real dopamine 😍")], **_REF),
+]
 for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
     if _f["name"].startswith("first-"):
         _f.update(track="spring-drop", pops=False, whoosh=False, nat=-17)      # nat: the room's laughter, loud enough to hear over the tune

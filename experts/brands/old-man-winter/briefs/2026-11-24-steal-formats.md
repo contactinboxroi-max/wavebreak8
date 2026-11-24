@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-24
-status: waiting on the owner's yes to the ideas below (owner asked 2026-11-24; nothing made yet)
+status: yes   # owner, 2026-11-24: "All eight", then "yes 1 and 2" (make all eight; download the sound)
 ---
 # Brief: steal-formats
 
@@ -108,3 +108,5 @@ today.
 
 **After posting:** views and skip at 24 hours against each reference's shape and our picture averages; one post each,
 a reading, not proof.
+
+**Owner's yes:** "All eight" (2026-11-24), then "yes 1 and 2" to making all eight and to downloading the eight reels' sound, "you can just use my chrome for all you need on instagram", "same for music just figure it out".
