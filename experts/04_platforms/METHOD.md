@@ -66,3 +66,5 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 
 **Instagram, Trial Reels reach (2026-11-24)**
 - No study compares non-follower reach of Trial Reels with grid Reels. Public tests are tiny and point both ways (Kapwing 2 Reels: 2,258 against 949, and 802 against 836; Buffer's audio test: trials near 180 views against 1,500 to 5,000). Instagram's 80% is a share of creators, claimed. Our own Trial Reels so far: 0. The 14-day test design is the answer; owner decides. research/findings/2026-11-24-q-0019.md
+
+- 2026-11-24 (research/findings/2026-11-24-q-0056.md): web search cannot list TikTok or Instagram posts (discover pages hold no posts or counts); a known post URL does load its plays, likes, shares and caption by plain page fetch, so reference hunting needs URLs first (q-0057).
