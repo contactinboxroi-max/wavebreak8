@@ -291,7 +291,7 @@ def caption_for(brand, name):
     f = captions_path(brand)
     if STILLS.get(brand, {}).get(name, {}).get("whole"):
         return (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)
-    return with_sale(with_price(ask_first((json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name))))
+    return with_proof(with_sale(with_price(ask_first((json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)))))
 
 
 # The caption opens on the ask (owner "yes 1 and 2", 2026-11-23; experts/brands/old-man-winter/results.md, the entry
@@ -374,6 +374,32 @@ def with_sale(caption, t=None):
         else SALE_LINE
     first, _, rest = caption.partition("\n\n")
     return f"{first}\n\n{line}" + (f"\n\n{rest}" if rest else "")
+
+
+# The proof test (owner "Yes all", 2026-11-24, the fourth of four tests from the classic books,
+# research/findings/2026-11-24-q-0053.md): on every other US Eastern day from 2026-11-25 to 2026-11-30 the caption
+# carries, on the line under the ask and the price (so it shows before "more"), the supplier's rating as the mask page
+# gives it (read off that listing 2026-11-15). The days split 3 and 3, and across the Black Friday days the loss or gain
+# line (which splits by hour) falls evenly on both. post() writes "proof" on the post's row. Read on 2026-12-01
+# (calendar proof-line-read). Delete with the Black Friday block once the read is done.
+PROOF_LINE = "4.6 out of 5 from 259 buyer ratings on our supplier's listing."
+PROOF_FROM = dt.datetime(2026, 11, 25, 5, tzinfo=dt.timezone.utc)
+PROOF_TO = dt.datetime(2026, 12, 1, 5, tzinfo=dt.timezone.utc)
+
+
+def proof_day(t=None):
+    """None outside the test; else True on the days the caption carries the rating, False on the others."""
+    t = t or now()
+    if not PROOF_FROM <= t < PROOF_TO:
+        return None
+    return t.astimezone(ET).date().toordinal() % 2 == 1
+
+
+def with_proof(caption, t=None):
+    if not caption or not caption.startswith(ASK) or not proof_day(t):
+        return caption
+    first, nl, rest = caption.partition("\n")
+    return f"{first}\n{PROOF_LINE}{nl}{rest}"
 
 
 # The daily Story card's sale line, shown only while the page record's sale price is the one price_tag reads (its
@@ -592,6 +618,8 @@ def post(brand):
              "ai_label": seen.get("is_ai_generated") is True, "kind": "still" if still else "reel"}
     if sale_frame(t):
         entry["sale_frame"] = sale_frame(t)                                     # the loss or gain test, on its row
+    if proof_day(t) is not None and caption and caption.startswith(ASK):
+        entry["proof"] = proof_day(t)                                           # the rating line test, on its row
     data = load()
     data.setdefault(brand, []).append(entry)
     RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")       # saved before anything else can fail
@@ -882,6 +910,19 @@ def selftest():
          both == {f"Joke.\n\n{SALE_LINE}\n\nRest.", f"Joke.\n\n{loss_line}\n\nRest."}
          and with_sale("Joke.\n\nRest.", day(27, 4)) == "Joke.\n\nRest." == with_sale("Joke.\n\nRest.", day(31, 5))
          and with_sale(None, day(28, 0)) is None)
+    days = [proof_day(dt.datetime(2026, 11, d, 12, tzinfo=ET)) for d in range(25, 31)]
+    cap = f"{ASK} 3 pack $31.99, free US shipping\n\nJoke."
+    on = next(dt.datetime(2026, 11, d, 12, tzinfo=ET) for d in range(25, 31) if proof_day(dt.datetime(2026, 11, d, 12, tzinfo=ET)))
+    want("the rating line goes under the ask and the price on 3 of the 6 test days, never before or after, never on a "
+         "caption without the ask", days.count(True) == days.count(False) == 3
+         and with_proof(cap, on) == f"{ASK} 3 pack $31.99, free US shipping\n{PROOF_LINE}\n\nJoke."
+         and with_proof(cap, dt.datetime(2026, 11, 24, 12, tzinfo=ET)) == cap == with_proof(cap, dt.datetime(2026, 12, 1, 12, tzinfo=ET))
+         and with_proof("Owner's own words.", on) == "Owner's own words.")
+    sale_days = [d for d in (27, 28, 29, 30)]
+    split = {flag: [sale_frame(dt.datetime(2026, 11, d, h, 5, tzinfo=ET)) for d in sale_days for h in SLOTS_ET
+                    if proof_day(dt.datetime(2026, 11, d, 12, tzinfo=ET)) is flag] for flag in (True, False)}
+    want("on the Black Friday days the loss and the gain line fall 6 and 6 on the proof days and 6 and 6 on the others",
+         all(v.count("loss") == v.count("gain") == 6 for v in split.values()))
     reel_slots = [dt.datetime(2026, 11, d, h, 5, tzinfo=ET) for d in (27, 28, 29, 30) for h in SLOTS_ET]
     frames = [sale_frame(x) for x in reel_slots]
     want("the loss and the gain line each go out 12 times in the 24 sale-day Reel slots, each hour both ways, the "

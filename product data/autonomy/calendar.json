@@ -2920,6 +2920,24 @@
    "why": "The loss frame on the line, on the three pictures that carry every film over 800 views. Read against each picture's own average and against its batch 24 siblings.",
    "then": "As copy-stoppers-batch: 3-shots.md, cut (4-cut.md), frame sheet (5-check.md), the rough cuts to the owner, 6-yes.md with the owner's words, films/, captions, QUEUE ahead of the repeats and apart from the same picture, deploy the films folder, commit to master.",
    "repeat_days": null
+  },
+  {
+   "id": "books-batch",
+   "due": "2026-11-24",
+   "goal": "social",
+   "what": "LAPTOP: cut batch 26 (owner 'Yes all', 2026-11-24, tests from the classic books, research/findings/2026-11-24-q-0052.md to q-0054): send-short (dont-send without its two middle scenes), old-man-name (dad-on, 'How dads act 0.01 seconds after becoming Old Man Winter'), laughing-at (shop-laugh, 'What is he laughing at?'). Recipes in brand/reels/machine.py; piece folders at stage 2.",
+   "why": "Each is one change on a film that already travelled: length (peak and end), the brand's name (positioning), a question the mask answers (curiosity gap).",
+   "then": "As copy-stoppers-batch: 3-shots.md, cut, frame sheet, the rough cuts to the owner, 6-yes.md, films/, captions, QUEUE apart from the same picture, deploy the films folder, commit to master. Read each at 24 h against its parent (dont-send 1,317; dad-instant 1,769; peek-a 1,500) and its picture's average.",
+   "repeat_days": null
+  },
+  {
+   "id": "proof-line-read",
+   "due": "2026-12-01",
+   "goal": "social",
+   "what": "Read the rating line test (owner 'Yes all', 2026-11-24): on 2026-11-25, 27 and 29 (US Eastern) every caption with the ask carried '4.6 out of 5 from 259 buyer ratings on our supplier's listing.' under the ask and the price; on 26, 28 and 30 none did. Which is on each post's row ('proof') in product data/brand_posts.json.",
+   "why": "Made to Stick and Kahneman (research/findings/2026-11-24-q-0053.md, q-0052): a checkable credential should raise belief, but a number beside a face can cut giving. Our own reads show the drop is before the profile tap.",
+   "then": "For proof and no-proof days: posts, views, MASK comments per 1,000 views, 'is it real' comments, the day's profile visits and page visits tagged ig and dm (python gift_counts.py). Days differ in more than the line (weekday, Black Friday), so say it is a reading. Tell the owner in plain words.",
+   "repeat_days": null
   }
  ]
 }

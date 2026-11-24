@@ -5490,3 +5490,18 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   carousel was shared for its guide, not its yellow. card-dad was never queued or posted. Deleted: the cut, its frame
   sheet, its piece folder, its caption and `brand/reels/card_open.py` (all in git history). The loss idea stays in
   tests 1 and 2. Written to `experts/brands/old-man-winter/evidence.md`, "Shapes lost".
+
+## 2026-11-24: four tests from the classic books (owner: "Yes all")
+- **The owner's words:** "Did you study the most successful marketing books of all times?", then "Yes, fill the gaps",
+  then "Yes all" to four tests. The research: research/findings/2026-11-24-q-0052.md (Kahneman), q-0053 (Made to
+  Stick), q-0054 (Positioning); landed in `experts/brands/old-man-winter/evidence.md` and
+  `docs/best-bets-research-2026-11-21.md` section 10.
+- **Said to the owner with it:** loss-framed messages have not beaten gain-framed ones on average (33 studies), so the
+  loss-line and Black Friday tests should show a small difference at most.
+- **Tests 1 to 3, films:** batch 26 in `brand/reels/machine.py` (send-short, old-man-name, laughing-at; self test
+  passes), piece folders at stage 2, cut on the laptop (calendar `books-batch`).
+- **Test 4, the rating line:** `brand_post.py` puts "4.6 out of 5 from 259 buyer ratings on our supplier's listing."
+  under the ask and the price on 2026-11-25, 27 and 29 US Eastern, not on 26, 28 and 30; each post's row records
+  which. Balanced against the Black Friday loss or gain line (6 and 6 on each kind of day). The rating is the
+  supplier's count as the mask page gives it, read 2026-11-15. Self test passes. Read 2026-12-01 (calendar
+  `proof-line-read`).

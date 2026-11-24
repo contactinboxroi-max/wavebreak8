@@ -1457,6 +1457,24 @@ FILMS["old-man-winter"] += [
          line="Your crew's ski photos\nall look the same", ask="C", caption="Not this year.",
          parts=[P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], **_SHOP),
 ]
+# Batch 26 (2026-11-24; owner "Yes all" to four tests from the classic books, research/findings/2026-11-24-q-0052.md
+# to q-0054): each one change on a film that already travelled. Written in a cloud session, NOT YET CUT.
+FILMS["old-man-winter"] += [
+    # Kahneman, peak and end: dont-send (13.3 s, 1,317 views) without its two middle scenes, the same line. The box
+    # shots were one unbroken take; the laptop may keep box-bridge if the jump reads as a mistake, and says so.
+    dict(name="send-short", batch=26, idea="dont-send cut to the drop and the crew: the middle out, the peak and the end kept",
+         line="Do not send this\nto your ski crew", ask="A", caption="Short warning. Same crew.",
+         parts=[P("box-fall", 8, 0.33), P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **_BOX),
+    # Positioning: the name in the line, on dad-instant's picture.
+    dict(name="old-man-name", batch=26, idea="dad-instant's line with the brand's name: he becomes Old Man Winter",
+         line="How dads act 0.01 seconds\nafter becoming Old Man Winter", ask="B",
+         caption="Old Man Winter has the thermostat now.",
+         parts=[P("dad-on", 4, 0.0), P("dad-thermo", 12, 0.0)], **_DAD),
+    # Made to Stick, the curiosity gap: a question the hood's turn answers, on peek's picture.
+    dict(name="laughing-at", batch=26, idea="a gap the picture opens and the mask closes: what is he laughing at",
+         line="What is he\nlaughing at?", ask="C", caption="The ski shop found out.",
+         parts=[P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], **_SHOP),
+]
 for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
     if _f["name"].startswith("first-"):
         _f.update(track="spring-drop", pops=False, whoosh=False, nat=-17)      # nat: the room's laughter, loud enough to hear over the tune
