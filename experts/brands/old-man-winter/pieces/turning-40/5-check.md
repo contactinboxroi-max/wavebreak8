@@ -1,10 +1,13 @@
 # 5. Check: turning-40
 
 ## Seen
-{each frame sheet read, its path in backticks, how many frames a second, and what it shows}
+- Sheet: `footage/reels/old-man-winter/turning-40-look-1.jpg`, 4 frames a second over the whole cut (6.87 s): "Turning 40 like:" at the top from the first frame; from behind he pulls the hood down by the neck opening 0 to 1.5 s; the cut at 1.75 s to him at the thermostat, already in it; the tap 2 to 3 s; the turn and stare 4.75 s to the end (the toothless print, the mouth still). "Comment "MASK" if / you want yours" over his chest from 2.5 s to the end, under the face.
 
 ## Guessed
-{what was not seen and is only a guess: the sound, the motion between frames, how a viewer takes it}
+- His glasses: on the counter in the put on, on his face after the cut, as in dad-instant.
+- Close to forty-years ("How to look 40 years older in 2 seconds", 164 views), which ran on another picture (the brief's caution).
+- The sound: the source film's music and effects as the tool lays them; its loudness passes the tool's check. Claude cannot hear it.
+- The scenes and the joins between them are the source film's, already posted; only the held line and the ask are new, so the joins were not read at every frame again.
 
 ## Owner's look
-{the owner's words on the cut, quoted and dated, or: not yet}
+Sent as a rough cut on 2026-11-24; not queued.

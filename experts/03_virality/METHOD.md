@@ -50,6 +50,8 @@ How each answer is tested (from the vendored hook craft, `.claude/skills/hooksmi
 ## Honesty
 - Spectacle is shown as spectacle. A made film never pretends to be a real moment someone filmed.
 - A trend borrowed from someone else's property borrows the moment, never their name in a claim, their art or footage.
+- A stitch (opening on another creator's clip) is made only with the platform's own Stitch or Remix button, on a post
+  that allows it; a downloaded clip is never cut into ours. Its open question is closed by the end, or it is bait.
 
 ## Output
 `brands/<b>/evidence.md` (references with numbers, date and the shape read), and the virality line of each brief.

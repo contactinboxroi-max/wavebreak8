@@ -166,8 +166,8 @@
         {
           "tier": "Single",
           "price": "11.99",
-          "landed": 7.63,
-          "costBeforeTax": 6.72,
+          "landed": 7.93,
+          "costBeforeTax": 6.98,
           "skus": [
             "OCEAN-PROJECTOR-BLUE"
           ],
@@ -205,21 +205,22 @@
           "components": [
             {
               "name": "Ocean wave night light projector with remote, blue",
-              "supplierUrl": "https://www.aliexpress.us/item/3256808473832030.html",
-              "isChoice": true,
-              "variantPick": "Emitting Color: Blue, Ships From: China Mainland (sku 12000046136059104) (NOT BROWN)",
-              "cost": 4.73,
-              "note": "SWAPPED 2026-10-11 from 3256806884023853 (owner: 'Yes, switch to the cheaper supplier now'; see `replaced`, do not re-order it). Stone's Store (store 1103576287), item as described 5.0, shipping 4.8, 3000+ sold, 585 reviews at 4.9, read 2026-10-11. Option Blue, Ships From China Mainland, sku 12000046136059104, $4.73, stock 68, freight $1.99 from CN 6 to 11 days. Spec: Brand Name NONE, 5V, ABS, Model XKL-Q6S, Choice yes. Same photo files as the old part.",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806884023853.html",
+              "isChoice": null,
+              "variantPick": "Emitting Color: Blue (sku 12000039307588158)",
+              "cost": 4.99,
+              "note": "SWAPPED 2026-11-24 by backups.py from 3256808473832030 (see `replaced`, do not re-order it). Pick Emitting Color: Blue (sku 12000039307588158). Backup read 2026-10-11: $4.99, stock 69, photos same. Choice not read; the cart is the authority.",
               "backups": [
                 {
-                  "supplierItem": "3256806884023853",
-                  "supplierUrl": "https://www.aliexpress.us/item/3256806884023853.html",
+                  "supplierItem": "1005008660146782",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008660146782.html",
                   "option": {
-                    "Emitting Color": "Blue"
+                    "Emitting Color": "Blue",
+                    "Ships From": "China Mainland"
                   },
-                  "skuId": "12000039307588158",
-                  "cost": 4.99,
-                  "stock": 69,
+                  "skuId": "12000046136059104",
+                  "cost": 5.09,
+                  "stock": 98,
                   "photoMatch": "same",
                   "freight": [
                     {
@@ -228,13 +229,13 @@
                       "free_shipping": false,
                       "shipping_fee_cent": "1.99",
                       "free_shipping_threshold": null,
-                      "min_delivery_days": 6,
-                      "max_delivery_days": 11
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 12
                     }
                   ],
-                  "read": "2026-10-11",
-                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
-                  "store": "SAIMILI Flagship Store",
+                  "read": "2026-11-24",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "Stone's Store",
                   "sharesStock": false
                 }
               ],
@@ -244,8 +245,17 @@
                   "cost": 4.98,
                   "note": "SAIMILI Flagship Store (store 1102664254), item as described 4.4, shipping 4.6, 2000+ sold, 373 reviews at 4.4, read 2026-10-08. Option Blue, sku 12000039307588158, $4.98 (list $10.38), stock 26, freight $1.99 from CN 7 to 11 days. Spec: Brand Name NONE, 5V, ABS, Model XKL-Q6S.",
                   "replaced": "2026-10-11"
+                },
+                {
+                  "supplierUrl": "https://www.aliexpress.us/item/3256808473832030.html",
+                  "cost": 4.73,
+                  "note": "SWAPPED 2026-10-11 from 3256806884023853 (owner: 'Yes, switch to the cheaper supplier now'; see `replaced`, do not re-order it). Stone's Store (store 1103576287), item as described 5.0, shipping 4.8, 3000+ sold, 585 reviews at 4.9, read 2026-10-11. Option Blue, Ships From China Mainland, sku 12000046136059104, $4.73, stock 68, freight $1.99 from CN 6 to 11 days. Spec: Brand Name NONE, 5V, ABS, Model XKL-Q6S, Choice yes. Same photo files as the old part.",
+                  "variantPick": "Emitting Color: Blue, Ships From: China Mainland (sku 12000046136059104) (NOT BROWN)",
+                  "isChoice": true,
+                  "replaced": "2026-11-24"
                 }
-              ]
+              ],
+              "skuId": "12000039307588158"
             }
           ],
           "cartRule": "One Choice cart, one item. $4.98 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."

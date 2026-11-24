@@ -176,7 +176,39 @@
               "isChoice": true,
               "variantPick": "the only option (sku 12000059719213218)",
               "cost": 10.37,
-              "note": "SolidRide Auto Parts Store (store 1105663429), item as described 4.5, shipping 4.7, communication 4.6, 2 sold, no reviews, read 2026-10-09. sku 12000059719213218 $10.37 (list $20.75), stock 24 (40 on the card read), freight $1.99 AliExpress Selection Standard from CN 9 to 14 days. Spec: Brand NONE; text: plush, 39 cm, 1.5 m cable, 1 cover."
+              "note": "SolidRide Auto Parts Store (store 1105663429), item as described 4.5, shipping 4.7, communication 4.6, 2 sold, no reviews, read 2026-10-09. sku 12000059719213218 $10.37 (list $20.75), stock 24 (40 on the card read), freight $1.99 AliExpress Selection Standard from CN 9 to 14 days. Spec: Brand NONE; text: plush, 39 cm, 1.5 m cable, 1 cover.",
+              "backups": [
+                {
+                  "supplierItem": "1005010653553093",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005010653553093.html",
+                  "option": {
+                    "Color Name": "1pcs"
+                  },
+                  "skuId": "12000053087190845",
+                  "cost": 9.45,
+                  "stock": 98,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 9,
+                      "max_delivery_days": 14
+                    }
+                  ],
+                  "read": "2026-11-24",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.6
+                  },
+                  "store": "Daily Harvest Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item. $10.37 is just over the $10 US free-ship threshold; the cost on file counts the $1.99 shipping anyway (the freight read quotes it), so the landed cost is not understated. Plus the buyer-state sales tax at checkout."
