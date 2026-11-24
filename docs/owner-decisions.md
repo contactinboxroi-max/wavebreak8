@@ -5455,3 +5455,7 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   nine new lines on the three pictures that work (no credits), and two new opening pictures that start on a person,
   carrying lines that already worked (new footage, the owner's go first). Made on the laptop, where the scenes are.
 - **Mark's post itself was not read here:** the owner's summary of it is the record.
+- **The owner's yes:** "Yes both" (to a shortened version: nine new lines on the three pictures, no credits; two new
+  pictures, Flow credits). Done the same session: the nine recipes in `brand/reels/machine.py` (batch 24, self test
+  passes) and the eleven piece folders at stage 2. Left for a laptop session: the cuts, the owner's look at each
+  rough cut, the queue; calendar `copy-stoppers-batch`.

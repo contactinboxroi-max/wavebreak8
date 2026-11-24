@@ -1371,6 +1371,46 @@ FILMS["old-man-winter"] += [
          line="Life with a ski buddy\nwho owns this mask", words=True, loop=True, pops=True, hit=(1, 0), ask="C",
          caption="He packs it before the skis.", parts=[P("chair-stretch", 7, 0.0), P("ski-away", 7.5, 0.0)]),
 ]
+# Batch 24 (2026-11-24; owner "Yes both"; brief experts/brands/old-man-winter/briefs/2026-11-24-copy-and-stoppers.md,
+# part 1): new lines on the three opening pictures that carry every film over 800 views. Each is its source film
+# (dad-instant, wtf-is, dont-send) with only the line and the caption changed; no end card, the ask over the last
+# scene, the three wordings spread. Written in a cloud session, NOT YET CUT: the scenes are on the laptop. The
+# second scene of the dad-on films is dad-instant's thermostat; the laptop session may swap it and says so in 3-shots.
+_DAD = dict(words=True, loop=False, pops=True, track="comical", hit=(1, 0))
+_SHOP = dict(words=True, loop=True, pops=True, whoosh=True, hit=(1, 0))
+_BOX = dict(words=True, loop=True, pops=True, hit=(1, 6))
+FILMS["old-man-winter"] += [
+    dict(name="day-five", batch=24, idea="the plain to changed cut as a ski trip: day 1 the dad, day 5 the old face",
+         line="Day 1 of the ski trip\nvs day 5", ask="A", caption="Five days of powder. Forty years of mileage.",
+         parts=[P("dad-on", 4, 0.0), P("dad-thermo", 12, 0.0)], **_DAD),
+    dict(name="one-more-run", batch=24, idea="the skier's 'one more run' as the cause of the old face",
+         line="Me after 'just one\nmore run'", ask="B", caption="It is never just one more run.",
+         parts=[P("dad-on", 4, 0.0), P("dad-thermo", 12, 0.0)], **_DAD),
+    dict(name="not-old", batch=24, idea="a dialogue meme: the kids say he is not old, he proves them wrong",
+         line="My kids: 'Dad, you're\nnot old.' Me:", ask="C", caption="They will not say it again.",
+         parts=[P("dad-on", 4, 0.0), P("dad-thermo", 12, 0.0)], **_DAD),
+    dict(name="turning-40", batch=24, idea="a 40th birthday as the age jump",
+         line="Turning 40 like:", ask="A", caption="40 on the cake. 80 on the face.",
+         parts=[P("dad-on", 4, 0.0), P("dad-thermo", 12, 0.0)], **_DAD),
+    dict(name="normal-one", batch=24, idea="the wife who buys it: she asked for a normal ski mask",
+         line="My wife: 'just get a\nnormal ski mask'", ask="B", caption="He did not get a normal ski mask.",
+         parts=[P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], **_SHOP),
+    dict(name="not-ready", batch=24, idea="an open loop: the ski shop was not ready, the hood turns",
+         line="Nobody in the ski shop\nwas ready for this", ask="C", caption="The ski shop needed a minute.",
+         parts=[P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], **_SHOP),
+    dict(name="santa-crew", batch=24, idea="Secret Santa for the whole crew in one box, in the season",
+         line="Secret Santa for the\nski crew: done", ask="A", tags=GIFT_TAGS, caption="One box. The whole ski crew sorted.",
+         parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
+                P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **_BOX),
+    dict(name="pov-ordered", batch=24, idea="POV: you are the one who ordered for the crew",
+         line="POV: you ordered for\nthe whole ski crew", ask="B", caption="You ordered for everyone. Nobody said no.",
+         parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
+                P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **_BOX),
+    dict(name="no-matching", batch=24, idea="a dialogue meme: the group chat said no matching gear",
+         line="Group chat: 'nobody buy\nmatching gear.' Me:", ask="C", caption="The group chat lost the vote.",
+         parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
+                P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **_BOX),
+]
 for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
     if _f["name"].startswith("first-"):
         _f.update(track="spring-drop", pops=False, whoosh=False, nat=-17)      # nat: the room's laughter, loud enough to hear over the tune

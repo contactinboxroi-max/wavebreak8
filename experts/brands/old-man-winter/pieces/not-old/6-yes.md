@@ -1,0 +1,3 @@
+# 6. Yes: not-old
+
+{the owner's words saying this piece may go out, quoted, with the date}

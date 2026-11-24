@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-24
-status: proposed
+status: yes   # owner, 2026-11-24: "Yes both"
 ---
 # Brief: copy-and-stoppers
 
@@ -80,4 +80,6 @@ repeats in `brand_post.QUEUE` (owner, 2026-11-20).
 shop-laugh 1,230 over 3 leaving out whats-funny, box-fall 1,345 over 2). A line that beats its picture's best gets
 two more versions; a picture that clears 800 gets three more lines.
 
-**Owner's yes:**
+**Owner's yes:** "Yes both" (owner, 2026-11-24, to parts 1 and 2, after a short version of this brief).
+
+**Done in the cloud session of 2026-11-24:** part 1's nine recipes in `brand/reels/machine.py` (batch 24; the tool's own self test passes) and all eleven piece folders with stages 1 and 2 (`../pieces/<name>/`). **Left for the laptop:** cut the nine (stage 3 lists the scenes, stage 4 is the tool's), the rough cuts to the owner (stages 5 and 6), then the queue; for part 2, the pictures in Gemini and the clips in Flow (48 credits left on 2026-11-23), then the same.
