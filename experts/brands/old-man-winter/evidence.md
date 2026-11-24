@@ -178,3 +178,17 @@ putting on the old face"; "Who got my white elephant gift?".
 - 2026-11-24 (research/findings/2026-11-24-q-0013.md): wife and husband Christmas posts, numbers off each TikTok page: the two biggest are one prank on a husband about a gift (8.2M and 7.9M plays, 27,800 and 78,000 shares; 64 s). Funny couple posts open with a judging line ("Why are they like this", "She should be thrown into jail for this"). A wife-gives-the-mask scene would join that shape; no post of the 12 shows a mask given.
 
 - 2026-11-24 (research/findings/2026-11-24-q-0047.md): no wife-gives-husband wearable gag gift found at 100K+ in November or December (0 of 9 posts read). Nearest: the same-shirt prank, wives plant one wearable on the husbands, he wears it, the laugh is the reveal (1.6M and 229.6K plays, May and August, first frame watched: caption text names the prank). Test the mask as that reveal, not as an unboxing.
+
+## Three opening shapes named in one teaching Reel (read 2026-11-24, owner "Learn the lessons and find ways to implement into the system")
+Source: instagram.com/reel/DclfTHqNz5t, `brandinsights.ai`, 28.5 s, 3.3K likes, posted 2026-08-28. Read logged out in
+the built-in browser, 34 frames by seek-and-draw, every card read, sound not heard. A list post: each example clip is
+someone else's and its own numbers were not found, so these are **candidate shapes, not proven references**. Before a
+brief uses one, find a post in that shape with large measured numbers (METHOD, Shapes not copies) and add its row here.
+
+| Shape | The example, beat by beat | Why it holds | Set in our world (candidates, nothing made) |
+|---|---|---|---|
+| Stitch | 0 to 4.4 s a giant red axe tips toward a boulder; cut before it lands; 4.5 s the creator's own clip (a house), card "This is a Stitch Hook" | borrows a spectacle already proven to stop thumbs and leaves its question open | Someone else's footage is never reused (METHOD, Honesty), so a true stitch is only TikTok's Stitch or Instagram's Remix button in the app, on a post that allows it, by the owner. Our own version: open on one of our three winning pictures (dad-on, shop-laugh, box-fall) and cut to a new scene, which batch 24 Part 1 already tests. Close the borrowed question at the end, or it is bait |
+| Stress | 6.8 to 11.8 s a tall glass stands half over a table's edge while ice is poured in; a ball rolls off the edge; card "This is a Stress Hook" | the viewer waits for the spill; tension is the hold | A mask hanging off the chairlift bar over a drop, the wind tugging it; a full mug on the lift bar as the chair swings. The physics must be real and read frame by frame (AI clips fail here, memory "read every frame"); the payoff is the face, not the fall |
+| Behind the scenes | 11.9 to 20 s two people hold a white sheet against a wall, line "Wait... that actually worked?"; the finished shot: a blade slits the sheet, a hand bursts through holding a yellow card; 22.5 s card "This is a Behind-the-scenes Hook" | the setup is itself strange, and the line opens the loop; breaks the rule "a setup frame is not a hook" only because the words carry the question | Showing how our films are made shows AI, which the owner's readers called uncanny (memory "AI films hit a ceiling"); only worth it with real footage of the real mask, for example a box opened and the face pulled on for the first time. Not before the owner has real footage |
+
+Not copied: its ending, "COMMENT Viral" for a list (comment-for-link is banned in our captions).
