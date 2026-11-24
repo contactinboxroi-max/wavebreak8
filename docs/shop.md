@@ -381,3 +381,6 @@ Sources: [Payoneer sign-up FAQ](https://payoneer.custhelp.com/app/answers/detail
 [Gumroad, getting paid](https://gumroad.com/help/article/13-getting-paid),
 [PayPal Israel user agreement](https://www.paypal.com/il/webapps/mpp/ua/useragreement-full),
 [Stripe on seller of record](https://stripe.com/en-lv/resources/more/seller-of-record).
+
+## 2026-11-24 research: the mask page against its rivals on a phone
+Finding `research/findings/2026-11-24-q-0009.md`. Five Amazon rivals of this mask (all $7.99 to $19.98, 1 to 12 ratings) show one price, a delivery date and Add to cart on the first screen. Our /masks first phone screen shows only the 3 pack price in the sticky bar, the sticky bar hides part of the Black Friday line, and delivery reads "7 to 19 days". Ahead of them: 259 ratings and 3,000+ sold. A standalone gag store was not read (Etsy, eBay, Walmart, Target refused). Change to the page waits for the owner's yes.
