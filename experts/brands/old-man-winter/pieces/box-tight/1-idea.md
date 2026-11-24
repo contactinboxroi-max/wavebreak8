@@ -7,7 +7,7 @@ date: 2026-11-24
 # 1. Idea: box-tight
 
 ## Tests
-Batch 27, brief `../../briefs/2026-11-24-box-variations.md`: crew-drop's chain and line with one thing changed, duration: the stretch 2 beats, the crew 3 (10.5 s against crew-drop's 13.3).
+Batch 27, brief `../../briefs/2026-11-24-box-variations.md`: crew-drop's chain and line with one thing changed, duration: the stretch 2 beats, the crew 3 (10.53 s against crew-drop's 14.83).
 
 ## Proven reference
 crew-drop, the same chain and line: 1,372 views; dont-send, the same chain: 1,317 (Meta, read 2026-11-24, `../../results.md`).

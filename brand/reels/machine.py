@@ -1420,17 +1420,27 @@ FILMS["old-man-winter"] += [
 # size: the forehead seam, the spots, the stubble, the gap teeth). He faces us 0 to 0.5 s, turns to the car 0.5 to
 # 1.3 s, a glove on the goggles 1.5 to 2.7 s. From 2.75 s he lifts the goggles and the face under them reads as a bare,
 # laughing profile with no rim round the eye opening (every frame read, close up): in no scene. Played backwards.
-# line-pull-01: first frame `stills/line-pull-02.jpg` (Gemini, redrawn once: the first drew the hood as sheer stocking
-# and bare chins in the line). From behind he pulls the hood down 0 to 1.25 s, two hands; the red skier looks at him
-# at 2.2 s and holds a glove over his mouth from 3.0 s to the end. The printed face is never seen.
+# line-pull, remade 2026-11-24 on the owner's "the person puts the mask on a mask" and "make him turn around at the
+# end". line-pull-03 (Gemini video, free, from `stills/line-pull-03a.jpg`: a bare head, the hood held above it): his
+# brown hair shows while he lifts the hood 0.2 to 1.2 s, one pull down 1.3 to 2.3 s, hands down by 3.0 s; the red
+# skier's glove at his mouth from 5.8 s (every frame read close up). line-pull-02, the first try, was dropped: the
+# hood went on, came off and went on again with a white band under its edge (1.4 to 1.8 s). line-pull-04-turn (Flow,
+# 4 s from first and last frames, 12 credits, the last ones until 2026-12-21): first frame line-pull-03 at 6.25 s,
+# last frame `stills/line-pull-04-turn2.jpg` (Gemini, from that frame and the grin listing photo, redrawn once: the
+# first drew the eye opening as a white panel and gloves on bare hands). He turns 0.5 to 2.1 s, faces us from 2.2 s.
 SCENES["old-man-winter"].update({
     # The whole clip since the owner's "you can use a bare face" (2026-11-24, on the rough cut that froze on the face).
     "mirror": dict(src=GEM / "mirror-turn-01.mp4", a=0.0, b=6.0, sharpen=0.5, reverse=True,
                    made="AI-made by the store in Google's Flow: a picture drawn from the store's own listing photo of this face, then set moving",
                    shows="a ski resort parking lot: a skier at his car fixes his goggles, then turns round to us: the toothless grin under goggles"),
-    "lift-pull": dict(src=GEM / "line-pull-01.mp4", a=0.0, b=6.0, sharpen=0.5,
-                      made="AI-made by the store in Google's Flow: a picture drawn from the store's own listing photo of this face, then set moving",
-                      shows="a lift line from behind: a man pulls the printed hood down over his head; the skier facing him covers his mouth"),
+    # b=6.25: the turn clip's first frame. No smooth, so a quarter fast, and the frames the clip repeats are left out
+    # (135 of 141 kept): the part starts 0.2 s in so its last frame is the scene's last
+    "lift-pull": dict(src=GEM / "line-pull-03.mp4", a=0.36, b=6.25, sharpen=0.5,
+                      made="AI-made by the store in Google's Gemini: a picture drawn from the store's own listing photo of this face, then set moving",
+                      shows="a lift line from behind: a man pulls the printed hood down over his bare head; the skier facing him covers his mouth"),
+    "lift-turn": dict(src=GEM / "line-pull-04-turn.mp4", a=1 / 24, b=4.0, sharpen=0.5,
+                      made="AI-made by the store in Google's Flow: between two pictures drawn from the store's own listing photo of this face",
+                      shows="the man in the printed hood turns round to us in the lift line: the toothless grin; the skier behind him covers his mouth"),
 })
 FILMS["old-man-winter"] += [
     dict(name="mirror-turn", batch=24, idea="im-84's line on a new first picture: a skier at his car turns round, the old face",
@@ -1439,8 +1449,8 @@ FILMS["old-man-winter"] += [
          parts=[P("mirror", 11, 0.0, say="Not 84.", after=9)]),
     dict(name="line-pull", batch=24, idea="dad-instant's line on a new first picture: the pull on in a lift line, a stranger's reaction",
          line="How dads act 0.01 seconds\nafter putting on the old face", words=True, loop=False, pops=True,
-         track="comical", hit=(0, 5), ask="A", caption="The lift line went very quiet.",
-         parts=[P("lift-pull", 11, 0.0)]),
+         track="comical", hit=(1, 3), ask="A", caption="The lift line went very quiet.",
+         parts=[P("lift-pull", 10, 0.2), P("lift-turn", 6, 0.0)]),
 ]
 # Batch 25 (2026-11-24; owner "Yes" to test 1 from yuv.mehta's "fear edition" carousel, docs/instagram-saves.md):
 # the line opens on what is lost (the boring gift, the boring mask, the same photos) and the picture that already

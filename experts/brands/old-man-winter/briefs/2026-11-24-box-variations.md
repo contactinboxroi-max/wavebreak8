@@ -13,8 +13,8 @@ in each film:
 
 | Film | Changed | How |
 |---|---|---|
-| box-tight | duration | 10.5 s: one shake of the mask, a glimpse of the crew |
-| box-long | duration | 15.2 s: both stretches of the mask, the crew longer |
+| box-tight | duration | 10.53 s against crew-drop's 14.83: one shake of the mask, a glimpse of the crew |
+| box-long | duration | 15.23 s: both stretches of the mask, the crew longer |
 | box-pop | the box opening | the picture jumps closer and a ding as the flaps open |
 | box-peek | the box opening | about a second longer on the open box and its three faces |
 | box-comical | sound | the comical tune |

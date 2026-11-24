@@ -90,3 +90,5 @@ tool answered "at full capacity" twice): 36 credits, 12 left until 2026-12-21. m
 (from 2.75 s the lifted goggles show a bare face) and ends on a 2.6 s freeze on the face; line-pull never shows the
 printed face. **Left:** the owner's words in each `6-yes.md`, then films/, captions, the queue (calendar
 `copy-stoppers-batch`).
+
+**Remade the same day, on the owner's words to the rough cuts:** mirror-turn now uses the whole clip with no freeze ("why does the picture freeze?", "you can use a bare face"), 4.70 s. line-pull was made again from a bare head with one pull on and a turn to camera at the end ("the person puts the mask on a mask", "make him turn around at the end"): a Gemini video, free, and a 4 s Flow clip between two pictures, 12 credits, the last until 2026-12-21; 6.87 s. Both sent again 2026-11-24 with the box variations (brief `2026-11-24-box-variations.md`), none queued.
