@@ -540,9 +540,17 @@ def facebook_reel(brand, path, caption):
 
 
 def facebook_room(rows, day):
-    """Whether one more Facebook Reel fits today (US Eastern), under the charter's facebook_reels_per_day."""
-    return sum(1 for p in rows if p.get("fb") and (p.get("slot") or [None])[0] == day) < \
+    """Whether one more Facebook Reel fits today (US Eastern), under the charter's facebook_reels_per_day. The stills
+    on the Page are not Reels and do not count."""
+    return sum(1 for p in rows if p.get("fb") and kind_of(p) == "reel" and (p.get("slot") or [None])[0] == day) < \
         charter.limit("facebook_reels_per_day")
+
+
+def facebook_photo(brand, name, caption):
+    """The still as a photo post on the brand Page (owner "Yes", 2026-11-24), from the same public address the
+    Instagram post used, with the Facebook caption (the link in place of the ask). Returns Facebook's photo id."""
+    return call(brand, "POST", f"{BRANDS[brand]['page']}/photos", url=f"{FILMS_URL}/{name}.jpg",
+                caption=facebook_caption(caption), published="true")["id"]
 
 
 def post(brand):
@@ -580,6 +588,20 @@ def post(brand):
         except Exception as e:
             entry["fb_error"] = str(e)
             print(f"The Facebook Reel did not go out: {e}")
+        RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
+    if still:                                                                   # the Instagram still is live either way
+        try:
+            entry["fb"] = facebook_photo(brand, name, caption)
+            print(f"FACEBOOK PHOTO out: {entry['fb']}")
+            journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted Facebook photo {name} on the Page "
+                           f"{BRANDS[brand]['page']} (photo {entry['fb']})",
+                           "owner 'Yes', 2026-11-24: the stills go to the Facebook Page too; how many a day: charter "
+                           "brand_stills_per_day",
+                           f"delete photo {entry['fb']} on the Page (Meta Business Suite, or DELETE /{entry['fb']} with "
+                           "the Page key)", metric="views", window_days=3)
+        except Exception as e:
+            entry["fb_error"] = str(e)
+            print(f"The Facebook photo did not go out: {e}")
         RECORD.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
     if slot[1] == STORY_ET and not still:              # the day's Story: the selling card (owner "Yes, go live", 2026-11-23)
         try:
@@ -787,6 +809,16 @@ def selftest():
         day_rows = [dict(row(f"f{i}", noon, ("2026-11-16", 12)), fb=f"v{i}") for i in range(fb_cap)]
         want("the charter's facebook_reels_per_day is the Facebook cap", not facebook_room(day_rows, "2026-11-16")
              and facebook_room(day_rows[:-1], "2026-11-16") and facebook_room(day_rows, "2026-11-17"))
+        still_rows = [dict(row(f"s{i}", noon, ("2026-11-16", "10:40")), fb=f"p{i}", kind="still") for i in range(2)]
+        want("the stills on the Facebook Page do not use up the Facebook Reels cap",
+             facebook_room(day_rows[:-1] + still_rows, "2026-11-16"))
+        sent.clear()
+        g["call"] = lambda b, method, path, **p: sent.append((method, path, p)) or {"id": "p9", "post_id": "pg_p9"}
+        pid = facebook_photo(brand, "real-buyers", f"{ASK} 3 pack $31.99, free US shipping\n\nJoke.")
+        m, path, p = sent[0]
+        want("a still goes to the Page as a photo from its public address, the link in place of the ask",
+             pid == "p9" and m == "POST" and path.endswith("/photos") and p.get("url") == f"{FILMS_URL}/real-buyers.jpg"
+             and p.get("caption") == f"{FB_LINK}\n3 pack $31.99, free US shipping\n\nJoke." and p.get("published") == "true")
     finally:
         g.update(real)
         charter.dial, charter.limit = real_dial, real_limit

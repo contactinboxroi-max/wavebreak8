@@ -5432,3 +5432,15 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   first two of these also read 0, Claude proposes Reels in the picture slots (a charter change, the owner's).
 - **Still empty:** one slot on 2026-11-26, 2026-11-27 and 2026-11-29 each and both on 2026-11-28 and 2026-11-30.
 - **To undo:** take the four names out of `brand_post.QUEUE`; a posted one is removed by hand in the Instagram app.
+
+## 2026-11-24: the stills go to the Facebook Page too (owner: "Yes")
+- **The owner's words:** "They go on Facebook as well?", told no (only the Reels did, from the "Yes" of 2026-11-22),
+  and offered the stills as photo posts on the Page with the link in the caption: "Yes".
+- **Changed:** `brand_post.post()` posts each still to the Page as a photo right after its Instagram post
+  (`facebook_photo`, POST /<page>/photos from the still's address on the films host), the caption from
+  `facebook_caption` (the mask page's address, tagged fb, in place of "Comment MASK"). A failure there is written
+  down and never undoes the Instagram post. `facebook_room` now counts only Reels, so the stills do not take Facebook
+  Reel places. Charter: the SOCIAL_POST dial's words. Self test: all pass, two new checks.
+- **First one:** real-buyers, 2026-11-24 10:40 AM US Eastern. Not yet seen live on the Page: the first run will show it.
+- **Not done:** f-giftbox, posted before this, stays on Instagram only.
+- **To undo:** take the `if still:` Facebook step out of `post()`; a posted photo is deleted on the Page.
