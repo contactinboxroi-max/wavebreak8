@@ -115,6 +115,10 @@ QUEUE = {"old-man-winter": [
     # the films already here, so no picture posts twice in a row.
     "socks-again", "since-2009",
     "first-a",
+    # Batch 28 (owner "All eight", 2026-11-24): car-crash is the one of the eight on our own tune, so it goes out from
+    # here; the other seven borrow their reference's sound or are stitches, so the owner posts them from the app
+    # (posting pack). Opens on the stretch, so it sits between the lift-stare and the shop openings.
+    "car-crash",
     # Read of 2026-11-23 (calendar batch-18-double-down-read; owner, 2026-11-21: "double down on the one's that did
     # best"): every film on peek-a's shop opening that has posted passed 800 views (peek-a 1,500, peek-c 1,305, peek-b
     # 845 in 9.5 hours) against 107 to 261 for most others, so the two left on that opening move up from the repeats.

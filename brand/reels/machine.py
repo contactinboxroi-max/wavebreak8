@@ -2272,7 +2272,10 @@ def caption_of(brand, film):
 
 
 def _caption_of(brand, film):
-    scenes = [SCENES[brand][p["scene"]] for p in film["parts"]]
+    # a still is a buyer's photo only when it is not labelled an AI-made picture (2026-11-24: im-both, all Gemini
+    # stills, came out "Nothing here is AI-made. Real buyers ... took these photos")
+    scenes = [dict(s, photo=None) if s.get("label") == "AI-made picture" else s
+              for s in (SCENES[brand][p["scene"]] for p in film["parts"])]
     photos, stock = sum(bool(s.get("photo")) for s in scenes), any(s.get("stock") for s in scenes)
     if all(s.get("photo") or s.get("real") for s in scenes):
         real = ALL_REAL_STOCK if stock else ALL_REAL_VIDEO if any(s.get("real") for s in scenes) else ALL_REAL
