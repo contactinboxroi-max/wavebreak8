@@ -103,13 +103,17 @@ QUEUE = {"old-man-winter": [
     # new lines over footage that travelled, put first (owner, 2026-11-20: "if we make better videos, they get queued
     # first"). wtf-is is on peek's shop footage like buddy-a and funny-c, so it goes after them, not beside them.
     "im-84", "dont-send", "giver-wins",
-    "door-laugh", "first-a",
+    "door-laugh",
+    # Batch 23, the second three (owner "All three", 2026-11-24): aisle-stare next (new footage, the double take);
+    # didnt-know (pull-back's reveal) a few posts on; life-with, the weakest (small faces), further back.
+    "aisle-stare",
+    "first-a",
     # Read of 2026-11-23 (calendar batch-18-double-down-read; owner, 2026-11-21: "double down on the one's that did
     # best"): every film on peek-a's shop opening that has posted passed 800 views (peek-a 1,500, peek-c 1,305, peek-b
     # 845 in 9.5 hours) against 107 to 261 for most others, so the two left on that opening move up from the repeats.
-    "buddy-a", "funny-c",
+    "buddy-a", "didnt-know", "funny-c",
     "shortcut", "three-faces", "wtf-is",
-    "act-normal",
+    "act-normal", "life-with",
     "dad-502",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"
     # NEW FILMS GO HERE.
