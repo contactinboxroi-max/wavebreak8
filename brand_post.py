@@ -143,10 +143,7 @@ QUEUE = {"old-man-winter": [
 # A film that is posted as a finished file and is not one of the Reel tool's recipes: its caption is written here.
 # first-film is reels/ads/balaclava-3pack/balaclava-3pack-film.mp4 (owner "It's perfect", 2026-11-12), copied into
 # the films folder under this name.
-PREBUILT = {"old-man-winter": {"first-film": "Wear it. Count the double takes.",
-                               # dad-instant behind a yellow text card (brand/reels/card_open.py; owner "Yes", 2026-11-24)
-                               "card-dad": "Socks get a thank you. This gets pulled on before the wrapping paper "
-                                           "hits the floor."}}
+PREBUILT = {"old-man-winter": {"first-film": "Wear it. Count the double takes."}}
 
 
 # Stills (owner, 2026-11-22: "Free posts, for now. Stills made the right way. Put many tests out there and double down on

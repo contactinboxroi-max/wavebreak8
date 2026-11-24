@@ -76,6 +76,10 @@ that ours lacks: a face the viewer already knows.
 - A montage of AI clips from different sellers (brings-this, 2026-11-21, nine cuts in the 3.6M TikTok's shape):
   "oh my god I hate this", "Looks like AI slop" (owner). A new man, light and look every 1.5 s reads as a cheap
   compilation; the more AI cuts side by side, the plainer the AI. The 3.6M's shape works there with one look throughout.
+- A carousel's text slide put in front of a Reel (card-dad, 2026-11-24, yuv.mehta's yellow card before dad-instant):
+  dropped before posting (owner: "What makes you think that would work in a reel?", then "Yes, drop it"). A carousel
+  is stopped on and swiped; a Reel is scrolled past, and on our numbers a person in the first second stops it. Take a
+  carousel's idea into a Reel's words, not its look.
 - A posed AI group in one room (no-gag-gifts, 2026-11-21: Gemini stills and a Flow clip, five people in the masks on a
   Christmas sofa, a camera move and a hold): "It looks AI and uncanny, and it's not funny" (owner). Near-identical
   photoreal masked men sitting still read as uncanny; a pose with a camera move has no event and no reaction.

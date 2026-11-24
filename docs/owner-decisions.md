@@ -5485,3 +5485,8 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   passes. Read 2026-12-01 (calendar `bf-loss-gain-read`).
 - **Test 3, a yellow text card in front of a proven film:** `brand/reels/card_open.py` made card-dad (1.8 s card, then
   dad-instant as posted, 9.95 s); stages 1 to 5 done; sent to the owner for a look. Not queued until the owner's yes.
+- **Test 3 DROPPED the same day (owner: "Yes, drop it").** Asked why a carousel's look would work in a Reel, Claude
+  said nothing solid backs it: a carousel is stopped on and swiped, a Reel is scrolled past in about a second, and the
+  carousel was shared for its guide, not its yellow. card-dad was never queued or posted. Deleted: the cut, its frame
+  sheet, its piece folder, its caption and `brand/reels/card_open.py` (all in git history). The loss idea stays in
+  tests 1 and 2. Written to `experts/brands/old-man-winter/evidence.md`, "Shapes lost".
