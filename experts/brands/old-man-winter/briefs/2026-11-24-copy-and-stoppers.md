@@ -83,3 +83,10 @@ two more versions; a picture that clears 800 gets three more lines.
 **Owner's yes:** "Yes both" (owner, 2026-11-24, to parts 1 and 2, after a short version of this brief).
 
 **Done in the cloud session of 2026-11-24:** part 1's nine recipes in `brand/reels/machine.py` (batch 24; the tool's own self test passes) and all eleven piece folders with stages 1 and 2 (`../pieces/<name>/`). **Left for the laptop:** cut the nine (stage 3 lists the scenes, stage 4 is the tool's), the rough cuts to the owner (stages 5 and 6), then the queue; for part 2, the pictures in Gemini and the clips in Flow (48 credits left on 2026-11-23), then the same.
+
+**Done on the laptop, 2026-11-24:** all eleven cut, every one passing the tool's check, each read on its frame sheet
+(stage 5 in its folder), sent to the owner as rough cuts together, none queued. Part 2's clips are Flow (Gemini's video
+tool answered "at full capacity" twice): 36 credits, 12 left until 2026-12-21. mirror-turn uses only 2.65 s of its clip
+(from 2.75 s the lifted goggles show a bare face) and ends on a 2.6 s freeze on the face; line-pull never shows the
+printed face. **Left:** the owner's words in each `6-yes.md`, then films/, captions, the queue (calendar
+`copy-stoppers-batch`).

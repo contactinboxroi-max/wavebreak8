@@ -606,10 +606,12 @@ for _name in ("lift-stare", "red-light", "party", "mask-off", "beside-face", "gi
     SCENES["old-man-winter"][_name]["sharpen"] = 0.5
 
 
-def P(scene, beats, at=0.0, say=None, after=0, line=None, hold=False, punch=None, push=0.0, gain=None):
+def P(scene, beats, at=0.0, say=None, after=0, line=None, hold=False, punch=None, push=0.0, gain=None, soft=False):
     """One part of a film: a scene, its length in beats, where in the scene it starts (seconds), a second line of
     words that appears `after` that many beats, and its own held line when the film's line changes with the shot.
     hold: the one frame at `at`, held for the whole part while the picture drifts closer (a freeze on the reveal).
+    soft: the held frame starts at its own size instead of a twenty-fifth closer, for a freeze on the very frame the
+    part before it ends on (mirror-turn, 2026-11-24: the jump read to the check as two shots joined as one).
     punch: the beat inside the part where the picture jumps a tenth closer and settles back.
     push: how much closer the picture drifts over the whole part (0.05: a twentieth), for a shot where the man
     sits still: five cold readers of 2026-11-16 said of such a shot that "nothing moves", and a shot that still
@@ -618,7 +620,7 @@ def P(scene, beats, at=0.0, say=None, after=0, line=None, hold=False, punch=None
     (a chain of clips whose sounds must keep their sizes: a helicopter loud, a glove's rustle quiet; owner,
     2026-11-21: the sounds should "fit exactly what's going on in the video")."""
     return dict(scene=scene, beats=beats, at=at, say=say, after=after, line=line, hold=hold, punch=punch, push=push,
-                gain=gain)
+                gain=gain, soft=soft)
 
 
 GRIN, EYES, CRY, TREE, SHOCK, FISH = "\U0001F602", "\U0001F440", "\U0001F62D", "\U0001F384", "\U0001F633", "\U0001F41F"
@@ -1411,6 +1413,34 @@ FILMS["old-man-winter"] += [
          parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
                 P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **_BOX),
 ]
+# Batch 24, part 2 (the same brief): two new opening pictures that start on a person, under lines that already
+# worked. Made on the laptop 2026-11-24. Gemini's video tool answered "at full capacity" twice, so both clips are
+# Flow (Omni 1.2 Flash, 720p, 6 s, 18 credits each; 48 before, 12 after). No clip sound, no smooth (owner, 2026-11-21).
+# mirror-turn-01: first frame `stills/mirror-turn-01.jpg` (Gemini, from the grin listing photo; set beside it at full
+# size: the forehead seam, the spots, the stubble, the gap teeth). He faces us 0 to 0.5 s, turns to the car 0.5 to
+# 1.3 s, a glove on the goggles 1.5 to 2.7 s. From 2.75 s he lifts the goggles and the face under them reads as a bare,
+# laughing profile with no rim round the eye opening (every frame read, close up): in no scene. Played backwards.
+# line-pull-01: first frame `stills/line-pull-02.jpg` (Gemini, redrawn once: the first drew the hood as sheer stocking
+# and bare chins in the line). From behind he pulls the hood down 0 to 1.25 s, two hands; the red skier looks at him
+# at 2.2 s and holds a glove over his mouth from 3.0 s to the end. The printed face is never seen.
+SCENES["old-man-winter"].update({
+    "mirror": dict(src=GEM / "mirror-turn-01.mp4", a=0.0, b=2.65, sharpen=0.5, reverse=True,
+                   made="AI-made by the store in Google's Flow: a picture drawn from the store's own listing photo of this face, then set moving",
+                   shows="a ski resort parking lot: a skier at his car fixes his goggles, then turns round to us: the toothless grin under goggles"),
+    "lift-pull": dict(src=GEM / "line-pull-01.mp4", a=0.0, b=6.0, sharpen=0.5,
+                      made="AI-made by the store in Google's Flow: a picture drawn from the store's own listing photo of this face, then set moving",
+                      shows="a lift line from behind: a man pulls the printed hood down over his head; the skier facing him covers his mouth"),
+})
+FILMS["old-man-winter"] += [
+    dict(name="mirror-turn", batch=24, idea="im-84's line on a new first picture: a skier at his car turns round, the old face",
+         line="I'm 34.", words=False, loop=False, pops=True, track="comical", hit=(1, 0), ask="B",
+         caption="34 in the parking lot. 84 on the first chair.",
+         parts=[P("mirror", 4, 0.37, line="I'm 34."), P("mirror", 6, 2.1, hold=True, soft=True, line="I'm 34.\nNot 84.")]),
+    dict(name="line-pull", batch=24, idea="dad-instant's line on a new first picture: the pull on in a lift line, a stranger's reaction",
+         line="How dads act 0.01 seconds\nafter putting on the old face", words=True, loop=False, pops=True,
+         track="comical", hit=(0, 5), ask="A", caption="The lift line went very quiet.",
+         parts=[P("lift-pull", 11, 0.0)]),
+]
 for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first film's sound: its tune as it was placed, no pops, no whoosh
     if _f["name"].startswith("first-"):
         _f.update(track="spring-drop", pops=False, whoosh=False, nat=-17)      # nat: the room's laughter, loud enough to hear over the tune
@@ -1773,6 +1803,8 @@ def cut_scenes(look=False, only=()):
                 if spec.get("reverse"):
                     raw.reverse()
                 seq = retime(raw, rate, FPS, mid) if abs(rate - FPS) > 0.5 else raw
+            elif spec.get("reverse"):            # backwards at the source's own pictures, a quarter fast as above
+                seq = list(seq)[::-1]
             done = 0
             for f in seq:
                 if "photo" not in spec:
@@ -1958,7 +1990,7 @@ def build(brand, film):
             if spark:
                 pic = unspark(pic)
             if p["hold"]:                 # a held frame drifts closer, so the freeze is never one frame repeated
-                z = 1.04 + 0.06 * t * FPS / n
+                z = (1.0 if p["soft"] else 1.04) + 0.06 * t * FPS / n
             elif p["push"]:
                 z += p["push"] * t * FPS / n
             if p["punch"] is not None and t >= p["punch"] * beat:
