@@ -5459,3 +5459,16 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   pictures, Flow credits). Done the same session: the nine recipes in `brand/reels/machine.py` (batch 24, self test
   passes) and the eleven piece folders at stage 2. Left for a laptop session: the cuts, the owner's look at each
   rough cut, the queue; calendar `copy-stoppers-batch`.
+
+## 2026-11-24: the mask page's Christmas order date moves to December 5 (owner: "Yes")
+- **Why:** the page said "Arrives in 7 to 19 days" beside "Order by December 8 for Christmas"; at 19 days a December 8
+  order lands December 27. Claude asked "change the date to December 5?" and the owner said "Yes".
+- **Changed:** the three Christmas lines and the countdown date (`ORDER_BY`) on the mask page
+  (`cloudflare/pages/public/masks/index.html`) and its two drafts; the captions of three queued films not yet posted
+  (dont-buy, gift-story, pov-wife) and the "order by" captions in `brand/reels/machine.py`. Not changed: f-giftbox,
+  already posted with December 8 (Instagram captions cannot be changed by the API); the eBay listings, where December 8
+  is still the last order day by their own delivery dates (research/findings/2026-11-22-q-0008.md).
+- **Deployed from a cloud session:** wavebreak8 (deployment c12660d1, the whole site) and oldmanwinterco (fc11a052,
+  the mask page, privacy and functions). Before it the live mask page was read and matched git byte for byte. After
+  it both addresses show December 5 (read with a fresh request; the brand address's root forwards to /masks/).
+- **To undo:** the same three lines and `ORDER_BY` back to December 8, then deploy both projects.

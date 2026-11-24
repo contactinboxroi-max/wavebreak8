@@ -229,7 +229,7 @@
     <a class="buy" id="buy" data-g="masks-1" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=9YRMH7HP5P8EW&amp;on0=Face&amp;os0=Big%20white%20moustache">GET ONE MASK, $18.00 &rarr;</a>
     <ul class="why3">
       <li><b>Real:</b> the pictures marked &ldquo;Real buyers&rdquo; are buyers&rsquo; own photos.</li>
-      <li><b>In time:</b> arrives in 7 to 19 days. <span class="xmas">Order by December 8 for Christmas</span></li>
+      <li><b>In time:</b> arrives in 7 to 19 days. <span class="xmas">Order by December 5 for Christmas</span></li>
       <li><b>Safe:</b> 30 day full refund, and we cover return shipping. Free US shipping.</li>
     </ul>
     <ol class="next" id="next"><li>Tap the button</li><li>Pay with PayPal or a card</li><li>It comes to your door</li></ol>
@@ -276,7 +276,7 @@
     <p class="cap">AI-made picture</p>
     <span class="num">Reason 3</span>
     <h2>It Is The Gift Nobody Sees Coming</h2>
-    <p>Socks get a thank you. This gets pulled on before the wrapping paper hits the floor. <b class="xmas-line">For Christmas, order by December 8.</b></p>
+    <p>Socks get a thank you. This gets pulled on before the wrapping paper hits the floor. <b class="xmas-line">For Christmas, order by December 5.</b></p>
     <blockquote>"worth the fun"<small>An eBay buyer of our toothless grin mask, October 2026</small></blockquote>  </section>
 
   <section>
@@ -656,7 +656,7 @@ if (LIVE_HOST) {
 // The Christmas order-by date is the store's own rule read live off the 3 pack's eBay listing
 // (meta_post.order_by, read 2026-11-12: December 2). Owner, 2026-11-23: "Dec 8", the last eBay order day for December 24 with no spare day (research/findings/2026-11-22-q-0008.md).
 // After the date both Christmas lines go.
-const ORDER_BY = new Date(2026, 11, 8);
+const ORDER_BY = new Date(2026, 11, 5);   // owner, 2026-11-24: "Yes" to December 5, so the slowest delivery on the page (19 days) still lands by December 24
 const now = new Date();
 const left = Math.round((ORDER_BY - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
 if (left < 0) { document.querySelector(".xmas").remove(); document.querySelector(".xmas-line").remove(); }
@@ -666,7 +666,7 @@ else document.querySelector(".xmas").textContent = left === 0 ? "Last day to ord
 // (owner "Yes 2 and 3", 2026-11-23: no renamed, extended sale; the true deadline leads instead).
 if (left >= 0 && Date.now() >= SALE.to) {
   const top = document.getElementById("sale");
-  top.textContent = left === 0 ? "Last day to order for Christmas." : "For Christmas, order by December 8.";
+  top.textContent = left === 0 ? "Last day to order for Christmas." : "For Christmas, order by December 5.";
   top.hidden = false;
 }
 </script>
