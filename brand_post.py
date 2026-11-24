@@ -93,6 +93,8 @@ QUEUE = {"old-man-winter": [
     # Batch 22 (owner "Both", 2026-11-22, the remakes): dad-instant next while the skull cap trend peaks (candidate C).
     "dad-instant",
     "f-giftbox", "bf-receipt", "bf-airdrop", "peek-b",      # the two bf stills are dated (STILLS): Nov 27 and Nov 29 only
+    # Four stills for the empty picture slots (owner "Fill empty slots", then "Yes all" on seeing them, 2026-11-24).
+    "real-buyers", "buddy-pick", "vs-plain", "vs-plain-grin",
     # Batch 22 (2026-11-22, brief experts/brands/old-man-winter/briefs/2026-11-22-research-shapes.md, idea 3; owner "Yes,
     # queue it"): a gift film from the research, after peek-b so candidates F and D alternate, out before Dec 8.
     "who-got-it",

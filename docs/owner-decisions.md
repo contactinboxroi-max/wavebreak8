@@ -5414,3 +5414,21 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   in November.
 - **Said to the owner:** the films still end on "Comment MASK" on screen, which nothing answers on TikTok.
 - **To undo:** delete the pending posts in Metricool's planner; one already out is removed in the TikTok app.
+
+## 2026-11-24: four stills fill the empty picture slots (owner: "Fill empty slots", then "Yes all")
+- **The owner's words:** "Fill empty slots" (the 10:40 AM and 6:40 PM US Eastern picture slots, empty until Black
+  Friday), then "Yes all" on seeing the four stills at full size.
+- **Made, from the brief of 2026-11-23 (`experts/brands/old-man-winter/briefs/2026-11-23-seven-reels.md`):**
+  real-buyers (T3: four buyers' own photos, "4.6 stars from 259 buyer ratings", labelled as the supplier's listing's
+  rating), buddy-pick (C2 as one picture: the three faces, "Which one is your ski buddy? Tag him."), vs-plain and
+  vs-plain-grin (T2: the store's plain black hood photo beside the moustache, then the grin, "Your ski mask / His ski
+  mask", "Only one of them gets a second look."). All real photos, no AI label. Six stages each
+  (`experts/brands/old-man-winter/pieces/<name>/`), on the films host (deployment 23416621), queued in
+  `brand_post.QUEUE` in that order: real-buyers and buddy-pick on 2026-11-24, vs-plain and vs-plain-grin on 2026-11-25.
+- **Not made, with why:** T1 the-deal ("$10.66 a face"): research/findings/2026-11-24-q-0009.md found our 3 pack $12
+  above the dearest rival 3 pack ($19.98), so a price-per-face picture invites a comparison we lose.
+- **Said to the owner first:** the one picture post so far, f-giftbox, read 0 reach, 0 views and 0 likes on Meta's own
+  numbers about 5.5 hours after it went out, while that evening's Reels reached 48 to 1,407 accounts each. If the
+  first two of these also read 0, Claude proposes Reels in the picture slots (a charter change, the owner's).
+- **Still empty:** one slot on 2026-11-26, 2026-11-27 and 2026-11-29 each and both on 2026-11-28 and 2026-11-30.
+- **To undo:** take the four names out of `brand_post.QUEUE`; a posted one is removed by hand in the Instagram app.

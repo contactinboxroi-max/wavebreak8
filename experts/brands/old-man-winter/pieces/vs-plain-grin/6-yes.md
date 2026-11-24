@@ -1,3 +1,3 @@
 # 6. Yes: vs-plain-grin
 
-{the owner's words saying this piece may go out, quoted, with the date}
+"Yes all" (owner, 2026-11-24, on seeing the four stills real-buyers, buddy-pick, vs-plain and vs-plain-grin at full size).
