@@ -64,4 +64,7 @@ US buyers of this mask name who they bought for: a husband 4 times, themselves 3
 may be his wife or himself.
 
 ## The owner's picks
-(waiting)
+2026-11-25, the owner's reply: "1. 2. 6. 8. 16. 19. 20. 29. 4." Nine of 32. What they share: every one is a man (or
+his wife about him) talking in the first person about his own crew, his wife or his age. Three moments: buying for
+the crew (1, 4, 8, 16), the wife's reaction (2, 6), feeling his age on the hill (19, 20, 29). None of the picks is a
+joke line from a ski Reel's comments (13, 14, 15) or a gear or trip-planning line (23 to 32 but 29).
