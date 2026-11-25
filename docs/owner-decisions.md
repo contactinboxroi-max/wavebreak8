@@ -5587,3 +5587,17 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
 - **Claude's reading, not the owner's words:** that "2 but not for the price of making new reels, and higher quality
   (not lazy) ones" means: lead with the proven openings, and keep making new films of higher quality as well.
 - **To undo:** `git revert` of this commit; delete `footage/reels/old-man-winter/tiktok/`.
+
+## 2026-11-25, about 21:50 UTC: the second brand gate is waived (owner: "I allow it. ignore the charter")
+
+- **What was shown:** that the mask brand's films are about 200 times smaller than the stores read (middle Reel 164
+  views against 36,600), that 1,452 paid visitors made 0 payments, and that the charter blocks a new product twice:
+  `second_brand_min_sales` (3 sales in 14 days through the brand's link and one Reel over 10,000 views; the mask
+  brand has 0 and 0) and META_AD never. The owner: "Yes. let's do this." to a product hunt, then "I allow it. ignore
+  the charter".
+- **Changed:** `second_brand_min_sales` reads 0 and says WAIVED. Nothing else.
+- **Claude's reading, not the owner's words:** "it" is the launch of a new product brand. META_AD is left at never:
+  no ad is proposed yet, paying is the owner's, and an ad will be shown with its cost for its own yes.
+- **Not covered:** opening an account, publishing a page or listing, buying a sample, any ad. Each is its own yes.
+- **Read at:** Wed, 25 Nov 2026 21:30:03 GMT.
+- **To undo:** set `second_brand_min_sales` back to 3 in `product data/autonomy/charter.json`.
