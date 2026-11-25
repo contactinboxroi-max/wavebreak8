@@ -94,3 +94,5 @@ views, the top 40 each). The four TikToks of this exact mask (4.8M, 3.6M, 819,90
 - 2026-11-24 (research/findings/2026-11-24-q-0047.md): the one wife-buys-husband wearable shape seen at 100K+ is the same-shirt prank (shares 7,230 on 1.6M and 13,400 on 229.6K plays, about 4.5 and 58 per 1,000). A wife-gift mask film is untested in November or December.
 
 - 2026-11-24 (research/findings/2026-11-24-q-0056.md): a plain product post with a title caption from a 425,700 follower seller of this mask reached 44,100 and 39,400 plays (page data); no new post at 100K+ found, so no new reference.
+
+- 2026-11-25 (research/findings/2026-11-25-q-0065.md): under the couple films 10 of 604 read comments ask where to buy; 39 of 280 on the 8.0M film are about the price (650 pounds, 19,466 likes); 12 of 324 on the 3.8M film say staged. Under the 4.8M crew film the top comment is "Also A.l." (1,697 likes): viewers want the real mask, not an AI picture (claimed, third party reader).
