@@ -677,6 +677,18 @@
    "why": "q-0057 found the skier-as-old-man shape (16.7K plays only); the 4.8M film ends on a reveal",
    "p": 2,
    "asked": "2026-11-24"
+  },
+  {
+   "id": "q-0060",
+   "areas": [
+    "films",
+    "platforms"
+   ],
+   "question": "Which public sources (an official TikTok or Instagram embed, a oembed field, a public aggregator that shows plays per post without login) return caption and plays for a post URL we are given, and for which of them does that work on this machine?",
+   "done_when": "At least 3 routes tried on 5 known URLs, each with what it returned (caption, plays, shop link), so research stops guessing which route reads posts.",
+   "why": "q-0043, q-0044 and q-0057 all failed at reading posts; content research is the owner's first priority",
+   "p": 1,
+   "asked": "2026-11-25"
   }
  ]
 }
