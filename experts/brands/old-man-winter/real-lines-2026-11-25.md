@@ -83,4 +83,9 @@ written by Claude by `voice.md`. Key: real 1, 4, 5, 8, 10; Claude's 2, 3, 6, 7, 
 9. "My wife asked if I'm really wearing that to the lodge. I am." (Claude)
 10. "I was hoping to start again but life got in the way so far." (real)
 11. "Got passed by a 6 year old on the bunny hill. He waved." (Claude)
-The owner's guesses: (waiting)
+The owner's guesses (2026-11-25): "Real: 4, 5, 7, 8, 10". 9 of 11 right. He spotted 5 of Claude's 6; only 7 ("My
+kids ski faster than me now and they won't let it go.") passed as real, and he took real line 1 for Claude's.
+What gave Claude's away: each is a joke in two short beats, a setup and a punchline ("Knees said done. Group chat
+said one more."). The real ones land no punchline: they ramble or complain, carry exact details that are not jokes
+(4 pairs, 2 years, 6:30 am), swear or use slang (bullshite, idgaf), skip an apostrophe. The one that passed is one
+loose complaint with no punchline. Lesson added to `voice.md`, part 6.

@@ -13,6 +13,10 @@ Every line is something a real guy would say about himself to his buddies:
 3. **A small admission against himself.** He is slow, he feels his age, his wife got scared. Not a boast, not a sale.
 4. **Someone else in it.** His crew, his wife, his kids, his mate: the one he would send it to. Never asks for the tag.
 5. **Said the way he would text it.**
+6. **No punchline in the words: the old face is the punchline.** One loose sentence, a complaint or an admission,
+   with an exact detail that is not a joke (a time, a number, a brand). Never a neat two-beat setup and payoff
+   ("Knees said done. Group chat said one more."): the owner's blind test of 2026-11-25 spotted 5 of 6 lines written
+   that way, and the one that passed was a plain complaint (`real-lines-2026-11-25.md`, blind test 1).
 
 The mask is never described. The old face pays the line off.
 
