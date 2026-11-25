@@ -50,6 +50,10 @@ SLOT_OPEN_HOURS = 3      # a slot stays open this long, so a laptop that wakes l
 # hour. A still slot posts the queue's next still; a Reel slot skips stills.
 STILL_SLOTS_ET = ((10, 40), (18, 40))
 STILL_OPEN_MINUTES = 60
+# Reel slots kept for a film posted by hand from the Instagram app (a real stitch, which the API cannot make): the
+# routine posts no Reel in them, and the hand post is recorded in brand_posts.json as usual. A placeholder row would
+# not do: its future time trips the gap rule for the still slot before it. Owner "sure", 2026-11-25.
+HELD = {("2026-11-25", 12): "knows-hot", ("2026-11-25", 15): "paths"}
 BRANDS = {"old-man-winter": {"page": "1506129595908671", "ig": "17841460421299786", "handle": "oldmanwinterco",
                              "key": "funny-face-balaclava-3pack"}}      # key: the product record the posts belong to
 # The order films go out in.
@@ -693,7 +697,9 @@ def gates(brand, t=None, online=True):
                    + " and ".join(f"{h}:{m:02d}" for h, m in STILL_SLOTS_ET))
     elif any(p.get("slot") == list(slot) for p in hist):
         why.append(f"the {slot[1] if still else str(slot[1]) + ':00'} slot of {slot[0]} already has its {what}")
-    day = t.astimezone(ET).date().isoformat()
+    elif not still and tuple(slot) in HELD:
+        why.append(f"the {slot[1]}:00 slot of {slot[0]} is held for {HELD[tuple(slot)]}, posted by hand from the app")
+    day =t.astimezone(ET).date().isoformat()
     cap = charter.limit("brand_stills_per_day" if still else "brand_reels_per_day")
     if sum(p.get("slot", [None])[0] == day and kind_of(p) == ("still" if still else "reel") for p in hist) >= cap:
         why.append(f"{cap} {what}s already went out today (the charter's number)")
@@ -977,6 +983,10 @@ def selftest():
         want("summer time moves the slot with the clock: 16:10 UTC in July is 12:10 Eastern",
              slot_of(dt.datetime(2026, 7, 1, 16, 10, tzinfo=utc)) == ("2026-07-01", 12))
         want("with nothing posted, a film and a caption on file, a Reel may go out at noon", gates(brand, noon, online=False) == [])
+        HELD[("2026-11-16", 12)] = "a stitch"
+        want("a held slot takes no Reel from the routine", said("is held for a stitch"))
+        want("a hold is one slot: the 8 PM slot of the same day is free", gates(brand, night, online=False) == [])
+        del HELD[("2026-11-16", 12)]
         want("outside the slots nothing goes out (7:00 US Eastern)", said("no slot is open", dt.datetime(2026, 11, 16, 12, 0, tzinfo=utc)))
         hist[:] = [row(QUEUE[brand][0], noon - dt.timedelta(minutes=5), ("2026-11-16", 12))]
         want("a slot that has its Reel takes no second one", said("already has its Reel"))
