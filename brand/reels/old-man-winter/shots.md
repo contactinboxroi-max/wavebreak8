@@ -786,3 +786,23 @@ over the eye opening, "no real skin or hair shows anywhere", one plain colour ja
   stern faces the supplier's flat picture with the eye opening cut out as a real hole by code (`flat-<name>.png`,
   no AI), shown on a dark tile. The AI chairlift photo stays as the top picture, labelled.
 
+## ski-flip, our half of the outfit trend stitch (2026-11-25; piece `experts/brands/old-man-winter/pieces/ski-flip/`)
+The owner: "Same angle, same speed, music", then "Ok" to one try after being told the result cannot be promised. Made
+in the owner's Chrome (Claude in Chrome), Gemini, Plus plan. The words left out "friend's phone video" and
+"handheld" (the owner on faked authenticity, 2026-11-19) and described the camera's place and moves plainly.
+
+| File | Tool | From | Asked for | What came back | Verdict |
+|---|---|---|---|---|---|
+| `stills/ski-flip-01.jpg` | Gemini picture, 9:16 | `kit images/balaclava_life_moustache_ski.png` | camera at knee height on a kicker's landing, the skier at the top of the run in, in this mask, plain goggles, helmet | the place as asked; the skier a bare smiling face in pink lensed glasses, no mask | not used |
+| (none) | Gemini, the same chat | `cloudflare/pages/public/masks/img/buyer-moustache.jpg` added | change only his head to the printed mask | "I encountered an error doing what you asked", twice | nothing made |
+| `stills/ski-flip-02.jpg` | Gemini picture, 9:16, a new chat | `kit images/balaclava_3pack_moustache.png` and `cloudflare/pages/public/masks/img/buyers.jpg` | the same words plus "exactly as worn in the second attached picture of real buyers", "no real skin and no real hair" | as asked: helmet, black goggles, the printed moustache face, small (about 60 pixels across at 1536 wide); a small mark on the jacket | first frame of the clip |
+| `clips/ski-flip-01.mp4` | Gemini video, Portrait | `ski-flip-02.jpg` | one real time shot: rides in fast, one tucked backflip up and over the camera, the camera tilts up and swings round, lands and skis away; takeoff 1.5 s, overhead 3.5 s, landing 4 s | 10.0 s, 720 by 1280, 24 a second, with sound. Read every frame 1.33 to 5.29 s: rides in to 1.4 s; 1.42 to 1.62 s stands still at the lip, one pole held out flat; 1.67 s jumps from a standstill; 2.0 to 3.5 s turns upside down overhead while the camera tilts up; 3.71 to 3.79 s upside down to upright in two frames, a blended frame at 3.75 s (a head appears between the boots); 3.79 to 4.1 s lands facing the camera in a flat clearing; 4.2 to 4.6 s skids round; from 4.7 s skis away. Close up at 16 moments (`clips/ski-flip-01-faces.jpg`): from 0 s on the face is a young bare-faced man in goggles, no moustache at any moment | **not used**: the mask is gone, the flip ends by a morph, he lands the wrong way round |
+
+Cost: Gemini's meter read 19 of 100 before and 58 after (two pictures and one clip; the two errors showed no cost);
+the window resets 19:53 Israel time. Sound not heard.
+
+What it taught: the video tool drew the small printed face as a real one from the first second, as it redraws any
+face it must enlarge (box-masks, 2026-11-19). A skier small in the first frame does not carry the mask through a flip
+in this tool. Pexels, searched the same evening for "ski backflip" (vertical) and "freestyle ski flip": no backflip
+from the landing looking up; the nearest real ski stunt is 28902827, already in paths.
+
