@@ -757,6 +757,46 @@ def publish(brand, kind, path, caption=None, ai=True):
     return call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
 
 
+# TikTok (charter tiktok_films_per_day): the same films in the same order, half an hour after each Reel slot, scheduled
+# by hand in TikTok's own web upload in the owner's Chrome. This tool only says what goes next, when, from which file and
+# under which words; it posts nothing. A film whose row in tiktok_posts.json carries "failed" counts as not out.
+TIKTOK_RECORD = HERE / "product data" / "tiktok_posts.json"
+
+
+def tiktok_caption(brand, name, t=None):
+    """The price line and "Link in bio." where Instagram has the comment ask (nothing answers a comment on TikTok;
+    the format of 2026-11-24), the sale line while the sale runs, then the film's line, the AI line and the tags."""
+    raw = with_voice(name, json.loads(captions_path(brand).read_text(encoding="utf-8")).get(name))
+    paras = [p for p in (raw or "").split("\n\n") if "Link in bio." not in p and not p.startswith("Real buyers' own photos")]
+    tag, sale = price_tag(t), (with_sale("x", t) or "").partition("\n\n")[2]
+    return "\n\n".join([(f"{tag}. " if tag else "") + "Link in bio."] + ([sale] if sale else []) + paras)
+
+
+def tiktok_file(brand, name):
+    """TikTok's own cut (machine.py films <name> --tiktok: the ask reads "Link in bio"), or None when it is not made."""
+    f = HERE / "footage" / "reels" / brand / "tiktok" / f"{name}.mp4"
+    return f if f.exists() and f.stat().st_size > 10000 else None
+
+
+def tiktok_plan(brand, n=6, t=None, rows=None):
+    """The next n films for TikTok as (film, when in UTC, file or None, caption): QUEUE order, no stills, none that is
+    out or waiting there, each in the next free slot at least 20 minutes on."""
+    t = t or now()
+    rows = json.loads(TIKTOK_RECORD.read_text(encoding="utf-8")).get(brand, []) if rows is None else rows
+    live = [r for r in rows if not r.get("failed")]
+    out, taken = {r["film"] for r in live}, {r.get("scheduled_for") for r in live}
+    films = [f for f in QUEUE[brand] if f not in out and not is_still(brand, f)]
+    plan, day = [], t.astimezone(ET).date()
+    while len(plan) < min(n, len(films)):
+        for h in SLOTS_ET:
+            at = dt.datetime.combine(day, dt.time(h, 30), ET).astimezone(dt.timezone.utc)
+            if at > t + dt.timedelta(minutes=20) and at.isoformat() not in taken and len(plan) < min(n, len(films)):
+                name = films[len(plan)]
+                plan.append((name, at, tiktok_file(brand, name), tiktok_caption(brand, name, at)))
+        day += dt.timedelta(days=1)
+    return plan
+
+
 FB_LINK = "Get yours: https://oldmanwinterco.pages.dev/?src=fb"   # takes the place of ASK on Facebook
 
 
@@ -1194,6 +1234,18 @@ def selftest():
     want("the Story card asks for a reply, the word the link sender answers",
          "Reply MASK" in omw_story.ASK.replace("\n", " "))
     print("brand_post selftest: " + ("all pass" if ok else "FAILED"))
+    # TikTok's plan (2026-11-25): a refused film comes back, a film out there does not, no still, slots half past
+    t0 = dt.datetime(2026, 11, 26, 5, tzinfo=dt.timezone.utc)
+    q = [f for f in QUEUE[brand] if not is_still(brand, f)]
+    tp = tiktok_plan(brand, 7, t0, rows=[{"film": q[0]}, {"film": q[1], "failed": "refused"}])
+    want("tiktok plan: a refused film is planned again, a film out there is not, no still",
+         tp[0][0] == q[1] and q[0] not in [x[0] for x in tp] and not any(is_still(brand, x[0]) for x in tp))
+    want("tiktok plan: six a day at half past the Reel hours, the seventh the next day",
+         [x[1].astimezone(ET).strftime("%d %H:%M") for x in tp] == [f"26 {h:02d}:30" for h in SLOTS_ET] + ["27 09:30"])
+    tc = tiktok_caption(brand, q[1], t0)
+    want("tiktok caption: link in bio first, no comment ask, no highlight line, the AI line kept",
+         tc.split("\n\n")[0].endswith("Link in bio.") and "Comment MASK" not in tc and "REAL BUYERS" not in tc and "AI-made" in tc)
+    want("tiktok caption: no em or en dash", not re.search("[–—]", tc))
     return ok
 
 
@@ -1222,6 +1274,11 @@ def main():
         return write_captions(brand)
     if cmd == "voice":
         return voice_report(brand)
+    if cmd == "tiktok":      # read-only: what to schedule next in TikTok's web upload
+        for name, at, f, cap in tiktok_plan(brand, int(sys.argv[2]) if len(sys.argv) > 2 else 6):
+            print(f"\n{name} | {at:%Y-%m-%d %H:%M} UTC ({at.astimezone(ET):%I:%M %p} US Eastern) | "
+                  f"{f or 'NOT CUT: python brand/reels/machine.py films ' + name + ' --tiktok'}\n{cap}")
+        return 0
     if cmd == "story":
         why = next((x[6:] for x in sys.argv if x.startswith("--why=")), None)     # the yes behind these cards, for the ledger
         for pic in [x for x in sys.argv[2:] if not x.startswith("--")]:

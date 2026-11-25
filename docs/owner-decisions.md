@@ -5553,3 +5553,37 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
 - **Not done yet:** the test from an account that does not follow the brand; the away message (same text, the
   owner's night hours); whether "No manychat" (2026-11-23) still stands, asked for a ManyChat AI that answers every
   message in the brand's voice. Meta Business Agent is not in this account's Automations menu (read 2026-11-25).
+
+## 2026-11-25, about 18:00 UTC: free traffic to the mask page (owner: "Yes 1, 2 but not for the price of making new reels, and higher quality (not lazy) ones, 3 and also upload sceduele to tiktok, I'm on my laptop. 5, 6.")
+- **Asked:** how to bring more visitors to the mask page for free. Claude listed six moves; the owner's answer is the
+  heading, word for word. Moves 1 and 2 as Claude first described them were ALREADY live (the comment word over the
+  last scene since 2026-11-23, the queue led by the three proven openings since 2026-11-24): Claude's list was read
+  from an older part of `results.md` and said so to the owner.
+- **Read that hour (Meta's account numbers, the page's counters, the comment list):**
+  - 2026-11-16 to 2026-11-23: 10,177 views, 55 profile visits. 2026-11-23 to 2026-11-25: 7,027 views, 15 profile
+    visits, 13 followers. No stranger has commented MASK: all 25 MASK comments are from the owner's own accounts.
+  - Mask page visits: 54 on 2026-11-23 (12 by message link, largely tests), 9 on 2026-11-24, 4 on 2026-11-25 by
+    17:30 UTC. Claude added 1 "see" and at most 2 visit counts testing the counter (it works on both addresses).
+  - So the comment word has not closed the gap between a Reel and the page in its first two and a half days.
+- **3, TikTok. Found:** Metricool refused 8 of the 12 films scheduled on 2026-11-24 ("You have reached your
+  Metricool account limit."): peek-c, heli-drop, lift-laugh, group-chat, ski-trip, lift-crew, dad-instant, peek-b
+  never went out. The other 4 (who-got-it, drone-drop, same-face, im-84) read "Pending" and will likely be refused
+  too. `product data/tiktok_posts.json` now marks the 8 as failed.
+- **3, built:** `python brand/reels/machine.py films <names> --tiktok` cuts TikTok's own copy of a film into
+  `footage/reels/old-man-winter/tiktok/`: the same cut and sound, the ask reads "Want one? / Link in bio" in place of
+  the comment word, which nothing answers on TikTok. 14 copies cut (the 8 refused films and the next 6), each passing
+  the tool's check. `python brand_post.py tiktok [n]` prints what to schedule next: film, time, file, caption. It
+  posts nothing. Self test passes.
+- **3, NOT done:** nothing is scheduled. The owner's Chrome is signed out of TikTok; signing in is the owner's.
+- **5, Trial Reels: Instagram refuses.** Meta's answer to a test container (never published): "The instagram account
+  does not meet the trial reel follower requirement" (subcode 2207081). The account has 13 followers. Closed until
+  the account grows; the 14 day test of `research/findings/2026-11-24-q-0019.md` cannot start.
+- **6, ski forums and Reddit: nothing posted, and little could be read.** Reddit refuses this session's readers
+  (the built-in browser: "not allowed due to safety restrictions"); TGR, Newschoolers and AlpineZone answered 403.
+  Not worked around. Read first hand: SkiTalk only (12,919 members; its guidelines point a business to paid
+  advertising, and its terms bar accounts run by AI agents or automated software). Secondhand: r/gifts (about
+  351,700 members) allows a seller's own product link when disclosed and under a tenth of the account's activity.
+  Posting anywhere needs an account, which is the owner's, and each post would be the owner's yes.
+- **Claude's reading, not the owner's words:** that "2 but not for the price of making new reels, and higher quality
+  (not lazy) ones" means: lead with the proven openings, and keep making new films of higher quality as well.
+- **To undo:** `git revert` of this commit; delete `footage/reels/old-man-winter/tiktok/`.

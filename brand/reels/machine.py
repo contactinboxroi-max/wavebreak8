@@ -654,6 +654,11 @@ END_ASK = "Comment MASK for the link"
 # fall under 4 seconds without it (owner: "Keep"). A recipe can force either way with card=True or card=False.
 ASKS = {"A": ('Comment "MASK" if', "you want yours"), "B": ("Want one?", 'Comment "MASK"'), "C": ('Comment "MASK"', "to get yours")}
 CARD_UNTIL = 22
+# TikTok's copy of a film (owner "Yes ... 3", 2026-11-25): nothing answers a comment there (the link sender reads
+# Instagram only), so the same film is cut with these words in the ask's place. `machine.py films <names> --tiktok`
+# writes it to <brand>/tiktok/; the Instagram file is not touched.
+TIKTOK_ASK = ("Want one?", "Link in bio")
+TIKTOK_END_ASK = "Link in bio"
 
 
 def cut_plan(brand):
@@ -671,6 +676,8 @@ def ask_of(brand, film):
     """The ask's rows for a film with no card, and whether it goes as one small low line (a white-band film, or a
     close-up where two rows would cover the mask's mouth: ask_low=True)."""
     cut = cut_plan(brand).get(film["name"], {})
+    if film.get("tiktok"):
+        return TIKTOK_ASK, bool(film.get("band") or film.get("ask_low") or "one line" in cut.get("layout", ""))
     return ASKS[film.get("ask") or cut.get("ask") or "A"], bool(film.get("band") or film.get("ask_low") or "one line" in cut.get("layout", ""))
 MASK_END = ("It's a ski mask.", "One for you, two for your crew.")
 GIFT_TAGS = "#skimask #giftsforhim #christmasgifts #skiing #snowboarding"
@@ -2222,6 +2229,7 @@ def build(brand, film):
         # picture behind them comes into focus instead of jumping. The last frame is still the real product photo.
         still = ending(brand, film, first if film.get("loop") else clip, 0 if film.get("loop") or p["hold"] else (n - 1) / FPS)
         top, bottom = film.get("end", END)
+        END_ASK = TIKTOK_END_ASK if film.get("tiktok") else globals()["END_ASK"]
 
         def end(t, over):
             if film.get("end_photo"):
@@ -2353,7 +2361,7 @@ def staged_problems(brand, film):
     return p.gate(brand, film["name"], 3) + p.unlisted(brand, film["name"], [u for u in used if u])
 
 
-def make_films(only, bare=False):
+def make_films(only, bare=False, tiktok=False):
     """bare: the film with no music, only its scenes' own sound and the effects, cut on the same beat, written to
     <brand>/bare/ for a trending sound to be added in the Instagram or TikTok app (owner, 2026-11-20)."""
     problems = selftest()
@@ -2379,6 +2387,12 @@ def make_films(only, bare=False):
                     print("  " + ("; ".join(problems) if problems else "passes the check"), flush=True)
                 continue
             mp4 = FILM_DIR / brand / f"{film['name']}.mp4"
+            if tiktok:                      # TikTok's copy: the same cut and mix, the ask's words changed, its own folder
+                if film["name"] not in only:
+                    continue
+                film = dict(film, tiktok=True)
+                (FILM_DIR / brand / "tiktok").mkdir(exist_ok=True)
+                mp4 = FILM_DIR / brand / "tiktok" / f"{film['name']}.mp4"
             if not only or film["name"] in only:
                 staged = staged_problems(brand, film)
                 if staged:
@@ -2404,6 +2418,8 @@ def make_films(only, bare=False):
                 render(mp4, total, frame, sound, marks[:8])
                 problems = check(mp4, cuts=starts[1:])
                 print("  " + ("; ".join(problems) if problems else "passes the check"), flush=True)
+                if tiktok:
+                    continue
                 mp4.with_suffix(".check.json").write_text(json.dumps({"problems": problems, "seconds": round(total, 2),
                                                                       "mb": round(mp4.stat().st_size / 1e6, 2)}))
                 stage_tool().write_cut(brand, film["name"], "brand/reels/machine.py", mp4, problems,
@@ -2517,7 +2533,7 @@ if __name__ == "__main__":
     elif verb == "scenes":
         cut_scenes(look="--look" in sys.argv, only=[a for a in sys.argv[2:] if not a.startswith("--")])
     elif verb == "films":
-        make_films([a for a in sys.argv[2:] if a != "--bare"], bare="--bare" in sys.argv)
+        make_films([a for a in sys.argv[2:] if not a.startswith("--")], bare="--bare" in sys.argv, tiktok="--tiktok" in sys.argv)
     elif verb == "read":
         read_sheets(sys.argv[2:])
     elif verb == "selftest":
