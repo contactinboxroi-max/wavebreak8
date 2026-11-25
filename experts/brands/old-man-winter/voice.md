@@ -50,7 +50,9 @@ facts, under the line), eBay listings (search words and the product record), mes
 ## How it is checked
 - **The tool:** `python brand_post.py voice` reads each queued caption's own line for the parts words show (first
   person or a labeled review quote; nothing about fit, look or arrival; no "tag"). It reports and never stops a post.
-  On 2026-11-25 all 50 queued captions broke it (they were written before it). Not checked: contractions; our numbers
+  On 2026-11-25 all 50 queued captions broke it (written before it); the same day, on the owner's "Do both, you
+  have my yes", each got a line by the rule in `brand_post.VOICE_LINES`, which opens the caption above the ask
+  at posting time (0 of 50 break it). Not checked: contractions; our numbers
   do not back that habit ("Do not send this to your ski crew", 1,317 views).
 - **The owner's blind test:** lines written by the rule mixed with real people's lines he has not seen. If he cannot
   tell them apart, the voice works; the ones he spots tell us what to fix.

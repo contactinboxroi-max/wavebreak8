@@ -302,7 +302,105 @@ def caption_for(brand, name):
     f = captions_path(brand)
     if STILLS.get(brand, {}).get(name, {}).get("whole"):
         return (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)
-    return ship_first(with_proof(with_sale(with_price(ask_first((json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name))))))
+    raw = with_voice(name, (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name))
+    cap = ship_first(with_proof(with_sale(with_price(ask_first(raw)))))
+    return line_first(cap) if name in VOICE_LINES else cap
+
+
+# The film's own line in the voice rule (owner "Do both, you have my yes", 2026-11-25; experts/brands/old-man-winter/
+# voice.md). It takes the place of the line the Reel tool wrote (machine.py's caption=, still in captions.json) at
+# posting time, so a laptop rewrite of captions.json cannot undo it. Undo: delete an entry. Each line is Old Man Winter
+# talking, one loose sentence, someone else in it, no punchline, nothing about how the mask fits, looks or arrives.
+VOICE_LINES = {
+    "vs-plain": "My buddy has worn the same plain black ski mask since 2014 so this year I got him the moustache",
+    "vs-plain-grin": "My brother in law still shows up in his plain black one every year so I got him the grin",
+    "buddy-a": "I was in the ski shop 20 minutes looking at gloves and Mike found this in about 2",
+    "im-both": "I'm 34 but my knees have felt 84 since the second run on Saturday",
+    "send-short": "I sent it to the group chat at 11pm and woke up to 4 guys asking which face is theirs",
+    "new-instructor": "My wife booked 3 lessons with the new instructor everybody at the lodge keeps talking about",
+    "didnt-know": "I've skied in the same black balaclava for 11 years and not one guy in the group thought to mention this",
+    "old-man-name": "My kids say I turn into a different person when I put it on and my wife isn't arguing with them",
+    "mask-tutorial": "Dave keeps sending me ski tutorials like I haven't been doing this since 1998",
+    "funny-c": "I sent my brother in law to the ski shop for one pair of gloves and he came back 40 minutes later with this",
+    "shortcut": "Every trip since 2016 my buddy has said he knows a shortcut and I keep following him anyway",
+    "same-photos": "I scrolled back through 6 years of trip photos in the group chat and honestly couldn't tell which year was which",
+    "three-faces": "I got the 3 pack for me and the two guys who never miss the trip and Mike still hasn't given his back",
+    "wtf-is": "Held it up in the shop and my buddy said that exact thing loud enough for the whole store to hear",
+    "act-normal": "We agreed in the group chat to take one normal summit photo this year for our wives",
+    "laughing-at": "I could hear my buddy laughing from the other end of the ski shop and knew exactly what he'd found",
+    "life-with": "Mike packs it before his skis now and his wife has asked me twice where he got it",
+    "dad-502": "My dad has said we leave at 5 every ski morning since I was 9 and he's still at the car by 4:50",
+    "caught-up": "Took me two full runs to catch up to my buddy and this is what turned around",
+    "guess-wrong": "My roommate from college turned 36 in March and he's complained about his back on every chairlift since",
+    "which-one": "Me and the guys argued for most of the drive up about who gets the moustache",
+    "watch-this": "Every trip my buddy says watch this about 4 times and I've stopped looking up from my phone",
+    "face-b": "I wore it for one run on Saturday and the guys still bring it up every time we text",
+    "wait-c": "My daughter was waiting at the bottom of the run and I could see her trying not to laugh from the lift",
+    "apres-c": "I wore it into apres by accident and my wife didn't say a word for the first two seconds",
+    "send-this-stare": "I sent this to Dave because he's had the same goggles since 2009 and he needs something new",
+    "pov-dad": "My dad still skis at 71 and still insists on driving the whole way up himself",
+    "count": "I counted 6 double takes on the walk from the parking lot to the lift and my wife counted 9",
+    "not-his-face": "Wore my goggles over it all morning and the lift guys pretended not to notice",
+    "dont-buy": "My dad says don't get me anything every December and I stopped listening a few years ago",
+    "spot": "I took this photo with my brother in law at the top of the lift and the group chat has been arguing about it since",
+    "nothing-changed": "My kids keep telling me I look exactly the same without it and I'm choosing not to ask what they mean",
+    "bar-down": "My wife hates it when I drop the bar without warning and I've done it on every lift since 2012",
+    "lodge-round": "I bought one round for the 5 of us at the lodge and it cost more than my lift ticket",
+    "catfish": "At the end of the day my buddy takes his goggles off and somehow looks older than when he had them on",
+    "lot-local": "I've cut the line on exactly one powder day in my life and I still think about the guy I cut",
+    "reviews": "I wanted to see it on real people before I trusted it, so these are the buyers' own review photos",
+    "gift-story": "I tell my wife don't get me anything every year and every year she ignores me",
+    "crew-laughs": "I wore it from the parking lot to the last chair on Saturday and the guys didn't stop laughing once",
+    "apres-cabin": "I forgot I still had it on when I walked into the cabin and it took me a minute to figure out why everyone went quiet",
+    "summer-ride": "My wife caught me checking the snow report in July again",
+    "reviews-turn": "These are the buyers' own review photos and the one real video, and the back of the head is my favorite",
+    "singles-wave": "I took the singles line to save 15 minutes and rode up next to a guy who waved at everyone we passed",
+    "pov-wife": "My wife wrapped it in the box from my old goggles so I'd think it was boring",
+    "last-run": "Back in 2019 my buddy said last run out loud and we still don't let him forget it",
+    "guess-age": "My cousin is 29 and has told everyone on this trip that his back is done",
+    "last-run-local": "Dave said last run on the lift and the guy next to us slowly turned around",
+    "singles-local": "I took the singles line on Saturday and ended up next to a local who didn't say one word the whole ride",
+    "stash": "I've asked the same local where the powder is 3 years in a row and he's shaken his head 3 years in a row",
+    "yesterday": "My father in law has told me it was better yesterday on every lift ride since 2015",
+    # batch 24, the voice rule test (voice-rule-2026-11): the same treatment for both arms, so the first frame words
+    # stay the only difference. Used once the laptop writes their captions.
+    "day-five": "By day 5 of the trip I was the last one out of the cabin every morning and the guys stopped waiting",
+    "one-more-run": "I told my wife one more run at 3:30 and got back to the car at 4:40",
+    "not-old": "My 8 year old asked me on the lift if I was the oldest dad on the mountain",
+    "turning-40": "I turned 40 in October and the guys planned this whole trip around it",
+    "normal-one": "My wife sent me to the ski shop with a list and the words normal ski mask underlined twice",
+    "not-ready": "I was in the ski shop for 10 minutes on Saturday and the kid at the register kept looking over",
+    "santa-crew": "I drew all 3 names in our Secret Santa this year so I did them all at once",
+    "pov-ordered": "I ordered for the whole crew without asking anyone and the group chat found out on Tuesday",
+    "no-matching": "The group chat agreed on no matching gear this year and I read that message on Thursday",
+    "mirror-turn": "I'm 34 and I still check my goggles in the car mirror before every first run",
+    "line-pull": "I put it on in the lift line on Saturday and the guy behind me took a step back",
+}
+ORDER_BY = re.compile(r"For Christmas, order by December \d+\.")
+
+
+def with_voice(name, raw):
+    """The raw caption with the film's own line swapped for its VOICE_LINES line; a Christmas order date that rode on
+    the old line stays, on its own line under the new one."""
+    old = film_line(raw)
+    if name not in VOICE_LINES or not old or old not in (raw or ""):
+        return raw
+    date = ORDER_BY.search(old)
+    return raw.replace(old, VOICE_LINES[name] + (f"\n{date.group(0)}" if date else ""), 1)
+
+
+def line_first(caption):
+    """The film's own line opens the caption; the ask, the price and the facts go under it (owner, 2026-11-25: a Reel
+    shows the first line before "more", and the voice rule's line is what should be read)."""
+    paras = (caption or "").split("\n\n")
+    if len(paras) < 2 or ASK not in paras[0]:
+        return caption
+    i = next((k for k in range(1, len(paras)) if not paras[k].startswith(("Black Friday", "AI", "#"))), None)
+    if i is None:
+        return caption
+    first, _, rest = paras[i].partition("\n")
+    paras = paras[:i] + ([rest] if rest else []) + paras[i + 1:]
+    return first + "\n" + "\n\n".join(paras)
 
 
 # Free US shipping opens the caption (owner "Only in captions", 2026-11-25): a stranger asked by message at night "Do
@@ -355,7 +453,7 @@ def voice_report(brand):
     for name in QUEUE[brand]:
         if name in done or STILLS.get(brand, {}).get(name, {}).get("whole"):
             continue
-        line = film_line(caps.get(name))
+        line = VOICE_LINES.get(name) or film_line(caps.get(name))
         why = voice_problems(line)
         n, bad = n + 1, bad + bool(why)
         print(f"{'BREAKS' if why else 'ok':6} {name:16} {line[:70]!r}" + (f"  ({'; '.join(why)})" if why else ""))
@@ -694,7 +792,7 @@ def post(brand):
              "ai_label": seen.get("is_ai_generated") is True, "kind": "still" if still else "reel"}
     if sale_frame(t):
         entry["sale_frame"] = sale_frame(t)                                     # the loss or gain test, on its row
-    if proof_day(t) is not None and caption and caption.removeprefix(SHIP).startswith(ASK):
+    if proof_day(t) is not None and caption and ASK in caption.split("\n\n")[0]:
         entry["proof"] = proof_day(t)                                           # the rating line test, on its row
     data = load()
     data.setdefault(brand, []).append(entry)
@@ -964,7 +1062,18 @@ def selftest():
     want("every film still to post has its caption on file", all(caps.values()))
     want("a Facebook caption carries the mask page's address in place of the ask, and every caption to post opens on the ask",
          facebook_caption(f"{ASK}\n\nJoke.\n\nLabel.") == f"{FB_LINK}\n\nJoke.\n\nLabel."
-         and all((c or SHIP + ASK).startswith(SHIP + ASK) for n, c in caps.items() if not STILLS[brand].get(n, {}).get("whole")))
+         and all(SHIP + ASK in (c or SHIP + ASK).split("\n\n")[0] for n, c in caps.items() if not STILLS[brand].get(n, {}).get("whole")))
+    want("every queued caption in VOICE_LINES opens on its voice line, and every voice line passes the voice check, "
+         "carries no dash and no banned product word",
+         all(c.split("\n")[0] == VOICE_LINES[n] for n, c in caps.items() if n in VOICE_LINES)
+         and not [n for n, v in VOICE_LINES.items() if voice_problems(v) or chr(8211) in v or chr(8212) in v
+                  or any(re.search(r"\b" + re.escape(w) + r"\b", v.lower()) for w in ("wool", "fleece", "thermal", "windproof", "waterproof", "anti-fog"))])
+    vo = with_voice("pov-wife", "Old line. For Christmas, order by December 5.\n\nMasks. Link in bio.\n\nAI-made scenes.\n\n#a")
+    want("a voice line takes the old line's place, keeps its Christmas date under it, and opens the caption above the ask",
+         vo.startswith(VOICE_LINES["pov-wife"] + "\nFor Christmas, order by December 5.")
+         and line_first(f"{SHIP}{ASK} 3 pack $31.99\n\n{SALE_LINE}\n\nMy line\nFor Christmas, order by December 5.\n\nAI-made scenes.\n\n#a")
+         == f"My line\n{SHIP}{ASK} 3 pack $31.99\n\n{SALE_LINE}\n\nFor Christmas, order by December 5.\n\nAI-made scenes.\n\n#a"
+         and line_first("A whole caption.") == "A whole caption.")
     on_sale = {"offers": {"3": {"price": "39.99"}}, "sale": {"from": "2026-11-16 05:00 UTC", "to": "2026-12-01 10:00 UTC", "3": {"price": "31.99"}}}
     shipped = ship_first(with_price(f"{ASK}\n\nJoke.", dt.datetime(2026, 11, 25, 12, tzinfo=dt.timezone.utc), on_sale))
     want("a caption opens on Free US shipping, says it once, and the Facebook one keeps it above the link",

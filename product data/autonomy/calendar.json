@@ -2896,11 +2896,11 @@
   },
   {
    "id": "copy-stoppers-batch",
-   "due": "2026-11-24",
+   "due": "2026-11-25",
    "goal": "social",
-   "what": "Batch 24 (owner 'Yes both', 2026-11-24): all eleven cut on the laptop 2026-11-24 and sent to the owner as rough cuts, none queued. Waits on the owner's words for each (6-yes.md in its piece folder).",
+   "what": "Batch 24: all eleven cut on the laptop 2026-11-24, sent as rough cuts; the owner's yes to all eleven 2026-11-25 (\"Do both, you have my yes\", written in each 6-yes.md). Not queued yet: the films are on the laptop, which cloud sessions cannot reach (Remote Control folder not offered, read 2026-11-25).",
    "why": "Owner, 2026-11-24, after a post by Mark: copy and the visual scroll stopper are the main part of a creative, 'I want to test more of them'. Our numbers (experts/brands/old-man-winter/results.md, 2026-11-24): every film over 800 views opens on dad-on, shop-laugh or box-fall. The cloud has no scenes (footage/ is not in git or Drive), so the cut needs the laptop.",
-   "then": "For each: fill 3-shots.md, cut with machine.py (writes 4-cut.md), look at the frame sheet (5-check.md), send the rough cuts to the owner together, write the owner's words in 6-yes.md, copy the yes ones into brand/reels/old-man-winter/films/, write captions (python brand_post.py captions), put them in brand_post.QUEUE ahead of the repeats, spread so no picture posts twice in a row, deploy the films folder, commit to master. Then the TikTok schedule takes them in the same order.",
+   "then": "On the laptop: copy the eleven into brand/reels/old-man-winter/films/, add them to brand_post.QUEUE in the order the test voice-rule-2026-11 sets (product data/brand_ab.json, assignment: pairs on the same picture post on different days in the same slot, the rule film first in half the pairs), run python brand_post.py captions (their lines come from VOICE_LINES at posting time), python brand_post.py --selftest, deploy the films folder, commit to master. Then the TikTok schedule takes them in the same order.",
    "repeat_days": null
   },
   {
@@ -2952,9 +2952,9 @@
    "id": "voice-rule-test",
    "due": "2026-11-26",
    "goal": "social",
-   "what": "The voice rule test (voice-rule-2026-11, product data/brand_ab.json; owner 'Yes, set it up', 2026-11-25). Waits on the owner's yes for batch 24's rough cuts (each piece's 6-yes.md).",
+   "what": "The voice rule test (voice-rule-2026-11). The owner's yes on batch 24's cuts came 2026-11-25; waits on the laptop queueing them (copy-stoppers-batch).",
    "why": "Owner 2026-11-25: the copy feels like an ad and not relatable. The rule: experts/brands/old-man-winter/voice.md. The test needs the 8 paired films queued, and 2 more rule films for 6 pairs.",
-   "then": "Ask the owner for his yes on the cuts if not given. On the laptop: queue the paired films as the test's assignment says (same slot, different days, rule first in half the pairs), brief 2 more rule films (shop-laugh, box-fall) for his yes, then set readAfter to 72 hours after the last one posts. Also show him new caption lines by the rule for the queue (python brand_post.py voice lists them), for his yes before any is changed.",
+   "then": "After they are queued: brief 2 more rule films (one shop-laugh, one box-fall) for the owner's yes, so the test has 6 pairs; set readAfter in brand_ab.json to 72 hours after the last test Reel posts; read by the win rule.",
    "repeat_days": null
   }
  ]

@@ -5534,3 +5534,9 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   `python brand_post.py voice` reports each queued caption against it and never stops a post (50 of 50 broke it).
   The test `voice-rule-2026-11` in `product data/brand_ab.json` (4 pairs from batch 24's cuts, 2 more needed; win
   rule set before posting); calendar `voice-rule-test`. Blind test 1 sent to the owner.
+- **Same day, "Do both, you have my yes"** (to: new caption lines by the rule for the queue, and the yes on batch 24's
+  rough cuts). Done: 50 queued films and the 11 of batch 24 got a line by `voice.md` in `brand_post.VOICE_LINES`; at
+  posting time it replaces the Reel tool's line and opens the caption, the ask, price and facts under it ("For
+  Christmas, order by December 5." kept where it was). Dial SOCIAL_POST is auto; every line was shown to the owner
+  after it was saved, and any can be changed before its slot. The yes written in each batch 24 piece's `6-yes.md`;
+  queueing them needs the laptop (calendar `copy-stoppers-batch`). Undo: delete an entry of `VOICE_LINES`.
