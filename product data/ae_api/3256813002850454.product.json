@@ -52,6 +52,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc3daa862e7034a95bde6c68bd8ec5715U.jpg",
+       "ali_member_id": 2683008227,
+       "media_id": 5000621896812,
+       "media_url": "https://video.aliexpress-media.com/play/5000621896812.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/Sc6e715d0b7504cda80f117f43c22496av.jpg;https://ae01.alicdn.com/kf/S681ab8086039492eb3e2917c0f38a3abN.jpg;https://ae01.alicdn.com/kf/S0dd1c8780f4b44cb8de6a57f8880f3d69.jpg;https://ae01.alicdn.com/kf/S552f0c9c539945918b46708562924ba1R.jpg;https://ae01.alicdn.com/kf/S705e53e923b4407c9ffd7101d9cb483ar.jpg;https://ae01.alicdn.com/kf/Sefa71c898af64b548c96e262afc382a1d.jpg"
    },
    "package_info_dto": {
@@ -231,12 +243,12 @@
     "communication_rating": "4.7",
     "store_name": "FTCY Jewelry Official Store",
     "store_country_code": "CN",
-    "item_as_described_rating": "4.7"
+    "item_as_described_rating": "4.6"
    }
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "210155bd17955028006951185",
-  "_trace_id_": "210152bd17955028006934078e1073"
+  "request_id": "0bb4a80e17955892722741760",
+  "_trace_id_": "2141149b17955892722724224e0ea4"
  }
 }
