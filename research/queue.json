@@ -806,6 +806,30 @@
    "why": "q-0066: roberta.hanna0's label field read None on 2026-11-25 against AI label on 2026-11-21",
    "p": 2,
    "asked": "2026-11-25"
+  },
+  {
+   "id": "q-0071",
+   "areas": [
+    "films",
+    "platforms"
+   ],
+   "question": "Do the 13 mask posts of q-0068 sort by who is on screen (a family member reacting, a crew, a maker alone) on shares per 1,000 plays, and does a reacting relative lift it, counted by listening to the audio of each post for spoken captions too?",
+   "done_when": "the 13 posts tagged by on-screen people and by spoken opening line, shares per 1,000 plays by tag, medians shown",
+   "why": "q-0068 found caption style does not sort shares; who is on screen is the next suspect for the films goal",
+   "p": 1,
+   "asked": "2026-11-25"
+  },
+  {
+   "id": "q-0072",
+   "areas": [
+    "films",
+    "audience"
+   ],
+   "question": "Which 5 or more 100K+ TikToks of a gift or prank where a relative puts on a face mask or disguise can be found by URL, and what do they show in the first 2 s?",
+   "done_when": "5 or more post URLs read with plays and shares, first frame described",
+   "why": "q-0069 needs real try-on references; q-0068 shows reacting family posts carry the highest shares per 1,000 plays (16.06 on one)",
+   "p": 2,
+   "asked": "2026-11-25"
   }
  ]
 }

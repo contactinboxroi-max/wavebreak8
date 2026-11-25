@@ -70,3 +70,5 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 - 2026-11-24 (research/findings/2026-11-24-q-0056.md): web search cannot list TikTok or Instagram posts (discover pages hold no posts or counts); a known post URL does load its plays, likes, shares and caption by plain page fetch, so reference hunting needs URLs first (q-0057).
 
 - 2026-11-25 (research/findings/2026-11-25-q-0060.md): routes that read a post by URL, tested on 6 TikTok and 4 Instagram URLs. TikTok page data works on 5 of 6 (caption, plays, shares, saves, linked product); tikwm.com (third party, claimed) read 6 of 6 and matched the page to rounding; Instagram /api/v1/oembed/ gives caption and author on 3 of 4 posts, no plays; TikTok oembed, embed/v2 and noembed give nothing. Comments and listing posts still unreadable.
+
+- 2026-11-25 (research/findings/2026-11-25-q-0068.md): on 13 mask posts at 100K+, on-screen caption style (held to the last frame, first frame only, none) does not sort shares per 1,000 plays (medians 1.69, 2.04, 1.76; groups of 3, 3, 7). Treat a held line as free, not as a lever. Spoken arm untested.
