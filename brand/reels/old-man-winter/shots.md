@@ -809,3 +809,4 @@ from the landing looking up; the nearest real ski stunt is 28902827, already in 
 The owner on the clip, the same evening: "I don't think even 1000 tries will achieve what I was going for". No
 further AI tries for this shot.
 
+Then "No" to a stock version (a real Pexels stunt, then a cut to our mask). The piece is dropped.

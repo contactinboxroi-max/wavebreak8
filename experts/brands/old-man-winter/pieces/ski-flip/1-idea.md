@@ -41,3 +41,8 @@ The four answers (`../../../../03_virality/METHOD.md`):
 "I want to recreate this video using the stitch hook and then a similar trick to the bike flip just in ski. Same
 angle, same speed, music. Different scenery of course." Then "You can just stitch the opening". Asked whether to
 write the prompt and try, after being told the result cannot be promised: "Ok" (owner, 2026-11-25).
+
+## Dropped
+"I don't think even 1000 tries will achieve what I was going for" on the one Gemini try, then "No" to a stock
+version (a real Pexels stunt, then a cut to our mask) (owner, 2026-11-25). Not made; the record is in
+`brand/reels/old-man-winter/shots.md`, ski-flip.
