@@ -5540,3 +5540,16 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   Christmas, order by December 5." kept where it was). Dial SOCIAL_POST is auto; every line was shown to the owner
   after it was saved, and any can be changed before its slot. The yes written in each batch 24 piece's `6-yes.md`;
   queueing them needs the laptop (calendar `copy-stoppers-batch`). Undo: delete an entry of `VOICE_LINES`.
+
+## 2026-11-25: Instagram's own instant reply on @oldmanwinterco (owner: "Done, I saved it")
+- **Why:** a stranger's 03:35 (Israel) message "Do you ship in the United States???" went unanswered until the owner
+  woke; the link sender answers only MASK, and Meta shows the store's app no stranger's messages (development mode).
+- **Set by the owner** in Meta Business Suite, Automations, Instant reply (Meta's own words on that screen: it answers
+  the first message a person sends; when the away message is on, it is sent instead). The text agreed: "Hey, Old Man
+  Winter here. We ship free to the US, most orders arrive in 7 to 19 days, and there's a 30 day full refund if it's
+  not for you. Everything's here: https://oldmanwinterco.pages.dev/masks?src=auto / I'll answer anything else myself
+  as soon as I'm up." Every fact is the mask page's own ("Free US shipping", "Arrives in 7 to 19 days", "30 day full
+  refund"); no price, which changes when the sale ends 2026-12-01. If the page's facts change, this text changes too.
+- **Not done yet:** the test from an account that does not follow the brand; the away message (same text, the
+  owner's night hours); whether "No manychat" (2026-11-23) still stands, asked for a ManyChat AI that answers every
+  message in the brand's voice. Meta Business Agent is not in this account's Automations menu (read 2026-11-25).
