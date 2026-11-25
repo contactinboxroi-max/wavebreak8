@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-10-20 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "quick-effect-car-coating-spray-120ml",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "QUICK-EFFECT-CAR-COATING-SPRAY-120ML",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -194,5 +194,6 @@
     "at": 1,
     "to": 2,
     "source": "owner, chat 2026-11-09: \"Yes, add to all\". Tops up to this file's own starting stock, never above it (2 for files started since 2026-10-12, decision 4, the monthly selling limit; 3 before)"
-  }
+  },
+  "_endedNote": "Ended 2026-11-25: the supplier is dead and no backup exists"
 }

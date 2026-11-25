@@ -1,5 +1,5 @@
 {
- "read": "2026-11-24",
+ "read": "2026-11-25",
  "via": "backups.py find --api",
  "parts": {
   "3256804453967780": {
@@ -2350,61 +2350,55 @@
   },
   "3256812845364062": {
    "name": "car coating spray 120 ml with sponge and towel",
-   "query": "Scratch Resistant Car Ceramic Coating",
+   "query": "car coating spray ml with",
    "candidates": [
     {
-     "id": "1005009826785962",
-     "photos": "different",
+     "id": "1005011812268006",
+     "photos": "unknown",
      "jev": {
-      "choice": "similar",
-      "confidence": 0.45
+      "error": "no saved picture"
      },
-     "title": "Car Ceramic Nano Wax Coating Auto Nano Crystal Hydrophobic Layer Anti-"
+     "title": "Car Water Repellent Spray Anti Rain Coating For Cars Glass Hydrophobic"
     },
     {
-     "id": "1005009457736098",
-     "photos": "different",
+     "id": "1005008981175502",
+     "photos": "unknown",
      "jev": {
-      "choice": "similar",
-      "confidence": 0.53
+      "error": "no saved picture"
      },
-     "title": "Car Ceramic Nano Wax Coating Auto Nano Crystal Hydrophobic Layer Anti-"
+     "title": "Water Repellent Spray Anti Rain Coating For Cars Glass Hydrophobic Ant"
     },
     {
-     "id": "1005009454721500",
-     "photos": "different",
+     "id": "1005010284488323",
+     "photos": "unknown",
      "jev": {
-      "choice": "similar",
-      "confidence": 0.41
+      "error": "no saved picture"
      },
-     "title": "Black Car Wax: Paint Protection & Scratch Repair - Ceramic Polish, Dur"
+     "title": "Car Coating Spray Quick Effect Coating Agent Coat Car Wax Car Scratch "
     },
     {
-     "id": "1005010631024649",
-     "photos": "different",
+     "id": "1005011839246417",
+     "photos": "unknown",
      "jev": {
-      "choice": "similar",
-      "confidence": 0.8
+      "error": "no saved picture"
      },
-     "title": "Sopami Nano Ceramic Car Coating Spray 3-in-1 High-Quality Scratch-Resi"
+     "title": "Car Coating Spray High-Gloss Long Lasting Portable High-Gloss Automobi"
     },
     {
-     "id": "1005012033681354",
-     "photos": "different",
+     "id": "1005010517145881",
+     "photos": "unknown",
      "jev": {
-      "choice": "similar",
-      "confidence": 0.67
+      "error": "no saved picture"
      },
-     "title": "Ceramic Car Coating Kit, Auto Paint Crystal Plating, Gloss Enhancer, A"
+     "title": "500ML Car Coating Spray Quick Effect Coating Agent Coat Car Wax Car Sc"
     },
     {
-     "id": "1005012221980332",
-     "photos": "different",
+     "id": "1005012720884923",
+     "photos": "unknown",
      "jev": {
-      "choice": "similar",
-      "confidence": 0.8
+      "error": "no saved picture"
      },
-     "title": "Car Ceramic Nano-Coating Three-In-One, Advanced Waterproof Coating Spr"
+     "title": "Car Coating Spray High-Gloss Long Lasting Portable High-Gloss Automobi"
     }
    ]
   },
@@ -3717,7 +3711,7 @@
   },
   "3256806910822548": {
    "name": "Fishing pliers, black handle, pliers only (no lanyard)",
-   "query": "Multifunctional Curved Mouth Road Sub",
+   "query": "multifunctional curved mouth road sub",
    "candidates": [
     {
      "id": "1005010749265822",
@@ -3742,7 +3736,7 @@
      "photos": "different",
      "jev": {
       "choice": "different",
-      "confidence": 0.85
+      "confidence": 0.83
      },
      "title": "RIDERACE Bicycle Multi Tool Chain Splitter Cutter Multifunction For MT"
     },
@@ -3757,12 +3751,23 @@
     },
     {
      "id": "1005007307538297",
-     "photos": "same",
-     "jev": null,
+     "photos": "different",
+     "jev": {
+      "choice": "similar",
+      "confidence": 0.88
+     },
      "title": "Multifunctional Curved Mouth Road Sub Pliers Cutting Lines Uncoupling "
+    },
+    {
+     "id": "1005007349961004",
+     "photos": "different",
+     "jev": {
+      "choice": "different",
+      "confidence": 0.83
+     },
+     "title": "Stainless Steel Curved Tip and Straight Tip Forceps Locking Clamps Hem"
     }
-   ],
-   "unrecorded": "1005007307538297 same item, option unclear"
+   ]
   },
   "3256806808847972": {
    "name": "Fishing pliers, blue handle, pliers only (no lanyard)",
