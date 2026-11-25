@@ -2902,7 +2902,9 @@
    "what": "Batch 24: all eleven cut on the laptop 2026-11-24, sent as rough cuts; the owner's yes to all eleven 2026-11-25 (\"Do both, you have my yes\", written in each 6-yes.md). Not queued yet: the films are on the laptop, which cloud sessions cannot reach (Remote Control folder not offered, read 2026-11-25).",
    "why": "Owner, 2026-11-24, after a post by Mark: copy and the visual scroll stopper are the main part of a creative, 'I want to test more of them'. Our numbers (experts/brands/old-man-winter/results.md, 2026-11-24): every film over 800 views opens on dad-on, shop-laugh or box-fall. The cloud has no scenes (footage/ is not in git or Drive), so the cut needs the laptop.",
    "then": "On the laptop: copy the eleven into brand/reels/old-man-winter/films/, add them to brand_post.QUEUE in the order the test voice-rule-2026-11 sets (product data/brand_ab.json, assignment: pairs on the same picture post on different days in the same slot, the rule film first in half the pairs), run python brand_post.py captions (their lines come from VOICE_LINES at posting time), python brand_post.py --selftest, deploy the films folder, commit to master. Then the TikTok schedule takes them in the same order.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": "2026-11-25",
+   "last_result": "2026-11-25 laptop: the eleven copied into brand/reels/old-man-winter/films/, queued first in brand_post.QUEUE in the test's order (pairs six places apart, rule film first in 2 of 4), captions written (100), selftest all pass, films folder deployed (films.wavebreak8.pages.dev answers). TikTok takes the same QUEUE order."
   },
   {
    "id": "bf-loss-gain-read",
