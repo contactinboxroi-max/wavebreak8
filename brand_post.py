@@ -125,10 +125,11 @@ QUEUE = {"old-man-winter": [
     # surprise-line, paths and knows-hot are out until they are real stitches (owner, 2026-11-24: "This isn't what I
     # asked for. I told you to find a way")
     # Batch 24, the voice rule test voice-rule-2026-11 (owner "Do both, you have my yes", 2026-11-25), put first, six
-    # Reels a day. The three real stitches take the 9:00, 12:00 and 15:00 slots of 2026-11-25 from the app (records in
-    # brand_posts.json), so this starts at 17:00 that day. Each pair sits six places apart, so its two films post in the
-    # same slot on two different days: one-more-run then day-five (17:00), pov-ordered then no-matching (22:00),
-    # normal-one then not-ready (12:00), turning-40 then not-old (9:00); the rule film first in two pairs of four.
+    # Reels a day. Two real stitches take the 9:00 and 12:00 slots of 2026-11-25 from the app (surprise-line, knows-hot;
+    # records in brand_posts.json; paths held, owner "2 doesn't flow right"), so this starts at 15:00 that day. Each pair
+    # sits six places apart, so its two films post in the same slot on two different days: one-more-run then day-five
+    # (15:00), pov-ordered then no-matching (20:00), normal-one then not-ready (9:00), turning-40 then not-old (22:00);
+    # the rule film first in two pairs of four.
     # mirror-turn, line-pull and santa-crew are outside the pairs. No opening picture posts twice in a row.
     "one-more-run", "buddy-a", "pov-ordered", "mirror-turn", "normal-one", "im-both",
     "day-five", "line-pull", "no-matching", "turning-40", "not-ready", "new-instructor",
