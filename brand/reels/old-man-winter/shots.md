@@ -806,3 +806,6 @@ face it must enlarge (box-masks, 2026-11-19). A skier small in the first frame d
 in this tool. Pexels, searched the same evening for "ski backflip" (vertical) and "freestyle ski flip": no backflip
 from the landing looking up; the nearest real ski stunt is 28902827, already in paths.
 
+The owner on the clip, the same evening: "I don't think even 1000 tries will achieve what I was going for". No
+further AI tries for this shot.
+
