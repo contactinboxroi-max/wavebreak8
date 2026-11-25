@@ -901,3 +901,5 @@ ruled out, they are unread.
 - 2026-11-23: q-0010 (TikTok 1M+ winter gag gifts under $20): 0 of 5 found; TikTok pages unreadable here and no archive names a gag product. Only unverified lead is a cold-feet slipper film at 15.7M views. See research/findings/2026-11-23-q-0010.md.
 - 2026-11-25: q-0043 (product in the 15.7M cold-feet TikTok): not named; the post page served an empty record. See research/findings/2026-11-25-q-0043.md.
 - 2026-11-25: q-0044 (Instagram winter wearable reels over 1M): 0 of 5 read; Instagram returned HTTP 429, search lists only store profiles (hello_slippers, sheepers, chatelles_slippers, unread leads). See research/findings/2026-11-25-q-0044.md.
+
+- 2026-11-25 (research/findings/2026-11-25-q-0060.md): q-0043 answered. The cold-feet film now reads 17,761,463 plays and sells Cozy House Slippers (1,289 reviews), a plain slipper, not a gag item; no lead for the second brand.

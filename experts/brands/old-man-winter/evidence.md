@@ -221,3 +221,5 @@ Not copied: its ending, "COMMENT Viral" for a list (comment-for-link is banned i
   usually does worse. Its three tests are in the finding.
 
 - 2026-11-24 (research/findings/2026-11-24-q-0057.md): no new 100K+ old man mask post found; re-read counts of the two known films are 4,800,000 plays (roberta.hanna0) and 3,800,000 (shopaholicconfessions101, flagged ad and AI by the page); seller product posts stay near 40K. Search cannot list posts, so references need owner-pasted URLs.
+
+- 2026-11-25 (research/findings/2026-11-25-q-0060.md): the linked TikTok Shop product of the two big mask films is now readable. 4.8M film: "Old Man Ski Winter Face Mask 3D Funny Realistic Face Balaclava Party Gear,christmas wrapping,thanksgiving", 150 reviews. 3.8M film: same title without the christmas words, 696 reviews, a different seller. Prices not served. Both flagged sponsored.

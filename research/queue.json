@@ -689,6 +689,29 @@
    "why": "q-0043, q-0044 and q-0057 all failed at reading posts; content research is the owner's first priority",
    "p": 1,
    "asked": "2026-11-25"
+  },
+  {
+   "id": "q-0061",
+   "areas": [
+    "films",
+    "audience"
+   ],
+   "question": "Reading each TikTok post by URL (research/findings/2026-11-25-q-0060.md), what do the posts 100K+ for 'old man' mask, funny balaclava and gag winter wearable searches show in caption pattern, length, shop link and sponsored flag, across at least 15 posts found by search results naming post URLs?",
+   "done_when": "15 or more post URLs read with plays, length, caption and shop product, counted by shape",
+   "why": "q-0060 opened the reading route; films are the owner's first priority",
+   "p": 1,
+   "asked": "2026-11-25"
+  },
+  {
+   "id": "q-0062",
+   "areas": [
+    "platforms"
+   ],
+   "question": "Does the TikTok page route and the Instagram v1 oembed route still read posts on 2026-12-02, and which of the two Instagram reels from our own account can be read for caption?",
+   "done_when": "The same 6 TikTok and 4 Instagram URLs retried a week later with the result per route, so we know how long a route lives",
+   "why": "q-0060 routes rest on unofficial endpoints",
+   "p": 2,
+   "asked": "2026-11-25"
   }
  ]
 }
