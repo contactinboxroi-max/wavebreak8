@@ -319,6 +319,50 @@ def ship_first(caption):
     return SHIP + first.replace(SHIP_IN_TAG, "", 1) + nl + rest
 
 
+# The voice rule (owner "Yes, set it up", 2026-11-25; experts/brands/old-man-winter/voice.md): the parts a tool can
+# read. It reports (python brand_post.py voice) and never stops a post: most of the queue was written before the rule.
+FIRST_PERSON = re.compile(r"\b(i|i'm|i'll|i've|i'd|me|my|mine|we|we're|our|us)\b", re.I)
+REVIEW_TALK = re.compile(r"\b(fits?|fitted|warm|soft|realistic|looks? real|quality|arrived|arrives?|delivery|shipping|fabric|material)\b", re.I)
+
+
+def voice_problems(line):
+    """Why a film's own line breaks the voice rule, as far as words show it; an empty list means it may pass. A real
+    buyer's words pass only as a quote that says it is a review."""
+    line = line or ""
+    quote = bool(re.search(r"\breview", line, re.I)) and any(q in line for q in "\"'“")
+    out = []
+    if not quote and not FIRST_PERSON.search(line):
+        out.append("no I, me, my or our: Old Man Winter is not the one talking")
+    if not quote and REVIEW_TALK.search(line):
+        out.append(f"says how the mask fits, looks or arrives ({REVIEW_TALK.search(line).group(0)!r}): a buyer's claim")
+    if re.search(r"\btag\b", line, re.I):
+        out.append("asks for the tag (bet 6)")
+    return out
+
+
+def film_line(raw):
+    """A caption's own line, as written on file: the first paragraph that is not the shop text, the AI line or tags."""
+    for p in (raw or "").split("\n\n"):
+        if p.strip() and "Link in bio" not in p and not p.startswith(("#", "AI", "Real buyers", ASK)):
+            return p.split("\n")[0]
+    return ""
+
+
+def voice_report(brand):
+    caps = json.loads(captions_path(brand).read_text(encoding="utf-8"))
+    done = {p["film"] for p in posted(brand)}
+    n = bad = 0
+    for name in QUEUE[brand]:
+        if name in done or STILLS.get(brand, {}).get(name, {}).get("whole"):
+            continue
+        line = film_line(caps.get(name))
+        why = voice_problems(line)
+        n, bad = n + 1, bad + bool(why)
+        print(f"{'BREAKS' if why else 'ok':6} {name:16} {line[:70]!r}" + (f"  ({'; '.join(why)})" if why else ""))
+    print(f"{bad} of {n} queued captions break the voice rule as far as a tool can read it. A report, not a stop.")
+    return 0
+
+
 def same_head(caption):
     """What the double-post guard compares: the caption's start with the shipping words taken out wherever they sit,
     so a film posted under the older opening (before 2026-11-25) is still caught."""
@@ -928,6 +972,14 @@ def selftest():
          and facebook_caption(shipped) == f"{SHIP}{FB_LINK}\n3 pack $31.99\n\nJoke."
          and ship_first("Owner's own words.") == "Owner's own words." and ship_first(None) is None
          and same_head(shipped) == same_head(f"{ASK} 3 pack $31.99, free US shipping\n\nJoke."))
+    want("the voice check passes Old Man Winter talking and a labeled review quote, and flags a line with no I, a "
+         "buyer's claim about the mask and a tag ask",
+         voice_problems("Me after 'just one more run'") == [] and voice_problems("I'm 34.") == []
+         and voice_problems('A buyer\'s review of this mask: "my wife got scared and threw it away"') == []
+         and voice_problems("Nobody in the ski shop was ready for this") != []
+         and any("fits" in p for p in voice_problems("It fits my head perfectly"))
+         and any("tag" in p for p in voice_problems("Every ski crew has a Dave. Tag yours."))
+         and film_line("He found it first.\n\nMasks. Link in bio.\n\nAI-made scenes.\n\n#a") == "He found it first.")
     fri = dt.datetime(2026, 11, 27, 15, 45, tzinfo=dt.timezone.utc)      # 10:45 AM US Eastern on Black Friday
     want("the receipt still is the next still on Black Friday only, and its caption is the owner's, word for word",
          "bf-receipt" in done or (next_film(brand, True, fri) == "bf-receipt"
@@ -1039,6 +1091,8 @@ def main():
         return status(brand)
     if cmd == "captions":
         return write_captions(brand)
+    if cmd == "voice":
+        return voice_report(brand)
     if cmd == "story":
         why = next((x[6:] for x in sys.argv if x.startswith("--why=")), None)     # the yes behind these cards, for the ledger
         for pic in [x for x in sys.argv[2:] if not x.startswith("--")]:

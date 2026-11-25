@@ -1342,6 +1342,31 @@
    "honesty": "Three stills use the listing's own photos. The blank card still is an AI picture of a person with no product in it, says so on the picture, and needs Meta's AI label switched on by the owner. Every count in the ad text is the page's own (100 reviews, 73, 14, the four problems).",
    "power_note": "About 280 to 400 visits in all at the earlier click price. At break-even (about 0.62% buying) that is about 2.5 sales expected, and none at all would still happen about 8 times in 100.",
    "read_note": "Before switching on: one test payment through the button, then a refund (the owner's). No payment has been tested. If the first $48 brings at least 1 sale, Claude proposed raising the stills that earned it to $10 a day up to the 5 sale cap; the owner has not said yes to that step, and raising a budget is the owner's act."
+  },
+  {
+   "id": "voice-rule-2026-11",
+   "status": "REGISTERED, waiting for films: the owner's yes on batch 24's rough cuts, then queued on the laptop",
+   "surface": "instagram (facebook the same films)",
+   "registeredOn": "2026-11-25",
+   "readAfter": null,
+   "readRule": "72 hours after the last Reel of the test posts (set readAfter then): Instagram shares, reach and views per Reel from python brand_post.py status; real strangers' comments that name someone, read by hand.",
+   "question": "On the same opening picture, do first frame lines written by the voice rule (experts/brands/old-man-winter/voice.md) get sent more than lines that are not?",
+   "why": "Owner 2026-11-25: the copy feels like an ad, AI, generic, not relatable; he picked 9 real lines, the rule came from them, 'Yes, set it up'. Our numbers: the picture decides whether a film travels, the first frame line moved views up to about 1.7 times on the same picture (briefs/2026-11-24-copy-and-stoppers.md).",
+   "one_variable": "THE FIRST FRAME WORDS. Within a pair the opening picture is the same (dad-on, shop-laugh or box-fall).",
+   "arms": [
+    "voice rule",
+    "not the rule"
+   ],
+   "assignment": "Sorted by brand_post.voice_problems on 2026-11-25 from batch 24's cut films. dad-on: rule one-more-run, not-old; not day-five, turning-40. shop-laugh: rule normal-one; not not-ready. box-fall: rule no-matching; not santa-crew, pov-ordered. That is 4 pairs (santa-crew left over); 2 more rule films are needed for 6 (one shop-laugh, one box-fall, briefed for the owner's yes). mirror-turn ('I'm 34.', rule) and line-pull (not) open on new pictures and are not in the pairs. Within a pair the two post on different days at the same slot, the rule film first in half the pairs.",
+   "primary_metric": "Instagram shares per 100 reached at 72 hours",
+   "secondary_metrics": [
+    "views at 24 and 72 hours",
+    "real strangers' comments that name someone"
+   ],
+   "win_rule": "The voice rule wins only if its Reel has more shares per 100 reached than its pair in at least 4 of 6 pairs AND the rule arm's average views are higher. Anything less is NO DIFFERENCE. A win makes the rule the default for new films; NO DIFFERENCE leaves it resting on the owner's taste alone. Read with fewer than 6 pairs only as a lead.",
+   "honesty": "The first person is Old Man Winter, never a buyer; no line says how the mask fits, looks or arrives (voice.md, limit 1).",
+   "kill_condition": "A Reel removed by Meta, or a line found to present a buyer: drop that pair and say so.",
+   "caution": "One post per film on a young account, about 100 to 2,000 views a Reel: chance moves single pairs a lot."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",

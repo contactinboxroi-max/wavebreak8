@@ -44,5 +44,5 @@ the owner finds the copy generic and not relatable, and copy written to nine dif
 lead: the three films that travelled furthest are about that dad and his buddies ("I'm 34." 2,096 views, "How dads
 act 0.01 seconds after putting on the old face" 1,769, "POV: your buddy tried on the ski mask" 1,500; most others 89
 to 443; brief `briefs/2026-11-24-copy-and-stoppers.md`). One post per line on a young account: a lead, not proof.
-Every line is now written as him or to him, from real people's words: `real-lines-2026-11-25.md`. Caution said to the
+Every line is now written as him or to him, from real people's words: `real-lines-2026-11-25.md`; the rule: `voice.md`. Caution said to the
 owner: US buyers name a husband, themselves and coworkers, never a dad, so the one who pays may be his wife.

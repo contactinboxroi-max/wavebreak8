@@ -5528,3 +5528,9 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   in `experts/brands/old-man-winter/real-lines-2026-11-25.md`, waiting for the owner's picks.
 - **Not read:** SkiTalk, Football Guys, Reddit (403 from the cloud); TikTok and Instagram comments (vidIQ 0 credits
   until 2026-12-03).
+- **Same day, the rule (owner "Yes, set it up", after it was checked against our copy files):** written in
+  `experts/brands/old-man-winter/voice.md` (first person as Old Man Winter, one moment, an admission against himself,
+  someone else in it, texting voice; never a buyer, a first frame opens a question, the old face pays it off).
+  `python brand_post.py voice` reports each queued caption against it and never stops a post (50 of 50 broke it).
+  The test `voice-rule-2026-11` in `product data/brand_ab.json` (4 pairs from batch 24's cuts, 2 more needed; win
+  rule set before posting); calendar `voice-rule-test`. Blind test 1 sent to the owner.

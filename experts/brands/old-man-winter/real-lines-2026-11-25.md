@@ -68,3 +68,19 @@ may be his wife or himself.
 his wife about him) talking in the first person about his own crew, his wife or his age. Three moments: buying for
 the crew (1, 4, 8, 16), the wife's reaction (2, 6), feeling his age on the hill (19, 20, 29). None of the picks is a
 joke line from a ski Reel's comments (13, 14, 15) or a gear or trip-planning line (23 to 32 but 29).
+
+## Blind test 1 (sent to the owner 2026-11-25)
+Eleven lines, shuffled: five real ones he has not seen (Tiger Droppings ski thread, the same pages as D) and six
+written by Claude by `voice.md`. Key: real 1, 4, 5, 8, 10; Claude's 2, 3, 6, 7, 9, 11.
+1. "Tried out so many goggles over 2 years that I ended up with 4 different pairs." (real)
+2. "Knees said done. Group chat said one more." (Claude)
+3. "First chair at 8. Felt 84 by 10." (Claude)
+4. "I dont buy bullshite gear for anything I do." (real)
+5. "We got in line for the first bus at like 6:30 am." (real)
+6. "Told the guys I'd take it easy this year. Lasted one run." (Claude)
+7. "My kids ski faster than me now and they won't let it go." (Claude)
+8. "Yeah idgaf, they can call me Jerry West, Jerry Seinfeld, Jerry Maguire, whatever." (real)
+9. "My wife asked if I'm really wearing that to the lodge. I am." (Claude)
+10. "I was hoping to start again but life got in the way so far." (real)
+11. "Got passed by a 6 year old on the bunny hill. He waved." (Claude)
+The owner's guesses: (waiting)
