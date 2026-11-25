@@ -5505,3 +5505,18 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   which. Balanced against the Black Friday loss or gain line (6 and 6 on each kind of day). The rating is the
   supplier's count as the mask page gives it, read 2026-11-15. Self test passes. Read 2026-12-01 (calendar
   `proof-line-read`).
+
+## 2026-11-25: "Free US shipping." opens every caption (owner: "Only in captions")
+- **Why:** a stranger (litcomicx) messaged @oldmanwinterco at 03:35 Israel time "Do you ship in the United States???";
+  the owner answered by hand at 08:27. Nothing answers such a message: the link sender answers only the word MASK, and
+  Meta shows the store's app one Instagram conversation (the test one with @wavebreak8), not this one, read
+  2026-11-25. Free US shipping was only in the bio and at character 54 of the newer captions, past where a Reel cuts
+  its caption off behind "more"; 25 of the 40 posts did not say it at all, and no film says it on screen.
+- **Done:** `brand_post.ship_first`: a caption that opens on the ask now opens "Free US shipping. Comment MASK if you
+  want one (finger) 3 pack $31.99", the price tag without its own shipping words, so it is said once. Facebook:
+  "Free US shipping. Get yours: <link>" with the price on the next line. The double-post guard compares captions with
+  the shipping words taken out, so a film posted under the older opening is still caught. Self test passes.
+- **Not changed (owner: only captions):** the films, the Story card, the two Black Friday stills whose captions are the
+  owner's word for word (they already say "Free US shipping."), and the captions of posts already live.
+- **Open, the owner's question "how to make it instant":** shown the two ways (Instagram's own automatic replies in
+  Meta Business Suite, today; or Meta App Review and Business Verification, owner only), waiting for the owner's pick.

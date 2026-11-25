@@ -302,7 +302,28 @@ def caption_for(brand, name):
     f = captions_path(brand)
     if STILLS.get(brand, {}).get(name, {}).get("whole"):
         return (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)
-    return with_proof(with_sale(with_price(ask_first((json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)))))
+    return ship_first(with_proof(with_sale(with_price(ask_first((json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name))))))
+
+
+# Free US shipping opens the caption (owner "Only in captions", 2026-11-25): a stranger asked by message at night "Do
+# you ship in the United States???" because the films never say it and the caption had it at character 54, after the
+# ask and the price, where a Reel cuts the caption off behind "more". The Story card and the films are unchanged.
+SHIP = "Free US shipping. "
+SHIP_IN_TAG = ", free US shipping"
+
+
+def ship_first(caption):
+    if not caption or not caption.startswith(ASK):
+        return caption
+    first, nl, rest = caption.partition("\n")
+    return SHIP + first.replace(SHIP_IN_TAG, "", 1) + nl + rest
+
+
+def same_head(caption):
+    """What the double-post guard compares: the caption's start with the shipping words taken out wherever they sit,
+    so a film posted under the older opening (before 2026-11-25) is still caught."""
+    c = (caption or "").removeprefix(SHIP).replace(SHIP_IN_TAG, "", 1)
+    return " ".join(c.split())[:HEAD]
 
 
 # The caption opens on the ask (owner "yes 1 and 2", 2026-11-23; experts/brands/old-man-winter/results.md, the entry
@@ -553,9 +574,9 @@ def gates(brand, t=None, online=True):
                      fields="quota_usage,config").get("data") or [{}])[0]
         if int(used.get("quota_usage") or 0) >= int((used.get("config") or {}).get("quota_total") or 1):
             why.append("Meta's own daily posting limit is used up")
-        head = " ".join(caption.split())[:HEAD]
+        head = same_head(caption)
         live = call(brand, "GET", f"{BRANDS[brand]['ig']}/media", fields="caption", limit=50).get("data") or []
-        if any(" ".join((x.get("caption") or "").split())[:HEAD] == head for x in live):
+        if any(same_head(x.get("caption")) == head for x in live):
             why.append(f"a post with this caption is already live on @{BRANDS[brand]['handle']}: {name} may have "
                        "gone out without being recorded. Look at the account before posting again")
     return why
@@ -629,7 +650,7 @@ def post(brand):
              "ai_label": seen.get("is_ai_generated") is True, "kind": "still" if still else "reel"}
     if sale_frame(t):
         entry["sale_frame"] = sale_frame(t)                                     # the loss or gain test, on its row
-    if proof_day(t) is not None and caption and caption.startswith(ASK):
+    if proof_day(t) is not None and caption and caption.removeprefix(SHIP).startswith(ASK):
         entry["proof"] = proof_day(t)                                           # the rating line test, on its row
     data = load()
     data.setdefault(brand, []).append(entry)
@@ -899,7 +920,14 @@ def selftest():
     want("every film still to post has its caption on file", all(caps.values()))
     want("a Facebook caption carries the mask page's address in place of the ask, and every caption to post opens on the ask",
          facebook_caption(f"{ASK}\n\nJoke.\n\nLabel.") == f"{FB_LINK}\n\nJoke.\n\nLabel."
-         and all((c or ASK).startswith(ASK) for n, c in caps.items() if not STILLS[brand].get(n, {}).get("whole")))
+         and all((c or SHIP + ASK).startswith(SHIP + ASK) for n, c in caps.items() if not STILLS[brand].get(n, {}).get("whole")))
+    on_sale = {"offers": {"3": {"price": "39.99"}}, "sale": {"from": "2026-11-16 05:00 UTC", "to": "2026-12-01 10:00 UTC", "3": {"price": "31.99"}}}
+    shipped = ship_first(with_price(f"{ASK}\n\nJoke.", dt.datetime(2026, 11, 25, 12, tzinfo=dt.timezone.utc), on_sale))
+    want("a caption opens on Free US shipping, says it once, and the Facebook one keeps it above the link",
+         shipped == f"{SHIP}{ASK} 3 pack $31.99\n\nJoke." and shipped.lower().count("free us shipping") == 1
+         and facebook_caption(shipped) == f"{SHIP}{FB_LINK}\n3 pack $31.99\n\nJoke."
+         and ship_first("Owner's own words.") == "Owner's own words." and ship_first(None) is None
+         and same_head(shipped) == same_head(f"{ASK} 3 pack $31.99, free US shipping\n\nJoke."))
     fri = dt.datetime(2026, 11, 27, 15, 45, tzinfo=dt.timezone.utc)      # 10:45 AM US Eastern on Black Friday
     want("the receipt still is the next still on Black Friday only, and its caption is the owner's, word for word",
          "bf-receipt" in done or (next_film(brand, True, fri) == "bf-receipt"
