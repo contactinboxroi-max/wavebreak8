@@ -1632,6 +1632,24 @@ for _f in FILMS["old-man-winter"]:      # the first film's cut keeps the first f
         _f.update(track="spring-drop", pops=False, whoosh=False, nat=-17)      # nat: the room's laughter, loud enough to hear over the tune
 
 
+# F8 of the brief 2026-11-23-seven-reels (owner "You have my go", 2026-11-23), made 2026-11-25 once Gemini's video tool
+# answered: kantonstampley's "checkout line" at the lift ticket window. One unbroken shot, 0 to 7.7 s of the clip (the
+# card, her look from one face to the other, the passes slid out, picked up), the 24 a second clip at 30. No clip
+# sound, no smooth (owner, 2026-11-21). Two faces, not three: the cigarette face stays out of shots.
+SCENES["old-man-winter"]["ticket"] = dict(
+    src=GEM / "ticket-window-01.mp4", a=0.0, b=7.7, sharpen=0.5,
+    made="AI-made by the store in Google's Gemini: a picture drawn from the store's own listing photos of these two faces, then set moving",
+    shows="a lift ticket window from behind the attendant: a man in the moustache face slides a card under the glass, "
+          "the grin waits behind him; she looks from one to the other and slides two passes out")
+FILMS["old-man-winter"].append(
+    dict(name="ticket-window", batch=23, idea="kantonstampley's 'checkout line' at the lift ticket window: two old faces ask for the senior price and get it",
+         line="Two seniors' passes, please", words=True, loop=False, pops=True, track="comical", hit=(0, 8), ask="B", ask_low=True,
+         caption="She didn't ask for ID. I'm 41 and that hurt a little.",
+         # one shot in two parts that meet on the same frame (129), so the ask waits for the last 1.7 s and sits as one
+         # low line under the counter: as one part it came in at 2 s over the passes
+         parts=[P("ticket", 10, 0.0), P("ticket", 4, 4.3)]))
+
+
 def probe(path):
     """Width, height and frames a second of a video file, from ffmpeg's own description of it."""
     e = subprocess.run([FF, "-i", str(path)], capture_output=True, text=True).stderr
