@@ -47,6 +47,21 @@ How each answer is tested (from the vendored hook craft, `.claude/skills/hooksmi
   Never its content, characters, footage, music or marks.
 - Transfer: keep the shape, set it in the audience's world, make the product the payoff.
 
+## Which shape to borrow: supply and demand
+A shape many viewers want and few accounts make earns more views for each film; once it visibly works, others copy it
+and the gain is gone. So a reference is chosen by how early and how open it is, not only by its size.
+- **Views against followers.** Write the poster's followers beside the views of every reference. A large number on a
+  small account says the shape did it; the same number on a large account says the audience did it and teaches little.
+- **Small accounts breaking out, lately.** Prefer a shape where more than one small account passed a large number in
+  recent weeks. Write the date of the first breakout seen and how many accounts are making the shape now; old and
+  widely copied counts against it.
+- **Name the way this piece means to win**, one of three: the best made version of the shape; the shape moved into a
+  niche that has not seen it yet (the fourth answer above); or many versions, knowing a few carry the total.
+- A shape already made by everyone in the niche is not a reference for the niche, however large its first posts were.
+(A teaching Reel the owner sent, instagram.com/reel/DfcmuumNza-, 14K likes, posted 2026-11-07; its 24 slide frames
+read 2026-11-25, the speech not heard. The speaker's own claim of 2.33 billion views is not checked; this is his
+method, not a measurement of ours.)
+
 ## Honesty
 - Spectacle is shown as spectacle. A made film never pretends to be a real moment someone filmed.
 - A trend borrowed from someone else's property borrows the moment, never their name in a claim, their art or footage.
