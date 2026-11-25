@@ -11,6 +11,16 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-25 (cloud session): queue batch 24 for the voice rule test (needs this laptop)
+- **The owner's words:** "Do both, you have my yes" (the 11 batch 24 rough cuts, and caption lines by the new voice
+  rule). The rule: `experts/brands/old-man-winter/voice.md`. The test: `voice-rule-2026-11` in
+  `product data/brand_ab.json`. The yes is written in each piece's `6-yes.md`.
+- **Do on the laptop (the films are only here):** calendar `copy-stoppers-batch` (copy the 11 into
+  `brand/reels/old-man-winter/films/`, queue them in the test's order, captions, self test, deploy the films folder,
+  commit to master, TikTok in the same order), then `voice-rule-test` (brief 2 more rule films for the owner's yes).
+- **Already done in the cloud:** the 50 queued captions open on a voice line (`brand_post.VOICE_LINES`, the 11 test
+  films' lines too); the owner set Instagram's instant reply (calendar `ig-instant-reply-check`).
+
 ## Added 2026-11-18 (evening, local session): the owner chose BOTH ways; the $25 ad is ON
 - **The ad:** campaign 120252338503830383 (ad 120252338504590383), the approved film, run as Old Man Winter
   Co., 79.07 shekels ($25.00) for the whole run, 2026-11-19 17:00 UTC to 2026-11-22 17:00 UTC, clicks goal, US
