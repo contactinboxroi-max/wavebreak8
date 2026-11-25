@@ -5520,3 +5520,11 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   owner's word for word (they already say "Free US shipping."), and the captions of posts already live.
 - **Open, the owner's question "how to make it instant":** shown the two ways (Instagram's own automatic replies in
   Meta Business Suite, today; or Meta App Review and Business Verification, owner only), waiting for the owner's pick.
+
+## 2026-11-25: one person, the dad who skis with his buddies; real lines first (owner: "Yes, collect the lines")
+- **The owner's words:** the copy "feels like an ad. It feels AI ... too generic. It's not making me feel something.
+  And most of it is not relatable." Asked whether one person should replace the nine candidates: "Yes, collect the lines".
+- **Recorded:** `experts/brands/old-man-winter/promise.md` (the person narrowed); the 32 real lines and their sources
+  in `experts/brands/old-man-winter/real-lines-2026-11-25.md`, waiting for the owner's picks.
+- **Not read:** SkiTalk, Football Guys, Reddit (403 from the cloud); TikTok and Instagram comments (vidIQ 0 credits
+  until 2026-12-03).

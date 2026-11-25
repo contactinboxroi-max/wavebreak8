@@ -1,0 +1,67 @@
+# Real lines from people like him (2026-11-25)
+
+Owner, 2026-11-25, asked "do we stop talking to everyone and pick one person, the dad who skis with his buddies?":
+"Yes, collect the lines". Why: the owner finds our copy generic, like an ad, written by AI and not relatable; Claude
+writes from technique, with no first-hand experience (`../../../docs/marketing/harry-dry-copywriting.md`, "AI and
+taste"). So the next lines start from words real people wrote. The owner circles the ones he feels; those go on the
+next films' first frames and captions, as close to the original words as honesty allows. A quote used as a quote
+names its kind of source ("a buyer's review"); never presented as our own buyer's words unless it is.
+
+Every line is copied exactly as written (spelling kept). Translated marks a review AliExpress shows in English.
+
+## A. US buyers of this mask (TikTok Shop reviews, verified purchase, read 2026-11-22, `../../../docs/old-man-mask-wide-research-2026-11-22.md`)
+1. "Ordered these for our annual Guys Ski Trip."
+2. "Seriously looks real made my wife do a triple take lol !"
+3. "So funny!!!! My mother in law thought it was real when i sent her a picture of my husband..."
+4. "Bought these for myself and co workers. We love them and have some good laughs with them!"
+5. "It does not look as realistic as the videos and pictures show, but still looks hilarious!!"
+
+## B. Buyers of this mask elsewhere (our supplier's AliExpress reviews, `product data/review_watch.json`, and `audience.md`)
+6. "my wife got scared and threw it away"
+7. "I bought some different balaclavas for fun for my friends so we could snowboard together" (Russia, translated)
+8. "Bought this for my mate" (UK)
+9. "Looks cool with glasses" (Russia, translated)
+10. "Of course, not like in the advertisement. A bit of a scary mask." (Russia, translated)
+11. "Well, all that's left is to wait for spring 🤣 I'll get on my bike and scare people" (Russia, translated)
+12. "The old woman is nice!" (Russia, translated)
+
+## C. Comments under the niche's biggest ski Reels (660K, 122K, 100K likes; `audience.md`, read 2026-11-19)
+13. "My board saw this and shivered its timbers" (12,128 likes)
+14. "'How much flex does your board have?' 'Yeah'" (4,255 likes)
+15. "Whoever is on the marketing team needs a raise for this one" (1,819 likes)
+16. "we need to do this"
+17. "let's run it back"
+18. "none of them do and i broke my board"
+
+## D. Men who ski, on a US forum (Tiger Droppings ski thread, January 2025, read 2026-11-25)
+Source: https://www.tigerdroppings.com/rant/travel/2024-2025-ski-thread/113976424/ pages 14 to 16.
+19. "as I get smoked by 3rd graders, at least I'll look good and not be wet while I'm on my arse all day."
+20. "Not gonna lie, there’s no sport like snowboarding to make you feel your age"
+21. "my feet are killing me and squatting down to strap is is a torturous cacophony of pained grunts haha…"
+22. "I have a family, and the risk of chasing thrills isn't worth it anymore."
+23. "Maybe I do need to listen to my wife and make it a Europe trip with skiing instead of a skiing trip in Europe."
+24. "But My wife and I don't get many runs in. Just hanging with him on the bunny slopes." (a dad, son almost 5)
+25. "Wife bought me some snow boots but I would likely only ever wear them on ski trips."
+26. "I'll be rocking my 20 year old Columbia jacket and my $40 Arctix snow pants."
+27. "Always interesting to see the folks who can barely get down the mountain in full blown Arcteryx head to toe."
+28. "When does this become a problem? I mean, I won't even bring them all on every trip." (about his goggles)
+29. "I'll be flexing on those 6 year olds"
+30. "We pulled the trigger on Banff! Doing 5 nights, Feb 28 to March 5. So freaking pumped!"
+31. "I only have 5 days I can get away from work around end of February and early March."
+32. "Still jetlagged bad, but have to work today"
+
+## E. Seen only in a search summary, exact words not read (SkiTalk blocked the page)
+33. A poster in his sixties, on a mogul run: he thought he was skiing like an old man, then realized he was one.
+    (skitalk.com, thread "Bumps over the hill". Use only after the exact words are read.)
+
+## Not read (blocked from the cloud, 2026-11-25)
+SkiTalk and Football Guys forum pages (403), Reddit (403), TikTok and Instagram comments (vidIQ at 0 credits until
+2026-12-03).
+
+## A caution that came with the read
+US buyers of this mask name who they bought for: a husband 4 times, themselves 3, coworkers 2, a friends' ski trip
+1, a dad 0, of 64 reviews (the research file above). The dad who skis is who watched our best films; the one who pays
+may be his wife or himself.
+
+## The owner's picks
+(waiting)

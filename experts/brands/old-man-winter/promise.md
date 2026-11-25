@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-20
-status: wide   # wide (candidates tested side by side) | narrowed (one promise, owner's yes)
+status: narrowed   # wide (candidates tested side by side) | narrowed (one promise, owner's yes); the person narrowed 2026-11-25
 ---
 # Old Man Winter Co.: why people would follow (candidates)
 
@@ -37,3 +37,12 @@ are those four plus the plain proof under them; A to E stand as they were.
 
 **Owner's words:** 2026-11-20 "Yes" to A as the promise; the same day, the rules made wide (quoted above), so A stands
 as one candidate.
+
+**Narrowed 2026-11-25 (the person, not yet the promise):** asked "do we stop talking to everyone and pick one person,
+the dad who skis with his buddies, as our three best films suggest?", the owner said "Yes, collect the lines". Why:
+the owner finds the copy generic and not relatable, and copy written to nine different people speaks to none. The
+lead: the three films that travelled furthest are about that dad and his buddies ("I'm 34." 2,096 views, "How dads
+act 0.01 seconds after putting on the old face" 1,769, "POV: your buddy tried on the ski mask" 1,500; most others 89
+to 443; brief `briefs/2026-11-24-copy-and-stoppers.md`). One post per line on a young account: a lead, not proof.
+Every line is now written as him or to him, from real people's words: `real-lines-2026-11-25.md`. Caution said to the
+owner: US buyers name a husband, themselves and coworkers, never a dad, so the one who pays may be his wife.
