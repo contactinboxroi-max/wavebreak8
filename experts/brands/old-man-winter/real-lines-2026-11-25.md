@@ -89,3 +89,18 @@ What gave Claude's away: each is a joke in two short beats, a setup and a punchl
 said one more."). The real ones land no punchline: they ramble or complain, carry exact details that are not jokes
 (4 pairs, 2 years, 6:30 am), swear or use slang (bullshite, idgaf), skip an apostrophe. The one that passed is one
 loose complaint with no punchline. Lesson added to `voice.md`, part 6.
+
+## Blind test 2 (sent to the owner 2026-11-25, after rule part 6)
+Nine lines: four real ones he has not seen (Tiger Droppings ski thread, pages 14 to 16, from the same read as D) and
+five written by Claude by `voice.md` with part 6 (one loose sentence, an exact detail, no punchline).
+Key: real 2, 4, 7, 9; Claude's 1, 3, 5, 6, 8.
+1. Second day of the trip and my quads are already done, we haven't even hit the back bowls yet (Claude)
+2. my shoe size is 11.5 and my boots are 26.5 (three sizes smaller). (real)
+3. Group chat has 41 unread messages about where to eat and nobody has paid me back for the lift tickets (Claude)
+4. if someone calls you a "Jerry" just smile and say have a nice day (real)
+5. booked the cabin for 6 guys in august and now 4 of them have kids stuff that weekend (Claude)
+6. Took my 7 year old for his first lesson and spent the whole time in the lodge with a $14 coffee (Claude)
+7. About our group - 3 couples, no kids, guys are all very good skiers. (real)
+8. My wife asked why the ski bag is heavier than my suitcase and honestly I don't have a good answer (Claude)
+9. I say all this as a single guy though so hopefully someone that's done a similar couples trip can chime in here. (real)
+The owner's guesses: (waiting)
