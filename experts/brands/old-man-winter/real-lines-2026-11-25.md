@@ -103,4 +103,8 @@ Key: real 2, 4, 7, 9; Claude's 1, 3, 5, 6, 8.
 7. About our group - 3 couples, no kids, guys are all very good skiers. (real)
 8. My wife asked why the ski bag is heavier than my suitcase and honestly I don't have a good answer (Claude)
 9. I say all this as a single guy though so hopefully someone that's done a similar couples trip can chime in here. (real)
-The owner's guesses: (waiting)
+The owner's guesses (2026-11-25): "Fake: 1, 4, 9, 2, 3", so he took 5, 6, 7, 8 for real. 3 of 9 right, below what
+guessing would give. 3 of Claude's 5 passed as real (5, 6, 8; round 1: 1 of 6), and he took 3 of the 4 real lines for
+Claude's. Read: he could not tell them apart, which is the test's pass. Limits: one judge, nine lines, and the real
+lines here were forum posts that read oddly out of context ("chime in here", "Jerry"), which flatters Claude's.
+Caught: 1 (quads, back bowls) and 3 (41 unread messages).

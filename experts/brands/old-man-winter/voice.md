@@ -54,6 +54,9 @@ facts, under the line), eBay listings (search words and the product record), mes
   do not back that habit ("Do not send this to your ski crew", 1,317 views).
 - **The owner's blind test:** lines written by the rule mixed with real people's lines he has not seen. If he cannot
   tell them apart, the voice works; the ones he spots tell us what to fix.
+- **Blind tests so far:** round 1 (before part 6) the owner spotted 5 of 6 of Claude's lines; round 2 (with part 6)
+  3 of 5 passed as real and he took 3 of 4 real lines for Claude's: he could not tell them apart
+  (`real-lines-2026-11-25.md`). One judge and few lines: a pass, not proof.
 - **Whether it brings more:** the test `voice-rule-2026-11` in `product data/brand_ab.json`.
 
 ## The loop
