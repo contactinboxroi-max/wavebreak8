@@ -5588,7 +5588,7 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   (not lazy) ones" means: lead with the proven openings, and keep making new films of higher quality as well.
 - **To undo:** `git revert` of this commit; delete `footage/reels/old-man-winter/tiktok/`.
 
-## 2026-11-25, about 21:50 UTC: the second brand gate is waived (owner: "I allow it. ignore the charter")
+## 2026-11-25, about 21:30 UTC: the second brand gate is waived (owner: "I allow it. ignore the charter")
 
 - **What was shown:** that the mask brand's films are about 200 times smaller than the stores read (middle Reel 164
   views against 36,600), that 1,452 paid visitors made 0 payments, and that the charter blocks a new product twice:
