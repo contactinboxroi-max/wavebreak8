@@ -32,9 +32,15 @@ Owner, 2026-11-25: "I want to stead this format. Use the stitch until the moment
 the grin mask yellow jacket and then place a 3 masks showcase instead of his cloths. I want 1 to 1 what he did but
 for the mask".
 
-## Open, the owner's to decide
-The opening 13.4 s is theirs. `../../../03_virality/METHOD.md`, Honesty: a downloaded clip is never cut into ours;
-a stitch is Instagram's own Remix button, in the app, by the owner. So only our half is made
-(`brand/reels/old-man-winter/rough/just-me-rough-1.mp4`, 7.8 s, silent, on the cuts above). Either the owner
-remixes their reel and ours follows, or the opening is remade as our own pictures (Gemini, on the owner's
-computer). Their line about race is in the opening and would run under our name in a remix.
+## Decided by the owner, 2026-11-25
+Their opening stays in, and what follows is their own shots with only the subject changed: "I asked for the man in the
+original video to be swapped with the grin yellow jacket and the cloths showcase to be swapped for the masks. AS IS."
+This sets aside, for this film, the Honesty line in `../../../03_virality/METHOD.md` that a downloaded clip is never cut
+into ours. The line itself is unchanged. Whether the film may be posted is stage 6, not yet asked.
+
+## How it was made
+One frame of each of their shots after 13.4 s was redrawn on a free public model (Hugging Face, FLUX.2 klein 9B, no
+account, no payment; owner "Yes" to sending their frames and our pictures there). Each was given their frame plus ours:
+a frame of the yellow jacket grin skier (`pull-back` footage) for the man, a listing photo for each mask. The redrawn
+stills carry their camera moves and sit on their cut times, under their sound. Cut by a script in the session's
+scratchpad, not by `brand/reels/machine.py`; the film holds their footage and song, so it is kept out of git.
