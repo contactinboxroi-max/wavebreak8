@@ -953,6 +953,65 @@ def story(brand, picture, commit=False, why="owner 'Yes, go ahead' 2026-11-16: t
     return mid
 
 
+TRAVELLED = 800      # views: posted Reels fall in two groups, 89 to 566 and 845 to 2,151 (results.md, 2026-11-24)
+
+
+def film_vars(f):
+    """What a film's recipe says about it, as named variables. Read from the recipe, never typed by hand, except
+    `angle` (who the first line speaks to: "buyer" or the default "skier"), which only the brief knows."""
+    parts, line = f["parts"], (f.get("line") or "").replace("\n", " ")
+    form = ("POV" if line.startswith("POV") else "first person" if re.match(r"(I'm|I |Me |My |Same )", line)
+            else "question" if "?" in line else "statement")
+    return {"picture": parts[0]["scene"], "angle": f.get("angle", "skier"), "line form": form,
+            "cuts": "1" if len(parts) == 1 else "2-3" if len(parts) <= 3 else "4+",
+            "music": "track" if f.get("track") or f.get("music") else "none",
+            "voice": "spoken" if any(x.get("say") for x in parts) else "none",
+            "ending": "end card" if f.get("end") or f.get("end_shot") or f.get("end_photo") else "last scene",
+            "ask": f.get("ask") or "none"}
+
+
+def vars_report(brand, min_hours=48):
+    """Which variable goes with a Reel travelling (TRAVELLED views or more), from the numbers last read by status.
+    A picture is PROVEN once 2 films on it travelled; every other variable is read twice, on proven pictures and
+    on the rest, so the picture (the strongest variable so far) does not hide or fake the others."""
+    import statistics as st
+    films = {f["name"]: f for f in machine().FILMS[brand]}
+    t, rows = now(), []
+    for p in posted(brand):
+        f = films.get(p["film"])
+        if kind_of(p) != "reel" or not f or (t - dt.datetime.fromisoformat(p["at"])).total_seconds() < min_hours * 3600:
+            continue
+        rows.append({"film": p["film"], "views": p.get("views") or 0, "skip": p.get("reels_skip_rate"),
+                     "length": "7 s or less" if (p.get("length_s") or 0) <= 7 else "over 7 s", **film_vars(f)})
+    wins = {}
+    for r in rows:
+        wins[r["picture"]] = wins.get(r["picture"], 0) + (r["views"] >= TRAVELLED)
+    proven = {k for k, n in wins.items() if n >= 2}
+    print(f"{len(rows)} Reels at least {min_hours} hours old; travelled = {TRAVELLED}+ views; "
+          f"proven pictures: {', '.join(sorted(proven)) or 'none'}")
+    for var in ("picture", "angle", "line form", "length", "cuts", "music", "voice", "ending", "ask"):
+        print(f"\n{var.upper()}")
+        for label, group in (("proven pictures", [r for r in rows if r["picture"] in proven]),
+                             ("other pictures", [r for r in rows if r["picture"] not in proven])):
+            if var == "picture" and label == "other pictures":
+                continue
+            src = rows if var == "picture" else group
+            levels = {}
+            for r in src:
+                levels.setdefault(r[var], []).append(r)
+            if len(levels) < 2 and var != "picture":
+                print(f"  {label}: one level only ({next(iter(levels), 'none')}), nothing to compare")
+                continue
+            for lvl, rs in sorted(levels.items(), key=lambda kv: -st.median(x["views"] for x in kv[1])):
+                skips = [x["skip"] for x in rs if x["skip"] is not None]
+                print(f"  {'' if var == 'picture' else label + ': '}{lvl}: {sum(x['views'] >= TRAVELLED for x in rs)} of "
+                      f"{len(rs)} travelled, median {st.median(x['views'] for x in rs):.0f} views"
+                      + (f", skip {st.median(skips):.1f}%" if skips else ""))
+    print("\nRead a level as a lead only with 4 or more films in it, and as a difference only when the travelled counts "
+          "are far apart (3 of 4 against 0 or 1 of 4). Anything closer is noise at this account's size.")
+    return 0
+
+
 def status(brand):
     data = load()
     rows = data.get(brand, [])
@@ -1272,6 +1331,8 @@ def main():
         return status(brand)
     if cmd == "captions":
         return write_captions(brand)
+    if cmd == "vars":         # read-only: which variables go with a Reel travelling (numbers from the last status)
+        return vars_report(brand)
     if cmd == "voice":
         return voice_report(brand)
     if cmd == "tiktok":      # read-only: what to schedule next in TikTok's web upload

@@ -2978,6 +2978,14 @@
    "why": "The owner asked for their shots as is; the last one is a stand-in (the pool shot under LINK IN BIO).",
    "then": "Read experts/brands/old-man-winter/pieces/just-me/1-idea.md and 5-check.md. Their reel and the session's stills are gone with the session: ask the owner before downloading the reel again, redraw their seven shots and the armchair shot the same way, recut, and show the owner. Posting needs the owner's yes in 6-yes.md; the film holds their footage and song.",
    "repeat_days": null
+  },
+  {
+   "id": "gift-buyer-angle",
+   "due": "2026-11-27",
+   "goal": "social",
+   "what": "Fix 8 (owner 'Yes 1 to 6 and 8.', 2026-11-26): the brief experts/brands/old-man-winter/briefs/2026-11-26-gift-buyer-angle.md waits for the owner's yes on its four lines and the GIFT comment word.",
+   "why": "Mark's trap: 12.4% clicks and 0 sales, 17,000 Reel views and 0 stranger comments; every film so far speaks to the skier, not the person who buys.",
+   "then": "On the yes: add the four recipes to brand/reels/machine.py with \"angle\": \"buyer\" and ask GIFT, teach comment_reply.py DM_WORD the word gift, cut the films (proven pictures, no credits), queue one a day at 12:00 noon ET. Read at 48 hours each with python brand_post.py vars (row ANGLE) and strangers' GIFT comments."
   }
  ]
 }
