@@ -5,31 +5,31 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "200001033:361180#3pcs set ",
-      "offer_sale_price": "4.06",
+      "offer_sale_price": "4.05",
       "sku_id": "12000060095494598",
       "wholesale_price_tiers": {
        "wholesale_price": [
         {
          "min_quantity": "30",
-         "wholesale_price": "3.81",
+         "wholesale_price": "3.80",
          "discount": 0.5
         },
         {
          "min_quantity": "10",
-         "wholesale_price": "3.89",
+         "wholesale_price": "3.88",
          "discount": 0.49
         },
         {
          "min_quantity": "3",
-         "wholesale_price": "3.98",
+         "wholesale_price": "3.97",
          "discount": 0.48
         }
        ]
       },
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "7.73",
-      "offer_bulk_sale_price": "4.06",
+      "sku_price": "7.72",
+      "offer_bulk_sale_price": "4.05",
       "sku_available_stock": 998,
       "id": "200001033:361180#3pcs set ",
       "ae_sku_property_dtos": {
@@ -186,7 +186,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "213ba8d017955891813054529",
-  "_trace_id_": "210152bd17955891813042780e1031"
+  "request_id": "2154147317956749326187202",
+  "_trace_id_": "2101611117956749326165254e0cee"
  }
 }
