@@ -99,3 +99,8 @@ Method: `../../04_platforms/METHOD.md`.
   trust in an AI-made film. **What changes:** the next tests target interest, not the page: who the film speaks to
   (brief `2026-11-26-gift-buyer-angle.md`) and proof the mask is real; the offer against Amazon (3 pack $19.98,
   arriving November 28, q-0009) matters only once more people reach the pay step.
+- 2026-11-26 (batch 19 verdict read, about 09:20 UTC, both films past 24 hours). heli-drop 133 views, reach 118, skip
+  44.1%, watch 4.3 s of 11.7 s, 0 comments; drone-drop 158 views, reach 127, skip 47.6%, watch 6.4 s of 12.9 s, 6
+  comments. Both under 400 views. The verdict tree's S5 wants both under 400 and skip over 45%: drone-drop meets it,
+  heli-drop misses the skip line by 0.9 points. Reading: nearest S5 (crew-drop's 1,375 was not the drop shape
+  carrying over), a lean and not a verdict. Acted on: no drop film and no verdict film was queued.
