@@ -5663,3 +5663,18 @@ The owner added: "I really need to get it right."
 - **Not changed:** the brand stays the main job. No live listing was touched. Each change to a listing still gets
   its own card and yes; both mask titles and categories are locked since each sold (`docs/traffic.md`, 2026-11-24).
 - **To undo:** remove `mask-search-rank-read` from `product data/autonomy/calendar.json` and revert the `goals.py` line.
+
+## 2026-11-26, about 16:50 UTC: the four gift buyer films queued (owner: "ok")
+Asked: "So: yes to the four lines?" (brief `experts/brands/old-man-winter/briefs/2026-11-26-gift-buyer-angle.md`).
+- **Done:** gift-crew, gift-asked, gift-list and gift-lied cut from the posted footage of their pictures (stages 1 to 6 in
+  `experts/brands/old-man-winter/pieces/`), each read at 6 frames a second, the tool's check passes; copied to the films
+  folder and queued in `brand_post.py` QUEUE at the 3:00 PM ET slot of 2026-11-26 to 2026-11-29, one a day. The brief
+  said noon; noon holds the normal-one and not-ready pair of the voice rule test, so the slot moved and no pair moved.
+  The four films they replaced (im-both, new-instructor, funny-c, act-normal) moved unchanged to after dad-502.
+- **Captions:** at posting, "Free US shipping. Comment GIFT if you want one" with the price, then the film's line.
+- **Not done:** the by-the-minute link sender (`cloudflare/dm-worker`) was not deployed; this session's tool refused the
+  command. GIFT comments get the link from the posting routine at each slot (`comment_reply.py dm-due`), within hours.
+- **Also asked the same turn:** "I don't want to have to yes it every time. is that ok?" A standing approval for brand
+  films was drafted as a charter dial (BRAND_FILM, auto) and NOT written: this session's tool refused a change to its own
+  approval settings. Nothing in the charter changed. The owner was told.
+- **To undo:** put the four replaced names back in QUEUE and remove the gift films.

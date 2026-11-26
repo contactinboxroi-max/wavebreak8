@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-26
-status: proposed   # the idea has the owner's yes ("Yes 1 to 6 and 8.", 2026-11-26, fix 8); these four lines do not yet
+status: approved   # the idea: "Yes 1 to 6 and 8." (2026-11-26, fix 8); the four lines: "ok" (owner, 2026-11-26)
 ---
 # Brief: gift-buyer-angle
 
@@ -47,7 +47,7 @@ A stranger's GIFT comment is a buyer's signal on that film alone. Needs: `commen
 answers MASK (`DM_WORD`). The owner's own accounts' comments are not counted.
 
 ## How it is read
-- One a day from the day the owner says yes, in the 12:00 noon ET slot, against the skier films on the same proven
+- One a day from the day the owner says yes, in the 3:00 PM ET slot (noon holds the normal-one and not-ready pair, so the slot moved; 2026-11-26 to 2026-11-29: gift-crew, gift-asked, gift-list, gift-lied), against the skier films on the same proven
   pictures in the same days (the queue's normal-one, not-ready, santa-crew and the rest).
 - At 48 hours each: travelled (800+ views) or not (`python brand_post.py vars`, row ANGLE), and strangers' GIFT or
   MASK comments.

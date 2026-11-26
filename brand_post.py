@@ -136,12 +136,16 @@ QUEUE = {"old-man-winter": [
     # no-matching (22:00), normal-one then not-ready (12:00), turning-40 then not-old (9:00); the rule film first in two
     # pairs of four.
     # mirror-turn, line-pull and santa-crew are outside the pairs. No opening picture posts twice in a row.
-    "one-more-run", "buddy-a", "pov-ordered", "mirror-turn", "normal-one", "im-both",
-    "day-five", "line-pull", "no-matching", "turning-40", "not-ready", "new-instructor",
-    "send-short", "didnt-know", "santa-crew", "not-old", "mask-tutorial", "funny-c",
+    "one-more-run", "buddy-a", "pov-ordered", "mirror-turn", "normal-one", "gift-crew",
+    "day-five", "line-pull", "no-matching", "turning-40", "not-ready", "gift-asked",
+    "send-short", "didnt-know", "santa-crew", "not-old", "mask-tutorial", "gift-list",
     "old-man-name", "shortcut", "same-photos", "three-faces", "wtf-is",
-    "act-normal", "laughing-at", "life-with",
+    "gift-lied", "laughing-at", "life-with",
     "dad-502",
+    # The gift buyer test (brief experts/brands/old-man-winter/briefs/2026-11-26-gift-buyer-angle.md, owner "ok",
+    # 2026-11-26): gift-crew, gift-asked, gift-list and gift-lied took the 3:00 PM slot of 2026-11-26 to 2026-11-29, one
+    # a day (noon holds the normal-one and not-ready pair), each in the place of a film that moved here unchanged:
+    "im-both", "new-instructor", "funny-c", "act-normal",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"
     # NEW FILMS GO HERE.
     # Repeats, moved down the same night: buddy-a and funny-c open on peek-a's shop scene, face-b on face-a's, wait-c
@@ -811,7 +815,10 @@ FB_LINK = "Get yours: https://oldmanwinterco.pages.dev/?src=fb"   # takes the pl
 def facebook_caption(caption):
     """Facebook has no bio, and a Reel's description there may carry a real link (owner "yes Facebook link",
     2026-11-23): the ask becomes the mask page's address, tagged fb so its visits are counted apart."""
-    return (caption or "").replace(ASK + " 3 pack", FB_LINK + "\n3 pack").replace(ASK, FB_LINK)   # the price takes its own line under the link
+    cap = caption or ""
+    for word in set(FILM_WORD.values()):           # a film's own word (GIFT, REAL) is answered on Instagram only
+        cap = cap.replace(ASK.replace("MASK", word, 1), ASK)
+    return cap.replace(ASK + " 3 pack", FB_LINK + "\n3 pack").replace(ASK, FB_LINK)   # the price takes its own line under the link
 
 
 def facebook_reel(brand, path, caption):
@@ -1190,7 +1197,9 @@ def selftest():
     want("every film still to post has its caption on file", all(caps.values()))
     want("a Facebook caption carries the mask page's address in place of the ask, and every caption to post opens on the ask",
          facebook_caption(f"{ASK}\n\nJoke.\n\nLabel.") == f"{FB_LINK}\n\nJoke.\n\nLabel."
-         and all(SHIP + ASK in (c or SHIP + ASK).split("\n\n")[0] for n, c in caps.items() if not STILLS[brand].get(n, {}).get("whole")))
+         and facebook_caption(f"{ASK.replace('MASK', 'GIFT')} 3 pack $1\n\nJoke.") == f"{FB_LINK}\n3 pack $1\n\nJoke."
+         and all(SHIP + ASK.replace("MASK", FILM_WORD.get(n, "MASK"), 1) in (c or SHIP + ASK).split("\n\n")[0]
+                 for n, c in caps.items() if not STILLS[brand].get(n, {}).get("whole")))
     want("every queued caption in VOICE_LINES opens on its voice line, and every voice line passes the voice check, "
          "carries no dash and no banned product word",
          all(c.split("\n")[0] == VOICE_LINES[n] for n, c in caps.items() if n in VOICE_LINES)
