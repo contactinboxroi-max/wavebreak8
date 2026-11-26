@@ -5653,3 +5653,13 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
 - **Not changed, told to the owner:** donkey figurine ($0.11 worst case a sale) and curtain lights ($0.92) still make
   money on a sale.
 - **To undo:** `python shipping_policy_apply.py peacock-figurine-metal --expedited --commit`.
+
+## 2026-11-26, about 16:30 UTC: the eBay search work on the masks comes back, beside the brand (owner: "This can be done along side the main job, which is the mask brand.")
+Asked first: whether to restart the eBay search work on the mask listings, paused 2026-11-23 (entry above), because
+5 of the 8 sales toward the 20 by 2026-12-07 were masks, all on eBay, and the brand's Reels have brought 0 payments.
+The owner added: "I really need to get it right."
+- **Changed:** the weekly read of the masks' place in eBay search is back on the calendar (`mask-search-rank-read`,
+  due 2026-11-27, every 7 days). `goals.py` says the brand is the main work and the mask search work runs beside it.
+- **Not changed:** the brand stays the main job. No live listing was touched. Each change to a listing still gets
+  its own card and yes; both mask titles and categories are locked since each sold (`docs/traffic.md`, 2026-11-24).
+- **To undo:** remove `mask-search-rank-read` from `product data/autonomy/calendar.json` and revert the `goals.py` line.

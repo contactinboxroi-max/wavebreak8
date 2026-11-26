@@ -2996,6 +2996,15 @@
    "what": "Read the Crew Pack offer (live 2026-11-26 about 14:57 UTC, docs/owner-decisions.md): mask page visits, buy taps, cancels and payments since then, by source (python gift_counts.py 2026-11-26), against before (2026-11-16 to 2026-11-26: 35 tagged visits, 3 buy taps, 0 payments).",
    "why": "The owner's Hormozi offer: value up, price unchanged. Tell the owner in two lines what happened and one next step.",
    "then": "Leave out our own checks (no-source visits of 2026-11-26). Any guarantee claim goes to the owner (refunds are theirs)."
+  },
+  {
+   "id": "mask-search-rank-read",
+   "due": "2026-11-27",
+   "goal": "feedback-runway",
+   "what": "Weekly: read where the two mask listings sit in eBay search (the 12 searches of docs/traffic.md, section of 2026-11-18, same method) and tell the owner the places beside the last read (2026-11-22: grin 160, 3 pack 280 for 'funny old man ski mask'; neither shown for 'old man mask', 'white elephant gift' or 'gag gift for men').",
+   "why": "Owner, 2026-11-26: 'This can be done along side the main job, which is the mask brand.' Brings back the work paused on 2026-11-23 (docs/owner-decisions.md). Both titles and categories are locked since each listing sold (docs/traffic.md, 2026-11-24), so a change in search words means a new listing of a different item.",
+   "then": "One change at a time, shown to the owner before any card. First in line: a new single-face listing (moustache) worded for the gift searches, its cost and profit from verify.py figures. After each read, move this item's due date on 7 days.",
+   "repeat_days": 7
   }
  ]
 }

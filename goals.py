@@ -178,8 +178,8 @@ def g_work(goal, today, lines=None, cards=None):
     w = goal["work"]
     if w.get("paused_since"):   # owner "Yes both", 2026-11-18: the general search stops, the masks' search place is the work
         return OK, (f"The daily search for new general products is paused since {w['paused_since']} (the owner's "
-                    f"word); from 2026-11-23 the work is the Old Man Winter mask brand, and the eBay search work "
-                    f"on the mask listings is paused (the owner's word)")
+                    f"word); the main work is the Old Man Winter mask brand (from 2026-11-23), with the eBay search "
+                    f"work on the mask listings beside it again from 2026-11-26 (the owner's word)")
     if lines is None:
         try:
             lines = BATCH_LOG.read_text(encoding="utf-8").splitlines()
