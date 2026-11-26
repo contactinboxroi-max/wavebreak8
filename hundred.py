@@ -27,7 +27,7 @@ def _brand_rows(name, field, only=None):
     except (OSError, ValueError):
         return None
     return [(r.get(field) or "")[:10] for rows in d.values() if isinstance(rows, list) for r in rows
-            if only is None or r.get(only)]
+            if (only is None or r.get(only)) and not r.get("failed")]   # a failed schedule never posted
 
 
 def _journal(kind):
