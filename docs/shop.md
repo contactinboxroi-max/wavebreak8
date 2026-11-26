@@ -385,15 +385,14 @@ Sources: [Payoneer sign-up FAQ](https://payoneer.custhelp.com/app/answers/detail
 ## 2026-11-24 research: the mask page against its rivals on a phone
 Finding `research/findings/2026-11-24-q-0009.md`. Five Amazon rivals of this mask (all $7.99 to $19.98, 1 to 12 ratings) show one price, a delivery date and Add to cart on the first screen. Our /masks first phone screen shows only the 3 pack price in the sticky bar, the sticky bar hides part of the Black Friday line, and delivery reads "7 to 19 days". Ahead of them: 259 ratings and 3,000+ sold. A standalone gag store was not read (Etsy, eBay, Walmart, Target refused). Change to the page waits for the owner's yes.
 
-## 2026-11-26: mask page fixes, DRAFTED, waiting for the owner's yes (owner "Write the fixes")
+## 2026-11-26: mask page fixes (owner "Write the fixes"); 1 to 6 LIVE the same morning, 8 approved, 7 not (owner "Yes 1 to 6 and 8.", docs/owner-decisions.md)
 From Mark's carousel of 2026-11-26 (`docs/instagram-saves.md`, last section): his ad test passes, his page test
 fails. The mask ad of 2026-11-18 to 2026-11-22: 12.4% clicked (his bar 3%), 0.234 shekels a click; then 369 visits,
 1 buy tap, 0 payments. All sources since 2026-11-13 (`python gift_counts.py`): 2,045 visits, 32 buy taps (the
 owner's test and our own checks among them), 1 payment, the owner's partner's test, refunded. His bar: about 10%
 of visitors add to cart, about 30% of those buy.
 
-Draft: `cloudflare/pages/drafts/masks-v3/index.html` (a copy of the live page with the changes below; its `<base>`
-line loads the live pictures and comes out on publish). Phone first screen checked at 390 x 844 in Chromium, as a
+The draft (`drafts/masks-v3`) went live 2026-11-26 and was deleted. Phone first screen checked at 390 x 844 in Chromium, as a
 plain visitor and as a paid ad visitor.
 
 **In the draft:**

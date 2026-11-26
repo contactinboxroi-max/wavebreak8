@@ -9,7 +9,7 @@
 // came into view, "pick" a pack was chosen, "face" a face was chosen, "ratings" the ratings note was
 // opened. Each page sends each at most once a visit. KV on the free plan takes 1,000 writes a day, so
 // add a new event only when its number will be used.
-const EVENTS = new Set(["visit", "buy", "see", "offer", "pick", "face", "ratings"]);
+const EVENTS = new Set(["visit", "buy", "see", "offer", "pick", "face", "ratings", "cancel", "payfail"]);   // cancel, payfail: where a started payment stops (2026-11-26)
 const GIFTS = new Set(["", "daughter", "necklace", "rose", "oval-watch", "roman-watch", "heart-bracelet",
   "masks", "masks-1", "masks-3", "masks-5"]);   // the mask page, and which of its three buy buttons was tapped
 const SOURCES = new Set(["", "meta", "meta-film", "meta-still1", "meta-still2", "thanks", "ig", "fb", "dm", "tt"]);   // "ig": the brand Instagram profile link; "fb": the link in the brand Page's Facebook Reels; "dm": the link sent by message to a comment that says MASK; "tt": the Website link on the TikTok profile @oldmanwinterco

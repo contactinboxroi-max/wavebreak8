@@ -5601,3 +5601,19 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
 - **Not covered:** opening an account, publishing a page or listing, buying a sample, any ad. Each is its own yes.
 - **Read at:** Wed, 25 Nov 2026 21:30:03 GMT.
 - **To undo:** set `second_brand_min_sales` back to 3 in `product data/autonomy/charter.json`.
+
+## 2026-11-26, about 06:15 UTC: mask page fixes 1 to 6 LIVE, and fix 8 approved (owner: "Yes 1 to 6 and 8.")
+
+- **Shown first:** the six fixes of `docs/shop.md` (section of 2026-11-26), with the phone first screen before and
+  after, from Mark's carousel the owner sent the same morning (`docs/instagram-saves.md`, last section).
+- **Done:** `cloudflare/pages/public/masks/index.html` took the draft's changes, nothing else (diff checked: 9
+  places); `functions/count.js` accepts "cancel" and "payfail"; `tests/pay.test.mjs` passes. Deployed to both
+  projects, wavebreak8 and oldmanwinterco (deployment bff11fab). Read back live on both addresses, and on a 390 x 844
+  phone screen: buyers' photos first, all three prices above the bottom bar, PayPal's buttons drawn. The draft
+  `drafts/masks-v3` is deleted.
+- **Our own marks in the counts, 2026-11-26:** 1 "cancel" on masks-1 with no source (Claude's check that the counter
+  takes the new word) and 1 or 2 visits with no source (the live screenshot). Not buyers.
+- **Fix 7 (the printable card) was not approved:** not done.
+- **Fix 8, approved:** one Reel a day whose first line speaks to the person buying the gift, read against the films
+  that speak only to skiers. Its brief comes before any film (experts/CLAUDE.md).
+- **To undo:** `git revert` this commit's page and count changes and deploy both projects.

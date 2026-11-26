@@ -114,7 +114,7 @@
      peeking in at the edge. The picture of the faces that ship sits beside the pack tiles, smaller. */
   .gal { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 12px 16px; max-width: 600px; margin: 0 auto; background: #fff; border-bottom: 1px solid var(--line); scrollbar-width: none; }
   .gal::-webkit-scrollbar { display: none; }
-  .gal figure { flex: 0 0 86%; margin: 0; position: relative; scroll-snap-align: center; }
+  .gal figure { flex: 0 0 64%; margin: 0; position: relative; scroll-snap-align: center; }
   .gal img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 4px; background: #111; }
   .gal figcaption { position: absolute; left: 8px; bottom: 8px; background: rgba(17,17,17,.72); color: #fff; font-size: 12px; line-height: 1.4; padding: 2px 8px; border-radius: 3px; }
   /* SWIPE HINT (owner "Add something so that whoever views it knows it's scrollable", 2026-11-17): a count on
@@ -211,15 +211,16 @@
 <body>
 
 <!-- Shipping strip (owner "add it anyway", 2026-11-22). Both facts are the page's own, said again lower down. -->
-<p class="shipbar">Free US shipping &middot; Arrives in 7 to 19 days &middot; 30 day full refund</p>
+<p class="shipbar">Free US shipping &middot; Order by Dec 5 for Christmas</p>
 <a class="mast" href="./" style="display:block;text-decoration:none">Old Man Winter Co.<small>Grumpy since this morning</small></a>
 
-<!-- The first picture matches the ads; the buyers' own photos come second (2026-11-18), ahead of the other AI-made pictures. All five are pictures the page also shows lower down, with the same labels.
-     Since 2026-11-21 the script puts the buyers' photos first for every visitor who did not come from the ad. -->
+<!-- The buyers' own photos come first (masks-v3, 2026-11-26: the note of 2026-11-21 said the script did this for
+     every visitor not from an ad, but no code did it, so everyone opened on an AI-made picture). A visitor from a paid
+     ad still opens on the ad's own picture: the script moves it first. -->
 <div class="galwrap">
 <div class="gal" id="gal">
-  <figure><img src="img/lift.jpg" alt="Three skiers sitting stiff on a chairlift like a family portrait, each in a different old man face mask with ski goggles over the eye opening"><figcaption>AI-made picture</figcaption></figure>
   <figure id="fig-buyers"><img src="img/buyers.jpg" alt="Four buyers' own photos, three of them outdoors, each wearing an old man face mask with sunglasses, goggles or a helmet visor over the eye opening"><figcaption>Real buyers, their own photos</figcaption></figure>
+  <figure><img src="img/lift.jpg" alt="Three skiers sitting stiff on a chairlift like a family portrait, each in a different old man face mask with ski goggles over the eye opening"><figcaption>AI-made picture</figcaption></figure>
   <figure><img loading="lazy" style="object-position:50% 30%" src="img/chair.jpg" alt="A man in the toothless grin face mask and goggles on a chairlift, the two riders beside him staring and laughing"><figcaption>AI-made picture</figcaption></figure>
   <figure><img loading="lazy" style="object-position:50% 20%" src="img/reveal.jpg" alt="The same young man twice at the bottom of a ski slope: on the left his own face, holding the folded moustache face mask, on the right wearing it"><figcaption>AI-made picture</figcaption></figure>
   <figure><img loading="lazy" style="object-position:50% 62%" src="img/crew.jpg" alt="Three friends on a ski slope taking a selfie, each in a different old man face mask with goggles or sunglasses"><figcaption>AI-made picture</figcaption></figure>
@@ -232,10 +233,9 @@
   <section class="top" id="offer">
     <!-- 2026-11-21 (owner "Yes, make them", on Hormozi's landing page framework and Mark's documents): the headline
          is the outcome the films sell, the product named under it. -->
-    <p class="kick">&ldquo;Back in my day, we walked up the mountain.&rdquo;</p>
     <h1>One for you. Two for your crew.</h1>
     <p class="lede">The grumpy old man ski mask. Three faces in the pack.</p>
-    <p class="meta"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 259 buyer ratings &middot; More than 3,000 sold</p>
+    <p class="meta"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 259 buyer ratings &middot; 3,000+ sold</p>
 
     <p class="sale" id="sale" hidden>Early Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30.</p>
     <div class="packs">
@@ -258,6 +258,7 @@
          PayPal account is set up and PayPal's buttons have drawn. -->
     <p class="total" id="total" hidden></p>
     <div id="pay" hidden></div>
+    <p class="fine" id="payname">At checkout you will see our shop&rsquo;s name, Wavebreak8. Old Man Winter Co. is its brand.</p>
     <p class="fine payerr" id="payerr" hidden>The payment did not go through. Please try again, or write to us at hugi.liron@gmail.com.</p>
     <a class="buy" id="buy" data-g="masks-1" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=9YRMH7HP5P8EW&amp;on0=Face&amp;os0=Big%20white%20moustache">GET ONE MASK, $18.00 &rarr;</a>
     <ul class="why3">
@@ -560,6 +561,7 @@ const SRC = ADS.includes(from) ? from : "";
 // Only a visitor from a paid ad opens on the ad's own screen (owner, 2026-11-21). "ig", "fb" and "thanks" are counted
 // apart but see what an untagged visitor sees: the buyers' photos and the 3 pack.
 const AD = SRC.startsWith("meta");
+if (AD) { const g = document.getElementById("gal"); g.prepend(g.children[1]); requestAnimationFrame(() => { g.scrollLeft = 0; }); }   // a paid ad visitor opens on the ad's own picture
 const tally = (e, g) => { try { navigator.sendBeacon("/count?e=" + e + "&g=" + g + "&src=" + SRC); } catch (_) {} };
 tally("visit", "masks");
 document.querySelectorAll(".go").forEach(b => b.addEventListener("click", () => tally("see", "masks")));
@@ -702,7 +704,8 @@ fetch(PAY).then(r => r.json()).then(({ client }) => {
       else if (o.why === "declined") return actions.restart();   // PayPal's own way to let the buyer pick another card
       else throw new Error(o.why || "not completed");
     }),
-    onError: () => { document.getElementById("payerr").hidden = false; },
+    onCancel: () => tally("cancel", buy.dataset.g),   // the buyer closed the card or PayPal window
+    onError: () => { tally("payfail", buy.dataset.g); document.getElementById("payerr").hidden = false; },
   }).render("#pay").then(() => {
     newPay = true;
     document.getElementById("pay").hidden = document.getElementById("total").hidden = false;
