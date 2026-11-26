@@ -5715,3 +5715,17 @@ against 60 to 68% for the others, likes 36%; `experts/brands/old-man-winter/resu
 - **Changed:** `social/CLAUDE.md`, the signal rule: skip rate first, then shares and saves for each 100 reached, then
   real viewers' comments, then views; likes are not read. The calendar's `account-learn` reads in the same order.
 - **To undo:** the signal rule back to shares and saves first.
+
+## 2026-11-27, about 01:00 UTC: the real buyer films go out now (owner: "Yes")
+- **Asked (one yes):** post the two finished films made only of real buyers' own photos (reviews; reviews-turn adds a
+  seller's own video) now, on Instagram, Facebook and TikTok, in place of places 85 and 90 of 104 in the queue. Why:
+  the read of 2026-11-26 puts the big loss between watching and wanting, the top doubt is that it is AI, and the REAL
+  BUYERS highlight on the profile reached 73 of about 25,100 viewers (0.3%).
+- **This reverses** 2026-11-21 "Fix 6, no" (`reviews` stays where it is in the queue).
+- **Done:** `brand_post.PINS`: reviews 2026-11-27 8:00 AM ET, reviews-turn 2026-11-27 1:00 PM ET (asked as 9:00 AM;
+  9:00 AM holds turning-40 for the voice rule test, so 1:00 PM, same day). Facebook posts each with its Reel. TikTok
+  cuts made (both pass machine.py's check) and scheduled in TikTok Studio for 2026-11-28 6:00 PM and 7:50 PM ET with
+  the "your brand" label and NO AI label (nothing in them is AI-made). Captions as queued.
+- **Read:** 2026-12-01, calendar `real-buyer-films-read`.
+- **To undo:** take the two lines out of `PINS` (they rejoin at places 85 and 90); delete the TikTok posts in TikTok
+  Studio before they go out. Anything posted stays up unless the owner deletes it.

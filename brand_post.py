@@ -52,7 +52,9 @@ SIX_SLOTS_ET = (9, 12, 15, 17, 20, 22)   # the six of 2026-11-21 to 2026-11-26; 
 PINS = {"old-man-winter": {
     "gift-crew": ("2026-11-26", 15), "day-five": ("2026-11-26", 17), "no-matching": ("2026-11-26", 22),
     "turning-40": ("2026-11-27", 9), "not-ready": ("2026-11-27", 12), "gift-asked": ("2026-11-27", 15),
-    "not-old": ("2026-11-28", 9), "gift-list": ("2026-11-28", 15), "gift-lied": ("2026-11-29", 15)}}
+    "not-old": ("2026-11-28", 9), "gift-list": ("2026-11-28", 15), "gift-lied": ("2026-11-29", 15),
+    # the real buyer films up from places 85 and 90 (owner "Yes", 2026-11-27 UTC; 9 AM holds turning-40, so 1 PM)
+    "reviews": ("2026-11-27", 8), "reviews-turn": ("2026-11-27", 13)}}
 STORY_ET = 12                # the day's Story goes out with the noon Reel: the selling card (story_card)
 SLOT_OPEN_HOURS = 3      # a slot stays open this long, so a laptop that wakes late still posts
 # The two stills a day (owner, 2026-11-22: "I'm thinking about going 8 per day, 6 reels + 2 stills on Instagram";

@@ -3030,6 +3030,13 @@
    "what": "Five queued films (send-this-stare, pov-dad, count, not-his-face, dont-buy) and the posted first-a: their TikTok copies, cut 2026-11-26, failed machine.py's check, 'the cut joins two shots that look like one shot and the picture jumps' (at 7.80 s, 9.37 s or 6.23 s). The TikTok copies are held in footage/reels/old-man-winter/tiktok/held/; the five Instagram films moved to the end of QUEUE.",
    "why": "At 10 Reels a day (2026-11-26) the queue reaches them in about 6 days. The owner has caught jumps between clips before (docs/owner-decisions.md, batch 21).",
    "then": "Draw each film at 12 frames a second around the flagged cut (python brand/reels/machine.py look <file> 12) and look. A visible jump: recut or drop it, and say which. None: move the TikTok copy back and say so."
+  },
+  {
+   "id": "real-buyer-films-read",
+   "due": "2026-12-01",
+   "goal": "sales",
+   "what": "Read the real buyer films (owner 'Yes', 2026-11-27, docs/owner-decisions.md): reviews (Instagram and Facebook 2026-11-27 8:00 AM ET, TikTok 2026-11-28 6:00 PM ET) and reviews-turn (2026-11-27 1:00 PM ET, TikTok 2026-11-28 7:50 PM ET), against the AI films of the same days.",
+   "then": "python brand_post.py status: skip rate, then shares and saves per 100 reached; strangers' comments that ask if it is AI or real; Instagram profile visits and page visits tagged ig on 2026-11-27 against the days either side; TikTok plays. Two films are a lead, not a finding. Tell the owner in two lines and say whether more real proof films are worth making."
   }
  ]
 }
