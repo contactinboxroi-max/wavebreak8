@@ -5696,7 +5696,8 @@ Asked for "a higher risk (still free) approach" to get test answers faster; show
 Asked after Trial Reels proved closed (entry above): more regular Reels, 6 to 10 a day, with a stop line.
 - **Changed:** charter `brand_reels_per_day` 6 to 10; `brand_post.py` SLOTS_ET (8, 9, 12, 13, 15, 16, 17, 20, 21, 22)
   US Eastern, each at least an hour from the stills at 10:40 AM and 6:40 PM; the routine "Old Man Winter Reels (brand
-  account)" (trig_01FLqd3qgfiscyQt2AVLVXCt) to cron `10 1,2,3,13,14,17,18,20,21,22 * * *`, its prompt's hours to match.
+  account)" (trig_01FLqd3qgfiscyQt2AVLVXCt) to cron `10 1,2,3,13,14,17,18,20,21,22 * * *` (RemoteTrigger, read back:
+  next run 2026-11-26 20:10 UTC). Its prompt still names the six old hours; the tool's slots decide, so it was left.
 - **Kept in place by pins** (`brand_post.PINS`): the gift buyer films at 3:00 PM on 2026-11-26 to 2026-11-29, and the
   voice rule pairs in their one slot (day-five 5 PM and no-matching 10 PM on 2026-11-26, turning-40 9 AM and not-ready
   noon on 2026-11-27, not-old 9 AM on 2026-11-28). A pinned film whose slot closes unposted rejoins the queue.
