@@ -98,3 +98,5 @@ views, the top 40 each). The four TikToks of this exact mask (4.8M, 3.6M, 819,90
 - 2026-11-25 (research/findings/2026-11-25-q-0065.md): under the couple films 10 of 604 read comments ask where to buy; 39 of 280 on the 8.0M film are about the price (650 pounds, 19,466 likes); 12 of 324 on the 3.8M film say staged. Under the 4.8M crew film the top comment is "Also A.l." (1,697 likes): viewers want the real mask, not an AI picture (claimed, third party reader).
 
 - 2026-11-25 (research/findings/2026-11-25-q-0066.md): the AI doubt is loud under the 4.8M film only (53 of its first 198 comments match an AI word); under the 3.9M film that also carries the label it is 1 of 198, and 0 of 115 under the 9 s real crew film. Asks to buy: 16 of 198, 17 of 198, 3 of 115, 8 of 80 (word search, third party reader).
+
+- 2026-11-26 (research/findings/2026-11-26-q-0077.md): the first 5 reviews on the 709 review TikTok Shop listing: 4 of 5 are photos of buyers wearing it alone, a hard hat in one and a hi-vis vest in another; buyers say they bought several for friends or co-workers ("3pcs Mix") and laughed.
