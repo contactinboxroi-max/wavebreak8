@@ -5691,3 +5691,19 @@ Asked for "a higher risk (still free) approach" to get test answers faster; show
   without reading that entry first. Put back to the owner: more regular Reels instead, or not.
 - **Not changed:** Instagram stays at 6 Reels a day.
 - **To undo:** set `tiktok_films_per_day` back to 6 and remove `tiktok-ramp-read`.
+
+## 2026-11-26, about 19:40 UTC: Instagram to 10 Reels a day (owner: "raise to 10 a day")
+Asked after Trial Reels proved closed (entry above): more regular Reels, 6 to 10 a day, with a stop line.
+- **Changed:** charter `brand_reels_per_day` 6 to 10; `brand_post.py` SLOTS_ET (8, 9, 12, 13, 15, 16, 17, 20, 21, 22)
+  US Eastern, each at least an hour from the stills at 10:40 AM and 6:40 PM; the routine "Old Man Winter Reels (brand
+  account)" (trig_01FLqd3qgfiscyQt2AVLVXCt) to cron `10 1,2,3,13,14,17,18,20,21,22 * * *`, its prompt's hours to match.
+- **Kept in place by pins** (`brand_post.PINS`): the gift buyer films at 3:00 PM on 2026-11-26 to 2026-11-29, and the
+  voice rule pairs in their one slot (day-five 5 PM and no-matching 10 PM on 2026-11-26, turning-40 9 AM and not-ready
+  noon on 2026-11-27, not-old 9 AM on 2026-11-28). A pinned film whose slot closes unposted rejoins the queue.
+- **Also changed, by Claude, to make it work:** charter `social_post_min_gap_minutes` 60 to 50. Slots now sit an hour
+  apart and the run posts 1 to 3 minutes after the hour, so 60 would refuse the second of two back to back slots.
+  Only the brand account posts (meta_post.py refuses every post since 2026-11-18). Told to the owner.
+- **The TikTok times:** at 6 a day they still key off the six old hours (SIX_SLOTS_ET); at 10 they are spread evenly.
+- **Stop line:** calendar `ig-ten-a-day-read`, 2026-11-30: the Reels of 2026-11-27 to 2026-11-29 averaging under 100
+  views puts it back to 6.
+- **To undo:** brand_reels_per_day 6, SLOTS_ET = SIX_SLOTS_ET, gap 60, the routine's cron `10 1,3,14,17,20,22 * * *`.

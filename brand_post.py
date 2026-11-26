@@ -40,9 +40,19 @@ load_dotenv(HERE / ".env")
 GRAPH = "https://graph.facebook.com/v21.0/"
 RECORD = HERE / "product data" / "brand_posts.json"
 ET = zoneinfo.ZoneInfo("America/New_York")
-SLOTS_ET = (9, 12, 15, 17, 20, 22)   # the hours a Reel may go out, US Eastern (owner "yes plan", 2026-11-16: 12 and
-                             # 20; owner "yes" to 4 a day, 2026-11-20: 9 and 17; owner "I also want 6 reels a day from
-                             # now on", 2026-11-21: 15 and 22)
+SLOTS_ET = (8, 9, 12, 13, 15, 16, 17, 20, 21, 22)   # the hours a Reel may go out, US Eastern (owner "yes plan",
+                             # 2026-11-16: 12 and 20; owner "yes" to 4 a day, 2026-11-20: 9 and 17; owner "I also want
+                             # 6 reels a day from now on", 2026-11-21: 15 and 22; owner "raise to 10 a day", 2026-11-26:
+                             # 8, 13, 16 and 21, each at least an hour from the stills at 10:40 AM and 6:40 PM)
+SIX_SLOTS_ET = (9, 12, 15, 17, 20, 22)   # the six of 2026-11-21 to 2026-11-26; TikTok at 6 a day still keys off them
+# Films that must go out in one slot (owner "raise to 10 a day", 2026-11-26): ten slots a day would move them off the
+# hour their test needs. The gift buyer films keep 3:00 PM a day apart (experts/brands/old-man-winter/briefs/
+# 2026-11-26-gift-buyer-angle.md); each voice rule pair keeps one slot on two days (its first film posted there). In
+# its slot a pinned film goes first; before it, it waits; once the slot has closed unposted, it rejoins the queue.
+PINS = {"old-man-winter": {
+    "gift-crew": ("2026-11-26", 15), "day-five": ("2026-11-26", 17), "no-matching": ("2026-11-26", 22),
+    "turning-40": ("2026-11-27", 9), "not-ready": ("2026-11-27", 12), "gift-asked": ("2026-11-27", 15),
+    "not-old": ("2026-11-28", 9), "gift-list": ("2026-11-28", 15), "gift-lied": ("2026-11-29", 15)}}
 STORY_ET = 12                # the day's Story goes out with the noon Reel: the selling card (story_card)
 SLOT_OPEN_HOURS = 3      # a slot stays open this long, so a laptop that wakes late still posts
 # The two stills a day (owner, 2026-11-22: "I'm thinking about going 8 per day, 6 reels + 2 stills on Instagram";
@@ -686,6 +696,13 @@ def next_film(brand, still=False, t=None):
         today = (t or now()).astimezone(ET).date().isoformat()
         day = {n: STILLS[brand][n].get("day") for n in left}
         left = [n for n in left if day[n] == today] + [n for n in left if not day[n]]
+    else:
+        t = t or now()
+        pins, slot = PINS.get(brand, {}), slot_of(t)
+        closed = lambda p: dt.datetime.combine(dt.date.fromisoformat(p[0]), dt.time(p[1]), ET) \
+            + dt.timedelta(hours=SLOT_OPEN_HOURS) <= t
+        left = [n for n in left if pins.get(n) == slot] + \
+               [n for n in left if n not in pins or (pins[n] != slot and closed(pins[n]))]
     return left[0] if left else None
 
 
@@ -794,8 +811,8 @@ def tiktok_times(per_day=None):
     """TikTok's posting times as (hour, minute), US Eastern. At 6 a day, half past each Reel hour. Above 6 (owner "Yes 1
     and 2", 2026-11-26: TikTok at 10 to 20 a day), the day from 7:00 AM to 11:30 PM split evenly, to the minute."""
     n = int(per_day or charter.limit("tiktok_films_per_day"))
-    if n <= len(SLOTS_ET):
-        return [(h, 30) for h in SLOTS_ET[:n]]
+    if n <= len(SIX_SLOTS_ET):
+        return [(h, 30) for h in SIX_SLOTS_ET[:n]]
     step = (23 * 60 + 30 - 7 * 60) / (n - 1)
     return [divmod(round(7 * 60 + i * step), 60) for i in range(n)]
 
@@ -1101,8 +1118,9 @@ def selftest():
         want("01:10 UTC is the 8 PM slot of the day before, as US Eastern counts it", slot_of(night) == ("2026-11-16", 20))
         # Six slots a day since 2026-11-21 sit 2 to 3 hours apart, so a slot now stays open until the next begins;
         # the 3 hours only show after the last one (22:00) and before the first (9:00).
-        want("a slot stays open until the next one begins: 13:55 US Eastern is still the noon slot",
-             slot_of(noon + dt.timedelta(hours=1, minutes=45)) == ("2026-11-16", 12))
+        want("a slot stays open until the next one begins: 12:55 US Eastern is still the noon slot, 13:55 the 1 PM one",
+             slot_of(noon + dt.timedelta(minutes=45)) == ("2026-11-16", 12)
+             and slot_of(noon + dt.timedelta(hours=1, minutes=45)) == ("2026-11-16", 13))
         want("no slot is open in the small hours: 03:10 US Eastern",
              slot_of(dt.datetime(2026, 11, 16, 8, 10, tzinfo=utc)) is None)
         want("summer time moves the slot with the clock: 16:10 UTC in July is 12:10 Eastern",
@@ -1268,12 +1286,12 @@ def selftest():
     sale_days = [d for d in (27, 28, 29, 30)]
     split = {flag: [sale_frame(dt.datetime(2026, 11, d, h, 5, tzinfo=ET)) for d in sale_days for h in SLOTS_ET
                     if proof_day(dt.datetime(2026, 11, d, 12, tzinfo=ET)) is flag] for flag in (True, False)}
-    want("on the Black Friday days the loss and the gain line fall 6 and 6 on the proof days and 6 and 6 on the others",
-         all(v.count("loss") == v.count("gain") == 6 for v in split.values()))
+    want("on the Black Friday days the loss and the gain line fall half and half on the proof days and on the others",
+         all(v and v.count("loss") == v.count("gain") == len(v) // 2 for v in split.values()))
     reel_slots = [dt.datetime(2026, 11, d, h, 5, tzinfo=ET) for d in (27, 28, 29, 30) for h in SLOTS_ET]
     frames = [sale_frame(x) for x in reel_slots]
-    want("the loss and the gain line each go out 12 times in the 24 sale-day Reel slots, each hour both ways, the "
-         "loss line naming the page record's usual price", frames.count("loss") == frames.count("gain") == 12
+    want(f"the loss and the gain line each go out {len(frames) // 2} times in the {len(frames)} sale-day Reel slots, each "
+         "hour both ways, the loss line naming the page record's usual price", frames.count("loss") == frames.count("gain") == len(frames) // 2
          and all({sale_frame(dt.datetime(2026, 11, d, h, 5, tzinfo=ET)) for d in (27, 28, 29, 30)} == {"loss", "gain"}
                  for h in SLOTS_ET) and usual_price() == "$39.99" and "\u2014" not in loss_line)
     facts = {"offers": {"3": {"price": "39.99"}}, "sale": {"from": "2026-11-16 05:00 UTC (moved)", "to": "2026-12-01 10:00 UTC", "3": {"price": "31.99"}}}
@@ -1289,8 +1307,14 @@ def selftest():
     unstaged = {n: v for n, v in unstaged.items() if v}
     want(f"every piece still to post has passed its six stages or was made before them (not yet: {sorted(unstaged)})",
          not unstaged)
-    want("the six slots are 9 AM, noon, 3 PM, 5 PM, 8 PM and 10 PM US Eastern (owner, 2026-11-21: \"6 reels a day\")",
-         SLOTS_ET == (9, 12, 15, 17, 20, 22))
+    want("the ten slots are 8 and 9 AM, noon, 1, 3, 4, 5, 8, 9 and 10 PM US Eastern (owner, 2026-11-26: \"raise to 10 a "
+         "day\"), as many as the charter's brand_reels_per_day, none within an hour of a still",
+         SLOTS_ET == (8, 9, 12, 13, 15, 16, 17, 20, 21, 22) and len(SLOTS_ET) == charter.limit("brand_reels_per_day")
+         and all(abs(h * 60 - (sh * 60 + sm)) >= 60 for h in SLOTS_ET for sh, sm in STILL_SLOTS_ET))
+    if "turning-40" not in {p["film"] for p in posted(brand)}:      # pinned to 9 AM on 2026-11-27
+        at = lambda h, m: dt.datetime(2026, 11, 27, h, m, tzinfo=dt.timezone.utc)
+        want("a pinned film waits outside its slot and goes first inside it",
+             next_film(brand, False, at(13, 30)) != "turning-40" and next_film(brand, False, at(14, 5)) == "turning-40")
     for brand in QUEUE:     # the poster refuses a caption already live, so two queued films opening alike stall the queue
         heads = {}
         for n in QUEUE[brand]:
@@ -1333,7 +1357,7 @@ def selftest():
          [x[1].astimezone(ET).strftime("%H:%M") for x in tp] == (first * 2)[:7]
          and len({x[1].astimezone(ET).date() for x in tp}) == 1 + (7 > per))
     want("tiktok times: six a day is half past the Reel hours; ten a day runs 7:00 AM to 11:30 PM, at least 1 hour apart",
-         tiktok_times(6) == [(h, 30) for h in SLOTS_ET] and tiktok_times(10)[0] == (7, 0)
+         tiktok_times(6) == [(h, 30) for h in SIX_SLOTS_ET] and tiktok_times(10)[0] == (7, 0)
          and tiktok_times(10)[-1] == (23, 30) and len(tiktok_times(20)) == 20)
     tc = tiktok_caption(brand, q[1], t0)
     want("tiktok caption: link in bio first, no comment ask, no highlight line, the AI line kept",

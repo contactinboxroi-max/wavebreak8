@@ -3013,6 +3013,14 @@
    "what": "TikTok at 10 a day (owner \"Yes 1 and 2 together\", 2026-11-26): read the views of every TikTok film posted at the new pace (TikTok Studio in the owner's Chrome, or Metricool), averaged over its first 3 days, beside about 400 a film before (4,351 on 11 videos).",
    "why": "The higher risk free plan: more films where each film gets more views, to answer the view tests faster. The stop line protects the account if TikTok cuts its reach.",
    "then": "Average 200 or more: set charter tiktok_films_per_day to 20 (the owner's rule, no new yes) and tell the owner. Under 200: set it back to 6 and tell the owner. Either way a dated line in experts/brands/old-man-winter/results.md."
+  },
+  {
+   "id": "ig-ten-a-day-read",
+   "due": "2026-11-30",
+   "goal": "feedback-runway",
+   "what": "Instagram at 10 Reels a day (owner \"raise to 10 a day\", 2026-11-26): average views of the Reels posted 2026-11-27 to 2026-11-29 (python brand_post.py status), beside the 6 a day weeks (most films 110 to 450, 9 over 800).",
+   "why": "The higher risk free plan. The stop line protects the account if Instagram shows each film to fewer people when it posts more.",
+   "then": "Average under 100 views: set charter brand_reels_per_day back to 6 and SLOTS_ET back to SIX_SLOTS_ET in brand_post.py, the routine trig_01FLqd3qgfiscyQt2AVLVXCt back to cron 10 1,3,14,17,20,22 * * *, and tell the owner. 100 or more: keep 10 and tell the owner. A dated line in experts/brands/old-man-winter/results.md either way."
   }
  ]
 }
