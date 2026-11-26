@@ -384,3 +384,45 @@ Sources: [Payoneer sign-up FAQ](https://payoneer.custhelp.com/app/answers/detail
 
 ## 2026-11-24 research: the mask page against its rivals on a phone
 Finding `research/findings/2026-11-24-q-0009.md`. Five Amazon rivals of this mask (all $7.99 to $19.98, 1 to 12 ratings) show one price, a delivery date and Add to cart on the first screen. Our /masks first phone screen shows only the 3 pack price in the sticky bar, the sticky bar hides part of the Black Friday line, and delivery reads "7 to 19 days". Ahead of them: 259 ratings and 3,000+ sold. A standalone gag store was not read (Etsy, eBay, Walmart, Target refused). Change to the page waits for the owner's yes.
+
+## 2026-11-26: mask page fixes, DRAFTED, waiting for the owner's yes (owner "Write the fixes")
+From Mark's carousel of 2026-11-26 (`docs/instagram-saves.md`, last section): his ad test passes, his page test
+fails. The mask ad of 2026-11-18 to 2026-11-22: 12.4% clicked (his bar 3%), 0.234 shekels a click; then 369 visits,
+1 buy tap, 0 payments. All sources since 2026-11-13 (`python gift_counts.py`): 2,045 visits, 32 buy taps (the
+owner's test and our own checks among them), 1 payment, the owner's partner's test, refunded. His bar: about 10%
+of visitors add to cart, about 30% of those buy.
+
+Draft: `cloudflare/pages/drafts/masks-v3/index.html` (a copy of the live page with the changes below; its `<base>`
+line loads the live pictures and comes out on publish). Phone first screen checked at 390 x 844 in Chromium, as a
+plain visitor and as a paid ad visitor.
+
+**In the draft:**
+1. **Real buyers' photos first, for everyone.** The live page's note of 2026-11-21 says the script puts them first
+   for every visitor not from an ad; no code does, so every visitor opens on an AI-made picture (seen on the live
+   file at 390 x 844). The draft puts them first; a paid ad visitor still opens on the ad's chairlift picture.
+2. **The prices on the first phone screen.** The three pack tiles (One Mask $18.00, 3 Pack $31.99, 5 Pack $47.99 in
+   the sale) now sit fully above the bottom bar; live, they start under it. Done by: the joke line above the headline
+   ("Back in my day, we walked up the mountain.") removed, the top pictures narrowed from 86% to 64% of the width
+   (the next picture shows more, which also says "swipe"), and two lines shortened to one each.
+3. **The top strip leads with the Christmas date:** "Free US shipping · Order by Dec 5 for Christmas" in place of
+   "Arrives in 7 to 19 days · 30 day full refund" (both still said under the buttons and in the questions).
+4. **The rating line:** "More than 3,000 sold" reads "3,000+ sold". Same fact.
+5. **Whose name the buyer sees at checkout,** under the pay buttons: "At checkout you will see our shop's name,
+   Wavebreak8. Old Man Winter Co. is its brand." (The owner, 2026-11-18: PayPal showed the seller as Wavebreak8.)
+   A buyer who chose Old Man Winter Co. and meets another name at the card step has a reason to stop.
+6. **Count where a started payment stops:** the pay buttons send "cancel" when the buyer closes the card or PayPal
+   window and "payfail" on an error. Needs both words added to `EVENTS` in `functions/count.js` on publish (the
+   counter refuses unknown words). Today 32 started payments end with no trace of why.
+
+**Not in the draft, each needs a yes of its own:**
+7. **A free gift that answers the next worry (Mark's reason 5).** The worry: will it come before Christmas. Every
+   order gets a printable card on the thank-you page to wrap and put under the tree ("Your old man is on his way"),
+   so a late parcel still has a gift on the day. Costs nothing; claims nothing about delivery.
+8. **Films that speak to the buyer, not only the laugher (Mark's trap).** One Reel a day whose first line names the
+   person buying the gift (the one who has the skier friend), against the films that only make a skier laugh.
+   It is the reels-named-buyer question, never read on this brand.
+
+Publish (on the yes): copy the draft's changes into `public/masks/index.html` without the `<base>` line, add the
+two words to `count.js`, run `cloudflare/pages/tests`, deploy to both projects (`deploy.sh wavebreak8` and
+`deploy.sh oldmanwinterco`), read the live page back on a phone screen. Black Friday's script change (2026-11-27
+05:00 UTC) is untouched by the draft.
