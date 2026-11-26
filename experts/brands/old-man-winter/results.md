@@ -116,5 +116,5 @@ Method: `../../04_platforms/METHOD.md`.
   Caution: the skip rate of a pushed film is read over its wider audience, so part of the gap may come from the push
   itself, and 39 films is a lean, not a law. Mosseri (Jan 2025, `docs/best-bets-research-2026-11-21.md`) names watch
   time, likes and sends as the top three; this account's numbers back watch time in its first seconds, not likes.
-  **What changes:** put to the owner: read skip rate first among the per film signals (`social/CLAUDE.md` reads shares
-  and saves first).
+  **What changes:** skip rate is read first among the per film signals, likes not at all (owner "Yes", 2026-11-26;
+  `social/CLAUDE.md`, the signal rule).

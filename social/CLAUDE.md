@@ -24,8 +24,10 @@ a rule that names a specific is written only after that specific has won.
 ## Rules of the loop
 - Posts are bets. Many small, different ones beat one polished one. While wide, spread posts across the candidates
   rather than filling one.
-- Signal is read in this order: shares and saves for each 100 reached (it was sent or kept), then comments from real
-  viewers (not the owner's own accounts), then views. Views alone say the platform tried it, not that people wanted it.
+- Signal is read in this order: first how many stay past the first seconds (the skip rate: lower is better), then
+  shares and saves for each 100 reached (it was sent or kept), then comments from real viewers (not the owner's own
+  accounts), then views. Likes are not read as a signal. Views alone say the platform tried it, not that people wanted
+  it. Why this order: `experts/brands/old-man-winter/results.md`, 2026-11-26 (owner "Yes" the same day).
 - Learn runs on a date, not on memory: the recurring calendar entry `account-learn`
   (`product data/autonomy/calendar.json`, shown by `due.py`). Each run writes a dated entry in `results.md`: what was
   posted since the last entry, the numbers by candidate, and what the next briefs change. A handful of views is a

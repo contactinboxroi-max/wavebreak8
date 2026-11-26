@@ -5708,3 +5708,10 @@ Asked after Trial Reels proved closed (entry above): more regular Reels, 6 to 10
 - **Stop line:** calendar `ig-ten-a-day-read`, 2026-11-30: the Reels of 2026-11-27 to 2026-11-29 averaging under 100
   views puts it back to 6.
 - **To undo:** brand_reels_per_day 6, SLOTS_ET = SIX_SLOTS_ET, gap 60, the routine's cron `10 1,3,14,17,20,22 * * *`.
+
+## 2026-11-26, about 20:30 UTC: skip rate is read first (owner: "Yes")
+Asked: the brand's rule reads shares and saves first; this account's numbers say skip rate predicts a push best (83%
+against 60 to 68% for the others, likes 36%; `experts/brands/old-man-winter/results.md`, 2026-11-26). Change it?
+- **Changed:** `social/CLAUDE.md`, the signal rule: skip rate first, then shares and saves for each 100 reached, then
+  real viewers' comments, then views; likes are not read. The calendar's `account-learn` reads in the same order.
+- **To undo:** the signal rule back to shares and saves first.
