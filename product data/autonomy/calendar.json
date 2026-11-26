@@ -3021,6 +3021,14 @@
    "what": "Instagram at 10 Reels a day (owner \"raise to 10 a day\", 2026-11-26): average views of the Reels posted 2026-11-27 to 2026-11-29 (python brand_post.py status), beside the 6 a day weeks (most films 110 to 450, 9 over 800).",
    "why": "The higher risk free plan. The stop line protects the account if Instagram shows each film to fewer people when it posts more.",
    "then": "Average under 100 views: set charter brand_reels_per_day back to 6 and SLOTS_ET back to SIX_SLOTS_ET in brand_post.py, the routine trig_01FLqd3qgfiscyQt2AVLVXCt back to cron 10 1,3,14,17,20,22 * * *, and tell the owner. 100 or more: keep 10 and tell the owner. A dated line in experts/brands/old-man-winter/results.md either way."
+  },
+  {
+   "id": "jump-check-five",
+   "due": "2026-11-30",
+   "goal": "social",
+   "what": "Five queued films (send-this-stare, pov-dad, count, not-his-face, dont-buy) and the posted first-a: their TikTok copies, cut 2026-11-26, failed machine.py's check, 'the cut joins two shots that look like one shot and the picture jumps' (at 7.80 s, 9.37 s or 6.23 s). The TikTok copies are held in footage/reels/old-man-winter/tiktok/held/; the five Instagram films moved to the end of QUEUE.",
+   "why": "At 10 Reels a day (2026-11-26) the queue reaches them in about 6 days. The owner has caught jumps between clips before (docs/owner-decisions.md, batch 21).",
+   "then": "Draw each film at 12 frames a second around the flagged cut (python brand/reels/machine.py look <file> 12) and look. A visible jump: recut or drop it, and say which. None: move the TikTok copy back and say so."
   }
  ]
 }

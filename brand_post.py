@@ -169,14 +169,17 @@ QUEUE = {"old-man-winter": [
     # LAST: batches 1 to 5, the 27 films cut partly from other sellers' listing videos (owner, 2026-11-20: "older
     # films should join the queue lastly. if we make better videos, they get queued first"). A new film goes in
     # ABOVE this line. None plays a clip backwards or shows drinking through the mask.
-    "send-this-stare", "pov-dad", "count", "not-his-face", "dont-buy", "spot", "nothing-changed",
+    "spot", "nothing-changed",
     "bar-down", "lodge-round", "catfish", "lot-local",
     "reviews",
     "gift-story", "crew-laughs", "apres-cabin", "summer-ride", "reviews-turn",
     "singles-wave", "pov-wife", "last-run", "guess-age",
     # Last of all since 2026-11-21 (double down, above): sick-day's chairlift shot under four other lines; sick-day
     # drew the worst skip so far, 76.1%.
-    "last-run-local", "singles-local", "stash", "yesterday"]}
+    "last-run-local", "singles-local", "stash", "yesterday",
+    # Held to the very end on 2026-11-26: their TikTok copies failed the jump check at a cut (7.80 s, 9.37 s, 6.23 s;
+    # the Instagram cuts were made before that check). Calendar jump-check-five: read the frames at those cuts first.
+    "send-this-stare", "pov-dad", "count", "not-his-face", "dont-buy"]}
 
 
 # A film that is posted as a finished file and is not one of the Reel tool's recipes: its caption is written here.
