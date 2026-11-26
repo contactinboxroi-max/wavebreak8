@@ -425,3 +425,18 @@ Publish (on the yes): copy the draft's changes into `public/masks/index.html` wi
 two words to `count.js`, run `cloudflare/pages/tests`, deploy to both projects (`deploy.sh wavebreak8` and
 `deploy.sh oldmanwinterco`), read the live page back on a phone screen. Black Friday's script change (2026-11-27
 05:00 UTC) is untouched by the draft.
+
+## 2026-11-26: the Crew Pack offer, DRAFTED (owner "Lets fix our offer the way Alex hormozi would", then "Yes")
+Hormozi's rule: raise the value, not cut the price (the owner said no to $24.99 the same day). Draft in
+`cloudflare/pages/drafts/masks-v4/` (index.html and thanks.html, each with a `<base>` line that comes out on publish;
+`make_printables.py` writes the two PDFs, which go to `public/masks/print/` on publish). Price unchanged.
+- **Named stack** under the pay buttons: "The Old Man Winter Crew Pack": three faces (Earl, Walt, Hank, the names the
+  page already gives them), two free printables, two guarantees, free US shipping, 7 to 19 days.
+- **Printables:** a gift card to wrap ("Your old man is on his way.", To and From lines), and three name cards
+  (Earl, Walt, Hank). Downloaded from the thank-you page. A 5 pack buyer gets cards for three of his five faces.
+- **"Laugh or it's free":** if nobody laughs, a full refund within 30 days of delivery, keep the masks.
+- **"By Christmas or it's free":** ordered by December 5 and arrived after December 24, a full refund, keep the
+  masks. The line goes from the page after December 5 with the other Christmas lines.
+- **Cost:** each such refund loses the product, about $15.57 for a 3 pack (`product data/own_page_masks.json`
+  money, Claude's estimate) plus PayPal's fee. Refunds are the owner's act in PayPal.
+- Checked at 390 x 844 in Chromium: no script errors, the Christmas countdown still runs.
