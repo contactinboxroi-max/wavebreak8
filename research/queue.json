@@ -961,6 +961,29 @@
    "why": "q-0080: arrival second alone is a weak sorter; the payoff and caption are the next candidates for the 10 s shot list",
    "p": 2,
    "asked": "2026-11-26"
+  },
+  {
+   "id": "q-0084",
+   "areas": [
+    "films",
+    "audience"
+   ],
+   "question": "In the 7 posts of q-0082 whose first-frame caption is 'Pretending to use a [fake product] on my [relative]', do posts outside the period-mask joke (any fake product, any relative, 100K+ plays) keep the same shares per 1,000 plays, and which fake product could an old man mask stand in for?",
+   "done_when": "At least 10 posts at 100K+ tagged by fake product and caption, shares per 1,000 compared with the period-mask 7",
+   "why": "q-0082: the caption template looks movable but its premise is a period joke; decides the caption of the 10 s film",
+   "p": 1,
+   "asked": "2026-11-26"
+  },
+  {
+   "id": "q-0085",
+   "areas": [
+    "films"
+   ],
+   "question": "In 10 posts at 100K+ plays where the target reacts within 8 s to a face on a relative, what is on screen at the reaction second and what did the maker do in seconds 0 to 3 to make it come that fast?",
+   "done_when": "10 posts with reaction second and the first 3 s tagged, compared with late-reaction posts of q-0082",
+   "why": "q-0082: none of the 7 gag posts react by 6 to 8 s, which a 10 s film needs",
+   "p": 1,
+   "asked": "2026-11-26"
   }
  ]
 }
