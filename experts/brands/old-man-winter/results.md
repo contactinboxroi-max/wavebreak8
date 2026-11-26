@@ -83,3 +83,19 @@ Method: `../../04_platforms/METHOD.md`.
   One post per line, on a growing account at different hours: a reading, not proof. Acted on: the brief
   `briefs/2026-11-24-copy-and-stoppers.md` (owner, the same day, after a post by Mark: "copy and visual scroll
   stopper ... I want to test more of them").
+- 2026-11-26 (bottleneck read of the brand's own paths, eBay left out on the owner's word; paid ads left out, off since
+  2026-11-22; read about 07:00 UTC). **Attention:** Instagram 18,395 views and 13,354 reached (Meta account numbers,
+  2026-11-16 to now), Facebook Reels 2,374 plays (18 Reels, `blue_reels_play_count`), TikTok 4,351 views (11 videos,
+  Metricool; none after 2026-11-22, when Metricool's limit refused the rest). About 25,100 in all. **Interest:** 73
+  Instagram profile visits (4 for each 1,000 views), 9 taps on the bio link, 13 followers; 2 comments from strangers
+  in 11 days ("Ohh im ready for Christmas", "Straight AI slop"), every MASK comment from the owner's own accounts;
+  TikTok 0 comments, 1 share. **Page:** tagged visits 12 Instagram, 5 Facebook, 5 TikTok, 13 by message (largely
+  tests), so 35, about 1.4 for each 1,000 views; 175 more untagged (our own checks among them, origin unknown).
+  **Buy:** 3 buy taps from the 35 (all Instagram), 0 payments. **Reading:** the page step is near Mark's yardstick
+  (3 of 35 tapped buy, his bar is about 10% adding to cart); the step that loses almost everyone is between watching
+  a film and wanting one. Facebook shows it is not only a missing link: its captions carry the page's address and
+  2,374 plays brought 5 visits (2 for each 1,000). At today's rates about 25,000 views bring about 1 sale (35 visits,
+  10% tap, 30% pay). The two strangers' comments and the top objection under the 4.8M TikTok (bets.md row 8) point at
+  trust in an AI-made film. **What changes:** the next tests target interest, not the page: who the film speaks to
+  (brief `2026-11-26-gift-buyer-angle.md`) and proof the mask is real; the offer against Amazon (3 pack $19.98,
+  arriving November 28, q-0009) matters only once more people reach the pay step.
