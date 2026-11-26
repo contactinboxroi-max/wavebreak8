@@ -5637,3 +5637,19 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
   it waits for the test films.
 - **Our own marks in the counts:** 2 or 3 visits with no source from the live checks.
 - **To undo:** `git revert` this commit and deploy both projects.
+
+## 2026-11-26, about 15:20 UTC: the peacock figurine moves to Expedited 5d (owner: "Yes")
+
+- **Shown first:** of the 6 listings `suppliers.py` flagged as "eBay promises sooner than the supplier", a live read of
+  the dates buyers see found 4 fine (circuit tester, brass dog, nail clipper, angel wing: Expedited 5d, latest 18 days,
+  supplier 14). The silver watch bracelet reads 0 spare days under the owner's "Keep it" of 2026-11-08, left as it is.
+  The peacock was the one real case: supplier 12 to 14 days, Expedited showed a latest date 15 days out.
+- **Done:** card 31238ed6, offer 293000622011 moved from 426049561022 to 430167209022, GET-verified. Buyers see
+  2026-12-10 to 2026-12-14 (was 2026-12-09 to 2026-12-11), latest 18 days against the store rule's 17. `verify.py`
+  IN SYNC; `products.py check` 0 differences. The product file's exception of 2026-10-07 (minLatestDays 14) is
+  replaced by the store rule. Price $19.99, ad, title and photos unchanged. It fell on day 26 of 28 of the price step.
+- **Also:** `shipping_policy_apply.py --expedited5` now accepts a listing on Expedited, and `--expedited` accepts one
+  on Expedited 5d, so the move can be undone.
+- **Not changed, told to the owner:** donkey figurine ($0.11 worst case a sale) and curtain lights ($0.92) still make
+  money on a sale.
+- **To undo:** `python shipping_policy_apply.py peacock-figurine-metal --expedited --commit`.

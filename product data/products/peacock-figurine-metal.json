@@ -11,9 +11,8 @@
     "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403. Same leaf as the selling listing 407140521794 (36025 Sculptures & Figurines), read 2026-10-02.",
     "quantity": 3,
     "_quantityNote": "Low on hand on purpose, not a typo.",
-    "supplierMaxDays": 12,
-    "_deliveryNote": "Owner 2026-10-07, 'no move to standard. Id rather eBay buyers to see faster shipping than get an extra safety day': stays on Expedited 426049561022, which shows buyers 15 days at the latest (read 2026-10-07), against the store rule's 16 (supplier 12 + buy 2 + margin 2). That leaves 1 spare day. products.py check accepts it and flags only a latest date under minLatestDays, 14 (owner 2026-10-08). If eBay's shown latest drops under 14 days, this exception no longer holds: move it to Standard 424678066022 with the owner's yes.",
-    "minLatestDays": 14,
+    "supplierMaxDays": 14,
+    "_deliveryNote": "Owner 2026-11-26, 'Yes' (card 31238ed6): moved from Expedited 426049561022 to Expedited 5d 430167209022, because the supplier's quote slowed from 12 to 14 days (read 2026-11-26) and Expedited showed buyers a latest date 15 days out, under 14 + 2 to buy. Read after the move: 2026-12-10 to 2026-12-14, latest 18 days, which covers 14 + 2 to buy + 1 spare. The owner's exception of 2026-10-07 ('no move to standard', minLatestDays 14 on Expedited) is replaced by the store rule. Undo: python shipping_policy_apply.py peacock-figurine-metal --expedited --commit",
     "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
   },
   "listing": {
