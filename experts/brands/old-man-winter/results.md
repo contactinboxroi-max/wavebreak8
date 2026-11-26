@@ -104,3 +104,17 @@ Method: `../../04_platforms/METHOD.md`.
   comments. Both under 400 views. The verdict tree's S5 wants both under 400 and skip over 45%: drone-drop meets it,
   heli-drop misses the skip line by 0.9 points. Reading: nearest S5 (crew-drop's 1,375 was not the drop shape
   carrying over), a lean and not a verdict. Acted on: no drop film and no verdict film was queued.
+- 2026-11-26 (which number predicts a push; owner: "Figure out the most important metric. I suspect it might be
+  average watch time"; 39 Reels over 18 hours old, 9 of them over 800 views, `brand_post.py status` about 19:30 UTC).
+  How often each number ranks a pushed film above one that was not: **staying past the first seconds (100 minus skip
+  rate) 83%**, average watch seconds 68%, average watch as a share of the film's length 68%, saves per 100 reached
+  63%, shares per 100 reached 60%, film length 57%, likes per 100 reached 36%. Middles: pushed films skip 31.2% and
+  watch 6.0 s (74% of the film); the rest skip 51.1% and watch 4.9 s (62%). Of the 9 films with the lowest skip
+  (28.1% to 34.5%), 6 were pushed; of the 30 above it, 3. Low skip is not enough on its own: lift-laugh (28.4%),
+  surprise-line (28.7%) and one-more-run (28.8%) stayed under 200 views. **Reading:** on this account the first
+  seconds decide most; average watch time follows, mostly because films differ in length; likes say nothing.
+  Caution: the skip rate of a pushed film is read over its wider audience, so part of the gap may come from the push
+  itself, and 39 films is a lean, not a law. Mosseri (Jan 2025, `docs/best-bets-research-2026-11-21.md`) names watch
+  time, likes and sends as the top three; this account's numbers back watch time in its first seconds, not likes.
+  **What changes:** put to the owner: read skip rate first among the per film signals (`social/CLAUDE.md` reads shares
+  and saves first).
