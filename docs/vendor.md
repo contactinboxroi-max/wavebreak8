@@ -253,6 +253,27 @@ Metricool, Canva and vidIQ connectors being weighed. `pinterest-seo` and `hooksm
 Lead-generation skills for selling to businesses (prospect lists, cold email) were also passed
 over: this store sells to eBay shoppers.
 
+### Film judges: Higgsfield's Virality Predictor and Google Gemini, tested on our own Reels (2026-11-26)
+
+The owner asked for "a skill, a repo, tool, ect. that knows what a good video looks like and can judge it's own
+work". A search found none with published proof for an account this small (shortlist: Higgsfield's Virality
+Predictor, Gemini video input, LMM-EVQA, VideoScore2, vidIQ). Two were tried on the posted Reels, whose views are known:
+- **Higgsfield Virality Predictor:** not free. One posted film (im-84) was uploaded; it answered "Requires basic plan
+  or higher." The account holds 0 credits on the free plan; nothing was charged.
+- **Gemini, free key** (`GEMINI_API_KEY` in `.env`, made by the owner 2026-11-26; free tier: 20 requests a day for
+  each model, and Google may use what is uploaded). Scored one film at a time (gemini-3.6-flash), it rated all 7
+  films it reached 8 or 9 out of 10 for stopping the scroll and guessed 15,000 to 45,000 views; they had 151 to 263.
+  Asked to rank all 37 posted Reels against each other in one request, blind (neutral labels, no names or views;
+  gemini-3.8-flash), its top 9 held 0 of the 9 films over 800 views; the hits sat at places 15 to 33 of 37, and
+  im-84, since-2009 and dad-instant, the three most seen, were in its bottom 9. A random pick does that badly 5.6%
+  of the time. It favoured "audible laughter" and "pattern interrupts"; what travelled was three plain openings
+  (`experts/brands/old-man-winter/results.md`, 2026-11-24). One ranking run: a reading, not proof.
+- **Verdict:** neither judges whether a film will travel. Gemini may still help spot craft faults (it named the
+  glove warp in lift-laugh at 1 s unprompted); that use is untested against a list of known faults.
+- **Revisit:** a tool that publishes how well it predicts views on accounts under 10,000 followers, or our own posted
+  Reels passing about 100, when a judge could be tested again on the same blind ranking. The scripts were scratch work
+  and are not kept.
+
 ## Adding a new vendored set
 
 1. Prefer a set that is markdown only. If it ships runtime code, hooks or a plugin manifest, vendor
