@@ -5678,3 +5678,16 @@ Asked: "So: yes to the four lines?" (brief `experts/brands/old-man-winter/briefs
   films was drafted as a charter dial (BRAND_FILM, auto) and NOT written: this session's tool refused a change to its own
   approval settings. Nothing in the charter changed. The owner was told.
 - **To undo:** put the four replaced names back in QUEUE and remove the gift films.
+
+## 2026-11-26, about 19:00 UTC: TikTok to 10 a day, then 20 or back to 6 (owner: "Yes 1 and 2 together")
+Asked for "a higher risk (still free) approach" to get test answers faster; shown three, the owner chose 1 and 2.
+- **2, TikTok, changed:** charter `tiktok_films_per_day` 6 to 10, at times spread evenly from 7:00 AM to 11:30 PM US
+  Eastern (`brand_post.tiktok_times`; self test passes). After 3 days (calendar `tiktok-ramp-read`, 2026-11-30): an
+  average of 200 or more views a film raises it to 20, under 200 drops it back to 6. TikTok copies of the next 46
+  films cut the same evening. **Waits on the owner:** Chrome was signed out of TikTok (read 2026-11-26); signing in is
+  the owner's. Nothing is scheduled until then.
+- **1, Instagram near its limit, NOT started:** it was offered as Trial Reels, and Instagram already refused Trial
+  Reels on 2026-11-25 (the follower requirement, subcode 2207081; entry of 2026-11-25 above). Claude offered it
+  without reading that entry first. Put back to the owner: more regular Reels instead, or not.
+- **Not changed:** Instagram stays at 6 Reels a day.
+- **To undo:** set `tiktok_films_per_day` back to 6 and remove `tiktok-ramp-read`.

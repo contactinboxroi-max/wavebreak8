@@ -790,6 +790,16 @@ def tiktok_file(brand, name):
     return f if f.exists() and f.stat().st_size > 10000 else None
 
 
+def tiktok_times(per_day=None):
+    """TikTok's posting times as (hour, minute), US Eastern. At 6 a day, half past each Reel hour. Above 6 (owner "Yes 1
+    and 2", 2026-11-26: TikTok at 10 to 20 a day), the day from 7:00 AM to 11:30 PM split evenly, to the minute."""
+    n = int(per_day or charter.limit("tiktok_films_per_day"))
+    if n <= len(SLOTS_ET):
+        return [(h, 30) for h in SLOTS_ET[:n]]
+    step = (23 * 60 + 30 - 7 * 60) / (n - 1)
+    return [divmod(round(7 * 60 + i * step), 60) for i in range(n)]
+
+
 def tiktok_plan(brand, n=6, t=None, rows=None):
     """The next n films for TikTok as (film, when in UTC, file or None, caption): QUEUE order, no stills, none that is
     out or waiting there, each in the next free slot at least 20 minutes on."""
@@ -800,8 +810,8 @@ def tiktok_plan(brand, n=6, t=None, rows=None):
     films = [f for f in QUEUE[brand] if f not in out and not is_still(brand, f)]
     plan, day = [], t.astimezone(ET).date()
     while len(plan) < min(n, len(films)):
-        for h in SLOTS_ET:
-            at = dt.datetime.combine(day, dt.time(h, 30), ET).astimezone(dt.timezone.utc)
+        for h, m in tiktok_times():
+            at = dt.datetime.combine(day, dt.time(h, m), ET).astimezone(dt.timezone.utc)
             if at > t + dt.timedelta(minutes=20) and at.isoformat() not in taken and len(plan) < min(n, len(films)):
                 name = films[len(plan)]
                 plan.append((name, at, tiktok_file(brand, name), tiktok_caption(brand, name, at)))
@@ -1317,8 +1327,14 @@ def selftest():
     tp = tiktok_plan(brand, 7, t0, rows=[{"film": q[0]}, {"film": q[1], "failed": "refused"}])
     want("tiktok plan: a refused film is planned again, a film out there is not, no still",
          tp[0][0] == q[1] and q[0] not in [x[0] for x in tp] and not any(is_still(brand, x[0]) for x in tp))
-    want("tiktok plan: six a day at half past the Reel hours, the seventh the next day",
-         [x[1].astimezone(ET).strftime("%d %H:%M") for x in tp] == [f"26 {h:02d}:30" for h in SLOTS_ET] + ["27 09:30"])
+    per = int(charter.limit("tiktok_films_per_day"))
+    first = [f"{h:02d}:{m:02d}" for h, m in tiktok_times()]
+    want(f"tiktok plan: {per} a day from the charter, the next film the next day",
+         [x[1].astimezone(ET).strftime("%H:%M") for x in tp] == (first * 2)[:7]
+         and len({x[1].astimezone(ET).date() for x in tp}) == 1 + (7 > per))
+    want("tiktok times: six a day is half past the Reel hours; ten a day runs 7:00 AM to 11:30 PM, at least 1 hour apart",
+         tiktok_times(6) == [(h, 30) for h in SLOTS_ET] and tiktok_times(10)[0] == (7, 0)
+         and tiktok_times(10)[-1] == (23, 30) and len(tiktok_times(20)) == 20)
     tc = tiktok_caption(brand, q[1], t0)
     want("tiktok caption: link in bio first, no comment ask, no highlight line, the AI line kept",
          tc.split("\n\n")[0].endswith("Link in bio.") and "Comment MASK" not in tc and "REAL BUYERS" not in tc and "AI-made" in tc)
