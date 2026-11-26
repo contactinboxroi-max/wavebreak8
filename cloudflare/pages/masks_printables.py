@@ -1,11 +1,12 @@
 """The two free printables of the Crew Pack offer (owner "Yes", 2026-11-26, Hormozi's offer): a gift card to wrap
-and three name cards for the faces. Letter paper, 150 dots an inch. Run from the repo root; writes beside itself.
-On publish the two PDFs go to cloudflare/pages/public/masks/print/."""
+and three name cards for the faces. Letter paper, 150 dots an inch. Run from the repo root:
+    python cloudflare/pages/masks_printables.py     writes public/masks/print/gift-card.pdf and name-cards.pdf"""
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 HERE = Path(__file__).resolve().parent
-REPO = HERE.parents[3]
+REPO = HERE.parents[1]
+OUT = HERE / "public/masks/print"
 IMG = REPO / "cloudflare/pages/public/masks/img"
 F = REPO / "brand/fonts"
 PAPER, CARD, DEEP, RED, SOFT, LINE = "#F3E9D2", "#FFFDF6", "#24352B", "#C4551F", "#6A6455", "#DCCFAE"
@@ -79,6 +80,5 @@ def name_cards():
 
 for name, make in (("gift-card", gift_card), ("name-cards", name_cards)):
     im = make()
-    im.save(HERE / f"{name}.pdf", resolution=150)
-    im.resize((W // 2, H // 2)).save(HERE / f"{name}-preview.png")
+    im.save(OUT / f"{name}.pdf", resolution=150)
     print("wrote", name)

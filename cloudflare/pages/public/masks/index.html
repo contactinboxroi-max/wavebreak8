@@ -37,6 +37,9 @@
   .num, .stat { font-family: Georgia, "Times New Roman", serif; color: var(--deep); font-weight: normal; }
   h1 { font-size: clamp(26px, 7vw, 36px); line-height: 1.2; margin: 16px 0 4px; text-wrap: balance; }
   .lede { font-size: 16px; margin: 0 0 6px; }
+  .stack { margin: 14px 0 0; padding: 12px 14px 6px; border: 2px solid var(--deep); border-radius: 6px; background: var(--card); }
+  .stackh { margin: 0; font-family: "Alfa Slab One", Georgia, serif; color: var(--deep); font-size: 19px; }
+  .stack .why3 { margin-top: 6px; }
   .why3 { list-style: none; padding: 0; margin: 14px 0 0; font-size: 15px; }
   .why3 li { margin: 6px 0; padding-left: 22px; position: relative; }
   .why3 li::before { content: "\2713"; position: absolute; left: 0; color: var(--red); font-weight: bold; }
@@ -261,18 +264,26 @@
     <p class="fine" id="payname">At checkout you will see our shop&rsquo;s name, Wavebreak8. Old Man Winter Co. is its brand.</p>
     <p class="fine payerr" id="payerr" hidden>The payment did not go through. Please try again, or write to us at hugi.liron@gmail.com.</p>
     <a class="buy" id="buy" data-g="masks-1" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=9YRMH7HP5P8EW&amp;on0=Face&amp;os0=Big%20white%20moustache">GET ONE MASK, $18.00 &rarr;</a>
-    <ul class="why3">
-      <li><b>Real:</b> the pictures marked &ldquo;Real buyers&rdquo; are buyers&rsquo; own photos.</li>
-      <li><b>In time:</b> arrives in 7 to 19 days. <span class="xmas">Order by December 5 for Christmas</span></li>
-      <li><b>Safe:</b> 30 day full refund, and we cover return shipping. Free US shipping.</li>
-    </ul>
+    <!-- The Crew Pack offer (owner "Yes", 2026-11-26, Hormozi's Grand Slam Offer: raise the value, not cut the price).
+         Every line is the page's own fact or a promise the owner chose; the two guarantees cost a refund each. -->
+    <div class="stack">
+      <p class="stackh">The Old Man Winter Crew Pack</p>
+      <ul class="why3">
+        <li><b>Three faces:</b> Earl, Walt and Hank, one of each in the 3 pack.</li>
+        <li><b>Free:</b> a printable &ldquo;Your old man is on his way&rdquo; card to wrap and put under the tree.</li>
+        <li><b>Free:</b> printable name cards for the three faces, so each of your crew gets his old man.</li>
+        <li><b>Laugh or it&rsquo;s free:</b> if nobody laughs, write to us within 30 days of delivery for a full refund, and keep the masks.</li>
+        <li class="xmas-promise"><b>By Christmas or it&rsquo;s free:</b> order by December 5. If it arrives after December 24, write to us for a full refund, and keep the masks.</li>
+        <li><b>Free US shipping.</b> Arrives in 7 to 19 days. <span class="xmas">Order by December 5 for Christmas</span></li>
+      </ul>
+    </div>
     <ol class="next" id="next"><li>Tap the button</li><li>Pay with PayPal or a card</li><li>It comes to your door</li></ol>
     <p class="fine" id="nopp"><b>No PayPal account needed.</b> On the next screen, tap &ldquo;Pay with Debit or Credit Card&rdquo;.</p>
     <div class="faqs">
       <details class="faq"><summary>Will it fit me?</summary><p>One size, made for a grown head, not a child&rsquo;s. It stretches to fit most adults. <a href="#know">What buyers said about the fit, good and bad &darr;</a></p></details>
       <details class="faq"><summary>Does it look like the pictures?</summary><p>The pictures of the faces are studio pictures, and the print on the real mask can be a little less bright. The photos marked &ldquo;Real buyers&rdquo; are the real thing.</p></details>
       <details class="faq"><summary>When does it arrive?</summary><p><b>Fastest delivery so far: 7 days.</b> Our last 3 delivered orders arrived 7, 12 and 13 days after purchase. Please allow up to 19 days. Free US shipping.</p></details>
-      <details class="faq"><summary>What if I do not like it?</summary><p>Send it back. 30 day full refund, and we cover return shipping.</p></details>
+      <details class="faq"><summary>What if I do not like it?</summary><p>If nobody laughs, write to us within 30 days of delivery for a full refund, and keep the masks. For anything else, send it back within 30 days for a full refund, and we cover return shipping.</p></details>
     </div>
     <p class="fine">In every pack: polyester balaclavas, one size, each with one wide opening for the eyes. The pictures of the faces are studio pictures, and printed colors can vary a little. The cigarette is printed on the fabric. The masks come on their own: no goggles, hat, helmet or jacket.</p>
     <p class="fine">Buying for a group, or giving them away? The 3 pack has one of each face.</p>
@@ -415,8 +426,8 @@
   </div>
 
   <div class="know">
-    <h2>If It Is Not For You, Send It Back</h2>
-    <p><b>30 day full refund, and we cover return shipping.</b> Free US shipping on every order.</p>
+    <h2>Laugh Or It&rsquo;s Free</h2>
+    <p><b>If nobody laughs, write to us within 30 days of delivery for a full refund, and keep the masks.</b> <span class="xmas-promise">Order by December 5: if it arrives after December 24, the same.</span> For anything else, a 30 day full refund, and we cover return shipping. Free US shipping on every order.</p>
     <p><a class="go" href="#offer">Pick your mask &uarr;</a></p>
   </div>
 
@@ -742,7 +753,7 @@ if (LIVE_HOST) {
 const ORDER_BY = new Date(2026, 11, 5);   // owner, 2026-11-24: "Yes" to December 5, so the slowest delivery on the page (19 days) still lands by December 24
 const now = new Date();
 const left = Math.round((ORDER_BY - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
-if (left < 0) { document.querySelector(".xmas").remove(); document.querySelector(".xmas-line").remove(); }
+if (left < 0) { document.querySelector(".xmas").remove(); document.querySelector(".xmas-line").remove(); document.querySelectorAll(".xmas-promise").forEach(e => e.remove()); }
 else document.querySelector(".xmas").textContent = left === 0 ? "Last day to order for Christmas"
   : left + (left === 1 ? " day" : " days") + " left to order for Christmas";
 // Once the sale is over the red line above the packs carries the Christmas deadline, to the last order day

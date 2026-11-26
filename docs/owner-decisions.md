@@ -5617,3 +5617,23 @@ Owner, to Claude's numbered list: "3. Mask comments should be answered by the mi
 - **Fix 8, approved:** one Reel a day whose first line speaks to the person buying the gift, read against the films
   that speak only to skiers. Its brief comes before any film (experts/CLAUDE.md).
 - **To undo:** `git revert` this commit's page and count changes and deploy both projects.
+
+## 2026-11-26, about 14:57 UTC: the Crew Pack offer LIVE (owner: "Lets fix our offer the way Alex hormozi would", "Yes", then "Yes deploy")
+
+- **Shown first:** the offer (Hormozi: raise the value, keep the price), then the drafted offer box on a phone screen
+  and the two printables. The owner had said no to a $24.99 Black Friday price the same day; the price is unchanged.
+- **Live:** the mask page's "Old Man Winter Crew Pack" box (three faces, two free printables, "Laugh or it's free",
+  "By Christmas or it's free", free US shipping), the guarantee words in the questions and the bottom section, and
+  two printables on the thank-you page (`public/masks/print/`, made by `cloudflare/pages/masks_printables.py`).
+  Deployed to both projects (wavebreak8 31d32d17, oldmanwinterco f4ec71a0); read back on both addresses: the box,
+  the thank-you links, both PDFs (200, application/pdf), no script error, PayPal's buttons drawn.
+- **The two guarantees, word for word:** "if nobody laughs, write to us within 30 days of delivery for a full refund,
+  and keep the masks"; "order by December 5. If it arrives after December 24, write to us for a full refund, and keep
+  the masks". The second leaves the page after December 5 with the other Christmas lines.
+- **The owner's:** sending any such refund in PayPal (about $15.57 of product a 3 pack, Claude's estimate, plus
+  PayPal's fee).
+- **Carried by the same deploy:** the counter and the page accept the tags dm-gift and dm-real (the comment word test,
+  owner "Yes" the same day). The message sender that answers GIFT and REAL (`cloudflare/dm-worker`) is NOT deployed;
+  it waits for the test films.
+- **Our own marks in the counts:** 2 or 3 visits with no source from the live checks.
+- **To undo:** `git revert` this commit and deploy both projects.
