@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { due } from "./worker.js";
+import { due, srcOf, textFor } from "./worker.js";
 const now = Date.parse("2026-11-23T15:00:00Z");
 const c = (id, text, username = "amy", timestamp = "2026-11-23T14:59:00+0000") => ({ id, text, username, timestamp });
 test("the word gets a message, anything else does not", () => {
@@ -36,4 +36,9 @@ test("not when we already wrote after it, when held, when over 24 hours old, or 
 test("messages share the 50 a day with comments", () => {
   const done = Object.fromEntries(Array.from({ length: 50 }, (_, i) => ["d" + i, { state: "sent", at: "2026-11-23T01:00:00Z" }]));
   assert.equal(dueMessages([conv(msg("1", "mask"))], done, now).length, 0);
+});
+test("GIFT and REAL count only on their own, each with its own tag on the link", () => {
+  assert.deepEqual(due([c("1", "GIFT"), c("2", "real"), c("3", "is this real?"), c("4", "great gift idea")], {}, now).map((x) => x.id), ["1", "2"]);
+  assert.equal(srcOf("Mask please"), "dm"); assert.equal(srcOf("gift 🎁"), "dm-gift"); assert.equal(srcOf("REAL!"), "dm-real");
+  assert.ok(textFor("dm-gift").endsWith("?src=dm-gift")); assert.ok(textFor(null).endsWith("?src=dm"));
 });

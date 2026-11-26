@@ -309,6 +309,13 @@ def captions_path(brand):
     return HERE / "brand" / "reels" / brand / "films" / "captions.json"
 
 
+# The comment word of a film that asks for another word than MASK (owner "Yes", 2026-11-26, the free comment word
+# test; the same names carry word= in brand/reels/machine.py, which draws it on the film). comment_reply.DM_WORDS
+# answers each word with the link's own tag. Undo: delete an entry.
+FILM_WORD = {"gift-asked": "GIFT", "gift-lied": "GIFT", "gift-list": "GIFT", "gift-crew": "GIFT",
+             "send-short-real": "REAL", "old-man-name-real": "REAL", "laughing-at-real": "REAL"}
+
+
 def caption_for(brand, name):
     """The film's caption, from the file written on the laptop beside the films. Posting must not need the Reel
     tool: on 2026-11-16 the first cloud run crashed on its imports (No module named 'soundfile') before any
@@ -318,7 +325,8 @@ def caption_for(brand, name):
         return (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name)
     raw = with_voice(name, (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(name))
     cap = ship_first(with_proof(with_sale(with_price(ask_first(raw)))))
-    return line_first(cap) if name in VOICE_LINES else cap
+    cap = line_first(cap) if name in VOICE_LINES else cap
+    return cap.replace("Comment MASK", "Comment " + FILM_WORD[name], 1) if cap and name in FILM_WORD else cap
 
 
 # The film's own line in the voice rule (owner "Do both, you have my yes", 2026-11-25; experts/brands/old-man-winter/
@@ -967,7 +975,8 @@ def film_vars(f):
             "music": "track" if f.get("track") or f.get("music") else "none",
             "voice": "spoken" if any(x.get("say") for x in parts) else "none",
             "ending": "end card" if f.get("end") or f.get("end_shot") or f.get("end_photo") else "last scene",
-            "ask": f.get("ask") or "none"}
+            "ask": f.get("ask") or "none", "word": f.get("word") or "MASK",
+            "proof": "real buyer" if f.get("end_photo") or any(x["scene"].startswith("buyer-") for x in parts) else "none"}
 
 
 def vars_report(brand, min_hours=48):
@@ -989,7 +998,7 @@ def vars_report(brand, min_hours=48):
     proven = {k for k, n in wins.items() if n >= 2}
     print(f"{len(rows)} Reels at least {min_hours} hours old; travelled = {TRAVELLED}+ views; "
           f"proven pictures: {', '.join(sorted(proven)) or 'none'}")
-    for var in ("picture", "angle", "line form", "length", "cuts", "music", "voice", "ending", "ask"):
+    for var in ("picture", "angle", "proof", "word", "line form", "length", "cuts", "music", "voice", "ending", "ask"):
         print(f"\n{var.upper()}")
         for label, group in (("proven pictures", [r for r in rows if r["picture"] in proven]),
                              ("other pictures", [r for r in rows if r["picture"] not in proven])):

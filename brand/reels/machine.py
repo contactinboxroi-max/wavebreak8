@@ -678,7 +678,9 @@ def ask_of(brand, film):
     cut = cut_plan(brand).get(film["name"], {})
     if film.get("tiktok"):
         return TIKTOK_ASK, bool(film.get("band") or film.get("ask_low") or "one line" in cut.get("layout", ""))
-    return ASKS[film.get("ask") or cut.get("ask") or "A"], bool(film.get("band") or film.get("ask_low") or "one line" in cut.get("layout", ""))
+    rows = tuple(r.replace('"MASK"', f'"{film["word"]}"') for r in ASKS[film.get("ask") or cut.get("ask") or "A"]) \
+        if film.get("word") else ASKS[film.get("ask") or cut.get("ask") or "A"]   # word: GIFT or REAL (owner "Yes", 2026-11-26)
+    return rows, bool(film.get("band") or film.get("ask_low") or "one line" in cut.get("layout", ""))
 MASK_END = ("It's a ski mask.", "One for you, two for your crew.")
 GIFT_TAGS = "#skimask #giftsforhim #christmasgifts #skiing #snowboarding"
 TAGS = "#skimask #balaclava #skiing #snowboarding #skitrip"
@@ -1495,6 +1497,35 @@ FILMS["old-man-winter"] += [
          line="What is he\nlaughing at?", ask="C", caption="The ski shop found out.",
          parts=[P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], **_SHOP),
 ]
+# Batch 29 (2026-11-26, owner "Yes" to both tests of the day, docs/owner-decisions.md): one comment word for each kind
+# of film, so a stranger's interest traces to the kind that drew it (comment_reply.DM_WORDS, the link's own tag).
+# GIFT: the four lines of experts/brands/old-man-winter/briefs/2026-11-26-gift-buyer-angle.md, the first line speaking
+# to the person who buys the gift (angle="buyer"). REAL: three batch 26 films on the proven pictures with one beat of a
+# real buyer's own photo before the ask (experts/brands/old-man-winter/proof.md, "Photos only for now"). Written in a
+# cloud session, NOT YET CUT: the scenes are on the laptop.
+FILMS["old-man-winter"] += [
+    dict(name="gift-asked", batch=29, angle="buyer", word="GIFT", idea="the gift buyer's angle on dad-on: he sends this to his wife",
+         line="My wife asked what I want for\nChristmas so I sent her this", ask="A",
+         caption="My wife asked what I want for Christmas so I sent her this",
+         parts=[P("dad-on", 4, 0.0), P("dad-thermo", 12, 0.0)], **_DAD),
+    dict(name="gift-lied", batch=29, angle="buyer", word="GIFT", idea="the gift buyer's angle on dad-on: he said he needs nothing",
+         line="Told my wife I don't need\nanything this Christmas", ask="A",
+         caption="Told my wife I don't need anything this Christmas",
+         parts=[P("dad-on", 4, 0.0), P("dad-thermo", 12, 0.0)], **_DAD),
+    dict(name="gift-list", batch=29, angle="buyer", word="GIFT", idea="the gift buyer's angle on shop-laugh: one thing on his list",
+         line="My Christmas list this year\nhas one thing on it", ask="A",
+         caption="My Christmas list this year has one thing on it",
+         parts=[P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], **_SHOP),
+    dict(name="gift-crew", batch=29, angle="buyer", word="GIFT", idea="the gift buyer's angle on box-fall: he does Christmas for the crew",
+         line="I'm doing Christmas for the\nwhole ski crew this year", ask="A",
+         caption="I'm doing Christmas for the whole ski crew this year",
+         parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **_BOX),
+]
+FILMS["old-man-winter"] += [
+    dict(f, name=f["name"] + "-real", batch=29, word="REAL", idea=f["name"] + " with a real buyer's photo before the ask",
+         parts=f["parts"] + [P("buyer-moustache", 2, 0.0, line="It's a real ski mask.")])
+    for f in FILMS["old-man-winter"] if f["name"] in ("send-short", "old-man-name", "laughing-at")
+]
 # Batch 27 (numbered 25 on the laptop before batches 25 and 26 came from the cloud; owner, 2026-11-24: "I want some variations of the boxes film. same boxes, same lift, same flow, different
 # durations, box opening, sound."): crew-drop's line on its own chain, one thing changed in each. The fall, the bridge,
 # the grab and the stretch stay one unbroken shot: each join is cut in a clip's resting tail (the bridge rests from
@@ -2247,7 +2278,7 @@ def build(brand, film):
         # picture behind them comes into focus instead of jumping. The last frame is still the real product photo.
         still = ending(brand, film, first if film.get("loop") else clip, 0 if film.get("loop") or p["hold"] else (n - 1) / FPS)
         top, bottom = film.get("end", END)
-        END_ASK = TIKTOK_END_ASK if film.get("tiktok") else globals()["END_ASK"]
+        END_ASK = TIKTOK_END_ASK if film.get("tiktok") else globals()["END_ASK"].replace("MASK", film.get("word") or "MASK")
 
         def end(t, over):
             if film.get("end_photo"):

@@ -12,6 +12,11 @@ const ACCOUNT = "oldmanwinterco";
 const TEXT = "Old Man Winter here. Your masks: https://oldmanwinterco.pages.dev/?src=dm";
 const PUBLIC = "Sent. Check your messages.";
 const WORD = /\bmasks?\b/i;
+// One word for each kind of film (owner "Yes", 2026-11-26, the free comment word test): MASK anywhere as before;
+// GIFT or REAL only as the whole comment, so "is this real?" is not taken for the word. Same message, own tag.
+const WORDS = [[WORD, "dm"], [/^\W*gifts?\W*$/i, "dm-gift"], [/^\W*real\W*$/i, "dm-real"]];
+export const srcOf = (text) => (WORDS.find(([w]) => w.test(text || "")) || [])[1] || null;
+export const textFor = (src) => TEXT.replace("?src=dm", "?src=" + (src || "dm"));
 const HOLD = /\b(order(ed|s)?|refund(s|ed)?|return(s|ed|ing)?|money back|charge(d|back)?|paypal|paid|payment|track(ing)?|where('?s| is) my|never (came|arrived|received|got|showed)|still waiting|not received|scam(s|mer|mers)?|fraud|fake|rip.?off|stole|stolen|thie(f|ves)|broken|damaged|defective|wrong (item|size|one)|cancel(led|ed)?|complain(t|ts|ing)?|report(ed|ing)?|lawyer|attorney|sue|lawsuit|bbb|dispute)\b/i;
 const DAY_CAP = 50, WEEK = 7 * 86400e3, TRIES = 5;
 
@@ -24,7 +29,7 @@ export function due(comments, done, now, account = ACCOUNT) {
     const d = done[c.id];
     if (d && (d.state !== "retry" || d.tries >= TRIES)) continue;
     if ((c.username || "").toLowerCase() === account) continue;
-    if (!WORD.test(c.text || "") || HOLD.test(c.text || "")) continue;
+    if (!srcOf(c.text) || HOLD.test(c.text || "")) continue;
     if (now - Date.parse((c.timestamp || "").replace("+0000", "Z")) >= WEEK) continue;
     if (left-- <= 0) break;
     out.push(c);
@@ -46,7 +51,7 @@ export function dueMessages(convs, done, now, account = ACCOUNT) {
     const m = msgs[first];
     const d = done["m:" + m.id];
     if (d && (d.state !== "retry" || d.tries >= TRIES)) continue;
-    if (!WORD.test(m.message || "") || HOLD.test(m.message || "")) continue;
+    if (!srcOf(m.message) || HOLD.test(m.message || "")) continue;
     if (now - Date.parse((m.created_time || "").replace("+0000", "Z")) >= 86400e3) continue;
     if (!(m.from || {}).id) continue;
     if (left-- <= 0) break;
@@ -74,7 +79,7 @@ export async function run(env, now = Date.now()) {
   for (const c of due(comments, done, now)) {
     const r = await fetch(GRAPH + page.id + "/messages?access_token=" + encodeURIComponent(page.access_token), {
       method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify({ recipient: { comment_id: c.id }, message: { text: TEXT } }),
+      body: JSON.stringify({ recipient: { comment_id: c.id }, message: { text: textFor(srcOf(c.text)) } }),
     });
     const body = await r.json().catch(() => ({}));
     const at = new Date(now).toISOString();
@@ -106,7 +111,7 @@ export async function run(env, now = Date.now()) {
   for (const m of dueMessages(convs.data || [], done, now)) {
     const r = await fetch(GRAPH + page.id + "/messages?access_token=" + encodeURIComponent(page.access_token), {
       method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify({ recipient: { id: m.from.id }, message: { text: TEXT } }),
+      body: JSON.stringify({ recipient: { id: m.from.id }, message: { text: textFor(srcOf(m.message)) } }),
     });
     const body = await r.json().catch(() => ({}));
     const at = new Date(now).toISOString(), key = "m:" + m.id, kind = m.story ? "story reply" : "message";

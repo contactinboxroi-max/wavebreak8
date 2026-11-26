@@ -213,11 +213,24 @@ def reply(account, comment_id, text, commit=False, call=call, rows=rows, tickets
 # DM_LIVE False stops every send but a --test one. The dial is COMMENT_REPLY (tickets.allowed), as for a reply.
 DM_WORD = re.compile(r"\bmasks?\b", re.I)
 DM_TEXT = "Old Man Winter here. Your masks: https://oldmanwinterco.pages.dev/?src=dm"
+# One word for each kind of film, so a stranger's interest is traced to the kind that drew it (owner "Yes",
+# 2026-11-26, the free comment word test): MASK anywhere in a comment as before; GIFT or REAL only as the whole
+# comment, so "is this real?" is not counted as the word. Same message, its own tag on the link.
+DM_WORDS = ((DM_WORD, "dm"), (re.compile(r"^\W*gifts?\W*$", re.I), "dm-gift"), (re.compile(r"^\W*real\W*$", re.I), "dm-real"))
+
+
+def dm_src(text):
+    """The link's tag for a comment or message that says one of the words, else None."""
+    return next((src for word, src in DM_WORDS if word.search(text or "")), None)
+
+
+def dm_text(src="dm"):
+    return DM_TEXT.replace("?src=dm", "?src=" + src)
 DM_LIVE = True    # owner "it arrived, switch it on", 2026-11-23, after two test messages arrived
 DM_DAILY_CAP = 50
 
 
-def send_dm(account, comment_id):
+def send_dm(account, comment_id, text=DM_TEXT):
     """Meta's send, as it worked on 2026-11-23: the Page's own message address with the Page key that Meta hands out
     for META_DM_TOKEN, the one key that holds instagram_manage_messages (the posting key does not, and the
     Instagram account's address answered "(#1) An unknown error" with either key)."""
@@ -233,7 +246,7 @@ def send_dm(account, comment_id):
     if not page:
         raise RuntimeError(f"META_DM_TOKEN does not reach the Page of {account}")
     r = requests.post(GRAPH + f"{page['id']}/messages", params={"access_token": page["access_token"]}, timeout=60,
-                      json={"recipient": {"comment_id": comment_id}, "message": {"text": DM_TEXT}})
+                      json={"recipient": {"comment_id": comment_id}, "message": {"text": text}})
     body = r.json() if r.content else {}
     if r.status_code >= 400 or "error" in body:
         raise RuntimeError(f"Meta POST messages: {(body.get('error') or {}).get('message') or r.status_code}")
@@ -253,8 +266,8 @@ def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, s
     else:
         if target["where"] != "Instagram":
             why.append("only an Instagram comment can be messaged this way")
-        if not DM_WORD.search(target["text"]):
-            why.append("the comment does not hold the word MASK")
+        if not dm_src(target["text"]):
+            why.append("the comment does not hold the word MASK, or GIFT or REAL on its own")
         if target["state"] == "HELD":
             why.append(f"held for the owner ({target['why']})")
         if (dt.datetime.now(dt.timezone.utc)
@@ -268,17 +281,18 @@ def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, s
         why.append("messages are not switched on yet: only the one test (--test) may send")
     if why:
         return False, why
+    text = dm_text(dm_src(target["text"]))
     if not commit:
-        return False, [f"DRY RUN, nothing sent. Would message {target['who']} for {target['text']!r}: {DM_TEXT!r}"]
+        return False, [f"DRY RUN, nothing sent. Would message {target['who']} for {target['text']!r}: {text!r}"]
     if tickets is None:
         import tickets
-    ok, reason, _card = tickets.allowed("COMMENT_REPLY", account, comment=comment_id, text=DM_TEXT)
+    ok, reason, _card = tickets.allowed("COMMENT_REPLY", account, comment=comment_id, text=text)
     if not ok:
         return False, [reason]
-    new = (send or send_dm)(account, comment_id)
+    new = send_dm(account, comment_id, text) if send is None else send(account, comment_id)
     journal.record("COMMENT_REPLY", account, f"dm {comment_id}",
                    f"the link by message to {target['who']} for the comment {target['text'][:120]!r}", None,
-                   before=target["text"], after=DM_TEXT)
+                   before=target["text"], after=text)
     return True, [f"sent, message id {new.get('message_id')}"]
 
 
@@ -312,8 +326,8 @@ def dm_due(account, commit=False, rows=rows, journal=None, send=None, tickets=No
                     what = d.get("kind") or "message" if cid.startswith("m:") else "comment"   # m: a Story reply or message (2026-11-23)
                     journal.record("COMMENT_REPLY", account, f"dm {cid}", f"the link by message to {d.get('who')} for the "
                                    f"{what} {d.get('text', '')!r}, sent by cloudflare/dm-worker at {d.get('at')}", None,
-                                   before=d.get("text"), after=DM_TEXT)
-    todo = [r for r in rows(account, 7) if r["where"] == "Instagram" and DM_WORD.search(r["text"])
+                                   before=d.get("text"), after=dm_text(dm_src(d.get("text")) or "dm"))
+    todo = [r for r in rows(account, 7) if r["where"] == "Instagram" and dm_src(r["text"])
             and r["state"] != "HELD" and r["id"] not in done]
     out = []
     for r in todo:
@@ -342,6 +356,10 @@ def selftest():
     bans = {"wool", "thermal"}
     want("plain words pass", text_problems("Ha, he has been waiting since first chair.", bans) == [])
     want("a dash is refused", text_problems("Yes " + chr(0x2014) + " it is a mask", bans) != [])
+    want("MASK anywhere, GIFT and REAL only on their own, each with its tag",
+         dm_src("I want a mask!") == "dm" and dm_src("GIFT") == "dm-gift" and dm_src(" real 🔥") == "dm-real"
+         and dm_src("is this real?") is None and dm_src("great gift idea") is None
+         and dm_text("dm-gift").endswith("?src=dm-gift") and dm_text().endswith("?src=dm"))
     want("a banned product word is refused", any("wool" in p for p in text_problems("Soft wool, you will love it", bans)))
     want("a price or a number of days is refused", text_problems("It is $31.99", bans) and text_problems("Arrives in 7 days", bans))
     want("a promise is refused", text_problems("We guarantee you will laugh", bans) != [])
