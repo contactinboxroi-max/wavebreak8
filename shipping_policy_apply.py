@@ -141,14 +141,16 @@ def main():
     ap.add_argument("--commit", action="store_true")
     ap.add_argument("--revert", action="store_true")
     ap.add_argument("--expedited", action="store_true",
-                    help="to Expedited from Economy or Standard; with --revert, Expedited -> Standard")
+                    help="to Expedited from Economy, Standard or Expedited 5d; with --revert, Expedited -> Standard")
     ap.add_argument("--expedited5", action="store_true",
-                    help="Standard -> Expedited with 5 handling days; with --revert, back to Standard")
+                    help="Standard or Expedited -> Expedited with 5 handling days; with --revert, back to Standard")
     a = ap.parse_args()
+    # 2026-11-26: Expedited <-> Expedited 5d both ways, for a 4-day listing whose supplier slowed
+    # (peacock-figurine-metal, supplier 12 -> 14 days, shown latest 15). Undo: --expedited --commit.
     if a.expedited5:
-        src, dst = ((EXPEDITED_5,), FAST) if a.revert else ((FAST,), EXPEDITED_5)
+        src, dst = ((EXPEDITED_5,), FAST) if a.revert else ((FAST, EXPEDITED), EXPEDITED_5)
     elif a.expedited:
-        src, dst = ((EXPEDITED,), FAST) if a.revert else ((SLOW, FAST), EXPEDITED)
+        src, dst = ((EXPEDITED,), FAST) if a.revert else ((SLOW, FAST, EXPEDITED_5), EXPEDITED)
     else:
         src, dst = ((FAST,), SLOW) if a.revert else ((SLOW,), FAST)
 
