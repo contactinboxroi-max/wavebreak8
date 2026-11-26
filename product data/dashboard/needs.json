@@ -136,7 +136,7 @@
  },
  {
   "kind": "Coming due",
-  "text": "Life cycle: 45 fix(es) and 0 end(s) due: python lifecycle.py",
+  "text": "Life cycle: 48 fix(es) and 0 end(s) due: python lifecycle.py",
   "id": 27
  },
  {
@@ -176,162 +176,242 @@
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Re-read the 3 pack's delivery dates and its supplier's quote: the listing runs with no spare day (owner 'Yes 1 and 2', 2026-11-11)",
+  "text": "Due overdue: Re-read the 3 pack's delivery dates and its supplier's quote: the listing runs with no spare day (owner 'Yes 1 and 2', 2026-11-11)",
   "id": 35
  },
  {
   "kind": "Coming due",
-  "text": "Due today: MASK PAGE DONE: its two sale buttons are in and the site is DEPLOYED (2026-11-15 08:46 UTC, deployment 50ddb27d, owner 'Deploy now'). The sale switches itself on 2026-11-27 05:00 UTC and off 2026-12-01 10:00 UTC. Left: the necklace page's $24.99 button, still on hold.",
+  "text": "Due overdue: MASK PAGE DONE: its two sale buttons are in and the site is DEPLOYED (2026-11-15 08:46 UTC, deployment 50ddb27d, owner 'Deploy now'). The sale switches itself on 2026-11-27 05:00 UTC and off 2026-12-01 10:00 UTC. Left: the necklace page's $24.99 button, still on hold.",
   "id": 36
  },
  {
   "kind": "Coming due",
-  "text": "Due today: TikTok @oldmanwinterco: keep 6 films a day scheduled (charter tiktok_films_per_day), half an hour after each Instagram Reel, in brand_post.py QUEUE order, skipping films already on TikTok (product data/tiktok_posts.json). The viewer read is WAIVED (owner 'Post without the read', 2026-11-24). TikTok @oldmanwinterco: read where the viewers are after the 10th film (charter tiktok_us_viewers_read_after). State 2026-11-20 (Metricool read): films 1 to 3 PUBLISHED with both labels, 4 to 7 pending; on 2026-11-20 Claude scheduled 8 to 10 (gta-skip, pull-back, peek-a) for 2026-11-21 at 15:00, 19:00 and 23:00 Israel time, 4 a day (owner 'yes', 2026-11-20). The 10th goes out 2026-11-21 21:00 UTC. Record: product data/tiktok_posts.json. Films answer at https://films.wavebreak8.pages.dev/<name>.mp4 (deploy: from brand/reels/old-man-winter, wrangler pages deploy films --project-name wavebreak8 --branch films, with CLOUDFLARE_API_TOKEN from .env).",
+  "text": "Due overdue: Batch 28 (owner 'All eight', 2026-11-24, brief experts/brands/old-man-winter/briefs/2026-11-24-steal-formats.md): five queued in brand_post.QUEUE with their reference reel's sound inside (car-crash, dopamine, im-both, new-instructor, mask-tutorial). The three stitches (surprise-line, paths, knows-hot) are held out: the owner wants REAL Remix stitches ('This isn't what I asked for. I told you to find a way'). Our halves wait in footage/steal/stitch/ and in the BlueStacks gallery. BlueStacks Nougat 32-bit shows Instagram's website inside the app, with no Remix (checked 2026-11-24); the owner is switching on Intel Virtual Technology in the BIOS (owner 'Yes, send steps') so an Android 11 instance can run the real app.",
   "id": 37
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Batch 24: all eleven cut on the laptop 2026-11-24, sent as rough cuts; the owner's yes to all eleven 2026-11-25 (\"Do both, you have my yes\", written in each 6-yes.md). Not queued yet: the films are on the laptop, which cloud sessions cannot reach (Remote Control folder not offered, read 2026-11-25).",
+  "text": "Due today: Plan step 10: re-read the delivery date eBay shows a buyer on the black card listing, weekly, last on 2026-12-04",
   "id": 38
  },
  {
   "kind": "Coming due",
-  "text": "Due today: Batch 28 (owner 'All eight', 2026-11-24, brief experts/brands/old-man-winter/briefs/2026-11-24-steal-formats.md): five queued in brand_post.QUEUE with their reference reel's sound inside (car-crash, dopamine, im-both, new-instructor, mask-tutorial). The three stitches (surprise-line, paths, knows-hot) are held out: the owner wants REAL Remix stitches ('This isn't what I asked for. I told you to find a way'). Our halves wait in footage/steal/stitch/ and in the BlueStacks gallery. BlueStacks Nougat 32-bit shows Instagram's website inside the app, with no Remix (checked 2026-11-24); the owner is switching on Intel Virtual Technology in the BIOS (owner 'Yes, send steps') so an Android 11 instance can run the real app.",
+  "text": "Due today: Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
   "id": 39
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-26: Plan step 10: re-read the delivery date eBay shows a buyer on the black card listing, weekly, last on 2026-12-04",
+  "text": "Due today: Read the comments on the last 30 days of posts and on the ads: python meta_post.py comments",
   "id": 40
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-26: Send offers to watchers on every listing eBay lists as eligible: python watchers_send.py --eligible --commit",
+  "text": "Due today: Mask page, LIVE since 2026-11-12 at wavebreak8.pages.dev/masks: weekly re-read of the live facts on it",
   "id": 41
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-26: Read the comments on the last 30 days of posts and on the ads: python meta_post.py comments",
+  "text": "Due today: TikTok @oldmanwinterco: keep 6 films a day scheduled (charter tiktok_films_per_day), half an hour after each Instagram Reel, in brand_post.py QUEUE order, skipping films already on TikTok (product data/tiktok_posts.json). The viewer read is WAIVED (owner 'Post without the read', 2026-11-24). TikTok @oldmanwinterco: read where the viewers are after the 10th film (charter tiktok_us_viewers_read_after). State 2026-11-20 (Metricool read): films 1 to 3 PUBLISHED with both labels, 4 to 7 pending; on 2026-11-20 Claude scheduled 8 to 10 (gta-skip, pull-back, peek-a) for 2026-11-21 at 15:00, 19:00 and 23:00 Israel time, 4 a day (owner 'yes', 2026-11-20). The 10th goes out 2026-11-21 21:00 UTC. Record: product data/tiktok_posts.json. Films answer at https://films.wavebreak8.pages.dev/<name>.mp4 (deploy: from brand/reels/old-man-winter, wrangler pages deploy films --project-name wavebreak8 --branch films, with CLOUDFLARE_API_TOKEN from .env).",
   "id": 42
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-26: Mask page, LIVE since 2026-11-12 at wavebreak8.pages.dev/masks: weekly re-read of the live facts on it",
+  "text": "Due today: The owner's week, 2026-11-23 to 2026-11-29: do so much free work that a buy tap or a sale on the mask page or the mask listings is the expected result. No ad money. Count it daily with python hundred.py and tell the owner the count",
   "id": 43
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-26: The owner's week, 2026-11-23 to 2026-11-29: do so much free work that a buy tap or a sale on the mask page or the mask listings is the expected result. No ad money. Count it daily with python hundred.py and tell the owner the count",
+  "text": "Due today: The voice rule test (voice-rule-2026-11). The owner's yes on batch 24's cuts came 2026-11-25; waits on the laptop queueing them (copy-stoppers-batch).",
   "id": 44
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-26: The voice rule test (voice-rule-2026-11). The owner's yes on batch 24's cuts came 2026-11-25; waits on the laptop queueing them (copy-stoppers-batch).",
+  "text": "Due today: Instagram's instant reply on @oldmanwinterco (owner set it 2026-11-25, docs/owner-decisions.md). Not yet tested.",
   "id": 45
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-27: Own page for the necklace, LIVE since 2026-11-12 (new look since 2026-11-13) at wavebreak8.pages.dev/daughter: weekly re-read of the live facts on it, and chase the test payment and the still ads",
+  "text": "Due today: Film just-me (owner 'It's perfect', 2026-11-25): the armchair ending is missing; the free picture allowance (Hugging Face, FLUX.2 klein 9B) ran out one shot short.",
   "id": 46
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-27: Black Friday starts: check the six eBay prices went down and the two pages show the sale",
+  "text": "Due on 2026-11-27: Own page for the necklace, LIVE since 2026-11-12 (new look since 2026-11-13) at wavebreak8.pages.dev/daughter: weekly re-read of the live facts on it, and chase the test payment and the still ads",
   "id": 47
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-27: Read the 18 variation films on @oldmanwinterco (owner, 2026-11-17: 'Post alternating films with different durations, few different concepts of each, and repeat them with many variations', then 'Yes, post them'): which length, which idea and which line got the views, and tell the owner",
+  "text": "Due on 2026-11-27: Black Friday starts: check the six eBay prices went down and the two pages show the sale",
   "id": 48
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-27: Second brand, scouting step 2 (owner 'Yes, and start scouting candidates', 2026-11-18): for the top three of docs/second-brand-scout-2026-11-18.md (rolling ball for cats, grinning muzzle for dogs, bare feet slippers) read what the stores selling them charge, look at each supplier's photos beside those stores' Reels, read the supplier reviews and any safety question, and bring the owner one pick with its cost and price",
+  "text": "Due on 2026-11-27: Read the 18 variation films on @oldmanwinterco (owner, 2026-11-17: 'Post alternating films with different durations, few different concepts of each, and repeat them with many variations', then 'Yes, post them'): which length, which idea and which line got the views, and tell the owner",
   "id": 49
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-27: Account loop, step 5 (learn): write a dated entry in experts/brands/old-man-winter/results.md from python brand_post.py status",
+  "text": "Due on 2026-11-27: Second brand, scouting step 2 (owner 'Yes, and start scouting candidates', 2026-11-18): for the top three of docs/second-brand-scout-2026-11-18.md (rolling ball for cats, grinning muzzle for dogs, bare feet slippers) read what the stores selling them charge, look at each supplier's photos beside those stores' Reels, read the supplier reviews and any safety question, and bring the owner one pick with its cost and price",
   "id": 50
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-27: Black Friday receipt still (bf-receipt): check it went out on @oldmanwinterco in the 10:40 AM US Eastern still slot (python brand_post.py status), with the owner's caption word for word",
+  "text": "Due on 2026-11-27: Account loop, step 5 (learn): write a dated entry in experts/brands/old-man-winter/results.md from python brand_post.py status",
   "id": 51
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-28: READ at 24 hours, batch 25, cut and queued (owner 'Yes', 2026-11-24, test 1 from yuv.mehta's carousel, docs/instagram-saves.md): socks-again (box-fall, 'Socks again. Three Christmases in a row.'), since-2009 (dad-on, 'Same black ski mask since 2009'), same-photos (shop-laugh, 'Your crew's ski photos all look the same'). Cut on the laptop 2026-11-24, all three passing the tool's check, each read on its frame sheet (5-check.md), sent to the owner as rough cuts with batch 26; queued and on the films host the same day (owner 'Yes all' on the six rough cuts), first among the films, no picture twice in a row. LEFT: the 24 hour read of each, below.",
+  "text": "Due on 2026-11-27: Black Friday receipt still (bf-receipt): check it went out on @oldmanwinterco in the 10:40 AM US Eastern still slot (python brand_post.py status), with the owner's caption word for word",
   "id": 52
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-28: READ at 24 hours, batch 26, cut and queued (owner 'Yes all', 2026-11-24, tests from the classic books, research/findings/2026-11-24-q-0052.md to q-0054): send-short (dont-send without its two middle scenes), old-man-name (dad-on, 'How dads act 0.01 seconds after becoming Old Man Winter'), laughing-at (shop-laugh, 'What is he laughing at?'). Cut on the laptop 2026-11-24, all three passing the tool's check, each read on its frame sheet (5-check.md), sent to the owner as rough cuts with batch 25; send-short keeps box-bridge (straight from the fall to the stretch read as a mistake), so only box-grab is out: 10.53 s against dont-send's 13.27. Queued and on the films host the same day (owner 'Yes all' on the six rough cuts), first among the films, no picture twice in a row. LEFT: the 24 hour read of each, below.",
+  "text": "Due on 2026-11-27: Fix 8 (owner 'Yes 1 to 6 and 8.', 2026-11-26): the brief experts/brands/old-man-winter/briefs/2026-11-26-gift-buyer-angle.md waits for the owner's yes on its four lines and the GIFT comment word.",
   "id": 53
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-29: Read look 1 of 3 on the mask page (The Lodge, live since 2026-11-22 about 13:55 UTC, deployment 24a53c46): visits, packs picked, buy taps and payments for each 100 visitors, by where they came from (ig, other, thanks)",
+  "text": "Due on 2026-11-28: READ at 24 hours, batch 25, cut and queued (owner 'Yes', 2026-11-24, test 1 from yuv.mehta's carousel, docs/instagram-saves.md): socks-again (box-fall, 'Socks again. Three Christmases in a row.'), since-2009 (dad-on, 'Same black ski mask since 2009'), same-photos (shop-laugh, 'Your crew's ski photos all look the same'). Cut on the laptop 2026-11-24, all three passing the tool's check, each read on its frame sheet (5-check.md), sent to the owner as rough cuts with batch 26; queued and on the films host the same day (owner 'Yes all' on the six rough cuts), first among the films, no picture twice in a row. LEFT: the 24 hour read of each, below.",
   "id": 54
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-29: Black Friday share prompt still (bf-airdrop): check it went out on @oldmanwinterco in the 10:40 AM US Eastern still slot (python brand_post.py status), with the owner's caption word for word",
+  "text": "Due on 2026-11-28: READ at 24 hours, batch 26, cut and queued (owner 'Yes all', 2026-11-24, tests from the classic books, research/findings/2026-11-24-q-0052.md to q-0054): send-short (dont-send without its two middle scenes), old-man-name (dad-on, 'How dads act 0.01 seconds after becoming Old Man Winter'), laughing-at (shop-laugh, 'What is he laughing at?'). Cut on the laptop 2026-11-24, all three passing the tool's check, each read on its frame sheet (5-check.md), sent to the owner as rough cuts with batch 25; send-short keeps box-bridge (straight from the fall to the stretch read as a mistake), so only box-grab is out: 10.53 s against dont-send's 13.27. Queued and on the films host the same day (owner 'Yes all' on the six rough cuts), first among the films, no picture twice in a row. LEFT: the 24 hour read of each, below.",
   "id": 55
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-11-30: Read the on-film ask test: 27 queued films lost their end card on 2026-11-23 and carry one of three asks over the last scene (A 'Comment \"MASK\" if you want yours', B 'Want one? Comment \"MASK\"', C 'Comment \"MASK\" to get yours'; which film has which, and its layout, is in brand/reels/old-man-winter/ask_cut/plan.json). For each wording: films posted, views, comments that say MASK, MASK comments for each 1,000 views. Beside them the 14 short films that kept the end card.",
+  "text": "Due on 2026-11-29: Read look 1 of 3 on the mask page (The Lodge, live since 2026-11-22 about 13:55 UTC, deployment 24a53c46): visits, packs picked, buy taps and payments for each 100 visitors, by where they came from (ig, other, thanks)",
   "id": 56
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-12-01: Weekly: python review_watch.py (Jev sorts our suppliers' newest buyer reviews) and tell the owner any product it flags for 'not as pictured' reviews",
+  "text": "Due on 2026-11-29: Black Friday share prompt still (bf-airdrop): check it went out on @oldmanwinterco in the 10:40 AM US Eastern still slot (python brand_post.py status), with the owner's caption word for word",
   "id": 57
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-12-01: Weekly: python backups.py find --api (AliExpress search plus Jev) for every live part without a backup, then python backups.py to list them",
+  "text": "Due on 2026-11-30: Read the on-film ask test: 27 queued films lost their end card on 2026-11-23 and carry one of three asks over the last scene (A 'Comment \"MASK\" if you want yours', B 'Want one? Comment \"MASK\"', C 'Comment \"MASK\" to get yours'; which film has which, and its layout, is in brand/reels/old-man-winter/ask_cut/plan.json). For each wording: films posted, views, comments that say MASK, MASK comments for each 1,000 views. Beside them the 14 short films that kept the end card.",
   "id": 58
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-12-01: Black Friday ends: check the six eBay prices went back, the pages are the usual ones after 10:00 UTC, and read what the sale sold",
+  "text": "Due on 2026-12-01: Weekly: python review_watch.py (Jev sorts our suppliers' newest buyer reviews) and tell the owner any product it flags for 'not as pictured' reviews",
   "id": 59
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-12-01: Old Man Winter Co. profile: the sale ends 2026-12-01 10:00 UTC and Christmas orders close December 8 on the mask page and the f-giftbox still (owner 'Dec 8', 2026-11-23; the profile's FAQ shipping card still says December 2). Take the sale and the Christmas words off the profile",
+  "text": "Due on 2026-12-01: Weekly: python backups.py find --api (AliExpress search plus Jev) for every live part without a backup, then python backups.py to list them",
   "id": 60
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-12-01: The sale ends 2026-12-01 10:00 UTC: the Instagram bio's last line still says '3 pack $31.99, 20% off' and must go to the usual price",
+  "text": "Due on 2026-12-01: Black Friday ends: check the six eBay prices went back, the pages are the usual ones after 10:00 UTC, and read what the sale sold",
   "id": 61
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-12-01: Read the Black Friday loss or gain test (owner 'Yes', 2026-11-24, after yuv.mehta's carousel, docs/instagram-saves.md). From 2026-11-27 to 2026-11-30 US Eastern each post's caption carried either the gain line ('Black Friday: 20% off ... Ends Monday, November 30.') or the loss line ('Black Friday ends Monday. On Tuesday the 3 pack goes back to $39.99.'), and each day's Story card '20% off until Monday' or 'Back to $39.99 on Tuesday'. Which one is on each post's row in product data/brand_posts.json ('sale_frame', 'story_frame').",
+  "text": "Due on 2026-12-01: Old Man Winter Co. profile: the sale ends 2026-12-01 10:00 UTC and Christmas orders close December 8 on the mask page and the f-giftbox still (owner 'Dec 8', 2026-11-23; the profile's FAQ shipping card still says December 2). Take the sale and the Christmas words off the profile",
   "id": 62
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-12-01: Read the rating line test (owner 'Yes all', 2026-11-24): on 2026-11-25, 27 and 29 (US Eastern) every caption with the ask carried '4.6 out of 5 from 259 buyer ratings on our supplier's listing.' under the ask and the price; on 26, 28 and 30 none did. Which is on each post's row ('proof') in product data/brand_posts.json.",
+  "text": "Due on 2026-12-01: The sale ends 2026-12-01 10:00 UTC: the Instagram bio's last line still says '3 pack $31.99, 20% off' and must go to the usual price",
   "id": 63
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-12-02: Read the feedback percentage against the runway table: python scorecard.py runway",
+  "text": "Due on 2026-12-01: Read the Black Friday loss or gain test (owner 'Yes', 2026-11-24, after yuv.mehta's carousel, docs/instagram-saves.md). From 2026-11-27 to 2026-11-30 US Eastern each post's caption carried either the gain line ('Black Friday: 20% off ... Ends Monday, November 30.') or the loss line ('Black Friday ends Monday. On Tuesday the 3 pack goes back to $39.99.'), and each day's Story card '20% off until Monday' or 'Back to $39.99 on Tuesday'. Which one is on each post's row in product data/brand_posts.json ('sale_frame', 'story_frame').",
   "id": 64
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-12-02: Propose the delivery record line on the three dearer listings as each one's 28 day step ends: the oval watch (about 2026-12-02), the black card necklace (about 2026-12-06), the mask 3 pack (about 2026-12-08)",
+  "text": "Due on 2026-12-01: Read the rating line test (owner 'Yes all', 2026-11-24): on 2026-11-25, 27 and 29 (US Eastern) every caption with the ask carried '4.6 out of 5 from 259 buyer ratings on our supplier's listing.' under the ask and the price; on 26, 28 and 30 none did. Which is on each post's row ('proof') in product data/brand_posts.json.",
   "id": 65
  },
  {
   "kind": "Coming due",
-  "text": "Due on 2026-12-02: Check that the delivery record still backs the dated delivery line on the listings that carry it (the 18 piece manicure set from 2026-11-11, card aa56f7fe)",
+  "text": "Due on 2026-12-02: Read the feedback percentage against the runway table: python scorecard.py runway",
   "id": 66
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-02: Propose the delivery record line on the three dearer listings as each one's 28 day step ends: the oval watch (about 2026-12-02), the black card necklace (about 2026-12-06), the mask 3 pack (about 2026-12-08)",
+  "id": 67
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-02: Check that the delivery record still backs the dated delivery line on the listings that carry it (the 18 piece manicure set from 2026-11-11, card aa56f7fe)",
+  "id": 68
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-15). Read out the pro-dive watcher price cut (Mask + Mount Only 39.99 -> 36.99, Complete 57.99 -> 54.99, live 2026-09-22)",
+  "id": 69
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-27). Read the Canada test: Canadian orders, views from Canada if readable, and on the first Canadian order the fees in Finances (1.65% or 1.30% international fee, or both) and whether the buyer paid anything at the door.",
+  "id": 70
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-17). Follow up eBay's Application Growth Check (raise the Buy Browse limit from 5,000 a day; ask for getItems). READ 2026-10-10 in the owner's Gmail: eBay Developer Support answered incident 261002-000054 on 2026-10-03 that they are checking with the eBay business team and will keep us informed; no answer since. The live limit read the same day is still 5,000 calls a day (5,170 counted, 0 left, resets 07:00 UTC). The owner's follow-up by email was REJECTED twice (sent 2026-10-18 05:38 UTC and 2026-10-19 08:22 UTC from hugi.liron@gmail.com; each answered within a minute 'Error Response: sender is not in contact or cc list', 'Please reply with the same email address that is used to open ticket'), although the 2026-10-02 email update from the same address was accepted. So it has NOT reached eBay. The owner then posted it on the ticket itself at https://developer.ebay.com/my/support/tickets on 2026-10-19 (owner: \"it's added\"); the ticket reads In Progress. That is the route for any later follow-up, not email.",
+  "id": 71
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-21). Readout: do listings found in looks and gift categories get viewed and sell more than utility ones?",
+  "id": 72
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-26). Black card necklace: propose moving from Expedited 5d (about 17 days shown) to Expedited (about 15) once its first orders arrived on time",
+  "id": 73
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-23). Read the US-lane skip (scout.us_priced, owner 'yes 1, 2 and 3', 2026-11-08): how many products it skipped, the cards a day before and after, and how often eBay shows the listings published since",
+  "id": 74
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-12-01). Test t5 was skipped (owner 'Skip t5', 2026-11-16), so this is no longer a test step. If the owner still wants it: fill the photo and item-detail gaps on the 62 listings of both arms, after showing the owner every change (the owner's 'yes 1' of 2026-11-08 covered both halves).",
+  "id": 75
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-16). Read the list refill's memory (demand_scan.pointless, owner 'Yes, build it', 2026-11-09): eBay reads it saved, products checked a day, and whether fresh rows fell",
+  "id": 76
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: Balaclava research, part 2: the US view on eBay, and the ad research steps still open",
+  "id": 77
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-23). Read the two Reel tests (reels-named-buyer-2026-11, reels-no-pitch-2026-11) on posts 200 to 203",
+  "id": 78
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-12-01). Test t5 no longer holds these listings (closed unread, owner 'Skip t5', 2026-11-16). The 11 listing fixes that were held for it, the 7 whose rival ships from China or Hong Kong first (card 3).",
+  "id": 79
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-17). Read a week of where eBay's 5,000 daily reads went: python scout.py reads",
+  "id": 80
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-24). Move the history out of docs/feedback-batch.md (52,445 characters) and docs/marketing/meta.md (31,481), so a routine reads only today's rule",
+  "id": 81
+ },
+ {
+  "kind": "Coming due",
+  "text": "Due on 2026-12-03: PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-22). OWNER: send eBay the drafted question on what its approval for a US warehouse takes, then pass the answer to Claude (card A of docs/trust-delivery-plan-2026-11.md)",
+  "id": 82
  }
 ]
