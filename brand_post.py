@@ -151,7 +151,10 @@ QUEUE = {"old-man-winter": [
     # mirror-turn, line-pull and santa-crew are outside the pairs. No opening picture posts twice in a row.
     "one-more-run", "buddy-a", "pov-ordered", "mirror-turn", "normal-one", "gift-crew",
     "day-five", "line-pull", "no-matching", "turning-40", "not-ready", "gift-asked",
-    "send-short", "didnt-know", "santa-crew", "not-old", "mask-tutorial", "gift-list",
+    # Films A and D, the gift swap two-shots (owner "Queue them", 2026-11-27, after "Set it this way" on the bar in
+    # each piece's 1-idea.md; calendar gift-films-bar): next after gift-asked, apart by three posts.
+    "santa-under-20",
+    "send-short", "didnt-know", "santa-crew", "won-white-elephant", "not-old", "mask-tutorial", "gift-list",
     "old-man-name", "shortcut", "same-photos", "three-faces", "wtf-is",
     "gift-lied", "laughing-at", "life-with",
     "dad-502",
