@@ -3058,6 +3058,13 @@
    "goal": "sales",
    "what": "YouTube Shorts on @OldManWinterCo (owner 'Yes all', 2026-11-27, move 9): post the next proven films there, 2 a day, in the order of their Instagram views (dont-send, peek-a, crew-drop, buddy-a, peek-c, then the rest of the posted queue), from YouTube Studio in the owner's Chrome.",
    "then": "Each: title = the film's line + #shorts; description = the line, the shop link, 'Free US shipping, 30 day refund.', the film's AI line, 4 hashtags; not made for kids; AI label Yes when any scene is AI-made; Public. On 2026-12-01 read each Short's views in Studio beside its Instagram views and tell the owner whether YouTube is worth keeping. Move due 1 day."
+  },
+  {
+   "id": "gift-films-bar",
+   "due": "2026-12-01",
+   "goal": "sales",
+   "what": "Films A (santa-under-20) and D (won-white-elephant): the success bar the owner set ('Set it this way', 2026-11-27), written in each piece's 1-idea.md.",
+   "then": "Once posted, read each at 2 days and 7 days after its post day: views and shares from product data/brand_posts.json against the bar (win over 2,167 views or over 3 shares; loss under 161 views at 7 days), and mask page visits, buy taps and paid orders from ig, dm, fb with python gift_counts.py <post day>. Tell the owner win, loss or no answer. If not yet posted on the due day, move the due day and say why."
   }
  ]
 }

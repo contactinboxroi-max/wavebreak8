@@ -5770,3 +5770,5 @@ visits, 1 buy tap, 0 payments); Instagram links sent it about 26 visits; 8 Reels
 - **Winners:** drawn at random from the tagged comments after 2026-12-01 11:59 PM ET, recorded in the repo; each prize
   is a supplier order (SUPPLIER_ORDER and PURCHASE dials apply: paying stays the owner's).
 - **To undo:** take `giveaway` out of QUEUE before it posts; after, the post is removed by hand in the app.
+
+- 2026-11-27 "Set it this way": the success bar for films A and D (win over 2,167 views or over 3 shares; loss under 161 views at 7 days; in between is no answer; sales from ig, dm, fb in the 7 days after count most). Written in each piece's 1-idea.md; read due as gift-films-bar in calendar.json.
