@@ -5758,3 +5758,15 @@ visits, 1 buy tap, 0 payments); Instagram links sent it about 26 visits; 8 Reels
   left.
 - **Read:** calendar `mask-push-2026-11`, 2026-12-01.
 - **To undo:** each move is separate; nothing here changes a dial in the charter.
+
+## 2026-11-27, about 13:30 UTC: the comment lines, the Collab message and the giveaway as written (owner: "Yes, all three")
+- **Asked:** the ten comment lines, the Collab message to six accounts (@imlukesnow, @boarders.in.the.back,
+  @templetontravels, @samde__vries, @christophlechner_, @kamyar.combadiere) and the giveaway rules, word for word as in
+  `experts/brands/old-man-winter/briefs/2026-11-27-mask-push.md` (moves 3, 4, 5).
+- **Done:** the giveaway is a still (brand/reels/stills.py `giveaway`, the three masks as they ship), queued in
+  `brand_post.QUEUE` with its rules as the whole caption; it goes out in the first picture slot after bf-receipt
+  (2026-11-27 6:40 PM ET if bf-receipt posts at 10:40 AM). The comments and messages go from the signed-in brand
+  Instagram in BlueStacks, by Claude.
+- **Winners:** drawn at random from the tagged comments after 2026-12-01 11:59 PM ET, recorded in the repo; each prize
+  is a supplier order (SUPPLIER_ORDER and PURCHASE dials apply: paying stays the owner's).
+- **To undo:** take `giveaway` out of QUEUE before it posts; after, the post is removed by hand in the app.

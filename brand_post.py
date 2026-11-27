@@ -109,6 +109,7 @@ QUEUE = {"old-man-winter": [
     # Batch 22 (owner "Both", 2026-11-22, the remakes): dad-instant next while the skull cap trend peaks (candidate C).
     "dad-instant",
     "f-giftbox", "bf-receipt", "bf-airdrop", "peek-b",      # the two bf stills are dated (STILLS): Nov 27 and Nov 29 only
+    "giveaway",     # the crew giveaway still (owner "Yes, all three", 2026-11-27): the first undated still left
     # Four stills for the empty picture slots (owner "Fill empty slots", then "Yes all" on seeing them, 2026-11-24).
     "real-buyers", "buddy-pick", "vs-plain", "vs-plain-grin",
     # Batch 22 (2026-11-22, brief experts/brands/old-man-winter/briefs/2026-11-22-research-shapes.md, idea 3; owner "Yes,
@@ -228,6 +229,16 @@ STILLS = {"old-man-winter": {
                                        "cigarette.", label="Real product photos."),
     "vs-plain-grin": dict(ai=False, caption="Your ski mask. His ski mask. The 3 pack has his grin, the moustache and "
                                             "the cigarette.", label="Real product photos."),
+    # The crew giveaway (owner "Yes, all three", 2026-11-27, brief experts/brands/old-man-winter/briefs/
+    # 2026-11-27-mask-push.md move 5): the rules word for word. Winners drawn after 2026-12-01; delete then.
+    "giveaway": dict(ai=False, whole=True,
+                     caption="GIVEAWAY: 3 ski crews win a 3 pack. To enter: follow @oldmanwinterco, like this post, "
+                             "and tag the friend who needs an old man face. Each comment with a tag is one entry, "
+                             "up to 5.\n\nNo purchase necessary. Open to legal US residents 18+. Ends December 1, "
+                             "2026, 11:59 PM ET. 3 winners picked at random from valid entries and messaged by "
+                             "@oldmanwinterco within 48 hours; a winner who does not answer in 72 hours is replaced. "
+                             "Prize: one 3 pack of masks (approx. retail value $39.99). This promotion is not "
+                             "sponsored, endorsed or administered by, or associated with, Instagram."),
     "bf-airdrop": dict(ai=False, whole=True, day="2026-11-29",
                        caption="Grandpa sent you something. 3 pack $39.99, now $31.99. Free US shipping. "
                                "Ends Monday, November 30. Link in bio."),

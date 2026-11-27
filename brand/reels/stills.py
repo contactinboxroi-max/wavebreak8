@@ -55,6 +55,11 @@ STILLS = {"old-man-winter": [
          line="OLD MAN WINTER CO.\nCASHIER: OLD MAN MOOD: GRUMPY\n3 PACK, ONE OF EACH FACE $39.99\n"
               "BLACK FRIDAY 20% OFF -$8.00\nUS SHIPPING FREE\nTOTAL $31.99",
          under="5 PACK: $59.99 NOW $47.99\n30 DAY FULL REFUND\nENDS MONDAY, NOVEMBER 30"),
+    # The crew giveaway (owner "Yes, all three", 2026-11-27, brief 2026-11-27-mask-push.md move 5): the three masks as
+    # they ship, the most run still for this mask, with the giveaway in place of the line. Delete after 2026-12-01.
+    dict(name="giveaway", tests="crew giveaway", masks=True, label=REAL,
+         swipes="the three masks on white, the most run still for this mask (Ad Library 2026-11-22)",
+         line="GIVEAWAY\n3 crews win a 3 pack", under="Tag your ski crew below"),
     # The Black Friday share prompt (owner "yes", 2026-11-23), made and checked the same way. Delete with the receipt.
     dict(name="bf-airdrop", tests="Black Friday sale", label=REAL,
          made=REPO / "brand/drafts/old-man-winter/black-friday/airdrop.png",
