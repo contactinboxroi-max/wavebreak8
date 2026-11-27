@@ -5772,3 +5772,5 @@ visits, 1 buy tap, 0 payments); Instagram links sent it about 26 visits; 8 Reels
 - **To undo:** take `giveaway` out of QUEUE before it posts; after, the post is removed by hand in the app.
 
 - 2026-11-27 "Set it this way": the success bar for films A and D (win over 2,167 views or over 3 shares; loss under 161 views at 7 days; in between is no answer; sales from ig, dm, fb in the 7 days after count most). Written in each piece's 1-idea.md; read due as gift-films-bar in calendar.json.
+
+- 2026-11-27 "Drop picture maker": move 1 of the mask push is dropped; draft and its counter change deleted (record in the brief). Threads joined by the owner the same day.
