@@ -1,0 +1,24 @@
+---
+brand: old-man-winter
+piece: santa-under-20
+format: film
+date: 2026-11-27
+---
+# 1. Idea: santa-under-20
+
+## Tests
+Film A of `../../briefs/2026-11-27-mask-push.md` (move 2 and move 6, "under $20"): the single mask as the Secret
+Santa gift under the $20 limit that wins the office.
+
+## Proven reference
+daniellashaba, instagram.com/reel/DSf9vATEouN (2025-12-20): 7.5M views, 8.3 s, two still shots of one gift
+(unwrapped, then wrapped), one held line. Moved from white elephant to office Secret Santa: Secret Santa's own tag
+page (read 2026-11-27) shows gift baskets and craft wrapping at the top, no joke reels, so its shape comes from here.
+
+## Research
+- The single mask is $18.00 on the mask page and on eBay (functions/pay.js PACKS, verify.py, 2026-11-27).
+- Instagram's white elephant tag summary: the usual limit is under $25; office Secret Santa limits are often $20.
+- Weak line, as for won-white-elephant: made from the real product photo in Gemini, with the AI label.
+
+## Go
+"A, D" (owner, 2026-11-27), then "Done start A and D" (owner, 2026-11-27).
