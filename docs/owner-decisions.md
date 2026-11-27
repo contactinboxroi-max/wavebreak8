@@ -5729,3 +5729,32 @@ against 60 to 68% for the others, likes 36%; `experts/brands/old-man-winter/resu
 - **Read:** 2026-12-01, calendar `real-buyer-films-read`.
 - **To undo:** take the two lines out of `PINS` (they rejoin at places 85 and 90); delete the TikTok posts in TikTok
   Studio before they go out. Anything posted stays up unless the owner deletes it.
+
+
+## 2026-11-27, about 12:50 UTC: ten moves to get the mask selling (owner: "Yes all")
+Asked after the owner turned down the first list ("None of these. give better ones") and picked from four more rounds.
+The numbers behind it: the mask page had about 720 visits since 2026-11-16 and no payment (the $25 ad alone: 369
+visits, 1 buy tap, 0 payments); Instagram links sent it about 26 visits; 8 Reels passed 1,300 views, most sit near 150.
+- **The ten, owner's yes on each kind:**
+  1. A "put the mask on your friend" picture maker page: Claude builds it and shows it; going live is its own yes.
+  2. Ugly sweater party and office party films and captions: briefs and films made; each film still passes its six
+     stages and the usual yes before it posts.
+  3. Funny comments by the brand under big (100K+) ski and winter posts: Claude finds the posts and writes the lines,
+     the owner approves them as one batch, then Claude posts them.
+  4. Free joint (Collab) posts with winter meme accounts: Claude finds the accounts and writes the message; the owner
+     approves the list and the text once; CLAUDE sends the messages (owner: "I don't want to send the messages
+     myself"). A free mask may be offered.
+  5. A "tag your ski crew" giveaway, 3 prizes of a 3 pack: Claude writes the rules and prices the prizes; starting it
+     is shown first.
+  6. Say "under $20" for the single mask. CORRECTION, same hour: the single is already $18.00 on the page
+     (functions/pay.js PACKS) and on eBay, so no price changes; only the words change. Kept about $7.57 a single
+     (own_page_masks.json money, an estimate).
+  7. A Christmas order-by countdown in Instagram Stories (the countdown sticker), timed to the order-by date.
+  8. Google's free shopping listings for the mask page (Google Merchant Center).
+  9. The brand's films on YouTube Shorts (a new channel).
+  10. The brand on Threads.
+- **Still the owner's, whatever this yes says:** accepting any terms (Google Merchant Center, YouTube, Threads each
+  ask for it), passwords and codes, and any payment. Claude prepares each account to the point where only that is
+  left.
+- **Read:** calendar `mask-push-2026-11`, 2026-12-01.
+- **To undo:** each move is separate; nothing here changes a dial in the charter.

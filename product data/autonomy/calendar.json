@@ -3037,6 +3037,13 @@
    "goal": "sales",
    "what": "Read the real buyer films (owner 'Yes', 2026-11-27, docs/owner-decisions.md): reviews (Instagram and Facebook 2026-11-27 8:00 AM ET, TikTok 2026-11-28 6:00 PM ET) and reviews-turn (2026-11-27 1:00 PM ET, TikTok 2026-11-28 7:50 PM ET), against the AI films of the same days.",
    "then": "python brand_post.py status: skip rate, then shares and saves per 100 reached; strangers' comments that ask if it is AI or real; Instagram profile visits and page visits tagged ig on 2026-11-27 against the days either side; TikTok plays. Two films are a lead, not a finding. Tell the owner in two lines and say whether more real proof films are worth making."
+  },
+  {
+   "id": "mask-push-2026-11",
+   "due": "2026-12-01",
+   "goal": "sales",
+   "what": "The ten mask moves (owner 'Yes all', 2026-11-27, docs/owner-decisions.md): picture maker, ugly sweater films, comment jokes, meme Collabs, crew giveaway, 'under $20' words, Stories countdown, Google free listings, YouTube Shorts, Threads.",
+   "then": "Say which of the ten are live, which wait on the owner (terms, sign-ins), and what each brought: mask page visits by source (python gift_counts.py 2026-11-27), buy taps, payments, eBay mask sales. Mark done when all ten are live or dropped by the owner."
   }
  ]
 }
