@@ -111,7 +111,7 @@
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
   },
   "money": {
-    "price": "39.49",
+    "price": "33.57",
     "promotedPct": 0.12,
     "costBeforeTax": 10.38,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
@@ -192,7 +192,7 @@
       "tiers": [
         {
           "tier": "Single",
-          "price": "39.49",
+          "price": "33.57",
           "landed": 11.78,
           "costBeforeTax": 10.38,
           "skus": [
@@ -206,7 +206,7 @@
       "promotedPct": 0.12,
       "_note": "LIVE 2026-11-11 (offer 354200277011). Built by products.py from product data/products/christmas-projector-night-light-usb-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 95680790 (owner 'yes 95680790', 2026-11-11). Priced under the comp 137861642635 ($39.99, 2 in 21 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14). All room pictures are computer-made and the description says so.)."
     },
-    "listingsOrder": 81,
+    "listingsOrder": 80,
     "fulfillment": {
       "itemId": "960183833923",
       "title": "Christmas Projection Night Light 360 Rotating USB Plug In Projector Indoor White",
@@ -230,6 +230,6 @@
       ],
       "_note": "LIVE 2026-11-11 (offer 354200277011). Built by products.py from product data/products/christmas-projector-night-light-usb-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 95680790 (owner 'yes 95680790', 2026-11-11). Priced under the comp 137861642635 ($39.99, 2 in 21 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14). All room pictures are computer-made and the description says so.)."
     },
-    "fulfillmentOrder": 82
+    "fulfillmentOrder": 81
   }
 }

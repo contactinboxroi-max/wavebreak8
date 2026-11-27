@@ -121,7 +121,7 @@
     "_copyNote": "2026-11-03 (owner 'Yes gift changes', COPY card): description rewritten from docs/marketing/buyer-words.md, inside the 28-day test step, so that step's read straddles the change."
   },
   "money": {
-    "price": "24.49",
+    "price": "20.82",
     "promotedPct": 0.12,
     "costBeforeTax": 8.04,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
@@ -197,7 +197,7 @@
       "tiers": [
         {
           "tier": "Single",
-          "price": "24.49",
+          "price": "20.82",
           "landed": 9.13,
           "costBeforeTax": 8.04,
           "skus": [
@@ -211,7 +211,7 @@
       "promotedPct": 0.12,
       "_note": "LIVE 2026-10-28 (offer 329495299011). Built by products.py from product data/products/gold-oval-dainty-watch-roman.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 871bbb6a (owner 'Yes 1 to 4', 2026-10-28), at a 12% ad. A women's gold tone oval quartz watch, look-alike to eBay 318785210665 (5 sold in 62 days at $24.99); the supplier option is the gold dial.)."
     },
-    "listingsOrder": 67,
+    "listingsOrder": 66,
     "fulfillment": {
       "itemId": "960125990065",
       "title": "Gold Oval Dainty Women's Wrist Watch Roman Numeral Quartz Vintage Style Gift",
@@ -235,7 +235,7 @@
       ],
       "_note": "LIVE 2026-10-28 (offer 329495299011). Built by products.py from product data/products/gold-oval-dainty-watch-roman.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 871bbb6a (owner 'Yes 1 to 4', 2026-10-28), at a 12% ad. A women's gold tone oval quartz watch, look-alike to eBay 318785210665 (5 sold in 62 days at $24.99); the supplier option is the gold dial.)."
     },
-    "fulfillmentOrder": 68
+    "fulfillmentOrder": 67
   },
   "restock": {
     "at": 1,
