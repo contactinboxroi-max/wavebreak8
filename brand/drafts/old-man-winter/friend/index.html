@@ -87,7 +87,8 @@ const FACES = {
   stern:     { name: "Stern moustache",    w: 520, h: 909, cx: 265.0, cy: 341.6, ew: 405.1 },
 };
 const KEYS = Object.keys(FACES);
-const SPAN = 2.05;   // the eye opening spans this many times the distance between the pupils
+const SPAN = 2.6;    // the eye opening spans this many times the distance between the pupils (2.05 left hair and
+                     // ears showing round the mask on a real selfie, 2026-11-27)
 const LINK = "wavebreak8.pages.dev/masks";
 
 const $ = id => document.getElementById(id);
@@ -121,6 +122,13 @@ async function getDetector() {
 
 // The detector is made for faces close to the camera, so faces further back in a group photo are looked for
 // again in zoomed-in pieces of the photo (half and a third of the long side, overlapping), then merged.
+// How much two face boxes share, as a part of the smaller one.
+function overlap(p, q) {
+  const w = Math.min(p.x1, q.x1) - Math.max(p.x0, q.x0), h = Math.min(p.y1, q.y1) - Math.max(p.y0, q.y0);
+  if (w <= 0 || h <= 0) return 0;
+  return (w * h) / Math.min((p.x1 - p.x0) * (p.y1 - p.y0), (q.x1 - q.x0) * (q.y1 - q.y0));
+}
+
 async function findFaces(c) {
   const det = await getDetector(), out = [];
   const L = Math.max(c.width, c.height);
@@ -136,14 +144,19 @@ async function findFaces(c) {
     for (const [x, y, w, h] of boxes) {
       tile.width = 512; tile.height = Math.round(512 * h / w);
       tx.drawImage(c, x, y, w, h, 0, 0, tile.width, tile.height);
+      const k = w / tile.width;   // tile pixels to photo pixels
       for (const d of det.detect(tile).detections || []) {
-        const kp = d.keypoints, score = d.categories?.[0]?.score ?? 0;
-        if (!kp || kp.length < 2 || (t && score < 0.6)) continue;
+        const kp = d.keypoints, score = d.categories?.[0]?.score ?? 0, bb = d.boundingBox;
+        if (!kp || kp.length < 2 || !bb || score < (t ? 0.7 : 0.5)) continue;
         const ax = x + kp[0].x * w, ay = y + kp[0].y * h, bx = x + kp[1].x * w, by = y + kp[1].y * h;
-        const ipd = Math.hypot(bx - ax, by - ay);
-        if (ipd < 6) continue;
-        const f = { x: (ax + bx) / 2, y: (ay + by) / 2, ipd, a: Math.atan2(by - ay, bx - ax), score };
-        const same = out.find(o => Math.hypot(o.x - f.x, o.y - f.y) < Math.max(o.ipd, f.ipd) * 0.8);
+        const ipd = Math.hypot(bx - ax, by - ay), a = Math.atan2(by - ay, bx - ax);
+        const box = { x0: x + bb.originX * k, y0: y + bb.originY * k, x1: x + (bb.originX + bb.width) * k, y1: y + (bb.originY + bb.height) * k };
+        const bw = box.x1 - box.x0;
+        // A real face: the eyes sit about a third of the box apart and nearly level. Anything else is a false find.
+        if (ipd < 6 || ipd / bw < 0.25 || ipd / bw > 0.6 || Math.abs(a) > 0.6) continue;
+        // Size from the face box too: a face turned a little shows its eyes closer together than they are.
+        const f = { x: (ax + bx) / 2, y: (ay + by) / 2, ipd: Math.max(ipd, bw * 0.5), a, score, box };
+        const same = out.find(o => overlap(o.box, f.box) > 0.15);
         if (!same) out.push(f);
         else if (f.score > same.score) Object.assign(same, f);
       }
