@@ -34,7 +34,7 @@
   .faces { display: flex; gap: 8px; margin: 12px 0 0; }
   .faces button { flex: 1; padding: 4px; background: var(--card); border: 2px solid var(--line); border-radius: 6px; cursor: pointer; }
   .faces button.on { border-color: var(--deep); }
-  .faces img { width: 100%; aspect-ratio: 520 / 789; object-fit: contain; display: block; }
+  .faces img { width: 100%; aspect-ratio: 1 / 1; object-fit: contain; display: block; }
   .tools { display: none; margin: 12px 0 0; }
   .tools.on { display: block; }
   .row { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--soft); margin: 10px 0 0; }
@@ -77,51 +77,96 @@
 </div>
 
 <script type="module">
-// Where each mask's eye opening sits in its picture (img/<face>.webp, 520 wide): centre and width, in pixels.
-// Measured by the cut-out script on 2026-11-27.
-const FACES = {
-  grin:      { name: "Toothless grin",     w: 520, h: 789, cx: 257.6, cy: 275.0, ew: 396.7 },
-  moustache: { name: "Big white moustache", w: 520, h: 714, cx: 264.5, cy: 271.2, ew: 393.4 },
-  cigarette: { name: "Cigarette",          w: 520, h: 836, cx: 253.8, cy: 297.3, ew: 401.1 },
-  laughing:  { name: "Laughing grandpa",   w: 520, h: 735, cx: 274.4, cy: 273.6, ew: 394.5 },
-  stern:     { name: "Stern moustache",    w: 520, h: 909, cx: 265.0, cy: 341.6, ew: 405.1 },
-};
-const KEYS = Object.keys(FACES);
-const SPAN = 2.6;    // the eye opening spans this many times the distance between the pupils (2.05 left hair and
-                     // ears showing round the mask on a real selfie, 2026-11-27)
+// How it works (rebuilt 2026-11-27 after the owner's "mediocre as hell" on a flat pasted mask):
+// 1. Faces are found in the photo (MediaPipe face detector, the whole photo and then zoomed pieces of it).
+// 2. Each face gets 478 points (MediaPipe face landmarker, run on a crop around it).
+// 3. The same 478 points are found once on each mask picture (the supplier's render of the real mask).
+// 4. The mask picture is cut into the mesh's triangles and each is stretched onto the same triangle of the face,
+//    with two rings beyond the face outline for the head and the neck tube, so the mask follows a turned head.
+// 5. The photo's own light (its blurred brightness over the face, made even) is laid over the mask, and a soft
+//    shadow under it, so it reads as worn in that light rather than pasted on.
+// The eye opening is left open in the mask pictures, as the real mask has one: the person's own eyes show.
+const V = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14";
+const MODELS = "https://storage.googleapis.com/mediapipe-models/";
+const NAMES = { grin: "Toothless grin", moustache: "Big white moustache", cigarette: "Cigarette",
+                laughing: "Laughing grandpa", stern: "Stern moustache" };
+const KEYS = Object.keys(NAMES);
+// laughing: the landmarker cannot read its open laugh, and its head is the moustache one within a few pixels
+// (eye opening 262 to 782 against 250 to 776 on the 1000 px source), so it borrows those points.
+const BORROW = { laughing: "moustache" };
 const LINK = "wavebreak8.pages.dev/masks";
+const RINGS = [1.32, 1.95];   // the head and neck: the face outline pushed out from its centre this many times
+const PHOTO_RINGS = [1.45, 2.2];   // on the photo a little further: hair adds volume a face outline does not have
 
 const $ = id => document.getElementById(id);
 const cv = $("cv"), cx = cv.getContext("2d");
-const imgs = {};
-let photo = null, masks = [], scale = 1, drag = null, detector = null;
+const imgs = {}, maskPts = {};
+let photo = null, masks = [], scale = 1, drag = null, vision = null, TRIS = null, OVAL = null;
 
 const count = (e, g = "friend") => { try { navigator.sendBeacon(`/count?e=${e}&g=${g}&src=friend`); } catch (_) {} };
 count("visit");
 
-// The face picker
 for (const k of KEYS) {
-  const im = new Image(); im.src = `img/${k}.webp`; im.alt = FACES[k].name; imgs[k] = im;
-  const b = document.createElement("button"); b.type = "button"; b.dataset.k = k; b.setAttribute("aria-label", FACES[k].name);
+  const im = new Image(); im.src = `img/${k}.webp`; im.alt = NAMES[k]; imgs[k] = im;
+  const b = document.createElement("button"); b.type = "button"; b.dataset.k = k; b.setAttribute("aria-label", NAMES[k]);
   b.appendChild(im.cloneNode());
   b.onclick = () => { masks.forEach(m => m.k = k); mark(k); draw(); };
   $("faces").appendChild(b);
 }
 const mark = k => [...$("faces").children].forEach(b => b.classList.toggle("on", b.dataset.k === k));
 
-async function getDetector() {
-  if (detector) return detector;
-  const v = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14";
-  const { FaceDetector, FilesetResolver } = await import(v);
-  const files = await FilesetResolver.forVisionTasks(v + "/wasm");
-  const opts = { baseOptions: { modelAssetPath: "https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/1/blaze_face_short_range.tflite" }, runningMode: "IMAGE", minDetectionConfidence: 0.45 };
-  try { detector = await FaceDetector.createFromOptions(files, { ...opts, baseOptions: { ...opts.baseOptions, delegate: "GPU" } }); }
-  catch (_) { detector = await FaceDetector.createFromOptions(files, opts); }
-  return detector;
+async function getVision() {
+  if (vision) return vision;
+  const { FaceDetector, FaceLandmarker, FilesetResolver } = await import(V);
+  const files = await FilesetResolver.forVisionTasks(V + "/wasm");
+  const make = async (Kind, path, extra) => {
+    const opts = { baseOptions: { modelAssetPath: MODELS + path }, runningMode: "IMAGE", ...extra };
+    try { return await Kind.createFromOptions(files, { ...opts, baseOptions: { ...opts.baseOptions, delegate: "GPU" } }); }
+    catch (_) { return await Kind.createFromOptions(files, opts); }
+  };
+  const det = await make(FaceDetector, "face_detector/blaze_face_short_range/float16/1/blaze_face_short_range.tflite",
+                         { minDetectionConfidence: 0.45 });
+  const mesh = await make(FaceLandmarker, "face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+                          { numFaces: 1, minFaceDetectionConfidence: 0.05, minFacePresenceScore: 0.05 });
+  TRIS = triangles(FaceLandmarker.FACE_LANDMARKS_TESSELATION);
+  OVAL = loop(FaceLandmarker.FACE_LANDMARKS_FACE_OVAL);
+  vision = { det, mesh };
+  await Promise.all(KEYS.map(k => imgs[k].decode().catch(() => {})));
+  for (const k of KEYS) if (!BORROW[k]) maskPts[k] = readMask(k);
+  for (const k in BORROW) maskPts[k] = maskPts[BORROW[k]];
+  return vision;
 }
 
-// The detector is made for faces close to the camera, so faces further back in a group photo are looked for
-// again in zoomed-in pieces of the photo (half and a third of the long side, overlapping), then merged.
+// The mesh's triangles, from its list of edges: every three points that are all joined.
+function triangles(edges) {
+  const adj = new Map();
+  const add = (a, b) => { if (!adj.has(a)) adj.set(a, new Set()); adj.get(a).add(b); };
+  for (const { start, end } of edges) { add(start, end); add(end, start); }
+  const out = [];
+  for (const [a, nb] of adj) for (const b of nb) if (b > a) for (const c of nb) if (c > b && adj.get(b).has(c)) out.push([a, b, c]);
+  return out;
+}
+// The face outline as one ordered loop of point numbers.
+function loop(edges) {
+  const next = new Map(edges.map(({ start, end }) => [start, end]));
+  const first = edges[0].start, out = [first];
+  for (let p = next.get(first); p !== undefined && p !== first && out.length < 100; p = next.get(p)) out.push(p);
+  return out;
+}
+
+// The 478 points on a mask picture, in its own pixels. The picture sits on white with the eye opening filled
+// grey (as the supplier's render had it) and a margin round it, which the landmarker needs to read it.
+function readMask(k) {
+  const im = imgs[k], W = im.naturalWidth, pad = Math.round(W * 0.3);
+  const c = document.createElement("canvas"); c.width = c.height = W + 2 * pad;
+  const x = c.getContext("2d");
+  x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height);
+  x.fillStyle = "#c9c9c9"; x.fillRect(pad + W * 0.2, pad + W * 0.25, W * 0.6, W * 0.25);
+  x.drawImage(im, pad, pad);
+  const p = vision.mesh.detect(c).faceLandmarks[0];
+  return p ? p.map(q => [q.x * c.width - pad, q.y * c.height - pad]) : null;
+}
+
 // How much two face boxes share, as a part of the smaller one.
 function overlap(p, q) {
   const w = Math.min(p.x1, q.x1) - Math.max(p.x0, q.x0), h = Math.min(p.y1, q.y1) - Math.max(p.y0, q.y0);
@@ -129,12 +174,11 @@ function overlap(p, q) {
   return (w * h) / Math.min((p.x1 - p.x0) * (p.y1 - p.y0), (q.x1 - q.x0) * (q.y1 - q.y0));
 }
 
-async function findFaces(c) {
-  const det = await getDetector(), out = [];
-  const L = Math.max(c.width, c.height);
-  const passes = [{ t: 0 }, { t: Math.round(L * 0.5) }, { t: Math.round(L * 0.32) }];
+// Step 1: face boxes, from the whole photo and then zoomed pieces of it (for faces further back in a group).
+function findBoxes(c) {
+  const out = [], L = Math.max(c.width, c.height);
   const tile = document.createElement("canvas"), tx = tile.getContext("2d");
-  for (const { t } of passes) {
+  for (const t of [0, Math.round(L * 0.5), Math.round(L * 0.32)]) {
     const boxes = [];
     if (!t) boxes.push([0, 0, c.width, c.height]);
     else for (let y = 0; y < c.height; y += t * 0.6) for (let x = 0; x < c.width; x += t * 0.6) {
@@ -144,25 +188,115 @@ async function findFaces(c) {
     for (const [x, y, w, h] of boxes) {
       tile.width = 512; tile.height = Math.round(512 * h / w);
       tx.drawImage(c, x, y, w, h, 0, 0, tile.width, tile.height);
-      const k = w / tile.width;   // tile pixels to photo pixels
-      for (const d of det.detect(tile).detections || []) {
+      const k = w / tile.width;
+      for (const d of vision.det.detect(tile).detections || []) {
         const kp = d.keypoints, score = d.categories?.[0]?.score ?? 0, bb = d.boundingBox;
         if (!kp || kp.length < 2 || !bb || score < (t ? 0.7 : 0.5)) continue;
-        const ax = x + kp[0].x * w, ay = y + kp[0].y * h, bx = x + kp[1].x * w, by = y + kp[1].y * h;
-        const ipd = Math.hypot(bx - ax, by - ay), a = Math.atan2(by - ay, bx - ax);
+        const ipd = Math.hypot((kp[1].x - kp[0].x) * w, (kp[1].y - kp[0].y) * h);
+        const a = Math.atan2((kp[1].y - kp[0].y) * h, (kp[1].x - kp[0].x) * w);
         const box = { x0: x + bb.originX * k, y0: y + bb.originY * k, x1: x + (bb.originX + bb.width) * k, y1: y + (bb.originY + bb.height) * k };
         const bw = box.x1 - box.x0;
-        // A real face: the eyes sit about a third of the box apart and nearly level. Anything else is a false find.
-        if (ipd < 6 || ipd / bw < 0.25 || ipd / bw > 0.6 || Math.abs(a) > 0.6) continue;
-        // Size from the face box too: a face turned a little shows its eyes closer together than they are.
-        const f = { x: (ax + bx) / 2, y: (ay + by) / 2, ipd: Math.max(ipd, bw * 0.5), a, score, box };
-        const same = out.find(o => overlap(o.box, f.box) > 0.15);
-        if (!same) out.push(f);
-        else if (f.score > same.score) Object.assign(same, f);
+        if (ipd / bw < 0.25 || ipd / bw > 0.6 || Math.abs(a) > 0.6) continue;   // eyes a third apart and near level
+        const same = out.find(o => overlap(o.box, box) > 0.15);
+        if (!same) out.push({ box, score });
+        else if (score > same.score) Object.assign(same, { box, score });
       }
     }
   }
-  return out.sort((p, q) => p.x - q.x);
+  return out.sort((p, q) => p.box.x0 - q.box.x0);
+}
+
+// Step 2: the 478 points of one face, read on a crop round its box.
+function readFace(c, box) {
+  const cxm = (box.x0 + box.x1) / 2, cym = (box.y0 + box.y1) / 2, side = (box.x1 - box.x0) * 2.4;
+  const crop = document.createElement("canvas"); crop.width = crop.height = 512;
+  crop.getContext("2d").drawImage(c, cxm - side / 2, cym - side / 2, side, side, 0, 0, 512, 512);
+  const p = vision.mesh.detect(crop).faceLandmarks[0];
+  return p ? p.map(q => [cxm - side / 2 + q.x * side, cym - side / 2 + q.y * side]) : null;
+}
+
+// A mask's points moved by one turn, size and shift so that its eye corners land on the two given points.
+function placeByEyes(k, ax, ay, bx, by) {
+  const P = maskPts[k], [p, q] = [P[33], P[263]];
+  const s = Math.hypot(bx - ax, by - ay) / Math.hypot(q[0] - p[0], q[1] - p[1]);
+  const r = Math.atan2(by - ay, bx - ax) - Math.atan2(q[1] - p[1], q[0] - p[0]);
+  const cs = Math.cos(r) * s, sn = Math.sin(r) * s;
+  return P.map(([x, y]) => [ax + (x - p[0]) * cs - (y - p[1]) * sn, ay + (x - p[0]) * sn + (y - p[1]) * cs]);
+}
+
+const centre = pts => {
+  let x = 0, y = 0; for (const i of OVAL) { x += pts[i][0]; y += pts[i][1]; } return [x / OVAL.length, y / OVAL.length];
+};
+// The points plus the two outer rings (head and neck), and the triangles that join them.
+function withRings(pts, rings = RINGS) {
+  const [mx, my] = centre(pts), all = pts.slice(), ring = [];
+  // a turned head: the nose sits off the outline's centre, and the back of the head sticks out the other way, so on
+  // that side the rings grow further (a face looking straight on has its nose near the centre and grows evenly)
+  const fx = mx - pts[1][0], fy = my - pts[1][1], turn = Math.hypot(fx, fy) || 1;
+  const reach = Math.min(1, turn / Math.max(1, Math.hypot(pts[454][0] - pts[234][0], pts[454][1] - pts[234][1])) * 5);
+  for (const f of rings) ring.push(OVAL.map(i => {
+    const vx = pts[i][0] - mx, vy = pts[i][1] - my, along = Math.max(0, (vx * fx + vy * fy) / ((Math.hypot(vx, vy) || 1) * turn));
+    const g = f * (1 + reach * along * along * (f - 1) * 1.4);
+    all.push([mx + vx * g, my + vy * g]); return all.length - 1; }));
+  return all;
+}
+let RTRIS = null;
+function ringTris() {
+  if (RTRIS) return RTRIS;
+  const n = OVAL.length, base = 478, rows = [OVAL, OVAL.map((_, i) => base + i), OVAL.map((_, i) => base + n + i)];
+  RTRIS = TRIS.slice();
+  for (let r = 0; r < 2; r++) for (let i = 0; i < n; i++) {
+    const a = rows[r][i], b = rows[r][(i + 1) % n], c = rows[r + 1][i], d = rows[r + 1][(i + 1) % n];
+    RTRIS.push([a, b, c], [b, d, c]);
+  }
+  return RTRIS;
+}
+
+// One triangle of the picture stretched onto one triangle of the canvas (grown by a pixel so no seams show).
+function tri(x, im, s, d) {
+  const [cx0, cy0] = [(d[0][0] + d[1][0] + d[2][0]) / 3, (d[0][1] + d[1][1] + d[2][1]) / 3];
+  const g = d.map(([px, py]) => { const l = Math.hypot(px - cx0, py - cy0) || 1; return [px + (px - cx0) / l * 0.9, py + (py - cy0) / l * 0.9]; });
+  const [[u0, v0], [u1, v1], [u2, v2]] = s, [[x0, y0], [x1, y1], [x2, y2]] = d;
+  const den = u0 * (v1 - v2) + u1 * (v2 - v0) + u2 * (v0 - v1);
+  if (Math.abs(den) < 1e-6) return;
+  const a = (x0 * (v1 - v2) + x1 * (v2 - v0) + x2 * (v0 - v1)) / den;
+  const b = (y0 * (v1 - v2) + y1 * (v2 - v0) + y2 * (v0 - v1)) / den;
+  const c = (x0 * (u2 - u1) + x1 * (u0 - u2) + x2 * (u1 - u0)) / den;
+  const e = (y0 * (u2 - u1) + y1 * (u0 - u2) + y2 * (u1 - u0)) / den;
+  const f = (x0 * (u1 * v2 - u2 * v1) + x1 * (u2 * v0 - u0 * v2) + x2 * (u0 * v1 - u1 * v0)) / den;
+  const h = (y0 * (u1 * v2 - u2 * v1) + y1 * (u2 * v0 - u0 * v2) + y2 * (u0 * v1 - u1 * v0)) / den;
+  x.save();
+  x.beginPath(); x.moveTo(g[0][0], g[0][1]); x.lineTo(g[1][0], g[1][1]); x.lineTo(g[2][0], g[2][1]); x.closePath(); x.clip();
+  x.setTransform(a, b, c, e, f, h);
+  x.drawImage(im, 0, 0);
+  x.restore();
+}
+
+// The face's points scaled about its centre (the Size slider) and shifted (dragging).
+function facePts(m) {
+  const [mx, my] = centre(m.pts);
+  return m.pts.map(([x, y]) => [mx + m.dx + (x - mx) * scale, my + m.dy + (y - my) * scale]);
+}
+
+// Step 5: the photo's light, blurred and made even round 1, to lay over a mask.
+function lightOf(pts, W, H) {
+  const [mx, my] = centre(pts), r = Math.hypot(pts[10][0] - pts[152][0], pts[10][1] - pts[152][1]);
+  const L = document.createElement("canvas"); L.width = W; L.height = H;
+  const lx = L.getContext("2d");
+  lx.filter = `grayscale(0.75) blur(${Math.max(2, r * 0.07)}px)`;
+  lx.drawImage(photo, 0, 0);
+  lx.filter = "none";
+  // the mean brightness inside the face, read from the blurred photo
+  const s = Math.max(4, Math.round(r * 0.6));
+  const d = lx.getImageData(Math.max(0, mx - s / 2), Math.max(0, my - s / 2), s, s).data;
+  let sum = 0, n = 0;
+  for (let i = 0; i < d.length; i += 16) { sum += (d[i] + d[i + 1] + d[i + 2]) / 3; n++; }
+  const mean = Math.max(30, sum / Math.max(1, n));
+  const E = document.createElement("canvas"); E.width = W; E.height = H;
+  const ex = E.getContext("2d");
+  ex.filter = `brightness(${(205 / mean).toFixed(3)}) contrast(0.85)`;   // the face's mean light reads as about 0.8
+  ex.drawImage(L, 0, 0);
+  return E;
 }
 
 async function load(file) {
@@ -171,7 +305,6 @@ async function load(file) {
   const url = URL.createObjectURL(file);
   const im = new Image();
   await new Promise((ok, no) => { im.onload = ok; im.onerror = no; im.src = url; });
-  // Work at most 1600 px on the long side: enough for a group chat, light on a phone.
   const r = Math.min(1, 1600 / Math.max(im.naturalWidth, im.naturalHeight));
   const c = document.createElement("canvas");
   c.width = Math.round(im.naturalWidth * r); c.height = Math.round(im.naturalHeight * r);
@@ -180,11 +313,16 @@ async function load(file) {
   photo = c;
   cv.width = c.width; cv.height = c.height + band();
   masks = [];
-  let found = [];
-  try { found = await findFaces(c); } catch (e) { found = []; }
-  found.forEach((f, i) => masks.push({ k: KEYS[i % KEYS.length], ...f }));
+  try {
+    await getVision();
+    findBoxes(c).forEach((f, i) => {
+      const pts = readFace(c, f.box);
+      if (pts) masks.push({ k: KEYS[i % KEYS.length], pts, dx: 0, dy: 0 });
+    });
+  } catch (e) { console.error(e); }
   if (!masks.length) {   // no face found: one mask in the middle, to drag into place
-    masks.push({ k: "grin", x: c.width / 2, y: c.height * 0.4, ipd: Math.min(c.width, c.height) * 0.12, a: 0 });
+    const e = Math.min(c.width, c.height) * 0.12;
+    if (vision) masks.push({ k: "grin", pts: placeByEyes("grin", c.width / 2 - e / 2, c.height * 0.4, c.width / 2 + e / 2, c.height * 0.4), dx: 0, dy: 0 });
     $("msg").textContent = "No face found. Drag the mask onto it and set the size.";
   } else {
     $("msg").textContent = masks.length === 1 ? "Done. Pick another face below if you like." : `Done: ${masks.length} faces. Tap one to change just that face.`;
@@ -200,20 +338,37 @@ function band() { return photo ? Math.round(Math.max(44, photo.width * 0.075)) :
 
 function draw() {
   if (!photo) return;
-  const B = band();
+  const W = photo.width, H = photo.height, B = band();
   cx.drawImage(photo, 0, 0);
   for (const m of masks) {
-    const f = FACES[m.k], im = imgs[m.k];
-    const s = (m.ipd * SPAN * scale) / f.ew;
-    cx.save(); cx.translate(m.x, m.y); cx.rotate(m.a); cx.scale(s, s);
-    cx.drawImage(im, -f.cx, -f.cy, f.w, f.h);
+    const P = maskPts[m.k];
+    if (!P) continue;
+    const pts = facePts(m), S = withRings(P), D = withRings(pts, PHOTO_RINGS);
+    // the mask stretched onto the face, on a layer of its own
+    const M = document.createElement("canvas"); M.width = W; M.height = H;
+    const mx = M.getContext("2d");
+    for (const t of ringTris()) tri(mx, imgs[m.k], t.map(i => S[i]), t.map(i => D[i]));
+    // the photo's light laid over it, only where the mask is
+    mx.globalCompositeOperation = "multiply";
+    mx.drawImage(lightOf(pts, W, H), 0, 0);
+    mx.globalCompositeOperation = "destination-in";
+    // keep the mask's own outline (multiply filled the clear parts): redraw the mask's shape as the keep mask
+    const K = document.createElement("canvas"); K.width = W; K.height = H;
+    const kx = K.getContext("2d");
+    for (const t of ringTris()) tri(kx, imgs[m.k], t.map(i => S[i]), t.map(i => D[i]));
+    mx.drawImage(K, 0, 0);
+    mx.globalCompositeOperation = "source-over";
+    // a soft shadow under it, then the mask
+    const r = Math.hypot(pts[10][0] - pts[152][0], pts[10][1] - pts[152][1]);
+    cx.save();
+    cx.shadowColor = "rgba(0,0,0,0.35)"; cx.shadowBlur = r * 0.12; cx.shadowOffsetY = r * 0.03;
+    cx.drawImage(M, 0, 0);
     cx.restore();
   }
-  // The band under the picture: where to get one
-  cx.fillStyle = "#24352B"; cx.fillRect(0, photo.height, photo.width, B);
+  cx.fillStyle = "#24352B"; cx.fillRect(0, H, W, B);
   cx.fillStyle = "#F3E9D2"; cx.textAlign = "center"; cx.textBaseline = "middle";
   cx.font = `${Math.round(B * 0.42)}px Impact, "Arial Narrow", Arial, sans-serif`;
-  cx.fillText(`OLD MAN WINTER CO.   ${LINK}`, photo.width / 2, photo.height + B / 2, photo.width * 0.94);
+  cx.fillText(`OLD MAN WINTER CO.   ${LINK}`, W / 2, H + B / 2, W * 0.94);
 }
 
 // Tap a face to change that one; drag to move it.
@@ -223,20 +378,24 @@ function at(ev) {
 }
 function hit(p) {
   let best = null, bd = Infinity;
-  for (const m of masks) { const d = Math.hypot(p.x - m.x, p.y - m.y); if (d < m.ipd * 2.2 * scale && d < bd) { best = m; bd = d; } }
+  for (const m of masks) {
+    const pts = facePts(m), [mx, my] = centre(pts), r = Math.hypot(pts[10][0] - pts[152][0], pts[10][1] - pts[152][1]);
+    const d = Math.hypot(p.x - mx, p.y - my);
+    if (d < r * 0.9 && d < bd) { best = m; bd = d; }
+  }
   return best;
 }
 cv.addEventListener("pointerdown", ev => {
   const p = at(ev), m = hit(p);
   if (!m) return;
-  drag = { m, dx: p.x - m.x, dy: p.y - m.y, sx: p.x, sy: p.y, moved: false };
+  drag = { m, sx: p.x, sy: p.y, dx0: m.dx, dy0: m.dy, moved: false };
   cv.setPointerCapture(ev.pointerId);
 });
 cv.addEventListener("pointermove", ev => {
   if (!drag) return;
   const p = at(ev);
   if (Math.hypot(p.x - drag.sx, p.y - drag.sy) > 6) drag.moved = true;
-  if (drag.moved) { drag.m.x = p.x - drag.dx; drag.m.y = p.y - drag.dy; draw(); }
+  if (drag.moved) { drag.m.dx = drag.dx0 + p.x - drag.sx; drag.m.dy = drag.dy0 + p.y - drag.sy; draw(); }
 });
 cv.addEventListener("pointerup", () => {
   if (drag && !drag.moved) { const m = drag.m; m.k = KEYS[(KEYS.indexOf(m.k) + 1) % KEYS.length]; if (masks.length === 1) mark(m.k); draw(); }
@@ -244,12 +403,13 @@ cv.addEventListener("pointerup", () => {
 });
 
 $("add").onclick = () => {
-  if (!photo) return;
-  const ipd = masks.length ? masks[masks.length - 1].ipd : Math.min(photo.width, photo.height) * 0.12;
-  masks.push({ k: KEYS[masks.length % KEYS.length], x: photo.width / 2, y: photo.height * 0.4, ipd, a: 0 });
+  if (!photo || !vision) return;
+  const e = masks.length ? Math.hypot(...[0, 1].map(j => masks[0].pts[263][j] - masks[0].pts[33][j])) : Math.min(photo.width, photo.height) * 0.12;
+  const k = KEYS[masks.length % KEYS.length];
+  masks.push({ k, pts: placeByEyes(k, photo.width / 2 - e / 2, photo.height * 0.4, photo.width / 2 + e / 2, photo.height * 0.4), dx: 0, dy: 0 });
   draw();
 };
-$("size").oninput =e => { scale = e.target.value / 100; draw(); };
+$("size").oninput = e => { scale = e.target.value / 100; draw(); };
 $("pick").onchange = e => load(e.target.files[0]);
 $("pick2").onchange = e => load(e.target.files[0]);
 

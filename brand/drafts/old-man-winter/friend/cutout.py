@@ -7,7 +7,7 @@ from collections import deque
 
 ROOT = "C:/Users/Hugil/OneDrive/Desktop/wavebreak8/"
 SRC = ROOT + "cloudflare/pages/public/masks/img/big-%s.jpg"
-OUT = ROOT + "brand/drafts/old-man-winter/friend/img/%s.png"
+OUT = ROOT + "brand/drafts/old-man-winter/friend/img/%s.webp"
 import os
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 
@@ -62,10 +62,9 @@ for face in sys.argv[1:]:
     al = Image.fromarray(alpha).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.2))
     out = im.convert("RGBA")
     out.putalpha(al)
-    # crop to the mask itself
-    bb = out.getbbox()
-    out = out.crop(bb)
-    out.save(OUT % face, optimize=True)
+    # keep the full square (the face points are found on the same square), 640 wide, as WebP
+    bb = (0, 0, 0, 0)
+    out.resize((640, 640), Image.LANCZOS).save(OUT % face, quality=85, method=6)
     if len(xs):
         ex0, ex1, ey0, ey1 = xs.min() - bb[0], xs.max() - bb[0], ys.min() - bb[1], ys.max() - bb[1]
         print(face, "size", out.size, "eye box", ex0, ey0, ex1, ey1, "eye px", len(xs))
