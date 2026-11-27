@@ -71,6 +71,7 @@ more easily: accuracy wins.
 | Deciding and making one film or still: its six stages (idea, chain, shots, cut, check, yes), each a file the next one needs | `experts/CONTEXT.md`; `python pieces.py` |
 | Research: the non-stop machine, its queue, its findings and where each lands in the business; read an area's latest answers before working in it | `research/CLAUDE.md`; `python research.py`, `python research.py for <area>` |
 | Deciding what film to make and why it should travel (audience, product, virality, platform) | `experts/CLAUDE.md` |
+| Can a film's views be predicted before posting: the blind test on 55 creators and our own films | `docs/reel-predictor-2026-11.md`; tools `predictor/` |
 | The best bets of the giants in copy, marketing, brand, product, content, social, production, and Mark's rules, as one chain | `experts/00_bets/METHOD.md`; evidence `docs/best-bets-research-2026-11-21.md` |
 | Making Reels in batches from moving footage: scenes, recipes, the checks a film must pass, each batch's record | `docs/reel-machine.md`; `brand/reels/machine.py` |
 | How Reels-only stores that hold no stock are run: nine read first hand, the posting plan, what the API can do | `docs/instagram-brand-research-2026-11.md` |

@@ -5774,3 +5774,5 @@ visits, 1 buy tap, 0 payments); Instagram links sent it about 26 visits; 8 Reels
 - 2026-11-27 "Set it this way": the success bar for films A and D (win over 2,167 views or over 3 shares; loss under 161 views at 7 days; in between is no answer; sales from ig, dm, fb in the 7 days after count most). Written in each piece's 1-idea.md; read due as gift-films-bar in calendar.json.
 
 - 2026-11-27 "Drop picture maker": move 1 of the mask push is dropped; draft and its counter change deleted (record in the brief). Threads joined by the owner the same day.
+
+- 2026-11-27 "I want you to test many reels from my feed on blind and adjust the predicter until it can accurately predict a wide variety of videos with a high likelihood of success", then "Yes begin" to downloading about 280 Reel videos (deleted after use). Result 2026-11-28: docs/reel-predictor-2026-11.md (Send-only judge 65% on fresh creators, 43% on our films; the 75% bar not reached).

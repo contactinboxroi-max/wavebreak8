@@ -73,3 +73,7 @@ method, not a measurement of ours.)
 
 ## What this cannot do
 Predict views. It removes weak ideas. The platform's numbers after posting are the only judge; feed them back.
+Measured (blind test of 2026-11-28, `../../docs/reel-predictor-2026-11.md`): a judge asked only "would a viewer
+send this to one particular person?" picked the more viewed of two Reels from the same creator 65% of the time on
+80 fresh pairs from other creators, and 43% on 23 pairs of our own films. Fuller judgements (hook, hold, replay,
+comments, freshness) did worse.
