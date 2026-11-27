@@ -1076,6 +1076,40 @@
    "why": "q-0089: only 1 awake-target post found; the sleeping-target posts reach reaction after 8 s",
    "p": 1,
    "asked": "2026-11-27"
+  },
+  {
+   "id": "q-0094",
+   "areas": [
+    "films"
+   ],
+   "question": "In 100K+ plays posts with a caption that names the joke in the first-frame text and a maker silently doing one small act (brushing, peeling, leaning) beside a relative already wearing the face, what is the length of the post and how many shares per 1,000 do posts under 15 s get against posts over 30 s?",
+   "done_when": "8 or more posts tagged by duration, compared by shares per 1,000 plays",
+   "why": "q-0088: early shape found, length unknown; decides whether the film is 10 s",
+   "p": 1,
+   "asked": "2026-11-27"
+  },
+  {
+   "id": "q-0095",
+   "areas": [
+    "films",
+    "audience"
+   ],
+   "question": "Is there any 100K+ plays post of a relative wearing an old man mask or old age filter where a second relative is awake and in frame at 0 s, found from creator profile pages rather than search?",
+   "done_when": "5 or more posts with plays and shares read from the post, or an honest count of none after reading 3 creator profiles",
+   "why": "q-0088 and q-0091: search returns discover pages with no video list; creator profiles may list them",
+   "p": 2,
+   "asked": "2026-11-27"
+  },
+  {
+   "id": "q-0096",
+   "areas": [
+    "platforms"
+   ],
+   "question": "Which public tool or page lists a TikTok creator's posts with plays and shares without a login, so research can read whole profiles instead of search hits?",
+   "done_when": "one named route tested on 3 creator profiles that returns post ids, plays and shares, or a stated refusal",
+   "why": "q-0088: search cannot list posts by setup, the cause of three short answers in a row",
+   "p": 2,
+   "asked": "2026-11-27"
   }
  ]
 }
