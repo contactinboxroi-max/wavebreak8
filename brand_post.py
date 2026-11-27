@@ -544,6 +544,12 @@ def ask_first(caption):
 PAGE_FACTS = HERE / "product data" / "own_page_masks.json"
 
 
+# "Under $20" (owner "Yes all", 2026-11-27, brief experts/brands/old-man-winter/briefs/2026-11-27-mask-push.md move 6):
+# the single is $18.00 on the page, so from the end of the Black Friday sale and its caption tests every caption names it
+# beside the 3 pack. It starts after the tests read on 2026-12-01 so it does not change their captions mid-test.
+UNDER20_FROM = dt.datetime(2026, 12, 1, 5, tzinfo=dt.timezone.utc)
+
+
 def price_tag(t=None, facts=None):
     try:
         d = facts or json.loads(PAGE_FACTS.read_text(encoding="utf-8"))
@@ -551,6 +557,9 @@ def price_tag(t=None, facts=None):
         when = [dt.datetime.strptime(re.match(r"\d{4}-\d\d-\d\d \d\d:\d\d(?= UTC)", sale[k]).group(0), "%Y-%m-%d %H:%M")
                 .replace(tzinfo=dt.timezone.utc) for k in ("from", "to")] if sale else None
         price = sale["3"]["price"] if when and when[0] <= (t or now()) < when[1] else usual
+        one = float(d["offers"].get("1", {}).get("price") or 0)
+        if UNDER20_FROM <= (t or now()) and 0 < one < 20:   # white elephant and Secret Santa limits are $20
+            return f"3 pack ${float(price):.2f} or one mask ${one:.2f} (under $20), free US shipping"
         return f"3 pack ${float(price):.2f}, free US shipping"
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         return None
@@ -1314,6 +1323,7 @@ def selftest():
     want("the first caption line carries the mask page's own 3 pack price: the sale price while the page's sale runs, the usual one after, none when the record cannot be read",
          with_price(f"{ASK}\n\nJoke.", day(23, 12), facts) == f"{ASK} 3 pack $31.99, free US shipping\n\nJoke."
          and with_price(f"{ASK}\n\nJoke.", dt.datetime(2026, 12, 1, 10, tzinfo=dt.timezone.utc), facts) == f"{ASK} 3 pack $39.99, free US shipping\n\nJoke."
+         and with_price(f"{ASK}\n\nJoke.", dt.datetime(2026, 12, 1, 10, tzinfo=dt.timezone.utc), {**facts, "offers": {**facts["offers"], "1": {"price": "18.00"}}}) == f"{ASK} 3 pack $39.99 or one mask $18.00 (under $20), free US shipping\n\nJoke."
          and with_price(f"{ASK}\n\nJoke.", day(23, 12), {"offers": {}}) == f"{ASK}\n\nJoke."
          and with_price(f"{ASK}\n\nJoke.", day(23, 12), {"offers": {"3": {"price": "39.99"}}, "sale": {"from": "soon", "to": "later", "3": {"price": "1"}}}) == f"{ASK}\n\nJoke."
          and with_price("A whole caption.", day(23, 12), facts) == "A whole caption." and with_price(None) is None
