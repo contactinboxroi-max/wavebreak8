@@ -16,6 +16,8 @@ daniellashaba, instagram.com/reel/DSf9vATEouN (2025-12-20): 7.5M views, 8.3 s, t
 page (read 2026-11-27) shows gift baskets and craft wrapping at the top, no joke reels, so its shape comes from here.
 
 ## Research
+- `research/findings/2026-11-22-q-0002.md`: white elephant and Secret Santa reveal films with 500K+ views, the candy scooter two-shot among them, and how the mask fits each shape.
+- `research/findings/2026-11-22-q-0008.md`: "white elephant gift exchange" searches rise from late November into December; last order dates for Christmas.
 - The single mask is $18.00 on the mask page and on eBay (functions/pay.js PACKS, verify.py, 2026-11-27).
 - Instagram's white elephant tag summary: the usual limit is under $25; office Secret Santa limits are often $20.
 - Weak line, as for won-white-elephant: made from the real product photo in Gemini, with the AI label.

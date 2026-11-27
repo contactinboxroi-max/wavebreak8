@@ -17,6 +17,8 @@ likes, 8.3 s. Two still shots of one object (the gift unwrapped, then the same g
 seek-and-draw; the sound was not heard (signed out).
 
 ## Research
+- `research/findings/2026-11-22-q-0002.md`: white elephant and Secret Santa reveal films with 500K+ views, the candy scooter two-shot among them, and how the mask fits each shape.
+- `research/findings/2026-11-22-q-0008.md`: "white elephant gift exchange" searches rise from late November into December; last order dates for Christmas.
 - Instagram's white elephant tag page, read 2026-11-27: 310K reels; its summary says the usual limit is under $25.
 - The four answers' weak line (said to the owner 2026-11-27): the reference is a real phone video of a real object;
   ours is made from the real product photos in Gemini, with the AI label.

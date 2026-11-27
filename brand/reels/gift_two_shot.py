@@ -16,8 +16,10 @@ from PIL import Image, ImageDraw, ImageFilter
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent.parent
+sys.path.insert(0, str(REPO))
 sys.path.insert(0, str(REPO / "reels/ads/balaclava-3pack"))
 from studio import font  # noqa: E402
+import pieces  # noqa: E402  (stage 4 is written by the tool, experts/CONTEXT.md)
 
 W, H, FPS = 1080, 1920, 30
 STILLS = REPO / "footage/gemini/stills"
@@ -110,7 +112,12 @@ def render(name):
                         "-filter_complex", f"[1:a]afade=t=in:d=0.2,afade=t=out:st={dur - 0.6:.3f}:d=0.6,loudnorm=I=-21:TP=-2:LRA=7,alimiter=limit=0.8[a]",
                         "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20",
                         "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(out)], check=True)
-    print(out, f"{dur:.2f}s")
+    said = subprocess.run([sys.executable, str(HERE / "machine.py"), "check", str(out)], capture_output=True,
+                          text=True, encoding="utf-8", errors="replace").stdout.strip().splitlines()
+    problems = [] if said and said[-1].startswith("passes") else [said[-1] if said else "check did not run"]
+    pieces.write_cut("old-man-winter", name, "brand/reels/gift_two_shot.py", out, problems,
+                     f"{dur:.2f} s, {out.stat().st_size / 1e6:.2f} MB, audio 48 kHz at -21 LUFS")
+    print(out, f"{dur:.2f}s", "; ".join(problems) or "passes the check")
 
 
 if __name__ == "__main__":
