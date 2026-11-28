@@ -3055,10 +3055,10 @@
   },
   {
    "id": "youtube-shorts",
-   "due": "2026-11-28",
+   "due": "2026-11-29",
    "goal": "sales",
-   "what": "YouTube Shorts on @OldManWinterCo (owner 'Yes all', 2026-11-27, move 9): post the next proven films there, 2 a day, in the order of their Instagram views (dont-send, peek-a, crew-drop, buddy-a, peek-c, then the rest of the posted queue), from YouTube Studio in the owner's Chrome.",
-   "then": "Each: title = the film's line + #shorts; description = the line, the shop link, 'Free US shipping, 30 day refund.', the film's AI line, 4 hashtags; not made for kids; AI label Yes when any scene is AI-made; Public. On 2026-12-01 read each Short's views in Studio beside its Instagram views and tell the owner whether YouTube is worth keeping. Move due 1 day."
+   "what": "YouTube Shorts on @OldManWinterCo: every film that goes out on Instagram also goes to YouTube, up to the charter's youtube_shorts_per_day (10 since 2026-11-28, owner 'Yes' to matching all platforms). python brand_post.py youtube [n] lists what goes next (backlog best first) with title and words; uploads in YouTube Studio in the owner's Chrome; the record is product data/youtube_posts.json.",
+   "then": "2026-11-28: 7 uploaded (turning-40, dont-send, peek-a, crew-drop, santa-crew, buddy-a, peek-c), each not for kids, AI label on, Public. The 8th (peek-b) was stopped by YouTube: 'Daily upload limit reached. Upload more videos daily after a one-time verification or wait 24 hours.' The verification is the owner's (Studio shows a Verify link). NEXT: peek-b first (check Studio for its unfinished draft and publish that rather than uploading again), then santa-under-20, gift-crew and down the list, as many as the limit allows. On 2026-12-01 read each Short's views in Studio beside its Instagram views."
   },
   {
    "id": "gift-films-bar",
