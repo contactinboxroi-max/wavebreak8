@@ -26,3 +26,8 @@ On the three study films shown together (owner, 2026-11-28): "I only found C fun
   mask before the end card; the hood seams seen from the side "look like stitched scars" (2 to 2.5 s); the end card
   leads with the moustache mask, not the grin he wore; 5 to 6 s has nothing new.
 - Would send: "probably no one as it stands"; at most a friend who always bails for the hot tub.
+
+## Third cut (2026-11-29, owner "Yes" to the four fixes)
+- `footage/reels/old-man-winter/study-b-hot-tub-look-1.jpg`, 3 frames a second, the whole film (7.6 s): "Me at 34 in
+  my old man ski mask when the crew texts 'one more run?'"; the card "Ski crew / One more run?" 1.3 to 4.8 s; "Hard
+  pass." from 3.0 s; ends on the grin's own studio photo alone. The tool's check passes.

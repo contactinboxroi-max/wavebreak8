@@ -30,3 +30,9 @@ On the three study films shown together (owner, 2026-11-28): "I only found C fun
   the end card; all four look like one man (same hoodie); "the one whose wife said no" (her hand at his shoulder
   read as maybe showing him a text); the end card leads with the moustache mask, not the grin he wore.
 - Would send: "probably nobody as it stands"; at most the list to a ski group chat.
+
+## Third cut (2026-11-29, owner "Yes" to the four fixes)
+- `footage/reels/old-man-winter/study-a-snow-report-look-1.jpg`, 3 frames a second, the whole film (9.7 s): "Every
+  ski trip has these three:" over the hungover one, the keen one, then "The dad who's been up since 4, in his old man
+  ski mask" over the grin mask (0.5 s moving, then the held frame); ends on the grin's own studio photo alone, "It's a
+  ski mask.", "Comment MASK for the link". The wife shot is out. The tool's check passes.

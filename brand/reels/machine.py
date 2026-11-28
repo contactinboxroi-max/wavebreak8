@@ -1715,23 +1715,26 @@ SCENES["old-man-winter"].update({
 # four" list ending on the dad up since 4 (C's joke, the one the owner laughed at); B becomes a plain "me at 34
 # when..." line. The first wording ("1 inch of new snow." / Pessimist, Optimist, My wife, Me since 40; and "4:15.
 # The crew is still out there. I'm in the hot tub with ice on my left knee.") needed explaining.
-_FOUR = "Every ski trip\nhas these four:"
+# Third wording (owner "Yes", 2026-11-29, to the four fixes the cold reads of that day led to): A and B end on the
+# grin's own photo (the face he wore), A drops the wife (not read), A and B say "ski mask" as the face appears (no
+# reader saw a mask before the end), and B's crew asks "One more run?" (not every viewer knows "last chair") and he
+# answers "Hard pass." (his grin read as "yes, let's go").
+_THREE = "Every ski trip\nhas these three:"
 FILMS["old-man-winter"] += [
     dict(name="study-a-snow-report", batch=29, idea="opening study, source A: clebmoran's label list (5.3M) moved to the "
-         "four people on every ski trip; the last is the dad up since 4, in the old face", line=f"{_FOUR}\nThe hungover one",
-         quiet=True, quiet_size=56, words=False,
-         pops=True, track="comical", hit=(3, 0), card=True, loop=True, end_shot="It's a ski mask.", end_beats=3,
-         caption="Tag the one whose wife said no.",
-         parts=[P("a-pess", 8, 0.0, line=f"{_FOUR}\nThe hungover one"), P("a-boots", 5.5, 0.0, line=f"{_FOUR}\nThe keen one"),
-                P("a-wife", 2.75, 0.0, line=f"{_FOUR}\nThe one whose wife said no"),
-                P("a-mask", 1.6, 0.0, line=f"{_FOUR}\nThe dad who's been up since 4"),
-                P("a-mask", 5, 0.70, line=f"{_FOUR}\nThe dad who's been up since 4", hold=True, soft=True)]),
+         "people on every ski trip; the last is the dad up since 4, in his old man ski mask", line=f"{_THREE}\nThe hungover one",
+         quiet=True, quiet_size=56, words=False, end_kit="balaclava_3pack_grin.png",
+         pops=True, track="comical", hit=(2, 0), card=True, loop=True, end_shot="It's a ski mask.", end_beats=3,
+         caption="Every trip has a dad who's been up since 4.",
+         parts=[P("a-pess", 8, 0.0, line=f"{_THREE}\nThe hungover one"), P("a-boots", 5.5, 0.0, line=f"{_THREE}\nThe keen one"),
+                P("a-mask", 1.6, 0.0, line=f"{_THREE}\nThe dad who's been up since 4,\nin his old man ski mask"),
+                P("a-mask", 5, 0.70, line=f"{_THREE}\nThe dad who's been up since 4,\nin his old man ski mask", hold=True, soft=True)]),
     dict(name="study-b-hot-tub", batch=29, idea="opening study, source B: our proven age joke on a new first scene, a "
-         "ski condo hot tub at dusk", line="Me at 34 when the crew\ntexts 'last chair?'",
+         "ski condo hot tub at dusk", line="Me at 34 in my old man\nski mask when the crew\ntexts 'one more run?'",
          words=False, loop=False, pops=True, track="comical", hit=(0, 5), card=True, end_shot="It's a ski mask.",
-         end_beats=3, caption="The knee voted. The knee won.",
-         cards=[("Ski crew", "Last chair?", 1.2, 4.8, 520)],
-         parts=[P("b-tub", 15, 0.0)]),
+         end_beats=3, caption="The knee voted. The knee won.", end_kit="balaclava_3pack_grin.png",
+         cards=[("Ski crew", "One more run?", 1.2, 4.8, 640)],
+         parts=[P("b-tub", 15, 0.0, say="Hard pass.", after=7)]),
 ]
 # C: two Gemini videos (2026-11-28) from the owner-approved car picture and the door picture.
 _GEM_C = "AI-made by the store in Google's Gemini: a picture drawn from the store's own listing photo of this face, then set moving (2026-11-28)"
@@ -2169,7 +2172,9 @@ def ending(brand, film, last_clip, last_t):
         last = last.crop((0, BAND, W, BAND + W)).resize((H, H), Image.LANCZOS).crop(((H - W) // 2, 0, (H + W) // 2, H))
     back = last.filter(ImageFilter.GaussianBlur(28))
     back = Image.blend(back, Image.new("RGB", (W, H), (0, 0, 0)), 0.45)
-    masks = cut_out(KIT / "balaclava_3pack_hero.png").resize((760, 760), Image.LANCZOS)
+    # end_kit: one face's own studio photo in place of the three, for a film whose man wore that face (a cold reader
+    # of 2026-11-29: the three opened on the moustache while he had worn the grin, "an extra beat" to match them)
+    masks = cut_out(KIT / film.get("end_kit", "balaclava_3pack_hero.png")).resize((760, 760), Image.LANCZOS)
     x0, y0 = (W - 760) // 2, 250        # 760 at 250 (1000 at 360 until 2026-11-20): the words under it must clear Instagram's own buttons
     whole = back.copy()
     whole.paste(masks, (x0, y0), masks)
@@ -2180,11 +2185,11 @@ def ending(brand, film, last_clip, last_t):
         return still.at
     # the three masks as three pieces: the largest three patches of the cut-out, the top one first, then left to right
     n, lab, stats, _ = cv2.connectedComponentsWithStats((np.asarray(masks)[..., 3] > 60).astype(np.uint8))
-    three = sorted(sorted(range(1, n), key=lambda k: -stats[k][4])[:3], key=lambda k: (stats[k][1] > 150, stats[k][0]))
+    three = sorted(sorted(range(1, n), key=lambda k: -stats[k][4])[:ends(film)], key=lambda k: (stats[k][1] > 150, stats[k][0]))
     pieces = [(masks.crop((x, y, x + w, y + h)), x0 + x, y0 + y) for x, y, w, h, _ in (stats[k] for k in three)]
 
     def at(t):
-        if t >= POP * 2 + 0.16:
+        if t >= POP * (ends(film) - 1) + 0.16:
             return still.at(t)
         im = back.copy()
         for i, (piece, x, y) in enumerate(pieces):
@@ -2199,6 +2204,11 @@ def ending(brand, film, last_clip, last_t):
 
 
 POP = 0.2       # seconds between the three masks landing at the end of a film with pops=True
+
+
+def ends(film):
+    """How many masks land at the end: one when the film ends on a single face's photo (end_kit)."""
+    return 1 if film.get("end_kit") else 3
 
 
 def quiet_words(over, rows, y=170, size=58):
@@ -2370,7 +2380,7 @@ def build(brand, film):
                 tag(over, "Real product photo")
                 return still(t)
             masks = film.get("pops") and not film.get("end_photo")
-            k = ease((t - (POP * 2 + 0.1 if masks else 0)) / 0.12)     # the words wait for the third mask
+            k = ease((t - (POP * (ends(film) - 1) + 0.1 if masks else 0)) / 0.12)     # the words wait for the last mask
             caption(over, top, 1030, size=84, alpha=k)
             caption(over, bottom, 1128, size=60, alpha=k)
             caption(over, END_ASK, 1206, size=62, alpha=k)
@@ -2378,7 +2388,7 @@ def build(brand, film):
             return still(t)
         parts.append(((edge[-1] - edge[-2]) / FPS, end))
         if film.get("pops") and not film.get("end_photo"):
-            fx += [(edge[-2] / FPS + POP * i, "pop", 0.22) for i in range(3)]
+            fx += [(edge[-2] / FPS + POP * i, "pop", 0.22) for i in range(ends(film))]
         if nat and (film.get("track", "spring") is None or film.get("bare")):      # no music: the last scene's own sound carries on under the masks
             # end_sound names another scene for it, when the last one's sound holds an event (gta-waiter: the snow burst
             # would play a second time under the masks)
