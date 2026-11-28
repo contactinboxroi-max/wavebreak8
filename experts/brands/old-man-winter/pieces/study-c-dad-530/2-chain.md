@@ -9,5 +9,9 @@
 | end | the real masks, and the order-by date for Christmas | the gift for that dad | send it to a sibling |
 
 ## Read off the chain
+- Joke: every family has the dad who has everyone in the car at 5:30, and he has always been an old man about it.
+- Hook: a dark driveway, headlights snapping on, an old face behind the wheel.
+- Payoff on the product: dad is the old man; the mask is the gift for exactly that dad.
+- Proven hook, moved: the "what dads do" identity post (pilotdadwalt, 2.9M), moved to the ski trip morning.
 - "Who is that?" opens at 0 s and is answered at 4 s (dad); "does he say anything?" is answered by silence.
 - Hands: dad's two hands on the wheel and the clock; the teen carries skis in both hands (count them in the shots).

@@ -38,4 +38,4 @@ First person, someone else in it (dad), an exact detail (5:30, 1998), plain, no 
 - **Weak, said first:** the reference's shape is not read frame by frame yet, and Send has not helped on our own films.
 
 ## Go
-(waits for the owner)
+"Make all 3" (owner, 2026-11-28), on the three ideas as shown in chat the same day.

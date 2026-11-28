@@ -35,4 +35,4 @@ old face pays it off.
   the idea, which is what source B is for.
 
 ## Go
-(waits for the owner)
+"Make all 3" (owner, 2026-11-28), on the three ideas as shown in chat the same day.

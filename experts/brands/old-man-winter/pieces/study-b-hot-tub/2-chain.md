@@ -9,5 +9,9 @@
 | end | the real masks | where to get it | comment or tap |
 
 ## Read off the chain
+- Joke: by 4:15 on a ski trip the 34-year-old is already the old man, soaking his knee while the crew skis.
+- Hook: steam, a hot tub, a man pulling a mask over his face in the first second.
+- Payoff on the product: the old face, sinking into the bubbles.
+- Proven hook, moved: our own age joke and put-on move (im-84, turning-40), set in a new place.
 - The question "why the mask?" opens at 0 s and is answered by the old face at 2 s; "will he go?" carries to the end.
 - Hands: one man, two hands, the phone on the edge (no hand-offs to check).

@@ -10,5 +10,9 @@
 | end | the real masks | where to get it | comment or tap |
 
 ## Read off the chain
+- Joke: every kind of skier reads the same 1 inch forecast differently, and the one who turned 40 has become the old man.
+- Hook: a man staring at a phone under the label "Pessimist:".
+- Payoff on the product: the last label pulls the mask on and is instantly old.
+- Proven hook, moved: the 5.3M label list (clebmoran), from a jar of water to a snow report.
 - Every beat raises "who is next?"; the last label answers it on the product.
 - The weak beats are 3 and 4 (mild gags). Cut test: removing beat 3 loses nothing, so it may go.

@@ -39,4 +39,4 @@ face, already at the door with a thermos).
   and the middle gags (snowboarder, wife) are mild. The owner has read AI people as "AI and uncanny".
 
 ## Go
-(waits for the owner)
+"Make all 3" (owner, 2026-11-28), on the three ideas as shown in chat the same day.
