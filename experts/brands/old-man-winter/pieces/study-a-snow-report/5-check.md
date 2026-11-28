@@ -36,3 +36,8 @@ On the three study films shown together (owner, 2026-11-28): "I only found C fun
   ski trip has these three:" over the hungover one, the keen one, then "The dad who's been up since 4, in his old man
   ski mask" over the grin mask (0.5 s moving, then the held frame); ends on the grin's own studio photo alone, "It's a
   ski mask.", "Comment MASK for the link". The wife shot is out. The tool's check passes.
+
+## Owner's look on the reworded cuts (2026-11-29)
+"A is weak. The captions mention 4 people while the video shows the same man. The last frame freezes. And the wife
+scene is not clear." (The third cut had already dropped the wife and says three; the same man in every shot and the
+frozen last shot remain in it.)
