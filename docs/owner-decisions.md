@@ -5776,3 +5776,5 @@ visits, 1 buy tap, 0 payments); Instagram links sent it about 26 visits; 8 Reels
 - 2026-11-27 "Drop picture maker": move 1 of the mask push is dropped; draft and its counter change deleted (record in the brief). Threads joined by the owner the same day.
 
 - 2026-11-27 "I want you to test many reels from my feed on blind and adjust the predicter until it can accurately predict a wide variety of videos with a high likelihood of success", then "Yes begin" to downloading about 280 Reel videos (deleted after use). Result 2026-11-28: docs/reel-predictor-2026-11.md (Send-only judge 65% on fresh creators, 43% on our films; the 75% bar not reached).
+
+- 2026-11-28 "1" (find new openings that travel), "treat this like a research", then "Yes" to the opening study (docs/opening-study-2026-11.md). Gate result the same day: Facebook 0.18 and TikTok 0.32 rank agreement with Instagram, so Instagram stays the only judge.
