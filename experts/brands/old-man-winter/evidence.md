@@ -257,3 +257,5 @@ Not copied: its ending, "COMMENT Viral" for a list (comment-for-link is banned i
 
 2026-11-28 (q-0101, research/findings/2026-11-28-q-0101.md): creator post lists could not be read (tikwm list endpoint behind a Cloudflare check, TikTok profile pages hold no list, Instagram 429), so 0 new ids. One unread lead: Ross Smith and Granny, Facebook, grandson in prosthetics as an old man pranking his awake grandmother, about 2M views claimed on a Shorty Awards page; reaction second and shares not read. Not a reference until read.
 2026-11-28 (q-0105, research/findings/2026-11-28-q-0105.md; q-0104, research/findings/2026-11-28-q-0104.md): YouTube watch pages return a Google bot check and the Facebook post gives only its title, so 0 plays counted and the Ross Smith numbers stay claimed. 4 candidate YouTube ids listed unread. Still no counted relative-in-mask film with a second relative reacting.
+
+- 2026-11-28 (research/findings/2026-11-28-q-0014.md): the 3.6M film (mask in hands in the first frame, ski shop) draws buy asks (9 of its top 40) and no AI doubt; the 4.8M crew film draws AI doubt (14 of its top 40). Copy the first, keep the crew, and show the real mask.

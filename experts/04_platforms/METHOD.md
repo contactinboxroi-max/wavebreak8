@@ -73,3 +73,6 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 
 - 2026-11-25 (research/findings/2026-11-25-q-0068.md): on 13 mask posts at 100K+, on-screen caption style (held to the last frame, first frame only, none) does not sort shares per 1,000 plays (medians 1.69, 2.04, 1.76; groups of 3, 3, 7). Treat a held line as free, not as a lever. Spoken arm untested.
 - 2026-11-26 (research/findings/2026-11-26-q-0071.md): on 13 mask posts at 100K+, a spoken opening line (5 posts, median 1.76 shares per 1,000 plays) does not beat no spoken opening (8 posts, 1.87); a reacting relative or crew in frame reads higher than a wearer alone (2.04 and 2.15 vs 1.50) but on 3 posts each. Machine transcript, small samples.
+
+**Facebook Reels on a tiny Page (2026-11-28)**
+- research/findings/2026-11-28-q-0028.md: the Old Man Winter Co. Page (1 follower on 2026-11-22, 3 now) posted 32 Reels in 6 days: median 163 views, highest 1,102, 6,318 in total, 2 new followers. The Wavebreak8 Page (26 followers, other products) got a median 6 on 25 Reels. Meta gives no number for small Pages. Next read: 2026-12-06.

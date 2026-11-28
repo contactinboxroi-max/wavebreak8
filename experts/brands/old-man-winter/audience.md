@@ -100,3 +100,5 @@ views, the top 40 each). The four TikToks of this exact mask (4.8M, 3.6M, 819,90
 - 2026-11-25 (research/findings/2026-11-25-q-0066.md): the AI doubt is loud under the 4.8M film only (53 of its first 198 comments match an AI word); under the 3.9M film that also carries the label it is 1 of 198, and 0 of 115 under the 9 s real crew film. Asks to buy: 16 of 198, 17 of 198, 3 of 115, 8 of 80 (word search, third party reader).
 
 - 2026-11-26 (research/findings/2026-11-26-q-0077.md): the first 5 reviews on the 709 review TikTok Shop listing: 4 of 5 are photos of buyers wearing it alone, a hard hat in one and a hi-vis vest in another; buyers say they bought several for friends or co-workers ("3pcs Mix") and laughed.
+
+- 2026-11-28 (research/findings/2026-11-28-q-0014.md): 407 comments read under the four exact-mask TikToks (via tikwm, claimed). Top 40 of the 4.8M film: 14 on AI or the moving mouth, 3 on women's safety at night (its 2nd comment, 698 likes, "a way to be safe at night"); top 40 of the 3.6M: 0 on AI, 9 ask where to buy. No gift line, no wife to husband. The two smaller films have 11 comments between them.
