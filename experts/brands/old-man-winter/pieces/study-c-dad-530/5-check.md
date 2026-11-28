@@ -20,3 +20,9 @@
 
 ## Owner's look
 On the three study films shown together (owner, 2026-11-28): "I only found C funny".
+
+## Cold read (2026-11-29, one fresh reader, 2 fps sheet, no sound, no brief; the control, the film the owner found funny)
+- Joke as read: "every ski family has a dad who has everyone in the car by 5:30 AM". The line "lands right away".
+- Not read: that the face is a mask ("reads as a real, slightly odd or AI-looking old man"); "It's a ski mask" first
+  read as the teen's black balaclava; 6 to 8 s has no new beat after the line is read.
+- Would send: "a sibling, or the ski group chat, with 'this is literally Dad'", for the line.

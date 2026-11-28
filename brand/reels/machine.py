@@ -1690,7 +1690,7 @@ SCENES["old-man-winter"].update({
     "a-pess": dict(src=GEM / "study-a-pessimist-01.mp4", a=1.2, b=6.0, sharpen=0.5, made=_FLOW_LITE,
                    shows="night kitchen, a man at the table seen from behind turns his phone face down and drops his "
                          "forehead onto his arms"),
-    "a-boots": dict(src=GEM / "study-a-boots-01.mp4", a=0.0, b=3.0, box=(270, 420, 400, 712), sharpen=0.5, made=_FLOW_LITE,
+    "a-boots": dict(src=GEM / "study-a-boots-01.mp4", a=0.0, b=3.0, box=(270, 340, 400, 712), sharpen=0.5, made=_FLOW_LITE,
                     shows="closer, the same man from behind stamps his foot into a ski boot on the kitchen chair (from "
                           "3.5 s of the clip he walks off and leaves the boot behind: left out)"),
     "a-wife": dict(src=GEM / "study-a-wife-01.mp4", a=0.0, b=1.55, box=(320, 300, 400, 712), sharpen=0.5, made=_FLOW_LITE,
@@ -1710,21 +1710,27 @@ SCENES["old-man-winter"].update({
                   shows="dusk, a ski condo hot tub in the snow: the grin mask settles it at the neck, his phone on the "
                         "edge lights up, he looks at it and grins back at us; a blue ice pack beside the phone"),
 })
-_SNOW = "1 inch of new snow."
+# Second wording (owner, 2026-11-28/29: "I only found C funny", then of A and B: "Can't we make it so that everyone
+# can understand? Or at least our target audience?"). Same shots, new words: A becomes the "every trip has these
+# four" list ending on the dad up since 4 (C's joke, the one the owner laughed at); B becomes a plain "me at 34
+# when..." line. The first wording ("1 inch of new snow." / Pessimist, Optimist, My wife, Me since 40; and "4:15.
+# The crew is still out there. I'm in the hot tub with ice on my left knee.") needed explaining.
+_FOUR = "Every ski trip\nhas these four:"
 FILMS["old-man-winter"] += [
-    dict(name="study-a-snow-report", batch=29, idea="opening study, source A: clebmoran's label list (5.3M) moved to a "
-         "1 inch snow report; the last label is the old face", line=f"{_SNOW}\nPessimist:", words=False,
+    dict(name="study-a-snow-report", batch=29, idea="opening study, source A: clebmoran's label list (5.3M) moved to the "
+         "four people on every ski trip; the last is the dad up since 4, in the old face", line=f"{_FOUR}\nThe hungover one",
+         quiet=True, quiet_size=56, words=False,
          pops=True, track="comical", hit=(3, 0), card=True, loop=True, end_shot="It's a ski mask.", end_beats=3,
-         caption="Same forecast. Very different mornings.",
-         parts=[P("a-pess", 8, 0.0, line=f"{_SNOW}\nPessimist:"), P("a-boots", 5.5, 0.0, line=f"{_SNOW}\nOptimist:"),
-                P("a-wife", 2.75, 0.0, line=f"{_SNOW}\nMy wife:"),
-                P("a-mask", 1.6, 0.0, line=f"{_SNOW}\nMe since 40:"),
-                P("a-mask", 5, 0.70, line=f"{_SNOW}\nMe since 40:", hold=True, soft=True)]),
+         caption="Tag the one whose wife said no.",
+         parts=[P("a-pess", 8, 0.0, line=f"{_FOUR}\nThe hungover one"), P("a-boots", 5.5, 0.0, line=f"{_FOUR}\nThe keen one"),
+                P("a-wife", 2.75, 0.0, line=f"{_FOUR}\nThe one whose wife said no"),
+                P("a-mask", 1.6, 0.0, line=f"{_FOUR}\nThe dad who's been up since 4"),
+                P("a-mask", 5, 0.70, line=f"{_FOUR}\nThe dad who's been up since 4", hold=True, soft=True)]),
     dict(name="study-b-hot-tub", batch=29, idea="opening study, source B: our proven age joke on a new first scene, a "
-         "ski condo hot tub at dusk", line="4:15. The crew is\nstill out there. I'm in\nthe hot tub with ice\non my left knee.",
+         "ski condo hot tub at dusk", line="Me at 34 when the crew\ntexts 'last chair?'",
          words=False, loop=False, pops=True, track="comical", hit=(0, 5), card=True, end_shot="It's a ski mask.",
          end_beats=3, caption="The knee voted. The knee won.",
-         cards=[("Ski crew", "Last chair?", 1.2, 4.8, 620)],
+         cards=[("Ski crew", "Last chair?", 1.2, 4.8, 520)],
          parts=[P("b-tub", 15, 0.0)]),
 ]
 # C: two Gemini videos (2026-11-28) from the owner-approved car picture and the door picture.

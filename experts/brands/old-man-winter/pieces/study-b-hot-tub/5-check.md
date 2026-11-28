@@ -18,3 +18,11 @@
 
 ## Owner's look
 On the three study films shown together (owner, 2026-11-28): "I only found C funny".
+
+## Cold read (2026-11-29, one fresh reader, the second wording, 2 fps sheet, no sound, no brief)
+- Joke as read: "at 34 you're already 'the old guy' ... he just sits in the hot tub grinning". The line was
+  understood ("hot tub instead of last chair lands as relatable from the caption alone").
+- Not read: that he says no (his grin at the message "could just as well mean yes, let's go"); that the face is a
+  mask before the end card; the hood seams seen from the side "look like stitched scars" (2 to 2.5 s); the end card
+  leads with the moustache mask, not the grin he wore; 5 to 6 s has nothing new.
+- Would send: "probably no one as it stands"; at most a friend who always bails for the hot tub.

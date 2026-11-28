@@ -22,3 +22,11 @@
 
 ## Owner's look
 On the three study films shown together (owner, 2026-11-28): "I only found C funny".
+
+## Cold read (2026-11-29, one fresh reader, the second wording, 2 fps sheet, no sound, no brief)
+- Joke as read: "a 'four people on every ski trip' list ... the last one turns out to be the dad grinning in a bald,
+  gap-toothed old man face, which the end card says is a ski mask." The list and the types were understood.
+- Not read: why the dad has an old face ("nothing about being up since 4 explains" it); that it is a mask before
+  the end card; all four look like one man (same hoodie); "the one whose wife said no" (her hand at his shoulder
+  read as maybe showing him a text); the end card leads with the moustache mask, not the grin he wore.
+- Would send: "probably nobody as it stands"; at most the list to a ski group chat.

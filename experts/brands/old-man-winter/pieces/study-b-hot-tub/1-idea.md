@@ -36,3 +36,8 @@ old face pays it off.
 
 ## Go
 "Make all 3" (owner, 2026-11-28), on the three ideas as shown in chat the same day.
+
+## Second wording (2026-11-29, before any post)
+On the first cut the owner said "I only found C funny", and of B: "What's the joke", then "Can't we make it so that
+everyone can understand? Or at least our target audience?". Same shot, new line: "Me at 34 when the crew texts
+'last chair?'", the message card kept. The ice on the knee is gone from the words (the picture had it on the edge).

@@ -40,3 +40,9 @@ face, already at the door with a thermos).
 
 ## Go
 "Make all 3" (owner, 2026-11-28), on the three ideas as shown in chat the same day.
+
+## Second wording (2026-11-29, before any post)
+On the first cut the owner said "I only found C funny", and of A: "What's the joke", then "Can't we make it so that
+everyone can understand? Or at least our target audience?". Same shots, new words: "Every ski trip has these four:"
+with "The hungover one", "The keen one", "The one whose wife said no", "The dad who's been up since 4" (the old
+face). The list now names people everyone has on a trip, and ends on C's dad joke. The snow report is gone.
