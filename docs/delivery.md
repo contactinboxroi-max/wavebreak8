@@ -236,3 +236,7 @@ order will most likely arrive after Christmas.
 ## 2026-11-24: what rival 3 packs promise (research/findings/2026-11-24-q-0011.md)
 Of 558 US-located old man mask listings read on eBay, 17 promise arrival by Nov 29 and 157 by Dec 2 (to New York 10001);
 13 three packs with the fastest dates ask $28.59 to $41.44, against our $39.99.
+
+## 2026-11-28: first One Cart 3 pack order tracked (research/findings/2026-11-28-q-0022.md)
+Last leg is Maersk Logistics And Services USA, not read as USPS. Order 1124091956556963 paid 2026-11-17, across US customs day 6.7, at the local facility day 8.6, not delivered at the read (day 11.0). Door day to be logged by 3pack-one-cart-arrival-look.
+Also research/findings/2026-11-28-q-0107.md (same read).

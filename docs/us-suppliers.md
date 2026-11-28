@@ -362,3 +362,6 @@ Still no wholesale or dropship source with US stock. eBay, 558 listings located 
 New York: 17 listings (11 sellers) promise arrival by Nov 29, 157 by Dec 2; the 196 Chicago (606) listings promise
 Dec 1 to 3. Three resellers show Nov 25 to 28 with free shipping (ros-store NY, samihf0 FL, academi0 PA); they are
 sellers, not suppliers, and their real stock was not tested.
+
+## 2026-11-28: One Cart first order tracking (research/findings/2026-11-28-q-0022.md)
+Selection Standard parcel from One Cart Market Store reached a US local facility 8.6 days after payment; last leg Maersk Logistics USA. Door day not yet known.
