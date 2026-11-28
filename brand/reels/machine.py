@@ -2433,6 +2433,8 @@ def _caption_of(brand, film):
         real = real.replace("AI-made scenes.", "AI-made scenes, and one seller's own video of the real mask.")     # real-turn among AI scenes
     # a stock scene says what it is (what="ski clip"); without that it is the chairlift ride
     what = next((s.get("what", "chairlift clip") for s in scenes if s.get("stock")), "chairlift clip")
+    if film.get("end_kit"):     # one face's photo at the end, not the three
+        real = real.replace("The three masks at the end are the real ones.", "The mask at the end is the real one.")
     real = film.get("real_note") or real.replace("chairlift clip", what)     # a film with more than one stock clip says so
     return f"{film['caption']}\n\n{TAIL[brand]}{real}{PROOF.get(brand, '')}{film.get('tags', TAGS)}"
 

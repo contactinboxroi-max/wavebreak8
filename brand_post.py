@@ -154,7 +154,13 @@ QUEUE = {"old-man-winter": [
     # Films A and D, the gift swap two-shots (owner "Queue them", 2026-11-27, after "Set it this way" on the bar in
     # each piece's 1-idea.md; calendar gift-films-bar): next after gift-asked, apart by three posts.
     "santa-under-20",
-    "send-short", "didnt-know", "santa-crew", "won-white-elephant", "not-old", "mask-tutorial", "gift-list",
+    "send-short", "didnt-know", "santa-crew", "won-white-elephant",
+    # The opening study, sources B and C (owner "Drop A and queue B and C", 2026-11-29; docs/opening-study-2026-11.md):
+    # two posts apart so both go out the same US day; TikTok and YouTube follow by hand half an hour after each.
+    "study-b-hot-tub",
+    "not-old", "mask-tutorial",
+    "study-c-dad-530",
+    "gift-list",
     "old-man-name", "shortcut", "same-photos", "three-faces", "wtf-is",
     "gift-lied", "laughing-at", "life-with",
     "dad-502",
@@ -670,9 +676,16 @@ def write_captions(brand):
     if bad:
         raise Stop("the Reel tool's own check fails: " + "; ".join(bad))
     pre = PREBUILT.get(brand, {})
+    # a film another tool made (brand/reels/gift_two_shot.py: santa-under-20, won-white-elephant) has no recipe here:
+    # its caption, written by hand when it was queued, is kept as it stands
+    made = {f["name"] for f in m.FILMS[brand]}
+    kept = json.loads(captions_path(brand).read_text(encoding="utf-8")) if captions_path(brand).exists() else {}
+    lost = [n for n in QUEUE[brand] if not is_still(brand, n) and n not in pre and n not in made and n not in kept]
+    if lost:
+        raise Stop("no recipe and no caption on file for: " + ", ".join(lost))
     out = {n: still_caption(brand, n) if is_still(brand, n)
            else f"{pre[n]}\n\n{m.TAIL[brand]}{m.REAL_MASKS_ONLY}{m.TAGS}" if n in pre
-           else m.caption_of(brand, film_of(brand, n)) for n in QUEUE[brand]}
+           else m.caption_of(brand, film_of(brand, n)) if n in made else kept[n] for n in QUEUE[brand]}
     captions_path(brand).write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(out)} captions written to {captions_path(brand).relative_to(HERE)}")
 

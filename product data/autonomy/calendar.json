@@ -3066,6 +3066,13 @@
    "goal": "sales",
    "what": "Films A (santa-under-20) and D (won-white-elephant): the success bar the owner set ('Set it this way', 2026-11-27), written in each piece's 1-idea.md.",
    "then": "Once posted, read each at 2 days and 7 days after its post day: views and shares from product data/brand_posts.json against the bar (win over 2,167 views or over 3 shares; loss under 161 views at 7 days), and mask page visits, buy taps and paid orders from ig, dm, fb with python gift_counts.py <post day>. Tell the owner win, loss or no answer. If not yet posted on the due day, move the due day and say why."
+  },
+  {
+   "id": "opening-study-bc",
+   "due": "2026-11-29",
+   "goal": "sales",
+   "what": "Opening study films B (study-b-hot-tub) and C (study-c-dad-530), queued for Instagram and Facebook (owner 'Drop A and queue B and C', 2026-11-29; A dropped). docs/opening-study-2026-11.md: every study film goes to all four channels the same day.",
+   "then": "Half an hour after each posts on Instagram (python brand_post.py status shows the time), schedule it on TikTok (Metricool, as the TikTok films are) and upload it to YouTube Studio as a Short (AI label on, not for kids; the daily upload limit stands until the owner's one-time verification). Read each channel's views at 72 hours (give or take 6) and write log(views / channel normal) into the study's record. If not posted on the due day, move the due day and say why."
   }
  ]
 }
