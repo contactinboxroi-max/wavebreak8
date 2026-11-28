@@ -385,6 +385,9 @@ Sources: [Payoneer sign-up FAQ](https://payoneer.custhelp.com/app/answers/detail
 ## 2026-11-24 research: the mask page against its rivals on a phone
 Finding `research/findings/2026-11-24-q-0009.md`. Five Amazon rivals of this mask (all $7.99 to $19.98, 1 to 12 ratings) show one price, a delivery date and Add to cart on the first screen. Our /masks first phone screen shows only the 3 pack price in the sticky bar, the sticky bar hides part of the Black Friday line, and delivery reads "7 to 19 days". Ahead of them: 259 ratings and 3,000+ sold. A standalone gag store was not read (Etsy, eBay, Walmart, Target refused). Change to the page waits for the owner's yes.
 
+## 2026-11-28 research: seven own-domain mask stores on a phone
+Finding `research/findings/2026-11-28-q-0046.md`. Of 7 stores read (6 refused), only 1 shows a price on the first phone screen, 0 a delivery date, 0 a film; 5 show a star or sold claim, some with counters that changed between reads (not copied). Our /masks first screen already shows three prices, a dated shipping line, real buyer photos and 4.6 from 259 ratings. Gaps left: no film on the first screen; lingo's 2 pack is $10.00 a mask against our 3 pack $10.66 (owner's price call).
+
 ## 2026-11-26: mask page fixes (owner "Write the fixes"); 1 to 6 LIVE the same morning, 8 approved, 7 not (owner "Yes 1 to 6 and 8.", docs/owner-decisions.md)
 From Mark's carousel of 2026-11-26 (`docs/instagram-saves.md`, last section): his ad test passes, his page test
 fails. The mask ad of 2026-11-18 to 2026-11-22: 12.4% clicked (his bar 3%), 0.234 shekels a click; then 369 visits,
