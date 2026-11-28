@@ -204,7 +204,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-11-11 (offer 354200277011). Built by products.py from product data/products/christmas-projector-night-light-usb-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 95680790 (owner 'yes 95680790', 2026-11-11). Priced under the comp 137861642635 ($39.99, 2 in 21 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14). All room pictures are computer-made and the description says so.)."
+      "_note": "LIVE 2026-11-11 (offer 354200277011). Built by products.py from product data/products/christmas-projector-night-light-usb-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 95680790 (owner 'yes 95680790', 2026-11-11). Priced under the comp 137861642635 ($39.99, 2 in 21 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14). All room pictures are computer-made and the description says so.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-28",
+            "kind": "offer",
+            "what": "detected by lifecycle.py --live: price '39.49' -> '33.57'",
+            "before": {
+              "views": 0,
+              "impressions": 28
+            },
+            "before_window": "the 28 days to yesterday"
+          }
+        ]
+      }
     },
     "listingsOrder": 80,
     "fulfillment": {

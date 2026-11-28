@@ -1022,7 +1022,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-03 (offer 295035347011). Built by products.py from product data/products/steering-wheel-cover-38cm-grey.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 3e28849c (owner: 'Yes'; cards b11b0301, d9ec3630 and 7ca23fc4 were voided: a trademark and 'Universal' in the title, then the colour, since the supplier's O Shape Black cover is dark grey suede, owner 'Yes 1'), in the 12% arm of the ad test. Suede steering wheel cover, round, 38 cm, dark grey, category 74723 Automobilia Steering Wheels & Knobs (owner 'Yes 1': eBay refused its Motors category 180120 from this tool), a look-alike of the listing 147274009312 (11 sold in 162 days at $31.59). Found by scout.py on 2026-10-03.)."
+      "_note": "LIVE 2026-10-03 (offer 295035347011). Built by products.py from product data/products/steering-wheel-cover-38cm-grey.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 3e28849c (owner: 'Yes'; cards b11b0301, d9ec3630 and 7ca23fc4 were voided: a trademark and 'Universal' in the title, then the colour, since the supplier's O Shape Black cover is dark grey suede, owner 'Yes 1'), in the 12% arm of the ad test. Suede steering wheel cover, round, 38 cm, dark grey, category 74723 Automobilia Steering Wheels & Knobs (owner 'Yes 1': eBay refused its Motors category 180120 from this tool), a look-alike of the listing 147274009312 (11 sold in 162 days at $31.59). Found by scout.py on 2026-10-03.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-28",
+            "kind": "offer",
+            "what": "detected by lifecycle.py --live: price '31.59' -> '26.85'",
+            "before": {
+              "views": 8,
+              "impressions": 101
+            },
+            "before_window": "the 28 days to yesterday"
+          }
+        ]
+      }
     },
     {
       "key": "el-wire-3m-7-colors",
@@ -1968,6 +1982,16 @@
               "impressions": 4901
             },
             "before_window": "the 28 days to yesterday"
+          },
+          {
+            "date": "2026-11-28",
+            "kind": "offer",
+            "what": "detected by lifecycle.py --live: price '39.49' -> '33.57'",
+            "before": {
+              "views": 120,
+              "impressions": 6699
+            },
+            "before_window": "the 28 days to yesterday"
           }
         ]
       }
@@ -2292,7 +2316,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-28 (offer 329495299011). Built by products.py from product data/products/gold-oval-dainty-watch-roman.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 871bbb6a (owner 'Yes 1 to 4', 2026-10-28), at a 12% ad. A women's gold tone oval quartz watch, look-alike to eBay 318785210665 (5 sold in 62 days at $24.99); the supplier option is the gold dial.)."
+      "_note": "LIVE 2026-10-28 (offer 329495299011). Built by products.py from product data/products/gold-oval-dainty-watch-roman.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 871bbb6a (owner 'Yes 1 to 4', 2026-10-28), at a 12% ad. A women's gold tone oval quartz watch, look-alike to eBay 318785210665 (5 sold in 62 days at $24.99); the supplier option is the gold dial.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-28",
+            "kind": "offer",
+            "what": "detected by lifecycle.py --live: price '24.49' -> '20.82'",
+            "before": {
+              "views": 37,
+              "impressions": 509
+            },
+            "before_window": "the 28 days to yesterday"
+          }
+        ]
+      }
     },
     {
       "key": "milanese-loop-band-ultra-49mm-black",
@@ -2534,7 +2572,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-11-07 (offer 347668673011). Built by products.py from product data/products/daughter-love-knot-necklace-black-card.json, which holds the copy, the honesty bans and the evidence (Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06.)."
+      "_note": "LIVE 2026-11-07 (offer 347668673011). Built by products.py from product data/products/daughter-love-knot-necklace-black-card.json, which holds the copy, the honesty bans and the evidence (Black card version of the To My Daughter love knot necklace, from a faster supplier (9 to 14 days against 10 to 17), to replace 960118141830 on 2026-11-12 for the Meta ad to men 35 to 64. Owner 'Yes, start it', 2026-11-06.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-28",
+            "kind": "offer",
+            "what": "detected by lifecycle.py --live: price '34.99' -> '29.74'",
+            "before": {
+              "views": 665,
+              "impressions": 98
+            },
+            "before_window": "the 28 days to yesterday"
+          }
+        ]
+      }
     },
     {
       "key": "silver-jubilee-watch-bracelet-20mm",
@@ -2590,6 +2642,16 @@
               "impressions": 93
             },
             "before_window": "2026-10-25..2026-11-21"
+          },
+          {
+            "date": "2026-11-28",
+            "kind": "offer",
+            "what": "detected by lifecycle.py --live: price '39.99' -> '33.99'",
+            "before": {
+              "views": 13,
+              "impressions": 118
+            },
+            "before_window": "the 28 days to yesterday"
           }
         ]
       }
@@ -2614,7 +2676,21 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-11-11 (offer 354200277011). Built by products.py from product data/products/christmas-projector-night-light-usb-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 95680790 (owner 'yes 95680790', 2026-11-11). Priced under the comp 137861642635 ($39.99, 2 in 21 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14). All room pictures are computer-made and the description says so.)."
+      "_note": "LIVE 2026-11-11 (offer 354200277011). Built by products.py from product data/products/christmas-projector-night-light-usb-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily batch, card 95680790 (owner 'yes 95680790', 2026-11-11). Priced under the comp 137861642635 ($39.99, 2 in 21 days), category 20702, 12% ad. Expedited 5d by rule (supplier max 14). All room pictures are computer-made and the description says so.).",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-11-28",
+            "kind": "offer",
+            "what": "detected by lifecycle.py --live: price '39.49' -> '33.57'",
+            "before": {
+              "views": 0,
+              "impressions": 28
+            },
+            "before_window": "the 28 days to yesterday"
+          }
+        ]
+      }
     }
   ]
 }
