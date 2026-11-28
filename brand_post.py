@@ -864,6 +864,40 @@ def tiktok_plan(brand, n=6, t=None, rows=None):
     return plan
 
 
+# YouTube Shorts (charter youtube_shorts_per_day, owner "Yes" to matching all platforms, 2026-11-28): the films already
+# out on Instagram, in QUEUE order, uploaded by Claude in YouTube Studio in the owner's Chrome. Like TikTok, this tool
+# only says what goes next and under which words; it posts nothing. product data/youtube_posts.json is the record.
+YOUTUBE_RECORD = HERE / "product data" / "youtube_posts.json"
+YT_LINK = "https://oldmanwinterco.pages.dev/"     # no src tag: the mask page's counter does not know "yt" yet
+
+
+def youtube_words(brand, name):
+    """(title, description) for a Short: the film's own line + #shorts; the line, the shop link, shipping and refund,
+    the film's AI line, four tags."""
+    raw = with_voice(name, json.loads(captions_path(brand).read_text(encoding="utf-8")).get(name)) or ""
+    paras = [p.strip() for p in raw.split("\n\n") if p.strip()]
+    line = paras[0].split("\n")[0] if paras else name
+    ai = next((p for p in paras if p.startswith(("AI-made", "Nothing here is AI-made"))), "")
+    title = (line[:88] + " #shorts").strip()
+    desc = "\n\n".join(x for x in [line, "Grumpy old man ski masks. One for you, two for your crew.\nShop: " + YT_LINK,
+                                   "Free US shipping, 30 day refund.", ai, "#shorts #skimask #skiing #giftsforhim"] if x)
+    return title, desc
+
+
+def youtube_plan(brand, n=10):
+    """The next n films for YouTube: out on Instagram, not yet on YouTube, in QUEUE order. (film, file, title, words)."""
+    rows = json.loads(YOUTUBE_RECORD.read_text(encoding="utf-8")).get(brand, []) if YOUTUBE_RECORD.exists() else []
+    done = {r["film"] for r in rows if not r.get("failed")}
+    views = {p["film"]: p.get("views") or 0 for p in posted(brand)}
+    films = [f for f in QUEUE[brand] if f in views and f not in done and not is_still(brand, f)]
+    films.sort(key=lambda f: -views[f])        # the backlog goes best first (the brief of 2026-11-27, move 9)
+    plan = []
+    for name in films[:n]:
+        f = tiktok_file(brand, name) or (HERE / "brand" / "reels" / brand / "films" / f"{name}.mp4")
+        plan.append((name, f, *youtube_words(brand, name)))
+    return plan
+
+
 FB_LINK = "Get yours: https://oldmanwinterco.pages.dev/?src=fb"   # takes the place of ASK on Facebook
 
 
@@ -1426,6 +1460,10 @@ def main():
         for name, at, f, cap in tiktok_plan(brand, int(sys.argv[2]) if len(sys.argv) > 2 else 6):
             print(f"\n{name} | {at:%Y-%m-%d %H:%M} UTC ({at.astimezone(ET):%I:%M %p} US Eastern) | "
                   f"{f or 'NOT CUT: python brand/reels/machine.py films ' + name + ' --tiktok'}\n{cap}")
+        return 0
+    if cmd == "youtube":     # read-only: the next Shorts to upload in YouTube Studio
+        for name, f, title, desc in youtube_plan(brand, int(sys.argv[2]) if len(sys.argv) > 2 else 10):
+            print(f"\n{name} | {f}\nTITLE: {title}\n{desc}")
         return 0
     if cmd == "story":
         why = next((x[6:] for x in sys.argv if x.startswith("--why=")), None)     # the yes behind these cards, for the ledger
