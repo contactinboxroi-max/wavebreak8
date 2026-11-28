@@ -5780,3 +5780,5 @@ visits, 1 buy tap, 0 payments); Instagram links sent it about 26 visits; 8 Reels
 - 2026-11-28 "1" (find new openings that travel), "treat this like a research", then "Yes" to the opening study (docs/opening-study-2026-11.md). Gate result the same day: Facebook 0.18 and TikTok 0.32 rank agreement with Instagram, so Instagram stays the only judge.
 
 - 2026-11-28 "Why not test on all platforms?", then "Make sure you are up to date with how the system posts on social medias. Then, rewrite the plan so every study film goes on all platforms, each judged against its own normal": docs/opening-study-2026-11.md version 2 (Instagram, Facebook, TikTok, YouTube; Threads left out, no video tool).
+
+- 2026-11-28 "Why not match all platforms?", "What about threads?", then "Yes. Start working": charter at 10 a day on Instagram Reels, Facebook Reels (was 6), TikTok, YouTube Shorts (new) and Threads (new; nothing posts until the owner grants the Threads permission). Note: TikTok's ramp rule of 2026-11-26 (20 a day or back to 6 on 2026-11-30) is held at 10 by this decision unless the owner says otherwise.
