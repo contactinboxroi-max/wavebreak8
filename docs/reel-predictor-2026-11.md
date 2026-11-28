@@ -52,6 +52,16 @@ separated our hits was the opening footage (dad-on, box-fall, the shop laugh: `e
 results.md`, 2026-11-24 and the forward check of 2026-11-27). 23 pairs is small, but nothing here says the judge
 helps us.
 
+## Learning from results instead of rules: it does NOT work (2026-11-28)
+The owner asked whether a judge could learn from results (and use Jev). Built and tested once, rules written
+first (`predictor/preregistered.md`): 829 Reels from 58 creators, each measured with no judge (length, cuts per
+second, motion and a face in the first second, brightness, colour, speech speed, words in the first 3 s, talk or
+music, loudness, caption, posting time, the creator's recent run, hours since their last post) plus Jev's answers
+on the words (sendable, for anyone, payoff, funny / useful / moved; about $0.05 in all). A model learned the weights
+on 33 creators and was tested on 25 it never saw: **52.8% of 1,431 pairs, and 51.2% on the 80 pairs where the Send
+judge got 65%.** A coin flip. Whatever makes one Reel beat its creator's others is not in these measurements or in
+the words alone; only a judge looking at the film itself showed any signal.
+
 ## What it is for
 - On other creators' Reels it is a filter that is right about 2 times in 3, not a forecast of views. On ours it has
   not shown it helps, so it does not decide what we make.
