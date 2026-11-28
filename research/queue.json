@@ -1212,6 +1212,29 @@
    "why": "q-0101: TikTok and Instagram lists are blocked; YouTube pages show plays without a login",
    "p": 1,
    "asked": "2026-11-28"
+  },
+  {
+   "id": "q-0106",
+   "areas": [
+    "films",
+    "platforms"
+   ],
+   "question": "Which public site that shows play counts without a login (for example a Reddit post, a news article, a Know Your Meme page, or a creator's own website) states the exact views of the Ross Smith 'Pranking Grandma As An Old Man' film or another relative-in-old-man-mask film?",
+   "done_when": "1 or more pages with the view number printed on them and the page named, or a stated count of pages searched that had none",
+   "why": "q-0104 and q-0105: direct platform pages are blocked, a third-party page may carry the number",
+   "p": 2,
+   "asked": "2026-11-28"
+  },
+  {
+   "id": "q-0107",
+   "areas": [
+    "orders"
+   ],
+   "question": "What did the carrier tracking page for AliExpress order 1124091956556963 show as its last-leg carrier and delivery date?",
+   "done_when": "carrier name and event dates read, or the reason it cannot be read",
+   "why": "q-0022 stays open and the Dec 8 Christmas cutoff rests on a quote",
+   "p": 2,
+   "asked": "2026-11-28"
   }
  ]
 }
