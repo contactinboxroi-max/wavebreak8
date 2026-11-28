@@ -5790,7 +5790,9 @@ against 12,622 views on that week's Instagram posts and about 17,800 on the 10 Y
 the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is the heading. Done the same night:
 - **1, YouTube's own cut:** `machine.py films <names> --youtube` (ask "Want one? / Link on our channel", last line
   "Link on our channel page"); `brand_post.py youtube` now lists only YouTube cuts (NOT CUT otherwise). 8 of the first
-  10 Shorts had said "Link in bio" and 2 "Comment MASK", neither of which works on YouTube. Ten cut for the next uploads.
+  10 Shorts had said "Link in bio" and 2 "Comment MASK", neither of which works on YouTube. Nine cut for the next
+  uploads, each passing the tool's check (not-old, peek-b, gift-crew, gift-asked, pull-back, wait-a, who-got-it,
+  face-a, whats-funny). santa-under-20 was made outside machine.py, so it has no YouTube cut and waits.
 - **2, YouTube channel link and description:** https://oldmanwinterco.pages.dev/masks/?src=yt, in YouTube Studio in
   the owner's Chrome, published and read back on the public channel page.
 - **3, Google:** the brand address has its own robots.txt and sitemap.xml (`cloudflare/pages/brand-root/`, copied by
