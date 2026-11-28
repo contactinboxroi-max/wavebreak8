@@ -659,6 +659,11 @@ CARD_UNTIL = 22
 # writes it to <brand>/tiktok/; the Instagram file is not touched.
 TIKTOK_ASK = ("Want one?", "Link in bio")
 TIKTOK_END_ASK = "Link in bio"
+# YouTube's copy (owner "Yes 1-8", 2026-11-29): a Short has no bio and its description link cannot be tapped (YouTube,
+# since 2023-08-31), so the way to the shop is the link on the channel page. `machine.py films <names> --youtube`
+# writes it to <brand>/youtube/. "Link on our channel" keeps the big row inside the frame (720 px at size 76).
+YOUTUBE_ASK = ("Want one?", "Link on our channel")
+YOUTUBE_END_ASK = "Link on our channel page"
 
 
 def cut_plan(brand):
@@ -676,8 +681,9 @@ def ask_of(brand, film):
     """The ask's rows for a film with no card, and whether it goes as one small low line (a white-band film, or a
     close-up where two rows would cover the mask's mouth: ask_low=True)."""
     cut = cut_plan(brand).get(film["name"], {})
-    if film.get("tiktok"):
-        return TIKTOK_ASK, bool(film.get("band") or film.get("ask_low") or "one line" in cut.get("layout", ""))
+    if film.get("copy"):
+        return {"tiktok": TIKTOK_ASK, "youtube": YOUTUBE_ASK}[film["copy"]], \
+            bool(film.get("band") or film.get("ask_low") or "one line" in cut.get("layout", ""))
     rows = tuple(r.replace('"MASK"', f'"{film["word"]}"') for r in ASKS[film.get("ask") or cut.get("ask") or "A"]) \
         if film.get("word") else ASKS[film.get("ask") or cut.get("ask") or "A"]   # word: GIFT or REAL (owner "Yes", 2026-11-26)
     return rows, bool(film.get("band") or film.get("ask_low") or "one line" in cut.get("layout", ""))
@@ -2360,7 +2366,8 @@ def build(brand, film):
         # picture behind them comes into focus instead of jumping. The last frame is still the real product photo.
         still = ending(brand, film, first if film.get("loop") else clip, 0 if film.get("loop") or p["hold"] else (n - 1) / FPS)
         top, bottom = film.get("end", END)
-        END_ASK = TIKTOK_END_ASK if film.get("tiktok") else globals()["END_ASK"].replace("MASK", film.get("word") or "MASK")
+        END_ASK = {"tiktok": TIKTOK_END_ASK, "youtube": YOUTUBE_END_ASK}.get(film.get("copy")) \
+            or globals()["END_ASK"].replace("MASK", film.get("word") or "MASK")
 
         def end(t, over):
             if film.get("end_photo"):
@@ -2494,7 +2501,7 @@ def staged_problems(brand, film):
     return p.gate(brand, film["name"], 3) + p.unlisted(brand, film["name"], [u for u in used if u])
 
 
-def make_films(only, bare=False, tiktok=False):
+def make_films(only, bare=False, copy=None):
     """bare: the film with no music, only its scenes' own sound and the effects, cut on the same beat, written to
     <brand>/bare/ for a trending sound to be added in the Instagram or TikTok app (owner, 2026-11-20)."""
     problems = selftest()
@@ -2520,12 +2527,12 @@ def make_films(only, bare=False, tiktok=False):
                     print("  " + ("; ".join(problems) if problems else "passes the check"), flush=True)
                 continue
             mp4 = FILM_DIR / brand / f"{film['name']}.mp4"
-            if tiktok:                      # TikTok's copy: the same cut and mix, the ask's words changed, its own folder
-                if film["name"] not in only:
+            if copy:                        # TikTok's or YouTube's copy: the same cut and mix, the ask's words changed,
+                if film["name"] not in only:    # its own folder
                     continue
-                film = dict(film, tiktok=True)
-                (FILM_DIR / brand / "tiktok").mkdir(exist_ok=True)
-                mp4 = FILM_DIR / brand / "tiktok" / f"{film['name']}.mp4"
+                film = dict(film, copy=copy)
+                (FILM_DIR / brand / copy).mkdir(exist_ok=True)
+                mp4 = FILM_DIR / brand / copy / f"{film['name']}.mp4"
             if not only or film["name"] in only:
                 staged = staged_problems(brand, film)
                 if staged:
@@ -2551,7 +2558,7 @@ def make_films(only, bare=False, tiktok=False):
                 render(mp4, total, frame, sound, marks[:8])
                 problems = check(mp4, cuts=starts[1:])
                 print("  " + ("; ".join(problems) if problems else "passes the check"), flush=True)
-                if tiktok:
+                if copy:
                     continue
                 mp4.with_suffix(".check.json").write_text(json.dumps({"problems": problems, "seconds": round(total, 2),
                                                                       "mb": round(mp4.stat().st_size / 1e6, 2)}))
@@ -2666,7 +2673,8 @@ if __name__ == "__main__":
     elif verb == "scenes":
         cut_scenes(look="--look" in sys.argv, only=[a for a in sys.argv[2:] if not a.startswith("--")])
     elif verb == "films":
-        make_films([a for a in sys.argv[2:] if not a.startswith("--")], bare="--bare" in sys.argv, tiktok="--tiktok" in sys.argv)
+        make_films([a for a in sys.argv[2:] if not a.startswith("--")], bare="--bare" in sys.argv,
+                   copy="tiktok" if "--tiktok" in sys.argv else "youtube" if "--youtube" in sys.argv else None)
     elif verb == "read":
         read_sheets(sys.argv[2:])
     elif verb == "selftest":

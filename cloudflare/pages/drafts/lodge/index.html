@@ -14,6 +14,8 @@
 <meta property="og:title" content="7 Reasons Skiers Are Ditching Boring Ski Masks For This Grumpy Old Man Balaclava">
 <meta property="og:description" content="Three old man faces, one of each. 3 pack $39.99, free US shipping.">
 <meta property="og:image" content="https://wavebreak8.pages.dev/masks/img/hero.jpg">
+<link rel="canonical" href="https://oldmanwinterco.pages.dev/masks/">   <!-- one page for Google, though it answers on two addresses (owner "Yes 1-8", 2026-11-29) -->
+<meta property="og:url" content="https://oldmanwinterco.pages.dev/masks/">
 <!-- LIVE. The rival's "7 reasons" layout (docs/balaclava-ad-research-2026-11-09.md, "Rival landing pages"),
      pared down on the owner's word ("simplify, make it more elegant"). Since 2026-11-15 (owner "Yes",
      docs/owner-decisions.md) the offer opens the page: the picture of the pack, the pack picker, the one main
@@ -550,7 +552,7 @@
 // Plain daily totals, as on the gift page (functions/count.js): visits, taps on the bar's "other packs" link
 // and taps on a buy button (the main one or the bar's) for each pack size, by the ad the visitor came from.
 // No cookie, no identifier; the buttons work the same if the count fails.
-const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks", "ig", "fb", "dm", "tt"];   // "thanks": came back from the thank you page's crew offer
+const ADS = ["meta-film", "meta-still1", "meta-still2", "thanks", "ig", "fb", "dm", "dm-gift", "dm-real", "tt", "yt", "auto", "th", "pin", "st"];   // dm-gift, dm-real: the GIFT and REAL comment words (2026-11-26)   // "thanks": came back from the thank you page's crew offer   // yt: the YouTube channel link; auto: Instagram's instant reply; th: Threads; pin: Pinterest; st: an Instagram Story link sticker (owner "Yes 1-8", 2026-11-29)
 // Instagram adds utm_source=ig to the profile link by itself (read 2026-11-22), so that counts as "ig" with no tag of ours.
 const qs = new URLSearchParams(location.search);
 // The published page answers on two addresses since 2026-11-23: the shop's and the brand's own (functions/_middleware.js).

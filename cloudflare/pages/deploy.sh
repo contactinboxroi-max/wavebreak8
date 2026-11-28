@@ -16,5 +16,6 @@ if [ "$PROJECT" = "oldmanwinterco" ]; then
   mkdir -p "$DIR"
   cp -r public/masks "$DIR/masks"
   cp public/privacy.html public/_routes.json "$DIR/"
+  cp brand-root/robots.txt brand-root/sitemap.xml "$DIR/"   # Google reads the brand address's own page list (2026-11-29)
 fi
 npx wrangler pages deploy "$DIR" --project-name "$PROJECT" --branch main --commit-dirty=true 2>&1 | grep -v "Notice to agents" | tail -3

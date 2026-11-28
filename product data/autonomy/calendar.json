@@ -3058,7 +3058,7 @@
    "due": "2026-11-29",
    "goal": "sales",
    "what": "YouTube Shorts on @OldManWinterCo: every film that goes out on Instagram also goes to YouTube, up to the charter's youtube_shorts_per_day (10 since 2026-11-28, owner 'Yes' to matching all platforms). python brand_post.py youtube [n] lists what goes next (backlog best first) with title and words; uploads in YouTube Studio in the owner's Chrome; the record is product data/youtube_posts.json.",
-   "then": "2026-11-28: 7 uploaded (turning-40, dont-send, peek-a, crew-drop, santa-crew, buddy-a, peek-c), each not for kids, AI label on, Public. The 8th (peek-b) was stopped by YouTube: 'Daily upload limit reached. Upload more videos daily after a one-time verification or wait 24 hours.' The verification is the owner's (Studio shows a Verify link). NEXT: peek-b first (check Studio for its unfinished draft and publish that rather than uploading again), then santa-under-20, gift-crew and down the list, as many as the limit allows. On 2026-12-01 read each Short's views in Studio beside its Instagram views."
+   "then": "2026-11-28: 7 uploaded (turning-40, dont-send, peek-a, crew-drop, santa-crew, buddy-a, peek-c), each not for kids, AI label on, Public. The 8th (peek-b) was stopped by YouTube: 'Daily upload limit reached. Upload more videos daily after a one-time verification or wait 24 hours.' The verification is the owner's (Studio shows a Verify link). NEXT: peek-b first (check Studio for its unfinished draft and publish that rather than uploading again), then santa-under-20, gift-crew and down the list, as many as the limit allows. On 2026-12-01 read each Short's views in Studio beside its Instagram views. FROM 2026-11-29 (owner 'Yes 1-8'): upload YouTube's own cut only (python brand/reels/machine.py films <names> --youtube, the ask reads 'Link on our channel'); brand_post.py youtube prints NOT CUT until it exists. The description link is the brand address tagged src=yt (counted apart in gift_counts.py)."
   },
   {
    "id": "gift-films-bar",
@@ -3073,6 +3073,55 @@
    "goal": "sales",
    "what": "Opening study films B (study-b-hot-tub) and C (study-c-dad-530), queued for Instagram and Facebook (owner 'Drop A and queue B and C', 2026-11-29; A dropped). docs/opening-study-2026-11.md: every study film goes to all four channels the same day.",
    "then": "Half an hour after each posts on Instagram (python brand_post.py status shows the time), schedule it on TikTok (Metricool, as the TikTok films are) and upload it to YouTube Studio as a Short (AI label on, not for kids; the daily upload limit stands until the owner's one-time verification). Read each channel's views at 72 hours (give or take 6) and write log(views / channel normal) into the study's record. If not posted on the due day, move the due day and say why."
+  },
+  {
+   "id": "story-link-sticker",
+   "due": "2026-11-29",
+   "goal": "sales",
+   "repeat_days": 1,
+   "what": "One Instagram Story a day with the link sticker (owner 'Yes 1-8', 2026-11-29, item 4): the only free one-tap link Instagram gives; the API cannot add it.",
+   "why": "From 2026-11-24 to 11-28 the Instagram bio link brought 3 visits and the MASK message 1, against 12,622 views on that week's posts. The first sticker Story went up 2026-11-29 about 01:27 Israel time (GET YOURS, src=st).",
+   "then": "Render brand/render/omw_story.py link_card(<face>) (no price, so it can sit in a highlight), push it with HD-Adb (MSYS_NO_PATHCONV=1, port bst.instance.Rvc64.status.adb_port), post from the BlueStacks Instagram app: + , STORY, gallery, sticker tray, Link, https://oldmanwinterco.pages.dev/masks/?src=st (adb input text drops '=': add it with keyevent 70), sticker text GET YOURS, drag it under the red line with input motionevent, Your stories. Read st visits in python gift_counts.py."
+  },
+  {
+   "id": "shop-highlight-owner",
+   "due": "2026-11-29",
+   "goal": "sales",
+   "what": "OWNER: put the GET YOURS Story (posted 2026-11-29) into a new highlight named Shop on @oldmanwinterco, first in the row.",
+   "why": "A link sticker stays tappable in a highlight, so every profile visitor gets a second one-tap way to the page besides the bio link. Claude's taps on the Story's bottom menu do not register in BlueStacks (three tries, 2026-11-29).",
+   "then": "In the Instagram app: open the Story (or Settings, Archive), More or Highlight, New, name Shop. Then check the sticker still opens the page from the highlight."
+  },
+  {
+   "id": "search-console-brand-owner",
+   "due": "2026-11-29",
+   "goal": "sales",
+   "what": "OWNER: add https://oldmanwinterco.pages.dev/ to Google Search Console (store Google account), then submit its sitemap and ask Google to index the mask page.",
+   "why": "Search Console read 0 searches showing the site in 28 days (2026-11-01 to 11-29); the mask page was in no sitemap. Deployed 2026-11-29: the brand address's own robots.txt and sitemap.xml, and a canonical tag pointing both addresses at https://oldmanwinterco.pages.dev/masks/.",
+   "then": "Add property, URL prefix, https://oldmanwinterco.pages.dev/, verify by HTML file (the file is already served there, the same as on wavebreak8.pages.dev). Sitemaps: sitemap.xml. URL inspection: https://oldmanwinterco.pages.dev/masks/, Request indexing. Then add the property to gsc.py's reads."
+  },
+  {
+   "id": "threads-permission-owner",
+   "due": "2026-11-30",
+   "goal": "sales",
+   "what": "OWNER: add the Threads API use case to the store's Meta app and accept it on the Threads account @oldmanwinterco, so Claude can post (charter threads_posts_per_day 10).",
+   "why": "Threads posts carry tappable links (up to 5 a post, Meta's developer pages), the only Meta surface where every free post can link to the page. Joined 2026-11-27, nothing posted.",
+   "then": "When the owner says done: build the Threads step in brand_post.py (the films' public address, caption with https://oldmanwinterco.pages.dev/masks/?src=th), one test post, then the daily count."
+  },
+  {
+   "id": "tiktok-verify-owner",
+   "due": "2026-12-03",
+   "goal": "sales",
+   "what": "OWNER (owner 'yes 11', 2026-11-29): TikTok business verification for @oldmanwinterco, for a link on the videos themselves (Organic Conversion Anchors) and keyword auto-replies in messages.",
+   "why": "The TikTok bio link brought 0 tagged visits from 2026-11-24 to 11-28. TikTok's help (June 2026) lists Israel; documents accepted for Israel (August 2026): certificate of incorporation or registration, extract from commercial register, or VAT registration certificate. Review 1 to 5 business days.",
+   "then": "In the TikTok app: Menu, Settings and privacy, Account, Business verification, agree to the terms (owner only), country Israel, upload the document, legal name and ID exactly as on it, SMS check. Once verified, Claude adds the mask page as each video's destination link."
+  },
+  {
+   "id": "link-paths-read",
+   "due": "2026-12-03",
+   "goal": "sales",
+   "what": "Read the new ways to the mask page (owner 'Yes 1-8, 10, 11', 2026-11-29): visits by source yt, st, auto, fb, th, pin against each platform's views.",
+   "why": "Before 2026-11-29, 32 of 40 visits in five days came in as 'other'. The counter now knows yt (YouTube channel link), st (Story sticker), auto (instant reply), th (Threads), pin (Pinterest), and the checkout keeps the source on a payment.",
+   "then": "python gift_counts.py 2026-11-29; set each source beside its platform's views for the same days; tell the owner in one table which way brings visitors and which does not."
   }
  ]
 }

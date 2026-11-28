@@ -47,6 +47,25 @@ def card(face, tag, sale_line=None):
     return im
 
 
+def link_card(face):
+    """The Story that carries Instagram's link sticker (owner "Yes 1-8", 2026-11-29): the API cannot add the sticker,
+    so it is posted by hand in the BlueStacks Instagram app, and one copy is kept in a "Shop" highlight. No price and
+    no sale line: a highlight stays up after the sale ends. The bottom third stays empty for the sticker."""
+    im, d = P.card()
+    y = P.centered(d, 200, "FUNNY OLD MAN\nSKI MASK", P.head(104), P.SNOW, gap=8)
+    ph = Image.open(IMG / f"buyer-{face}.jpg").convert("RGB")
+    k = min(820 / ph.width, 600 / ph.height)
+    ph = ph.resize((round(ph.width * k), round(ph.height * k)), Image.LANCZOS)
+    top = y + 24
+    im.paste(ph, ((P.W - ph.width) // 2, top))
+    y = P.centered(d, top + ph.height + 14, "A real buyer's own photo", P.body(34), P.GREY)
+    y = P.centered(d, y + 30, "One for you, two for your crew.\nFree US shipping. 30 day refund.", P.body(46), P.SNOW)
+    end = P.centered(d, y + 40, "Tap the link to get yours", P.body(48, bold=True), P.RED)
+    if end > 1380:                                  # the sticker goes about 1450 to 1600
+        raise ValueError(f"the card's words run to {end} px")
+    return im
+
+
 if __name__ == "__main__":
     import datetime as dt
     sys.path.insert(0, str(P.REPO))

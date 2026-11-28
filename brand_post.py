@@ -881,7 +881,16 @@ def tiktok_plan(brand, n=6, t=None, rows=None):
 # out on Instagram, in QUEUE order, uploaded by Claude in YouTube Studio in the owner's Chrome. Like TikTok, this tool
 # only says what goes next and under which words; it posts nothing. product data/youtube_posts.json is the record.
 YOUTUBE_RECORD = HERE / "product data" / "youtube_posts.json"
-YT_LINK = "https://oldmanwinterco.pages.dev/"     # no src tag: the mask page's counter does not know "yt" yet
+YT_LINK = "https://oldmanwinterco.pages.dev/masks/?src=yt"   # counted apart as "yt" (owner "Yes 1-8", 2026-11-29)
+
+
+def youtube_file(brand, name):
+    """YouTube's own cut (machine.py films <name> --youtube: the ask reads "Link on our channel"), or None when it is
+    not made. A Short has no bio and its description link cannot be tapped, so the TikTok and Instagram cuts ("Link in
+    bio", "Comment MASK") point nowhere there (2026-11-29: 8 of the first 10 Shorts said "Link in bio", 2 "Comment
+    MASK")."""
+    f = HERE / "footage" / "reels" / brand / "youtube" / f"{name}.mp4"
+    return f if f.exists() and f.stat().st_size > 10000 else None
 
 
 def youtube_words(brand, name):
@@ -892,7 +901,7 @@ def youtube_words(brand, name):
     line = paras[0].split("\n")[0] if paras else name
     ai = next((p for p in paras if p.startswith(("AI-made", "Nothing here is AI-made"))), "")
     title = (line[:88] + " #shorts").strip()
-    desc = "\n\n".join(x for x in [line, "Grumpy old man ski masks. One for you, two for your crew.\nShop: " + YT_LINK,
+    desc = "\n\n".join(x for x in [line, "Grumpy old man ski masks. One for you, two for your crew.\nShop: the link on our channel page, " + YT_LINK,
                                    "Free US shipping, 30 day refund.", ai, "#shorts #skimask #skiing #giftsforhim"] if x)
     return title, desc
 
@@ -906,8 +915,7 @@ def youtube_plan(brand, n=10):
     films.sort(key=lambda f: -views[f])        # the backlog goes best first (the brief of 2026-11-27, move 9)
     plan = []
     for name in films[:n]:
-        f = tiktok_file(brand, name) or (HERE / "brand" / "reels" / brand / "films" / f"{name}.mp4")
-        plan.append((name, f, *youtube_words(brand, name)))
+        plan.append((name, youtube_file(brand, name), *youtube_words(brand, name)))   # None: cut it first (--youtube)
     return plan
 
 
@@ -1476,7 +1484,8 @@ def main():
         return 0
     if cmd == "youtube":     # read-only: the next Shorts to upload in YouTube Studio
         for name, f, title, desc in youtube_plan(brand, int(sys.argv[2]) if len(sys.argv) > 2 else 10):
-            print(f"\n{name} | {f}\nTITLE: {title}\n{desc}")
+            print(f"\n{name} | {f or 'NOT CUT: python brand/reels/machine.py films ' + name + ' --youtube'}\n"
+                  f"TITLE: {title}\n{desc}")
         return 0
     if cmd == "story":
         why = next((x[6:] for x in sys.argv if x.startswith("--why=")), None)     # the yes behind these cards, for the ledger

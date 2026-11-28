@@ -5782,3 +5782,34 @@ visits, 1 buy tap, 0 payments); Instagram links sent it about 26 visits; 8 Reels
 - 2026-11-28 "Why not test on all platforms?", then "Make sure you are up to date with how the system posts on social medias. Then, rewrite the plan so every study film goes on all platforms, each judged against its own normal": docs/opening-study-2026-11.md version 2 (Instagram, Facebook, TikTok, YouTube; Threads left out, no video tool).
 
 - 2026-11-28 "Why not match all platforms?", "What about threads?", then "Yes. Start working": charter at 10 a day on Instagram Reels, Facebook Reels (was 6), TikTok, YouTube Shorts (new) and Threads (new; nothing posts until the owner grants the Threads permission). Note: TikTok's ramp rule of 2026-11-26 (20 a day or back to 6 on 2026-11-30) is held at 10 by this decision unless the owner says otherwise.
+
+## 2026-11-29 (Israel; 2026-11-28 about 23:00 UTC): easier ways to reach the mask page (owner: "Yes 1-8 (no bing), 10, 11")
+Asked "Find all ways to make reaching the lander easier for customers across all platforms". Read first: from
+2026-11-24 to 11-28 the mask page had 40 visits (Instagram bio 3, MASK message 1, Facebook 4, TikTok 0, other 32)
+against 12,622 views on that week's Instagram posts and about 17,800 on the 10 YouTube Shorts; Search Console showed
+the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is the heading. Done the same night:
+- **1, YouTube's own cut:** `machine.py films <names> --youtube` (ask "Want one? / Link on our channel", last line
+  "Link on our channel page"); `brand_post.py youtube` now lists only YouTube cuts (NOT CUT otherwise). 8 of the first
+  10 Shorts had said "Link in bio" and 2 "Comment MASK", neither of which works on YouTube. Ten cut for the next uploads.
+- **2, YouTube channel link and description:** https://oldmanwinterco.pages.dev/masks/?src=yt, in YouTube Studio in
+  the owner's Chrome, published and read back on the public channel page.
+- **3, Google:** the brand address has its own robots.txt and sitemap.xml (`cloudflare/pages/brand-root/`, copied by
+  `deploy.sh oldmanwinterco`), and the mask page carries a canonical tag and og:url for
+  https://oldmanwinterco.pages.dev/masks/. The owner's part (calendar `search-console-brand-owner`): add the property in
+  Search Console (the verification file is already served there), submit the sitemap, request indexing.
+- **4, Story link sticker:** first one posted by hand in the BlueStacks app (`omw_story.link_card`, a real buyer's
+  photo, no price, sticker "GET YOURS" to ...?src=st). The "Shop" highlight is the owner's: Claude's taps on the
+  Story's bottom menu did not register (calendar `shop-highlight-owner`). Daily from now: calendar `story-link-sticker`.
+- **5, counting:** the counter and the page know yt, auto (instant reply), th, pin and st; the checkout (`pay.js`)
+  now keeps every free source on a payment too (before, only the paid-ad sources). Deployed to both addresses
+  (oldmanwinterco 6cb22b0b, then wavebreak8), `node --test cloudflare/pages/tests/pay.test.mjs` passes.
+- **6, TikTok link:** already on the brand address (https://oldmanwinterco.pages.dev/masks?src=tt read live); the
+  list had quoted the record of 2026-11-23. Nothing changed.
+- **7, Threads:** waits on the owner (calendar `threads-permission-owner`).
+- **8, Google free listings:** read 2026-12-01 as planned (calendar `mask-push-2026-11`). Bing: no (owner).
+- **10, Facebook Page button:** "Buy now" asks for a store platform (Shopify-type list), so the button is
+  **Learn more** to https://oldmanwinterco.pages.dev/masks/?src=fb, read back in "View as" public. Facebook switched
+  back to the owner's own profile after.
+- **11, TikTok verification:** the owner's, in the app (calendar `tiktok-verify-owner`, with TikTok's steps and the
+  documents it accepts for Israel).
+- **Not chosen:** 9 (Pinterest). Bing (part of 8).

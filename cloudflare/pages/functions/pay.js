@@ -32,7 +32,9 @@ const PACKS = {
 const SALE = { from: Date.UTC(2026, 10, 16, 5), to: Date.UTC(2026, 11, 1, 10), 3: "31.99", 5: "47.99" };
 const FACES = { grin: "Toothless grin", moustache: "Big white moustache", cigarette: "Cigarette",
                 laughing: "Laughing grandpa", stern: "Stern moustache" };
-const SOURCES = new Set(["", "meta", "meta-film", "meta-still1", "meta-still2"]);   // as in count.js
+const SOURCES = new Set(["", "meta", "meta-film", "meta-still1", "meta-still2", "thanks", "ig", "fb", "dm", "dm-gift",
+  "dm-real", "tt", "yt", "auto", "th", "pin", "st"]);   // as in count.js (the free sources added 2026-11-29: a payment
+  // from Instagram, Facebook, TikTok, YouTube and the rest was counted with no source before)
 
 export function priceOf(pack, now) {
   const p = PACKS[pack];
