@@ -1258,6 +1258,17 @@
    "why": "q-0046 found no film on any rival first screen; the films are where our brand can lead",
    "p": 2,
    "asked": "2026-11-28"
+  },
+  {
+   "id": "q-0110",
+   "areas": [
+    "ebay-search"
+   ],
+   "question": "What do the item pages of the 5 best-selling copy mask listings (jogaw-65 237137302737, ortizjj12 117480907837, usa-daily-cart 307266791540, devwar1906 366752011420, imsbadar 820256633001) show in photo count, first photo, video and delivery date?",
+   "done_when": "5 item pages read on a phone width page with photo count, first photo content, video yes or no, and promised delivery date each",
+   "why": "q-0055 could not read photo counts through the API; goal feedback-runway",
+   "p": 2,
+   "asked": "2026-11-28"
   }
  ]
 }

@@ -296,3 +296,6 @@ eBay's pages disagree on moving a category after a sale: the help page allows it
 
 ## SEARCH VOLUME AND SOLD LOCK, READ 2026-11-24 (research/findings/2026-11-24-q-0021.md, research/findings/2026-11-24-q-0030.md)
 No public source gives eBay search counts for our searches (eBay publishes none; paid tools show Google volumes). eBay's suggestion box is the only official signal and is not a count. Both masks have sold (grin 4, 3 pack 1, read via Trading API and Browse), so by eBay's API rule neither title nor category can be revised; a change means a new listing.
+
+## COMPETING MASK LISTINGS BY SOLD COUNT, READ 2026-11-28 (research/findings/2026-11-28-q-0055.md)
+11 listings of this mask show 20+ sold, 1 row shows 100+ (139). All launched 2026-10-09 to 2026-11-07, priced $6.31 to $15.99 for a single or $19.99 to $21.99 for packs, free shipping, 9 on one copied title ("Old Man Ski Mask Funny Realistic Face Balaclava 3D Printed Full Face Winter"). Ours: grin $18.00 with 4 sold, 3 pack $33.99 with 1 sold, titles with "Gag Gift White Elephant". Photos could not be compared fairly through the API.
