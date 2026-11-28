@@ -1680,6 +1680,72 @@ FILMS["old-man-winter"].append(
          # low line under the counter: as one part it came in at 2 s over the passes
          parts=[P("ticket", 10, 0.0), P("ticket", 4, 4.3)]))
 
+# The opening study (docs/opening-study-2026-11.md; owner "Make all 3", 2026-11-28): three films, one per source of
+# new openings. Shots and what was seen in each: experts/brands/old-man-winter/pieces/study-*/3-shots.md. Every clip
+# is a Veo clip at 24 a second played at 30, no clip sound, no smooth (owner, 2026-11-21). Each ends on the real masks
+# (charter goal 7: a post that shows an AI-made product ends on its real photo), the end_shot form of 2026-11-16.
+_FLOW_LITE = "AI-made by the store in Google Flow (Veo 3.1 Lite) from its own Gemini picture (2026-11-28)"
+SCENES["old-man-winter"].update({
+    # A, beats 1 to 4. The man faces away in the first three, so no mask is in them.
+    "a-pess": dict(src=GEM / "study-a-pessimist-01.mp4", a=1.2, b=6.0, sharpen=0.5, made=_FLOW_LITE,
+                   shows="night kitchen, a man at the table seen from behind turns his phone face down and drops his "
+                         "forehead onto his arms"),
+    "a-boots": dict(src=GEM / "study-a-boots-01.mp4", a=0.0, b=3.0, box=(270, 420, 400, 712), sharpen=0.5, made=_FLOW_LITE,
+                    shows="closer, the same man from behind stamps his foot into a ski boot on the kitchen chair (from "
+                          "3.5 s of the clip he walks off and leaves the boot behind: left out)"),
+    "a-wife": dict(src=GEM / "study-a-wife-01.mp4", a=0.0, b=1.55, box=(320, 300, 400, 712), sharpen=0.5, made=_FLOW_LITE,
+                   shows="close on his shoulder: a woman's hand pulls the phone out of his hand (from 1.75 s of the clip the phone vanishes "
+                         "from her hand: left out)"),
+    # The window keeps him from the knees up: in the full picture the face is a seventh of the width. Only the first
+    # second of the clip: at 1.25 s the printed gap-toothed grin turns into a full set of white teeth.
+    "a-mask": dict(src=GEM / "study-a-mask-03.mp4", a=0.0, b=1.0, box=(240, 60, 480, 854), sharpen=0.5,
+                   made=_FLOW_LITE,
+                   shows="the same kitchen, the man faces us in the grin mask, his own eyes in the eye opening, ski "
+                         "boots on, and starts to lift a thermos in a small toast"),
+    # B, one shot: the mask is already on at 0 s, the phone on the edge lights at 1.5 s, he looks at it 2 to 3.5 s,
+    # back to the camera from 4 s.
+    "b-tub": dict(src=GEM / "study-b-tub-01.mp4", a=0.0, b=8.5, sharpen=0.5,
+                  made="AI-made by the store in Google's Gemini: a picture drawn from the store's own listing photo of "
+                       "this face, then set moving (2026-11-28)",
+                  shows="dusk, a ski condo hot tub in the snow: the grin mask settles it at the neck, his phone on the "
+                        "edge lights up, he looks at it and grins back at us; a blue ice pack beside the phone"),
+})
+_SNOW = "1 inch of new snow."
+FILMS["old-man-winter"] += [
+    dict(name="study-a-snow-report", batch=29, idea="opening study, source A: clebmoran's label list (5.3M) moved to a "
+         "1 inch snow report; the last label is the old face", line=f"{_SNOW}\nPessimist:", words=False,
+         pops=True, track="comical", hit=(3, 0), card=True, loop=True, end_shot="It's a ski mask.", end_beats=3,
+         caption="Same forecast. Very different mornings.",
+         parts=[P("a-pess", 8, 0.0, line=f"{_SNOW}\nPessimist:"), P("a-boots", 5.5, 0.0, line=f"{_SNOW}\nOptimist:"),
+                P("a-wife", 2.75, 0.0, line=f"{_SNOW}\nMy wife:"),
+                P("a-mask", 1.6, 0.0, line=f"{_SNOW}\nMe since 40:"),
+                P("a-mask", 5, 0.70, line=f"{_SNOW}\nMe since 40:", hold=True, soft=True)]),
+    dict(name="study-b-hot-tub", batch=29, idea="opening study, source B: our proven age joke on a new first scene, a "
+         "ski condo hot tub at dusk", line="4:15. The crew is\nstill out there. I'm in\nthe hot tub with ice\non my left knee.",
+         words=False, loop=False, pops=True, track="comical", hit=(0, 5), card=True, end_shot="It's a ski mask.",
+         end_beats=3, caption="The knee voted. The knee won.",
+         cards=[("Ski crew", "Last chair?", 1.2, 4.8, 620)],
+         parts=[P("b-tub", 15, 0.0)]),
+]
+# C: two Gemini videos (2026-11-28) from the owner-approved car picture and the door picture.
+_GEM_C = "AI-made by the store in Google's Gemini: a picture drawn from the store's own listing photo of this face, then set moving (2026-11-28)"
+SCENES["old-man-winter"].update({
+    "c-car": dict(src=GEM / "study-c-car-01.mp4", a=0.0, b=8.0, sharpen=0.5, made=_GEM_C,
+                  shows="before dawn, the moustache mask at the wheel of a car with skis on the roof, lit by the "
+                        "dashboard; the snow brightens as the headlights come on, he looks toward the house, then "
+                        "lifts his right hand and taps the dashboard; his left hand stays on the wheel"),
+    "c-door": dict(src=GEM / "study-c-door-01.mp4", a=0.0, b=3.0, sharpen=0.5,
+                   made="AI-made by the store in Google's Gemini from its own picture (2026-11-28)",
+                   shows="a teenager in helmet, goggles and gaiter hops down the step of a lit front door with skis and "
+                         "poles in both arms (after 8.5 s of the clip a second pair of skis appears: left out)"),
+})
+FILMS["old-man-winter"].append(
+    dict(name="study-c-dad-530", batch=29, idea="opening study, source C: built to be sent to one person, the dad who "
+         "has everyone in the car at 5:30", line="My dad has had us in the car\nby 5:30 for every ski trip\nsince 1998.",
+         quiet=True, quiet_size=56, words=False, loop=False, pops=True, track="comical", hit=(2, 2), card=True,
+         end_shot="It's a ski mask.", end_beats=3, caption="Send this to whoever was always last to the car.",
+         parts=[P("c-car", 7.5, 0.0), P("c-door", 5.5, 0.0), P("c-car", 5.8, 3.2)]))
+
 
 def probe(path):
     """Width, height and frames a second of a video file, from ffmpeg's own description of it."""

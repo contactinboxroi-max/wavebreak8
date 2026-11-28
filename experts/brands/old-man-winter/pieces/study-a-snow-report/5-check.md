@@ -1,10 +1,24 @@
 # 5. Check: study-a-snow-report
 
 ## Seen
-{each frame sheet read, its path in backticks, how many frames a second, and what it shows}
+- `footage/reels/old-man-winter/study-a-snow-report-look-1.jpg` and `-look-2.jpg`, 4 frames a second, the whole
+  film (11.1 s): "1 inch of new snow." over every shot, then Pessimist (phone face down, head into his hand),
+  Optimist (closer, foot into the ski boot on the chair), My wife (close on his shoulder, her hand takes the phone),
+  Me since 40 (the grin mask, his own eyes in the opening, thermos, ski boots on; 0.7 s moving, then a frozen frame
+  drifting closer for 2.1 s), then the three real masks over the blurred first frame: "It's a ski mask." and
+  "Comment MASK for the link", tag "Real product photo". "AI-made scene" tag on every AI shot.
+- The tool's check: passes (no repeated frame, no jump that is not a planned cut, sound level).
+- Fixed on the way: the first cut joined three shots of the same kitchen from the same angle (the check read them as
+  jumps), so the boots and the wife shots are now framed closer; the scene windows were an odd number of pixels
+  high, which slid the top of the next frame into the bottom of the picture (seen in the boots shot); one repeated
+  frame where the freeze began.
 
 ## Guessed
-{what was not seen and is only a guess: the sound, the motion between frames, how a viewer takes it}
+- The sound (the comical tune, no clip sound): measured, not heard.
+- Whether "My wife:" reads in 1.2 s: her hand taking the phone is quick.
+- Whether the freeze reads as a freeze: the clip's own motion after 1.0 s could not be used (the printed grin turns
+  into a full set of white teeth at 1.25 s).
+- The print in this shot is paler and smoother than the listing photo, close to the buyers' photos.
 
 ## Owner's look
-{the owner's words on the cut, quoted and dated, or: not yet}
+not yet
