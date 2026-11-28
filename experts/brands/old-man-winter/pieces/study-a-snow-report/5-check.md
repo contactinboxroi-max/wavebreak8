@@ -21,4 +21,4 @@
 - The print in this shot is paler and smoother than the listing photo, close to the buyers' photos.
 
 ## Owner's look
-not yet
+On the three study films shown together (owner, 2026-11-28): "I only found C funny".

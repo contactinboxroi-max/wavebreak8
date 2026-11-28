@@ -19,4 +19,4 @@
 - The reference film's frames were never read (no video link from Meta).
 
 ## Owner's look
-not yet
+On the three study films shown together (owner, 2026-11-28): "I only found C funny".
