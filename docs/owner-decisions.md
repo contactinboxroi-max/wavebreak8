@@ -6033,3 +6033,17 @@ a Desktop client omw-laptop, and the permission for the channel Old Man Winter C
 - **Still by hand or open:** the cloud routine has neither the keys nor the YouTube cuts, so for now a laptop session
   does the uploads with one command; the key probably ends after 7 days while the app is in Testing; the number a
   day and the order are the owner's (calendar `youtube-by-itself`).
+
+## 2026-11-29, about 20:10 UTC: YouTube at 4 a day, winning scenes first (owner: "yes")
+Shown "4 a day, and yes, same day as Instagram", the three upload days (3 uploaded and 3 passed 1,000 views; 7 at once
+and 2 passed; 9 in a morning and 1 passed) and the number that would prove it wrong, the owner said "yes".
+- **Charter:** `youtube_shorts_per_day` 10 to 4, released at 8 AM, 1 PM, 5 PM and 10 PM US Eastern
+  (`brand_post.youtube_hours`).
+- **Order:** the YouTube row of `brand_post.CHANNELS` reads "proven": the queued films Instagram has not had yet whose
+  opening scene has passed 1,000 views there go first, then the most viewed Instagram films as before.
+- **Uploaded for 2026-11-30, each private until its release, read back from YouTube:** love-never 8 AM
+  (youtube.com/shorts/DDFNR6G_uJ8), crew-ordered 1 PM (gCkN2bGamcA), stop-asking 5 PM (2_baUsyMXao), wont-make-happy
+  10 PM (KPhFqpNxm_8). None of the four has been on Instagram yet.
+- **Wrong if:** fewer than 1 in 4 of the Shorts of 2026-11-30 to 2026-12-06 pass 1,000 views (read with
+  `python brand_post.py youtube-read`).
+- **Not cut for YouTube yet, so skipped in the order:** same-photos, wtf-is, gift-lied, laughing-at, funny-c.
