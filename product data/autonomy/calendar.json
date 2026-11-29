@@ -3190,6 +3190,15 @@
    "what": "At 10 Reels a day the Instagram queue runs dry: 43 Reels were left on 2026-11-29 13:30 UTC (python brand_post.py status counts them), about 4 days. Facebook follows Instagram; Threads, YouTube and TikTok still have the backlog of films already out on Instagram.",
    "why": "Owner, 2026-11-29: 'I want 10 scheduled posts on each platform everyday'. Ten posts a day needs about ten new films a day, or the owner's word on posting films again.",
    "then": "Tell the owner the count left each day. Ask before the queue is under 20: new films (how many a day can pass the six stages), or the best films again with a new opening line (docs/owner-decisions.md has no yes for reposts yet)."
+  },
+  {
+   "id": "day-1-c-count",
+   "due": "2026-11-30",
+   "goal": "social",
+   "what": "The Day 1 film (day-1-c) says 'Messaged 5 ski crews. Replies so far: 0. One didn't even go through.' That was true when read on 2026-11-29 about 14:10 UTC. It was queued first on 2026-11-29 so it posts the same day.",
+   "why": "Owner 'c', 2026-11-29. The series only holds if every number is true (experts/brands/old-man-winter/briefs/2026-11-29-show-the-work.md, weak point 3).",
+   "then": "python brand_post.py status: if day-1-c is posted, mark this done and read the brand inbox for the Day 2 count (owner's Chrome, instagram.com/direct/inbox/?hl=en). If it is NOT posted and a ski crew has replied, take day-1-c out of QUEUE in brand_post.py, change its words in brand/reels/machine.py to the true count, render and show the owner before it goes back.",
+   "repeat_days": null
   }
  ]
 }

@@ -1820,7 +1820,9 @@ SCENES["old-man-winter"].update({
                          shows="five rows of the store's inbox arrive one by one, each ending on the store's own message: nobody has written back"),
 })
 _D1 = dict(batch=31, words=False, loop=False, pops=True, track="comical", ask="A",
-           caption="Day 1. Five messages out. Nobody wrote back yet.")
+           caption="Day 1. I messaged five ski crews. Nobody wrote back yet.",
+           # the tool's own line for a real scene among AI ones names a seller's video; here the real part is the screens
+           real_note="AI-made scenes. The two screens are real screenshots of our own messages, names covered.\n\n")
 FILMS["old-man-winter"] += [
     dict(name="day-1-b", idea="drinkagapeenergy's Day 1 of building, moved: the old man sells his own face to ski crews, the count is real; it opens on him beside his own face",
          line="Day 1 of selling\nmy own face to ski crews", hit=(3, 2),

@@ -163,6 +163,10 @@ QUEUE = {"old-man-winter": [
     "not-old", "mask-tutorial",
     "study-c-dad-530",
     "gift-list",
+    # Day 1 (batch 31, brief experts/brands/old-man-winter/briefs/2026-11-29-show-the-work.md; owner "c", 2026-11-29, on
+    # seeing cuts b and c): the hand selling with true numbers. Put first: its count (5 messages, 0 replies, read again
+    # 2026-11-29 about 14:10 UTC) is only true while nobody has written back (calendar day-1-c-count).
+    "day-1-c",
     "old-man-name", "shortcut", "same-photos", "three-faces", "wtf-is",
     "gift-lied", "laughing-at", "life-with",
     "dad-502",
@@ -438,6 +442,8 @@ VOICE_LINES = {
     "no-matching": "The group chat agreed on no matching gear this year and I read that message on Thursday",
     "mirror-turn": "I'm 34 and I still check my goggles in the car mirror before every first run",
     "line-pull": "I put it on in the lift line on Saturday and the guy behind me took a step back",
+    # the show-the-work series: the "I" is Old Man Winter selling his own face (voice.md, one series outside the rule)
+    "day-1-c": "Day 1. I messaged five ski crews. Nobody wrote back yet.",
 }
 ORDER_BY = re.compile(r"For Christmas, order by December \d+\.")
 
