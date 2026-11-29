@@ -39,6 +39,12 @@
   .dots { display: flex; justify-content: center; gap: 7px; padding: 12px 0 0; }
   .dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); }
   .dots i.on { background: var(--deep); }
+  /* ARROWS (owner, 2026-11-29: "make it so that I can scroll the images not in zoomed mode"): with a mouse there was no way
+     through the photos but opening the viewer. Shown where a mouse is; a phone swipes as before. The dots can be clicked too. */
+  .garr { display: none; position: absolute; top: calc(50% - 34px); width: 42px; height: 42px; border: 0; border-radius: 50%; background: rgba(255,255,255,.95); color: var(--deep); font-size: 26px; line-height: 1; cursor: pointer; box-shadow: 0 1px 6px rgba(0,0,0,.28); }
+  @media (hover: hover) and (pointer: fine) { .garr { display: block; } .dots i { cursor: pointer; } }
+  .garr[hidden] { display: none; }
+  .gprev { left: 30px; } .gnext { right: 30px; }
 
   h1 { font-family: "Alfa Slab One", Georgia, serif; font-weight: normal; color: var(--deep); font-size: clamp(27px, 7.4vw, 34px); line-height: 1.15; margin: 22px 0 8px; text-wrap: balance; }
   h2 { font-size: 21px; font-weight: 800; line-height: 1.25; color: var(--deep); margin: 0 0 12px; }
@@ -174,9 +180,25 @@
   <figure><img loading="lazy" src="img/real-goggles.jpg" alt="A buyer's own photo: a man wearing the toothless grin old man face mask with mirrored ski goggles over the eye opening"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
   <figure><img loading="lazy" src="img/buyers.jpg" alt="Four buyers' own photos, three of them outdoors, each wearing an old man face mask with sunglasses, goggles or a helmet visor over the eye opening"><figcaption>Buyers&rsquo; own photos</figcaption></figure>
 </div>
+<button class="garr gprev" aria-label="Previous photo" hidden>&lsaquo;</button><button class="garr gnext" aria-label="Next photo">&rsaquo;</button>
 <span class="galn" id="galn"></span>
 <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
 </div>
+<script>
+// The arrows and the dots move the strip one photo at a time; the arrow at either end hides.
+(() => {
+  const gal = document.getElementById("gal"), figs = [...gal.children], prev = document.querySelector(".gprev"), next = document.querySelector(".gnext");
+  const mid = f => f.offsetLeft + f.offsetWidth / 2;
+  const at = () => { const m = gal.scrollLeft + gal.clientWidth / 2; let n = 0; figs.forEach((f, k) => { if (Math.abs(mid(f) - m) < Math.abs(mid(figs[n]) - m)) n = k; }); return n; };
+  const go = k => { k = Math.max(0, Math.min(figs.length - 1, k)); gal.scrollTo({ left: mid(figs[k]) - gal.clientWidth / 2, behavior: "smooth" }); };
+  prev.addEventListener("click", () => go(at() - 1));
+  next.addEventListener("click", () => go(at() + 1));
+  [...document.getElementById("dots").children].forEach((d, k) => d.addEventListener("click", () => go(k)));
+  const sync = () => { const n = at(); prev.hidden = n === 0; next.hidden = n === figs.length - 1; };
+  gal.addEventListener("scroll", sync, { passive: true });
+  sync();
+})();
+</script>
 
 <main class="wrap">
   <section class="top" id="offer">
