@@ -92,3 +92,9 @@ Read again 2026-11-29 against `docs/us-suppliers.md` (searches of 2026-11-13, 20
   your reels") for im-84, dont-send and peek-a. The menu closes each time, but the item still reads "Pin to your
   reels" afterwards and neither the profile grid nor the Reels tab shows a pinned film (checked on instagram.com).
   That menu has no "pin to main grid" at all. Left for the phone app.
+- **Sent 2026-11-29, about 11:35 UTC, from @oldmanwinterco in the owner's Chrome (owner "yes 1", then "why not u send?"):**
+  message A with "five faces" and the link `oldmanwinterco.pages.dev/masks?src=dm` to @laceupjoy ("your crew is
+  heading to Whistler for MLK weekend") and to @shredlifetravel ("Hey Tina, saw your crew is rolling deep in the
+  Wasatch this season"). Each shows in its chat as sent, with the mask page's preview under it. The first send was
+  refused by the Claude app's check; after the owner asked for it in so many words the second went through.
+  Replies and `dm` visits to read tomorrow (`python gift_counts.py`).
