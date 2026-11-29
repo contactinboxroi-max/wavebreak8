@@ -100,3 +100,19 @@ Read again 2026-11-29 against `docs/us-suppliers.md` (searches of 2026-11-13, 20
   Replies and `dm` visits to read tomorrow (`python gift_counts.py`).
 - **The pins, done by the owner in the phone app 2026-11-29 ("it's done"):** the profile grid now opens on peek-a,
   dont-send and im-84 (seen logged out on instagram.com the same hour).
+
+## More and better, the same day (owner: "do more and better of what we do now")
+- **Better targets:** US ski clubs and college ski clubs, found with SHORT searches ("ski club", "ski snowboard club",
+  "college ski trip"; three and four word searches return nothing). They post their trips with dates, they are groups by
+  nature, and there are dozens. This replaces "about 3 to 5 a day": the list below is several days of sending.
+- **Sent 2026-11-29 about 11:50 UTC, message A with "five faces" and its own first line each:** @cltskiclub (Charlotte Ski
+  & Snowboard Club, 684 followers, "heading to Whitefish in January"), @skiclubgatech (Georgia Tech, 2,194, "heading
+  to Banff in January"), @umassskiandboard (UMass, 10.7K, "heading to Banff"). With the two earlier ones: 5 sent today.
+  Stopped at 5: a 14 follower account that sends the same link to many strangers in one day can be limited by Instagram
+  (Claude's judgment). @nyskiclub takes no messages (no Message button).
+- **Next, not yet sent:** @skiandboardclubatpitt, @utkskisnowboard (SnowVols), @sjsuskisnowboard, @wmu_ski_snowboard_club,
+  @lu_shred (Lehigh), @une_skiing, @ub.skiclub, @uvm_ssc, @occstudentlife (Camelback, January 6). The PowDaze trips to
+  Breckenridge on December 13 to 18 (@auburn_powdaze, @fsuskitrip, @powdaze_southcarolina) leave too soon for a 7 to 19
+  day delivery, so they are not messaged for that trip. Canada and Europe are left out (US shipping only).
+- **One bigger door:** @outsidelifetravel runs the college ski weeks (PowDaze, Steamboat, Jackson, the Strand Collective's
+  Japan trip). One yes there reaches many clubs at once; it needs its own words (a partner, not a buyer) and the owner's yes.
