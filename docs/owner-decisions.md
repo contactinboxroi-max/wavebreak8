@@ -5904,3 +5904,15 @@ the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is
 - **To undo:** `git revert` this commit, then deploy both projects. The page before is in git (commit 0f18f1db).
 - **From now on** a change to the mask page goes in `cloudflare/pages/drafts/build_clean.py`, then `--publish`.
   `build_look.py` and `drafts/base` describe the Lodge page that this one replaced.
+
+- 2026-11-29, the mask page after the clean look, three small changes live on both addresses (last deployments
+  28bb2fed and 37a2d545), each built by `drafts/build_clean.py --publish`: (1) arrows and clickable dots on the photo
+  strip where a mouse is used (owner: "make it so that I can scroll the images not in zoomed mode"); (2) the bottom
+  bar's button lands on the total and PayPal's buttons, not on the headline (owner "yes", after "it's still not easy
+  enough to buy"); (3) a FAULT fixed, found while testing 2: since 2026-11-17 every change of pack put the pack's old
+  PayPal link back on the bar's button, so a buyer who switched pack and tapped the bar left for PayPal's log-in page.
+  Checked live at 375 and 360 px, each pack: after the tap the total sits at 14 px and PayPal's buttons at 50 to 230 px.
+  Read the same day in the owner's PayPal developer dashboard (reading only, nothing changed): the Live app
+  Wavebreak8_Payments and the account's permissions list no Apple Pay, Google Pay or card fields, so no quick checkout
+  can be added through this PayPal account; Shopify Payments does not list Israel either (community threads, the
+  official list not read). The owner turned down looking for another payment company ("No what the hell").

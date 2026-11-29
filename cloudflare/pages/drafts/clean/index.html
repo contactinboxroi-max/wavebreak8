@@ -81,6 +81,7 @@
   #face { font-size: 16px; padding: 11px 10px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); flex: 1 1 auto; min-width: 0; }
   .total { text-align: center; font-size: 16.5px; font-weight: 800; color: var(--deep); margin: 0 0 10px; }
   #pay { min-height: 110px; }
+  #total { scroll-margin-top: 14px; }   /* the bar's button lands here: the total, then PayPal's buttons */
   .buy, .stick .get { display: block; background: var(--red); color: #fff; border-radius: 12px; padding: 17px 10px; font-size: 15px; font-weight: 800; letter-spacing: .8px; text-align: center; text-decoration: none; }
   .buy[hidden] { display: none; }
   .payerr { color: var(--red); font-weight: 600; }
@@ -493,7 +494,8 @@ const show = () => {
   document.querySelectorAll(".opt").forEach(o => { const i = o.querySelector("input"); i.checked = i.value === pick; o.classList.toggle("on", i.checked); });
   buy.innerHTML = p.text + " &rarr;";
   buy2.innerHTML = p.bar + " &rarr;";
-  buy.href = buy2.href = p.href;
+  buy.href = p.href;
+  buy2.href = document.getElementById("pay").hidden ? p.href : location.href.split("#")[0] + "#total";
   buy.dataset.g = "masks-" + pick;
   document.getElementById("total").textContent = p.tag.replace(/^(\d) pack/, "$1 Pack").replace(" $", ": $")
     + (p.was ? ", you save $" + (p.was - p.usd).toFixed(2) : "") + ", free US shipping";   // NEW CHECKOUT; the saving shows only in a sale
@@ -597,7 +599,7 @@ fetch(PAY).then(r => r.json()).then(({ client }) => {
     newPay = true;
     document.getElementById("pay").hidden = document.getElementById("total").hidden = false;
     buy.hidden = true;
-    buy2.href = location.href.split("#")[0] + "#offer";       // the bar now brings the buyer back up to the buttons
+    buy2.href = location.href.split("#")[0] + "#total";       // the bar brings the buyer straight to the pay buttons
     document.getElementById("next").innerHTML = "<li>Pick your pack</li><li>Pay by card or PayPal, on this page</li><li>It comes to your door</li>";
     document.getElementById("nopp").innerHTML = "<b>No PayPal account needed.</b> Tap &ldquo;Debit or Credit Card&rdquo; and type your card right here.";
     sync();

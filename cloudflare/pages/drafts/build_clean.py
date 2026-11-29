@@ -31,13 +31,30 @@ ZOOM_END = "  #zoom [hidden] { display: none; }\n"
 zoom_css = src[src.index("  .gal img, img.frame { cursor: zoom-in; }"):src.index(ZOOM_END) + len(ZOOM_END)]
 dialog = src[src.index('<dialog id="zoom"'):src.index("</dialog>") + len("</dialog>")]
 script = src[src.rindex("<script>"):src.rindex("</script>") + len("</script>")]
-if 'THE LOOK "clean"' not in src:      # once the live file is this look its script is already patched
-    # No film on this page: the film loader must not look for one.
-    script = once(script, '  if ("IntersectionObserver" in window) new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { load(); o.disconnect(); } }, { rootMargin: "400px" }).observe(v);\n  else load();',
-                  '  if (!v) {}\n  else if ("IntersectionObserver" in window) new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { load(); o.disconnect(); } }, { rootMargin: "400px" }).observe(v);\n  else load();')
-    # No countdown: the Christmas date is said plainly (owner: "not pushy").
-    script = once(script, 'else document.querySelector(".xmas").textContent = left === 0 ? "Last day to order for Christmas"\n  : left + (left === 1 ? " day" : " days") + " left to order for Christmas";',
-                  'else document.querySelector(".xmas").textContent = left === 0 ? "Today is the last day to order for Christmas." : "Order by December 5 for Christmas.";')
+
+
+def patch(s, old, new):
+    """Change one piece of the script, once: a rebuild from a live file that already has it changes nothing."""
+    if new in s:
+        return s
+    return once(s, old, new)
+
+
+# No film on this page: the film loader must not look for one.
+script = patch(script, '  if ("IntersectionObserver" in window) new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { load(); o.disconnect(); } }, { rootMargin: "400px" }).observe(v);\n  else load();',
+               '  if (!v) {}\n  else if ("IntersectionObserver" in window) new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { load(); o.disconnect(); } }, { rootMargin: "400px" }).observe(v);\n  else load();')
+# No countdown: the Christmas date is said plainly (owner: "not pushy").
+script = patch(script, 'else document.querySelector(".xmas").textContent = left === 0 ? "Last day to order for Christmas"\n  : left + (left === 1 ? " day" : " days") + " left to order for Christmas";',
+               'else document.querySelector(".xmas").textContent = left === 0 ? "Today is the last day to order for Christmas." : "Order by December 5 for Christmas.";')
+# The bar's button lands on the pay buttons themselves, not on the headline above them (owner "yes", 2026-11-29:
+# "it's still not easy enough to buy"; PayPal gives this account no Apple Pay or Google Pay, so one scroll less is what there is).
+script = patch(script, 'buy2.href = location.href.split("#")[0] + "#offer";       // the bar now brings the buyer back up to the buttons',
+               'buy2.href = location.href.split("#")[0] + "#total";       // the bar brings the buyer straight to the pay buttons')
+# FAULT, found 2026-11-29 while testing the line above (live since PayPal's buttons went on the page, 2026-11-17): every
+# change of pack put the pack's OLD PayPal link back on the bar's button, so a buyer who switched pack and then tapped the
+# bar left the page for PayPal's "Log in" screen. With PayPal's buttons drawn, the bar's button now always stays on the page.
+script = patch(script, '  buy.href = buy2.href = p.href;',
+               '  buy.href = p.href;\n  buy2.href = document.getElementById("pay").hidden ? p.href : location.href.split("#")[0] + "#total";')
 
 CSS = """
   :root { --paper:#FAF7F0; --card:#FFFFFF; --deep:#24352B; --red:#C4551F; --ink:#1F2A24; --soft:#6B6A60; --line:#E6DFCF; --star:#C4551F; }
@@ -103,6 +120,7 @@ CSS = """
   #face { font-size: 16px; padding: 11px 10px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); flex: 1 1 auto; min-width: 0; }
   .total { text-align: center; font-size: 16.5px; font-weight: 800; color: var(--deep); margin: 0 0 10px; }
   #pay { min-height: 110px; }
+  #total { scroll-margin-top: 14px; }   /* the bar's button lands here: the total, then PayPal's buttons */
   .buy, .stick .get { display: block; background: var(--red); color: #fff; border-radius: 12px; padding: 17px 10px; font-size: 15px; font-weight: 800; letter-spacing: .8px; text-align: center; text-decoration: none; }
   .buy[hidden] { display: none; }
   .payerr { color: var(--red); font-weight: 600; }
