@@ -5933,3 +5933,29 @@ the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is
   Nothing was made, nothing posted, no credits spent.
 - **Slip:** Claude called vidIQ once to read the Reel. It had no credits and nothing was charged; the owner had
   said not to use it (`docs/instagram-saves.md`, fifth export).
+
+## 2026-11-29, about 13:00 UTC: 10 scheduled posts on each platform every day (owner: "I want 10 scheduled posts on each platform everyday")
+Asked "Do all posts post on all platforms automatically daily?" and shown that only Instagram, Facebook and Threads
+post by themselves, TikTok and YouTube go up by hand in the owner's Chrome and Pinterest gets 3 pins a day, the owner
+said the heading. The charter already read 10 a day on the five channels (2026-11-28, "Yes. Start working"), so no
+charter number changed. Pinterest was not named: it stays at 3 pins a day (calendar `pinterest-masks`) until the owner
+says a number.
+- **Why Instagram and Facebook fell short** (5 Reels on 2026-11-28, 7 on 11-27, 8 on 11-26), read from the routine's
+  own run logs: (1) on 2026-11-28 the queue's next film, won-white-elephant, was not in the repo, and the 13:10, 21:10
+  and 22:10 UTC runs stopped at it ("the film is not on this computer"); (2) the 17:10 and 18:10 UTC runs did no work:
+  "You've hit your weekly limit" (Claude's weekly usage limit; it reset at 19:00 UTC that day).
+- **Fixed in `brand_post.py`:** a queued film whose file is not in the repo now waits and the next ready film goes
+  out (`next_film`, selftest line). The Threads step asked the films site with Python's own name and got 403 for
+  every film, so the posting run could never post on Threads; it now asks as a browser does.
+- **TikTok:** 10 scheduled for 2026-11-29 US Eastern in TikTok Studio in the owner's Chrome, read back in its post
+  list, recorded in `product data/tiktok_posts.json`. **Slip:** first-a was among them although its TikTok cut fails
+  the jump check and the calendar said to skip it; web Studio cannot delete a post with the brand label, and the owner
+  was told about 35 minutes before its time (4:10 PM Israel). Seen the same hour: the TikTok films of 2026-11-28 show
+  1 to 3 views each in Studio's list.
+- **Threads:** 27 more "Tap the link" cuts made (40 on the films site), since-2009 posted by hand. The cloud
+  environment has no Threads key, so the routine's Threads step still does nothing there: calendar
+  `threads-cloud-key-owner`.
+- **YouTube:** 9 uploaded that morning; 4 more cuts made (13 wait). Nothing more uploaded that afternoon.
+- **Left with the owner:** the weekly usage limit (calendar `posting-usage-limit`), the Threads key in the cloud, and
+  the film supply: 43 Reels were left in the Instagram queue, about 4 days at 10 a day (calendar
+  `film-supply-10-a-day`).
