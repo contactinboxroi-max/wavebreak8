@@ -906,17 +906,35 @@ def youtube_words(brand, name):
     return title, desc
 
 
-def youtube_plan(brand, n=10):
-    """The next n films for YouTube: out on Instagram, not yet on YouTube, in QUEUE order. (film, file, title, words)."""
-    rows = json.loads(YOUTUBE_RECORD.read_text(encoding="utf-8")).get(brand, []) if YOUTUBE_RECORD.exists() else []
+def youtube_times(t, taken, k):
+    """The next k release times for Shorts, as UTC datetimes: the Reel hours of SLOTS_ET on the hour, US Eastern, at
+    least 30 minutes after t, one Short a slot, skipping times already taken (owner "Yes", 2026-11-29: scheduled across
+    the day in Studio, not all at once)."""
+    out, day = [], t.astimezone(ET).date()
+    while len(out) < k:
+        for h in SLOTS_ET:
+            at = dt.datetime.combine(day, dt.time(h, 0), ET).astimezone(dt.timezone.utc)
+            if at >= t + dt.timedelta(minutes=30) and at.isoformat() not in taken and len(out) < k:
+                out.append(at)
+        day += dt.timedelta(days=1)
+    return out
+
+
+def youtube_plan(brand, n=10, t=None, rows=None):
+    """The next n films for YouTube: out on Instagram, not yet on YouTube, best first, each with its release time.
+    (film, file, title, words, when in UTC). Rows uploaded with a release time carry it as "scheduled_for"."""
+    if rows is None:
+        rows = json.loads(YOUTUBE_RECORD.read_text(encoding="utf-8")).get(brand, []) if YOUTUBE_RECORD.exists() else []
     done = {r["film"] for r in rows if not r.get("failed")}
+    taken = {r.get("scheduled_for") for r in rows if not r.get("failed")}
     views = {p["film"]: p.get("views") or 0 for p in posted(brand)}
     films = [f for f in QUEUE[brand] if f in views and f not in done and not is_still(brand, f)]
     films.sort(key=lambda f: -views[f])        # the backlog goes best first (the brief of 2026-11-27, move 9)
-    plan = []
-    for name in films[:n]:
-        plan.append((name, youtube_file(brand, name), *youtube_words(brand, name)))   # None: cut it first (--youtube)
-    return plan
+    files = {name: youtube_file(brand, name) for name in films}
+    ready = [f for f in films if files[f]][:n]      # a film with no YouTube cut takes no release time
+    when = dict(zip(ready, youtube_times(t or now(), taken, len(ready))))
+    return [(name, files[name], *youtube_words(brand, name), when.get(name))   # file None: cut it first (--youtube)
+            for name in films[:n]]
 
 
 FB_LINK = "Get yours: https://oldmanwinterco.pages.dev/?src=fb"   # takes the place of ASK on Facebook
@@ -1428,7 +1446,6 @@ def selftest():
          and len({omw_story.face_for(dt.date(2026, 11, d)) for d in (24, 25, 26)}) == 3)
     want("the Story card asks for a reply, the word the link sender answers",
          "Reply MASK" in omw_story.ASK.replace("\n", " "))
-    print("brand_post selftest: " + ("all pass" if ok else "FAILED"))
     # TikTok's plan (2026-11-25): a refused film comes back, a film out there does not, no still, slots half past
     t0 = dt.datetime(2026, 11, 26, 5, tzinfo=dt.timezone.utc)
     q = [f for f in QUEUE[brand] if not is_still(brand, f)]
@@ -1443,10 +1460,18 @@ def selftest():
     want("tiktok times: six a day is half past the Reel hours; ten a day runs 7:00 AM to 11:30 PM, at least 1 hour apart",
          tiktok_times(6) == [(h, 30) for h in SIX_SLOTS_ET] and tiktok_times(10)[0] == (7, 0)
          and tiktok_times(10)[-1] == (23, 30) and len(tiktok_times(20)) == 20)
+    yt0 = dt.datetime(2026, 11, 29, 13, 45, tzinfo=dt.timezone.utc)          # 8:45 AM US Eastern
+    ys = youtube_times(yt0, {dt.datetime(2026, 11, 29, 14, 0, tzinfo=dt.timezone.utc).isoformat()}, 12)
+    want("youtube times: one Short a Reel hour, on the hour, 30 minutes on at least, a taken time skipped, the next day after 10 PM",
+         [x.astimezone(ET).hour for x in ys[:8]] == [h for h in SLOTS_ET if h >= 12] and ys[0] - yt0 >= dt.timedelta(minutes=30)
+         and all(x.minute == 0 for x in ys) and ys[8].astimezone(ET).date() == dt.date(2026, 11, 30)
+         and ys[8].astimezone(ET).hour == SLOTS_ET[0]
+         and len(set(ys)) == 12)
     tc = tiktok_caption(brand, q[1], t0)
     want("tiktok caption: link in bio first, no comment ask, no highlight line, the AI line kept",
          tc.split("\n\n")[0].endswith("Link in bio.") and "Comment MASK" not in tc and "REAL BUYERS" not in tc and "AI-made" in tc)
     want("tiktok caption: no em or en dash", not re.search("[–—]", tc))
+    print("brand_post selftest: " + ("all pass" if ok else "FAILED"))     # last, so it counts every check above
     return ok
 
 
@@ -1483,9 +1508,12 @@ def main():
                   f"{f or 'NOT CUT: python brand/reels/machine.py films ' + name + ' --tiktok'}\n{cap}")
         return 0
     if cmd == "youtube":     # read-only: the next Shorts to upload in YouTube Studio
-        for name, f, title, desc in youtube_plan(brand, int(sys.argv[2]) if len(sys.argv) > 2 else 10):
+        il = zoneinfo.ZoneInfo("Asia/Jerusalem")
+        for name, f, title, desc, when in youtube_plan(brand, int(sys.argv[2]) if len(sys.argv) > 2 else 10):
+            at = (f"SCHEDULE {when.astimezone(ET):%a %b %d %I:%M %p} US Eastern = {when.astimezone(il):%a %b %d %H:%M} Israel"
+                  f" ({when.isoformat()})") if when else "no time: not cut"
             print(f"\n{name} | {f or 'NOT CUT: python brand/reels/machine.py films ' + name + ' --youtube'}\n"
-                  f"TITLE: {title}\n{desc}")
+                  f"{at}\nTITLE: {title}\n{desc}")
         return 0
     if cmd == "story":
         why = next((x[6:] for x in sys.argv if x.startswith("--why=")), None)     # the yes behind these cards, for the ledger

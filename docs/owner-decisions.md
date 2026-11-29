@@ -5815,3 +5815,9 @@ the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is
 - **11, TikTok verification:** the owner's, in the app (calendar `tiktok-verify-owner`, with TikTok's steps and the
   documents it accepts for Israel).
 - **Not chosen:** 9 (Pinterest). Bing (part of 8).
+
+- 2026-11-29 "Yes" (to "Want me to schedule them that way from tomorrow?"): YouTube Shorts are no longer published all
+  at once. Each is uploaded in Studio with Visibility, Schedule, at its own release time: the Reel hours of
+  `brand_post.SLOTS_ET` on the hour, US Eastern, one Short a slot, at least 30 minutes ahead
+  (`brand_post.youtube_times`; `python brand_post.py youtube` prints each time in US Eastern and Israel time). The
+  record keeps the time as `scheduled_for`. Selftest line added; the selftest's summary now prints after its last check.
