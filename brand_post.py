@@ -746,7 +746,11 @@ def next_film(brand, still=False, t=None):
             + dt.timedelta(hours=SLOT_OPEN_HOURS) <= t
         left = [n for n in left if pins.get(n) == slot] + \
                [n for n in left if n not in pins or (pins[n] != slot and closed(pins[n]))]
-    return left[0] if left else None
+    # A queued film whose file is not in the repo yet waits its turn instead of stopping the slot: on 2026-11-28 one
+    # missing file (won-white-elephant) held back six Reel slots (owner, 2026-11-29: "I want 10 scheduled posts on
+    # each platform everyday"). With no film ready at all, the first one is named so gates() says which file to add.
+    ready = [n for n in left if film_path(brand, n).exists()]
+    return (ready or left)[0] if left else None
 
 
 def gates(brand, t=None, online=True):
@@ -1543,6 +1547,17 @@ def selftest():
          "day\"), as many as the charter's brand_reels_per_day, none within an hour of a still",
          SLOTS_ET == (8, 9, 12, 13, 15, 16, 17, 20, 21, 22) and len(SLOTS_ET) == charter.limit("brand_reels_per_day")
          and all(abs(h * 60 - (sh * 60 + sm)) >= 60 for h in SLOTS_ET for sh, sm in STILL_SLOTS_ET))
+    late = dt.datetime(2027, 1, 5, 6, 0, tzinfo=dt.timezone.utc)      # after every pin's slot has closed
+    first, real_path = next_film(brand, False, late), film_path
+    if first:
+        g["film_path"] = lambda b, n: HERE / "no-such-film.mp4" if n == first else real_path(b, n)
+        try:
+            after = next_film(brand, False, late)
+        finally:
+            g["film_path"] = real_path
+        want("a queued film whose file is not in the repo does not stop the slot: the next ready film goes out "
+             "(2026-11-28: one missing file held back six slots)",
+             after != first or len([n for n in left if not is_still(brand, n)]) < 2)
     if "turning-40" not in {p["film"] for p in posted(brand)}:      # pinned to 9 AM on 2026-11-27
         at = lambda h, m: dt.datetime(2026, 11, 27, h, m, tzinfo=dt.timezone.utc)
         want("a pinned film waits outside its slot and goes first inside it",
