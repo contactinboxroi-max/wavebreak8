@@ -59,17 +59,25 @@
    "owner": "'39.99$ for the 3 pack', 2026-11-12"
   },
   "5": {
-   "what": "The three, plus laughing and stern",
-   "price": "59.99",
-   "owner": "'Price is good', 2026-11-12"
+   "what": "The Crew Kit: all five faces, one of each, with the party game and the gift swap guide as free files",
+   "price": "39.99",
+   "owner": "'I approve', 2026-11-29 (docs/owner-decisions.md); $59.99 before ('Price is good', 2026-11-12)"
   }
  },
  "sale": {
   "_note": "Black Friday 2026 (owner 'Pages and 6 listings', 2026-11-15, docs/owner-decisions.md). DEPLOYED 2026-11-15 08:46 UTC (deployment 50ddb27d, owner 'Deploy now') with both button ids in the page's SALE block: the page is the usual one until the date is inside the sale, then shows the sale by itself.",
   "from": "2026-11-16 05:00 UTC (moved from 2026-11-27 on the owner's 'yes, monday', 2026-11-15; the page's line says Early Black Friday; deployment 169e11fd)",
   "to": "2026-12-01 10:00 UTC",
-  "3": {"price": "31.99", "keptAboutUsd": 13.53, "hosted_button_id": "44T4VC9QF9HDE", "made": "by the owner, 2026-11-15, pasted as PayPal's form code; cancel address the mask page", "return": "thanks.html?p=3s"},
-  "5": {"price": "47.99", "keptAboutUsd": 21.17, "hosted_button_id": "W88NLHJMSYM2L", "made": "by the owner, 2026-11-15, pasted as PayPal's form code; cancel address the mask page", "return": "thanks.html?p=5s"},
+  "3": {
+   "price": "31.99",
+   "keptAboutUsd": 13.53,
+   "hosted_button_id": "44T4VC9QF9HDE",
+   "made": "by the owner, 2026-11-15, pasted as PayPal's form code; cancel address the mask page",
+   "return": "thanks.html?p=3s"
+  },
+  "5": {
+   "_note": "Left the sale 2026-11-29: the 5 pack became the Crew Kit at $39.99. Its sale button W88NLHJMSYM2L ($47.99) is no longer linked from the page."
+  },
   "1": "stays $18.00"
  },
  "money": {
@@ -87,7 +95,8 @@
   "5": {
    "costBeforeTax": 19.96,
    "costWithTax": 22.65,
-   "keptAboutUsd": 32.21
+   "keptAboutUsd": 13.73,
+   "_note": "At $39.99 since 2026-11-29: 39.99 less 22.65 less PayPal (8.14% plus $0.35 = 3.61). It was 32.21 at $59.99."
   }
  },
  "honesty": {

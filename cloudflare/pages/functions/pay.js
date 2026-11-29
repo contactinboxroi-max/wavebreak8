@@ -27,9 +27,9 @@ const LIVE = "https://api-m.paypal.com";
 const PACKS = {
   1: { usd: "18.00", name: "Grumpy Old Man Ski Mask, one mask" },
   3: { usd: "39.99", name: "Grumpy Old Man Ski Mask, 3 pack (one of each face)" },
-  5: { usd: "59.99", name: "Grumpy Old Man Ski Mask, 5 pack (five faces)" },
+  5: { usd: "39.99", name: "Grumpy Old Man Ski Mask, Crew Kit (five faces)" },   // the Crew Kit, owner "I approve", 2026-11-29; $59.99 before
 };
-const SALE = { from: Date.UTC(2026, 10, 16, 5), to: Date.UTC(2026, 11, 1, 10), 3: "31.99", 5: "47.99" };
+const SALE = { from: Date.UTC(2026, 10, 16, 5), to: Date.UTC(2026, 11, 1, 10), 3: "31.99" };
 const FACES = { grin: "Toothless grin", moustache: "Big white moustache", cigarette: "Cigarette",
                 laughing: "Laughing grandpa", stern: "Stern moustache" };
 const SOURCES = new Set(["", "meta", "meta-film", "meta-still1", "meta-still2", "thanks", "ig", "fb", "dm", "dm-gift",

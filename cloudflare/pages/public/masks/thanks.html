@@ -49,13 +49,17 @@
     <a class="btn" href="print/gift-card.pdf" download>THE GIFT CARD &darr;</a>
     <p></p>
     <a class="btn" href="print/name-cards.pdf" download>THE NAME CARDS &darr;</a>
+    <p></p>
+    <a class="btn" href="print/party-game-pack.pdf" download>THE PARTY GAME &darr;</a>
+    <p></p>
+    <a class="btn" href="print/gift-swap-guide.pdf" download>HOW TO WIN THE GIFT SWAP &darr;</a>
   </section>
   <!-- Crew offer (owner "add it anyway", 2026-11-22): one more order at the page's own prices, no new price here.
        The link is tagged so the visits and buy taps it brings can be read (python gift_counts.py, "from thanks"). -->
   <section class="crew">
     <h2 id="crewh">One Is Funny. A Whole Crew Is Funnier.</h2>
     <img src="img/buyers.jpg" alt="Four buyers' own photos, each wearing an old man face mask">
-    <p id="crewp">Three old men in a row is the photo of the trip. The 3 pack has one of each face.</p>
+    <p id="crewp">Five old men in a row is the photo of the trip. The Crew Kit has one of each face.</p>
     <a class="btn" href="./?src=thanks#offer">GET MASKS FOR YOUR CREW &rarr;</a>
     <p class="fine">A new order, at the prices on the page. Free US shipping and the same 30 day refund. It ships as its own parcel.</p>
   </section>
@@ -70,7 +74,7 @@
 // Tell Meta's tracker about the purchase once, on the published page only. The pack size comes from the
 // return address PayPal was given for that button; no name, email or address is sent from this page.
 // 3s and 5s are the Black Friday 2026 buttons (thanks.html?p=3s, ?p=5s), so the sale price is what is counted.
-const USD = { 1: 18.00, 3: 39.99, 5: 59.99, "3s": 31.99, "5s": 47.99 };
+const USD = { 1: 18.00, 3: 39.99, 5: 39.99, "3s": 31.99, "5s": 47.99 };   // 5 is the Crew Kit since 2026-11-29
 const p = new URLSearchParams(location.search).get("p");
 // A buyer who already has a pack is offered one for somebody else, not the same pack again.
 if (p && p !== "1") {

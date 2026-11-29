@@ -5,7 +5,10 @@ faster supplier)", to Claude's reading of how Hormozi would run this store: 2 th
 3 a kit and not a mask, 4 fix the wait. Step 1 (about 20 free masks to real skiers, about $150) was not chosen.
 Nothing in this file is live. Each part says what it still needs.
 
-## 3. The kit: two new free printables, DRAFTS for the owner's look
+## 3. The kit: LIVE since 2026-11-29 about 10:25 UTC as the Crew Kit (owner "I approve", docs/owner-decisions.md)
+All five faces $39.99, the two files below free with every order. What follows is the record of the drafts.
+
+### As drafted: two new free printables, for the owner's look
 The Crew Pack stack is already live since 2026-11-26 (gift card, name cards, two keep-it promises). Added as
 drafts, built by `cloudflare/pages/masks_printables.py` into `brand/drafts/old-man-winter/kit/`:
 - `party-game-pack.pdf`, 4 pages: 30 dare cards ("Old Man Dares", done in the mask, all for a room of friends,

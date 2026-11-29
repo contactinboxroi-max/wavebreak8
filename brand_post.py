@@ -587,7 +587,7 @@ def with_price(caption, t=None, facts=None):
 # Friday 00:00 to the end of Monday November 30, US Eastern, every caption carries the mask page's own sale line
 # as its second paragraph. The page's sale runs 5 hours longer (masks/index.html, SALE), so the line is never
 # out while the price is not. Delete this block and its selftest lines once the sale is over.
-SALE_LINE = "Black Friday: 20% off the 3 pack and the 5 pack. Ends Monday, November 30."
+SALE_LINE = "Black Friday: 20% off the 3 pack. Ends Monday, November 30."   # the 5 pack left the sale 2026-11-29 (the Crew Kit, $39.99)
 SALE_FROM = dt.datetime(2026, 11, 27, 5, tzinfo=dt.timezone.utc)
 SALE_TO = dt.datetime(2026, 12, 1, 5, tzinfo=dt.timezone.utc)
 

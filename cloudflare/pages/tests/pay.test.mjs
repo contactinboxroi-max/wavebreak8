@@ -23,8 +23,8 @@ const TOKEN = { "/v1/oauth2/token": { body: { access_token: "t" } } };
 // Prices: the sale holds from 2026-11-16 05:00 UTC to 2026-12-01 10:00 UTC, packs only.
 assert.equal(priceOf("3", Date.UTC(2026, 10, 16, 4, 59)), "39.99");
 assert.equal(priceOf("3", Date.UTC(2026, 10, 16, 5)), "31.99");
-assert.equal(priceOf("5", Date.UTC(2026, 10, 30, 23)), "47.99");
-assert.equal(priceOf("5", Date.UTC(2026, 11, 1, 10)), "59.99");
+assert.equal(priceOf("5", Date.UTC(2026, 10, 30, 23)), "39.99");
+assert.equal(priceOf("5", Date.UTC(2026, 11, 1, 10)), "39.99");
 assert.equal(priceOf("1", Date.UTC(2026, 10, 20)), "18.00");
 assert.equal(priceOf("2", Date.UTC(2026, 10, 20)), null);
 

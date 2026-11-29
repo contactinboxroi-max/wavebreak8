@@ -55,14 +55,16 @@ def gift_card():
 
 CARDS = (("grin", "EARL", "The toothless grin.", "Smiles at everybody. Everybody is worried."),
          ("moustache", "WALT", "The big white moustache.", "Has an opinion about your turns."),
-         ("cigarette", "HANK", "The one with the cigarette.", "It is printed on. He still looks guilty."))
+         ("cigarette", "HANK", "The one with the cigarette.", "It is printed on. He still looks guilty."),
+         ("laughing", "GUS", "The laughing grandpa.", "Laughs before the joke. Every time."),
+         ("stern", "FRANK", "The stern moustache.", "Has not approved of anything since 1987."))
 
 
-def name_cards():
+def name_cards(cards=CARDS[:3]):
     page = Image.new("RGB", (W, H), "white")
     d = ImageDraw.Draw(page)
     ch = (H - 120) // 3
-    for k, (n, name, what, line) in enumerate(CARDS):
+    for k, (n, name, what, line) in enumerate(cards):
         top = 60 + k * ch
         d.rectangle((60, top + 20, W - 60, top + ch - 20), fill=CARD, outline=LINE, width=4)
         s = ch - 100
@@ -80,10 +82,8 @@ def name_cards():
 
 
 
-# The Party Game Pack and the gift swap guide (owner "Yes 2, 3, 4", 2026-11-29: more value in the Crew Pack, not a
-# lower price). DRAFTS until the owner has looked: they are written to brand/drafts/old-man-winter/kit/, never to
-# public/ (which deploys whole). Every dare is for a room of friends: none sends a masked face at strangers.
-DRAFT = REPO / "brand/drafts/old-man-winter/kit"
+# The Party Game Pack and the gift swap guide (owner "Yes 2, 3, 4", then "I approve", 2026-11-29: the Crew Kit).
+# Every dare is for a room of friends: none sends a masked face at strangers.
 DARES = ("Complain about the price of a lift ticket in 1974.", "Tell the youngest person here how you met their grandmother.",
          "Order a drink in your old man voice. Do not laugh.", "Group photo. Nobody smiles except the mask.",
          "Give a toast that goes nowhere.", "Explain the internet. Get it wrong.",
@@ -196,13 +196,9 @@ def swap_guide():
 
 
 if __name__ == "__main__":
-    for name, make in (("gift-card", gift_card), ("name-cards", name_cards)):
-        make().save(OUT / f"{name}.pdf", resolution=150)
-        print("wrote", name)
-    DRAFT.mkdir(parents=True, exist_ok=True)
+    gift_card().save(OUT / "gift-card.pdf", resolution=150)
+    name_cards().save(OUT / "name-cards.pdf", resolution=150, save_all=True, append_images=[name_cards(CARDS[3:])])
     pack = [dare_page(DARES[:15], 1), dare_page(DARES[15:], 16), signs(), certificate()]
-    pack[0].save(DRAFT / "party-game-pack.pdf", resolution=150, save_all=True, append_images=pack[1:])
-    swap_guide().save(DRAFT / "gift-swap-guide.pdf", resolution=150)
-    for k, im in enumerate(pack + [swap_guide()], 1):
-        im.save(DRAFT / f"preview-{k}.png")
-    print("wrote drafts to", DRAFT)
+    pack[0].save(OUT / "party-game-pack.pdf", resolution=150, save_all=True, append_images=pack[1:])
+    swap_guide().save(OUT / "gift-swap-guide.pdf", resolution=150)
+    print("wrote 4 files to", OUT)

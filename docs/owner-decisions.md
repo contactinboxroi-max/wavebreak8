@@ -5858,3 +5858,24 @@ the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is
   faster supplier (none holds the mask in the US for single orders; CJ's faster lines need the owner's sign-in to be
   priced). Step 1, about 20 free masks to real skiers, was not chosen. The 4 masks for $39.99 change shown the same
   day got no yes and is held. All of it: `experts/brands/old-man-winter/briefs/2026-11-29-offer-and-first-buyers.md`.
+
+## 2026-11-29, about 10:25 UTC: the Crew Kit is live on the mask page (owner: "I approve")
+- **Asked:** the owner wanted a "10x better" offer after Hormozi's carousel. Shown in chat: one mask $18.00, 3 masks
+  $31.99 for good, all five faces as "The Crew Kit" at $39.99 with the party game and the gift swap guide as free
+  files. Told plainly that it is not literally ten times better.
+- **Done, live on wavebreak8.pages.dev/masks and oldmanwinterco.pages.dev/masks (deployments ad1704a4 and 74012d49):**
+  the 5 pack is now the Crew Kit at $39.99 (was $59.99, $47.99 in the sale), "5 masks, $8.00 each", and it is the
+  pack the page opens on for every visitor not from a paid ad (the 3 pack before); the stack is headed "The Old Man
+  Winter Crew Kit" with two more Free lines; the thank-you page offers four files (gift card, name cards now for all
+  five faces with Gus and Frank, party game, gift swap guide); `functions/pay.js` charges $39.99 for pack 5 and its
+  test passes; the record is `product data/own_page_masks.json` (kept about $13.73 a Crew Kit, an estimate).
+- **One thing NOT done as shown, on purpose:** the 3 pack was not made $31.99 "for good". Every sale post since
+  2026-11-16 says the 20% ends Monday, November 30, and half of them say the 3 pack "goes back to $39.99" on
+  Tuesday; keeping the price would make those lines false, and the owner ruled out an extended sale on 2026-11-23
+  ("Yes 2 and 3"). So the 3 pack keeps $31.99 to 2026-12-01 10:00 UTC and then reads $39.99, beside the Crew Kit
+  at $39.99. The sale line on the page and in captions (`brand_post.SALE_LINE`) now names the 3 pack only.
+- **Left alone:** the headline "One for you. Two for your crew." (the films' line), every eBay listing, the
+  Instagram bio (the owner's), and the two old PayPal buttons for the 5 pack, which the page no longer links.
+- **Checked:** at 375 px on the live page, each of the three packs: tiles, faces, total line, PayPal's buttons,
+  no sideways scroll, no script error; the four files answer 200 on both addresses.
+- **To undo:** `git revert` this commit, then `bash cloudflare/pages/deploy.sh wavebreak8` and `oldmanwinterco`.
