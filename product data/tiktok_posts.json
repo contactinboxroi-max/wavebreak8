@@ -546,7 +546,8 @@
    "ai_label": true,
    "own_brand_label": true,
    "live": null,
-   "via": "TikTok Studio web upload in the owner's Chrome, scheduled 2026-11-29 by a local session (owner: 'I want 10 scheduled posts on each platform everyday'; charter tiktok_films_per_day 10)"
+   "via": "TikTok Studio web upload in the owner's Chrome, scheduled 2026-11-29 by a local session (owner: 'I want 10 scheduled posts on each platform everyday'; charter tiktok_films_per_day 10)",
+   "note": "Scheduled by mistake on 2026-11-29: this TikTok cut fails machine.py's jump check at 9.37 s (calendar jump-check-five said to skip it). TikTok's web Studio cannot delete a post with the brand label; the owner was told before it went out. The same cut has been on Instagram since 2026-11-26."
   },
   {
    "film": "pov-ordered",

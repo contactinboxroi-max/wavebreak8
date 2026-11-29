@@ -1049,7 +1049,10 @@ def threads_next(brand, t=None, rows=None, ready=None):
     if ready is None:
         def ready(name):
             try:
-                urllib.request.urlopen(urllib.request.Request(f"{FILMS_URL}/link/{name}.mp4", method="HEAD"), timeout=20)
+                # The host answers 403 to Python's own name and 200 to a browser's (as for the stills, gates()):
+                # without this header no film ever read as ready and the daily run posted nothing on Threads.
+                urllib.request.urlopen(urllib.request.Request(f"{FILMS_URL}/link/{name}.mp4", method="HEAD",
+                                                              headers={"User-Agent": "Mozilla/5.0"}), timeout=20)
                 return True
             except Exception:
                 return False
