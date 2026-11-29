@@ -622,6 +622,13 @@ the tunes fit and the laughing sounds real is for the owner's ear.
 
 ## Posting
 
+- **One process, five channels (since 2026-11-29, owner: "Make the posting process for all platforms more abstract.
+  I feel like it's unsynced").** A film goes out on Instagram first; Facebook, TikTok, YouTube and Threads each owe
+  every film Instagram has had. What a channel differs in (its number a day in the charter, who posts it, the order
+  it takes films in, its own cut, its record, a pause date) is one row of `brand_post.CHANNELS`, and nowhere else.
+  `python brand_post.py board` shows all five side by side: films out, films owed, what goes next, the most viewed
+  film where the record holds views. The daily message carries it as the CHANNELS line. To change how a channel
+  behaves, change its row. The paragraphs below are the history of how each channel started.
 - **The owner's yes, 2026-11-16, word for word: "Post your pick of six, one a day".** The six: `forty-years`,
   `senior`, `crew-order`, `act-normal`, `apres-sip`, `sick-day`, one a day, in that order. The yes covers these
   six and no others. **None is posted yet:** the answer came in a cloud session, and a post goes through the

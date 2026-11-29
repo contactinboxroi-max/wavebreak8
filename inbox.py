@@ -302,6 +302,11 @@ def main():
     except Exception as e:
         films = f"could not count ({type(e).__name__})"
     print(f"\nFILMS LEFT\n- {films.split(' (python')[0]}." if view is render_owner else f"FILMS LEFT   {films}")
+    try:   # every channel side by side (owner, 2026-11-29: "I feel like it's unsynced")
+        chans = brand_post.board_line("old-man-winter")
+    except Exception as e:
+        chans = f"could not count ({type(e).__name__})"
+    print(f"\nCHANNELS\n- {chans.split(' (python')[0]}." if view is render_owner else f"CHANNELS     {chans}")
     if any(state == G.UNKNOWN for _, state, _ in results):
         return 1
     behind = any(state == G.BEHIND for _, state, _ in results)

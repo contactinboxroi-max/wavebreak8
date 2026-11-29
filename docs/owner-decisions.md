@@ -5998,3 +5998,19 @@ TikTok scheduling for 2 to 3 days, then post 2 a day with no price line and see 
 - **Claude's mistake the same hour:** told the owner that TikTok posting had stopped on 2026-11-22 and should be
   restarted, quoting `results.md` of 2026-11-26 without reading the day's record. Corrected after the owner asked
   for a check ("verify yourself please").
+
+## 2026-11-29, about 19:00 UTC: one posting process for all five channels (owner: "Make the posting process for all platforms more abstract. I feel like it's unsynced")
+- **Found:** each channel had its own rule in its own function and its own record, with no place that showed them
+  together. Instagram and TikTok took films in the queue's order, YouTube and Threads the most viewed Instagram films
+  first, Facebook only with a new Instagram Reel. Nobody had seen that a YouTube Short stood at 32,000 views
+  (`dont-send`, read on the public channel page the same evening; the best Instagram Reel is 2,180).
+- **Built:** `brand_post.CHANNELS`, one row a channel; `out_on` and `owed`, which the TikTok, YouTube and Threads
+  plans now share; `python brand_post.py board`; a CHANNELS line in the daily message. No channel's order, number or
+  times changed. The TikTok pause is in the table, so `python brand_post.py tiktok` prints the pause before 2026-12-03.
+- **Read into the record:** the view counts of 18 YouTube Shorts as YouTube prints them (rounded: 32K, 10K, 7.4K,
+  1.8K, 1.5K, 1.1K, the rest 2 to 53), in `product data/youtube_posts.json` (`views`, `views_as_shown`, `read_at`).
+  not-old was not on the page.
+- **The board that evening:** Instagram 63 Reels out, 61 queued; Facebook 38 out, 25 behind; TikTok 47 out, 18
+  behind, paused; YouTube 19 out, 44 behind; Threads 3 out, 60 behind.
+- **Not done, the owner's to decide:** which channel gets a film first, and whether every channel should take films
+  in one order.

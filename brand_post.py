@@ -11,6 +11,7 @@ docs/instagram-brand-research-2026-11.md.
     python brand_post.py due --commit     post at most ONE Reel if a slot is open, then the day's Story, then the link
                                           by message to every comment that says MASK and waits for it
     python brand_post.py status           every posted film with its views
+    python brand_post.py board            every channel side by side: films out, films owed, what goes next (CHANNELS)
     python brand_post.py captions         laptop only: write the queued films' captions beside the films
     python brand_post.py story <card.jpg> [more] [--commit]   Story cards for the profile's Highlights, one each
 
@@ -888,7 +889,7 @@ def tiktok_plan(brand, n=6, t=None, rows=None):
     rows = json.loads(TIKTOK_RECORD.read_text(encoding="utf-8")).get(brand, []) if rows is None else rows
     live = [r for r in rows if not r.get("failed")]
     out, taken = {r["film"] for r in live}, {r.get("scheduled_for") for r in live}
-    films = [f for f in QUEUE[brand] if f not in out and not is_still(brand, f)]
+    films = owed(brand, "tiktok", out)
     plan, day = [], t.astimezone(ET).date()
     while len(plan) < min(n, len(films)):
         for h, m in tiktok_times():
@@ -950,9 +951,7 @@ def youtube_plan(brand, n=10, t=None, rows=None):
         rows = json.loads(YOUTUBE_RECORD.read_text(encoding="utf-8")).get(brand, []) if YOUTUBE_RECORD.exists() else []
     done = {r["film"] for r in rows if not r.get("failed")}
     taken = {r.get("scheduled_for") for r in rows if not r.get("failed")}
-    views = {p["film"]: p.get("views") or 0 for p in posted(brand)}
-    films = [f for f in QUEUE[brand] if f in views and f not in done and not is_still(brand, f)]
-    films.sort(key=lambda f: -views[f])        # the backlog goes best first (the brief of 2026-11-27, move 9)
+    films = [f for f in owed(brand, "youtube", done) if f in QUEUE[brand]]   # best first (the brief of 2026-11-27, move 9)
     files = {name: youtube_file(brand, name) for name in films}
     ready = [f for f in films if files[f]][:n]      # a film with no YouTube cut takes no release time
     when = dict(zip(ready, youtube_times(t or now(), taken, len(ready))))
@@ -1073,10 +1072,7 @@ def threads_next(brand, t=None, rows=None, ready=None):
                 return True
             except Exception:
                 return False
-    done = {r["film"] for r in rows}
-    views = {p["film"]: p.get("views") or 0 for p in posted(brand)}
-    films = sorted((f for f in views if f not in done and not is_still(brand, f)), key=lambda f: -views[f])
-    return next((f for f in films if ready(f)), None)
+    return next((f for f in owed(brand, "threads", {r["film"] for r in rows}) if ready(f)), None)
 
 
 def threads_due(brand):
@@ -1128,6 +1124,85 @@ def facebook_photo(brand, name, caption):
     Instagram post used, with the Facebook caption (the link in place of the ask). Returns Facebook's photo id."""
     return call(brand, "POST", f"{BRANDS[brand]['page']}/photos", url=f"{FILMS_URL}/{name}.jpg",
                 caption=facebook_caption(caption), published="true")["id"]
+
+
+# ONE PROCESS, FIVE CHANNELS (owner, 2026-11-29: "Make the posting process for all platforms more abstract. I feel like
+# it's unsynced"). A film goes out on Instagram first, and every other channel owes each film Instagram has had.
+# Everything a channel differs in is one row here: its number in the charter, who posts it, the order it takes films in
+# ("queue": the queue's order; "best": most Instagram views first), its own cut of the film (None: Instagram's file),
+# its record, and a date before which nothing new is scheduled. `python brand_post.py board` reads them side by side.
+CHANNELS = {
+    "instagram": dict(per_day="brand_reels_per_day", how="by itself (the cloud routine)", order="queue", cut=None),
+    "facebook": dict(per_day="facebook_reels_per_day", how="by itself, with each Instagram Reel", order="best",
+                     cut=link_file),
+    "tiktok": dict(per_day="tiktok_films_per_day", how="by hand: TikTok Studio in the owner's Chrome", order="queue",
+                   cut=tiktok_file, record=TIKTOK_RECORD, hold=dt.date(2026, 12, 3)),   # owner "sure", 2026-11-29
+    "youtube": dict(per_day="youtube_shorts_per_day", how="by hand: YouTube Studio in the owner's Chrome", order="best",
+                    cut=youtube_file, record=YOUTUBE_RECORD),
+    "threads": dict(per_day="threads_posts_per_day", how="by itself, one a run", order="best", cut=link_file,
+                    record=TH_RECORD),
+}
+
+
+def out_on(brand, channel):
+    """{film: its row} for every Reel out or scheduled on a channel. A row marked failed is not out."""
+    rec = CHANNELS[channel].get("record")
+    if rec:
+        rows = json.loads(rec.read_text(encoding="utf-8")).get(brand, []) if rec.exists() else []
+    else:
+        rows = [p for p in posted(brand) if kind_of(p) == "reel" and (channel == "instagram" or p.get("fb"))]
+    return {r["film"]: r for r in rows if not r.get("failed")}
+
+
+def owed(brand, channel, done=None):
+    """The films a channel has not had yet, in that channel's order: the queue's, or the films out on Instagram with
+    the most viewed first. done: the films already out there (default: read from the channel's record)."""
+    done = out_on(brand, channel) if done is None else done
+    if CHANNELS[channel]["order"] == "queue":
+        return [f for f in QUEUE[brand] if f not in done and not is_still(brand, f)]
+    views = {p["film"]: p.get("views") or 0 for p in posted(brand)}
+    return sorted((f for f in views if f not in done and not is_still(brand, f)), key=lambda f: -views[f])
+
+
+def board(brand, today=None):
+    """Every channel in one shape: how it posts, its number a day, how many films are out, how many films that are out
+    on Instagram it still owes, its next three (a film whose cut is not made is marked), its most viewed film where the
+    record holds views, and its hold date while that is ahead."""
+    today = today or now().astimezone(ET).date()
+    ig = set(out_on(brand, "instagram"))
+    rows = []
+    for name, c in CHANNELS.items():
+        out = out_on(brand, name)
+        nxt = owed(brand, name, out)
+        best = max(out.values(), key=lambda r: r.get("views") or 0, default={})
+        rows.append({"channel": name, "how": c["how"], "per_day": int(charter.limit(c["per_day"])), "out": len(out),
+                     "behind": len(nxt) if name == "instagram" else len(ig - set(out)),
+                     # Facebook takes a film only together with a new Instagram Reel, so it has no "next" of its own,
+                     # and its rows are Instagram's rows: the views on them are Instagram's.
+                     "next": [] if name == "facebook" else
+                             [f + ("" if not c["cut"] or c["cut"](brand, f) else " (not cut)") for f in nxt[:3]],
+                     "best": (best["film"], best["views"]) if best.get("views") and name != "facebook" else None,
+                     "hold": c.get("hold") if c.get("hold") and c["hold"] > today else None})
+    return rows
+
+
+def board_line(brand):
+    """One line for the daily message: each channel's films out and how far it is behind Instagram."""
+    return "; ".join(f"{r['channel']} {r['out']} out" + (f", {r['behind']} behind" if r["channel"] != "instagram" else
+                                                        f", {r['behind']} queued")
+                     + (f", paused to {r['hold']}" if r["hold"] else "")
+                     + (f", best {r['best'][1]:,} views" if r["best"] else "") for r in board(brand)) \
+        + " (python brand_post.py board)"
+
+
+def board_report(brand):
+    for r in board(brand):
+        print(f"{r['channel'].upper():<10} {r['per_day']} a day, {r['how']}" + (f"; PAUSED until {r['hold']}" if r["hold"] else ""))
+        print(f"           out: {r['out']} films; " + (f"{r['behind']} left in the queue" if r["channel"] == "instagram"
+              else f"{r['behind']} films that are on Instagram are not here yet")
+              + (f"; most viewed: {r['best'][0]}, {r['best'][1]:,} views" if r["best"] else "; views not in the record"))
+        print("           next: " + (", ".join(r["next"]) or ("each new Instagram Reel" if r["channel"] == "facebook" else "nothing")))
+    return 0
 
 
 def post(brand):
@@ -1689,6 +1764,14 @@ def selftest():
          and all(x.minute == 0 for x in ys) and ys[8].astimezone(ET).date() == dt.date(2026, 11, 30)
          and ys[8].astimezone(ET).hour == SLOTS_ET[0]
          and len(set(ys)) == 12)
+    bd = {r["channel"]: r for r in board(brand, dt.date(2026, 11, 30))}
+    want("board: all five channels in one shape, each with the charter's number; TikTok held until its date",
+         list(bd) == list(CHANNELS) and all(r["per_day"] == int(charter.limit(CHANNELS[c]["per_day"])) for c, r in bd.items())
+         and bd["tiktok"]["hold"] == dt.date(2026, 12, 3) and bd["instagram"]["hold"] is None)
+    want("owed: a queue channel keeps the queue's order, a best channel takes only films out on Instagram, none twice",
+         owed(brand, "tiktok", {q[0]})[0] == q[1]
+         and set(owed(brand, "youtube", set())) <= {p["film"] for p in posted(brand)}
+         and not set(owed(brand, "threads")) & set(out_on(brand, "threads")))
     tc = tiktok_caption(brand, q[1], t0)
     want("tiktok caption: link in bio first, no comment ask, no highlight line, the AI line kept",
          tc.split("\n\n")[0].endswith("Link in bio.") and "Comment MASK" not in tc and "REAL BUYERS" not in tc and "AI-made" in tc)
@@ -1744,7 +1827,13 @@ def main():
         return vars_report(brand)
     if cmd == "voice":
         return voice_report(brand)
+    if cmd == "board":        # read-only: every channel side by side (CHANNELS)
+        return board_report(brand)
     if cmd == "tiktok":      # read-only: what to schedule next in TikTok's web upload
+        hold = CHANNELS["tiktok"].get("hold")
+        if hold and now().astimezone(ET).date() < hold:
+            print(f"TikTok is PAUSED until {hold}: schedule nothing (calendar tiktok-shorts-accounts)")
+            return 0
         for name, at, f, cap in tiktok_plan(brand, int(sys.argv[2]) if len(sys.argv) > 2 else 6):
             print(f"\n{name} | {at:%Y-%m-%d %H:%M} UTC ({at.astimezone(ET):%I:%M %p} US Eastern) | "
                   f"{f or 'NOT CUT: python brand/reels/machine.py films ' + name + ' --tiktok'}\n{cap}")
