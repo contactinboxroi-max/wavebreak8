@@ -365,3 +365,6 @@ sellers, not suppliers, and their real stock was not tested.
 
 ## 2026-11-28: One Cart first order tracking (research/findings/2026-11-28-q-0022.md)
 Selection Standard parcel from One Cart Market Store reached a US local facility 8.6 days after payment; last leg Maersk Logistics USA. Door day not yet known.
+
+## 2026-11-29: research q-0045, the three fast resellers (research/findings/2026-11-29-q-0045.md)
+ros-store, samihf0 and academi0 are praised for 1 to 4 day arrivals on other goods; no feedback comment mentions the mask, so their stock of it is still unproven. Two accounts are under 2 years old.

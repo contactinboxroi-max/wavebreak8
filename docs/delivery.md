@@ -240,3 +240,6 @@ Of 558 US-located old man mask listings read on eBay, 17 promise arrival by Nov 
 ## 2026-11-28: first One Cart 3 pack order tracked (research/findings/2026-11-28-q-0022.md)
 Last leg is Maersk Logistics And Services USA, not read as USPS. Order 1124091956556963 paid 2026-11-17, across US customs day 6.7, at the local facility day 8.6, not delivered at the read (day 11.0). Door day to be logged by 3pack-one-cart-arrival-look.
 Also research/findings/2026-11-28-q-0107.md (same read).
+
+## 2026-11-29: research q-0045 (research/findings/2026-11-29-q-0045.md)
+Buyer comments on three US resellers state arrivals of next day to 4 days (any product, eBay shows only relative dates); none is about the old man mask.
