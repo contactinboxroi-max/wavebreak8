@@ -5916,3 +5916,20 @@ the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is
   Wavebreak8_Payments and the account's permissions list no Apple Pay, Google Pay or card fields, so no quick checkout
   can be added through this PayPal account; Shopify Payments does not list Israel either (community threads, the
   official list not read). The owner turned down looking for another payment company ("No what the hell").
+
+## 2026-11-29: Hormozi's own content advice read; no real pack, show the work, stay AI (owner: "1. No real pack. 2. Yes 3. Stay AI for now")
+- **Asked:** the owner sent a Reel retelling "Alex Hormozi's content system" as eight lists
+  (instagram.com/reel/DgT_qoLx9yK) with "I feel like we do none of these", then "Is that the best way to integrate
+  alex's content strategy?"
+- **Read:** the Reel's captions end to end (sound not heard); then Hormozi's own videos by their captions: four by
+  Claude, his 2 h 40 min audience video and four written summaries by a helper pass. The eight lists are in none of
+  them, so they stand as the Reel maker's. What Hormozi says himself and where it meets the mask account:
+  `experts/brands/old-man-winter/briefs/2026-11-29-show-the-work.md`.
+- **Offered:** 1 one real pack, filmed in real hands; 2 show the work: the hand selling as films, with true
+  numbers, which breaks the voice rule; 3 creators wearing the mask.
+- **The owner's words:** "1. No real pack. 2. Yes 3. Stay AI for now".
+- **Done the same day:** the brief above (status proposed: the first film's idea waits for the owner's go); a new
+  candidate J in `promise.md`; one line in `voice.md` lifting the "never a seller" part for this series only.
+  Nothing was made, nothing posted, no credits spent.
+- **Slip:** Claude called vidIQ once to read the Reel. It had no credits and nothing was charged; the owner had
+  said not to use it (`docs/instagram-saves.md`, fifth export).

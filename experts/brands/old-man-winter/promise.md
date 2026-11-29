@@ -21,6 +21,7 @@ variation of one.
 | G | The crew at work | outdoor work crews (building site, plow, landscaping) and the coworker who buys for them | the films that spread were work crews (4.8M, 819,900), and reviews name coworkers who work outside (same file); added 2026-11-22, same brief |
 | H | They thought it was real | the photo or the doorway moment that fools family | the use buyers name most: "My mother in law thought it was real" (same file); added 2026-11-22, same brief |
 | I | What you actually get | the real mask shown plainly, no AI | the top complaint is "not as realistic as the ads" (same file) and "Until it is just a picture of the mask without ai no buy" (`evidence.md`); added 2026-11-22, same brief |
+| J | Watch him try | an old man is trying to get ski crews into his face; the count is true and a crew can move it | films that show the work with true numbers travel on small accounts (540K likes on a 5,050 follower account), and Hormozi's own videos say to show the work when there are no results yet; added 2026-11-29 by the brief `briefs/2026-11-29-show-the-work.md` (owner "2. Yes") |
 
 **What every candidate keeps (the only fixed parts):** the mask as it ships, a real reason the viewer would send it,
 the four answers (`../../../03_virality/METHOD.md`).

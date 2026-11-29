@@ -30,6 +30,10 @@ The mask is never described. The old face pays the line off.
 3. **Only we can say it** (Harry Dry's third question, `../../../docs/marketing/harry-dry-copywriting.md`). A crew or
    wife line could be any ski brand's; the old face makes it ours. The age moments do it best.
 
+## One series outside the rule (owner "2. Yes", 2026-11-29)
+The show-the-work films (`briefs/2026-11-29-show-the-work.md`): the "I" is Old Man Winter selling his own face, with
+true numbers from the hand selling. Only that series. Limit 1 (never a buyer) and every other part stand.
+
 ## Where it applies
 Old Man Winter on Instagram, Facebook and TikTok: the words on a film's first frame, a caption's own line, the Story
 headline, the bio's first line, public replies to comments. Not: the price, free US shipping and the refund (plain
