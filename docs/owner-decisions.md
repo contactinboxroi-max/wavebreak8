@@ -6014,3 +6014,22 @@ TikTok scheduling for 2 to 3 days, then post 2 a day with no price line and see 
   behind, paused; YouTube 19 out, 44 behind; Threads 3 out, 60 behind.
 - **Not done, the owner's to decide:** which channel gets a film first, and whether every channel should take films
   in one order.
+
+## 2026-11-29, about 19:25 UTC: YouTube posts through Google's own upload method (owner: "Now")
+Asked whether "Instagram tests, the others get the winners" was the best way or the easiest, Claude said the easiest,
+and that the best way has every channel post by itself and be read by itself. Google's page for the upload method
+(last updated 2026-11-23, read 2026-11-29) says videos from a project Google has not reviewed are not held private,
+100 uploads a day. The owner said "Yes" to that check and "Now" to the setup, and did it: Google project
+wavebreak8-search, the YouTube API on, an approval screen "OMW poster" (External, Testing, the owner as test user),
+a Desktop client omw-laptop, and the permission for the channel Old Man Winter Co.
+- **Built:** `brand_post.py youtube-auth` (the one-time permission; the three YOUTUBE_ keys go into `.env`, never
+  shown), `youtube-read` (exact views into the record), `youtube-post [film] [--commit]` (one Short with its release
+  time), and a YouTube step in the routine's `due --commit` run (one Short a run, where the keys and the cut are).
+- **Tested:** the keys answered for Old Man Winter Co. (21 subscribers, 19 videos, 40,656 views in all). One Short
+  uploaded: mask-tutorial, https://youtube.com/shorts/yBj_vTf22nE, private with release 2026-11-29 20:00 UTC, read
+  back from YouTube. Not confirmed: the AI label (sent, not echoed in YouTube's answer).
+- **Exact views, read the same hour:** dont-send 32,353; since-2009 10,913; im-84 7,751; peek-a 2,036; dad-instant
+  1,521; peek-b 1,222; the other 13 between 2 and 53.
+- **Still by hand or open:** the cloud routine has neither the keys nor the YouTube cuts, so for now a laptop session
+  does the uploads with one command; the key probably ends after 7 days while the app is in Testing; the number a
+  day and the order are the owner's (calendar `youtube-by-itself`).

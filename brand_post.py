@@ -959,6 +959,162 @@ def youtube_plan(brand, n=10, t=None, rows=None):
             for name in films[:n]]
 
 
+YT_SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly"
+
+
+def youtube_save_token(client_json):
+    """One time, on the laptop (owner "Now", 2026-11-29): read the client file Google gave the owner (Desktop app), open
+    Google's permission page in the browser, catch the answer on this computer, and write YOUTUBE_CLIENT_ID,
+    YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN into .env. Prints nothing secret."""
+    import http.server
+    import requests
+    import webbrowser
+    c = json.loads(Path(client_json).read_text(encoding="utf-8"))["installed"]
+    got = {}
+
+    class Catch(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            got.update(urllib.parse.parse_qsl(urllib.parse.urlparse(self.path).query))
+            self.send_response(200)
+            self.send_header("Content-Type", "text/plain; charset=utf-8")
+            self.end_headers()
+            self.wfile.write(b"Done. You can close this tab and go back to Claude.")
+
+        def log_message(self, *a):
+            pass
+
+    srv = http.server.HTTPServer(("127.0.0.1", 0), Catch)
+    back = f"http://127.0.0.1:{srv.server_port}"
+    webbrowser.open("https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
+        "client_id": c["client_id"], "redirect_uri": back, "response_type": "code", "scope": YT_SCOPES,
+        "access_type": "offline", "prompt": "consent"}))
+    print("Google's permission page is open in the browser: choose the Old Man Winter Co. channel and allow.")
+    while "code" not in got and "error" not in got:
+        srv.handle_request()
+    if "code" not in got:
+        raise SystemExit(f"Google did not give permission: {got.get('error')}")
+    tok = requests.post("https://oauth2.googleapis.com/token", data={
+        "code": got["code"], "client_id": c["client_id"], "client_secret": c["client_secret"], "redirect_uri": back,
+        "grant_type": "authorization_code"}, timeout=30).json()
+    if "refresh_token" not in tok:
+        raise SystemExit(f"Google gave no lasting key: {tok.get('error_description') or tok.get('error') or 'no refresh_token'}")
+    env = HERE / ".env"
+    keep = [l for l in env.read_text(encoding="utf-8").splitlines()
+            if not l.startswith(("YOUTUBE_CLIENT_ID=", "YOUTUBE_CLIENT_SECRET=", "YOUTUBE_REFRESH_TOKEN="))]
+    keep += [f"YOUTUBE_CLIENT_ID={c['client_id']}", f"YOUTUBE_CLIENT_SECRET={c['client_secret']}",
+             f"YOUTUBE_REFRESH_TOKEN={tok['refresh_token']}"]
+    env.write_text("\n".join(keep) + "\n", encoding="utf-8")
+    print("YouTube keys saved in .env. Now delete the downloaded client file.")
+
+
+def youtube_key():
+    """A short-lived access key from the stored one (YOUTUBE_* in .env or the environment)."""
+    import requests
+    tok = requests.post("https://oauth2.googleapis.com/token", data={
+        "client_id": os.environ["YOUTUBE_CLIENT_ID"], "client_secret": os.environ["YOUTUBE_CLIENT_SECRET"],
+        "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=30).json()
+    if "access_token" not in tok:      # in Google's "Testing" mode the stored key ends after about 7 days
+        raise Stop(f"YouTube refused the stored key ({tok.get('error')}): the owner runs python brand_post.py "
+                   "youtube-auth <client file> again")
+    return {"Authorization": "Bearer " + tok["access_token"]}
+
+
+def youtube_read(brand):
+    """Each Short's exact view count from YouTube into the record (views, read_at). Returns how many were read."""
+    import requests
+    d = json.loads(YOUTUBE_RECORD.read_text(encoding="utf-8"))
+    rows = {r["url"].rstrip("/").rsplit("/", 1)[-1]: r for r in d.get(brand, []) if r.get("url") and not r.get("failed")}
+    ids, key, n = list(rows), youtube_key(), 0
+    for i in range(0, len(ids), 50):
+        got = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=key, timeout=30,
+                           params={"part": "statistics", "id": ",".join(ids[i:i + 50])}).json()
+        for v in got.get("items", []):
+            r = rows[v["id"]]
+            r["views"], r["read_at"] = int(v["statistics"].get("viewCount") or 0), now().isoformat()
+            r.pop("views_as_shown", None)
+            n += 1
+    YOUTUBE_RECORD.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return n
+
+
+def youtube_source(brand, name):
+    """The YouTube cut as a file: on this computer, or fetched from the films site (FILMS_URL/youtube/) where a cloud run
+    has no footage folder. None when neither has it."""
+    f = youtube_file(brand, name)
+    if f:
+        return f
+    import tempfile
+    try:
+        req = urllib.request.Request(f"{FILMS_URL}/youtube/{name}.mp4", headers={"User-Agent": "Mozilla/5.0"})
+        data = urllib.request.urlopen(req, timeout=120).read()
+    except Exception:
+        return None
+    if len(data) < 10000:
+        return None
+    f = Path(tempfile.gettempdir()) / f"yt-{name}.mp4"
+    f.write_bytes(data)
+    return f
+
+
+def youtube_upload(brand, name, when=None):
+    """Upload one Short through Google's own upload method (owner "Now", 2026-11-29; public is allowed for a project
+    Google has not reviewed, read on its page the same day). With `when` it is held private and released at that time.
+    The AI label is set where the film's words say AI-made. Writes the record and the ledger; returns the video id."""
+    import journal
+    import requests
+    f = youtube_source(brand, name)
+    if not f:
+        raise Stop(f"{name} has no YouTube cut here or on the films site")
+    title, desc = youtube_words(brand, name)
+    ai = "AI-made" in desc
+    status = {"privacyStatus": "private" if when else "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": ai}
+    if when:
+        status["publishAt"] = when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    key = youtube_key()
+    start = requests.post("https://www.googleapis.com/upload/youtube/v3/videos", headers=key, timeout=60,
+                          params={"uploadType": "resumable", "part": "snippet,status"},
+                          json={"snippet": {"title": title, "description": desc, "categoryId": "22"}, "status": status})
+    if "Location" not in start.headers:
+        raise Stop(f"YouTube did not open an upload for {name}: {start.text[:300]}")
+    done = requests.put(start.headers["Location"], headers={**key, "Content-Type": "video/mp4"}, data=f.read_bytes(),
+                        timeout=600).json()
+    if "id" not in done:
+        raise Stop(f"YouTube did not take {name}: {str(done)[:300]}")
+    d = json.loads(YOUTUBE_RECORD.read_text(encoding="utf-8")) if YOUTUBE_RECORD.exists() else {}
+    row = {"film": name, "at": now().isoformat(), "via": "YouTube's upload method, by brand_post.py", "title": title,
+           "url": f"https://youtube.com/shorts/{done['id']}", "ai_label": ai, "cut": "youtube (Link on our channel)"}
+    if when:
+        row["scheduled_for"] = when.isoformat()
+    d.setdefault(brand, []).append(row)
+    YOUTUBE_RECORD.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"uploaded Short {name} on @OldManWinterCo: {row['url']}"
+                   + (f", released {status['publishAt']}" if when else ""),
+                   "owner 'Yes. Start working', 2026-11-28 (charter youtube_shorts_per_day); by itself: owner 'Now', 2026-11-29",
+                   f"delete it in YouTube Studio: {row['url']}", metric="views", window_days=3)
+    return done["id"]
+
+
+def youtube_due(brand):
+    """The routine's YouTube step: at most one Short a run, under the charter's number for its release day, never a stop
+    for the Instagram run. Does nothing where the keys are not in the environment."""
+    if not os.environ.get("YOUTUBE_REFRESH_TOKEN"):
+        return
+    try:
+        rows = json.loads(YOUTUBE_RECORD.read_text(encoding="utf-8")).get(brand, []) if YOUTUBE_RECORD.exists() else []
+        for name, f, _, _, when in youtube_plan(brand, 10):
+            if when is None:
+                continue
+            day = when.astimezone(ET).date()
+            same = sum(1 for r in rows if not r.get("failed") and r.get("scheduled_for")
+                       and dt.datetime.fromisoformat(r["scheduled_for"]).astimezone(ET).date() == day)
+            if same >= int(charter.limit("youtube_shorts_per_day")):
+                return
+            print(f"YOUTUBE out: {name} https://youtube.com/shorts/{youtube_upload(brand, name, when)} (released {when:%Y-%m-%d %H:%M} UTC)")
+            return
+    except (SystemExit, Exception) as e:          # YouTube failing must not stop the Instagram posting
+        print(f"YOUTUBE step failed: {e}")
+
+
 def link_file(brand, name):
     """The "link" cut (machine.py films <name> --link: the ask reads "Want one? Tap the link"), for Facebook, Threads and
     Pinterest, where the post itself carries the link (owner "do what you can. go", 2026-11-29). None when not made."""
@@ -1137,7 +1293,8 @@ CHANNELS = {
                      cut=link_file),
     "tiktok": dict(per_day="tiktok_films_per_day", how="by hand: TikTok Studio in the owner's Chrome", order="queue",
                    cut=tiktok_file, record=TIKTOK_RECORD, hold=dt.date(2026, 12, 3)),   # owner "sure", 2026-11-29
-    "youtube": dict(per_day="youtube_shorts_per_day", how="by hand: YouTube Studio in the owner's Chrome", order="best",
+    "youtube": dict(per_day="youtube_shorts_per_day", how="by itself where the keys and the cut are (the laptop today); else by hand in YouTube Studio",
+                    order="best",
                     cut=youtube_file, record=YOUTUBE_RECORD),
     "threads": dict(per_day="threads_posts_per_day", how="by itself, one a run", order="best", cut=link_file,
                     record=TH_RECORD),
@@ -1862,6 +2019,22 @@ def main():
         if "--commit" in sys.argv:
             print(f"THREADS out: {threads_publish(brand, name)}")
         return 0
+    if cmd == "youtube-auth":     # youtube-auth <client file from Google>: the one-time permission, keys into .env
+        youtube_save_token(sys.argv[2])
+        return 0
+    if cmd == "youtube-read":     # each Short's exact views from YouTube into the record
+        print(f"{youtube_read(brand)} Shorts read into {YOUTUBE_RECORD.name}")
+        return board_report(brand)
+    if cmd == "youtube-post":     # youtube-post [film] [--commit]: one Short, the plan's next one when no film is named
+        plan = {p[0]: p for p in youtube_plan(brand, 10)}
+        name = next((x for x in sys.argv[2:] if not x.startswith("--")), None) or next((n for n, p in plan.items() if p[4]), None)
+        if name not in plan or plan[name][4] is None:
+            raise Stop(f"{name}: not in the YouTube plan with a cut and a release time (python brand_post.py youtube)")
+        _, f, title, _, when = plan[name]
+        print(f"YOUTUBE {name} | {f}\nTITLE: {title}\nRELEASE: {when.astimezone(ET):%a %b %d %I:%M %p} US Eastern")
+        if "--commit" in sys.argv:
+            print(f"YOUTUBE out: https://youtube.com/shorts/{youtube_upload(brand, name, when)}")
+        return 0
     if cmd == "youtube":     # read-only: the next Shorts to upload in YouTube Studio
         il = zoneinfo.ZoneInfo("Asia/Jerusalem")
         for name, f, title, desc, when in youtube_plan(brand, int(sys.argv[2]) if len(sys.argv) > 2 else 10):
@@ -1889,11 +2062,13 @@ def main():
         if cmd == "due" and "--commit" in sys.argv:
             messages(brand)
             threads_due(brand)
+            youtube_due(brand)
         return 0
     if cmd == "due" and "--commit" in sys.argv:
         post(brand)
         messages(brand)
         threads_due(brand)
+        youtube_due(brand)
         return 0
     print(f"WOULD POST {name} now to @{BRANDS[brand]['handle']} (dry run; --commit posts it)")
     print(caption_for(brand, name))
