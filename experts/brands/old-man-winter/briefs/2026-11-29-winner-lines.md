@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-29
-status: proposed   # the rough cuts wait for the owner's yes or no, one per film; nothing is queued
+status: yes   # owner, 2026-11-29: "queue all films"
 ---
 # Brief: winner lines (batch 32)
 
@@ -149,6 +149,6 @@ Not done, by the rule: no caption line, no copy into the films folder, no queue,
 Note on the law "no film is made before its brief has the owner's yes" (`../../../CLAUDE.md`): these are cuts of
 footage already posted, made on the owner's "both" of 2026-11-29 with no credits; the yes asked now is per film.
 
-**Owner's yes:**
+**Owner's yes:** "queue all films" (2026-11-29), on the 19 rough cuts and their notes. All 19 are in `brand_post.QUEUE`, one after each film already there from old-man-name to apres-c, the dad and box lines first.
 
 **After posting:** views and skip at 24 h for each film against its scene's median (`python brand_post.py supply`).

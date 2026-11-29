@@ -14,4 +14,4 @@
 - How a viewer takes the line: unknown until it posts.
 
 ## Owner's look
-Not yet: sent as a rough cut on 2026-11-29 with the other 18 of batch 32; not queued.
+Sent as a rough cut on 2026-11-29 with the other 18 of batch 32. "queue all films" (owner, 2026-11-29).

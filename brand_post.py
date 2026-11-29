@@ -167,13 +167,18 @@ QUEUE = {"old-man-winter": [
     # seeing cuts b and c): the hand selling with true numbers. Put first: its count (5 messages, 0 replies, read again
     # 2026-11-29 about 14:10 UTC) is only true while nobody has written back (calendar day-1-c-count).
     "day-1-c",
-    "old-man-name", "shortcut", "same-photos", "three-faces", "wtf-is",
-    "gift-lied", "laughing-at", "life-with",
-    "dad-502",
+    # Batch 32 (owner "queue all films", 2026-11-29, on the 19 rough cuts; brief experts/brands/old-man-winter/briefs/
+    # 2026-11-29-winner-lines.md): new lines on the three openings behind every film past 1,000 views, one after each
+    # film already here from old-man-name to apres-c, so no opening posts twice running. The dad-on and box-fall
+    # lines come first; the six shop-laugh lines go later (that opening's last three posts drew 181, 172 and 147).
+    "old-man-name", "love-language", "shortcut", "love-never", "same-photos", "crew-ordered", "three-faces",
+    "stop-asking", "wtf-is", "wont-make-happy",
+    "gift-lied", "planner-crazy", "laughing-at", "keep-up", "life-with", "pop-in",
+    "dad-502", "not-the-problem",
     # The gift buyer test (brief experts/brands/old-man-winter/briefs/2026-11-26-gift-buyer-angle.md, owner "ok",
     # 2026-11-26): gift-crew, gift-asked, gift-list and gift-lied took the 3:00 PM slot of 2026-11-26 to 2026-11-29, one
     # a day (noon holds the normal-one and not-ready pair), each in the place of a film that moved here unchanged:
-    "im-both", "new-instructor", "funny-c", "act-normal",
+    "im-both", "obsessed-crew", "new-instructor", "trip-needs", "funny-c", "soul-craves", "act-normal", "cant-take",
     # brings-this (the montage, 2026-11-21) was pulled the same day on seeing it, owner: "oh my god I hate this"
     # NEW FILMS GO HERE.
     # Repeats, moved down the same night: buddy-a and funny-c open on peek-a's shop scene, face-b on face-a's, wait-c
@@ -183,7 +188,8 @@ QUEUE = {"old-man-winter": [
     # first-a is a 13 s cut of the store's first mask film. The eight older films that hold a mask "put on" by
     # playing its taking off backwards, or drinking through the mask, are out of the queue: started-going,
     # trip-days, apres-sip, every-trip, local-day, lodge-beer, send-buddy, local-seat.
-    "caught-up", "guess-wrong", "which-one", "watch-this", "face-b", "wait-c", "apres-c",
+    "caught-up", "no-enemies", "guess-wrong", "designer-crazy", "which-one", "born-old", "watch-this", "world-of",
+    "face-b", "no-goggles", "wait-c", "happy-place", "apres-c",
     # LAST: batches 1 to 5, the 27 films cut partly from other sellers' listing videos (owner, 2026-11-20: "older
     # films should join the queue lastly. if we make better videos, they get queued first"). A new film goes in
     # ABOVE this line. None plays a clip backwards or shows drinking through the mask.
