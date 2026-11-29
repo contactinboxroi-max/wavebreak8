@@ -84,3 +84,11 @@ Read again 2026-11-29 against `docs/us-suppliers.md` (searches of 2026-11-13, 20
   grid, hide likes, turn off comments), so pins and the bio line are done in the phone app.
 - **Real buyer films (idea 4):** already in the posting tests since 2026-11-27 (`reviews` 41 views, `reviews-turn` 169,
   the `real-buyers` still 8; read due 2026-12-01, calendar `real-buyer-films-read`). Nothing new was made.
+- **The bio, done 2026-11-29 (owner "do 2 yourself"), in the owner's Chrome on instagram.com/accounts/edit:** now
+  "Funny old man ski masks / All 5 faces $39.99. Free US shipping. / 30 day refund. Comment MASK on any Reel" with the
+  pointing finger. Before: "... 3 faces. One for you, two for your crew. / Free US shipping. 30 day refund. / Comment
+  MASK on any Reel. 3 pack $31.99, 20% off". The link is unchanged. Seen on the profile after saving.
+- **The pins, NOT done:** tried in the Instagram app in BlueStacks over ADB (reel > the three dots > Manage > "Pin to
+  your reels") for im-84, dont-send and peek-a. The menu closes each time, but the item still reads "Pin to your
+  reels" afterwards and neither the profile grid nor the Reels tab shows a pinned film (checked on instagram.com).
+  That menu has no "pin to main grid" at all. Left for the phone app.
