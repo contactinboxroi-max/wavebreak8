@@ -261,3 +261,6 @@ Not copied: its ending, "COMMENT Viral" for a list (comment-for-link is banned i
 - 2026-11-28 (research/findings/2026-11-28-q-0014.md): the 3.6M film (mask in hands in the first frame, ski shop) draws buy asks (9 of its top 40) and no AI doubt; the 4.8M crew film draws AI doubt (14 of its top 40). Copy the first, keep the crew, and show the real mask.
 
 - 2026-11-29 (research/findings/2026-11-29-q-0025.md): the white elephant wig edition (alyssajaebts) still has no readable numbers, so it is a shape lead, not a reference. One claimed lead only: a Brooklyn friends' white elephant wig exchange, "more than 500,000 views" in under 24 hours per a news wire (year not given, not opened). No mask edition of white elephant found.
+
+- 2026-11-29 (research/findings/2026-11-29-q-0041.md): no TikTok page could be read (site title only), so no 100K+ mask ask line is counted. On Instagram's oldmanmask tag the only comment-for-link mask ad had 463 views. Arm B and C wordings still have no real reference.
+- 2026-11-29 (research/findings/2026-11-29-q-0049.md): no Reel of a group in one wearable found with plays (Instagram tag pages refused with 429); the group-of-friends mask film stays an untested idea.
