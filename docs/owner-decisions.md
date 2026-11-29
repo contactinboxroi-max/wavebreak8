@@ -5879,3 +5879,28 @@ the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is
 - **Checked:** at 375 px on the live page, each of the three packs: tiles, faces, total line, PayPal's buttons,
   no sideways scroll, no script error; the four files answer 200 on both addresses.
 - **To undo:** `git revert` this commit, then `bash cloudflare/pages/deploy.sh wavebreak8` and `oldmanwinterco`.
+
+## 2026-11-29: the mask page in the clean look is live (owner: "publish")
+- **Asked:** "I want a cleaner, clearer, simpler, more focused, easier, more trustworthy, professional, warmer, more
+  rewarding, not pushy, not salesy, human, not AI sloppy, based on real successful brands, lander page."
+- **Read first, at phone size, the same day:** the product pages of Goodr, BigFooties, BlackStrap, Pit Viper and
+  Liquid Death. Their common shape: one big photo, the product's name, the stars, the price, one button, a few short
+  sections (BigFooties 3,457 px tall, ours 10,599).
+- **Shown first:** a full-length phone picture of the draft (`cloudflare/pages/drafts/clean/preview-phone-2col.png`),
+  with the two things changed without being asked: the headline is now the product's plain name ("The Grumpy Old
+  Man Ski Mask", was "One for you. Two for your crew."), and the three lead photos are buyers' review photos from
+  the supplier's listing with the eyes covered (`footage/funny-face-balaclava-grin/`), the kind the page already used.
+- **Done, live on both addresses (deployments 045a7102 and 42d23cc7):** built by
+  `python cloudflare/pages/drafts/build_clean.py --publish`. Real buyers' photos only: every AI-made picture and the
+  AI film are off the page. Gone too: the "7 Reasons" story, the table against a plain mask, the other store's
+  price, the moving row, the red sale line and the days-left countdown (the date is said plainly). Kept, word for
+  word or shorter: the ratings and where they come from, what unhappy buyers said, the two keep-it promises, the
+  Crew Kit, the four questions, the fine print about what ships. New: three promises under the button, "Giving it
+  as a gift?", "Who we are". About 4,800 px tall.
+- **Not touched:** the page's script (packs, prices, PayPal's buttons, counters, picture viewer) but for two lines:
+  no film to load, and no countdown. `functions/pay.js`, the thank-you page and the prices are as they were.
+- **Checked on the live addresses:** 375 px and 360 px, each of the three packs: the total line, PayPal's buttons
+  drawn, no sideways scroll, no script error, the viewer opens. The test visits did not count.
+- **To undo:** `git revert` this commit, then deploy both projects. The page before is in git (commit 0f18f1db).
+- **From now on** a change to the mask page goes in `cloudflare/pages/drafts/build_clean.py`, then `--publish`.
+  `build_look.py` and `drafts/base` describe the Lodge page that this one replaced.
