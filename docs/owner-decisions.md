@@ -5821,3 +5821,15 @@ the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is
   `brand_post.SLOTS_ET` on the hour, US Eastern, one Short a slot, at least 30 minutes ahead
   (`brand_post.youtube_times`; `python brand_post.py youtube` prints each time in US Eastern and Israel time). The
   record keeps the time as `scheduled_for`. Selftest line added; the selftest's summary now prints after its last check.
+
+- 2026-11-29 "EASIEST way from ALL platforms. If product sale with no page possible, do that. If not, minimum clicks to
+  page. Preferably 1." (after "No. I want easier" to an open-in-Safari line, which was not published and is removed).
+  Read first: since 2026-11-16 the mask page had 756 visits, 84 pack picks, 19 buy taps, 0 real payments (1 test). A
+  sale inside the apps is not open to this store (Meta Shops closed to Israeli businesses, TikTok Shop needs residence,
+  YouTube Shopping needs the Partner Program; TikTok product links list no United States). DONE the same hour: every
+  visitor from an app link (ig, fb, dm, dm-gift, dm-real, tt, ttv, yt, auto, th, pin, st) opens on the offer (headline,
+  rating, packs, faces, buy button on one phone screen), as the MASK message visitors did since 2026-11-23; search and
+  ad visitors keep the page as before. Deployed to oldmanwinterco (7b6301e1) and wavebreak8, read back. The TikTok
+  product link was not finished (cancelled: no US in its country list). TikTok is signed in on BlueStacks (owner removed
+  the passkey for the sign-in); BlueStacks raised to 6 cores and 6 GB (backup of bluestacks.conf in the session's
+  scratchpad); TikTok there is an arm64 app and runs slowly.
