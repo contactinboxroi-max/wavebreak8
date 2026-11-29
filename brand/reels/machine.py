@@ -1837,6 +1837,76 @@ FILMS["old-man-winter"] += [
                 P("smile", 5, 0.3, line="10 crews this winter.\nWho is crew 1?"),
                 P("smile", 3, 2.43, line="10 crews this winter.\nWho is crew 1?", hold=True, soft=True)], **_D1),
 ]
+# Batch 32 (2026-11-29; owner, asked "new films, or repost the best ones?": "both. make a smart integration to what we
+# currently do"; brief experts/brands/old-man-winter/briefs/2026-11-29-winner-lines.md): new lines over the three
+# opening scenes behind all 11 films past 1,000 views. Each is its source film (im-84, wtf-is, dont-send) with only
+# the line and the caption changed, as batches 23 to 25; no credits. Each line is a caption template from ksltos's
+# template Reels, read 2026-11-29 (the example's views as printed on his screen, in the brief).
+_DAD2 = dict(batch=32, words=False, loop=False, pops=True, track="comical", hit=(1, 0))
+_SHOP2 = dict(_SHOP, batch=32)
+_BOX2 = dict(_BOX, batch=32)
+
+
+def _dad2(name, idea, first, then, ask, caption):
+    """A dad-on film whose line grows at the cut, as im-84: `first` over the pull on, `first` and `then` after it."""
+    return dict(name=name, idea=idea, line=first, ask=ask, caption=caption,
+                parts=[P("dad-on", 4, 0.0, line=first), P("dad-thermo", 12, 0.0, line=first + "\n" + then if then else first)],
+                **_DAD2)
+
+
+def _box2(name, idea, line, ask, caption, **more):
+    return dict(name=name, idea=idea, line=line, ask=ask, caption=caption,
+                parts=[P("box-fall", 8, 0.33), P("box-bridge", 8, 0.0), P("box-grab", 7, 0.6),
+                       P("box-stretch", 5, 0.1), P("duo", 6, 1.6, punch=3)], **dict(_BOX2, **more))
+
+
+def _shop2(name, idea, line, ask, caption):
+    return dict(name=name, idea=idea, line=line, ask=ask, caption=caption,
+                parts=[P("shop-laugh", 7, 0.0), P("tap", 5, 0.45)], **_SHOP2)
+
+
+FILMS["old-man-winter"] += [
+    _dad2("love-never", "'I said I love (action). I never said I am good at (action)' as an age admission",
+          "I said I love skiing.", "I never said I'm still 25.", "A", "My knees filed a complaint on day one."),
+    _dad2("stop-asking", "'Please stop asking me about (thing). I am a mermaid' with 84 as the answer",
+          "Please stop asking me\nabout my knees.", "I am 84.", "B", "The knees are not up for discussion either."),
+    _dad2("no-enemies", "'I have no enemies. Yes I do. (Thing)': the dad's one enemy is whoever touched the thermostat",
+          "I have no enemies.", "Yes I do. Whoever touched\nthe thermostat.", "C", "I know it was one of you."),
+    _dad2("born-old", "'Maybe I was just born to (action)?' as the old guy of the ski trip",
+          "Maybe I was just born to be\nthe old guy on the ski trip?", "", "A", "Every crew needs one. I volunteered."),
+    _dad2("keep-up", "'I'm just trying to (action) VS (thing)': keeping up with the 20 year olds against his back",
+          "I'm just trying to keep up\nwith the 20 year olds", "VS my back", "B", "My back did not sign up for this trip."),
+    _dad2("trip-needs", "'Basic human needs: 1. water 2. oxygen 3. (item)' as a ski trip list at his age",
+          "Ski trip needs at my age:\n1. ibuprofen 2. first chair\n3. bed by 9", "", "C",
+          "I was asleep before the hot tub filled up."),
+    _dad2("not-the-problem", "'When money isn't the problem anymore. But (things) are' with the black diamonds and his knees",
+          "When the black diamonds\naren't the problem anymore.", "But my knees are.", "A",
+          "I can still ski it. I just can't stand up after."),
+    _shop2("cant-take", "'Send this to someone you wanna go on a (item) date with' as the buddy you can't take anywhere",
+           "Send this to the buddy\nyou can't take anywhere", "B", "We only went in for wax."),
+    _shop2("happy-place", "'Don't rush me. This is my (place)' said for the buddy in the ski shop",
+           "Don't rush my buddy.\nThis is his happy place.", "C", "I waited forty minutes. He bought one thing."),
+    _shop2("designer-crazy", "'When the (person) goes crazy' with the one who designed the ski mask",
+           "When the ski mask\ndesigner goes crazy", "A", "I did not see this coming."),
+    _shop2("pop-in", "'Let's try this (place). The (place):' as popping into the ski shop with a buddy",
+           "'Let's just pop into\nthe ski shop.' My buddy:", "B", "I should have waited in the car."),
+    _shop2("no-goggles", "'No I don't want (thing)': he came for goggles and wants something else",
+           "No I don't want\nnew goggles", "C", "I only needed goggles."),
+    _shop2("world-of", "'In the world of (thing). (People):' as $300 ski jackets against the buddy",
+           "In a world of $300\nski jackets. My buddy:", "A", "My buddy has his priorities straight."),
+    _box2("love-language", "'The best love language' as a group order for the ski crew",
+          "The best love language:\na group order for the crew", "B", "I never say it. I just order for everyone."),
+    _box2("soul-craves", "'The life my soul craves' as the guys trip",
+          "The guys trip\nmy soul craves", "C", "Same crew every year. New faces this time."),
+    _box2("crew-ordered", "'What are they filming?!' as what the ski crew ordered",
+          "What did the\nski crew order?!", "A", "I was not in that group chat. Now I know why."),
+    _box2("obsessed-crew", "'why are you so obsessed with (item)?' asked about the ski crew",
+          "'Why are you so obsessed\nwith your ski crew?'", "B", "My wife asks me this every December."),
+    _box2("wont-make-happy", "'(Action) won't make you happy' as a group order for the crew",
+          "'A group order won't\nmake the crew happy'", "C", "I have never seen my crew happier."),
+    _box2("planner-crazy", "'When the (person) goes crazy' with the guy who plans the ski trip",
+          "When the guy who plans\nthe ski trip goes crazy", "A", "I plan the trip. This year I planned more."),
+]
 
 
 def probe(path):
