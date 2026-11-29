@@ -5959,3 +5959,11 @@ says a number.
 - **Left with the owner:** the weekly usage limit (calendar `posting-usage-limit`), the Threads key in the cloud, and
   the film supply: 43 Reels were left in the Instagram queue, about 4 days at 10 a day (calendar
   `film-supply-10-a-day`).
+- 2026-11-29, about 13:47 UTC, "use the light model for the posting routines" and "keys on cloud": both brand posting
+  routines (Reels `trig_01FLqd3qgfiscyQt2AVLVXCt`, stills `trig_014FTa6BkmmDeAf5e59BeYmq`) now run on
+  claude-haiku-5-5. THREADS_TOKEN and THREADS_USER_ID read by name in the cloud environment "Default". Their
+  instructions were corrected in the same change: 10 Reels a day and its ten run times (the text still said 6), and
+  `product data/threads_posts.json` is committed whenever the tool prints "THREADS out:" (before, a Threads post made
+  in the cloud left no record on master, so the next run would have posted the same film again). The Reels routine
+  also writes the comment replies; those are now written by the light model behind the same dry run check. First run
+  under the change: 14:10 UTC the same day (calendar `threads-cloud-key-owner`, `posting-usage-limit`).
