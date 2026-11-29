@@ -116,3 +116,4 @@ Read again 2026-11-29 against `docs/us-suppliers.md` (searches of 2026-11-13, 20
   day delivery, so they are not messaged for that trip. Canada and Europe are left out (US shipping only).
 - **One bigger door:** @outsidelifetravel runs the college ski weeks (PowDaze, Steamboat, Jackson, the Strand Collective's
   Japan trip). One yes there reaches many clubs at once; it needs its own words (a partner, not a buyer) and the owner's yes.
+- **Read in the inbox 2026-11-29 about 12:40 UTC:** the message to @shredlifetravel did not arrive. Instagram shows under it that the account does not take message requests from everyone. So 4 of the 5 were delivered (Lace Up Joy, Charlotte, Georgia Tech, UMass); no reply to any yet. Two older replies sit in the same inbox from the collab asks: "Stories are $1k" (Luke Stone, 1 day old) and "Cool! What is your monthly revenue?" (Noah Nahar, 4 hours old); neither was answered by Claude.

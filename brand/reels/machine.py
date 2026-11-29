@@ -1804,30 +1804,36 @@ FILMS["old-man-winter"] += [
 # one screenshot of the brand's own Instagram messages, taken 2026-11-29 in the owner's Chrome, every other account's
 # name and picture blurred, nothing else changed. The numbers in the lines were true when the screenshot was taken
 # (5 messages sent, 1 refused by the receiver's settings, 0 replies about an hour later) and are read again on the
-# day the film posts. No new footage, no credits. Two rough cuts for the owner's eye: a opens as pitched (the old
-# face looks at his phone), b stays in one room with one man.
+# day the film posts. No new footage, no credits. The first cuts held each screen still for 2.6 s; the owner, shown
+# them: "Can you make them better?" So the screens now move (built by old-man-winter/stills/day-1-compose.py from
+# the same screenshots: the message slides up to the link's picture, the inbox rows arrive one by one), each for
+# 1.7 s, and cut a (a wide chairlift opening, the face small) is gone. b: one room, one man, from the first frame
+# with his own face in his hand. c: the same man pulls the mask off first, and ends on his smile.
 _DM = "a real screenshot of the store's own Instagram messages (2026-11-29), other accounts' names and pictures blurred"
+_D1_CLIPS = REPO / "footage/day-1"
 SCENES["old-man-winter"].update({
-    "dm-sent": dict(photo=HERE / "old-man-winter" / "stills" / "day-1-dm-sent.jpg", seconds=3.0, real=True,
-                    label="Our real message, name covered", made=_DM,
-                    shows="the message the store sent a ski club: the blue bubble, the link's picture of a real buyer in the grin"),
-    "dm-inbox": dict(photo=HERE / "old-man-winter" / "stills" / "day-1-dm-inbox.jpg", seconds=3.0, real=True,
-                     label="Our real inbox, names covered", made=_DM,
-                     shows="four rows of the store's inbox, each ending on the store's own message: nobody has written back"),
+    "dm-sent-pan": dict(src=_D1_CLIPS / "dm-sent-pan.mp4", a=0, b=2.0, real=True,
+                        label="", made=_DM,   # the clip carries its own label, above the screen
+                        shows="the message the store sent a ski club slides up: the blue bubble, then the link's picture of a real buyer in the grin"),
+    "dm-inbox-pop": dict(src=_D1_CLIPS / "dm-inbox-pop.mp4", a=0, b=2.0, real=True,
+                         label="", made=_DM,
+                         shows="five rows of the store's inbox arrive one by one, each ending on the store's own message: nobody has written back"),
 })
 _D1 = dict(batch=31, words=False, loop=False, pops=True, track="comical", ask="A",
            caption="Day 1. Five messages out. Nobody wrote back yet.")
 FILMS["old-man-winter"] += [
-    dict(name="day-1-a", idea="drinkagapeenergy's Day 1 of building, moved: the old man sells his own face to ski crews, the count is real",
-         line="Day 1 of selling\nmy own face to ski crews", hit=(3, 0),
-         parts=[P("waiter-phone", 5, 0.0), P("dm-sent", 6, 0.0, line="Messaged 5 ski crews."),
-                P("dm-inbox", 6, 0.0, line="Replies so far: 0\nOne didn't even go through."),
-                P("beside-face", 7, 0.1, line="10 crews this winter.\nWho is crew 1?")], **_D1),
-    dict(name="day-1-b", idea="the same film in one room with one man: it opens on him beside his own face",
+    dict(name="day-1-b", idea="drinkagapeenergy's Day 1 of building, moved: the old man sells his own face to ski crews, the count is real; it opens on him beside his own face",
          line="Day 1 of selling\nmy own face to ski crews", hit=(3, 2),
-         parts=[P("beside-face", 4, 0.0), P("dm-sent", 6, 0.0, line="Messaged 5 ski crews."),
-                P("dm-inbox", 6, 0.0, line="Replies so far: 0\nOne didn't even go through."),
-                P("beside-face", 4, 1.4, line="10 crews this winter.\nWho is crew 1?")], **_D1),
+         parts=[P("beside-face", 4, 0.0), P("dm-sent-pan", 4, 0.0, line="Messaged 5 ski crews."),
+                P("dm-inbox-pop", 4, 0.0, line="Replies so far: 0\nOne didn't even go through."),
+                P("beside-face", 3, 1.7, line="10 crews this winter.\nWho is crew 1?"),
+                P("beside-face", 4, 3.0, line="10 crews this winter.\nWho is crew 1?", hold=True, soft=True)], **_D1),
+    dict(name="day-1-c", idea="the same film opening on an action: he pulls the mask off and it is his own face; it ends on his smile",
+         line="Day 1 of selling\nmy own face to ski crews", hit=(0, 3),
+         parts=[P("mask-off", 5, 0.7), P("dm-sent-pan", 4, 0.0, line="Messaged 5 ski crews."),
+                P("dm-inbox-pop", 4, 0.0, line="Replies so far: 0\nOne didn't even go through."),
+                P("smile", 5, 0.3, line="10 crews this winter.\nWho is crew 1?"),
+                P("smile", 3, 2.43, line="10 crews this winter.\nWho is crew 1?", hold=True, soft=True)], **_D1),
 ]
 
 

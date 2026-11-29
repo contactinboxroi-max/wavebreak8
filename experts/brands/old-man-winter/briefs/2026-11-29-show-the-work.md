@@ -61,8 +61,11 @@ count of replies; he holds up the mask that is his own face and asks for crew nu
 **The four answers** (`03_virality/METHOD.md`):
 - Joke: an old grump is cold messaging college ski clubs to sell them his own face, and the count is real. Borrowed
   from the "Day 1 of building" films; the turn (the seller is the product's face) is ours.
-- Hook: the old face an inch from a phone, "Day 1" in the corner. A thumb stops on the face (the account's three
-  proven openings are all the face up close) and on "selling my own face", which the picture does not explain.
+- Hook: the old face an inch from a phone, "Day 1" in the corner. A thumb stops on "selling my own face", which the
+  picture does not explain. Corrected 2026-11-29: this line first said the account's three proven openings are all
+  the face up close. They are not: they are a dad pulling the mask on seen from behind, a man doubled over laughing
+  in a ski shop, and boxes falling off a chairlift (`../results.md`, 2026-11-24). No film that opens on the face
+  alone has passed 800 views, so this opening is untested, not proven.
 - Payoff: the mask lifted beside the same face. One payoff, on the product; it tops the line by making it literal.
 - Viral hook, moved: drinkagapeenergy's Day 1 (106K likes): kept, the day label from frame one, the mission in one
   sentence, the true count, the ask to help it move; moved into ski crews, with misbahsflowerstudio's real-screen
@@ -92,6 +95,15 @@ a buyer) and the rest of the rule stand.
 2026-11-30 (calendar entry of 2026-11-29) for the true count; a look at whether a proven opening scene can carry
 beat 1 with no new credits.
 
-**Owner's yes:** to the kind of film, "2. Yes" (2026-11-29). To this film: none yet.
+**Made the same day, no credits:** cuts from clips the store already had and real screenshots of the brand's
+messages. The count read in the inbox about 12:40 UTC: 5 sent, 1 refused by the receiver's settings, 0 replies; the
+words say so. First two cuts: a, as pitched, on a wide chairlift shot (no existing clip shows the old face close on
+a phone), and b, one room and one man; both held each screen still for 2.6 s. Shown them, the owner: "Can you make
+them better?" Remade: the screens move and run 1.7 s each; a is dropped (a small face, nothing happening in its
+first second); `../pieces/day-1-c/` is new and opens on him pulling the mask off, ending on his smile;
+`../pieces/day-1-b/` keeps its opening.
+
+**Owner's yes:** to the kind of film, "2. Yes" (2026-11-29). To the Day 1 idea: "yes" (2026-11-29). To a cut going
+out: none yet.
 
 **After posting:**
