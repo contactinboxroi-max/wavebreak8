@@ -664,6 +664,11 @@ TIKTOK_END_ASK = "Link in bio"
 # writes it to <brand>/youtube/. "Link on our channel" keeps the big row inside the frame (720 px at size 76).
 YOUTUBE_ASK = ("Want one?", "Link on our channel")
 YOUTUBE_END_ASK = "Link on our channel page"
+# The "link" copy (owner "do what you can. go", 2026-11-29): for Facebook, Threads and Pinterest, where the post itself
+# carries the link (a caption link, a post link, the pin), so the film says to tap it. Instagram's "Comment MASK" is
+# answered on Instagram only. `machine.py films <names> --link` writes it to <brand>/link/.
+LINK_ASK = ("Want one?", "Tap the link")
+LINK_END_ASK = "Tap the link to get yours"
 
 
 def cut_plan(brand):
@@ -682,7 +687,7 @@ def ask_of(brand, film):
     close-up where two rows would cover the mask's mouth: ask_low=True)."""
     cut = cut_plan(brand).get(film["name"], {})
     if film.get("copy"):
-        return {"tiktok": TIKTOK_ASK, "youtube": YOUTUBE_ASK}[film["copy"]], \
+        return {"tiktok": TIKTOK_ASK, "youtube": YOUTUBE_ASK, "link": LINK_ASK}[film["copy"]], \
             bool(film.get("band") or film.get("ask_low") or "one line" in cut.get("layout", ""))
     rows = tuple(r.replace('"MASK"', f'"{film["word"]}"') for r in ASKS[film.get("ask") or cut.get("ask") or "A"]) \
         if film.get("word") else ASKS[film.get("ask") or cut.get("ask") or "A"]   # word: GIFT or REAL (owner "Yes", 2026-11-26)
@@ -2366,7 +2371,7 @@ def build(brand, film):
         # picture behind them comes into focus instead of jumping. The last frame is still the real product photo.
         still = ending(brand, film, first if film.get("loop") else clip, 0 if film.get("loop") or p["hold"] else (n - 1) / FPS)
         top, bottom = film.get("end", END)
-        END_ASK = {"tiktok": TIKTOK_END_ASK, "youtube": YOUTUBE_END_ASK}.get(film.get("copy")) \
+        END_ASK = {"tiktok": TIKTOK_END_ASK, "youtube": YOUTUBE_END_ASK, "link": LINK_END_ASK}.get(film.get("copy")) \
             or globals()["END_ASK"].replace("MASK", film.get("word") or "MASK")
 
         def end(t, over):
@@ -2674,7 +2679,7 @@ if __name__ == "__main__":
         cut_scenes(look="--look" in sys.argv, only=[a for a in sys.argv[2:] if not a.startswith("--")])
     elif verb == "films":
         make_films([a for a in sys.argv[2:] if not a.startswith("--")], bare="--bare" in sys.argv,
-                   copy="tiktok" if "--tiktok" in sys.argv else "youtube" if "--youtube" in sys.argv else None)
+                   copy=next((c for c in ("tiktok", "youtube", "link") if "--" + c in sys.argv), None))
     elif verb == "read":
         read_sheets(sys.argv[2:])
     elif verb == "selftest":

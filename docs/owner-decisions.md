@@ -5833,3 +5833,12 @@ the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is
   product link was not finished (cancelled: no US in its country list). TikTok is signed in on BlueStacks (owner removed
   the passkey for the sign-in); BlueStacks raised to 6 cores and 6 GB (backup of bluestacks.conf in the session's
   scratchpad); TikTok there is an arm64 app and runs slowly.
+
+- 2026-11-29 "do what you can. go" (after the per-platform tap list; Pinterest offered with "say the word"). Done:
+  3 mask video pins on a new board, Funny Ski Masks and Gag Gifts (Wavebreak8 Pinterest), each opening the mask page
+  in one tap (src=pin, read on the pin page as "Visit site, oldmanwinterco.pages.dev"); both AI labels on; record
+  `product data/pins_masks_2026-11.json`; 3 a day from now (calendar `pinterest-masks`). A "link" film cut
+  (`machine.py films --link`, "Want one? Tap the link") for every place whose post carries the link: Pinterest,
+  Facebook Reels (`brand_post` now uploads it to Facebook when it exists) and Threads. Threads posting built
+  (`brand_post.py threads-auth`, `threads-token`, `threads <film> --commit`), untested until the owner's Meta step.
+  Google Merchant Center read: 3 products still under review, nothing flagged.

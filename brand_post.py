@@ -28,6 +28,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.parse
 import zoneinfo
 from pathlib import Path
 
@@ -937,6 +938,79 @@ def youtube_plan(brand, n=10, t=None, rows=None):
             for name in films[:n]]
 
 
+def link_file(brand, name):
+    """The "link" cut (machine.py films <name> --link: the ask reads "Want one? Tap the link"), for Facebook, Threads and
+    Pinterest, where the post itself carries the link (owner "do what you can. go", 2026-11-29). None when not made."""
+    f = HERE / "footage" / "reels" / brand / "link" / f"{name}.mp4"
+    return f if f.exists() and f.stat().st_size > 10000 else None
+
+
+# Threads (charter threads_posts_per_day; owner "Yes. Start working", 2026-11-28; the token waits on the owner adding the
+# Threads use case to the Meta app). Every Threads post carries a tappable link (Meta's developer pages): one tap to the
+# page. The film must be at a public address: the "link" cut, deployed under films/link/ on FILMS_URL.
+THREADS = "https://graph.threads.net/v1.0/"
+TH_LINK = "https://oldmanwinterco.pages.dev/masks/?src=th"
+TH_REDIRECT = "https://oldmanwinterco.pages.dev/"
+
+
+def threads_auth_url():
+    """The page the owner opens once to let the app post on @oldmanwinterco's Threads (THREADS_APP_ID in .env)."""
+    q = urllib.parse.urlencode({"client_id": os.environ["THREADS_APP_ID"], "redirect_uri": TH_REDIRECT,
+                                "scope": "threads_basic,threads_content_publish", "response_type": "code"})
+    return "https://threads.net/oauth/authorize?" + q
+
+
+def threads_save_token(code):
+    """Swap the one-time code from the permission page for a 60 day key, and write THREADS_TOKEN and THREADS_USER_ID into
+    .env. Prints nothing secret."""
+    import requests
+    short = requests.post("https://graph.threads.net/oauth/access_token", data={
+        "client_id": os.environ["THREADS_APP_ID"], "client_secret": os.environ["THREADS_APP_SECRET"],
+        "grant_type": "authorization_code", "redirect_uri": TH_REDIRECT, "code": code.split("#")[0]}, timeout=30).json()
+    if "access_token" not in short:
+        raise SystemExit(f"Threads refused the code: {short.get('error_message') or short}")
+    long = requests.get("https://graph.threads.net/access_token", params={
+        "grant_type": "th_exchange_token", "client_secret": os.environ["THREADS_APP_SECRET"],
+        "access_token": short["access_token"]}, timeout=30).json()
+    env = HERE / ".env"
+    lines = [l for l in env.read_text(encoding="utf-8").splitlines() if not l.startswith(("THREADS_TOKEN=", "THREADS_USER_ID="))]
+    lines += [f"THREADS_TOKEN={long.get('access_token') or short['access_token']}", f"THREADS_USER_ID={short['user_id']}"]
+    env.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"THREADS key saved for user {short['user_id']}, good for about {int(long.get('expires_in', 3600)) // 86400} days")
+
+
+def threads_text(name):
+    """The Threads post: the film's own line, the link, shipping, the AI line (Threads posts may carry up to 5 links)."""
+    raw = with_voice(name, json.loads(captions_path("old-man-winter").read_text(encoding="utf-8")).get(name)) or ""
+    paras = [p.strip() for p in raw.split("\n\n") if p.strip()]
+    line = paras[0].split("\n")[0] if paras else ""
+    ai = next((p for p in paras if p.startswith(("AI-made", "Nothing here is AI-made"))), "")
+    return "\n\n".join(x for x in [line, "Get yours: " + TH_LINK, "Free US shipping, 30 day refund.", ai] if x)[:500]
+
+
+def threads_post(name, video_url, text):
+    """One video post on Threads: make the container, wait for Threads to fetch the film, publish. Returns the post id."""
+    import requests
+    uid, tok = os.environ["THREADS_USER_ID"], os.environ["THREADS_TOKEN"]
+    box = requests.post(f"{THREADS}{uid}/threads", params={"media_type": "VIDEO", "video_url": video_url, "text": text,
+                                                           "access_token": tok}, timeout=60).json()
+    if "id" not in box:
+        raise SystemExit(f"Threads refused {name}: {box}")
+    for _ in range(40):
+        st = requests.get(f"{THREADS}{box['id']}", params={"fields": "status,error_message", "access_token": tok},
+                          timeout=30).json()
+        if st.get("status") == "FINISHED":
+            break
+        if st.get("status") in ("ERROR", "EXPIRED"):
+            raise SystemExit(f"Threads could not take {name}: {st}")
+        time.sleep(15)
+    out = requests.post(f"{THREADS}{uid}/threads_publish", params={"creation_id": box["id"], "access_token": tok},
+                        timeout=60).json()
+    if "id" not in out:
+        raise SystemExit(f"Threads did not publish {name}: {out}")
+    return out["id"]
+
+
 FB_LINK = "Get yours: https://oldmanwinterco.pages.dev/?src=fb"   # takes the place of ASK on Facebook
 
 
@@ -1004,7 +1078,7 @@ def post(brand):
                                              else "  WITHOUT the AI label: add it in the app now"))
     if not still and facebook_room(data[brand], slot[0]):                       # the Instagram Reel is live either way
         try:
-            entry["fb"] = facebook_reel(brand, path, caption)
+            entry["fb"] = facebook_reel(brand, link_file(brand, name) or path, caption)   # "Tap the link" cut if made
             print(f"FACEBOOK REEL out: video {entry['fb']}")
             journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted Facebook Reel {name} on the Page "
                            f"{BRANDS[brand]['page']} (video {entry['fb']})",
@@ -1506,6 +1580,28 @@ def main():
         for name, at, f, cap in tiktok_plan(brand, int(sys.argv[2]) if len(sys.argv) > 2 else 6):
             print(f"\n{name} | {at:%Y-%m-%d %H:%M} UTC ({at.astimezone(ET):%I:%M %p} US Eastern) | "
                   f"{f or 'NOT CUT: python brand/reels/machine.py films ' + name + ' --tiktok'}\n{cap}")
+        return 0
+    if cmd == "threads-auth":     # the permission page the owner opens once (after the Threads use case is on the app)
+        print(threads_auth_url())
+        return 0
+    if cmd == "threads-token":    # threads-token <code from the address bar after Allow>: saves the key to .env
+        threads_save_token(sys.argv[2])
+        return 0
+    if cmd == "threads":          # threads <film> [--commit]: one film on Threads, its link cut from FILMS_URL/link/
+        name = sys.argv[2]
+        url, text = f"{FILMS_URL}/link/{name}.mp4", threads_text(name)
+        print(f"THREADS {name}\n{url}\n{text}")
+        if "--commit" in sys.argv:
+            import journal
+            pid = threads_post(name, url, text)
+            rec = HERE / "product data" / "threads_posts.json"
+            d = json.loads(rec.read_text(encoding="utf-8")) if rec.exists() else {}
+            d.setdefault(brand, []).append({"film": name, "at": now().isoformat(), "id": pid, "video": url})
+            rec.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted {name} on Threads (post {pid})",
+                           "owner 'Yes. Start working', 2026-11-28 (Threads); 'do what you can. go', 2026-11-29",
+                           "delete it in the Threads app", metric="views", window_days=3)
+            print(f"THREADS out: {pid}")
         return 0
     if cmd == "youtube":     # read-only: the next Shorts to upload in YouTube Studio
         il = zoneinfo.ZoneInfo("Asia/Jerusalem")

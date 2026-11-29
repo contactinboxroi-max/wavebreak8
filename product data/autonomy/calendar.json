@@ -3105,7 +3105,7 @@
    "goal": "sales",
    "what": "OWNER: add the Threads API use case to the store's Meta app and accept it on the Threads account @oldmanwinterco, so Claude can post (charter threads_posts_per_day 10).",
    "why": "Threads posts carry tappable links (up to 5 a post, Meta's developer pages), the only Meta surface where every free post can link to the page. Joined 2026-11-27, nothing posted.",
-   "then": "When the owner says done: build the Threads step in brand_post.py (the films' public address, caption with https://oldmanwinterco.pages.dev/masks/?src=th), one test post, then the daily count."
+   "then": "BUILT 2026-11-29, waiting only on the owner: python brand_post.py threads-auth prints the permission page (needs THREADS_APP_ID and THREADS_APP_SECRET in .env, written by the owner). Open it in the owner's Chrome; the owner presses Allow; read the code from the address bar it lands on (oldmanwinterco.pages.dev/masks/?code=...) and run python brand_post.py threads-token <code> (saves THREADS_TOKEN and THREADS_USER_ID to .env, prints nothing secret). Then copy the link cuts into brand/reels/old-man-winter/films/link/ and deploy the films folder (FILMS_URL), and post one: python brand_post.py threads <film> --commit. Then add Threads to the daily run."
   },
   {
    "id": "tiktok-verify-owner",
@@ -3123,6 +3123,15 @@
    "what": "Read the new ways to the mask page (owner 'Yes 1-8, 10, 11', 2026-11-29): visits by source yt, st, auto, fb, th, pin against each platform's views.",
    "why": "Before 2026-11-29, 32 of 40 visits in five days came in as 'other'. The counter now knows yt (YouTube channel link), st (Story sticker), auto (instant reply), th (Threads), pin (Pinterest), and the checkout keeps the source on a payment.",
    "then": "python gift_counts.py 2026-11-29; set each source beside its platform's views for the same days; tell the owner in one table which way brings visitors and which does not."
+  },
+  {
+   "id": "pinterest-masks",
+   "due": "2026-11-30",
+   "goal": "sales",
+   "repeat_days": 1,
+   "what": "Pinterest: 3 mask video pins a day on the board Funny Ski Masks and Gag Gifts (owner 'do what you can. go', 2026-11-29). Every pin opens the mask page in one tap ('Visit site', src=pin).",
+   "why": "One of the few one-tap ways to the page. First 3 pins 2026-11-29 (product data/pins_masks_2026-11.json).",
+   "then": "In the owner's Chrome, pinterest.com/pin-creation-tool: the next best films by Instagram views not yet pinned, each from its link cut (python brand/reels/machine.py films <name> --link; footage/reels/old-man-winter/link/), a keyword-led title (gift words: white elephant, Secret Santa, gift for skiers, gag gift), the film's line plus the plain facts and its AI line in the description, link https://oldmanwinterco.pages.dev/masks/?src=pin, both AI switches on, board Funny Ski Masks and Gag Gifts. Record each in pins_masks_2026-11.json. On 2026-12-06 read pin outbound clicks and src=pin visits."
   }
  ]
 }
