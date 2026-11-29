@@ -1910,6 +1910,28 @@ FILMS["old-man-winter"] += [
           "When the guy who plans\nthe ski trip goes crazy", "A", "I plan the trip. This year I planned more."),
 ]
 
+# Batch 33 (2026-11-29 evening; owner "Yes" to "Shall I cut the seven?"; brief experts/brands/old-man-winter/briefs/
+# 2026-11-29-winner-lines-2.md): seven more lines on the same three openings, for YouTube at 4 a day (its six Shorts
+# past 1,000 views all open on these scenes). The same cuts as batch 32; the templates are from 8 more of ksltos's
+# Reels, read the same evening.
+_B33 = dict(batch=33)
+FILMS["old-man-winter"] += [dict(f, **_B33) for f in [
+    _dad2("old-guy-is-you", "'How life feels when the red flag is you' as the guys trip when the old guy is you",
+          "How the guys trip feels", "when the old guy is you", "A", "I was asleep first three nights in a row."),
+    _dad2("no-filter", "'No (thing) needed' as no filter: this is just 44",
+          "No filter needed.", "This is just 44.", "B", "I checked twice. It is just my face now."),
+    _dad2("little-hobby", "'Oh so (action) is your little hobby?' answered with the year he started",
+          "'Oh so skiing is your\nlittle hobby?'", "Since 1998.", "C", "I have had the same boots since 2011."),
+    _dad2("cops-knees", "'Can you call the cops on the (thing)?' with his own knees",
+          "Can you call the cops on", "your own knees?", "A", "My knees quit at 2 pm on day one."),
+    _box2("kidnap-crew", "'How to kidnap me:' as how to kidnap a ski crew: the box is the bait",
+          "How to kidnap\na ski crew:", "B", "It took my crew four seconds to open it."),
+    _box2("crew-not-chat", "'Be a traveler, not a tourist' as a crew, not a group chat",
+          "Be a crew,\nnot a group chat", "C", "We talked about this trip for three years. This year we booked it."),
+    _shop2("inner-voice", "'My inner voice when I see the (thing)' as the buddy saying just try it on",
+           "My inner voice when my buddy\nsays 'just try it on':", "A", "I told him not to. He tried it on anyway."),
+]]
+
 
 def probe(path):
     """Width, height and frames a second of a video file, from ffmpeg's own description of it."""
