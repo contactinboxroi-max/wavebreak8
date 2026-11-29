@@ -5967,3 +5967,14 @@ says a number.
   in the cloud left no record on master, so the next run would have posted the same film again). The Reels routine
   also writes the comment replies; those are now written by the light model behind the same dry run check. First run
   under the change: 14:10 UTC the same day (calendar `threads-cloud-key-owner`, `posting-usage-limit`).
+- 2026-11-29, about 14:30 UTC, "both. make a smart integration to what we currently do and tell me if something doesn't
+  add up" (asked: new films, or repost the best ones, with about 4 days of Reels left at 10 a day). Read first
+  (`python brand_post.py supply`, new): 11 of 62 posted Reels passed 1,000 views, and all 11 open on one of three
+  scenes (dad-on 5 of 8 films, shop-laugh 3 of 8, box-fall 3 of 8); none of the 38 films on the other 29 opening
+  scenes did (best 608); of the 43 Reels queued, 6 open on those three scenes, 15 on scenes posted before with none
+  over 1,000, 22 on scenes not posted yet. Built: the supply reading, and a FILMS LEFT line in the daily message.
+  Not done on Claude's own word: a plain repost of the same file (Instagram recommends only the original of identical
+  posts), and any reorder of the queue. Proposed, waits for the owner's yes: about half of each day's 10 as new lines
+  on the three winning openings, half on openings not posted yet (calendar `film-supply-10-a-day`). Told the owner
+  what does not add up: the queue is mostly the kind of film that has drawn about 150 views; TikTok films show 1 to 3
+  views at 10 a day; 756 page visits since 2026-11-16 brought 0 real payments, so more posts have not meant sales.

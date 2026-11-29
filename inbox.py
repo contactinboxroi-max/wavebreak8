@@ -296,6 +296,12 @@ def main():
     except Exception as e:
         said = f"could not count ({type(e).__name__})"
     print(f"\nRULE OF 100\n- {said}" if view is render_owner else f"RULE OF 100  {said}")
+    try:   # the brand's Reels at the charter's pace (owner, 2026-11-29: 10 a day on each platform, new films and the best again)
+        import brand_post
+        films = brand_post.supply_line("old-man-winter")
+    except Exception as e:
+        films = f"could not count ({type(e).__name__})"
+    print(f"\nFILMS LEFT\n- {films.split(' (python')[0]}." if view is render_owner else f"FILMS LEFT   {films}")
     if any(state == G.UNKNOWN for _, state, _ in results):
         return 1
     behind = any(state == G.BEHIND for _, state, _ in results)

@@ -1257,6 +1257,56 @@ def film_vars(f):
             "proof": "real buyer" if f.get("end_photo") or any(x["scene"].startswith("buyer-") for x in parts) else "none"}
 
 
+WIN_VIEWS = 1000      # a Reel over this many views counts as one that travelled (11 of 62 on 2026-11-29)
+
+
+def supply(brand, rows=None, queue=None, opening=None):
+    """How long the Reels in QUEUE last at the charter's pace, and which opening scenes the Reels that travelled
+    share (owner, 2026-11-29: new films and the best ones again, "tell me if something doesn't add up"). Read only.
+    A film's opening is the first scene of its recipe; a film made outside the Reel machine has none. Returns
+    {"left", "days", "table": [(opening, posted, over WIN_VIEWS, median views, queued)], "queued": {kind: count}}."""
+    import statistics
+    if opening is None:
+        first = {f["name"]: f["parts"][0]["scene"] for f in machine().FILMS[brand]}
+        opening = lambda n: first.get(n, "(made outside the machine)")
+    rows = [p for p in (posted(brand) if rows is None else rows) if kind_of(p) == "reel"]
+    out = {p["film"] for p in rows}
+    left = [n for n in (QUEUE[brand] if queue is None else queue) if n not in out and not is_still(brand, n)]
+    seen = {}
+    for p in rows:
+        seen.setdefault(opening(p["film"]), []).append(p.get("views") or 0)
+    waiting = {}
+    for n in left:
+        waiting[opening(n)] = waiting.get(opening(n), 0) + 1
+    table = sorted(((o, len(v), sum(x > WIN_VIEWS for x in v), statistics.median(v), waiting.get(o, 0))
+                    for o, v in seen.items()), key=lambda r: (-r[2], -r[3]))
+    won = {o for o, _, wins, _, _ in table if wins}
+    kinds = {"winning": sum(c for o, c in waiting.items() if o in won),
+             "tried": sum(c for o, c in waiting.items() if o in seen and o not in won),
+             "new": sum(c for o, c in waiting.items() if o not in seen)}
+    return {"left": len(left), "days": len(left) / charter.limit("brand_reels_per_day"), "table": table, "queued": kinds,
+            "posted": len(rows), "wins": sum(r[2] for r in table)}
+
+
+def supply_line(brand):
+    """One line for the daily message."""
+    s = supply(brand)
+    q = s["queued"]
+    return (f"{s['left']} Reels left, {s['days']:.1f} days at {charter.limit('brand_reels_per_day')} a day; "
+            f"{q['winning']} of them open on a scene that has passed {WIN_VIEWS:,} views, {q['tried']} on a scene that "
+            f"has not, {q['new']} on a scene not posted yet (python brand_post.py supply)")
+
+
+def supply_report(brand):
+    s = supply(brand)
+    print(supply_line(brand))
+    print(f"{s['wins']} of {s['posted']} posted Reels passed {WIN_VIEWS:,} views. By opening scene (views from the last status):")
+    print(f"  {'opening scene':28s} posted  over {WIN_VIEWS:,}  median views  queued")
+    for o, n, wins, mid, q in s["table"]:
+        print(f"  {o:28s} {n:6d} {wins:11d} {mid:13.0f} {q:7d}")
+    return 0
+
+
 def vars_report(brand, min_hours=48):
     """Which variable goes with a Reel travelling (TRAVELLED views or more), from the numbers last read by status.
     A picture is PROVEN once 2 films on it travelled; every other variable is read twice, on proven pictures and
@@ -1556,6 +1606,13 @@ def selftest():
          "day\"), as many as the charter's brand_reels_per_day, none within an hour of a still",
          SLOTS_ET == (8, 9, 12, 13, 15, 16, 17, 20, 21, 22) and len(SLOTS_ET) == charter.limit("brand_reels_per_day")
          and all(abs(h * 60 - (sh * 60 + sm)) >= 60 for h in SLOTS_ET for sh, sm in STILL_SLOTS_ET))
+    fake = [{"film": "a1", "views": 1500}, {"film": "a2", "views": 100}, {"film": "b1", "views": 200},
+            {"film": "s1", "views": 9000, "kind": "still"}]
+    s = supply(brand, rows=fake, queue=["a1", "a3", "b2", "c1", "c2"], opening=lambda n: n[0])
+    want("supply counts the Reels left and sorts them by whether their opening scene has passed 1,000 views: 4 left, "
+         "1 on a winning opening, 1 on a tried one, 2 on a new one; a still is not counted",
+         s["left"] == 4 and s["queued"] == {"winning": 1, "tried": 1, "new": 2} and s["table"][0][:3] == ("a", 2, 1)
+         and s["wins"] == 1 and s["posted"] == 3)
     late = dt.datetime(2027, 1, 5, 6, 0, tzinfo=dt.timezone.utc)      # after every pin's slot has closed
     first, real_path = next_film(brand, False, late), film_path
     if first:
@@ -1670,6 +1727,8 @@ def main():
         return status(brand)
     if cmd == "captions":
         return write_captions(brand)
+    if cmd == "supply":       # read-only: Reels left at the charter's pace, and the opening scenes the winners share
+        return supply_report(brand)
     if cmd == "vars":         # read-only: which variables go with a Reel travelling (numbers from the last status)
         return vars_report(brand)
     if cmd == "voice":

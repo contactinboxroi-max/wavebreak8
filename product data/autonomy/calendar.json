@@ -3185,11 +3185,11 @@
   },
   {
    "id": "film-supply-10-a-day",
-   "due": "2026-12-01",
+   "due": "2026-11-30",
    "goal": "social",
-   "what": "At 10 Reels a day the Instagram queue runs dry: 43 Reels were left on 2026-11-29 13:30 UTC (python brand_post.py status counts them), about 4 days. Facebook follows Instagram; Threads, YouTube and TikTok still have the backlog of films already out on Instagram.",
-   "why": "Owner, 2026-11-29: 'I want 10 scheduled posts on each platform everyday'. Ten posts a day needs about ten new films a day, or the owner's word on posting films again.",
-   "then": "Tell the owner the count left each day. Ask before the queue is under 20: new films (how many a day can pass the six stages), or the best films again with a new opening line (docs/owner-decisions.md has no yes for reposts yet)."
+   "what": "Keep 10 Reels a day supplied (owner, 2026-11-29, asked 'New films, or repost the best ones?': 'both. make a smart integration to what we currently do and tell me if something doesn't add up'). python brand_post.py supply reads it (also the FILMS LEFT line of the daily message): on 2026-11-29, 43 Reels left, 4.3 days; 11 of 62 posted Reels passed 1,000 views and all 11 open on one of three scenes (dad-on 5 of 8, shop-laugh 3 of 8, box-fall 3 of 8); 0 of 38 on the other 29 opening scenes; only 6 of the 43 queued open on those three.",
+   "why": "A plain repost of the same file is a wasted slot on Instagram (its own page: of identical posts only the original is recommended, experts/04_platforms/METHOD.md). 'The best ones again' therefore means a new line on the footage that travelled, as im-84, since-2009, turning-40 and not-old already are on dad-instant's footage (batch 23 to 25, no credits).",
+   "then": "PROPOSED to the owner 2026-11-29, Claude's reading, waits for a yes before it is a rule: each day's 10 = about 5 new lines on the three winning openings (the scenes in turn, never the same one twice running) and about 5 films on openings not posted yet (the way a fourth winner is found); an opening posted twice with nothing over 300 views gets no more versions; the 15 queued films on such openings go last. NEXT, one session at a time on brand/reels/machine.py (two other sessions were cutting films there on 2026-11-29): a brief of 20 new lines over dad-on/dad-thermo, shop-laugh and box-fall, each line from a reference over 100,000 views with its question chain and four answers, rough cuts, the owner's yes in one go (experts/brands/old-man-winter/briefs/2026-11-23-seven-reels.md is the model). Tell the owner the supply line each day; say plainly if the last versions on a winning opening stop passing 1,000 (not-old, 2026-11-28, still did: 1,562)."
   },
   {
    "id": "day-1-c-count",
