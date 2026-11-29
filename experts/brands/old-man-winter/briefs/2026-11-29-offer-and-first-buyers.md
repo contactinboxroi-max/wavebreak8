@@ -98,3 +98,5 @@ Read again 2026-11-29 against `docs/us-suppliers.md` (searches of 2026-11-13, 20
   Wasatch this season"). Each shows in its chat as sent, with the mask page's preview under it. The first send was
   refused by the Claude app's check; after the owner asked for it in so many words the second went through.
   Replies and `dm` visits to read tomorrow (`python gift_counts.py`).
+- **The pins, done by the owner in the phone app 2026-11-29 ("it's done"):** the profile grid now opens on peek-a,
+  dont-send and im-84 (seen logged out on instagram.com the same hour).

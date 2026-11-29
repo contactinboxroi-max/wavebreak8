@@ -3158,6 +3158,14 @@
    "what": "Refresh the Threads key before it ends (60 days from 2026-11-29).",
    "why": "A long-lived Threads key lasts 60 days; refreshing it keeps posting without the owner.",
    "then": "GET https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=<THREADS_TOKEN>, write the new token into .env (never into chat)."
+  },
+  {
+   "id": "first-buyers-dm-read",
+   "due": "2026-11-30",
+   "goal": "sales",
+   "what": "Read the replies to the two messages sent 2026-11-29 from @oldmanwinterco (to @laceupjoy and @shredlifetravel) and the page's dm visits; find and send the next 3 to 5.",
+   "why": "The first ten buyers by hand (owner 'yes 1', 2026-11-29); the mask page has no stranger's payment yet.",
+   "then": "python gift_counts.py 2026-11-29 (source dm); the chats in the owner's Chrome; the brief experts/brands/old-man-winter/briefs/2026-11-29-offer-and-first-buyers.md has the words and how targets are found. Also due: pick the Strand Collective's handle."
   }
  ]
 }
