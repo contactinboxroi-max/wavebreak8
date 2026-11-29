@@ -5851,3 +5851,10 @@ the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is
   catches Threads' one-time code in the private store for an hour (`functions/_middleware.js`), so no code passes through
   chat. Search Console: the owner added the property; Request indexing hit Google's daily quota (retry 2026-11-30);
   the reader account is not added yet.
+
+- 2026-11-29 "Yes 2, 3, 4 (find faster supplier)", after Hormozi's "The Ad Spend Wall" carousel and Claude's reading of
+  how he would run the mask brand: the first ten buyers by hand (messages written, the words still wait for a yes), a
+  kit and not a mask (two free printables drafted in `brand/drafts/old-man-winter/kit/`, nothing on the page), and a
+  faster supplier (none holds the mask in the US for single orders; CJ's faster lines need the owner's sign-in to be
+  priced). Step 1, about 20 free masks to real skiers, was not chosen. The 4 masks for $39.99 change shown the same
+  day got no yes and is held. All of it: `experts/brands/old-man-winter/briefs/2026-11-29-offer-and-first-buyers.md`.

@@ -1,0 +1,65 @@
+# The offer, the first buyers by hand, a faster supplier (2026-11-29)
+
+Owner, 2026-11-29, after Hormozi's "The Ad Spend Wall" carousel (`docs/instagram-saves.md`): "Yes 2, 3, 4 (find
+faster supplier)", to Claude's reading of how Hormozi would run this store: 2 the first ten buyers by hand,
+3 a kit and not a mask, 4 fix the wait. Step 1 (about 20 free masks to real skiers, about $150) was not chosen.
+Nothing in this file is live. Each part says what it still needs.
+
+## 3. The kit: two new free printables, DRAFTS for the owner's look
+The Crew Pack stack is already live since 2026-11-26 (gift card, name cards, two keep-it promises). Added as
+drafts, built by `cloudflare/pages/masks_printables.py` into `brand/drafts/old-man-winter/kit/`:
+- `party-game-pack.pdf`, 4 pages: 30 dare cards ("Old Man Dares", done in the mask, all for a room of friends,
+  none sends a masked face at strangers), 4 photo signs, a Certificate of Grumpiness signed Earl, Walt, Hank.
+- `gift-swap-guide.pdf`, 1 page: "How to win the gift swap", five steps. It promises nothing ("No promises").
+- **Cost a sale:** $0, both are files.
+- **Needs:** the owner's look. Then, as one page change with its own yes: copy the two files to
+  `cloudflare/pages/public/masks/print/`, two more "Free:" lines in the Crew Pack block of `masks/index.html`,
+  the two download links on `masks/thanks.html`, deploy.
+- **Also a lead magnet (Hormozi's word, from $100M Leads):** "Comment PARTY for the free party pack", answered
+  with the link the way GIFT and REAL are (`comment_reply.py`). Needs a small download page that shows the masks
+  beside the file, a film or still that asks for the word, and the usual six stages. Not built.
+- **Held:** the 4 masks for $39.99 and 5 pack at $47.99 change shown the same day. Hormozi's rule is more value
+  before a lower price, and the owner did not say yes to it.
+
+## 2. The first ten buyers by hand: MESSAGES FOR THE OWNER'S YES
+Why: about 720 page visits and no payment by 2026-11-27; films alone bring about 1.4 visits for each 1,000 views.
+- **Who (strangers):** people who posted in public that they organise a group ski trip, a bachelor party in the
+  snow, or an office gift swap this December. Found by Claude one at a time on Instagram; each gets a message
+  that names their own post. About 15 a day from the brand account, not 100: a new account that sends many
+  identical messages to strangers gets limited by Instagram (Claude's judgment, no number from Meta).
+- **Message A, a ski crew:** "Hey [name], saw your crew is heading to [place]. We make grumpy old man ski masks,
+  three faces, made for the chairlift photo. If you want a set for the trip: [link]. If nobody laughs you get
+  your money back and keep the masks. Old Man Winter Co."
+- **Message B, a gift swap:** "Hey [name], saw you are running the gift swap this year. We make grumpy old man
+  ski masks, the gift that gets stolen twice. Here it is: [link]. If nobody laughs you get your money back and
+  keep it. Old Man Winter Co."
+- **Message C, people the owner knows (the owner sends it, Hormozi's first step):** "I started a small brand
+  that makes grumpy old man ski masks. Do you know anyone in the US with a ski trip or a gift swap coming up?
+  Here it is: [link]"
+- **Link tag:** `src=dm` (already counted on the page).
+- **Open, the owner's call (money):** a "first ten crews" price. The 3 pack at $19.99 for the first ten, in
+  return for one photo we may show, keeps about $2.40 a sale by Claude's arithmetic (cost $13.72 before tax,
+  the 13.5% tax ceiling, PayPal 5.19% plus $0.35 and 2.95% conversion). Without it the messages carry the
+  page's own price.
+- **Needs:** the owner's yes to the words of A and B as written (sending is the owner's "Yes 2"; one yes covers
+  these words), and the owner's own list for C.
+
+## 4. A faster supplier: NONE EXISTS FOR DROPSHIP; what is left
+Read again 2026-11-29 against `docs/us-suppliers.md` (searches of 2026-11-13, 2026-11-24 and q-0045 of
+2026-11-29):
+- **No supplier holds this mask in the US for one-at-a-time orders.** 137 AliExpress listings, CJ's US
+  warehouses, Doba, Alibaba: all ship from China.
+- **CJ Dropshipping, read today in the owner's Chrome, signed out:** still China only. Whitebeard: CJ's own
+  stock 0, the factory's 7,852; LuWei line $5.39, 5 to 11 days for 62% of orders, processing 1 to 3 days for
+  52.2%. Its faster lines (2026-11-13 read: YunExpress 4 to 7 days for 62%, CJPacket Fast 4 to 6 days for 50%)
+  could not be priced for three masks: the calculator asks for a sign-in. With stock at the factory and not at
+  CJ, the 1 to 3 day processing is less sure.
+- **Amazon holds it in the US:** a 3 pack at $19.98 with delivery in days (B0HMQ5MRSG, read 2026-11-24; Amazon
+  refused the reader today and that was not worked around). Buying there for each order is what the fast eBay
+  resellers most likely do (Claude's guess). Not proposed: Amazon's Prime terms forbid buying to ship to your
+  own customers, the box arrives as Amazon's, and the faces are not checked against ours.
+- **So the only real speed is our own stock in the US** (costed 2026-11-10: 60 masks $197.83; the 3 pack carries
+  US postage on paper). Stock ordered now lands in the US about mid December, too late for most of this
+  Christmas; it would serve the ski season after it.
+- **Needs:** the owner signs in to CJ in Chrome, then Claude prices its fastest line for three masks and
+  compares one test order against the current supplier (7 to 19 days). Own US stock is money and the owner's.
