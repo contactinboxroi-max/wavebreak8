@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-29
-status: proposed   # proposed | yes | made | posted | dropped
+status: yes   # proposed | yes | made | posted | dropped
 ---
 # Brief: lift-unbox (two films, one cut, two lines)
 
@@ -76,7 +76,7 @@ looks (voice limit 1).
 **Risks, said before credits:** hands with packaging and a mask going on are where our AI clips broke before; an
 AI film may raise the "is it real" doubt that costs buying, not watching (`../proof.md`); nothing predicts views.
 
-**Owner's yes:**
+**Owner's yes:** "yes" (2026-11-29, to "Go to make both?")
 
 **After posting:** views and skip rate at 24 h and 72 h for each line, against crew-drop 1,372 and dont-send 1,317,
 and the pushed films' middle skip of 31.2% (`../results.md`, 2026-11-26). Comments counted: AI doubt against "where
