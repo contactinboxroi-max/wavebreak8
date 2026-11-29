@@ -1,10 +1,26 @@
 # 5. Check: lift-unbox-boys
 
 ## Seen
-{each frame sheet read, its path in backticks, how many frames a second, and what it shows}
+- `footage/reels/old-man-winter/lift-unbox-boys-look-1.jpg` and `-look-2.jpg`, 4 frames a second, the whole film (9.93 s): the line "the boys said don't open it / till we're on chair 4" (two rows) over: from his own eyes, two black gloves hold a plain gray mailer up over his
+  knees and rip a strip off its top (0 to 2.5 s); cut in close on the three faces held up in two gloves, moustache,
+  toothless grin and cigarette, a still with a slow push (2.5 to 5.2 s); side on, no words: he looks ahead in the
+  moustache face under clear goggles, his buddy in red lifts a glove and points at him (about 5.75 to 6.6 s), turns
+  away hunched (about 7.1 to 8.0 s) and turns back (8.25 to 8.6 s) (5.2 to 8.7 s); then the three real masks over the blurred last
+  frame, "It's a ski mask.", "Comment MASK for the link", tag "Real product photo". Tags "AI-made scene" and
+  "AI-made picture" on the AI shots.
+- Every frame of each part's source read before it went in (`3-shots.md`).
+- The tool's check: passes (the first cut failed it: the tear and the faces were the same view and the join read as
+  a jump, so the faces part is now a cut in on the faces).
 
 ## Guessed
-{what was not seen and is only a guess: the sound, the motion between frames, how a viewer takes it}
+- The sound (the comical tune, no clip sound): measured, not heard.
+- The faces part is a still picture between two moving shots until the faces clip is made (Gemini, after 18:53 on
+  2026-11-29); it may read as a pause.
+- The buddy's face is covered by a gaiter and goggles, so the laugh shows only in his point and his turn away; a
+  viewer may read the turn away as looking at the view, not laughing.
+- Clips play a quarter faster than made (24 a second at 30), so the point and the turn are quicker than Gemini drew them.
+- The cigarette face shows at 2.5 to 5.2 s: fine on a post, a risk if this film is ever boosted as a Meta ad
+  (`docs/balaclava-three-faces-2026-11-09.md`).
 
 ## Owner's look
-{the owner's words on the cut, quoted and dated, or: not yet}
+not yet

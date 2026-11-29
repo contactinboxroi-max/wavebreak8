@@ -3138,9 +3138,9 @@
    "id": "lift-unbox-clips",
    "due": "2026-11-29",
    "goal": "sales",
-   "what": "Finish the clips for lift-unbox-boys and lift-unbox-wife (owner 'yes' to make both, 2026-11-29): three stills made, one clip made and not usable (experts/brands/old-man-winter/pieces/lift-unbox-boys/3-shots.md).",
-   "why": "Gemini's 5 hour window was at 79% (resets 13:53 on the owner's computer clock, 2026-11-29) and Vids said 'You've hit your limits for generating videos in Vids'. Each Gemini video is about a third of a window, and about a tenth is left for the owner.",
-   "then": "In the owner's Chrome, a NEW Gemini chat (the old one refused and errored): three videos (the side-on picture is already cleaned: lift-unbox-04b.jpg), two a window: the mailer torn open from lift-unbox-01.jpg, the faces lifted and shaken as fabric from lift-unbox-03.jpg, and a real double take (he looks, looks away, snaps back, points, doubles over). Read every frame at 4 a second, faces close up (machine.py look), fill 3-shots.md, then cut."
+   "what": "Finish the clips for lift-unbox-boys and lift-unbox-wife (owner 'yes' to make both, 2026-11-29): the tear and the double take are made and in the machine (scenes lu-tear, lu-buddy); the faces clip is still to make, the cut uses the still lift-unbox-03.jpg until then (pieces/lift-unbox-boys/3-shots.md).",
+   "why": "Gemini's 5 hour window was at 70% after the two clips (resets 18:53 on the owner's computer clock, 2026-11-29; weekly 38%). Each Gemini video is about a third of a window.",
+   "then": "After 18:53, in the owner's Chrome, a NEW Gemini chat: one video from lift-unbox-03.jpg, the three faces lifted and shaken as thin fabric in two gloves, the torn mailer by his leg, no put-on. Read every frame, add it as a scene in brand/reels/machine.py in place of lu-faces, re-cut both films, then stage 5 and the owner's yes."
   },
   {
    "id": "link-cuts-deploy",

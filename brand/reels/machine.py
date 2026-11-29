@@ -1766,6 +1766,70 @@ FILMS["old-man-winter"].append(
          end_shot="It's a ski mask.", end_beats=3, caption="Send this to whoever was always last to the car.",
          parts=[P("c-car", 7.5, 0.0), P("c-door", 5.5, 0.0), P("c-car", 5.8, 3.2)]))
 
+# lift-unbox (brief experts/brands/old-man-winter/briefs/2026-11-29-lift-unbox.md, owner "yes" 2026-11-29): one cut,
+# two lines. Every frame of each part read before it went in (pieces/lift-unbox-boys/3-shots.md). The tear stops at
+# 4.96 s of its clip: from 5.00 s the mailer shows a patterned cloth, not the three faces. The faces are the still
+# until their clip is made. Veo clips at 24 a second played at 30, no clip sound, no smooth (owner, 2026-11-21).
+_GEM_LU = "AI-made by the store in Google's Gemini: a picture drawn from the store's own listing photo of these faces, then set moving (2026-11-29)"
+SCENES["old-man-winter"].update({
+    "lu-tear": dict(src=GEM / "lift-unbox-mailer-01.mp4", a=1.83, b=4.96, sharpen=0.5,
+                    made="AI-made by the store in Google's Gemini from its own picture (2026-11-29)",
+                    shows="from his own eyes on a chairlift over his knees: two black gloves hold a plain gray mailer "
+                          "up, tear a strip off its top and pull it open (before 1.75 s of the clip the scene jumps "
+                          "and from 5.00 s a patterned cloth shows inside: both left out)"),
+    # a cut in on the three faces (box: a 9:16 window of the picture): the whole picture is the tear's own view,
+    # and the check read that join as one shot that jumps
+    "lu-faces": dict(photo=_STILLS / "lift-unbox-03.jpg", seconds=2.6, box=(333, 607, 1293, 2314), label="AI-made picture",
+                     made="AI-made by the store in Google's Gemini: a picture drawn from the store's own listing photo of the three faces (2026-11-29)",
+                     shows="the same knees and skis: the three faces, moustache, toothless grin and cigarette, held up "
+                           "in two gloves, the torn mailer by his leg"),
+    "lu-buddy": dict(src=GEM / "lift-unbox-buddy-02.mp4", a=3.25, b=7.9, sharpen=0.5, made=_GEM_LU,
+                     shows="side on, two men on the chair: he wears the moustache face under clear goggles and looks "
+                           "ahead; his buddy in red looks at him, points at his face, turns away hunched, looks back"),
+})
+_LU = dict(batch=30, quiet=True, quiet_size=56, words=False, loop=False, pops=True, track="comical", hit=(2, 2),
+           card=True, end_shot="It's a ski mask.", end_beats=3)
+FILMS["old-man-winter"] += [
+    dict(name="lift-unbox-boys", idea="EdgeLit's parcel opened on the lift, moved: the boys said wait till chair 4",
+         line="the boys said don't open it\ntill we're on chair 4", caption="We were on chair 3.",
+         parts=[P("lu-tear", 5.8, 0.0), P("lu-faces", 6, 0.0, push=0.05), P("lu-buddy", 8.4, 0.0, line="\n")], **_LU),
+    dict(name="lift-unbox-wife", idea="EdgeLit's parcel opened on the lift, moved: his wife packed it",
+         line="my wife packed this\nin my ski bag and said\ndon't open it on the lift",
+         caption="I opened it on the lift.",
+         parts=[P("lu-tear", 5.8, 0.0), P("lu-faces", 6, 0.0, push=0.05), P("lu-buddy", 8.4, 0.0, line="\n")], **_LU),
+]
+
+# Batch 31 (2026-11-29, experts/brands/old-man-winter/briefs/2026-11-29-show-the-work.md; owner "2. Yes" to showing
+# the work with true numbers, then "yes" to the Day 1 idea): the hand selling as a film. The two screens are real:
+# one screenshot of the brand's own Instagram messages, taken 2026-11-29 in the owner's Chrome, every other account's
+# name and picture blurred, nothing else changed. The numbers in the lines were true when the screenshot was taken
+# (5 messages sent, 1 refused by the receiver's settings, 0 replies about an hour later) and are read again on the
+# day the film posts. No new footage, no credits. Two rough cuts for the owner's eye: a opens as pitched (the old
+# face looks at his phone), b stays in one room with one man.
+_DM = "a real screenshot of the store's own Instagram messages (2026-11-29), other accounts' names and pictures blurred"
+SCENES["old-man-winter"].update({
+    "dm-sent": dict(photo=HERE / "old-man-winter" / "stills" / "day-1-dm-sent.jpg", seconds=3.0, real=True,
+                    label="Our real message, name covered", made=_DM,
+                    shows="the message the store sent a ski club: the blue bubble, the link's picture of a real buyer in the grin"),
+    "dm-inbox": dict(photo=HERE / "old-man-winter" / "stills" / "day-1-dm-inbox.jpg", seconds=3.0, real=True,
+                     label="Our real inbox, names covered", made=_DM,
+                     shows="four rows of the store's inbox, each ending on the store's own message: nobody has written back"),
+})
+_D1 = dict(batch=31, words=False, loop=False, pops=True, track="comical", ask="A",
+           caption="Day 1. Five messages out. Nobody wrote back yet.")
+FILMS["old-man-winter"] += [
+    dict(name="day-1-a", idea="drinkagapeenergy's Day 1 of building, moved: the old man sells his own face to ski crews, the count is real",
+         line="Day 1 of selling\nmy own face to ski crews", hit=(3, 0),
+         parts=[P("waiter-phone", 5, 0.0), P("dm-sent", 6, 0.0, line="Messaged 5 ski crews."),
+                P("dm-inbox", 6, 0.0, line="Replies so far: 0\nOne didn't even go through."),
+                P("beside-face", 7, 0.1, line="10 crews this winter.\nWho is crew 1?")], **_D1),
+    dict(name="day-1-b", idea="the same film in one room with one man: it opens on him beside his own face",
+         line="Day 1 of selling\nmy own face to ski crews", hit=(3, 2),
+         parts=[P("beside-face", 4, 0.0), P("dm-sent", 6, 0.0, line="Messaged 5 ski crews."),
+                P("dm-inbox", 6, 0.0, line="Replies so far: 0\nOne didn't even go through."),
+                P("beside-face", 4, 1.4, line="10 crews this winter.\nWho is crew 1?")], **_D1),
+]
+
 
 def probe(path):
     """Width, height and frames a second of a video file, from ffmpeg's own description of it."""
@@ -2081,7 +2145,7 @@ def cut_scenes(look=False, only=()):
             stamp = json.dumps({k: str(v) for k, v in spec.items()}, sort_keys=True)
             if "photo" in spec:
                 fps, n = FPS, round(spec["seconds"] * FPS)
-                still = Still(spec["photo"], 1.02, 1.09, 0.5, 0.42, spec["seconds"])
+                still = Still(spec["photo"], 1.02, 1.09, 0.5, 0.42, spec["seconds"], box=spec.get("box"))
 
                 def shots(only=None, still=still, spec=spec, n=n):
                     for k in (only if only is not None else range(n)):
