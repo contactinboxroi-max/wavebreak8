@@ -172,9 +172,11 @@ QUEUE = {"old-man-winter": [
     # 2026-11-29-winner-lines.md): new lines on the three openings behind every film past 1,000 views, one after each
     # film already here from old-man-name to apres-c, so no opening posts twice running. The dad-on and box-fall
     # lines come first; the six shop-laugh lines go later (that opening's last three posts drew 181, 172 and 147).
-    "old-man-name", "love-language", "shortcut", "love-never", "same-photos", "crew-ordered", "three-faces",
-    "stop-asking", "wtf-is", "wont-make-happy",
-    "gift-lied", "planner-crazy", "laughing-at", "keep-up", "life-with", "pop-in",
+    # Batch 30, the chairlift unboxing (owner "yes", 2026-11-29 evening, on the two re-cut films with the moving middle
+    # shot; brief 2026-11-29-lift-unbox.md): a new opening picture, so it goes out next; its two lines about a day apart.
+    "old-man-name", "love-language", "lift-unbox-wife", "shortcut", "love-never", "same-photos", "crew-ordered",
+    "three-faces", "stop-asking", "wtf-is", "wont-make-happy",
+    "gift-lied", "planner-crazy", "lift-unbox-boys", "laughing-at", "keep-up", "life-with", "pop-in",
     "dad-502", "not-the-problem",
     # The gift buyer test (brief experts/brands/old-man-winter/briefs/2026-11-26-gift-buyer-angle.md, owner "ok",
     # 2026-11-26): gift-crew, gift-asked, gift-list and gift-lied took the 3:00 PM slot of 2026-11-26 to 2026-11-29, one
