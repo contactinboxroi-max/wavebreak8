@@ -1779,10 +1779,12 @@ SCENES["old-man-winter"].update({
                           "and from 5.00 s a patterned cloth shows inside: both left out)"),
     # a cut in on the three faces (box: a 9:16 window of the picture): the whole picture is the tear's own view,
     # and the check read that join as one shot that jumps
-    "lu-faces": dict(photo=_STILLS / "lift-unbox-03.jpg", seconds=2.6, box=(333, 607, 1293, 2314), label="AI-made picture",
-                     made="AI-made by the store in Google's Gemini: a picture drawn from the store's own listing photo of the three faces (2026-11-29)",
+    # Moving since 2026-11-29 evening (owner "fix", on "the middle shot is a still picture"): the picture set moving
+    # in Gemini, the same 9:16 window of it. Every frame 1.33 to 5.29 s read close up: three masks, two black gloves,
+    # the prints unchanged; the gloves lift and shake the masks once, 2.00 to 2.50 s.
+    "lu-faces": dict(src=GEM / "lift-unbox-faces-01.mp4", a=1.5, b=4.8, box=(156, 282, 450, 800), sharpen=0.5, made=_GEM_LU,
                      shows="the same knees and skis: the three faces, moustache, toothless grin and cigarette, held up "
-                           "in two gloves, the torn mailer by his leg"),
+                           "in two gloves and shaken once, the torn mailer by his leg"),
     "lu-buddy": dict(src=GEM / "lift-unbox-buddy-02.mp4", a=3.25, b=7.9, sharpen=0.5, made=_GEM_LU,
                      shows="side on, two men on the chair: he wears the moustache face under clear goggles and looks "
                            "ahead; his buddy in red looks at him, points at his face, turns away hunched, looks back"),
@@ -1792,11 +1794,11 @@ _LU = dict(batch=30, quiet=True, quiet_size=56, words=False, loop=False, pops=Tr
 FILMS["old-man-winter"] += [
     dict(name="lift-unbox-boys", idea="EdgeLit's parcel opened on the lift, moved: the boys said wait till chair 4",
          line="the boys said don't open it\ntill we're on chair 4", caption="We were on chair 3.",
-         parts=[P("lu-tear", 5.8, 0.0), P("lu-faces", 6, 0.0, push=0.05), P("lu-buddy", 8.4, 0.0, line="\n")], **_LU),
+         parts=[P("lu-tear", 5.8, 0.0), P("lu-faces", 6, 0.0), P("lu-buddy", 8.4, 0.0, line="\n")], **_LU),
     dict(name="lift-unbox-wife", idea="EdgeLit's parcel opened on the lift, moved: his wife packed it",
          line="my wife packed this\nin my ski bag and said\ndon't open it on the lift",
          caption="I opened it on the lift.",
-         parts=[P("lu-tear", 5.8, 0.0), P("lu-faces", 6, 0.0, push=0.05), P("lu-buddy", 8.4, 0.0, line="\n")], **_LU),
+         parts=[P("lu-tear", 5.8, 0.0), P("lu-faces", 6, 0.0), P("lu-buddy", 8.4, 0.0, line="\n")], **_LU),
 ]
 
 # Batch 31 (2026-11-29, experts/brands/old-man-winter/briefs/2026-11-29-show-the-work.md; owner "2. Yes" to showing
