@@ -3105,7 +3105,8 @@
    "goal": "sales",
    "what": "OWNER: add the Threads API use case to the store's Meta app and accept it on the Threads account @oldmanwinterco, so Claude can post (charter threads_posts_per_day 10).",
    "why": "Threads posts carry tappable links (up to 5 a post, Meta's developer pages), the only Meta surface where every free post can link to the page. Joined 2026-11-27, nothing posted.",
-   "then": "BUILT 2026-11-29, waiting only on the owner: python brand_post.py threads-auth prints the permission page (needs THREADS_APP_ID and THREADS_APP_SECRET in .env, written by the owner). Open it in the owner's Chrome; the owner presses Allow; read the code from the address bar it lands on (oldmanwinterco.pages.dev/masks/?code=...) and run python brand_post.py threads-token <code> (saves THREADS_TOKEN and THREADS_USER_ID to .env, prints nothing secret). Then copy the link cuts into brand/reels/old-man-winter/films/link/ and deploy the films folder (FILMS_URL), and post one: python brand_post.py threads <film> --commit. Then add Threads to the daily run."
+   "then": "BUILT 2026-11-29, waiting only on the owner: python brand_post.py threads-auth prints the permission page (needs THREADS_APP_ID and THREADS_APP_SECRET in .env, written by the owner). Open it in the owner's Chrome; the owner presses Allow; read the code from the address bar it lands on (oldmanwinterco.pages.dev/masks/?code=...) and run python brand_post.py threads-token <code> (saves THREADS_TOKEN and THREADS_USER_ID to .env, prints nothing secret). Then copy the link cuts into brand/reels/old-man-winter/films/link/ and deploy the films folder (FILMS_URL), and post one: python brand_post.py threads <film> --commit. Then add Threads to the daily run. DONE 2026-11-29: the owner added the use case, accepted the tester invite in the Threads app (Settings, More settings, Website permissions, Invites) and pressed Allow; the one-time code was caught by functions/_middleware.js into the private store and swapped (threads-token), key good for 60 days (refresh before 2027-01-27). First post: https://www.threads.com/@oldmanwinterco/post/DgUjHz6Msdh (im-84). From now brand_post.py due --commit posts one film a run on Threads (threads_due).",
+   "done": "2026-11-29"
   },
   {
    "id": "tiktok-verify-owner",
@@ -3140,6 +3141,23 @@
    "what": "Finish the clips for lift-unbox-boys and lift-unbox-wife (owner 'yes' to make both, 2026-11-29): three stills made, one clip made and not usable (experts/brands/old-man-winter/pieces/lift-unbox-boys/3-shots.md).",
    "why": "Gemini's 5 hour window was at 79% (resets 13:53 on the owner's computer clock, 2026-11-29) and Vids said 'You've hit your limits for generating videos in Vids'. Each Gemini video is about a third of a window, and about a tenth is left for the owner.",
    "then": "In the owner's Chrome, a NEW Gemini chat (the old one refused and errored): remake the side-on picture with plain goggles and plain straps (no oval mark), then three videos, two a window: the mailer torn open from lift-unbox-01.jpg, the faces lifted and shaken as fabric from lift-unbox-03.jpg, and a real double take (he looks, looks away, snaps back, points, doubles over). Read every frame at 4 a second, faces close up (machine.py look), fill 3-shots.md, then cut."
+  },
+  {
+   "id": "link-cuts-deploy",
+   "due": "2026-11-30",
+   "goal": "sales",
+   "repeat_days": 1,
+   "what": "Keep the 'Tap the link' film cuts ahead of the posts: Threads posts only films whose link cut is on the films site, and Facebook Reels use the link cut when it exists.",
+   "why": "13 link cuts made and deployed 2026-11-29 (footage/reels/old-man-winter/link/, served at films.wavebreak8.pages.dev/link/). Without new ones Threads runs dry and Facebook falls back to the 'Comment MASK' cut.",
+   "then": "python brand/reels/machine.py films <the next 10 queued and the newest posted films> --link; copy footage/reels/old-man-winter/link/*.mp4 into brand/reels/old-man-winter/films/link/ (kept out of git); from brand/reels/old-man-winter deploy: npx wrangler pages deploy films --project-name wavebreak8 --branch films. Check product data/threads_posts.json grows."
+  },
+  {
+   "id": "threads-token-refresh",
+   "due": "2027-01-20",
+   "goal": "sales",
+   "what": "Refresh the Threads key before it ends (60 days from 2026-11-29).",
+   "why": "A long-lived Threads key lasts 60 days; refreshing it keeps posting without the owner.",
+   "then": "GET https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=<THREADS_TOKEN>, write the new token into .env (never into chat)."
   }
  ]
 }

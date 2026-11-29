@@ -85,3 +85,6 @@ product data/etsy/grandparent/**/*.zip
 # autonomy.py stamps the first gate use on each machine; per-machine, never a record
 product data/autonomy/state.json
 footage/
+
+# "Tap the link" film cuts served for Threads (made by machine.py --link; kept out of git, 2026-11-29)
+brand/reels/*/films/link/

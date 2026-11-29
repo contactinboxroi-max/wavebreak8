@@ -5842,3 +5842,12 @@ the site in 0 searches in 28 days. Eleven ways were shown; the owner's answer is
   Facebook Reels (`brand_post` now uploads it to Facebook when it exists) and Threads. Threads posting built
   (`brand_post.py threads-auth`, `threads-token`, `threads <film> --commit`), untested until the owner's Meta step.
   Google Merchant Center read: 3 products still under review, nothing flagged.
+
+- 2026-11-29 "threads done", then "allowed": Threads is LIVE. The owner added the Threads use case to Wavebreak8 Posting,
+  accepted the tester invite and pressed Allow (the .env key name THREDS_APP_ID was corrected to THREADS_APP_ID, value
+  untouched). First post https://www.threads.com/@oldmanwinterco/post/DgUjHz6Msdh (im-84, link cut, the mask page tagged
+  src=th). `brand_post.py due --commit` now also posts one film per run on Threads (best Instagram views first, an hour
+  apart at least, charter threads_posts_per_day), never stopping the Instagram run if Threads fails. The brand site
+  catches Threads' one-time code in the private store for an hour (`functions/_middleware.js`), so no code passes through
+  chat. Search Console: the owner added the property; Request indexing hit Google's daily quota (retry 2026-11-30);
+  the reader account is not added yet.

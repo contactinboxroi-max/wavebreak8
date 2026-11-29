@@ -29,6 +29,7 @@ import subprocess
 import sys
 import time
 import urllib.parse
+import urllib.request
 import zoneinfo
 from pathlib import Path
 
@@ -1011,6 +1012,61 @@ def threads_post(name, video_url, text):
     return out["id"]
 
 
+TH_RECORD = HERE / "product data" / "threads_posts.json"
+
+
+def threads_publish(brand, name):
+    """Post one film's link cut on Threads, write it to threads_posts.json and the ledger. Returns the post id."""
+    import journal
+    url = f"{FILMS_URL}/link/{name}.mp4"
+    pid = threads_post(name, url, threads_text(name))
+    d = json.loads(TH_RECORD.read_text(encoding="utf-8")) if TH_RECORD.exists() else {}
+    d.setdefault(brand, []).append({"film": name, "at": now().isoformat(), "id": pid, "video": url})
+    TH_RECORD.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted {name} on Threads (post {pid})",
+                   "owner 'Yes. Start working', 2026-11-28 (Threads, charter threads_posts_per_day); 'do what you can. go', "
+                   "2026-11-29", "delete it in the Threads app", metric="views", window_days=3)
+    return pid
+
+
+def threads_next(brand, t=None, rows=None, ready=None):
+    """The film Threads should get in this run, or None: under the charter's number for the US Eastern day, at least an
+    hour after the last one, out on Instagram already, not yet on Threads, best Instagram views first, its link cut
+    answering at FILMS_URL/link/ (ready(name) checks that; the self test passes its own)."""
+    t = t or now()
+    if rows is None:
+        rows = json.loads(TH_RECORD.read_text(encoding="utf-8")).get(brand, []) if TH_RECORD.exists() else []
+    day = t.astimezone(ET).date()
+    if sum(1 for r in rows if dt.datetime.fromisoformat(r["at"]).astimezone(ET).date() == day) >= \
+            int(charter.limit("threads_posts_per_day")):
+        return None
+    if rows and t - dt.datetime.fromisoformat(rows[-1]["at"]) < dt.timedelta(minutes=60):
+        return None
+    if ready is None:
+        def ready(name):
+            try:
+                urllib.request.urlopen(urllib.request.Request(f"{FILMS_URL}/link/{name}.mp4", method="HEAD"), timeout=20)
+                return True
+            except Exception:
+                return False
+    done = {r["film"] for r in rows}
+    views = {p["film"]: p.get("views") or 0 for p in posted(brand)}
+    films = sorted((f for f in views if f not in done and not is_still(brand, f)), key=lambda f: -views[f])
+    return next((f for f in films if ready(f)), None)
+
+
+def threads_due(brand):
+    """The daily run's Threads step: one film at most, and never a stop for the Instagram run."""
+    if not os.environ.get("THREADS_TOKEN"):
+        return
+    try:
+        name = threads_next(brand)
+        if name:
+            print(f"THREADS out: {name} {threads_publish(brand, name)}")
+    except (SystemExit, Exception) as e:          # Threads failing must not stop the Instagram posting
+        print(f"THREADS step failed: {e}")
+
+
 FB_LINK = "Get yours: https://oldmanwinterco.pages.dev/?src=fb"   # takes the place of ASK on Facebook
 
 
@@ -1545,6 +1601,24 @@ def selftest():
     want("tiktok caption: link in bio first, no comment ask, no highlight line, the AI line kept",
          tc.split("\n\n")[0].endswith("Link in bio.") and "Comment MASK" not in tc and "REAL BUYERS" not in tc and "AI-made" in tc)
     want("tiktok caption: no em or en dash", not re.search("[–—]", tc))
+    tz0 = dt.datetime(2026, 11, 29, 15, 0, tzinfo=dt.timezone.utc)
+    real_posted, g["posted"] = g["posted"], lambda b: [{"film": "a", "views": 5}, {"film": "b", "views": 9}, {"film": "c", "views": 1}]
+    try:
+        r1 = [{"film": "b", "at": (tz0 - dt.timedelta(hours=2)).isoformat()}]
+        want("threads next: best views first, not twice, only a film whose link cut answers",
+             threads_next(brand, tz0, rows=r1, ready=lambda n: n != "a") == "c"
+             and threads_next(brand, tz0, rows=r1, ready=lambda n: True) == "a")
+        want("threads next: at least an hour apart, and no more than the charter's number a day",
+             threads_next(brand, tz0, rows=[{"film": "b", "at": (tz0 - dt.timedelta(minutes=30)).isoformat()}],
+                          ready=lambda n: True) is None
+             and threads_next(brand, tz0, rows=[{"film": f"x{i}", "at": (tz0 - dt.timedelta(hours=2, minutes=i)).isoformat()}
+                                                for i in range(int(charter.limit("threads_posts_per_day")))],
+                              ready=lambda n: True) is None)
+    finally:
+        g["posted"] = real_posted
+    tt = threads_text(q[1])
+    want("threads text: the film's line and the tagged link, no long dash",
+         TH_LINK in tt and chr(0x2013) not in tt and chr(0x2014) not in tt)
     print("brand_post selftest: " + ("all pass" if ok else "FAILED"))     # last, so it counts every check above
     return ok
 
@@ -1584,24 +1658,26 @@ def main():
     if cmd == "threads-auth":     # the permission page the owner opens once (after the Threads use case is on the app)
         print(threads_auth_url())
         return 0
-    if cmd == "threads-token":    # threads-token <code from the address bar after Allow>: saves the key to .env
-        threads_save_token(sys.argv[2])
+    if cmd == "threads-token":    # threads-token [code]: saves the key to .env. With no code, takes the one the brand
+        if len(sys.argv) > 2:     # site caught after Allow (functions/_middleware.js) from the private store, and deletes it
+            threads_save_token(sys.argv[2])
+            return 0
+        import requests
+        acct, tok = os.environ["CLOUDFLARE_ACCOUNT_ID"], os.environ["CLOUDFLARE_API_TOKEN"]
+        kv = (f"https://api.cloudflare.com/client/v4/accounts/{acct}/storage/kv/namespaces/"
+              f"7f4b570e7a3d4dae8679252da058839b/values/" + urllib.parse.quote("oauth|threads|code|", safe=""))
+        r = requests.get(kv, headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+        if r.status_code != 200 or not r.text:
+            raise SystemExit("No Threads code waiting: open the permission page (threads-auth) and press Allow first")
+        threads_save_token(r.text)
+        requests.delete(kv, headers={"Authorization": f"Bearer {tok}"}, timeout=30)
         return 0
     if cmd == "threads":          # threads <film> [--commit]: one film on Threads, its link cut from FILMS_URL/link/
         name = sys.argv[2]
         url, text = f"{FILMS_URL}/link/{name}.mp4", threads_text(name)
         print(f"THREADS {name}\n{url}\n{text}")
         if "--commit" in sys.argv:
-            import journal
-            pid = threads_post(name, url, text)
-            rec = HERE / "product data" / "threads_posts.json"
-            d = json.loads(rec.read_text(encoding="utf-8")) if rec.exists() else {}
-            d.setdefault(brand, []).append({"film": name, "at": now().isoformat(), "id": pid, "video": url})
-            rec.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-            journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted {name} on Threads (post {pid})",
-                           "owner 'Yes. Start working', 2026-11-28 (Threads); 'do what you can. go', 2026-11-29",
-                           "delete it in the Threads app", metric="views", window_days=3)
-            print(f"THREADS out: {pid}")
+            print(f"THREADS out: {threads_publish(brand, name)}")
         return 0
     if cmd == "youtube":     # read-only: the next Shorts to upload in YouTube Studio
         il = zoneinfo.ZoneInfo("Asia/Jerusalem")
@@ -1629,10 +1705,12 @@ def main():
             print("  - " + w)
         if cmd == "due" and "--commit" in sys.argv:
             messages(brand)
+            threads_due(brand)
         return 0
     if cmd == "due" and "--commit" in sys.argv:
         post(brand)
         messages(brand)
+        threads_due(brand)
         return 0
     print(f"WOULD POST {name} now to @{BRANDS[brand]['handle']} (dry run; --commit posts it)")
     print(caption_for(brand, name))
