@@ -66,3 +66,21 @@ Read again 2026-11-29 against `docs/us-suppliers.md` (searches of 2026-11-13, 20
   Christmas; it would serve the ski season after it.
 - **Needs:** the owner signs in to CJ in Chrome, then Claude prices its fastest line for three masks and
   compares one test order against the current supplier (7 to 19 days). Own US stock is money and the owner's.
+
+## First buyers by hand: the first day (2026-11-29, owner "yes 1, 2, add 4 to the posting tests, 5")
+- **Where:** the owner's Chrome is signed in to Instagram as @oldmanwinterco; the built-in browser is not.
+- **How targets are found:** Instagram's keyword search (`/explore/search/keyword/?q=...`), then each post's caption read.
+  "ski trip crew" gave 24 posts; "bachelor party ski trip" gave 18, nearly all private people's past trips; "ski club trip
+  2027" gave none. Good targets are organisers of group trips from the US with a trip still ahead. That is 3 from 42
+  posts read, so about 3 to 5 a day is honest, not the 15 first written.
+- **The three found:** @laceupjoy (Seattle, a crew to Whistler for MLK weekend, January 15 to 18, 2027; 1,167
+  followers), @shredlifetravel (Tina Shreds, hosted women's ski trips in the Wasatch; 2,088 followers), University of
+  Utah Strand Collective (a group trip to Niseko at spring break; handle not read yet). Left out, not in the US:
+  @snow.hopes, @nubian_ski, @snow.creatures, @mustacheskiteam (Ischgl), the German and French trip sellers.
+- **The words sent say "five faces"**, not the "three faces" first written: the Crew Kit went live between the two.
+- **Sent: none yet.** The message to @laceupjoy was typed in the chat box and the Send key was refused by the Claude
+  app's own permission check ("Unsanctioned Communication"); not worked around. The owner presses Enter, or allows it.
+- **Pins (idea 2):** Instagram's website has no "pin to profile" (a post's Manage menu there: delete, edit, remove from
+  grid, hide likes, turn off comments), so pins and the bio line are done in the phone app.
+- **Real buyer films (idea 4):** already in the posting tests since 2026-11-27 (`reviews` 41 views, `reviews-turn` 169,
+  the `real-buyers` still 8; read due 2026-12-01, calendar `real-buyer-films-read`). Nothing new was made.
