@@ -849,6 +849,9 @@ def publish(brand, kind, path, caption=None, ai=True):
 # by hand in TikTok's own web upload in the owner's Chrome. This tool only says what goes next, when, from which file and
 # under which words; it posts nothing. A film whose row in tiktok_posts.json carries "failed" counts as not out.
 TIKTOK_RECORD = HERE / "product data" / "tiktok_posts.json"
+# Off for the test of 2026-12-03 (owner "sure", 2026-11-29): every film since TikTok stopped showing ours in For You
+# carried the price and Black Friday lines, so the test posts go out without them (calendar tiktok-shorts-accounts).
+TIKTOK_PRICE_LINE = False
 
 
 def tiktok_caption(brand, name, t=None):
@@ -857,6 +860,8 @@ def tiktok_caption(brand, name, t=None):
     raw = with_voice(name, json.loads(captions_path(brand).read_text(encoding="utf-8")).get(name))
     paras = [p for p in (raw or "").split("\n\n") if "Link in bio." not in p and not p.startswith("Real buyers' own photos")]
     tag, sale = price_tag(t), (with_sale("x", t) or "").partition("\n\n")[2]
+    if not TIKTOK_PRICE_LINE:
+        tag = sale = ""
     return "\n\n".join([(f"{tag}. " if tag else "") + "Link in bio."] + ([sale] if sale else []) + paras)
 
 
@@ -1672,8 +1677,8 @@ def selftest():
     per = int(charter.limit("tiktok_films_per_day"))
     first = [f"{h:02d}:{m:02d}" for h, m in tiktok_times()]
     want(f"tiktok plan: {per} a day from the charter, the next film the next day",
-         [x[1].astimezone(ET).strftime("%H:%M") for x in tp] == (first * 2)[:7]
-         and len({x[1].astimezone(ET).date() for x in tp}) == 1 + (7 > per))
+         [x[1].astimezone(ET).strftime("%H:%M") for x in tp] == (first * 7)[:7]
+         and len({x[1].astimezone(ET).date() for x in tp}) == -(-7 // per))
     want("tiktok times: six a day is half past the Reel hours; ten a day runs 7:00 AM to 11:30 PM, at least 1 hour apart",
          tiktok_times(6) == [(h, 30) for h in SIX_SLOTS_ET] and tiktok_times(10)[0] == (7, 0)
          and tiktok_times(10)[-1] == (23, 30) and len(tiktok_times(20)) == 20)

@@ -5978,3 +5978,23 @@ says a number.
   on the three winning openings, half on openings not posted yet (calendar `film-supply-10-a-day`). Told the owner
   what does not add up: the queue is mostly the kind of film that has drawn about 150 views; TikTok films show 1 to 3
   views at 10 a day; 756 page visits since 2026-11-16 brought 0 real payments, so more posts have not meant sales.
+
+## 2026-11-29, about 17:00 UTC: TikTok paused until 2026-12-03, then 2 a day with no price line (owner: "sure")
+Asked "Pause and run that test?" after being shown the read below, the owner said "sure". The words shown: "pause
+TikTok scheduling for 2 to 3 days, then post 2 a day with no price line and see if views return".
+- **Read in TikTok Studio in the owner's Chrome and on the public page, signed out:** films of 2026-11-19 to
+  2026-11-23 drew 159 to 415 views (one 1,305, one 1); the first six of 2026-11-27 drew 97 to 134; every film after
+  them 1 to 3. The posts are public and not removed. A 126 view film had 99.4% of its views from For You; the films
+  after it are not shown there. The website has no account status page (it is in the app: Settings, Support,
+  Account status), so whether TikTok has put a restriction on the account is not known.
+- **Cause: not known.** Two things changed when the views fell: 10 a day (from 2026-11-27) and the price and Black
+  Friday lines in every caption. The test changes both at once, so it can say whether views come back, not which
+  of the two did it.
+- **Changed:** charter `tiktok_films_per_day` 10 to 2; `brand_post.TIKTOK_PRICE_LINE` False (captions without the
+  price and sale lines); calendar `tiktok-shorts-accounts` due 2026-12-03 with the test and the number that would
+  prove it wrong (6 films averaging under 100 views).
+- **Not stopped:** the 8 posts already scheduled through 2026-11-30 6:30 AM Israel time. Web Studio cannot delete a
+  post that carries the brand label; only the TikTok app can.
+- **Claude's mistake the same hour:** told the owner that TikTok posting had stopped on 2026-11-22 and should be
+  restarted, quoting `results.md` of 2026-11-26 without reading the day's record. Corrected after the owner asked
+  for a check ("verify yourself please").
