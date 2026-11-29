@@ -259,3 +259,5 @@ Not copied: its ending, "COMMENT Viral" for a list (comment-for-link is banned i
 2026-11-28 (q-0105, research/findings/2026-11-28-q-0105.md; q-0104, research/findings/2026-11-28-q-0104.md): YouTube watch pages return a Google bot check and the Facebook post gives only its title, so 0 plays counted and the Ross Smith numbers stay claimed. 4 candidate YouTube ids listed unread. Still no counted relative-in-mask film with a second relative reacting.
 
 - 2026-11-28 (research/findings/2026-11-28-q-0014.md): the 3.6M film (mask in hands in the first frame, ski shop) draws buy asks (9 of its top 40) and no AI doubt; the 4.8M crew film draws AI doubt (14 of its top 40). Copy the first, keep the crew, and show the real mask.
+
+- 2026-11-29 (research/findings/2026-11-29-q-0025.md): the white elephant wig edition (alyssajaebts) still has no readable numbers, so it is a shape lead, not a reference. One claimed lead only: a Brooklyn friends' white elephant wig exchange, "more than 500,000 views" in under 24 hours per a news wire (year not given, not opened). No mask edition of white elephant found.
