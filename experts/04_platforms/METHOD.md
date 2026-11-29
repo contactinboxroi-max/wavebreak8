@@ -78,3 +78,5 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 - research/findings/2026-11-28-q-0028.md: the Old Man Winter Co. Page (1 follower on 2026-11-22, 3 now) posted 32 Reels in 6 days: median 163 views, highest 1,102, 6,318 in total, 2 new followers. The Wavebreak8 Page (26 followers, other products) got a median 6 on 25 Reels. Meta gives no number for small Pages. Next read: 2026-12-06.
 
 - 2026-11-29: public Reel pages show likes and comments but hide sends and views (5 of 5 read), so tag-ask versus keyword captions cannot be compared on sends from outside; use the account Insights for it. See research/findings/2026-11-29-q-0027.md.
+
+- 2026-11-29: logged-out reads. TikTok plays: video page and tikwm both work (60 calls, 1 rate refusal); TikTok oEmbed gives nothing. Instagram: oEmbed gives caption only, embed and post pages give exact likes but no plays. Pace 1 request a second. See research/findings/2026-11-29-q-0116.md.
