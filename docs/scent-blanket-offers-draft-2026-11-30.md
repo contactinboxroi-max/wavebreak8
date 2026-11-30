@@ -50,10 +50,15 @@ Evidence: the first nights group of q-0154 (about 39 of 81 heartbeat toy reviews
 owners' words (about 39 of 81 heartbeat toy reviews): "he cried all night long. No one slept a wink those first
 few nights."
 
-**What owners report from a scented blanket alone:** nothing found. 41 reviews read (q-0157): 6 owners had the
-breeder scent a heartbeat toy and 5 report good nights, but all also had the heartbeat, so the scent cannot be
-credited. 0 owners describe a result from a mother scented blanket on its own. This offer must sell the plan and
-the promise, not a calming effect.
+**What owners report from a scented blanket alone (their opinion, 6 good to 1 bad):** on Amazon, 0 of 41 reviews
+(q-0157). On dog forums, 7 owners used the breeder's blanket or toy with no heartbeat and no pheromone
+(research/findings/2026-11-30-q-0158.md): "I think it made a big difference. She slept with it." "We think it did
+wonders so she didn't miss them." One: "she cried and cried." With no comparison group, and with under 30% of
+puppies quiet the first night anyway, these cannot prove the blanket did it.
+
+**What is measured about the smell:** puppies of 4 to 5.5 weeks pick out their mother by smell alone and prefer
+her most (Hepper 1994, dogs). Rat pups taken from the nest cried less after 5 minutes on their home bedding, and
+not on clean bedding (Kehoe and Blass 1986, rats). No study has tested the blanket on puppies in a new home.
 
 **Working name:** Smells Like Home (others to weigh: The First Night Blanket).
 
@@ -81,9 +86,10 @@ not the blanket.
 - The breeder's pack reaches every new owner in the litter: breeders write that they send one home with each puppy
   (seen, 24 breeders). Whether those owners would then buy from us cannot be read anywhere public. Only a test
   shows it: a card in the breeder's pack with its own link, counting visits and orders from it.
-- Neither offer may say the blanket calms a puppy or stops crying (q-0157). What can be said, each with its source:
-  most puppies cry the first night; breeders send a blanket with the mother's smell home; breeders report puppies
-  still sleeping with it months later.
+- Neither offer may promise the blanket calms a puppy or stops crying (q-0157, q-0158). What can be said, each with
+  its source: most puppies cry the first night; a puppy knows its mother's smell and prefers it (Hepper 1994);
+  breeders send a blanket with the mother's smell home; owners' words, quoted as their opinion ("I think it made a
+  big difference"); breeders report puppies still sleeping with it months later.
 
 ## What must happen before either is used
 - The owner reads both and says yes or changes them.
