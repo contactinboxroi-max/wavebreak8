@@ -99,7 +99,7 @@ Claude's guess, not measured, and was replaced by the AKC reason.
 
 **Changed after the owner's yes (2026-11-30):** the approved line "[Size] blankets with sewn edges" became "Soft
 flannel blankets, 70 x 50 cm ...". Buyers' photos show the edges bound with a separate strip, not sewn, so "sewn
-edges" would not be true. The owner is told this change.
+edges" would not be true. The owner approved the new line: "It stands" (2026-11-30).
 
 ## The supplier's blanket (read 2026-11-30)
 
@@ -122,7 +122,7 @@ going through a washing machine cycle").
 "too small and too thin"), 1005010536541394 (70 x 50 cm stock 4).
 
 ## What has to happen before either is used
-1. Done: the owner said yes to the wording ("Ok. Yes wording"); one line changed since, shown to the owner.
+1. Done: the owner said yes to the wording ("Ok. Yes wording") and to the one changed line ("It stands").
 2. Done: blanket chosen from buyers' reviews and photos (section above). Open: freight on several in one order.
 3. The owner sets each price, and decides the promise.
 4. The guide, the breeder note and the cards are written as pages or files (the supplier cannot ship print).

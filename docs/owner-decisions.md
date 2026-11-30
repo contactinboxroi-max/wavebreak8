@@ -6285,3 +6285,9 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   blanket alone 8 good, 1 bad. No test on puppies, so no promise of less crying (q-0157 to q-0159).
 - **Written:** `docs/scent-blanket-offer-copy-2026-11-30.md`, both offers. No stranger's quote used as a
   testimonial. Waiting on the owner: the wording, each price, the promise. Nothing live changed.
+
+## 2026-11-30, late night: scent blanket supplier picked; changed line approved (owner: "It stands")
+- **Blanket:** AliExpress 1005010031406132, 70 x 50 cm, landed $7.32 to $7.84 for one, 7 to 13 days
+  (`docs/scent-blanket-offer-copy-2026-11-30.md`). "with sewn edges" replaced (photos show a bound edge) by
+  "Soft flannel blankets, 70 x 50 cm, or 100 x 76 cm for big breeds"; the owner approved it.
+- Still the owner's: prices, the promises. Not read: freight on several in one order. Nothing live changed.
