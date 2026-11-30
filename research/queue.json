@@ -1854,6 +1854,17 @@
    "why": "owner: You stopped. Why? (after asking what breeders would pay was left unmeasured)",
    "p": 1,
    "asked": "2026-11-30"
+  },
+  {
+   "id": "q-0161",
+   "areas": [
+    "products"
+   ],
+   "question": "The new first test on every candidate found since 2026-11-30: can the buyer get the same result free, or from a cheap copy, and does any candidate pass?",
+   "done_when": "each candidate of q-0143 to q-0160 given a verdict with the evidence or marked as Claude's judgement; the reason for any pattern stated",
+   "why": "owner: Yes (drop the scent blanket and restart the search with the free or $2 test first)",
+   "p": 1,
+   "asked": "2026-11-30"
   }
  ]
 }
