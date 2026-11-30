@@ -6111,3 +6111,19 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   asked for (`q-0139.md`).
 - **The owner said "No" to ordering one custom mask sample** (about $9 to $10, Yoycol). No reason given. Do not
   raise the sample again unasked. Nothing was ordered, no account opened, no page or price changed.
+
+## 2026-11-30, evening: after the mask failed the market tests, the next product is a common one with an offer only we have (owner: "2")
+- **How it came:** the owner asked "What would Alex hormozi research?", then "I wanted you to research all 3" (the
+  market, who is winning, the money per customer). Read and recorded: `research/findings/2026-11-30-q-0141.md`
+  and `q-0142.md`. Shown in plain words: a better offer will not fix the mask (no measured problem, a $13
+  impulse market past its peak, $109.61 of ads and 0 payments on the page); it sells on eBay and can stay
+  there; the method (market first) is what to keep. Asked "Do you agree with that direction?", the owner did not
+  answer yes or no and asked whether Mark's method agrees. It does (no painful problem, under his $25 margin).
+- **The three products of 2026-11-14 checked the same way ("Sure"):** `q-0143.md`. The toenail clipper is the
+  one where buyers name a real problem. The owner's objection: "But it's still a product that they can get not
+  only from me".
+- **Offered:** 1 a product only we have (own design or custom made; money and minimum orders), 2 a common product
+  with an offer only we have (one buyer, one problem, everything around it solved; Hormozi's and Mark's way).
+  **The owner: "2".**
+- **Not decided:** which product. No listing, page, price, ad or film changed today. The mask brand's daily
+  posting and its eBay listings run as before; nobody has said to stop them.
