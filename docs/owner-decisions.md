@@ -6183,3 +6183,12 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **Claude's reading, not the owner's:** the wall hit three times today is how the store buys (single units
   from China), not which buyer it sells to.
 - **Not decided.** Nothing live changed.
+
+## 2026-11-30, late: the suit shown; a test of the clipper refused; a scoreboard of boxes (owner: "Show me the suit", "I don't know. what would you do?", "No. I want more boxes checked.")
+- **Shown:** the leading brand's suit and our supplier's two, whose pictures look computer made. Asked what
+  Claude would do, the answer given was Claude's opinion: not the suit; stop researching and run one small
+  unpaid test of the clipper aimed at the grown child. **The owner: "No. I want more boxes checked."**
+- **Claude's reading, said back:** keep looking until a product checks more of the same list of boxes.
+- **Done on it:** `research/findings/2026-11-30-q-0152.md`, 15 candidates against eight boxes. The rolling knife
+  sharpener checks the most (5 yes, 2 half, 1 no); the clipper is next.
+- **Not decided.** Nothing live changed.
