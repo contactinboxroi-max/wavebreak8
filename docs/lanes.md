@@ -903,3 +903,17 @@ ruled out, they are unread.
 - 2026-11-25: q-0044 (Instagram winter wearable reels over 1M): 0 of 5 read; Instagram returned HTTP 429, search lists only store profiles (hello_slippers, sheepers, chatelles_slippers, unread leads). See research/findings/2026-11-25-q-0044.md.
 
 - 2026-11-25 (research/findings/2026-11-25-q-0060.md): q-0043 answered. The cold-feet film now reads 17,761,463 plays and sells Cozy House Slippers (1,289 reviews), a plain slipper, not a gag item; no lead for the second brand.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0136.md): a buyer's own photo on a balaclava already sells at $24.99 to $27.99 (Pawfect House, 4.8 from 35 and 4.83 from 24 reviews, made to order, 8 to 13 days to the US): a version of the mask that cannot be price compared with the $10 printed face. No maker we can order from is found yet.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0138.md): a custom face mask can be made one at a time: Yoycol prints an all over balaclava for $3.29, $9.01 landed in the US for one, about 2 to 3 weeks in all. Its blank has a large eye opening and a seam down the face, so a sample must be seen before any offer leans on it.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0139.md): for a gift product aimed at men, buyers' stated problem is "nothing safe to buy him" and "he already has everything", not a wish for a joke; the gift swap is the one place a funny item is asked for, under a cap of $5 to about $30.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0141.md): on TikTok Shop US 40 listings of the old man mask show 54,276 sold; the leader (Pour Cranny, 20,620) sells one for $12.99 and three for $17.99, free shipping, 7 to 13 days from overseas. 68% of the units were sold by listings shipping from overseas, so speed is not the edge there; the in-app shop and creators are.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0142.md): the old man mask on Hormozi's four market tests: no measured pain, small money ($13 to $25 an order), easy to reach, and not growing (the TikTok leader at about 125 a day in late November against a claimed 1,200 a day in October).
+
+- 2026-11-30 (research/findings/2026-11-30-q-0143.md): the three products of the 2026-11-14 hunt on TikTok Shop US: toenail clipper 15,006 sold at $18.19 to $28.00 with the clearest problem in buyers' words and almost no product complaints; rolling knife sharpener 22,235 sold at about $22 with mixed results; neck light 1,680 sold, bought by workers and readers, not knitters. None meets the $25 margin line at marketplace prices.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0144.md): the toenail clipper for older people has a measured problem felt by two buyers (the older person, and the grown child or spouse who must do the cutting). On eBay it is 4,351 listings at a median $11.91 shipped from the US; on TikTok Shop the leader sold 11,861 at $28.00.

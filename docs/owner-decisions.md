@@ -6080,3 +6080,50 @@ owner sent screenshots of no-filter, kidnap-crew and inner-voice with "no", then
 Asked about two open items, removing "For Christmas, order by December 5." from pov-wife and dont-buy (both unplanned, so they would post after that date) and queueing grandpa-chat, the owner said "yes both".
 - **Done:** the line is out of the two recipes and their captions. grandpa-chat is in `brand_post.QUEUE` and takes not-the-problem's place in the 2026-12-01 plan (both open on dad-on, so the pace test keeps its counts); not-the-problem waits in the queue.
 - **Still carrying the date:** gift-story, planned for 2026-12-05.
+
+## 2026-11-30, about 14:15 UTC: the mask offer is rebuilt from buyers' own words; its base is the man who wears it (owner: "Agreed")
+- **How it came:** the owner asked for "a more valuable offer", said no to 6 masks for $39.99 and to a list of
+  extras, liked three ideas "for now" ("You, at 85", "Season One", "The whole trip"), then stopped the guessing:
+  "why are we guessing an offer instead of building one based off the actual pain points of my target audience?"
+  and "Now let's build the grand slam offer ... Show me the ground base we're working with. You can even ignore our
+  current offer for this stage."
+- **Read for it, the same day ("Read now"):** 95 US verified reviews of this mask, one by one
+  (`research/findings/2026-11-30-q-0137.md`, texts in `product data/mask_us_reviews.json`).
+- **The base the owner agreed to, as shown:** the wearer is a man; the scene is home and work, not the ski hill;
+  the wanted result is "he puts it on and his family and the guys at work crack up"; written so that either he or
+  his wife can be the one who buys. One core offer for that one buyer first; other prices only later and in
+  sequence (Hormozi's order, told from Claude's memory of the books and three summaries, not the books' pages).
+- **Worries the offer must answer, in the order buyers raise them:** fit, not like the ads, arrival, a seller they
+  do not know; and the price gap ($10.97 median on eBay against our $18.00 and $39.99), which no extra closes.
+- **Not decided, not changed:** no price, page, listing or film changed. The films still talk to the dad who skis
+  with his buddies (narrowed 2026-11-25); whether they follow this base is its own question for the owner.
+  "You, at 85", "Season One" and "The whole trip" are kept as ideas, marked as Claude's guesses: no buyer asked
+  for them. Research q-0136 (who can make a custom face mask) stays open.
+- **Later the same day, what the owner answered to the offer's problem list:** 1 fit: "Whats the cleanest solution"
+  (shown: one line by the button, "Runs big. Made for a grown man's head.", not yet approved or live); 2 real
+  buyers' photos: already on the page; 3 arrival, 4 seller, 5 a card of ways to get the double take: "Ok" to
+  each; 6 a pack for his people: asked "Measured or guessed?" (62 of 95 reviews were packs at about $10; our own
+  orders are 4 singles to 1 pack); 7: "Let's find something that can't be compared".
+- **Read for 7 and after it ("Yes, search for the maker now", "Yes, measure it"):** a custom photo mask sells at
+  $24.99 elsewhere and one maker prints single pieces (`research/findings/2026-11-30-q-0136.md`, `q-0138.md`);
+  the owner then asked "What real measured pain does a balaclava solve". Answer shown: none measured; the gift
+  for a man is a real problem but buyers do not ask for a joke gift, and the gift swap is where a funny gift is
+  asked for (`q-0139.md`).
+- **The owner said "No" to ordering one custom mask sample** (about $9 to $10, Yoycol). No reason given. Do not
+  raise the sample again unasked. Nothing was ordered, no account opened, no page or price changed.
+
+## 2026-11-30, evening: after the mask failed the market tests, the next product is a common one with an offer only we have (owner: "2")
+- **How it came:** the owner asked "What would Alex hormozi research?", then "I wanted you to research all 3" (the
+  market, who is winning, the money per customer). Read and recorded: `research/findings/2026-11-30-q-0141.md`
+  and `q-0142.md`. Shown in plain words: a better offer will not fix the mask (no measured problem, a $13
+  impulse market past its peak, $109.61 of ads and 0 payments on the page); it sells on eBay and can stay
+  there; the method (market first) is what to keep. Asked "Do you agree with that direction?", the owner did not
+  answer yes or no and asked whether Mark's method agrees. It does (no painful problem, under his $25 margin).
+- **The three products of 2026-11-14 checked the same way ("Sure"):** `q-0143.md`. The toenail clipper is the
+  one where buyers name a real problem. The owner's objection: "But it's still a product that they can get not
+  only from me".
+- **Offered:** 1 a product only we have (own design or custom made; money and minimum orders), 2 a common product
+  with an offer only we have (one buyer, one problem, everything around it solved; Hormozi's and Mark's way).
+  **The owner: "2".**
+- **Not decided:** which product. No listing, page, price, ad or film changed today. The mask brand's daily
+  posting and its eBay listings run as before; nobody has said to stop them.
