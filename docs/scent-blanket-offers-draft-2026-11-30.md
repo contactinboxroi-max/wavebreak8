@@ -1,7 +1,7 @@
 # The litter scent blanket: two offers, one product (draft, 2026-11-30)
 
 **Status: a draft for the owner to judge. Nothing approved, priced, built, listed or posted.** The owner: "Why not
-build the offer for both avatars?" Evidence: `research/findings/2026-11-30-q-0155.md` and `q-0156.md`. Every part
+build the offer for both avatars?" Evidence: `research/findings/2026-11-30-q-0155.md`, `q-0156.md` and `research/findings/2026-11-30-q-0157.md` (does it calm a puppy). Every part
 below is tied to what buyers said, with its count. Hormozi's order (one buyer, the result they want, each worry
 answered, a promise, a name) is Claude's memory of the books, not read from their pages.
 
@@ -16,11 +16,12 @@ promise and a replacement.
 ## Offer A: for the breeder
 
 **For:** a breeder who sends every puppy home with something from the litter.
-Evidence: at least 14 breeders in the reviews of two blanket packs already do this by hand.
+Evidence: 24 different breeders in the reviews of five blanket packs already do this by hand.
 
-**What breeders say they get from it (3 of the 14):** "I get several pictures of the puppies still sleeping with
-their Blankey." "I've had great feedback from new owners. One pup still sleeps with his 9 months later." These are
-the words of 2 breeders; calling it "the result they want" would be Claude's framing, not measured.
+**What breeders say they get from it (their words, not measured):** "I get several pictures of the puppies still
+sleeping with their Blankey." "I've had great feedback from new owners. One pup still sleeps with his 9 months
+later." "it really makes a difference when the puppies go to their new homes." 24 different breeders were seen
+doing this (q-0155, q-0157); 3 say what they get. No breeder was asked what they want.
 
 **Working name:** Litter Scent Blankets (others to weigh: Smells Like Home; The Going Home Blanket).
 
@@ -44,17 +45,22 @@ Israel); whether our supplier's blankets are large and well sewn enough; how oft
 **For:** someone bringing a puppy home soon who is dreading the crying.
 Evidence: the first nights group of q-0154 (about 39 of 81 heartbeat toy reviews).
 
-**The problem, in their words (about 39 of 81 heartbeat toy reviews describe it):** "he cried all night long. No
-one slept a wink those first few nights." No scent blanket buyer was read describing a result, so this offer
-names the problem only. (Corrected 2026-11-30: an earlier line quoted a heartbeat toy buyer as if about the
-blanket.)
+**The problem, measured:** over 70% of puppies sleeping alone cried or woke on the first night (Taylor and Mills
+2007, 60 puppies); every isolated puppy without the pheromone cried the first night (Gaultier 2008, 66 puppies). In
+owners' words (about 39 of 81 heartbeat toy reviews): "he cried all night long. No one slept a wink those first
+few nights."
+
+**What owners report from a scented blanket alone:** nothing found. 41 reviews read (q-0157): 6 owners had the
+breeder scent a heartbeat toy and 5 report good nights, but all also had the heartbeat, so the scent cannot be
+credited. 0 owners describe a result from a mother scented blanket on its own. This offer must sell the plan and
+the promise, not a calming effect.
 
 **Working name:** Smells Like Home (others to weigh: The First Night Blanket).
 
 | What they get | The worry it answers | How many said it |
 |---|---|---|
 | Two blankets: one to give the breeder before pickup, one to keep washed and ready | "a huge accident and it was too gross to clean"; losing the only one | 1; 1 bought a second "so afraid I would lose the first one" |
-| A note to hand the breeder: what to do with the blanket, in two lines | owners do it when told; none asks by name | 2 had the breeder do it |
+| A note to hand the breeder: what to do with the blanket, in two lines | owners already ask breeders to scent something | 6 of 17 heartbeat toy reviews read; 1 plain blanket owner "sending one of these blankets to the breeder" |
 | The first night plan from the guides draft (crate by the bed, a night trip outside, how to answer crying) | "No one slept a wink" | about 39 of 81 |
 | Nothing that beats, buzzes or heats | the heartbeat is "too loud" and scares some puppies; a dog ate a heat pack | about 24 supplier reviews; 1 |
 | Seven nights, or your money back and you keep it | "it may work for other dogs just fine, but it just hasn't worked for our dog" | 10 of 81 said a toy did not help |
@@ -63,14 +69,21 @@ blanket.)
 breeder, the note, the plan, the promise.
 
 **Not yet known:** whether owners will buy a blanket for this when it is explained (they do not search for it);
-the price they would pay against $6 to $15 blanket packs; whether a puppy settles better with it (no source read
-says so; the kennel club pages did not mention scent, and the guide must not claim it).
+the price they would pay against $6 to $15 blanket packs.
+
+**Not supported, so never claimed:** that the blanket calms a puppy or cuts crying. No study tests the mother's
+smell; the three puppy studies found test a synthetic pheromone (DAP), one was made by its maker's institute, and a
+2010 systematic review called that evidence insufficient (q-0157). The one thing measured to cut night crying
+almost to zero was sleeping with another dog (Taylor and Mills 2007), which supports the plan's crate by the bed,
+not the blanket.
 
 ## The two together
 - The breeder's pack reaches every new owner in the litter: breeders write that they send one home with each puppy
-  (seen). Whether those owners would then buy from us is not measured and can only be shown by a test.
-- Neither offer may say the blanket calms a puppy or stops crying. What can be said: breeders send it home with
-  the litter's smell, and owners report puppies sleeping with it (quotes above).
+  (seen, 24 breeders). Whether those owners would then buy from us cannot be read anywhere public. Only a test
+  shows it: a card in the breeder's pack with its own link, counting visits and orders from it.
+- Neither offer may say the blanket calms a puppy or stops crying (q-0157). What can be said, each with its source:
+  most puppies cry the first night; breeders send a blanket with the mother's smell home; breeders report puppies
+  still sleeping with it months later.
 
 ## What must happen before either is used
 - The owner reads both and says yes or changes them.
