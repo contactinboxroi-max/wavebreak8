@@ -1,3 +1,3 @@
 # 6. Yes: cops-knees
 
-{the owner's words saying this piece may go out, quoted, with the date}
+"yes rest" (owner, 2026-11-30), after the seven rough cuts of batch 33, the three shorter box cuts and the ticket window film were sent again as files with their lines; the owner sent screenshots of no-filter, kidnap-crew and inner-voice with "no", then "no box-tight, box-kidding", then "yes rest". Claude reads "rest" as the other four rough cuts (old-guy-is-you, little-hobby, cops-knees, crew-not-chat) and the ticket window film, and said so to the owner the same hour. Said with the files: the seven were checked on six frames each, not every frame; the ticket attendant's double take is small; the sound was not heard by Claude.

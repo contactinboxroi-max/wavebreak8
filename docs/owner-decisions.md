@@ -6064,3 +6064,14 @@ each, "no pinterest", and, offered 6 a day on Claude's judgment, "I want to find
   `pace-test-2026-12`). The plan covers 4 days: 20 winning-scene films were queued; batch 33's seven wait for a yes.
 - **Same read:** lift-unbox-wife, the chairlift unboxing, stood at 1,599 views 6 hours after posting (skip 38.9%):
   a fourth opening scene past 1,000.
+
+## 2026-11-30, about 07:00 UTC: batch 33 and the ticket window, yes and no per film (owner: "no", "no box-tight, box-kidding", "yes rest")
+The seven rough cuts of batch 33, the three shorter box cuts and the ticket window film were sent again as files. The
+owner sent screenshots of no-filter, kidnap-crew and inner-voice with "no", then "no box-tight, box-kidding", then
+"yes rest". No reason was given for any no.
+- **Claude's reading of "rest", said to the owner the same hour:** the other four rough cuts (old-guy-is-you,
+  little-hobby, cops-knees, crew-not-chat) and the ticket window film. send-short was already posted on 2026-11-27.
+- **Done:** each of the five has the owner's words in its `6-yes.md`, its file in the films folder and its caption;
+  all five are in `brand_post.QUEUE` and planned for 2026-12-04 and 2026-12-05 (`brand_post.PLAN`, two more days of
+  3 winning-scene films, so the pace test reads 12 films against 12, on 2026-12-07). The five refused films carry
+  the "no" in their `5-check.md` and are neither queued nor posted.

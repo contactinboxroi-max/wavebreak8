@@ -176,6 +176,9 @@ QUEUE = {"old-man-winter": [
     # shot; brief 2026-11-29-lift-unbox.md): a new opening picture, so it goes out next; its two lines about a day apart.
     "old-man-name", "love-language", "lift-unbox-wife", "shortcut", "love-never", "same-photos", "crew-ordered",
     "three-faces", "stop-asking", "wtf-is", "wont-make-happy",
+    # Batch 33 and the ticket window (owner, 2026-11-30, on the rough cuts: "no" to no-filter, kidnap-crew and
+    # inner-voice, "yes rest"): four more lines on the winning openings, and one new opening picture.
+    "old-guy-is-you", "ticket-window", "crew-not-chat", "little-hobby", "cops-knees",
     "gift-lied", "planner-crazy", "lift-unbox-boys", "laughing-at", "keep-up", "life-with", "pop-in",
     "dad-502", "not-the-problem",
     # The gift buyer test (brief experts/brands/old-man-winter/briefs/2026-11-26-gift-buyer-angle.md, owner "ok",
@@ -287,6 +290,10 @@ PLAN = {"old-man-winter": {
     "2026-12-02": ["trip-needs", "act-normal", "soul-craves", "which-one", "funny-c"],
     "2026-12-03": ["no-enemies", "lift-unbox-boys", "spot", "cant-take", "born-old", "designer-crazy", "lodge-round",
                    "world-of"],
+    # added 2026-11-30 with batch 33's four and the ticket window: two more days of 3 winning-scene films (the supply
+    # left no fourth day of 6), so the test reads 12 films on days of 3 against 12 on days of 6
+    "2026-12-04": ["old-guy-is-you", "ticket-window", "crew-not-chat", "catfish", "no-goggles"],
+    "2026-12-05": ["little-hobby", "lot-local", "cops-knees", "gift-story", "happy-place"],
 }}
 
 

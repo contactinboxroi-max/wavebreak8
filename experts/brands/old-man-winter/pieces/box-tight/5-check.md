@@ -9,4 +9,4 @@
 - The sound: crew-drop's music and effects as the tool lays them, or the named tune; loudness passes the tool's check. Claude cannot hear it.
 
 ## Owner's look
-Asked for 2026-11-24: "I want some variations of the boxes film. same boxes, same lift, same flow, different durations, box opening, sound." Sent as a rough cut 2026-11-24; not queued.
+"no" (owner, 2026-11-30, on the rough cut sent as a file; no reason given). Not queued, not posted.

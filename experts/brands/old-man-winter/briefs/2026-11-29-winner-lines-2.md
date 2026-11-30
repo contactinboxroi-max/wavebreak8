@@ -64,7 +64,7 @@ not use).
    TikTok views fell to 1 to 3 a film the week we posted 10 a day.
 3. Views are not sales: about 2,000 mask page visits and no stranger's payment yet.
 
-**Owner's yes:** to cutting: "Yes" (2026-11-29 evening). To queueing: not yet; each rough cut is shown first.
+**Owner's yes:** to cutting: "Yes" (2026-11-29 evening). To queueing, 2026-11-30, on the rough cuts: "no" to `no-filter`, `kidnap-crew` and `inner-voice` (screenshots of the three, no reason given), "yes rest": `old-guy-is-you`, `little-hobby`, `cops-knees` and `crew-not-chat` are in `brand_post.QUEUE` and planned for 2026-12-04 and 2026-12-05 (`brand_post.PLAN`).
 
 **After posting:** YouTube views at 72 hours for each Short (`python brand_post.py youtube-read`); the week's read on
 2026-12-07 (calendar `youtube-by-itself`).

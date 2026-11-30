@@ -3136,11 +3136,11 @@
   },
   {
    "id": "pace-test-2026-12",
-   "due": "2026-12-05",
+   "due": "2026-12-07",
    "goal": "sales",
-   "what": "Read the Instagram pace test (owner 'Yes', 2026-11-30): days of 3 winning-scene Reels (2026-11-30 and 2026-12-02, 5 Reels each) against days of 6 (2026-12-01 and 2026-12-03, 8 Reels each), every day with 2 Reels on a scene not posted yet (brand_post.PLAN).",
+   "what": "Read the Instagram pace test (owner 'Yes', 2026-11-30): days of 3 winning-scene Reels (2026-11-30, 2026-12-02, 2026-12-04 and 2026-12-05, 5 Reels each) against days of 6 (2026-12-01 and 2026-12-03, 8 Reels each), every day with 2 Reels on a scene not posted yet (brand_post.PLAN).",
    "why": "Of 56 Reels at least 36 hours old, winning-scene films passed 1,000 views 4 times in 6 on days of 3 to 5 posts and 6 times in 15 on days of 6 to 8; whether the pace or the scenes wearing out did it could not be told.",
-   "then": "python brand_post.py status, at least 36 hours after the last planned Reel. Per kind of day: how many winning-scene Reels passed 1,000 views, their middle views and skip rate; and which of the 8 new-scene Reels passed 1,000 (a new winning scene gets lines and goes to YouTube). Say plainly that 6 against 12 films is a lean. Tell the owner the two rates and ask which pace stays; with no answer the queue goes on at the charter's number (8). If the owner said yes to batch 33's films, plan them the same way for 2026-12-04 and 2026-12-05 before the plan runs out."
+   "then": "python brand_post.py status, at least 36 hours after the last planned Reel. Per kind of day: how many winning-scene Reels passed 1,000 views, their middle views and skip rate; and which of the 12 new-scene Reels passed 1,000 (a new winning scene gets lines and goes to YouTube). Say plainly that 12 against 12 films is a lean. Tell the owner the two rates and ask which pace stays; with no answer the queue goes on at the charter's number (8). If the owner said yes to batch 33's films, plan them the same way for 2026-12-04 and 2026-12-05 before the plan runs out."
   },
   {
    "id": "pinterest-masks",

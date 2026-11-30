@@ -11,4 +11,4 @@
 - Whether the line reads in time on a phone.
 
 ## Owner's look
-not yet (rough cut sent 2026-11-29 evening)
+"no" (owner, 2026-11-30, on the rough cut sent as a file; no reason given). Not queued, not posted.
