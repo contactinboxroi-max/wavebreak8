@@ -127,3 +127,10 @@ Method: `../../04_platforms/METHOD.md`.
   49). Instagram publishes no pass mark, so the cause is not known. **Not checked yet:** Account Status for the account
   (phone app, the owner's hands). **Reading, a guess:** the gate is the second audience's response, and sends are our
   weakest number there.
+- 2026-11-30 (Account Status, the owner's screenshot at 13:07 Israel time; research/findings/2026-11-30-q-0134.md).
+  **Recommendation eligibility: a green tick.** So Instagram is not holding the account back from non-followers, and the
+  account side is ruled out as the cause of the ceiling as far as Instagram shows it. Features, Content and message
+  removals, Availability to people under 18: green ticks. Monetization: a warning, "Established presence", "Your activity
+  doesn't follow our monetization policies"; its Review page was not opened. Claude's reading, not checked: that line is
+  about being paid by Instagram's own programmes and a new account lacks the history for it; no source read says it
+  changes who is shown a Reel.
