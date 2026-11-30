@@ -52,9 +52,12 @@ ASPCA, "General Dog Care" (all read 2026-11-30).
 9. If your puppy cries the moment the door closes, it may be frightened rather than bored; go slower with short
    daytime practice. (AKC)
 
-**What the sources do not say:** none of them names a heartbeat toy, a ticking clock, a heat pack or the
-mother's scent, and none gives how many nights crying usually lasts. The guide must not say that any of these
-is recommended by a vet or a kennel club. A crate is not a fix for a dog that panics when alone; that dog needs
+**What the sources do not say:** none of the crate pages above names a heartbeat toy, a ticking clock, a heat pack
+or the mother's scent, and none gives how many nights crying usually lasts. The guide must not say that any of
+these is recommended by a vet or a kennel club. (Corrected 2026-11-30: the AKC's separate page "Your Puppy's First
+Day" does say "Bring home a blanket or stuffed toy that smells like your pup's mother, and keep that in their
+crate", and a study of 60 puppies found a mean of 5 to 6 nights of disturbance in 2 months, mostly the first week.
+See `research/findings/2026-11-30-q-0157.md` and `q-0159.md`.) A crate is not a fix for a dog that panics when alone; that dog needs
 a vet or a trainer. (AKC, Humane World)
 
 ## Guide 2: the first cut, two minutes
