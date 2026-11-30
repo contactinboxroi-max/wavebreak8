@@ -6099,3 +6099,15 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   with his buddies (narrowed 2026-11-25); whether they follow this base is its own question for the owner.
   "You, at 85", "Season One" and "The whole trip" are kept as ideas, marked as Claude's guesses: no buyer asked
   for them. Research q-0136 (who can make a custom face mask) stays open.
+- **Later the same day, what the owner answered to the offer's problem list:** 1 fit: "Whats the cleanest solution"
+  (shown: one line by the button, "Runs big. Made for a grown man's head.", not yet approved or live); 2 real
+  buyers' photos: already on the page; 3 arrival, 4 seller, 5 a card of ways to get the double take: "Ok" to
+  each; 6 a pack for his people: asked "Measured or guessed?" (62 of 95 reviews were packs at about $10; our own
+  orders are 4 singles to 1 pack); 7: "Let's find something that can't be compared".
+- **Read for 7 and after it ("Yes, search for the maker now", "Yes, measure it"):** a custom photo mask sells at
+  $24.99 elsewhere and one maker prints single pieces (`research/findings/2026-11-30-q-0136.md`, `q-0138.md`);
+  the owner then asked "What real measured pain does a balaclava solve". Answer shown: none measured; the gift
+  for a man is a real problem but buyers do not ask for a joke gift, and the gift swap is where a funny gift is
+  asked for (`q-0139.md`).
+- **The owner said "No" to ordering one custom mask sample** (about $9 to $10, Yoycol). No reason given. Do not
+  raise the sample again unasked. Nothing was ordered, no account opened, no page or price changed.
