@@ -6234,3 +6234,10 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **Found on the way, for the owner:** the American Kennel Club warns that torn plush toys can choke a dog and
   to supervise new toys, so Offer 1 cannot be called safe; the clipper unit carries a brand name (OLOEY) and
   no stated size. Nothing live changed.
+
+## 2026-11-30, night: better units looked for (owner: "Yes, find better units")
+- **Read:** `docs/two-offers-guides-draft-2026-11-30.md`, section "Better units". No puppy toy listing shows a
+  sealed heart; Amazon has heartbeat toys at $17 to $22. Unbranded angled clippers exist (500+ orders), but no
+  listing of that kind states its size.
+- **Where it stands:** both offers need a real unit held and checked before any line about safety or size can
+  be said. Buying units is the owner's call; nothing was ordered. Nothing live changed.

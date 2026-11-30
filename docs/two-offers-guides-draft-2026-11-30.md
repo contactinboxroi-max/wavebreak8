@@ -90,3 +90,38 @@ soaking for people with diabetes, so the guide tells that group to ask first rat
 - A real unit of each is seen: the puppy toy's heartbeat closure and seams, the clipper's jaw, length and box.
 - The clipper's brand question (OLOEY) is checked, or another unit is chosen.
 - Each guide's wording is checked once more against the store's rule that nothing is claimed beyond the record.
+
+## Better units, looked for on 2026-11-30 (owner: "Yes, find better units")
+
+Read through the supplier API (search, product, freight) and Amazon's reviews in the owner's Chrome. Nothing was
+ordered and no seller was contacted.
+
+**Puppy toy: no better unit can be told apart from a listing.**
+- 9 heartbeat toys read in full (35 seen). None states that the heartbeat unit is sealed in. The ones that say
+  how it closes use a hook and loop (Velcro) belly pocket. One (1005008797923544) claims "double-stitched seams"
+  and "chew-resistant" but ships with a warming pack, which Offer 1 leaves out on purpose. Several are only the
+  heartbeat box, run on button batteries, which a dog must never be able to reach.
+- What "better" has to beat, from 80 complaints on the two best selling cheap toys on Amazon (WEOK $21.75, Beverly
+  Shark $20.99): the heart pulled out through the Velcro, once "in 30 minutes"; the toy torn in days; the heart
+  dead on arrival or within days; far too loud or not like a heartbeat; one heart "got so hot I had to remove it".
+- New on the price side: Amazon carries at least eight heartbeat toys at $17.19 to $21.84, several with thousands
+  of reviews. The arena is quiet on ads but not on price. Our cheapest true plush unit lands at about $14.75.
+- So the only way to know whether a unit is safer is to hold one: pull at the pocket, the seams, the ears and
+  tail, and see whether the heart can be reached.
+
+**Clipper: an unbranded angled unit exists; no listing states the jaw or length of the angled kind.**
+| Unit | Brand | Orders, stars | Price plus US freight | Days | Size stated |
+|---|---|---|---|---|---|
+| 1005007607455492, the same design as the branded one | none | 500+, 4.7 | $6.05 to $6.25 plus $1.99 | 7 to 13 | no |
+| 1005012254611828, "Angled Head Nail Clippers for Seniors" | none | 243, 5.0 | $3.02 to $6.19 plus $1.99 | 9 to 15 | no |
+| 1005012228251098, "Long Handle Pro" | none | 113, 4.7 | $4.89 plus $1.99 | 7 to 13 | no |
+| 1005006632891997, a short clipper | none | 4,000+, 4.8 | $1.50 to $3.05 plus $1.99 | 7 to 13 | 8 mm jaw, 32 g |
+| 1005010323287819, short, curved blade, splash guard | none | 1,000+, 4.8 | $3.49 to $7.75 plus $1.99 | 7 to 13 | 11.5 by 5.8 cm |
+
+The two that state a size are the ordinary short kind, not the angled long handle the offer needs for "cannot
+bend". The angled units drop the brand problem (OLOEY) but still give no size, so the "true size" line of Offer 2
+needs a unit measured in hand.
+
+**What this means for the two offers (Claude's reading):** both now wait on the same thing, a real unit of each
+held and checked. Buying units is the owner's call. The puppy offer is weaker than it looked: its edge was safety,
+which no listing can show, and cheaper copies sit at $17 to $22.
