@@ -1931,6 +1931,12 @@ FILMS["old-man-winter"] += [dict(f, **_B33) for f in [
     _shop2("inner-voice", "'My inner voice when I see the (thing)' as the buddy saying just try it on",
            "My inner voice when my buddy\nsays 'just try it on':", "A", "I told him not to. He tried it on anyway."),
 ]]
+# Batch 34 (2026-11-30; owner "Yes write brief", then "Yes"; brief experts/brands/old-man-winter/briefs/
+# 2026-11-30-grandpa-chat.md): one film, a test of the views ceiling (research/findings/2026-11-30-q-0134.md). im-84's
+# cut with one change: his buddies are in the first line, the idea of the film people sent most (gta-skip).
+FILMS["old-man-winter"] += [dict(
+    _dad2("grandpa-chat", "every ski crew has one: the buddy they call grandpa, told by him, on im-84's cut",
+          "My buddies call me\ngrandpa.", "I'm 34. Not 84.", "B", "They are not wrong."), batch=34)]
 
 
 def probe(path):
