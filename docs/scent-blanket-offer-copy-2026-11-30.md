@@ -118,6 +118,31 @@ it"), thin in 2 and 6 of 60. No buyer of either mentions the edges coming apart,
 washing, so how the bound edge lasts in the wash is not known (one Amazon breeder's bound edge "came undone after
 going through a washing machine cycle").
 
+**Freight by quantity (read 2026-11-30, AliExpress API, to the US):** $1.99 for 1, 2, 6, 8 or 12 blankets in one
+order, 7 to 13 days (9 to 15 days for 12 of the big size).
+
+| Pack | Goods | Freight | Landed | Mark's floor: the higher of landed + $25 and 3 times landed |
+|---|---|---|---|---|
+| Offer B, 2 x 70 x 50 cm | $10.98 | $1.99 | **$12.97** | **$38.91** |
+| Offer B, 2 x 100 x 76 cm | $17.64 | $1.99 | **$19.63** | **$58.89** |
+| Offer A, 6 x 70 x 50 cm | $32.94 | $1.99 | **$34.93** | **$104.79** |
+| Offer A, 8 x 70 x 50 cm | $43.92 | $1.99 | **$45.91** | **$137.73** |
+| Offer A, 12 x 70 x 50 cm | $65.88 | $1.99 | **$67.87** | **$203.61** |
+| Offer A, 12 x 100 x 76 cm | $105.84 | $1.99 | **$107.83** | **$323.49** |
+
+Goods at the White Bear colour ($5.49) and Grey Footprints big size ($8.82); other colours run $5.33 to $5.85 and
+$8.82 to $9.92. eBay or other selling fees are not included. Mark's line is quoted from
+`docs/mark-gaps-2026-11-12.md` ("$25 between price and landed cost, price 3 times landed cost").
+
+**What the numbers say (measured against what was read):**
+- **Offer B** at Mark's floor ($38.91) costs about the same as the heartbeat brand's toy ($39.95, q-0154), and far
+  more than a plain 3-pack of blankets on Amazon ($8.54, q-0155). Whether buyers pay that for the AKC reason, the
+  plan and the promise is not known until tested.
+- **Offer A** misses Mark's line at any price a breeder has been seen paying: a 12-pack of blankets is $21.59 on
+  Amazon (q-0155), and the floor for our 12 is $203.61. Even the $25 gap alone needs $92.87.
+- **Stock is thin:** 117 of the 70 x 50 cm across 10 colours (5 to 19 each) and 60 of the big size (2 to 11 each).
+  A 12-pack in one colour is not possible today; one in mixed colours is.
+
 **Not chosen:** 1005011920523277 (29 reviews), 1005011841660891 (14), 1005012504023170 (42; three Australian buyers
 "too small and too thin"), 1005010536541394 (70 x 50 cm stock 4).
 
