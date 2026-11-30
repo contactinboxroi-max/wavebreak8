@@ -1454,3 +1454,5 @@ costs $0.00. **The window (q-0008):** China stock makes Christmas only on sales 
 60.7% of the Nov 22 to Dec 24 Wikipedia interest in white elephant gift exchanges came after Dec 8 (peak Dec 17).
 So money or price moves aimed at Christmas gifts pay only until Dec 8; after it the masks sell as winter wear or
 as a late gift.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0141.md): at the TikTok Shop leader's prices our supplier cost leaves about $1.87 on a single at $12.99 and loses about $1.00 on three at $17.99 (estimate, with claimed fees of about 6% plus a 13% creator commission). Our 3 pack at $39.99 is about twice the market's $17.99 to $24.69.

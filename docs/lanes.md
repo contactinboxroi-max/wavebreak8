@@ -909,3 +909,5 @@ ruled out, they are unread.
 - 2026-11-30 (research/findings/2026-11-30-q-0138.md): a custom face mask can be made one at a time: Yoycol prints an all over balaclava for $3.29, $9.01 landed in the US for one, about 2 to 3 weeks in all. Its blank has a large eye opening and a seam down the face, so a sample must be seen before any offer leans on it.
 
 - 2026-11-30 (research/findings/2026-11-30-q-0139.md): for a gift product aimed at men, buyers' stated problem is "nothing safe to buy him" and "he already has everything", not a wish for a joke; the gift swap is the one place a funny item is asked for, under a cap of $5 to about $30.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0141.md): on TikTok Shop US 40 listings of the old man mask show 54,276 sold; the leader (Pour Cranny, 20,620) sells one for $12.99 and three for $17.99, free shipping, 7 to 13 days from overseas. 68% of the units were sold by listings shipping from overseas, so speed is not the edge there; the in-app shop and creators are.
