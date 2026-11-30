@@ -11,6 +11,28 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-30 (cloud session): the offer research; the laptop reads what the cloud could not
+On branch `claude/loving-euler-k9q8jk` until the owner says to move it to master: fetch that branch first.
+- **Where the owner stands (docs/owner-decisions.md, the three entries of 2026-11-30):** asked for "a more valuable
+  offer" for the mask, then stopped the guessing ("why are we guessing an offer instead of building one based off
+  the actual pain points of my target audience?"). The research that followed found no measured problem behind
+  the mask, a $13 impulse market past its peak, and $109.61 of ads with 0 payments on the mask page. The mask
+  stays on eBay; nobody has said to stop the brand's posting. The owner then chose "2": a common product with an
+  offer only we have. Said "No" to a custom mask sample: do not raise it again.
+- **The candidate:** the toenail clipper for older people, the one of three hunt products where buyers name a real
+  problem (`research/findings/2026-11-30-q-0143.md`, `q-0144.md`). Two buyers feel it: the older person, and the
+  grown child or spouse who must do the cutting. **Not yet answered by the owner: which of the two to build for.**
+- **Everything read today:** findings q-0136 to q-0144 in `research/findings/`; data in
+  `product data/mask_us_reviews.json`, `mask_tiktok_listings.json`, `three_products_tiktok.json`.
+- **What the cloud could not read, for the laptop's signed-in Chrome** (the owner asked whether the laptop gives
+  more accurate data; the laptop does not offer its folders to cloud sessions, so this needs a session on it):
+  Meta's Ad Library for the clipper (who advertises today, how many ads, since when, to whom they speak); the
+  full review lists on TikTok Shop (the cloud saw each listing's newest 5); Reddit (caregivers' and older
+  people's own words); the creators' films on the top TikTok Shop listing; sales over time (FastMoss, Google
+  Trends); the brands' own pages (truviona.com answered 403). Amazon only if it opens with no refusal.
+- **How to work with this owner now:** short plain answers, one question at the end, no option lists; say what
+  is measured and what is a guess; do not build or change anything, the owner said "We keep researching".
+
 ## Added 2026-11-25 (cloud session): queue batch 24 for the voice rule test (needs this laptop)
 - **The owner's words:** "Do both, you have my yes" (the 11 batch 24 rough cuts, and caption lines by the new voice
   rule). The rule: `experts/brands/old-man-winter/voice.md`. The test: `voice-rule-2026-11` in
