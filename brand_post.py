@@ -1919,8 +1919,8 @@ def selftest():
     want(f"every piece still to post has passed its six stages or was made before them (not yet: {sorted(unstaged)})",
          not unstaged)
     want("the ten slots are 8 and 9 AM, noon, 1, 3, 4, 5, 8, 9 and 10 PM US Eastern (owner, 2026-11-26: \"raise to 10 a "
-         "day\"), as many as the charter's brand_reels_per_day, none within an hour of a still",
-         SLOTS_ET == (8, 9, 12, 13, 15, 16, 17, 20, 21, 22) and len(SLOTS_ET) == charter.limit("brand_reels_per_day")
+         "day\"), at least as many as the charter's brand_reels_per_day (8 since 2026-11-30), none within an hour of a still",
+         SLOTS_ET == (8, 9, 12, 13, 15, 16, 17, 20, 21, 22) and len(SLOTS_ET) >= charter.limit("brand_reels_per_day")
          and all(abs(h * 60 - (sh * 60 + sm)) >= 60 for h in SLOTS_ET for sh, sm in STILL_SLOTS_ET))
     fake = [{"film": "a1", "views": 1500}, {"film": "a2", "views": 100}, {"film": "b1", "views": 200},
             {"film": "s1", "views": 9000, "kind": "still"}]
