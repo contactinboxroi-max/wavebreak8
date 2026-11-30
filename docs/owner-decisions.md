@@ -6127,3 +6127,14 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   **The owner: "2".**
 - **Not decided:** which product. No listing, page, price, ad or film changed today. The mask brand's daily
   posting and its eBay listings run as before; nobody has said to stop them.
+
+## 2026-11-30, about 16:00 UTC: the clipper read on the laptop; the owner wants to start without paid ads (owner: "I want to start organically.")
+- **Read first:** `research/findings/2026-11-30-q-0145.md` (the older person buys for their own feet; the grown
+  child or spouse asks for a person, not a tool; sellers speak to the older person; the market filled in a month).
+- **What the owner asked and was told:** "What's the offer that only I have?" None exists yet. Shown: four
+  complaints an offer could answer (too hard to squeeze, smaller than pictured, breaks, awkward or cuts the skin).
+  "is that a strong enough offer to stop people from comparing prices?" Claude's answer: probably not, they are
+  promises around the same $9.99 clipper. "why don't their customers compare prices? And how can we top that?"
+  Claude's reading: the ad finds people who were not shopping, so the sellers' edge is paid ads tested in bulk.
+- **Asked whether paying for ads again is on the table, the owner: "I want to start organically."**
+- **Not decided:** which of the two buyers, and whether the clipper stays the product. Nothing live changed.
