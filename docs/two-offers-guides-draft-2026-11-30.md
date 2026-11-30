@@ -156,3 +156,34 @@ way to know the unit. The owner asked why. Read now: 249 supplier reviews across
   in daytime, quiet room, take it out if the puppy is scared), as one buyer already did.
 - Best candidate so far: 1005008983085191 (38 cm, 27 reviews, none under three stars, "didn't destroy it"),
   $15.75; its US freight could not be read today (the supplier's rate limit).
+
+## A quieter unit, looked for (owner: "I want to pick it up again")
+
+11 more heartbeat toys read at the supplier (descriptions, prices, US freight) and 6 of them through their buyers'
+reviews (126 reviews). Nothing ordered.
+
+- **No unit states a volume or strength setting.** None found in 5 searches aimed at it.
+- **Two listings call themselves "battery-free" with a "gentle heartbeat sound"; their buyers say otherwise.**
+  1005007400291107: buyers write of batteries not included, a battery compartment "very tight", and "The sound is
+  loud, instead of relaxing, it alerts." The other (1005012452116943) has one review.
+- **Avoid 1005008974698830** (80 reviews, cheapest at $6.25): 7 buyers say it has no heartbeat at all, only a
+  squeaker or a beep ("A hoax").
+- **The noise is the same on every unit read.** Buyers' own fixes: put the toy down without the heart until the
+  dog accepts it; wrap the heart in fabric ("I attempted to use fabric, cardboard, etc. in the pocket it is held to
+  lower the volume", an Amazon buyer); remove the heart if the dog is scared. One supplier buyer sewed the pocket
+  shut.
+
+**Best unit so far: 1005008983085191.** $15.75 plus $1.99, landed **$17.74**, 7 to 13 days; 38 cm; 27 reviews,
+none under three stars; a screwed battery door; "My dog didn't destroy it as all the previous".
+
+**What it means for the price (measured):** against the brand's $39.95 that leaves $22.21, 2.25 times, under Mark's
+$25 and 3 times. Against the $17 to $22 copies on Amazon it leaves nothing. So Night One only works if buyers pay
+for the plan and the promise, not for the toy.
+
+**Night One, re-aimed (Claude's draft for the owner):** the edge moves from "safe" to "the gentle start". What
+it adds that no seller read gives:
+1. A first night plan that starts the heartbeat in daytime, softened inside a cloth, and says to take it out if
+   the puppy is scared (from buyers' own fixes and the AKC's advice to go slowly; no claim that it calms).
+2. Seven nights or your money back, and you keep it.
+3. No heat pack; a battery door held by a screw.
+What it cannot claim: quiet, safe, or that it calms a puppy.

@@ -15,6 +15,11 @@ or on a page, a promise, and a replacement.
 
 ## Offer 1: the first nights with a new puppy
 
+**Updated 2026-11-30, late:** the edge "safe" cannot be proven from listings, and the buyers' main complaint
+is a heartbeat that is too loud. The offer is re-aimed at "the gentle start": see
+`docs/two-offers-guides-draft-2026-11-30.md`, the section "A quieter unit, looked for". Best unit 1005008983085191,
+landed $17.74. The table below is the first draft, kept for the record.
+
 **For:** someone bringing a puppy home this week, or who did and has not slept since.
 Evidence: about 39 of 81 reviews (`research/findings/2026-11-30-q-0154.md`).
 

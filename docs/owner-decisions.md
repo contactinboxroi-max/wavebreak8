@@ -6255,3 +6255,9 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **Read:** 249 supplier reviews, 6 photos (`docs/two-offers-guides-draft-2026-11-30.md`, last section). The
   heart is a hard plastic box with a screwed battery door; the main complaint is noise, not tearing.
 - Nothing ordered, nothing live changed.
+
+## 2026-11-30, late: picked up again: a quieter puppy unit looked for (owner: "Ok", then "I want to pick it up again")
+- **Claude's reading, said back:** continue the puppy offer: look for a quieter or adjustable heartbeat, get the
+  best unit's shipping, re-aim Night One at "the gentle start".
+- **Found:** no unit with a volume setting; "battery-free" claims contradicted by buyers; best unit
+  1005008983085191 landed $17.74. Night One re-aimed in the drafts. Nothing ordered, nothing live changed.
