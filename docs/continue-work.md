@@ -11,6 +11,19 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-30 (laptop session): the laptop's read is done; the owner's answer on the buyer is still open
+On branch `claude/cranky-lichterman-96f395` (the cloud branch merged in), committed, not pushed, not on master.
+- **Read and recorded:** `research/findings/2026-11-30-q-0145.md`, data in `product data/clipper_laptop_read.json`.
+  Opened in the owner's Chrome: Meta's Ad Library, truviona.com, vontario.com, ezpik.com, Google Trends, Amazon
+  (316 reviews), the AgingCare forum (36 threads). Refused there too: TikTok Shop (a puzzle check, then TikTok's
+  Israel shop says "Product ID is invalid": the listing is US only), Reddit (blocked in Claude in Chrome),
+  FastMoss and Kalodata sales (log in). Do not send another session to those four from this laptop.
+- **What it showed:** the older person buys for their own feet; the grown child or spouse asks for a person to do
+  the cutting, not a tool; sellers speak to the older person; Vontario put up about 340 Meta ads in one month;
+  the same clipper is $9.99 on Amazon; searches fell back to their old level on 2026-09-27.
+- **Still not answered by the owner:** which of the two buyers to build for (`python research.py owner`).
+  Nothing live was changed.
+
 ## Added 2026-11-30 (cloud session): the offer research; the laptop reads what the cloud could not
 On branch `claude/loving-euler-k9q8jk` until the owner says to move it to master: fetch that branch first.
 - **Where the owner stands (docs/owner-decisions.md, the three entries of 2026-11-30):** asked for "a more valuable
