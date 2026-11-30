@@ -15,7 +15,9 @@ machine that has the keys.
 On branch `claude/cranky-lichterman-96f395` (the cloud branch merged in), committed, not pushed, not on master.
 - **Where it ended:** `docs/two-offers-draft-2026-11-30.md`, two offers side by side: Night One (a heartbeat toy
   for a new puppy's first nights) and His Own Two Feet (the toenail clipper bought by his wife or their child).
-  Drafts only. The owner said "Can we try both?" and "yes" to drafting; has not yet judged them.
+  Drafts only. The owner said "Can we try both?", "yes" to drafting, then "Yes, both good" on the wording.
+  The guides and the units' real specs: `docs/two-offers-guides-draft-2026-11-30.md` (the AKC's plush toy
+  warning changes Offer 1; the clipper unit is branded OLOEY and gives no size).
 - **What the owner wants, in their words:** `docs/owner-decisions.md`, the entries of 2026-11-30 night: an edge
   only they have that stops price comparing, a less crowded arena, the narrowing on angle and offer rather than
   product; start organically and put ad money only behind what proved itself (not "no ads").

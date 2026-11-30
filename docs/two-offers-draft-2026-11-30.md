@@ -1,6 +1,9 @@
 # Two offers, drafted side by side for the owner to judge (2026-11-30)
 
-**Status: a draft. Nothing here is approved, built, listed or priced.** The owner asked "Can we try both?" and
+**Status: a draft. The owner said both read right ("Yes, both good", 2026-11-30): a yes on the wording as
+shown, not on a price, a purchase or anything live. Nothing here is built, listed or priced.** The guides each
+offer promises, and what the supplier units really are, are in `docs/two-offers-guides-draft-2026-11-30.md`;
+read its section "A finding that changes Offer 1" before using Offer 1. The owner asked "Can we try both?" and
 said "yes" to drafting both (docs/owner-decisions.md, 2026-11-30). Every part below is tied to something buyers
 said, with its count; where a part rests on something not yet checked, it says so. The order of an offer (one
 buyer, the result they want, each worry answered, a promise, a name) is Hormozi's as Claude remembers it, not

@@ -6224,3 +6224,13 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **Done on it:** `docs/two-offers-draft-2026-11-30.md`. A draft only: no price set, nothing built, listed or
   posted. Each offer lists what must be checked on a real unit before a word of it may be used.
 - **Nothing live changed.**
+
+## 2026-11-30, night: both drafts read right; the guides drafted from published advice (owner: "Yes, both good")
+- **The owner, on `docs/two-offers-draft-2026-11-30.md`:** "Yes, both good". Recorded as a yes on the wording as
+  shown; no price, purchase or live step was asked for or given.
+- **Done on it:** `docs/two-offers-guides-draft-2026-11-30.md`: the supplier units' real specs, and the two
+  guides written from the American Kennel Club, Humane World for Animals, ASPCA, Mayo Clinic, MedlinePlus,
+  HealthLink BC and the American Academy of Dermatology.
+- **Found on the way, for the owner:** the American Kennel Club warns that torn plush toys can choke a dog and
+  to supervise new toys, so Offer 1 cannot be called safe; the clipper unit carries a brand name (OLOEY) and
+  no stated size. Nothing live changed.

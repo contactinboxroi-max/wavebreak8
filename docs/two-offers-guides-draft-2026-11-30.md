@@ -1,0 +1,92 @@
+# The two guides inside the offers, drafted from published advice (2026-11-30)
+
+**Status: a draft for the owner to read. Not approved, not sent to anyone, not on any page.** The owner said the
+two offers in `docs/two-offers-draft-2026-11-30.md` read right ("Yes, both good"). These are the guides those
+offers promise. Every step is in our own words and comes from the sources listed under it; nothing here comes
+from buyers' reviews or from Claude's own idea of good practice. Where the sources disagree, or say nothing,
+it is written down.
+
+## What the supplier units really are (read 2026-11-30 from the supplier API)
+
+- **Puppy toy, 1005010771614408:** plush, fleece, 38 by 20 by 14 cm, a built-in heartbeat unit on two AAA
+  batteries (not included), "Package includes: 1pc dog heartbeat toy", no brand. **How the heartbeat unit is
+  closed inside the toy is not stated.** The listing's own words claim "heartbeat and warmth"; it has no heat
+  pack, so the warmth claim must not be repeated.
+- **Clipper, 1005008198132327:** stainless steel, wide jaw, angled head, concave blade, one unit, $4.02 before
+  freight. **The listing names a brand, OLOEY**, and gives no jaw opening, no length and no handle size. A
+  branded unit may not be the right one to sell under our own name; that needs checking before it is chosen.
+
+## A finding that changes Offer 1 (seen in the sources)
+
+The American Kennel Club warns that dogs who chew hard can tear plush toys and that torn pieces can choke a dog;
+it says to supervise any new toy and to wait on soft bedding until a puppy stops shredding fabric. A plush toy
+left alone with a puppy all night is what the Night One offer sells. The guide below therefore tells the owner
+to stay within earshot and to take the toy out if the puppy chews it, and the offer cannot be called "safe".
+It can only say what it leaves out (no heat pack) and what it tells the owner to watch for.
+
+## Guide 1: Night One, the first night with your puppy
+
+Sources: American Kennel Club, "Everything You Need to Know About Crate Training Your Dog" and "How to Crate
+Train Your Dog: Expert Tips for Every Age"; Humane World for Animals, "How to Crate Train Your Dog or Puppy";
+ASPCA, "General Dog Care" (all read 2026-11-30).
+
+**Before night one**
+1. Choose a crate just big enough for your puppy to stand, turn round and lie down. If it is sized for the grown
+   dog, close off part of it. (AKC, Humane World)
+2. Put the crate in your bedroom or just outside it for now, so you hear your puppy if it needs to go out.
+   (Humane World, AKC)
+3. Let your puppy walk in and out on its own first, following a few treats. Never push it in. (AKC, Humane World)
+
+**The evening**
+4. Play, then a last trip outside, then bed. (AKC: meet toilet and exercise needs before crating)
+5. In the crate: a chew toy too big to swallow, and the heartbeat toy. If your puppy shreds fabric, take the soft
+   toy out and wait on soft bedding. (AKC; the sources differ on bedding: Humane World and ASPCA put a blanket in
+   from the start, AKC says wait.)
+
+**During the night**
+6. Puppies under six months should not be shut in for more than three or four hours at a time. Plan a quiet
+   trip outside in the night. (Humane World)
+7. If your puppy cries, ask first whether it needs to go out. If it does, take it out quietly to one spot and
+   straight back. If it does not, wait for a quiet moment before you open the door. (Humane World, AKC)
+8. Never use the crate as a punishment, and never scold crying. (AKC, Humane World)
+9. If your puppy cries the moment the door closes, it may be frightened rather than bored; go slower with short
+   daytime practice. (AKC)
+
+**What the sources do not say:** none of them names a heartbeat toy, a ticking clock, a heat pack or the
+mother's scent, and none gives how many nights crying usually lasts. The guide must not say that any of these
+is recommended by a vet or a kennel club. A crate is not a fix for a dog that panics when alone; that dog needs
+a vet or a trainer. (AKC, Humane World)
+
+## Guide 2: the first cut, two minutes
+
+Sources: Mayo Clinic, "How to trim thickened toenails" (July 23, 2026); MedlinePlus, "Diabetes: taking care of
+your feet"; HealthLink BC (Healthwise), "Caregiving: Foot and Toenail Care"; American Academy of Dermatology,
+"How to trim your nails" (all read 2026-11-30).
+
+**Before you start: who should not do this at home.** If he has diabetes, poor circulation, or less feeling in
+his feet, or nails that are thick and discoloured, ask his doctor or a foot doctor first; these nails are often
+safer cut by a podiatrist. If his eyesight is poor and he cuts his own, a foot doctor is safer too. (Mayo
+Clinic, MedlinePlus, HealthLink BC) None of the sources read covers blood thinners; that question goes to his
+doctor.
+
+1. Cut after a bath or shower, or soak his feet in warm water for 5 to 10 minutes, then dry them well.
+   (Mayo Clinic, AAD, HealthLink BC)
+2. Cut straight across, in small cuts, starting at one corner. Small cuts stop a thick nail splintering. Do not
+   round the corners. (Mayo Clinic, MedlinePlus, AAD)
+3. Leave the nail level with the tip of the toe, a little longer at the corners. (HealthLink BC)
+4. If you are cutting for him, hold his foot and toe steady with one hand and cut with the other. (HealthLink BC)
+5. File the edges smooth with an emery board, in one direction. (Mayo Clinic, AAD)
+6. Do not cut the cuticles. (HealthLink BC, AAD)
+7. Look for cuts, redness, swelling, warmth or pain over the next days; call his doctor if you see them,
+   especially if he has diabetes. If the nails keep getting thicker or start to hurt, or if you do not think it
+   can be done safely at home, book a doctor. (HealthLink BC, Mayo Clinic)
+
+**Where the sources differ:** Mayo Clinic says nippers work best on thick nails; HealthLink BC and the AAD speak of
+clippers. Soaking is advised by all four; one search result (a hospital blog, not read in full) warns against
+soaking for people with diabetes, so the guide tells that group to ask first rather than giving them steps.
+
+## What must still happen before either guide is used
+- The owner reads both and says yes or changes them.
+- A real unit of each is seen: the puppy toy's heartbeat closure and seams, the clipper's jaw, length and box.
+- The clipper's brand question (OLOEY) is checked, or another unit is chosen.
+- Each guide's wording is checked once more against the store's rule that nothing is claimed beyond the record.
