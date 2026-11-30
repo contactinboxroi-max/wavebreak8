@@ -1462,3 +1462,5 @@ as a late gift.
 - 2026-11-30 (research/findings/2026-11-30-q-0144.md): toenail clipper, estimates: about $1.44 kept at eBay's median $11.91, about $7.29 at $19.99, about $29.59 before ads on an own page at $39.99. The cost of getting a buyer on an own page is not known.
 
 - 2026-11-30 (research/findings/2026-11-30-q-0150.md): for the family carer's three products the supplier's landed cost sits at about the US brands' selling prices: day clock $34.70 to $50.18 landed against $59.95 (and $25.19 to $59.46 on Amazon), a plain motion alarm $8.48 against $24.95, a photo frame $72.78 against a $149 message screen that is a different product. Mark's line ($25, 3 times) is missed by the clock and the alarm.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0151.md): what the same buyer buys that is not electronic lands at about Amazon's price too (breathing pet $21.84 to $24.38 against $35.56; dog muff $49.40 against $39.99). Only the anti-strip suit leaves room: landed $18.94 to $26.07 against $35.96 to $39.99 unbranded (a miss on Mark's line) and $45.04 to $62.99 for the leading brand (a pass at the top), on a market where no listing shows 50 sold in a month.

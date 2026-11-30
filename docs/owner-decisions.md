@@ -6173,3 +6173,13 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   line; the screen passes on paper but is a different product.
 - **Not decided:** whether to keep this buyer and look for what else they pay for, or to go back to the clipper.
   Nothing live changed. No price, page, listing, ad or film was touched all day.
+
+## 2026-11-30, about 19:00 UTC: a product for the carer was searched; none passes cleanly (owner: "This is annoying", "Ok. Find me such product.")
+- **The owner's words after the margin failed:** "This is annoying". Told plainly what the day gave: the mask
+  cannot be fixed by an offer; the clipper sells only the way everyone sells it; one buyer worth keeping. Then:
+  "Ok. Find me such product."
+- **Read:** `research/findings/2026-11-30-q-0151.md`. What this buyer buys on Amazon lands from our supplier at
+  about Amazon's price. One comes close, the anti-strip suit, with a small market and risks in sizes and quality.
+- **Claude's reading, not the owner's:** the wall hit three times today is how the store buys (single units
+  from China), not which buyer it sells to.
+- **Not decided.** Nothing live changed.
