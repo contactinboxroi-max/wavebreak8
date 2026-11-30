@@ -30,3 +30,5 @@ audience, with the idea of the film people sent most.
 ## Go
 "Yes write brief" (owner, 2026-11-30), then "Yes" (owner, 2026-11-30) to "So I would run this one as the cheap test,
 and treat new pictures as the real fix ... Yes to the brief on that basis?"
+The line as cut, "My buddies call me / grandpa." then "I'm 34. Not 84.": "Yes" (owner, 2026-11-30), asked "Is the new
+one okay with you?"

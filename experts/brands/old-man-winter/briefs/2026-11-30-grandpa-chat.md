@@ -95,5 +95,7 @@ are Claude's, not measured pass marks):
 **Owner's yes:** "Yes" (2026-11-30), to "So I would run this one as the cheap test, and treat new pictures as the real
 fix ... Yes to the brief on that basis?". Given to the brief as first shown; the two corrections above were made after
 it and reported the same hour. The cut itself still needs its own yes (stage 6).
+The shorter line: "Yes" (owner, 2026-11-30), to "What it is now: 'My buddies call me grandpa.' Then, about 2 seconds
+in, the screen adds: 'I'm 34. Not 84.' ... Is the new one okay with you?"
 
 **After posting:**
