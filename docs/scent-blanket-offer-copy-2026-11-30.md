@@ -138,8 +138,12 @@ $8.82 to $9.92. eBay or other selling fees are not included. Mark's line is quot
 - **Offer B** at Mark's floor ($38.91) costs about the same as the heartbeat brand's toy ($39.95, q-0154), and far
   more than a plain 3-pack of blankets on Amazon ($8.54, q-0155). Whether buyers pay that for the AKC reason, the
   plan and the promise is not known until tested.
-- **Offer A** misses Mark's line at any price a breeder has been seen paying: a 12-pack of blankets is $21.59 on
-  Amazon (q-0155), and the floor for our 12 is $203.61. Even the $25 gap alone needs $92.87.
+- **Offer A** depends on which price the breeder compares it with. Against plain blankets it fails: a 12-pack is
+  $21.59 on Amazon (q-0155). Against go-home kits it passes: Etsy sells a breeder welcome kit (blanket and bone
+  pillow, personalised) at about 75 shekels each, read in Israel (q-0156), roughly $20 per puppy (Claude's
+  conversion, not read); 12 at that price is about $240 against $67.87 landed, above Mark's $203.61. Which price
+  breeders would pay for ours is not measured. (Corrected 2026-11-30 after the owner asked "In what world is this
+  margin not amazing?": Claude had compared only with the cheapest blanket pack.)
 - **Stock is thin:** 117 of the 70 x 50 cm across 10 colours (5 to 19 each) and 60 of the big size (2 to 11 each).
   A 12-pack in one colour is not possible today; one in mixed colours is.
 
