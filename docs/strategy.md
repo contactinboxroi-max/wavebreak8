@@ -1456,3 +1456,5 @@ So money or price moves aimed at Christmas gifts pay only until Dec 8; after it 
 as a late gift.
 
 - 2026-11-30 (research/findings/2026-11-30-q-0141.md): at the TikTok Shop leader's prices our supplier cost leaves about $1.87 on a single at $12.99 and loses about $1.00 on three at $17.99 (estimate, with claimed fees of about 6% plus a 13% creator commission). Our 3 pack at $39.99 is about twice the market's $17.99 to $24.69.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0142.md): the mask's money per customer: eBay keeps $7.15 on a single and $12.19 on the 3 pack, 5 orders since 2026-09-01; the own page took $109.61 of Meta ads, 1,335 clicks and 0 payments from strangers (break even needs 1 buyer in 92 clicks).

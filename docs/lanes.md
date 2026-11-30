@@ -911,3 +911,5 @@ ruled out, they are unread.
 - 2026-11-30 (research/findings/2026-11-30-q-0139.md): for a gift product aimed at men, buyers' stated problem is "nothing safe to buy him" and "he already has everything", not a wish for a joke; the gift swap is the one place a funny item is asked for, under a cap of $5 to about $30.
 
 - 2026-11-30 (research/findings/2026-11-30-q-0141.md): on TikTok Shop US 40 listings of the old man mask show 54,276 sold; the leader (Pour Cranny, 20,620) sells one for $12.99 and three for $17.99, free shipping, 7 to 13 days from overseas. 68% of the units were sold by listings shipping from overseas, so speed is not the edge there; the in-app shop and creators are.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0142.md): the old man mask on Hormozi's four market tests: no measured pain, small money ($13 to $25 an order), easy to reach, and not growing (the TikTok leader at about 125 a day in late November against a claimed 1,200 a day in October).
