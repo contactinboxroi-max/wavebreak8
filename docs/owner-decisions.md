@@ -6080,3 +6080,22 @@ owner sent screenshots of no-filter, kidnap-crew and inner-voice with "no", then
 Asked about two open items, removing "For Christmas, order by December 5." from pov-wife and dont-buy (both unplanned, so they would post after that date) and queueing grandpa-chat, the owner said "yes both".
 - **Done:** the line is out of the two recipes and their captions. grandpa-chat is in `brand_post.QUEUE` and takes not-the-problem's place in the 2026-12-01 plan (both open on dad-on, so the pace test keeps its counts); not-the-problem waits in the queue.
 - **Still carrying the date:** gift-story, planned for 2026-12-05.
+
+## 2026-11-30, about 14:15 UTC: the mask offer is rebuilt from buyers' own words; its base is the man who wears it (owner: "Agreed")
+- **How it came:** the owner asked for "a more valuable offer", said no to 6 masks for $39.99 and to a list of
+  extras, liked three ideas "for now" ("You, at 85", "Season One", "The whole trip"), then stopped the guessing:
+  "why are we guessing an offer instead of building one based off the actual pain points of my target audience?"
+  and "Now let's build the grand slam offer ... Show me the ground base we're working with. You can even ignore our
+  current offer for this stage."
+- **Read for it, the same day ("Read now"):** 95 US verified reviews of this mask, one by one
+  (`research/findings/2026-11-30-q-0137.md`, texts in `product data/mask_us_reviews.json`).
+- **The base the owner agreed to, as shown:** the wearer is a man; the scene is home and work, not the ski hill;
+  the wanted result is "he puts it on and his family and the guys at work crack up"; written so that either he or
+  his wife can be the one who buys. One core offer for that one buyer first; other prices only later and in
+  sequence (Hormozi's order, told from Claude's memory of the books and three summaries, not the books' pages).
+- **Worries the offer must answer, in the order buyers raise them:** fit, not like the ads, arrival, a seller they
+  do not know; and the price gap ($10.97 median on eBay against our $18.00 and $39.99), which no extra closes.
+- **Not decided, not changed:** no price, page, listing or film changed. The films still talk to the dad who skis
+  with his buddies (narrowed 2026-11-25); whether they follow this base is its own question for the owner.
+  "You, at 85", "Season One" and "The whole trip" are kept as ideas, marked as Claude's guesses: no buyer asked
+  for them. Research q-0136 (who can make a custom face mask) stays open.
