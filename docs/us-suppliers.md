@@ -368,3 +368,5 @@ Selection Standard parcel from One Cart Market Store reached a US local facility
 
 ## 2026-11-29: research q-0045, the three fast resellers (research/findings/2026-11-29-q-0045.md)
 ros-store, samihf0 and academi0 are praised for 1 to 4 day arrivals on other goods; no feedback comment mentions the mask, so their stock of it is still unproven. Two accounts are under 2 years old.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0136.md): custom photo balaclava makers read: PrintKK (US, one sided print only, sold out, no price), Qikink (India, no minimum, rupee prices, US delivery not shown), Printful (neck gaiter only). None priced for 1 and 10 pieces to a US address yet.

@@ -903,3 +903,5 @@ ruled out, they are unread.
 - 2026-11-25: q-0044 (Instagram winter wearable reels over 1M): 0 of 5 read; Instagram returned HTTP 429, search lists only store profiles (hello_slippers, sheepers, chatelles_slippers, unread leads). See research/findings/2026-11-25-q-0044.md.
 
 - 2026-11-25 (research/findings/2026-11-25-q-0060.md): q-0043 answered. The cold-feet film now reads 17,761,463 plays and sells Cozy House Slippers (1,289 reviews), a plain slipper, not a gag item; no lead for the second brand.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0136.md): a buyer's own photo on a balaclava already sells at $24.99 to $27.99 (Pawfect House, 4.8 from 35 and 4.83 from 24 reviews, made to order, 8 to 13 days to the US): a version of the mask that cannot be price compared with the $10 printed face. No maker we can order from is found yet.
