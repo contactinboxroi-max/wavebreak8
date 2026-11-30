@@ -243,3 +243,6 @@ Also research/findings/2026-11-28-q-0107.md (same read).
 
 ## 2026-11-29: research q-0045 (research/findings/2026-11-29-q-0045.md)
 Buyer comments on three US resellers state arrivals of next day to 4 days (any product, eBay shows only relative dates); none is about the old man mask.
+
+## 2026-11-30: first One Cart 3 pack order delivered (research/findings/2026-11-30-q-0108.md)
+Order 22-15418-41803 (supplier order 1124091956556963) was marked delivered 2026-11-28 21:37 UTC, 11.6 days after payment, 6 days inside eBay's "by Dec 4". One parcel, from the carrier feed only; the Maersk page and the buyer's eBay view were not read.

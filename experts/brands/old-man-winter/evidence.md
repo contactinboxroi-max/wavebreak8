@@ -282,3 +282,6 @@ Not copied: its ending, "COMMENT Viral" for a list (comment-for-link is banned i
 - 2026-11-30 (research/findings/2026-11-30-q-0132.md): the rival Pour Cranny TikTok Shop product page could not be opened (captcha "Security Check", redirect); skit handle and plays still unread, 2.4M stays claimed. Needs a by-hand read in the app.
 
 - 2026-11-30 (q-0135): hashtag and discover pages empty, urlebird 403, web search no match; the 2.4M skit stays claimed and unread. Open route: owner hand-search in the app. See research/findings/2026-11-30-q-0135.md
+
+## 2026-11-30: skull cap posts confirmed (research/findings/2026-11-30-q-0029.md)
+The five skull cap posts are first hand: 9.2M to 18.9M plays each, 10 to 12 seconds, creator's own audio. Frames and the reveal second were not watched (video files refused, 403), so the plain-to-old-face cut without sound stays untested.
