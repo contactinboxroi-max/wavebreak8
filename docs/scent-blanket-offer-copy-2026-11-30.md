@@ -39,7 +39,7 @@ your pup's mother". Now every family in your litter gets one.
 **Why:** it is what the AKC tells your new families to do. With this pack, they do not have to remember to ask.
 
 **Price:** [owner sets, per pack. Mark's line is met from about $17 per puppy ($104.79 for 6, $203.61 for 12).
-Breeders already pay $19.99 to $42 per puppy for other go-home packs; Purina gives member breeders a kit free
+Breeders already pay $19.99 to $42 per puppy for other go-home packs; Purina's free breeder kit has no blanket
 (research/findings/2026-11-30-q-0160.md).]
 
 ---
