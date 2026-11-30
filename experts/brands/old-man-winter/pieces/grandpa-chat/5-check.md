@@ -19,4 +19,4 @@
 - How a viewer takes the line: not measured.
 
 ## Owner's look
-Not yet.
+"Not yet" (owner, 2026-11-30), asked "Queue grandpa-chat to post as this exact cut?" No reason given. Not queued.
