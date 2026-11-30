@@ -905,3 +905,5 @@ ruled out, they are unread.
 - 2026-11-25 (research/findings/2026-11-25-q-0060.md): q-0043 answered. The cold-feet film now reads 17,761,463 plays and sells Cozy House Slippers (1,289 reviews), a plain slipper, not a gag item; no lead for the second brand.
 
 - 2026-11-30 (research/findings/2026-11-30-q-0136.md): a buyer's own photo on a balaclava already sells at $24.99 to $27.99 (Pawfect House, 4.8 from 35 and 4.83 from 24 reviews, made to order, 8 to 13 days to the US): a version of the mask that cannot be price compared with the $10 printed face. No maker we can order from is found yet.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0138.md): a custom face mask can be made one at a time: Yoycol prints an all over balaclava for $3.29, $9.01 landed in the US for one, about 2 to 3 weeks in all. Its blank has a large eye opening and a seam down the face, so a sample must be seen before any offer leans on it.
