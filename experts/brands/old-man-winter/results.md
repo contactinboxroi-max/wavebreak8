@@ -118,3 +118,12 @@ Method: `../../04_platforms/METHOD.md`.
   time, likes and sends as the top three; this account's numbers back watch time in its first seconds, not likes.
   **What changes:** skip rate is read first among the per film signals, likes not at all (owner "Yes", 2026-11-26;
   `social/CLAUDE.md`, the signal rule).
+- 2026-11-30 (the ceiling; owner: "First is getting views", then "Yes" to researching it; `product data/brand_posts.json`
+  read about 10:35 UTC, 60 Reels over a day old; research/findings/2026-11-30-q-0134.md). **Two piles and a ceiling:** 49
+  Reels at 42 to 887 views (middle 163, middle reach 119), 11 at 1,309 to 2,185 (reach 910 to 1,475); none above 2,185.
+  That fits Instagram's own account of a small audience, then a slightly wider one, then wider again: we reach the second
+  and have never been passed to a third. The second audience answers less than the first (for each 100 reached: 0.86
+  likes, 0.10 shares, 0.10 saves on the 11, against 1.89, 0.27, 0.13 on the 49, the owner's own accounts among the
+  49). Instagram publishes no pass mark, so the cause is not known. **Not checked yet:** Account Status for the account
+  (phone app, the owner's hands). **Reading, a guess:** the gate is the second audience's response, and sends are our
+  weakest number there.
