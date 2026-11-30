@@ -1441,6 +1441,29 @@
    "why": "Nearest small-account proof for the loading format (q-0118)",
    "p": 2,
    "asked": "2026-11-29"
+  },
+  {
+   "id": "q-0126",
+   "areas": [
+    "films"
+   ],
+   "question": "Which funny-face or old-man mask worn at people in public (drive-through, shop, street) passed 100,000 plays with 1 like per 100, read from tikwm post by post, and what is its first 3 seconds?",
+   "done_when": "5 posts with plays, likes, followers and the first 3 seconds watched, or a plain none",
+   "why": "The elevator has only one weak reference (q-0119); the public-reaction mask shape needs a counted one",
+   "p": 1,
+   "asked": "2026-11-30"
+  },
+  {
+   "id": "q-0127",
+   "areas": [
+    "films",
+    "platforms"
+   ],
+   "question": "Can post URLs for TikTok mask pranks be found without keyword search (hashtag pages, creator profiles read from page data), now that tikwm search is blocked?",
+   "done_when": "A route that returns 10 post ids for a hashtag, tested, or a plain none",
+   "why": "q-0119 and q-0124 stalled on finding post URLs",
+   "p": 2,
+   "asked": "2026-11-30"
   }
  ]
 }
