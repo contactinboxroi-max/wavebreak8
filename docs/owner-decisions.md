@@ -6214,3 +6214,13 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **Claude's reading, said back:** stop hunting for a perfect product; inside the closest products look for a
   narrow group of buyers nobody speaks to, in their own words, and what an offer made only for them would hold.
 - **Nothing live changed.**
+
+## 2026-11-30, night: two narrow groups found; two offers drafted side by side (owner: "Can we try both?", "yes")
+- **Shown:** `research/findings/2026-11-30-q-0154.md`. Two narrow groups nearly unspoken to: the first nights
+  with a new puppy (heartbeat toy; quiet arena, thinner margin) and the family buying the clipper for him or her
+  (wide margin, crowded product).
+- **The owner:** "Can we try both?" Told yes, two small unpaid tests side by side, about double the work, no ad
+  money; asked whether to draft both offers for judging: **"yes"**.
+- **Done on it:** `docs/two-offers-draft-2026-11-30.md`. A draft only: no price set, nothing built, listed or
+  posted. Each offer lists what must be checked on a real unit before a word of it may be used.
+- **Nothing live changed.**

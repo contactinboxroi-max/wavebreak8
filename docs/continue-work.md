@@ -11,18 +11,26 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
-## Added 2026-11-30 (laptop session): the laptop's read is done; the owner's answer on the buyer is still open
+## Added 2026-11-30 (laptop session, to the end of the day): two offers drafted, waiting for the owner's judgment
 On branch `claude/cranky-lichterman-96f395` (the cloud branch merged in), committed, not pushed, not on master.
-- **Read and recorded:** `research/findings/2026-11-30-q-0145.md`, data in `product data/clipper_laptop_read.json`.
-  Opened in the owner's Chrome: Meta's Ad Library, truviona.com, vontario.com, ezpik.com, Google Trends, Amazon
-  (316 reviews), the AgingCare forum (36 threads). Refused there too: TikTok Shop (a puzzle check, then TikTok's
-  Israel shop says "Product ID is invalid": the listing is US only), Reddit (blocked in Claude in Chrome),
-  FastMoss and Kalodata sales (log in). Do not send another session to those four from this laptop.
-- **What it showed:** the older person buys for their own feet; the grown child or spouse asks for a person to do
-  the cutting, not a tool; sellers speak to the older person; Vontario put up about 340 Meta ads in one month;
-  the same clipper is $9.99 on Amazon; searches fell back to their old level on 2026-09-27.
-- **Still not answered by the owner:** which of the two buyers to build for (`python research.py owner`).
-  Nothing live was changed.
+- **Where it ended:** `docs/two-offers-draft-2026-11-30.md`, two offers side by side: Night One (a heartbeat toy
+  for a new puppy's first nights) and His Own Two Feet (the toenail clipper bought by his wife or their child).
+  Drafts only. The owner said "Can we try both?" and "yes" to drafting; has not yet judged them.
+- **What the owner wants, in their words:** `docs/owner-decisions.md`, the entries of 2026-11-30 night: an edge
+  only they have that stops price comparing, a less crowded arena, the narrowing on angle and offer rather than
+  product; start organically and put ad money only behind what proved itself (not "no ads").
+- **The day's findings, in order:** q-0145 (the clipper read on the laptop), q-0146 (unpaid clipper films are
+  small), q-0148 (a wide board of 14 problems), q-0149 (deep read of five), q-0150 and q-0151 (products for the
+  family carer of a person with memory loss fail on supplier cost), q-0152 (eight boxes; the knife sharpener
+  leads), q-0153 (a wider hunt finds nothing better), q-0154 (the narrow groups). q-0147 is open.
+- **Before either offer may be used:** see a real unit of each (the puppy toy's heart closure and plush; the
+  clipper's size and box); write the Night One plan and the first cut guide from sources a professional would
+  stand behind; read the clipper's supplier spec. Buying a unit is the owner's call.
+- **Refused on this laptop, do not retry:** TikTok Shop US listings, Reddit in Claude in Chrome, FastMoss and
+  Kalodata totals. TikTok's ordinary search, Amazon, the Ad Library, YouTube and the AliExpress API work. The
+  API keys live in the main checkout's `.env`; a worktree session has to load them from there.
+- **How to work with this owner now:** short plain answers, one question at a time, say back what a short
+  instruction is taken to mean before building on it. Nothing live was changed all day.
 
 ## Added 2026-11-30 (cloud session): the offer research; the laptop reads what the cloud could not
 On branch `claude/loving-euler-k9q8jk` until the owner says to move it to master: fetch that branch first.
