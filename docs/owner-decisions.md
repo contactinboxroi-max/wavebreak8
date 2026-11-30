@@ -6159,3 +6159,17 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   wider field was meant.
 - **Done on it:** `research/findings/2026-11-30-q-0148.md`, a board of 14 problems. Waiting: the owner's yes on
   a short list of five for the deep read. Nothing live changed.
+
+## 2026-11-30, about 17:45 UTC: the five were read; narrowed to the family carer of a person with memory loss; the margin then failed (owner: "Do the deep dive read on these five.", "Yes")
+- **Read on the owner's word:** `research/findings/2026-11-30-q-0149.md` (537 Amazon reviews). Two of the five
+  share one buyer, the grown child or spouse caring for someone with memory loss (day clocks, night alarms), who
+  also pays $148.75 for a screen the family sends reminders to. The toilet aid and the carer belt fell away.
+- **The owner asked** "I want to say yes but why may it check all the boxes we're currently missing?" Shown:
+  four boxes checked (pain, money, few advertisers, unpaid films reach this buyer), two maybe, four open (margin,
+  what the store may say, reaching the buyer, making the films). Asked "Is that enough for a yes?", **the owner:
+  "Yes"**.
+- **Read first because it could end it:** the margin (`research/findings/2026-11-30-q-0150.md`). A single unit
+  from the supplier lands at about what the US brands sell for from US stock. The clock and the alarm miss Mark's
+  line; the screen passes on paper but is a different product.
+- **Not decided:** whether to keep this buyer and look for what else they pay for, or to go back to the clipper.
+  Nothing live changed. No price, page, listing, ad or film was touched all day.

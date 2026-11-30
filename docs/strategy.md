@@ -1460,3 +1460,5 @@ as a late gift.
 - 2026-11-30 (research/findings/2026-11-30-q-0142.md): the mask's money per customer: eBay keeps $7.15 on a single and $12.19 on the 3 pack, 5 orders since 2026-09-01; the own page took $109.61 of Meta ads, 1,335 clicks and 0 payments from strangers (break even needs 1 buyer in 92 clicks).
 
 - 2026-11-30 (research/findings/2026-11-30-q-0144.md): toenail clipper, estimates: about $1.44 kept at eBay's median $11.91, about $7.29 at $19.99, about $29.59 before ads on an own page at $39.99. The cost of getting a buyer on an own page is not known.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0150.md): for the family carer's three products the supplier's landed cost sits at about the US brands' selling prices: day clock $34.70 to $50.18 landed against $59.95 (and $25.19 to $59.46 on Amazon), a plain motion alarm $8.48 against $24.95, a photo frame $72.78 against a $149 message screen that is a different product. Mark's line ($25, 3 times) is missed by the clock and the alarm.
