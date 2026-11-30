@@ -6268,3 +6268,7 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   the problem are what was found. **"yes"** to looking at other first night products.
 - **Read:** `research/findings/2026-11-30-q-0155.md`. The litter scent blanket; breeders already send one home
   with every puppy in a go-home pack. Nothing ordered, nothing live changed.
+
+## 2026-11-30, late: the scent blanket for both buyers (owner: "Look into both. It seems like a products that might suit both avatars.")
+- **Read:** `research/findings/2026-11-30-q-0156.md`. The new owner needs the idea explained; the breeder already
+  does it, spends on go-home packs and is reachable. Nothing ordered, nothing live changed.
