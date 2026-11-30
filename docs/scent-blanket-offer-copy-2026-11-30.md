@@ -28,8 +28,8 @@ your pup's mother". Now every family in your litter gets one.
 
 **What you get**
 - **One blanket for every puppy.** Packs of [6, 8 or 12], so a litter of 11 is not two odd packs and a gap.
-- **[Size] blankets with sewn edges**, [chosen so a Golden Retriever puppy fits on one / to be confirmed from the
-  supplier's buyers' photos].
+- **Soft flannel blankets, 70 x 50 cm (about 28 x 20 inches)**, or 100 x 76 cm (about 39 x 30 inches) for big
+  breeds.
 - **The scenting steps, one page.** When to put the blankets in with the mother and litter, for how many nights,
   and how to keep the smell in until pickup day.
 - **A first night card for each family**, a file you print or send: where the crate goes, the night trip
@@ -64,8 +64,8 @@ mother, and keep that in their crate." Puppies know their mother by smell. We ma
 fuss the first night, and most of the restless nights came in the first week. No blanket stops every puppy crying. What you
 can do is send your puppy home with the smell it knows, and have a plan ready for the night.
 
-**Order by:** [days before pickup, once the supplier's delivery time is known; the blanket needs a few nights with
-the litter before you collect your puppy]
+**Order by:** at least 3 weeks before pickup day. Delivery takes 7 to 13 days, and the blanket needs a few nights
+with the litter before you collect your puppy.
 
 **Price:** [owner sets]
 
@@ -74,7 +74,7 @@ the litter before you collect your puppy]
   puppies know that smell. The plan covers the rest of the night.
 - *My breeder already gives one.* Then send the second blanket too, so you have a spare that smells of home.
 - *When do I wash it?* [owner decides the wording; owners who used one mostly kept it unwashed for the first days]
-- *How big is it?* [size, once chosen]
+- *How big is it?* 70 x 50 cm (about 28 x 20 inches). For a big breed, choose 100 x 76 cm (about 39 x 30 inches).
 
 ---
 
@@ -90,13 +90,39 @@ the litter before you collect your puppy]
 | "Packs of 6, 8 or 12" and "we replace it" | offer design; the replacement is a promise the owner decides | owner decides |
 | Litters of 11 and 12 | Amazon breeder reviews (q-0155, q-0157) | seen |
 | Nothing that beats, buzzes or heats | the product itself | true by design |
-| Sizes, sewn edges, delivery days | not yet known | blank until the supplier blanket is chosen |
+| Sizes 70 x 50 cm and 100 x 76 cm; soft flannel | supplier listing 1005010031406132, its option names; "soft", "fluffy" or "cozy" in 15 of 60 buyer reviews | seen |
+| Delivery 7 to 13 days; order 3 weeks ahead | supplier freight quote to the US, read 2026-11-30; "a few nights with the litter" is breeders' own practice (forums, q-0158) | seen; 3 weeks is Claude's margin |
+| "for big breeds" on the larger size | a buyer's 45 lb puppy on the 104 x 76 cm size of the backup listing: "a good size for a small to medium size dog" | seen, 1 buyer |
 
 **Cut while checking:** an Offer A line, "a new family's first question is usually about the first night", was
 Claude's guess, not measured, and was replaced by the AKC reason.
 
+**Changed after the owner's yes (2026-11-30):** the approved line "[Size] blankets with sewn edges" became "Soft
+flannel blankets, 70 x 50 cm ...". Buyers' photos show the edges bound with a separate strip, not sewn, so "sewn
+edges" would not be true. The owner is told this change.
+
+## The supplier's blanket (read 2026-11-30)
+
+**Pick: 1005010031406132** (flannel, paw print, 10 colours). 970 buyer reviews; 60 read: 55 at 4 or 5 stars, 3 at
+1 star (the only one with words: the 25 x 25 cm hamster size, bought by mistake). 70 x 50 cm costs $5.33 to $5.85 by colour, plus
+$1.99 US freight on one unit, 7 to 13 days from China: **$7.32 to $7.84 landed for one blanket.** Stock read: 117 of
+the 70 x 50 cm, 60 of the 100 x 76 cm ($8.82 to $9.92). Freight on 2 or 12 in one order was not read.
+
+**Backup: 1005005534904632** (same look). 2,852 reviews; 60 read: 56 at 4 or 5 stars. An Israeli buyer: the 76 x
+52 cm "Bought it for a toy poodle puppy, the size is perfect!" But stock read was only 24 of that size, too few for a
+breeder's 12 in one colour.
+
+**What buyers say against them:** size or smallness comes up in 14 and 12 of 60 (mostly the 25 x 25 cm and 60 x
+40 cm sizes; one 70 x 50 cm buyer: "It's a little small, but cute and very soft. so far my puppy seems to like
+it"), thin in 2 and 6 of 60. No buyer of either mentions the edges coming apart, and only 3 mention
+washing, so how the bound edge lasts in the wash is not known (one Amazon breeder's bound edge "came undone after
+going through a washing machine cycle").
+
+**Not chosen:** 1005011920523277 (29 reviews), 1005011841660891 (14), 1005012504023170 (42; three Australian buyers
+"too small and too thin"), 1005010536541394 (70 x 50 cm stock 4).
+
 ## What has to happen before either is used
-1. The owner says yes to the wording, or changes it.
-2. A blanket is chosen at the supplier from its buyers' reviews and photos: size, edges, delivery days.
+1. Done: the owner said yes to the wording ("Ok. Yes wording"); one line changed since, shown to the owner.
+2. Done: blanket chosen from buyers' reviews and photos (section above). Open: freight on several in one order.
 3. The owner sets each price, and decides the promise.
 4. The guide, the breeder note and the cards are written as pages or files (the supplier cannot ship print).
