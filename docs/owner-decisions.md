@@ -6247,3 +6247,11 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   hand."** Claude's reading, said back: no samples are ordered; the two offers stay drafts and the lines about
   the puppy toy's safety and the clipper's true size cannot be used until a unit is checked some other way.
 - Nothing was ordered. Nothing live changed.
+
+## 2026-11-30, night: the supplier's own buyers read, after the owner asked why it had not been done (owner: "Why didn't you do that by now?")
+- **The owner asked** what the puppy toy's weakness is, what would fix it, and then why the supplier's buyer
+  reviews and photos had not been read. Claude's answer: it should have been; the lesson was already in memory
+  (look at buyer photos before describing a product).
+- **Read:** 249 supplier reviews, 6 photos (`docs/two-offers-guides-draft-2026-11-30.md`, last section). The
+  heart is a hard plastic box with a screwed battery door; the main complaint is noise, not tearing.
+- Nothing ordered, nothing live changed.

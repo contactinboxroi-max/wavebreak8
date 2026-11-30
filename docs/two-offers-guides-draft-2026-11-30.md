@@ -125,3 +125,34 @@ needs a unit measured in hand.
 **What this means for the two offers (Claude's reading):** both now wait on the same thing, a real unit of each
 held and checked. Buying units is the owner's call. The puppy offer is weaker than it looked: its edge was safety,
 which no listing can show, and cheaper copies sit at $17 to $22.
+
+## The supplier's own buyers, read 2026-11-30 (owner: "Why didn't you do that by now?")
+
+Claude had read the supplier listings but not their buyers' reviews and photos before saying a sample was the only
+way to know the unit. The owner asked why. Read now: 249 supplier reviews across 10 plush heartbeat toys
+(the AliExpress feedback pages, in the owner's Chrome), 6 buyer photos looked at.
+
+**What buyers show (seen):**
+- **The heart is a hard red plastic box with its battery door held by a small screw** (a Swedish buyer's photo of
+  1005008983085191; two other buyers name the screw, one "stripped"). So the AAA batteries are not loose behind
+  Velcro; a puppy would have to break the box. How the box is held inside the plush is not shown in any photo.
+  Two buyers say it sits "inside under the fur" or is covered internally.
+- **The loud heart is the main complaint, not tearing.** About 24 of the worded reviews say the heart is too loud,
+  vibrates too hard, or sounds like a machine, and 10 of those say the dog was scared of it. No unit has a volume
+  control. Only 2 complain of seams or lint ("arrived unstitched"; "sheds lint").
+- **Toughness, in few words:** "Very tough product, holds up well to the dog's bites" (our unit, 1005010771614408,
+  one of its only 2 worded reviews); "My dog didn't destroy it as all the previous" (1005008983085191).
+- **One unit's reviews look seeded:** 1005008974917930 has 11 reviews, all five stars, all with photos, most in
+  near identical words ("fast shipping to uk"). Not to be trusted.
+- **Stars:** 1005008983085191, 20 of 27 five stars, none under three; 1005009294828664, 35 of 50, but 6 one star
+  (loud, unstitched, short shipped).
+
+**What this changes (Claude's reading):**
+- The safety picture is better than the Amazon complaints suggested: the batteries sit behind a screw in a hard
+  box, on these units at least. Not proven: how firmly the box is held inside, and whether a strong chewer can
+  crack it.
+- The real weakness these buyers name is the noise. A unit with a volume setting, or a softer beat, would answer
+  the commonest complaint; none of the 10 has one. The Night One plan can answer part of it (introduce the heart
+  in daytime, quiet room, take it out if the puppy is scared), as one buyer already did.
+- Best candidate so far: 1005008983085191 (38 cm, 27 reviews, none under three stars, "didn't destroy it"),
+  $15.75; its US freight could not be read today (the supplier's rate limit).
