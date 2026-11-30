@@ -180,7 +180,7 @@ QUEUE = {"old-man-winter": [
     # inner-voice, "yes rest"): four more lines on the winning openings, and one new opening picture.
     "old-guy-is-you", "ticket-window", "crew-not-chat", "little-hobby", "cops-knees",
     "gift-lied", "planner-crazy", "lift-unbox-boys", "laughing-at", "keep-up", "life-with", "pop-in",
-    "dad-502", "not-the-problem",
+    "dad-502", "grandpa-chat", "not-the-problem",
     # The gift buyer test (brief experts/brands/old-man-winter/briefs/2026-11-26-gift-buyer-angle.md, owner "ok",
     # 2026-11-26): gift-crew, gift-asked, gift-list and gift-lied took the 3:00 PM slot of 2026-11-26 to 2026-11-29, one
     # a day (noon holds the normal-one and not-ready pair), each in the place of a film that moved here unchanged:
@@ -285,7 +285,7 @@ QUEUE = {b: [n for n in q if n not in SHELVED.get(b, ())] for b, q in QUEUE.item
 # films passed 1,000 views on each kind of day. A day's slots are that many hours spread over SLOTS_ET (day_hours).
 PLAN = {"old-man-winter": {
     "2026-11-30": ["stop-asking", "three-faces", "wont-make-happy", "dad-502", "wtf-is"],
-    "2026-12-01": ["keep-up", "planner-crazy", "im-both", "laughing-at", "not-the-problem", "obsessed-crew",
+    "2026-12-01": ["keep-up", "planner-crazy", "im-both", "laughing-at", "grandpa-chat", "obsessed-crew",
                    "new-instructor", "pop-in"],
     "2026-12-02": ["trip-needs", "act-normal", "soul-craves", "which-one", "funny-c"],
     "2026-12-03": ["no-enemies", "lift-unbox-boys", "spot", "cant-take", "born-old", "designer-crazy", "lodge-round",

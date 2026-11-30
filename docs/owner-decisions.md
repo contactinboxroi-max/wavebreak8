@@ -6075,3 +6075,8 @@ owner sent screenshots of no-filter, kidnap-crew and inner-voice with "no", then
   all five are in `brand_post.QUEUE` and planned for 2026-12-04 and 2026-12-05 (`brand_post.PLAN`, two more days of
   3 winning-scene films, so the pace test reads 12 films against 12, on 2026-12-07). The five refused films carry
   the "no" in their `5-check.md` and are neither queued nor posted.
+
+## 2026-11-30: grandpa-chat queued, the Christmas line off two captions (owner: "yes both")
+Asked about two open items, removing "For Christmas, order by December 5." from pov-wife and dont-buy (both unplanned, so they would post after that date) and queueing grandpa-chat, the owner said "yes both".
+- **Done:** the line is out of the two recipes and their captions. grandpa-chat is in `brand_post.QUEUE` and takes not-the-problem's place in the 2026-12-01 plan (both open on dad-on, so the pace test keeps its counts); not-the-problem waits in the queue.
+- **Still carrying the date:** gift-story, planned for 2026-12-05.

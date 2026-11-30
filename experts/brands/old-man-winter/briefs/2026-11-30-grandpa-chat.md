@@ -1,7 +1,7 @@
 ---
 brand: old-man-winter
 date: 2026-11-30
-status: yes   # proposed | yes | made | posted | dropped
+status: made   # proposed | yes | made | posted | dropped
 ---
 # Brief: grandpa-chat (one film, a test of the ceiling)
 
