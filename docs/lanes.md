@@ -913,3 +913,5 @@ ruled out, they are unread.
 - 2026-11-30 (research/findings/2026-11-30-q-0141.md): on TikTok Shop US 40 listings of the old man mask show 54,276 sold; the leader (Pour Cranny, 20,620) sells one for $12.99 and three for $17.99, free shipping, 7 to 13 days from overseas. 68% of the units were sold by listings shipping from overseas, so speed is not the edge there; the in-app shop and creators are.
 
 - 2026-11-30 (research/findings/2026-11-30-q-0142.md): the old man mask on Hormozi's four market tests: no measured pain, small money ($13 to $25 an order), easy to reach, and not growing (the TikTok leader at about 125 a day in late November against a claimed 1,200 a day in October).
+
+- 2026-11-30 (research/findings/2026-11-30-q-0143.md): the three products of the 2026-11-14 hunt on TikTok Shop US: toenail clipper 15,006 sold at $18.19 to $28.00 with the clearest problem in buyers' words and almost no product complaints; rolling knife sharpener 22,235 sold at about $22 with mixed results; neck light 1,680 sold, bought by workers and readers, not knitters. None meets the $25 margin line at marketplace prices.
