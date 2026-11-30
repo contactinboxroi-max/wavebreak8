@@ -80,3 +80,6 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 - 2026-11-29: public Reel pages show likes and comments but hide sends and views (5 of 5 read), so tag-ask versus keyword captions cannot be compared on sends from outside; use the account Insights for it. See research/findings/2026-11-29-q-0027.md.
 
 - 2026-11-29: logged-out reads. TikTok plays: video page and tikwm both work (60 calls, 1 rate refusal); TikTok oEmbed gives nothing. Instagram: oEmbed gives caption only, embed and post pages give exact likes but no plays. Pace 1 request a second. See research/findings/2026-11-29-q-0116.md.
+
+**How a good Reel is measured (2026-11-30)**
+- research/findings/2026-11-30-q-0133.md: Instagram names the numbers (average watch time, likes for each reach, sends for each reach; skip rate in the first 3 seconds since Aug 2025) and publishes no threshold for any of them. The only measured outside bar found is for the opening, on YouTube Shorts (under 60% stayed rarely does well, the best 70 to 90%), and it is a different count from Instagram's skip rate. Read a film against the account's own past films first; an outside figure is a guide, never a pass mark.
