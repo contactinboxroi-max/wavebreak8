@@ -18,8 +18,9 @@ promise and a replacement.
 **For:** a breeder who sends every puppy home with something from the litter.
 Evidence: at least 14 breeders in the reviews of two blanket packs already do this by hand.
 
-**The result they want, in their words:** "I get several pictures of the puppies still sleeping with their
-Blankey." "I've had great feedback from new owners. One pup still sleeps with his 9 months later."
+**What breeders say they get from it (3 of the 14):** "I get several pictures of the puppies still sleeping with
+their Blankey." "I've had great feedback from new owners. One pup still sleeps with his 9 months later." These are
+the words of 2 breeders; calling it "the result they want" would be Claude's framing, not measured.
 
 **Working name:** Litter Scent Blankets (others to weigh: Smells Like Home; The Going Home Blanket).
 
@@ -43,8 +44,10 @@ Israel); whether our supplier's blankets are large and well sewn enough; how oft
 **For:** someone bringing a puppy home soon who is dreading the crying.
 Evidence: the first nights group of q-0154 (about 39 of 81 heartbeat toy reviews).
 
-**The result they want, in their words:** "from night 1 the puppy would sleep until I woke him".
-The pain: "he cried all night long. No one slept a wink those first few nights."
+**The problem, in their words (about 39 of 81 heartbeat toy reviews describe it):** "he cried all night long. No
+one slept a wink those first few nights." No scent blanket buyer was read describing a result, so this offer
+names the problem only. (Corrected 2026-11-30: an earlier line quoted a heartbeat toy buyer as if about the
+blanket.)
 
 **Working name:** Smells Like Home (others to weigh: The First Night Blanket).
 
@@ -64,8 +67,8 @@ the price they would pay against $6 to $15 blanket packs; whether a puppy settle
 says so; the kennel club pages did not mention scent, and the guide must not claim it).
 
 ## The two together
-- The breeder's pack reaches every new owner in the litter; Offer B can be offered to those owners for the next
-  pup or as spares. (Claude's idea, not measured.)
+- The breeder's pack reaches every new owner in the litter: breeders write that they send one home with each puppy
+  (seen). Whether those owners would then buy from us is not measured and can only be shown by a test.
 - Neither offer may say the blanket calms a puppy or stops crying. What can be said: breeders send it home with
   the litter's smell, and owners report puppies sleeping with it (quotes above).
 
