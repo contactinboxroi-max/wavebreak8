@@ -6291,3 +6291,13 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   (`docs/scent-blanket-offer-copy-2026-11-30.md`). "with sewn edges" replaced (photos show a bound edge) by
   "Soft flannel blankets, 70 x 50 cm, or 100 x 76 cm for big breeds"; the owner approved it.
 - Still the owner's: prices, the promises. Not read: freight on several in one order. Nothing live changed.
+
+## 2026-11-30, night: scent blanket dropped; the search restarts with a "free or $2" test first (owner: "Yes")
+- **The owner asked** "So a customer needs to take the blanket to the breeder and just tell him hey put this
+  under his mom for a couple a days???", then "What do you think?". Claude's answer: drop both offers; any towel
+  plus the AKC's free advice gives the owner the same result, and breeders get plain blankets at $1.80 each.
+- **Claude's mistake, said to the owner:** the claims were checked many times, but not the first question,
+  could the buyer get the same result free or from a $2 version.
+- **The new rule for the search (owner: "Yes"):** a product passes only if the buyer cannot get the result free
+  or cheaper elsewhere, because the item does something better or the offer adds what they cannot make
+  themselves. Margin and wording come after.

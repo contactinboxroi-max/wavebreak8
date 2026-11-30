@@ -1,5 +1,8 @@
 # The litter scent blanket: two offers, one product (draft, 2026-11-30)
 
+**DROPPED 2026-11-30 (owner: "Yes" to dropping it).** Any towel plus the AKC's free advice gives a new owner the
+same result, and breeders buy plain blankets at $1.80 each, so neither offer has an edge. Kept as the record.
+
 **Status: a draft for the owner to judge. Nothing approved, priced, built, listed or posted.** The owner: "Why not
 build the offer for both avatars?" Evidence: `research/findings/2026-11-30-q-0155.md`, `q-0156.md` and `research/findings/2026-11-30-q-0157.md` (does it calm a puppy). Every part
 below is tied to what buyers said, with its count. Hormozi's order (one buyer, the result they want, each worry

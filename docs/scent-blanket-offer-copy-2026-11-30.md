@@ -1,5 +1,8 @@
 # The scent blanket: the two offers, final wording (draft, 2026-11-30)
 
+**DROPPED 2026-11-30 (owner: "Yes" to dropping it).** Any towel plus the AKC's free advice gives a new owner the
+same result, and breeders buy plain blankets at $1.80 each, so neither offer has an edge. Kept as the record.
+
 **Status: wording approved by the owner ("Ok. Yes wording", 2026-11-30). Not priced, built, listed or posted.** The owner: "Yes,
 write them" (2026-11-30). Evidence: `docs/scent-blanket-offers-draft-2026-11-30.md` and research findings
 q-0155 to q-0159. Every claim a buyer reads has its source in the right column of the check table at the end.
