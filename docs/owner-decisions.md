@@ -6241,3 +6241,9 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   listing of that kind states its size.
 - **Where it stands:** both offers need a real unit held and checked before any line about safety or size can
   be said. Buying units is the owner's call; nothing was ordered. Nothing live changed.
+
+## 2026-11-30, night: no sample orders (owner: "I'm not going to order by hand. give me a short summary")
+- **Asked** whether to order one sample of each unit to check in hand, **the owner: "I'm not going to order by
+  hand."** Claude's reading, said back: no samples are ordered; the two offers stay drafts and the lines about
+  the puppy toy's safety and the clipper's true size cannot be used until a unit is checked some other way.
+- Nothing was ordered. Nothing live changed.
