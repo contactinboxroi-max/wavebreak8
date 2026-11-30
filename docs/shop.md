@@ -443,3 +443,5 @@ Hormozi's rule: raise the value, not cut the price (the owner said no to $24.99 
 - **Cost:** each such refund loses the product, about $15.57 for a 3 pack (`product data/own_page_masks.json`
   money, Claude's estimate) plus PayPal's fee. Refunds are the owner's act in PayPal.
 - Checked at 390 x 844 in Chromium: no script errors, the Christmas countdown still runs.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0137.md): what US buyers of this mask worry about, from 95 verified reviews: fit first (8 of 83 worded: too big, loose, the printed face does not line up), then "not like the ads" (5), thin fabric (3), never delivered (2). What they want is the laugh from family and co-workers (23), not skiing (2). The mask page answers "not like the ads" with buyers' photos; a fit answer in numbers (a head size) is still missing.
