@@ -1,6 +1,6 @@
 # The scent blanket: the two offers, final wording (draft, 2026-11-30)
 
-**Status: wording for the owner to judge. Nothing approved, priced, built, listed or posted.** The owner: "Yes,
+**Status: wording approved by the owner ("Ok. Yes wording", 2026-11-30). Not priced, built, listed or posted.** The owner: "Yes,
 write them" (2026-11-30). Evidence: `docs/scent-blanket-offers-draft-2026-11-30.md` and research findings
 q-0155 to q-0159. Every claim a buyer reads has its source in the right column of the check table at the end.
 
