@@ -915,3 +915,5 @@ ruled out, they are unread.
 - 2026-11-30 (research/findings/2026-11-30-q-0142.md): the old man mask on Hormozi's four market tests: no measured pain, small money ($13 to $25 an order), easy to reach, and not growing (the TikTok leader at about 125 a day in late November against a claimed 1,200 a day in October).
 
 - 2026-11-30 (research/findings/2026-11-30-q-0143.md): the three products of the 2026-11-14 hunt on TikTok Shop US: toenail clipper 15,006 sold at $18.19 to $28.00 with the clearest problem in buyers' words and almost no product complaints; rolling knife sharpener 22,235 sold at about $22 with mixed results; neck light 1,680 sold, bought by workers and readers, not knitters. None meets the $25 margin line at marketplace prices.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0144.md): the toenail clipper for older people has a measured problem felt by two buyers (the older person, and the grown child or spouse who must do the cutting). On eBay it is 4,351 listings at a median $11.91 shipped from the US; on TikTok Shop the leader sold 11,861 at $28.00.
