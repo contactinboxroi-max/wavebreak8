@@ -11,6 +11,13 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-30 (laptop session, late): the scent blanket, two offers drafted
+- **Latest:** the puppy work moved from the heartbeat toy (too loud, cheap copies at $17 to $22) to the litter
+  scent blanket (q-0155, q-0156). `docs/scent-blanket-offers-draft-2026-11-30.md` holds two offers: for the
+  breeder (buys per litter) and for the new owner. Drafts only; the owner has not judged them yet.
+- **Next, if the owner agrees:** find a blanket of the right size and stitching from the supplier's own buyer
+  reviews and photos (the feedback page works from the owner's Chrome), then the owner sets prices.
+
 ## Added 2026-11-30 (laptop session, to the end of the day): two offers drafted, waiting for the owner's judgment
 On branch `claude/cranky-lichterman-96f395` (the cloud branch merged in), committed, not pushed, not on master.
 - **Where it ended:** `docs/two-offers-draft-2026-11-30.md`, two offers side by side: Night One (a heartbeat toy

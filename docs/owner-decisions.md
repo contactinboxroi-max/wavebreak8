@@ -6272,3 +6272,9 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 ## 2026-11-30, late: the scent blanket for both buyers (owner: "Look into both. It seems like a products that might suit both avatars.")
 - **Read:** `research/findings/2026-11-30-q-0156.md`. The new owner needs the idea explained; the breeder already
   does it, spends on go-home packs and is reachable. Nothing ordered, nothing live changed.
+
+## 2026-11-30, late: two scent blanket offers drafted, one for each buyer (owner: "Why not build the offer for both avatars?")
+- Claude had proposed the breeder alone; the owner asked why not both. Answered: no reason not to; one product,
+  two offers; the breeder knows the idea, the owner must be told it.
+- **Drafted:** `docs/scent-blanket-offers-draft-2026-11-30.md` (Offer A for the breeder, Offer B for the new
+  owner). No price, nothing built, ordered or live.
