@@ -6146,3 +6146,16 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   money wasted by doubling down on what's proven to work".
 - **What stands:** post unpaid first to learn what works, then put ad money behind what proved itself. The
   clipper is not dropped. The finding, the queue and `docs/lanes.md` now say this. Nothing live changed.
+
+## 2026-11-30, about 16:45 UTC: keep researching toward a grand slam offer, wide first (owner: "I want to keep digging. I want a grand slam offer", "Research wide and niche down.")
+- **Before it:** asked "What do I offer that no one else does? And why is that more valuable? Measured.", the
+  answer shown was: today nothing; each of Claude's four ideas already exists at another seller; no measurement
+  of value exists until someone pays. Asked "Is that essential for success?", the answer shown was no: the
+  sellers who win sell the same clipper. To the offer of first film ideas the owner said "Not yet".
+- **The owner's words:** "I want to keep digging. I want a grand slam offer", then "Research wide and niche down."
+- **Claude's reading, said back to the owner and not yet confirmed:** stop digging only the clipper; lay many
+  problems side by side with numbers, then narrow to one buyer and one problem. Started inside the audience
+  already measured (older people at home and the family who care for them); the owner was told to say so if a
+  wider field was meant.
+- **Done on it:** `research/findings/2026-11-30-q-0148.md`, a board of 14 problems. Waiting: the owner's yes on
+  a short list of five for the deep read. Nothing live changed.
