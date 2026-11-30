@@ -1,0 +1,131 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193;200007763:201336100",
+      "offer_sale_price": "12.55",
+      "sku_id": "12000052858751792",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034079518705,
+      "sku_price": "25.10",
+      "offer_bulk_sale_price": "12.55",
+      "sku_available_stock": 2,
+      "id": "14:193;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S79ec9b0cc36445f1a1489eb3fda4ee03P.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3ded3ac529c1455ab5139956b78d804cB.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000285172407,
+       "media_url": "https://video.aliexpress-media.com/play/5000285172407.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S7a66fa05b7144c8dbaa5aefd7d0aeae1L.jpg;https://ae01.alicdn.com/kf/Sdeac268d04c54dae9a0cea45ee6cd70e1.jpg;https://ae01.alicdn.com/kf/S1a45007f6ae04db7a5632bb6792944fax.jpg;https://ae01.alicdn.com/kf/Sa38461fc1abd43c4af1565580c4e8af8D.jpg;https://ae01.alicdn.com/kf/Se300edc634ea4b579cc85a4da52d6889H.jpg;https://ae01.alicdn.com/kf/S85386cea44a843e1bd0eb1e8f7b9ed533.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 15,
+    "package_length": 16,
+    "gross_weight": "0.527",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010572768392,
+    "sub_product_id": "{\"US\":3256810386453640}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u3010Dual Use\u3011Use the knock box as a stand to press the espresso with your pestle or to get rid of used coffee beans. It is widely used in home, office, caf\u00e9, restaurant, club, pub, milk tea shop, hotel and so on. Perfect as an espresso accessory and a practical tool for brewing coffee.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Multipurpose Material\u3011The hammer box is made of premium ABS material with a durable, anti-slip and wear-resistant pattern. They are also a great ingredient for recycling the collected coffee residues as a great natural fertilizer for the garden.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Easy to clean and non-slip\u3011The circular, non-slip silicone gasket base protects your table with shock absorption and resistance to moving during use. Don't slip or scratch your kitchen counter. The coffee waste bin can be completely removed and easily cleaned under water or in the dishwasher, making the coffee pot easier to use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Strong Removable Rod\u3011Detachable rubber rod is easy to clean, has very good cushioning properties, will not sneak or scratch the casting filter, help eliminate spillage and reduce noise when using.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Lightweight and Portable\u3011In most espresso machines, the coffee waste basket fits into the drip tray in a space-saving way, so it's always tidy and ready to use at all times.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S02e54109683548c7bd671a8e7b4aaa872.jpg\",\"style\":{\"width\":2560,\"height\":2381}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S57eda8e573d44a4887410c2abe87d26ax.jpg\",\"style\":{\"width\":2560,\"height\":2133}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S788f0e831c7b411a8d190b5d476359e1g.jpg\",\"style\":{\"width\":2560,\"height\":2133}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1075a278d3264efb95bb58e32ff156c2s.jpg\",\"style\":{\"width\":2560,\"height\":2133}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2130787fea2546b184090fb091d330ee0.jpg\",\"style\":{\"width\":2560,\"height\":2237}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1d8b66bf4e1a40e89abef9bde49b5deeg.jpg\",\"style\":{\"width\":2560,\"height\":2133}}}]}",
+    "subject": "Leeseph Coffee Knock Box Residue Dump Container, Non-slip Durable Barista Grinding Waste Collection Box Fat Body with Knock Bar",
+    "evaluation_count": "44",
+    "sales_count": "93",
+    "sl_related_product_id": 1005005709013003,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 201906405,
+    "product_id": 3256810386453640,
+    "detail": "<p>\u3010Dual Use\u3011Use the knock box as a stand to press the espresso with your pestle or to get rid of used coffee beans. It is widely used in home, office, caf\u00e9, restaurant, club, pub, milk tea shop, hotel and so on. Perfect as an espresso accessory and a practical tool for brewing coffee.</p><p>\u3010Multipurpose Material\u3011The hammer box is made of premium ABS material with a durable, anti-slip and wear-resistant pattern. They are also a great ingredient for recycling the collected coffee residues as a great natural fertilizer for the garden.</p><p>\u3010Easy to clean and non-slip\u3011The circular, non-slip silicone gasket base protects your table with shock absorption and resistance to moving during use. Don&#x27;t slip or scratch your kitchen counter. The coffee waste bin can be completely removed and easily cleaned under water or in the dishwasher, making the coffee pot easier to use.</p><p>\u3010Strong Removable Rod\u3011Detachable rubber rod is easy to clean, has very good cushioning properties, will not sneak or scratch the casting filter, help eliminate spillage and reduce noise when using.</p><p>\u3010Lightweight and Portable\u3011In most espresso machines, the coffee waste basket fits into the drip tray in a space-saving way, so it&#x27;s always tidy and ready to use at all times.</p><p><img src=\"https://ae01.alicdn.com/kf/S02e54109683548c7bd671a8e7b4aaa872.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S57eda8e573d44a4887410c2abe87d26ax.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S788f0e831c7b411a8d190b5d476359e1g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1075a278d3264efb95bb58e32ff156c2s.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2130787fea2546b184090fb091d330ee0.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1d8b66bf4e1a40e89abef9bde49b5deeg.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202180035,
+      "attr_name": "Brand Name",
+      "attr_value": "Leeseph"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 351785,
+      "attr_name": "Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21015bde17960652513488153",
+  "_trace_id_": "2140f88817960652513464715e0f39"
+ }
+}

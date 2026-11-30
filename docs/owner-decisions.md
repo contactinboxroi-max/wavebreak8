@@ -6192,3 +6192,12 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **Done on it:** `research/findings/2026-11-30-q-0152.md`, 15 candidates against eight boxes. The rolling knife
   sharpener checks the most (5 yes, 2 half, 1 no); the clipper is next.
 - **Not decided.** Nothing live changed.
+
+## 2026-11-30, night: the scoreboard shown; a wider hunt found nothing better (owner: "Keep looking")
+- **Shown:** `research/findings/2026-11-30-q-0152.md`, the rolling knife sharpener leading with five boxes. Asked
+  whether to read it in depth or keep looking, **the owner: "Keep looking"**.
+- **Done on it:** `research/findings/2026-11-30-q-0153.md`. 215 products, 15 costed at the supplier: none costs a
+  third of its Amazon price. The sharpener stays the best found.
+- **Claude's reading, not the owner's:** more searching of this kind will not find it; the sum itself has to
+  change (cost, or a price above Amazon's that holds).
+- **Not decided.** Nothing live changed.

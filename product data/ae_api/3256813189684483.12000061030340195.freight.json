@@ -1,0 +1,30 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "YUNEXPRESS_STANDARD",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 18,
+      "tracking": true,
+      "shipping_fee_format": "$25.57",
+      "delivery_date_desc": "Dec 10 - 18",
+      "company": "YunExpress Standard Shipping",
+      "ship_from_country": "CN",
+      "min_delivery_days": 10,
+      "shipping_fee_cent": "25.57"
+     }
+    ]
+   }
+  },
+  "request_id": "0baf053b17960652034574835",
+  "_trace_id_": "21013cc017960652034553395e0fa2"
+ }
+}
