@@ -6047,3 +6047,20 @@ and 2 passed; 9 in a morning and 1 passed) and the number that would prove it wr
 - **Wrong if:** fewer than 1 in 4 of the Shorts of 2026-11-30 to 2026-12-06 pass 1,000 views (read with
   `python brand_post.py youtube-read`).
 - **Not cut for YouTube yet, so skipped in the order:** same-photos, wtf-is, gift-lied, laughing-at, funny-c.
+
+## 2026-11-30, about 06:30 UTC: what goes out, and a pace test (owner: "I don't", "no pinterest", "I want to find the best way to do it", "Yes")
+Asked how many posts were scheduled on each platform and why so few, the owner said "I don't" to still wanting 10 on
+each, "no pinterest", and, offered 6 a day on Claude's judgment, "I want to find the best way to do it".
+- **Read from the posting record (56 Reels at least 36 hours old):** films on a scene with no win drew a middle of
+  164, 160 and 161 views on days of 1 to 2, 3 to 5 and 6 to 8 posts; a day's views (middle 425, 2,033, 3,288) follow
+  how many winning-scene films went out; winning-scene films passed 1,000 views 1 time in 2, 4 in 6 and 6 in 15 on
+  those days. The busy days are also the later ones, so the pace is not separated from the scenes wearing out.
+- **Shown and approved ("Yes"):** stop posting films on scenes that already failed; each day winning-scene films plus
+  one or two new pictures; test the pace by alternating days of 3 and 6 winning-scene films.
+- **Done:** `brand_post.SHELVED` (16 queued films on scenes with no win leave the queue); `brand_post.PLAN` for
+  2026-11-30 to 2026-12-03 (5, 8, 5 and 8 Reels, each day with 2 on a scene not posted yet, noon kept as a Reel hour
+  for the Story); charter `brand_reels_per_day` 10 to 8, `facebook_reels_per_day` 10 to 8, `threads_posts_per_day`
+  10 to 4 (a guess, said so); Pinterest stopped (calendar `pinterest-masks` done). Read on 2026-12-05 (calendar
+  `pace-test-2026-12`). The plan covers 4 days: 20 winning-scene films were queued; batch 33's seven wait for a yes.
+- **Same read:** lift-unbox-wife, the chairlift unboxing, stood at 1,599 views 6 hours after posting (skip 38.9%):
+  a fourth opening scene past 1,000.

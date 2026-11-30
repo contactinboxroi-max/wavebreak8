@@ -268,6 +268,48 @@ STILLS = {"old-man-winter": {
                                "Ends Monday, November 30. Link in bio."),
 }}
 
+# WHAT GOES OUT, AND THE PACE TEST (owner "Yes", 2026-11-30, after reading 56 Reels at least 36 hours old: a film on a
+# scene with no win gets about 160 views at any pace, a day's views come from its winning-scene films, and those passed
+# 1,000 views 4 times in 6 on days of 3 to 5 posts and 6 times in 15 on days of 6 to 8; docs/owner-decisions.md).
+# SHELVED: queued films whose opening scene was posted before with no film over 1,000 views. They leave the queue.
+SHELVED = {"old-man-winter": (
+    "life-with", "caught-up", "guess-wrong", "watch-this", "face-b", "wait-c", "apres-c", "nothing-changed", "bar-down",
+    "last-run-local", "singles-local", "stash", "yesterday", "send-this-stare", "pov-dad", "count")}
+QUEUE = {b: [n for n in q if n not in SHELVED.get(b, ())] for b, q in QUEUE.items()}
+# PLAN: the Reels of a US Eastern day, in order, in place of the queue's next ones. Days of 3 winning-scene films and
+# days of 6 take turns, each with 2 films on a scene not posted yet, the scenes spread alike (one dad-on, box-fall and
+# shop-laugh on a 3 day, two of each on a 6 day as far as the supply goes). Read on 2026-12-05: how many winning-scene
+# films passed 1,000 views on each kind of day. A day's slots are that many hours spread over SLOTS_ET (day_hours).
+PLAN = {"old-man-winter": {
+    "2026-11-30": ["stop-asking", "three-faces", "wont-make-happy", "dad-502", "wtf-is"],
+    "2026-12-01": ["keep-up", "planner-crazy", "im-both", "laughing-at", "not-the-problem", "obsessed-crew",
+                   "new-instructor", "pop-in"],
+    "2026-12-02": ["trip-needs", "act-normal", "soul-craves", "which-one", "funny-c"],
+    "2026-12-03": ["no-enemies", "lift-unbox-boys", "spot", "cant-take", "born-old", "designer-crazy", "lodge-round",
+                   "world-of"],
+}}
+
+
+def plan_of(brand, day):
+    """The planned Reels of a US Eastern day (an ISO date), or None on a day with no plan."""
+    return PLAN.get(brand, {}).get(day)
+
+
+def spread_hours(n):
+    """n posting hours a day, spread evenly over the Reel hours of SLOTS_ET (5: 8, 12, 15, 20, 22)."""
+    if n >= len(SLOTS_ET):
+        return list(SLOTS_ET)
+    return [SLOTS_ET[round(i * (len(SLOTS_ET) - 1) / max(n - 1, 1))] for i in range(n)]
+
+
+def day_hours(day):
+    """The Reel hours of a US Eastern day: the plan's number spread over the day, or every Reel hour with no plan."""
+    plan = next((p[day] for p in PLAN.values() if day in p), None)
+    if not plan:
+        return list(SLOTS_ET)
+    # noon stays a Reel hour on every planned day: the day's Story goes out with the noon Reel (STORY_ET)
+    return list({5: (8, 12, 15, 20, 22), 8: (8, 9, 12, 13, 15, 17, 20, 22)}.get(len(plan)) or spread_hours(len(plan)))
+
 
 def is_still(brand, name):
     return name in STILLS.get(brand, {})
@@ -716,7 +758,7 @@ def film_path(brand, name):
 def slot_of(t):
     """(the US Eastern day, the slot's hour) if t falls inside an open slot, else None."""
     e = t.astimezone(ET)
-    for h in reversed(SLOTS_ET):        # the latest slot that has begun: slots now sit 2 hours apart, inside the
+    for h in reversed(day_hours(e.date().isoformat())):   # the latest slot that has begun: slots sit 2 hours apart, inside the
         if h <= e.hour < h + SLOT_OPEN_HOURS:   # 3 hours one stays open
             return e.date().isoformat(), h
     return None
@@ -756,6 +798,9 @@ def next_film(brand, still=False, t=None):
         left = [n for n in left if day[n] == today] + [n for n in left if not day[n]]
     else:
         t = t or now()
+        plan = plan_of(brand, t.astimezone(ET).date().isoformat())
+        if plan is not None:              # a planned day posts its own films in its own order, and nothing else
+            return next((n for n in plan if n not in done and film_path(brand, n).exists()), None)
         pins, slot = PINS.get(brand, {}), slot_of(t)
         closed = lambda p: dt.datetime.combine(dt.date.fromisoformat(p[0]), dt.time(p[1]), ET) \
             + dt.timedelta(hours=SLOT_OPEN_HOURS) <= t
@@ -780,8 +825,10 @@ def gates(brand, t=None, online=True):
     name = next_film(brand, still, t)
     if charter.dial("SOCIAL_POST")[0] == "never":
         why.append("the SOCIAL_POST dial reads never")
+    plan = None if still else plan_of(brand, t.astimezone(ET).date().isoformat())
     if not name:
-        return why + [f"the queue is empty: every {what} in QUEUE has been posted"]
+        return why + ([f"today's {len(plan)} planned Reels are out (PLAN)"] if plan else
+                      [f"the queue is empty: every {what} in QUEUE has been posted"])
     if not slot:
         why.append(f"no slot is open: it is {t.astimezone(ET):%H:%M} US Eastern and Reels go out at "
                    + " and ".join(f"{h}:00" for h in SLOTS_ET) + ", stills at "
@@ -792,6 +839,8 @@ def gates(brand, t=None, online=True):
         why.append(f"the {slot[1]}:00 slot of {slot[0]} is held for {HELD[tuple(slot)]}, posted by hand from the app")
     day =t.astimezone(ET).date().isoformat()
     cap = charter.limit("brand_stills_per_day" if still else "brand_reels_per_day")
+    if plan:
+        cap = min(cap, len(plan))
     if sum(p.get("slot", [None])[0] == day and kind_of(p) == ("still" if still else "reel") for p in hist) >= cap:
         why.append(f"{cap} {what}s already went out today (the charter's number)")
     gap = charter.limit("social_post_min_gap_minutes")
@@ -935,10 +984,7 @@ def youtube_words(brand, name):
 def youtube_hours(n=None):
     """The US Eastern hours a Short is released at: the charter's number of them, spread evenly over the Reel hours
     (4 a day: 8 AM, 1 PM, 5 PM, 10 PM; owner "yes", 2026-11-29, after bulk uploads did worse)."""
-    n = int(n or charter.limit("youtube_shorts_per_day"))
-    if n >= len(SLOTS_ET):
-        return list(SLOTS_ET)
-    return [SLOTS_ET[round(i * (len(SLOTS_ET) - 1) / max(n - 1, 1))] for i in range(n)]
+    return spread_hours(int(n or charter.limit("youtube_shorts_per_day")))
 
 
 def youtube_times(t, taken, k):
@@ -1951,6 +1997,16 @@ def selftest():
     want("youtube hours: the charter's number a day, spread over the Reel hours; ten a day is every Reel hour",
          youtube_hours(4) == [8, 13, 17, 22] and youtube_hours(10) == list(SLOTS_ET) and len(youtube_hours()) == min(
              int(charter.limit("youtube_shorts_per_day")), len(SLOTS_ET)))
+    planned = [n for d in PLAN[brand].values() for n in d]
+    want("plan: every planned Reel is in the queue, once, never a still or a shelved film; no shelved film is queued",
+         len(planned) == len(set(planned)) and all(n in QUEUE[brand] and not is_still(brand, n) for n in planned)
+         and not set(SHELVED[brand]) & set(QUEUE[brand]))
+    pt = dt.datetime(2026, 12, 1, 14, 30, tzinfo=dt.timezone.utc)                 # 9:30 AM US Eastern, a planned day of 8
+    want("plan: a planned day posts its own films first to last at its own hours, and stops at its number",
+         len(day_hours("2026-12-01")) == 8 and STORY_ET in day_hours("2026-12-01") and STORY_ET in day_hours("2026-11-30")
+         and slot_of(pt) == ("2026-12-01", 9)
+         and len(day_hours("2026-11-30")) == 5 and day_hours("2026-11-20") == list(SLOTS_ET)
+         and plan_of(brand, "2026-12-01")[0] == "keep-up" and plan_of(brand, "2026-11-20") is None)
     bd = {r["channel"]: r for r in board(brand, dt.date(2026, 11, 30))}
     want("board: all five channels in one shape, each with the charter's number; TikTok held until its date",
          list(bd) == list(CHANNELS) and all(r["per_day"] == int(charter.limit(CHANNELS[c]["per_day"])) for c, r in bd.items())
