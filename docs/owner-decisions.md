@@ -6261,3 +6261,10 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   best unit's shipping, re-aim Night One at "the gentle start".
 - **Found:** no unit with a volume setting; "battery-free" claims contradicted by buyers; best unit
   1005008983085191 landed $17.74. Night One re-aimed in the drafts. Nothing ordered, nothing live changed.
+
+## 2026-11-30, late: fix the puppy offer's weakness, not with the same product (owner: "Fix it", "Not the price problem.", "Whick do you think?", "Does it only have to be the same product?", "yes")
+- Claude first read "Fix it" as the price problem; the owner: "Not the price problem." Asked which, the owner
+  asked Claude's view: the noise. The owner then asked whether it has to be the same product: no, the buyer and
+  the problem are what was found. **"yes"** to looking at other first night products.
+- **Read:** `research/findings/2026-11-30-q-0155.md`. The litter scent blanket; breeders already send one home
+  with every puppy in a go-home pack. Nothing ordered, nothing live changed.
