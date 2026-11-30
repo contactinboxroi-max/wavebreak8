@@ -6278,3 +6278,10 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   two offers; the breeder knows the idea, the owner must be told it.
 - **Drafted:** `docs/scent-blanket-offers-draft-2026-11-30.md` (Offer A for the breeder, Offer B for the new
   owner). No price, nothing built, ordered or live.
+
+## 2026-11-30, late night: scent blanket offers written (owner: "keep looking. I believe in you", "Keep looking", then "Yes, write them")
+- **Found first:** the AKC advises a blanket that smells like the mother; puppies know their mother's smell (Hepper
+  1994); a familiar smell lowered a stress hormone in dogs left alone (2016, 28 dogs); forum owners using the
+  blanket alone 8 good, 1 bad. No test on puppies, so no promise of less crying (q-0157 to q-0159).
+- **Written:** `docs/scent-blanket-offer-copy-2026-11-30.md`, both offers. No stranger's quote used as a
+  testimonial. Waiting on the owner: the wording, each price, the promise. Nothing live changed.

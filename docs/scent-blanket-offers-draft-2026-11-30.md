@@ -5,6 +5,8 @@ build the offer for both avatars?" Evidence: `research/findings/2026-11-30-q-015
 below is tied to what buyers said, with its count. Hormozi's order (one buyer, the result they want, each worry
 answered, a promise, a name) is Claude's memory of the books, not read from their pages.
 
+**The final wording is in `docs/scent-blanket-offer-copy-2026-11-30.md`** (owner: "Yes, write them", 2026-11-30).
+
 **What the product is:** a small, soft, washable blanket that is rubbed on the mother and littermates before the
 puppy leaves, so the puppy's first nights smell like home. No noise, no battery, no size, nothing to swallow
 but fabric. The supplier sells small fleece pet blankets at $1.68 to $5.82 before freight (q-0155).
