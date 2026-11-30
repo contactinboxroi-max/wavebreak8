@@ -6138,3 +6138,11 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   Claude's reading: the ad finds people who were not shopping, so the sellers' edge is paid ads tested in bulk.
 - **Asked whether paying for ads again is on the table, the owner: "I want to start organically."**
 - **Not decided:** which of the two buyers, and whether the clipper stays the product. Nothing live changed.
+
+## 2026-11-30, about 16:30 UTC: corrected: "start organically" is not "no ads" (owner: "I didn't say no ads at all never.")
+- **Claude's misreading:** the entry above and research q-0146 treated "I want to start organically" as "will not
+  pay for ads", and Claude proposed to drop the clipper when no unpaid clipper film over 100K views was found.
+- **The owner's words:** "I didn't say no ads at all never. I just said I want to start organically so I minimise
+  money wasted by doubling down on what's proven to work".
+- **What stands:** post unpaid first to learn what works, then put ad money behind what proved itself. The
+  clipper is not dropped. The finding, the queue and `docs/lanes.md` now say this. Nothing live changed.
