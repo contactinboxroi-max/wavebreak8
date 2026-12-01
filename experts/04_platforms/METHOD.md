@@ -99,3 +99,6 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 **Instagram Reel plays are unreadable logged out; Trial Reel insights (2026-12-01)**
 - research/findings/2026-12-01-q-0048.md: 0 of 12 Reel versions read; Instagram sends logged-out requests to a login page, so cross-platform play pairs need the owner's logged-in view.
 - research/findings/2026-12-01-q-0051.md: Instagram's Trial Reels page lists views, likes, comments, shares after about 24 hours; no followers vs non-followers split of views found (reach has one, per a secondary source). Owner line: check the split in the app on the first Trial Reel.
+
+**Hashtag and search pages list no posts (2026-12-01)**
+- research/findings/2026-12-01-q-0058.md and research/findings/2026-12-01-q-0064.md: TikTok tag and search pages, Bing, DuckDuckGo, Brave, YouTube results and the web search tool named 1 post URL in 9 routes (already known, 188 likes) and 0 at 100K+; Reddit and tikwm search returned 403. New mask references come only from links the owner pastes.
