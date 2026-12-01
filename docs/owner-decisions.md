@@ -6414,3 +6414,7 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   Checked at 375 px: 5 gallery photos, no sideways scroll, PayPal buttons load.
 - **This branch is ahead of the live site** (the US block, the maker's photos, three more photos removed): none of
   those has the owner's yes. Do not run `deploy.sh main` from it without one.
+
+## 2026-12-01: Up Again, free traffic on all platforms (owner: "Yes start with free traffic. All platforms. Build brand. Go")
+- Started: `docs/upagain-brand-kit-2026-12-01.md` (names, bios, sign up steps, three first posts, film guesses).
+- No paid ads. No post is approved yet: each needs a yes to the exact picture and words. Posts a day: not decided.
