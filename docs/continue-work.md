@@ -640,3 +640,17 @@ A second session did what the first structure audit left out. Read these two fil
 - Study ads properly (frames at 4 then 2 a second, and the sound) and claim only what was checked; my own ad
   checklist did not predict watching on our 20 Reels (`docs/next-ad-research-2026-11-09.md`).
 - Short answers: lead with the answer, keep every number and caveat. No em or en dashes anywhere.
+
+## Added 2026-12-01: Up Again (older dog brand), built properly; waiting on the owner to go live
+- **Method:** market first, then offer, then product, from Mark's and Alex's own words (`docs/market-method-2026-12-01.md`).
+  Market: owners of older dogs (passed Alex's four tests, q-0164). Pain in their words (q-0165).
+- **Offer and product:** `docs/older-dog-offer-2026-12-01.md`. Back on the Bed steps, Petfairs US warehouse 4 step foam
+  stairs (UUWWU0200502, $26.48 with free shipping, 3 to 7 days), for small dogs up to 25 lb (measured, q-0171).
+  $69 launch (then $89), two sets $119, 14 day "uses them or refund, keep them" promise. All the owner's decisions,
+  in `docs/owner-decisions.md` 2026-12-01.
+- **Site:** `cloudflare/upagain/` (page, thank you page with the first three days plan, PayPal checkout function and
+  its passing test). Four real buyers' photos of the same unit, labelled. Support email: the masks page's.
+- **Not done, owner said "Not yet" (2026-12-01):** create the Cloudflare Pages project, the owner sets the PayPal keys
+  on it, a yes to publish, one test payment. Fulfilment: the owner orders at Petfairs by hand at first; a tool later.
+- **Still unread:** Petfairs' dropship terms (owner: "Skip for now"); the unit's real delivery days (no test order,
+  owner: "find everything online").
