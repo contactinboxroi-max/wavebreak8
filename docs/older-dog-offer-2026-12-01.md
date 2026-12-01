@@ -66,3 +66,7 @@ pay more for that is not known until it is shown to them** (Claude's judgement, 
   floor is about $29 to $32, against $17.99 for the Amazon best seller. The pads work but fall off in hours to days
   ("Lasted all of 8 hours"), so buyers buy again; the strapped socks stay on (1 of 47 worded reviews mentions it).
 - **Waiting on the owner:** keep "Back on the Bed" at about $98, or re-aim the offer at slipping.
+
+## Where it is sold (owner, 2026-12-01)
+A new brand on its own lander, like the masks page, not eBay. So the price is set on the offer, not against
+competing listings; Amazon's price is proof of what buyers pay today, not a cap.

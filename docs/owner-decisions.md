@@ -6317,3 +6317,10 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 ## 2026-12-01: step 4, the older dog offer drafted (owner: "Yes, build the offer")
 - **Draft:** `docs/older-dog-offer-2026-12-01.md`, for the bed and couch. Waiting on the owner: the wording, the
   promise and the price. Nothing live changed.
+
+## 2026-12-01: the older dog offer is a new brand, sold on its own lander (owner)
+- **The owner:** "The offer would not be sold on eBay, but on a lander similar to the masks page. We're building
+  another brand, just properly this time." Then "Continue anyway. I don't care about the charter".
+- **What it changes:** buyers see the offer, not competing listings, so the price is set on the offer's value
+  (Mark sells from his own site at $100 to $400 an order). Amazon's price stays as proof of what buyers pay
+  today, not as a cap. The charter's second brand gate already reads WAIVED (2026-11-25).
