@@ -6355,3 +6355,11 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **Shown first:** of 235 foam step owners who named a weight, 83% happy up to 15 lb, 59% from 16 to 25 lb
   (research/findings/2026-12-01-q-0171.md). The lander draft now says "for small dogs up to 25 lb", the $69
   launch price, the 14 day promise, and to zip the two pieces and check them.
+
+## 2026-12-01: Up Again page may use real buyers' photos of the steps, risk accepted (owner: "I accept the risk")
+- **What:** buyers' own review photos of the same unit (found online, e.g. the ZOMISIA twin on Amazon), each
+  checked against the build (4 steps, two pieces, zip), labelled "A buyer's own photo", as on the masks page
+  (owner "yes buyers photos from reviews", 2026-11-12). The photos belong to their takers; the owner accepts the
+  takedown risk.
+- **Why the label (said to the owner):** it makes the photo proof, and without it a stranger's photo reads as our
+  customer's, which US rules treat as a deceptive testimonial.
