@@ -41,6 +41,7 @@
   .fine { font-size: 13.5px; color: var(--soft); margin: 10px 0 0; }
   .fine b { color: var(--ink); }
 
+  .shot { display: block; width: 100%; max-width: 360px; height: auto; margin: 16px auto 0; border-radius: 14px; background: #fff; }
   .packs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 16px 0 12px; }
   .opt { position: relative; display: block; text-align: center; padding: 12px 6px 10px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--card); cursor: pointer; line-height: 1.3; }
   .opt.on { border-color: var(--deep); box-shadow: inset 0 0 0 1px var(--deep); }
@@ -126,6 +127,7 @@
     <p class="spec">4 steps &middot; 18 in to the top &middot; for beds up to about 23 in &middot; for small dogs up to 25 lb</p>
     <p class="fine"><b>Launch price for the first 50 families, then $89.</b> <b>Order by December 14 for Christmas.</b></p>
 
+    <img class="shot" id="shot" src="img/steps-grey.jpg" width="640" height="640" alt="The grey four step foam dog stairs">
     <div class="packs" role="radiogroup" aria-label="Choose">
       <label class="opt on"><input type="radio" name="pack" value="1" checked><b>The Steps</b><span>$69</span><small><s>$89</s> launch price</small></label>
       <label class="opt"><input type="radio" name="pack" value="2"><b>Two sets</b><span>$119</span><small>bed and couch, $59.50 a set</small></label>
@@ -213,7 +215,7 @@
 // Choices: which pack and which colour. The price shown is the page's; the price charged is set by functions/pay.js.
 const PRICE = { 1: 69, 2: 119 }, PACKNAME = { 1: "The Steps", 2: "Two sets" }, COLOR = { grey: "Grey", beige: "Beige", brown: "Brown" };
 const pick = () => ({ pack: document.querySelector('.packs input:checked').value, color: document.querySelector('.colors input:checked').value });
-const show = () => { const p = pick(); document.getElementById('total').textContent = PACKNAME[p.pack] + ", " + COLOR[p.color] + ": $" + PRICE[p.pack] + " · free shipping"; };
+const show = () => { const p = pick(); const s = document.getElementById('shot'); s.src = "img/steps-" + p.color + ".jpg"; s.alt = "The " + p.color + " four step foam dog stairs";document.getElementById('total').textContent = PACKNAME[p.pack] + ", " + COLOR[p.color] + ": $" + PRICE[p.pack] + " · free shipping"; };
 document.querySelectorAll('.opt input, .colors input').forEach(i => i.addEventListener('change', () => {
   const g = i.closest('.packs, .colors');
   g.querySelectorAll('label').forEach(l => l.classList.toggle('on', l.contains(i)));
