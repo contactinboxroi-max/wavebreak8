@@ -1958,6 +1958,29 @@
    "why": "owner: Yes, find US stock",
    "p": 1,
    "asked": "2026-12-01"
+  },
+  {
+   "id": "q-0170",
+   "areas": [
+    "products"
+   ],
+   "question": "Is the Petfairs 4 step foam stair sold elsewhere with buyer reviews, and what do its buyers say about stability, dog size, height and returns?",
+   "done_when": "the unit found by reverse image search; its rating and review counts read; one, two, three and five star reviews read and the failures named with quotes",
+   "why": "owner: No need test order. find everything online",
+   "p": 1,
+   "asked": "2026-12-01"
+  },
+  {
+   "id": "q-0171",
+   "areas": [
+    "audience",
+    "products"
+   ],
+   "question": "For foam dog steps, what do buyers' dogs weigh, and how does satisfaction change with the dog's weight?",
+   "done_when": "weight naming reviews of at least 5 foam step listings read for every star rating; dog weights extracted; share of owners and of 1-2 and 4-5 star reviews per weight band, weighted by how many reviews each star holds; extraction spot checked",
+   "why": "owner: measured? how well? then yes",
+   "p": 1,
+   "asked": "2026-12-01"
   }
  ]
 }

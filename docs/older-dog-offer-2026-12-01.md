@@ -125,3 +125,6 @@ prices (to be tested, launch discount allowed), the promise, delivery days (afte
 photos (our own, after the test order; no supplier or stranger photos), checkout. No star rating and no health claim.
 Every fact's source is listed at the bottom of the file.
 - **Brand name: Up Again** (owner, 2026-12-01). Domains that read free: upagaindog.com, upagainpets.com, upagainco.com.
+- **Who foam steps are for, measured (research/findings/2026-12-01-q-0171.md):** of 235 owners who named a dog weight
+  across 6 foam step listings, about 52% have dogs up to 15 lb and 23% 16 to 25 lb. Up to 15 lb, 83% give 4 or 5 stars;
+  16 to 25 lb, 59%. The earlier "median 55 lb" and "under 20-25 lb" were weak and are replaced by this.
