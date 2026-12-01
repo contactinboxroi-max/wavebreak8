@@ -6368,3 +6368,6 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - The four real buyers' photos of the same 4 step unit (Amazon B0D93SVX2L review images 81NJLvGPi-L, 61Lz9iz4S-L,
   71XbjTEij2L, 71-07BFTtgL) are on the lander draft, each labelled "A buyer's own photo". Saved in
   cloudflare/pages/drafts/older-dog/img/. Nothing live.
+
+## 2026-12-01: Up Again two sets at $119 (owner: "ok 2 sets", "yes 119")
+- Two sets (bed and couch) $119, $59.50 a set; cost $52.96 delivered. On the lander draft. Nothing live.
