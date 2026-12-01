@@ -58,3 +58,15 @@ ideas only. No health claims; no AI picture passed off as real.
 ## Where posts go
 Instagram and Facebook can go through `brand_post.py` once Up Again is added to it and steps 1 and 2 are done.
 TikTok, YouTube and Pinterest go through the browser. How many a day is not decided.
+
+## Instagram profile, set 2026-12-01 (owner: "fix the profile", then "Do it according to this video (except the profile selfie)")
+The video: https://www.instagram.com/reel/DbmiAK2yblU/ (devinjatho, 48.1K likes, heard in full): photo; name plus a
+searchable keyword; bio with the pitch, social proof and a next step to the link; highlights with customer wins,
+testimonials and the offer; pinned posts on the offer, the best customer story, the most followed post.
+- **Photo:** `brand/upagain/profile.png` (the wordmark; no selfie, owner). Done.
+- **Name:** "Up Again | Dog Stairs for Bed" (Instagram allows two name changes in 14 days). Done.
+- **Bio:** "Bed steps for small old dogs (up to 25 lb) / Your dog uses them in 14 days, or full refund / Does your bed fit?
+  Check in 10 seconds below". Done. No social proof line: we have no buyers of our own yet.
+- **Link:** Instagram's web page says links are edited only in the app: the owner adds https://upagain-al6.pages.dev.
+- **Highlights:** need Stories and are made only in the app; none until there are customer wins.
+- **Pinned posts:** when an offer film and a customer story exist.
