@@ -30,7 +30,7 @@
   .gal { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 20px; scrollbar-width: none; max-width: 560px; margin: 0 auto; }
   .gal::-webkit-scrollbar { display: none; }
   .gal figure { flex: 0 0 88%; margin: 0; position: relative; scroll-snap-align: center; }
-  .gal img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 14px; background: #ddd; }
+  .gal img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 14px; background: #ddd; }
   .gal figcaption { position: absolute; left: 10px; bottom: 10px; background: rgba(255,255,255,.92); color: var(--ink); font-size: 12px; font-weight: 600; line-height: 1.4; padding: 3px 9px; border-radius: 20px; }
   .ph { flex: 0 0 88%; aspect-ratio: 4 / 5; scroll-snap-align: center; border-radius: 14px; background: #DCD6CB; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; color: #5E5A52; font-size: 14px; font-weight: 600; line-height: 1.45; }
 
@@ -111,7 +111,10 @@
 <a class="mast" href="#">Up Again<small>For dogs who have been with you a long time</small></a>
 
 <div class="gal" aria-label="Photos">
-  <figure><img src="img/buyer-bed-dogs.jpg" alt="A buyer's own photo: grey four step foam dog stairs against a bed, two small dogs lying on the bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
+  <!-- Hero: a staged campaign photo made 2026-12-01 in the owner's Gemini from Petfairs' own photo of the grey unit
+       (four steps, tag), checked frame by frame for steps, paws and hands. Not a buyer's photo, so no buyer label. -->
+  <figure><img src="img/hero-bedtime.jpg" width="904" height="1128" fetchpriority="high" alt="An old grey-muzzled terrier climbing the grey four step foam stairs onto the bed at night, its owner smiling from the bed"></figure>
+  <figure><img loading="lazy" src="img/buyer-bed-dogs.jpg" alt="A buyer's own photo: grey four step foam dog stairs against a bed, two small dogs lying on the bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
   <figure><img loading="lazy" src="img/buyer-dog-climbing.jpg" alt="A buyer's own photo: a small dog climbing the grey foam steps up onto a bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
   <figure><img loading="lazy" src="img/buyer-chihuahua.jpg" alt="A buyer's own photo: a small white Chihuahua standing on the grey foam steps"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
   <figure><img loading="lazy" src="img/buyer-small-dog-bed.jpg" alt="A buyer's own photo: a small dog beside the grey foam steps at the side of a bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
