@@ -19,11 +19,11 @@ each post needs the owner's yes to the exact picture and words.
 - **Facebook (about):** Bed steps for small old dogs. Free US shipping. 14 day promise.
 
 ## The owner's steps (passwords, codes and terms are the owner's)
-1. Instagram: create the account, switch it to Business or Creator, link it to the Up Again Facebook Page.
+1. Done 2026-12-01 (@upagaindogs). Instagram: create the account, switch it to Business or Creator, link it to the Up Again Facebook Page.
 2. Let the posting key see the Up Again Page and Instagram. The key is a USER key (docs/marketing/meta.md), so no system
    user is involved (an earlier version of this step was wrong). Facebook settings, Business integrations, Wavebreak8
-   Posting: add Up Again and @upagaindogs, and keep every Page and account already ticked. Read 2026-12-01: the key
-   lists two Pages (Old Man Winter Co., Wavebreak8), not Up Again.
+   Posting: add Up Again and @upagaindogs, and keep every Page and account already ticked. **Done 2026-12-01** (owner: "added"), read the same day: the key lists all three Pages and can post on each.
+   Up Again Page 1401813039692469, Instagram @upagaindogs 17841470527645488.
 3. TikTok: create the account. A clickable bio link may not be offered to a new account.
 4. YouTube: create an "Up Again" channel.
 5. Pinterest: create a business account.
