@@ -6391,4 +6391,7 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **Hero:** a staged bedtime photo made in the owner's Gemini from Petfairs' grey photo (an old terrier climbing the
   four steps onto the bed, its owner smiling), unlabelled; the buyers' photos follow it. Owner: "Keep it".
 - **Known:** the buyers' photos show a different cover weave from Petfairs' photos.
-- **Still the owner's:** a yes to publish, then one test payment.
+- **Published (owner: "Yes, publish"):** https://upagain-al6.pages.dev, draft banner and noindex removed (the thank you
+  page stays noindex); `bash cloudflare/upagain/deploy.sh main`. Checked: the page at 375 px, PayPal buttons load, and
+  the keys work (PayPal made an unpaid $69 order, 065086164D616614S, left to expire). Not yet done: a real paid test
+  order, which is the owner's to pay and refund.

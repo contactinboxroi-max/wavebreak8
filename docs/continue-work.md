@@ -651,8 +651,8 @@ A second session did what the first structure audit left out. Read these two fil
 - **Site:** `cloudflare/upagain/` (page, thank you page with the first three days plan, PayPal checkout function and
   its passing test). Four real buyers' photos of the same unit, labelled. Support email: the masks page's.
 - **Going live (owner: "start now", 2026-12-01):** Pages project `upagain` made, address upagain-al6.pages.dev; the
-  draft (banner, noindex) is on draft.upagain-al6.pages.dev (`bash cloudflare/upagain/deploy.sh draft`). Left: the
-  owner sets the PayPal keys on it (Production), a yes to publish (`deploy.sh main`, banner and noindex removed
-  first), one test payment. Fulfilment: the owner orders at Petfairs by hand at first; a tool later.
+  draft (banner, noindex) is on draft.upagain-al6.pages.dev (`bash cloudflare/upagain/deploy.sh draft`). LIVE since
+  2026-12-01 at https://upagain-al6.pages.dev (owner: "Yes, publish"; keys set by the owner; PayPal accepted them).
+  Left: one paid test order (the owner pays and refunds); then traffic. Fulfilment: the owner orders at Petfairs by hand at first; a tool later.
 - **Still unread:** Petfairs' dropship terms (owner: "Skip for now"); the unit's real delivery days (no test order,
   owner: "find everything online").
