@@ -6393,5 +6393,5 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **Known:** the buyers' photos show a different cover weave from Petfairs' photos.
 - **Published (owner: "Yes, publish"):** https://upagain-al6.pages.dev, draft banner and noindex removed (the thank you
   page stays noindex); `bash cloudflare/upagain/deploy.sh main`. Checked: the page at 375 px, PayPal buttons load, and
-  the keys work (PayPal made an unpaid $69 order, 065086164D616614S, left to expire). Not yet done: a real paid test
-  order, which is the owner's to pay and refund.
+  the keys work (PayPal made an unpaid $69 order, 065086164D616614S, left to expire). No paid test order: owner "Skip the test"
+  (2026-12-01); the first real buyer's order is the first full check.

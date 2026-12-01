@@ -653,6 +653,6 @@ A second session did what the first structure audit left out. Read these two fil
 - **Going live (owner: "start now", 2026-12-01):** Pages project `upagain` made, address upagain-al6.pages.dev; the
   draft (banner, noindex) is on draft.upagain-al6.pages.dev (`bash cloudflare/upagain/deploy.sh draft`). LIVE since
   2026-12-01 at https://upagain-al6.pages.dev (owner: "Yes, publish"; keys set by the owner; PayPal accepted them).
-  Left: one paid test order (the owner pays and refunds); then traffic. Fulfilment: the owner orders at Petfairs by hand at first; a tool later.
+  No paid test (owner: "Skip the test"): watch the first real order end to end. Next: traffic. Fulfilment: the owner orders at Petfairs by hand at first; a tool later.
 - **Still unread:** Petfairs' dropship terms (owner: "Skip for now"); the unit's real delivery days (no test order,
   owner: "find everything online").
