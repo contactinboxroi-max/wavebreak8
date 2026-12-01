@@ -6383,3 +6383,12 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **Fixed:** "3. fix" (privacy, shipping and refund page added; "who we are" filled with a plain true line);
   "4. fix whatever" (height wording); "5. fix i guess" (footprint shown as a range); "8. ok whatever fix" (the
   first three days plan is on the order page).
+
+## 2026-12-01: Up Again going live, the project and the hero (owner: "start now", "Keys added", "Keep it")
+- **Project:** Cloudflare Pages `upagain`, address upagain-al6.pages.dev (the plain name was taken); the draft on
+  draft.upagain-al6.pages.dev. The owner set PAYPAL_CLIENT_ID and PAYPAL_CLIENT_SECRET on it (Production).
+- **Buy box photo:** after the owner's "no images??", Petfairs' own photo of each colour, switching with the colour.
+- **Hero:** a staged bedtime photo made in the owner's Gemini from Petfairs' grey photo (an old terrier climbing the
+  four steps onto the bed, its owner smiling), unlabelled; the buyers' photos follow it. Owner: "Keep it".
+- **Known:** the buyers' photos show a different cover weave from Petfairs' photos.
+- **Still the owner's:** a yes to publish, then one test payment.
