@@ -124,3 +124,4 @@ page's pattern. Uses the Petfairs 4 step (18 in top, beds up to 23 in). Placehol
 prices (to be tested, launch discount allowed), the promise, delivery days (after a test order), "who we are",
 photos (our own, after the test order; no supplier or stranger photos), checkout. No star rating and no health claim.
 Every fact's source is listed at the bottom of the file.
+- **Brand name: Up Again** (owner, 2026-12-01). Domains that read free: upagaindog.com, upagainpets.com, upagainco.com.

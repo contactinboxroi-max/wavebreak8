@@ -6335,3 +6335,10 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **The owner:** "we can start with a discount at first just to get some sales going if that might help".
 - **Unit picked by Claude from buyers' reviews:** 1005008831286839, backup 1005008798927330
   (`research/findings/2026-12-01-q-0167.md`). Nothing ordered, nothing live.
+
+## 2026-12-01: the older dog brand is named "Up Again" (owner: "1", from five names Claude suggested)
+- **Checks, 2026-12-01:** upagain.com and getupagain.com are registered (upagain.com showed no site);
+  upagaindog.com, upagaindogs.com, upagainpets.com, upagainco.com and shopupagain.com read as not registered
+  (registry lookup, not a guarantee). A web search found no "Up Again" trademark in pet or mobility goods; the
+  nearest are UP DOG (pet toys), WALKIN' WHEELS and K9 CARTS. A USPTO search was not run.
+- Buying a domain is the owner's. The lander draft now reads Up Again.
