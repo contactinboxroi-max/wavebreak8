@@ -17,3 +17,6 @@
 - Captions (each with the platform's AI label as well):
   - Film 1: "Who lifts their old dog onto the bed every night? (AI-made video) #seniordog #smalldogs #olddog"
   - Film 3: "Where does your old dog sleep now? (AI-made video) #seniordog #smalldogs #olddog"
+- After posting, the owner's phone screenshot showed the left edge of every word line cut off (x 34 of 720). The
+  repo's rule was not used: `brand/reels/studio.py` SAFE (120, 100, 960, 1320 at 1080 wide; about x 80 to 640, y 67
+  to 880 at 720). Owner: keep the posts, fix for next time.
