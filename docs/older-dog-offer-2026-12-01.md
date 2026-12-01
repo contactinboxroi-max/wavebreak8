@@ -105,3 +105,6 @@ competing listings; Amazon's price is proof of what buyers pay today, not a cap.
 - Petfairs holds 3 step foam stairs with a washable cover in a US warehouse, free shipping; price behind a wholesale
   account. Doba lists dog steps for dropship; price behind a login.
 - Waiting on the owner: which account to open or turn back on.
+- **CJ US stock, read signed in (2026-12-01):** no foam steps; a wooden 3 step stair, $35.92 with free US shipping,
+  3 to 8 days, 596 in stock, holds up to 150 lb, but its top step is 14.57 in (couch, not bed); a folding metal
+  4 step, $40.39 delivered, 10 in stock.
