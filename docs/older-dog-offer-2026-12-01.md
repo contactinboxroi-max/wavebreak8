@@ -150,7 +150,7 @@ cloudflare/upagain/tests/pay.test.mjs). Until PayPal keys are set, the page show
 Left, each the owner's:
 1. A Cloudflare Pages project for Up Again (address upagain.pages.dev if free) with PAYPAL_CLIENT_ID and
    PAYPAL_CLIENT_SECRET set on it, the same PayPal account as the masks page or another; never in chat or the repo.
-2. The email address buyers write to (the page and thank you page read [email]).
+2. Done: buyers write to the same email as the masks page (owner, 2026-12-01).
 3. A yes to publish, then one test payment.
 4. Fulfilment: each paid order must be placed at Petfairs to the buyer's US address and the tracking number emailed,
    as the thank you page promises. Decided: the owner, by hand at first; a tool later (owner, 2026-12-01).
