@@ -1,35 +1,368 @@
 {
- "_note": "Step 2 of starting properly (docs/market-method-2026-12-01.md). Meta Ad Library, United States, active ads, exact phrase, read 2026-12-01 in the app's built-in browser, logged out. '50000' shown without a tilde is read as the Library's top figure (Claude's reading). Amazon demand not read: Chrome's extension was disconnected and Amazon refuses AI agents in the built-in browser ('Continued access by an unauthorized AI agent violates Amazon's Conditions of Use'), not worked around.",
+ "_note": "Step 2 of starting properly (docs/market-method-2026-12-01.md). Meta Ad Library, United States, active ads, exact phrase, read 2026-12-01 in the app's built-in browser, logged out. '50000' shown without a tilde is read as the Library's top figure (Claude's reading). Amazon demand not read: Chrome's extension was disconnected and Amazon refuses AI agents in the built-in browser ('Continued access by an unauthorized AI agent violates Amazon's Conditions of Use'), not worked around. Amazon added 2026-12-01 in the owner's Chrome (extension reconnected): first search page per query, sum of 'bought in past month' labels, the same for $35+ listings, how many $35+ listings show 1K+, and the median price of listings showing 1K+. 'forgets to take pills' returned no readable listings (not read, not zero demand).",
  "sub_niches": [
-  {"family": "body pain", "sub_niche": "lower back pain from desk sitting", "phrase": "back pain", "meta_active_us": 50000, "also": {"back pain sitting": 6}},
-  {"family": "body pain", "sub_niche": "tech neck from phone and laptop", "phrase": "neck pain", "meta_active_us": 18000},
-  {"family": "body pain", "sub_niche": "heel pain in the morning", "phrase": "plantar fasciitis", "meta_active_us": 12000},
-  {"family": "body pain", "sub_niche": "knee pain on stairs", "phrase": "knee pain", "meta_active_us": 26000},
-  {"family": "skin", "sub_niche": "under eye puffiness", "phrase": "puffy eyes", "meta_active_us": 2600},
-  {"family": "skin", "sub_niche": "razor bumps after shaving", "phrase": "razor bumps", "meta_active_us": 2300},
-  {"family": "skin", "sub_niche": "cracked heels", "phrase": "cracked heels", "meta_active_us": 1100},
-  {"family": "sleep", "sub_niche": "partner snoring", "phrase": "snoring", "meta_active_us": 17000},
-  {"family": "sleep", "sub_niche": "mouth breathing at night", "phrase": "mouth breathing", "meta_active_us": 2200},
-  {"family": "sleep", "sub_niche": "night sweats, hot sleeper", "phrase": "night sweats", "meta_active_us": 5400},
-  {"family": "pets", "sub_niche": "dog pulls on leash", "phrase": "dog pulling", "meta_active_us": 310},
-  {"family": "pets", "sub_niche": "dog scared of fireworks and storms", "phrase": "dog anxiety", "meta_active_us": 120},
-  {"family": "pets", "sub_niche": "cat scratching furniture", "phrase": "scratching furniture", "meta_active_us": 110},
-  {"family": "pets", "sub_niche": "senior dog cannot jump on bed", "phrase": "senior dog", "meta_active_us": 4300},
-  {"family": "home", "sub_niche": "hair clogging shower drain", "phrase": "clogged drain", "meta_active_us": 2400},
-  {"family": "home", "sub_niche": "cold draft under door", "phrase": "drafty", "meta_active_us": 4200},
-  {"family": "men", "sub_niche": "cannot shave own back", "phrase": "back hair", "meta_active_us": 630},
-  {"family": "men", "sub_niche": "thinning hair at crown", "phrase": "hair loss", "meta_active_us": 50000},
-  {"family": "baby", "sub_niche": "baby will not sleep unless held", "phrase": "baby sleep", "meta_active_us": 1300},
-  {"family": "baby", "sub_niche": "toddler climbs out of crib", "phrase": "toddler sleep", "meta_active_us": 110},
-  {"family": "fitness", "sub_niche": "sore muscles after workouts", "phrase": "sore muscles", "meta_active_us": 2900},
-  {"family": "fitness", "sub_niche": "tight hips from sitting", "phrase": "hip flexors", "meta_active_us": 950},
-  {"family": "emotional", "sub_niche": "anxiety and restless hands", "phrase": "anxiety relief", "meta_active_us": 1300},
-  {"family": "emotional", "sub_niche": "cannot stop scrolling at night", "phrase": "phone addiction", "meta_active_us": 110},
-  {"family": "aging", "sub_niche": "an aging parent's daily struggles", "phrase": "aging parent", "meta_active_us": 1200},
-  {"family": "aging", "sub_niche": "cannot hear the TV", "phrase": "hearing loss", "meta_active_us": 8500},
-  {"family": "aging", "sub_niche": "forgets to take pills", "phrase": "forget to take", "meta_active_us": 1400},
-  {"family": "digestion", "sub_niche": "constipation", "phrase": "constipation", "meta_active_us": 12000},
-  {"family": "hormonal", "sub_niche": "hot flashes at night", "phrase": "hot flashes", "meta_active_us": 8200},
-  {"family": "hormonal", "sub_niche": "period cramps", "phrase": "period cramps", "meta_active_us": 700}
+  {
+   "family": "body pain",
+   "sub_niche": "lower back pain from desk sitting",
+   "phrase": "back pain",
+   "meta_active_us": 50000,
+   "also": {
+    "back pain sitting": 6
+   },
+   "amazon": {
+    "bought_month_all": 50500,
+    "bought_month_35_plus": 11000,
+    "listings_35_plus_at_1k": 2,
+    "median_price_1k_sellers": 24.17
+   }
+  },
+  {
+   "family": "body pain",
+   "sub_niche": "tech neck from phone and laptop",
+   "phrase": "neck pain",
+   "meta_active_us": 18000,
+   "amazon": {
+    "bought_month_all": 151000,
+    "bought_month_35_plus": 73100,
+    "listings_35_plus_at_1k": 6,
+    "median_price_1k_sellers": 27.99
+   }
+  },
+  {
+   "family": "body pain",
+   "sub_niche": "heel pain in the morning",
+   "phrase": "plantar fasciitis",
+   "meta_active_us": 12000,
+   "amazon": {
+    "bought_month_all": 152000,
+    "bought_month_35_plus": 10200,
+    "listings_35_plus_at_1k": 4,
+    "median_price_1k_sellers": 16.99
+   }
+  },
+  {
+   "family": "body pain",
+   "sub_niche": "knee pain on stairs",
+   "phrase": "knee pain",
+   "meta_active_us": 26000,
+   "amazon": {
+    "bought_month_all": 186050,
+    "bought_month_35_plus": 3400,
+    "listings_35_plus_at_1k": 2,
+    "median_price_1k_sellers": 19.99
+   }
+  },
+  {
+   "family": "skin",
+   "sub_niche": "under eye puffiness",
+   "phrase": "puffy eyes",
+   "meta_active_us": 2600,
+   "amazon": {
+    "bought_month_all": 172450,
+    "bought_month_35_plus": 300,
+    "listings_35_plus_at_1k": 0,
+    "median_price_1k_sellers": 17.59
+   }
+  },
+  {
+   "family": "skin",
+   "sub_niche": "razor bumps after shaving",
+   "phrase": "razor bumps",
+   "meta_active_us": 2300,
+   "amazon": {
+    "bought_month_all": 62400,
+    "bought_month_35_plus": 600,
+    "listings_35_plus_at_1k": 0,
+    "median_price_1k_sellers": 16.8
+   }
+  },
+  {
+   "family": "skin",
+   "sub_niche": "cracked heels",
+   "phrase": "cracked heels",
+   "meta_active_us": 1100,
+   "amazon": {
+    "bought_month_all": 129150,
+    "bought_month_35_plus": 600,
+    "listings_35_plus_at_1k": 0,
+    "median_price_1k_sellers": 8.27
+   }
+  },
+  {
+   "family": "sleep",
+   "sub_niche": "partner snoring",
+   "phrase": "snoring",
+   "meta_active_us": 17000,
+   "amazon": {
+    "bought_month_all": 113650,
+    "bought_month_35_plus": 25300,
+    "listings_35_plus_at_1k": 4,
+    "median_price_1k_sellers": 19.99
+   }
+  },
+  {
+   "family": "sleep",
+   "sub_niche": "mouth breathing at night",
+   "phrase": "mouth breathing",
+   "meta_active_us": 2200,
+   "amazon": {
+    "bought_month_all": 134850,
+    "bought_month_35_plus": 8000,
+    "listings_35_plus_at_1k": 1,
+    "median_price_1k_sellers": 16.97
+   }
+  },
+  {
+   "family": "sleep",
+   "sub_niche": "night sweats, hot sleeper",
+   "phrase": "night sweats",
+   "meta_active_us": 5400,
+   "amazon": {
+    "bought_month_all": 57150,
+    "bought_month_35_plus": 20050,
+    "listings_35_plus_at_1k": 9,
+    "median_price_1k_sellers": 52.19
+   }
+  },
+  {
+   "family": "pets",
+   "sub_niche": "dog pulls on leash",
+   "phrase": "dog pulling",
+   "meta_active_us": 310,
+   "amazon": {
+    "bought_month_all": 37300,
+    "bought_month_35_plus": 1500,
+    "listings_35_plus_at_1k": 0,
+    "median_price_1k_sellers": 17.99
+   }
+  },
+  {
+   "family": "pets",
+   "sub_niche": "dog scared of fireworks and storms",
+   "phrase": "dog anxiety",
+   "meta_active_us": 120,
+   "amazon": {
+    "bought_month_all": 14950,
+    "bought_month_35_plus": 4000,
+    "listings_35_plus_at_1k": 0,
+    "median_price_1k_sellers": 21.81
+   }
+  },
+  {
+   "family": "pets",
+   "sub_niche": "cat scratching furniture",
+   "phrase": "scratching furniture",
+   "meta_active_us": 110,
+   "amazon": {
+    "bought_month_all": 56250,
+    "bought_month_35_plus": 1100,
+    "listings_35_plus_at_1k": 1,
+    "median_price_1k_sellers": 15.97
+   }
+  },
+  {
+   "family": "pets",
+   "sub_niche": "senior dog cannot jump on bed",
+   "phrase": "senior dog",
+   "meta_active_us": 4300,
+   "amazon": {
+    "bought_month_all": 62000,
+    "bought_month_35_plus": 37450,
+    "listings_35_plus_at_1k": 15,
+    "median_price_1k_sellers": 39.99
+   }
+  },
+  {
+   "family": "home",
+   "sub_niche": "hair clogging shower drain",
+   "phrase": "clogged drain",
+   "meta_active_us": 2400,
+   "amazon": {
+    "bought_month_all": 137050,
+    "bought_month_35_plus": 0,
+    "listings_35_plus_at_1k": 0,
+    "median_price_1k_sellers": 9.99
+   }
+  },
+  {
+   "family": "home",
+   "sub_niche": "cold draft under door",
+   "phrase": "drafty",
+   "meta_active_us": 4200,
+   "amazon": {
+    "bought_month_all": 228800,
+    "bought_month_35_plus": 500,
+    "listings_35_plus_at_1k": 0,
+    "median_price_1k_sellers": 13.58
+   }
+  },
+  {
+   "family": "men",
+   "sub_niche": "cannot shave own back",
+   "phrase": "back hair",
+   "meta_active_us": 630,
+   "amazon": {
+    "bought_month_all": 12100,
+    "bought_month_35_plus": 5400,
+    "listings_35_plus_at_1k": 3,
+    "median_price_1k_sellers": 55.21
+   }
+  },
+  {
+   "family": "men",
+   "sub_niche": "thinning hair at crown",
+   "phrase": "hair loss",
+   "meta_active_us": 50000,
+   "amazon": {
+    "bought_month_all": 428850,
+    "bought_month_35_plus": 31700,
+    "listings_35_plus_at_1k": 9,
+    "median_price_1k_sellers": 23.79
+   }
+  },
+  {
+   "family": "baby",
+   "sub_niche": "baby will not sleep unless held",
+   "phrase": "baby sleep",
+   "meta_active_us": 1300,
+   "amazon": {
+    "bought_month_all": 61150,
+    "bought_month_35_plus": 19100,
+    "listings_35_plus_at_1k": 4,
+    "median_price_1k_sellers": 33.24
+   }
+  },
+  {
+   "family": "baby",
+   "sub_niche": "toddler climbs out of crib",
+   "phrase": "toddler sleep",
+   "meta_active_us": 110,
+   "amazon": {
+    "bought_month_all": 35050,
+    "bought_month_35_plus": 24550,
+    "listings_35_plus_at_1k": 8,
+    "median_price_1k_sellers": 42.99
+   }
+  },
+  {
+   "family": "fitness",
+   "sub_niche": "sore muscles after workouts",
+   "phrase": "sore muscles",
+   "meta_active_us": 2900,
+   "amazon": {
+    "bought_month_all": 178700,
+    "bought_month_35_plus": 12100,
+    "listings_35_plus_at_1k": 4,
+    "median_price_1k_sellers": 9.99
+   }
+  },
+  {
+   "family": "fitness",
+   "sub_niche": "tight hips from sitting",
+   "phrase": "hip flexors",
+   "meta_active_us": 950,
+   "amazon": {
+    "bought_month_all": 12750,
+    "bought_month_35_plus": 5250,
+    "listings_35_plus_at_1k": 2,
+    "median_price_1k_sellers": 44.99
+   }
+  },
+  {
+   "family": "emotional",
+   "sub_niche": "anxiety and restless hands",
+   "phrase": "anxiety relief",
+   "meta_active_us": 1300,
+   "amazon": {
+    "bought_month_all": 202550,
+    "bought_month_35_plus": 1200,
+    "listings_35_plus_at_1k": 1,
+    "median_price_1k_sellers": 9.99
+   }
+  },
+  {
+   "family": "emotional",
+   "sub_niche": "cannot stop scrolling at night",
+   "phrase": "phone addiction",
+   "meta_active_us": 110,
+   "amazon": {
+    "bought_month_all": 3750,
+    "bought_month_35_plus": 2100,
+    "listings_35_plus_at_1k": 1,
+    "median_price_1k_sellers": 39.95
+   }
+  },
+  {
+   "family": "aging",
+   "sub_niche": "an aging parent's daily struggles",
+   "phrase": "aging parent",
+   "meta_active_us": 1200,
+   "amazon": {
+    "bought_month_all": 275150,
+    "bought_month_35_plus": 33700,
+    "listings_35_plus_at_1k": 8,
+    "median_price_1k_sellers": 20.43
+   }
+  },
+  {
+   "family": "aging",
+   "sub_niche": "cannot hear the TV",
+   "phrase": "hearing loss",
+   "meta_active_us": 8500,
+   "amazon": {
+    "bought_month_all": 3700,
+    "bought_month_35_plus": 2600,
+    "listings_35_plus_at_1k": 0,
+    "median_price_1k_sellers": 12.99
+   }
+  },
+  {
+   "family": "aging",
+   "sub_niche": "forgets to take pills",
+   "phrase": "forget to take",
+   "meta_active_us": 1400,
+   "amazon": {
+    "bought_month_all": 0,
+    "bought_month_35_plus": 0,
+    "listings_35_plus_at_1k": 0,
+    "median_price_1k_sellers": 0
+   }
+  },
+  {
+   "family": "digestion",
+   "sub_niche": "constipation",
+   "phrase": "constipation",
+   "meta_active_us": 12000,
+   "amazon": {
+    "bought_month_all": 63900,
+    "bought_month_35_plus": 9700,
+    "listings_35_plus_at_1k": 2,
+    "median_price_1k_sellers": 18.68
+   }
+  },
+  {
+   "family": "hormonal",
+   "sub_niche": "hot flashes at night",
+   "phrase": "hot flashes",
+   "meta_active_us": 8200,
+   "amazon": {
+    "bought_month_all": 1700,
+    "bought_month_35_plus": 250,
+    "listings_35_plus_at_1k": 0,
+    "median_price_1k_sellers": 18.69
+   }
+  },
+  {
+   "family": "hormonal",
+   "sub_niche": "period cramps",
+   "phrase": "period cramps",
+   "meta_active_us": 700,
+   "amazon": {
+    "bought_month_all": 7600,
+    "bought_month_35_plus": 600,
+    "listings_35_plus_at_1k": 0,
+    "median_price_1k_sellers": 21.59
+   }
+  }
  ]
 }
