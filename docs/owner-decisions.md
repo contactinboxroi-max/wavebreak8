@@ -6307,3 +6307,9 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   (`docs/market-method-2026-12-01.md`).
 - **Alex's first question,** which group the owner knows from personal experience: the owner: "None". So every
   group must pass all four of his tests (in pain, growing, easy to find, can pay).
+
+## 2026-12-01: the market for step 3 (owner: "Older dog owners")
+- **Picked from** the two groups that passed all four of Alex's tests in step 2
+  (`research/findings/2026-12-01-q-0164.md`): dog owners with an older dog (37,450 a month bought at $35+ on
+  Amazon, median $39.99) over adult children buying for an aging parent.
+- **Next:** step 3, the group's pains in its own words; then the offer; then the product and Mark's margin.

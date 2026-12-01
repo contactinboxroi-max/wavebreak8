@@ -77,3 +77,4 @@ who you can serve best, Mark from a problem and product that brands already prov
   gifts for elderly parents 33,700 a month at $35+. Knee pain mostly under $35 (median $19.99).
 - **Passing all four: dog owners with an older dog; adult children buying for an aging parent.** The owner picks one
   for step 3.
+- **The owner picked: "Older dog owners"** (2026-12-01).
