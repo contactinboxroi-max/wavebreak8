@@ -95,3 +95,7 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 
 **Profile visits by Reel cannot be read from the API (2026-12-01)**
 - research/findings/2026-12-01-q-0042.md: per-media `profile_visits` covers FEED and STORY, not REELS; account `profile_views` was deprecated 2025-01-08. The q-0039 test needs the app's daily number, `profile_links_taps` by REEL, or the page's `ig` visits.
+
+**Instagram Reel plays are unreadable logged out; Trial Reel insights (2026-12-01)**
+- research/findings/2026-12-01-q-0048.md: 0 of 12 Reel versions read; Instagram sends logged-out requests to a login page, so cross-platform play pairs need the owner's logged-in view.
+- research/findings/2026-12-01-q-0051.md: Instagram's Trial Reels page lists views, likes, comments, shares after about 24 hours; no followers vs non-followers split of views found (reach has one, per a secondary source). Owner line: check the split in the app on the first Trial Reel.
