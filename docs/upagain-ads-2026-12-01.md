@@ -32,7 +32,8 @@ cover (`brand/upagain/cover.jpg`). No Instagram yet (making one needs the owner'
 
 **Blocked by the charter:** dial META_AD reads never (owner, 2026-11-16: "no more paid ads", "Paid ads can resume
 once I'm getting consistent sales"). The last ad, for the mask page: 369 visits, 1 buy tap, 0 payments. Nothing is
-built until the owner says yes to an exception for these three ads.
+built until the owner says yes to an exception for these three ads. Owner, 2026-12-01: "no ads yet. we start
+organically. ads later." Held for later.
 
 **Open question for the owner:** ad 1's photo is AI made. The page shows it without a label (owner: "Keep it");
 Meta may add its own "AI info" label.

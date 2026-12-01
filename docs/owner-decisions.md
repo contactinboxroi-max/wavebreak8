@@ -6395,3 +6395,10 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   page stays noindex); `bash cloudflare/upagain/deploy.sh main`. Checked: the page at 375 px, PayPal buttons load, and
   the keys work (PayPal made an unpaid $69 order, 065086164D616614S, left to expire). No paid test order: owner "Skip the test"
   (2026-12-01); the first real buyer's order is the first full check.
+
+## 2026-12-01: Up Again traffic, organic first (owner: "no ads yet. we start organically. ads later.")
+- Asked for an exception to META_AD (never, 2026-11-16) for three Up Again still ads: **no.** The dial stays never.
+  The three ads stay drafted in `docs/upagain-ads-2026-12-01.md` and `brand/upagain/ads/` for later.
+- Traffic starts organic: the Up Again Facebook Page (made today, id 61596717167592), an Instagram and a TikTok
+  (the owner signs up: password and code are the owner's), Google's free Shopping listings (Merchant Center: the
+  owner's account and terms), and films for the brand.
