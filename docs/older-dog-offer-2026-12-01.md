@@ -88,3 +88,13 @@ competing listings; Amazon's price is proof of what buyers pay today, not a cap.
 - Claude's note: a launch price works best with a believable reason (Alex: "a reason why"), for example "the first
   50 families, while we collect reviews", so it adds urgency and does not look cheap. Which prices to test, and in
   what order, is the owner's.
+
+## Competitors and the kit cost (2026-12-01, `research/findings/2026-12-01-q-0168.md`)
+- **Landers sell dog steps at $72 to $140.** About 82 active US ads say "dog stairs".
+- **Senior Snout sells almost this offer:** "Made for senior dogs", foam stairs $79.99 (Black Friday $72), washable
+  cover, non slip base, "Most dogs get it within days", free shipping from the USA, 30 day returns. So the senior
+  angle, the cover and the base are no edge.
+- **Our edge, if any:** the height chosen for the bed and dog; grip for the dog's hind paws; a "uses them or your
+  money back" promise. **Our weakness:** China, 7 to 13 days, three parcels, against their US shipping.
+- **The kit delivered:** steps $32.68 to $34.98 + base pads $4.38 to $5.24 + paw pads $3.92 to $4.02 = about
+  $40.98 to $44.24.
