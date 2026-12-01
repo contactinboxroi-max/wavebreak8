@@ -29,6 +29,7 @@
   .gal::-webkit-scrollbar { display: none; }
   .gal figure { flex: 0 0 88%; margin: 0; position: relative; scroll-snap-align: center; }
   .gal img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 14px; background: #ddd; }
+  .gal img.whole { object-fit: contain; background: #fff; }
   .gal figcaption { position: absolute; left: 10px; bottom: 10px; background: rgba(255,255,255,.92); color: var(--ink); font-size: 12px; font-weight: 600; line-height: 1.4; padding: 3px 9px; border-radius: 20px; }
   .ph { flex: 0 0 88%; aspect-ratio: 4 / 5; scroll-snap-align: center; border-radius: 14px; background: #DCD6CB; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; color: #5E5A52; font-size: 14px; font-weight: 600; line-height: 1.45; }
 
@@ -112,10 +113,9 @@
        (four steps, tag), checked frame by frame for steps, paws and hands. Not a buyer's photo, so no buyer label. -->
   <figure><img src="img/hero-bedtime.jpg" width="904" height="1128" fetchpriority="high" alt="An old grey-muzzled terrier climbing the grey four step foam stairs onto the bed at night, its owner smiling from the bed"></figure>
   <figure><img loading="lazy" src="img/buyer-bed-dogs.jpg" alt="A buyer's own photo: grey four step foam dog stairs against a bed, two small dogs lying on the bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
-  <figure><img loading="lazy" src="img/buyer-dog-climbing.jpg" alt="A buyer's own photo: a small dog climbing the grey foam steps up onto a bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
-  <figure><img loading="lazy" src="img/buyer-chihuahua.jpg" alt="A buyer's own photo: a small white Chihuahua standing on the grey foam steps"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
-  <figure><img loading="lazy" src="img/buyer-small-dog-bed.jpg" alt="A buyer's own photo: a small dog beside the grey foam steps at the side of a bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
-  <figure><img loading="lazy" src="img/buyer-brown-bed.jpg" alt="A buyer's own photo: the brown four step foam stairs at the foot of a bed in a bright bedroom"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
+  <figure><img class="whole" loading="lazy" src="img/maker-bed-grey.webp" width="800" height="800" alt="A French bulldog walking down the grey four step foam stairs from a bed"><figcaption>Maker&rsquo;s photo</figcaption></figure>
+  <figure><img class="whole" loading="lazy" src="img/maker-beige-dog.webp" width="800" height="800" alt="A French bulldog standing on the beige four step foam stairs"><figcaption>Maker&rsquo;s photo</figcaption></figure>
+  <figure><img class="whole" loading="lazy" src="img/maker-sizes.webp" width="800" height="800" alt="Size guide: 18 in to the top, 28 in long, 16 in wide, each step 7 in deep, for beds up to 23 in"><figcaption>Maker&rsquo;s photo</figcaption></figure>
 </div>
 
 <main class="wrap">
@@ -263,11 +263,11 @@ SOURCES FOR EVERY FACT ON THIS PAGE
 - 3 to 8 days: Petfairs 3 to 7 calendar days after payment, plus up to a day for us to place the order (Claude's estimate).
 - Some dogs need a few days and treats: owners' reviews of dog steps (q-0165, q-0167).
 - Waiting by the bed to be lifted: owners' own reasons for buying steps (q-0165).
-- Photos: real buyers' own review photos of the same 4 step unit on Amazon (B0D93SVX2L; image ids 81NJLvGPi-L,
-  61Lz9iz4S-L, 71XbjTEij2L, 71-07BFTtgL), each checked against the build; owner approved the use and the risk,
-  2026-12-01 (docs/owner-decisions.md).
+- Photos: one buyer's own review photo of the 4 step unit on Amazon (B0D93SVX2L, kept: four steps countable; the owner's
+  yes and accepted risk, docs/owner-decisions.md 2026-12-01). Removed 2026-12-01: one showing 5 steps, three where four
+  steps cannot be counted. maker-*.webp: Petfairs' own photos on item UUWWU0200502, read 2026-12-01.
 - Rating 4.6 from 994 and the three quotes: the Amazon twin B0D93SVX2L, read 2026-12-01 (q-0170 and the photo
-  search); the quotes are verbatim from its 5 star reviews. Photo buyer-dog-climbing: review image 719GlVW9DZL.
+  search); the quotes are verbatim from its 5 star reviews.
 - Order by December 14 for Christmas: 3 to 8 days delivery plus a day for ordering by hand, to arrive by December 23.
 - Not on this page on purpose: any health claim.
 -->
