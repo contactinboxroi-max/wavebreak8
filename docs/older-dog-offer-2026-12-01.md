@@ -114,3 +114,6 @@ competing listings; Amazon's price is proof of what buyers pay today, not a cap.
 - **Petfairs 4 step, the best unit (2026-12-01):** foam, top 18 in, for beds up to 23 in, washable cover, non slip
   bottom, $26.48 with free US shipping, 3 to 7 days, MOQ 1 (item UUWWU0200502). Cheaper and faster than the China
   pick, and it answers the slipping. No buyer reviews shown; dropship terms not read; a test order would show both.
+- **Petfairs' terms (2026-12-01):** dropship not mentioned either way; no change of mind returns, so our refund
+  promise costs the whole unit; defects need photos within 7 days of delivery; cancel within 1 hour. Whether it
+  ships single units to our buyers without its own invoice is for the account manager or a test order.
