@@ -122,7 +122,7 @@
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
   },
   "money": {
-    "price": "33.99",
+    "price": "39.99",
     "promotedPct": 0.12,
     "costBeforeTax": 10.61,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
@@ -207,7 +207,7 @@
       "tiers": [
         {
           "tier": "Single",
-          "price": "33.99",
+          "price": "39.99",
           "landed": 12.04,
           "costBeforeTax": 10.61,
           "skus": [
