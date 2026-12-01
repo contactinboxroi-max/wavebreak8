@@ -86,3 +86,6 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 
 **How Instagram widens a Reel (2026-11-30)**
 - research/findings/2026-11-30-q-0134.md: in Instagram's words a Reel goes to "a small audience", the best to "a slightly wider audience", the best of those wider again; what passes each gate is the response of the audience in front of it (watch time, retention, shares, likes, comments). No audience size or threshold is published. Only eligible content enters: original, no visible watermark, inside the guidelines; of identical posts only the original is recommended. A professional account reads its own standing in the app under Settings, Account, Account Status. Since about 2026-08-31 a profile that presents an AI-generated person must carry the "AI-generated profile" label or lose recommendations (trade articles; Instagram's own post not opened).
+
+**Profile pages give no video list (2026-12-01)**
+- research/findings/2026-12-01-q-0034.md: a TikTok creator profile page (read logged out) holds account totals only, no video links or dates; discover pages and tiktok.com-limited web search also failed. 0 of 8 new in-window mask films found.
