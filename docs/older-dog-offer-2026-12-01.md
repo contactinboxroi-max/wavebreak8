@@ -58,3 +58,11 @@ pay more for that is not known until it is shown to them** (Claude's judgement, 
   warehouse cuts the 7 to 13 days.
 - The owner decides the promise and the price.
 - How the buyer gives the bed height and dog weight on eBay (a variation per height, or a message).
+
+## Step 5 results (2026-12-01, `research/findings/2026-12-01-q-0166.md`)
+- **The steps fail Mark's line.** The supplier's foam steps land at about $32.38 to $35.28 (3 steps) and $39.98 to
+  $46.56 (4 steps), against $28.48 to $44.19 on Amazon. Mark's floor is about $98 and $120 to $140. No US warehouse.
+- **Slipping can meet it.** Stick on grip pads land at about $3.92; strapped grip socks at $6.32 to $7.48. Mark's
+  floor is about $29 to $32, against $17.99 for the Amazon best seller. The pads work but fall off in hours to days
+  ("Lasted all of 8 hours"), so buyers buy again; the strapped socks stay on (1 of 47 worded reviews mentions it).
+- **Waiting on the owner:** keep "Back on the Bed" at about $98, or re-aim the offer at slipping.
