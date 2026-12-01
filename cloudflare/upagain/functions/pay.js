@@ -76,9 +76,18 @@ async function create(env, body) {
 async function capture(env, body) {
   const id = String(body.id || "");
   if (!/^[A-Z0-9]{8,32}$/.test(id)) return json({ ok: false, why: "bad order" }, 400);
-  const r = await fetch((env.PAYPAL_API || LIVE) + "/v2/checkout/orders/" + id + "/capture", {
+  const url = (env.PAYPAL_API || LIVE) + "/v2/checkout/orders/" + id;
+  const auth = "Bearer " + await token(env);
+  // US addresses only (the page says so, and the supplier ships nowhere else): read the address BEFORE taking money.
+  // An order with no readable US address is never charged.
+  const look = await fetch(url, { headers: { authorization: auth } });
+  const seen = await look.json();
+  if (!look.ok) return json({ ok: false, why: "not completed" }, 502);
+  const country = (((seen.purchase_units || [])[0] || {}).shipping || {}).address?.country_code;
+  if (country !== "US") return json({ ok: false, why: "not_us" });
+  const r = await fetch(url + "/capture", {
     method: "POST",
-    headers: { authorization: "Bearer " + await token(env), "content-type": "application/json",
+    headers: { authorization: auth, "content-type": "application/json",
                "paypal-request-id": "cap-" + id },   // a second tap can never take the money twice
     body: "{}",
   });

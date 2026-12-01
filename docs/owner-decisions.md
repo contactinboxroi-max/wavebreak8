@@ -6402,3 +6402,9 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - Traffic starts organic: the Up Again Facebook Page (made today, id 61596717167592), an Instagram and a TikTok
   (the owner signs up: password and code are the owner's), Google's free Shopping listings (Merchant Center: the
   owner's account and terms), and films for the brand.
+
+## 2026-12-01: Up Again non-US block and order checklist; rating line stays (owner: "Yes, fix them", then "no this")
+- **Yes:** the checkout reads the address first and does not charge outside the US; the order checklist is
+  `docs/upagain-orders.md`. Not published: the live site changes only on the owner's yes.
+- **No:** to Claude's suggestion to put "on Amazon, sold as ZOMISIA" in the visible rating line and show stars that
+  match 4.6 (owner: "no this"). The rating line and stars stay as they were.

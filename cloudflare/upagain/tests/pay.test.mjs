@@ -50,11 +50,25 @@ assert.ok(calls.slice(-2).every(c => c.url.startsWith("https://api-m.sandbox.pay
 
 // Capture: completed, declined, and a bad id.
 const done = { status: "COMPLETED", purchase_units: [{ payments: { captures: [{ status: "COMPLETED", custom_id: "steps-1|grey" }] } }] };
-paypal({ ...TOKEN, "/v2/checkout/orders/ORDER12345/capture": { body: done } });
+// The address is read first; the fake answers the longer path first.
+const at = cc => ({ "/v2/checkout/orders/ORDER12345": { body: { purchase_units: [{ shipping: { address: { country_code: cc } } }] } } });
+const cap = answer => ({ ...TOKEN, "/v2/checkout/orders/ORDER12345/capture": answer, ...at("US") });
+paypal(cap({ body: done }));
 assert.deepEqual(await (await post("capture", { id: "ORDER12345" }, ENV())).json(), { ok: true, pack: "1" });
-assert.equal(calls[1].init.headers["paypal-request-id"], "cap-ORDER12345");
-paypal({ ...TOKEN, "/v2/checkout/orders/ORDER12345/capture": { status: 422, body: { details: [{ issue: "INSTRUMENT_DECLINED" }] } } });
+assert.equal(calls[2].init.headers["paypal-request-id"], "cap-ORDER12345");
+paypal(cap({ status: 422, body: { details: [{ issue: "INSTRUMENT_DECLINED" }] } }));
 assert.deepEqual(await (await post("capture", { id: "ORDER12345" }, ENV())).json(), { ok: false, why: "declined" });
+
+// Outside the US, or no address: no money is taken.
+for (const answers of [at("CA"), at("IL"), { "/v2/checkout/orders/ORDER12345": { body: {} } }]) {
+  paypal({ ...TOKEN, ...answers });
+  assert.deepEqual(await (await post("capture", { id: "ORDER12345" }, ENV())).json(), { ok: false, why: "not_us" });
+  assert.ok(!calls.some(c => c.url.endsWith("/capture")));
+}
+// The address cannot be read: no money is taken.
+paypal({ ...TOKEN, "/v2/checkout/orders/ORDER12345": { status: 500, body: {} } });
+assert.equal((await post("capture", { id: "ORDER12345" }, ENV())).status, 502);
+assert.ok(!calls.some(c => c.url.endsWith("/capture")));
 assert.equal((await post("capture", { id: "x" }, ENV())).status, 400);
 
 console.log("upagain pay.js: all checks passed");

@@ -142,6 +142,7 @@
     <div id="pay"></div>
     <p class="fine" id="soon"><b>Checkout opens soon.</b></p>
     <p class="fine payerr" id="payerr" hidden>The payment did not go through. Please try again, or write to us at <a href="mailto:hugi.liron@gmail.com">hugi.liron@gmail.com</a>.</p>
+    <p class="fine payerr" id="notus" hidden>We ship to US addresses only. You have not been charged.</p>
     <p class="fine"><b>No PayPal account needed.</b> Tap &ldquo;Debit or Credit Card&rdquo; and pay right here.</p>
 
     <ul class="assure">
@@ -234,12 +235,13 @@ fetch(PAY).then(r => r.json()).then(({ client }) => {
   s.onload = () => paypal.Buttons({
     style: { layout: "vertical", shape: "rect", label: "pay", height: 50 },
     createOrder: () => {
-      document.getElementById("payerr").hidden = true;
+      document.getElementById("payerr").hidden = document.getElementById("notus").hidden = true;
       return ask("create", pick()).then(o => { if (!o.id) throw new Error(o.why || "no order"); return o.id; });
     },
     onApprove: (data, actions) => ask("capture", { id: data.orderID }).then(o => {
       if (o.ok) location.href = "thanks.html?p=" + o.pack;
       else if (o.why === "declined") return actions.restart();
+      else if (o.why === "not_us") document.getElementById("notus").hidden = false;
       else throw new Error(o.why || "not completed");
     }),
     onError: () => { document.getElementById("payerr").hidden = false; },
