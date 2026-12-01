@@ -105,3 +105,5 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 
 **Post-reading routes retried after 6 days (2026-12-01)**
 - research/findings/2026-12-01-q-0062.md: TikTok page route read 4 of 6 URLs (5 of 6 on 11-25; one post went empty); tikwm read 6 of 6 both times; Instagram oembed read 4 of 4 and 2 of 2 own reels for caption only. Use the page first, tikwm as the backup.
+
+- 2026-12-01 (research/findings/2026-12-01-q-0070.md): the AI label cannot be read from TikTok page data (field empty on all 17 held posts, including one earlier read as labelled); no same-account labelled/unlabelled pair could be built, so the label's effect on reach is unknown.

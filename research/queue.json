@@ -1685,6 +1685,29 @@
    "why": "q-0062: gheygikd read on 2026-11-25 and was empty on 2026-12-01, so references can vanish",
    "p": 3,
    "asked": "2026-12-01"
+  },
+  {
+   "id": "q-0147",
+   "areas": [
+    "films",
+    "audience"
+   ],
+   "question": "Which 5 or more 100K+ TikToks of a relative or friend reacting to someone in an old-face mask are held or can be pasted by the owner, and what do the first 2 s of each show?",
+   "done_when": "5 or more post URLs with plays and shares and the first 2 s described",
+   "why": "q-0072 and q-0064: search lists no post URLs, so references must come from pasted links",
+   "p": 2,
+   "asked": "2026-12-01"
+  },
+  {
+   "id": "q-0148",
+   "areas": [
+    "platforms"
+   ],
+   "question": "Can the AI label of a TikTok post be read by any public route (oEmbed, page JSON field, third party), checked on 3 posts known to carry it?",
+   "done_when": "one route that reads the label right on 3 known labelled posts",
+   "why": "q-0070: page field is empty even on a post once read as labelled",
+   "p": 3,
+   "asked": "2026-12-01"
   }
  ]
 }
