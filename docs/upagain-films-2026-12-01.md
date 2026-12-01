@@ -29,3 +29,10 @@ very quickly"). Last: the promise. **Weak point:** no proven 100K reference for 
 One set of steps and a real small old dog (a friend's or a neighbour's), filmed on a phone: the try at the bed, then
 the steps. The proven shape, honestly ours. **Weak point:** needs one set bought and a dog; the owner said no test
 order (2026-12-01).
+
+## Pitch 4: a clean AI film (added after the owner's "When did I rule out making AI clips?")
+Made openly, not dressed as a pet camera or phone video (owner, 2026-11-19: "don't try to force or fake
+authenticity"). The bedtime scene of the hero photo: the old terrier looks up at the bed, a small hop that falls
+short, the owner sets the steps against the bed, the dog walks up and settles beside her. Same idea as the proven
+film, told openly. **Weak points:** the owner's own note that photoreal AI groups read "AI and uncanny" (2026-11-21);
+dog movement and the four steps must be checked frame by frame.
