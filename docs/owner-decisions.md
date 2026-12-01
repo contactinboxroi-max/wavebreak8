@@ -6363,3 +6363,8 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   takedown risk.
 - **Why the label (said to the owner):** it makes the photo proof, and without it a stranger's photo reads as our
   customer's, which US rules treat as a deceptive testimonial.
+
+## 2026-12-01: all four buyer photos go on the Up Again page (owner: "All four")
+- The four real buyers' photos of the same 4 step unit (Amazon B0D93SVX2L review images 81NJLvGPi-L, 61Lz9iz4S-L,
+  71XbjTEij2L, 71-07BFTtgL) are on the lander draft, each labelled "A buyer's own photo". Saved in
+  cloudflare/pages/drafts/older-dog/img/. Nothing live.

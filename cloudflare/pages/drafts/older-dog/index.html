@@ -29,6 +29,9 @@
 
   .gal { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 20px; scrollbar-width: none; max-width: 560px; margin: 0 auto; }
   .gal::-webkit-scrollbar { display: none; }
+  .gal figure { flex: 0 0 88%; margin: 0; position: relative; scroll-snap-align: center; }
+  .gal img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 14px; background: #ddd; }
+  .gal figcaption { position: absolute; left: 10px; bottom: 10px; background: rgba(255,255,255,.92); color: var(--ink); font-size: 12px; font-weight: 600; line-height: 1.4; padding: 3px 9px; border-radius: 20px; }
   .ph { flex: 0 0 88%; aspect-ratio: 4 / 5; scroll-snap-align: center; border-radius: 14px; background: #DCD6CB; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; color: #5E5A52; font-size: 14px; font-weight: 600; line-height: 1.45; }
 
   h1 { font-family: "Fraunces", Georgia, serif; font-weight: 700; color: var(--deep); font-size: clamp(28px, 7.6vw, 36px); line-height: 1.12; margin: 22px 0 8px; text-wrap: balance; }
@@ -92,14 +95,15 @@
 </head>
 <body>
 
-<p class="draft">DRAFT for the owner. Not live. Photos, checkout and the two-set price are still placeholders.</p>
+<p class="draft">DRAFT for the owner. Not live. Checkout and the two-set price are still placeholders.</p>
 <p class="shipbar">Free US shipping &middot; Arrives in 3 to 8 days</p>
 <a class="mast" href="#">Up Again<small>For dogs who have been with you a long time</small></a>
 
 <div class="gal" aria-label="Photos">
-  <div class="ph">Photo to come: an older dog walking up the steps to a bed (our own photo, after the test order)</div>
-  <div class="ph">Photo to come: the steps beside a bed, the 18 inch top step against the mattress</div>
-  <div class="ph">Photo to come: the cover unzipped and in the wash</div>
+  <figure><img src="img/buyer-bed-dogs.jpg" alt="A buyer's own photo: grey four step foam dog stairs against a bed, two small dogs lying on the bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
+  <figure><img loading="lazy" src="img/buyer-chihuahua.jpg" alt="A buyer's own photo: a small white Chihuahua standing on the grey foam steps"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
+  <figure><img loading="lazy" src="img/buyer-small-dog-bed.jpg" alt="A buyer's own photo: a small dog beside the grey foam steps at the side of a bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
+  <figure><img loading="lazy" src="img/buyer-brown-bed.jpg" alt="A buyer's own photo: the brown four step foam stairs at the foot of a bed in a bright bedroom"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
 </div>
 
 <main class="wrap">
@@ -197,7 +201,10 @@ SOURCES FOR EVERY FACT ON THIS PAGE
 - 3 to 8 days: Petfairs 3 to 7 calendar days after payment, plus up to a day for us to place the order (Claude's estimate).
 - Some dogs need a few days and treats: owners' reviews of dog steps (q-0165, q-0167).
 - Waiting by the bed to be lifted: owners' own reasons for buying steps (q-0165).
-- Not on this page on purpose: any star rating (we have none), any buyer photo (we have none), any health claim.
+- Photos: real buyers' own review photos of the same 4 step unit on Amazon (B0D93SVX2L; image ids 81NJLvGPi-L,
+  61Lz9iz4S-L, 71XbjTEij2L, 71-07BFTtgL), each checked against the build; owner approved the use and the risk,
+  2026-12-01 (docs/owner-decisions.md).
+- Not on this page on purpose: any star rating (we have none), any health claim.
 -->
 </body>
 </html>
