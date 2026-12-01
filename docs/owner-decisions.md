@@ -6418,3 +6418,9 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 ## 2026-12-01: Up Again, free traffic on all platforms (owner: "Yes start with free traffic. All platforms. Build brand. Go")
 - Started: `docs/upagain-brand-kit-2026-12-01.md` (names, bios, sign up steps, three first posts, film guesses).
 - No paid ads. No post is approved yet: each needs a yes to the exact picture and words. Posts a day: not decided.
+
+## 2026-12-01: first two Up Again Reels posted (owner: "Yes, post both", then "Post as normal Reels")
+- Films 1 (the back) and 3 (the floor) of `experts/brands/upagain/pieces/night-pain/`, top of funnel, no product,
+  AI label set: https://www.instagram.com/reel/DgauppItiaj/ and https://www.instagram.com/reel/Dgausk2sHAb/.
+- Trial Reels were asked for; Meta refused trial_params for our app, so they went out as normal Reels.
+- Up Again is not in `brand_post.py` yet; these two were posted by a one-off call to its functions.
