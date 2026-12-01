@@ -54,7 +54,10 @@
   .colors label.on { border-color: var(--deep); }
   .colors input { position: absolute; opacity: 0; }
   .colors i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 1px solid rgba(0,0,0,.15); }
-  .buy, .stick .get { display: block; background: var(--warm); color: #fff; border: 0; width: 100%; border-radius: 12px; padding: 17px 10px; font: 800 15px "Work Sans", Arial, sans-serif; letter-spacing: .8px; text-align: center; text-decoration: none; cursor: not-allowed; }
+  .total { text-align: center; font-size: 16.5px; font-weight: 800; color: var(--deep); margin: 0 0 10px; scroll-margin-top: 14px; }
+  #pay { min-height: 50px; }
+  .payerr { color: var(--warm); font-weight: 600; }
+  .buy, .stick .get { display: block; background: var(--warm); color: #fff; border: 0; width: 100%; border-radius: 12px; padding: 17px 10px; font: 800 15px "Work Sans", Arial, sans-serif; letter-spacing: .8px; text-align: center; text-decoration: none; cursor: pointer; }
 
   .assure { list-style: none; margin: 18px 0 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
   .assure li { display: flex; gap: 12px; align-items: flex-start; padding: 13px 14px; font-size: 15px; line-height: 1.45; }
@@ -95,7 +98,7 @@
 </head>
 <body>
 
-<p class="draft">DRAFT for the owner. Not live. Checkout is not connected.</p>
+<p class="draft">DRAFT for the owner. Not live. Checkout works once PayPal keys are set on the site.</p>
 <p class="shipbar">Free US shipping &middot; Arrives in 3 to 8 days</p>
 <a class="mast" href="#">Up Again<small>For dogs who have been with you a long time</small></a>
 
@@ -118,11 +121,15 @@
       <label class="opt"><input type="radio" name="pack" value="2"><b>Two sets</b><span>$119</span><small>bed and couch, $59.50 a set</small></label>
     </div>
     <div class="colors" role="radiogroup" aria-label="Color">
-      <label class="on"><input type="radio" name="c" checked><i style="background:#8C8F93"></i>Grey</label>
-      <label><input type="radio" name="c"><i style="background:#E9E1D0"></i>Beige</label>
-      <label><input type="radio" name="c"><i style="background:#6B4C3B"></i>Brown</label>
+      <label class="on"><input type="radio" name="c" value="grey" checked><i style="background:#8C8F93"></i>Grey</label>
+      <label><input type="radio" name="c" value="beige"><i style="background:#E9E1D0"></i>Beige</label>
+      <label><input type="radio" name="c" value="brown"><i style="background:#6B4C3B"></i>Brown</label>
     </div>
-    <button class="buy" type="button" disabled>CHECKOUT NOT CONNECTED (DRAFT)</button>
+    <p class="total" id="total">The Steps, Grey: $69 &middot; free shipping</p>
+    <div id="pay"></div>
+    <p class="fine" id="soon"><b>Checkout opens soon.</b></p>
+    <p class="fine payerr" id="payerr" hidden>The payment did not go through. Please try again, or write to us at [email].</p>
+    <p class="fine"><b>No PayPal account needed.</b> Tap &ldquo;Debit or Credit Card&rdquo; and pay right here.</p>
 
     <ul class="assure">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><b>Free shipping.</b> Arrives in 3 to 8 days.</span></li>
@@ -179,13 +186,43 @@
 
 <footer>Up Again &middot; Questions: [email]</footer>
 
-<div class="stick"><span class="p"><b>The Steps</b>$69 &middot; free US shipping</span><button class="get" type="button" disabled>GET THEM</button></div>
+<div class="stick"><span class="p"><b>The Steps</b>$69 &middot; free US shipping</span><a class="get" href="#total">GET THEM</a></div>
 
 <script>
+// Choices: which pack and which colour. The price shown is the page's; the price charged is set by functions/pay.js.
+const PRICE = { 1: 69, 2: 119 }, PACKNAME = { 1: "The Steps", 2: "Two sets" }, COLOR = { grey: "Grey", beige: "Beige", brown: "Brown" };
+const pick = () => ({ pack: document.querySelector('.packs input:checked').value, color: document.querySelector('.colors input:checked').value });
+const show = () => { const p = pick(); document.getElementById('total').textContent = PACKNAME[p.pack] + ", " + COLOR[p.color] + ": $" + PRICE[p.pack] + " · free shipping"; };
 document.querySelectorAll('.opt input, .colors input').forEach(i => i.addEventListener('change', () => {
   const g = i.closest('.packs, .colors');
   g.querySelectorAll('label').forEach(l => l.classList.toggle('on', l.contains(i)));
+  show();
 }));
+show();
+
+// CHECKOUT, as on the mask page: PayPal's own buttons on this page; /pay sets the price and takes the payment.
+// Until the owner sets the PayPal keys on the site, /pay answers with no client id and the page says "Checkout opens soon".
+const PAY = location.protocol.startsWith("http") ? "/pay" : "pay";
+const ask = (what, body) => fetch(PAY + "?do=" + what, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }).then(r => r.json());
+fetch(PAY).then(r => r.json()).then(({ client }) => {
+  if (!client) return;
+  const s = document.createElement("script");
+  s.src = "https://www.paypal.com/sdk/js?client-id=" + encodeURIComponent(client) + "&currency=USD&components=buttons&enable-funding=card";
+  s.onload = () => paypal.Buttons({
+    style: { layout: "vertical", shape: "rect", label: "pay", height: 50 },
+    createOrder: () => {
+      document.getElementById("payerr").hidden = true;
+      return ask("create", pick()).then(o => { if (!o.id) throw new Error(o.why || "no order"); return o.id; });
+    },
+    onApprove: (data, actions) => ask("capture", { id: data.orderID }).then(o => {
+      if (o.ok) location.href = "thanks.html?p=" + o.pack;
+      else if (o.why === "declined") return actions.restart();
+      else throw new Error(o.why || "not completed");
+    }),
+    onError: () => { document.getElementById("payerr").hidden = false; },
+  }).render("#pay").then(() => { document.getElementById("soon").hidden = true; });
+  document.head.appendChild(s);
+}).catch(() => {});
 </script>
 <!--
 SOURCES FOR EVERY FACT ON THIS PAGE

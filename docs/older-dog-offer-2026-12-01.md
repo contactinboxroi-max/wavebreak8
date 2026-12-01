@@ -119,7 +119,7 @@ competing listings; Amazon's price is proof of what buyers pay today, not a cap.
   ships single units to our buyers without its own invoice is for the account manager or a test order.
 
 ## Lander draft (2026-12-01)
-`cloudflare/pages/drafts/older-dog/index.html`, local only, not deployed, marked DRAFT and noindex. Built in the masks
+`cloudflare/upagain/public/index.html` (moved from cloudflare/pages/drafts/older-dog/), local only, not deployed, marked DRAFT and noindex. Built in the masks
 page's pattern. Uses the Petfairs 4 step (18 in top, beds up to 23 in). Placeholders for the owner: brand name,
 prices (to be tested, launch discount allowed), the promise, delivery days (after a test order), "who we are",
 photos (our own, after the test order; no supplier or stranger photos), checkout. No star rating and no health claim.
@@ -140,3 +140,17 @@ Every fact's source is listed at the bottom of the file.
 - **Page wording changed (owner's questions, 2026-12-01):** "Check your bed in ten seconds: measure from the floor to
   the top of your mattress. Up to 23 inches, these reach" replaces the ask-us height check; "Free shipping. Arrives in
   3 to 8 days" replaces "from a US warehouse".
+
+## Checkout and what is left before it can take money (2026-12-01, owner: "Yes, PayPal")
+The site is its own folder, `cloudflare/upagain/`: `public/index.html` (the page), `public/thanks.html` (thank you and
+the first three days plan the page promises), `functions/pay.js` (PayPal checkout, as on the mask page: the price is
+set on the server, $69 one set and $119 two sets, colour grey, beige or brown), `tests/pay.test.mjs` (passes: node
+cloudflare/upagain/tests/pay.test.mjs). Until PayPal keys are set, the page shows "Checkout opens soon".
+
+Left, each the owner's:
+1. A Cloudflare Pages project for Up Again (address upagain.pages.dev if free) with PAYPAL_CLIENT_ID and
+   PAYPAL_CLIENT_SECRET set on it, the same PayPal account as the masks page or another; never in chat or the repo.
+2. The email address buyers write to (the page and thank you page read [email]).
+3. A yes to publish, then one test payment.
+4. Fulfilment: each paid order must be placed at Petfairs to the buyer's US address and the tracking number emailed,
+   as the thank you page promises. Who does that, by hand or by a tool, is not decided.

@@ -1,0 +1,60 @@
+// node cloudflare/upagain/tests/pay.test.mjs
+// Runs Up Again's pay.js against a pretend PayPal: no key, no network, no money. The real test is one sandbox
+// payment once the owner sets the keys on the Pages project.
+import assert from "node:assert/strict";
+import { onRequestGet, onRequestPost, priceOf } from "../functions/pay.js";
+
+const ENV = () => ({ PAYPAL_CLIENT_ID: "cid", PAYPAL_CLIENT_SECRET: "sec" });
+const post = (what, body, env) => onRequestPost({ env, request: new Request("https://x/pay?do=" + what, { method: "POST", body: JSON.stringify(body) }) });
+
+let calls = [];
+const paypal = answers => {
+  calls = [];
+  globalThis.fetch = async (url, init) => {
+    calls.push({ url: String(url), init });
+    const path = String(url).replace(/^https:\/\/[^/]+/, "");
+    const a = answers[Object.keys(answers).find(k => path.startsWith(k))];
+    return new Response(JSON.stringify(a.body), { status: a.status || 200 });
+  };
+};
+const TOKEN = { "/v1/oauth2/token": { body: { access_token: "t" } } };
+
+// Prices: the owner's.
+assert.equal(priceOf("1"), "69.00");
+assert.equal(priceOf("2"), "119.00");
+assert.equal(priceOf("3"), null);
+
+// Not set up: no client id, nothing sent to PayPal.
+paypal({});
+assert.deepEqual(await (await onRequestGet({ env: {} })).json(), { client: "" });
+assert.equal((await post("create", { pack: "1", color: "grey" }, {})).status, 503);
+assert.equal(calls.length, 0);
+assert.deepEqual(await (await onRequestGet({ env: ENV() })).json(), { client: "cid" });
+
+// Create: the amount comes from the table here, whatever the browser sends.
+paypal({ ...TOKEN, "/v2/checkout/orders": { body: { id: "ORDER12345" } } });
+let r = await post("create", { pack: "2", color: "brown", usd: "0.01" }, ENV());
+assert.deepEqual(await r.json(), { id: "ORDER12345" });
+let sent = JSON.parse(calls[1].init.body);
+assert.equal(sent.intent, "CAPTURE");
+assert.equal(sent.purchase_units[0].amount.value, "119.00");
+assert.equal(sent.purchase_units[0].custom_id, "steps-2|brown");
+assert.match(sent.purchase_units[0].items[0].name, /two sets, Brown$/);
+assert.equal(calls[1].url, "https://api-m.paypal.com/v2/checkout/orders");
+assert.equal((await post("create", { pack: "1", color: "pink" }, ENV())).status, 400);
+assert.equal((await post("create", { pack: "9", color: "grey" }, ENV())).status, 400);
+
+// A test address is used when the owner sets one.
+await post("create", { pack: "1", color: "grey" }, { ...ENV(), PAYPAL_API: "https://api-m.sandbox.paypal.com" });
+assert.ok(calls.slice(-2).every(c => c.url.startsWith("https://api-m.sandbox.paypal.com/")));
+
+// Capture: completed, declined, and a bad id.
+const done = { status: "COMPLETED", purchase_units: [{ payments: { captures: [{ status: "COMPLETED", custom_id: "steps-1|grey" }] } }] };
+paypal({ ...TOKEN, "/v2/checkout/orders/ORDER12345/capture": { body: done } });
+assert.deepEqual(await (await post("capture", { id: "ORDER12345" }, ENV())).json(), { ok: true, pack: "1" });
+assert.equal(calls[1].init.headers["paypal-request-id"], "cap-ORDER12345");
+paypal({ ...TOKEN, "/v2/checkout/orders/ORDER12345/capture": { status: 422, body: { details: [{ issue: "INSTRUMENT_DECLINED" }] } } });
+assert.deepEqual(await (await post("capture", { id: "ORDER12345" }, ENV())).json(), { ok: false, why: "declined" });
+assert.equal((await post("capture", { id: "x" }, ENV())).status, 400);
+
+console.log("upagain pay.js: all checks passed");
