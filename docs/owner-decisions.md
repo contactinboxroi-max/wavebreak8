@@ -6408,3 +6408,9 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   `docs/upagain-orders.md`. Not published: the live site changes only on the owner's yes.
 - **No:** to Claude's suggestion to put "on Amazon, sold as ZOMISIA" in the visible rating line and show stars that
   match 4.6 (owner: "no this"). The rating line and stars stay as they were.
+
+## 2026-12-01: Up Again, only the 5 step photo taken off the live page (owner: "Yes")
+- Published from a copy of 4a0d876b (what was live) with `buyer-brown-bed.jpg` and its line removed, nothing else.
+  Checked at 375 px: 5 gallery photos, no sideways scroll, PayPal buttons load.
+- **This branch is ahead of the live site** (the US block, the maker's photos, three more photos removed): none of
+  those has the owner's yes. Do not run `deploy.sh main` from it without one.
