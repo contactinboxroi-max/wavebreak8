@@ -157,3 +157,14 @@ Left, each the owner's:
 3. A yes to publish, then one test payment.
 4. Fulfilment: each paid order must be placed at Petfairs to the buyer's US address and the tracking number emailed,
    as the thank you page promises. Decided: the owner, by hand at first; a tool later (owner, 2026-12-01).
+
+## Traffic (owner: "Yes, traffic", 2026-12-01)
+- **The ad landscape** (research/findings/2026-12-01-q-0173.md): about 84 active US Meta ads say "dog stairs". The
+  longest running, Ramply's "Still letting your dog jump on and off the bed?", since 2026-03-18. Alpha Paw runs an
+  advice page attacking stairs ("most owners have this backwards"). No running ad promises the dog will use them.
+- **Options put to the owner:** (A) Meta still ads, $5 a day each, owner pays; (B) Google's free Shopping listings
+  through Merchant Center, free, needs the owner's account and terms; (C) organic Reels on new Up Again accounts.
+- **Each sale before ads:** $69 minus $26.48 = $42.52, before PayPal's fee (not read yet) and any refund.
+- **Measuring:** the site has no tracking today (the policies page says so). Meta can then count clicks and page
+  views only, not sales; sales are counted from PayPal. A Meta pixel would let Meta find buyers, and needs the
+  policies page changed first.
