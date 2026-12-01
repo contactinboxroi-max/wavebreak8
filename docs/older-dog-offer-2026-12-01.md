@@ -131,3 +131,12 @@ Every fact's source is listed at the bottom of the file.
 - **The Petfairs unit's Amazon twin (research/findings/2026-12-01-q-0170.md):** ZOMISIA, 4.6 from 994 ratings, $36.99.
   Low star buyers: the two piece top can slide off ("My dog fell"); too soft or too short for some. The page must tell
   owners to zip the two pieces and check them.
+- **Buyer photo shortlist (2026-12-01):** from 73 photos in 37 reviews of the Amazon twin (B0D93SVX2L), 4 kept after
+  checking each against the build (4 steps, tag, textured cover), since the listing's reviews mix its 3, 4 and 5 step
+  versions. Amazon image ids: 81NJLvGPi-L (steps at a bed, two small dogs on it; its review's "1 metre" bed is not
+  used), 61Lz9iz4S-L (a Chihuahua on the steps; review: "Perfect for my little guys who struggle to get up on my
+  bed"), 71XbjTEij2L (a small dog at the steps by a bed), 71-07BFTtgL (the brown set at a bed, no dog). Each to be
+  labelled "A buyer's own photo". Rejected: 5 step and 3 step photos, the two pieces shown apart, photos with no steps.
+- **Page wording changed (owner's questions, 2026-12-01):** "Check your bed in ten seconds: measure from the floor to
+  the top of your mattress. Up to 23 inches, these reach" replaces the ask-us height check; "Free shipping. Arrives in
+  3 to 8 days" replaces "from a US warehouse".
