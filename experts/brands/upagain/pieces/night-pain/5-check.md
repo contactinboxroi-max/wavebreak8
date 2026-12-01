@@ -8,3 +8,12 @@
 ## Guessed
 - That her smile during the jump reads as fond, not as a game; that the lift reads as "she can't anymore"; that the
   words at the very top are not hidden by Instagram's top bar.
+
+## After the owner's notes (2026-12-01)
+- "why it feels slow motion?": both films sped up 1.5 times by dropping frames, no blending: film1-back-fast.mp4
+  10.2 s, film3-floor-fast.mp4 10.8 s. Owner: "it's good".
+- Reel preview with a drawn Instagram layout showed the words under the top bar and over her face; moved to the wall
+  at the top left. Owner: "looking pretty good".
+- Captions (each with the platform's AI label as well):
+  - Film 1: "Who lifts their old dog onto the bed every night? (AI-made video) #seniordog #smalldogs #olddog"
+  - Film 3: "Where does your old dog sleep now? (AI-made video) #seniordog #smalldogs #olddog"
