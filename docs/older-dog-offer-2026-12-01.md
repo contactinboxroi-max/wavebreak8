@@ -153,4 +153,4 @@ Left, each the owner's:
 2. The email address buyers write to (the page and thank you page read [email]).
 3. A yes to publish, then one test payment.
 4. Fulfilment: each paid order must be placed at Petfairs to the buyer's US address and the tracking number emailed,
-   as the thank you page promises. Who does that, by hand or by a tool, is not decided.
+   as the thank you page promises. Decided: the owner, by hand at first; a tool later (owner, 2026-12-01).

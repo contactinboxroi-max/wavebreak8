@@ -6371,3 +6371,7 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 
 ## 2026-12-01: Up Again two sets at $119 (owner: "ok 2 sets", "yes 119")
 - Two sets (bed and couch) $119, $59.50 a set; cost $52.96 delivered. On the lander draft. Nothing live.
+
+## 2026-12-01: Up Again fulfilment, by hand first (owner: "I will for start, build a tool later.")
+- Each paid order: the owner places it at Petfairs (item UUWWU0200502, the buyer's colour) to the buyer's US
+  address from PayPal, and emails the tracking number. A tool to do this comes later, when orders justify it.
