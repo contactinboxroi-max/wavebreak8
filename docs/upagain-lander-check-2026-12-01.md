@@ -22,7 +22,7 @@ owner's decision), or **guess** (Claude's). Order: what costs money or trust if 
 | 8 | Footprint "28 x 16 in" | **supplier's word** | **Conflict:** the Amazon twin lists 24 x 15 x 18 in. Height agrees (18 in); length and width do not. Use "about 24 to 28 in long" or ask Petfairs. |
 | 9 | "Each step 7 in deep" | supplier's word (size guide) | OK as the supplier's figure; some twin buyers said "narrow". |
 | 10 | "It comes in two pieces ... zip them fully and check the top is firm" | **measured from buyers** (the top "constantly falls off"; "My dog fell") | OK, and needed. One buyer could not close the zip: a defect to refund. |
-| 11 | "A non slip bottom, so the steps stay put on wood and tile. [To check ...]" | supplier's word; **buyers of the twin said it slides** | **Fix.** Remove the bracket note; say "a dotted grip base" (seen in the supplier's photo), not "stay put". The thank you page already says a rug helps. |
+| 11 | "A non slip bottom, so the steps stay put on wood and tile. [To check ...]" | supplier's word; **measured later: buyers praise the base**, about 8 say it stays put on wood against 2 who say it moves (research/findings/2026-12-01-q-0172.md); the first reading here, "buyers said it slides", rested on one review | **OK** (owner kept it). Remove the bracket note. Tile is not named by buyers read; wood is. |
 | 12 | "High density foam: firm to stand on, soft to step on" | supplier's word (35D) | OK, mild. Some buyers found it too soft; covered by "for small dogs". |
 
 ## 3. Delivery and service (what the buyer waits for)
@@ -57,7 +57,7 @@ owner's decision), or **guess** (Claude's). Order: what costs money or trust if 
 1. Drop the struck-through $89 (item 1).
 2. "for beds up to about 23 in (the top step is 18 in)" (7).
 3. Footprint: settle 28 x 16 against 24 x 15 (8).
-4. "a dotted grip base"; remove the bracket note (11).
+4. Remove the bracket note (11); "stay put" is supported (q-0172).
 5. "The first three days plan, on your order page" (14).
 6. Delivery wording against how fast orders are placed by hand (13).
 7. Add refund, shipping and privacy pages; fill or remove "Who we are" (4, 5).
