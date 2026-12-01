@@ -6342,3 +6342,11 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   (registry lookup, not a guarantee). A web search found no "Up Again" trademark in pet or mobility goods; the
   nearest are UP DOG (pet toys), WALKIN' WHEELS and K9 CARTS. A USPTO search was not run.
 - Buying a domain is the owner's. The lander draft now reads Up Again.
+
+## 2026-12-01: Up Again launch price, promise, no test order (owner, three answers)
+- **Price:** "$69, launch price" (shown as a launch price for the first 50 families, then $89). Cost $26.48
+  delivered (Petfairs). Prices are tested upward as it sells.
+- **Promise:** "Uses them or refund": if the dog is not going up on its own within 14 days, a full refund and
+  the buyer keeps the steps. Each claim costs the full $26.48.
+- **Test order:** "No need test order. find everything online". So: the supplier's product photos, its stated
+  delivery times, and reviews of the same unit found online.
