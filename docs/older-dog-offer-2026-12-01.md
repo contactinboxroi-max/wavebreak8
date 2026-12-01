@@ -111,3 +111,6 @@ competing listings; Amazon's price is proof of what buyers pay today, not a cap.
 - **CJ US, second pass:** CJ's whole dog stairs category in US stock is 2 products. Bed height in US stock: only the
   PawHut ramp (25 in top, $107.55, free UPS, 3 to 5 days, 30 in stock, 14 kg). No US foam steps at bed height
   except behind a wholesale account (Petfairs) or a maker not yet reached (Best Pet Supplies, made in the USA).
+- **Petfairs 4 step, the best unit (2026-12-01):** foam, top 18 in, for beds up to 23 in, washable cover, non slip
+  bottom, $26.48 with free US shipping, 3 to 7 days, MOQ 1 (item UUWWU0200502). Cheaper and faster than the China
+  pick, and it answers the slipping. No buyer reviews shown; dropship terms not read; a test order would show both.
