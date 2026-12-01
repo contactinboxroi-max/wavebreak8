@@ -72,4 +72,4 @@ A new brand on its own lander, like the masks page, not eBay. So the price is se
 competing listings; Amazon's price is proof of what buyers pay today, not a cap.
 
 **Price: tested on the lander, not set by Mark's floor** (owner: "I don't care about mark's minimum rule",
-"We test prices", 2026-12-01). The step 5 lines on Mark's floor stay as the record.
+"We test prices", "until we find which the highest price that sells", 2026-12-01). The step 5 lines on Mark's floor stay as the record.

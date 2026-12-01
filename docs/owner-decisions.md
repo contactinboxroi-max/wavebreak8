@@ -6326,7 +6326,7 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   today, not as a cap. The charter's second brand gate already reads WAIVED (2026-11-25).
 
 ## 2026-12-01: Mark's minimum dropped for the older dog brand; prices are tested (owner)
-- **The owner:** "I don't care about mark's minimum rule." then "We test prices".
+- **The owner:** "I don't care about mark's minimum rule." then "We test prices", "until we find which the highest price that sells".
 - **What it changes:** no $25 and 3 times floor decides a product or a price for this brand; the price is found
   by testing it on the lander. Claude's note, said once: when ads run, each sale's ad cost still has to fit
   under the price.
