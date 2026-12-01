@@ -102,3 +102,6 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 
 **Hashtag and search pages list no posts (2026-12-01)**
 - research/findings/2026-12-01-q-0058.md and research/findings/2026-12-01-q-0064.md: TikTok tag and search pages, Bing, DuckDuckGo, Brave, YouTube results and the web search tool named 1 post URL in 9 routes (already known, 188 likes) and 0 at 100K+; Reddit and tikwm search returned 403. New mask references come only from links the owner pastes.
+
+**Post-reading routes retried after 6 days (2026-12-01)**
+- research/findings/2026-12-01-q-0062.md: TikTok page route read 4 of 6 URLs (5 of 6 on 11-25; one post went empty); tikwm read 6 of 6 both times; Instagram oembed read 4 of 4 and 2 of 2 own reels for caption only. Use the page first, tikwm as the backup.
