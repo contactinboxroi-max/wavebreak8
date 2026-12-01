@@ -6324,3 +6324,9 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **What it changes:** buyers see the offer, not competing listings, so the price is set on the offer's value
   (Mark sells from his own site at $100 to $400 an order). Amazon's price stays as proof of what buyers pay
   today, not as a cap. The charter's second brand gate already reads WAIVED (2026-11-25).
+
+## 2026-12-01: Mark's minimum dropped for the older dog brand; prices are tested (owner)
+- **The owner:** "I don't care about mark's minimum rule." then "We test prices".
+- **What it changes:** no $25 and 3 times floor decides a product or a price for this brand; the price is found
+  by testing it on the lander. Claude's note, said once: when ads run, each sale's ad cost still has to fit
+  under the price.

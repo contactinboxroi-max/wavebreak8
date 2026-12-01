@@ -70,3 +70,6 @@ pay more for that is not known until it is shown to them** (Claude's judgement, 
 ## Where it is sold (owner, 2026-12-01)
 A new brand on its own lander, like the masks page, not eBay. So the price is set on the offer, not against
 competing listings; Amazon's price is proof of what buyers pay today, not a cap.
+
+**Price: tested on the lander, not set by Mark's floor** (owner: "I don't care about mark's minimum rule",
+"We test prices", 2026-12-01). The step 5 lines on Mark's floor stay as the record.
