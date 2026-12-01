@@ -59,6 +59,13 @@
   .payerr { color: var(--warm); font-weight: 600; }
   .buy, .stick .get { display: block; background: var(--warm); color: #fff; border: 0; width: 100%; border-radius: 12px; padding: 17px 10px; font: 800 15px "Work Sans", Arial, sans-serif; letter-spacing: .8px; text-align: center; text-decoration: none; cursor: pointer; }
 
+  .meta { font-size: 14px; color: var(--soft); margin: 0 0 2px; }
+  .meta .st { color: var(--warm); letter-spacing: 2px; }
+  details.about summary { cursor: pointer; text-decoration: underline; font-size: 13px; color: var(--soft); }
+  .promise { text-align: center; font-size: 15px; font-weight: 700; color: var(--deep); margin: 0 0 8px; }
+  .said { margin: 0; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; font-size: 16px; }
+  .said + .said { margin-top: 10px; }
+  .said small { display: block; font-size: 13px; color: var(--soft); margin-top: 6px; }
   .assure { list-style: none; margin: 18px 0 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
   .assure li { display: flex; gap: 12px; align-items: flex-start; padding: 13px 14px; font-size: 15px; line-height: 1.45; }
   .assure li + li { border-top: 1px solid var(--line); }
@@ -99,11 +106,12 @@
 <body>
 
 <p class="draft">DRAFT for the owner. Not live. Checkout works once PayPal keys are set on the site.</p>
-<p class="shipbar">Free US shipping &middot; Arrives in 3 to 8 days</p>
+<p class="shipbar">Free US shipping &middot; Ships from the USA &middot; 3 to 8 days</p>
 <a class="mast" href="#">Up Again<small>For dogs who have been with you a long time</small></a>
 
 <div class="gal" aria-label="Photos">
   <figure><img src="img/buyer-bed-dogs.jpg" alt="A buyer's own photo: grey four step foam dog stairs against a bed, two small dogs lying on the bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
+  <figure><img loading="lazy" src="img/buyer-dog-climbing.jpg" alt="A buyer's own photo: a small dog climbing the grey foam steps up onto a bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
   <figure><img loading="lazy" src="img/buyer-chihuahua.jpg" alt="A buyer's own photo: a small white Chihuahua standing on the grey foam steps"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
   <figure><img loading="lazy" src="img/buyer-small-dog-bed.jpg" alt="A buyer's own photo: a small dog beside the grey foam steps at the side of a bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
   <figure><img loading="lazy" src="img/buyer-brown-bed.jpg" alt="A buyer's own photo: the brown four step foam stairs at the foot of a bed in a bright bedroom"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
@@ -113,8 +121,10 @@
   <section style="padding:0">
     <h1>Your old dog, back on the bed. On its own.</h1>
     <p class="lede">Soft foam steps for the dog who has started waiting by the bed for you to lift it up.</p>
+    <p class="meta"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 994 buyer ratings</p>
+    <details class="about"><summary>About the ratings</summary><p class="fine">They are the ratings of the same steps on Amazon, sold there under the name ZOMISIA (read December 1, 2026). We matched them by their build: four steps in two pieces that zip together, the same cover and tag. Up Again is new, so we have no ratings of our own yet.</p></details>
     <p class="spec">4 steps &middot; 18 in to the top &middot; for beds up to about 23 in &middot; for small dogs up to 25 lb</p>
-    <p class="fine"><b>Launch price for the first 50 families, then $89.</b></p>
+    <p class="fine"><b>Launch price for the first 50 families, then $89.</b> <b>Order by December 14 for Christmas.</b></p>
 
     <div class="packs" role="radiogroup" aria-label="Choose">
       <label class="opt on"><input type="radio" name="pack" value="1" checked><b>The Steps</b><span>$69</span><small><s>$89</s> launch price</small></label>
@@ -125,6 +135,7 @@
       <label><input type="radio" name="c" value="beige"><i style="background:#E9E1D0"></i>Beige</label>
       <label><input type="radio" name="c" value="brown"><i style="background:#6B4C3B"></i>Brown</label>
     </div>
+    <p class="promise">&#10003; Your dog uses them within 14 days, or your money back. Keep the steps.</p>
     <p class="total" id="total">The Steps, Grey: $69 &middot; free shipping</p>
     <div id="pay"></div>
     <p class="fine" id="soon"><b>Checkout opens soon.</b></p>
@@ -139,13 +150,16 @@
   </section>
 
   <section>
-    <h2>What comes in the box</h2>
+    <h2>Everything you get</h2>
     <ul class="kit">
       <li><b>4 step foam stairs.</b> High density foam: firm to stand on, soft to step on.</li>
       <li><b>A cover that zips off and goes in the wash.</b> For the accidents that come with age.</li>
       <li><b>A non slip bottom</b>, so the steps stay put on wood and tile.</li>
       <li><b>A carry handle</b>, to move them from the bed to the couch.</li>
       <li><b>The first three days plan</b>, on your order page: how to get a shy old dog to use them, a few treats and a few minutes a day.</li>
+      <li><b>The height check</b>: one measurement tells you before you buy if they reach your bed.</li>
+      <li><b>Free shipping from the USA</b>, usually in 3 to 8 days.</li>
+      <li><b>The promise</b>: if your dog is not going up on its own within 14 days, a full refund, and you keep the steps.</li>
     </ul>
   </section>
 
@@ -159,6 +173,13 @@
       <tr><td>Best for</td><td>small dogs up to 25 lb</td></tr>
     </table>
     <p class="fine"><b>Measure first:</b> from the floor to the top of your mattress. If it is over 23 inches, write to us before you buy.</p>
+  </section>
+
+  <section>
+    <h2>What owners of older dogs wrote</h2>
+    <p class="said">&ldquo;Nice steps for my aging Pug Mix. She took to them very quickly and they are stable and sturdy.&rdquo;<small>A buyer of these steps on Amazon, 5 stars</small></p>
+    <p class="said">&ldquo;Perfect for my little guys who struggle to get up on my bed.&rdquo;<small>A buyer of these steps on Amazon, 5 stars</small></p>
+    <p class="said">&ldquo;These stairs Make our pup&rsquo;s senior years easier!&rdquo;<small>A buyer of these steps on Amazon, 5 stars</small></p>
   </section>
 
   <section>
@@ -241,7 +262,10 @@ SOURCES FOR EVERY FACT ON THIS PAGE
 - Photos: real buyers' own review photos of the same 4 step unit on Amazon (B0D93SVX2L; image ids 81NJLvGPi-L,
   61Lz9iz4S-L, 71XbjTEij2L, 71-07BFTtgL), each checked against the build; owner approved the use and the risk,
   2026-12-01 (docs/owner-decisions.md).
-- Not on this page on purpose: any star rating (we have none), any health claim.
+- Rating 4.6 from 994 and the three quotes: the Amazon twin B0D93SVX2L, read 2026-12-01 (q-0170 and the photo
+  search); the quotes are verbatim from its 5 star reviews. Photo buyer-dog-climbing: review image 719GlVW9DZL.
+- Order by December 14 for Christmas: 3 to 8 days delivery plus a day for ordering by hand, to arrive by December 23.
+- Not on this page on purpose: any health claim.
 -->
 </body>
 </html>
