@@ -288,3 +288,6 @@ The five skull cap posts are first hand: 9.2M to 18.9M plays each, 10 to 12 seco
 
 ## 2026-12-01: what is heard in the first 3 seconds of the 5 watched films (research/findings/2026-12-01-q-0037.md)
 The two biggest old-man balaclava films put a human sound in second 0 to 1: a spoken line in the creator's own audio ("My face was freezing, so I went full grandpa", 4.8M) and a laugh clip (4.0M). The 60.8M silicone film and the 438K seller film open on music with no words. Sample 5; repeat any spoken line as on-screen text so the film works silent.
+
+## 2026-12-01: platform wording on the 3 prank shapes (research/findings/2026-12-01-q-0040.md)
+TikTok's live pages name no rule against adult pranks and bar content that could harm young people emotionally, so the child-in-a-cart shape stays no. Instagram's pages could not be read; adult shapes unconfirmed there.

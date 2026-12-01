@@ -1615,6 +1615,18 @@
    "why": "q-0034: profile pages and discover pages give no video list",
    "p": 2,
    "asked": "2026-12-01"
+  },
+  {
+   "id": "q-0141",
+   "areas": [
+    "films",
+    "platforms"
+   ],
+   "question": "What does the Instagram app's insights show for profile visits and bio link taps per day and per Reel, and can the owner export it, so the end-card test has a daily number?",
+   "done_when": "The app's screen path and field names, read from Meta help pages, and whether the daily split by Reels exists",
+   "why": "q-0042 found the API has no profile visits by Reel; goal brand",
+   "p": 2,
+   "asked": "2026-12-01"
   }
  ]
 }

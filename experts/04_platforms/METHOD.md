@@ -89,3 +89,9 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 
 **Profile pages give no video list (2026-12-01)**
 - research/findings/2026-12-01-q-0034.md: a TikTok creator profile page (read logged out) holds account totals only, no video links or dates; discover pages and tiktok.com-limited web search also failed. 0 of 8 new in-window mask films found.
+
+**Youth and prank wording, TikTok read, Instagram unreadable (2026-12-01)**
+- research/findings/2026-12-01-q-0040.md: TikTok's live youth page bans "content that could harm young people, physically, emotionally, or developmentally" and says nothing on adult pranks; its harassment page likewise names no pranks. The Meta pages came back cut to the title, so Instagram is unconfirmed for all 3 shapes. Child-in-a-cart stays no.
+
+**Profile visits by Reel cannot be read from the API (2026-12-01)**
+- research/findings/2026-12-01-q-0042.md: per-media `profile_visits` covers FEED and STORY, not REELS; account `profile_views` was deprecated 2025-01-08. The q-0039 test needs the app's daily number, `profile_links_taps` by REEL, or the page's `ig` visits.
