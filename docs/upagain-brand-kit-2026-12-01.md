@@ -20,8 +20,10 @@ each post needs the owner's yes to the exact picture and words.
 
 ## The owner's steps (passwords, codes and terms are the owner's)
 1. Instagram: create the account, switch it to Business or Creator, link it to the Up Again Facebook Page.
-2. Meta business settings: give the system user behind the store's Meta key access to the Up Again Page. Read
-   2026-12-01: that key lists two Pages (Old Man Winter Co., Wavebreak8), not Up Again.
+2. Let the posting key see the Up Again Page and Instagram. The key is a USER key (docs/marketing/meta.md), so no system
+   user is involved (an earlier version of this step was wrong). Facebook settings, Business integrations, Wavebreak8
+   Posting: add Up Again and @upagaindogs, and keep every Page and account already ticked. Read 2026-12-01: the key
+   lists two Pages (Old Man Winter Co., Wavebreak8), not Up Again.
 3. TikTok: create the account. A clickable bio link may not be offered to a new account.
 4. YouTube: create an "Up Again" channel.
 5. Pinterest: create a business account.
