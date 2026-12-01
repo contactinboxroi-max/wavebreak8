@@ -134,3 +134,8 @@ Method: `../../04_platforms/METHOD.md`.
   doesn't follow our monetization policies"; its Review page was not opened. Claude's reading, not checked: that line is
   about being paid by Instagram's own programmes and a new account lacks the history for it; no source read says it
   changes who is shown a Reel.
+- 2026-12-01 (the 10 a day read, calendar ig-ten-a-day-read; python brand_post.py status at about 09:10 UTC). The 22 Reels
+  posted 2026-11-27 to 2026-11-29 average 581 views (middle 167.5; from 42, reviews, to 1,775, turning-40); 7 of the 22
+  are at 555 or more. The owner's bar was 100: **10 a day stays.** The 6 a day weeks had most films at 110 to 450, so
+  the middle film is about where it was; the average is lifted by the 7 that broke out. A read at 2 to 4 days old, not
+  a finding.
