@@ -6375,3 +6375,11 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 ## 2026-12-01: Up Again fulfilment, by hand first (owner: "I will for start, build a tool later.")
 - Each paid order: the owner places it at Petfairs (item UUWWU0200502, the buyer's colour) to the buyer's US
   address from PayPal, and emails the tracking number. A tool to do this comes later, when orders justify it.
+
+## 2026-12-01: Up Again lander check answered (owner, item by item)
+- **Kept:** "1. keep struck-through." ($89 struck through; Claude said once that US rules treat a made-up "was"
+  price as deceptive). "2. keep it." (first 50 families, then $89). "6. keep it." (non slip bottom, stay put;
+  Claude's bracketed note removed as it was never for buyers). "7. keep it." (3 to 8 days).
+- **Fixed:** "3. fix" (privacy, shipping and refund page added; "who we are" filled with a plain true line);
+  "4. fix whatever" (height wording); "5. fix i guess" (footprint shown as a range); "8. ok whatever fix" (the
+  first three days plan is on the order page).
