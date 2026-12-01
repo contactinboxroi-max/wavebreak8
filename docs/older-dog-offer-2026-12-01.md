@@ -117,3 +117,10 @@ competing listings; Amazon's price is proof of what buyers pay today, not a cap.
 - **Petfairs' terms (2026-12-01):** dropship not mentioned either way; no change of mind returns, so our refund
   promise costs the whole unit; defects need photos within 7 days of delivery; cancel within 1 hour. Whether it
   ships single units to our buyers without its own invoice is for the account manager or a test order.
+
+## Lander draft (2026-12-01)
+`cloudflare/pages/drafts/older-dog/index.html`, local only, not deployed, marked DRAFT and noindex. Built in the masks
+page's pattern. Uses the Petfairs 4 step (18 in top, beds up to 23 in). Placeholders for the owner: brand name,
+prices (to be tested, launch discount allowed), the promise, delivery days (after a test order), "who we are",
+photos (our own, after the test order; no supplier or stranger photos), checkout. No star rating and no health claim.
+Every fact's source is listed at the bottom of the file.
