@@ -6313,3 +6313,7 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   (`research/findings/2026-12-01-q-0164.md`): dog owners with an older dog (37,450 a month bought at $35+ on
   Amazon, median $39.99) over adult children buying for an aging parent.
 - **Next:** step 3, the group's pains in its own words; then the offer; then the product and Mark's margin.
+
+## 2026-12-01: step 4, the older dog offer drafted (owner: "Yes, build the offer")
+- **Draft:** `docs/older-dog-offer-2026-12-01.md`, for the bed and couch. Waiting on the owner: the wording, the
+  promise and the price. Nothing live changed.

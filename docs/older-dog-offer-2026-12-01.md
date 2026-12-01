@@ -1,0 +1,60 @@
+# The older dog offer, step 4 (draft, 2026-12-01)
+
+**Status: a draft for the owner. Nothing approved, priced, built, listed or posted. No product chosen yet** (that is
+step 5, with Mark's margin). The owner: "Yes, build the offer". Method: Alex's value equation, from his own words
+(`docs/market-method-2026-12-01.md`). Evidence: `research/findings/2026-12-01-q-0165.md` (step 3).
+
+## One spot, not the whole house
+Alex narrows; one offer cannot fix the bed, the car, the floor and the leaks at once. **The offer is for the bed
+and the couch,** because:
+- it is where the most money already goes at $35+ (dog stairs 37,550 a month; orthopedic beds 39,350, which solve
+  a different pain);
+- it is where owners are with the dog every night ("As a dog mom, my baby's comfort and safety are always a
+  priority", a stairs buyer);
+- foam steps ship compressed: a buyer of the best seller wrote it "Comes in a small box ... vacuum sealed & went to
+  full size once opened", so they may fit a supplier parcel (not yet checked at the supplier); car ramps are long
+  and heavy.
+- A note on the evidence: 76 of the 242 stairs and ramp reviews read were about cats; only dog reviews are used here.
+The car is the second offer, kept for later (14,450 a month at $35+, "too much for my wife to lift").
+
+## The dream outcome, in their words
+"help our small senior dog reach our high bed without needing to be lifted every time" (a buyer, 4 stars). Said
+plainly: **your old dog back on the bed with you, on its own, without you lifting it.**
+
+## What stands between them and it (Alex: risk, time, effort, sacrifice)
+| Obstacle | Kind | Evidence |
+|---|---|---|
+| The dog will not use it: scared, hesitant, needs treats and days | risk, effort, time | about 14 of 166 dog reviews; "with a little treat incentive at first" |
+| Too steep for an old dog's legs, or it slides | risk | about 9; "they slide and are to steep ... she couldn't use them" |
+| Wrong size for the bed or the dog | risk | about 5; owners do not know which height to buy (Claude's guess from the many step counts sold) |
+| It slips on the floor or the dog's feet slip | risk | about 23 mention slipping; forum: "her hind legs splay out" |
+| Accidents on the steps or the bed | effort | about 25 mention accidents; "soaked completely through" |
+| Lifting a heavy dog meanwhile | sacrifice | about 14; "too much for my wife to lift" |
+| Waiting for a parcel from China | time | 7 to 13 days on the supplier items read so far (blankets, pillows); for steps not yet read; a real weakness of ours |
+
+## The offer: a fix for each obstacle
+**Working name: Back on the Bed** (others to weigh: Up With You; The Easy Up Steps). Claude's suggestions.
+
+| What they get | The obstacle it removes |
+|---|---|
+| **Steps chosen for their bed and their dog.** The buyer gives the bed height and the dog's weight; we pick the step count and height, so it is not too steep and not too small | wrong size; too steep |
+| **Grip on both ends:** steps with a non slip base, plus stick on grip pads for the dog's hind paws (the fix forum owners found worked: "getting up from slick floors without her hind legs sprawling out") | slipping |
+| **A washable, waterproof cover** for the steps | accidents |
+| **The first three days plan:** how owners got a scared old dog to use them (treats on each step, a little at a time, from their own reviews), by email or on a page | will not use it |
+| **The promise (owner decides, it costs money):** "If your dog is not using them on its own within 14 days, send a photo and we refund you. Keep the steps." | the risk that it all fails |
+
+**What it must never say:** that it treats arthritis, eases pain, prevents injury or is vet approved. None of that
+is on our record. What it can say: owners of old dogs buy steps so they stop lifting them; the dog gets on the bed
+by itself (with the promise behind it).
+
+## Why this is not just $39.99 steps on Amazon (the free or cheap copy test)
+On Amazon the buyer picks a height alone, buys the grip, the cover and the patience separately, and carries the risk
+that the dog refuses. Here the height is chosen for them, the slipping, the accidents and the refusal are each
+answered, and if it fails they get their money back. That is Alex's "add value, never cut price". **Whether buyers
+pay more for that is not known until it is shown to them** (Claude's judgement, not measured).
+
+## Still open
+- Step 5: a supplier unit of each height, its grip, its cover, landed cost, and Mark's margin; whether a US
+  warehouse cuts the 7 to 13 days.
+- The owner decides the promise and the price.
+- How the buyer gives the bed height and dog weight on eBay (a variation per height, or a message).

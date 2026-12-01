@@ -88,3 +88,9 @@ who you can serve best, Mark from a problem and product that brands already prov
 - **Where the money is ($35+ a month on Amazon):** orthopedic beds 39,350; dog stairs 37,550; waterproof beds
   21,200; car ramps 14,450; strollers 7,250. Slipping and leaking are solved cheaply (rugs $9.99, diapers $10.76).
 - **Next, step 4:** build the offer on this pain with Alex's value equation, before any product is chosen.
+
+## Step 4 draft (2026-12-01, `docs/older-dog-offer-2026-12-01.md`)
+- One spot: the bed and the couch. Dream outcome: the old dog back on the bed, on its own, without being lifted.
+- Offer "Back on the Bed" (working name): steps chosen for the bed height and dog weight; grip on the steps and on
+  the hind paws; a washable waterproof cover; a first three days plan; and a promise the owner decides (dog using
+  them within 14 days or a refund). No product or price yet.
