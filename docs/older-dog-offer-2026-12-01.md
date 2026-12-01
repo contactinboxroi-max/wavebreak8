@@ -108,3 +108,6 @@ competing listings; Amazon's price is proof of what buyers pay today, not a cap.
 - **CJ US stock, read signed in (2026-12-01):** no foam steps; a wooden 3 step stair, $35.92 with free US shipping,
   3 to 8 days, 596 in stock, holds up to 150 lb, but its top step is 14.57 in (couch, not bed); a folding metal
   4 step, $40.39 delivered, 10 in stock.
+- **CJ US, second pass:** CJ's whole dog stairs category in US stock is 2 products. Bed height in US stock: only the
+  PawHut ramp (25 in top, $107.55, free UPS, 3 to 5 days, 30 in stock, 14 kg). No US foam steps at bed height
+  except behind a wholesale account (Petfairs) or a maker not yet reached (Best Pet Supplies, made in the USA).
