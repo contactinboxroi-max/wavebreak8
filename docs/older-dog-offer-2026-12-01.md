@@ -148,8 +148,11 @@ set on the server, $69 one set and $119 two sets, colour grey, beige or brown), 
 cloudflare/upagain/tests/pay.test.mjs). Until PayPal keys are set, the page shows "Checkout opens soon".
 
 Left, each the owner's:
-1. A Cloudflare Pages project for Up Again (address upagain.pages.dev if free) with PAYPAL_CLIENT_ID and
-   PAYPAL_CLIENT_SECRET set on it, the same PayPal account as the masks page or another; never in chat or the repo.
+1. Project made 2026-12-01 (owner: "start now"): Cloudflare Pages project `upagain`, address upagain-al6.pages.dev
+   (the plain name was taken); the draft is on the preview address draft.upagain-al6.pages.dev; publish with
+   `bash cloudflare/upagain/deploy.sh draft|main`. Left, the owner's: PAYPAL_CLIENT_ID (text) and
+   PAYPAL_CLIENT_SECRET (secret) set on it, Production, the same PayPal app as the masks page or another; never in
+   chat or the repo.
 2. Done: buyers write to the same email as the masks page (owner, 2026-12-01).
 3. A yes to publish, then one test payment.
 4. Fulfilment: each paid order must be placed at Petfairs to the buyer's US address and the tracking number emailed,
