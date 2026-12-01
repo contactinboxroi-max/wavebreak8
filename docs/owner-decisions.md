@@ -6350,3 +6350,8 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
   the buyer keeps the steps. Each claim costs the full $26.48.
 - **Test order:** "No need test order. find everything online". So: the supplier's product photos, its stated
   delivery times, and reviews of the same unit found online.
+
+## 2026-12-01: Up Again steps are for small dogs up to 25 lb (owner: "ok. up to 25")
+- **Shown first:** of 235 foam step owners who named a weight, 83% happy up to 15 lb, 59% from 16 to 25 lb
+  (research/findings/2026-12-01-q-0171.md). The lander draft now says "for small dogs up to 25 lb", the $69
+  launch price, the 14 day promise, and to zip the two pieces and check them.
