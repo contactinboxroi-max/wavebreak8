@@ -98,3 +98,10 @@ competing listings; Amazon's price is proof of what buyers pay today, not a cap.
   money back" promise. **Our weakness:** China, 7 to 13 days, three parcels, against their US shipping.
 - **The kit delivered:** steps $32.68 to $34.98 + base pads $4.38 to $5.24 + paw pads $3.92 to $4.02 = about
   $40.98 to $44.24.
+
+## US stock (2026-12-01, `research/findings/2026-12-01-q-0169.md`)
+- AliExpress: 0 of 86 dog step listings ship from the US.
+- CJ Dropshipping: the API key is refused, "Your API access has been disabled"; a setting in the owner's CJ account.
+- Petfairs holds 3 step foam stairs with a washable cover in a US warehouse, free shipping; price behind a wholesale
+  account. Doba lists dog steps for dropship; price behind a login.
+- Waiting on the owner: which account to open or turn back on.
