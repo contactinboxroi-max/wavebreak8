@@ -73,3 +73,18 @@ competing listings; Amazon's price is proof of what buyers pay today, not a cap.
 
 **Price: tested on the lander, not set by Mark's floor** (owner: "I don't care about mark's minimum rule",
 "We test prices", "until we find which the highest price that sells", 2026-12-01). The step 5 lines on Mark's floor stay as the record.
+
+## The unit (2026-12-01, `research/findings/2026-12-01-q-0167.md`)
+- **Pick: AliExpress 1005008831286839,** foam steps with a removable, washable cover (the accidents fix is built
+  in). 447 reviews; 58 of 60 read at 4 or 5 stars. 3 steps $30.69 to $32.99, 4 steps $37.99, plus $1.99, 7 to 13
+  days. Stock 1 to 11 per option, so **backup 1005008798927330** (about 9,900 per option).
+- **Add a non slip base:** buyers say it "can move from side to side ... make sure you have an anti-slip mat or tape".
+- **Small and medium old dogs first:** buyers' dogs are mostly 4 to 20 kg; "only small dogs should use this". Big
+  dogs (our owners' median 55 lb) need a ramp, later.
+
+## Price test (owner, 2026-12-01)
+- Prices are tested until the highest that sells. The owner: "we can start with a discount at first just to get
+  some sales going if that might help".
+- Claude's note: a launch price works best with a believable reason (Alex: "a reason why"), for example "the first
+  50 families, while we collect reviews", so it adds urgency and does not look cheap. Which prices to test, and in
+  what order, is the owner's.

@@ -6330,3 +6330,8 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **What it changes:** no $25 and 3 times floor decides a product or a price for this brand; the price is found
   by testing it on the lander. Claude's note, said once: when ads run, each sale's ad cost still has to fit
   under the price.
+
+## 2026-12-01: older dog brand, a launch discount allowed in the price test (owner)
+- **The owner:** "we can start with a discount at first just to get some sales going if that might help".
+- **Unit picked by Claude from buyers' reviews:** 1005008831286839, backup 1005008798927330
+  (`research/findings/2026-12-01-q-0167.md`). Nothing ordered, nothing live.
