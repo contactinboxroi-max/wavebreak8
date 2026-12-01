@@ -6301,3 +6301,9 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **The new rule for the search (owner: "Yes"):** a product passes only if the buyer cannot get the result free
   or cheaper elsewhere, because the item does something better or the offer adds what they cannot make
   themselves. Margin and wording come after.
+
+## 2026-12-01: starting properly (owner: "No. I want to start properly", "Start", then "None")
+- **Method:** the market first, then the offer, then the product, from Mark's and Alex's own words
+  (`docs/market-method-2026-12-01.md`).
+- **Alex's first question,** which group the owner knows from personal experience: the owner: "None". So every
+  group must pass all four of his tests (in pain, growing, easy to find, can pay).

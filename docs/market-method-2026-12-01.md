@@ -65,6 +65,6 @@ who you can serve best, Mark from a problem and product that brands already prov
 
 ## What this asks of step 2
 - **Alex's first question is for the owner:** which group does the owner know from personal experience? He says it
-  "trumps everything". Not asked yet.
+  "trumps everything". Asked 2026-12-01; the owner: "None".
 - Then score many groups on all four of Alex's tests, with numbers, and Mark's four sub-niche tests, and keep only
   groups that pass every one.
