@@ -68,3 +68,10 @@ who you can serve best, Mark from a problem and product that brands already prov
   "trumps everything". Asked 2026-12-01; the owner: "None".
 - Then score many groups on all four of Alex's tests, with numbers, and Mark's four sub-niche tests, and keep only
   groups that pass every one.
+
+## Step 2 results (2026-12-01, `research/findings/2026-12-01-q-0164.md`)
+- 30 sub-niches across Mark's 12 families, scored on Alex's four tests. Data: `product data/market_scan_2026-12-01.json`.
+- **Passing so far: people 65 and older (and the adult children who buy for them), and dog owners.** Babies fail
+  on growth (births down 1% in 2025). Back, neck, snoring and similar are crowded (12,000 to 50,000 active ads).
+- **Not yet measured:** "can pay" the store's way (Amazon sales of $35+ products per problem). Amazon refuses the
+  app's built-in browser; it needs the owner's Chrome with the extension connected.
