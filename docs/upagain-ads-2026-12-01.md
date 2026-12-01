@@ -26,8 +26,13 @@ owners' reviews (q-0165, q-0170), not a count; say "many" if the owner prefers.
 no other targeting. Stop an ad at $40 spent with no sale (one sale nets $42.52 before PayPal's fee). Sales are read
 from PayPal, since the site has no tracking. Built PAUSED with `meta_ad.py`; only the owner switches them on.
 
-**Needed first, the owner's:** a Facebook Page for Up Again (Meta ads run from a Page; Old Man Winter Co. is another
-brand). Instagram is optional for ads.
+**Page:** made 2026-12-01 in the owner's Chrome (owner: "ok new accounts"): Up Again, Pet Supplies, id 61596717167592,
+https://www.facebook.com/profile.php?id=61596717167592, with the wordmark (`brand/upagain/profile.png`) and the bedtime
+cover (`brand/upagain/cover.jpg`). No Instagram yet (making one needs the owner's sign up and code).
+
+**Blocked by the charter:** dial META_AD reads never (owner, 2026-11-16: "no more paid ads", "Paid ads can resume
+once I'm getting consistent sales"). The last ad, for the mask page: 369 visits, 1 buy tap, 0 payments. Nothing is
+built until the owner says yes to an exception for these three ads.
 
 **Open question for the owner:** ad 1's photo is AI made. The page shows it without a label (owner: "Keep it");
 Meta may add its own "AI info" label.
