@@ -291,3 +291,9 @@ The two biggest old-man balaclava films put a human sound in second 0 to 1: a sp
 
 ## 2026-12-01: platform wording on the 3 prank shapes (research/findings/2026-12-01-q-0040.md)
 TikTok's live pages name no rule against adult pranks and bar content that could harm young people emotionally, so the child-in-a-cart shape stays no. Instagram's pages could not be read; adult shapes unconfirmed there.
+
+## 2026-12-01: item-word search for partner gag wearables in Nov and Dec (research/findings/2026-12-01-q-0050.md)
+4 TikToks passed 100K in the Christmas weeks with a man in a partner-linked wearable: 4.6M same shirt (2021), 942.9K matching onesies (2023), 368.2K husband as the "gift" in a red union suit (2024), 245.5K "gaslight him into matching pjs" (2024). The hook is the partner's setup line over the man's look. No mask, wig or mankini film reached 100K (mankini 30.4K). Sample 13 read.
+
+## 2026-12-01: old-man disguise reveal posts (research/findings/2026-12-01-q-0059.md)
+No 1M+ disguise-reveal post could be read: 2 read, 594.8K and 332.5K plays. Search lists only discover pages; the shape stays unproven beyond our own 4.8M film. Pasted URLs would fix it.
