@@ -1,10 +1,8 @@
 # 5. Check: floor-night
 
 ## Seen
-{each frame sheet read, its path in backticks, how many frames a second, and what it shows}
-
+- Cut footage/upagain/floor-night/floor-night-cut.mp4, 10.0 s, 720 x 1280: the clip with "The first night / on the
+  floor." over the wall the whole time; frames 0, 120 and 200 checked (cut-check.jpg); the line fits at phone width.
+- Sound: Gemini's room sound, quiet (about -41 to -49 dB); hear.py heard no words, only a soft "mm".
 ## Guessed
-{what was not seen and is only a guess: the sound, the motion between frames, how a viewer takes it}
-
-## Owner's look
-{the owner's words on the cut, quoted and dated, or: not yet}
+- That the look up reads as "he wants to be up there", not just "he heard something"; that 10 s holds without music.
