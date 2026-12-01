@@ -78,3 +78,13 @@ who you can serve best, Mark from a problem and product that brands already prov
 - **Passing all four: dog owners with an older dog; adult children buying for an aging parent.** The owner picks one
   for step 3.
 - **The owner picked: "Older dog owners"** (2026-12-01).
+
+## Step 3 results (2026-12-01, `research/findings/2026-12-01-q-0165.md`)
+- **The pain:** the old dog can no longer move around the home safely, and the owner can no longer carry it. Dogs in
+  the reviews: median 13 years, 55 lb.
+- **Five sides of it, in owners' words:** cannot get onto the bed or into the car; "too much for my wife to lift";
+  slips and falls ("her hind legs splay out"); accidents that soak the bed; fixes that fail (ramps "too steep",
+  "too narrow", slippery).
+- **Where the money is ($35+ a month on Amazon):** orthopedic beds 39,350; dog stairs 37,550; waterproof beds
+  21,200; car ramps 14,450; strollers 7,250. Slipping and leaking are solved cheaply (rugs $9.99, diapers $10.76).
+- **Next, step 4:** build the offer on this pain with Alex's value equation, before any product is chosen.
