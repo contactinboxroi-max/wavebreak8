@@ -9,10 +9,12 @@ Method: `../../02_product/METHOD.md`.
   two sets $119). The owner fulfils each order by hand (`docs/upagain-orders.md`).
 - Where the facts live: `docs/upagain-buyer-2026-12-01.md` (research and buyer), `docs/upagain-necessary-beliefs-2026-12-01.md`,
   `docs/upagain-lander-check-2026-12-01.md`, `docs/upagain-brand-kit-2026-12-01.md`, `docs/upagain-films-2026-12-01.md`.
-- Still missing: a product file `product data/products/up-again-dog-stairs.json` (named in `brand_post.BRANDS`, not made).
-  Until it exists, a film shows only what the live page and Petfairs' own photos show.
-- The promise on the page is "uses them in 14 days, or money back, and you keep them"; the Instagram bio says "full
-  refund". Make them say one thing (open, owner).
+- No `product data/products/up-again-dog-stairs.json` on purpose (2026-12-02): that file is the eBay listing record (23 blank eBay
+  fields: SKU, category, shipping policy) and every eBay checker reads it. Up Again is sold on its own page, so this file
+  and `docs/upagain-*.md` are its record. The key in `brand_post.BRANDS` is only a label.
+- One promise, everywhere (owner, 2026-12-02: "change to one wording"): "Your dog uses them within 14 days, or your
+  money back. Keep the steps." That is the page's own line. Bio: "Bed steps for small old dogs (up to 25 lb)" / that
+  line / "Does your bed fit? Check below". The old bio said "or full refund" and left out "keep the steps".
 
 ## What ships
 Gap: dog stairs (steps) for the side of a bed, for small old dogs, per the owner's words and the bio. Size, steps,

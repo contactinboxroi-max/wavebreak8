@@ -66,7 +66,7 @@ testimonials and the offer; pinned posts on the offer, the best customer story, 
 - **Photo:** `brand/upagain/profile.png` (the wordmark; no selfie, owner). Done.
 - **Name:** "Up Again | Dog Stairs for Bed" (Instagram allows two name changes in 14 days). Done.
 - **Bio:** "Bed steps for small old dogs (up to 25 lb) / Your dog uses them in 14 days, or full refund / Does your bed fit?
-  Check in 10 seconds below". Done. No social proof line: we have no buyers of our own yet.
+  Check in 10 seconds below". Done 2026-12-01. **Changed 2026-12-02 (owner: one wording)** to: "Bed steps for small old dogs (up to 25 lb) / Your dog uses them within 14 days, or your money back. Keep the steps. / Does your bed fit? Check below" plus the link https://upagain-al6.pages.dev. Not yet entered: the app is signed in only as @oldmanwinterco (see `docs/owner-decisions.md` 2026-12-02). No social proof line: we have no buyers of our own yet.
 - **Link:** Instagram's web page says links are edited only in the app: the owner adds https://upagain-al6.pages.dev.
 - **Highlights:** need Stories and are made only in the app; none until there are customer wins.
 - **Pinned posts:** when an offer film and a customer story exist.

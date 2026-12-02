@@ -97,9 +97,9 @@
    "why": "pro-dive 157159947957 had 16 watchers and no sale since 2026-07-04. Send Offers refuses multi-variation listings, so a price drop of at least 5% was the only channel to them (eBay's watcher price-drop alert: community-reported threshold, not in eBay's help pages, unverified on a multi-variation listing, and buyers can opt out). Baseline, captured before the change: 392 impressions / 6 views / 0 transactions over the 24d to 2026-09-21. Owner go 2026-09-22, a SECOND override of the 2026-09-16 freeze; pro-dive is in neither live test, so the 14-kit readout stays attributable. One sale proves nothing statistically: this is a cheap bet, not a test. MOVED 2026-09-29 from 2026-10-16: the kit freeze now runs to 2026-11-15 (owner, FOURTEENTH amendment), so a revert could not happen before then; it is read with the owner's one decision on the kits. READ 2026-11-16: learn.py scores it FLAT, txn 0 to 0; sales_report shows no pro-dive order in 90 days. By the rule set before the data that means REVERT, which needs the owner's go: asked in the daily message of 2026-11-16, stays open until the answer.",
    "then": "python learn.py scores it from journal 32a9f5ecd0c3 (metric txn). Cross-check with python sales_report.py and the watch count in python watchers_prep.py. DECISION RULE, set before the data: a pro-dive sale landed -> KEEP the price through the feedback window and fulfil it clean. No sale -> REVERT with python pro_dive_reprice_apply.py --revert --commit (owner go first), because the mask tier was already at the lane median and the cut costs about $2.18 per future sale for nothing.",
    "repeat_days": null,
-   "done": false,
+   "done": true,
    "last_read": null,
-   "outcome": null,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now.",
    "goal": "feedback-runway"
   },
   {
@@ -119,8 +119,9 @@
    "why": "The one product from the 2026-09-23 US-stock screens that cleared cost comfortably: $9.36 landed, free US shipping, US 3-9 days, stock 80, against eBay listings selling at a median $42.47 (lane_deep, n=30, 'fabric pool float lounger'); about $15.59 net (44.6%) at $34.99. HELD, not built, because it was late September, the end of pool season. Open risks at the time: $9.36 against a $40.66 list is the same shape that turned out to be a one-per-shopper intro deal on the Feliztrip pillow; the lane is small (best seller 3.8/mo) and led by brands (Swimline, SwimWays). Owner chose to hold it for spring on 2026-09-23. Detail: docs/lanes.md, '$25+ SINGLE PRODUCTS FROM US STOCK'.",
    "then": "Owner opens https://www.aliexpress.us/item/3256812876334045.html signed in, US storefront, and reads: any 'Max. 1 pcs/shopper' or 'only 1 left', the cart total, stock. Then aliexpress_api.py --product 3256812876334045 and a lane_deep re-read of 'fabric pool float lounger'. Repeatable price near $9-10 landed and the lane still selling -> build from _templates/ as a single product, per-action confirm. Intro deal, dead listing, or lane gone -> close it in docs/lanes.md. ADDED 2026-09-23, SAME CHECK: the CJdropshipping US-warehouse mesh fruit water lounger, CJ pid 2092176188418338817 (also listed as 2092193557400797186), $7.90 with US shipping included, US 3-7 days, 3,109 US units in Lime; `python cj_screen.py --lanes pool-float` re-reads it, then a lane_deep re-read of 'inflatable water hammock pool float' (09-23: selling median $18.92, about $5.41 net (28.6%); the lane leader sells at $11.98, where it nets about $0.38). A CJ pass still needs a test order to a US address (the owner lives in Israel: a US contact or a US package-forwarding address with photos) before any listing (docs/us-suppliers.md).",
    "repeat_days": null,
-   "done": false,
-   "goal": "feedback-runway"
+   "done": true,
+   "goal": "feedback-runway",
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "judaica-six-lanes-read",
@@ -251,8 +252,9 @@
    "why": "Owner, 2026-09-27: test shipping to Canada. docs/international.md lists what is not established (demand, ranking on ebay.ca, the fee). MOVED 2026-10-12 from 2026-10-27 to 2026-11-27, and the pass rule below set before any result (owner: \"Yes, set that rule for Canada but for a november 27\").",
    "then": "PASS RULE, set by the owner on 2026-10-12, before any result: Canada passes only if ALL three hold for the Canadian orders since 2026-09-27: (1) at least one Canadian order came in; (2) every Canadian order netted $1.00 or more in eBay Finances (after the international fee); (3) no Canadian parcel was lost or arrived after the latest date eBay promised the buyer. An order still in transit whose promised date has not passed is not yet known: if that leaves no decided order, re-date this 7 days on. If Canada passes: tell the owner, keep Canada, and propose Australia for their yes (docs/expansion-review-2026-10-12.md, rank 1). If it fails on any one: tell the owner which, and propose removing Canada from policy 426049561022 for their yes. Plain words either way.",
    "repeat_days": null,
-   "done": false,
-   "goal": "feedback-runway"
+   "done": true,
+   "goal": "feedback-runway",
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "meta-first-post",
@@ -380,7 +382,8 @@
    "repeat_days": null,
    "goal": "feedback-runway",
    "last_read": "2026-11-10",
-   "outcome": "2026-11-10: eBay's last answer is 2026-10-24, still checking with the business team. Live limit still 5,000 a day."
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now.",
+   "done": true
   },
   {
    "id": "video-steering-wheel-cover-38cm-grey",
@@ -446,8 +449,9 @@
    "why": "On that date Facebook and Instagram posting and the goal 7 reads stop until the owner renews data access in Meta. Renewing is the owner's (CREDENTIAL).",
    "then": "Tell the owner two weeks ahead, with the steps: Meta for Developers, the app Wavebreak8 Posting, renew data access. After it, run python meta_post.py check and record the new date.",
    "repeat_days": null,
-   "done": false,
-   "goal": "meta-clicks"
+   "done": true,
+   "goal": "meta-clicks",
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "curtain-lights-hero-photo",
@@ -1015,7 +1019,9 @@
    "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-21). Readout: do listings found in looks and gift categories get viewed and sell more than utility ones?",
    "why": "Owner 'Yes 1 to 7 plus drafts', 2026-10-24, idea 2. Baseline read 2026-10-24 (28 days): looks and gift listings 2,854 showings, 309 views (10.8%), 3 sales; utility listings 2,149 showings, 84 views (3.9%), no sale.",
    "then": "From product data/lifecycle_status.json, for listings published from 2026-10-25, sum showings, views and sales by scout.tier of the category each was found in (its PASS line's eBay row), and set them beside the baseline. Tell the owner in plain words; a result is a lead, not proof. If looks listings draw fewer views per showing than utility ones, propose ending the tier order. Mark this done.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "watch-price-cut-card-2026-11-17",
@@ -1209,7 +1215,9 @@
    "what": "Read the tracking-day notes: feedback rate and any complaint, orders with a note against orders without",
    "why": "Owner 'Yes all', 2026-10-27, item 3. The case for the note was one buyer (the 2026-10-10 balaclava note, then a positive unasked), which is a hint and not a finding.",
    "then": "From tickets.jsonl MESSAGE cards since 2026-10-27 and GetFeedback: per order, note sent or not, feedback left or not, any case or return. Tell the owner the counts as they are; with under 10 orders say it decides nothing.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "instagram-bio-reel-links",
@@ -1438,9 +1446,9 @@
    "why": "Owner, 2026-11-02: every real video and buyer photo of every product we list is gathered and used in the videos (docs/video.md, footage library). 2026-11-17: 92 products re-read. No new video (40 on file, 36 products have at least one). Buyer photos 3,300 to 3,226: the two mask listings (3 pack and single grin) fell from 47 entries each to 2, and the gold cross leather bracelet from 4 to 0, because the read follows the supplier on file and both masks moved to One Cart Market Store on 2026-11-17; the older entries are in git history before this commit. The O-ring kit rose from 1 to 23 on its new supplier. Jev sorted 71 photos; 111 could not be sorted and stay unsorted. The new 'same' photos have not been looked at by eye yet, which is required before any goes in a video. 2026-11-26 (cloud operator): 92 products re-read. Videos 40 to 41 on file, 36 to 38 products with at least one; buyer photos 3,226 to 3,265. Jev sorted 139 photos; the ones it could not sort stay unsorted. The new video's contact sheet and the new 'same' photos have not been looked at by eye yet, which is required before any goes in a video.",
    "then": "Run python footage.py, then python footage.py sort (route.py, bulk ladder, sorts each new buyer photo: same item or not, a face or not), then python footage.py summary. Look at every photo sorted 'same' and every new video's contact sheet before it goes in a video; write what it shows in product data/footage.json. Tell the owner in one line what is new. Commit the manifest.",
    "repeat_days": 7,
-   "done": false,
+   "done": true,
    "last_read": "2026-11-26",
-   "outcome": "2026-11-26 (cloud operator): 92 products re-read. Videos 40 to 41 on file, 36 to 38 products with at least one; buyer photos 3,226 to 3,265. Jev sorted 139 photos; the ones it could not sort stay unsorted. The new video's contact sheet and the new 'same' photos have not been looked at by eye yet, which is required before any goes in a video."
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "footage-web-search",
@@ -1661,7 +1669,8 @@
    "why": "Owner \"Yes, $7, Nov 10\", 2026-11-06. Higher-profit products have not yet been shown to sell, and the floor pulls against 20 sales by 2026-12-07.",
    "then": "From batch_log.md, tickets.jsonl and sales_report.py: passes a week, cards published, their sales and net, against the same 28 days of $3 listings before it. Say plainly whether higher-profit listings sell. The owner decides keep, raise or lower; lowering is the owner's word only. Also the charter's review of both limits. Read card 3 in the same sitting (brand_ab c3-siblings-first-2026-11, python _read_experiments.py): siblings of the sellers against the other new singles of 2026-11-11 to 2026-12-08, the mornings with no sibling, and the fixes done by rival country.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "reels-findings-choice",
@@ -1948,8 +1957,9 @@
    "then": "Count [uslane] SKIPPED lines in product data/batch_log.md since 2026-11-09 (python scout.py reasons 14). Cards a day for 2026-11-09 to 11-22 against 2026-10-26 to 11-08 (tickets.jsonl NEW_LISTING cards). Then python twin_gap.py and the weekly traffic read (docs/traffic.md, 2026-11-08 method) for listings published from 2026-11-09: median showings a week after week 1 against 14.0. Stop rule, set before the data: if cards a day fell under half of the 14 days before, tell the owner and propose lifting the skip. Tell the owner the numbers in plain words. Full read again at 28 days, 2026-12-07.",
    "repeat_days": null,
    "last_read": null,
-   "outcome": null,
-   "goal": "feedback-runway"
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now.",
+   "goal": "feedback-runway",
+   "done": true
   },
   {
    "id": "ebay-warehouse-approval-ask",
@@ -2010,7 +2020,8 @@
    "then": "As page-gaps-fill-a, on arm B. Show the list, wait for the yes, apply one at a time within the caps.",
    "repeat_days": null,
    "last_read": null,
-   "outcome": null
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now.",
+   "done": true
   },
   {
    "id": "watcher-offers-daily",
@@ -2021,7 +2032,8 @@
    "then": "Run it once a day. It sends nothing when eBay lists nothing, and logs each offer in the journal, so the daily message reports it. Each offer's result (a sale of that listing within 7 days) is read by test t4 (brand_ab.json). Mark the day read; never send outside it.",
    "repeat_days": 1,
    "last_read": "2026-12-02",
-   "outcome": "2026-12-01: nothing sent; the one eligible listing (circuit tester) has no depth that keeps every option at the margin floor."
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now.",
+   "done": true
   },
   {
    "id": "dropoff-reel-72h",
@@ -2040,8 +2052,9 @@
    "then": "For 2026-11-10 to 11-15, from product data/demand_scan_<day>*.json: the sum of 'remembered' and of 'read' a day, and the rows a day that first sell 2 a month at $10 to $50 from CN or HK (not at 2 a month in any earlier file); baseline 61, 53, 63, 59, 39, mean 55.0. From product data/batch_log.md: lines a day; baseline 14, 21, 23, 18, 19. Stop rule, set before the data: if fresh rows a day average under 27.5 (half the baseline), tell the owner and propose removing the memory. If checks a day did not rise, say so plainly and say what the day ran out of (reads, or rows to check). Tell the owner the numbers in plain words. Mark this done.",
    "repeat_days": null,
    "last_read": null,
-   "outcome": null,
-   "goal": "feedback-runway"
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now.",
+   "goal": "feedback-runway",
+   "done": true
   },
   {
    "id": "gift-words-2-readout",
@@ -2051,8 +2064,9 @@
    "then": "From product data/batch_log.md, for the keys in the file: rows with any line, rows with a PASS or FAIL verdict, passes, and passes whose charter.new_product_net(price, cost, 0.12) is $7.00 or more; the same by search word (the row's 'why'). Say how many failed only on delivery after 2026-11-20 (a Christmas-file product then passes only on Expedited). Stop rule, told to the owner on 2026-11-09: this was a one-time read; if none of its products clears $7.00, no more gift words are proposed, and say so. Tell the owner the numbers in plain words. Mark this done.",
    "repeat_days": null,
    "last_read": null,
-   "outcome": null,
-   "goal": "feedback-runway"
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now.",
+   "goal": "feedback-runway",
+   "done": true
   },
   {
    "id": "balaclava-us-view-read",
@@ -2061,7 +2075,9 @@
    "why": "Owner 'Start the balaclava research', 2026-11-09 (docs/balaclava-research-2026-11-09.md). eBay's Browse reads were at 0 that day, so the listing's rank and the twins' sales pace as US buyers see them were not read. The cheaper supplier was checked the same evening (owner 'Yes check it'): our face read 0 in stock there and its photo differs at the eyes, so it is not usable now. 2026-11-11: the US view is read and written into docs/balaclava-research-2026-11-09.md (ours not in the first 400 for any of the three searches; rivals' sold counts unchanged). Left open only for the free videos and US buyer words, when video search credits return 2026-12-03.",
    "then": "With Browse reads back: where 960018509670 ranks for 'funny ski mask', 'funny old man ski mask' and 'funny face balaclava' (zip 60601), and the price and sold counts of 377533339322, 237101925470, 407313707821 and 237098796918 against the 2026-11-09 table. Write it into the research file and tell the owner in plain words. Title card f846587a was voided on the owner's word (2026-11-09: wait on the title change until after the research). When the research ends, propose the title again, changed if the conclusions change it. Ad research (docs/balaclava-ad-research-2026-11-09.md, owner asked for research like the necklace's): still open are watching the top ads frame by frame with sound (saving the videos needs the owner's yes), who sees them (Meta's Europe age and gender data), free videos that spread, US buyer reviews, and which other faces to offer in a several-face listing. Three-face listing (docs/balaclava-three-faces-2026-11-09.md): researched 2026-11-09, waiting for the owner to choose; if yes, the title is settled inside that new listing and the live one ends the day the new one publishes. 2026-11-10: the ad research was finished as far as it could be (docs/balaclava-foundation-2026-11-10.md, who sees the ads, other search words), with the winning-listing research (docs/ebay-winning-listing-2026-11-10.md) and the footage (docs/balaclava-footage-2026-11-10.md). Waiting for the owner: whether the three ski photos go on the 3 pack. Still open: free videos that spread and US buyer words (video search credits return 2026-12-03).",
    "repeat_days": null,
-   "goal": "feedback-runway"
+   "goal": "feedback-runway",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "balaclava-3pack-first-read",
@@ -2095,7 +2111,8 @@
    "why": "Owner 'Cut the reels' and 'I approve the cuts', 2026-11-10. Two Reels an arm, different products: a lead, never a finding. Moved from 2026-11-22 on 2026-11-12: posts 200 to 203 each went one day later (2026-11-13 to 2026-11-16) when the 3 pack film took the 2026-11-12 slot.",
    "then": "Per post 200 to 203: Instagram average watch time and reach (meta_post.py per-post insights), and views from outside eBay of each listing in the 3 days after its Reel (analytics_report.py). Apply each test's win_rule in product data/brand_ab.json; read the no pitch arm's watch time also as a share of the cut's length (18.1, 11.6, 13.3 and 12.1 s). Tell the owner in plain words, close both tests, mark done.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "title-words-readout",
@@ -2105,7 +2122,8 @@
    "why": "Built 2026-11-10 on one listing: the balaclava's title lacked old, man and realistic, which 16 to 17 of the 27 different titles in eBay's first 60 results for 'Funny Face Balaclava' carry. Tried the same day on 4 more live titles: car (steering wheel cover) and tools (manicure set) read true, nothing for the peacock, and for the closet hanger it named shoe and organizer, which are another product's words, because its first main words are 'Tier Space Saving'. So it is a lead the eye judges, never a check.",
    "then": "From product data/lifecycle_status.json: every listing whose rank carries a gap, the words named, and for each word whether it is true of the item (by eye, against the product file). From listings.json lifecycle.fixes: each visibility fix made since 2026-11-10 that added a named word, and times shown in the 28 days before against the days since (python lifecycle.py). Count the cards scout.py confirm stopped only if a record exists; none is kept. Stop rule, set before the data: if under half of the named words are true of their item, take the stop out of scout.py confirm (keep the daily line) and tell the owner. Tell the owner the numbers in plain words. Mark this done.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "structure-audit-cards",
@@ -2126,7 +2144,8 @@
    "why": "Owner 'Yes, as shown' (card 3), then 'Yes, hold them', 2026-11-10 (docs/owner-decisions.md): 11 of the 13 fixes due that day are on listings in test t5 (brand_ab t5-page-gaps-2026-11), which is judged on showings to 2026-11-30, so they wait for its read.",
    "then": "First read t5 (calendar page-gaps-read, the same day). Then python lifecycle.py --live for each listing's fix kind as it stands that day (a listing that sold, or that arm A's photos lifted, may need none). In this order: travel-underwear-bag-yellow, fan-blade-puller-kit, ac-service-port-caps-brass-pair, heated-steering-wheel-cover-12v-black, false-nail-tips-coffin-xxl-504pc, o-ring-assortment-270pc-green, iron-powder-rust-remover-100ml (rival in China, the last one Hong Kong); then heart-bracelet-braided-red, cross-leather-bracelet-gold, christmas-table-runner-poinsettia-150cm, meat-scraper-fat-trimmer-2pc (rival in the US). A title fix starts from lifecycle.rival_gap, not from copying the twin's words (T3's title half read 0.77 times the showings on 10 listings, 2026-11-10). One fix a listing, each shown to the owner as its dial says. Until this date NO title, photo or price fix goes on a t5 listing, arm A's 2026-11-16 photo fill aside. Mark done when all 11 have had their step or the owner has said no to it.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "card3-free-fixes",
@@ -2147,7 +2166,8 @@
    "why": "docs/trust-delivery-plan-2026-11.md, section 3 (2026-11-10): with no new rating the figure buyers see reads 80.0% on 2026-12-02, 66.7% from 2026-12-30 to 2027-01-16 and 100.0% from 2027-04-27. The table has three columns (0, 1 and 2 new positives a month).",
    "then": "Run python scorecard.py runway. Say in one line which column of the plan's table the store is on (today's figure against the table's figure for today), how many ratings arrived since 2026-11-10, and the next date the figure changes. If a negative arrived, say so first: the table does not model one. Read it again on 2026-12-30 and 2027-01-16 (move due to the next of those dates, then mark done after 2027-01-16).",
    "repeat_days": 28,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "ebay-reads-ledger-read",
@@ -2157,7 +2177,8 @@
    "why": "docs/workflow-trace-2026-11.md, section 1 (2026-11-10): the search checked 18 and 31 products against 40. Since that day every scout.py, lifecycle.py --live, reconcile.py and products.py check all run writes eBay's count before and after to product data/ebay_reads.jsonl, and a listing read by number costs 1 read where it cost 2.",
    "then": "Run python scout.py reads 7. Report per day: reads by tool, products counted, reads a product, and whether the day reached 40 checked (batch_log.md). If the search still stops short, name the biggest spender from the file and propose one cut. If the file has no lines, the daily operator is not committing it: check docs/feedback-batch.md step 6. Mark done.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "untested-auto-writers",
@@ -2179,7 +2200,8 @@
    "why": "docs/workflow-trace-2026-11.md, section 7 (2026-11-10): each file is a stack of dated rules where an old one sits beside the one that replaced it, and the routines' instructions had gone stale the same way. The daily operator loads about 19,000 tokens before it starts.",
    "then": "Show the owner the plan first if any rule's meaning would change; a move that changes no rule needs no yes. Keep in each file only the rule as it stands today, with the owner's words and date beside it; move every 'as it ran until then' passage word for word to a history file beside it; point at the history file once. Then run the daily search's and the carousel routine's steps by hand against the new file to confirm nothing a tool or routine reads is gone. Mark done.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "ebay-warehouse-approval-answer",
@@ -2189,8 +2211,8 @@
    "why": "Owner 'Yes, draft it', 2026-11-10. The draft (956 characters) is in docs/us-suppliers.md section 6. It asks five things and commits to nothing. The answer is one of the two conditions for any US stock (us-stock-reinvest-hold), so it is asked before a warehouse or stock is chosen.",
    "then": "Ask the owner whether it was sent and what came back. Sent, no answer yet: move due 7 days on. Answered: file the answer word for word in docs/us-suppliers.md section 6 with its date and whether a person or the assistant wrote it, say which of the five questions it left open, and update step 3 of docs/trust-delivery-plan-2026-11.md section 4. Never send it for the owner, and never upload a document: an application is account policy. Mark done once the answer is filed. UPDATED 2026-11-12: the words to send are now the 984 character draft in docs/necklace-page-gap-2026-11-12.md section 4 (it adds a line about a US maker that ships each order with no stock). When eBay answers, also get one real quote from a US print-on-demand jewelry maker (base price, shipping, days) before anything else; opening an account or accepting terms is the owner's.",
    "repeat_days": null,
-   "done": false,
-   "outcome": "2026-11-15: the owner agreed to send it ('All 8', decision 2) and was given the 984 character text in chat with where to send it (Seller Hub, Help, Message support). Not yet confirmed sent."
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "routines-first-run-check",
@@ -2211,7 +2233,8 @@
    "why": "Owner 2026-11-11 'Yes, card them'. No card could be made that day: lifecycle.py read each of the three inside a 28 day step (watch FIXING day 6, necklace TEST day 2, 3 pack TEST day 0 on the 2026-11-10 read), and the charter's lifecycle_cycle_days says nothing about a listing changes inside a step. The first card went to the manicure set instead (aa56f7fe), the only listing outside test t5 and outside a step. docs/trust-delivery-plan-2026-11.md section 5, item 1.",
    "then": "Run python lifecycle.py. For each of the three whose step has ended: read python -c \"import meta_post; print(meta_post.record_line())\" (None means the record cannot be quoted, so no card), check the product file's supplierMaxDays against the record's longest day (the necklace's supplier read 9 to 14 days on 2026-11-06, slower than the record of 7, 12 and 13: no card for it unless that has changed), append '<p>Delivery so far: as of <today>, ' plus the record line to the LIVE description, and python description_apply.py <key> <file> --propose. The line counts as that step's one change. Show the owner each card. If the manicure set's card was used, also say what its views and sales did since.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "delivery-line-record-watch",
@@ -2221,7 +2244,8 @@
    "why": "The line says 'as of November 11, 2026, our last 3 delivered orders arrived 7, 12 and 13 days after purchase'. It stays true as written, but it should not stay on a listing once an order has arrived late: then it would point buyers at a record the store no longer keeps. Posts refuse the sentence by code (meta_post.claim_problems); a listing description has no such check.",
    "then": "Run python -c \"import meta_post; print(meta_post.record_line())\". If it prints None (an order late or still late), show the owner one COPY card per listing that carries the line to take it out: write the live text without the line to product data/description_drafts/ and run python description_apply.py <key> <file> --propose. Do not use --restore on the manicure set's backup of 2026-11-11: it still has the British spelling 'sterilised', which the copy check refuses. If the record has only got better, leave the line. Also read the manicure set's views and sales since 2026-11-11 (python lifecycle.py) and tell the owner in one line. Add each new listing that gets the line to this entry's 'what'.",
    "repeat_days": 28,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "balaclava-3pack-meta-ad-build",
@@ -2231,7 +2255,8 @@
    "why": "Owner 'yes both', 2026-11-11 (docs/ad-tests-2026-11-11.md, research docs/ad-product-research-2026-11-11.md): one ad to US men 35 to 64, straight to eBay item 960176041695, 15.81 shekels a day for 7 days (110.67 in all, about $35). Dial META_AD covers this one ad. The owner asked how it would be built and was shown the plan the same day; the creative itself still needs the owner's eyes and yes. Due moved from 2026-11-12 to 2026-11-15 on 2026-11-12: the agreed order is the free Reel first (post 204, 2026-11-12), read at 72 hours (calendar balaclava-3pack-reel-72h), then this ad. The creative is the approved film (owner 'It's perfect', 2026-11-12). CHANGED 2026-11-12 evening (docs/owner-decisions.md, 'the balaclava 3 pack ad plan changed'): the owner dropped the $35 Meta ad to the eBay listing. Agreed instead: one Meta campaign of three ads (the approved film and two stills), all opening a new own page for the 3 pack with a PayPal button, $50 an ad, $150 in all (owner: 'Yes. we'll do 50$ per meta ad, so we have to make good ones'); and an eBay pay per click (Priority) ad on item 960176041695, set up and paid by the owner in Seller Hub. The META_AD dial still names the old $35 ad.",
    "then": "BUILT PAUSED 2026-11-13 about 16:20 UTC (owner: \"Let's run the balaclava ad\", \"Start today\"): campaign 120252255240240383, three ad sets and three ads (film, still three faces, still 7 reasons), all to wavebreak8.pages.dev/masks, 3163 agorot a day each, 2026-11-13 17:00 UTC to 2026-11-18 17:00 UTC, spec reels/ads/balaclava-3pack/meta_spec_page.json. Switching on is the owner's. Daily read: calendar mask-page-ads-daily-read. SETTLED 2026-11-12 (docs/owner-decisions.md, 'the owner's seven answers'): the page sells a single mask, the 3 pack at $39.99 and a 5 pack; $10 an ad a day for 5 days; buyer photos from the supplier's reviews go on the page; Meta's tracker goes on the page (privacy text change with it). ALSO SETTLED the same night: the 5 pack is $59.99 (owner 'Price is good') and a single mask's buyer picks the face (owner 'Buyers pick'). A DRAFT page is in cloudflare/pages/public/masks/ (NOT deployed; its three buy buttons hold PAYPAL_..._NEEDED and the tracker holds PIXEL_ID_NEEDED; the ad account has no tracker yet, read 2026-11-12). SETTLED later that night: faces A and B join the 5 pack, one mask is $18.00, Claude made Meta's tracker (pixel 1117156737882380), and the page is in its simpler third draft with new pictures (record: product data/own_page_masks.json). STILL OPEN: the owner's eyes on the new pictures (the fourth, a fishing boat, was skipped on the owner's word), (stills 1 and 3 are picked and the ad plan is drafted in reels/ads/balaclava-3pack/meta_spec_page.json, not built), THE PAGE IS LIVE since 2026-11-12 23:23 UTC (deployment 0b48b018) with the owner's three PayPal buttons wired in. STILL OPEN: one test payment (the receipt must name the face, the buyer must land on thanks.html, the tracker must count a purchase), the start date, and the META_AD dial change. Then: (1) draft the page beside cloudflare/pages/public/daughter/, shown locally, deployed only on the owner's yes; (2) draft still candidates: one direct (the three real masks, the film's line, a price bar), one a version of the rival still that has run since 2026-10-12 (Coparim Gift's grid of selfies in the masks; never its 'windproof' or '50% OFF'); (3) the owner makes the PayPal button with a return address and makes one test payment; (4) show the META_AD dial change in plain words and get a yes; (5) build with meta_ad.py, PAUSED, one ad set an ad, margin line shown; the owner ticks Meta's AI label on the film and any AI still, switches on and pays. (6) The eBay click ad: no sooner than the 2026-11-15 read; one line to the owner with the setup as for the watch (this listing only, Smart targeting, $5 a day, at most $0.30 a click, 7 days at most) and the stop line told up front: $11.82 spent with no sale (the 3 pack's worst-case net, verify.py 2026-11-11; re-read it). Claude never creates or changes that campaign. Only the record's words anywhere: polyester, 3 balaclavas in the pack; never thermal, fleece, windproof.",
    "repeat_days": null,
-   "outcome": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 1: no new paid ad of any kind until one payment has come through a PayPal Business checkout. The running mask page campaign ends by itself 2026-11-18 17:00 UTC."
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now.",
+   "done": true
   },
   {
    "id": "steering-cover-priority-ad-read",
@@ -2253,7 +2278,9 @@
    "what": "Re-read the 3 pack's delivery dates and its supplier's quote: the listing runs with no spare day (owner 'Yes 1 and 2', 2026-11-11)",
    "why": "Moved 2026-11-11 from Standard (up to 30 days shown) to Expedited 5d 430167209022, on the owner's word: no spare day, and each 3 pack order paid within one day of the sale instead of two (15 + 1 = 16; product file ebay.minLatestDays 16). Read that day: 2026-11-25 to 2026-11-30, latest 19 days; the policy read 17 on other weekdays. Supplier quote read the same day: 15 days at most on all three faces (YunExpress, the only option). A late parcel is what caused both of the store's negative ratings. 2026-11-18 (cloud operator): SHIPPING CHECK OK, buyers see 2026-12-03 to 2026-12-07, latest 19 days against the 16 needed. The supplier is One Cart Market Store 3256813186222034 since the 2026-11-17 swap, so its freight was read instead of 3256813129266143: face A 9 to 14 days (stock 230), B 6 to 12 (stock 42), C 9 to 14 (stock 483), $1.99 each, CAINIAO_FULFILLMENT_STD. Maximum 14, under the 15 limit; no move back proposed. 2026-11-26 (cloud operator): SHIPPING CHECK OK, buyers see 2026-12-10 to 2026-12-14, latest 18 days against the 16 needed. One Cart Market Store 3256813186222034 freight read live: faces A, B and C each 14 days at most, $1.99, CAINIAO_FULFILLMENT_STD (stock 728, 378, 109). Maximum 14, under the 15 limit; no move back proposed. No 3 pack order is open.",
    "then": "Run python products.py check funny-face-balaclava-3pack and read the SHIPPING CHECK line; re-read the three faces' freight (suppliers.read_freight, item 3256813129266143). If the supplier's maximum is above 15 days, or the shown latest date is under 16 days, tell the owner the same day and propose the move back (python shipping_policy_apply.py funny-face-balaclava-3pack --expedited5 --revert --commit, the owner's yes first). When a 3 pack sells, tell the owner at once that it needs paying within one day. Read each delivered 3 pack order's days against the date the buyer was shown.",
-   "repeat_days": 7
+   "repeat_days": 7,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "balaclava-3pack-reel-72h",
@@ -2308,7 +2335,8 @@
    "then": "Run it (about 2 minutes). For each new comment from a real person outside the store: show the owner the comment and a drafted reply, and wait for the yes. Never reply as a buyer, never invent a customer. Copy the comment's words into docs/marketing/buyer-words.md. Nothing new: say so in one line of the daily message.",
    "repeat_days": 1,
    "last_read": "2026-12-01",
-   "outcome": "2026-11-19: 1 comment on 117 posts and ads of the last 30 days, the same one as on 2026-11-15 (Instagram, post 200, taylortheplantguy, no words returned by Meta); nothing new to answer."
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now.",
+   "done": true
   },
   {
    "id": "3pack-eye-cards-attach",
@@ -2328,7 +2356,9 @@
    "what": "Own page for the necklace, LIVE since 2026-11-12 (new look since 2026-11-13) at wavebreak8.pages.dev/daughter: weekly re-read of the live facts on it, and chase the test payment and the still ads",
    "why": "Owner 'One page', then 'Yes, $29.99', 2026-11-12 (docs/owner-decisions.md). The draft shows $29.99 beside '$34.99 on our eBay store. $29.99 here.', a refund badge and a countdown to the Christmas order-by date. Three lines on it are live facts that can go stale: the eBay price, the delivery record and the order-by date. 2026-11-14 weekly re-read (cloud operator): (1) listings.json and verify.py still read 34.99; (2) record_line still reads 7, 12 and 13 days; (3) meta_post.order_by for Christmas now reads 2026-12-04, the page says December 3, one day earlier and so on the safe side: shown to the owner, no deploy without a yes; (4) scorecard.py runway still counts 21 ratings as seller in all (12 positive and 2 negative in the last 12 months); (5) the byline reads November 13, 2026 and the words last changed 2026-11-14 08:40 UTC (the No PayPal account needed line): shown to the owner; (6) the rival page still shows $59.95 on 2026-11-14. 2026-11-20 weekly re-read (local session): (1) listings.json reads 34.99, as the page; (2) STALE: record_line now reads '7, 9 and 12 days', the page still says '7, 12 and 13 days': shown to the owner, no deploy without a yes; also eBay's latest date on 960148410338 read 2026-12-08, 18 days out, and the page says 'Please allow up to 17 days'; (3) the live Christmas order-by works out to December 4 (eBay latest 2026-12-08, 2 spare days; meta_post.order_by returned None from listings.json), the page says December 3, the safe side; (4) scorecard.py runway: 21 ratings as seller in all, 12 positive and 2 negative in 12 months; (6) the rival still shows $59.95 (familylovetree.com, read 2026-11-20). Owner, 2026-11-20, on updating the delivery line and the 17 days: 'Leave it'. Do not ask again unless the record turns slower than the page says.",
    "then": "LIVE since 2026-11-12 16:36 UTC (deployment 28670718). The owner's test payment went through and was refunded on 2026-11-12 (payer's side proven; the seller's side, status, fee and address, was not read: ask for the payment's page from PayPal Activity). Waiting on the owner: switching the four still ads on (built PAUSED 2026-11-12, campaign 120252237795100383; calendar own-page-ads-daily-read). Weekly while the page is live: (1) python verify.py and listings.json must still read 34.99 for daughter-love-knot-necklace-black-card, else change or remove the crossed-out eBay price and the Save $5.00 lines the same day and redeploy; (2) meta_post.record_line() must still read 7, 12 and 13 days; (3) meta_post.order_by for Christmas must still read 2026-12-03, else change ORDER_BY and both date lines in the page; (4) python scorecard.py runway must still count 19 positive of 21 ratings as seller in all; (5) the byline date must be the day the words were last changed, and every count on the page (100 reviews of 13 necklaces, 73 at 5 stars, 14, 7, 4, 3, 3 and 4) must still match docs/owner-decisions.md, 2026-11-12 night. A change to the page goes live only by a deploy (docs/ebay-api.md, the wrangler line) and only on the owner's yes. Stop rule: any PayPal notice asking for a business account or limiting the account, tell the owner at once. Work the money again from PayPal's live fees before an ad is built (docs/own-page-test-plan-2026-11-12.md). ADDED 2026-11-13 (new look live, deployment 40b2d196, 09:55 UTC): (6) re-read the rival's price (familylovetree.com/products/daughter-gift-9, $59.95 on November 13, 2026) and change the figure and its date, or remove the line; the 361 ratings (4.74) are a dated reading of 2026-11-13 and stay as dated. The byline now reads November 13, 2026. 2026-11-13, after the new look went live: the owner tapped the buy button and confirmed it opens the $29.99 payment (\"It does say 29.99\").",
-   "repeat_days": 7
+   "repeat_days": 7,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "own-page-ads-daily-read",
@@ -2350,7 +2380,9 @@
    "what": "Mask page, LIVE since 2026-11-12 at wavebreak8.pages.dev/masks: weekly re-read of the live facts on it",
    "why": "Owner 'Yes, publish', 2026-11-12 (docs/owner-decisions.md). The page quotes numbers that can go stale: the supplier's ratings, a rival's price, the Christmas order-by date, the delivery record, our eBay ratings, and it sells five faces whose stock and price sit at the supplier. Its record is product data/own_page_masks.json. 2026-11-19 read by the cloud operator: all five face skus in stock at the filed costs (grin 2.99 stock 8351, moustache 2.95 stock 9607, cigarette 3.15 stock 9977, laughing 3.15 stock 925, stern 3.09 stock 9955), freight $4.63 YunExpress 6 to 13 days; rating 4.6 from 279 ratings, 3000+ sold (the page says 256); record_line reads 7, 9 and 12 days (the page's line was 7, 12 and 13); the 3 pack's latest date is 18 days out; order_by Christmas reads 2026-12-04, the page stays at December 2; runway counts 21 ratings with 2 negative; the single mask is $18.00. Not re-read: the rival's price (6), no way to open its funnel from the cloud. The two changed figures were shown to the owner; no deploy without a yes. 2026-11-30 read by the cloud operator: all five face skus in stock (grin 3.02 against 2.99 on file, stock 8289; moustache 2.95, 9597; cigarette 3.15, 9977; laughing 3.15, 922; stern 3.09, 9955). CHANGED: freight $4.64 YunExpress now reads 10 to 18 days ('Dec 10 - 18'), was 6 to 13 on 2026-11-19. Rating 4.6 from 346 ratings, 3000+ sold (the page says 259). record_line reads 9, 10 and 11 days (the page says 7, 12 and 13). The page says order by December 5. Runway counts 21 ratings with 2 negative. verify.py IN SYNC. Not re-read: the rival's price (6), and eBay's latest date for the 3 pack (4). The changed figures were shown to the owner; no deploy without a yes.",
    "then": "Weekly while the page is live: (1) the supplier item 3256813129266143 must still be sold with all five face skus in stock, at about the prices in own_page_masks.json, and its freight must still read about $4.63 (aliexpress_api product and freight); if a face is gone, take it out of the menu and the 5 pack the same day and tell the owner; (2) its rating line: re-read the average and the count, and change '4.6 from 256 buyer ratings' (256 since the 2026-11-14 publish, 237 before) and 'More than 3,000 sold' if they moved; the '183 of 200' figures are a dated reading (2026-10-19 to 2026-11-10) and stay as dated; (3) meta_post.order_by for Christmas on funny-face-balaclava-3pack read 2026-12-04 on 2026-11-14 while the page still says December 2 (left at the earlier, safer date at the name publish, since the owner's yes covered the name only: ask the owner before moving it later), else change ORDER_BY and both date lines; (4) meta_post.record_line() must still read 7, 12 and 13 days, and eBay's latest date for the 3 pack must still be at most 19 days; (5) python scorecard.py runway must still count 21 ratings as seller with 2 negative; (6) the rival's price line ($47.88 delivered on 2026-11-12, zenblux.com's funnel reached through its article's button): re-read it, and change the figure and its date or remove the line; (7) the eBay single mask must still be $18.00 (verify.py), since the page's saving lines rest on it. A change to the page goes live only by a deploy (docs/ebay-api.md, the wrangler line) on the owner's yes. Move due 7 days; mark done when the page is taken down.",
-   "repeat_days": 7
+   "repeat_days": 7,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "mask-page-test-payment",
@@ -2488,7 +2520,8 @@
    "why": "Owner 'Pages and 6 listings', 2026-11-15 (docs/owner-decisions.md): a Black Friday sale from Friday 2026-11-27 to Monday 2026-11-30 on the mask page, the necklace page and six eBay listings. eBay's own sale tool and coupon codes need a paid Store plan the account does not have, so on eBay it is a plain lower price with no badge. The necklace page names our eBay price ($34.99) again once its sale ends, so that line is false until the eBay price is back. 2026-12-02: verify.py IN SYNC; the five live listings are back at 39.49, 34.99, 39.49, 39.99, 31.59 (gold-oval-dainty-watch-roman is no longer live, so its 24.49 restore is moot). Mask page (gift_counts.py): 2026-11-27 to 11-30, 35 visits, 1 buy tap (11-29, ig), no payment seen; 2026-11-23 to 11-26, 80 visits, 3 buy taps (11-23, ig). No eBay order in the sale days. The pages' SALE blocks are date-gated and no longer show; deleting them and deploying still waits on the owner's yes. Left open for that.",
    "then": "After the daily operator: python verify.py in sync at the old prices (39.49, 34.99, 39.49, 39.99, 31.59, 24.49); if one did not go back, python price_set.py <key> <old> --sale black-friday-2026 --commit under its restore card, the same day. Read orders and page buy taps for 2026-11-27 to 2026-11-30 against the four days before, and tell the owner in plain words. Then delete the SALE block and its styles from both pages and the 3s and 5s keys from masks/thanks.html, and deploy on the owner's yes.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "black-friday-ad",
@@ -2532,7 +2565,8 @@
    "why": "Owner 'All 8', 2026-11-15, to the eight decisions of https://claude.ai/artifact/5Ww7XHJezMrfErDPzW5mfV (docs/owner-decisions.md). Decision 4: 1 post a day stays, the 40 clicks target is dropped (18 reached), and the account is judged on views and on visits to the two own pages. The charter's goal 7 carries this date.",
    "then": "python meta_post.py stats 2026-11-15 --by-format and python gift_counts.py for the days since; tell the owner both numbers in plain words and ask keep, change or stop. The 28 day clicks rule in the charter was not part of the decision: say what it reads.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "reel-machine-batch1-owner",
@@ -2563,7 +2597,8 @@
    "why": "Batch 6 (2026-11-16) used all eleven of the store's own scenes. Eleven written lines were not built for want of a shot (docs/reel-machine.md, 'The lines': the lift stops with only you and him, the lift line, a phone call on the chairlift, 'it's not that icy', last call at the bar, a water at apres and others). Google Vids stopped after six clips on 2026-11-16 ('You've hit your limits for generating videos in Vids') and did not say when that resets; Gemini gives two clips and a handful of pictures every five hours. 2026-11-27: needs the owner's Gemini and Vids in their Chrome, which this routine cannot use; moved 3 days as its then says.",
    "then": "Wait for the owner's posting answer if it has come (reel-machine-batch1-owner): build on the films that were posted and their 72 hour numbers first. Then: try one clip in Vids to learn whether its limit has reset, and write the date into docs/reel-machine.md. The picture request, the clip request, the seconds wanted and a draft recipe for each of the eleven lines and ten more, with the order to make them in, were written on 2026-11-16 in brand/reels/old-man-winter/shots.md ('Next run, written and not made'); none is made or checked, and no recipe goes into FILMS before its film is rendered. Make each picture in Gemini with no bare face in it, set it moving, look at every face close up a quarter second apart (python brand/reels/machine.py look <clip> 4 x y w h) BEFORE cutting, leave the owner a tenth of each five hour window, and record every picture and clip in shots.md. Move due 3 days if the owner has not answered.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "reel-machine-batch2-footage",
@@ -2605,7 +2640,8 @@
    "why": "The bio's last line ('Early Black Friday: 20% off packs'), the SALE Highlight and the FAQ shipping card's small line ('For Christmas 2026, order by December 2') are true only until then (product data/own_page_masks.json, sale.to). A stale offer on the profile is a claim the page no longer makes.",
    "then": "NOTE 2026-11-23: the bio's last line is now 'Comment MASK on any Reel. 20% off packs' with a pointing finger (owner, the same day). On 2026-12-01 ask the owner to cut only '20% off packs' from it, not the whole line. Ask the owner to delete the SALE Highlight and the bio's last line on 2026-12-01, and after December 2 to swap the FAQ shipping card: change the card in brand/render/omw_profile.py (drop the Christmas line), build, post it with python brand_post.py story, and the owner puts it in the FAQ Highlight in place of the old one.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "first-payment-checkout",
@@ -2645,7 +2681,9 @@
    "goal": "profit",
    "what": "Only the owner can do: the micro business tax file needs an online tax coordination each year, by 25 December. Ask the owner whether 2026 needs one and whether it is done",
    "why": "The owner sent the request to open a tax file on 2026-11-16 (about 20:30 UTC) and chose the micro business track (esek zair): tax is counted on 70% of sales with no real costs taken off, and a short online report once a year replaces the full yearly report. Its ceiling for 2026 is 122,833 shekels of sales. Source for the yearly coordination by 25.12: Kol Zchut's page on the micro business track (kolzchut.org.il, read 2026-11-16). Not confirmed on the Tax Authority's own site. Whether a file opened in mid November needs one for 2026 was not checked.",
-   "then": "Ask the owner in plain words, one question. Claude does not sign in to the Tax Authority, file anything or type an ID number: these are the owner's. If the owner is unsure, the answer comes from the Tax Authority or a tax adviser, not from Claude."
+   "then": "Ask the owner in plain words, one question. Claude does not sign in to the Tax Authority, file anything or type an ID number: these are the owner's. If the owner is unsure, the answer comes from the Tax Authority or a tax adviser, not from Claude.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "owner-tax-short-report-2026",
@@ -2653,7 +2691,9 @@
    "goal": "profit",
    "what": "Only the owner can do: the short online yearly report of the 2026 sales total for the micro business tax file, due by 2027-03-31. Give the owner the store's 2026 sales total to report",
    "why": "After the tax year a micro business owner reports the year's sales total online, by 31.03 of the year after. Source: Kol Zchut's page on the micro business track (kolzchut.org.il, read 2026-11-16). Not confirmed on the Tax Authority's own site. A web search summary the same day (of a Green Invoice guide, not read first hand) says a micro business that misses the date is moved to the regular track and owes a full yearly report.",
-   "then": "Total the 2026 sales from the order records (product data/order_actuals.jsonl, and any payment on the own pages), in dollars and in shekels, show the sum and how it was counted, and remind the owner. The owner files it. Claude does not sign in to the Tax Authority, file anything or type an ID number: these are the owner's. If the owner is unsure, the answer comes from the Tax Authority or a tax adviser, not from Claude."
+   "then": "Total the 2026 sales from the order records (product data/order_actuals.jsonl, and any payment on the own pages), in dollars and in shekels, show the sum and how it was counted, and remind the owner. The owner files it. Claude does not sign in to the Tax Authority, file anything or type an ID number: these are the owner's. If the owner is unsure, the answer comes from the Tax Authority or a tax adviser, not from Claude.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "3pack-landed-cost-shipping-x3-2026-11",
@@ -2681,7 +2721,9 @@
    "goal": "social",
    "what": "The 'double take' mask film (owner, 2026-11-17: 'I want you to make something better than all the winning videos do'): one man in the mask who never moves, and a stranger who looks twice and cracks up, in three places. Clip 1 of 3 is made and checked (footage/gemini/clips/bar-waitress-01.mp4, the bar). Make clips 2 and 3, then cut the film and send it to the owner",
    "why": "Gemini's five hour window was at 80 in 100 after clip 1 (it reset at 21:53 Israel time on 2026-11-17), so two clips had to wait. The owner disliked the first cut of found-it (a reversed mask-on scene, drinking through the mask, then 'I don't love the video') and liked whats-funny. Records: brand/reels/old-man-winter/shots.md, 'The double take film'. 2026-11-28 (daily operator): left open; clip 3 needs a Gemini video run, not made in this run. 2026-11-29 (daily operator): left open; clip 3 needs a Gemini video run in the owner's Chrome, not made in this run. 2026-12-02: left open; clip 3 needs Redo in the owner's Gemini in Chrome, which this routine cannot reach.",
-   "then": "2026-11-20: clip 2 MADE (footage/gemini/clips/lift-laugh-01.mp4, the chairlift; checked, a helmet logo at 4.0 to 4.75 s to paint out, record in brand/reels/old-man-winter/shots.md). Clip 3 (the parking lot, stills/lot-01.jpg) was refused twice by Gemini for capacity ('unusually high traffic'); the prompt is in the chat 'Video Generation Capacity Error' in the owner's Gemini, press Redo there. Gemini window was at 2 in 100 and the week at 16 in 100 before the chairlift clip. Then cut the film of the three and send it. EARLIER: In the owner's Chrome, Gemini, Create video, Portrait, each from a picture already on disk as the first frame: footage/gemini/stills/lift-stare-02.jpg (the skier in the next chairlift seat leans into the picture, looks, looks away, looks back and cracks up) and footage/gemini/stills/lot-01.jpg (two skiers walk past carrying skis, one stops, nudges the other, both laugh). In both: he never moves, never turns his head; nothing played backwards; no drinking. Look at each clip's printed face close up (machine.py look <clip> 2 x y w h) before cutting. Then a film of the three with one held line, checked, sent to the owner as a file. Nothing joins the posting queue without the owner's yes."
+   "then": "2026-11-20: clip 2 MADE (footage/gemini/clips/lift-laugh-01.mp4, the chairlift; checked, a helmet logo at 4.0 to 4.75 s to paint out, record in brand/reels/old-man-winter/shots.md). Clip 3 (the parking lot, stills/lot-01.jpg) was refused twice by Gemini for capacity ('unusually high traffic'); the prompt is in the chat 'Video Generation Capacity Error' in the owner's Gemini, press Redo there. Gemini window was at 2 in 100 and the week at 16 in 100 before the chairlift clip. Then cut the film of the three and send it. EARLIER: In the owner's Chrome, Gemini, Create video, Portrait, each from a picture already on disk as the first frame: footage/gemini/stills/lift-stare-02.jpg (the skier in the next chairlift seat leans into the picture, looks, looks away, looks back and cracks up) and footage/gemini/stills/lot-01.jpg (two skiers walk past carrying skis, one stops, nudges the other, both laugh). In both: he never moves, never turns his head; nothing played backwards; no drinking. Look at each clip's printed face close up (machine.py look <clip> 2 x y w h) before cutting. Then a film of the three with one held line, checked, sent to the owner as a file. Nothing joins the posting queue without the owner's yes.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "batch9-variation-read",
@@ -2689,7 +2731,9 @@
    "goal": "social",
    "what": "Read the 18 variation films on @oldmanwinterco (owner, 2026-11-17: 'Post alternating films with different durations, few different concepts of each, and repeat them with many variations', then 'Yes, post them'): which length, which idea and which line got the views, and tell the owner",
    "why": "Six ideas (wait, peek, apres, buddy, funny, face) at three lengths, each cut three times with only the held line changed, went into brand_post.py's queue on 2026-11-17 from the post of 01:10 UTC on 2026-11-18, two a day, so the 18th goes out about 2026-11-26. The big stores read on 2026-11-17 post one proven film again and again (docs/reel-craft-study-2026-11-17.md); this round is how the store finds the film to repeat. The stop line is 30 Reels with none over 10,000 views; 3 were out before this round.",
-   "then": "python brand_post.py status. For each idea, its three versions side by side; for each length, its six films. Views are small numbers on an account with 8 followers, so say plainly when a difference is inside the noise. If one film stands clear, propose to the owner posting it again with a new cover and line, the way @mysantawife does. If none does and the count nears 30, tell the owner before the stop line is met."
+   "then": "python brand_post.py status. For each idea, its three versions side by side; for each length, its six films. Views are small numbers on an account with 8 followers, so say plainly when a difference is inside the noise. If one film stands clear, propose to the owner posting it again with a new cover and line, the way @mysantawife does. If none does and the count nears 30, tell the owner before the stop line is met.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "second-brand-scout-step2",
@@ -2697,7 +2741,9 @@
    "goal": "meta-clicks",
    "what": "Second brand, scouting step 2 (owner 'Yes, and start scouting candidates', 2026-11-18): for the top three of docs/second-brand-scout-2026-11-18.md (rolling ball for cats, grinning muzzle for dogs, bare feet slippers) read what the stores selling them charge, look at each supplier's photos beside those stores' Reels, read the supplier reviews and any safety question, and bring the owner one pick with its cost and price",
    "why": "The first pass found suppliers and costs but no selling price, so no margin. Due with the first read of the mask films (batch9-variation-read), which says whether the method is worth repeating at all.",
-   "then": "python aliexpress_api.py --product <id> for a fresh cost. Reading only: no account, listing or film before the charter's gate (second_brand_min_sales) is met and the owner says yes."
+   "then": "python aliexpress_api.py --product <id> for a fresh cost. Reading only: no account, listing or film before the charter's gate (second_brand_min_sales) is met and the owner says yes.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "mask-new-page-ad-read",
@@ -2716,7 +2762,9 @@
    "what": "YouTube Shorts post through Google's own upload method since 2026-11-29 (owner 'Now'): python brand_post.py youtube-post [film] --commit uploads one Short with its release time, python brand_post.py youtube-read reads every Short's exact views into product data/youtube_posts.json, and the routine's due --commit run uploads one Short a run where the YOUTUBE_ keys are in the environment and the film's YouTube cut is on the computer. The keys are in .env on the laptop (Google project wavebreak8-search, client omw-laptop, the app in Testing mode with the owner as test user).",
    "why": "YouTube is the strongest channel (dont-send 32,353 views, since-2009 10,913, im-84 7,751 against an Instagram best of 2,180, read 2026-11-29) and was 44 films behind Instagram because every upload was by hand in the owner's Chrome.",
    "then": "(1) Read back the first Short uploaded this way, mask-tutorial, https://youtube.com/shorts/yBj_vTf22nE: public after 2026-11-29 20:00 UTC, and whether YouTube Studio shows the altered-content (AI) label on it; the upload sent containsSyntheticMedia but YouTube's answer did not echo it. If the label is missing, set it in Studio and tell the owner. (2) Each laptop session: python brand_post.py youtube-read, then youtube-post --commit for the day's Shorts up to the number the owner sets. (3) For the cloud routine to post YouTube by itself: the owner puts YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN in the cloud environment (never in chat); the YouTube cuts go on the films site under youtube/ (as the link cuts are under link/), and youtube_plan must count a cut on the films site as ready. (4) Google's Testing mode probably ends the stored key after 7 days (about 2026-12-06; from memory, not read on Google's page): when youtube-read stops with 'refused the stored key', the owner runs python brand_post.py youtube-auth <client file> again. To make it lasting, the owner completes the Branding page (home page and privacy policy links) and presses Publish app at console.cloud.google.com/auth/audience. (5) OWNER: delete the downloaded client_secret file from Downloads and the unused client 'omw' in the Google console.",
-   "next": "2026-11-29: built and tested with one Short (mask-tutorial, private until its release at 20:00 UTC, read back from YouTube). DECIDED the same evening (owner 'yes'): 4 a day at 8 AM, 1 PM, 5 PM and 10 PM US Eastern, queued films on a winning scene first without waiting for Instagram (docs/owner-decisions.md). Uploaded for 2026-11-30: love-never, crew-ordered, stop-asking, wont-make-happy. EACH LAPTOP SESSION: python brand_post.py youtube-read, then python brand_post.py youtube-post --commit until the next day's four are up; cut the films it lists as NOT CUT (machine.py films <name> --youtube). READ 2026-12-07: if fewer than 1 in 4 of the Shorts of 2026-11-30 to 2026-12-06 passed 1,000 views, tell the owner the pace and order were not the answer."
+   "next": "2026-11-29: built and tested with one Short (mask-tutorial, private until its release at 20:00 UTC, read back from YouTube). DECIDED the same evening (owner 'yes'): 4 a day at 8 AM, 1 PM, 5 PM and 10 PM US Eastern, queued films on a winning scene first without waiting for Instagram (docs/owner-decisions.md). Uploaded for 2026-11-30: love-never, crew-ordered, stop-asking, wont-make-happy. EACH LAPTOP SESSION: python brand_post.py youtube-read, then python brand_post.py youtube-post --commit until the next day's four are up; cut the films it lists as NOT CUT (machine.py films <name> --youtube). READ 2026-12-07: if fewer than 1 in 4 of the Shorts of 2026-11-30 to 2026-12-06 passed 1,000 views, tell the owner the pace and order were not the answer.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "tiktok-shorts-accounts",
@@ -2725,7 +2773,9 @@
    "what": "PAUSED until 2026-12-03 (owner 'sure', 2026-11-29): schedule NOTHING new on TikTok before then. Read in TikTok Studio 2026-11-29 about 17:00 UTC: films of 2026-11-19 to 2026-11-23 drew 159 to 415 views (one 1,305, one 1), the first six of 2026-11-27 drew 97 to 134, every film after them 1 to 3. The posts are public (opened signed out), not removed; a 126 view film had 99.4% of its views from For You, the dead ones get none. Cause unknown: the drop began on the first day of 10 a day, and every dead post carries the price and Black Friday lines. The 8 posts already scheduled (2026-11-29 7:30 PM to 2026-11-30 6:30 AM Israel time) still go out: web Studio cannot delete a post with the brand label. THE TEST, on 2026-12-03: first read the account status in the TikTok app (Settings, Support, Account status; the owner's phone or BlueStacks) and the views of the last posts; then 2 films a day for 3 days (charter tiktok_films_per_day = 2), captions without the price line and the sale line (brand_post.TIKTOK_PRICE_LINE is False), both labels on as before. Read each film at 24 hours. If the 6 films average under 100 views, fewer posts and no price line did not bring For You back: tell the owner and stop. If 100 or more, tell the owner and ask before raising the number. BEFORE THE PAUSE: TikTok @oldmanwinterco: keep 6 films a day scheduled (charter tiktok_films_per_day), half an hour after each Instagram Reel, in brand_post.py QUEUE order, skipping films already on TikTok (product data/tiktok_posts.json). The viewer read is WAIVED (owner 'Post without the read', 2026-11-24). TikTok @oldmanwinterco: read where the viewers are after the 10th film (charter tiktok_us_viewers_read_after). State 2026-11-20 (Metricool read): films 1 to 3 PUBLISHED with both labels, 4 to 7 pending; on 2026-11-20 Claude scheduled 8 to 10 (gta-skip, pull-back, peek-a) for 2026-11-21 at 15:00, 19:00 and 23:00 Israel time, 4 a day (owner 'yes', 2026-11-20). The 10th goes out 2026-11-21 21:00 UTC. Record: product data/tiktok_posts.json. Films answer at https://films.wavebreak8.pages.dev/<name>.mp4 (deploy: from brand/reels/old-man-winter, wrangler pages deploy films --project-name wavebreak8 --branch films, with CLOUDFLARE_API_TOKEN from .env).",
    "why": "Since 2026-11-14 the brand Instagram brought 25 profile visits and 1 tap on the page link from 4 Reels of 145 to 197 views: one account is too few chances for a film to catch.",
    "then": "Schedule the next day's films. In a session on the laptop: TikTok's own web upload in the owner's Chrome (the charter route). From a cloud session, where that Chrome cannot be reached: Metricool (blog 7216209, TikTok connected), film from https://films.wavebreak8.pages.dev/<film>.mp4 (deploy the films folder first if the film is missing there: im-84 was, on 2026-11-24), public, AI label (isAigc) and own-brand label on, title the film's line. Caption: the price line from price_tag at the post's own time, then 'Link in bio.', then the Instagram caption's film line, AI line and tags, no 'Comment MASK' ask (the link sender reads Instagram only). Record each in product data/tiktok_posts.json. If Metricool refuses for its monthly limit, say so and leave the rest to a laptop session.",
-   "next": "2026-11-29 (laptop, owner: 'I want 10 scheduled posts on each platform everyday'): 10 scheduled for 2026-11-29 US Eastern and read back in TikTok Studio's post list: first-a 9:10 AM, one-more-run 10:40 AM, buddy-a 12:30 PM, no-matching 1:25 PM, pov-ordered 2:20 PM, mirror-turn 4:10 PM, normal-one 6:00 PM, gift-crew 7:50 PM, day-five 9:40 PM, line-pull 11:30 PM. MISTAKE: first-a should have been skipped (its TikTok cut fails the jump check, see below); web Studio cannot delete or edit a post that carries the brand label ('only in the TikTok app'), the owner was told before 4:10 PM Israel time. READ THE SAME DAY: the films of 2026-11-28 show 1 to 3 views each in Studio's list (about 400 a film before 2026-11-26): tell the owner the count each day. HOW, in one pass per film: the file input, type the caption, Schedule radio, the day by a click on span.day.valid, the time by a click on .tiktok-timepicker-option-text (left = hour, right = minute), More, Disclose post content, Your brand, AI-generated, Schedule; the 'continue to post?' box appears only while TikTok's check still runs. NEXT: 2026-11-30's 10 (python brand_post.py tiktok 12): turning-40, not-ready, gift-asked, send-short, didnt-know, santa-crew, not-old and on; cut won-white-elephant and study-b-hot-tub first (machine.py films <name> --tiktok); santa-under-20 has no cut (made outside machine.py); skip first-a. EARLIER: 2026-11-27 about 00:30 UTC (laptop): 2026-11-28's 10 scheduled too (same-face to dopamine, all 20 read back in TikTok Studio's post list). first-a SKIPPED on TikTok: its TikTok copy failed the jump check (calendar jump-check-five) and sits in tiktok/held/, so car-crash and dopamine moved up a slot; brand_post.py tiktok still lists first-a, skip it by hand until it is recut and passes. same-face, im-84, who-got-it and drone-drop were cut for TikTok this session (machine.py films <name> --tiktok, all pass the check). The date picker: click the day in .calendar-wrapper. A typed @name opens an account list: Escape keeps it plain text. NEXT: 2026-11-29's 10 (python brand_post.py tiktok 10, skip first-a). 2026-11-26 (laptop): TikTok Studio read: the last real post was 2026-11-22 22:30 UTC; who-got-it, drone-drop, same-face and im-84 (Metricool) never went out, marked failed. 10 films scheduled in TikTok Studio in the owner's Chrome for 2026-11-27 (peek-c to drone-drop, brand_post.py tiktok order, both labels on, read back in the post list). HOW, for the next session: python brand_post.py tiktok 10 for films, times and captions; tiktokstudio/upload; file_upload to the hidden file input (it may answer 'never delivered' on files over about 7 MB and still upload: look before retrying); type the caption into the description; Schedule radio, time picker in Israel time; More, then switch on the AI-generated label, Disclose post content and tick Your brand; wait until the quick content check reads no issues, then click Schedule (a 'post anyway?' box during the check: Cancel and wait). Record each row in product data/tiktok_posts.json. hundred.py counted failed rows as posted; fixed. NEXT: schedule 2026-11-28's 10 (python brand_post.py tiktok 10).\n\nEARLIER: 2026-11-25 (laptop, owner 'Yes ... 3 and also upload sceduele to tiktok'): Metricool REFUSED 8 of the 12 films of 2026-11-24 (account limit): peek-c, heli-drop, lift-laugh, group-chat, ski-trip, lift-crew, dad-instant, peek-b never went out (marked failed in product data/tiktok_posts.json); who-got-it, drone-drop, same-face, im-84 read Pending, re-read them in Metricool and mark them failed too if refused. NOTHING is scheduled: the owner's Chrome was signed out of TikTok. Once the owner has signed in: `python brand_post.py tiktok 12` prints film, time, file and caption; upload each file from footage/reels/old-man-winter/tiktok/ (TikTok's own cut, the ask reads Link in bio; cut more with `python brand/reels/machine.py films <names> --tiktok`) in TikTok Studio's web upload, schedule it, AI label and own-brand label on, and add a row to tiktok_posts.json. Do not use Metricool for TikTok again this month. EARLIER: 2026-11-24 (cloud session, owner 'Post without the read'): 12 scheduled in Metricool, 2026-11-24 9:30 AM to 2026-11-25 10:30 PM US Eastern: peek-c, heli-drop, lift-laugh, group-chat, ski-trip, lift-crew, dad-instant, peek-b, who-got-it, drone-drop, same-face, im-84 (Metricool 439806996 to 439807442, and 439812429 for im-84 after the films deploy 23416621). Metricool accepted all 12 although this makes 24 TikTok posts through it in November against the owner's figure of 20 a month: whether they all publish is not yet known, so read them in Metricool and on the profile. NEXT: aisle-stare and on for 2026-11-26. EARLIER: 2026-11-23 (Metricool read): 11 videos live, 0 to 1,303 views (1,303, 407, 389, 349, 342, 339, 266, 252, 221, 158, and one at 0 posted 2026-11-22 17:30), 21 likes, 1 share, 8 followers. Nothing is scheduled in Metricool any more. Viewers' countries CANNOT be read: Metricool only offers followers by country and returned no rows (8 followers). So by the rule nothing new is scheduled. OWNER: in the TikTok app open one video, Analytics, Viewers, and say what share is United States; or say to post without that read. One live TikTok caption (posted 2026-11-22) still says 'order by December 2'; TikTok captions cannot be edited after posting. EARLIER: "
+   "next": "2026-11-29 (laptop, owner: 'I want 10 scheduled posts on each platform everyday'): 10 scheduled for 2026-11-29 US Eastern and read back in TikTok Studio's post list: first-a 9:10 AM, one-more-run 10:40 AM, buddy-a 12:30 PM, no-matching 1:25 PM, pov-ordered 2:20 PM, mirror-turn 4:10 PM, normal-one 6:00 PM, gift-crew 7:50 PM, day-five 9:40 PM, line-pull 11:30 PM. MISTAKE: first-a should have been skipped (its TikTok cut fails the jump check, see below); web Studio cannot delete or edit a post that carries the brand label ('only in the TikTok app'), the owner was told before 4:10 PM Israel time. READ THE SAME DAY: the films of 2026-11-28 show 1 to 3 views each in Studio's list (about 400 a film before 2026-11-26): tell the owner the count each day. HOW, in one pass per film: the file input, type the caption, Schedule radio, the day by a click on span.day.valid, the time by a click on .tiktok-timepicker-option-text (left = hour, right = minute), More, Disclose post content, Your brand, AI-generated, Schedule; the 'continue to post?' box appears only while TikTok's check still runs. NEXT: 2026-11-30's 10 (python brand_post.py tiktok 12): turning-40, not-ready, gift-asked, send-short, didnt-know, santa-crew, not-old and on; cut won-white-elephant and study-b-hot-tub first (machine.py films <name> --tiktok); santa-under-20 has no cut (made outside machine.py); skip first-a. EARLIER: 2026-11-27 about 00:30 UTC (laptop): 2026-11-28's 10 scheduled too (same-face to dopamine, all 20 read back in TikTok Studio's post list). first-a SKIPPED on TikTok: its TikTok copy failed the jump check (calendar jump-check-five) and sits in tiktok/held/, so car-crash and dopamine moved up a slot; brand_post.py tiktok still lists first-a, skip it by hand until it is recut and passes. same-face, im-84, who-got-it and drone-drop were cut for TikTok this session (machine.py films <name> --tiktok, all pass the check). The date picker: click the day in .calendar-wrapper. A typed @name opens an account list: Escape keeps it plain text. NEXT: 2026-11-29's 10 (python brand_post.py tiktok 10, skip first-a). 2026-11-26 (laptop): TikTok Studio read: the last real post was 2026-11-22 22:30 UTC; who-got-it, drone-drop, same-face and im-84 (Metricool) never went out, marked failed. 10 films scheduled in TikTok Studio in the owner's Chrome for 2026-11-27 (peek-c to drone-drop, brand_post.py tiktok order, both labels on, read back in the post list). HOW, for the next session: python brand_post.py tiktok 10 for films, times and captions; tiktokstudio/upload; file_upload to the hidden file input (it may answer 'never delivered' on files over about 7 MB and still upload: look before retrying); type the caption into the description; Schedule radio, time picker in Israel time; More, then switch on the AI-generated label, Disclose post content and tick Your brand; wait until the quick content check reads no issues, then click Schedule (a 'post anyway?' box during the check: Cancel and wait). Record each row in product data/tiktok_posts.json. hundred.py counted failed rows as posted; fixed. NEXT: schedule 2026-11-28's 10 (python brand_post.py tiktok 10).\n\nEARLIER: 2026-11-25 (laptop, owner 'Yes ... 3 and also upload sceduele to tiktok'): Metricool REFUSED 8 of the 12 films of 2026-11-24 (account limit): peek-c, heli-drop, lift-laugh, group-chat, ski-trip, lift-crew, dad-instant, peek-b never went out (marked failed in product data/tiktok_posts.json); who-got-it, drone-drop, same-face, im-84 read Pending, re-read them in Metricool and mark them failed too if refused. NOTHING is scheduled: the owner's Chrome was signed out of TikTok. Once the owner has signed in: `python brand_post.py tiktok 12` prints film, time, file and caption; upload each file from footage/reels/old-man-winter/tiktok/ (TikTok's own cut, the ask reads Link in bio; cut more with `python brand/reels/machine.py films <names> --tiktok`) in TikTok Studio's web upload, schedule it, AI label and own-brand label on, and add a row to tiktok_posts.json. Do not use Metricool for TikTok again this month. EARLIER: 2026-11-24 (cloud session, owner 'Post without the read'): 12 scheduled in Metricool, 2026-11-24 9:30 AM to 2026-11-25 10:30 PM US Eastern: peek-c, heli-drop, lift-laugh, group-chat, ski-trip, lift-crew, dad-instant, peek-b, who-got-it, drone-drop, same-face, im-84 (Metricool 439806996 to 439807442, and 439812429 for im-84 after the films deploy 23416621). Metricool accepted all 12 although this makes 24 TikTok posts through it in November against the owner's figure of 20 a month: whether they all publish is not yet known, so read them in Metricool and on the profile. NEXT: aisle-stare and on for 2026-11-26. EARLIER: 2026-11-23 (Metricool read): 11 videos live, 0 to 1,303 views (1,303, 407, 389, 349, 342, 339, 266, 252, 221, 158, and one at 0 posted 2026-11-22 17:30), 21 likes, 1 share, 8 followers. Nothing is scheduled in Metricool any more. Viewers' countries CANNOT be read: Metricool only offers followers by country and returned no rows (8 followers). So by the rule nothing new is scheduled. OWNER: in the TikTok app open one video, Analytics, Viewers, and say what share is United States; or say to post without that read. One live TikTok caption (posted 2026-11-22) still says 'order by December 2'; TikTok captions cannot be edited after posting. EARLIER: ",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "viral-hook-remakes",
@@ -2733,7 +2783,9 @@
    "goal": "feedback-runway",
    "what": "Viral hooks remade for skiers (owner 2026-11-19: take already viral hooks like the truck and remake them, free; Claude finds and watches them itself). Done: crew-drop, the moving version (boxes fall off a chairlift, gloves lift a mask out of the box and stretch it), sent to the owner 2026-11-19, NOT in the posting queue; the whole record and the method (draw both ends of a move, give Flow first and last frame) is in brand/reels/old-man-winter/shots.md. Google Flow has about 220 free credits (12 to 18 a clip), reset 2026-11-21 10:35. TO DO: get the owner's word on crew-drop and queue it with crew-order if yes; find and watch the next viral visual hooks (Instagram in the browser; virlo.ai/data/viral-hooks/ecom) and remake them.",
    "then": "2026-11-20: owner 'Yes, queue it': crew-drop is in the posting queue right after crew-order (brand_post.py). LEFT: find and watch the next viral visual hooks and remake them. ",
-   "why": "2026-11-28 (daily operator): left open; finding and watching new viral visual hooks is film work for a brand session, not done in this run. 2026-11-29 (daily operator): left open; finding and watching new viral visual hooks is film work for a brand session, not done in this run. 2026-12-02: left open; finding and watching new viral hooks needs Instagram in a browser, which this routine has not."
+   "why": "2026-11-28 (daily operator): left open; finding and watching new viral visual hooks is film work for a brand session, not done in this run. 2026-11-29 (daily operator): left open; finding and watching new viral visual hooks is film work for a brand session, not done in this run. 2026-12-02: left open; finding and watching new viral hooks needs Instagram in a browser, which this routine has not.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "account-learn",
@@ -2742,7 +2794,9 @@
    "what": "Account loop, step 5 (learn): write a dated entry in experts/brands/old-man-winter/results.md from python brand_post.py status",
    "why": "Owner 'Yes', 2026-11-20: build the account layer (social/CLAUDE.md) with a learn step that runs on a date. Before it, the numbers came back but nothing fed them into the next brief.",
    "then": "Per film posted since the last entry, in the order social/CLAUDE.md reads them: skip rate, then shares and saves for each 100 reached, then reach and views, candidate promise tested (promise.md). Say which candidate led and the counts; a handful is a lead, not a finding. Write what the next briefs change. Tell the owner in two lines.",
-   "repeat_days": 7
+   "repeat_days": 7,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "real-buyers-highlight-caption",
@@ -2783,7 +2837,9 @@
    "goal": "profit",
    "what": "Read look 1 of 3 on the mask page (The Lodge, live since 2026-11-22 about 13:55 UTC, deployment 24a53c46): visits, packs picked, buy taps and payments for each 100 visitors, by where they came from (ig, other, thanks)",
    "why": "Owner, 2026-11-22: 'I want to test all ... start with 1 Lodge then move on to 2 Loud then 3 Clinic'. Each look needs about 300 visits before it can be read; without ads the page had 3 to 14 a day, so say the count plainly and do not call a winner on a handful. The owner's profile link tap (?src=ig) decides how fast this fills.",
-   "then": "python gift_counts.py 2026-11-22 (keys in .env). The day 2026-11-22 is mixed (the old look until about 13:55 UTC, and Claude's own test visits: 1 from ig, about 3 untagged, then 3 more untagged around 15:00 to 15:55 UTC with the packs 1, 3 and 5 picked once each). From 2026-11-22 15:51 UTC (deployment 8b898750, owner 'publish') the same look also carries a price a mask on the packs, the sale's saving on the total line, the Regulars row moving on its own, no blank band around the 3 pack's faces and the 5 pack fix for narrow phones, so buy taps before and after that minute are not the same page (the row glides without stopping from 16:04 UTC, deployment d89af597). From about 18:59 UTC (deployment 76ed1c4b, owner 'Yes') the page also carries five product page fixes (a new top strip, a buyer's words and four facts above the packs, four questions under the button, a table near the end; docs/owner-decisions.md, 2026-11-22 evening), which put the packs about 138 points lower on a phone, so numbers before and after that minute are not the same page either; Claude's 2 untagged test visits followed the deploy. From about 19:40 UTC (deployment b816f0f9, owner 'It's too crowded', then 'C') the buyer's words and the four facts above the packs are off again and the packs are back where they were; the strip, the four questions and the table stay. 1 more untagged test visit by Claude after that deploy. About 20:49 UTC (deployment ce025b9d, owner's request) the 5 pack's faces sit 3 and 2 on a computer screen too; phones unchanged. 1 more untagged test visit by Claude, with the 5 pack picked once. Tell the owner the count so far. At about 300 visits, or sooner on the owner's word: python cloudflare/pages/drafts/build_look.py needs a 'loud' entry in LOOKS (the look is drawn in drafts/masks-v2/directions.html), show the owner the draft, publish on a yes, and move this entry to the next look. Fewer than 300: move due 7 days. On 2026-11-23, between about 18:10 and 18:22 UTC, the owner pressed the buy button \"a few times\" on oldmanwinterco.pages.dev to test the checkout, and Claude made about 6 test visits there and on the old address (some tagged dm, one ig): those visits and buy taps are tests, not buyers. From that evening the page also answers on oldmanwinterco.pages.dev, with the same counters."
+   "then": "python gift_counts.py 2026-11-22 (keys in .env). The day 2026-11-22 is mixed (the old look until about 13:55 UTC, and Claude's own test visits: 1 from ig, about 3 untagged, then 3 more untagged around 15:00 to 15:55 UTC with the packs 1, 3 and 5 picked once each). From 2026-11-22 15:51 UTC (deployment 8b898750, owner 'publish') the same look also carries a price a mask on the packs, the sale's saving on the total line, the Regulars row moving on its own, no blank band around the 3 pack's faces and the 5 pack fix for narrow phones, so buy taps before and after that minute are not the same page (the row glides without stopping from 16:04 UTC, deployment d89af597). From about 18:59 UTC (deployment 76ed1c4b, owner 'Yes') the page also carries five product page fixes (a new top strip, a buyer's words and four facts above the packs, four questions under the button, a table near the end; docs/owner-decisions.md, 2026-11-22 evening), which put the packs about 138 points lower on a phone, so numbers before and after that minute are not the same page either; Claude's 2 untagged test visits followed the deploy. From about 19:40 UTC (deployment b816f0f9, owner 'It's too crowded', then 'C') the buyer's words and the four facts above the packs are off again and the packs are back where they were; the strip, the four questions and the table stay. 1 more untagged test visit by Claude after that deploy. About 20:49 UTC (deployment ce025b9d, owner's request) the 5 pack's faces sit 3 and 2 on a computer screen too; phones unchanged. 1 more untagged test visit by Claude, with the 5 pack picked once. Tell the owner the count so far. At about 300 visits, or sooner on the owner's word: python cloudflare/pages/drafts/build_look.py needs a 'loud' entry in LOOKS (the look is drawn in drafts/masks-v2/directions.html), show the owner the draft, publish on a yes, and move this entry to the next look. Fewer than 300: move due 7 days. On 2026-11-23, between about 18:10 and 18:22 UTC, the owner pressed the buy button \"a few times\" on oldmanwinterco.pages.dev to test the checkout, and Claude made about 6 test visits there and on the old address (some tagged dm, one ig): those visits and buy taps are tests, not buyers. From that evening the page also answers on oldmanwinterco.pages.dev, with the same counters.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "routine-preapproval-check",
@@ -2825,7 +2881,9 @@
    "what": "Read the 14 day Facebook Reels test: views of each Facebook Reel beside the same film's Instagram views, and say to the owner whether it stays.",
    "why": "Owner 'Yes', 2026-11-22, to a 14 day test (charter facebook_reels_per_day, review 2026-12-06).",
    "then": "Views per Facebook video from the Graph API with the Page key, beside python brand_post.py status; a dated entry in experts/brands/old-man-winter/results.md; the owner decides keep, change or stop.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "mask-page-christmas-line-deploy",
@@ -2864,7 +2922,9 @@
    "goal": "social",
    "what": "Read the on-film ask test: 27 queued films lost their end card on 2026-11-23 and carry one of three asks over the last scene (A 'Comment \"MASK\" if you want yours', B 'Want one? Comment \"MASK\"', C 'Comment \"MASK\" to get yours'; which film has which, and its layout, is in brand/reels/old-man-winter/ask_cut/plan.json). For each wording: films posted, views, comments that say MASK, MASK comments for each 1,000 views. Beside them the 14 short films that kept the end card.",
    "why": "Owner, 2026-11-23: 'Say something like this and test different variations', then 'drop the end card for good', then 'Keep' for the 14 films that would fall under 4 seconds.",
-   "then": "Tell the owner in plain words. With few posts per wording, say that it is a lean, not a finding. 15 of the 27 carry a smaller one-line ask (close-ups and white-band films), so compare inside the same layout."
+   "then": "Tell the owner in plain words. With few posts per wording, say that it is a lean, not a finding. 15 of the 27 carry a smaller one-line ask (close-ups and white-band films), so compare inside the same layout.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "bf-receipt-posted-check",
@@ -2872,7 +2932,9 @@
    "goal": "meta-clicks",
    "what": "Black Friday receipt still (bf-receipt): check it went out on @oldmanwinterco in the 10:40 AM US Eastern still slot (python brand_post.py status), with the owner's caption word for word",
    "why": "Owner, 2026-11-23: 'Yes reciept', then 'Yes' to the caption and to Friday 2026-11-27 (docs/owner-decisions.md). It is a dated still: brand_post.py posts it only on that US Eastern day. No still had ever gone out before 2026-11-23 (the picture host refused the tool's check), so this is among the first. 2026-11-30: brand_post.py status shows bf-receipt posted 2026-11-27 15:41 UTC (the 10:40 AM US Eastern slot), https://www.instagram.com/p/DgQBpQVl7DS/, 5 views. LEFT: after the sale ends (2026-12-01 10:00 UTC), delete it with the sale block.",
-   "then": "If it did not go out by the 6:40 PM slot, read python brand_post.py due for the reason and tell the owner the same day; the sale ends Monday 2026-11-30. After the sale, delete bf-receipt from brand_post.py and brand/reels/stills.py with the sale block."
+   "then": "If it did not go out by the 6:40 PM slot, read python brand_post.py due for the reason and tell the owner the same day; the sale ends Monday 2026-11-30. After the sale, delete bf-receipt from brand_post.py and brand/reels/stills.py with the sale block.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "bf-airdrop-posted-check",
@@ -2880,7 +2942,9 @@
    "goal": "meta-clicks",
    "what": "Black Friday share prompt still (bf-airdrop): check it went out on @oldmanwinterco in the 10:40 AM US Eastern still slot (python brand_post.py status), with the owner's caption word for word",
    "why": "Owner, 2026-11-23: 'yes' to the still with the three masks in colour, its caption and Sunday 2026-11-29 (docs/owner-decisions.md). It is a dated still: brand_post.py posts it only on that US Eastern day. 2026-11-30: brand_post.py status shows bf-airdrop posted 2026-11-29 23:41 UTC (the 6:40 PM US Eastern slot, not the 10:40 AM one), https://www.instagram.com/p/DgWCNHvDxlS/, 2 views. LEFT: after the sale ends (2026-12-01 10:00 UTC), delete it with the sale block.",
-   "then": "If it did not go out by the 6:40 PM slot, read python brand_post.py due for the reason and tell the owner the same day; the sale ends Monday 2026-11-30. After the sale, delete bf-receipt and bf-airdrop from brand_post.py and brand/reels/stills.py with the sale block."
+   "then": "If it did not go out by the 6:40 PM slot, read python brand_post.py due for the reason and tell the owner the same day; the sale ends Monday 2026-11-30. After the sale, delete bf-receipt and bf-airdrop from brand_post.py and brand/reels/stills.py with the sale block.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "unreasonable-week-2026-11",
@@ -2888,7 +2952,9 @@
    "goal": "sales",
    "what": "The owner's week, 2026-11-23 to 2026-11-29: do so much free work that a buy tap or a sale on the mask page or the mask listings is the expected result. No ad money. Count it daily with python hundred.py and tell the owner the count",
    "why": "Owner, 2026-11-23: 'ok. so in the next week I want to do so much that it is unreasonable for no one to buy or click buy', after 'I am thinking about ads again', 'I don't know what to do' and a yes to one week with no new money. On 2026-11-22 hundred.py counted 23 of 100: Facebook Reels 1 of 6, Stories 0, comment replies 0, offers to watchers 0. 2026-11-25: hundred.py for 2026-11-24 counted 35 of 100: Instagram posts 8, Facebook Reels 8, TikTok 4, Stories 1, comment replies 2, offers to watchers 0 (none eligible above the floor), research 12. Mask page (gift_counts.py) 2026-11-24: 9 visits, 1 pack pick, 0 buy taps, 0 payments; 2026-11-23: 55 visits, 3 buy taps (ig), 0 payments.",
-   "then": "Each day: (1) python hundred.py for yesterday, and close the kinds that read 0 or under their ceiling (Facebook Reels, Stories, comment replies with the approved cards, python watchers_send.py --eligible); (2) every film and still that goes out says where to buy; (3) new films open the way dad-instant, peek-a, crew-drop and peek-c do; (4) python gift_counts.py for the mask page's visits, pack picks, buy taps and payments, said to the owner as numbers. Also prepare, on paper only, a small picture ad test (3 texts by 3 pictures, from the routine in docs/instagram-saves.md, reel DfpDWE1zVgQ): nothing switched on, META_AD reads never. On 2026-11-29, with the Lodge look's read: did a free visitor tap buy or pay? Then the owner decides about ads. Volume does not promise a sale; say the count and the result plainly."
+   "then": "Each day: (1) python hundred.py for yesterday, and close the kinds that read 0 or under their ceiling (Facebook Reels, Stories, comment replies with the approved cards, python watchers_send.py --eligible); (2) every film and still that goes out says where to buy; (3) new films open the way dad-instant, peek-a, crew-drop and peek-c do; (4) python gift_counts.py for the mask page's visits, pack picks, buy taps and payments, said to the owner as numbers. Also prepare, on paper only, a small picture ad test (3 texts by 3 pictures, from the routine in docs/instagram-saves.md, reel DfpDWE1zVgQ): nothing switched on, META_AD reads never. On 2026-11-29, with the Lodge look's read: did a free visitor tap buy or pay? Then the owner decides about ads. Volume does not promise a sale; say the count and the result plainly.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "bio-price-after-sale",
@@ -2896,7 +2962,9 @@
    "goal": "sales",
    "what": "The sale ends 2026-12-01 10:00 UTC: the Instagram bio's last line still says '3 pack $31.99, 20% off' and must go to the usual price",
    "why": "Owner '5. yes', 2026-11-23: the price in the bios. Captions change by themselves (brand_post.price_tag); a bio is typed text and does not.",
-   "then": "In the owner's Chrome, instagram.com/accounts/edit as oldmanwinterco: last line 'Comment MASK on any Reel. 3 pack $39.99' and the pointing finger. If the TikTok bio carries a price by then, the same there. Tell the owner in a line."
+   "then": "In the owner's Chrome, instagram.com/accounts/edit as oldmanwinterco: last line 'Comment MASK on any Reel. 3 pack $39.99' and the pointing finger. If the TikTok bio carries a price by then, the same there. Tell the owner in a line.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "stills-reach-read",
@@ -2926,7 +2994,9 @@
    "what": "Read the Black Friday loss or gain test (owner 'Yes', 2026-11-24, after yuv.mehta's carousel, docs/instagram-saves.md). From 2026-11-27 to 2026-11-30 US Eastern each post's caption carried either the gain line ('Black Friday: 20% off ... Ends Monday, November 30.') or the loss line ('Black Friday ends Monday. On Tuesday the 3 pack goes back to $39.99.'), and each day's Story card '20% off until Monday' or 'Back to $39.99 on Tuesday'. Which one is on each post's row in product data/brand_posts.json ('sale_frame', 'story_frame').",
    "why": "The carousel's claim: a loss moves people about twice as much as the same gain. Ours is a gag gift, so only a true loss is used: the sale's real end.",
    "then": "For each wording: posts, views, MASK comments and MASK comments per 1,000 views (comment_reply records, cloudflare/dm-worker), Story replies that say MASK, page visits tagged dm and ig, buy taps and sales on those days (python gift_counts.py). Say plainly that comments are few, so it is a reading, and that the on-film ask test (A, B, C) ran on the same posts. Tell the owner in plain words.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "loss-lines-batch",
@@ -2935,7 +3005,9 @@
    "what": "READ at 24 hours, batch 25, cut and queued (owner 'Yes', 2026-11-24, test 1 from yuv.mehta's carousel, docs/instagram-saves.md): socks-again (box-fall, 'Socks again. Three Christmases in a row.'), since-2009 (dad-on, 'Same black ski mask since 2009'), same-photos (shop-laugh, 'Your crew's ski photos all look the same'). Cut on the laptop 2026-11-24, all three passing the tool's check, each read on its frame sheet (5-check.md), sent to the owner as rough cuts with batch 26; queued and on the films host the same day (owner 'Yes all' on the six rough cuts), first among the films, no picture twice in a row. LEFT: the 24 hour read of each, below.",
    "why": "The loss frame on the line, on the three pictures that carry every film over 800 views. Read against each picture's own average and against its batch 24 siblings.",
    "then": "As copy-stoppers-batch: 3-shots.md, cut (4-cut.md), frame sheet (5-check.md), the rough cuts to the owner, 6-yes.md with the owner's words, films/, captions, QUEUE ahead of the repeats and apart from the same picture, deploy the films folder, commit to master.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "books-batch",
@@ -2944,7 +3016,9 @@
    "what": "READ at 24 hours, batch 26, cut and queued (owner 'Yes all', 2026-11-24, tests from the classic books, research/findings/2026-11-24-q-0052.md to q-0054): send-short (dont-send without its two middle scenes), old-man-name (dad-on, 'How dads act 0.01 seconds after becoming Old Man Winter'), laughing-at (shop-laugh, 'What is he laughing at?'). Cut on the laptop 2026-11-24, all three passing the tool's check, each read on its frame sheet (5-check.md), sent to the owner as rough cuts with batch 25; send-short keeps box-bridge (straight from the fall to the stretch read as a mistake), so only box-grab is out: 10.53 s against dont-send's 13.27. Queued and on the films host the same day (owner 'Yes all' on the six rough cuts), first among the films, no picture twice in a row. LEFT: the 24 hour read of each, below.",
    "why": "Each is one change on a film that already travelled: length (peak and end), the brand's name (positioning), a question the mask answers (curiosity gap).",
    "then": "As copy-stoppers-batch: 3-shots.md, cut, frame sheet, the rough cuts to the owner, 6-yes.md, films/, captions, QUEUE apart from the same picture, deploy the films folder, commit to master. Read each at 24 h against its parent (dont-send 1,317; dad-instant 1,769; peek-a 1,500) and its picture's average.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "proof-line-read",
@@ -2953,7 +3027,9 @@
    "what": "Read the rating line test (owner 'Yes all', 2026-11-24): on 2026-11-25, 27 and 29 (US Eastern) every caption with the ask carried '4.6 out of 5 from 259 buyer ratings on our supplier's listing.' under the ask and the price; on 26, 28 and 30 none did. Which is on each post's row ('proof') in product data/brand_posts.json.",
    "why": "Made to Stick and Kahneman (research/findings/2026-11-24-q-0053.md, q-0052): a checkable credential should raise belief, but a number beside a face can cut giving. Our own reads show the drop is before the profile tap.",
    "then": "For proof and no-proof days: posts, views, MASK comments per 1,000 views, 'is it real' comments, the day's profile visits and page visits tagged ig and dm (python gift_counts.py). Days differ in more than the line (weekday, Black Friday), so say it is a reading. Tell the owner in plain words.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "steal-formats-batch",
@@ -2963,7 +3039,9 @@
    "why": "The owner's own picks of proven formats (40.1K to 1.2M likes), set in our world. 2026-11-27: brand_post.py status shows dopamine (posted 2026-11-25) at 125 views, skip 54.5%; one stitch is recorded in brand_posts.json; new-instructor and the other stitch not yet found there. Left open. 2026-11-28 (daily operator): brand_post.py status shows surprise-line 185 views, skip 28.7%; dopamine 125 views, skip 54.5%. knows-hot, paths and new-instructor are still not in brand_posts.json. Left open. 2026-11-29 (daily operator): brand_post.py status shows surprise-line 186 views, skip 28.5%; dopamine 128 views, skip 54.1%. knows-hot, paths and new-instructor are still not in brand_posts.json. Left open.",
    "then": "Read each stitch at 24 h (brand_post.py status) next to the API Reels of the same day; watch for a muted sound on dopamine and new-instructor. Mark done once all three are recorded in brand_posts.json.",
    "repeat_days": null,
-   "last_result": "2026-11-25: the three stitches are made as REAL Instagram Sequences in BlueStacks (Android 11 instance, root on with the owner's 'Try root mode'; Instagram's editor rendered empty video until BlueStacks's fake OMX.qcom decoder and ffmpeg extractor were hidden and Codec2 preferred, /data/local/tmp/fix.sh plus two setprops, gone after a restart). surprise-line posted 9:00 ET https://www.instagram.com/reel/DgKsgx4uS9L/. knows-hot (theirs to about 6.2 s) holds 12:00. paths remade on the owner's notes ('2 doesn't flow right', the runner-to-standing-still cut; then 'change the ending clip to the one where grin yellow jacket crashed and throws the thumbs up'): theirs to the runner's leap (about 3.2 s, before the slur label), a real Pexels send and crash (28902827, tagged Stock video), then scene fall (the grin face-down in powder, thumb up); owner 'Yes, post it'; holds 15:00. A Flow try (footage/gemini/clips/paths-drop-01.mp4, 7 credits) was not used: crossed skis and a moving mouth."
+   "last_result": "2026-11-25: the three stitches are made as REAL Instagram Sequences in BlueStacks (Android 11 instance, root on with the owner's 'Try root mode'; Instagram's editor rendered empty video until BlueStacks's fake OMX.qcom decoder and ffmpeg extractor were hidden and Codec2 preferred, /data/local/tmp/fix.sh plus two setprops, gone after a restart). surprise-line posted 9:00 ET https://www.instagram.com/reel/DgKsgx4uS9L/. knows-hot (theirs to about 6.2 s) holds 12:00. paths remade on the owner's notes ('2 doesn't flow right', the runner-to-standing-still cut; then 'change the ending clip to the one where grin yellow jacket crashed and throws the thumbs up'): theirs to the runner's leap (about 3.2 s, before the slur label), a real Pexels send and crash (28902827, tagged Stock video), then scene fall (the grin face-down in powder, thumb up); owner 'Yes, post it'; holds 15:00. A Flow try (footage/gemini/clips/paths-drop-01.mp4, 7 credits) was not used: crossed skis and a moving mouth.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "voice-rule-test",
@@ -2972,7 +3050,9 @@
    "what": "The voice rule test (voice-rule-2026-11). The owner's yes on batch 24's cuts came 2026-11-25; waits on the laptop queueing them (copy-stoppers-batch).",
    "why": "Owner 2026-11-25: the copy feels like an ad and not relatable. The rule: experts/brands/old-man-winter/voice.md. The test needs the 8 paired films queued, and 2 more rule films for 6 pairs.",
    "then": "After they are queued: brief 2 more rule films (one shop-laugh, one box-fall) for the owner's yes, so the test has 6 pairs; set readAfter in brand_ab.json to 72 hours after the last test Reel posts; read by the win rule.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "ig-instant-reply-check",
@@ -2981,7 +3061,9 @@
    "what": "Instagram's instant reply on @oldmanwinterco (owner set it 2026-11-25, docs/owner-decisions.md). Not yet tested.",
    "why": "A stranger's night message went unanswered for 5 hours; this answers each first message at once.",
    "then": "Ask the owner for the test result (a message from an account that does not follow the brand, and what came back). Count mask page visits tagged src=auto. Ask again whether the away message is on and whether 'No manychat' still stands. If the mask page's shipping, delivery or refund words change, tell the owner the text to paste.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "just-me-armchair-shot",
@@ -2990,7 +3072,9 @@
    "what": "Film just-me (owner 'It's perfect', 2026-11-25): the armchair ending is missing; the free picture allowance (Hugging Face, FLUX.2 klein 9B) ran out one shot short.",
    "why": "The owner asked for their shots as is; the last one is a stand-in (the pool shot under LINK IN BIO).",
    "then": "Read experts/brands/old-man-winter/pieces/just-me/1-idea.md and 5-check.md. Their reel and the session's stills are gone with the session: ask the owner before downloading the reel again, redraw their seven shots and the armchair shot the same way, recut, and show the owner. Posting needs the owner's yes in 6-yes.md; the film holds their footage and song.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "gift-buyer-angle",
@@ -2998,7 +3082,9 @@
    "goal": "social",
    "what": "Read the gift buyer test (brief experts/brands/old-man-winter/briefs/2026-11-26-gift-buyer-angle.md; owner \"ok\" to the four lines, 2026-11-26): gift-crew, gift-asked, gift-list and gift-lied, one a day at 3:00 PM ET from 2026-11-26, each at 48 hours: 800+ views or not (python brand_post.py vars, row angle) and strangers' GIFT comments, against the skier films on the same pictures in the same days.",
    "why": "Mark's trap: 12.4% clicks and 0 sales, 17,000 Reel views and 0 stranger comments; every film so far speaks to the skier, not the person who buys.",
-   "then": "Buyer angle wins only on the brief's bar: 3 of 4 travelled against 0 or 1 of 4, or 2 or more stranger comments against none; anything closer is no difference, said so. Write the entry in results.md and tell the owner in two lines. GIFT comments get the link from the posting routine at each slot (comment_reply.py dm-due); the by-the-minute sender (cloudflare/dm-worker) still answers MASK only until it is deployed."
+   "then": "Buyer angle wins only on the brief's bar: 3 of 4 travelled against 0 or 1 of 4, or 2 or more stranger comments against none; anything closer is no difference, said so. Write the entry in results.md and tell the owner in two lines. GIFT comments get the link from the posting routine at each slot (comment_reply.py dm-due); the by-the-minute sender (cloudflare/dm-worker) still answers MASK only until it is deployed.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "crew-pack-offer-read",
@@ -3006,7 +3092,9 @@
    "goal": "sales",
    "what": "Read the Crew Pack offer (live 2026-11-26 about 14:57 UTC, docs/owner-decisions.md): mask page visits, buy taps, cancels and payments since then, by source (python gift_counts.py 2026-11-26), against before (2026-11-16 to 2026-11-26: 35 tagged visits, 3 buy taps, 0 payments).",
    "why": "The owner's Hormozi offer: value up, price unchanged. Tell the owner in two lines what happened and one next step.",
-   "then": "Leave out our own checks (no-source visits of 2026-11-26). Any guarantee claim goes to the owner (refunds are theirs)."
+   "then": "Leave out our own checks (no-source visits of 2026-11-26). Any guarantee claim goes to the owner (refunds are theirs).",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "mask-search-rank-read",
@@ -3016,7 +3104,9 @@
    "why": "Owner, 2026-11-26: 'This can be done along side the main job, which is the mask brand.' Brings back the work paused on 2026-11-23 (docs/owner-decisions.md). Both titles and categories are locked since each listing sold (docs/traffic.md, 2026-11-24), so a change in search words means a new listing of a different item. 2026-12-01 read (Browse, Best Match, fixed price and new, zip 60601, up to 1,000 deep; the 3 pack back at $39.99 after the sale that morning), grin / 3 pack: funny balaclava 714 / not in 1,000 (was 347 / 913); ski mask funny 317 / 724 (was 166 / 369); old man ski mask 332 / 846 (was 161 / 477); funny old man ski mask 168 / 466 (was 160 / 280); old man balaclava 223 / 710 (was 193 / 272); funny old man ski mask 3 pack: grin not in 55 / 19 (was 225 / 51); funny balaclava 3 pack: grin not in 98 / 42 (was 18). Neither shown for old man mask, white elephant gift or gag gift for men. Both fell in the wide searches since 2026-11-22; the 3 pack rose in 'funny old man ski mask 3 pack'. The next change in line is still the moustache listing for the gift searches, shown to the owner first.",
    "then": "One change at a time, shown to the owner before any card. First in line: a new single-face listing (moustache) worded for the gift searches, its cost and profit from verify.py figures. After each read, move this item's due date on 7 days.",
    "repeat_days": 7,
-   "last_read": "2026-12-01"
+   "last_read": "2026-12-01",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "tiktok-ramp-read",
@@ -3024,7 +3114,9 @@
    "goal": "feedback-runway",
    "what": "TikTok at 10 a day (owner \"Yes 1 and 2 together\", 2026-11-26): read the views of every TikTok film posted at the new pace (TikTok Studio in the owner's Chrome, or Metricool), averaged over its first 3 days, beside about 400 a film before (4,351 on 11 videos).",
    "why": "The higher risk free plan: more films where each film gets more views, to answer the view tests faster. The stop line protects the account if TikTok cuts its reach.",
-   "then": "Average 200 or more: set charter tiktok_films_per_day to 20 (the owner's rule, no new yes) and tell the owner. Under 200: set it back to 6 and tell the owner. Either way a dated line in experts/brands/old-man-winter/results.md."
+   "then": "Average 200 or more: set charter tiktok_films_per_day to 20 (the owner's rule, no new yes) and tell the owner. Under 200: set it back to 6 and tell the owner. Either way a dated line in experts/brands/old-man-winter/results.md.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "ig-ten-a-day-read",
@@ -3041,49 +3133,63 @@
    "goal": "social",
    "what": "Five queued films (send-this-stare, pov-dad, count, not-his-face, dont-buy) and the posted first-a: their TikTok copies, cut 2026-11-26, failed machine.py's check, 'the cut joins two shots that look like one shot and the picture jumps' (at 7.80 s, 9.37 s or 6.23 s). The TikTok copies are held in footage/reels/old-man-winter/tiktok/held/; the five Instagram films moved to the end of QUEUE.",
    "why": "At 10 Reels a day (2026-11-26) the queue reaches them in about 6 days. The owner has caught jumps between clips before (docs/owner-decisions.md, batch 21).",
-   "then": "Draw each film at 12 frames a second around the flagged cut (python brand/reels/machine.py look <file> 12) and look. A visible jump: recut or drop it, and say which. None: move the TikTok copy back and say so."
+   "then": "Draw each film at 12 frames a second around the flagged cut (python brand/reels/machine.py look <file> 12) and look. A visible jump: recut or drop it, and say which. None: move the TikTok copy back and say so.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "real-buyer-films-read",
    "due": "2026-12-01",
    "goal": "sales",
    "what": "Read the real buyer films (owner 'Yes', 2026-11-27, docs/owner-decisions.md): reviews (Instagram and Facebook 2026-11-27 8:00 AM ET, TikTok 2026-11-28 6:00 PM ET) and reviews-turn (2026-11-27 1:00 PM ET, TikTok 2026-11-28 7:50 PM ET), against the AI films of the same days.",
-   "then": "python brand_post.py status: skip rate, then shares and saves per 100 reached; strangers' comments that ask if it is AI or real; Instagram profile visits and page visits tagged ig on 2026-11-27 against the days either side; TikTok plays. Two films are a lead, not a finding. Tell the owner in two lines and say whether more real proof films are worth making."
+   "then": "python brand_post.py status: skip rate, then shares and saves per 100 reached; strangers' comments that ask if it is AI or real; Instagram profile visits and page visits tagged ig on 2026-11-27 against the days either side; TikTok plays. Two films are a lead, not a finding. Tell the owner in two lines and say whether more real proof films are worth making.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "mask-push-2026-11",
    "due": "2026-12-01",
    "goal": "sales",
    "what": "The ten mask moves (owner 'Yes all', 2026-11-27, docs/owner-decisions.md): picture maker, ugly sweater films, comment jokes, meme Collabs, crew giveaway, 'under $20' words, Stories countdown, Google free listings, YouTube Shorts, Threads.",
-   "then": "Say which of the ten are live, which wait on the owner (terms, sign-ins), and what each brought: mask page visits by source (python gift_counts.py 2026-11-27), buy taps, payments, eBay mask sales. Mark done when all ten are live or dropped by the owner."
+   "then": "Say which of the ten are live, which wait on the owner (terms, sign-ins), and what each brought: mask page visits by source (python gift_counts.py 2026-11-27), buy taps, payments, eBay mask sales. Mark done when all ten are live or dropped by the owner.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "comment-lines-daily",
    "due": "2026-11-28",
    "goal": "sales",
    "what": "Post the approved comment lines (owner 'Yes, all three', 2026-11-27; brief experts/brands/old-man-winter/briefs/2026-11-27-mask-push.md, move 3) 2 to 3 a day from @oldmanwinterco in the BlueStacks Instagram app: 9 of 10 left after 2026-11-27.",
-   "then": "Each under a ski or snow Reel with 100K+ views whose comments are under 48 hours old, never sad or injury posts, no link. Record each in the brief's Sent section. Also read the brand inbox for answers to the six Collab messages. Move due 1 day; mark done when all ten lines are used."
+   "then": "Each under a ski or snow Reel with 100K+ views whose comments are under 48 hours old, never sad or injury posts, no link. Record each in the brief's Sent section. Also read the brand inbox for answers to the six Collab messages. Move due 1 day; mark done when all ten lines are used.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "youtube-shorts",
    "due": "2026-11-30",
    "goal": "sales",
    "what": "YouTube Shorts on @OldManWinterCo: every film that goes out on Instagram also goes to YouTube, up to the charter's youtube_shorts_per_day (10 since 2026-11-28, owner 'Yes' to matching all platforms). python brand_post.py youtube [n] lists what goes next (backlog best first) with title and words; uploads in YouTube Studio in the owner's Chrome; the record is product data/youtube_posts.json.",
-   "then": "2026-11-28: 7 uploaded (turning-40, dont-send, peek-a, crew-drop, santa-crew, buddy-a, peek-c), each not for kids, AI label on, Public. The 8th (peek-b) was stopped by YouTube: 'Daily upload limit reached. Upload more videos daily after a one-time verification or wait 24 hours.' The verification is the owner's (Studio shows a Verify link). NEXT: peek-b first (check Studio for its unfinished draft and publish that rather than uploading again), then santa-under-20, gift-crew and down the list, as many as the limit allows. On 2026-12-01 read each Short's views in Studio beside its Instagram views. FROM 2026-11-29 (owner 'Yes 1-8'): upload YouTube's own cut only (python brand/reels/machine.py films <names> --youtube, the ask reads 'Link on our channel'); brand_post.py youtube prints NOT CUT until it exists. The description link is the brand address tagged src=yt (counted apart in gift_counts.py). 2026-11-29: 9 uploaded from the new YouTube cuts (not-old, peek-b, gift-crew, gift-asked, pull-back, wait-a, who-got-it, face-a, whats-funny), each not for kids, AI label on, Public; no upload limit hit. The 2026-11-28 peek-b draft (TikTok cut, unfinished) is left untouched in Studio. NEXT: santa-under-20 has no YouTube cut (made outside machine.py); then gta-skip and down the list (python brand_post.py youtube). The next 9 YouTube cuts are made and pass the check (gta-skip, normal-one, not-ready, line-pull, door-laugh, one-more-run, reviews-turn, car-crash, didnt-know). car-crash carries its reference Reel's sound (batch 28): watch for a YouTube copyright claim after upload. FROM 2026-11-30 (owner 'Yes', 2026-11-29): schedule, do not publish at once. In Studio's Visibility step pick Schedule and set the time python brand_post.py youtube prints for that Short (Studio shows the channel's time zone: use the matching column); record it as scheduled_for (UTC ISO) in youtube_posts.json. 2026-11-29 afternoon: four more YouTube cuts made and pass the check (mask-tutorial, forty-years, same-face, mirror-turn); 13 cuts wait for upload. Nothing more was uploaded that day after the morning's 9."
+   "then": "2026-11-28: 7 uploaded (turning-40, dont-send, peek-a, crew-drop, santa-crew, buddy-a, peek-c), each not for kids, AI label on, Public. The 8th (peek-b) was stopped by YouTube: 'Daily upload limit reached. Upload more videos daily after a one-time verification or wait 24 hours.' The verification is the owner's (Studio shows a Verify link). NEXT: peek-b first (check Studio for its unfinished draft and publish that rather than uploading again), then santa-under-20, gift-crew and down the list, as many as the limit allows. On 2026-12-01 read each Short's views in Studio beside its Instagram views. FROM 2026-11-29 (owner 'Yes 1-8'): upload YouTube's own cut only (python brand/reels/machine.py films <names> --youtube, the ask reads 'Link on our channel'); brand_post.py youtube prints NOT CUT until it exists. The description link is the brand address tagged src=yt (counted apart in gift_counts.py). 2026-11-29: 9 uploaded from the new YouTube cuts (not-old, peek-b, gift-crew, gift-asked, pull-back, wait-a, who-got-it, face-a, whats-funny), each not for kids, AI label on, Public; no upload limit hit. The 2026-11-28 peek-b draft (TikTok cut, unfinished) is left untouched in Studio. NEXT: santa-under-20 has no YouTube cut (made outside machine.py); then gta-skip and down the list (python brand_post.py youtube). The next 9 YouTube cuts are made and pass the check (gta-skip, normal-one, not-ready, line-pull, door-laugh, one-more-run, reviews-turn, car-crash, didnt-know). car-crash carries its reference Reel's sound (batch 28): watch for a YouTube copyright claim after upload. FROM 2026-11-30 (owner 'Yes', 2026-11-29): schedule, do not publish at once. In Studio's Visibility step pick Schedule and set the time python brand_post.py youtube prints for that Short (Studio shows the channel's time zone: use the matching column); record it as scheduled_for (UTC ISO) in youtube_posts.json. 2026-11-29 afternoon: four more YouTube cuts made and pass the check (mask-tutorial, forty-years, same-face, mirror-turn); 13 cuts wait for upload. Nothing more was uploaded that day after the morning's 9.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "gift-films-bar",
    "due": "2026-12-01",
    "goal": "sales",
    "what": "Films A (santa-under-20) and D (won-white-elephant): the success bar the owner set ('Set it this way', 2026-11-27), written in each piece's 1-idea.md.",
-   "then": "Once posted, read each at 2 days and 7 days after its post day: views and shares from product data/brand_posts.json against the bar (win over 2,167 views or over 3 shares; loss under 161 views at 7 days), and mask page visits, buy taps and paid orders from ig, dm, fb with python gift_counts.py <post day>. Tell the owner win, loss or no answer. If not yet posted on the due day, move the due day and say why."
+   "then": "Once posted, read each at 2 days and 7 days after its post day: views and shares from product data/brand_posts.json against the bar (win over 2,167 views or over 3 shares; loss under 161 views at 7 days), and mask page visits, buy taps and paid orders from ig, dm, fb with python gift_counts.py <post day>. Tell the owner win, loss or no answer. If not yet posted on the due day, move the due day and say why.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "opening-study-bc",
    "due": "2026-11-29",
    "goal": "sales",
    "what": "Opening study films B (study-b-hot-tub) and C (study-c-dad-530), queued for Instagram and Facebook (owner 'Drop A and queue B and C', 2026-11-29; A dropped). docs/opening-study-2026-11.md: every study film goes to all four channels the same day.",
-   "then": "Half an hour after each posts on Instagram (python brand_post.py status shows the time), schedule it on TikTok (Metricool, as the TikTok films are) and upload it to YouTube Studio as a Short (AI label on, not for kids; the daily upload limit stands until the owner's one-time verification). Read each channel's views at 72 hours (give or take 6) and write log(views / channel normal) into the study's record. If not posted on the due day, move the due day and say why."
+   "then": "Half an hour after each posts on Instagram (python brand_post.py status shows the time), schedule it on TikTok (Metricool, as the TikTok films are) and upload it to YouTube Studio as a Short (AI label on, not for kids; the daily upload limit stands until the owner's one-time verification). Read each channel's views at 72 hours (give or take 6) and write log(views / channel normal) into the study's record. If not posted on the due day, move the due day and say why.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "story-link-sticker",
@@ -3092,7 +3198,9 @@
    "repeat_days": 1,
    "what": "One Instagram Story a day with the link sticker (owner 'Yes 1-8', 2026-11-29, item 4): the only free one-tap link Instagram gives; the API cannot add it.",
    "why": "From 2026-11-24 to 11-28 the Instagram bio link brought 3 visits and the MASK message 1, against 12,622 views on that week's posts. The first sticker Story went up 2026-11-29 about 01:27 Israel time (GET YOURS, src=st).",
-   "then": "Render brand/render/omw_story.py link_card(<face>) (no price, so it can sit in a highlight), push it with HD-Adb (MSYS_NO_PATHCONV=1, port bst.instance.Rvc64.status.adb_port), post from the BlueStacks Instagram app: + , STORY, gallery, sticker tray, Link, https://oldmanwinterco.pages.dev/masks/?src=st (adb input text drops '=': add it with keyevent 70), sticker text GET YOURS, drag it under the red line with input motionevent, Your stories. Read st visits in python gift_counts.py."
+   "then": "Render brand/render/omw_story.py link_card(<face>) (no price, so it can sit in a highlight), push it with HD-Adb (MSYS_NO_PATHCONV=1, port bst.instance.Rvc64.status.adb_port), post from the BlueStacks Instagram app: + , STORY, gallery, sticker tray, Link, https://oldmanwinterco.pages.dev/masks/?src=st (adb input text drops '=': add it with keyevent 70), sticker text GET YOURS, drag it under the red line with input motionevent, Your stories. Read st visits in python gift_counts.py.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "shop-highlight-owner",
@@ -3100,7 +3208,9 @@
    "goal": "sales",
    "what": "OWNER: put the GET YOURS Story (posted 2026-11-29) into a new highlight named Shop on @oldmanwinterco, first in the row.",
    "why": "A link sticker stays tappable in a highlight, so every profile visitor gets a second one-tap way to the page besides the bio link. Claude's taps on the Story's bottom menu do not register in BlueStacks (three tries, 2026-11-29).",
-   "then": "In the Instagram app: open the Story (or Settings, Archive), More or Highlight, New, name Shop. Then check the sticker still opens the page from the highlight."
+   "then": "In the Instagram app: open the Story (or Settings, Archive), More or Highlight, New, name Shop. Then check the sticker still opens the page from the highlight.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "search-console-brand-owner",
@@ -3108,7 +3218,9 @@
    "goal": "sales",
    "what": "OWNER: add https://oldmanwinterco.pages.dev/ to Google Search Console (store Google account), then submit its sitemap and ask Google to index the mask page.",
    "why": "Search Console read 0 searches showing the site in 28 days (2026-11-01 to 11-29); the mask page was in no sitemap. Deployed 2026-11-29: the brand address's own robots.txt and sitemap.xml, and a canonical tag pointing both addresses at https://oldmanwinterco.pages.dev/masks/.",
-   "then": "Add property, URL prefix, https://oldmanwinterco.pages.dev/, verify by HTML file (the file is already served there, the same as on wavebreak8.pages.dev). Sitemaps: sitemap.xml. URL inspection: https://oldmanwinterco.pages.dev/masks/, Request indexing. Then add the property to gsc.py's reads. 2026-11-29: the owner added the property; Request indexing answered 'Quota exceeded' (Google's daily limit). LEFT: Sitemaps, submit sitemap.xml; Users and permissions, add the reader as Restricted (it could not see the property at 2026-11-29 ~09:40 UTC); on 2026-11-30 Request indexing for /masks/ again. 2026-11-29 ~10:20 UTC, owner 'done': sitemap submitted 09:43 UTC (not read by Google yet), the reader sees the property (python gsc.py --brand). URL inspection: 'URL is unknown to Google'. LEFT for the owner on 2026-11-30: URL inspection on https://oldmanwinterco.pages.dev/masks/, Request indexing (the API cannot press it). Then read python gsc.py --brand weekly."
+   "then": "Add property, URL prefix, https://oldmanwinterco.pages.dev/, verify by HTML file (the file is already served there, the same as on wavebreak8.pages.dev). Sitemaps: sitemap.xml. URL inspection: https://oldmanwinterco.pages.dev/masks/, Request indexing. Then add the property to gsc.py's reads. 2026-11-29: the owner added the property; Request indexing answered 'Quota exceeded' (Google's daily limit). LEFT: Sitemaps, submit sitemap.xml; Users and permissions, add the reader as Restricted (it could not see the property at 2026-11-29 ~09:40 UTC); on 2026-11-30 Request indexing for /masks/ again. 2026-11-29 ~10:20 UTC, owner 'done': sitemap submitted 09:43 UTC (not read by Google yet), the reader sees the property (python gsc.py --brand). URL inspection: 'URL is unknown to Google'. LEFT for the owner on 2026-11-30: URL inspection on https://oldmanwinterco.pages.dev/masks/, Request indexing (the API cannot press it). Then read python gsc.py --brand weekly.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "threads-permission-owner",
@@ -3134,7 +3246,9 @@
    "goal": "sales",
    "what": "Read the new ways to the mask page (owner 'Yes 1-8, 10, 11', 2026-11-29): visits by source yt, st, auto, fb, th, pin against each platform's views.",
    "why": "Before 2026-11-29, 32 of 40 visits in five days came in as 'other'. The counter now knows yt (YouTube channel link), st (Story sticker), auto (instant reply), th (Threads), pin (Pinterest), and the checkout keeps the source on a payment.",
-   "then": "python gift_counts.py 2026-11-29; set each source beside its platform's views for the same days; tell the owner in one table which way brings visitors and which does not."
+   "then": "python gift_counts.py 2026-11-29; set each source beside its platform's views for the same days; tell the owner in one table which way brings visitors and which does not.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "pace-test-2026-12",
@@ -3142,7 +3256,9 @@
    "goal": "sales",
    "what": "Read the Instagram pace test (owner 'Yes', 2026-11-30): days of 3 winning-scene Reels (2026-11-30, 2026-12-02, 2026-12-04 and 2026-12-05, 5 Reels each) against days of 6 (2026-12-01 and 2026-12-03, 8 Reels each), every day with 2 Reels on a scene not posted yet (brand_post.PLAN).",
    "why": "Of 56 Reels at least 36 hours old, winning-scene films passed 1,000 views 4 times in 6 on days of 3 to 5 posts and 6 times in 15 on days of 6 to 8; whether the pace or the scenes wearing out did it could not be told.",
-   "then": "python brand_post.py status, at least 36 hours after the last planned Reel. Per kind of day: how many winning-scene Reels passed 1,000 views, their middle views and skip rate; and which of the 12 new-scene Reels passed 1,000 (a new winning scene gets lines and goes to YouTube). Say plainly that 12 against 12 films is a lean. Tell the owner the two rates and ask which pace stays; with no answer the queue goes on at the charter's number (8). If the owner said yes to batch 33's films, plan them the same way for 2026-12-04 and 2026-12-05 before the plan runs out."
+   "then": "python brand_post.py status, at least 36 hours after the last planned Reel. Per kind of day: how many winning-scene Reels passed 1,000 views, their middle views and skip rate; and which of the 12 new-scene Reels passed 1,000 (a new winning scene gets lines and goes to YouTube). Say plainly that 12 against 12 films is a lean. Tell the owner the two rates and ask which pace stays; with no answer the queue goes on at the charter's number (8). If the owner said yes to batch 33's films, plan them the same way for 2026-12-04 and 2026-12-05 before the plan runs out.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "pinterest-masks",
@@ -3162,7 +3278,9 @@
    "next": "2026-11-29 evening: the faces clip is made (footage/gemini/clips/lift-unbox-faces-01.mp4, one Gemini video), both films re-cut with it and passing the check, the owner's 'yes' in each 6-yes.md, both in brand/reels/old-man-winter/films/ and in brand_post.QUEUE (lift-unbox-wife next, lift-unbox-boys about a day later). LEFT: read each at 24 h and 72 h against crew-drop 1,372 and dont-send 1,317 and the pushed films' middle skip of 31.2% (the brief's After posting), count AI doubt against 'where do I get one' in the comments, then mark done. The YouTube, TikTok and link cuts are not made yet (machine.py films lift-unbox-wife lift-unbox-boys --youtube, then --link).",
    "what": "Finish the clips for lift-unbox-boys and lift-unbox-wife (owner 'yes' to make both, 2026-11-29): the tear and the double take are made and in the machine (scenes lu-tear, lu-buddy); the faces clip is still to make, the cut uses the still lift-unbox-03.jpg until then (pieces/lift-unbox-boys/3-shots.md).",
    "why": "Gemini's 5 hour window was at 70% after the two clips (resets 18:53 on the owner's computer clock, 2026-11-29; weekly 38%). Each Gemini video is about a third of a window.",
-   "then": "After 18:53, in the owner's Chrome, a NEW Gemini chat: one video from lift-unbox-03.jpg, the three faces lifted and shaken as thin fabric in two gloves, the torn mailer by his leg, no put-on. Read every frame, add it as a scene in brand/reels/machine.py in place of lu-faces, re-cut both films, then stage 5 and the owner's yes."
+   "then": "After 18:53, in the owner's Chrome, a NEW Gemini chat: one video from lift-unbox-03.jpg, the three faces lifted and shaken as thin fabric in two gloves, the torn mailer by his leg, no put-on. Read every frame, add it as a scene in brand/reels/machine.py in place of lu-faces, re-cut both films, then stage 5 and the owner's yes.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "link-cuts-deploy",
@@ -3171,7 +3289,9 @@
    "repeat_days": 1,
    "what": "Keep the 'Tap the link' film cuts ahead of the posts: Threads posts only films whose link cut is on the films site, and Facebook Reels use the link cut when it exists.",
    "why": "13 link cuts made and deployed 2026-11-29 (footage/reels/old-man-winter/link/, served at films.wavebreak8.pages.dev/link/). Without new ones Threads runs dry and Facebook falls back to the 'Comment MASK' cut. 2026-11-29, later: the 19 link cuts of batch 32 made and deployed too.",
-   "then": "python brand/reels/machine.py films <the next 10 queued and the newest posted films> --link; copy footage/reels/old-man-winter/link/*.mp4 into brand/reels/old-man-winter/films/link/ (kept out of git); from brand/reels/old-man-winter deploy: npx wrangler pages deploy films --project-name wavebreak8 --branch films. Check product data/threads_posts.json grows."
+   "then": "python brand/reels/machine.py films <the next 10 queued and the newest posted films> --link; copy footage/reels/old-man-winter/link/*.mp4 into brand/reels/old-man-winter/films/link/ (kept out of git); from brand/reels/old-man-winter deploy: npx wrangler pages deploy films --project-name wavebreak8 --branch films. Check product data/threads_posts.json grows.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "threads-token-refresh",
@@ -3179,7 +3299,9 @@
    "goal": "sales",
    "what": "Refresh the Threads key before it ends (60 days from 2026-11-29).",
    "why": "A long-lived Threads key lasts 60 days; refreshing it keeps posting without the owner.",
-   "then": "GET https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=<THREADS_TOKEN>, write the new token into .env (never into chat)."
+   "then": "GET https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=<THREADS_TOKEN>, write the new token into .env (never into chat).",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "first-buyers-dm-read",
@@ -3187,7 +3309,9 @@
    "goal": "sales",
    "what": "Read the replies to the two messages sent 2026-11-29 from @oldmanwinterco (to @laceupjoy and @shredlifetravel) and the page's dm visits; find and send the next 3 to 5.",
    "why": "The first ten buyers by hand (owner 'yes 1', 2026-11-29); the mask page has no stranger's payment yet.",
-   "then": "python gift_counts.py 2026-11-29 (source dm); the chats in the owner's Chrome; the brief experts/brands/old-man-winter/briefs/2026-11-29-offer-and-first-buyers.md has the words and how targets are found. Also due: pick the Strand Collective's handle."
+   "then": "python gift_counts.py 2026-11-29 (source dm); the chats in the owner's Chrome; the brief experts/brands/old-man-winter/briefs/2026-11-29-offer-and-first-buyers.md has the words and how targets are found. Also due: pick the Strand Collective's handle.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "threads-cloud-key-owner",
@@ -3195,7 +3319,9 @@
    "goal": "social",
    "what": "Check Threads posts by itself: the owner put THREADS_TOKEN and THREADS_USER_ID in the cloud environment 'Default' on 2026-11-29 ('keys on cloud'; the names were read there the same hour). Both posting routines' instructions now also commit product data/threads_posts.json when the tool prints 'THREADS out:' (before, a Threads post from the cloud left no record and the next run would have posted the same film again).",
    "why": "Owner, 2026-11-29: 'I want 10 scheduled posts on each platform everyday'. With the key in the cloud each posting run (10 Reel runs and 2 still runs a day) posts one film on Threads, up to the charter's threads_posts_per_day.",
-   "then": "Read product data/threads_posts.json on master: rows from the routine runs of 2026-11-29 14:10 UTC onward, one a run, an hour apart, no film twice. If none: RemoteTrigger get_run_log on the newest Reels run and read the line the tool printed. 40 link cuts are on the films site (2026-11-29); keep them ahead with calendar link-cuts-deploy. Mark done after two days of rows."
+   "then": "Read product data/threads_posts.json on master: rows from the routine runs of 2026-11-29 14:10 UTC onward, one a run, an hour apart, no film twice. If none: RemoteTrigger get_run_log on the newest Reels run and read the line the tool printed. 40 link cuts are on the films site (2026-11-29); keep them ahead with calendar link-cuts-deploy. Mark done after two days of rows.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "posting-usage-limit",
@@ -3203,7 +3329,9 @@
    "goal": "social",
    "what": "Claude's weekly usage limit stopped two Reel runs on 2026-11-28 (17:10 and 18:10 UTC: 'You've hit your weekly limit', reset 19:00 UTC that day; the next reset is 2026-12-05 19:00 UTC). The posting routines run on the default model, 10 Reel runs, 2 still runs and 8 research runs a day, beside the laptop sessions.",
    "why": "A run that cannot start posts nothing, on Instagram, Facebook and Threads at once. The owner wants 10 a day on each (2026-11-29).",
-   "then": "DONE 2026-11-29 (owner: 'use the light model for the posting routines'): the Reels routine and the stills routine run on claude-haiku-5-5 from the 14:10 UTC run. The Reels routine also writes the comment replies, so those are now the light model's words, behind the same dry run check (comment_reply.py); the owner was told. STILL TO WATCH: read RemoteTrigger list_runs for the Reels routine each morning this week: a run whose log ends on 'weekly limit' is a missed slot (next reset 2026-12-05 19:00 UTC); and read two of the light model's runs end to end (did it commit the records, did it reply sensibly). If slots are still lost: fewer research runs a day, or a posting runner that needs no Claude (the owner's yes)."
+   "then": "DONE 2026-11-29 (owner: 'use the light model for the posting routines'): the Reels routine and the stills routine run on claude-haiku-5-5 from the 14:10 UTC run. The Reels routine also writes the comment replies, so those are now the light model's words, behind the same dry run check (comment_reply.py); the owner was told. STILL TO WATCH: read RemoteTrigger list_runs for the Reels routine each morning this week: a run whose log ends on 'weekly limit' is a missed slot (next reset 2026-12-05 19:00 UTC); and read two of the light model's runs end to end (did it commit the records, did it reply sensibly). If slots are still lost: fewer research runs a day, or a posting runner that needs no Claude (the owner's yes).",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "film-supply-10-a-day",
@@ -3211,7 +3339,9 @@
    "goal": "social",
    "what": "Keep 10 Reels a day supplied (owner, 2026-11-29, asked 'New films, or repost the best ones?': 'both. make a smart integration to what we currently do and tell me if something doesn't add up'). python brand_post.py supply reads it (also the FILMS LEFT line of the daily message): on 2026-11-29, 43 Reels left, 4.3 days; 11 of 62 posted Reels passed 1,000 views and all 11 open on one of three scenes (dad-on 5 of 8, shop-laugh 3 of 8, box-fall 3 of 8); 0 of 38 on the other 29 opening scenes; only 6 of the 43 queued open on those three.",
    "why": "A plain repost of the same file is a wasted slot on Instagram (its own page: of identical posts only the original is recommended, experts/04_platforms/METHOD.md). 'The best ones again' therefore means a new line on the footage that travelled, as im-84, since-2009, turning-40 and not-old already are on dad-instant's footage (batch 23 to 25, no credits).",
-   "then": "QUEUED 2026-11-29 (batch 32, owner 'queue all films' on the 19 rough cuts; brief experts/brands/old-man-winter/briefs/2026-11-29-winner-lines.md, status yes): 19 new lines on the three winning openings, no credits, 7 on dad-on, 6 on shop-laugh, 6 on box-fall, one after each film already queued from old-man-name to apres-c, dad and box lines first. python brand_post.py supply after it: 62 Reels left, 6.2 days at 10 a day, 25 of them on an opening that has passed 1,000 views. The TikTok, YouTube and link copies of all 19 are cut and pass the check (footage/reels/old-man-winter/tiktok, youtube, link); the link cuts are on the films site (deployed 2026-11-29). NEXT, by 2026-12-02: read python brand_post.py supply and status; when the first batch 32 films are 24 hours old, say plainly which of the three openings still passes 1,000 (shop-laugh's last three before this batch drew 181, 172 and 147) and stop making lines on one that does not; make the next batch before the queue falls under 3 days. SAID TO THE OWNER as not adding up: 19 films are 1.9 days, so new lines on three scenes cannot feed 10 a day for long; the lines' references were read inside ksltos's template Reels, not on their own pages. STILL PROPOSED, no yes yet: each day's 10 as about 5 new lines on winning openings and about 5 films on openings not posted yet."
+   "then": "QUEUED 2026-11-29 (batch 32, owner 'queue all films' on the 19 rough cuts; brief experts/brands/old-man-winter/briefs/2026-11-29-winner-lines.md, status yes): 19 new lines on the three winning openings, no credits, 7 on dad-on, 6 on shop-laugh, 6 on box-fall, one after each film already queued from old-man-name to apres-c, dad and box lines first. python brand_post.py supply after it: 62 Reels left, 6.2 days at 10 a day, 25 of them on an opening that has passed 1,000 views. The TikTok, YouTube and link copies of all 19 are cut and pass the check (footage/reels/old-man-winter/tiktok, youtube, link); the link cuts are on the films site (deployed 2026-11-29). NEXT, by 2026-12-02: read python brand_post.py supply and status; when the first batch 32 films are 24 hours old, say plainly which of the three openings still passes 1,000 (shop-laugh's last three before this batch drew 181, 172 and 147) and stop making lines on one that does not; make the next batch before the queue falls under 3 days. SAID TO THE OWNER as not adding up: 19 films are 1.9 days, so new lines on three scenes cannot feed 10 a day for long; the lines' references were read inside ksltos's template Reels, not on their own pages. STILL PROPOSED, no yes yet: each day's 10 as about 5 new lines on winning openings and about 5 films on openings not posted yet.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "day-1-c-count",
@@ -3220,7 +3350,9 @@
    "what": "The Day 1 film (day-1-c) says 'Messaged 5 ski crews. Replies so far: 0. One didn't even go through.' That was true when read on 2026-11-29 about 14:10 UTC. It was queued first on 2026-11-29 so it posts the same day.",
    "why": "Owner 'c', 2026-11-29. The series only holds if every number is true (experts/brands/old-man-winter/briefs/2026-11-29-show-the-work.md, weak point 3).",
    "then": "python brand_post.py status: if day-1-c is posted, mark this done and read the brand inbox for the Day 2 count (owner's Chrome, instagram.com/direct/inbox/?hl=en). If it is NOT posted and a ski crew has replied, take day-1-c out of QUEUE in brand_post.py, change its words in brand/reels/machine.py to the true count, render and show the owner before it goes back.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "grandpa-chat-cut",
@@ -3228,15 +3360,26 @@
    "goal": "social",
    "what": "DONE 2026-11-30: cut, approved (owner 'yes both') and queued, planned for 2026-12-01 in place of not-the-problem. LEFT: the 24 and 72 hour reads below. As first written: Cut the film grandpa-chat where the footage is (not a cloud session): python brand/reels/machine.py with the recipe of batch 34, read the cut frame by frame (stage 5), show it to the owner for the yes on the cut (stage 6), then queue it in a winning-picture slot. First line 'My buddies call me / grandpa.', then 'I'm 34. Not 84.' at the cut, on im-84's two scenes.",
    "why": "Owner, 2026-11-30: 'First is getting views', 'Yes write brief', then 'Yes'. It is the one test of the views ceiling: 60 Reels over a day old sit at 42 to 887 views or at 1,309 to 2,185, none above, and Account Status shows Recommendation eligibility clear (experts/brands/old-man-winter/results.md, 2026-11-30; research/findings/2026-11-30-q-0134.md).",
-   "then": "Read it 24 hours and 72 hours after it posts against the table written before posting in experts/brands/old-man-winter/briefs/2026-11-30-grandpa-chat.md (reach past 3,000, or stopped at 1,300 to 2,200 with shares and saves at or under 1 for each 100 reached, or under 1,000), and write the result in results.md. One film is a lean, never a finding."
+   "then": "Read it 24 hours and 72 hours after it posts against the table written before posting in experts/brands/old-man-winter/briefs/2026-11-30-grandpa-chat.md (reach past 3,000, or stopped at 1,300 to 2,200 with shares and saves at or under 1 for each 100 reached, or under 1,000), and write the result in results.md. One film is a lean, never a finding.",
+   "done": true,
+   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
   },
   {
    "id": "up-again-start",
    "due": "2026-12-03",
    "goal": "up-again",
-   "what": "Up Again: the bio link. The @upagaindogs bio says \"Check in 10 seconds below\" but no link is set (read from Meta 2026-12-02); only the owner can add https://upagain-al6.pages.dev in the Instagram app. (The supplier link and the yes on the five ideas are done: product known, 4 Reels posted. Merged 2026-12-02.)",
+   "what": "Up Again bio: set the link https://upagain-al6.pages.dev and the one wording (\"Bed steps for small old dogs (up to 25 lb)\" / \"Your dog uses them within 14 days, or your money back. Keep the steps.\" / \"Does your bed fit? Check below\"). BlueStacks Instagram is signed in only as @oldmanwinterco; @upagaindogs must be added there (the owner types its password, Claude never does), then Claude edits the profile. Or the owner pastes it in the phone app.",
    "why": "Owner, 2026-12-02: 'yes go ahead' to Up Again first and 5 first films shown before posting. Asked in chat the same day; a chat reminder dies with its session (CLAUDE.md).",
    "then": "Ask the owner once for the three, in plain words. When the link comes: python products.py new up-again-dog-stairs, then the six piece stages for each idea with a yes (experts/CONTEXT.md), cut where the footage is (not a cloud session)."
+  },
+  {
+   "id": "up-again-read-reels",
+   "due": "2026-12-03",
+   "goal": "up-again",
+   "what": "Read the 4 Up Again Reels at 24 hours: python brand_post.py status --brand=up-again. Skip rate first, then reach, shares and saves per 100 reached. Write a dated line in experts/brands/up-again/results.md and say which shape led (so far B, the 2 a.m. pain, skip 36.4%). Then brief the next films from the winner.",
+   "why": "The loop: read, learn, make more of what held viewers (social/CLAUDE.md).",
+   "then": "Ask the owner once for the three, in plain words. When the link comes: python products.py new up-again-dog-stairs, then the six piece stages for each idea with a yes (experts/CONTEXT.md), cut where the footage is (not a cloud session).",
+   "done": false
   }
  ]
 }

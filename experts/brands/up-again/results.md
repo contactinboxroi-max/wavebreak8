@@ -21,3 +21,8 @@ Method: `../../04_platforms/METHOD.md`.
   AI-made and labelled: "Who lifts their old dog onto the bed every night?" (film A, reel DgcHIduC9HP) and "Does your
   old dog wake you at 2 a.m. to get on the bed?" (film B, reel DgcHNeRCdSq). Four Reels in all. Their numbers are not
   read yet; read them about a day after posting. Records of each film: `pieces/night-pain/`.
+- 2026-12-02 evening read (python brand_post.py status --brand=up-again), skip rate first (`carried-over.md`):
+  - B "Does your old dog wake you at 2 a.m. to get on the bed?": 177 views, 118 reached, skip 36.4%, average watch 5.2 s, 0 shares, 0 saves.
+  - A "Who lifts their old dog onto the bed every night?": 137 views, 108 reached, skip 59.4%, average watch 4.7 s, 0 shares, 0 saves.
+  - Film 3 "Where does your old dog sleep now?": 132 views, skip 62.9%. Film 1 (same caption as A): 27 views, skip 59.1%.
+  - Lean, not a finding: B holds viewers best (skip 36.4% against 59 to 63%) and reached most; it is the pain at night shape. Nothing was sent or kept by anyone yet. Read again after 24 hours from posting (2026-12-03).

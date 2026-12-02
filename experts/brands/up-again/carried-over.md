@@ -6,6 +6,9 @@ its home and date, how strong it is there, and what it means here. One home per 
 brand's files; this file only points and applies. Validated lessons are applied as settled, never tested again
 (root `CLAUDE.md`: never learn the same thing twice).
 
+
+> **Owner's rule on footage, 2026-12-02 ("I don't mind using real footage as long as it's found online and I don't have to order it and film myself. otherwise AI footage"):** a film uses real footage when Claude can find it online (credit and rights checked; a download needs the owner's yes each time, per the standing rule); the owner never orders the steps or films. When no real clip is found, the film is made in AI and labelled AI-made. This replaces "real footage only or dropped" below for the pet cam shape: it is now "real clip found online, else AI, said openly".
+
 ## How a film gets pushed (Instagram)
 - **The first seconds decide most.** On 39 Reels, staying past the first seconds (100 minus skip rate) ranked a
   pushed film above one that was not 83% of the time; average watch seconds 68%, saves per 100 reached 63%, shares

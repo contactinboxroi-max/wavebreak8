@@ -21,7 +21,7 @@ file covers this brand yet; questions q-0192 and q-0193 are asked of the researc
 been): skip rate is the first number each film is judged on; the opening picture decides, so each film opens on its
 strongest picture and the five differ in it; 5 to 9 s; a made "real moment" (an AI pet cam, an AI home video) is a lost shape;
 no first person story over AI-made people; no tag ask; the real steps are the payoff because AI-made proof is not
-proof. Changed by it: film 1 needs real footage or is dropped, films 2 and 4 lose their first person lines.
+proof. Changed by it: film 1 needs real footage found online, else AI (owner 2026-12-02, `../carried-over.md`), films 2 and 4 lose their first person lines.
 
 **What every film needs, and does not have yet:**
 - **The real steps on screen.** Bet 8 and the product method: a film ends on the real product. There is no product
