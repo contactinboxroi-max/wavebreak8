@@ -38,6 +38,7 @@ def cutout():
 
 
 STEPS = cutout()
+BUYER = Image.open(REPO / "cloudflare/upagain/public/img/buyer-bed-dogs.jpg").convert("RGB")
 LOOK = None
 
 
@@ -153,15 +154,30 @@ def build():
         return picture(t, draw)
 
     def end(t, over):
-        caption(over, "Check yours.", 230, size=120, name="InterDisplay-Black.otf")
-        x = BED_X - STEPS.width + 20
+        """The real thing: a buyer's own photo of the same 4 step unit (owner, 2026-12-02: "In the end show the best
+        buyer photos so people know what it looks like in real life"). Labelled as the page labels it (owner,
+        2026-11-12 and 2026-12-01); the photos of the 5 step version and those whose steps cannot be counted stay out."""
+        k = ease(t / 0.35)
+        z = 1.0 + 0.05 * min(t / 2.8, 1.0)
+        bw = int(760 * z); bh = int(BUYER.height * bw / BUYER.width)
+        photo = BUYER.resize((bw, bh), Image.LANCZOS)
+        mask = Image.new("L", photo.size, 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, bw, bh], 36, fill=255)
         def draw(im, d):
-            place_steps(im, x, FLOOR - STEPS.height + 4 * np.sin((t + 3.4) * 2.2))
-            k = ease(t / 0.3)
-            pill(d, "Link in bio", W / 2, 420 + (1 - k) * 30, size=62)
+            place_steps(im, BED_X - STEPS.width + 20, FLOOR - STEPS.height + 4 * np.sin((t + 3.4) * 2.2))   # the last shot, under the fade
+            veil = Image.new("RGBA", im.size, NIGHT + (int(235 * k),))
+            im.alpha_composite(veil)
+            card = Image.new("RGBA", photo.size, (0, 0, 0, 0)); card.paste(photo, (0, 0), mask)
+            if k < 1:
+                card.putalpha(Image.fromarray((np.asarray(mask) * k).astype(np.uint8)))
+            im.alpha_composite(card, (int(W / 2 - bw / 2), int(330 + (1 - k) * 60 - (bh - 1013) / 2)))
+            pill(d, "A buyer's own photo", W / 2, 230, fill=PAPER, ink=NIGHT, size=44)
+            if t > 1.3:
+                kk = ease((t - 1.3) / 0.3)
+                pill(d, "Link in bio", W / 2, 1210 + (1 - kk) * 30, size=60)
         return picture(t, draw)
 
-    return sequence([(2.3, hook), (2.2, measure), (3.4, fit), (1.5, end)])
+    return sequence([(2.3, hook), (2.2, measure), (3.4, fit), (2.8, end)])
 
 
 def sound(starts, total):
@@ -172,13 +188,14 @@ def sound(starts, total):
         s.tick(starts[1] + 0.25 + k * 0.14, hz=1800 + 40 * k, vol=0.05)
     s.thump(starts[2] + 0.55, vol=0.45)                   # the steps land
     s.tick(starts[2] + 0.55, hz=900, vol=0.08)
-    s.bell(starts[3] + 0.1, 783.99, vol=0.06, decay=0.8)
+    s.thump(starts[3] + 0.05, vol=0.25)
+    s.bell(starts[3] + 1.3, 783.99, vol=0.06, decay=0.8)
     return s
 
 
 if __name__ == "__main__":
     frame, starts, total = build()
     out = HERE / "bed-fit.mp4"
-    render(out, total, frame, sound(starts, total), [0.05, 1.2, starts[1] + 0.6, starts[1] + 1.9, starts[2] + 0.3, starts[2] + 1.2, starts[2] + 2.6, starts[3] + 0.8])
+    render(out, total, frame, sound(starts, total), [0.05, 1.2, starts[1] + 0.6, starts[1] + 1.9, starts[2] + 0.3, starts[2] + 1.2, starts[2] + 2.6, starts[3] + 2.2])
     if "--sheet" not in sys.argv:
         print(check(out, cuts=starts[1:]) or "check: ok")
