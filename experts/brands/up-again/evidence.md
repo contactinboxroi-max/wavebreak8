@@ -35,4 +35,4 @@ from visitors who are not signed in, so Instagram rows carry likes and a press f
 
 ## Shapes lost
 None yet (2 posts, `results.md`).
-- 2026-12-02 (research/findings/2026-12-02-q-0196.md): viewers of E1 mostly already name the fix (29% of 205 comments say stairs, a ramp or a floor mattress), so a film can start at "which fix works and will my dog use it".
+- 2026-12-02 (research/findings/2026-12-02-q-0196.md): bed clips draw fix talk (29% of 205 comments under E1 name stairs, a ramp or a floor mattress); general senior dog posts do not (0 to 4% of 771 comments on 4 posts), so a whole funnel is needed, not one stage.

@@ -71,7 +71,7 @@ No page read shows anyone tagging or forwarding a post. Nearest evidence is fami
 mother's dog [S1], asking for a sister [S2], "my boys" [S9], "your handy dad builds a doggie elavator [sic]" [S15].
 Reasoning only: partner, grown children and parents. Gap: read the comments under the niche's largest posts.
 
-- 2026-12-02 (research/findings/2026-12-02-q-0196.md): under the failed-run clip (429.6K likes) 60 of 205 comments (29%) already name a fix and 9 (4%) tag someone; under a grey muzzle life story 0 of 137 name a fix and 7 (5%) tag someone. Partly answered: 2 posts only, stage calls by keyword rules.
+- 2026-12-02 (research/findings/2026-12-02-q-0196.md): 5 posts, 976 comments: under the failed-run clip 29% name a fix, under 4 general senior dog posts 0 to 4%; overall 7% name a fix, 8% state a problem, 3% tag someone, 82% feeling or their own dog. Stage calls by keyword rules; search interest sits at solution and product queries, not at the problem.
 
 ## Their doubts
 - The dog won't use them: "No matter what we try, she just won't do it." [S2]; "he just eats them, backs down, and
