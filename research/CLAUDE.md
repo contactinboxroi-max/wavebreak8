@@ -20,6 +20,7 @@ research. I want to take as many shots at going viral"). The tool is `../researc
 
 ## What it may and may not do
 - Reads anything public. Writes only records and method files, its own folder, and cards.
+- Never learns the same thing twice (root `CLAUDE.md`): a question already answered and validated is not asked again.
 - Never touches the live store, posts, pays, emails, or changes the charter. A finding that wants
   any of those becomes a card or an owner line, and the owner's yes decides it.
 - Never rounds a number, drops a caveat or claims more than the source shows. Seen and guessed are

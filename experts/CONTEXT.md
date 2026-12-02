@@ -19,7 +19,7 @@ output is the next one's input) and Kem's (a check decides, in code) meet.
 ## The stages
 | # | File | The question it answers | Reads | Done when (checked by `pieces.py`) | Human check |
 |---|---|---|---|---|---|
-| 1 | `1-idea.md` | Why should this travel, and to whom? | the four lenses below; the batch's brief; `python ../research.py for films` and `for audience` | the candidate, a proven reference with its numbers (or "New idea" and why), research lines with sources (from 2026-11-23 naming a `research/findings/` file), the owner's go quoted and dated | the owner's go, before credits are spent |
+| 1 | `1-idea.md` | Why should this travel, and to whom? | the four lenses below; the batch's brief; `brands/<b>/carried-over.md`; `python ../research.py for films` and `for audience` | the candidate, a proven reference with its numbers (or "New idea" and why), research lines with sources (from 2026-11-23 naming a `research/findings/` file), the owner's go quoted and dated | the owner's go, before credits are spent |
 | 2 | `2-chain.md` | What does the viewer ask at each beat? | `1-idea.md`; `03_virality/METHOD.md` | three beats or more, each with what is shown, what it answers, what it leaves open; joke, hook, payoff and the moved reference read off it | read aloud: no beat without an open question, one question grows before it is answered, the last beat lands on the product |
 | 3 | `3-shots.md` | Is every picture true to the product and to the brand's lessons? | `2-chain.md`; the product record; `brands/<b>/evidence.md` | every shot with its file, what it was set beside, what was seen; the tools refuse a cut using a file not listed | each picture beside the real product photo, read frame by frame |
 | 4 | `4-cut.md` | Does the made piece pass the tool's check? | `3-shots.md` | written by the tool (`../brand/reels/machine.py`, `../brand/reels/stills.py`) when the cut passes its check; removed when it fails | none: the code decides |
@@ -46,5 +46,5 @@ Its numbers go into `brands/<b>/results.md`. A shape that wins earns versions (n
 named in `brands/<b>/evidence.md`, "Shapes lost", with the owner's words if they gave them.
 
 ## Do not load
-Other brands' folders; other pieces, unless the task is comparing them; the tools' code (the stage files name what
-the tools need).
+Other brands' folders (their lessons reach a piece through the brand's own `carried-over.md`, which IS read); other
+pieces, unless the task is comparing them; the tools' code (the stage files name what the tools need).
