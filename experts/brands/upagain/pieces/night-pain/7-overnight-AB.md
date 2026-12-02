@@ -10,3 +10,7 @@ session restarted). Files in footage/upagain/overnight/ (not in git).
   side of the bed, she looks at him and pets him. She is not tired, as asked: she smiles. Cut B-2am-cut.mp4 from frame
   30, 5.8 s at 1.5 times.
 - Words drawn by cut.py, which refuses any word outside the safe zone (x 80 to 640, y 67 to 880 at 720 wide).
+
+## Posted (owner, 2026-12-02: "Yes, post both") to @upagaindogs as normal Reels, Meta's AI label set
+- A: https://www.instagram.com/reel/DgcHIduC9HP/ (08:20 UTC): "Who lifts their old dog onto the bed every night? (AI-made video) #seniordog #smalldogs #olddog"
+- B: https://www.instagram.com/reel/DgcHNeRCdSq/ (08:21 UTC): "Does your old dog wake you at 2 a.m. to get on the bed? (AI-made video) #seniordog #smalldogs #olddog"
