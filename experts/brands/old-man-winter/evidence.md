@@ -301,3 +301,6 @@ No 1M+ disguise-reveal post could be read: 2 read, 594.8K and 332.5K plays. Sear
 
 ## 2026-12-02: family disguise scare posts (research/findings/2026-12-02-q-0072.md)
 5 posts at 100K+ where a spouse or parent wears a mask or costume to fool a relative: shares per 1,000 plays 4.44, 1.64, 1.59, 1.29, 0.60, median 1.59. Best is a 9 s old-face reveal (thequistfamily, 1.4M plays). No gift version found. First frame is always the person or costume plus one line naming who is fooled.
+
+## 2026-12-02: first 3 s of 11 old man mask and elderly prank posts (research/findings/2026-12-02-q-0081.md)
+11 posts at 100K+ (a convenience set, not the tag's top 10): mask alone in the first 3 s median 0.78 shares per 1,000 plays (5 posts), a second person in frame by 3 s median 1.07 (5 posts); no sorter. The mask is on screen within 3 s in 10 of 11, first frame in 3 (closest to ours: roberta.hanna0, three roadworkers in old face balaclavas, 4.8M plays, 2.15). Top two (12.73, 10.53) are long films of 272 s and 63 s.
