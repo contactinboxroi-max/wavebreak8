@@ -67,6 +67,7 @@ more easily: accuracy wins.
 | Which stage a listing is in (test, fix, keep, end) | `lifecycle.py`; the rule: `docs/owner-decisions.md` TENTH amendment, fix kind as of 2026-10-28 |
 | Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)`; gift buyers' worries in their own words: `docs/marketing/buyer-words.md` |
 | Posting the finished films to a brand Instagram account (how many a day: charter `brand_reels_per_day`) | `brand_post.py`; the yes: `docs/owner-decisions.md`, 2026-11-16 "yes plan", 2026-11-21 "6 reels a day" |
+| Up Again (goal 0 since 2026-12-02): dog stairs for small old dogs, @upagaindogs and its Facebook Page | `experts/brands/up-again/` (start with its brief in `briefs/`); `python brand_post.py check --brand=up-again`; the yes: `docs/owner-decisions.md` 2026-12-02 |
 | Running a brand's social account: the loop (who, promise, bets, signal, learn) above deciding, making and posting | `social/CLAUDE.md` |
 | Deciding and making one film or still: its six stages (idea, chain, shots, cut, check, yes), each a file the next one needs | `experts/CONTEXT.md`; `python pieces.py` |
 | Research: the non-stop machine, its queue, its findings and where each lands in the business; read an area's latest answers before working in it | `research/CLAUDE.md`; `python research.py`, `python research.py for <area>` |

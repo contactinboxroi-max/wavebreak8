@@ -43,6 +43,8 @@ FINDINGS = DIR / "findings"
 AREAS = {
     "films":       ("brand",           "experts/brands/old-man-winter/evidence.md", "proven film shapes, hooks and references for the brand"),
     "audience":    ("brand",           "experts/brands/old-man-winter/audience.md", "who buys the masks and whom they send films to"),
+    "upagain-films":    ("up-again",  "experts/brands/up-again/evidence.md", "proven film shapes for Up Again: old dogs, beds, steps"),
+    "upagain-audience": ("up-again",  "experts/brands/up-again/audience.md", "owners of small old dogs: their words, doubts and whom they send films to"),
     "platforms":   ("brand",           "experts/04_platforms/METHOD.md",            "Instagram and TikTok rules, limits and rewards"),
     "pages":       ("brand",           "docs/shop.md",                              "the brand's own pages and checkout"),
     "ebay-search": ("feedback-runway", "docs/traffic.md",                           "where the listings sit in eBay search and why buyers click and buy"),
