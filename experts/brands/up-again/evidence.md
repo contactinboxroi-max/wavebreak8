@@ -36,3 +36,4 @@ from visitors who are not signed in, so Instagram rows carry likes and a press f
 ## Shapes lost
 None yet (2 posts, `results.md`).
 - 2026-12-02 (research/findings/2026-12-02-q-0196.md): bed clips draw fix talk (29% of 205 comments under E1 name stairs, a ramp or a floor mattress); general senior dog posts do not (0 to 4% of 771 comments on 4 posts), so a whole funnel is needed, not one stage.
+- 2026-12-02 (lengths read through tikwm, public data): E1 28 s, E2 18 s, E3 29 s, E4 23 s, E5 34 s, E6 19 s, E8 25 s, E10 30 s. Every proven old-dog reference runs 18 to 34 s; none is near the 5 to 9 s that `carried-over.md` took from the mask brand's one-cut gag films. New evidence against that carried rule for story films; owner to decide.
