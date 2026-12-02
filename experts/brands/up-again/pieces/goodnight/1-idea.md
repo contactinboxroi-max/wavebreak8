@@ -18,3 +18,6 @@ E3 (tiktok.com/@makenziecann/video/7363888258993999146, 2.8M views, 106.9K follo
 
 ## Go
 Owner, 2026-12-02: "Approve all five" (the funnel batch brief, experts/brands/up-again/briefs/2026-12-03-funnel-batch.md). Nothing posts before the owner sees the cut and says yes (6-yes.md).
+
+## Dropped
+Owner, 2026-12-02: "Yes" to dropping it: it stops at stage 2 (pain, no move), and a fix would make it nearly climb-again.

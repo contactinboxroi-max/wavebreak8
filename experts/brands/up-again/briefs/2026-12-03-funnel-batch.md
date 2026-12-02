@@ -159,3 +159,6 @@ film a day, so a day's link taps can be laid next to what posted.
 ## Read
 48 hours after each film posts, in `../results.md`, skip rate first; calendar `up-again-read-reels` carries the
 reading date.
+
+## Order and changes (owner, 2026-12-02: "Yes")
+To "B with the bed ending, then offer-story, then moms-dog changed so the move is shown (she watches the failed try on her laptop, then her mom's dog walks up the steps), then a stubborn old dog film (candidate C: he refuses her help, then walks up the steps himself as if it was his idea); drop goodnight". Reason: every film moves exactly one stage (Nathan), and goodnight stops at stage 2. Nothing starts before climb-again B is shown (owner: "only then start the rest of the films").
