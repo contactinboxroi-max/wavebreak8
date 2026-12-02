@@ -3397,7 +3397,7 @@
    "id": "up-again-verify-e",
    "due": "2026-12-03",
    "goal": "up-again",
-   "what": "Check that film e-he-waits posted at 03:00 local from the Windows task UpAgain-post-e-he-waits (python brand_post.py status --brand=up-again shows it; the task writes product data/brand_posts.json on the owner's PC, so commit that file). If it did not post (PC off or asleep), run: python post_reel_once.py up-again e-he-waits footage/upagain/E-he-waits-cut.mp4 @footage/upagain/E-caption.txt. Then add C and E to the 24 hour read.",
+   "what": "Check that film e-he-waits posted at 01:00 UTC (03:00 Israel) from the cloud routine \"Reel schedule runner (any brand)\" (python reel_schedule.py list shows posted; python brand_post.py status --brand=up-again shows the numbers; the routine pushes product data/brand_posts.json to master). If it did not post, read its run log and fix; nothing runs on the owner's PC. Then add C and E to the 24 hour read.",
    "why": "Owner 2026-12-02: asked why Reels cannot be scheduled; scheduled E for 20:00 US Eastern.",
    "then": "Ask the owner once for the three, in plain words. When the link comes: python products.py new up-again-dog-stairs, then the six piece stages for each idea with a yes (experts/CONTEXT.md), cut where the footage is (not a cloud session).",
    "done": false
