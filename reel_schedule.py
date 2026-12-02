@@ -3,7 +3,8 @@
     python reel_schedule.py list                 what is scheduled, posted or waiting
     python reel_schedule.py check                can this machine reach Meta for every brand named in the schedule
     python reel_schedule.py run [--commit]       post what is due (dry run without --commit)
-    python reel_schedule.py add <brand> <film> <file> <caption> <at-UTC ISO> "<the owner's words approving it>"
+    python reel_schedule.py add <brand> <film> <file> <caption> <at-UTC ISO> "<the owner's words approving it>" [--not-ai]
+                                                 --not-ai: no AI footage in it (motion graphics, real photos), so no AI label
 
 The one list is `product data/reel_schedule.json`. One line per film: brand, film name, file (in the repo, so a cloud run
 has it), caption, time (UTC), and the owner's words. Nothing without the owner's words is posted. Each film posts once
@@ -82,18 +83,19 @@ def cmd_run(commit):
             continue
         if not commit:
             print(f"WOULD POST {e['brand']} {e['film']}"); did = True; did_brands.add(e["brand"]); continue
-        mid = b.publish(e["brand"], "REELS", f, caption=e["caption"], ai=True)
+        mid = b.publish(e["brand"], "REELS", f, caption=e["caption"], ai=e.get("ai", True))
         r = b.call(e["brand"], "GET", mid, fields="permalink,is_ai_generated")
         data, nl = _read(REC)
         data.setdefault(e["brand"], []).append({"film": e["film"], "at": _now().isoformat(), "id": mid, "url": r["permalink"],
                                                 "ai_label": bool(r.get("is_ai_generated")), "by_hand": "reel_schedule.py, owner approved: " + e["approved"]})
+        ai_ok = bool(r.get("is_ai_generated")) == e.get("ai", True)
         _write(REC, data, nl, 1)
-        print("POSTED", e["brand"], e["film"], r["permalink"], "" if r.get("is_ai_generated") else "WITHOUT the AI label"); did = True; did_brands.add(e["brand"])
+        print("POSTED", e["brand"], e["film"], r["permalink"], "" if ai_ok else "AI LABEL WRONG: expected " + str(e.get("ai", True))); did = True; did_brands.add(e["brand"])
     if not did:
         print("NOTHING DUE")
 
 
-def cmd_add(brand, film, file, caption, at, words):
+def cmd_add(brand, film, file, caption, at, words, not_ai=False):
     if brand not in b.BRANDS:
         sys.exit(f"unknown brand {brand}")
     if not (HERE / file).exists():
@@ -102,7 +104,10 @@ def cmd_add(brand, film, file, caption, at, words):
     data, nl = _read(LIST)
     if any(e["film"] == film and e["brand"] == brand for e in data["entries"]):
         sys.exit(f"{film} is already scheduled for {brand}")
-    data["entries"].append({"brand": brand, "film": film, "file": file, "caption": caption, "at": at, "approved": words})
+    line = {"brand": brand, "film": film, "file": file, "caption": caption, "at": at, "approved": words}
+    if not_ai:
+        line["ai"] = False
+    data["entries"].append(line)
     _write(LIST, data, nl, 1)
     print("scheduled", brand, film, at)
 
@@ -113,5 +118,5 @@ if __name__ == "__main__":
     if a[:1] == ["list"]: cmd_list()
     elif a[:1] == ["check"]: cmd_check()
     elif a[:1] == ["run"]: cmd_run("--commit" in a)
-    elif a[:1] == ["add"] and len(a) == 7: cmd_add(*a[1:])
+    elif a[:1] == ["add"] and len([x for x in a if x != "--not-ai"]) == 7: cmd_add(*[x for x in a[1:] if x != "--not-ai"], not_ai="--not-ai" in a)
     else: sys.exit(__doc__)

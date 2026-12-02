@@ -908,7 +908,7 @@ def publish(brand, kind, path, caption=None, ai=True):
         return call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
     extra = {"caption": caption, "share_to_feed": "true"} if kind == "REELS" else {}
     box = call(brand, "POST", f"{ig}/media", media_type=kind, upload_type="resumable",
-               is_ai_generated="true", **extra)["id"]
+               is_ai_generated="true" if ai else "false", **extra)["id"]
     send_file(brand, box, path)
     wait(brand, box)
     return call(brand, "POST", f"{ig}/media_publish", creation_id=box)["id"]
