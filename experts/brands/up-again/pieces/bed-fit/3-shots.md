@@ -1,8 +1,8 @@
 # 3. Shots: bed-fit
 
-Every picture the cut uses. The rules: `experts/CONTEXT.md`, stage 3. Made in code, no AI footage.
+Every picture the cut uses. The rules: `experts/CONTEXT.md`, stage 3. Motion graphics made in code (owner, 2026-12-02: "I don't mind motion graphics, code only films"), no AI footage.
 
 | Shot | File | Checked against | Seen |
 |---|---|---|---|
-| a drawn bed with an amber floor to mattress line, a ruler, "?" and "__ in" | brand/reels/up-again/reel_bed_fit.py (drawn per frame) | no product; a plain diagram, labelled by its words | 4 sample frames and the 6 frame sheet: bed, pillow, headboard, one line, no number picked |
-| the supplier's size guide photo | cloudflare/upagain/public/img/maker-sizes.webp | the live page's own image of Petfairs UUWWU0200502: 4 steps, 18 in high, 28 x 16 in, step 7 in, "Sofa/ Bed/ Window Up to 23"" | read in full: the numbers on the words card match it |
+| a drawn bed (duvet, throw, pillow, headboard) on a slate backdrop, a tape measure rising to 23 in with a live inch counter | brand/reels/up-again/reel_bed_fit.py | no product; drawn, labelled by its words | the eight frame sheet bed-fit-sheet.jpg (2026-12-02, third version) |
+| the steps, cut out of the supplier's photo and drawn to scale (top step 18 in against a 23 in mattress) | cloudflare/upagain/public/img/steps-grey.jpg | the same photo: 4 treads, the leather tag; the size guide maker-sizes.webp (18 in, beds up to 23 in) | sheet frames 5 to 8: 4 treads, the 5 in gap to the mattress shown honestly |

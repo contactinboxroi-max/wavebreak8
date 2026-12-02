@@ -1,116 +1,184 @@
 """Up Again film 4, "bed-fit" (stage 4, product aware): experts/brands/up-again/briefs/2026-12-03-funnel-batch.md.
-Flat cards, no AI people: a bed drawn as a plain diagram, then the supplier's own size guide photo.
-Sizes are the supplier's (Petfairs size guide, shown on the live page); nothing is added to them.
-Words are checked against studio.SAFE scaled to 720 wide (x 80 to 640, y 67 to 880); the script refuses any outside it.
+Motion graphics made in code (owner, 2026-12-02: "I don't mind motion graphics, code only films", after the first
+cut of flat cards was "so bad"). Brand colours from the live page. The steps are the supplier's own photo
+(cloudflare/upagain/public/img/steps-grey.jpg), cut out and drawn to true scale against a 23 in bed; the sizes are
+the supplier's (top step 18 in, beds up to about 23 in); "dogs up to 25 lb" is the owner's limit. Music: Mixkit
+"Happy Spring" (reels/music/README.md). Words through studio.caption, so studio.check lists any outside the safe zone.
 
-    python brand/reels/up-again/reel_bed_fit.py        writes bed-fit.mp4 (silent, 8 s) and bed-fit-sheet.jpg"""
-import subprocess
+    python brand/reels/up-again/reel_bed_fit.py          the film and a sheet of eight frames
+    python brand/reels/up-again/reel_bed_fit.py --sheet  only the sheet"""
+import sys
 from pathlib import Path
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
-import imageio_ffmpeg
+import cv2
+from PIL import Image, ImageDraw, ImageFilter
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from studio import REPO, W, H, Sound, _note, caption, check, ease, font, music, render, sequence  # noqa: E402
 
 HERE = Path(__file__).parent
-REPO = HERE.parent.parent.parent
-IMG = REPO / "cloudflare/upagain/public/img/maker-sizes.webp"
-W, H, FPS, SECS = 720, 1280, 24, 8.0
-SAFE = (80, 67, 640, 880)
-PAPER, INK, AMBER, GREY = (244, 239, 230), (40, 36, 32), (226, 140, 20), (150, 146, 140)
-GEO = "C:/Windows/Fonts/georgiab.ttf"
-SANS = "C:/Windows/Fonts/arialbd.ttf"
-F = lambda p, s: ImageFont.truetype(p, s)
-GUIDE = Image.open(IMG).convert("RGB").resize((560, 560))
+SLATE, NIGHT, RUST, AMBER, PAPER, WOOD = (46, 58, 74), (24, 31, 41), (180, 99, 46), (236, 160, 84), (247, 244, 238), (138, 90, 59)
+FLOOR, TOP = 1290, 690                      # the floor and the mattress top: a 23 in bed
+PX = (FLOOR - TOP) / 23.0                   # pixels per inch
+BED_X = 600                                 # the bed's front edge
 
 
-def ease(x):
-    x = min(max(x, 0.0), 1.0)
-    return 1 - (1 - x) ** 3
+def cutout():
+    """The supplier's steps photo with its white background removed, trimmed, scaled so the top step is 18 in."""
+    im = np.asarray(Image.open(REPO / "cloudflare/upagain/public/img/steps-grey.jpg").convert("RGB"))
+    fg = (im.min(axis=2) < 232).astype(np.uint8)
+    fg = cv2.morphologyEx(fg, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
+    n, lab, stats, _ = cv2.connectedComponentsWithStats(fg)
+    keep = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
+    a = cv2.GaussianBlur(((lab == keep) * 255).astype(np.uint8), (3, 3), 0)
+    rgba = Image.fromarray(np.dstack([im, a]))
+    rgba = rgba.crop(rgba.getbbox())
+    h = int(18 * PX)
+    return rgba.resize((int(rgba.width * h / rgba.height), h), Image.LANCZOS)
 
 
-def words(d, lines, y, size, fill=INK, alpha=1.0, font=GEO, gap=1.22):
-    for k, line in enumerate(lines):
-        f = F(font, size)
-        x0, y0, x1, y1 = d.textbbox((W / 2, y + k * size * gap), line, font=f, anchor="ma")
-        assert x0 >= SAFE[0] and x1 <= SAFE[2] and y0 >= SAFE[1] and y1 <= SAFE[3], f"outside the safe zone: {line!r} {x0, y0, x1, y1}"
-        col = tuple(int(c * alpha + PAPER[i] * (1 - alpha)) for i, c in enumerate(fill))
-        d.text((W / 2, y + k * size * gap), line, font=f, fill=col, anchor="ma")
+STEPS = cutout()
+LOOK = None
 
 
-def bed(d, grow, qalpha, ruler):
-    floor, top = 800, 540
-    d.line([(60, floor), (660, floor)], fill=GREY, width=4)                      # the floor
-    d.rounded_rectangle([160, top, 640, top + 70], 18, fill=(228, 220, 205), outline=GREY, width=3)   # the mattress
-    d.rectangle([150, top + 70, 650, top + 100], fill=(120, 96, 70))               # the frame
-    d.rounded_rectangle([150, top - 120, 176, top + 100], 8, fill=(120, 96, 70))   # the headboard
-    d.rounded_rectangle([190, top - 44, 330, top + 4], 20, fill=(250, 247, 240), outline=GREY, width=3)   # a pillow
-    for x in (170, 620):
-        d.rectangle([x, top + 100, x + 16, floor], fill=(120, 96, 70))             # the legs
-    x = 108
-    y1 = floor - (floor - top) * ease(grow)
-    d.line([(x, floor), (x, y1)], fill=AMBER, width=12)
-    d.polygon([(x - 18, y1 + 26), (x + 18, y1 + 26), (x, y1 - 4)], fill=AMBER) if grow > 0.05 else None
-    d.line([(x - 22, floor), (x + 22, floor)], fill=AMBER, width=6)
-    if ruler:
-        for k in range(0, 24, 2):                                                    # a plain ruler beside the line, no number picked
-            yy = floor - k * (floor - top) / 23.0
-            d.line([(x + 14, yy), (x + 30 if k % 4 == 0 else x + 24, yy)], fill=GREY, width=3)
-    if qalpha > 0:
-        f = F(GEO, 64)
-        col = tuple(int(c * qalpha + PAPER[i] * (1 - qalpha)) for i, c in enumerate(AMBER))
-        d.text((x - 34, (floor + top) / 2), "?", font=f, fill=col, anchor="rm")
+def backdrop(t):
+    """A deep slate gradient with a warm light that drifts, so no frame is ever still."""
+    y = np.linspace(0, 1, H)[:, None, None]
+    base = np.array(SLATE)[None, None] * (1 - y) + np.array(NIGHT)[None, None] * y
+    gx, gy = 760 + 60 * np.sin(t * 0.7), 520 + 40 * np.cos(t * 0.5)
+    xs, ys = np.meshgrid(np.arange(W), np.arange(H))
+    glow = np.exp(-(((xs - gx) / 520.0) ** 2 + ((ys - gy) / 620.0) ** 2))[..., None]
+    return np.clip(base + glow * np.array([70, 42, 18]) * 0.55, 0, 255)
 
 
-def frame(t):
-    im = Image.new("RGB", (W, H), PAPER)
+def bed(d):
+    d.ellipse([-120, FLOOR - 40, W + 120, FLOOR + 230], fill=(52, 63, 79))                  # a rug, so the floor is a room
+    d.line([(0, FLOOR), (W, FLOOR)], fill=(92, 104, 120), width=4)
+    d.rounded_rectangle([W - 36, TOP - 330, W + 40, FLOOR - 120], 18, fill=WOOD)            # the headboard
+    for x in (BED_X + 20, W - 60):
+        d.rectangle([x, TOP + 200, x + 30, FLOOR], fill=WOOD)                               # short legs under the duvet
+    d.rectangle([BED_X, TOP + 120, W, TOP + 200], fill=(112, 72, 46))                       # the frame, mostly hidden
+    d.rounded_rectangle([BED_X - 4, TOP - 6, W + 40, TOP + 60], 30, fill=(250, 247, 240))  # the mattress top
+    hem = [(BED_X - 10, TOP + 20)] + [(x, TOP + 205 + 14 * np.sin((x - BED_X) / 38.0)) for x in range(BED_X - 10, W + 41, 12)] + [(W + 40, TOP + 20)]
+    d.polygon(hem, fill=(236, 228, 214))                                                  # the duvet hanging over the side
+    for x in range(BED_X + 60, W, 110):
+        d.line([(x, TOP + 40), (x - 6, TOP + 190)], fill=(222, 212, 196), width=4)          # soft folds
+    d.polygon([(BED_X + 230, TOP - 4), (BED_X + 360, TOP - 4), (BED_X + 372, TOP + 212), (BED_X + 238, TOP + 200)], fill=RUST)  # a throw
+    d.rounded_rectangle([W - 280, TOP - 74, W - 46, TOP + 8], 36, fill=(255, 253, 248))     # a pillow
+
+
+def tape(d, grow, t):
+    """An amber tape measure rising from the floor beside the bed, inch marks and numbers on it."""
+    x, top = BED_X - 70, FLOOR - (FLOOR - TOP) * grow
+    d.rectangle([x, top, x + 46, FLOOR], fill=AMBER)
+    for k in range(0, 24):
+        y = FLOOR - k * PX
+        if y < top:
+            break
+        d.line([(x, y), (x + (24 if k % 2 == 0 else 14), y)], fill=NIGHT, width=3)
+        if k % 4 == 0 and k:
+            d.text((x + 30, y), str(k), font=font("InterDisplay-Bold.otf", 22), fill=NIGHT, anchor="lm")
+    d.rounded_rectangle([x - 20, FLOOR - 36, x + 66, FLOOR + 6], 10, fill=RUST)          # the tape's case
+    inch = int(round(23 * grow))
+    bx, by = x - 30, max(top - 20, TOP + 40)
+    d.rounded_rectangle([bx - 150, by - 46, bx, by + 30], 22, fill=PAPER)
+    d.text((bx - 75, by - 8), f"{inch} in", font=font("InterDisplay-Black.otf", 44), fill=NIGHT, anchor="mm")
+
+
+def picture(t, draw):
+    im = Image.fromarray(backdrop(t).astype(np.uint8)).convert("RGBA")
     d = ImageDraw.Draw(im)
-    if t < 5.0:
-        a = 1.0
-        if t < 2.5:
-            words(d, ["Before you buy", "dog stairs,", "measure this."], 120, 46)
-            bed(d, min(t / 2.2, 1.0), 0.5 + 0.5 * abs(np.sin(t * 3.0)), False)
-        else:
-            if t < 2.8:
-                a = ease((t - 2.5) / 0.3)
-            words(d, ["Floor to the top", "of the mattress."], 120, 46, alpha=a)
-            bed(d, 1.0, 0.0, True)
-            d.text((230, 705), "__ in", font=F(GEO, 40), fill=AMBER, anchor="lm") if t > 3.6 else None
-    else:
-        k = ease((t - 5.0) / 0.4)
-        if t < 5.4:                                                                   # a short fade from the diagram to the guide
-            bed(d, 1.0, 0.0, True)
-            im2 = Image.new("RGB", (W, H), PAPER); im2.paste(GUIDE, (80, 300))
-            im = Image.blend(im, im2, k)
-            d = ImageDraw.Draw(im)
-        else:
-            im.paste(GUIDE, (80, 300))
-        if t < 6.8:
-            words(d, ["Top step 18 in.", "Beds up to about 23 in.", "Dogs up to 25 lb."], 100, 40, alpha=min(k + 0.01, 1.0))
-        else:
-            veil = Image.blend(im, Image.new("RGB", (W, H), PAPER), 0.94)
-            im = veil; d = ImageDraw.Draw(im)
-            words(d, ["Link in bio"], 460, 56)
-    return im
+    bed(d)
+    draw(im, d)
+    grain = np.random.default_rng(int(t * 1000)).normal(0, 3.2, (H, W, 1))     # a light film grain, new each frame
+    return np.clip((np.asarray(im.convert("RGB")).astype(np.float32) + grain) / 255, 0, 1)
 
 
-def main():
-    out = HERE / "bed-fit.mp4"
-    ff = subprocess.Popen([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18",
-                           "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
-    shots = {}
-    n = int(SECS * FPS)
-    for i in range(n):
-        im = frame(i / FPS)
-        ff.stdin.write(np.asarray(im).tobytes())
-        if i in (0, 36, 60, 100, 132, 170):
-            shots[i] = im.resize((240, 427))
-    ff.stdin.close(); ff.wait()
-    sheet = Image.new("RGB", (240 * len(shots), 427))
-    for k, im in enumerate(shots.values()):
-        sheet.paste(im, (240 * k, 0))
-    sheet.save(HERE / "bed-fit-sheet.jpg")
-    print("wrote", out, n, "frames")
+def place_steps(im, x, y, alpha=1.0):
+    shadow = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).ellipse([x + 10, FLOOR - 18, x + STEPS.width - 10, FLOOR + 22], fill=(0, 0, 0, int(110 * alpha)))
+    im.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(12)))
+    s = STEPS if alpha >= 1 else Image.fromarray(np.dstack([np.asarray(STEPS)[..., :3], (np.asarray(STEPS)[..., 3] * alpha).astype(np.uint8)]), "RGBA")
+    im.alpha_composite(s, (int(x), int(y)))
+
+
+def pill(d, text, cx, cy, fill=RUST, ink=PAPER, size=46):
+    f = font("InterDisplay-Bold.otf", size)
+    w = d.textlength(text, font=f)
+    _note(text, cx - w / 2 - 34, cy - size * 0.85, cx + w / 2 + 34, cy + size * 0.85)      # pills count for the safe zone too
+    d.rounded_rectangle([cx - w / 2 - 34, cy - size * 0.85, cx + w / 2 + 34, cy + size * 0.85], int(size * 0.85), fill=fill)
+    d.text((cx, cy), text, font=f, fill=ink, anchor="mm")
+
+
+def lift(t, start, dur=0.35, dist=40):
+    k = ease((t - start) / dur)
+    return k, (1 - k) * dist
+
+
+def build():
+    def hook(t, over):
+        caption(over, "Before you buy", 190, size=96, name="InterDisplay-Black.otf")
+        caption(over, "dog stairs,", 310, size=128, name="InterDisplay-Black.otf")
+        k, dy = lift(t, 0.85)
+        if k > 0:
+            caption(over, "measure this.", 470 + dy, size=104, name="InterDisplay-Black.otf", fill=AMBER, alpha=k)
+        return picture(t, lambda im, d: None)
+
+    def measure(t, over):
+        k, dy = lift(t, 0.0)
+        caption(over, "Floor to the top", 190 + dy, size=96, name="InterDisplay-Black.otf", alpha=k)
+        caption(over, "of your mattress.", 310 + dy, size=96, name="InterDisplay-Black.otf", alpha=k)
+        grow = ease((t - 0.25) / 1.7)
+        return picture(t, lambda im, d: tape(d, grow, t))
+
+    def fit(t, over):
+        caption(over, "Up to about 23 in?", 190, size=96, name="InterDisplay-Black.otf")
+        k, dy = lift(t, 0.55)
+        if k > 0:
+            caption(over, "These fit.", 310 + dy, size=110, name="InterDisplay-Black.otf", fill=AMBER, alpha=k)
+        land = ease(t / 0.6)
+        x = (BED_X - STEPS.width + 20) - (1 - land) * 700
+        bob = 4 * np.sin(t * 2.2) if t > 0.6 else 0
+        def draw(im, d):
+            place_steps(im, x, FLOOR - STEPS.height + bob)
+            if t > 0.9:                                   # the true height, read off the supplier's guide
+                a = ease((t - 0.9) / 0.4)
+                lx = x - 46
+                d.line([(lx, FLOOR), (lx, FLOOR - (FLOOR - (FLOOR - STEPS.height)) * a)], fill=AMBER, width=8)
+                if a > 0.95:
+                    d.line([(lx - 18, FLOOR - STEPS.height), (lx + 18, FLOOR - STEPS.height)], fill=AMBER, width=8)
+                    pill(d, "Top step 18 in", x + STEPS.width * 0.55, FLOOR - STEPS.height - 58, fill=PAPER, ink=NIGHT, size=40)
+            if t > 1.7:
+                pill(d, "Dogs up to 25 lb", W / 2, 520, size=50)
+        return picture(t, draw)
+
+    def end(t, over):
+        caption(over, "Check yours.", 230, size=120, name="InterDisplay-Black.otf")
+        x = BED_X - STEPS.width + 20
+        def draw(im, d):
+            place_steps(im, x, FLOOR - STEPS.height + 4 * np.sin((t + 3.4) * 2.2))
+            k = ease(t / 0.3)
+            pill(d, "Link in bio", W / 2, 420 + (1 - k) * 30, size=62)
+        return picture(t, draw)
+
+    return sequence([(2.3, hook), (2.2, measure), (3.4, fit), (1.5, end)])
+
+
+def sound(starts, total):
+    s = Sound(total)
+    music(s, REPO / "reels/music/mixkit-happy-spring-535.mp3", start=28.5, vol=0.30, fade_in=0.2, fade_out=1.2)
+    s.thump(0.85, vol=0.35)
+    for k in range(12):                                   # the tape ticking up
+        s.tick(starts[1] + 0.25 + k * 0.14, hz=1800 + 40 * k, vol=0.05)
+    s.thump(starts[2] + 0.55, vol=0.45)                   # the steps land
+    s.tick(starts[2] + 0.55, hz=900, vol=0.08)
+    s.bell(starts[3] + 0.1, 783.99, vol=0.06, decay=0.8)
+    return s
 
 
 if __name__ == "__main__":
-    main()
+    frame, starts, total = build()
+    out = HERE / "bed-fit.mp4"
+    render(out, total, frame, sound(starts, total), [0.05, 1.2, starts[1] + 0.6, starts[1] + 1.9, starts[2] + 0.3, starts[2] + 1.2, starts[2] + 2.6, starts[3] + 0.8])
+    if "--sheet" not in sys.argv:
+        print(check(out, cuts=starts[1:]) or "check: ok")
