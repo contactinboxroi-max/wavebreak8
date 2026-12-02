@@ -50,15 +50,17 @@ film a day, so a day's link taps can be laid next to what posted.
 - **Opening (hooksmith, 2026-12-02):** on-screen text "How an old dog asks for the bed." No voice. Job: self-
   identification with a how loop. It is the shape of E3 (2.8M views, 26 times the poster's followers) in the third
   person: the dog's asking is the hook. Rehook at 3 s: the lamp goes out. Visual anchor: his eyes lift to the bed in the
-  dark. The film ends one beat early, no closing text.
+  dark. The loop closes on a small warm beat (changed 2026-12-02, owner "Yes, change both"): she lets the corner of the
+  navy blanket hang down to him and he rests his chin on it. No closing text.
 - **Compared:** my first draft, "The last thing he does, every night.", withheld the subject. The proven hooks in
   `evidence.md` state the subject in a full sentence and keep the story open, so the stated line wins. The mask rule
   "never name what the picture shows" was about naming the product, not the situation.
 - **Tests:** more of B's shape with a new pain moment (briefed 2026-12-01 as F). Variable: the loop line and the dark.
 - **Chain:** 0 to 2 s the lamp goes out, text "How an old dog asks for the bed." (how? is that mine?); 2 to 5 s in the
-  dark his eyes lift to the bed and stay (is that all he can do?); 5 to 6.5 s she lies back, his eyes still up, cut, no
-  text (what do I do about it? the viewer thinks of their own dog).
-- **Joke:** none, pain. **Hook:** a true line about the dog asking, over a lamp going out. **Payoff on the product:** none by design,
+  dark his eyes lift to the bed and stay (is that all he can do?); 5 to 7 s she lifts the corner of the navy blanket and
+  lets it hang down to him, he rests his chin on it, his eyes close, cut, no text (the viewer thinks of their own dog;
+  the problem is still there, only softened).
+- **Joke:** none, pain. **Hook:** a true line about the dog asking, over a lamp going out. **Payoff:** the warm beat, no product by design,
   stage 2. **Proven hook, moved:** the failed run at the bed (429.6K likes), as the quiet end of the night.
 - **Footage:** one Gemini clip from `footage/upagain/overnight/floor-still.png`, AI-made, labelled.
 - **Weak point, said first:** the same woman, dog and room as 6 posted films; the scene may be wearing out. The loop
@@ -71,20 +73,24 @@ film a day, so a day's link taps can be laid next to what posted.
   self-identification (the grown child) plus an open loop (shows what?). It is the shape of E1 ("pov you're at work and
   your dog ... tries to get a running start", 2.2M views on 817 followers) set with the viewer as the one watching.
   Rehook at 3 s: the dog tries and stays down, text "Mom's dog can't get up there." Visual anchor: the pet cam screen
-  over her shoulder. The film ends on her hand over the phone, no text and no call made.
+  over her shoulder. The loop closes on a call (changed 2026-12-02, owner "Yes, change both"): she lifts the phone to her
+  ear, shown from behind with no speech or lip movement, and the last card reads "Mom's dog gets steps tomorrow."
 - **Compared:** my first draft, "She found out on the pet cam.", is a story told about a stranger; E1's "You're at work"
   puts the viewer in the chair, and it is what travelled.
 - **Tests:** the grown child acting for a parent's old dog (`../audience.md` Recipient: "My mom's 16 y/o dog cannot
   jump on/off her bed anymore"). Variable: who is watching, a younger woman in another room.
 - **Chain:** 0 to 2 s a younger woman at a laptop, a pet cam view of an old dog at a bed's side on screen, text "You're at
   work. The pet cam shows this." (shows what?); 2 to 5 s the dog tries and stays down, text "Mom's dog can't get up
-  there." (the answer; what now?); 5 to 7.5 s her hand moves toward her phone and stops, no text.
-- **Joke:** none. **Hook:** "You're at work", over a screen showing an old dog at a bed. **Payoff:** none, stage 2.
-  **Proven hook, moved:** the failed run at the bed, now seen by the child who is not there.
+  there." (the answer; what now?); 5 to 8 s she lifts the phone to her ear, seen from behind, no lip movement, then the card "Mom's dog gets steps
+  tomorrow." (a small relief, and one stage down: the fix is named).
+- **Joke:** none. **Hook:** "You're at work", over a screen showing an old dog at a bed. **Payoff:** the call and the steps card,
+  no product shown. **Proven hook, moved:** the failed run at the bed, now seen by the child who is not there.
 - **Footage:** look first for licensed stock (Pexels, Pixabay) of an old dog beside a bed to use as the screen; else
   AI. Not made to look like a real pet cam (`../carried-over.md`: a made "real moment" is a lost shape), so shown as
   a screen over her shoulder, openly a scene.
-- **Weak point, said first:** the pet cam look is the lost shape if it reads fake; this version relies on stock.
+- **Weak point, said first:** the pet cam look is the lost shape if it reads fake; this version relies on stock. The
+  card names a fix ("steps"), which is stage 3 wording in a stage 2 film: one step down, allowed by the one stage
+  at a time rule, but it makes the film less pure and its skip rate harder to credit to the opening alone.
 
 ## Film 3: will she use them (stage 3, the most repeated doubt)
 - **Angle:** reframe, mild contrarian: she is not stubborn, she was never taught. One sentence: the owner whose old dog
