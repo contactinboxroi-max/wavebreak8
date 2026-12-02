@@ -1,92 +1,157 @@
 """Up Again film 3, "will-she-use" (stage 3, solution aware): experts/brands/up-again/briefs/2026-12-03-funnel-batch.md.
-The supplier's own photo of the 4 step steps with the first three days plan on cards (the plan is the live page's: thanks.html).
-No AI dog: the AI climb clip showed 3 tiers, the real steps have 4, so it is not used. The payoff is the plan itself, not a claimed result.
-Words are checked against studio.SAFE scaled to 720 wide (x 80 to 640, y 67 to 880).
+Motion graphics in the same look as reel_bed_fit.py (owner, 2026-12-02: "make them good"). The steps are the
+supplier's own photo, cut out; the plan is the live page's first three days plan (cloudflare/upagain/public/thanks.html):
+a treat on step 1, then step 2, short tries a few times a day. No dog is drawn and no result is claimed. It ends on a
+buyer's own photo of the same unit (owner: "In the end show the best buyer photos", "One is enough").
 
-    python brand/reels/up-again/reel_will_she_use.py        writes will-she-use.mp4 (silent) and will-she-use-sheet.jpg"""
-import subprocess
+    python brand/reels/up-again/reel_will_she_use.py          the film and a sheet of eight frames
+    python brand/reels/up-again/reel_will_she_use.py --sheet  only the sheet"""
+import sys
 from pathlib import Path
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
-import imageio_ffmpeg
+import cv2
+from PIL import Image, ImageDraw, ImageFilter
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from studio import REPO, W, H, Sound, caption, check, ease, music, render, sequence  # noqa: E402
+from reel_bed_fit import AMBER, BUYER, NIGHT, PAPER, RUST, backdrop, pill  # noqa: E402
 
 HERE = Path(__file__).parent
-REPO = HERE.parent.parent.parent
-IMG = REPO / "cloudflare/upagain/public/img/steps-grey.jpg"
-W, H, FPS, SECS = 720, 1280, 24, 8.5
-SAFE = (80, 67, 640, 880)
-PAPER, INK, AMBER = (244, 239, 230), (40, 36, 32), (226, 140, 20)
-GEO = "C:/Windows/Fonts/georgiab.ttf"
-F = lambda p, s: ImageFont.truetype(p, s)
-PHOTO = Image.open(IMG).convert("RGB").resize((560, 560))
-OX, OY, K = 80, 330, 560 / 640
+SRC = REPO / "cloudflare/upagain/public/img/steps-grey.jpg"
+TREADS = [(185, 470), (262, 362)]          # step 1 and step 2, in the supplier photo's own pixels (640 x 640)
+SIZE, CX, BASE = 640, W // 2, 1330          # the steps' height on screen, their centre, the floor they stand on
 
 
-def ease(x):
-    x = min(max(x, 0.0), 1.0)
-    return 1 - (1 - x) ** 3
+def cut():
+    im = np.asarray(Image.open(SRC).convert("RGB"))
+    fg = (im.min(axis=2) < 232).astype(np.uint8)
+    fg = cv2.morphologyEx(fg, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
+    n, lab, stats, _ = cv2.connectedComponentsWithStats(fg)
+    keep = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
+    a = cv2.GaussianBlur(((lab == keep) * 255).astype(np.uint8), (3, 3), 0)
+    rgba = Image.fromarray(np.dstack([im, a]))
+    box = rgba.getbbox()
+    s = SIZE / (box[3] - box[1])
+    out = rgba.crop(box)
+    return out.resize((int(out.width * s), SIZE), Image.LANCZOS), box, s
 
 
-def words(d, lines, y, size, alpha=1.0, fill=INK):
-    for k, line in enumerate(lines):
-        f = F(GEO, size)
-        x0, y0, x1, y1 = d.textbbox((W / 2, y + k * size * 1.22), line, font=f, anchor="ma")
-        assert x0 >= SAFE[0] and x1 <= SAFE[2] and y0 >= SAFE[1] and y1 <= SAFE[3], f"outside the safe zone: {line!r} {x0, y0, x1, y1}"
-        col = tuple(int(c * alpha + PAPER[i] * (1 - alpha)) for i, c in enumerate(fill))
-        d.text((W / 2, y + k * size * 1.22), line, font=f, fill=col, anchor="ma")
+STEPS, BOX, S = cut()
+X0, Y0 = CX - STEPS.width // 2, BASE - SIZE
 
 
-def marker(d, n, x, y, alpha=1.0):
-    px, py = OX + x * K, OY + y * K
-    col = tuple(int(c * alpha + 255 * (1 - alpha)) for c in AMBER)
-    d.ellipse([px - 26, py - 26, px + 26, py + 26], fill=col, outline=(255, 255, 255), width=4)
-    d.text((px, py), str(n), font=F(GEO, 34), fill=(255, 255, 255), anchor="mm")
+def tread(i, bob):
+    x, y = TREADS[i]
+    return X0 + (x - BOX[0]) * S, Y0 + (y - BOX[1]) * S + bob
 
 
-def frame(t):
-    im = Image.new("RGB", (W, H), PAPER)
-    im.paste(PHOTO, (OX, OY))
+def bone(d, x, y, scale=1.0):
+    """A small treat, drawn as a bone."""
+    r, l = 16 * scale, 34 * scale
+    for sx in (-l, l):
+        for sy in (-r * 0.8, r * 0.8):
+            d.ellipse([x + sx - r, y + sy - r, x + sx + r, y + sy + r], fill=PAPER)
+    d.rounded_rectangle([x - l, y - r * 0.9, x + l, y + r * 0.9], int(r), fill=PAPER)
+
+
+def scene(t, extra):
+    im = Image.fromarray(backdrop(t).astype(np.uint8)).convert("RGBA")
     d = ImageDraw.Draw(im)
-    if t < 2.4:
-        words(d, ["Old dog won't use", "the steps?", "A 3 day plan."], 110, 44)
-    elif t < 4.2:
-        a = ease((t - 2.4) / 0.25)
-        words(d, ["Treat on step 1"], 160, 52, alpha=a)
-        marker(d, 1, 200, 418, a)
-    elif t < 6.0:
-        a = ease((t - 4.2) / 0.25)
-        words(d, ["Then step 2"], 160, 52, alpha=a)
-        marker(d, 1, 200, 418, 1.0)
-        marker(d, 2, 275, 312, a)
-    elif t < 7.3:
-        a = ease((t - 6.0) / 0.25)
-        words(d, ["Short tries,", "a few times a day."], 130, 48, alpha=a)
-    else:
-        veil = Image.blend(im, Image.new("RGB", (W, H), PAPER), 0.94)
-        im = veil; d = ImageDraw.Draw(im)
-        words(d, ["Short and happy", "beats long and pushy."], 330, 44)
-        words(d, ["Link in bio"], 560, 54)
-    return im
+    d.ellipse([-120, BASE - 50, W + 120, BASE + 240], fill=(52, 63, 79))
+    bob = 5 * np.sin(t * 2.0)
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).ellipse([X0 + 20, BASE - 24, X0 + STEPS.width - 20, BASE + 30], fill=(0, 0, 0, 120))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    im.alpha_composite(STEPS, (X0, int(Y0 + bob)))
+    extra(im, ImageDraw.Draw(im), bob)
+    grain = np.random.default_rng(int(t * 1000) + 7).normal(0, 3.2, (H, W, 1))
+    return np.clip((np.asarray(im.convert("RGB")).astype(np.float32) + grain) / 255, 0, 1)
 
 
-def main():
-    out = HERE / "will-she-use.mp4"
-    ff = subprocess.Popen([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18",
-                           "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
-    n = int(SECS * FPS); shots = []
-    for i in range(n):
-        im = frame(i / FPS)
-        ff.stdin.write(np.asarray(im).tobytes())
-        if i in (0, 70, 120, 165, 190):
-            shots.append(im.resize((240, 427)))
-    ff.stdin.close(); ff.wait()
-    sheet = Image.new("RGB", (240 * len(shots), 427))
-    for k, im in enumerate(shots):
-        sheet.paste(im, (240 * k, 0))
-    sheet.save(HERE / "will-she-use-sheet.jpg")
-    print("wrote", out, n, "frames")
+def drop(d, i, t, start, bob):
+    """A treat falls onto tread i and settles with a small bounce."""
+    if t < start:
+        return
+    x, y = tread(i, bob)
+    k = min((t - start) / 0.45, 1.0)
+    fall = (1 - ease(k)) * 420
+    bounce = 10 * np.sin(min((t - start - 0.45) / 0.25, 1.0) * np.pi) if t > start + 0.45 else 0
+    bone(d, x, y - 26 - fall - bounce)
+
+
+def build():
+    def hook(t, over):
+        caption(over, "Old dog won't", 170, size=110, name="InterDisplay-Black.otf")
+        caption(over, "use the steps?", 300, size=110, name="InterDisplay-Black.otf")
+        k = ease((t - 0.85) / 0.35)
+        if k > 0:
+            caption(over, "A 3 day plan.", 460 + (1 - k) * 40, size=104, name="InterDisplay-Black.otf", fill=AMBER, alpha=k)
+        return scene(t, lambda im, d, bob: None)
+
+    def step1(t, over):
+        k = ease(t / 0.3)
+        caption(over, "Treat on step 1", 220 + (1 - k) * 40, size=110, name="InterDisplay-Black.otf", alpha=k)
+        return scene(t, lambda im, d, bob: drop(d, 0, t, 0.2, bob))
+
+    def step2(t, over):
+        k = ease(t / 0.3)
+        caption(over, "Then step 2", 220 + (1 - k) * 40, size=110, name="InterDisplay-Black.otf", alpha=k)
+        def extra(im, d, bob):
+            drop(d, 0, 9.0, 0.0, bob)            # the first treat stays where it fell
+            drop(d, 1, t, 0.2, bob)
+        return scene(t, extra)
+
+    def tries(t, over):
+        k = ease(t / 0.3)
+        caption(over, "Short tries,", 170 + (1 - k) * 40, size=104, name="InterDisplay-Black.otf", alpha=k)
+        caption(over, "a few times a day.", 290 + (1 - k) * 40, size=96, name="InterDisplay-Black.otf", alpha=k)
+        def extra(im, d, bob):
+            drop(d, 0, 9.0, 0.0, bob); drop(d, 1, 9.0, 0.0, bob)
+            for i in range(3):
+                if t > 0.35 + 0.35 * i:
+                    pill(d, f"Day {i + 1}", W / 2 + (i - 1) * 250, 480, fill=RUST if i < 2 else AMBER, ink=PAPER if i < 2 else NIGHT, size=46)
+        return scene(t, extra)
+
+    def end(t, over):
+        k = ease(t / 0.35)
+        z = 1.0 + 0.05 * min(t / 2.6, 1.0)
+        bw = int(760 * z); bh = int(BUYER.height * bw / BUYER.width)
+        photo = BUYER.resize((bw, bh), Image.LANCZOS)
+        mask = Image.new("L", photo.size, 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, bw, bh], 36, fill=255)
+        def extra(im, d, bob):
+            drop(d, 0, 9.0, 0.0, bob); drop(d, 1, 9.0, 0.0, bob)
+            im.alpha_composite(Image.new("RGBA", im.size, NIGHT + (int(235 * k),)))
+            card = Image.new("RGBA", photo.size, (0, 0, 0, 0)); card.paste(photo, (0, 0), mask)
+            card.putalpha(Image.fromarray((np.asarray(mask) * k).astype(np.uint8)))
+            im.alpha_composite(card, (int(W / 2 - bw / 2), int(330 + (1 - k) * 60 - (bh - 1013) / 2)))
+            pill(d, "A buyer's own photo", W / 2, 230, fill=PAPER, ink=NIGHT, size=44)
+            if t > 1.2:
+                kk = ease((t - 1.2) / 0.3)
+                pill(d, "Link in bio", W / 2, 1210 + (1 - kk) * 30, size=60)
+        return scene(t, extra)
+
+    return sequence([(2.2, hook), (1.6, step1), (1.6, step2), (1.8, tries), (2.6, end)])
+
+
+def sound(starts, total):
+    s = Sound(total)
+    music(s, REPO / "reels/music/mixkit-happy-spring-535.mp3", start=28.5, vol=0.30, fade_in=0.2, fade_out=1.2)
+    s.thump(0.85, vol=0.35)
+    for k in (1, 2):
+        s.tick(starts[k] + 0.65, hz=1500, vol=0.09)        # a treat lands
+        s.thump(starts[k] + 0.65, hz=120, vol=0.15, decay=0.05)
+    for i in range(3):
+        s.tick(starts[3] + 0.35 + 0.35 * i, hz=1900 + 200 * i, vol=0.07)
+    s.thump(starts[4] + 0.05, vol=0.25)
+    s.bell(starts[4] + 1.2, 783.99, vol=0.06, decay=0.8)
+    return s
 
 
 if __name__ == "__main__":
-    main()
+    frame, starts, total = build()
+    out = HERE / "will-she-use.mp4"
+    render(out, total, frame, sound(starts, total), [0.05, 1.3, starts[1] + 0.3, starts[1] + 1.2, starts[2] + 1.2, starts[3] + 1.4, starts[4] + 0.6, starts[4] + 2.2])
+    if "--sheet" not in sys.argv:
+        print(check(out, cuts=starts[1:]) or "check: ok")

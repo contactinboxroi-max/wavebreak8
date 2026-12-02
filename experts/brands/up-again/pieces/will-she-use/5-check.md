@@ -1,6 +1,6 @@
 # 5. Check: will-she-use
 
-Cut: brand/reels/up-again/will-she-use.mp4, 8.5 s, 720 x 1280, silent. Words drawn by reel_will_she_use.py, which refuses any word outside studio.SAFE scaled to 720 wide (x 80 to 640, y 67 to 880). Seen: will-she-use-sheet.jpg and the frames it was built from.
+Cut: brand/reels/up-again/will-she-use.mp4, 9.8 s, 1080 x 1920, 30 fps, Mixkit "Happy Spring" (reels/music/README.md) with made ticks and thumps. studio.check: ok. Seen: will-she-use-sheet.jpg, eight frames. The first cut (flat cards) was "so bad" (owner) and is replaced.
 
-- Joke: none, gentle. Hook, silent: the supplier's steps photo with a doubt in the viewer's own words. Payoff on the product: the first three days plan as three cards, and the real steps shown as built. Proven hook, moved: "can she do it?" answered with a method.
-- Weak points, said first: no dog on screen; the plan is advice written from reviews and untested by us; "A 3 day plan" names the plan, not a result. The film does not claim her dog uses the steps.
+- Joke: none, gentle. Hook, silent: "Old dog won't use the steps?" in big type over the real steps, "A 3 day plan." lands at 0.85 s. Payoff on the product: the plan shown on the real steps (treats on step 1 and 2, short tries, Day 1 to 3), then a buyer's own photo of the same steps. Proven hook, moved: "can she do it?" from the failed run, answered with a method.
+- Weak points, said first: no dog moves in it; the plan is advice written from owners' reviews and untested by us; "A 3 day plan" names the plan, not a result; 9.8 s is over the 5 to 9 s the first brand kept to.

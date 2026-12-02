@@ -1,8 +1,9 @@
 # 3. Shots: will-she-use
 
-Every picture the cut uses. The rules: `experts/CONTEXT.md`, stage 3. Made in code, no AI footage.
+Every picture the cut uses. The rules: `experts/CONTEXT.md`, stage 3. Motion graphics made in code (owner, 2026-12-02), no AI footage.
 
 | Shot | File | Checked against | Seen |
 |---|---|---|---|
-| the supplier's photo of the 4 step steps with step markers 1 and 2 | cloudflare/upagain/public/img/steps-grey.jpg, drawn by brand/reels/up-again/reel_will_she_use.py | the same image: 4 treads, a leather tag, grey ribbed fabric | the 5 frame sheet and its frames: markers sit on the first and second treads |
-| (dropped) the AI climb clip | footage/upagain/bedtime-climb/clip2-climb.mp4 | steps-grey.jpg | 6 frames read 2026-12-02: it shows 3 tiers where the real steps have 4, and the dog's coat changes between frames (grey wiry to tan), so it fails "steps exactly as built" |
+| the steps, cut out of the supplier's photo, large and floating, two drawn treats landing on tread 1 then tread 2, Day 1 to Day 3 pills | brand/reels/up-again/reel_will_she_use.py, cloudflare/upagain/public/img/steps-grey.jpg | the photo: 4 treads, the leather tag | the eight frame sheet will-she-use-sheet.jpg (2026-12-02): treats on the first and second treads after a fix (they first landed one tread high) |
+| the ending: a buyer's own photo of the same 4 step unit, labelled | cloudflare/upagain/public/img/buyer-bed-dogs.jpg | the build: 4 steps (owner yes 2026-11-12, 2026-12-01; "One is enough", 2026-12-02) | sheet frames 7 and 8 |
+| (dropped) the AI climb clip | footage/upagain/bedtime-climb/clip2-climb.mp4 | steps-grey.jpg | 3 tiers where the real steps have 4; the dog's coat changes between frames |
