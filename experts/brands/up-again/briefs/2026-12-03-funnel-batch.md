@@ -98,21 +98,24 @@ film a day, so a day's link taps can be laid next to what posted.
 - **Opening (hooksmith, 2026-12-02):** on-screen text "Old dog won't use the steps? A 3 day plan." No voice. Job: a
   question that carries the viewer's own words ("won't use", from `audience.md` Their doubts) plus a visible payoff
   (number and timeframe, true because the plan is the live page's first three days plan, advice and not a promised
-  result). Rehook at 3 s: the first card, "Treat on step 1". Visual anchor: the dog sniffing the lowest step. The dog
-  is not on the bed until the last 2 s ("Day 3.").
+  result). Rehook at 2.4 s: the first card, "Treat on step 1". Visual anchor: a marker on the first real step.
 - **Compared:** the old line "Won't use them?" had the doubt but no visible payoff; hooksmith's rule 3 (make the payoff
   visible) adds "A 3 day plan". No proven old-dog hook covers stage 3, so this one is untested.
 - **Tests:** the doubt "she just won't do it" (`../audience.md` Their doubts, S1, S2, S3, S13, S14). Variable: a how-to
   that is not about the product's name.
-- **Chain:** 0 to 2 s an old dog sniffs the first step, text "Old dog won't use the steps? A 3 day plan." (is that me? what
-  is the plan?); 2 to 6 s three cards over the dog on the lower steps, "Treat on step 1" / "Then step 2" / "Short
-  tries, a few times a day"; 6 to 8 s the dog on the bed, "Day 3." and "Link in bio".
-- **Joke:** none, gentle. **Hook:** a dog sniffing a step, doubt in the words. **Payoff:** the dog on the bed on day 3,
-  the steps shown as built. **Proven hook, moved:** "can she do it?" from the failed run, answered with a method.
-- **Footage:** the existing AI climb clip `footage/upagain/bedtime-climb/clip2-climb.mp4` (hero photo, the grey 4
-  step stairs) after every frame is re-read, else a new Gemini clip from `cloudflare/upagain/public/img/hero-bedtime.jpg`.
-- **Weak point, said first:** AI shows the climb, so it is not proof it works for a real dog; the first three days
-  plan is advice written by us, not tested (`product.md`).
+- **Chain (changed 2026-12-02, made):** 0 to 2.4 s the supplier's photo of the 4 step steps, text "Old dog won't use the
+  steps? A 3 day plan."; 2.4 to 4.2 s "Treat on step 1" with a marker on the first step; 4.2 to 6 s "Then step 2" with a
+  second marker; 6 to 7.3 s "Short tries, a few times a day."; 7.3 to 8.5 s "Short and happy beats long and pushy."
+  and "Link in bio". The plan is the live page's first three days plan (`thanks.html`).
+- **Joke:** none, gentle. **Hook:** the doubt in the viewer's own words with a visible payoff. **Payoff:** the plan itself,
+  delivered as three cards, not a claimed result. **Proven hook, moved:** "can she do it?" from the failed run, answered
+  with a method.
+- **Footage (changed):** no dog and no AI. The first plan used the AI climb clip `bedtime-climb/clip2-climb.mp4`; reading
+  it, it shows 3 tiers where the real steps have 4 (the supplier's photo `steps-grey.jpg`), and the rule is "steps shown
+  exactly as built", so it is dropped. Made in code: `brand/reels/up-again/reel_will_she_use.py`.
+- **Weak point, said first:** no dog on screen, so no proof it works for a real dog; the plan is advice written from owners'
+  reviews and untested by us (`thanks.html` comment); a still photo with cards is a quiet film and may hold viewers
+  less than a dog would.
 
 ## Film 4: does your bed fit (stage 4, product aware)
 - **Angle:** comparison with the fear of buying the wrong ones: the doubt removed before it is asked. One sentence: the
