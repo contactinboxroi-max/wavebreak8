@@ -565,13 +565,36 @@ def g_meta_metrics(goal, today, read=None, posted=None, batch=None):
             f"{words}. Posts made {start} to {end}: {made} (scheduled {due})")
 
 
+def g_brand_account(goal, today, read=None):
+    """A brand's own Instagram account (Up Again, owner 2026-12-02): followers and posts, read live from Meta
+    through the brand Page's key (brand_post.call). With no target yet it only measures, and says so; once the
+    owner sets `targets.followers`, `since` and `by`, it is paced on a straight line like the sales goal."""
+    if read is None:
+        import brand_post as BP
+
+        def read(brand):
+            me = BP.call(brand, "GET", "me", fields="instagram_business_account{username,followers_count,media_count}")
+            return me.get("instagram_business_account") or {}
+    try:
+        a = read(goal["brand"])
+    except Exception as e:
+        return UNKNOWN, f"could not read the account ({type(e).__name__}: {str(e)[:80]})"
+    words = f"@{a.get('username')}: {a.get('followers_count')} followers, {a.get('media_count')} posts"
+    t = goal.get("targets") or {}
+    if t.get("followers") is None:
+        return OK, f"{words}; measuring, no follower target set yet"
+    st, pw = pace(a.get("followers_count") or 0, t["followers"], dt.date.fromisoformat(goal["since"]),
+                  dt.date.fromisoformat(goal["by"]), today)
+    return st, f"{words}; followers {pw}"
+
+
 GAUGES = {"orders": g_orders, "no_loss": g_no_loss, "sales": g_sales,
           "manual_read": g_manual_read, "obligation": g_obligation,
           "pin_metrics": g_pin_metrics, "meta_metrics": g_meta_metrics, "profit": g_profit,
-          "etsy_sales": g_etsy_sales, "listing_sales": g_listing_sales}
+          "etsy_sales": g_etsy_sales, "listing_sales": g_listing_sales, "brand_account": g_brand_account}
 
 
-ASIDE = {"meta_metrics", "etsy_sales"}   # gauges that read Meta or Etsy only and print nothing
+ASIDE = {"meta_metrics", "etsy_sales", "brand_account"}   # gauges that read Meta or Etsy only and print nothing
 
 
 def read(today=None):
@@ -929,12 +952,22 @@ def selftest():
     GAUGES["orders"] = lambda g, t: 1 / 0
     try:
         res = read(d(2026, 9, 24))
-        want("a gauge that raises reads unknown", res[0][1] == UNKNOWN)
-        want("the other gauges still read", all(r[1] == OK for r in res[1:]))
+        want("a gauge that raises reads unknown", [r[1] for r in res if r[0]["gauge"] == "orders"] == [UNKNOWN])
+        want("the other gauges still read", all(r[1] == OK for r in res if r[0]["gauge"] != "orders"))
     finally:
         GAUGES.update(saved)
     want("the daily reading keeps the owner's order, runs Meta beside eBay, and a crash reads unknown",
          _read_selftest())
+    acct = lambda b: {"username": "upagaindogs", "followers_count": 12, "media_count": 7}
+    ga = {"brand": "up-again"}
+    st, words = g_brand_account(ga, d(2026, 12, 2), acct)
+    want(f"a brand account with no target measures and says so ({words})",
+         st == OK and "12 followers, 7 posts" in words and "no follower target" in words)
+    st, words = g_brand_account(dict(ga, targets={"followers": 1000}, since="2026-12-02", by="2027-01-31"),
+                                d(2026, 12, 31), acct)
+    want(f"a follower target is paced like a sales goal ({words})", st == BEHIND and "behind pace: 12 of 1000" in words)
+    want("an account that cannot be read is unknown, never ok",
+         g_brand_account(ga, d(2026, 12, 2), lambda b: 1 / 0)[0] == UNKNOWN)
     return ok
 
 

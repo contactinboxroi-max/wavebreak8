@@ -14,6 +14,7 @@ docs/instagram-brand-research-2026-11.md.
     python brand_post.py board            every channel side by side: films out, films owed, what goes next (CHANNELS)
     python brand_post.py captions         laptop only: write the queued films' captions beside the films
     python brand_post.py story <card.jpg> [more] [--commit]   Story cards for the profile's Highlights, one each
+    --brand=up-again                      any command for another brand in BRANDS (with none: old-man-winter)
 
 How it reaches the account: it asks Meta for the brand Page's key at run time from META_ADS_TOKEN (me/accounts).
 Nothing new is stored, and that key does not expire (docs/marketing/meta.md, 2026-11-16).
@@ -70,7 +71,13 @@ STILL_OPEN_MINUTES = 60
 # not do: its future time trips the gap rule for the still slot before it. Owner "sure", 2026-11-25.
 HELD = {("2026-11-25", 12): "knows-hot", ("2026-11-25", 15): "paths"}
 BRANDS = {"old-man-winter": {"page": "1506129595908671", "ig": "17841460421299786", "handle": "oldmanwinterco",
-                             "key": "funny-face-balaclava-3pack"}}      # key: the product record the posts belong to
+                             "key": "funny-face-balaclava-3pack"},      # key: the product record the posts belong to
+           # Up Again: dog stairs for old dogs that can no longer get onto the bed (owner, 2026-12-02: "yes go
+           # ahead" to making it the first goal and connecting it here). Page and account as Meta lists them under
+           # META_ADS_TOKEN, read 2026-12-02. The product record does not exist yet: the key names the one to make.
+           "up-again": {"page": "1401813039692469", "ig": "17841470527645488", "handle": "upagaindogs",
+                        "key": "up-again-dog-stairs"}}
+BRAND_DEFAULT = "old-man-winter"   # the brand a run with no --brand= posts for (the cloud routine's)
 # The order films go out in.
 # Batches 1 to 5 are not here: they are cut from other sellers' files (docs/reel-machine.md) and wait for a look.
 QUEUE = {"old-man-winter": [
@@ -209,7 +216,10 @@ QUEUE = {"old-man-winter": [
     "last-run-local", "singles-local", "stash", "yesterday",
     # Held to the very end on 2026-11-26: their TikTok copies failed the jump check at a cut (7.80 s, 9.37 s, 6.23 s;
     # the Instagram cuts were made before that check). Calendar jump-check-five: read the frames at those cuts first.
-    "send-this-stare", "pov-dad", "count", "not-his-face", "dont-buy"]}
+    "send-this-stare", "pov-dad", "count", "not-his-face", "dont-buy"],
+    # Up Again: empty on purpose. A film joins only after the owner has watched it and said yes (2026-12-02), so
+    # until then every run for this brand stops at "the queue is empty".
+    "up-again": []}
 
 
 # A film that is posted as a finished file and is not one of the Reel tool's recipes: its caption is written here.
@@ -1951,14 +1961,14 @@ def selftest():
         at = lambda h, m: dt.datetime(2026, 11, 27, h, m, tzinfo=dt.timezone.utc)
         want("a pinned film waits outside its slot and goes first inside it",
              next_film(brand, False, at(13, 30)) != "turning-40" and next_film(brand, False, at(14, 5)) == "turning-40")
-    for brand in QUEUE:     # the poster refuses a caption already live, so two queued films opening alike stall the queue
+    for b in QUEUE:     # the poster refuses a caption already live, so two queued films opening alike stall the queue
         heads = {}
-        for n in QUEUE[brand]:
-            cap = caption_for(brand, n)
+        for n in QUEUE[b]:
+            cap = caption_for(b, n)
             if cap:
                 heads.setdefault(" ".join(cap.split())[:HEAD], []).append(n)
         same = [names for names in heads.values() if len(names) > 1]
-        want(f"no two films in {brand}'s queue open their captions alike (found: {same})", not same)
+        want(f"no two films in {b}'s queue open their captions alike (found: {same})", not same)
     # The daily selling Story (owner "Yes, go live", 2026-11-23): drawn from the page record's price, no card without it.
     import tempfile
     tmp = Path(tempfile.gettempdir())
@@ -2068,8 +2078,11 @@ def messages(brand):
 def main():
     if "--selftest" in sys.argv:
         return 0 if selftest() else 1
+    brand = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--brand=")), BRAND_DEFAULT)
+    if brand not in BRANDS:
+        raise SystemExit(f"unknown brand {brand!r}: one of {', '.join(BRANDS)}")
+    sys.argv = [a for a in sys.argv if not a.startswith("--brand=")]
     cmd = sys.argv[1] if len(sys.argv) > 1 else "due"
-    brand = "old-man-winter"
     if cmd == "status":
         return status(brand)
     if cmd == "captions":

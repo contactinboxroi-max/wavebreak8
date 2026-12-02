@@ -2,6 +2,18 @@
  "_note": "THE OWNER'S DECISIONS, AND NOTHING ELSE. Goals, limits, freezes and approval dials. This file holds no fact about the store: every 'where are we' number is worked out fresh by `python goals.py` when it is read, because a written copy of a live fact is the most common way this repo has gone stale (docs/goal-driven-design.md section 8). ONE HOME PER RULE: code reads these values through charter.py and must not restate them; selfcheck.py fails on a re-definition. EVERY ENTRY CARRIES A SOURCE AND A REVIEW DATE; on that date the daily message asks the owner to keep, change or drop it. The owner never edits this by hand: the owner says it in chat, Claude shows the change in plain words, the owner says yes, Claude commits it to master the same day. THE FOUR OWNER-ONLY KINDS (PURCHASE, TERMS, CREDENTIAL, ACCOUNT) MUST STAY 'never'; charter.py refuses to load otherwise. A FREEZE BEATS A DIAL. Created 2026-09-24.",
  "goals": [
   {
+   "id": "up-again",
+   "rank": 0,
+   "name": "Grow Up Again (@upagaindogs)",
+   "plain": "Grow the Up Again brand: dog stairs for old dogs that can no longer get onto the bed by themselves, on its own Instagram account @upagaindogs and its Facebook Page. It comes first, above the store's goals (owner, 2026-12-02: 'Fuck eBay sales. I'm trying to grow a personal brand', then 'yes go ahead' to making it the first goal). Rank 0 keeps the old goal numbers (goal 1 to goal 9) true in every record that names them. The daily check reads the account's followers and posts from Meta. No follower target is set yet: it measures until the owner sets one. Films are made for old dog owners and each is shown to the owner before it is posted: none joins brand_post.QUEUE['up-again'] without the owner's yes.",
+   "gauge": "brand_account",
+   "brand": "up-again",
+   "why": "The owner's attention moved from eBay sales to growing this brand. On 2026-12-02 the account had 0 followers and 2 posts.",
+   "playbook": "social/CLAUDE.md; experts/brands/up-again/",
+   "source": "owner, chat 2026-12-02: 'yes go ahead' to Claude's plan (goal first, the posting tool connected, the brand files started, 5 first films shown before posting)",
+   "review_on": "2027-01-02"
+  },
+  {
    "id": "orders-arrive",
    "rank": 1,
    "name": "Orders arrive safely",

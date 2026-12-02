@@ -322,7 +322,8 @@ def selftest():
         ok = ok and bool(cond)
 
     today = dt.date(2026, 9, 25)
-    g = charter.goals()
+    by_id = {x["id"]: x for x in charter.goals()}    # by id, not place: a goal put first moves every place
+    g = [by_id["orders-arrive"], by_id["no-loss"], by_id["feedback-runway"]]
     results = [(g[0], G.BEHIND, "ORDERS     ACTION: 1 order waiting"),
                (g[2], G.OK, "on pace: 0 of 20")]
     card = {"id": "abc12345", "state": "proposed", "kind": "NEW_LISTING", "key": "org",
