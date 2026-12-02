@@ -6452,3 +6452,4 @@ Asked first "Why are you guessing instead of checking what is already validated 
 - **Footage rule:** real footage when it can be found online (no ordering, no filming by the owner), otherwise AI, labelled. Recorded in `experts/brands/up-again/carried-over.md`.
 - **Bio link not set yet:** BlueStacks' Instagram holds only @oldmanwinterco; adding @upagaindogs needs its password typed by the owner.
 - **Daily operator cut (owner: "yes, cut it", 2026-12-02):** its cloud routine prompt now runs only orders (4a to 4d), the listing sync and consistency read (4e, 4f), the order, supplier and price diary items (9d), and the message. Removed: new products, feedback requests, watcher offers, cross-link edits, listing videos, the dashboard, the scorecard and social money. Next run 2026-12-03 08:49 UTC.
+- **Done 2026-12-02 evening:** the one-wording bio and the link https://upagain-al6.pages.dev are live on @upagaindogs (set in BlueStacks, read back from Meta).
