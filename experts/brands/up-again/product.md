@@ -5,7 +5,7 @@ Method: `../../02_product/METHOD.md`.
 ## Records (the one home of product facts)
 - Merged 2026-12-02 (this computer wins over the cloud draft that said "no product record"): the product is known and
   live. Supplier item Petfairs UUWWU0200502 ($26.48), a 4 step foam bed stairs for small old dogs up to 25 lb (owner
-  approved 25, `docs/owner-decisions.md` "ok. up to 25"). Live page: https://upagain-al6.pages.dev ($69 launch then $89,
+  approved 25, `docs/owner-decisions.md` "ok. up to 25"). Live page: https://upagaindogs.pages.dev (also still live at upagain-al6.pages.dev) ($69 launch then $89,
   two sets $119). The owner fulfils each order by hand (`docs/upagain-orders.md`).
 - Where the facts live: `docs/upagain-buyer-2026-12-01.md` (research and buyer), `docs/upagain-necessary-beliefs-2026-12-01.md`,
   `docs/upagain-lander-check-2026-12-01.md`, `docs/upagain-brand-kit-2026-12-01.md`, `docs/upagain-films-2026-12-01.md`.

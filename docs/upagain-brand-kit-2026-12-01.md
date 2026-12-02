@@ -7,7 +7,7 @@ each post needs the owner's yes to the exact picture and words.
 - Name: **Up Again**. Username to try, same on every platform: **upagaindogs**, then **upagaindog**, then
   **upagainpets** (not checked on any platform).
 - Profile picture: `brand/upagain/profile.png`. Cover: `brand/upagain/cover.jpg`.
-- Link: https://upagain-al6.pages.dev
+- Link: https://upagaindogs.pages.dev (from 2026-12-02; was upagain-al6.pages.dev, still live)
 
 ## Bios
 - **Instagram:** Foam bed steps for small old dogs (up to 25 lb). Your dog uses them, or your money back. Free US shipping.
