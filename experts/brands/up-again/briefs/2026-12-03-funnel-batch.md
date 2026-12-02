@@ -29,6 +29,15 @@ time; licensed stock only, never someone's post reposted (`../carried-over.md`, 
 live page's photos (`../product.md`); an AI clip of a dog on them is made from that photo and must show the steps
 exactly as built, and is not proof (`../carried-over.md`, Proof and the sale).
 
+## How the openings were made (2026-12-02)
+Run through `Skill(hooksmith)` and set beside the 11 proven old-dog hooks in `../evidence.md`. Hooksmith is written for
+talking heads; these films have no voice, so each opening is one line of on-screen text plus the picture, and the two
+tracks do different jobs (the text says what, the picture shows how). The proven old-dog hooks state the situation in a
+full sentence (E1, E3, E5, E8), so the first films were re-opened on a stated line, not a withheld one. Rules checked:
+no attack on the viewer, no invented number or proof, payoff visible, no first person over AI-made people, no tag ask.
+Untested: all four lines; only B's skip rate (36.4%) and the references' views are evidence, and a reference proves a
+shape travelled once.
+
 ## One bio link cannot tell the films apart (correction to my chat line)
 I said each film's bio link would be tagged `?src=`. Instagram allows one bio link, so it cannot. Measured instead:
 per film, skip rate first, then shares and saves for each 100 reached, then profile visits and follows if Meta gives
@@ -38,14 +47,18 @@ film a day, so a day's link taps can be laid next to what posted.
 ## Film 1: goodnight (stage 2, pain, the 2 a.m. shape, candidate A)
 - **Angle:** pain, you are not the only one who sees it (feel heard). One sentence: the owner who sleeps beside an old
   dog, a dog that still asks for the bed at night, why: he is not done trying.
-- **Loop (rewritten 2026-12-02):** the opening words ask the question, "The last thing he does, every night." (what is
-  it?). Not closed by words: the answer is the picture at 2 to 5 s, and the film ends one beat early, on his eyes still
-  up at the bed, with no closing line (the old "from up here" was closure).
+- **Opening (hooksmith, 2026-12-02):** on-screen text "How an old dog asks for the bed." No voice. Job: self-
+  identification with a how loop. It is the shape of E3 (2.8M views, 26 times the poster's followers) in the third
+  person: the dog's asking is the hook. Rehook at 3 s: the lamp goes out. Visual anchor: his eyes lift to the bed in the
+  dark. The film ends one beat early, no closing text.
+- **Compared:** my first draft, "The last thing he does, every night.", withheld the subject. The proven hooks in
+  `evidence.md` state the subject in a full sentence and keep the story open, so the stated line wins. The mask rule
+  "never name what the picture shows" was about naming the product, not the situation.
 - **Tests:** more of B's shape with a new pain moment (briefed 2026-12-01 as F). Variable: the loop line and the dark.
-- **Chain:** 0 to 2 s the lamp goes out, words "The last thing he does, every night." (what is it?); 2 to 5 s in the
-  dark his eyes lift to the bed (is that it? does he stay?); 5 to 6.5 s she lies back, his eyes still up, cut, no words
-  (what do I do about it? the viewer thinks of their own dog).
-- **Joke:** none, pain. **Hook:** a line that asks, over a lamp going out. **Payoff on the product:** none by design,
+- **Chain:** 0 to 2 s the lamp goes out, text "How an old dog asks for the bed." (how? is that mine?); 2 to 5 s in the
+  dark his eyes lift to the bed and stay (is that all he can do?); 5 to 6.5 s she lies back, his eyes still up, cut, no
+  text (what do I do about it? the viewer thinks of their own dog).
+- **Joke:** none, pain. **Hook:** a true line about the dog asking, over a lamp going out. **Payoff on the product:** none by design,
   stage 2. **Proven hook, moved:** the failed run at the bed (429.6K likes), as the quiet end of the night.
 - **Footage:** one Gemini clip from `footage/upagain/overnight/floor-still.png`, AI-made, labelled.
 - **Weak point, said first:** the same woman, dog and room as 6 posted films; the scene may be wearing out. The loop
@@ -54,15 +67,19 @@ film a day, so a day's link taps can be laid next to what posted.
 ## Film 2: her mom's dog (stage 2, a different viewer, candidate A)
 - **Angle:** pain from a new persona: the grown child who cannot be there. One sentence: the daughter watching a parent's
   old dog on a pet cam, a dog that cannot get onto the bed, why: she is too far to lift him.
-- **Loop (rewritten 2026-12-02):** the opening words hold back what she found, "She found out on the pet cam." (found
-  out what?). Answered at 2 to 5 s ("Mom's dog can't get up there."), and a second question opens in its place: what
-  does she do? The film ends on her hand over the phone, no words and no call made.
+- **Opening (hooksmith, 2026-12-02):** on-screen text "You're at work. The pet cam shows this." No voice. Job:
+  self-identification (the grown child) plus an open loop (shows what?). It is the shape of E1 ("pov you're at work and
+  your dog ... tries to get a running start", 2.2M views on 817 followers) set with the viewer as the one watching.
+  Rehook at 3 s: the dog tries and stays down, text "Mom's dog can't get up there." Visual anchor: the pet cam screen
+  over her shoulder. The film ends on her hand over the phone, no text and no call made.
+- **Compared:** my first draft, "She found out on the pet cam.", is a story told about a stranger; E1's "You're at work"
+  puts the viewer in the chair, and it is what travelled.
 - **Tests:** the grown child acting for a parent's old dog (`../audience.md` Recipient: "My mom's 16 y/o dog cannot
   jump on/off her bed anymore"). Variable: who is watching, a younger woman in another room.
-- **Chain:** 0 to 2 s a younger woman at a laptop, a pet cam view of an old dog at a bed's side on screen, words "She
-  found out on the pet cam." (found out what?); 2 to 5 s the dog tries and stays down, words "Mom's dog can't get up
-  there." (the answer; what now?); 5 to 7.5 s her hand moves toward her phone and stops, no words.
-- **Joke:** none. **Hook:** a line that withholds, over a screen showing an old dog at a bed. **Payoff:** none, stage 2.
+- **Chain:** 0 to 2 s a younger woman at a laptop, a pet cam view of an old dog at a bed's side on screen, text "You're at
+  work. The pet cam shows this." (shows what?); 2 to 5 s the dog tries and stays down, text "Mom's dog can't get up
+  there." (the answer; what now?); 5 to 7.5 s her hand moves toward her phone and stops, no text.
+- **Joke:** none. **Hook:** "You're at work", over a screen showing an old dog at a bed. **Payoff:** none, stage 2.
   **Proven hook, moved:** the failed run at the bed, now seen by the child who is not there.
 - **Footage:** look first for licensed stock (Pexels, Pixabay) of an old dog beside a bed to use as the screen; else
   AI. Not made to look like a real pet cam (`../carried-over.md`: a made "real moment" is a lost shape), so shown as
@@ -72,13 +89,18 @@ film a day, so a day's link taps can be laid next to what posted.
 ## Film 3: will she use them (stage 3, the most repeated doubt)
 - **Angle:** reframe, mild contrarian: she is not stubborn, she was never taught. One sentence: the owner whose old dog
   avoids the stairs, steps for small old dogs, why: three days of short tries.
-- **Loop (kept, the strongest):** "Won't use them?" asks the doubt, and the answer (the three tips and the dog on the
-  bed, "Day 3.") is held to the last 2 s. No change except that the dog is not on the bed until the end.
+- **Opening (hooksmith, 2026-12-02):** on-screen text "Old dog won't use the steps? A 3 day plan." No voice. Job: a
+  question that carries the viewer's own words ("won't use", from `audience.md` Their doubts) plus a visible payoff
+  (number and timeframe, true because the plan is the live page's first three days plan, advice and not a promised
+  result). Rehook at 3 s: the first card, "Treat on step 1". Visual anchor: the dog sniffing the lowest step. The dog
+  is not on the bed until the last 2 s ("Day 3.").
+- **Compared:** the old line "Won't use them?" had the doubt but no visible payoff; hooksmith's rule 3 (make the payoff
+  visible) adds "A 3 day plan". No proven old-dog hook covers stage 3, so this one is untested.
 - **Tests:** the doubt "she just won't do it" (`../audience.md` Their doubts, S1, S2, S3, S13, S14). Variable: a how-to
   that is not about the product's name.
-- **Chain:** 0 to 2 s an old dog sniffs the first step, the words "Won't use them?" (is that me? how do I fix it?); 2 to
-  6 s three cards over the dog climbing the lower steps, "Treat on step 1" / "Then step 2" / "Short tries, a few times a
-  day" (the plan of the live page's "first three days"); 6 to 8 s the dog on the bed, "Day 3." and "Link in bio".
+- **Chain:** 0 to 2 s an old dog sniffs the first step, text "Old dog won't use the steps? A 3 day plan." (is that me? what
+  is the plan?); 2 to 6 s three cards over the dog on the lower steps, "Treat on step 1" / "Then step 2" / "Short
+  tries, a few times a day"; 6 to 8 s the dog on the bed, "Day 3." and "Link in bio".
 - **Joke:** none, gentle. **Hook:** a dog sniffing a step, doubt in the words. **Payoff:** the dog on the bed on day 3,
   the steps shown as built. **Proven hook, moved:** "can she do it?" from the failed run, answered with a method.
 - **Footage:** the existing AI climb clip `footage/upagain/bedtime-climb/clip2-climb.mp4` (hero photo, the grey 4
@@ -89,15 +111,18 @@ film a day, so a day's link taps can be laid next to what posted.
 ## Film 4: does your bed fit (stage 4, product aware)
 - **Angle:** comparison with the fear of buying the wrong ones: the doubt removed before it is asked. One sentence: the
   owner about to buy dog stairs, steps for small old dogs, why: a 10 second check tells you if they fit.
-- **Loop (rewritten 2026-12-02):** the opening words promise something unnamed, "10 seconds, before you buy dog stairs."
-  (what are the 10 seconds?). Closed at 2 to 5 s by the check itself (measure from the floor to the top of the
-  mattress), and a second small question closes the film: is yours under the line?
+- **Opening (hooksmith, 2026-12-02):** on-screen text "Before you buy dog stairs, measure this." No voice. Job: a
+  negative-family warning aimed at the behaviour, not the viewer, with an open loop (measure what?). Keyword: "dog stairs"
+  (the search term, about 25 times "senior dog stairs"). Rehook at 2.5 s: the tape moves from the floor to the top of the
+  mattress, text "Floor to the top of the mattress." Visual anchor: the tape measure against the bed.
+- **Compared:** my first draft, "10 seconds, before you buy dog stairs.", was a time claim over an unnamed task; the
+  new line names the buy moment and the task. No proven old-dog hook covers stage 4, so this one is untested.
 - **Tests:** the fit doubt (the page's 10 second check; `../audience.md` bed height, not found in the sources, a gap).
   Variable: a measurement card, no dog.
-- **Chain:** 0 to 2 s a tape measure held against a bed edge, words "10 seconds, before you buy dog stairs." (what is
-  the check?); 2 to 5 s the tape from floor to the top of the mattress, the number held, "Measure to the top of the
-  mattress." (what number?); 5 to 8 s the real steps beside the bed, "Fits beds up to about 23 in. Dogs up to 25 lb.",
-  "Link in bio" on the last card only.
+- **Chain:** 0 to 2.5 s a tape measure held against a bed edge, text "Before you buy dog stairs, measure this." (measure what?);
+  2.5 to 5 s the tape from floor to the top of the mattress, "Floor to the top of the mattress." (what number?);
+  5 to 8 s the real steps beside the bed, "Fits beds up to about 23 in. Dogs up to 25 lb.", "Link in bio" on the last
+  card only.
 - **Joke:** none. **Hook:** a tape measure and a promise of a quick check. **Payoff:** the real steps and the size
   line. **Proven hook:** none, a new stage 4 shape.
 - **Footage:** Petfairs' photos of UUWWU0200502 and the page's size images, cut as cards; no AI people.
