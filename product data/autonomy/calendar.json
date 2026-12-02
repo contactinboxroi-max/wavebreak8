@@ -3417,7 +3417,7 @@
    "id": "up-again-make-funnel",
    "due": "2026-12-03",
    "goal": "up-again",
-   "what": "Make the rest of the funnel batch (experts/brands/up-again/briefs/2026-12-03-funnel-batch.md): film 1 goodnight and film 2 moms-dog need Gemini clips (about 3 a day; stock for film 2 first, download needs the owner yes), film 3 will-she-use needs the climb clip re-read frame by frame, film 5 offer-story is Story cards. Film 4 bed-fit is made. Show each cut to the owner; schedule with reel_schedule.py only on his yes.",
+   "what": "AFTER up-again-climb-b-bed is shown (owner 2026-12-02: 'only then start the rest of the films'), in the order the owner sets. Make the rest of the funnel batch (experts/brands/up-again/briefs/2026-12-03-funnel-batch.md): film 1 goodnight and film 2 moms-dog need Gemini clips (about 3 a day; stock for film 2 first, download needs the owner yes), film 3 will-she-use needs the climb clip re-read frame by frame, film 5 offer-story is Story cards. Film 4 bed-fit is made. Show each cut to the owner; schedule with reel_schedule.py only on his yes.",
    "why": "Owner 2026-12-02: \"Approve all five\".",
    "then": "Ask the owner once for the three, in plain words. When the link comes: python products.py new up-again-dog-stairs, then the six piece stages for each idea with a yes (experts/CONTEXT.md), cut where the footage is (not a cloud session).",
    "done": false
@@ -3430,6 +3430,15 @@
    "why": "Owner 2026-12-02: \"Yes, schedule both\".",
    "then": "Ask the owner once for the three, in plain words. When the link comes: python products.py new up-again-dog-stairs, then the six piece stages for each idea with a yes (experts/CONTEXT.md), cut where the footage is (not a cloud session).",
    "done": false
+  },
+  {
+   "id": "up-again-climb-b-bed",
+   "due": "2026-12-03",
+   "goal": "up-again",
+   "what": "Make the onto-the-bed clip in the owner's Gemini (start picture footage/upagain/climb-again/c1-f160.png: he steps from the top step onto the bed and lies down beside her), check every frame, add it to climb-again version B (brand/reels/up-again/reel_climb_again.py uses bed1.mp4 when present) and show B to the owner.",
+   "why": "Owner, 2026-12-02: 'Yes, and only then start the rest of the films'. Gemini's video limit reset at 02:53 local 2026-12-03.",
+   "then": "After B is shown: the rest of the films in the order the owner sets (experts/brands/up-again/briefs/2026-12-03-funnel-batch.md).",
+   "repeat_days": null
   }
  ]
 }
