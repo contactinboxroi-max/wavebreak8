@@ -15,7 +15,13 @@ question to the owner over an AI-made scene. These five open on the dog doing so
 viewer's situation (bets 2 and 3), and each ends on the dog getting up by itself.
 
 **Research:** `../audience.md` and `../evidence.md` (both read 2026-12-02, sources inside). No `research/findings/`
-file covers this brand yet; questions are asked of the research machine alongside this brief.
+file covers this brand yet; questions q-0153 and q-0154 are asked of the research machine.
+
+**Carried over from the first brand** (`../carried-over.md`, added the same day after the owner asked why it had not
+been): skip rate is the first number each film is judged on; the opening picture decides, so each film opens on its
+strongest picture and the five differ in it; 5 to 9 s; a made "real moment" (an AI pet cam, an AI home video) is a lost shape;
+no first person story over AI-made people; no tag ask; the real steps are the payoff because AI-made proof is not
+proof. Changed by it: film 1 needs real footage or is dropped, films 2 and 4 lose their first person lines.
 
 **What every film needs, and does not have yet:**
 - **The real steps on screen.** Bet 8 and the product method: a film ends on the real product. There is no product
@@ -39,13 +45,15 @@ and curls up on the pillow.
   pride (she still does it herself).
 - Viral hook, moved: E1 (2.2M views on 817 followers, 2,693x). Kept: the pet-cam angle, the attempt, the open
   question. Changed: E1 has no payoff; here the steps close the loop, and she never falls (she stops short).
-- Words on screen: "pov: you're at work and she's still planning the jump". Weak point, said first: an AI-made pet-cam
-  can read as a fake real moment; it needs the AI line in the caption, or real footage.
+- Words on screen: "pov: you're at work and she's still planning the jump". **Real footage only:** an AI-made pet cam
+  is the first brand's lost shape (a made "friend's phone video" read as fake, owner 2026-11-19,
+  `../carried-over.md`). With no real pet cam clip of a small old dog, this film is dropped, not made in AI.
 
 ## Film 2: floor-mattress (candidate B, what we do for them)
-**Script, one line:** a couple drags their mattress off the frame onto the floor while the old dog watches; text
-"we took the bed frame apart for her"; she steps on, tail going; last beat: the frame is back up, steps beside it, she
-climbs them.
+**Script, one line:** a mattress dragged off its frame onto the floor while the old dog watches; text "POV: you took
+the bed frame apart for her" (not "we": no first person story over people who may be AI-made, `../carried-over.md`);
+she steps on, tail going; last beat: the frame is back up, steps beside it, she climbs them. Hands and the mattress
+only, no posed couple: a posed AI group was the first brand's "uncanny" lost shape.
 - Joke: the lengths we go to for an old dog (the owners' own act, `audience.md`: "my bed is now on the floor for this
   very reason", S7).
 - Hook: first frame, silent: a mattress on the bedroom floor and a bare bed frame, the dog in the middle looking at the
@@ -68,7 +76,7 @@ every night"; a hand reaches down; cut: text "how he does it now", and he walks 
 
 ## Film 4: god-forbid (candidate C, the stubborn old dog)
 **Script, one line:** the owner bends to lift the old dog onto the bed; the dog wriggles away and gives a flat look;
-text "15 and still won't let me help him"; cut: steps beside the bed; he walks up them, turns, and looks down at the
+text "15 and still won't let anyone help him" (not "me", `../carried-over.md`); cut: steps beside the bed; he walks up them, turns, and looks down at the
 owner as if it was his idea.
 - Joke: his pride is bigger than his legs ("GOD FORBID I help him", S16).
 - Hook: silent: a dog turning his head away from two open hands.
@@ -92,7 +100,7 @@ hard cut: she trots up them without a look.
 | Audience | The owner of a small old dog (buyer and sharer at once); they send it to the partner or grown child who lifts the dog too (`audience.md` Their send-to, reasoning only) |
 | Product | The dog climbing the real steps alone and settling; nothing medical, small dogs only, no refund or weight number on screen |
 | Virality | Shapes E1, E2, E3, E6, E7 (`../evidence.md`). Stop: the dog's face or the bed it can't reach. Hold: will it get up? Send: "that's ours". Replay: films 1 and 5 end where they began, the dog in the same spot, now up. Speak: "mine does this too" |
-| Platform | Instagram Reels and the same films as Facebook Reels on the Page; 6 to 12 seconds (the first brand's films of about 6 s were watched 73% to 81% through, `../../old-man-winter/results.md` 2026-11-20); the AI line in the caption when any scene is AI-made |
+| Platform | Instagram Reels and the same films as Facebook Reels on the Page; 5 to 9 s, one held line from the first frame, the real steps at the end (`../carried-over.md`); judged first on skip rate, then profile visits and link taps for each 1,000 views once the bio link is set; the AI line in the caption when any scene is AI-made; no tag ask, "Link in bio" on the last card only |
 
 **Owner's yes:** (empty)
 

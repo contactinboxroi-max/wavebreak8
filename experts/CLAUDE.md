@@ -22,7 +22,7 @@ its product record. The method never names a brand, a product or a platform's cu
 |---|---|
 | Make or judge a film or still | `CONTEXT.md` (its six stages), then the brand folder |
 | Learn or refresh a brand's audience, product, evidence | that layer's `METHOD.md`, then write into the brand folder |
-| Start a new brand | copy `_templates/brand/` to `brands/<brand>/` and fill it by the four methods |
+| Start a new brand | first what other brands validated, in `brands/<brand>/carried-over.md` (root `CLAUDE.md`: never learn the same thing twice); then copy `_templates/brand/` to `brands/<brand>/` and fill it by the four methods |
 
 ## Laws
 - Method is abstract; a brand file that states a fact names its source and date.

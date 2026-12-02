@@ -23,6 +23,9 @@ in plain words, get a yes, commit it to master the same day. History: `docs/owne
 
 ## Rules for every task. Before any write, read `docs/rules/every-write.md` and that action's file.
 - No em dashes or en dashes in anything written: chat, listings, buyer mail, code, commits.
+- Never learn the same thing twice. Before finding out a fact or testing anything, use what is already known and
+  validated, and say where it is. Find out or test only what is not. A validated answer is reopened only by new
+  evidence against it, and that is said first (owner, 2026-12-02).
 - Never pay, accept terms, rotate credentials or change account policy. Those are the owner's.
 - A write to the live store needs the owner's yes unless its dial reads auto. One yes covers one
   action exactly as shown (`tickets.py`). Show the specifics, then wait. Go slowly: no bulk
