@@ -36,21 +36,33 @@ them for a Reel (checked when the films post); the link's `src=bio` visits are r
 film a day, so a day's link taps can be laid next to what posted.
 
 ## Film 1: goodnight (stage 2, pain, the 2 a.m. shape, candidate A)
-- **Tests:** more of B's shape with a new pain moment (briefed 2026-12-01 as F). Variable: the dark.
-- **Chain:** 0 to 2 s she turns off the lamp, silent (what is that dog doing?); 2 to 5 s in the dark his eyes look
-  up at the bed (does he stay there?); 5 to 7 s she lies back, his eyes still up, words "Goodnight" / "from up here."
+- **Angle:** pain, you are not the only one who sees it (feel heard). One sentence: the owner who sleeps beside an old
+  dog, a dog that still asks for the bed at night, why: he is not done trying.
+- **Loop (rewritten 2026-12-02):** the opening words ask the question, "The last thing he does, every night." (what is
+  it?). Not closed by words: the answer is the picture at 2 to 5 s, and the film ends one beat early, on his eyes still
+  up at the bed, with no closing line (the old "from up here" was closure).
+- **Tests:** more of B's shape with a new pain moment (briefed 2026-12-01 as F). Variable: the loop line and the dark.
+- **Chain:** 0 to 2 s the lamp goes out, words "The last thing he does, every night." (what is it?); 2 to 5 s in the
+  dark his eyes lift to the bed (is that it? does he stay?); 5 to 6.5 s she lies back, his eyes still up, cut, no words
   (what do I do about it? the viewer thinks of their own dog).
-- **Joke:** none, pain. **Hook:** the lamp going out on a dog still staring up. **Payoff on the product:** none by
-  design, stage 2. **Proven hook, moved:** the failed run at the bed (429.6K likes), as the quiet end of the night.
+- **Joke:** none, pain. **Hook:** a line that asks, over a lamp going out. **Payoff on the product:** none by design,
+  stage 2. **Proven hook, moved:** the failed run at the bed (429.6K likes), as the quiet end of the night.
 - **Footage:** one Gemini clip from `footage/upagain/overnight/floor-still.png`, AI-made, labelled.
-- **Weak point, said first:** the same woman, dog and room as 6 posted films; the scene may be wearing out.
+- **Weak point, said first:** the same woman, dog and room as 6 posted films; the scene may be wearing out. The loop
+  line is the only new thing, so a better skip rate than the old films' 59 to 63% would credit the line.
 
 ## Film 2: her mom's dog (stage 2, a different viewer, candidate A)
+- **Angle:** pain from a new persona: the grown child who cannot be there. One sentence: the daughter watching a parent's
+  old dog on a pet cam, a dog that cannot get onto the bed, why: she is too far to lift him.
+- **Loop (rewritten 2026-12-02):** the opening words hold back what she found, "She found out on the pet cam." (found
+  out what?). Answered at 2 to 5 s ("Mom's dog can't get up there."), and a second question opens in its place: what
+  does she do? The film ends on her hand over the phone, no words and no call made.
 - **Tests:** the grown child acting for a parent's old dog (`../audience.md` Recipient: "My mom's 16 y/o dog cannot
   jump on/off her bed anymore"). Variable: who is watching, a younger woman in another room.
-- **Chain:** 0 to 2 s a younger woman at a laptop, a pet cam view of an old dog at a bed's side on screen; 2 to 5 s the
-  dog tries and stays down; 5 to 8 s she types, words "Mom's dog / can't get up there."
-- **Joke:** none. **Hook:** a live pet cam of an old dog failing at a bed, held on a screen. **Payoff:** none, stage 2.
+- **Chain:** 0 to 2 s a younger woman at a laptop, a pet cam view of an old dog at a bed's side on screen, words "She
+  found out on the pet cam." (found out what?); 2 to 5 s the dog tries and stays down, words "Mom's dog can't get up
+  there." (the answer; what now?); 5 to 7.5 s her hand moves toward her phone and stops, no words.
+- **Joke:** none. **Hook:** a line that withholds, over a screen showing an old dog at a bed. **Payoff:** none, stage 2.
   **Proven hook, moved:** the failed run at the bed, now seen by the child who is not there.
 - **Footage:** look first for licensed stock (Pexels, Pixabay) of an old dog beside a bed to use as the screen; else
   AI. Not made to look like a real pet cam (`../carried-over.md`: a made "real moment" is a lost shape), so shown as
@@ -58,11 +70,15 @@ film a day, so a day's link taps can be laid next to what posted.
 - **Weak point, said first:** the pet cam look is the lost shape if it reads fake; this version relies on stock.
 
 ## Film 3: will she use them (stage 3, the most repeated doubt)
+- **Angle:** reframe, mild contrarian: she is not stubborn, she was never taught. One sentence: the owner whose old dog
+  avoids the stairs, steps for small old dogs, why: three days of short tries.
+- **Loop (kept, the strongest):** "Won't use them?" asks the doubt, and the answer (the three tips and the dog on the
+  bed, "Day 3.") is held to the last 2 s. No change except that the dog is not on the bed until the end.
 - **Tests:** the doubt "she just won't do it" (`../audience.md` Their doubts, S1, S2, S3, S13, S14). Variable: a how-to
   that is not about the product's name.
-- **Chain:** 0 to 2 s an old dog sniffs the first step, the words "Won't use them?" (is that me?); 2 to 6 s three
-  cards over the dog climbing, "Treat on step 1" / "Then step 2" / "Short tries, a few times a day" (the plan of
-  the live page's "first three days"); 6 to 8 s the dog on the bed, "Day 3." and "Link in bio".
+- **Chain:** 0 to 2 s an old dog sniffs the first step, the words "Won't use them?" (is that me? how do I fix it?); 2 to
+  6 s three cards over the dog climbing the lower steps, "Treat on step 1" / "Then step 2" / "Short tries, a few times a
+  day" (the plan of the live page's "first three days"); 6 to 8 s the dog on the bed, "Day 3." and "Link in bio".
 - **Joke:** none, gentle. **Hook:** a dog sniffing a step, doubt in the words. **Payoff:** the dog on the bed on day 3,
   the steps shown as built. **Proven hook, moved:** "can she do it?" from the failed run, answered with a method.
 - **Footage:** the existing AI climb clip `footage/upagain/bedtime-climb/clip2-climb.mp4` (hero photo, the grey 4
@@ -71,15 +87,23 @@ film a day, so a day's link taps can be laid next to what posted.
   plan is advice written by us, not tested (`product.md`).
 
 ## Film 4: does your bed fit (stage 4, product aware)
+- **Angle:** comparison with the fear of buying the wrong ones: the doubt removed before it is asked. One sentence: the
+  owner about to buy dog stairs, steps for small old dogs, why: a 10 second check tells you if they fit.
+- **Loop (rewritten 2026-12-02):** the opening words promise something unnamed, "10 seconds, before you buy dog stairs."
+  (what are the 10 seconds?). Closed at 2 to 5 s by the check itself (measure from the floor to the top of the
+  mattress), and a second small question closes the film: is yours under the line?
 - **Tests:** the fit doubt (the page's 10 second check; `../audience.md` bed height, not found in the sources, a gap).
   Variable: a measurement card, no dog.
-- **Chain:** 0 to 2 s a bed edge with a tape measure, "How high is your bed?" (mine?); 2 to 6 s the real steps beside
-  the bed, "Up to 25 lb" / the heights from the supplier's own size data; 6 to 8 s "Check yours" and "Link in bio".
-- **Joke:** none. **Hook:** a tape measure on a bed. **Payoff:** the real steps and their size. **Proven hook:** none,
-  a new stage 4 shape.
+- **Chain:** 0 to 2 s a tape measure held against a bed edge, words "10 seconds, before you buy dog stairs." (what is
+  the check?); 2 to 5 s the tape from floor to the top of the mattress, the number held, "Measure to the top of the
+  mattress." (what number?); 5 to 8 s the real steps beside the bed, "Fits beds up to about 23 in. Dogs up to 25 lb.",
+  "Link in bio" on the last card only.
+- **Joke:** none. **Hook:** a tape measure and a promise of a quick check. **Payoff:** the real steps and the size
+  line. **Proven hook:** none, a new stage 4 shape.
 - **Footage:** Petfairs' photos of UUWWU0200502 and the page's size images, cut as cards; no AI people.
-- **Weak point, said first:** no audience source for bed height; the height numbers come only from the supplier page
-  and are read again before the film (`product.md`, "Limits").
+- **Weak point, said first:** no audience source for bed height; "up to about 23 in" and the step heights come from
+  the live page and must be read again against the supplier page before the film is made (`product.md`, "Limits"). I
+  dropped "most dog stairs do not fit under this bed" because no source backs it.
 
 ## Film 5, a Story set, not a Reel: the offer (stage 5, most aware)
 - **Tests:** the offer for owners ready to buy: "Your dog uses them within 14 days, or your money back. Keep the
