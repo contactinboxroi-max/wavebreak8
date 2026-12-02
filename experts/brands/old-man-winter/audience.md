@@ -106,3 +106,5 @@ views, the top 40 each). The four TikToks of this exact mask (4.8M, 3.6M, 819,90
 - 2026-12-01 (research/findings/2026-12-01-q-0016.md): no gag gift film posted after 2026-12-01 can have 100K views yet, so who gets tagged under December gag gift films is unanswered; q-0006 and q-0014 stand (0 wives to husbands).
 
 - 2026-12-01 (research/findings/2026-12-01-q-0050.md): in 4 Christmas-week films over 100K, a woman sets up the man in a matching wearable; the buyer in the story is her, the funny face is his. 3 of 4 are matching items, so a couple or group set is the nearer proven shape than one mask alone.
+
+- 2026-12-02 (research/findings/2026-12-02-q-0072.md): couples and parents fooling a relative in a mask is a common format (5 posts at 100K+ read, median 1.59 shares per 1,000 plays); none is a mask given as a gift, so the gift buyer's own film is still unreferenced.

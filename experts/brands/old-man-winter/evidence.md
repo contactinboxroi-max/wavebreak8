@@ -298,3 +298,6 @@ TikTok's live pages name no rule against adult pranks and bar content that could
 ## 2026-12-01: old-man disguise reveal posts (research/findings/2026-12-01-q-0059.md)
 No 1M+ disguise-reveal post could be read: 2 read, 594.8K and 332.5K plays. Search lists only discover pages; the shape stays unproven beyond our own 4.8M film. Pasted URLs would fix it.
 - 2026-12-01 (research/findings/2026-12-01-q-0074.md): the mask already on in frame 1 shows no share gain on 17 posts at 100K+: median shares per 1,000 plays on 1.78 (8 posts) vs not on 3.12 (9); spread inside each group 10 times or more. The top two (16.01, 12.49) open before the mask is on, with a person reacting. No new posts found, the 17 were already held.
+
+## 2026-12-02: family disguise scare posts (research/findings/2026-12-02-q-0072.md)
+5 posts at 100K+ where a spouse or parent wears a mask or costume to fool a relative: shares per 1,000 plays 4.44, 1.64, 1.59, 1.29, 0.60, median 1.59. Best is a 9 s old-face reveal (thequistfamily, 1.4M plays). No gift version found. First frame is always the person or costume plus one line naming who is fooled.
