@@ -1,0 +1,141 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#Set A",
+      "offer_sale_price": "24.89",
+      "sku_id": "12000059079301267",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "49.78",
+      "offer_bulk_sale_price": "24.89",
+      "sku_available_stock": 0,
+      "id": "14:10#Set A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sefe8b8b1b8e941988233d8f1f09e7f5ao.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Set A",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#Set B",
+      "offer_sale_price": "46.19",
+      "sku_id": "12000059079301268",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "92.38",
+      "offer_bulk_sale_price": "46.19",
+      "sku_available_stock": 0,
+      "id": "14:350850#Set B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S87ed509d2b9541f4aad92fa8670dce04k.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Set B",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sefe8b8b1b8e941988233d8f1f09e7f5ao.jpg;https://ae01.alicdn.com/kf/S3ec6e2647b614da78f1b17940801e949i.jpg;https://ae01.alicdn.com/kf/S9fdfb1620eef4987961ffceb9a2a029bO.jpg;https://ae01.alicdn.com/kf/Sc9fb2b492e6a4ef39264e22249549951c.jpg;https://ae01.alicdn.com/kf/Se51eb132073a4a8da3265692ee058e60B.jpg;https://ae01.alicdn.com/kf/Sb347ffd5a1a0482bb689086642d17a56Y.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 7,
+    "package_length": 19,
+    "gross_weight": "0.341",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012695267949,
+    "sub_product_id": "{\"US\":3256812508953197}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Elderly Caregiver Pager LED Digital Display Receiver Alarm SOS Call Button For Nurse Call Seniors Patients Indoor Old Helping\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa66f219582c74740a44fe96ecd95934dg.jpg\",\"style\":{\"width\":600,\"height\":450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9229202813b943399bbb996a5ba434ccE.jpg\",\"style\":{\"width\":600,\"height\":450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S621b210588d24f36b6fa0f42214124cas.jpg\",\"style\":{\"width\":600,\"height\":450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1fb779296385480293bf901cc81600d6B.jpg\",\"style\":{\"width\":600,\"height\":450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb95d0069e8e7464b9dac0572bf12821fC.jpg\",\"style\":{\"width\":600,\"height\":450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S928d307214ac428da9a06781dc7e4ec8B.jpg\",\"style\":{\"width\":600,\"height\":450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sef9e070d11a54b009fe973d59460aa0fJ.jpg\",\"style\":{\"width\":600,\"height\":450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S781faa02f3f545a2843a9da67d2cd981a.jpg\",\"style\":{\"width\":600,\"height\":450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0c8db278e3db4bdf8033928d77852219U.jpg\",\"style\":{\"width\":600,\"height\":450}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\\nOperating Voltage: DC 3V (2 AA batteries)\\nStandby Current: < 70A\\nAlarm Current: < 30mA\\nWireless Frequency: 433.92 MHz (FSK)\\nOperating Temperature: -10\u2103~50\u2103\\nWireless Transmission Distance: \u2265 100 meters in open areas\\nOperating Humidity: \u2264 95% RH (non-condensing)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Elderly Caregiver Pager LED Digital Display Receiver Alarm SOS Call Button For Nurse Call Seniors Patients Indoor Old Helping",
+    "evaluation_count": "0",
+    "sales_count": "7",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200330169,
+    "product_id": 1005012695267949,
+    "detail": "<p class=\"MsoNormal\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa37b8af95aa14c7391c84aa5076e0dcd6.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S19170edd43ec4050905b85a9b22cf8acj.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se21cec31dff34888934777566b7a940aF.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4ee1daea8bf4d7394e10ee724e59ac6o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2dfe6902ae8d49ba9c4ad72c2f832ff81.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se89ac95c4c2e42b587486202160d364cF.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1e0dcb4f2dc746678ff8f0a12748212bd.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf80e4deb19bc4fb3baf3543cd4e14e7ce.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S321c7a5f8d394cdc88f2fd82fbddfd9cX.jpg\" slate-data-type=\"image\"/></p><p class=\"MsoNormal\"><strong><span style=\"font-size:22pt;font-family:Calibri\">Specifications:</span></strong></p><p class=\"MsoNormal\"><span style=\"font-size:16pt;font-family:Calibri\">Operating Voltage: DC 3V (2 AA batteries)</span></p><p class=\"MsoNormal\"><span style=\"font-size:16pt;font-family:Calibri\">Standby Current: &lt; 70A</span></p><p class=\"MsoNormal\"><span style=\"font-size:16pt;font-family:Calibri\">Alarm Current: &lt; 30mA</span></p><p class=\"MsoNormal\"><span style=\"font-size:16pt;font-family:Calibri\">Wireless Frequency: 433.92 MHz (FSK)</span></p><p class=\"MsoNormal\"><span style=\"font-size:16pt;font-family:Calibri\">Operating Temperature: -10\u2103~50\u2103</span></p><p class=\"MsoNormal\"><span style=\"font-size:16pt;font-family:Calibri\">Wireless Transmission Distance: \u2265 100 meters in open areas</span></p><p class=\"MsoNormal\"><span style=\"font-size:16pt;font-family:Calibri\">Operating Humidity: \u2264 95% RH (non-condensing)</span></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Operating Voltage",
+      "attr_value": "DC 3V"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Wireless Frequency",
+      "attr_value": "433.92 MHz (FSK)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105000049,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "PGST- ALARM Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a36417960589337967558",
+  "_trace_id_": "2102f1cd17960589337724371e10e3"
+ }
+}

@@ -1,5 +1,7 @@
 # Up Again: evidence
 
+> Merge note 2026-12-02: E1 is the same film as `research/findings/2026-12-01-q-0174.md` (the pet camera running start, 429.6K likes). Overlaps `docs/upagain-films-2026-12-01.md`; do not research it again.
+
 Method: `../../03_virality/METHOD.md`. Only references with large measured numbers. All read 2026-12-02 from public
 TikTok pages, web search and press; no video was watched frame by frame, so each shape is read from its on-screen
 text, caption and press description (a limit: recheck the beats before a film rests on one). Views are as TikTok

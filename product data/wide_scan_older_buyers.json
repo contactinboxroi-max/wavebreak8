@@ -1,0 +1,26 @@
+{
+ "_note": "The wide list for research q-0148 (research/findings/2026-11-30-q-0148.md), read 2026-11-30 in the owner's Chrome. Amazon: six searches (daily living aids for seniors; gifts for elderly parents useful; arthritis aids for hands; elderly care products for home caregivers; mobility aids for seniors at home; products for seniors living alone), 311 different products, grouped by Claude into problems. 'bought' is Amazon's own label 'N+ bought in past month' for each listing found, so every sum is a floor and covers only the listings these six searches returned. Meta: count of active US ads whose text holds the exact phrase; the count includes unrelated ads that use the same words. No review was read for any of these yet: this is a map of where money already moves, not a measure of pain.",
+ "problems": [
+  {"problem": "cannot open jars and bottles (weak hands)", "amazon_bought_labels": [20000, 7000, 5000, 5000, 3000, 2000, 1000, 1000, 1000], "sum_floor": 45000, "price_range": "$5.49 to $20.43", "meta_ads": {"jar opener": "~950 (includes canning lids)"}},
+  {"problem": "cannot bend to pick things up (grabbers)", "amazon_bought_labels": [10000, 10000, 7000, 5000, 2000, 900], "sum_floor": 34900, "price_range": "$8.32 to $26.52", "meta_ads": {"grabber tool": "~100, EZPIK leads"}},
+  {"problem": "cutting thick toenails (q-0145)", "amazon_bought_labels": [10000, 6000, 4000, 3000, 3000], "sum_floor": 26000, "price_range": "$9.99 to $29.74", "meta_ads": {"toenail clippers": "~200"}},
+  {"problem": "slipping in the shower (grab bars)", "amazon_bought_labels": [9000, 6000, 2000, 1000, 500], "sum_floor": 18500, "price_range": "$20.38 to $59.49", "meta_ads": {"grab bar": "~1,100, KOHLER leads"}},
+  {"problem": "getting on and off the toilet (safety rails, raised seat)", "amazon_bought_labels": [9000, 4000, 3000, 1000], "sum_floor": 17000, "price_range": "$39.99 to $89.99", "meta_ads": {"toilet safety rail": "~29, Pelegon 17 of them"}},
+  {"problem": "falling out of bed, getting out of bed (bed rails)", "amazon_bought_labels": [6000, 2000, 1000, 900, 400], "sum_floor": 10300, "price_range": "$12.99 to $168.94", "meta_ads": {"bed rail": "~690"}},
+  {"problem": "getting in and out of a car (door handles)", "amazon_bought_labels": [4000, 1000, 1000, 1000, 1000], "sum_floor": 8000, "price_range": "$9.49 to $15.16", "meta_ads": {"car door handle": "~210, one store since 2026-02-15"}},
+  {"problem": "a carer walking or moving a person (gait and transfer belts)", "amazon_bought_labels": [4000, 3000], "sum_floor": 7000, "price_range": "$7.90 to $16.99", "meta_ads": {"gait belt": "~44", "transfer belt": "~31", "who": "story pages written as a doctor, a medic and a 'Parkinson's Caregiver Journal', aimed at carers"}},
+  {"problem": "cannot reach to wipe (toilet aids)", "amazon_bought_labels": [3000, 1000, 1000, 900, 500], "sum_floor": 6400, "price_range": "$8.79 to $22.99", "meta_ads": {"toilet aid": "~3", "wiping aid": "none loaded"}},
+  {"problem": "a parent who loses track of the day and time (day clocks, reminder boards)", "amazon_bought_labels": [6000, 1000, 700], "sum_floor": 7700, "price_range": "$25.49 (clock), $148.75 and $152.99 (boards the family writes to)", "meta_ads": {"clock for seniors": "~17, The Alzheimer's Store 11 of them", "dementia clock": "~2", "day clock": "~290, mixed with unrelated ads"}},
+  {"problem": "a carer turning or lifting a person in bed (positioning pads)", "amazon_bought_labels": [2000, 1000, 1000, 600], "sum_floor": 4600, "price_range": "$19.34 to $27.99", "meta_ads": "not read"},
+  {"problem": "cannot bend to put on socks, buttons (dressing aids)", "amazon_bought_labels": [2000, 1000, 1000, 1000], "sum_floor": 5000, "price_range": "$7.98 to $21.92", "meta_ads": {"sock aid": "~61, story pages lead"}},
+  {"problem": "getting up from a couch or chair (stand assist rails, lifts)", "amazon_bought_labels": [900, 700, 700, 600, 500], "sum_floor": 3400, "price_range": "$9.99 to $49.99, one lift at $327.49", "meta_ads": {"stand assist": "~80"}},
+  {"problem": "a person who gets up at night unseen (bed exit and fall alarms)", "amazon_bought_labels": [700], "sum_floor": 700, "price_range": "$42.46", "meta_ads": {"fall alarm": "~12", "bed alarm": "~18"}}
+ ],
+ "left_out_and_why": {
+  "arthritis gloves, braces, massagers": "sold on a health claim the store may not make",
+  "wipes, pull ups, urinals, commode liners": "used up and reordered, heavy to post, bought where they are cheapest",
+  "walkers and rollators": "large and heavy",
+  "back scratchers, lanterns, kalimba, magnifier": "gifts with no problem behind them"
+ },
+ "loose_searches_also_run": {"jar opener for seniors": "~540", "grabber reacher tool": "~45", "shower grab bar": "~2,700 (mostly unrelated)", "toilet safety rail": "~120", "bed rail for elderly": "~2,100 (mixed)", "stand assist for elderly": "~630 (mostly unrelated)"}
+}

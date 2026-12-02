@@ -6081,6 +6081,350 @@ Asked about two open items, removing "For Christmas, order by December 5." from 
 - **Done:** the line is out of the two recipes and their captions. grandpa-chat is in `brand_post.QUEUE` and takes not-the-problem's place in the 2026-12-01 plan (both open on dad-on, so the pace test keeps its counts); not-the-problem waits in the queue.
 - **Still carrying the date:** gift-story, planned for 2026-12-05.
 
+## 2026-11-30, about 14:15 UTC: the mask offer is rebuilt from buyers' own words; its base is the man who wears it (owner: "Agreed")
+- **How it came:** the owner asked for "a more valuable offer", said no to 6 masks for $39.99 and to a list of
+  extras, liked three ideas "for now" ("You, at 85", "Season One", "The whole trip"), then stopped the guessing:
+  "why are we guessing an offer instead of building one based off the actual pain points of my target audience?"
+  and "Now let's build the grand slam offer ... Show me the ground base we're working with. You can even ignore our
+  current offer for this stage."
+- **Read for it, the same day ("Read now"):** 95 US verified reviews of this mask, one by one
+  (`research/findings/2026-11-30-q-0137.md`, texts in `product data/mask_us_reviews.json`).
+- **The base the owner agreed to, as shown:** the wearer is a man; the scene is home and work, not the ski hill;
+  the wanted result is "he puts it on and his family and the guys at work crack up"; written so that either he or
+  his wife can be the one who buys. One core offer for that one buyer first; other prices only later and in
+  sequence (Hormozi's order, told from Claude's memory of the books and three summaries, not the books' pages).
+- **Worries the offer must answer, in the order buyers raise them:** fit, not like the ads, arrival, a seller they
+  do not know; and the price gap ($10.97 median on eBay against our $18.00 and $39.99), which no extra closes.
+- **Not decided, not changed:** no price, page, listing or film changed. The films still talk to the dad who skis
+  with his buddies (narrowed 2026-11-25); whether they follow this base is its own question for the owner.
+  "You, at 85", "Season One" and "The whole trip" are kept as ideas, marked as Claude's guesses: no buyer asked
+  for them. Research q-0136 (who can make a custom face mask) stays open.
+- **Later the same day, what the owner answered to the offer's problem list:** 1 fit: "Whats the cleanest solution"
+  (shown: one line by the button, "Runs big. Made for a grown man's head.", not yet approved or live); 2 real
+  buyers' photos: already on the page; 3 arrival, 4 seller, 5 a card of ways to get the double take: "Ok" to
+  each; 6 a pack for his people: asked "Measured or guessed?" (62 of 95 reviews were packs at about $10; our own
+  orders are 4 singles to 1 pack); 7: "Let's find something that can't be compared".
+- **Read for 7 and after it ("Yes, search for the maker now", "Yes, measure it"):** a custom photo mask sells at
+  $24.99 elsewhere and one maker prints single pieces (`research/findings/2026-11-30-q-0136.md`, `q-0138.md`);
+  the owner then asked "What real measured pain does a balaclava solve". Answer shown: none measured; the gift
+  for a man is a real problem but buyers do not ask for a joke gift, and the gift swap is where a funny gift is
+  asked for (`q-0139.md`).
+- **The owner said "No" to ordering one custom mask sample** (about $9 to $10, Yoycol). No reason given. Do not
+  raise the sample again unasked. Nothing was ordered, no account opened, no page or price changed.
+
+## 2026-11-30, evening: after the mask failed the market tests, the next product is a common one with an offer only we have (owner: "2")
+- **How it came:** the owner asked "What would Alex hormozi research?", then "I wanted you to research all 3" (the
+  market, who is winning, the money per customer). Read and recorded: `research/findings/2026-11-30-q-0141.md`
+  and `q-0142.md`. Shown in plain words: a better offer will not fix the mask (no measured problem, a $13
+  impulse market past its peak, $109.61 of ads and 0 payments on the page); it sells on eBay and can stay
+  there; the method (market first) is what to keep. Asked "Do you agree with that direction?", the owner did not
+  answer yes or no and asked whether Mark's method agrees. It does (no painful problem, under his $25 margin).
+- **The three products of 2026-11-14 checked the same way ("Sure"):** `q-0143.md`. The toenail clipper is the
+  one where buyers name a real problem. The owner's objection: "But it's still a product that they can get not
+  only from me".
+- **Offered:** 1 a product only we have (own design or custom made; money and minimum orders), 2 a common product
+  with an offer only we have (one buyer, one problem, everything around it solved; Hormozi's and Mark's way).
+  **The owner: "2".**
+- **Not decided:** which product. No listing, page, price, ad or film changed today. The mask brand's daily
+  posting and its eBay listings run as before; nobody has said to stop them.
+
+## 2026-11-30, about 16:00 UTC: the clipper read on the laptop; the owner wants to start without paid ads (owner: "I want to start organically.")
+- **Read first:** `research/findings/2026-11-30-q-0145.md` (the older person buys for their own feet; the grown
+  child or spouse asks for a person, not a tool; sellers speak to the older person; the market filled in a month).
+- **What the owner asked and was told:** "What's the offer that only I have?" None exists yet. Shown: four
+  complaints an offer could answer (too hard to squeeze, smaller than pictured, breaks, awkward or cuts the skin).
+  "is that a strong enough offer to stop people from comparing prices?" Claude's answer: probably not, they are
+  promises around the same $9.99 clipper. "why don't their customers compare prices? And how can we top that?"
+  Claude's reading: the ad finds people who were not shopping, so the sellers' edge is paid ads tested in bulk.
+- **Asked whether paying for ads again is on the table, the owner: "I want to start organically."**
+- **Not decided:** which of the two buyers, and whether the clipper stays the product. Nothing live changed.
+
+## 2026-11-30, about 16:30 UTC: corrected: "start organically" is not "no ads" (owner: "I didn't say no ads at all never.")
+- **Claude's misreading:** the entry above and research q-0146 treated "I want to start organically" as "will not
+  pay for ads", and Claude proposed to drop the clipper when no unpaid clipper film over 100K views was found.
+- **The owner's words:** "I didn't say no ads at all never. I just said I want to start organically so I minimise
+  money wasted by doubling down on what's proven to work".
+- **What stands:** post unpaid first to learn what works, then put ad money behind what proved itself. The
+  clipper is not dropped. The finding, the queue and `docs/lanes.md` now say this. Nothing live changed.
+
+## 2026-11-30, about 16:45 UTC: keep researching toward a grand slam offer, wide first (owner: "I want to keep digging. I want a grand slam offer", "Research wide and niche down.")
+- **Before it:** asked "What do I offer that no one else does? And why is that more valuable? Measured.", the
+  answer shown was: today nothing; each of Claude's four ideas already exists at another seller; no measurement
+  of value exists until someone pays. Asked "Is that essential for success?", the answer shown was no: the
+  sellers who win sell the same clipper. To the offer of first film ideas the owner said "Not yet".
+- **The owner's words:** "I want to keep digging. I want a grand slam offer", then "Research wide and niche down."
+- **Claude's reading, said back to the owner and not yet confirmed:** stop digging only the clipper; lay many
+  problems side by side with numbers, then narrow to one buyer and one problem. Started inside the audience
+  already measured (older people at home and the family who care for them); the owner was told to say so if a
+  wider field was meant.
+- **Done on it:** `research/findings/2026-11-30-q-0148.md`, a board of 14 problems. Waiting: the owner's yes on
+  a short list of five for the deep read. Nothing live changed.
+
+## 2026-11-30, about 17:45 UTC: the five were read; narrowed to the family carer of a person with memory loss; the margin then failed (owner: "Do the deep dive read on these five.", "Yes")
+- **Read on the owner's word:** `research/findings/2026-11-30-q-0149.md` (537 Amazon reviews). Two of the five
+  share one buyer, the grown child or spouse caring for someone with memory loss (day clocks, night alarms), who
+  also pays $148.75 for a screen the family sends reminders to. The toilet aid and the carer belt fell away.
+- **The owner asked** "I want to say yes but why may it check all the boxes we're currently missing?" Shown:
+  four boxes checked (pain, money, few advertisers, unpaid films reach this buyer), two maybe, four open (margin,
+  what the store may say, reaching the buyer, making the films). Asked "Is that enough for a yes?", **the owner:
+  "Yes"**.
+- **Read first because it could end it:** the margin (`research/findings/2026-11-30-q-0150.md`). A single unit
+  from the supplier lands at about what the US brands sell for from US stock. The clock and the alarm miss Mark's
+  line; the screen passes on paper but is a different product.
+- **Not decided:** whether to keep this buyer and look for what else they pay for, or to go back to the clipper.
+  Nothing live changed. No price, page, listing, ad or film was touched all day.
+
+## 2026-11-30, about 19:00 UTC: a product for the carer was searched; none passes cleanly (owner: "This is annoying", "Ok. Find me such product.")
+- **The owner's words after the margin failed:** "This is annoying". Told plainly what the day gave: the mask
+  cannot be fixed by an offer; the clipper sells only the way everyone sells it; one buyer worth keeping. Then:
+  "Ok. Find me such product."
+- **Read:** `research/findings/2026-11-30-q-0151.md`. What this buyer buys on Amazon lands from our supplier at
+  about Amazon's price. One comes close, the anti-strip suit, with a small market and risks in sizes and quality.
+- **Claude's reading, not the owner's:** the wall hit three times today is how the store buys (single units
+  from China), not which buyer it sells to.
+- **Not decided.** Nothing live changed.
+
+## 2026-11-30, late: the suit shown; a test of the clipper refused; a scoreboard of boxes (owner: "Show me the suit", "I don't know. what would you do?", "No. I want more boxes checked.")
+- **Shown:** the leading brand's suit and our supplier's two, whose pictures look computer made. Asked what
+  Claude would do, the answer given was Claude's opinion: not the suit; stop researching and run one small
+  unpaid test of the clipper aimed at the grown child. **The owner: "No. I want more boxes checked."**
+- **Claude's reading, said back:** keep looking until a product checks more of the same list of boxes.
+- **Done on it:** `research/findings/2026-11-30-q-0152.md`, 15 candidates against eight boxes. The rolling knife
+  sharpener checks the most (5 yes, 2 half, 1 no); the clipper is next.
+- **Not decided.** Nothing live changed.
+
+## 2026-11-30, night: the scoreboard shown; a wider hunt found nothing better (owner: "Keep looking")
+- **Shown:** `research/findings/2026-11-30-q-0152.md`, the rolling knife sharpener leading with five boxes. Asked
+  whether to read it in depth or keep looking, **the owner: "Keep looking"**.
+- **Done on it:** `research/findings/2026-11-30-q-0153.md`. 215 products, 15 costed at the supplier: none costs a
+  third of its Amazon price. The sharpener stays the best found.
+- **Claude's reading, not the owner's:** more searching of this kind will not find it; the sum itself has to
+  change (cost, or a price above Amazon's that holds).
+- **Not decided.** Nothing live changed.
+
+## 2026-11-30, night: what the owner is looking for: an edge, a less crowded arena, the narrowing on angle and offer (owner, in full below)
+- **Asked** "what are we even looking for?", the answer shown was: one product to build the next offer on; only
+  three boxes decide whether it can work (a real problem, buyers pay, we profit); the sharpener and the clipper
+  pass those and are crowded.
+- **The owner:** "It is still what I want, but I also want an edge. Something only I do. doesn't have to be
+  something big, just something that stops people from "comparing on price". And if that means sacrificing one
+  thing for the other, I might consider it. I don't know if I can compete in very crowded places as well, so I
+  would prefer a less competitive arena. Maybe that means niching down, and not necessarily on the product side,
+  but maybe on the marketing angle and my own unique offer."
+- **Claude's reading, said back:** stop hunting for a perfect product; inside the closest products look for a
+  narrow group of buyers nobody speaks to, in their own words, and what an offer made only for them would hold.
+- **Nothing live changed.**
+
+## 2026-11-30, night: two narrow groups found; two offers drafted side by side (owner: "Can we try both?", "yes")
+- **Shown:** `research/findings/2026-11-30-q-0154.md`. Two narrow groups nearly unspoken to: the first nights
+  with a new puppy (heartbeat toy; quiet arena, thinner margin) and the family buying the clipper for him or her
+  (wide margin, crowded product).
+- **The owner:** "Can we try both?" Told yes, two small unpaid tests side by side, about double the work, no ad
+  money; asked whether to draft both offers for judging: **"yes"**.
+- **Done on it:** `docs/two-offers-draft-2026-11-30.md`. A draft only: no price set, nothing built, listed or
+  posted. Each offer lists what must be checked on a real unit before a word of it may be used.
+- **Nothing live changed.**
+
+## 2026-11-30, night: both drafts read right; the guides drafted from published advice (owner: "Yes, both good")
+- **The owner, on `docs/two-offers-draft-2026-11-30.md`:** "Yes, both good". Recorded as a yes on the wording as
+  shown; no price, purchase or live step was asked for or given.
+- **Done on it:** `docs/two-offers-guides-draft-2026-11-30.md`: the supplier units' real specs, and the two
+  guides written from the American Kennel Club, Humane World for Animals, ASPCA, Mayo Clinic, MedlinePlus,
+  HealthLink BC and the American Academy of Dermatology.
+- **Found on the way, for the owner:** the American Kennel Club warns that torn plush toys can choke a dog and
+  to supervise new toys, so Offer 1 cannot be called safe; the clipper unit carries a brand name (OLOEY) and
+  no stated size. Nothing live changed.
+
+## 2026-11-30, night: better units looked for (owner: "Yes, find better units")
+- **Read:** `docs/two-offers-guides-draft-2026-11-30.md`, section "Better units". No puppy toy listing shows a
+  sealed heart; Amazon has heartbeat toys at $17 to $22. Unbranded angled clippers exist (500+ orders), but no
+  listing of that kind states its size.
+- **Where it stands:** both offers need a real unit held and checked before any line about safety or size can
+  be said. Buying units is the owner's call; nothing was ordered. Nothing live changed.
+
+## 2026-11-30, night: no sample orders (owner: "I'm not going to order by hand. give me a short summary")
+- **Asked** whether to order one sample of each unit to check in hand, **the owner: "I'm not going to order by
+  hand."** Claude's reading, said back: no samples are ordered; the two offers stay drafts and the lines about
+  the puppy toy's safety and the clipper's true size cannot be used until a unit is checked some other way.
+- Nothing was ordered. Nothing live changed.
+
+## 2026-11-30, night: the supplier's own buyers read, after the owner asked why it had not been done (owner: "Why didn't you do that by now?")
+- **The owner asked** what the puppy toy's weakness is, what would fix it, and then why the supplier's buyer
+  reviews and photos had not been read. Claude's answer: it should have been; the lesson was already in memory
+  (look at buyer photos before describing a product).
+- **Read:** 249 supplier reviews, 6 photos (`docs/two-offers-guides-draft-2026-11-30.md`, last section). The
+  heart is a hard plastic box with a screwed battery door; the main complaint is noise, not tearing.
+- Nothing ordered, nothing live changed.
+
+## 2026-11-30, late: picked up again: a quieter puppy unit looked for (owner: "Ok", then "I want to pick it up again")
+- **Claude's reading, said back:** continue the puppy offer: look for a quieter or adjustable heartbeat, get the
+  best unit's shipping, re-aim Night One at "the gentle start".
+- **Found:** no unit with a volume setting; "battery-free" claims contradicted by buyers; best unit
+  1005008983085191 landed $17.74. Night One re-aimed in the drafts. Nothing ordered, nothing live changed.
+
+## 2026-11-30, late: fix the puppy offer's weakness, not with the same product (owner: "Fix it", "Not the price problem.", "Whick do you think?", "Does it only have to be the same product?", "yes")
+- Claude first read "Fix it" as the price problem; the owner: "Not the price problem." Asked which, the owner
+  asked Claude's view: the noise. The owner then asked whether it has to be the same product: no, the buyer and
+  the problem are what was found. **"yes"** to looking at other first night products.
+- **Read:** `research/findings/2026-11-30-q-0155.md`. The litter scent blanket; breeders already send one home
+  with every puppy in a go-home pack. Nothing ordered, nothing live changed.
+
+## 2026-11-30, late: the scent blanket for both buyers (owner: "Look into both. It seems like a products that might suit both avatars.")
+- **Read:** `research/findings/2026-11-30-q-0156.md`. The new owner needs the idea explained; the breeder already
+  does it, spends on go-home packs and is reachable. Nothing ordered, nothing live changed.
+
+## 2026-11-30, late: two scent blanket offers drafted, one for each buyer (owner: "Why not build the offer for both avatars?")
+- Claude had proposed the breeder alone; the owner asked why not both. Answered: no reason not to; one product,
+  two offers; the breeder knows the idea, the owner must be told it.
+- **Drafted:** `docs/scent-blanket-offers-draft-2026-11-30.md` (Offer A for the breeder, Offer B for the new
+  owner). No price, nothing built, ordered or live.
+
+## 2026-11-30, late night: scent blanket offers written (owner: "keep looking. I believe in you", "Keep looking", then "Yes, write them")
+- **Found first:** the AKC advises a blanket that smells like the mother; puppies know their mother's smell (Hepper
+  1994); a familiar smell lowered a stress hormone in dogs left alone (2016, 28 dogs); forum owners using the
+  blanket alone 8 good, 1 bad. No test on puppies, so no promise of less crying (q-0157 to q-0159).
+- **Written:** `docs/scent-blanket-offer-copy-2026-11-30.md`, both offers. No stranger's quote used as a
+  testimonial. Waiting on the owner: the wording, each price, the promise. Nothing live changed.
+
+## 2026-11-30, late night: scent blanket supplier picked; changed line approved (owner: "It stands")
+- **Blanket:** AliExpress 1005010031406132, 70 x 50 cm, landed $7.32 to $7.84 for one, 7 to 13 days
+  (`docs/scent-blanket-offer-copy-2026-11-30.md`). "with sewn edges" replaced (photos show a bound edge) by
+  "Soft flannel blankets, 70 x 50 cm, or 100 x 76 cm for big breeds"; the owner approved it.
+- Still the owner's: prices, the promises. Not read: freight on several in one order. Nothing live changed.
+
+## 2026-11-30, night: scent blanket dropped; the search restarts with a "free or $2" test first (owner: "Yes")
+- **The owner asked** "So a customer needs to take the blanket to the breeder and just tell him hey put this
+  under his mom for a couple a days???", then "What do you think?". Claude's answer: drop both offers; any towel
+  plus the AKC's free advice gives the owner the same result, and breeders get plain blankets at $1.80 each.
+- **Claude's mistake, said to the owner:** the claims were checked many times, but not the first question,
+  could the buyer get the same result free or from a $2 version.
+- **The new rule for the search (owner: "Yes"):** a product passes only if the buyer cannot get the result free
+  or cheaper elsewhere, because the item does something better or the offer adds what they cannot make
+  themselves. Margin and wording come after.
+
+## 2026-12-01: starting properly (owner: "No. I want to start properly", "Start", then "None")
+- **Method:** the market first, then the offer, then the product, from Mark's and Alex's own words
+  (`docs/market-method-2026-12-01.md`).
+- **Alex's first question,** which group the owner knows from personal experience: the owner: "None". So every
+  group must pass all four of his tests (in pain, growing, easy to find, can pay).
+
+## 2026-12-01: the market for step 3 (owner: "Older dog owners")
+- **Picked from** the two groups that passed all four of Alex's tests in step 2
+  (`research/findings/2026-12-01-q-0164.md`): dog owners with an older dog (37,450 a month bought at $35+ on
+  Amazon, median $39.99) over adult children buying for an aging parent.
+- **Next:** step 3, the group's pains in its own words; then the offer; then the product and Mark's margin.
+
+## 2026-12-01: step 4, the older dog offer drafted (owner: "Yes, build the offer")
+- **Draft:** `docs/older-dog-offer-2026-12-01.md`, for the bed and couch. Waiting on the owner: the wording, the
+  promise and the price. Nothing live changed.
+
+## 2026-12-01: the older dog offer is a new brand, sold on its own lander (owner)
+- **The owner:** "The offer would not be sold on eBay, but on a lander similar to the masks page. We're building
+  another brand, just properly this time." Then "Continue anyway. I don't care about the charter".
+- **What it changes:** buyers see the offer, not competing listings, so the price is set on the offer's value
+  (Mark sells from his own site at $100 to $400 an order). Amazon's price stays as proof of what buyers pay
+  today, not as a cap. The charter's second brand gate already reads WAIVED (2026-11-25).
+
+## 2026-12-01: Mark's minimum dropped for the older dog brand; prices are tested (owner)
+- **The owner:** "I don't care about mark's minimum rule." then "We test prices", "until we find which the highest price that sells".
+- **What it changes:** no $25 and 3 times floor decides a product or a price for this brand; the price is found
+  by testing it on the lander. Claude's note, said once: when ads run, each sale's ad cost still has to fit
+  under the price.
+
+## 2026-12-01: older dog brand, a launch discount allowed in the price test (owner)
+- **The owner:** "we can start with a discount at first just to get some sales going if that might help".
+- **Unit picked by Claude from buyers' reviews:** 1005008831286839, backup 1005008798927330
+  (`research/findings/2026-12-01-q-0167.md`). Nothing ordered, nothing live.
+
+## 2026-12-01: the older dog brand is named "Up Again" (owner: "1", from five names Claude suggested)
+- **Checks, 2026-12-01:** upagain.com and getupagain.com are registered (upagain.com showed no site);
+  upagaindog.com, upagaindogs.com, upagainpets.com, upagainco.com and shopupagain.com read as not registered
+  (registry lookup, not a guarantee). A web search found no "Up Again" trademark in pet or mobility goods; the
+  nearest are UP DOG (pet toys), WALKIN' WHEELS and K9 CARTS. A USPTO search was not run.
+- Buying a domain is the owner's. The lander draft now reads Up Again.
+
+## 2026-12-01: Up Again launch price, promise, no test order (owner, three answers)
+- **Price:** "$69, launch price" (shown as a launch price for the first 50 families, then $89). Cost $26.48
+  delivered (Petfairs). Prices are tested upward as it sells.
+- **Promise:** "Uses them or refund": if the dog is not going up on its own within 14 days, a full refund and
+  the buyer keeps the steps. Each claim costs the full $26.48.
+- **Test order:** "No need test order. find everything online". So: the supplier's product photos, its stated
+  delivery times, and reviews of the same unit found online.
+
+## 2026-12-01: Up Again steps are for small dogs up to 25 lb (owner: "ok. up to 25")
+- **Shown first:** of 235 foam step owners who named a weight, 83% happy up to 15 lb, 59% from 16 to 25 lb
+  (research/findings/2026-12-01-q-0171.md). The lander draft now says "for small dogs up to 25 lb", the $69
+  launch price, the 14 day promise, and to zip the two pieces and check them.
+
+## 2026-12-01: Up Again page may use real buyers' photos of the steps, risk accepted (owner: "I accept the risk")
+- **What:** buyers' own review photos of the same unit (found online, e.g. the ZOMISIA twin on Amazon), each
+  checked against the build (4 steps, two pieces, zip), labelled "A buyer's own photo", as on the masks page
+  (owner "yes buyers photos from reviews", 2026-11-12). The photos belong to their takers; the owner accepts the
+  takedown risk.
+- **Why the label (said to the owner):** it makes the photo proof, and without it a stranger's photo reads as our
+  customer's, which US rules treat as a deceptive testimonial.
+
+## 2026-12-01: all four buyer photos go on the Up Again page (owner: "All four")
+- The four real buyers' photos of the same 4 step unit (Amazon B0D93SVX2L review images 81NJLvGPi-L, 61Lz9iz4S-L,
+  71XbjTEij2L, 71-07BFTtgL) are on the lander draft, each labelled "A buyer's own photo". Saved in
+  cloudflare/pages/drafts/older-dog/img/. Nothing live.
+
+## 2026-12-01: Up Again two sets at $119 (owner: "ok 2 sets", "yes 119")
+- Two sets (bed and couch) $119, $59.50 a set; cost $52.96 delivered. On the lander draft. Nothing live.
+
+## 2026-12-01: Up Again fulfilment, by hand first (owner: "I will for start, build a tool later.")
+- Each paid order: the owner places it at Petfairs (item UUWWU0200502, the buyer's colour) to the buyer's US
+  address from PayPal, and emails the tracking number. A tool to do this comes later, when orders justify it.
+
+## 2026-12-01: Up Again lander check answered (owner, item by item)
+- **Kept:** "1. keep struck-through." ($89 struck through; Claude said once that US rules treat a made-up "was"
+  price as deceptive). "2. keep it." (first 50 families, then $89). "6. keep it." (non slip bottom, stay put;
+  Claude's bracketed note removed as it was never for buyers). "7. keep it." (3 to 8 days).
+- **Fixed:** "3. fix" (privacy, shipping and refund page added; "who we are" filled with a plain true line);
+  "4. fix whatever" (height wording); "5. fix i guess" (footprint shown as a range); "8. ok whatever fix" (the
+  first three days plan is on the order page).
+
+## 2026-12-01: Up Again going live, the project and the hero (owner: "start now", "Keys added", "Keep it")
+- **Project:** Cloudflare Pages `upagain`, address upagain-al6.pages.dev (the plain name was taken); the draft on
+  draft.upagain-al6.pages.dev. The owner set PAYPAL_CLIENT_ID and PAYPAL_CLIENT_SECRET on it (Production).
+- **Buy box photo:** after the owner's "no images??", Petfairs' own photo of each colour, switching with the colour.
+- **Hero:** a staged bedtime photo made in the owner's Gemini from Petfairs' grey photo (an old terrier climbing the
+  four steps onto the bed, its owner smiling), unlabelled; the buyers' photos follow it. Owner: "Keep it".
+- **Known:** the buyers' photos show a different cover weave from Petfairs' photos.
+- **Published (owner: "Yes, publish"):** https://upagain-al6.pages.dev, draft banner and noindex removed (the thank you
+  page stays noindex); `bash cloudflare/upagain/deploy.sh main`. Checked: the page at 375 px, PayPal buttons load, and
+  the keys work (PayPal made an unpaid $69 order, 065086164D616614S, left to expire). No paid test order: owner "Skip the test"
+  (2026-12-01); the first real buyer's order is the first full check.
+
+## 2026-12-01: Up Again traffic, organic first (owner: "no ads yet. we start organically. ads later.")
+- Asked for an exception to META_AD (never, 2026-11-16) for three Up Again still ads: **no.** The dial stays never.
+  The three ads stay drafted in `docs/upagain-ads-2026-12-01.md` and `brand/upagain/ads/` for later.
+- Traffic starts organic: the Up Again Facebook Page (made today, id 61596717167592), an Instagram and a TikTok
+  (the owner signs up: password and code are the owner's), Google's free Shopping listings (Merchant Center: the
+  owner's account and terms), and films for the brand.
+
+## 2026-12-01: Up Again non-US block and order checklist; rating line stays (owner: "Yes, fix them", then "no this")
+- **Yes:** the checkout reads the address first and does not charge outside the US; the order checklist is
+  `docs/upagain-orders.md`. Not published: the live site changes only on the owner's yes.
+- **No:** to Claude's suggestion to put "on Amazon, sold as ZOMISIA" in the visible rating line and show stars that
+  match 4.6 (owner: "no this"). The rating line and stars stay as they were.
+
+## 2026-12-01: Up Again, only the 5 step photo taken off the live page (owner: "Yes")
+- Published from a copy of 4a0d876b (what was live) with `buyer-brown-bed.jpg` and its line removed, nothing else.
+  Checked at 375 px: 5 gallery photos, no sideways scroll, PayPal buttons load.
+- **This branch is ahead of the live site** (the US block, the maker's photos, three more photos removed): none of
+  those has the owner's yes. Do not run `deploy.sh main` from it without one.
+
+## 2026-12-01: Up Again, free traffic on all platforms (owner: "Yes start with free traffic. All platforms. Build brand. Go")
+- Started: `docs/upagain-brand-kit-2026-12-01.md` (names, bios, sign up steps, three first posts, film guesses).
+- No paid ads. No post is approved yet: each needs a yes to the exact picture and words. Posts a day: not decided.
+
+## 2026-12-01: first two Up Again Reels posted (owner: "Yes, post both", then "Post as normal Reels")
+- Films 1 (the back) and 3 (the floor) of `experts/brands/up-again/pieces/night-pain/`, top of funnel, no product,
+  AI label set: https://www.instagram.com/reel/DgauppItiaj/ and https://www.instagram.com/reel/Dgausk2sHAb/.
+- Trial Reels were asked for; Meta refused trial_params for our app, so they went out as normal Reels.
+- Up Again is not in `brand_post.py` yet; these two were posted by a one-off call to its functions.
+
 ## 2026-12-02, about 07:50 UTC: Up Again comes first (owner: "Fuck eBay sales. I'm trying to grow a personal brand", "yes go ahead")
 Asked how to improve the repository, then told that all 7 charter goals serve the eBay and Etsy store, the owner said "Fuck eBay sales. I'm trying to grow a personal brand", and named it: "Up Again is the new brand that I opened an Instagram account for. It's connected to my Facebook account and it's selling dog stairs so that for old dog owners whose dog can't get up on the bed anymore by themselves." Claude proposed one plan (the goal first, the posting tool connected, the brand files started, 5 first films for old dog owners shown before anything is posted), said the same tools had brought @oldmanwinterco 14 followers from 95 posts, and the owner said "yes go ahead".
 - **Done:** charter goal `up-again`, rank 0, above goal 1 (rank 0 keeps every record that names goal 1 to goal 9 true). Its gauge `brand_account` (goals.py) reads @upagaindogs' followers and posts from Meta each morning; on 2026-12-02: 0 followers, 2 posts. No follower target: it measures until the owner sets one.
@@ -6092,3 +6436,11 @@ Asked how to improve the repository, then told that all 7 charter goals serve th
 Asked first "Why are you guessing instead of checking what is already validated for the masks brand ... and integrating that to the new brand?", after Up Again's first brief was built from fresh web research and Claude suggested a metric (shares) that the first brand had already measured as weaker than skip rate (83% against 60%, `experts/brands/old-man-winter/results.md` 2026-11-26).
 - **Done:** one rule for every task in the root `CLAUDE.md`: before finding out a fact or testing anything, use what is already known and validated, say where it is, and find out or test only what is not; a validated answer is reopened only by new evidence against it, said first. `experts/CLAUDE.md`, `experts/CONTEXT.md` (stage 1 reads it) and `research/CLAUDE.md` point to it; a new brand starts with `carried-over.md` (template in `experts/_templates/brand/`).
 - **Done:** `experts/brands/up-again/carried-over.md` applies the first brand's validated lessons to Up Again; its brief changed by them (film 1 real footage only or dropped; films 2 and 4 lose their first person lines; 5 to 9 s; skip rate first).
+
+## 2026-12-02: cloud session and this computer merged (owner: "Yes, merge")
+- **Rule used:** where they overlap, this computer wins; the cloud work was a proposal.
+- **Kept from the cloud:** charter goal `up-again`, its gauge and `brand_post --brand=`; the "never learn the same thing twice" rule and `carried-over.md`; `audience.md`, `evidence.md`, `promise.md` (marked as overlapping our own buyer and film documents); the unrelated Old Man Winter records.
+- **Replaced by this computer's facts:** `product.md` (the product is known and live), `results.md` (4 Reels), the brief `first-five` (superseded by `pieces/`), and the calendar item `up-again-start` (only the bio link stays open).
+- **One folder:** `experts/brands/up-again/` (the old `upagain/` pieces and brief moved in).
+- **Research ids:** both sides had used q-0136 to q-0156 for different questions. This computer's keep their numbers; the cloud's q-0136 to q-0156 are now q-0175 to q-0195 (so its answered q-0153 and q-0154 are q-0192 and q-0193). Older journal lines still show the old numbers.
+- **Open for the owner:** whether `carried-over.md`'s "film 1 real footage only" stands (the 4 posted Reels are AI clips), and one refund wording (bio "full refund" against the page's 14 day "keep them").

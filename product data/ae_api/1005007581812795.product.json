@@ -1,0 +1,204 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#Silvery Big",
+      "offer_sale_price": "2.95",
+      "sku_id": "12000041382309458",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.15",
+      "offer_bulk_sale_price": "2.95",
+      "sku_available_stock": 11,
+      "id": "14:10#Silvery Big",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S3e877bded052436d922cf5b9feabafcaI.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Silvery Big",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Silver Small",
+      "offer_sale_price": "2.59",
+      "sku_id": "12000041382309459",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.77",
+      "offer_bulk_sale_price": "2.59",
+      "sku_available_stock": 0,
+      "id": "14:29#Silver Small",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S6f4d0f03260743eea48960ddad059b30w.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Silver Small",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black Big",
+      "offer_sale_price": "2.99",
+      "sku_id": "12000041382309460",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.20",
+      "offer_bulk_sale_price": "2.99",
+      "sku_available_stock": 11,
+      "id": "14:193#Black Big",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa1a21697f58a4470943c531f872e0bf0T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black Big",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052#Black Small",
+      "offer_sale_price": "2.59",
+      "sku_id": "12000041382309461",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.78",
+      "offer_bulk_sale_price": "2.59",
+      "sku_available_stock": 0,
+      "id": "14:1052#Black Small",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S4970385391d2440c9cf6eea60baa56e1n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black Small",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Scd2803c4b8d8433985d4ae7913969a8be.jpeg;https://ae01.alicdn.com/kf/S807359dd39e54f96bb996597868f580eF.jpg;https://ae01.alicdn.com/kf/S1e79879fd1b84e7bbb3143fd80097c09Z.jpg;https://ae01.alicdn.com/kf/Sb37eafbd00e34c6085d165eb50b4052e7.jpg;https://ae01.alicdn.com/kf/Sb33328c8ec3a4d6bb6de5e3ef2579de46.jpg;https://ae01.alicdn.com/kf/Sb9b3f7ccb55941248a4c09def83f9286C.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 1,
+    "package_length": 10,
+    "gross_weight": "0.051",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007581812795,
+    "sub_product_id": "{\"US\":3256807395498043}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4128e247f6ce4515842194784b783a83T.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1a7affdf51c04294a2df64e1e05cfc79s.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1f1a239d4df442aeb0a1f7f2997eef152.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa40ac20c3ed748f18967ec992569e28d2.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf69306929a7c4e92831d88e6513032844.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7ba5aff7141b41478564e80eb33b1cc0f.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa853767b89c04907864be5e2fc8855cfb.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}}]}",
+    "subject": "High quality Nail Clippers Stainless Steel Two Sizes Are Available Manicure Fingernail Cutter Thick Hard Toenail Scissors tools",
+    "evaluation_count": "258",
+    "sales_count": "3000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001305,
+    "product_id": 1005007581812795,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S4128e247f6ce4515842194784b783a83T.jpg?width=800&height=800&hash=1600\"><br>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S1a7affdf51c04294a2df64e1e05cfc79s.jpg?width=800&height=800&hash=1600\"><br>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S1f1a239d4df442aeb0a1f7f2997eef152.jpg?width=800&height=800&hash=1600\"><br>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sa40ac20c3ed748f18967ec992569e28d2.jpg?width=800&height=800&hash=1600\"><br>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sf69306929a7c4e92831d88e6513032844.jpg?width=800&height=800&hash=1600\"><br>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S7ba5aff7141b41478564e80eb33b1cc0f.jpg?width=800&height=800&hash=1600\"><br>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sa853767b89c04907864be5e2fc8855cfb.jpg?width=800&height=800&hash=1600\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1981781031,
+      "attr_name": "Brand Name",
+      "attr_value": "TaoTips"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353026,
+      "attr_name": "Application",
+      "attr_value": "Finger"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000204,
+      "attr_value_id": 200002961,
+      "attr_name": "Item Type",
+      "attr_value": "Clipper & Trimmer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104038129,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "TaoTips Nail Art Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "d742e9b117960671388256055",
+  "_trace_id_": "2140f89017960671388238491e1129"
+ }
+}

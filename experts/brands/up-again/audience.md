@@ -1,5 +1,7 @@
 # Up Again: audience
 
+> Merge note 2026-12-02: Overlaps `docs/upagain-buyer-2026-12-01.md` (our own buyer document, written 2026-12-01 on this computer). Read both; where they differ, the buyer document and the live page win.
+
 Method: `../../01_audience/METHOD.md`. Every line: claim, then (source type, date). All pages read 2026-12-02; sources
 [S#] listed at the end. "Verified" sources were checked word for word against the page; "fetch" sources were read
 through a fetch tool only, so recheck before quoting one in public. No source yet is our own buyers or commenters

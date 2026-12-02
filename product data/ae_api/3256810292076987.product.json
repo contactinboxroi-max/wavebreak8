@@ -1,0 +1,246 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Coffee",
+      "offer_sale_price": "5.86",
+      "sku_id": "12000052540337058",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.72",
+      "offer_bulk_sale_price": "5.86",
+      "sku_available_stock": 2994,
+      "id": "14:29#Coffee",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S4bd67d4e68494af395a18673d4f3dcd7t.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Coffee",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Khaki",
+      "offer_sale_price": "5.86",
+      "sku_id": "12000052540337059",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.72",
+      "offer_bulk_sale_price": "5.86",
+      "sku_available_stock": 2990,
+      "id": "14:193#Khaki",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Se520080e7dd04dfeaa778f96a462b1839.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Khaki",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#White",
+      "offer_sale_price": "5.86",
+      "sku_id": "12000052540337060",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.72",
+      "offer_bulk_sale_price": "5.86",
+      "sku_available_stock": 2996,
+      "id": "14:175#White",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S4efcc1e0544447c0bc5d2e5477e8149a8.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S1fb4d6d5b7bf454c82369ddd5f06c0ebt.jpg;https://ae01.alicdn.com/kf/Sfac7178703ab4bf891f0e71ee220a5bat.jpg;https://ae01.alicdn.com/kf/Sac5c1ddf6ba14c1d9eef70434cd4d464c.jpg;https://ae01.alicdn.com/kf/Sb7f794e0623548d98f2bfcbe2616f596U.jpg;https://ae01.alicdn.com/kf/Sc78d0fc61826478bb42a927cdac225b0I.jpg;https://ae01.alicdn.com/kf/S89f75d7fe3b34f4ca6c25d69763957b5F.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.030",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010478391739,
+    "sub_product_id": "{\"US\":3256810292076987}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Name: Cute Bear Keychain\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shipping : If the order is more than $10, free shipping AliExpress Standard Shipping.If the order is more than $180, free shipping DHL, EMS, Fedex\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Sales model: Drop shipping and custom services are available.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hd8ff8f407f45497c82eba5437a9040bev.jpg\",\"style\":{\"width\":930,\"height\":58}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1fb4d6d5b7bf454c82369ddd5f06c0ebt.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sac5c1ddf6ba14c1d9eef70434cd4d464c.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfac7178703ab4bf891f0e71ee220a5bat.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S89f75d7fe3b34f4ca6c25d69763957b5F.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb7f794e0623548d98f2bfcbe2616f596U.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc78d0fc61826478bb42a927cdac225b0I.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6bf94cbdcf7841c9996206ae73082468h.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4bd67d4e68494af395a18673d4f3dcd7t.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se520080e7dd04dfeaa778f96a462b1839.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4efcc1e0544447c0bc5d2e5477e8149a8.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0cd5bca89f9e44c1b9b1ae0a9dc908aaG.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9e923c6b694e43d89dd141a58cac0709N.jpg\",\"style\":{\"width\":930,\"height\":1322}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7d681b3085084c6cb30c67b2acb69115C.jpg\",\"style\":{\"width\":930,\"height\":720}}}]}",
+    "subject": "Striped Sweater Teddy Bear Keychain, Handmade Yarn Crossbody Bag Pendant, Cartoon Backpack Hanging, Creative Gift for Women",
+    "evaluation_count": "3",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.3",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200000174,
+    "product_id": 3256810292076987,
+    "detail": "<p>Product Name: Cute Bear Keychain</p><p><br/></p><p>Shipping : If the order is more than $10, free shipping AliExpress Standard Shipping.If the order is more than $180, free shipping DHL, EMS, Fedex</p><p><br/></p><p>Sales model: Drop shipping and custom services are available.</p><p><br/><br/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/Hd8ff8f407f45497c82eba5437a9040bev.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1fb4d6d5b7bf454c82369ddd5f06c0ebt.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sac5c1ddf6ba14c1d9eef70434cd4d464c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfac7178703ab4bf891f0e71ee220a5bat.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S89f75d7fe3b34f4ca6c25d69763957b5F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb7f794e0623548d98f2bfcbe2616f596U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc78d0fc61826478bb42a927cdac225b0I.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6bf94cbdcf7841c9996206ae73082468h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4bd67d4e68494af395a18673d4f3dcd7t.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se520080e7dd04dfeaa778f96a462b1839.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4efcc1e0544447c0bc5d2e5477e8149a8.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0cd5bca89f9e44c1b9b1ae0a9dc908aaG.jpg\" slate-data-type=\"image\"/><br/></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><img src=\"https://ae01.alicdn.com/kf/S9e923c6b694e43d89dd141a58cac0709N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7d681b3085084c6cb30c67b2acb69115C.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203401056,
+      "attr_name": "Brand Name",
+      "attr_value": "YIZIZAI"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400006401,
+      "attr_value_id": 8154131,
+      "attr_name": "Group",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 20259,
+      "attr_value_id": 200004095,
+      "attr_name": "Theme",
+      "attr_value": "Cartoon"
+     },
+     {
+      "attr_name_id": 20259,
+      "attr_value_id": 23399582356,
+      "attr_name": "Theme",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 229241320,
+      "attr_value_id": 23399582356,
+      "attr_name": "Button",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 400,
+      "attr_name": "Metals Type",
+      "attr_value": "Zinc Alloy"
+     },
+     {
+      "attr_name_id": 20703,
+      "attr_value_id": 1981769057,
+      "attr_name": "Festival",
+      "attr_value": "Non-holiDay"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000871,
+      "attr_name": "Item Type",
+      "attr_value": "Key chains"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "K390"
+     },
+     {
+      "attr_name_id": 200000784,
+      "attr_value_id": 31,
+      "attr_name": "Shape\\pattern",
+      "attr_value": "Animal"
+     },
+     {
+      "attr_name_id": 99,
+      "attr_value_id": 200744531,
+      "attr_name": "Compatibility",
+      "attr_value": "All Compatible"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature",
+      "attr_value": "Cute Bear Keychain"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "25.5cm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Weight",
+      "attr_value": "about 50g"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Dropshipping or wholesale",
+      "attr_value": "Yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101261805,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "YIZIZAI Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bafcbae17960604656106820",
+  "_trace_id_": "2141315917960604656063382e0fc3"
+ }
+}

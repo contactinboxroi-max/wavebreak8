@@ -17,3 +17,7 @@ Method: `../../04_platforms/METHOD.md`.
   Two films, 145 views in all, nothing sent or kept: a starting count, not a finding. Both open on a question to the
   owner of an old dog. **What the next briefs change:** test more than one reason to follow at once
   (`promise.md`), and read skip rate first, then shares and saves for each 100 reached (`../../../social/CLAUDE.md`).
+- 2026-12-02 (merge note): two more Reels were posted by hand through Meta's API on 2026-12-02 around 08:20 UTC, both
+  AI-made and labelled: "Who lifts their old dog onto the bed every night?" (film A, reel DgcHIduC9HP) and "Does your
+  old dog wake you at 2 a.m. to get on the bed?" (film B, reel DgcHNeRCdSq). Four Reels in all. Their numbers are not
+  read yet; read them about a day after posting. Records of each film: `pieces/night-pain/`.

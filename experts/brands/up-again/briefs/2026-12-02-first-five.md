@@ -1,7 +1,7 @@
 ---
 brand: up-again
 date: 2026-12-02
-status: proposed   # proposed | yes | made | posted | dropped
+status: superseded   # by pieces/ (long-run-up, floor-night, night-pain, bedtime-climb), merged 2026-12-02   # proposed | yes | made | posted | dropped
 ---
 # Brief: first-five
 
@@ -15,7 +15,7 @@ question to the owner over an AI-made scene. These five open on the dog doing so
 viewer's situation (bets 2 and 3), and each ends on the dog getting up by itself.
 
 **Research:** `../audience.md` and `../evidence.md` (both read 2026-12-02, sources inside). No `research/findings/`
-file covers this brand yet; questions q-0153 and q-0154 are asked of the research machine.
+file covers this brand yet; questions q-0192 and q-0193 are asked of the research machine.
 
 **Carried over from the first brand** (`../carried-over.md`, added the same day after the owner asked why it had not
 been): skip rate is the first number each film is judged on; the opening picture decides, so each film opens on its

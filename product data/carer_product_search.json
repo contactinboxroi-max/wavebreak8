@@ -1,0 +1,38 @@
+{
+ "_note": "The search for a product for the family carer of a person with memory loss, research q-0151 (research/findings/2026-11-30-q-0151.md), read 2026-11-30. Amazon in the owner's Chrome; supplier through the AliExpress API with US freight (raw replies in product data/ae_api/). 'bought' is Amazon's 'N+ bought in past month' label; a listing with no label sold under 50. Reviews were read one by one by Claude and not saved.",
+ "what_this_buyer_buys_on_amazon": {
+  "searches": ["dementia products for elderly", "alzheimers caregiver supplies", "gifts for dementia patients", "dementia wandering prevention", "dementia activities for seniors", "memory loss aids for elderly parent"],
+  "products_found": 216, "with_300_or_more_bought": 42,
+  "kinds_that_are_not_electronic": {
+   "fidget blankets, books and muffs": {"first_page_listings": 56, "sum_bought_floor": 4250, "price": "$13.99 to $39.99", "top": [["B0BR3Q5BXM", "fidget book", 17.99, "500+"], ["B09JBJ7C8W", "fidget blanket", 39.89, "400+"], ["B0D4HNX4S4", "muff shaped as a dog", 39.99, "400+"], ["B0CT8KFSV2", "dog blanket", 29.59, "300+"]]},
+   "water painting sets for seniors": {"sum_bought_floor": 2900, "price": "$14.99 to $21.24", "top": [["B0DB7Y9KDQ", 18.78, "1K+"], ["B0FV82LC2B", 19.99, "500+"]]},
+   "sleeping pets that seem to breathe": {"price": "$35.56 (Perfect Petzzz, seven listings 200+ to 1K+), $39.95 (Snuggle Kitty), $151.99 (Joy for All robotic cat, 300+)"},
+   "large piece puzzles, memory and talking games": {"price": "$9.99 to $28.99", "bought": "300+ to 700+ each"},
+   "adult bibs": {"price": "$9.99 for 3", "bought": "1K+"},
+   "anti-strip one piece suits": {"results": 281, "price": "$34.39 to $69.99", "bought": "no listing shows a label, so each sold under 50 last month", "brands": "Ovidis $45.04 to $62.99, Buck & Buck $43.20 to $47.99, unbranded $35.96 to $39.99"},
+   "door covers against wandering": {"bought": "50 to 100 across the page"}
+  }
+ },
+ "supplier_landed_cost_us": {
+  "anti-strip suit": [["1005011574594664", "women's, zipper at the crotch", "$9.47 to $13.52", "freight $9.47", "landed $18.94 and up", "10 to 16 days", "16 orders"], ["1005011574957059", "women's striped, back zipper", "$10.10 to $16.97", "freight $11.03", "landed $21.13 and up", "10 to 16 days", "26 orders"], ["1005010403747041", "back zipper, 189 options", "$11.97 to $19.48", "freight $14.10", "landed $26.07 and up", "10 to 17 days", "23 orders"], ["1005010792993574", "men's short sleeve", "$22.06 to $25.21", "freight free", "landed $22.06 and up", "10 to 17 days", "14 orders"], ["1005011741640427", "unisex long sleeve", "$25.00 to $32.89", "freight free", "landed $25.00 and up", "10 to 17 days", "16 orders"]],
+  "muff shaped as a dog (found by its Amazon picture)": [["3256813499503672", "Dog-Shaped Sensory Hand Muff ... for Older Adults", "$15.55", "freight $33.85", "landed $49.40", "10 to 17 days", "0 sold"]],
+  "fidget blanket for adults": "not found in 7 keyword searches; nearest a children's sensory mat $10.65 before freight (800+ orders)",
+  "sleeping pet that seems to breathe": [["1005007457231175", "breathing sleeping cat or dog, 'for Dementia Seniors'", "$19.85 to $22.39", "freight $1.99", "landed $21.84 to $24.38", "9 to 15 days", "53 orders"]],
+  "water painting": "children's books only, $1.25 to $3.85 plus $1.99; no set made for seniors found",
+  "large print word search books": "$4.39 plus $1.99",
+  "adult bibs": "$5.49 to $6.99 plus $1.99"
+ },
+ "gap_against_amazon": {
+  "anti-strip suit": "landed $18.94 to $26.07 against $35.96 to $39.99 unbranded (gap $9.89 to $21.05) and $45.04 to $62.99 Ovidis (gap $18.97 to $44.05)",
+  "muff dog": "landed $49.40 against $39.99: under water",
+  "breathing pet": "landed $21.84 to $24.38 against $35.56: gap $11.18 to $13.72"
+ },
+ "reviews_read": {
+  "fidget (B0BR3Q5BXM 50, B0D4HNX4S4 40)": {"stars": {"5": 62, "4": 10, "3": 3, "2": 6, "1": 9}, "bought_for": {"mother, grandmother or mother in law": 30, "father or other man in the family": 8, "wife or husband": 5, "a friend": 4, "an aunt": 1}, "complaints": {"the $17.99 book reads as made for a child": 9, "the dog's tail or seams tore": 5, "the person showed no interest": 6},
+   "quotes": ["Mom with Alzheimer's chronically fidgeting now has puppy on her arm, lap continuously stroking it and repeating how she enjoys the feel of the fur.", "We gave this to my mother for her 90th birthday, and her face lit up when she saw it.", "It is infantile and should not be marketed to adults.", "My dad loves his puppy but the tail literally came off in like 30 seconds ... he was distraught he hurt his new puppy."]},
+  "anti-strip suit (B07KMD5SMH 50, B0CLYTS8VY 50)": {"stars": {"5": 58, "4": 8, "3": 18, "2": 5, "1": 11}, "bought_for": {"mother, grandmother or mother in law": 41, "a child or adult with special needs": 9, "other relatives": 6, "care staff": 2}, "say_they_bought_several": 11,
+   "complaints": {"zipper or snap failed": 14, "the person still got out of it": 10, "size wrong or shrank": 10, "too dear for the quality": 7},
+   "quotes": ["My mother has dementia and Alzheimer and at night will make a mess. This has given me peace at night, I will not wake to a mess.", "It would have spared us many disasters and saved us A LOT of cleaning.", "We have bought ten jumpsuits in various sizes over the list three years for an alzheimers patient.", "My husband and I were at our wit's end trying to find a way to stop my mother in law from taking off her diapers.", "Mom was able to somehow get this off in 5 minutes.", "Men's pricing on dementia clothing are so much more expensive than women's"]}
+ },
+ "meta_ads_exact_phrase_us_active": {"dementia clothing": "No ads match your search criteria (seen on screen)", "anti-strip": "none loaded", "fidget blanket": "none loaded"}
+}

@@ -11,6 +11,58 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-11-30 (laptop session, late): the scent blanket, two offers drafted
+- **Latest:** the puppy work moved from the heartbeat toy (too loud, cheap copies at $17 to $22) to the litter
+  scent blanket (q-0155, q-0156). `docs/scent-blanket-offers-draft-2026-11-30.md` holds two offers: for the
+  breeder (buys per litter) and for the new owner. Drafts only; the owner has not judged them yet.
+- **Next, if the owner agrees:** find a blanket of the right size and stitching from the supplier's own buyer
+  reviews and photos (the feedback page works from the owner's Chrome), then the owner sets prices.
+
+## Added 2026-11-30 (laptop session, to the end of the day): two offers drafted, waiting for the owner's judgment
+On branch `claude/cranky-lichterman-96f395` (the cloud branch merged in), committed, not pushed, not on master.
+- **Where it ended:** `docs/two-offers-draft-2026-11-30.md`, two offers side by side: Night One (a heartbeat toy
+  for a new puppy's first nights) and His Own Two Feet (the toenail clipper bought by his wife or their child).
+  Drafts only. The owner said "Can we try both?", "yes" to drafting, then "Yes, both good" on the wording.
+  The guides and the units' real specs: `docs/two-offers-guides-draft-2026-11-30.md` (the AKC's plush toy
+  warning changes Offer 1; the clipper unit is branded OLOEY and gives no size).
+- **What the owner wants, in their words:** `docs/owner-decisions.md`, the entries of 2026-11-30 night: an edge
+  only they have that stops price comparing, a less crowded arena, the narrowing on angle and offer rather than
+  product; start organically and put ad money only behind what proved itself (not "no ads").
+- **The day's findings, in order:** q-0145 (the clipper read on the laptop), q-0146 (unpaid clipper films are
+  small), q-0148 (a wide board of 14 problems), q-0149 (deep read of five), q-0150 and q-0151 (products for the
+  family carer of a person with memory loss fail on supplier cost), q-0152 (eight boxes; the knife sharpener
+  leads), q-0153 (a wider hunt finds nothing better), q-0154 (the narrow groups). q-0147 is open.
+- **Before either offer may be used:** see a real unit of each (the puppy toy's heart closure and plush; the
+  clipper's size and box); write the Night One plan and the first cut guide from sources a professional would
+  stand behind; read the clipper's supplier spec. Buying a unit is the owner's call.
+- **Refused on this laptop, do not retry:** TikTok Shop US listings, Reddit in Claude in Chrome, FastMoss and
+  Kalodata totals. TikTok's ordinary search, Amazon, the Ad Library, YouTube and the AliExpress API work. The
+  API keys live in the main checkout's `.env`; a worktree session has to load them from there.
+- **How to work with this owner now:** short plain answers, one question at a time, say back what a short
+  instruction is taken to mean before building on it. Nothing live was changed all day.
+
+## Added 2026-11-30 (cloud session): the offer research; the laptop reads what the cloud could not
+On branch `claude/loving-euler-k9q8jk` until the owner says to move it to master: fetch that branch first.
+- **Where the owner stands (docs/owner-decisions.md, the three entries of 2026-11-30):** asked for "a more valuable
+  offer" for the mask, then stopped the guessing ("why are we guessing an offer instead of building one based off
+  the actual pain points of my target audience?"). The research that followed found no measured problem behind
+  the mask, a $13 impulse market past its peak, and $109.61 of ads with 0 payments on the mask page. The mask
+  stays on eBay; nobody has said to stop the brand's posting. The owner then chose "2": a common product with an
+  offer only we have. Said "No" to a custom mask sample: do not raise it again.
+- **The candidate:** the toenail clipper for older people, the one of three hunt products where buyers name a real
+  problem (`research/findings/2026-11-30-q-0143.md`, `q-0144.md`). Two buyers feel it: the older person, and the
+  grown child or spouse who must do the cutting. **Not yet answered by the owner: which of the two to build for.**
+- **Everything read today:** findings q-0136 to q-0144 in `research/findings/`; data in
+  `product data/mask_us_reviews.json`, `mask_tiktok_listings.json`, `three_products_tiktok.json`.
+- **What the cloud could not read, for the laptop's signed-in Chrome** (the owner asked whether the laptop gives
+  more accurate data; the laptop does not offer its folders to cloud sessions, so this needs a session on it):
+  Meta's Ad Library for the clipper (who advertises today, how many ads, since when, to whom they speak); the
+  full review lists on TikTok Shop (the cloud saw each listing's newest 5); Reddit (caregivers' and older
+  people's own words); the creators' films on the top TikTok Shop listing; sales over time (FastMoss, Google
+  Trends); the brands' own pages (truviona.com answered 403). Amazon only if it opens with no refusal.
+- **How to work with this owner now:** short plain answers, one question at the end, no option lists; say what
+  is measured and what is a guess; do not build or change anything, the owner said "We keep researching".
+
 ## Added 2026-11-25 (cloud session): queue batch 24 for the voice rule test (needs this laptop)
 - **The owner's words:** "Do both, you have my yes" (the 11 batch 24 rough cuts, and caption lines by the new voice
   rule). The rule: `experts/brands/old-man-winter/voice.md`. The test: `voice-rule-2026-11` in
@@ -588,3 +640,19 @@ A second session did what the first structure audit left out. Read these two fil
 - Study ads properly (frames at 4 then 2 a second, and the sound) and claim only what was checked; my own ad
   checklist did not predict watching on our 20 Reels (`docs/next-ad-research-2026-11-09.md`).
 - Short answers: lead with the answer, keep every number and caveat. No em or en dashes anywhere.
+
+## Added 2026-12-01: Up Again (older dog brand), built properly; waiting on the owner to go live
+- **Method:** market first, then offer, then product, from Mark's and Alex's own words (`docs/market-method-2026-12-01.md`).
+  Market: owners of older dogs (passed Alex's four tests, q-0164). Pain in their words (q-0165).
+- **Offer and product:** `docs/older-dog-offer-2026-12-01.md`. Back on the Bed steps, Petfairs US warehouse 4 step foam
+  stairs (UUWWU0200502, $26.48 with free shipping, 3 to 7 days), for small dogs up to 25 lb (measured, q-0171).
+  $69 launch (then $89), two sets $119, 14 day "uses them or refund, keep them" promise. All the owner's decisions,
+  in `docs/owner-decisions.md` 2026-12-01.
+- **Site:** `cloudflare/upagain/` (page, thank you page with the first three days plan, PayPal checkout function and
+  its passing test). Four real buyers' photos of the same unit, labelled. Support email: the masks page's.
+- **Going live (owner: "start now", 2026-12-01):** Pages project `upagain` made, address upagain-al6.pages.dev; the
+  draft (banner, noindex) is on draft.upagain-al6.pages.dev (`bash cloudflare/upagain/deploy.sh draft`). LIVE since
+  2026-12-01 at https://upagain-al6.pages.dev (owner: "Yes, publish"; keys set by the owner; PayPal accepted them).
+  No paid test (owner: "Skip the test"): watch the first real order end to end. Next: traffic. Fulfilment: the owner orders at Petfairs by hand at first; a tool later.
+- **Still unread:** Petfairs' dropship terms (owner: "Skip for now"); the unit's real delivery days (no test order,
+  owner: "find everything online").

@@ -1454,3 +1454,21 @@ costs $0.00. **The window (q-0008):** China stock makes Christmas only on sales 
 60.7% of the Nov 22 to Dec 24 Wikipedia interest in white elephant gift exchanges came after Dec 8 (peak Dec 17).
 So money or price moves aimed at Christmas gifts pay only until Dec 8; after it the masks sell as winter wear or
 as a late gift.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0141.md): at the TikTok Shop leader's prices our supplier cost leaves about $1.87 on a single at $12.99 and loses about $1.00 on three at $17.99 (estimate, with claimed fees of about 6% plus a 13% creator commission). Our 3 pack at $39.99 is about twice the market's $17.99 to $24.69.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0142.md): the mask's money per customer: eBay keeps $7.15 on a single and $12.19 on the 3 pack, 5 orders since 2026-09-01; the own page took $109.61 of Meta ads, 1,335 clicks and 0 payments from strangers (break even needs 1 buyer in 92 clicks).
+
+- 2026-11-30 (research/findings/2026-11-30-q-0144.md): toenail clipper, estimates: about $1.44 kept at eBay's median $11.91, about $7.29 at $19.99, about $29.59 before ads on an own page at $39.99. The cost of getting a buyer on an own page is not known.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0150.md): for the family carer's three products the supplier's landed cost sits at about the US brands' selling prices: day clock $34.70 to $50.18 landed against $59.95 (and $25.19 to $59.46 on Amazon), a plain motion alarm $8.48 against $24.95, a photo frame $72.78 against a $149 message screen that is a different product. Mark's line ($25, 3 times) is missed by the clock and the alarm.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0151.md): what the same buyer buys that is not electronic lands at about Amazon's price too (breathing pet $21.84 to $24.38 against $35.56; dog muff $49.40 against $39.99). Only the anti-strip suit leaves room: landed $18.94 to $26.07 against $35.96 to $39.99 unbranded (a miss on Mark's line) and $45.04 to $62.99 for the leading brand (a pass at the top), on a market where no listing shows 50 sold in a month.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0152.md): the rolling knife sharpener is the one candidate whose Amazon price leaves room over our landed cost: $13.48 landed (set price read 2026-11-14) against $39.99, the commonest Amazon price, is $26.51 and 2.97 times; against $59.99 it is $46.51 and 4.45 times. On TikTok Shop it sells at $20.39 to $24.70, where the margin is gone.
+
+- 2026-11-30 (research/findings/2026-11-30-q-0153.md): measured across 15 more products that sell well on Amazon at $28 to $80, a single unit from our supplier lands at 37% to well over 100% of the Amazon price (middle 1.20 times; best 2.71). Three times against Amazon is rare with this way of buying; the rolling knife sharpener at 2.97 is the nearest found.
+- 2026-11-30 (research/findings/2026-11-30-q-0160.md): the scent blanket breeder pack: landed $34.93 for 6 and $67.87 for 12; Mark's floor $17.47 and $16.97 per puppy, under the $19.99 to $42 per puppy breeders pay for other go-home packs. At $20 per puppy, 12 is $240, 3.54 times landed. Purina's free breeder kit has no blanket (its FAQ).
+- 2026-12-01 (research/findings/2026-12-01-q-0163.md): Mark's 3 times line is only met where a brand charges a premium, and there a working cheap copy is already on sale; where none is, the supplier's unit lands close to the Amazon price (neck pillow $28.58 against $35.98). Waiting on the owner: keep hunting for a better item, or pick by buyer.
+- 2026-12-01 (research/findings/2026-12-01-q-0166.md): older dog offer: foam steps land at $32.38 to $46.56, so Mark's floor ($98 to $140) is two to three times Amazon's price; grip pads land at $3.92 and grip socks $6.32 to $7.48, floor about $29 to $32 against $17.99; pads are used up in days, so buyers rebuy.
+- 2026-12-01 (research/findings/2026-12-01-q-0168.md): older dog steps on landers sell at $72 to $140 (Senior Snout $79.99 shipped from the USA, Urban Tail Co $79 to $99, Ramply $139.95); our kit lands at $40.98 to $44.24 from China in three parcels.

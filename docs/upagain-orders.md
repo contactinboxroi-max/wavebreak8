@@ -1,0 +1,28 @@
+# Up Again: what to do for each order (by hand, owner, 2026-12-01)
+
+The site saves no order and sends no alert of its own, and `inbox.py` does not read Up Again. **Check PayPal's
+payment emails at least once a day.** Keep buyers' names, addresses and emails in PayPal, never in this repo.
+
+## For each order
+1. **PayPal:** open the payment. It reads Completed. Note one set ($69) or two sets ($119), the colour, and the
+   shipping address (US only).
+2. **Petfairs, the same day:** item UUWWU0200502, that colour, quantity 1 or 2, to the buyer's address. It was
+   $26.48 a set with free US shipping on 2026-12-01: read the price again before ordering.
+   Check the colour and address before you send it: Petfairs allows cancelling only within 1 hour.
+3. **Buyer:** when Petfairs gives tracking, email the number (the thank you page promises it).
+4. **Count:** the page says $69 is for the first 50 families, then $89. Count paid orders in PayPal. Before order 51,
+   the price on the page and in `cloudflare/upagain/functions/pay.js` goes to $89.
+
+## If the buyer writes
+- **Arrived damaged:** ask for a photo within 7 days of delivery. Replace or refund. Send the photo to Petfairs
+  inside the same 7 days: after that it does not cover defects.
+- **Dog is not using them after 14 days:** refund in full in PayPal; the buyer keeps the steps. Petfairs takes no
+  change of mind returns, so this one is our cost.
+
+## The first order
+It is the first full check (no paid test, owner "Skip the test"). Watch each step: the payment, the PayPal email,
+the address, the Petfairs order, whether the parcel carries any Petfairs invoice or price, the tracking, and the
+delivery days.
+
+## Dates
+The page says "Order by December 14 for Christmas". After December 14 that line has to come off.

@@ -1,0 +1,194 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Style B",
+      "offer_sale_price": "41.99",
+      "sku_id": "12000050927799855",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.85",
+      "offer_bulk_sale_price": "41.99",
+      "sku_available_stock": 0,
+      "id": "14:29#Style B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Aa74987c3dfa841da91610b19c2cc830bS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Style B",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Style A",
+      "offer_sale_price": "45.99",
+      "sku_id": "12000050927799854",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "48.32",
+      "offer_bulk_sale_price": "45.99",
+      "sku_available_stock": 8,
+      "id": "14:193#Style A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Abf258d336bf34997b0aab852e9d6edefr.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Style A",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Abdc4ea458cc14bce9170cfe4f2ea3ae3X.jpg;https://ae01.alicdn.com/kf/Se8f1f068c10043a5aa86edc184fda0c4V.jpg;https://ae01.alicdn.com/kf/Ab78527b20ab24c969766f5e402a354f71.jpg;https://ae01.alicdn.com/kf/A589a72123245420ab0e57b293da6628a6.jpg;https://ae01.alicdn.com/kf/A7867d13caca94c79a77d797d1745ec03r.jpg;https://ae01.alicdn.com/kf/Aeac2918d5d4b43d7bb48a05f812564be6.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 27,
+    "package_height": 6,
+    "package_length": 33,
+    "gross_weight": "0.679",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008801820039,
+    "sub_product_id": "{\"US\":3256808615505287}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Multifunctional\u3011: This wooden stand can serve as a holder for your phone, watch, glasses, keys, and more. It's a versatile solution for multiple storage needs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Quality Material\u3011: Made from premium solid wood, this stand is sturdy and durable. It features natural wood grain patterns and texture that add to its appeal.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Creative Storage\u3011: This stand helps you organize your phone, watch, glasses, keys, etc., keeping your space neat and orderly.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Stylish Design\u3011: With its minimalist yet fashionable design, this stand adds a touch of warmth and to your bedside or desktop.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Father's Day Gift\u3011: Great as a birthday gift for men or as a holiday gift for husbands or fathers, also serves as an attractive home decor item that enhances the aesthetic appeal of your indoor space.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size Chart:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"27cmx15cmx19cm/10.63inchx5.91inchx7.48inch\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Includes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1\u00a0Wood Phone Docking Station\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please allow slightly errors due to manual measurement and different monitors.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Abdc4ea458cc14bce9170cfe4f2ea3ae3X.jpg\",\"style\":{\"width\":1402,\"height\":1441}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Ac4d47b13429f43999af886b0af35df5d8.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Ab78527b20ab24c969766f5e402a354f71.jpg\",\"style\":{\"width\":1472,\"height\":1468}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/A589a72123245420ab0e57b293da6628a6.jpg\",\"style\":{\"width\":1500,\"height\":1481}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Af39c223ce27a47fca4eb2aad109854ceH.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/A07aed68ec4464468b0b85f14893d6125P.jpg\",\"style\":{\"width\":1489,\"height\":1480}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/A7867d13caca94c79a77d797d1745ec03r.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Aeac2918d5d4b43d7bb48a05f812564be6.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se8f1f068c10043a5aa86edc184fda0c4V.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Aa74987c3dfa841da91610b19c2cc830bS.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Wood Phone Docking Station Travel NightStand Organizer for Him Dad Men",
+    "evaluation_count": "2",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 5093004,
+    "product_id": 3256808615505287,
+    "detail": "<p><strong>Description:</strong></p><p>\u3010Multifunctional\u3011: This wooden stand can serve as a holder for your phone, watch, glasses, keys, and more. It&#x27;s a versatile solution for multiple storage needs.<br/>\u3010Quality Material\u3011: Made from premium solid wood, this stand is sturdy and durable. It features natural wood grain patterns and texture that add to its appeal.<br/>\u3010Creative Storage\u3011: This stand helps you organize your phone, watch, glasses, keys, etc., keeping your space neat and orderly.<br/>\u3010Stylish Design\u3011: With its minimalist yet fashionable design, this stand adds a touch of warmth and to your bedside or desktop.<br/>\u3010Father&#x27;s Day Gift\u3011: Great as a birthday gift for men or as a holiday gift for husbands or fathers, also serves as an attractive home decor item that enhances the aesthetic appeal of your indoor space.</p><p><strong>Size Chart:</strong></p><p>27cmx15cmx19cm/10.63inchx5.91inchx7.48inch</p><p><strong>Package Includes:</strong></p><p>1\u00a0Wood Phone Docking Station\u00a0</p><p><strong>Note:</strong></p><p>Please allow slightly errors due to manual measurement and different monitors.</p><p><img src=\"https://ae01.alicdn.com/kf/Abdc4ea458cc14bce9170cfe4f2ea3ae3X.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Ac4d47b13429f43999af886b0af35df5d8.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Ab78527b20ab24c969766f5e402a354f71.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/A589a72123245420ab0e57b293da6628a6.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Af39c223ce27a47fca4eb2aad109854ceH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/A07aed68ec4464468b0b85f14893d6125P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/A7867d13caca94c79a77d797d1745ec03r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Aeac2918d5d4b43d7bb48a05f812564be6.jpg\" slate-data-type=\"image\"/><img title=\"Wood Phone Docking Station Travel NightStand Organizer for Him Dad Men\" src=\"https://ae01.alicdn.com/kf/Se8f1f068c10043a5aa86edc184fda0c4V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Aa74987c3dfa841da91610b19c2cc830bS.jpg\" slate-data-type=\"image\"/></p><br/><br/>  "
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 100002145,
+      "attr_value_id": 8260805481,
+      "attr_name": "Features",
+      "attr_value": "No Features"
+     },
+     {
+      "attr_name_id": 1248,
+      "attr_value_id": 349906,
+      "attr_name": "Charger",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 102715224,
+      "attr_name": "Type",
+      "attr_value": "Desk Holder"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Wood Phone Docking Station"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "MainKey1",
+      "attr_value": "Bedside Watch Stand"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "MainKey2",
+      "attr_value": "Wood Phone Docking Station Gifts for Men"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "MainKey3",
+      "attr_value": "Father's Day Solid Wood Phone Stand for Him"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "MainKey4",
+      "attr_value": "Nightstand Organizer Wooden Bedside Watch Stand"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "MainKey5",
+      "attr_value": "Wallet Desk Organizer Desktop Storage Rack"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "MainKey6",
+      "attr_value": "Decorative Item Display Shelf Multifunctional"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104097039,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "4.4",
+    "store_name": "Top E-Office Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.2"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21015bde17960653752544546",
+  "_trace_id_": "21013cc017960653752526792e0e16"
+ }
+}

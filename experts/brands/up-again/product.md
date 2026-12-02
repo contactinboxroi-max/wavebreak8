@@ -3,13 +3,16 @@
 Method: `../../02_product/METHOD.md`.
 
 ## Records (the one home of product facts)
-- **No product record yet.** `product data/products/up-again-dog-stairs.json` is named in `brand_post.BRANDS` but not
-  made: it needs the supplier or product link from the owner (asked 2026-12-02). Until it exists, a film may show
-  only what the record will show, so no film passes stage 3 (`../../CONTEXT.md`).
-- What the account itself says (read live from Meta 2026-12-02, the bio of @upagaindogs, written outside this repo):
-  "Bed steps for small old dogs (up to 25 lb)", "Your dog uses them in 14 days, or full refund", "Does your bed fit?
-  Check in 10 seconds below". These are the brand's promises, not yet backed by a record here: the 25 lb limit, the
-  14 day refund and the bed fit check each need their source in the product record before a film repeats them.
+- Merged 2026-12-02 (this computer wins over the cloud draft that said "no product record"): the product is known and
+  live. Supplier item Petfairs UUWWU0200502 ($26.48), a 4 step foam bed stairs for small old dogs up to 25 lb (owner
+  approved 25, `docs/owner-decisions.md` "ok. up to 25"). Live page: https://upagain-al6.pages.dev ($69 launch then $89,
+  two sets $119). The owner fulfils each order by hand (`docs/upagain-orders.md`).
+- Where the facts live: `docs/upagain-buyer-2026-12-01.md` (research and buyer), `docs/upagain-necessary-beliefs-2026-12-01.md`,
+  `docs/upagain-lander-check-2026-12-01.md`, `docs/upagain-brand-kit-2026-12-01.md`, `docs/upagain-films-2026-12-01.md`.
+- Still missing: a product file `product data/products/up-again-dog-stairs.json` (named in `brand_post.BRANDS`, not made).
+  Until it exists, a film shows only what the live page and Petfairs' own photos show.
+- The promise on the page is "uses them in 14 days, or money back, and you keep them"; the Instagram bio says "full
+  refund". Make them say one thing (open, owner).
 
 ## What ships
 Gap: dog stairs (steps) for the side of a bed, for small old dogs, per the owner's words and the bio. Size, steps,

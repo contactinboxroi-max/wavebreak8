@@ -1,0 +1,32 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "CAINIAO_FULFILLMENT_OVER_WH",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": true,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 58,
+      "tracking": true,
+      "shipping_fee_format": "$1.99",
+      "free_shipping_threshold": "$10.00",
+      "delivery_date_desc": "Jan 09 - 27",
+      "company": "AliExpress Selection Shipping for Oversized Goods",
+      "ship_from_country": "CN",
+      "min_delivery_days": 40,
+      "available_stock": "6",
+      "shipping_fee_cent": "1.99"
+     }
+    ]
+   }
+  },
+  "request_id": "213ba8d017960652210195015",
+  "_trace_id_": "2140d36217960652210182892e0d8c"
+ }
+}

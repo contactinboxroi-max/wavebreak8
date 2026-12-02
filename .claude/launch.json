@@ -4,20 +4,50 @@
     {
       "name": "site",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8788", "--directory", "cloudflare/pages/public"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8788",
+        "--directory",
+        "cloudflare/pages/public"
+      ],
       "port": 8788
     },
     {
       "name": "pages-draft",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8789", "--directory", "cloudflare/pages"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8789",
+        "--directory",
+        "cloudflare/pages"
+      ],
       "port": 8789
     },
     {
       "name": "brand-drafts",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8790", "--directory", "brand/drafts"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8790",
+        "--directory",
+        "brand/drafts"
+      ],
       "port": 8790
+    },
+    {
+      "name": "upagain",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8791",
+        "--directory",
+        "cloudflare/upagain/public"
+      ],
+      "port": 8791
     }
   ]
 }

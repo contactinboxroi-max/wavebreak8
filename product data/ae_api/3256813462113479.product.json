@@ -1,0 +1,199 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Elephant",
+      "offer_sale_price": "3.09",
+      "sku_id": "12000061712301368",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.83",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.09",
+      "sku_available_stock": 1000,
+      "id": "14:29#Elephant",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdb1329f0b33f412bbfe4edcd47ba21aeZ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Elephant",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052#Fox",
+      "offer_sale_price": "3.49",
+      "sku_id": "12000061712301369",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.68",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.49",
+      "sku_available_stock": 1000,
+      "id": "14:1052#Fox",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa81a851bd7ce4f578260367ab81aa523z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Fox",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S75d177d38b37415cb6f8a89e472162c3I.jpg",
+       "ali_member_id": 6003343521,
+       "media_id": 5000463608126,
+       "media_url": "https://video.aliexpress-media.com/play/5000463608126.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S8cbdd6f32e2543eeab5455950c9ca78bU.png;https://ae01.alicdn.com/kf/S9c87a713bedd42dd8db2a0d80ceaa0b4R.jpg;https://ae01.alicdn.com/kf/S36a9b4bc463a44ff80360236d96ff6c9M.png;https://ae01.alicdn.com/kf/Sc4837c5772354ddd8996523bb67f0628B.png;https://ae01.alicdn.com/kf/S9ad7e3d7d7e4431ab1dbc273cf464200Q.png;https://ae01.alicdn.com/kf/Sedfc81f875344411b618d87e8b923228c.png"
+   },
+   "package_info_dto": {
+    "package_width": 18,
+    "package_height": 5,
+    "package_length": 20,
+    "gross_weight": "0.09",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013648428231,
+    "sub_product_id": "{\"US\":3256813462113479}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Teeth Cleaning\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"As your pet chews on this toy, it helps clean their teeth, promoting oral health without you having to fuss over it.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Interactive Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This interactive pet plush toy engages your pet's natural instincts, keeping them mentally stimulated and entertained.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Bite Resistant Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Made from durable fleece, this toy is designed to withstand vigorous chewing, making it a long-lasting companion for your pet.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable for Cats and Dogs\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Whether you have a cat or a dog, this cute and versatile toy is perfect for both, ensuring your pet stays happy and healthy.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Squeaky Feature\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The squeaky feature adds an extra layer of fun, encouraging your pet to play and interact with the toy.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S75defd43596e4aabb9fffcd850345ff4L.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S36a9b4bc463a44ff80360236d96ff6c9M.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8cbdd6f32e2543eeab5455950c9ca78bU.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9a76648909024dd886c13303a7813fbdv.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0baf01fbdcb141c9b1dadd4a7233d825S.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9ad7e3d7d7e4431ab1dbc273cf464200Q.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2368128fe034423d9b1073e6e2458fe4c.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3729375ff03c4f6cb0968baeecd29bdeZ.png\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Interactive Pet Plush Toy for Cat And Dog - Cute Squeaky Bite Resistant Puzzle Chew Toy for Teeth Cleaning Pet Supplies",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003723,
+    "product_id": 3256813462113479,
+    "detail": "<p><strong>Teeth Cleaning</strong></p><p>As your pet chews on this toy, it helps clean their teeth, promoting oral health without you having to fuss over it.</p><p><br/></p><p><strong>Interactive Design</strong></p><p>This interactive pet plush toy engages your pet&#x27;s natural instincts, keeping them mentally stimulated and entertained.</p><p><br/></p><p><strong>Bite Resistant Material</strong></p><p>Made from durable fleece, this toy is designed to withstand vigorous chewing, making it a long-lasting companion for your pet.</p><p><br/></p><p><strong>Suitable for Cats and Dogs</strong></p><p>Whether you have a cat or a dog, this cute and versatile toy is perfect for both, ensuring your pet stays happy and healthy.</p><p><br/></p><p><strong>Squeaky Feature</strong></p><p>The squeaky feature adds an extra layer of fun, encouraging your pet to play and interact with the toy.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S75defd43596e4aabb9fffcd850345ff4L.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S36a9b4bc463a44ff80360236d96ff6c9M.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8cbdd6f32e2543eeab5455950c9ca78bU.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9a76648909024dd886c13303a7813fbdv.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0baf01fbdcb141c9b1dadd4a7233d825S.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9ad7e3d7d7e4431ab1dbc273cf464200Q.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2368128fe034423d9b1073e6e2458fe4c.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3729375ff03c4f6cb0968baeecd29bdeZ.png\" slate-data-type=\"image\"/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 202720806,
+      "attr_name": "Material",
+      "attr_value": "Fleece"
+     },
+     {
+      "attr_name_id": 340062610,
+      "attr_value_id": 23399582356,
+      "attr_name": "Mounting Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 350288,
+      "attr_name": "Shape",
+      "attr_value": "Animal"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 246639247,
+      "attr_value_id": 1982306495,
+      "attr_name": "Water Resistance Level",
+      "attr_value": "Not water resistant"
+     },
+     {
+      "attr_name_id": 400023601,
+      "attr_value_id": 23399554847,
+      "attr_name": "whether electrical",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013848,
+      "attr_name": "Type",
+      "attr_value": "Dogs"
+     },
+     {
+      "attr_name_id": 200007795,
+      "attr_value_id": 201336404,
+      "attr_name": "Toys Type",
+      "attr_value": "Squeak Toys"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105062467,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105047468 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117960604712582280",
+  "_trace_id_": "0b8ded7b17960604712531257e0f37"
+ }
+}

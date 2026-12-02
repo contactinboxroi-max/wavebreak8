@@ -5,6 +5,8 @@ status: wide   # wide (candidates tested side by side) | narrowed (one promise, 
 ---
 # Up Again: why people would follow (candidates)
 
+> Merge note 2026-12-02: Candidates only. The four posted Reels all test candidate A (old dogs at bedtime, pain at night); the others are untested.
+
 A new account starts wide (`../../../social/CLAUDE.md`). Each candidate is a different reason to follow, not a
 variation of one.
 
