@@ -1,7 +1,7 @@
 ---
 brand: up-again
 date: 2026-12-02
-status: proposed   # proposed | yes | made | posted | dropped
+status: yes   # proposed | yes | made | posted | dropped   (owner "Approve all five", 2026-12-02; made: 4)
 ---
 # Brief: funnel-batch
 
