@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-09-30 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "pants-hanger-multilayer-white",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "PANTS-HANGER-MULTILAYER-WHITE",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -222,5 +222,6 @@
     "at": 1,
     "to": 3,
     "source": "owner, chat 2026-10-01: \"yes kits, set all at 3 with a restock at 1\", then \"all listings at 3\""
-  }
+  },
+  "_endedNote": "Ended 2026-12-03: the supplier is dead and no backup exists"
 }
