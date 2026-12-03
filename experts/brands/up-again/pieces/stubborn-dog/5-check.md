@@ -1,37 +1,41 @@
 # 5. Check: stubborn-dog
 
-Cut: brand/reels/up-again/stubborn-dog.mp4, 16.3 s, 1080 x 1920, 30 fps (the drawings change 12 times a second, as hand
-animation does; a fine grain changes every frame), 8.62 MB, Mixkit "Comical" (reels/music/README.md) with made hisses,
-ticks and thumps. Made 2026-12-03 by `python brand/reels/up-again/reel_stubborn_dog.py`. studio.check: ok (the first
-render failed it on 4 repeated frames and "Link in bio" sliding under the safe zone; both fixed).
+Cut: brand/reels/up-again/stubborn-dog.mp4, 15.0 s, 1080 x 1920, 30 fps (twelve drawings a second, as hand animation
+does; a fine grain changes every frame), 8.64 MB, Mixkit "Comical" (reels/music/README.md) with made sounds placed on
+the story's clock. Made 2026-12-03 by `python brand/reels/up-again/reel_stubborn_dog.py`. studio.check: ok, with the
+shot changes as planned cuts.
+Beside it, for a length test only: brand/reels/up-again/stubborn-dog-9s.mp4, 9.6 s, 8.71 MB, the same drawings
+(`--short`), studio.check: ok.
 
-Refined the same day at the owner's word ("Now refine it"): watercolour that pools darker at its edges and takes the
-paper's grain unevenly; shorter legs and a lower body; a bob in the walk, the head and ears swinging with it; he leans
-forward before he gets up and sinks before he lies down, so neither is a jump; a blink on the way up; a pillow and soft
-folds on the bed; on the bed he opens one eye at you (12.5 to 13.1 s) with a small tick. studio.check: ok again.
+Remade the same day at the owner's word ("Remember: you have 24 hours", then "why not measure everything?", then
+"Yes"): a looser hand (lines that swell, thin and lift; each thing in its own coloured pencil; colour past the lines,
+pooled and dry in places); a rounder dog with a bigger head; seven shots instead of one sliding camera (the hook; close
+on his face for the side-eye, three quarters toward you; the steps tall and tilted; getting up; low beside him up the
+steps; the bedroom; close on his paws for the one-eyed look); a drawn bedroom with a night window and a picture of him
+young; sounds placed on the story (a huff, the eye, a low "dun" for the steps, each paw, the flop, a sigh). Length set
+from measurement, not the carried 5 to 9 s rule (`../../evidence.md`, 2026-12-02 and 2026-12-03).
 
 ## Seen
-- `brand/reels/up-again/stubborn-dog-sheet.jpg`, eight frames (0.6, 2.0, 3.9, 5.6, 7.6, 9.6, 12.6, 15.2 s): her hands round
-  him and his nose up under "He's 15. / He does not accept help."; he looks at the steps; he walks up; he reaches the
-  bed; he lies on the blanket, eyes shut, smiling, under "His idea, obviously."; the buyer's photo, labelled, and
-  "Link in bio".
-- `footage/upagain/stubborn-dog/strip-climb.png`, 6 frames a second from 6.5 to 8.5 s, read from the made film: the paws
-  land on each step in turn and the body tips up with the climb. Four steps and the tag in every frame.
-- Test frames `footage/upagain/stubborn-dog/sheet-test.png` and `sheet-test2.png` (stage 3), and `sheet-test3.png` and
-  `zoom3.png` for the refined cut (0.0, 4.45, 4.8, 6.0, 8.0, 11.3, 12.6 s): the lean, the getting up, the shorter legs,
-  the pillow, the open eye on the bed.
+- `brand/reels/up-again/stubborn-dog-sheet.jpg` and `stubborn-dog-9s-sheet.jpg`, eight frames each.
+- `footage/upagain/stubborn-dog/v3-contact.png`: every quarter second of the full cut (60 frames): her hands round him,
+  nose up, the toss, the hands go; the face close, eyes shut, then one eye under a heavy lid slides to the step beside
+  him; the steps tilted; he gets up and walks; four steps, paws on each in turn, the tag on the bottom step; the
+  bedroom: onto the bed, the flop, "His idea, obviously."; close, chin on paws, one eye opens; the buyer's photo,
+  labelled, then "Link in bio". Words inside the safe zone in every frame.
+- `footage/upagain/stubborn-dog/v9-contact.png`: every quarter second of the 9.6 s cut, the same beats with the tall
+  steps and the getting up left out.
+- Test frames `footage/upagain/stubborn-dog/shots-v1.png` (one per shot) and `close-v2.png` (the two close shots).
 
 ## Guessed
-- The sound: Claude cannot hear it; "Comical" was picked by its description (reels/music/README.md), not by ear.
-- The motion between the frames read: from the code, not watched.
-- How a viewer takes it: whether a drawn film holds people as well as AI or photo films did (skip rate 36.4% to 62.9%
-  so far, ../../results.md) is untested; it is the variable this film tests.
+- The sound: Claude cannot hear it; "Comical" was picked by its description, the made sounds by their timing only.
+- The motion between the quarter seconds read: from the code, not watched.
+- How a viewer takes it: no hand-drawn watercolour pet short was found among breakout posts (`../../evidence.md`,
+  2026-12-03), so the look is untested; the length test (15 s against 9.6 s) is what the two cuts measure.
 - Joke: the old dog refuses help, then does it himself as if it was his idea. Hook: her hands and his nose in the air,
   with the stated line. Payoff on the product: he walks up the four steps alone and flops on the bed, then the real
   photo. Proven hook, moved: E6 (3.8M), an old dog's stubborn bedtime, set on the steps.
-- Weak points, said first: candidate C rests on one quote and one reference; at 16 s it is longer than the 5 to 9 s
-  the first brand kept to, inside the 18 to 34 s the old-dog references ran; the dog's walk is still a simple cartoon
-  cycle; the collar crosses his ear when he lies down; the pillow is mostly out of frame.
+- Weak points, said first: candidate C rests on one quote and one reference; the walk is still a cartoon cycle; going
+  from sitting to standing is a jump between two drawings; the picture of him young is small enough to miss.
 
 ## Owner's look
 Not yet.
