@@ -21,7 +21,7 @@
   him, his eyes go heavy and his ears drop (they had waited until 3.9 s). Not read again by a new reviewer.
 
 ## Guessed
-- That the growing question holds people longer: that is the test (`1-idea.md`), read on average watch seconds 48 hours
+- That the growing question holds people longer: that is the test (`1-idea.md`), read on average watch seconds 24 hours
   after each post.
 - The reviewer is an AI looking at still frames, not a person watching on a phone with sound: the lamp's click, the sigh
   and the softer paws were not heard by anyone.
@@ -29,4 +29,5 @@
   a second variable.
 
 ## Owner's look
-not yet
+Owner, 2026-12-03, after the cut was sent: no notes on the cut itself; asked "Isn't scheduling 1 post per day too
+slow of an iteration loop?", then "Go" to posting it 2 hours after stubborn-dog (`6-yes.md`).

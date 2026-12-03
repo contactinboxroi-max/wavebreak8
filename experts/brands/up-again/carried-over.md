@@ -57,7 +57,7 @@ counts as a win. Settings now in use are listed so that a change is visible.
 |---|---|---|---|
 | The opening picture (the strongest picture; a face in the first second) | Mask films over 800 views opened on one of three scenes; the same line on another picture drew 1,372 against 156 and 132. One post per line: a reading (`../old-man-winter/results.md` 2026-11-24) | skip rate | open; B "2 a.m." skipped 36.4% against 59 to 63% (`results.md`) |
 | The opening words open a loop and never name what the picture shows | Bet 3, lore (`../../00_bets/METHOD.md`) | skip rate, the same picture with other words | open |
-| Length: 5 to 9 s against longer | Mask films of 5.5 to 6.2 s were watched 73% to 81% through, 12.5 to 12.8 s 45% to 52%, on 8 Reels, partly arithmetic; length ranked a pushed film only 57% of the time (`../old-man-winter/results.md` 2026-11-20 and 2026-11-26) | skip rate, average watch seconds | open; stubborn-dog (15.0 s, 2026-12-06) is the first longer cut |
+| Length: 5 to 9 s against longer | Mask films of 5.5 to 6.2 s were watched 73% to 81% through, 12.5 to 12.8 s 45% to 52%, on 8 Reels, partly arithmetic; length ranked a pushed film only 57% of the time (`../old-man-winter/results.md` 2026-11-20 and 2026-11-26) | skip rate, average watch seconds | open; stubborn-dog (15.0 s, 2026-12-04) is the first longer cut |
 | A chain of questions where one question grows before it is answered | Bet 5, lore | average watch seconds against length | open; stubborn-dog is the baseline whose questions shrink (its `6-yes.md`) |
 | A human sound in the first second | In the two biggest mask films; 5 films read (`research/findings/2026-12-01-q-0037.md`) | skip rate | open |
 | Real proof in the film (a buyer's own photo on the last card) | One top buyer comment under the 4.8M mask TikTok: "Until it is just a picture of the mask without ai no buy" (`../old-man-winter/proof.md`) | link taps per 1,000 views | open; the doubt owners repeat most is "my dog won't use them" (`audience.md`) |
@@ -68,6 +68,10 @@ counts as a win. Settings now in use are listed so that a change is visible.
 | The product is the joke; a film about a person the viewer knows | Bets 6 and 7, others' research | sends per 100 reached | open |
 
 ## How to test (owner, 2026-12-03)
+- **Pace (owner, 2026-12-03, "Go"):** up to 4 Reels a day (the charter allows 8), each one change against its
+  comparison film; each read at 24 hours. Why: at one a day a test took about a week, and with about 150 views a post
+  one post is noisy. The mask brand's 10 a day kept its middle film at about where 6 a day had it (a read, not a
+  finding, `../old-man-winter/results.md` 2026-12-01).
 - **Before posting:** the guess, the number, and what counts as a win, written down.
 - **One change at a time** against the film it is compared with; everything else the same.
 - **One post is a reading, not proof.** A winner is repeated before it is stacked; then its line moves to "Verified"

@@ -7,7 +7,7 @@ date: 2026-12-03
 # 1. Idea: lights-out
 
 ## Tests
-One variable against stubborn-dog (posting 2026-12-06), from `../../carried-over.md`, "To test": **a chain of
+One variable against stubborn-dog (posting 2026-12-04, two hours before this film), from `../../carried-over.md`, "To test": **a chain of
 questions where one question grows before it is answered** (bet 5, lore). Owner, 2026-12-03, asked for exactly this:
 "every single variable that is not that should be hypothesized, properly tested, measured against what success for
 that variable would mean, and iterated accordingly."
@@ -27,7 +27,8 @@ new pencil lines so it is not a repost); the drawn look; the same dog, bed and s
 last card (a buyer's own photo, "Bed steps for small old dogs", "Link in bio"); "His idea, obviously." as the last
 line; the same caption pattern and hashtags; posted at 01:00 UTC; no AI label.
 
-**Judged on:** average watch seconds, both films read at the same age (48 hours after posting), with
+**Judged on:** average watch seconds, both films read at the same age (24 hours after posting; 48 until the owner's
+"Go" of 2026-12-03 to reading at 24 hours and posting up to 4 a day), with
 `python brand_post.py status --brand=up-again`. Since the length is the same, seconds compare directly.
 
 **What counts as a win:** lights-out is watched at least 20% longer on average than stubborn-dog (the size of the
