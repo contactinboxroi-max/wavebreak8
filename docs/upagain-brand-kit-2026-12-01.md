@@ -16,9 +16,9 @@ each post needs the owner's yes to the exact picture and words.
   beds up to about 23 in and dogs up to 25 lb. If your dog is not going up on its own within 14 days, full refund and
   you keep the steps. https://upagaindogs.pages.dev
 - **Pinterest:** Bed steps for small senior dogs. Measure your bed, floor to mattress top. Free US shipping.
-- **Facebook (about):** Bed steps for small old dogs. Free US shipping. 14 day promise. Website, read from Meta
-  2026-12-03: https://upagain-al6.pages.dev/, the deleted address; the owner changes it to https://upagaindogs.pages.dev
-  in the Page's settings (our key cannot edit Page info; calendar `up-again-facebook-link`).
+- **Facebook (about):** Bed steps for small old dogs. Free US shipping. 14 day promise. Website: https://upagaindogs.pages.dev/,
+  changed 2026-12-03 in the Page's contact info (in-app browser, owner signed in; our key cannot edit Page info) and
+  read back from Meta that day. It was https://upagain-al6.pages.dev/, the deleted address.
 
 ## The owner's steps (passwords, codes and terms are the owner's)
 1. Done 2026-12-01 (@upagaindogs). Instagram: create the account, switch it to Business or Creator, link it to the Up Again Facebook Page.

@@ -662,5 +662,5 @@ A second session did what the first structure audit left out. Read these two fil
   (`up-again-price-89-2026-12`), and a weekly count is on the calendar (`up-again-weekly-count`, first due 2026-12-10).
   The page counts its own visits and PayPal orders opened, refused and paid since 2026-12-03 16:46 UTC:
   `python gift_counts.py --up-again`. The first address, upagain-al6.pages.dev, was deleted on 2026-12-03 (owner:
-  "Just remove it completely"). Waits on the owner: the Up Again Facebook Page's website still points to it (calendar
-  `up-again-facebook-link`).
+  "Just remove it completely"). The Up Again Facebook Page's website was moved to https://upagaindogs.pages.dev the same day
+  and read back from Meta (calendar `up-again-facebook-link`, done).

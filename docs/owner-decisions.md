@@ -6536,3 +6536,7 @@ point the Up Again page and orders to it?", the owner said "Yes".
   Meta before deleting), so the Page's link leads nowhere until the owner changes it to https://upagaindogs.pages.dev
   in the Page's settings. Our Meta key cannot edit Page info (no pages_manage_metadata). On the calendar:
   `up-again-facebook-link`. The Instagram bio already links to the main page (read from Meta 2026-12-03).
+- **Done 2026-12-03, about 17:30 UTC (owner: "change the Up Again Facebook Page's website to
+  https://upagaindogs.pages.dev"):** the owner signed in to Facebook in the in-app browser; the website was changed in
+  the Page's contact info, acting as the Page. Read back from Meta (Graph API field website of Page
+  1401813039692469): https://upagaindogs.pages.dev/ (Facebook adds the closing slash). Calendar item marked done.
