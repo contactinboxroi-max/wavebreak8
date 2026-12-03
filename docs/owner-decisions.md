@@ -6588,3 +6588,9 @@ offer. Done the same day, about 17:30 to 17:50 UTC, in the in-app browser acting
   another seller's 994 ratings as Up Again's); a quieter true wording was offered and is not yet answered. Asked to
   read Amazon again in the owner's Chrome: not done, Amazon now shows AI agents a page saying their access breaks its
   terms (2026-12-03); the owner can save review screenshots instead.
+- **Published the same day (owner: "Yes, publish", to the quieter wording and the publish together):** the score now
+  reads "994 buyer ratings" with the small line "Ratings and reviews of these same steps, sold elsewhere under another
+  name."; each quote reads "5 stars" only. "About the ratings" under the top stars still names Amazon and ZOMISIA, the
+  page's full source, behind a tap. `bash cloudflare/upagain/deploy.sh main`; checked on https://upagaindogs.pages.dev:
+  every photo loads, PayPal buttons load, no console errors. The $69 arm of `up-again-price-89-2026-12` now runs on
+  this page from 2026-12-03; visits before it were counted on the old page the same day.
