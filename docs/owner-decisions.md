@@ -6463,3 +6463,16 @@ Asked first "Why are you guessing instead of checking what is already validated 
 ## 2026-12-02, about 21:20 UTC: Up Again film order (owner: "Yes")
 - **First:** the onto-the-bed clip in Gemini after its limit resets, added to climb-again version B, shown to the owner (owner: "only then start the rest of the films"). Version A was posted live at 21:03 UTC on "Post A now"; the owner meant scheduled, and left it up ("Leave it up"). From now "post" means the next schedule slot.
 - **Then, in order:** offer-story (3 Story cards), moms-dog changed so the move from problem to fix is shown, a new stubborn old dog film (candidate C). goodnight dropped: it stops at the problem stage. Every film moves the viewer exactly one awareness stage (Nathan's rule, labelled in each piece's chain).
+
+## 2026-12-03: Up Again films go to the Facebook Page too (owner: "Yes")
+Asked "What about Facebook? Why are we not posting there as well?". Nobody had decided against it: the first brief
+planned Facebook Reels on the Page, but `reel_schedule.py` (the hourly poster) only called Instagram, so all 7 Up Again
+Reels so far went to Instagram only.
+- **Done:** `reel_schedule.py` posts each film to the brand's Facebook Page right after its Instagram Reel
+  (`brand_post.facebook_reel`), under the charter's facebook_reels_per_day for the US Eastern day; the row keeps "fb"
+  (the video id), or "fb_error", or "fb_skipped" with the reason. A film marked AI-made goes to Facebook only if its
+  caption says so, since Facebook has no AI label switch. `check` now also reaches the Page (it does: "Up Again", with
+  the right to post). Tested with Meta's calls stubbed: a drawn film, an AI film with and without the line in its
+  caption, the daily cap, and a Facebook failure (the Instagram post stands).
+- **Known gap:** the films' last card says "Link in bio"; a Facebook Page has no bio, so on Facebook the ask points
+  nowhere. Not changed (it would be a second variable); Facebook numbers are read apart from Instagram's.

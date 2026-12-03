@@ -10,7 +10,11 @@ The one list is `product data/reel_schedule.json`. One line per film: brand, fil
 has it), caption, time (UTC), and the owner's words. Nothing without the owner's words is posted. Each film posts once
 (its name is looked up in product data/brand_posts.json), with Meta's AI label, at most one per brand per run, and at
 least MIN_GAP_MIN minutes after that brand's last post. Instagram's API cannot schedule a Reel, so a runner calling
-this every hour is the schedule. The post goes out through brand_post.publish and is recorded in brand_posts.json."""
+this every hour is the schedule. The post goes out through brand_post.publish and is recorded in brand_posts.json.
+Right after it, the same film goes to the brand's Facebook Page as a Facebook Reel (owner "Yes", 2026-12-03, after
+asking "What about Facebook? Why are we not posting there as well?"), under the charter's facebook_reels_per_day for
+the US Eastern day, its id kept on the row as "fb" (or the reason as "fb_error"). Facebook has no AI label switch, so
+a film marked AI-made goes there only if its caption says so ("AI"); otherwise it stays on Instagram only."""
 import sys, json, datetime
 from pathlib import Path
 import brand_post as b
@@ -50,6 +54,23 @@ def state(e):
     return "posted" if any(p.get("film") == e["film"] for p in posted(e["brand"])) else ("due" if _t(e["at"]) <= _now() else "waiting")
 
 
+def _eastern_day(t):
+    """The US Eastern date of a UTC time, as the charter counts a day (EST, UTC-5; close enough for a daily cap)."""
+    return (t - datetime.timedelta(hours=5)).date().isoformat()
+
+
+def facebook_ok(e, rows, now):
+    """None if the film may also go to the brand's Facebook Page now, else the reason it may not."""
+    if "page" not in b.BRANDS[e["brand"]]:
+        return "the brand has no Facebook Page"
+    if e.get("ai", True) and "AI" not in e["caption"]:
+        return "AI-made, and the caption does not say so (Facebook has no AI label switch)"
+    today = sum(1 for p in rows if p.get("fb") and _eastern_day(_t(p["at"])) == _eastern_day(now))
+    if today >= b.charter.limit("facebook_reels_per_day"):
+        return f"{today} Facebook Reels today already (charter facebook_reels_per_day)"
+    return None
+
+
 def cmd_list():
     for e in sorted(entries(), key=lambda e: e["at"]):
         print(f"{e['at']}  {e['brand']:<14} {e['film']:<18} {state(e)}")
@@ -61,6 +82,9 @@ def cmd_check():
         try:
             u = b.call(br, "GET", b.BRANDS[br]["ig"], fields="username")["username"]
             print(f"OK {br}: Meta reaches @{u}")
+            if "page" in b.BRANDS[br]:
+                n = b.call(br, "GET", b.BRANDS[br]["page"], fields="name")["name"]
+                print(f"OK {br}: Meta reaches the Facebook Page {n}")
         except Exception as ex:
             ok = False; print(f"FAIL {br}: {ex}")
     sys.exit(0 if ok else 1)
@@ -91,6 +115,19 @@ def cmd_run(commit):
         ai_ok = bool(r.get("is_ai_generated")) == e.get("ai", True)
         _write(REC, data, nl, 1)
         print("POSTED", e["brand"], e["film"], r["permalink"], "" if ai_ok else "AI LABEL WRONG: expected " + str(e.get("ai", True))); did = True; did_brands.add(e["brand"])
+        why = facebook_ok(e, data[e["brand"]][:-1], _now())                     # the Instagram Reel is live either way
+        row = data[e["brand"]][-1]
+        if why:
+            row["fb_skipped"] = why
+            print("FACEBOOK not posted:", why)
+        else:
+            try:
+                row["fb"] = b.facebook_reel(e["brand"], f, e["caption"])
+                print("FACEBOOK REEL out: video", row["fb"])
+            except Exception as ex:
+                row["fb_error"] = str(ex)
+                print("FACEBOOK REEL did not go out:", ex)
+        _write(REC, data, nl, 1)
     if not did:
         print("NOTHING DUE")
 
