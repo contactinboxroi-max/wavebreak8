@@ -16,9 +16,16 @@ each post needs the owner's yes to the exact picture and words.
   beds up to about 23 in and dogs up to 25 lb. If your dog is not going up on its own within 14 days, full refund and
   you keep the steps. https://upagaindogs.pages.dev
 - **Pinterest:** Bed steps for small senior dogs. Measure your bed, floor to mattress top. Free US shipping.
-- **Facebook (about):** Bed steps for small old dogs. Free US shipping. 14 day promise. Website: https://upagaindogs.pages.dev/,
-  changed 2026-12-03 in the Page's contact info (in-app browser, owner signed in; our key cannot edit Page info) and
-  read back from Meta that day. It was https://upagain-al6.pages.dev/, the deleted address.
+- **Facebook Page, set 2026-12-03 (owner: "make my page look more like a real business", then a yes to each item):**
+  username @upagaindogs (facebook.com/upagaindogs); intro "Bed steps for small old dogs (up to 25 lb). Your dog uses
+  them within 14 days, or your money back."; website https://upagaindogs.pages.dev/; social link
+  instagram.com/upagaindogs; email: the owner's gmail, the same address the page shows; top button "Learn more" to
+  https://upagaindogs.pages.dev/?src=fb (Facebook has no "Shop now" for a plain link, and "Buy now" only connects store
+  apps such as Bigcommerce or Ecwid; owner chose "Learn more"); pinned intro post: `brand/upagain/ads/ad2-promise.jpg`
+  with the caption in `docs/owner-decisions.md` 2026-12-03 (post 1401813039692469_122111506701557238). No phone, no
+  address: there is no shop, and they would be the owner's own. Set in the in-app browser with the owner signed in
+  (our key cannot edit Page info); username, intro, website and email read back from Meta the same day, the button and
+  the pin read in Facebook's visitor view.
 
 ## The owner's steps (passwords, codes and terms are the owner's)
 1. Done 2026-12-01 (@upagaindogs). Instagram: create the account, switch it to Business or Creator, link it to the Up Again Facebook Page.

@@ -6540,3 +6540,24 @@ point the Up Again page and orders to it?", the owner said "Yes".
   https://upagaindogs.pages.dev"):** the owner signed in to Facebook in the in-app browser; the website was changed in
   the Page's contact info, acting as the Page. Read back from Meta (Graph API field website of Page
   1401813039692469): https://upagaindogs.pages.dev/ (Facebook adds the closing slash). Calendar item marked done.
+
+## 2026-12-03: the Up Again Facebook Page made to look like a real business (owner: a yes to each item)
+Asked "can you make my page look a more like a real business?". Read first: 0 followers, no username, one post (the
+profile picture), no Reels yet (they start with the next film, 2026-12-04 01:00 UTC), no email, button "Send message".
+Shown six changes with their exact words; the owner ticked all six, then chose "Learn more" when "Shop now" was not on
+offer. Done the same day, about 17:30 to 17:50 UTC, in the in-app browser acting as the Page:
+- **Username** upagaindogs: the Page is facebook.com/upagaindogs (read from Meta: username upagaindogs).
+- **Intro:** "Bed steps for small old dogs (up to 25 lb). Your dog uses them within 14 days, or your money back." (read
+  from Meta, field about). Was "Soft foam steps for small older dogs. Back on the bed, on its own."
+- **Social link** instagram.com/upagaindogs, and **email** the owner's gmail, the address the page already shows (Meta
+  lists 1 email). No phone or address: there is no shop, and they would be personal.
+- **Pinned intro post**, posted through the Graph API: the picture `brand/upagain/ads/ad2-promise.jpg` (the supplier's
+  photo of the steps, no AI) and the caption: "Hi, we're Up Again. One product: soft foam bed steps for small old dogs
+  who can't jump up anymore. / 4 steps, 18 inches to the top, for beds up to about 23 inches and dogs up to 25 lb. Free
+  US shipping. / Your dog uses them within 14 days, or your money back. Keep the steps. /
+  https://upagaindogs.pages.dev/?src=fb" (each claim is on the live page). Post 1401813039692469_122111506701557238,
+  read back from Meta; pinned, shown under Featured.
+- **Top button** "Learn more" to https://upagaindogs.pages.dev/?src=fb (the page counts src=fb). Facebook offers no
+  "Shop now" for a plain link, and "Buy now" only connects store apps (Bigcommerce, Ecwid and others). The first save
+  missed the button and was caught when the visitor view still showed "Message" first; saved again, and the visitor
+  view now shows Learn more, Message, Follow.
