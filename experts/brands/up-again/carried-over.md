@@ -66,6 +66,7 @@ counts as a win. Settings now in use are listed so that a change is visible.
 | "Link in bio" on the last card only; never "buy now" | `HOOKS.md`, CTA Rules; not measured | link taps per 1,000 views | open |
 | No ask for a tag or a share | Instagram's own word that it recommends such posts less (owner, 2026-11-21); not measured by us | reach from non-followers | open; kept as set, since a loss could cost the account |
 | No visible watermark, no white bands, no reposted footage | Instagram's own word (bet 4); not measured by us | reach from non-followers | open; kept as set, same reason |
+| The feeling (funny pride, tender worry, guilt), tested first as a high level lever | Owner, 2026-12-03: "test questions that are higher in abstraction"; B "2 a.m." (night) held best of the first films, one post (`results.md`) | skip rate at 24 hours | open; still-jumps (worry) and stopped-asking (guilt), 2026-12-06, against the four pride films of 2026-12-04 and 05 |
 | Angle in one sentence; awareness stages one step down | Nathan Perdriau's say-so (`../../../docs/nathan-perdriau-reels-2026-12-01.md`) | link taps per 1,000 views | open |
 | The product is the joke; a film about a person the viewer knows | Bets 6 and 7, others' research | sends per 100 reached | open |
 
