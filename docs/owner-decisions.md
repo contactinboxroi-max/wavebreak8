@@ -6580,3 +6580,11 @@ offer. Done the same day, about 17:30 to 17:50 UTC, in the in-app browser acting
   buyer photo beside a quote, because nothing shows that buyer took it.
 - **Checked:** draft.upagaindogs.pages.dev at 1280 and 375 px: arrows, dots, zoom, Two sets photo and total, no
   console errors, no sideways scroll. **Not live** until the owner's yes to publish.
+- **Later the same day, the Chihuahua photo on its own quote (owner: "Yes, add it"):** Amazon image 61Lz9iz4S-L,
+  saved 2026-12-01 with the review "Perfect for my little guys who struggle to get up on my bed", now beside that
+  quote, labelled "This buyer's own photo". Dropped on 2026-12-01 because four steps cannot be counted in it, so it may
+  show another version of the listing; the owner was told and said yes. Asked the same day to remove "Amazon buyer",
+  "on Amazon" and the line that Up Again has no ratings yet: not done, said to the owner (the page would then present
+  another seller's 994 ratings as Up Again's); a quieter true wording was offered and is not yet answered. Asked to
+  read Amazon again in the owner's Chrome: not done, Amazon now shows AI agents a page saying their access breaks its
+  terms (2026-12-03); the owner can save review screenshots instead.
