@@ -6561,3 +6561,22 @@ offer. Done the same day, about 17:30 to 17:50 UTC, in the in-app browser acting
   "Shop now" for a plain link, and "Buy now" only connects store apps (Bigcommerce, Ecwid and others). The first save
   missed the button and was caught when the visitor view still showed "Message" first; saved again, and the visitor
   view now shows Learn more, Message, Follow.
+
+## 2026-12-03: Up Again page, five faults the owner named, fixed on the draft (owner: "help me fix the following")
+- **Which way (docs/testing.md, step 2):** judged, not tested. The page has too few visits for a design test, and
+  these are faults the owner saw, not choices to compare. The price test (`up-again-price-89-2026-12`) is untouched:
+  prices, words of the offer and the 50 family limit are the same.
+- **Photos on a computer:** arrows and dots move the gallery with a mouse or the arrow keys; a click opens any
+  photo full size, with next and back, and a second click zooms in.
+- **Blurry buy box photo:** it was a 640 px copy; now Petfairs' own 1000 px photo of each colour.
+- **"Two sets" showed one unit:** choosing Two sets now shows the same photo placed twice, with a "2 SETS" tag;
+  the bar at the bottom follows the choice.
+- **Launch price hard to see:** a coloured line "$20 OFF, Launch price: $69 for the first 50 families, then $89",
+  the price larger with $89 struck beside it and "SAVE $20"; Two sets says "SAVE $19 vs two singles" (2 x $69 =
+  $138). No struck $138: it was never a price, and a made-up "was" price is what the owner was warned of (2026-12-01).
+- **Reviews did not feel official:** a score block (4.6, stars drawn at 4.6, 994 ratings, where and when read, and
+  that Up Again has none of its own yet), each quote with its stars and "Amazon buyer, 5 stars". Kept out: names,
+  dates and "verified purchase", because the record (research/findings/2026-12-01-q-0170.md) holds none of them; a
+  buyer photo beside a quote, because nothing shows that buyer took it.
+- **Checked:** draft.upagaindogs.pages.dev at 1280 and 375 px: arrows, dots, zoom, Two sets photo and total, no
+  console errors, no sideways scroll. **Not live** until the owner's yes to publish.
