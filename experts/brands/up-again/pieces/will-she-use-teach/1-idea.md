@@ -19,7 +19,7 @@ questions and complaints in owners' own words; not measured by us.
 
 **Kept the same:** "A 3 day plan.", every picture after it, 9.8 s, the sound, the buyer's photo ending, "Link in bio", the rest of the caption and the hashtags, no AI label.
 
-**Also changed, said first:** the hour. It posts 2026-12-05 at 03:00 UTC (05:00 Israel), two hours later than will-she-use (01:00 UTC), so it could post a day sooner (owner: "Sooner"). The nine stores read showed no shared hour (`docs/instagram-brand-research-2026-11.md`, a guess from others, not our number).
+**Also changed, said first:** the hour. It posts 2026-12-04 at 03:00 UTC (05:00 Israel), the same day as will-she-use and two hours after it (owner, 2026-12-03: "Yes, move it"). Risk, said first: two near-identical films two hours apart may read to Instagram as a repost and cut this one's reach; not measured by anyone. The nine stores read showed no shared hour (`docs/instagram-brand-research-2026-11.md`, a guess from others, not our number).
 
  The light's drift and the film grain are moved so no frame repeats will-she-use
 (every frame compared: none within 0.5 of a level on average; the pictures are still the same drawings).
