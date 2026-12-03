@@ -24,4 +24,5 @@
 - The reviewer is an AI looking at still frames: the gentle tune, his nails, her hand's pat were heard by no one.
 
 ## Owner's look
-not yet
+Owner, 2026-12-03, after both cuts were sent with the cold reads and what was fixed: "Yes", to "Approve, and I'll push
+all of it?".

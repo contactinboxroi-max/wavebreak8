@@ -27,4 +27,5 @@
   changed (it would be a second variable); watched in the comments.
 
 ## Owner's look
-not yet
+Owner, 2026-12-03, after both cuts were sent with the cold reads and what was fixed: "Yes", to "Approve, and I'll push
+all of it?".
