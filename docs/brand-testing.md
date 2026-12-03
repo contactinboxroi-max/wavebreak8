@@ -1,5 +1,9 @@
 # What can be tested, and what cannot
 
+> 2026-12-03: the rules every test follows, in every area, now live in `testing.md` (owner "Yes" to one home for
+> the testing loop). This file keeps how they work out on eBay and Pinterest, the arithmetic, and the cases behind
+> them.
+
 Written 2026-09-19, on the owner's instruction that store design, the niche, the listings,
 the rules and the promise should all be tested and tweaked according to findings.
 
@@ -154,20 +158,11 @@ sensitive than 4,400 impressions.
 
 ## 5. The rules for anything that does get tested
 
-1. **Register it first.** Hypothesis, arms, ONE variable, primary metric and read date go
-   into `product data/brand_ab.json` BEFORE any data exists. A success condition written
-   afterwards is not a condition.
-2. **One variable.** The promoted A/B is the cautionary case: its arms were selected on a fee
-   model that was later found to be wrong, so it measured a bid change against a margin basis
-   that had moved underneath it.
-3. **Pair within the unit.** Every arm runs for every listing, so between-listing differences
-   cannot produce a false winner.
-4. **A kill condition, always.** What result means "this told us nothing"? Without it, a null
-   result gets reported as a small win.
-5. **Read on time.** `python _read_experiments.py` prints what is due. The promoted A/B was
-   read 24 days late, which is how it ended as INCONCLUSIVE rather than as a finding.
-6. **Directional is a real answer.** Say "directional" when that is what it is. Do not upgrade
-   an ambiguous read into a positive one, which is the failure `CLAUDE.md` already names.
+Moved to `testing.md` on 2026-12-03, the one home for every area (owner "Yes"). All six are
+there: register it first (step 4), one variable and pair within the unit (step 5), a kill
+condition (step 4), read on time (step 6), directional is a real answer (step 7). The promoted
+A/B cases behind them are in its record table. Here a test is registered in
+`product data/brand_ab.json` and read with `python _read_experiments.py`.
 
 ---
 
@@ -181,5 +176,5 @@ sensitive than 4,400 impressions.
 - `docs/brand.md` holds the design system itself, including which choices were made by eye.
 - `.claude/skills/ab-testing/` is the vendored source for the sample-size arithmetic.
 
-**One line to remember: measure where you can, compute where you can, test only where the
+**One line to remember (now step 2 of `testing.md`): measure where you can, compute where you can, test only where the
 metrics exist, and say which of the three you did.**

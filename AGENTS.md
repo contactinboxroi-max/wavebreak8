@@ -69,7 +69,7 @@ more easily: accuracy wins.
 | Cold emails to gift writers: stopped 2026-11-10 (dial OUTREACH_EMAIL reads never), the record | `docs/marketing/outreach-routine.md`, `product data/outreach.json` |
 | Buyers outside the US (Canada, Australia, UK, EU) | `docs/international.md`, `intl_screen.py` |
 | Brand, images, video | `docs/brand.md`, `docs/video.md` |
-| Proposing or reading a test | `docs/brand-testing.md`, `Skill(ab-testing)` |
+| Proposing, running or reading a test, in any area (films, the Up Again page and price, orders, ads, a new product) | `docs/testing.md`, the one home; eBay and Pinterest worked out: `docs/brand-testing.md`; `Skill(ab-testing)` |
 | Which machine can do what, credentials, routines | `docs/environments.md`, `docs/aliexpress-api.md` |
 | Any LLM call or model choice (never for copy or money) | `route.py` |
 | What a file is, what a change would hit | `docs/map/AGENTS.md` |

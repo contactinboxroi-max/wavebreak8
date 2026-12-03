@@ -12,6 +12,8 @@ payment emails at least once a day.** Keep buyers' names, addresses and emails i
 3. **Buyer:** when Petfairs gives tracking, email the number (the thank you page promises it).
 4. **Count:** the page says $69 is for the first 50 families, then $89. Count paid orders in PayPal. Before order 51,
    the price on the page and in `cloudflare/upagain/functions/pay.js` goes to $89.
+   That move is the first price test: `up-again-price-89-2026-12` in `product data/brand_ab.json` (how it is judged
+   and read; the rules: `docs/testing.md`). When it happens, set that test to REGISTERED.
 
 ## If the buyer writes
 - **Arrived damaged:** ask for a photo within 7 days of delivery. Replace or refund. Send the photo to Petfairs
@@ -26,3 +28,11 @@ delivery days.
 
 ## Dates
 The page says "Order by December 14 for Christmas". After December 14 that line has to come off.
+
+## Counts (weekly; owner "Yes", 2026-12-03)
+Orders, refunds and delivery are measured, never tested: they are the buyer's protection (`docs/testing.md`). A
+change here is decided, then watched in these counts. Each week (calendar `up-again-weekly-count`) adds one dated
+line: bio link taps and profile visits (Meta), page visits (none counted until the page has a counter), paid orders
+by price, refunds and why, and days from order to delivery. Numbers only: never a buyer's name, address or email.
+
+None yet. The first count is due 2026-12-10.

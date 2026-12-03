@@ -1,6 +1,6 @@
 {
- "_note": "PRE-REGISTERED EXPERIMENTS. Every entry names its hypothesis, its arms, its ONE variable, its primary metric and the date it gets read BEFORE any data arrives. WHY THE DISCIPLINE: the promoted-bid A/B (product data/promoted_bid_ab.json) was read 24 days late and its verdict had to be INCONCLUSIVE, because a 5-listing split at 2 to 7 impressions per listing per day swings 50% week to week. Nothing in the record says what would have counted as a win, so nothing could be concluded from it afterwards. A test whose success condition is written down afterwards is not a test. THIS FILE IS THE ONE THAT WRITES THE CONDITION DOWN FIRST. Read by _read_experiments.py.",
- "_power_rule": "A test is only registered here if the surface has PER-ITEM metrics. eBay has no per-image metrics at all, so no eBay design test can be registered, at any sample size. That is a capability limit, not a traffic limit, and it does not improve with volume.",
+ "_note": "PRE-REGISTERED EXPERIMENTS. Every entry names its hypothesis, its arms, its ONE variable, its primary metric and the date it gets read BEFORE any data arrives. WHY THE DISCIPLINE: the promoted-bid A/B (product data/promoted_bid_ab.json) was read 24 days late and its verdict had to be INCONCLUSIVE, because a 5-listing split at 2 to 7 impressions per listing per day swings 50% week to week. Nothing in the record says what would have counted as a win, so nothing could be concluded from it afterwards. A test whose success condition is written down afterwards is not a test. THIS FILE IS THE ONE THAT WRITES THE CONDITION DOWN FIRST. Read by _read_experiments.py. The rules every test follows, in every area: docs/testing.md (since 2026-12-03).",
+ "_power_rule": "Moved 2026-12-03 to the one home (owner 'Yes'): the rule is docs/testing.md step 2 (test only where the surface gives a number for each item, and enough of them); the eBay fact (no per-image numbers, so no eBay design test can be registered at any sample size) is docs/brand-testing.md section 4.",
  "experiments": [
   {
    "id": "pin-layout-2026-09",
@@ -1367,6 +1367,31 @@
    "honesty": "The first person is Old Man Winter, never a buyer; no line says how the mask fits, looks or arrives (voice.md, limit 1).",
    "kill_condition": "A Reel removed by Meta, or a line found to present a buyer: drop that pair and say so.",
    "caution": "One post per film on a young account, about 100 to 2,000 views a Reel: chance moves single pairs a lot."
+  },
+  {
+   "id": "up-again-price-89-2026-12",
+   "status": "WAITING: starts when paid order 51 moves the page to $89 (docs/upagain-orders.md, step 4). The weekly count (calendar up-again-weekly-count) gathers the $69 arm until then. Then set status REGISTERED and readAfter by the readRule.",
+   "surface": "Up Again's own page, https://upagaindogs.pages.dev. Payments and refunds from PayPal; page visits are not counted yet (the page has no counter, read 2026-12-03).",
+   "registeredOn": "2026-12-03",
+   "readAfter": null,
+   "readRule": "When the $89 arm has had as many page visits as the $69 arm had, plus 21 days so its refunds are in (delivery 3 to 7 days, then the 14 day promise). With no page counter by then, read on the day the $89 arm has 50 paid orders, plus the same 21 days.",
+   "question": "Does one set at $89 keep at least as much money per 100 page visits as one set at $69?",
+   "why": "Owner 2026-12-01: \"We test prices\", \"until we find which the highest price that sells\" (docs/owner-decisions.md). The page says \"Launch price for the first 50 families, then $89.\" Nothing had said what counts as \"sells\", or when it is read (docs/testing.md, step 4).",
+   "one_variable": "THE PRICE OF ONE SET: $69 for paid orders 1 to 50, $89 from paid order 51. Two sets stay $119 unless the owner changes them (not decided). The films are not frozen: see caution.",
+   "arms": [
+    "$69, paid orders 1 to 50 (the launch price)",
+    "$89, from paid order 51"
+   ],
+   "primary_metric": "Money kept per 100 page visits: each payment, minus what its sets cost at Petfairs ($26.48 a set on 2026-12-01; read again at each order), minus PayPal's fee as PayPal shows it on that payment, minus every refund.",
+   "secondary_metrics": [
+    "paid orders per 100 page visits",
+    "refunds per paid order, and why",
+    "@upagaindogs bio link taps (Meta account numbers) per paid order"
+   ],
+   "win_rule": "$89 stays if its money kept per 100 page visits is at least the $69 arm's. Before PayPal's fee, that means $89 must sell at least 68.0% as often as $69 did ($42.52 kept on a set at $69, docs/older-dog-offer-2026-12-01.md, against $89 minus $26.48 = $62.52). Lower: the price goes back down; to which price, and which price is tried next either way, is the owner's word.",
+   "kill_condition": "Under about 5,000 page visits at each price the read is DIRECTIONAL ONLY and says its counts: telling a fall to 68% of the sale rate apart from no fall needs about 5,000 visits a price at a 2% sale rate, about 10,000 at 1%, about 3,300 at 3% (two rates, one sided 95%, 80% power, worked 2026-12-03). With no page counter: NOT READABLE as a test; the paid orders by week are laid side by side and the owner decides.",
+   "caution": "The arms run one after the other, not side by side, so anything that changes between them (the films, the season, the line \"Order by December 14 for Christmas\" coming off the page) moves the number too. Showing two buyers two different prices at the same time is not proposed.",
+   "honesty": "The page's own words hold: $69 for the first 50 families, then $89 (owner, 2026-12-01). The price moves at paid order 51, never earlier for the sake of the test."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",
@@ -1378,12 +1403,6 @@
   "niche_selection": "A lane cannot be A/B tested, because the store cannot drive traffic into a lane to measure it. Lane questions are answered by MEASUREMENT (lane_screen.py, sold_scout.py, Terapeak) not by experiment, and the price gate is decided by arithmetic."
  },
  "the_rule": {
-  "_note": "What to do INSTEAD when a question is not testable. This is the part that stops untestable questions being answered by opinion.",
-  "1_measure_dont_test": "If a question is about a MARKET, measure the market. lane_screen.py reads the active side, sold_scout.py and Terapeak read the sold side. Neither is an experiment and neither needs one.",
-  "2_arithmetic_not_opinion": "If a question is about MARGIN or COST, compute it. verify.py and list.fees_model() answer those exactly. No test can beat arithmetic.",
-  "3_pick_by_eye_and_revisit": "If a question is about TASTE, look at the options side by side and pick, then write down what was picked and why so it is not re-argued. Every design decision in this brand system was made this way.",
-  "4_test_only_where_metrics_exist": "Test only where the surface reports PER-ITEM metrics. Today that is Pinterest and nothing else.",
-  "5_write_the_condition_first": "Any test that does run gets its hypothesis, arms, primary metric and read date recorded here BEFORE the data arrives.",
-  "6_one_variable": "A test changes ONE thing. The promoted-bid A/B is the cautionary case in the other direction: its arms were selected on a fee model that was then found to be wrong, so the test measured a bid change on a margin basis that had moved underneath it."
+  "_note": "Moved 2026-12-03 to docs/testing.md (owner 'Yes' to one home for the testing rules): measure, compute, judge by eye or test, and say which (step 2); write the condition first (step 4); one variable (step 5). The tools named before (lane_screen.py, sold_scout.py, Terapeak, verify.py, list.fees_model()) and the promoted-bid case stay in docs/brand-testing.md."
  }
 }

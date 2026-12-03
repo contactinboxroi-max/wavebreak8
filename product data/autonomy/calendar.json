@@ -3439,6 +3439,16 @@
    "why": "Owner, 2026-12-02: 'Yes, and only then start the rest of the films'. Gemini's video limit reset at 02:53 local 2026-12-03.",
    "then": "After B is shown: the rest of the films in the order the owner sets (experts/brands/up-again/briefs/2026-12-03-funnel-batch.md).",
    "repeat_days": null
+  },
+  {
+   "id": "up-again-weekly-count",
+   "due": "2026-12-10",
+   "goal": "up-again",
+   "what": "Up Again weekly count, for the 7 days to today (docs/testing.md: measure; the record is docs/upagain-orders.md, \"Counts\"). From Meta: @upagaindogs bio link taps and profile visits. From the page: visits (none counted until the page has a counter). From PayPal (the payment emails the owner checks daily): paid orders by price, refunds and why. From Petfairs: days from order to delivery. Write one dated line under Counts. Numbers only, never a buyer's name, address or email.",
+   "why": "Owner 2026-12-03: \"Yes\" to one home for the testing loop and to pointing the Up Again page and orders to it. A count that is not on a calendar is not read (docs/testing.md, step 6).",
+   "then": "Set due 7 days on. If paid orders have passed 50: the page moves to $89 (docs/upagain-orders.md, step 4) and the price test up-again-price-89-2026-12 in product data/brand_ab.json gets status REGISTERED and its readAfter, by its readRule.",
+   "repeat_days": 7,
+   "done": false
   }
  ]
 }

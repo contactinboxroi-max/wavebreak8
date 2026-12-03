@@ -22,6 +22,8 @@ a rule that names a specific is written only after that specific has won.
 | 6. Research | What do we not know that would make the next pieces better? Ask it; the research machine answers it and lands it in steps 1 to 3 | `research/CLAUDE.md`; `python research.py ask films,audience "..."`; read with `python research.py for films` |
 
 ## Rules of the loop
+- The rules every test follows, in any area, live in `../docs/testing.md` (owner, 2026-12-03); the bullets below are
+  only how they apply to a brand account.
 - Posts are bets. Many small, different ones beat one polished one. While wide, spread posts across the candidates
   rather than filling one.
 - Signal is read in this order: first how many stay past the first seconds (the skip rate: lower is better), then

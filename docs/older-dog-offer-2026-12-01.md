@@ -88,6 +88,9 @@ competing listings; Amazon's price is proof of what buyers pay today, not a cap.
 - Claude's note: a launch price works best with a believable reason (Alex: "a reason why"), for example "the first
   50 families, while we collect reviews", so it adds urgency and does not look cheap. Which prices to test, and in
   what order, is the owner's.
+- **Written 2026-12-03 (owner "Yes" to one home for testing):** the first price test, $69 for paid orders 1 to 50
+  against $89 from order 51, judged on money kept per 100 page visits: `up-again-price-89-2026-12` in
+  `product data/brand_ab.json`; the rules, `docs/testing.md`.
 
 ## Competitors and the kit cost (2026-12-01, `research/findings/2026-12-01-q-0168.md`)
 - **Landers sell dog steps at $72 to $140.** About 82 active US ads say "dog stairs".

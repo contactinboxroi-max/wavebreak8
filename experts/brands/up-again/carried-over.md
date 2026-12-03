@@ -71,17 +71,17 @@ counts as a win. Settings now in use are listed so that a change is visible.
 | The product is the joke; a film about a person the viewer knows | Bets 6 and 7, others' research | sends per 100 reached | open |
 
 ## How to test (owner, 2026-12-03)
+The rules every test follows, in any area, live in `../../../docs/testing.md` (moved there 2026-12-03, owner "Yes" to
+one home). Here, only what is particular to Up Again's films:
 - **Pace (owner, 2026-12-03, "Go"):** up to 4 Reels a day (the charter allows 8), each one change against its
   comparison film; each read at 24 hours. Why: at one a day a test took about a week, and with about 150 views a post
   one post is noisy. The mask brand's 10 a day kept its middle film at about where 6 a day had it (a read, not a
   finding, `../old-man-winter/results.md` 2026-12-01).
-- **Before posting:** the guess, the number, and what counts as a win, written down.
-- **One change at a time** against the film it is compared with; everything else the same.
-- **One post is a reading, not proof.** A winner is repeated before it is stacked; then its line moves to "Verified"
-  with its numbers and date. A loser goes to `evidence.md`, "Shapes lost".
-- **Every test also tracks link taps per 1,000 views**, since views are not sales.
-- **Read on a date**, not from memory; each results entry names the variable the post tested (`results.md`;
-  `python brand_post.py vars`).
+- **Where a test is written:** before posting, in the piece's `1-idea.md`; after the read, in `results.md`, naming
+  the variable the post tested (`python brand_post.py vars`).
+- **The money count:** every test also tracks link taps per 1,000 views, since views are not sales.
+- **Where it lands:** a winner, once repeated, moves to "Verified" above with its numbers and date; a loser goes to
+  `evidence.md`, "Shapes lost".
 
 ## Not carried over (different here)
 - The joke: masks sold a laugh; Up Again sells a tender moment.

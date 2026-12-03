@@ -6480,3 +6480,28 @@ Reels so far went to Instagram only.
   think we need the AI label written out on the video"). Meta's label stays on for every AI-made film on both.
 - **Known gap:** the films' last card says "Link in bio"; a Facebook Page has no bio, so on Facebook the ask points
   nowhere. Not changed (it would be a second variable); Facebook numbers are read apart from Instagram's.
+
+## 2026-12-03: one home for testing, every area points to it (owner: "Yes")
+Asked what Up Again's marketing process is at its most basic, verified form, and what integrating it into the other
+areas would solve, Claude answered that the verified part is the testing loop (start from what is verified; write the
+guess, its one number and its win line first; change one thing; read on a date; a winner repeats before it is a rule;
+follow every count to payments), that it has found where money leaks but has not yet been shown to make money, and
+that its rules sat in five places that already differed. Asked "should I write that one home for the testing loop and
+point the Up Again page and orders to it?", the owner said "Yes".
+- **Done:** `docs/testing.md`, the one home: three kinds of knowledge (verified, never tested, to test), the loop in
+  eight steps, the record behind each step, and one row per area (films, the Up Again page and price, orders and
+  refunds, paid ads, a new product, eBay listings).
+- **Now pointers, not copies:** `docs/brand-testing.md` section 5 (its six rules moved; its eBay and Pinterest
+  arithmetic and cases stay), `the_rule` and `_power_rule` in `product data/brand_ab.json`, `social/CLAUDE.md`,
+  `experts/brands/up-again/carried-over.md` "How to test" (its pace, money count and where tests are written stay),
+  the brand template, and the root `CLAUDE.md` (the rule line and the route).
+- **The first price test, written before any sale:** `up-again-price-89-2026-12` in `product data/brand_ab.json`,
+  status WAITING until paid order 51 moves the page to $89 (the page's own words). Judged on money kept per 100 page
+  visits; $89 stays if it keeps at least as much, which before PayPal's fee means selling at least 68.0% as often as
+  $69. Under about 5,000 visits a price it is directional only. Pointers in `docs/upagain-orders.md` step 4 and
+  `docs/older-dog-offer-2026-12-01.md`.
+- **Orders and refunds are counted, never tested:** a weekly count (calendar `up-again-weekly-count`, first due
+  2026-12-10) writes one line under "Counts" in `docs/upagain-orders.md`.
+- **Gap, put to the owner:** the page counts no visits, so the price test's main number cannot be read yet. A counter
+  like the mask page's (`cloudflare/pages/functions/count.js`, no cookie, no IP) is a change to the live page and to
+  its policies wording, so it waits for the owner's yes.

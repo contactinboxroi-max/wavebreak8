@@ -25,7 +25,8 @@ in plain words, get a yes, commit it to master the same day. History: `docs/owne
 - No em dashes or en dashes in anything written: chat, listings, buyer mail, code, commits.
 - Never learn the same thing twice. Before finding out a fact or testing anything, use what is already known and
   validated, and say where it is. Find out or test only what is not. A validated answer is reopened only by new
-  evidence against it, and that is said first (owner, 2026-12-02).
+  evidence against it, and that is said first (owner, 2026-12-02). How anything is tested, in any area:
+  `docs/testing.md` (owner, 2026-12-03).
 - Never pay, accept terms, rotate credentials or change account policy. Those are the owner's.
 - A write to the live store needs the owner's yes unless its dial reads auto. One yes covers one
   action exactly as shown (`tickets.py`). Show the specifics, then wait. Go slowly: no bulk
@@ -86,7 +87,7 @@ more easily: accuracy wins.
 | Cold emails to gift writers: stopped 2026-11-10 (dial OUTREACH_EMAIL reads never), the record | `docs/marketing/outreach-routine.md`, `product data/outreach.json` |
 | Buyers outside the US (Canada, Australia, UK, EU) | `docs/international.md`, `intl_screen.py` |
 | Brand, images, video | `docs/brand.md`, `docs/video.md` |
-| Proposing or reading a test | `docs/brand-testing.md`, `Skill(ab-testing)` |
+| Proposing, running or reading a test, in any area (films, the Up Again page and price, orders, ads, a new product) | `docs/testing.md`, the one home; eBay and Pinterest worked out: `docs/brand-testing.md`; `Skill(ab-testing)` |
 | Which machine can do what, credentials, routines | `docs/environments.md`, `docs/aliexpress-api.md` |
 | Any LLM call or model choice (never for copy or money) | `route.py` |
 | What a file is, what a change would hit | `docs/map/CLAUDE.md` |

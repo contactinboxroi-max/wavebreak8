@@ -10,6 +10,7 @@ goes wrong. The root `CLAUDE.md` routes here and stays the entry point.
 | `owner-decisions.md` | reading WHY a goal, limit, freeze or dial in the charter is what it is. The live values are in `product data/autonomy/charter.json` |
 | `rules/` | ANY write to the live store: `every-write.md`, then the one file for that action (`rules/CONTEXT.md` says which). The full text behind each one-line rule in the root `CLAUDE.md` |
 | `writing.md` | writing anything the owner or a buyer reads |
+| `testing.md` | proposing, running or reading any test, in any area: the one loop every area points to. eBay and Pinterest worked out, with the arithmetic: `brand-testing.md` |
 | `navigation.md` | a task the root `CLAUDE.md` table does not name, or the warning behind a route |
 | `identity.md` | deciding what to sell, entering or killing a lane, writing copy, or settling any "should we" argument. Carries the audience, the values and 7 decision rules |
 | `ebay-api.md` | building, repricing or republishing a listing, or decoding ANY eBay error code |

@@ -9,4 +9,6 @@ validated lesson is applied as settled, never tested again (root `CLAUDE.md`). N
 ## What the films must not do
 ## Proof and the sale
 ## How to test
+The rules every test follows live in `../../../docs/testing.md`. Here, only what is particular to this brand: its
+pace, where a test is written, its money count, and where a winner and a loser land.
 ## Not carried over (different here)
