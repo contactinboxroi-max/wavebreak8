@@ -1329,16 +1329,17 @@ def facebook_caption(caption):
     return cap.replace(ASK + " 3 pack", FB_LINK + "\n3 pack").replace(ASK, FB_LINK)   # the price takes its own line under the link
 
 
-def facebook_reel(brand, path, caption):
+def facebook_reel(brand, path, caption, ai=False):
     """The same film as a Facebook Reel on the brand Page (owner "Yes", 2026-11-22, a 14 day test after
     research/findings/2026-11-22-q-0004.md: Meta allows the same content on your own Pages). Meta's three steps:
-    start, upload the file, finish with the caption. Returns Facebook's id for the video."""
+    start, upload the file, finish with the caption. ai: Meta's own AI label (is_ai_generated, on Facebook Page Reels
+    since June 2026, docs/marketing/meta.md; meta_post.fb_reel sends it the same way). Returns Facebook's id."""
     page = BRANDS[brand]["page"]
     caption = facebook_caption(caption)
     vid = call(brand, "POST", f"{page}/video_reels", upload_phase="start")["video_id"]
     send_file(brand, vid, path, route="video-upload")
     call(brand, "POST", f"{page}/video_reels", upload_phase="finish", video_id=vid, video_state="PUBLISHED",
-         description=caption)
+         description=caption, **({"is_ai_generated": "true"} if ai else {}))
     return vid
 
 
@@ -1480,7 +1481,7 @@ def post(brand):
                                              else "  WITHOUT the AI label: add it in the app now"))
     if not still and facebook_room(data[brand], slot[0]):                       # the Instagram Reel is live either way
         try:
-            entry["fb"] = facebook_reel(brand, link_file(brand, name) or path, caption)   # "Tap the link" cut if made
+            entry["fb"] = facebook_reel(brand, link_file(brand, name) or path, caption, ai=bool(entry.get("ai_label")))   # "Tap the link" cut if made
             print(f"FACEBOOK REEL out: video {entry['fb']}")
             journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"posted Facebook Reel {name} on the Page "
                            f"{BRANDS[brand]['page']} (video {entry['fb']})",

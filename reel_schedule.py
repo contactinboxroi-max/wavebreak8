@@ -13,8 +13,9 @@ least MIN_GAP_MIN minutes after that brand's last post. Instagram's API cannot s
 this every hour is the schedule. The post goes out through brand_post.publish and is recorded in brand_posts.json.
 Right after it, the same film goes to the brand's Facebook Page as a Facebook Reel (owner "Yes", 2026-12-03, after
 asking "What about Facebook? Why are we not posting there as well?"), under the charter's facebook_reels_per_day for
-the US Eastern day, its id kept on the row as "fb" (or the reason as "fb_error"). Facebook has no AI label switch, so
-a film marked AI-made goes there only if its caption says so ("AI"); otherwise it stays on Instagram only."""
+the US Eastern day, its id kept on the row as "fb" (or the reason as "fb_error"). A film marked AI-made carries Meta's
+own AI label on both (is_ai_generated); no written AI line is needed in the caption or on the video (owner,
+2026-12-03: "I don't think we need the AI label written out on the video")."""
 import sys, json, datetime
 from pathlib import Path
 import brand_post as b
@@ -63,8 +64,6 @@ def facebook_ok(e, rows, now):
     """None if the film may also go to the brand's Facebook Page now, else the reason it may not."""
     if "page" not in b.BRANDS[e["brand"]]:
         return "the brand has no Facebook Page"
-    if e.get("ai", True) and "AI" not in e["caption"]:
-        return "AI-made, and the caption does not say so (Facebook has no AI label switch)"
     today = sum(1 for p in rows if p.get("fb") and _eastern_day(_t(p["at"])) == _eastern_day(now))
     if today >= b.charter.limit("facebook_reels_per_day"):
         return f"{today} Facebook Reels today already (charter facebook_reels_per_day)"
@@ -122,7 +121,7 @@ def cmd_run(commit):
             print("FACEBOOK not posted:", why)
         else:
             try:
-                row["fb"] = b.facebook_reel(e["brand"], f, e["caption"])
+                row["fb"] = b.facebook_reel(e["brand"], f, e["caption"], ai=e.get("ai", True))
                 print("FACEBOOK REEL out: video", row["fb"])
             except Exception as ex:
                 row["fb_error"] = str(ex)

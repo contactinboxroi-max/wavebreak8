@@ -6470,9 +6470,13 @@ planned Facebook Reels on the Page, but `reel_schedule.py` (the hourly poster) o
 Reels so far went to Instagram only.
 - **Done:** `reel_schedule.py` posts each film to the brand's Facebook Page right after its Instagram Reel
   (`brand_post.facebook_reel`), under the charter's facebook_reels_per_day for the US Eastern day; the row keeps "fb"
-  (the video id), or "fb_error", or "fb_skipped" with the reason. A film marked AI-made goes to Facebook only if its
-  caption says so, since Facebook has no AI label switch. `check` now also reaches the Page (it does: "Up Again", with
-  the right to post). Tested with Meta's calls stubbed: a drawn film, an AI film with and without the line in its
-  caption, the daily cap, and a Facebook failure (the Instagram post stands).
+  (the video id), or "fb_error", or "fb_skipped" with the reason. `check` now also reaches the Page (it does: "Up
+  Again", with the right to post). Tested with Meta's calls stubbed: a drawn film, an AI film, the daily cap, and a
+  Facebook failure (the Instagram post stands).
+- **Corrected the same day:** the first version kept AI-made films off Facebook unless the caption said "AI", on Claude's
+  claim that Facebook has no AI label switch. Wrong, and already known here: Facebook Page Reels take Meta's own AI label
+  (`is_ai_generated`, since June 2026, `docs/marketing/meta.md`; `meta_post.fb_reel` sends it). Now
+  `brand_post.facebook_reel` sends it for AI-made films, and no written AI line is needed (owner, 2026-12-03: "I don't
+  think we need the AI label written out on the video"). Meta's label stays on for every AI-made film on both.
 - **Known gap:** the films' last card says "Link in bio"; a Facebook Page has no bio, so on Facebook the ask points
   nowhere. Not changed (it would be a second variable); Facebook numbers are read apart from Instagram's.
