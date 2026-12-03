@@ -5,7 +5,8 @@ a treat on step 1, then step 2, short tries a few times a day. No dog is drawn a
 buyer's own photo of the same unit (owner: "In the end show the best buyer photos", "One is enough").
 
     python brand/reels/up-again/reel_will_she_use.py          the film and a sheet of eight frames
-    python brand/reels/up-again/reel_will_she_use.py --sheet  only the sheet"""
+    python brand/reels/up-again/reel_will_she_use.py --sheet  only the sheet
+    --piece=will-she-use-teach   the same film opening on our instruction, not the buyer's doubt (the twin test, 1-idea.md)"""
 import sys
 from pathlib import Path
 import numpy as np
@@ -21,6 +22,11 @@ HERE = Path(__file__).parent
 SRC = REPO / "cloudflare/upagain/public/img/steps-grey.jpg"
 TREADS = [(185, 470), (262, 362)]          # step 1 and step 2, in the supplier photo's own pixels (640 x 640)
 SIZE, CX, BASE = 640, W // 2, 1330          # the steps' height on screen, their centre, the floor they stand on
+# piece: (the two opening lines, seed shift). The twin moves the grain and the light's drift so no frame repeats.
+VARIANTS = {"will-she-use": (("Old dog won't", "use the steps?"), 0),
+            "will-she-use-teach": (("Teach an old dog", "to use the steps."), 500)}
+PIECE = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--piece=")), "will-she-use")
+OPEN, SHIFT = VARIANTS[PIECE]
 
 
 def cut():
@@ -56,7 +62,7 @@ def bone(d, x, y, scale=1.0):
 
 
 def scene(t, extra):
-    im = Image.fromarray(backdrop(t).astype(np.uint8)).convert("RGBA")
+    im = Image.fromarray(backdrop(t + SHIFT / 100.0).astype(np.uint8)).convert("RGBA")
     d = ImageDraw.Draw(im)
     d.ellipse([-120, BASE - 50, W + 120, BASE + 240], fill=(52, 63, 79))
     bob = 5 * np.sin(t * 2.0)
@@ -65,7 +71,7 @@ def scene(t, extra):
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
     im.alpha_composite(STEPS, (X0, int(Y0 + bob)))
     extra(im, ImageDraw.Draw(im), bob)
-    grain = np.random.default_rng(int(t * 1000) + 7).normal(0, 3.2, (H, W, 1))
+    grain = np.random.default_rng(int(t * 1000) + 7 + SHIFT).normal(0, 3.2, (H, W, 1))
     return np.clip((np.asarray(im.convert("RGB")).astype(np.float32) + grain) / 255, 0, 1)
 
 
@@ -82,8 +88,8 @@ def drop(d, i, t, start, bob):
 
 def build():
     def hook(t, over):
-        caption(over, "Old dog won't", 170, size=110, name="InterDisplay-Black.otf")
-        caption(over, "use the steps?", 300, size=110, name="InterDisplay-Black.otf")
+        caption(over, OPEN[0], 170, size=110, name="InterDisplay-Black.otf")
+        caption(over, OPEN[1], 300, size=110, name="InterDisplay-Black.otf")
         k = ease((t - 0.85) / 0.35)
         if k > 0:
             caption(over, "A 3 day plan.", 460 + (1 - k) * 40, size=104, name="InterDisplay-Black.otf", fill=AMBER, alpha=k)
@@ -151,7 +157,7 @@ def sound(starts, total):
 
 if __name__ == "__main__":
     frame, starts, total = build()
-    out = HERE / "will-she-use.mp4"
+    out = HERE / f"{PIECE}.mp4"
     render(out, total, frame, sound(starts, total), [0.05, 1.3, starts[1] + 0.3, starts[1] + 1.2, starts[2] + 1.2, starts[3] + 1.4, starts[4] + 0.6, starts[4] + 2.2])
     if "--sheet" not in sys.argv:
         print(check(out, cuts=starts[1:]) or "check: ok")

@@ -6,7 +6,8 @@ the supplier's (top step 18 in, beds up to about 23 in); "dogs up to 25 lb" is t
 "Happy Spring" (reels/music/README.md). Words through studio.caption, so studio.check lists any outside the safe zone.
 
     python brand/reels/up-again/reel_bed_fit.py          the film and a sheet of eight frames
-    python brand/reels/up-again/reel_bed_fit.py --sheet  only the sheet"""
+    python brand/reels/up-again/reel_bed_fit.py --sheet  only the sheet
+    --piece=bed-fit-mine   the same film opening on the buyer's own question (the twin test, 1-idea.md)"""
 import sys
 from pathlib import Path
 import numpy as np
@@ -40,12 +41,18 @@ def cutout():
 STEPS = cutout()
 BUYER = Image.open(REPO / "cloudflare/upagain/public/img/buyer-bed-dogs.jpg").convert("RGB")
 LOOK = None
+# piece: (opening lines, size of each, seed shift). The twin moves the grain and the light's drift so no frame repeats.
+VARIANTS = {"bed-fit": ((("Before you buy", 96), ("dog stairs,", 128), ("measure this.", 104)), 0),
+            "bed-fit-mine": ((("Will dog stairs", 96), ("fit my bed?", 128), ("Measure this.", 104)), 500)}
+PIECE = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--piece=")), "bed-fit")
+OPEN, SHIFT = VARIANTS.get(PIECE, VARIANTS["bed-fit"])
 
 
 def backdrop(t):
     """A deep slate gradient with a warm light that drifts, so no frame is ever still."""
     y = np.linspace(0, 1, H)[:, None, None]
     base = np.array(SLATE)[None, None] * (1 - y) + np.array(NIGHT)[None, None] * y
+    t = t + SHIFT / 100.0
     gx, gy = 760 + 60 * np.sin(t * 0.7), 520 + 40 * np.cos(t * 0.5)
     xs, ys = np.meshgrid(np.arange(W), np.arange(H))
     glow = np.exp(-(((xs - gx) / 520.0) ** 2 + ((ys - gy) / 620.0) ** 2))[..., None]
@@ -91,7 +98,7 @@ def picture(t, draw):
     d = ImageDraw.Draw(im)
     bed(d)
     draw(im, d)
-    grain = np.random.default_rng(int(t * 1000)).normal(0, 3.2, (H, W, 1))     # a light film grain, new each frame
+    grain = np.random.default_rng(int(t * 1000) + SHIFT).normal(0, 3.2, (H, W, 1))     # a light film grain, new each frame
     return np.clip((np.asarray(im.convert("RGB")).astype(np.float32) + grain) / 255, 0, 1)
 
 
@@ -118,11 +125,12 @@ def lift(t, start, dur=0.35, dist=40):
 
 def build():
     def hook(t, over):
-        caption(over, "Before you buy", 190, size=96, name="InterDisplay-Black.otf")
-        caption(over, "dog stairs,", 310, size=128, name="InterDisplay-Black.otf")
+        (l1, s1), (l2, s2), (l3, s3) = OPEN
+        caption(over, l1, 190, size=s1, name="InterDisplay-Black.otf")
+        caption(over, l2, 310, size=s2, name="InterDisplay-Black.otf")
         k, dy = lift(t, 0.85)
         if k > 0:
-            caption(over, "measure this.", 470 + dy, size=104, name="InterDisplay-Black.otf", fill=AMBER, alpha=k)
+            caption(over, l3, 470 + dy, size=s3, name="InterDisplay-Black.otf", fill=AMBER, alpha=k)
         return picture(t, lambda im, d: None)
 
     def measure(t, over):
@@ -195,7 +203,7 @@ def sound(starts, total):
 
 if __name__ == "__main__":
     frame, starts, total = build()
-    out = HERE / "bed-fit.mp4"
+    out = HERE / f"{PIECE}.mp4"
     render(out, total, frame, sound(starts, total), [0.05, 1.2, starts[1] + 0.6, starts[1] + 1.9, starts[2] + 0.3, starts[2] + 1.2, starts[2] + 2.6, starts[3] + 2.2])
     if "--sheet" not in sys.argv:
         print(check(out, cuts=starts[1:]) or "check: ok")
