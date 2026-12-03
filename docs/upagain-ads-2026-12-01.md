@@ -5,7 +5,7 @@ stills, built by the rules in `docs/marketing/meta.md` "Before a paid ad": still
 its own ad set, each naming the belief it speaks to (`docs/upagain-necessary-beliefs-2026-12-01.md`), each line given
 its small ask. Why these lines: research/findings/2026-12-01-q-0173.md (the running ads for dog stairs).
 
-Pictures: `brand/upagain/ads/` (1080 x 1350). Link: https://upagaindogs.pages.dev/?src=meta-<ad> (from 2026-12-02; the old upagain-al6.pages.dev still works).
+Pictures: `brand/upagain/ads/` (1080 x 1350). Link: https://upagaindogs.pages.dev/?src=meta-<ad> (from 2026-12-02; the old upagain-al6.pages.dev was deleted on 2026-12-03).
 
 | Ad | Picture | Belief | Primary text | Headline |
 |---|---|---|---|---|

@@ -653,6 +653,7 @@ A second session did what the first structure audit left out. Read these two fil
 - **Going live (owner: "start now", 2026-12-01):** Pages project `upagain` made, address upagain-al6.pages.dev; the
   draft (banner, noindex) is on draft.upagain-al6.pages.dev (`bash cloudflare/upagain/deploy.sh draft`). LIVE since
   2026-12-01 at https://upagain-al6.pages.dev (owner: "Yes, publish"; keys set by the owner; PayPal accepted them).
+  Moved to https://upagaindogs.pages.dev on 2026-12-02; the first project was deleted on 2026-12-03.
   No paid test (owner: "Skip the test"): watch the first real order end to end. Next: traffic. Fulfilment: the owner orders at Petfairs by hand at first; a tool later.
 - **Still unread:** Petfairs' dropship terms (owner: "Skip for now"); the unit's real delivery days (no test order,
   owner: "find everything online").
@@ -660,5 +661,6 @@ A second session did what the first structure audit left out. Read these two fil
   first price test ($69 against $89 from paid order 51) is written in `product data/brand_ab.json`
   (`up-again-price-89-2026-12`), and a weekly count is on the calendar (`up-again-weekly-count`, first due 2026-12-10).
   The page counts its own visits and PayPal orders opened, refused and paid since 2026-12-03 16:46 UTC:
-  `python gift_counts.py --up-again`. Waits on the owner: the old address upagain-al6.pages.dev still serves the
-  2026-12-01 page (`docs/owner-decisions.md`, 2026-12-03, "Not counted").
+  `python gift_counts.py --up-again`. The first address, upagain-al6.pages.dev, was deleted on 2026-12-03 (owner:
+  "Just remove it completely"). Waits on the owner: the Up Again Facebook Page's website still points to it (calendar
+  `up-again-facebook-link`).

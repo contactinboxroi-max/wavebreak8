@@ -155,7 +155,8 @@ Left, each the owner's:
    (the plain name was taken); the draft is on the preview address draft.upagain-al6.pages.dev; publish with
    `bash cloudflare/upagain/deploy.sh draft|main`. Left, the owner's: PAYPAL_CLIENT_ID (text) and
    PAYPAL_CLIENT_SECRET (secret) set on it, Production, the same PayPal app as the masks page or another; never in
-   chat or the repo.
+   chat or the repo. (Moved to the project `upagaindogs`, https://upagaindogs.pages.dev, on 2026-12-02; the project
+   `upagain` was deleted on 2026-12-03, owner: "Just remove it completely".)
 2. Done: buyers write to the same email as the masks page (owner, 2026-12-01).
 3. A yes to publish, then one test payment.
 4. Fulfilment: each paid order must be placed at Petfairs to the buyer's US address and the tracking number emailed,

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Publish Up Again (public/ and functions/) to the Cloudflare Pages project "upagaindogs" (address upagaindogs.pages.dev, made
-# 2026-12-02). The first project "upagain" (upagain-al6.pages.dev, 2026-12-01) stays live: PROJECT=upagain bash deploy.sh main.
+# 2026-12-02). The first project "upagain" (upagain-al6.pages.dev, 2026-12-01) was deleted on 2026-12-03 (owner: "Just remove
+# it completely"): this is the only Up Again project.
 #     bash cloudflare/upagain/deploy.sh draft    a preview address (draft.upagaindogs.pages.dev), not the main one
 #     bash cloudflare/upagain/deploy.sh main     the live address: only on the owner's yes to publish
 # Uses the Cloudflare keys already in the environment (a cloud session), else reads them from the repo's .env (the main

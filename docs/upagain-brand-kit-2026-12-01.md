@@ -7,16 +7,18 @@ each post needs the owner's yes to the exact picture and words.
 - Name: **Up Again**. Username to try, same on every platform: **upagaindogs**, then **upagaindog**, then
   **upagainpets** (not checked on any platform).
 - Profile picture: `brand/upagain/profile.png`. Cover: `brand/upagain/cover.jpg`.
-- Link: https://upagaindogs.pages.dev (from 2026-12-02; was upagain-al6.pages.dev, still live)
+- Link: https://upagaindogs.pages.dev (from 2026-12-02; was upagain-al6.pages.dev, deleted 2026-12-03)
 
 ## Bios
 - **Instagram:** Foam bed steps for small old dogs (up to 25 lb). Your dog uses them, or your money back. Free US shipping.
 - **TikTok:** Bed steps for small old dogs. Free US shipping.
 - **YouTube (about):** Up Again makes the bed easier to reach for small older dogs: four foam steps, 18 in to the top, for
   beds up to about 23 in and dogs up to 25 lb. If your dog is not going up on its own within 14 days, full refund and
-  you keep the steps. https://upagain-al6.pages.dev
+  you keep the steps. https://upagaindogs.pages.dev
 - **Pinterest:** Bed steps for small senior dogs. Measure your bed, floor to mattress top. Free US shipping.
-- **Facebook (about):** Bed steps for small old dogs. Free US shipping. 14 day promise.
+- **Facebook (about):** Bed steps for small old dogs. Free US shipping. 14 day promise. Website, read from Meta
+  2026-12-03: https://upagain-al6.pages.dev/, the deleted address; the owner changes it to https://upagaindogs.pages.dev
+  in the Page's settings (our key cannot edit Page info; calendar `up-again-facebook-link`).
 
 ## The owner's steps (passwords, codes and terms are the owner's)
 1. Done 2026-12-01 (@upagaindogs). Instagram: create the account, switch it to Business or Creator, link it to the Up Again Facebook Page.
@@ -68,5 +70,6 @@ testimonials and the offer; pinned posts on the offer, the best customer story, 
 - **Bio:** "Bed steps for small old dogs (up to 25 lb) / Your dog uses them in 14 days, or full refund / Does your bed fit?
   Check in 10 seconds below". Done 2026-12-01. **Changed 2026-12-02 (owner: one wording)** to: "Bed steps for small old dogs (up to 25 lb) / Your dog uses them within 14 days, or your money back. Keep the steps. / Does your bed fit? Check below" plus the link https://upagain-al6.pages.dev. Entered 2026-12-02 19:08 in the BlueStacks app and read back from Meta (bio and website https://upagain-al6.pages.dev). No social proof line: we have no buyers of our own yet.
 - **Link:** Instagram's web page says links are edited only in the app: the owner adds https://upagain-al6.pages.dev.
+  Changed to https://upagaindogs.pages.dev on 2026-12-02 evening; read from Meta 2026-12-03: https://upagaindogs.pages.dev.
 - **Highlights:** need Stories and are made only in the app; none until there are customer wins.
 - **Pinned posts:** when an offer film and a customer story exist.

@@ -3449,6 +3449,14 @@
    "then": "Set due 7 days on. If paid orders have passed 50: the page moves to $89 (docs/upagain-orders.md, step 4) and the price test up-again-price-89-2026-12 in product data/brand_ab.json gets status REGISTERED and its readAfter, by its readRule.",
    "repeat_days": 7,
    "done": false
+  },
+  {
+   "id": "up-again-facebook-link",
+   "due": "2026-12-03",
+   "goal": "up-again",
+   "what": "The Up Again Facebook Page's website still reads https://upagain-al6.pages.dev/ (read from Meta 2026-12-03), the address deleted that day (owner: \"Just remove it completely\"), so the Page's link leads nowhere. Owner: change it to https://upagaindogs.pages.dev in the Page's settings (our Meta key cannot edit Page info: it has no pages_manage_metadata). Then read it back: the Graph API field website of Page 1401813039692469, with META_ADS_TOKEN.",
+   "why": "Everyone who taps the Page's website link gets an error until it is changed. The Instagram bio already links to the main page (read from Meta 2026-12-03).",
+   "then": "When the read shows https://upagaindogs.pages.dev, mark done. If not, it stays in the owner's daily message: move due 1 day on."
   }
  ]
 }

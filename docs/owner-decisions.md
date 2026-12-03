@@ -6525,3 +6525,14 @@ point the Up Again page and orders to it?", the owner said "Yes".
 - **Not counted:** the old address https://upagain-al6.pages.dev. It still serves the page as it was on 2026-12-01
   (the buyer photos taken off the main page, and a checkout without the non-US block). Put to the owner, nothing
   changed there.
+
+## 2026-12-03, a few minutes before 17:17 UTC: the first Up Again address deleted (owner: "Just remove it completely")
+- Asked whether to send the old address's visitors to the main page, the owner chose to remove it. Deleted: the
+  Cloudflare Pages project `upagain` (https://upagain-al6.pages.dev and draft.upagain-al6.pages.dev; 6 deployments,
+  no custom domain, no stored counts; its copies of the PayPal keys went with it, the keys themselves are unchanged
+  and still set on `upagaindogs`). Checked after: the project is gone from the account, public DNS no longer knows
+  the address, and https://upagaindogs.pages.dev still answers with its checkout set up.
+- **Left, the owner's:** the Up Again Facebook Page's website still reads https://upagain-al6.pages.dev/ (read from
+  Meta before deleting), so the Page's link leads nowhere until the owner changes it to https://upagaindogs.pages.dev
+  in the Page's settings. Our Meta key cannot edit Page info (no pages_manage_metadata). On the calendar:
+  `up-again-facebook-link`. The Instagram bio already links to the main page (read from Meta 2026-12-03).

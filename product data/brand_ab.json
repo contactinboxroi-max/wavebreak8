@@ -1371,7 +1371,7 @@
   {
    "id": "up-again-price-89-2026-12",
    "status": "WAITING: starts when paid order 51 moves the page to $89 (docs/upagain-orders.md, step 4). The weekly count (calendar up-again-weekly-count) gathers the $69 arm until then. Then set status REGISTERED and readAfter by the readRule.",
-   "surface": "Up Again's own page, https://upagaindogs.pages.dev. Payments and refunds from PayPal. Page visits, PayPal orders opened and orders refused for a non-US address are counted on the page itself since 2026-12-03 (owner \"Yes\"; read with `python gift_counts.py --up-again`; rows \"from test\" are our own checks and are left out). The old address upagain-al6.pages.dev counts nothing.",
+   "surface": "Up Again's own page, https://upagaindogs.pages.dev. Payments and refunds from PayPal. Page visits, PayPal orders opened and orders refused for a non-US address are counted on the page itself since 2026-12-03 (owner \"Yes\"; read with `python gift_counts.py --up-again`; rows \"from test\" are our own checks and are left out). The first address, upagain-al6.pages.dev, counted nothing and was deleted on 2026-12-03.",
    "registeredOn": "2026-12-03",
    "readAfter": null,
    "readRule": "When the $89 arm has had as many page visits as the $69 arm had, plus 21 days so its refunds are in (delivery 3 to 7 days, then the 14 day promise). Visits are counted from 2026-12-03, before any paid order.",
@@ -1389,7 +1389,7 @@
     "@upagaindogs bio link taps (Meta account numbers) per paid order"
    ],
    "win_rule": "$89 stays if its money kept per 100 page visits is at least the $69 arm's. Before PayPal's fee, that means $89 must sell at least 68.0% as often as $69 did ($42.52 kept on a set at $69, docs/older-dog-offer-2026-12-01.md, against $89 minus $26.48 = $62.52). Lower: the price goes back down; to which price, and which price is tried next either way, is the owner's word.",
-   "kill_condition": "Under about 5,000 page visits at each price the read is DIRECTIONAL ONLY and says its counts: telling a fall to 68% of the sale rate apart from no fall needs about 5,000 visits a price at a 2% sale rate, about 10,000 at 1%, about 3,300 at 3% (two rates, one sided 95%, 80% power, worked 2026-12-03). A payment made through the old address upagain-al6.pages.dev has no counted visit: it is left out of the rate, and the read says how many.",
+   "kill_condition": "Under about 5,000 page visits at each price the read is DIRECTIONAL ONLY and says its counts: telling a fall to 68% of the sale rate apart from no fall needs about 5,000 visits a price at a 2% sale rate, about 10,000 at 1%, about 3,300 at 3% (two rates, one sided 95%, 80% power, worked 2026-12-03). A payment made through the first address, upagain-al6.pages.dev, before it was deleted on 2026-12-03 has no counted visit: it is left out of the rate, and the read says how many.",
    "caution": "The arms run one after the other, not side by side, so anything that changes between them (the films, the season, the line \"Order by December 14 for Christmas\" coming off the page) moves the number too. Showing two buyers two different prices at the same time is not proposed.",
    "honesty": "The page's own words hold: $69 for the first 50 families, then $89 (owner, 2026-12-01). The price moves at paid order 51, never earlier for the sake of the test."
   }
