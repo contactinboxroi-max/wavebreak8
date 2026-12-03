@@ -5,14 +5,14 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:350853#Short pole;200007763:201336100",
-      "offer_sale_price": "36.59",
+      "offer_sale_price": "40.09",
       "sku_id": "12000059746221710",
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "59.98",
+      "sku_price": "59.84",
       "buy_amount_limit_set_by_promotion": "999",
-      "offer_bulk_sale_price": "36.59",
+      "offer_bulk_sale_price": "40.09",
       "sku_available_stock": 999,
       "id": "14:350853#Short pole;200007763:201336100",
       "ae_sku_property_dtos": {
@@ -36,14 +36,14 @@
      },
      {
       "sku_attr": "14:200026864#Long pole;200007763:201336100",
-      "offer_sale_price": "37.19",
+      "offer_sale_price": "40.89",
       "sku_id": "12000059746221709",
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "60.97",
+      "sku_price": "61.03",
       "buy_amount_limit_set_by_promotion": "999",
-      "offer_bulk_sale_price": "37.19",
+      "offer_bulk_sale_price": "40.89",
       "sku_available_stock": 999,
       "id": "14:200026864#Long pole;200007763:201336100",
       "ae_sku_property_dtos": {
@@ -137,7 +137,7 @@
    },
    "ae_store_info": {
     "store_id": 1101796249,
-    "shipping_speed_rating": "4.6",
+    "shipping_speed_rating": "4.7",
     "communication_rating": "4.6",
     "store_name": "MagicProducts Store",
     "store_country_code": "CN",
@@ -146,7 +146,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "212a6b7f17961064385777479",
-  "_trace_id_": "2151fd3a17961064385766138e0e96"
+  "request_id": "0bb4a9a517962791916423203",
+  "_trace_id_": "214114e317962791916411723e0f4c"
  }
 }
