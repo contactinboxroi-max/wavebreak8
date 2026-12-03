@@ -17,7 +17,11 @@ questions and complaints in owners' own words; not measured by us.
 **The one change:** the opening lines, from "Old dog won't / use the steps?" (the buyer's own doubt, as a question) to "Teach an old dog / to use the steps." (our instruction), and the same words at the start of the post's caption
 (each film's caption repeats its own opening words).
 
-**Kept the same:** "A 3 day plan.", every picture after it, 9.8 s, the sound, the buyer's photo ending, "Link in bio", the rest of the caption and the hashtags, no AI label, posted at 01:00 UTC. The light's drift and the film grain are moved so no frame repeats will-she-use
+**Kept the same:** "A 3 day plan.", every picture after it, 9.8 s, the sound, the buyer's photo ending, "Link in bio", the rest of the caption and the hashtags, no AI label.
+
+**Also changed, said first:** the hour. It posts 2026-12-05 at 03:00 UTC (05:00 Israel), two hours later than will-she-use (01:00 UTC), so it could post a day sooner (owner: "Sooner"). The nine stores read showed no shared hour (`docs/instagram-brand-research-2026-11.md`, a guess from others, not our number).
+
+ The light's drift and the film grain are moved so no frame repeats will-she-use
 (every frame compared: none within 0.5 of a level on average; the pictures are still the same drawings).
 
 **Judged on:** skip rate at 24 hours (`python brand_post.py status --brand=up-again`), against will-she-use's skip rate at 24 hours.
