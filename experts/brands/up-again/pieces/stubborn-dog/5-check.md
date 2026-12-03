@@ -1,41 +1,41 @@
 # 5. Check: stubborn-dog
 
-Cut: brand/reels/up-again/stubborn-dog.mp4, 15.0 s, 1080 x 1920, 30 fps (twelve drawings a second, as hand animation
-does; a fine grain changes every frame), 8.64 MB, Mixkit "Comical" (reels/music/README.md) with made sounds placed on
-the story's clock. Made 2026-12-03 by `python brand/reels/up-again/reel_stubborn_dog.py`. studio.check: ok, with the
-shot changes as planned cuts.
-Beside it, for a length test only: brand/reels/up-again/stubborn-dog-9s.mp4, 9.6 s, 8.71 MB, the same drawings
+Cut: brand/reels/up-again/stubborn-dog.mp4, 15.0 s, 1080 x 1920, 30 fps (twelve drawings a second; a fine grain changes
+every frame), 8.61 MB, Mixkit "Comical" (reels/music/README.md) with made sounds on the story's clock. Made 2026-12-03
+by `python brand/reels/up-again/reel_stubborn_dog.py`. studio.check: ok, with the shot changes as planned cuts.
+Beside it, for a length test only: brand/reels/up-again/stubborn-dog-9s.mp4, 9.6 s, 8.76 MB, the same drawings
 (`--short`), studio.check: ok.
 
-Remade the same day at the owner's word ("Remember: you have 24 hours", then "why not measure everything?", then
-"Yes"): a looser hand (lines that swell, thin and lift; each thing in its own coloured pencil; colour past the lines,
-pooled and dry in places); a rounder dog with a bigger head; seven shots instead of one sliding camera (the hook; close
-on his face for the side-eye, three quarters toward you; the steps tall and tilted; getting up; low beside him up the
-steps; the bedroom; close on his paws for the one-eyed look); a drawn bedroom with a night window and a picture of him
-young; sounds placed on the story (a huff, the eye, a low "dun" for the steps, each paw, the flop, a sigh). Length set
-from measurement, not the carried 5 to 9 s rule (`../../evidence.md`, 2026-12-02 and 2026-12-03).
+Redrawn the same day after the owner asked "Would a random person know what it's about?", "Will it fit our content
+rules?" (angle, awareness, open a loop, magnify) and "keep it clear, don't let the person watching it feel like they
+don't understand what it's about". What changed and why is in `2-chain.md`; the angle and stages in `1-idea.md`.
+
+## Cold reads (a reviewer told nothing about the film, the brand or the aim; fresh each round, never one who saw an
+## earlier cut; shown the frame at 0.4 to 0.6 s alone, then a frame every half second)
+- Round 1 (full cut, before the redraw of the opening's fixes): got the joke and the product; unsure whether the hands
+  helped or petted; lost at the empty steps shot; the bed changed between shots; a curtain read as a cactus.
+- Round 2 (both cuts): still lift or petting; "where did the dog go?" at the steps shot; a hop from the top step up to
+  the bed, "the very thing the stairs are supposed to stop"; arms like pipes; steps like concrete; a tiny photo.
+- Round 3 (both cuts): the first second read right by both ("arms reach in to pick up a dog ... plainly saying no");
+  both told the story and named the product; both still saw a puppy, not 15; the bed left the side view.
+- Round 4 (both cuts, after the old face, the white brows, the calmer walk): both read him as old ("Old. He has a grey
+  muzzle"; "Old, with a grey face"); first second: "A stubborn 15-year-old dog refuses to be lifted onto the bed";
+  story and product named by both: "an ad for bed steps for small old dogs, link in bio". Last fix after it: he stood
+  too low while getting up ("lies flat"); his legs are now longer.
 
 ## Seen
-- `brand/reels/up-again/stubborn-dog-sheet.jpg` and `stubborn-dog-9s-sheet.jpg`, eight frames each.
-- `footage/upagain/stubborn-dog/v3-contact.png`: every quarter second of the full cut (60 frames): her hands round him,
-  nose up, the toss, the hands go; the face close, eyes shut, then one eye under a heavy lid slides to the step beside
-  him; the steps tilted; he gets up and walks; four steps, paws on each in turn, the tag on the bottom step; the
-  bedroom: onto the bed, the flop, "His idea, obviously."; close, chin on paws, one eye opens; the buyer's photo,
-  labelled, then "Link in bio". Words inside the safe zone in every frame.
-- `footage/upagain/stubborn-dog/v9-contact.png`: every quarter second of the 9.6 s cut, the same beats with the tall
-  steps and the getting up left out.
-- Test frames `footage/upagain/stubborn-dog/shots-v1.png` (one per shot) and `close-v2.png` (the two close shots).
+- `footage/upagain/stubborn-dog/v5-contact.png`: every half second of the full cut; `a-v2.png`, `v6-check.png`,
+  `v8-check.png`, `v9-legs.png`: the opening, the lift, the old face, the side shots, the last card.
+- `brand/reels/up-again/stubborn-dog-sheet.jpg` and `stubborn-dog-9s-sheet.jpg`, eight frames each. Words inside the
+  safe zone (the check).
 
 ## Guessed
-- The sound: Claude cannot hear it; "Comical" was picked by its description, the made sounds by their timing only.
-- The motion between the quarter seconds read: from the code, not watched.
-- How a viewer takes it: no hand-drawn watercolour pet short was found among breakout posts (`../../evidence.md`,
-  2026-12-03), so the look is untested; the length test (15 s against 9.6 s) is what the two cuts measure.
-- Joke: the old dog refuses help, then does it himself as if it was his idea. Hook: her hands and his nose in the air,
-  with the stated line. Payoff on the product: he walks up the four steps alone and flops on the bed, then the real
-  photo. Proven hook, moved: E6 (3.8M), an old dog's stubborn bedtime, set on the steps.
-- Weak points, said first: candidate C rests on one quote and one reference; the walk is still a cartoon cycle; going
-  from sitting to standing is a jump between two drawings; the picture of him young is small enough to miss.
+- The sound: Claude cannot hear it.
+- A cold reader is a model looking at still frames, not a person scrolling: it cannot feel the motion (the lift's
+  motion lines were read three ways), and frames at a quarter size hide the dogs in the buyer's photo.
+- Weak points, said first: every reviewer read him as about beagle size, "medium", while the product says small (up to
+  25 lb, a beagle is about that); two found the real steps steep for an old dog (they are the real steps); one wants a
+  real old dog on them (no real footage, `../../carried-over.md`); candidate C rests on one quote and one reference.
 
 ## Owner's look
 Not yet.

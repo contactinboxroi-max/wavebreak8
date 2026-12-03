@@ -14,6 +14,16 @@ problem (he cannot get up and will not be lifted), then the fix exists (he walks
 pencil sketch drawn in code with lines that move a little each frame like hand drawn animation, the first Up Again film
 that is not AI-made and not a photo.
 
+## Angle and stage
+- **Angle** (added 2026-12-03, after the owner asked whether the film fits the content rules): pride, the funny kind.
+  One sentence: the owner of an old dog who will not be lifted onto the bed, small old dogs' bed steps, why: the steps
+  let him keep his pride.
+- **Awareness:** stage 2 (the problem: an old dog who can no longer get onto the bed and will not be lifted) to stage 3
+  (bed steps exist), one stage down, per Nathan (`docs/nathan-perdriau-reels-2026-12-01.md`). No price and no offer, so
+  it does not reach stage 4.
+- **Magnify, without pain:** the first frame shows the bed above him and her hands trying to lift him, so the problem is
+  on screen before any word explains it; nothing shows him hurt or failing a jump.
+
 ## Proven reference
 E6 tiktok.com/@dogcrushboutique/video/7588010491000163597: 3.8M views, 737.5K likes, 25.2K shares, 18.6K followers
 (204x), 19 s; a 16 year old dog at bedtime does something stubborn and surprising, funny and sad at once (../../evidence.md,
