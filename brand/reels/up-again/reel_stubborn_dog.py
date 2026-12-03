@@ -90,19 +90,32 @@ def bed(pg, cam):
     pg.wash([P(BX, frame_top) + o, P(right, frame_top) + o, P(right, base) + o, P(BX, base) + o], WOOD, smooth=False)
     pg.wash([P(BX, MATTRESS) + o, P(right, MATTRESS) + o, P(right, frame_top) + o, P(BX, frame_top) + o], SHEET, smooth=False)
     pg.wash(quad([P(BX, MATTRESS) + o, P(right, MATTRESS) + o], DB), (236, 232, 224), smooth=False)
-    # the navy blanket over the top, hanging down the side in soft folds
-    hem = [P(BX + 150 + i * 120, MATTRESS + 120 + (18 if i % 2 else 0)) + o for i in range(12)]
-    blanket = [P(BX + 120, MATTRESS + DB[1]) + o, P(right, MATTRESS + DB[1]) + o] + hem[::-1] + [P(BX + 60, MATTRESS + 40) + o]
-    pg.wash(blanket, NAVY)
-    pg.ink([P(BX + 60, MATTRESS + 40) + o] + hem, width=3.6)
+    # the pillow at the far end, on the sheet; the navy blanket folded down before it, hanging over the side
+    yb = MATTRESS + DB[1] * 0.3
+    pillow = [P(BX + 600, yb + 6) + o, P(BX + 588, yb - 36) + o, P(BX + 620, yb - 74) + o, P(BX + 790, yb - 72) + o,
+              P(BX + 832, yb - 34) + o, P(BX + 822, yb + 4) + o, P(BX + 710, yb + 12) + o]
+    pg.wash(pillow, (250, 248, 243), edge_dark=0.95)
+    pg.ink(pillow, width=3.6, closed=True)
+    pg.ink([P(BX + 640, yb - 30) + o, P(BX + 700, yb - 40) + o], width=1.6, passes=1, alpha=120)
+    hem = [P(BX + 150 + i * 70, MATTRESS + 118 + (16 if i % 2 else 0)) + o for i in range(6)]
+    blanket = [P(BX + 120, MATTRESS + DB[1]) + o, P(BX + 540, MATTRESS + DB[1]) + o, P(BX + 528, MATTRESS + 4) + o,
+               P(BX + 514, MATTRESS + 128) + o] + hem[::-1] + [P(BX + 60, MATTRESS + 40) + o]
+    pg.wash(blanket, NAVY, edge_dark=0.82)
+    band = [P(BX + 540, MATTRESS + DB[1]) + o, P(BX + 578, MATTRESS + DB[1]) + o, P(BX + 566, MATTRESS + 2) + o, P(BX + 528, MATTRESS + 4) + o]
+    pg.wash(band, (246, 244, 238), smooth=False, edge_dark=0.95)
+    pg.ink(band + [band[0]], width=2.6, smooth=False, passes=1)
+    pg.ink([P(BX + 60, MATTRESS + 40) + o] + hem + [P(BX + 514, MATTRESS + 128) + o, P(BX + 528, MATTRESS + 4) + o], width=3.6)
     pg.ink([P(BX + 60, MATTRESS + 40) + o, P(BX + 120, MATTRESS + DB[1]) + o], width=3.2)
-    for i in range(1, 6):
-        pg.ink([P(BX + 150 + i * 240, MATTRESS + 8) + o, P(BX + 160 + i * 240, MATTRESS + 110) + o], width=1.6, passes=1, alpha=120)
+    for x0, x1 in ((BX + 200, BX + 330), (BX + 360, BX + 470)):               # soft folds on top and down the side
+        pg.ink([P(x0, MATTRESS + DB[1] * 0.7) + o, P((x0 + x1) / 2, MATTRESS + DB[1] * 0.45) + o, P(x1, MATTRESS + DB[1] * 0.6) + o], width=1.8, passes=1, alpha=140)
+    for i in range(1, 4):
+        pg.ink([P(BX + 150 + i * 100, MATTRESS + 10) + o, P(BX + 158 + i * 100, MATTRESS + 108) + o], width=1.6, passes=1, alpha=120)
     for x in (BX + 26, right - 60):                                            # legs
         pg.wash([P(x, base) + o, P(x + 34, base) + o, P(x + 30, FLOOR) + o, P(x + 4, FLOOR) + o], WOOD, smooth=False)
         pg.ink([P(x, base) + o, P(x + 4, FLOOR) + o], width=3)
         pg.ink([P(x + 34, base) + o, P(x + 30, FLOOR) + o], width=3)
     pg.ink([P(BX, base) + o, P(BX, MATTRESS) + o, P(BX + 60, MATTRESS) + o], width=4.2, smooth=False)
+    pg.ink([P(BX + 528, MATTRESS) + o, P(right, MATTRESS) + o], width=4.0, smooth=False)
     pg.ink([P(BX, frame_top) + o, P(right, frame_top) + o], width=3.2, smooth=False)
     pg.ink([P(BX, base) + o, P(right, base) + o], width=3.6, smooth=False)
     pg.ink([P(BX, MATTRESS) + o, P(BX, MATTRESS) + o + DB, P(BX + 120, MATTRESS) + o + DB], width=3.4, smooth=False)
@@ -122,7 +135,7 @@ def rot(pts, c, deg):
     return [(np.asarray(p) - c) @ m.T + c for p in pts]
 
 
-def head(pg, hc, pivot, turn, s, eyes="shut", mouth="shut", hmph=False):
+def head(pg, hc, pivot, turn, s, eyes="shut", mouth="shut", hmph=False, ear_swing=0.0):
     """The old dog's head, facing right, built at its centre hc and tipped by `turn` degrees about the neck.
     eyes: shut (unimpressed), open, peek (one lid half up). mouth: shut (firm) or smile (pleased with himself)."""
     def Hd(*pts):
@@ -130,6 +143,7 @@ def head(pg, hc, pivot, turn, s, eyes="shut", mouth="shut", hmph=False):
     skull = Hd(*[tuple(p) for p in ellipse(0, 0, 62, 56, 0, 12)])
     muzzle = Hd((30, -20), (70, -24), (98, -12), (102, 12), (88, 30), (52, 34), (28, 24))
     ear = Hd((-16, -50), (-46, -34), (-60, 6), (-50, 44), (-32, 40), (-22, 2), (-4, -40))
+    ear = rot(ear, Hd((-10, -46))[0], ear_swing)
     pg.wash(skull, COAT)
     pg.wash(muzzle, GREYMUZ)
     pg.hatch(Hd((44, 12), (88, 14), (86, 28), (52, 30)), angle=-20, gap=10, width=1.3, alpha=55)      # grey on the chin
@@ -177,10 +191,13 @@ def tail_shape(pg, pts, w=8):
     pg.ink(up + down[:-1], width=3.6)
 
 
-def dog_sitting(pg, ox, oy, s=1.15, head_turn=-24, eyes="shut", mouth="shut", hmph=False):
-    """The old dog, sitting, facing right; (ox, oy) is the back of his seat on the floor."""
+def dog_sitting(pg, ox, oy, s=1.15, head_turn=-24, eyes="shut", mouth="shut", hmph=False, lean=0.0):
+    """The old dog, sitting, facing right; (ox, oy) is the back of his seat on the floor. lean tips him forward over
+    his front paws, the drawing before he gets up."""
+    feet = P(ox + 180 * s, oy)
+
     def L(*pts):
-        return [P(ox + x * s, oy + y * s) for x, y in pts]
+        return rot([P(ox + x * s, oy + y * s) for x, y in pts], feet, lean)
     body = L((10, 0), (-6, -58), (2, -128), (36, -192), (92, -238), (148, -240), (184, -204), (192, -146),
              (180, -84), (162, -42), (132, -10), (80, 2))
     far_leg = L((128, -110), (132, -40), (130, -4), (176, 2), (176, -14), (156, -18), (158, -110))
@@ -197,9 +214,9 @@ def dog_sitting(pg, ox, oy, s=1.15, head_turn=-24, eyes="shut", mouth="shut", hm
     pg.ink(near_leg, width=4.0)
     pg.ink(L((166, -8), (167, 3)), width=2.2, passes=1)
     pg.ink(L((184, -8), (185, 3)), width=2.2, passes=1)
-    pivot = P(ox + 150 * s, oy - 248 * s)
-    head(pg, P(ox + 168 * s, oy - 296 * s), pivot, head_turn, s, eyes, mouth, hmph)
-    collar_band(pg, rot([P(ox + 112 * s, oy - 252 * s), P(ox + 146 * s, oy - 240 * s), P(ox + 178 * s, oy - 222 * s)], pivot, head_turn * 0.4))
+    pivot = L((150, -248))[0]
+    head(pg, L((168, -296))[0], pivot, head_turn + lean, s, eyes, mouth, hmph)
+    collar_band(pg, rot(L((112, -252), (146, -240), (178, -222)), pivot, head_turn * 0.4))
 
 
 def knee(hip, paw, l1, l2, bend):
@@ -261,7 +278,7 @@ def paw_at(u, hx, amp):
     return x, h
 
 
-def dog_standing(pg, u, off, amp=1.0, crouch=0.0, head_turn=0.0, eyes="open", mouth="shut", wag=0.0):
+def dog_standing(pg, u, off, amp=1.0, crouch=0.0, head_turn=0.0, eyes="open", mouth="shut", wag=0.0, sink=0.0):
     """The old dog on all fours, facing right, his middle at u on his track; his paws follow the ground.
     crouch lifts his front and sinks his seat, for getting up; off is where his track lies (the steps' middle)."""
     paws = {k: paw_at(u, k, amp) for k in HIPS}
@@ -269,7 +286,9 @@ def dog_standing(pg, u, off, amp=1.0, crouch=0.0, head_turn=0.0, eyes="open", mo
     front = (paws["front_near"][1] + paws["front_far"][1]) / 2
     pitch = -np.degrees(np.arctan2(front - hind, 160 * S)) - 18 * crouch
     lift = (hind + front) / 2
-    root = P(u, FLOOR - lift - 6 + 30 * crouch) + off
+    step = 2 * np.pi * u / (CYCLE / 2)
+    bob = 3.5 * np.sin(step) * amp
+    root = P(u, FLOOR - lift + 8 + 30 * crouch + 36 * sink + bob) + off
 
     def B(*pts):                                               # body points, tipped with the climb
         return rot([root + P(x * S, y * S) for x, y in pts], root, pitch)
@@ -285,9 +304,9 @@ def dog_standing(pg, u, off, amp=1.0, crouch=0.0, head_turn=0.0, eyes="open", mo
     for k, bend in (("hind_far", 1.0), ("front_far", 1.0)):
         hip = B((HIPS[k], -112))[0]
         if k.startswith("hind"):
-            leg(pg, hip, paw_pt(k), 58 * S, 66 * S, 34 * S, 22 * S, darker, bend)
+            leg(pg, hip, paw_pt(k), 50 * S, 56 * S, 36 * S, 23 * S, darker, bend)
         else:
-            leg(pg, hip, paw_pt(k), 54 * S, 62 * S, 28 * S, 22 * S, darker, bend)
+            leg(pg, hip, paw_pt(k), 46 * S, 52 * S, 30 * S, 23 * S, darker, bend)
     tail_shape(pg, tail)
     pg.wash(torso, COAT)
     pg.hatch(B((-100, -150), (-20, -160), (40, -150), (-20, -120), (-90, -118)), angle=70, gap=13, alpha=60)
@@ -298,13 +317,14 @@ def dog_standing(pg, u, off, amp=1.0, crouch=0.0, head_turn=0.0, eyes="open", mo
         if k.startswith("hind"):
             thigh = B((-120, -128), (-98, -156), (-56, -150), (-40, -114), (-62, -92), (-104, -96))
             pg.wash(thigh, COAT)
-            leg(pg, hip, paw_pt(k), 58 * S, 66 * S, 36 * S, 24 * S, COAT, bend)
+            leg(pg, hip, paw_pt(k), 50 * S, 56 * S, 38 * S, 25 * S, COAT, bend)
             pg.ink(thigh[1:5], width=3.8)
         else:
-            leg(pg, hip, paw_pt(k), 54 * S, 62 * S, 30 * S, 24 * S, COAT, bend)
+            leg(pg, hip, paw_pt(k), 46 * S, 52 * S, 32 * S, 25 * S, COAT, bend)
     pivot = B((118, -166))[0]
     hc = B((160, -214))[0]
-    head(pg, hc, pivot, head_turn + pitch * 0.6, S, eyes, mouth)
+    head(pg, hc, pivot, head_turn + pitch * 0.6 - 2.5 * np.sin(step + 0.8) * amp + 8 * sink, S, eyes, mouth,
+         ear_swing=9 * np.sin(step + 1.6) * amp)
     collar_band(pg, rot(B((98, -178), (122, -168), (140, -150)), pivot, head_turn * 0.4))
     return root
 
@@ -366,7 +386,8 @@ def arm(pg, path, width=74, wrist=56, thumb=1):
 HOOK_VIEW = (330, 1206, 1.62)                # the opening: close on the old dog, the first steps behind him
 OX = 90                                      # where he sits
 U0, U_END = OX + 100 * S, BX + 200           # his middle when he stands up, and on the bed
-T_OUT, T_PEEK, T_LOOK, T_RISE, T_WALK, T_STOP, T_FLOP, T_LINE, T_END, T_ALL = 2.5, 3.3, 3.7, 4.4, 4.75, 10.9, 11.2, 11.5, 13.4, 16.0
+T_OUT, T_PEEK, T_LOOK, T_RISE, T_WALK, T_STOP, T_FLOP, T_LINE, T_END, T_ALL = 2.5, 3.3, 3.7, 4.6, 5.0, 11.0, 11.45, 11.7, 13.7, 16.3
+T_LEAN, T_WINK = 4.35, 12.5                  # he leans forward before he gets up; he opens one eye at you, on the bed
 ARM_FAR = [P(-40, 700), P(70, 930), P(200, 1150), P(318, 1236)]
 ARM_NEAR = [P(-150, 860), P(-60, 1080), P(20, 1270), P(66, 1352)]
 BACK = P(-260, -360)                         # the way her arms come in and go out
@@ -429,7 +450,8 @@ def draw(t):
             eyes = "peek"
         if t >= T_LOOK:
             turn, eyes = -30 + 36 * smooth((t - T_LOOK) / 0.4), "open"
-        dog_sitting(pg, OX, FLOOR - 4, head_turn=turn, eyes=eyes, hmph=hmph)
+        lean = 9 * smooth((t - T_LEAN) / 0.2)
+        dog_sitting(pg, OX, FLOOR - 4, head_turn=turn, eyes=eyes, hmph=hmph, lean=lean)
         if hands_in > 0.01:
             arm(pg, [p + BACK * (1 - hands_in) - wiggle for p in ARM_NEAR], thumb=-1)
         if t < T_OUT:
@@ -443,12 +465,14 @@ def draw(t):
         gy = FLOOR - terrain(u) + off[1]
         shadow(pg, sx - 110, sx + 150, gy)
         wag = 12 * np.sin(t * 11) if t < T_STOP else 4 * np.sin(t * 6)
-        dog_standing(pg, u, off, amp=amp, crouch=crouch, head_turn=-4 if t < T_STOP else 0, eyes="open", wag=wag)
+        sink = smooth((t - T_STOP - 0.12) / (T_FLOP - T_STOP - 0.12))
+        eyes = "shut" if sink > 0.5 or 7.4 < t < 7.5 else "open"            # a blink on the way up; eyes close as he settles
+        dog_standing(pg, u, off, amp=amp, crouch=crouch, head_turn=-4 if t < T_STOP else 0, eyes=eyes, wag=wag, sink=sink)
     else:
         off = depth(U_END)
         x, y = U_END + off[0], MATTRESS + off[1]
         wag = 14 * np.sin((t - T_FLOP) * 10) * np.exp(-(t - T_FLOP) * 1.2)
-        dog_lying(pg, x, y, eyes="shut", mouth="smile", tail_wag=wag)
+        dog_lying(pg, x, y, eyes="peek" if T_WINK <= t < T_WINK + 0.6 else "shut", mouth="smile", tail_wag=wag)
         if t < T_FLOP + 0.35:                                                   # the plop
             for a, b in (((x - 200, y - 40), (x - 236, y - 70)), ((x + 260, y - 40), (x + 300, y - 66)),
                          ((x - 190, y + 4), (x - 236, y + 6)), ((x + 270, y + 2), (x + 312, y + 4))):
@@ -524,6 +548,7 @@ def sound():
     s.tick(0.6, hz=420, vol=0.10, decay=0.05)                       # hmph
     s.hiss(T_OUT, T_OUT + 0.5, vol=0.04)                            # and go
     s.tick(T_PEEK, hz=2600, vol=0.05)                               # one eye opens
+    s.tick(T_WINK, hz=2600, vol=0.05)                               # and on the bed, at you
     s.thump(T_RISE + 0.1, hz=90, vol=0.12, decay=0.05)              # up he gets
     last = {}
     for i in range(int((T_STOP - T_WALK) * 60)):                     # a soft pad of paws on foam, each time one lands
@@ -564,7 +589,7 @@ if __name__ == "__main__":
         if stop:
             raise SystemExit("not made: " + "; ".join(stop))
         out = HERE / "stubborn-dog.mp4"
-        render(out, T_ALL, frame, sound(), [0.6, 2.0, 3.9, 5.5, 7.5, 9.5, 12.0, 15.0])
+        render(out, T_ALL, frame, sound(), [0.6, 2.0, 3.9, 5.6, 7.6, 9.6, 12.6, 15.2])
         if "--sheet" not in sys.argv:
             problems = check(out, cuts=[T_END])
             print(problems or "check: ok")

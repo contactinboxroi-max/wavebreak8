@@ -93,13 +93,16 @@ class Page:
             poly = [tuple(p) for p in np.vstack([left, right[::-1]])]
             self.idr.polygon(poly, fill=alpha if k == 0 else int(alpha * 0.55))
 
-    def wash(self, pts, colour, closed=True, amp=3.0, shift=(4, 3), key=None, smooth=True, cover=True):
+    def wash(self, pts, colour, closed=True, amp=3.0, shift=(4, 3), key=None, smooth=True, cover=True, edge_dark=0.9):
         """A flat watercolour fill, laid a little off the lines."""
         rng = self._rng(key)
         base = self.tf(spline(pts, closed) if smooth else np.asarray(pts, float))
         edge = self._wobble(base, amp, rng)
         c = edge + np.array(shift) * self.z + rng.normal(0, 1.2, 2)
         self.wd.polygon([tuple(p) for p in c * SS], fill=tuple(int(v) for v in colour))
+        if edge_dark:                        # pigment pools where a wash dries, a darker rim
+            rim = tuple(int(v * edge_dark) for v in colour)
+            self.wd.line([tuple(p) for p in np.vstack([c, c[:1]]) * SS], fill=rim, width=int(5 * SS * self.z ** 0.75), joint="curve")
         if cover:                            # a thing in front hides the lines of what is behind it
             self.idr.polygon([tuple(p) for p in edge * SS], fill=0)
 
@@ -142,7 +145,10 @@ class Page:
         paper[:] = np.array(PAPER, np.float32) / 255
         if self.grain is not None:
             paper *= self.grain[..., None]
-        out = paper * (np.asarray(wash, np.float32) / 255)
+        w = np.asarray(wash, np.float32) / 255
+        if self.grain is not None:
+            w = 1 - (1 - w) * granulation(self.w, self.h)[..., None]
+        out = paper * w
         if self.grain is not None:                       # pigment pools in the paper's tooth
             out *= (0.94 + 0.06 * self.grain[..., None])
         a = (np.asarray(ink, np.float32) / 255)[..., None]
@@ -157,3 +163,19 @@ def paper_grain(w, h, seed=7):
     g = np.asarray(Image.fromarray(((g * 0.5 + 0.5).clip(0, 1) * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC), np.float32) / 255
     fine = rng.normal(0, 1, (h, w)).astype(np.float32)
     return np.clip(0.975 + 0.03 * (g - 0.5) + 0.012 * fine, 0.9, 1.0)
+
+
+_GRAN = {}
+
+
+def granulation(w, h, seed=5):
+    """How much pigment each spot of the page takes: blotchy at two sizes, like watercolour on cold-press paper."""
+    if (w, h) not in _GRAN:
+        rng = np.random.default_rng(seed)
+        out = np.ones((h, w), np.float32)
+        for cell, amt in ((90, 0.10), (22, 0.07), (5, 0.05)):
+            g = rng.normal(0, 1, (h // cell + 2, w // cell + 2)).astype(np.float32)
+            g = np.asarray(Image.fromarray(((g * 0.25 + 0.5).clip(0, 1) * 255).astype(np.uint8)).resize((w + 2 * cell, h + 2 * cell), Image.BICUBIC), np.float32)[cell:cell + h, cell:cell + w] / 255
+            out += (g - 0.5) * 2 * amt
+        _GRAN[(w, h)] = np.clip(out, 0.75, 1.2)
+    return _GRAN[(w, h)]
