@@ -68,7 +68,7 @@ more easily: accuracy wins.
 | The feedback badge and seller standing | `docs/account-standing.md` |
 | Traffic, ads, delivery estimate | `docs/traffic.md`, `docs/delivery.md` |
 | Which stage a listing is in (test, fix, keep, end) | `lifecycle.py`; the rule: `docs/owner-decisions.md` TENTH amendment, fix kind as of 2026-10-28 |
-| Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)`; gift buyers' worries in their own words: `docs/marketing/buyer-words.md` |
+| Facebook and Instagram (goal 7) | `docs/marketing/meta.md`; carousels: `docs/marketing/carousel.md`; Reel openings and caption hooks: `Skill(hooksmith)`; caption bodies and posts checked for AI-sounding words: `Skill(humanizer)`; gift buyers' worries in their own words: `docs/marketing/buyer-words.md` |
 | Posting the finished films to a brand Instagram account (how many a day: charter `brand_reels_per_day`) | `brand_post.py`; the yes: `docs/owner-decisions.md`, 2026-11-16 "yes plan", 2026-11-21 "6 reels a day" |
 | Up Again (goal 0 since 2026-12-02): dog stairs for small old dogs, @upagaindogs and its Facebook Page | `experts/brands/up-again/` (start with its brief in `briefs/`); `python brand_post.py check --brand=up-again`; the yes: `docs/owner-decisions.md` 2026-12-02 |
 | Running a brand's social account: the loop (who, promise, bets, signal, learn) above deciding, making and posting | `social/CLAUDE.md` |

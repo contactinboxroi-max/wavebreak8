@@ -18,8 +18,9 @@ is: markdown only (no runtime), no credentials, no network call, and no path to 
 | `social` | github.com/coreyhaines31/marketingskills | `5b2c0007` (2026-09-05) | MIT | Facebook and Instagram craft for goal 7; three network or scraping files left out |
 | `pinterest-seo` | clawhub.ai/social-media-skills/pinterest-seo | version `1.0.0` (2026-07-24) | MIT-0 | pin search words for goal 6; no publishing path |
 | `hooksmith` | github.com/arhamhi/hooksmith | `1a1c13c3` (v0.2.0, 2026-06-10) | MIT | Reel openings and caption hooks for goal 7; its one script left out |
+| `humanizer` | github.com/blader/humanizer | `a32f2440` (v4.0.0, 2026-11-19) | MIT | a check for AI-writing tells in captions, posts and buyer mail; owner yes 2026-12-03; its one script left out |
 
-**No set can reach the live store.** All six are methodology. None has credentials, network
+**No set can reach the live store.** All seven are methodology. None has credentials, network
 access, a script, or a write path. None extends the `--commit` autonomy rules in the root
 `CLAUDE.md`. The `ab-testing` skill is the one that sounds closest to an authorization and is
 not one: it teaches how to design a test, and the rehab velocity cap, the per-action confirm and
@@ -29,8 +30,9 @@ Each set has a `VENDOR.md` beside it carrying the full record: what was copied, 
 left out and why, the precedence rule, and the refresh procedure. The table above is a routing aid.
 The `VENDOR.md` is the authority.
 
-**All five sources keep upstream bytes untouched**, which means most contain em dashes that this
-repo's root `CLAUDE.md` forbids in output (`hooksmith` happens to have none). That is intentional.
+**Every source keeps upstream bytes untouched**, which means most contain em dashes that this
+repo's root `CLAUDE.md` forbids in output (`hooksmith` happens to have none; `humanizer` has them
+only inside its own dash rule and example). That is intentional.
 They are vendored input, not output. The rule still binds everything Claude writes, including
 anything generated with their help.
 
