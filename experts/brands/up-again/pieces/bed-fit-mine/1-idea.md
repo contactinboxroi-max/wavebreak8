@@ -17,7 +17,7 @@ questions and complaints in owners' own words; not measured by us.
 **The one change:** the opening lines, from "Before you buy / dog stairs, / measure this." (our instruction) to "Will dog stairs / fit my bed? / Measure this." (the buyer's own doubt, as a question), and the same words at the start of the post's caption
 (each film's caption repeats its own opening words).
 
-**Kept the same:** "Measure this." as the third line (now with a capital M), every picture after it, 10.7 s, the sound, the buyer's photo ending, "Link in bio", the rest of the caption and the hashtags, no AI label, posted at 01:00 UTC, 2026-12-06. The light's drift and the film grain are moved so no frame repeats bed-fit
+**Kept the same:** "Measure this." as the third line (now with a capital M), every picture after it, 10.7 s, the sound, the buyer's photo ending, "Link in bio", the rest of the caption and the hashtags, no AI label, posted 2026-12-05 at 03:00 UTC (05:00 Israel), two hours after bed-fit, the same day. The light's drift and the film grain are moved so no frame repeats bed-fit
 (every frame compared: none within 0.5 of a level on average; the pictures are still the same drawings).
 
 **Judged on:** skip rate at 24 hours (`python brand_post.py status --brand=up-again`), against bed-fit's skip rate at 24 hours.
