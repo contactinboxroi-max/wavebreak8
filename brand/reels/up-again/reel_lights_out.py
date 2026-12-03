@@ -7,6 +7,7 @@ The climb, the bed and the close are stubborn-dog's own drawings, at the same st
 
     python brand/reels/up-again/reel_lights_out.py              the cut (15 s), checked, 4-cut.md written
     python brand/reels/up-again/reel_lights_out.py --at 3.0 5.0 frames of the cut, as PNGs
+    --piece=lights-out-plan | --piece=lights-out-proud   the same film with other opening words (the next test)
 """
 import sys
 from pathlib import Path
@@ -24,9 +25,14 @@ from reel_stubborn_dog import (P, smooth, keys, GRAIN, SKIN, SLEEVE, PEN_ARM, op
                                WOOD, FLOORC, RUST, BED_LEN, T_FLOP, T_LINE, T_UP, T_GO, T_STOP, GAIT, CYCLE, track, rot)
 
 HERE = Path(__file__).parent
-OUT = REPO / "footage/upagain/lights-out"
-
-SEED_SHIFT = 500
+# The opening words are the variable of the next test (owner "Yes", 2026-12-03): each version changes only the second
+# line of the first 2.6 s, and is redrawn with its own pencil lines so no two films share a frame.
+VARIANTS = {"lights-out": ("He does not accept help.", 500),
+            "lights-out-plan": ("He has a plan.", 600),
+            "lights-out-proud": ("And very proud.", 700)}
+PIECE = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--piece=")), "lights-out")
+LINE2, SEED_SHIFT = VARIANTS[PIECE]
+OUT = REPO / "footage/upagain" / PIECE
 
 
 class _Page(sketch.Page):
@@ -339,7 +345,7 @@ def frame(t):
     if st < 2.9:
         a = 1 - smooth((st - 2.55) / 0.35)
         caption(over, "He's 15.", 230, size=84, alpha=a)
-        caption(over, "He does not accept help.", 340, size=76, alpha=a)
+        caption(over, LINE2, 340, size=76, alpha=a)
     if T_LINE <= st < start_of("END"):
         k = smooth((st - T_LINE) / 0.3)
         caption(over, "His idea, obviously.", 260 + (1 - k) * 30, size=84, alpha=k)
@@ -392,13 +398,13 @@ if __name__ == "__main__":
         sys.path.insert(0, str(REPO))
         import pieces
         used = [__file__, Path(sd.__file__), REPO / "cloudflare/upagain/public/img/buyer-bed-dogs.jpg"]
-        stop = pieces.gate("up-again", "lights-out", 3) + pieces.unlisted("up-again", "lights-out", used)
+        stop = pieces.gate("up-again", PIECE, 3) + pieces.unlisted("up-again", PIECE, used)
         if stop:
             raise SystemExit("not made: " + "; ".join(stop))
         total = 15.0
-        out = HERE / "lights-out.mp4"
+        out = HERE / f"{PIECE}.mp4"
         sheet = [round(total * f, 2) for f in (0.04, 0.12, 0.24, 0.38, 0.52, 0.68, 0.8, 0.93)]
         render(out, total, frame, sound(total), sheet)
         problems = check(out, cuts=cut_times())
         print(problems or "check: ok")
-        pieces.write_cut("up-again", "lights-out", "brand/reels/up-again/reel_lights_out.py", out, problems)
+        pieces.write_cut("up-again", PIECE, "brand/reels/up-again/reel_lights_out.py", out, problems)
