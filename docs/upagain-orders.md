@@ -32,7 +32,9 @@ The page says "Order by December 14 for Christmas". After December 14 that line 
 ## Counts (weekly; owner "Yes", 2026-12-03)
 Orders, refunds and delivery are measured, never tested: they are the buyer's protection (`docs/testing.md`). A
 change here is decided, then watched in these counts. Each week (calendar `up-again-weekly-count`) adds one dated
-line: bio link taps and profile visits (Meta), page visits (none counted until the page has a counter), paid orders
-by price, refunds and why, and days from order to delivery. Numbers only: never a buyer's name, address or email.
+line: bio link taps and profile visits (Meta); page visits, PayPal orders opened and orders refused for a non-US
+address (counted on the page since 2026-12-03, `python gift_counts.py --up-again`; rows "from test" are our own checks);
+paid orders by price, refunds and why (PayPal); and days from order to delivery. Numbers only: never a buyer's name,
+address or email.
 
 None yet. The first count is due 2026-12-10.

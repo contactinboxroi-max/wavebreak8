@@ -6505,3 +6505,23 @@ point the Up Again page and orders to it?", the owner said "Yes".
 - **Gap, put to the owner:** the page counts no visits, so the price test's main number cannot be read yet. A counter
   like the mask page's (`cloudflare/pages/functions/count.js`, no cookie, no IP) is a change to the live page and to
   its policies wording, so it waits for the owner's yes.
+
+## 2026-12-03: Up Again counts its own visits (owner: "Yes" to the counter)
+- **What is live** at https://upagaindogs.pages.dev since 2026-12-03 16:46 UTC: the page sends one count each time it
+  opens (`cloudflare/upagain/functions/count.js`), and the checkout adds "buy" when PayPal opens an order, "notus" when
+  one is refused for a non-US address (nothing charged) and "paid" when the money is taken (`functions/pay.js`; only
+  the checkout can add these, never the browser). Plain daily totals in the Cloudflare KV store `upagain-counts`, bound
+  as COUNTS on the project (the PayPal keys checked still set). Sorted only by our own ?src= tag (ig, fb, tt; "test"
+  for our checks) or by whether it opened inside Instagram's or Facebook's app. No cookie, no IP address, no identifier.
+  Read with `python gift_counts.py --up-again`.
+- **Privacy wording changed with it** ("Cookies and counting", `public/policies.html`, dated 3 December 2026). Found
+  while checking in a browser: PayPal's buttons script keeps `__paypal_storage__` in the browser as soon as the page
+  opens, before any payment. The first live wording ("stores nothing on your device") was untrue for that and stood
+  from 16:46 to 16:47 UTC; the line now says PayPal's checkout keeps its own data in the browser, and that we store
+  nothing on the device ourselves.
+- **Checked:** both tests (`tests/pay.test.mjs`, new `tests/count.test.mjs`) before each publish; the preview first;
+  then live: the three pages match the repo, a page load in a browser sent one count (204) with no errors and loaded
+  PayPal's buttons, and PayPal opened one order with nothing paid, counted as "buy 1" from "test".
+- **Not counted:** the old address https://upagain-al6.pages.dev. It still serves the page as it was on 2026-12-01
+  (the buyer photos taken off the main page, and a checkout without the non-US block). Put to the owner, nothing
+  changed there.

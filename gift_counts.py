@@ -1,9 +1,12 @@
-"""Gift page counts for the drop-off test (docs/shop.md): visits and taps on the eBay buttons, per
-day, split by where the visit came from ("meta" = the ad's link carries ?src=meta). Read-only.
-The counter is cloudflare/pages/functions/count.js; the totals live in Cloudflare KV.
+"""Page counts, per day, split by where the visit came from. Read-only; the totals live in Cloudflare KV.
+The gift and mask pages (the drop-off test, docs/shop.md): visits and taps; counter cloudflare/pages/functions/count.js.
+Up Again (--up-again, since 2026-12-03, for the price test in docs/testing.md): visits, "buy N" (a PayPal order opened
+for N sets), "notus" (refused, not a US address, nothing charged) and "paid N"; counter cloudflare/upagain/functions/count.js.
+Rows "from test" are our own checks; the total line leaves them out.
 
-python gift_counts.py            every day on record
-python gift_counts.py 2026-11-12 from that day on
+python gift_counts.py                         every day on record
+python gift_counts.py 2026-11-12              from that day on
+python gift_counts.py --up-again [2026-12-03] Up Again's counts
 """
 import os
 import sys
@@ -12,11 +15,12 @@ from collections import defaultdict
 import requests
 
 NAMESPACE = "7f4b570e7a3d4dae8679252da058839b"  # wb8-gift-counts, bound as COUNTS (2026-11-04)
+UP_AGAIN = "94560cb698a2431bb6bdb3d886c5c518"  # upagain-counts, bound as COUNTS on upagaindogs (2026-12-03)
 
 
-def counts(since=""):
+def counts(since="", namespace=NAMESPACE):
     a, t = os.environ["CLOUDFLARE_ACCOUNT_ID"], os.environ["CLOUDFLARE_API_TOKEN"]
-    base = f"https://api.cloudflare.com/client/v4/accounts/{a}/storage/kv/namespaces/{NAMESPACE}"
+    base = f"https://api.cloudflare.com/client/v4/accounts/{a}/storage/kv/namespaces/{namespace}"
     h = {"Authorization": f"Bearer {t}"}
     out, cursor = {}, None
     while True:
@@ -32,16 +36,22 @@ def counts(since=""):
 
 
 def main():
-    rows = defaultdict(lambda: defaultdict(int))
-    for key, n in counts(sys.argv[1] if len(sys.argv) > 1 else "").items():
+    args = [a for a in sys.argv[1:] if a != "--up-again"]
+    namespace = UP_AGAIN if "--up-again" in sys.argv else NAMESPACE
+    rows, total = defaultdict(lambda: defaultdict(int)), defaultdict(int)
+    for key, n in counts(args[0] if args else "", namespace).items():
         day, event, gift, src = key.split("|")
-        rows[(day, src or "other")][event if event == "visit" else f"{event} {gift}"] += n
+        what = event if event == "visit" else f"{event} {gift}".strip()
+        rows[(day, src or "other")][what] += n
+        if src != "test":
+            total[what] += n
     if not rows:
         print("No visits counted yet.")
         return
+    line = lambda c: ", ".join(f"{k}: {v}" for k, v in sorted(c.items()) if k != "visit") or "no taps"
     for (day, src), c in sorted(rows.items()):
-        taps = ", ".join(f"{k}: {v}" for k, v in sorted(c.items()) if k != "visit") or "no taps"
-        print(f"{day}  from {src:5}  visits {c.get('visit', 0):3}  {taps}")
+        print(f"{day}  from {src:5}  visits {c.get('visit', 0):3}  {line(c)}")
+    print(f"Total, our checks left out: visits {total.get('visit', 0)}  {line(total)}")
 
 
 if __name__ == "__main__":

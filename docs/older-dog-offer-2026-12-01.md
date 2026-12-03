@@ -170,4 +170,6 @@ Left, each the owner's:
 - **Each sale before ads:** $69 minus $26.48 = $42.52, before PayPal's fee (not read yet) and any refund.
 - **Measuring:** the site has no tracking today (the policies page says so). Meta can then count clicks and page
   views only, not sales; sales are counted from PayPal. A Meta pixel would let Meta find buyers, and needs the
-  policies page changed first.
+  policies page changed first. **2026-12-03 (owner "Yes"):** the page itself now counts visits and PayPal orders
+  opened, refused and paid, as plain daily totals with no cookie or identifier (`python gift_counts.py --up-again`;
+  `docs/testing.md`). Still no tracking script and no Meta pixel.

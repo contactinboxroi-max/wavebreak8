@@ -24,7 +24,9 @@ owners' reviews (q-0165, q-0170), not a count; say "many" if the owner prefers.
 
 **The test (proposed, the owner's yes):** each ad in its own ad set, $5 a day for 7 days, US, people 35 and over,
 no other targeting. Stop an ad at $40 spent with no sale (one sale nets $42.52 before PayPal's fee). Sales are read
-from PayPal, since the site has no tracking. Built PAUSED with `meta_ad.py`; only the owner switches them on.
+from PayPal, since the site has no tracking (since 2026-12-03 the page also counts visits, orders opened and paid, as
+plain totals: `python gift_counts.py --up-again`; an ad's ?src= tag is kept only once it is added to the counter's list in
+`cloudflare/upagain/functions/count.js`). Built PAUSED with `meta_ad.py`; only the owner switches them on.
 
 **Page:** made 2026-12-01 in the owner's Chrome (owner: "ok new accounts"): Up Again, Pet Supplies, id 61596717167592,
 https://www.facebook.com/profile.php?id=61596717167592, with the wordmark (`brand/upagain/profile.png`) and the bedtime

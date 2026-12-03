@@ -656,3 +656,9 @@ A second session did what the first structure audit left out. Read these two fil
   No paid test (owner: "Skip the test"): watch the first real order end to end. Next: traffic. Fulfilment: the owner orders at Petfairs by hand at first; a tool later.
 - **Still unread:** Petfairs' dropship terms (owner: "Skip for now"); the unit's real delivery days (no test order,
   owner: "find everything online").
+- **Testing and counting (2026-12-03, owner "Yes" twice):** how anything is tested has one home, `docs/testing.md`. The
+  first price test ($69 against $89 from paid order 51) is written in `product data/brand_ab.json`
+  (`up-again-price-89-2026-12`), and a weekly count is on the calendar (`up-again-weekly-count`, first due 2026-12-10).
+  The page counts its own visits and PayPal orders opened, refused and paid since 2026-12-03 16:46 UTC:
+  `python gift_counts.py --up-again`. Waits on the owner: the old address upagain-al6.pages.dev still serves the
+  2026-12-01 page (`docs/owner-decisions.md`, 2026-12-03, "Not counted").

@@ -224,6 +224,12 @@ document.querySelectorAll('.opt input, .colors input').forEach(i => i.addEventLi
 }));
 show();
 
+// THE VISIT COUNT (owner "Yes", 2026-12-03, for the price test; functions/count.js): one plain daily total, sorted
+// only by a ?src= tag on our own links (ig, fb, tt; "test" for our checks) or by the in-app browser it opened in.
+// No cookie, nothing kept on the device, no identifier, and nothing sent but the visit and that tag.
+const SRC = (new URLSearchParams(location.search).get("src") || "").slice(0, 8);
+try { if (location.protocol.startsWith("http")) navigator.sendBeacon("/count?e=visit&src=" + encodeURIComponent(SRC)); } catch (_) {}
+
 // CHECKOUT, as on the mask page: PayPal's own buttons on this page; /pay sets the price and takes the payment.
 // Until the owner sets the PayPal keys on the site, /pay answers with no client id and the page says "Checkout opens soon".
 const PAY = location.protocol.startsWith("http") ? "/pay" : "pay";
@@ -236,9 +242,9 @@ fetch(PAY).then(r => r.json()).then(({ client }) => {
     style: { layout: "vertical", shape: "rect", label: "pay", height: 50 },
     createOrder: () => {
       document.getElementById("payerr").hidden = document.getElementById("notus").hidden = true;
-      return ask("create", pick()).then(o => { if (!o.id) throw new Error(o.why || "no order"); return o.id; });
+      return ask("create", { ...pick(), src: SRC }).then(o => { if (!o.id) throw new Error(o.why || "no order"); return o.id; });
     },
-    onApprove: (data, actions) => ask("capture", { id: data.orderID }).then(o => {
+    onApprove: (data, actions) => ask("capture", { id: data.orderID, src: SRC }).then(o => {
       if (o.ok) location.href = "thanks.html?p=" + o.pack;
       else if (o.why === "declined") return actions.restart();
       else if (o.why === "not_us") document.getElementById("notus").hidden = false;

@@ -18,6 +18,10 @@
 //
 // Nothing about the buyer is stored here: name, address and email stay with PayPal, where the owner reads them
 // to place the order with the supplier (Petfairs item UUWWU0200502, docs/older-dog-offer-2026-12-01.md).
+// It counts three steps for the price test (owner "Yes", 2026-12-03; count.js): "buy" when an order opens, "notus"
+// when one is refused for its address, "paid" when the money is taken. A count that fails never stops a payment.
+
+import { bump, source } from "./count.js";
 
 const LIVE = "https://api-m.paypal.com";
 
@@ -49,7 +53,7 @@ async function token(env) {
   return (await r.json()).access_token;
 }
 
-async function create(env, body) {
+async function create(env, body, tally) {
   const pack = String(body.pack || ""), usd = priceOf(pack);
   if (!usd) return json({ why: "unknown pack" }, 400);
   const color = COLORS[body.color];
@@ -70,10 +74,12 @@ async function create(env, body) {
     }),
   });
   const o = await r.json();
-  return r.ok && o.id ? json({ id: o.id }) : json({ why: "PayPal did not open the order" }, 502);
+  if (!r.ok || !o.id) return json({ why: "PayPal did not open the order" }, 502);
+  await tally("buy", pack);
+  return json({ id: o.id });
 }
 
-async function capture(env, body) {
+async function capture(env, body, tally) {
   const id = String(body.id || "");
   if (!/^[A-Z0-9]{8,32}$/.test(id)) return json({ ok: false, why: "bad order" }, 400);
   const url = (env.PAYPAL_API || LIVE) + "/v2/checkout/orders/" + id;
@@ -84,7 +90,10 @@ async function capture(env, body) {
   const seen = await look.json();
   if (!look.ok) return json({ ok: false, why: "not completed" }, 502);
   const country = (((seen.purchase_units || [])[0] || {}).shipping || {}).address?.country_code;
-  if (country !== "US") return json({ ok: false, why: "not_us" });
+  if (country !== "US") {
+    await tally("notus");
+    return json({ ok: false, why: "not_us" });
+  }
   const r = await fetch(url + "/capture", {
     method: "POST",
     headers: { authorization: auth, "content-type": "application/json",
@@ -97,21 +106,30 @@ async function capture(env, body) {
   const cap = ((unit.payments || {}).captures || [])[0] || {};
   if (!r.ok || o.status !== "COMPLETED" || cap.status !== "COMPLETED") return json({ ok: false, why: "not completed" }, 502);
   const [what] = String(cap.custom_id || unit.custom_id || "").split("|");
-  return json({ ok: true, pack: /^steps-[12]$/.test(what) ? what.slice(6) : "" });
+  const pack = /^steps-[12]$/.test(what) ? what.slice(6) : "";
+  await tally("paid", pack);
+  return json({ ok: true, pack });
 }
 
 export async function onRequestGet({ env }) {
   return json({ client: clean(env.PAYPAL_CLIENT_ID) && clean(env.PAYPAL_CLIENT_SECRET) ? clean(env.PAYPAL_CLIENT_ID) : "" });
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost(context) {
+  const { request, env } = context;
   if (!clean(env.PAYPAL_CLIENT_ID) || !clean(env.PAYPAL_CLIENT_SECRET)) return json({ ok: false, why: "not set up" }, 503);
   let body = {};
   try { body = await request.json(); } catch (_) {}
   const what = new URL(request.url).searchParams.get("do");
+  // The count runs after the answer on Cloudflare (waitUntil); without it (the test) it is awaited. Never throws.
+  const src = source(body.src, request.headers.get("user-agent"));
+  const tally = (event, pack = "") => {
+    const p = bump(env, event, pack, src).catch(() => {});
+    return context.waitUntil ? context.waitUntil(p) : p;
+  };
   try {
-    if (what === "create") return await create(env, body);
-    if (what === "capture") return await capture(env, body);
+    if (what === "create") return await create(env, body, tally);
+    if (what === "capture") return await capture(env, body, tally);
   } catch (e) {
     return json({ ok: false, why: "PayPal could not be reached" }, 502);
   }

@@ -3444,7 +3444,7 @@
    "id": "up-again-weekly-count",
    "due": "2026-12-10",
    "goal": "up-again",
-   "what": "Up Again weekly count, for the 7 days to today (docs/testing.md: measure; the record is docs/upagain-orders.md, \"Counts\"). From Meta: @upagaindogs bio link taps and profile visits. From the page: visits (none counted until the page has a counter). From PayPal (the payment emails the owner checks daily): paid orders by price, refunds and why. From Petfairs: days from order to delivery. Write one dated line under Counts. Numbers only, never a buyer's name, address or email.",
+   "what": "Up Again weekly count, for the 7 days to today (docs/testing.md: measure; the record is docs/upagain-orders.md, \"Counts\"). From Meta: @upagaindogs bio link taps and profile visits. From the page, counted since 2026-12-03 (`python gift_counts.py --up-again <the first day>`; its total line leaves our own checks out): visits, PayPal orders opened (\"buy\"), orders refused for a non-US address (\"notus\") and paid. From PayPal (the payment emails the owner checks daily): paid orders by price, refunds and why. From Petfairs: days from order to delivery. Write one dated line under Counts. Numbers only, never a buyer's name, address or email.",
    "why": "Owner 2026-12-03: \"Yes\" to one home for the testing loop and to pointing the Up Again page and orders to it. A count that is not on a calendar is not read (docs/testing.md, step 6).",
    "then": "Set due 7 days on. If paid orders have passed 50: the page moves to $89 (docs/upagain-orders.md, step 4) and the price test up-again-price-89-2026-12 in product data/brand_ab.json gets status REGISTERED and its readAfter, by its readRule.",
    "repeat_days": 7,

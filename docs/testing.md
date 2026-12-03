@@ -65,7 +65,7 @@ the root `CLAUDE.md`.
 | Area | Which way | The number that judges it | Written first in | Read |
 |---|---|---|---|---|
 | Films and stills, any brand | test | skip rate first, then shares and saves per 100 reached (`social/CLAUDE.md`); profile visits and link taps per 1,000 views (account level: Meta gives no profile visits for one Reel) | the piece's `1-idea.md`; after the read, the brand's `results.md` | 24 to 72 hours after posting, on the calendar |
-| Up Again page and price | measure now; the price is tested from paid order 51 | money kept per 100 page visits | `product data/brand_ab.json`, `up-again-price-89-2026-12` | weekly: calendar `up-again-weekly-count` |
+| Up Again page and price | measure now; the price is tested from paid order 51 | money kept per 100 page visits (visits counted on the page since 2026-12-03: `python gift_counts.py --up-again`) | `product data/brand_ab.json`, `up-again-price-89-2026-12` | weekly: calendar `up-again-weekly-count` |
 | Up Again orders and refunds | measure; never test | refunds per paid order and why; days from order to delivery | `docs/upagain-orders.md`, "Counts" | weekly, the same calendar entry |
 | Paid ads, once the owner turns them on | test, with a stop line in dollars written before the first dollar | cost per payment against the money kept on a sale | `product data/brand_ab.json`; Up Again's drafted stop line: `docs/upagain-ads-2026-12-01.md` | the ad's `readAfter` |
 | A new product or brand | measure: the market, then the offer, then the product, before any film | the market's own numbers | `docs/market-method-2026-12-01.md`; each step's yes in `docs/owner-decisions.md` | at each step |
