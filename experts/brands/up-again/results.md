@@ -26,3 +26,14 @@ Method: `../../04_platforms/METHOD.md`.
   - A "Who lifts their old dog onto the bed every night?": 137 views, 108 reached, skip 59.4%, average watch 4.7 s, 0 shares, 0 saves.
   - Film 3 "Where does your old dog sleep now?": 132 views, skip 62.9%. Film 1 (same caption as A): 27 views, skip 59.1%.
   - Lean, not a finding: B holds viewers best (skip 36.4% against 59 to 63%) and reached most; it is the pain at night shape. Nothing was sent or kept by anyone yet. Read again after 24 hours from posting (2026-12-03).
+- 2026-12-03 read at 24 hours and more (python brand_post.py status --brand=up-again, 21:45 UTC), skip rate first:
+  - B "2 a.m.": 194 views, 129 reached, skip 38.3%, average watch 5.2 s, 0 shares, 0 saves. Still the lowest skip.
+  - climb-again (posted 2026-12-02 21:03 UTC): 134 views, 107 reached, skip 42.1%, average watch 7.9 s (the longest
+    watch of the seven), 0 shares, 0 saves.
+  - A "every night": 142 views, 109 reached, skip 58.9%, 4.9 s. Film 3 "floor": 136 views, skip 62.3%, 5.5 s.
+    Film 1 "back": 41 views, skip 58.6%, 6.8 s.
+  - c-her-hand (18:17 UTC) and e-he-waits (18:46 UTC, 2026-12-02): 3 views each, reach 2 and 3. Both went out by a
+    one-off call 30 minutes apart; e-he-waits was meant for 2026-12-03 01:00 UTC. Why they were barely shown is not
+    known; a guess, not a finding: two posts 30 minutes apart, or Instagram held them back.
+  - Which shape led: B, the pain at night (skip 38.3%), then climb-again, the problem to a fix (42.1%, longest watch).
+    Seven films, 653 views, nobody has sent or saved one yet.
