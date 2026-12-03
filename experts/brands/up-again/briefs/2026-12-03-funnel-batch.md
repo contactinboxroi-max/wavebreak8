@@ -18,6 +18,10 @@ stage, step down one stage at a time, never skip. Our 6 posted films are all sta
 **Learned so far** (`../results.md`, read 2026-12-02 evening): B "2 a.m." held viewers best (skip 36.4% against 59 to
 63%), 177 views, 0 shares. No film has a shared or saved post yet. Judged first on skip rate (`../carried-over.md`).
 
+**Changed 2026-12-03 (owner):** of the lines below, only the honesty ones (no first person story over AI-made people,
+AI scenes labelled) and the technical one (studio.SAFE) are rules. The rest are settings to test, one per film
+(`../carried-over.md`, "To test").
+
 **Rules kept from `../carried-over.md`:** 5 to 9 s; the strongest picture first, silent; opening words open a loop and
 never name what the picture shows; no first person story over AI-made people; no ask for a tag or a share; "Link in
 bio" on the last card only, never "buy now"; AI scenes labelled; words inside studio.SAFE (at 720 wide: x 80 to 640,
