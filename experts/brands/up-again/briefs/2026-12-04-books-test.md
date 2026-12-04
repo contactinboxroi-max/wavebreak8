@@ -76,80 +76,103 @@ feelings under test.
 **Not filled:** 2026-12-06 has 2 films (01:00 and 03:00 empty). No approved film is left to move into it. Two more
 films would be needed; that is the owner's call, not part of this test.
 
-## The eight ideas
-Each: what is seen shot by shot, the one line of words, the four answers, the viewer's questions.
+## The eight ideas (version 3, owner "yes", 2026-12-04)
+Two rules from measured evidence, the same in both arms so neither starts ahead:
+1. **Frame 1 is the old dog at the bed, face seen.** Measured: mask films on an opening that had already travelled were
+   pushed 3 times in 11, new openings 0 in 10, and one line drew 1,372 views on one picture against 156 and 132 on two
+   others (`docs/reel-predictor-2026-11.md`; `../../old-man-winter/results.md` 2026-11-24). Our best skip (B "2 a.m.",
+   38.3%) and E1, E3 open on the old dog at the bed.
+2. **Each idea names who a viewer would send it to.** Measured on 104 other creators: "would a viewer think of one
+   particular person and send this to them?" picked the bigger Reel 65% to 68% of the time; first frame stopping power
+   did not predict (`docs/reel-predictor-2026-11.md`). It scored 43% on our mask films, so here it is a filter, not a
+   promise.
+Claude's own ratings of hook strength (version 2, in chat) are withdrawn: they judged first frame stopping power, the
+thing measured not to predict.
 
-### Current way (pain or effort at bedtime, then the steps)
+Each idea: angle; stage step (2 knows the problem, 3 knows a fix exists, 4 knows our steps); hook and the question
+it opens; how the question grows; payoff; who it is sent to.
 
-**C1 empty-spot** (candidate A, the night; changed from version 1's "2 a.m. paw", a near copy of posted film B)
-- **Shots:** night: she wakes and pats the empty spot beside her; she looks over the edge: he sits on the floor
-  looking up. Next night: the steps by the bed; she wakes and he is curled in his spot.
-- **Words:** "She woke up and his spot was empty."
-- **Joke:** none on purpose. **Hook (frame 1, silent):** her hand on an empty dent in the blanket. **Payoff:** he is
-  back in the dent. **Viral hook moved:** E3, the old dog at the bedside (2.8M views).
-- **Questions:** Where is he? (on the floor) Why is he down there? (he cannot get up) Will he be there tomorrow? (yes,
-  by the steps).
+### Current way (pain or effort at bedtime, then the steps; no joke)
 
-**C2 lift-every-night** (candidate B, what owners do)
-- **Shots:** lamp light: she lifts him onto the bed. Morning: he walks down the steps by himself while she watches.
-- **Words:** "Every night, up. Every morning, down."
-- **Joke:** none. **Hook:** her arms under the small old dog, mid-lift. **Payoff:** he walks down alone. **Viral hook
-  moved:** E8, "your dad has to carry the 17-year-old pup home" (8.3M views).
-- **Questions:** Every night? (yes) And every morning? (cut to morning) Who carries him now? (nobody).
+**C1 his-spot**
+- **Angle:** the old dog who used to sleep in the bed and now stays on the floor.
+- **Stage:** 2 to 3.
+- **Hook:** the old dog on the floor at the bedside, looking up at the dent in the blanket where he slept. Words: "He
+  used to sleep right there." **Question:** why doesn't he now?
+- **Grows:** he crouches, looks at the height, gives up and lies down on the floor (no jump, no fall): will he ever
+  sleep there again? She wakes, reaches down, finds him there.
+- **Payoff:** next night the steps are by the bed; he walks up and curls into his dent.
+- **Sent to:** the parent or sibling whose old dog stopped coming to bed ("this is Buster").
 
-**C3 first-night** (candidate D, the doubt "he won't use them"; different from will-she-use: no how-to words, the
-first night only)
-- **Shots:** the new steps by the bed; he sniffs and steps back. A treat on step one; he takes it, then the next. Last:
-  he is on the bed.
-- **Words:** "First night with the steps."
-- **Joke:** none. **Hook:** the dog's nose at the first step, body leaning away. **Payoff:** he is up. **Viral hook
-  moved:** E10, a rescue dog's first time on a bed (4,041 shares).
-- **Questions:** Will he try? (steps back) What gets him going? (the treat) Does he make it? (yes).
+**C2 her-back** (version 2's "every night, up" had no growing question)
+- **Angle:** the owner whose lifting is wearing her out (audience.md: "too much for my wife to lift").
+- **Stage:** 2 to 3.
+- **Hook:** the old dog at the bedside looking up, her arms coming down into frame. Words: "She's lifted him every
+  night for two years." **Question:** how long can she keep doing this?
+- **Grows:** she lifts him, sets him down, straightens up slowly with a hand on her lower back: what happens when she
+  can't?
+- **Payoff:** the steps by the bed; he walks up alone; she lies down, both hands free.
+- **Sent to:** the spouse or parent who does the lifting every night.
+- **Kept honest:** her stiff back is a scene, not a claim; nothing said about injury.
 
-**C4 bed-on-the-floor** (candidate B, what owners do; from audience.md: "my bed is now on the floor for this very
-reason")
-- **Shots:** her mattress on the bare floor, the bed frame empty behind it, the old dog asleep on the mattress beside
-  her. Then the mattress back on the frame, the steps beside it; he walks up and lies down.
-- **Words:** "She moved her bed to the floor for him."
-- **Joke:** none. **Hook:** a mattress on the floor in front of an empty bed frame. **Payoff:** the bed back up, he
-  walks up. **Viral hook moved:** E2, "You love your dog so much you get rid of the bed frame" (873 shares).
-- **Questions:** Why is the bed on the floor? (for him) Is it staying there? (no) How does he get up now? (the steps).
+**C3 never-use-them** (stage 3 to 4; version 2's first frame showed the steps before the dog)
+- **Angle:** the doubt owners repeat most: "my dog won't use them".
+- **Stage:** 3 to 4.
+- **Hook:** the old dog at the bedside, eyeing the new steps beside it. Words: "Everyone said he'd never use them."
+  **Question:** will he?
+- **Grows:** he sniffs, backs away, lies down facing away: looks like no. A treat on step one; he takes it and stops:
+  will he go all the way?
+- **Payoff:** last shot, he is up on the bed.
+- **Sent to:** the friend who said "my dog won't use them".
+- **Note:** nearest to will-she-use (posted 2026-12-04); the words here are someone's doubt, not a how-to.
+
+**C4 floor-bed**
+- **Angle:** the lengths owners go to for an old dog.
+- **Stage:** 2 to 3.
+- **Hook:** the old dog asleep on a mattress on the floor, her beside him, the empty bed frame behind. Words: "She moved
+  her bed to the floor for him." **Question:** why?
+- **Grows:** morning: she gets up off the floor slowly: is she sleeping down there for good?
+- **Payoff:** the mattress back on the frame, the steps beside it; he walks up; she sleeps in a real bed.
+- **Sent to:** whoever sleeps on the floor or the couch for their dog.
 
 ### Books (built to be sent: a laugh or a surprise with the steps inside it)
 
-**B1 things-she-tried** (Unexpected, Concrete, Stories: you cannot retell it without the steps; version 1 changed so
-the dog is never on what fails)
-- **Shots:** a pile of pillows stacked as a ramp slides apart on its own; the dog watches, unimpressed. A footstool by
-  the bed; he sniffs it and walks off. Then the steps: he walks up, flops down and looks at her.
-- **Words:** "Things she tried before the steps:" with labels "pillows", "the footstool".
-- **Joke:** her home fixes fail and he was never going to use them. **Hook:** the pillow ramp sliding apart, the dog's
-  flat look. **Payoff:** the easy walk up. **Viral hook moved:** E5, "so dad builds a doggie elevator" (165.3K shares).
-- **Questions:** Is that meant to be a ramp? (yes, it falls) What next? (the footstool, ignored) Does anything work?
-  (the steps).
+**B1 things-she-tried**
+- **Angle:** funny failed home fixes.
+- **Stage:** 2 to 3.
+- **Hook:** the old dog at the bedside giving a flat look at a pillow ramp as it slides apart on its own. Words: "Things
+  she tried before the steps:" **Question:** what is that meant to be?
+- **Grows:** the footstool, ignored; she kneels to lift him and he goes floppy: will anything work?
+- **Payoff:** the steps; he trots up and looks back at her.
+- **Sent to:** the partner who built the pillow ramp ("this is literally you").
 
-**B2 old-dog-tells** (Social currency as an insider joke owners pass on, Triggers at bedtime)
-- **Shots:** at the bed's edge, chin up, the long look ("the look"). At the bottom step, a big sigh ("the sigh before
-  every step"). He walks up his own steps like a little king and takes her pillow ("he has his own stairs").
-- **Words:** "You know your dog is old when..."
-- **Joke:** the signs every old dog owner knows. **Hook:** the long look up at the bed. **Payoff:** the pillow taken.
-  **Viral hook moved:** E3, "How my senior dog lets me know he wants help getting into bed" (13K shares), made a list
-  of signs.
-- **Questions:** What is that look? (he wants up) Did he just sigh? (yes) Whose stairs? (his).
+**B2 his-system** (version 2's list did not grow; now one escalating story)
+- **Angle:** the old dog who has trained his owner.
+- **Stage:** 2 to 3.
+- **Hook:** the old dog at the bedside, chin up, the long look. Words: "He's 14 and he has a system." **Question:** what
+  system?
+- **Grows:** the look; she keeps reading; a loud sigh; a paw on the mattress; his nose on her book: how far will he go?
+- **Payoff:** she points; he walks up the steps himself, steps over her and takes her pillow.
+- **Sent to:** the friend whose old dog does the stare.
 
-**B3 bed-days** (Unexpected: the next shot contradicts the words)
-- **Shots:** a 14 year old small dog on the floor looking up at the bed. Hard cut: she is on the bed at the top of the
-  steps. She goes down for her toy and back up.
-- **Words:** "She's 14. Her bed days are over."
-- **Joke:** the words are wrong. **Hook:** the old dog still, on the floor, looking up. **Payoff:** she is up, twice.
-  **Viral hook moved:** E7, "She's getting old, maybe we shouldn't adopt a puppy right now", then the cut that
-  contradicts it (25.4K shares).
-- **Questions:** Is she giving up? (looks like it) How is she up there? (the steps) Will she do it again? (for the toy).
+**B3 bed-days** (version 2 answered its question at 2 s; now held to the end)
+- **Angle:** the old dog who is not done yet.
+- **Stage:** 2 to 3.
+- **Hook:** the 14 year old dog on the floor at the bed, looking up. Words: "She's 14. Everyone says her bed days are
+  over." **Question:** is she done?
+- **Grows:** she backs up for a run-up, wiggles, crouches: is she really going to try that? (no jump, no fall)
+- **Payoff:** she stops, trots round to the side, walks up the steps and looks back, pleased with herself.
+- **Sent to:** the person who said their old dog is done with the bed.
+- **Viral hook moved:** E1's run-up at the bed (2.2M views, 18.5K shares) with the fix as the end; E7's words
+  contradicted.
 
-**B4 forgot-something** (Unexpected, amusement, a story about him)
-- **Shots:** he walks to the steps and goes up two; stops; turns round and walks back down and out of the room; comes
-  back with his chew in his mouth; walks all the way up and lies down with it.
-- **Words:** "Bedtime. Almost."
-- **Joke:** halfway up, he remembers his chew. **Hook:** the dog on step two, frozen mid-step. **Payoff:** up with the
-  chew. **Viral hook moved:** E6, the old dog's U-turn for his bedtime snack (25.2K shares); E6's dementia line is not
-  carried over (nothing medical).
-- **Questions:** Why did he stop? (he turns back) Where is he going? (out of the room) What did he forget? (his chew).
+**B4 his-chew** (version 2 skipped the problem; now the problem is in frame 1)
+- **Angle:** an old dog's bedtime routine, his way.
+- **Stage:** 2 to 3.
+- **Hook:** the old dog at the bed's edge, looking up at it. Words: "He can't jump anymore. He still does bedtime his
+  way." **Question:** what is his way?
+- **Grows:** he walks to the steps, goes up two, stops, turns round and leaves the room: is he giving up? He comes
+  back: what did he go for?
+- **Payoff:** his chew in his mouth; he walks all the way up and lies down with it.
+- **Sent to:** the friend whose dog will not sleep without his toy.
+- **Viral hook moved:** E6, the U-turn for the bedtime snack (25.2K shares); E6's dementia line not carried over.
