@@ -37,3 +37,9 @@ Method: `../../04_platforms/METHOD.md`.
     known; a guess, not a finding: two posts 30 minutes apart, or Instagram held them back.
   - Which shape led: B, the pain at night (skip 38.3%), then climb-again, the problem to a fix (42.1%, longest watch).
     Seven films, 653 views, nobody has sent or saved one yet.
+- 2026-12-04 (the owner's screenshots of the Instagram app, B "2 a.m." Reel insights, Audience tab, about 10:28 UTC):
+  100% non-followers. Country: Iran 67%, United States 4.4%, Turkey 3.8%, India 3.3%, United Kingdom 2.7%. Gender:
+  women 73.2%, men 26.8%. Age: 13 to 17 2.2%, 18 to 24 19.2%, 25 to 34 30.8%, 35 to 44 22%, 45 to 54 11%, 55 to 64
+  6%, 65 and over 8.8%. 1 like, 0 comments, 0 reposts, 0 sends, 0 saves. The API returns no country for this account
+  (asked the same day). Reading: about 6 of B's 129 people reached were in the US, where the steps ship; its skip rate
+  was measured mostly on people who cannot buy. One film; what it means for the funnel: `funnel.md`, layer 1, leak 3.
