@@ -92,16 +92,28 @@ unavailable", the owner's screenshot 2026-12-04), so each film is read on its ow
 
 What it does to the tests: every skip rate so far was measured on a crowd that differs from film to film, so a
 difference between two films may be the crowd, not the film (testing.md step 5 asks that the rest stay the same).
-The opening words and feeling reads (2026-12-06 and 07) compare films whose crowds are not known.
+The opening words and feeling reads (2026-12-06 and 07) compare films whose crowds are not known, so a gap there
+says little about the films themselves.
+
+Can the API give this? No (tried 2026-12-04, owner: "Can't you get this data from the API key?"). Per Reel, Meta
+allows no country or age split at all: its error lists the only splits allowed, "follow_type, surface_type,
+action_type, story_navigation_action_type". For the whole account it offers country, age and gender, but only for
+"this_week" and "this_month" since version 20 (the other timeframes are refused), and both return no data for this
+account, and for the mask account too. So each film's crowd is in the app only.
 
 Fix, cheapest first (testing.md step 2):
-1. **Measure:** read each film's Country and Age tabs at its 24 hour read, beside its skip rate, so a comparison is
-   only drawn between films shown to similar crowds. The app shows them, the API does not, so this is the owner's
-   screenshot each time. Proposed to the owner; added to the read only with a yes.
-2. **Research:** what decides the country and age of a new account's Reel audience, and what moves it without ads:
-   `research/` question q-0197 (priority 1). No test is designed before that answer.
-3. A paid ad can choose the country and age and organic posting cannot. The owner's "no ads yet. we start
-   organically" (2026-12-01) stands; this is new evidence for that choice, said once.
+1. ~~Read each film's Country and Age tabs at its 24 hour read~~ **withdrawn the same day** (owner: "What problem
+   will that solve? And how do you know?"). It solves only a reading problem, not mistaking a crowd for a film; it
+   puts no buyer in front of a film. That the crowd changes the skip rate is reasoning, not measured; and with three
+   films on three crowds it would most likely show only that no two films are comparable, which is already known.
+   Not worth the owner's screenshots.
+2. **Research,** aimed at the real problem (measured on three films: no film reached many US adults): what decides
+   the country and age of a new account's Reel audience, and what moves it without ads. `research/` question q-0197
+   (priority 1). Not known whether it finds anything: earlier platform questions here often ended with no public
+   source (view to profile visit, 2026-11-23; Trial Reels reach, 2026-11-24; the AI label's effect, q-0070). Any lever
+   it names is still a guess until tried, and reading a try needs the app.
+3. A paid ad chooses the country and age, a feature of Meta's ad tool; organic posting cannot. The owner's "no ads
+   yet. we start organically" (2026-12-01) stands; said once here, not proposed.
 
 **Not leaks yet, still to test (already rows in `carried-over.md`):** the first picture showing the problem (3), the
 old look of the dog (2, judged only), the AI look against the drawn one (4), the product in the first frame (5). Each
