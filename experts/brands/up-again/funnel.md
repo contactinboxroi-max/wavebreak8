@@ -190,4 +190,58 @@ films, B included, whose stayers watched it more than once. So between here and 
 layer 3.
 
 ## Layer 3: moved (sends, saves, comments, follows)
+**Judged on:** sends and saves for each 100 reached (`../../../social/CLAUDE.md`; Instagram names sends per reach
+among its top signals, `../../../research/findings/2026-11-30-q-0133.md`); comments and follows beside them. Meta gives
+shares, saves, likes and comments per Reel; follows only for the account.
+
+**Read for this walk (2026-12-04, about 11:00 UTC):** Meta's numbers for the 9 posted films (`brand_post.py status`).
+What old dog owners do under the niche's big posts is already read, not read again: `evidence.md` (11 references with
+their share counts) and `../../../research/findings/2026-12-02-q-0196.md` (976 comments on 5 posts).
+
+### What was measured
+- **All 9 films:** 606 reached, 797 views, 16 likes, 0 shares, 0 saves, 0 comments; 1 follower for the account. About
+  400 people stayed past 3 seconds (views times one minus the skip rate) and, by layer 2, mostly watched to the end.
+- **Likes for each 100 reached:** A 5.5 (6 of 109), climb-again 2.8, B 0.8, floor 0.9, will-she-use 0.9; back 10 (3 of
+  30). Too few to tell films apart.
+- **Is zero a leak at this size? Computed:** at our own mask account's rate (0.24 sends and saves for each 100 reached,
+  q-0133) 606 reached would bring about 1.5, and none happens 23% of the time: zero is ordinary for us. At the large
+  brand average (1.05 for each 100) it would bring about 6.4, and none happens 0.17% of the time: we are below that
+  beyond chance. To tell 0.24 from 1.05 between two kinds of film takes about 1,530 reached on each side (95%, 8 times
+  in 10), about 15 films a side at today's reach. So this layer is read pooled over many films, never film by film.
+- **The niche's big posts (`evidence.md`, E1 to E10):** shares for each 1,000 views 0.9 to 33.8, middle 5.6. These were
+  picked for their views, so they are the winners, not a bar. None is recorded there as AI-made. Under 5 of them (q-0196)
+  82% of comments are a feeling or the owner's own dog's story, 3% tag someone, 7% name a fix.
+
+### The viewer's small yeses, in order
+| # | Moment | The thought (the tiny yes) | The condition it needs | What our films show | Status |
+|---|---|---|---|---|---|
+| 14 | during | "That's my dog", or "that's Mom's dog." | the viewer has, or knows, a small old dog, and sees one doing a thing they know | the crowd: B 67% Iran, will-she-use 52.8% aged 13 to 17 (layer 1, leak 3); the dog: the AI terrier does not look old at a glance (layer 1, row 2); the moments (2 a.m., the failed jump, sleeping on the floor) are ones owners describe in `audience.md` | rests on leak 3 |
+| 15 | the end | "Aww", or a laugh. | the last beat pays the feeling off | 4 of the 6 read films end on worry or sadness with no relief (B, A, floor, back); climb-again ends on relief; the drawn films on a laugh ("His idea, obviously.") | open: the feeling test (still-jumps, stopped-asking against the pride films, read 2026-12-07) |
+| 16 | after | "Someone should see this." | a person comes to mind, and sending it costs nothing socially | 3% of comments under the big posts tag someone (q-0196); a sent film says something about the sender | judged only |
+| 17 | after | "Sending this doesn't make me look like I'm forwarding an ad, or AI." | no sales card, nothing that reads as fake | 7 films carry Meta's AI label; will-she-use and all 8 queued films end on "Link in bio"; under the AI mask films strangers wrote "Straight AI slop" (`../old-man-winter/results.md`, 2026-11-26) | lead, not measured here |
+| 18 | after | "I'll need this later." (save) | something useful to come back to | only will-she-use (the 3 day plan) offers it: 0 saves of 106 reached | one film |
+| 19 | after | "Mine does that too." (comment) | room for the owner's own story | the captions ask for it ("Where does your old dog sleep now?"): 0 comments | judged only |
+| 20 | after | "I want more of these." (follow) | a promise of what comes next | `promise.md` lists candidates, none measured; 1 follower | open |
+
+### Leaks and fixes
+**No leak can be shown in this layer yet.** Zero is what our own past rate predicts at 606 reached (23%), and a film by
+film read needs about 15 films a side. Way: compute, done above. What this layer does show: every condition here
+rests on layer 1's leak 3 (the right crowd); a viewer with no old dog has no one to send it to and no story to tell.
+
+**Fix, cheapest first (testing.md step 2):**
+1. Measure, pooled: `status` already prints "sent+kept/100" for each film. The first send or save on any film is
+   written in `results.md` as a lead, with its crowd. The feeling test (read 2026-12-07) adds the sends and saves of
+   each feeling's films together beside its skip rate; at today's reach that says little, and it is said so. That
+   read was on no calendar; added 2026-12-04 (`up-again-read-feeling`, 2026-12-07).
+2. Biggest lever first (step 3): who sees the films (leak 3) and the feeling (the queued test) come before any part of
+   a film aimed at sends.
+3. **A lead, not proposed:** the niche's big posts are owners' own clips, none recorded as AI-made, and their comments
+   are owners' own dog stories; ours are AI or drawn. Footage found online is the owner's first choice
+   (`carried-over.md`, section 2), but reposting others' clips loses reach (`../../04_platforms/METHOD.md`, Reuse), so
+   a real film needs footage with the rights to post it. Said once here.
+
+**Follow it down (testing.md step 8):** 3 profile visits and 2 bio link taps came without a single send, save or
+comment, so some viewers skip this layer and go straight to the profile. Layer 4 is next.
+
+## Layer 4: curious (opens the profile)
 Not started.
