@@ -373,6 +373,10 @@ checked for whether they exist or are safe; adding one would be the owner's yes.
 unlabelled first picture shows a dog climbing the steps, at the top of a page whose commonest worry is "my dog won't
 use them" (belief 1). The owner kept it on 2026-12-01, before that line was written on 2026-12-03.
 
+**The owner's second Reel (bryanwbowman, `../../../docs/instagram-saves.md`, 2026-12-04):** a store's conversion as
+three decisions, each with its own bar. Ours has two after the visit (buy tap, then payment), and the counter
+already splits them; his bars are his say-so. Read when there are buy taps.
+
 **Follow it down (testing.md step 8):** no buy tap yet, so layers 7 and 8 have nothing to read.
 
 ## Layers 7 and 8: buys, keeps it
