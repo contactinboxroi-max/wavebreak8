@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- LIVE since 2026-12-01 (owner: "Yes, publish"). The older dog offer: docs/older-dog-offer-2026-12-01.md.
+     Built in the masks page's pattern (public/masks/index.html), standalone on purpose until the owner says yes.
+     Rules kept: no photo we do not own (grey boxes mark where photos go), no rating we do not have, no claim that it
+     treats arthritis, eases pain, prevents injury or is vet approved. Every fact on the page is listed with its
+     source at the bottom of this file. Price, promise, brand name and checkout wait on the owner. -->
+<!-- DRAFT 2026-12-04, not live (owner: "What do we care trying it?", of three Claude design skills: Impeccable,
+     Taste, Emil Kowalski's skills; read as methods, their scripts not run). Design only: every visible word is the live
+     page's own, except the "No PayPal account needed" line moved above the pay buttons. The changes: the sticky
+     GET THEM lands on the choices (it landed below them) and steps down while the choices or pay buttons show; the
+     colour photo is smaller on phones so choices, price and pay fit one screen; the pay box keeps the live PayPal
+     stack's 152 px while it loads; "Checkout opens soon" shows only when checkout is really closed; small text up to
+     13 to 15.5 px; the orange darkened to #A4551F (white text on it 5.39:1); 44 px tap targets; press feedback;
+     reduced motion respected; no sideways scroll at 195 px (200% zoom). To publish: copy over
+     cloudflare/upagain/public/index.html and delete this note (owner's yes first). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<title>Back on the Bed Steps | Up Again</title>
+<meta name="description" content="Soft foam steps for an older dog who can no longer jump onto your bed. Four wide steps, 18 inches to the top, for beds up to 23 inches. Free US shipping.">
+<style>
+  :root { --paper:#F7F4EE; --card:#FFFFFF; --deep:#2E3A4A; --warm:#A4551F; --ink:#232A33; --soft:#666B73; --line:#E4DED3; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Work Sans", Arial, Helvetica, sans-serif; margin: 0; color: var(--ink); line-height: 1.6; font-size: 16.5px; background: var(--paper); padding-bottom: 84px; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 20px; }
+  p { margin: 0 0 12px; }
+  a { color: var(--deep); }
+  .shipbar { background: var(--deep); color: #EEF1F4; text-align: center; font-size: 13.5px; font-weight: 600; letter-spacing: .3px; padding: 8px 12px; margin: 0; }
+  .mast { display: block; text-align: center; text-decoration: none; font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 22px; color: var(--deep); padding: 16px 0 12px; }
+  .mast small { display: block; font: 600 12px "Work Sans", Arial, sans-serif; letter-spacing: 1.4px; text-transform: uppercase; color: var(--soft); margin-top: 2px; }
+
+  .gal { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 20px; scrollbar-width: none; max-width: 560px; margin: 0 auto; }
+  .gal::-webkit-scrollbar { display: none; }
+  .gal figure { flex: 0 0 88%; margin: 0; position: relative; scroll-snap-align: center; }
+  .gal img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 14px; background: #ddd; }
+  .gal img.whole { object-fit: contain; background: #fff; }
+  .gal figcaption { position: absolute; left: 10px; bottom: 10px; background: rgba(255,255,255,.92); color: var(--ink); font-size: 13.5px; font-weight: 600; line-height: 1.4; padding: 3px 9px; border-radius: 20px; }
+  .galwrap { position: relative; max-width: 560px; margin: 0 auto; }
+  .gal img { cursor: zoom-in; }
+  .nav { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(255,255,255,.94); box-shadow: 0 1px 6px rgba(0,0,0,.18); color: var(--deep); font-size: 22px; line-height: 1; cursor: pointer; z-index: 2; }
+  .nav.prev { left: 6px; } .nav.next { right: 6px; }
+  .nav[disabled] { opacity: 0; pointer-events: none; }
+  .dots { display: flex; justify-content: center; gap: 7px; margin: 10px 0 0; }
+  .dots button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 50%; background: #CFC8BB; cursor: pointer; }
+  .dots button.on { background: var(--deep); }
+  .zoom { border: 0; padding: 0; margin: auto; width: 100vw; height: 100vh; max-width: none; max-height: none; background: rgba(20,24,30,.94); }
+  .zoom::backdrop { background: rgba(20,24,30,.94); }
+  .zoom img { position: absolute; inset: 0; margin: auto; max-width: 96vw; max-height: 88vh; border-radius: 8px; background: #fff; cursor: zoom-in; transition: transform .2s; }
+  .zoom img.big { transform: scale(2); cursor: zoom-out; }
+  .zoom .x { position: absolute; top: 12px; right: 12px; transform: none; z-index: 3; }
+  .zoom .nav { z-index: 3; }
+  .zoom .n { position: absolute; bottom: 14px; left: 0; right: 0; text-align: center; color: #EEF1F4; font-size: 13px; }
+  .ph { flex: 0 0 88%; aspect-ratio: 4 / 5; scroll-snap-align: center; border-radius: 14px; background: #DCD6CB; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; color: #5E5A52; font-size: 14px; font-weight: 600; line-height: 1.45; }
+
+  h1 { font-family: "Fraunces", Georgia, serif; font-weight: 700; color: var(--deep); font-size: clamp(28px, 7.6vw, 36px); line-height: 1.12; margin: 22px 0 8px; text-wrap: balance; }
+  h2 { font-size: 21px; font-weight: 800; line-height: 1.25; color: var(--deep); margin: 0 0 12px; }
+  .lede { font-size: 17px; margin: 0 0 10px; }
+  .spec { font-size: 15.5px; color: var(--soft); margin: 0 0 4px; }
+  .fine { font-size: 15.5px; color: var(--soft); margin: 10px 0 0; }
+  .fine b { color: var(--ink); }
+
+  .shotbox { position: relative; max-width: 400px; margin: 16px auto 0; }
+  @media (max-width: 639px) { .shotbox { max-width: 230px; } }
+  .shot { display: block; width: 100%; height: auto; border-radius: 14px; background: #fff; cursor: zoom-in; }
+  .shotbox .tag2 { position: absolute; top: 10px; left: 10px; background: var(--deep); color: #fff; font-size: 12.5px; font-weight: 800; letter-spacing: .4px; padding: 4px 10px; border-radius: 20px; }
+  .deal { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 16px 0 0; padding: 11px 14px; background: #FBEFE6; border: 1.5px solid #EBC7AC; border-radius: 12px; text-align: center; font-size: 14.5px; line-height: 1.35; color: var(--ink); }
+  .deal b { color: var(--warm); }
+  .off { display: inline-block; background: var(--warm); color: #fff; font-size: 11.5px; font-weight: 800; letter-spacing: .5px; padding: 3px 8px; border-radius: 20px; vertical-align: 2px; }
+  .packs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 16px 0 12px; scroll-margin-top: 14px; }
+  .opt { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 12px 6px 10px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--card); cursor: pointer; line-height: 1.3; }
+  .opt.on, .opt:has(input:checked) { border-color: var(--deep); box-shadow: inset 0 0 0 1px var(--deep); }
+  .opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .opt:has(:focus-visible), .colors label:has(:focus-visible) { outline: 2px solid var(--deep); outline-offset: 2px; }
+  .opt b { display: block; font-size: 15.5px; font-weight: 800; color: var(--deep); }
+  .opt .pr { display: block; margin: 2px 0; }
+  .opt .pr span { font-size: 21px; font-weight: 800; color: var(--deep); }
+  .opt .pr s { font-size: 15px; color: var(--soft); margin-left: 6px; }
+  .opt .off { margin-top: 4px; }
+  .gal:focus:not(:focus-visible) { outline: none; }
+  .opt small { display: block; font-size: 13.5px; color: var(--soft); margin-top: 2px; }
+  .colors { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 0 0 12px; }
+  .colors label { display: flex; align-items: center; gap: 6px; font-size: 15px; min-height: 44px; padding: 10px 14px; border: 1.5px solid var(--line); border-radius: 20px; background: var(--card); cursor: pointer; }
+  .colors label.on, .colors label:has(input:checked) { border-color: var(--deep); box-shadow: inset 0 0 0 1px var(--deep); }
+  .colors input { position: absolute; opacity: 0; }
+  .colors i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 1px solid rgba(0,0,0,.15); }
+  .total { text-align: center; font-size: 16.5px; font-weight: 800; color: var(--deep); margin: 0 0 10px; scroll-margin-top: 14px; }
+  #pay { min-height: 152px; } /* the live PayPal stack at 390 px, measured 2026-12-04 */
+  .payerr { color: var(--warm); font-weight: 600; }
+  .buy, .stick .get { display: block; background: var(--warm); color: #fff; border: 0; width: 100%; border-radius: 12px; padding: 17px 10px; font: 800 15px "Work Sans", Arial, sans-serif; letter-spacing: .8px; text-align: center; text-decoration: none; cursor: pointer; }
+
+  .meta { font-size: 15.5px; color: var(--soft); margin: 0 0 2px; }
+  .meta .st { color: var(--warm); letter-spacing: 2px; }
+  details.about summary { cursor: pointer; text-decoration: underline; font-size: 15px; color: var(--soft); display: inline-block; padding: 12px 0; margin: -10px 0; }
+  .promise { text-align: center; font-size: 15px; font-weight: 700; color: var(--deep); margin: 0 0 8px; }
+  .score { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin: 0 0 12px; }
+  .score .big { font: 700 44px/1 "Fraunces", Georgia, serif; color: var(--deep); }
+  .score .st { color: var(--warm); letter-spacing: 2px; font-size: 18px; display: block; }
+  .score p { flex: 1 1 180px; margin: 0; font-size: 14px; color: var(--soft); line-height: 1.45; }
+  .score p b { color: var(--ink); font-size: 15.5px; }
+  .score .src { display: block; font-size: 13.5px; margin-top: 4px; }
+  .said { margin: 0; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; font-size: 16px; }
+  .said .st { display: block; color: var(--warm); letter-spacing: 2px; font-size: 15px; margin-bottom: 4px; }
+  .said small b { color: var(--deep); }
+  .said.withpic { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; }
+  .said.withpic figure { flex: 0 0 96px; margin: 0; }
+  .said.withpic > div { flex: 1 1 160px; }
+  .said.withpic img { display: block; width: 96px; height: 128px; object-fit: cover; border-radius: 10px; cursor: zoom-in; }
+  .said.withpic figcaption { font-size: 13px; color: var(--soft); line-height: 1.3; margin-top: 4px; }
+  .part { background: linear-gradient(90deg, var(--warm) 92%, #D9D2C6 92%); -webkit-background-clip: text; background-clip: text; color: transparent !important; }
+  .said + .said { margin-top: 10px; }
+  .said small { display: block; font-size: 13.5px; color: var(--soft); margin-top: 6px; }
+  .assure { list-style: none; margin: 18px 0 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .assure li { display: flex; gap: 12px; align-items: flex-start; padding: 13px 14px; font-size: 15px; line-height: 1.45; }
+  .assure li + li { border-top: 1px solid var(--line); }
+  .assure svg { flex: 0 0 22px; width: 22px; height: 22px; margin-top: 1px; stroke: var(--deep); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .assure b { color: var(--deep); }
+
+  section { padding: 44px 0 0; }
+  .kit { list-style: none; margin: 0; padding: 0; }
+  .kit li { padding: 0 0 10px 26px; position: relative; font-size: 15.5px; }
+  .kit li::before { content: ""; position: absolute; left: 4px; top: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--warm); }
+  .kit b { color: var(--deep); }
+  .card { padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; font-size: 15.5px; }
+  .card + .card { margin-top: 10px; }
+  .fit { width: 100%; border-collapse: collapse; font-size: 15px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .fit td { padding: 10px 14px; border-top: 1px solid var(--line); }
+  .fit tr:first-child td { border-top: 0; }
+  .fit td:first-child { color: var(--soft); }
+  .fit td:last-child { font-weight: 600; text-align: right; }
+  .steps { margin: 0; padding-left: 22px; }
+  .steps li { margin-bottom: 8px; font-size: 15.5px; }
+
+  .faqs { border-top: 1px solid var(--line); }
+  .faq { border-bottom: 1px solid var(--line); }
+  .faq summary { cursor: pointer; list-style: none; padding: 14px 28px 14px 0; position: relative; font-size: 15.5px; font-weight: 600; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: 4px; top: 11px; font-size: 20px; color: var(--soft); }
+  .faq[open] summary::after { content: "\2212"; }
+  .faq p { font-size: 15.5px; color: var(--soft); margin: 0 0 14px; }
+
+  .us { margin-top: 44px; padding: 20px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; font-size: 15px; }
+  footer { text-align: center; padding: 34px 16px 26px; color: var(--soft); font-size: 13.5px; }
+  .stick { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(255,255,255,.97); border-top: 1px solid var(--line); padding: 10px max(16px, calc(50% - 264px)); display: flex; align-items: center; justify-content: space-between; gap: 16px; z-index: 5; transition: transform 220ms cubic-bezier(0.23,1,0.32,1); }
+  .stick.away { transform: translateY(100%); transition-duration: 160ms; pointer-events: none; }
+  .stick .p { font-size: 14px; line-height: 1.25; }
+  .stick .p b { display: block; font-size: 16px; color: var(--deep); }
+  .stick .p s { color: var(--soft); }
+  .stick .get { width: auto; min-height: 48px; padding: 15px 20px; font-size: 14px; white-space: nowrap; }
+  /* F. every tap shows it landed */
+  .buy, .stick .get, .opt, .colors label, .nav, .faq summary { -webkit-tap-highlight-color: transparent; transition: transform 160ms cubic-bezier(0.23,1,0.32,1), border-color 150ms ease, box-shadow 150ms ease; }
+  .buy:active, .stick .get:active, .opt:active, .colors label:active { transform: scale(.97); }
+  .galwrap .nav:active { transform: translateY(-50%) scale(.97); }
+  .nav::before { content: ""; position: absolute; inset: -4px; }
+  footer a { display: inline-block; padding: 12px 4px; }
+  /* H. a colour or pack photo that is still loading says so */
+  #shot { transition: opacity 150ms ease, filter 150ms ease; }
+  .shotbox[data-loading] #shot { opacity: .6; filter: blur(2px); }
+  /* J. reduced motion: no glide, no slide */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .zoom img, #shot { transition: none; }
+    .stick { transition: opacity 150ms ease; }
+    .stick.away { transform: none; opacity: 0; }
+    .buy:active, .stick .get:active, .opt:active, .colors label:active, .galwrap .nav:active { transform: none; opacity: .85; }
+  }
+  /* a phone at 200% text zoom is about 195 px wide: the pack cards stack, the bar keeps only its button */
+  @media (max-width: 300px) { .packs { grid-template-columns: 1fr; } .stick .p { display: none; } .stick .get { flex: 1; } }
+</style>
+</head>
+<body>
+
+<p class="shipbar">Free US shipping &middot; Ships from the USA &middot; 3 to 8 days</p>
+<a class="mast" href="#">Up Again<small>For dogs who have been with you a long time</small></a>
+
+<div class="galwrap">
+<button class="nav prev" type="button" aria-label="Previous photo" disabled>&#8249;</button>
+<div class="gal" aria-label="Photos" tabindex="0">
+  <!-- Hero: a staged campaign photo made 2026-12-01 in the owner's Gemini from Petfairs' own photo of the grey unit
+       (four steps, tag), checked frame by frame for steps, paws and hands. Not a buyer's photo, so no buyer label. -->
+  <figure><img src="img/hero-bedtime.jpg" width="904" height="1128" fetchpriority="high" alt="An old grey-muzzled terrier climbing the grey four step foam stairs onto the bed at night, its owner smiling from the bed"></figure>
+  <figure><img loading="lazy" src="img/buyer-bed-dogs.jpg" alt="A buyer's own photo: grey four step foam dog stairs against a bed, two small dogs lying on the bed"><figcaption>A buyer&rsquo;s own photo</figcaption></figure>
+  <figure><img class="whole" loading="lazy" src="img/maker-bed-grey.webp" width="1000" height="1000" alt="A French bulldog walking down the grey four step foam stairs from a bed"><figcaption>Maker&rsquo;s photo</figcaption></figure>
+  <figure><img class="whole" loading="lazy" src="img/maker-beige-dog.webp" width="1000" height="1000" alt="A French bulldog standing on the beige four step foam stairs"><figcaption>Maker&rsquo;s photo</figcaption></figure>
+  <figure><img class="whole" loading="lazy" src="img/maker-sizes.webp" width="1000" height="1000" alt="Size guide: 18 in to the top, 28 in long, 16 in wide, each step 7 in deep, for beds up to 23 in"><figcaption>Maker&rsquo;s photo</figcaption></figure>
+</div>
+<button class="nav next" type="button" aria-label="Next photo">&#8250;</button>
+</div>
+<div class="dots" aria-hidden="true"></div>
+
+<main class="wrap">
+  <section style="padding:0">
+    <h1>Your old dog, back on the bed. On its own.</h1>
+    <p class="lede">Soft foam steps for the dog who has started waiting by the bed for you to lift it up.</p>
+    <p class="meta"><span class="st part" role="img" aria-label="4.6 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 994 buyer ratings</p>
+    <details class="about"><summary>About the ratings</summary><p class="fine">They are the ratings of the same steps on Amazon, sold there under the name ZOMISIA (read December 1, 2026). We matched them by their build: four steps in two pieces that zip together, the same cover and tag. Up Again is new, so we have no ratings of our own yet.</p></details>
+    <p class="spec">4 steps &middot; 18 in to the top &middot; for beds up to about 23 in &middot; for small dogs up to 25 lb</p>
+    <div class="deal"><span class="off">$20 OFF</span><span><b>Launch price: $69</b> for the first 50 families, then $89.</span></div>
+    <p class="fine" style="text-align:center"><b>Order by December 14 for Christmas.</b></p>
+
+    <div class="shotbox"><img class="shot" id="shot" src="img/steps-grey.webp" width="1000" height="1000" alt="The grey four step foam dog stairs"><span class="tag2" id="tag2" hidden>2 SETS</span></div>
+    <div class="packs" id="buy" role="radiogroup" aria-label="Choose one or two sets">
+      <label class="opt on"><input type="radio" name="pack" value="1" checked><b>The Steps</b><span class="pr"><span>$69</span><s>$89</s></span><span class="off">SAVE $20</span></label>
+      <label class="opt"><input type="radio" name="pack" value="2"><b>Two sets</b><span class="pr"><span>$119</span></span><span class="off">SAVE $19</span><small>vs two singles &middot; $59.50&nbsp;a&nbsp;set</small></label>
+    </div>
+    <div class="colors" role="radiogroup" aria-label="Color">
+      <label class="on"><input type="radio" name="c" value="grey" checked><i style="background:#8C8F93"></i>Grey</label>
+      <label><input type="radio" name="c" value="beige"><i style="background:#E9E1D0"></i>Beige</label>
+      <label><input type="radio" name="c" value="brown"><i style="background:#6B4C3B"></i>Brown</label>
+    </div>
+    <p class="promise">&#10003; Your dog uses them within 14 days, or your money back. Keep the steps.</p>
+    <p class="total" id="total">The Steps, Grey: $69 &middot; free shipping</p>
+    <p class="fine"><b>No PayPal account needed.</b> Tap &ldquo;Debit or Credit Card&rdquo; and pay right here.</p>
+    <div id="pay"></div>
+    <p class="fine" id="soon" hidden><b>Checkout opens soon.</b></p>
+    <p class="fine payerr" id="payerr" hidden>The payment did not go through. Please try again, or write to us at <a href="mailto:hugi.liron@gmail.com">hugi.liron@gmail.com</a>.</p>
+    <p class="fine payerr" id="notus" hidden>We ship to US addresses only. You have not been charged.</p>
+
+    <ul class="assure">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><b>Free shipping.</b> Arrives in 3 to 8 days.</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span><b>Your dog uses them, or your money back.</b> If your dog is not going up on its own within 14 days, write to us for a full refund. Keep the steps.</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V9h4v11M10 20v-7h4v7M14 20v-3h4v3"/></svg><span><b>Check your bed in ten seconds.</b> Measure from the floor to the top of your mattress. The top step is 18 inches, so beds up to about 23 inches suit it.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Everything you get</h2>
+    <ul class="kit">
+      <li><b>4 step foam stairs.</b> High density foam: firm to stand on, soft to step on.</li>
+      <li><b>A cover that zips off and goes in the wash.</b> For the accidents that come with age.</li>
+      <li><b>A non slip bottom</b>, so the steps stay put on wood and tile.</li>
+      <li><b>A carry handle</b>, to move them from the bed to the couch.</li>
+      <li><b>The first three days plan</b>, on your order page: how to get a shy old dog to use them, a few treats and a few minutes a day.</li>
+      <li><b>The height check</b>: one measurement tells you before you buy if they reach your bed.</li>
+      <li><b>Free shipping from the USA</b>, usually in 3 to 8 days.</li>
+      <li><b>The promise</b>: if your dog is not going up on its own within 14 days, a full refund, and you keep the steps.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Will it fit my bed and my dog?</h2>
+    <table class="fit">
+      <tr><td>Top step</td><td>18 in</td></tr>
+      <tr><td>Best for beds up to</td><td>about 23 in</td></tr>
+      <tr><td>Footprint</td><td>about 24 to 28 x 15 to 16 in</td></tr>
+      <tr><td>Each step</td><td>7 in deep</td></tr>
+      <tr><td>Best for</td><td>small dogs up to 25 lb</td></tr>
+    </table>
+    <p class="fine"><b>Measure first:</b> from the floor to the top of your mattress. If it is over 23 inches, write to us before you buy.</p>
+  </section>
+
+  <section>
+    <h2>What owners of older dogs wrote</h2>
+    <div class="score"><span class="big">4.6</span><p><span class="st part" aria-label="4.6 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><b>994 buyer ratings</b><small class="src">Ratings and reviews of these same steps, sold elsewhere under another name.</small></p></div>
+    <div class="said withpic"><figure><img loading="lazy" src="img/buyer-chihuahua.jpg" width="904" height="1200" alt="This buyer's own photo: a small white Chihuahua standing on grey foam dog steps"><figcaption>This buyer&rsquo;s own photo</figcaption></figure><div><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Perfect for my little guys who struggle to get up on my bed.&rdquo;<small>5 stars</small></div></div>
+    <p class="said"><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Nice steps for my aging Pug Mix. She took to them very quickly and they are stable and sturdy.&rdquo;<small>5 stars</small></p>
+    <p class="said"><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;These stairs Make our pup&rsquo;s senior years easier!&rdquo;<small>5 stars</small></p>
+  </section>
+
+  <section>
+    <h2>Good to know before you buy</h2>
+    <div class="card"><b>It arrives squashed.</b> The foam is packed flat to ship. Open it and give it 24 to 48 hours to reach its full shape.</div>
+    <div class="card"><b>Some dogs need a few days.</b> Many older dogs walk straight up; others need treats on each step and a little patience. The first three days plan is for them.</div>
+    <div class="card"><b>It is foam, not wood.</b> Soft to step on, which suits small dogs best. For a dog over 25 lb, ask us first.</div>
+    <div class="card"><b>It comes in two pieces.</b> The top two steps sit on the bottom two and zip together. Zip them fully and check the top is firm before your dog uses them.</div>
+    <div class="card"><b>What it is not.</b> It is a way up and down. It does not treat arthritis or any condition; for pain, see your vet.</div>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <div class="faqs">
+      <details class="faq"><summary>How tall is my bed, really?</summary><p>Measure from the floor to the top of the mattress. The top step is 18 inches, so these suit beds up to about 23 inches.</p></details>
+      <details class="faq"><summary>My dog won&rsquo;t try them. What now?</summary><p>Put a treat on the first step, then the second. A few short tries a day. The first three days plan walks you through it. If your dog is still not using them on its own after 14 days, we refund you in full and you keep them.</p></details>
+      <details class="faq"><summary>Can I wash it?</summary><p>Yes. The cover zips off and goes in the washing machine.</p></details>
+      <details class="faq"><summary>How fast does it arrive?</summary><p>In 3 to 8 days, free. We ship to US addresses only.</p></details>
+      <details class="faq"><summary>What if it arrives damaged?</summary><p>Send us a photo within 7 days of delivery and we will replace it or refund you.</p></details>
+    </div>
+  </section>
+
+  <div class="us"><b>Who we are.</b> Up Again is a small shop run by one person. Write to us at <a href="mailto:hugi.liron@gmail.com">hugi.liron@gmail.com</a> and the owner answers.</div>
+</main>
+
+<footer>Up Again &middot; Questions: <a href="mailto:hugi.liron@gmail.com">hugi.liron@gmail.com</a><br><a href="policies.html">Shipping, refunds and privacy</a></footer>
+
+<div class="stick"><span class="p"><b id="stickname">The Steps</b><span id="stickp">$69 <s>$89</s></span> &middot; free US shipping</span><a class="get" href="#buy">GET THEM</a></div>
+
+<dialog class="zoom" id="zoom" aria-label="Photo, enlarged"><button class="nav x" type="button" aria-label="Close">&times;</button><button class="nav prev" type="button" aria-label="Previous photo">&#8249;</button><img alt=""><button class="nav next" type="button" aria-label="Next photo">&#8250;</button><span class="n"></span></dialog>
+
+<script>
+// PHOTOS: arrows and dots so a mouse can move the gallery (touch still swipes), and a click opens a photo full size.
+const gal = document.querySelector('.gal'), figs = [...gal.querySelectorAll('figure')], dots = document.querySelector('.dots');
+const [gp, gn] = document.querySelectorAll('.galwrap .nav');
+figs.forEach((f, i) => { const b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.onclick = () => go(i); dots.appendChild(b); });
+const CALM = matchMedia('(prefers-reduced-motion: reduce)');
+const at = () => Math.round(gal.scrollLeft / (figs[1].offsetLeft - figs[0].offsetLeft));
+const go = i => gal.scrollTo({ left: figs[Math.max(0, Math.min(figs.length - 1, i))].offsetLeft - figs[0].offsetLeft, behavior: CALM.matches ? 'auto' : 'smooth' });
+const mark = () => { const i = at(); [...dots.children].forEach((d, k) => d.classList.toggle('on', k === i)); gp.disabled = i <= 0; gn.disabled = i >= figs.length - 1; };
+gp.onclick = () => go(at() - 1); gn.onclick = () => go(at() + 1);
+gal.addEventListener('scroll', () => requestAnimationFrame(mark)); mark();
+gal.addEventListener('keydown', e => { if (e.key === 'ArrowRight') go(at() + 1); if (e.key === 'ArrowLeft') go(at() - 1); });
+const zoom = document.getElementById('zoom'), zimg = zoom.querySelector('img'), [zx, zp, zn] = zoom.querySelectorAll('.nav');
+let zset = [], zi = 0;
+const zshow = () => { zimg.classList.remove('big'); zimg.src = zset[zi].src; zimg.alt = zset[zi].alt; zp.hidden = zn.hidden = zset.length < 2; zoom.querySelector('.n').textContent = zset.length > 1 ? (zi + 1) + " of " + zset.length : ""; };
+const zopen = (set, i) => { zset = set; zi = i; zshow(); zoom.showModal(); };
+figs.forEach((f, i) => f.querySelector('img').onclick = () => zopen(figs.map(g => g.querySelector('img')), i));
+document.querySelectorAll('#shot, .said img').forEach(im => im.onclick = () => zopen([im], 0));
+zp.onclick = () => { zi = (zi + zset.length - 1) % zset.length; zshow(); };
+zn.onclick = () => { zi = (zi + 1) % zset.length; zshow(); };
+zx.onclick = () => zoom.close();
+zimg.onclick = e => { const r = zimg.getBoundingClientRect(); zimg.style.transformOrigin = ((e.clientX - r.left) / r.width * 100) + "% " + ((e.clientY - r.top) / r.height * 100) + "%"; zimg.classList.toggle('big'); };
+zoom.addEventListener('click', e => { if (e.target === zoom) zoom.close(); });
+zoom.addEventListener('keydown', e => { if (e.key === 'ArrowRight') zn.click(); if (e.key === 'ArrowLeft') zp.click(); });
+
+// Choices: which pack and which colour. The price shown is the page's; the price charged is set by functions/pay.js.
+const PRICE = { 1: 69, 2: 119 }, PACKNAME = { 1: "The Steps", 2: "Two sets" }, COLOR = { grey: "Grey", beige: "Beige", brown: "Brown" };
+const pick = () => ({ pack: document.querySelector('.packs input:checked').value, color: document.querySelector('.colors input:checked').value });
+const show = () => { const p = pick(); const s = document.getElementById('shot'); const src = "img/steps-" + p.color + (p.pack === "2" ? "-2" : "") + ".webp"; if (!s.src.endsWith(src)) { const box = s.parentNode; box.dataset.loading = ""; s.src = src; s.decode().catch(() => {}).finally(() => delete box.dataset.loading); } s.alt = (p.pack === "2" ? "Two sets of the " : "The ") + p.color + " four step foam dog stairs"; document.getElementById('tag2').hidden = p.pack !== "2"; document.getElementById('stickname').textContent = PACKNAME[p.pack]; document.getElementById('stickp').innerHTML = p.pack === "2" ? "$119" : "$69 <s>$89</s>";document.getElementById('total').textContent = PACKNAME[p.pack] + ", " + COLOR[p.color] + ": $" + PRICE[p.pack] + " · free shipping"; };
+document.querySelectorAll('.opt input, .colors input').forEach(i => i.addEventListener('change', () => {
+  const g = i.closest('.packs, .colors');
+  g.querySelectorAll('label').forEach(l => l.classList.toggle('on', l.contains(i)));
+  show();
+}));
+show();
+const preload = () => ['grey', 'beige', 'brown'].forEach(c => { new Image().src = "img/steps-" + c + "-2.webp"; new Image().src = "img/steps-" + c + ".webp"; });
+addEventListener('load', preload, { once: true });
+document.querySelectorAll('.packs, .colors').forEach(g => g.addEventListener('pointerdown', preload, { once: true }));
+addEventListener('touchstart', () => {}, { passive: true }); // lets iPhones show :active on a tap
+// A. the bar steps down while the choices or the pay buttons are on screen, and comes back after
+if ('IntersectionObserver' in window) { const bar = document.querySelector('.stick'), seen = new Set();
+  const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); bar.classList.toggle('away', seen.size > 0); });
+  ['buy', 'pay'].forEach(id => io.observe(document.getElementById(id))); }
+
+// THE VISIT COUNT (owner "Yes", 2026-12-03, for the price test; functions/count.js): one plain daily total, sorted
+// only by a ?src= tag on our own links (ig, fb, tt; "test" for our checks) or by the in-app browser it opened in.
+// No cookie, nothing kept on the device, no identifier, and nothing sent but the visit and that tag.
+const SRC = (new URLSearchParams(location.search).get("src") || "").slice(0, 8);
+try { if (location.protocol.startsWith("http")) navigator.sendBeacon("/count?e=visit&src=" + encodeURIComponent(SRC)); } catch (_) {}
+
+// CHECKOUT, as on the mask page: PayPal's own buttons on this page; /pay sets the price and takes the payment.
+// Until the owner sets the PayPal keys on the site, /pay answers with no client id and the page says "Checkout opens soon".
+const PAY = location.protocol.startsWith("http") ? "/pay" : "pay";
+const ask = (what, body) => fetch(PAY + "?do=" + what, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }).then(r => r.json());
+const closed = () => { document.getElementById("soon").hidden = false; };
+fetch(PAY).then(r => r.json()).then(({ client }) => {
+  if (!client) return closed();
+  const s = document.createElement("script");
+  s.src = "https://www.paypal.com/sdk/js?client-id=" + encodeURIComponent(client) + "&currency=USD&components=buttons&enable-funding=card";
+  s.onload = () => paypal.Buttons({
+    style: { layout: "vertical", shape: "rect", label: "pay", height: 50 },
+    createOrder: () => {
+      document.getElementById("payerr").hidden = document.getElementById("notus").hidden = true;
+      return ask("create", { ...pick(), src: SRC }).then(o => { if (!o.id) throw new Error(o.why || "no order"); return o.id; });
+    },
+    onApprove: (data, actions) => ask("capture", { id: data.orderID, src: SRC }).then(o => {
+      if (o.ok) location.href = "thanks.html?p=" + o.pack;
+      else if (o.why === "declined") return actions.restart();
+      else if (o.why === "not_us") document.getElementById("notus").hidden = false;
+      else throw new Error(o.why || "not completed");
+    }),
+    onError: () => { document.getElementById("payerr").hidden = false; },
+  }).render("#pay").then(() => { document.getElementById("soon").hidden = true; });
+  s.onerror = closed;
+  document.head.appendChild(s);
+}).catch(closed);
+</script>
+<!--
+SOURCES FOR EVERY FACT ON THIS PAGE
+- 4 steps, 18 in top, beds up to about 23 in, about 24 to 28 x 15 to 16 in (Petfairs says 28 x 16, the Amazon twin 24 x 15), 7 in steps, high density foam, washable zip off cover, non slip
+  bottom, carry handle, arrives compressed and takes 24 to 48 hours: Petfairs item UUWWU0200502, its size guide and
+  description, read 2026-12-01 (research/findings/2026-12-01-q-0169.md).
+- Ships from a US warehouse, US only, free shipping: Petfairs shipping policy, read 2026-12-01.
+- Damaged: Petfairs covers defects reported within 7 days of delivery with photos (its policy).
+- "small dogs up to 25 lb": the owner, 2026-12-01, from q-0171 (235 foam step owners: 83% happy up to 15 lb, 59% from
+  16 to 25 lb). The supplier states no weight limit.
+- Two pieces, zip together: the supplier's photos; buyers of the Amazon twin said the top can slide off (q-0170).
+- $69 launch, then $89; two sets $119; the 14 day promise: the owner, 2026-12-01 (docs/owner-decisions.md).
+- 3 to 8 days: Petfairs 3 to 7 calendar days after payment, plus up to a day for us to place the order (Claude's estimate).
+- Some dogs need a few days and treats: owners' reviews of dog steps (q-0165, q-0167).
+- Waiting by the bed to be lifted: owners' own reasons for buying steps (q-0165).
+- Buy box photos (2026-12-03): Petfairs' own 1000 px photos of each colour (item UUWWU0200502, its colour picker
+  images), replacing 640 px copies that looked soft. steps-*-2.webp: that same photo placed twice, to show what two
+  sets are; nothing added or changed in the unit. maker-*.webp swapped for Petfairs' 1000 px originals the same day.
+- Two sets "SAVE $19 vs two singles": two single sets at today's $69 each ($138), against $119 for two (owner, 2026-12-01).
+- "$20 OFF" and "SAVE $20": $89 minus $69, the launch price and the price after the first 50 (owner, 2026-12-01).
+- Photos: one buyer's own review photo of the 4 step unit on Amazon (B0D93SVX2L, kept: four steps countable; the owner's
+  yes and accepted risk, docs/owner-decisions.md 2026-12-01). Removed 2026-12-01: one showing 5 steps, three where four
+  steps cannot be counted. maker-*.webp: Petfairs' own photos on item UUWWU0200502, read 2026-12-01.
+- The Chihuahua photo (buyer-chihuahua.jpg): Amazon image 61Lz9iz4S-L, posted with the review quoted beside it
+  ("Perfect for my little guys...", docs/older-dog-offer-2026-12-01.md). Four steps cannot be counted in it, so it may be
+  another version of the listing; shown on the owner's "Yes, add it" (2026-12-03).
+- Rating 4.6 from 994 and the three quotes: the Amazon twin B0D93SVX2L, read 2026-12-01 (q-0170 and the photo
+  search); the quotes are verbatim from its 5 star reviews.
+- Order by December 14 for Christmas: 3 to 8 days delivery plus a day for ordering by hand, to arrive by December 23.
+- Not on this page on purpose: any health claim.
+-->
+</body>
+</html>
