@@ -3474,11 +3474,11 @@
   },
   {
    "id": "up-again-books-test-read",
-   "due": "2026-12-08",
+   "due": "2026-12-09",
    "goal": "up-again",
-   "what": "Read the books test at 24 hours per film (python brand_post.py status --brand=up-again): sends plus saves per 100 reached for the 3 book films (B1 things-she-tried, B2 old-dog-tells, B3 jumping-days) against the 3 current-way films (C1, C2, C3), each arm added up; skip rate beside it. Win, kill condition and slots: experts/brands/up-again/briefs/2026-12-04-books-test.md. Write the read in experts/brands/up-again/results.md and say plainly win, loss or told us nothing.",
+   "what": "Read the books test at 24 hours per film (python brand_post.py status --brand=up-again). In order: middle skip rate of the 4 current-way films (2026-12-07) against the 4 book films (2026-12-08); then sends plus saves per 100 reached, each arm added up; then each day's profile visits and link taps per 1,000 views (Meta) and page visits and buy taps (python gift_counts.py --up-again). Win lines, kill condition and slots: experts/brands/up-again/briefs/2026-12-04-books-test.md. Say the feeling test's read beside it. Write the read in experts/brands/up-again/results.md: win, loss or told us nothing.",
    "why": "Owner, 2026-12-04: 'Yes' to the 3 against 3 test of the Contagious and Made to Stick books against our current way.",
-   "then": "A win is repeated before it becomes a rule (docs/testing.md step 7). If the films did not post on Dec 6 and 7, move this date to 24 hours after the last of the six.",
+   "then": "A win is repeated before it becomes a rule (docs/testing.md step 7). If the films did not post on Dec 7 and 8, move this date to 24 hours after the last of the eight.",
    "repeat_days": null,
    "done": false
   }
