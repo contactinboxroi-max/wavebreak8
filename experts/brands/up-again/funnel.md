@@ -35,7 +35,7 @@ the sound is comes from each piece's `5-check.md`.
 | # | Moment | The thought (the tiny yes) | The condition it needs | What our films show | Status |
 |---|---|---|---|---|---|
 | 0a | before the viewer | Instagram: "is this new, and fit to show?" | an original film, not a near copy of one already posted (Instagram's own rule: of identical posts only the original is recommended, `../../04_platforms/METHOD.md`, Reuse) | 6 films reached 30 to 129 people. 3 reached 2 to 14: c-her-hand and e-he-waits (posted 30 minutes apart, each starting from the same still as an earlier film) and will-she-use-teach, the same film as will-she-use with only the words changed: 14 reached against 106 (13%) | **possible leak 1, one case; the cause is not known** |
-| 0b | before the viewer | Instagram: "who might want this?" | the people it is tried on include US owners of small old dogs, the only people who can buy | measured for one film, B "2 a.m." (the owner's screenshots of the app, 2026-12-04): Iran 67%, United States 4.4%, Turkey 3.8%, India 3.3%, United Kingdom 2.7%; 100% non-followers; women 73.2%; ages 25 to 34 the most (30.8%). About 6 of its 129 people reached were in the US (`results.md`, 2026-12-04). The API gives none of this at this size | **leak 3, measured on one film** |
+| 0b | before the viewer | Instagram: "who might want this?" | the people it is tried on include US owners of small old dogs, the only people who can buy | measured for two films (the owner's screenshots of the app, 2026-12-04): B "2 a.m." Iran 67%, United States 4.4%; climb-again Germany 15.2%, United Kingdom 12.9%, Netherlands 8.3%, United States 6.8%. About 6 and 7 people in the US (`results.md`, 2026-12-04). The API gives none of this at this size | **leak 3, measured on two films** |
 | 1 | 0 to 0.5 s | "Something moved. I heard something." | sound and motion from the first moment | the 3 films with almost no sound in their first 1.5 s (loudest moment -28.5 to -23.4 dB) skipped 58.6%, 62.3% and 58.9%; the 3 with a clear sound by 1.5 s (loudest -3.2, -2.8 and -1.1 dB) skipped 42.1%, 38.3% and 47.6% | **leak 2, closed for the queue** |
 | 2 | 0.3 to 1 s | "That's a dog like mine: small, and old." | a small dog that looks old at a glance | judged: the AI terrier has no grey muzzle and stands alert, so it reads as a dog, not an old dog; only the words give the age ("14 years", "He's 15") | lead, judged only |
 | 3 | 0.3 to 1.5 s | "Something is wrong, and I know that feeling." | the first picture shows the problem: the dog down, the person up | B "2 a.m." is the one first frame that shows it (the dog asleep on the floor on her slippers, she asleep in the bed): the lowest skip, 38.3%. Four films open on one other picture, a woman smiling down at a dog looking up, which reads as a sweet moment, not a problem | open (the opening picture row in `carried-over.md`); cannot be split from sound yet |
@@ -78,18 +78,21 @@ start (mean -20.3 to -21.9 dB over the first 3 seconds; the loudest moment in th
 on the four checked). Setting kept: sound from the first frame. Written as a lead in `carried-over.md`, on the human
 sound row. No post is spent testing it now: it is a detail, and testing.md step 3 puts big levers first.
 
-**Leak 3: the films are shown mostly to people who cannot buy (0b). Measured on one film.** Way: measure. The API
-returns nothing at this size, so the owner read B "2 a.m." in the app (2026-12-04): 67% of its viewers were in Iran
-and 4.4% in the United States, about 6 people of 129 reached. Up Again ships to US addresses only. What it means:
-every number of this film from layer 1 down (its 38.3% skip, the lowest so far) was measured mostly on people who
-cannot buy, and Instagram's widening, which follows the first viewers' response, widens toward them. Not known: why,
-and whether the other films are the same. One guess to measure first, not a finding: Instagram tries a new film on
-whoever is awake. B posted at 08:20 UTC, 3:20 a.m. US Eastern and 11:50 in Iran. climb-again posted at 4:03 p.m. US
-Eastern and will-she-use at 8:07 p.m. US Eastern; the same Country tab for those two tells whether the hour moves the
-country. Asked of the owner: those two screenshots. Every queued film posts between 10 a.m. and 10 p.m. US Eastern
-(`product data/reel_schedule.json`), so nothing in the queue changes before they are read. A paid ad can choose the
-country and organic posting cannot; the owner's "no ads yet. we start organically" (2026-12-01) stands, and this is
-new evidence for that choice, said here once.
+**Leak 3: the films are shown mostly to people who cannot buy (0b). Measured on two films.** Way: measure. The API
+returns nothing at this size, so the owner read the app (2026-12-04, `results.md`): B "2 a.m." 67% Iran, 4.4% US;
+climb-again mostly Germany, the UK and the Netherlands, 6.8% US. About 6 and 7 people in the US. Up Again ships to US
+addresses only. What it means: every number from layer 1 down (the skip rates, the sound lead, B's lead) was
+measured mostly on people who cannot buy, and Instagram's widening follows those first viewers.
+- **The hour, a guess tested by the two reads:** B posted at 3:20 a.m. US Eastern (midday in Iran) and went mostly to
+  Iran; climb-again posted at 4:03 p.m. US Eastern (evening in Europe, after midnight in Iran) and went mostly to
+  Europe. The hour may move which countries, but the US stayed at 4% to 7% at both hours, so the hour alone does not
+  bring the US. Two films: a lead, not a finding.
+- **Next, cheapest first (testing.md step 2):** measure will-she-use (posted 8:07 p.m. US Eastern, the only one read
+  so far with no AI, a product photo and English cards), or the account's own Audience over 30 days in the app, which
+  covers every film at once. Then research what moves the country without ads: `research/` question q-0197
+  (priority 1). No test is designed before that answer.
+- A paid ad can choose the country and organic posting cannot. The owner's "no ads yet. we start organically"
+  (2026-12-01) stands; this is new evidence for that choice, said once.
 
 **Not leaks yet, still to test (already rows in `carried-over.md`):** the first picture showing the problem (3), the
 old look of the dog (2, judged only), the AI look against the drawn one (4), the product in the first frame (5). Each

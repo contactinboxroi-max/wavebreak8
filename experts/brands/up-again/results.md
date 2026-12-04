@@ -43,3 +43,9 @@ Method: `../../04_platforms/METHOD.md`.
   6%, 65 and over 8.8%. 1 like, 0 comments, 0 reposts, 0 sends, 0 saves. The API returns no country for this account
   (asked the same day). Reading: about 6 of B's 129 people reached were in the US, where the steps ship; its skip rate
   was measured mostly on people who cannot buy. One film; what it means for the funnel: `funnel.md`, layer 1, leak 3.
+- 2026-12-04 (the owner's screenshots, climb-again Reel insights, Audience tab, about 10:30 UTC): 100% non-followers.
+  Country: Germany 15.2%, United Kingdom 12.9%, Netherlands 8.3%, United States 6.8%, Turkey 6.1%. Gender: women 87.5%,
+  men 12.5%. Age: 13 to 17 6.8%, 18 to 24 13.6%, 25 to 34 10.6%, 35 to 44 8.3%, 45 to 54 25%, 55 to 64 25.8%, 65 and
+  over 9.8%. 3 likes, 0 comments, 0 reposts, 0 sends, 0 saves. Reading: about 7 of its 107 people reached were in the
+  US. Two films read, both about 5% to 7% US: posted at 3:20 a.m. US Eastern (B) the viewers were mostly in Iran;
+  posted at 4:03 p.m. US Eastern (climb-again) mostly in Europe, and older (45 to 64: 50.8%) and more often women.
