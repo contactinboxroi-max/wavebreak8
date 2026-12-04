@@ -664,3 +664,11 @@ A second session did what the first structure audit left out. Read these two fil
   `python gift_counts.py --up-again`. The first address, upagain-al6.pages.dev, was deleted on 2026-12-03 (owner:
   "Just remove it completely"). The Up Again Facebook Page's website was moved to https://upagaindogs.pages.dev the same day
   and read back from Meta (calendar `up-again-facebook-link`, done).
+- **Drawn films, 2026-12-04 (owner: "Get better at code animation first. scan for useful design, editing, production,
+  whatever useful film-making skills and repos out there, and create a unique style."):** a motion kit
+  (`brand/reels/up-again/anim.py`: timing, follow-through, a camera on every frame while the drawing changes on twos),
+  one dog puppet every drawn film shares, with a walk that climbs the real steps (`dog.py`), and a 10.8 s test gag drawn
+  four ways (`gag.py`; films `style-<look>.mp4`, all four in `style-side-by-side.mp4`). Waits on the owner to pick a
+  look; Claude's pick was 4 (ink, dog in colour) with the blanket coloured so the bed reads in the first frame
+  (`style-line-dog-blanket.jpg`). The tool scan behind it: `research/findings/2026-12-04-q-0197.md`. The eight
+  books-test films (`experts/brands/up-again/briefs/2026-12-04-books-test.md`) are made after that.
