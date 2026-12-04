@@ -290,4 +290,42 @@ profile. It works on the key (`carried-over.md`, section 1, corrected today), bu
 its first two and a half days on the masks, and Up Again has no comments at all (layer 3). Not proposed.
 
 ## Layer 5: taps the bio link
+**Judged on:** bio link taps for each profile visit (Meta's account numbers by day), then the page's visits tagged
+`ig` (`python gift_counts.py --up-again`, since 2026-12-03).
+
+**Read for this walk (2026-12-04, about 11:40 UTC):** the profile from Meta (name, bio, link, counts), the 9 grid
+covers and the profile picture downloaded from Meta and laid out 3 across in the grid's shape; the Facebook Page's
+fields.
+
+### What was measured
+- **3 profile visits, 2 bio link taps, both on 2026-12-02;** none since. Whether they were the owner's own on the day
+  the account was set up is not known. The mask brand: 73 visits, 9 taps. Nothing can be computed on 3 visits.
+- **The profile today:** name "Up Again | Dog Stairs for Bed"; bio "Bed steps for small old dogs (up to 25 lb)" / "Your
+  dog uses them within 14 days, or your money back. Keep the steps." / "Does your bed fit? Check below"; link
+  https://upagaindogs.pages.dev; 1 follower, 9 posts; the picture is the words "Up Again" on navy, no dog.
+- **The Facebook Page's link now reads https://upagaindogs.pages.dev/** (calendar `up-again-facebook-link`, already marked done).
+  Facebook sent the page 8 of its 10 counted visits; Instagram 0.
+
+### The viewer's small yeses, in order (on the profile)
+| # | Moment | The thought (the tiny yes) | The condition it needs | What our profile shows | Status |
+|---|---|---|---|---|---|
+| 25 | first second | "This account is about my problem." | name, picture and first bio line say old dog and bed steps | the name and first line say it; the picture is the brand's words, no dog | no leak found, judged |
+| 26 | the grid | "There's more like this, and it's about steps." | covers that read in the grid and show the steps working | the grid shows each cover's middle in a 3:4 shape since early 2025 (trade reports: Social Media Today, Kapwing; checked 2026-12-04, not Instagram's own page). Laid out that way, the top line of words is cut on 7 of 9 covers; 7 of 9 are the same AI woman, dog and bed, none with steps; 2 show the steps alone on a dark card | **lead, judged** |
+| 27 | the counts | "Other people trust this." | some proof: followers, comments, buyers | 1 follower, 0 comments; the one buyer's photo is inside the films only | open; never bought (root `CLAUDE.md`); grows only with the layers above |
+| 28 | the bio | "There's a reason to tap now." | the bio promises something on the other side | the fit check ("Does your bed fit? Check below") and the 14 day promise | no leak found, judged; the promise itself is never tested (`carried-over.md`, section 2) |
+| 29 | the link | "This link looks safe." | an address that looks like a real shop | upagaindogs.pages.dev, a free host's address, not a .com | lead, judged; a domain costs money, so the owner's |
+| 30 | the link | tap | the link is visible | it is, under the bio | no leak |
+
+### Leaks and fixes
+**No leak can be shown in this layer yet:** 3 visits, 2 taps, none since 2026-12-02. Way: measure, done above.
+
+**Judged leads, not proposed now:** the grid (26) and the address (29) are seen only by people who open the profile,
+3 so far, so neither is a big lever yet (testing.md step 3). When the profile gets visitors in numbers (layer 4), the
+grid is judged first: a cover for each film with the words inside the grid's 3:4 middle (the posting API takes a
+cover picture), or the grid crop set by hand in the app.
+
+**Follow it down (testing.md step 8):** Instagram has sent the page no counted visit; Facebook sent 8. Layer 6 reads
+the page itself.
+
+## Layer 6: believes the page
 Not started.
