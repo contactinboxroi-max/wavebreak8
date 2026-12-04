@@ -50,7 +50,8 @@ is applied as settled, never tested again (root `CLAUDE.md`: never learn the sam
 - **AI scenes are labelled AI-made, and AI-made pictures are never offered as proof.** The label is Meta's own AI label,
   switched on for every AI-made film on Instagram and on the Facebook Page; no written AI line is needed in the caption or
   on the video (owner, 2026-12-03: "I don't think we need the AI label written out on the video"). Any AI scene shows the steps
-  exactly as the real ones are built and used. Footage (owner, 2026-12-02, "I don't mind using real footage as long as
+  exactly as the real ones are built and used. One exception, the owner's: the page's first picture, an AI photo,
+  stays unlabelled (2026-12-01 "Keep it"; 2026-12-04 "No" to a label, `../../../docs/owner-decisions.md`). Footage (owner, 2026-12-02, "I don't mind using real footage as long as
   it's found online and I don't have to order it and film myself. otherwise AI footage"): a real clip found online
   (credit and rights checked; a download needs the owner's yes each time), else AI, said openly.
 - **No first person story over AI-made people** ("I bought", "my husband loves"); a POV, advice, or "her" and "him".

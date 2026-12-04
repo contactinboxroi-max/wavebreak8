@@ -6594,3 +6594,12 @@ offer. Done the same day, about 17:30 to 17:50 UTC, in the in-app browser acting
   page's full source, behind a tap. `bash cloudflare/upagain/deploy.sh main`; checked on https://upagaindogs.pages.dev:
   every photo loads, PayPal buttons load, no console errors. The $69 arm of `up-again-price-89-2026-12` now runs on
   this page from 2026-12-03; visits before it were counted on the old page the same day.
+
+## 2026-12-04: Up Again funnel walk, three answers (owner: "No", "No", "No")
+- **Collab outreach:** asked whether to find US old dog accounts to post films with (the one documented organic way to
+  choose whose followers see a film, `research/findings/2026-12-04-q-0197.md`). "No". Not run.
+- **Layer 3 onward:** asked to start each next layer of `experts/brands/up-again/funnel.md`: "Yes" each time.
+- **The page's first picture:** asked whether to add a small "AI-made picture" label to the unlabelled AI photo at the
+  top of the Up Again page (funnel.md, layer 6, row 38; `carried-over.md` section 2 says AI-made pictures are never
+  offered as proof). "No". It stays unlabelled, as kept on 2026-12-01 ("Keep it"). Not to be raised again without new
+  evidence, said first.

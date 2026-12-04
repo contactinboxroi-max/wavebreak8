@@ -371,7 +371,8 @@ checked for whether they exist or are safe; adding one would be the owner's yes.
 
 **Said once, for the owner (38):** `carried-over.md`, section 2, says AI-made pictures are never offered as proof. The
 unlabelled first picture shows a dog climbing the steps, at the top of a page whose commonest worry is "my dog won't
-use them" (belief 1). The owner kept it on 2026-12-01, before that line was written on 2026-12-03.
+use them" (belief 1). The owner kept it on 2026-12-01, before that line was written on 2026-12-03. Asked again
+2026-12-04 whether to label it: "No" (`../../../docs/owner-decisions.md`). It stays unlabelled.
 
 **The owner's second Reel (bryanwbowman, `../../../docs/instagram-saves.md`, 2026-12-04):** a store's conversion as
 three decisions, each with its own bar. Ours has two after the visit (buy tap, then payment), and the counter
