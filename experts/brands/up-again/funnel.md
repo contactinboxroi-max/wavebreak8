@@ -88,8 +88,9 @@ measured mostly on people who cannot buy, and Instagram's widening follows those
   Europe. The hour may move which countries, but the US stayed at 4% to 7% at both hours, so the hour alone does not
   bring the US. Two films: a lead, not a finding.
 - **Next, cheapest first (testing.md step 2):** measure will-she-use (posted 8:07 p.m. US Eastern, the only one read
-  so far with no AI, a product photo and English cards), or the account's own Audience over 30 days in the app, which
-  covers every film at once. Then research what moves the country without ads: `research/` question q-0197
+  so far with no AI, a product photo and English cards), the account's own Audience page in the app covers followers
+  only (1 follower, "Data is currently unavailable", the owner's screenshot 2026-12-04), so each film is read on its own
+  Reel's Audience tab. Then research what moves the country without ads: `research/` question q-0197
   (priority 1). No test is designed before that answer.
 - A paid ad can choose the country and organic posting cannot. The owner's "no ads yet. we start organically"
   (2026-12-01) stands; this is new evidence for that choice, said once.
