@@ -35,7 +35,7 @@ the sound is comes from each piece's `5-check.md`.
 | # | Moment | The thought (the tiny yes) | The condition it needs | What our films show | Status |
 |---|---|---|---|---|---|
 | 0a | before the viewer | Instagram: "is this new, and fit to show?" | an original film, not a near copy of one already posted (Instagram's own rule: of identical posts only the original is recommended, `../../04_platforms/METHOD.md`, Reuse) | 6 films reached 30 to 129 people. 3 reached 2 to 14: c-her-hand and e-he-waits (posted 30 minutes apart, each starting from the same still as an earlier film) and will-she-use-teach, the same film as will-she-use with only the words changed: 14 reached against 106 (13%) | **possible leak 1, one case; the cause is not known** |
-| 0b | before the viewer | Instagram: "who might want this?" | the people it is tried on include US owners of small old dogs, the only people who can buy | measured for two films (the owner's screenshots of the app, 2026-12-04): B "2 a.m." Iran 67%, United States 4.4%; climb-again Germany 15.2%, United Kingdom 12.9%, Netherlands 8.3%, United States 6.8%. About 6 and 7 people in the US (`results.md`, 2026-12-04). The API gives none of this at this size | **leak 3, measured on two films** |
+| 0b | before the viewer | Instagram: "who might want this?" | the people it is tried on include US adults who own a small old dog, the only people who can buy | measured for three films (the owner's screenshots of the app, 2026-12-04, `results.md`): B "2 a.m." Iran 67%, US 4.4%; climb-again mostly Europe, US 6.8%, ages 45 to 64 50.8%; will-she-use US 43.3% but ages 13 to 17 52.8% and under 25 77.2%. None reached many US adults. The API gives none of this at this size | **leak 3, measured on three films** |
 | 1 | 0 to 0.5 s | "Something moved. I heard something." | sound and motion from the first moment | the 3 films with almost no sound in their first 1.5 s (loudest moment -28.5 to -23.4 dB) skipped 58.6%, 62.3% and 58.9%; the 3 with a clear sound by 1.5 s (loudest -3.2, -2.8 and -1.1 dB) skipped 42.1%, 38.3% and 47.6% | **leak 2, closed for the queue** |
 | 2 | 0.3 to 1 s | "That's a dog like mine: small, and old." | a small dog that looks old at a glance | judged: the AI terrier has no grey muzzle and stands alert, so it reads as a dog, not an old dog; only the words give the age ("14 years", "He's 15") | lead, judged only |
 | 3 | 0.3 to 1.5 s | "Something is wrong, and I know that feeling." | the first picture shows the problem: the dog down, the person up | B "2 a.m." is the one first frame that shows it (the dog asleep on the floor on her slippers, she asleep in the bed): the lowest skip, 38.3%. Four films open on one other picture, a woman smiling down at a dog looking up, which reads as a sweet moment, not a problem | open (the opening picture row in `carried-over.md`); cannot be split from sound yet |
@@ -78,22 +78,30 @@ start (mean -20.3 to -21.9 dB over the first 3 seconds; the loudest moment in th
 on the four checked). Setting kept: sound from the first frame. Written as a lead in `carried-over.md`, on the human
 sound row. No post is spent testing it now: it is a detail, and testing.md step 3 puts big levers first.
 
-**Leak 3: the films are shown mostly to people who cannot buy (0b). Measured on two films.** Way: measure. The API
-returns nothing at this size, so the owner read the app (2026-12-04, `results.md`): B "2 a.m." 67% Iran, 4.4% US;
-climb-again mostly Germany, the UK and the Netherlands, 6.8% US. About 6 and 7 people in the US. Up Again ships to US
-addresses only. What it means: every number from layer 1 down (the skip rates, the sound lead, B's lead) was
-measured mostly on people who cannot buy, and Instagram's widening follows those first viewers.
-- **The hour, a guess tested by the two reads:** B posted at 3:20 a.m. US Eastern (midday in Iran) and went mostly to
-  Iran; climb-again posted at 4:03 p.m. US Eastern (evening in Europe, after midnight in Iran) and went mostly to
-  Europe. The hour may move which countries, but the US stayed at 4% to 7% at both hours, so the hour alone does not
-  bring the US. Two films: a lead, not a finding.
-- **Next, cheapest first (testing.md step 2):** measure will-she-use (posted 8:07 p.m. US Eastern, the only one read
-  so far with no AI, a product photo and English cards), the account's own Audience page in the app covers followers
-  only (1 follower, "Data is currently unavailable", the owner's screenshot 2026-12-04), so each film is read on its own
-  Reel's Audience tab. Then research what moves the country without ads: `research/` question q-0197
-  (priority 1). No test is designed before that answer.
-- A paid ad can choose the country and organic posting cannot. The owner's "no ads yet. we start organically"
-  (2026-12-01) stands; this is new evidence for that choice, said once.
+**Leak 3: the films reach people who cannot or will not buy (0b). Measured on three films.** Way: measure. The API
+returns nothing at this size, so the owner read each Reel's Audience tab in the app (2026-12-04, `results.md`):
+- B "2 a.m." (posted 3:20 a.m. US Eastern, AI scene): 67% Iran, 4.4% US; mostly ages 25 to 44.
+- climb-again (4:03 p.m. US Eastern, AI scene): mostly Germany, the UK and the Netherlands, 6.8% US; 45 to 64: 50.8%.
+- will-she-use (8:07 p.m. US Eastern, product photo and text cards, no AI): 43.3% US, but 13 to 17: 52.8%, and 77.2%
+  under 25.
+
+Up Again ships to US addresses only, and a $69 purchase by PayPal is an adult's. Each film went to a different crowd,
+and none to many US adults. Why is not known: the hour, the look (AI scene against product cards) and the words all
+changed between them. The account's own Audience page covers followers only (1 follower, "Data is currently
+unavailable", the owner's screenshot 2026-12-04), so each film is read on its own Reel's Audience tab, in the app only.
+
+What it does to the tests: every skip rate so far was measured on a crowd that differs from film to film, so a
+difference between two films may be the crowd, not the film (testing.md step 5 asks that the rest stay the same).
+The opening words and feeling reads (2026-12-06 and 07) compare films whose crowds are not known.
+
+Fix, cheapest first (testing.md step 2):
+1. **Measure:** read each film's Country and Age tabs at its 24 hour read, beside its skip rate, so a comparison is
+   only drawn between films shown to similar crowds. The app shows them, the API does not, so this is the owner's
+   screenshot each time. Proposed to the owner; added to the read only with a yes.
+2. **Research:** what decides the country and age of a new account's Reel audience, and what moves it without ads:
+   `research/` question q-0197 (priority 1). No test is designed before that answer.
+3. A paid ad can choose the country and age and organic posting cannot. The owner's "no ads yet. we start
+   organically" (2026-12-01) stands; this is new evidence for that choice, said once.
 
 **Not leaks yet, still to test (already rows in `carried-over.md`):** the first picture showing the problem (3), the
 old look of the dog (2, judged only), the AI look against the drawn one (4), the product in the first frame (5). Each

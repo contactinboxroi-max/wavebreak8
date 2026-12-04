@@ -49,3 +49,10 @@ Method: `../../04_platforms/METHOD.md`.
   over 9.8%. 3 likes, 0 comments, 0 reposts, 0 sends, 0 saves. Reading: about 7 of its 107 people reached were in the
   US. Two films read, both about 5% to 7% US: posted at 3:20 a.m. US Eastern (B) the viewers were mostly in Iran;
   posted at 4:03 p.m. US Eastern (climb-again) mostly in Europe, and older (45 to 64: 50.8%) and more often women.
+- 2026-12-04 (the owner's screenshots, will-she-use Reel insights, Audience tab, about 10:37 UTC): 100% non-followers.
+  Country: United States 43.3%, India 22%, Australia 10.2%, Canada 6.3%, Philippines 4.7%. Gender: women 82.8%, men
+  17.2%. Age: 13 to 17 52.8%, 18 to 24 24.4%, 25 to 34 15%, 35 to 44 4.7%, 45 to 54 1.6%, 55 to 64 1.6% (65 and over
+  below the screen; the six shown add to 100.1%). 1 like, 0 comments, 0 reposts, 0 sends, 0 saves. Reading: about 46 of
+  its 106 people reached were in the US, but 77.2% of all its viewers were under 25. Three films read, three different
+  crowds: B (3:20 a.m. US Eastern, AI scene) Iran and ages 25 to 44; climb-again (4:03 p.m., AI scene) Europe and ages 45
+  to 64; will-she-use (8:07 p.m., product photo and text cards, no AI) the US and teenagers. Why is not known.
